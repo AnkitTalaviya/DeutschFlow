@@ -1,0 +1,42 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# Editor settings
+.vscode/*
+!.vscode/extensions.json
+.idea/
+android/.idea/
+
+# Environment variables — never commit real keys
+.env
+.env.*
+!.env.example
+
+# Firebase config files with real credentials
+firebase-applet-config.json
+!firebase-applet-config.example.json
+android/app/google-services.json
+google-services.json
+
+# Android / Capacitor generated outputs
+android/.gradle/
+android/local.properties
+android/**/build/
+android/app/src/main/assets/public/
+
+# Local signing material
+*.jks
+*.keystore
+
+# Scratch / test scripts
+test-gemini.js
+test-gemini.mjs

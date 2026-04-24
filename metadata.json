@@ -1,0 +1,6 @@
+{
+  "name": "DeutschFlow AI",
+  "description": "An AI-powered German learning app featuring personalized paths, spaced repetition (SRS), speech recognition, and gamified progress tracking.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
