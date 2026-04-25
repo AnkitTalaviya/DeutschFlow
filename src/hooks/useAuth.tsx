@@ -21,6 +21,7 @@ function createDefaultProfileFields(): Omit<UserProfile, 'id'> {
     level: 'A1',
     xp: 0,
     streak: 0,
+    dailyGoalMinutes: 10,
     lastActive: new Date().toISOString(),
     lastStudyDate: '',
     badges: [],

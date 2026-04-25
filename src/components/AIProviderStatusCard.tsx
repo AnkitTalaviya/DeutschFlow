@@ -191,7 +191,7 @@ export function AIProviderStatusCard() {
             className="inline-flex items-center gap-2 rounded-2xl bg-slate-900 px-4 py-3 text-xs font-bold uppercase tracking-widest text-white transition-all hover:bg-black dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100"
           >
             <Link2 size={14} />
-            <span>{providerId ? 'Change provider' : 'Connect provider'}</span>
+            <span>{providerId ? 'Update API key' : 'Connect provider'}</span>
           </button>
 
           <button

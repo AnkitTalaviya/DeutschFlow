@@ -72,6 +72,47 @@ interface AIProviderContextValue {
 
 const AIProviderContext = createContext<AIProviderContextValue | null>(null);
 
+function deriveConnectionStatus({
+  storageLoading,
+  storedConfig,
+  safeClientAvailable,
+  profile,
+}: {
+  storageLoading: boolean;
+  storedConfig: StoredAIProviderConfig | null;
+  safeClientAvailable: boolean;
+  profile:
+    | {
+        selectedAIProvider?: AIProviderId | null;
+        hasAIConfigured?: boolean;
+        aiConnectionMode?: AIConnectionMode;
+      }
+    | null
+    | undefined;
+}): AIConnectionStatus {
+  if (storageLoading) {
+    return 'loading';
+  }
+
+  if (storedConfig) {
+    if (storedConfig.connectionMode === 'provider_login') {
+      return 'unsupported_login';
+    }
+
+    if (!safeClientAvailable || storedConfig.lastValidationState === 'failed') {
+      return 'invalid';
+    }
+
+    return 'connected';
+  }
+
+  if (profile?.selectedAIProvider || profile?.hasAIConfigured) {
+    return profile.aiConnectionMode === 'provider_login' ? 'unsupported_login' : 'missing_local_credentials';
+  }
+
+  return 'disconnected';
+}
+
 export function AIProviderProvider({ children }: { children: ReactNode }) {
   const { user, profile } = useAuth();
   const [storedConfig, setStoredConfig] = useState<StoredAIProviderConfig | null>(null);
@@ -163,43 +204,15 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
   );
 
   useEffect(() => {
-    if (storageLoading) {
-      setConnectionStatus('loading');
-      return;
-    }
-
-    if (storedConfig) {
-      if (storedConfig.connectionMode === 'provider_login') {
-        setConnectionStatus('unsupported_login');
-        return;
-      }
-
-      if (!safeClient || storedConfig.lastValidationState === 'failed') {
-        setConnectionStatus('invalid');
-      } else {
-        setConnectionStatus('connected');
-      }
-      return;
-    }
-
-    if (profile?.selectedAIProvider || profile?.hasAIConfigured) {
-      if (profile?.aiConnectionMode === 'provider_login') {
-        setConnectionStatus('unsupported_login');
-      } else {
-        setConnectionStatus('missing_local_credentials');
-      }
-      return;
-    }
-
-    setConnectionStatus('disconnected');
-  }, [
-    profile?.aiConnectionMode,
-    profile?.hasAIConfigured,
-    profile?.selectedAIProvider,
-    safeClient,
-    storageLoading,
-    storedConfig,
-  ]);
+    setConnectionStatus(
+      deriveConnectionStatus({
+        storageLoading,
+        storedConfig,
+        safeClientAvailable: Boolean(safeClient),
+        profile,
+      }),
+    );
+  }, [profile, safeClient, storageLoading, storedConfig]);
 
   const providerId = profileMetadata.selectedAIProvider;
   const providerName = getProviderName(providerId);
@@ -274,9 +287,17 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
       }
 
       const validation = validateProviderApiKeyFormat(providerId, apiKey);
+      const previousConnectionStatus = deriveConnectionStatus({
+        storageLoading: false,
+        storedConfig,
+        safeClientAvailable: Boolean(safeClient),
+        profile,
+      });
+      const hasExistingLocalCredentials =
+        storedConfig?.connectionMode === 'api_key' && Boolean(storedConfig.apiKey);
 
       if (validation.state === 'invalid') {
-        setConnectionStatus('disconnected');
+        setConnectionStatus(hasExistingLocalCredentials ? previousConnectionStatus : 'disconnected');
         return {
           ok: false,
           message: validation.message ?? 'That API key format does not look right.',
@@ -330,7 +351,7 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
             aiLastValidatedAt: timestamp,
           });
         } else {
-          setConnectionStatus('invalid');
+          setConnectionStatus(hasExistingLocalCredentials ? previousConnectionStatus : 'invalid');
         }
 
         return {
@@ -340,14 +361,14 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
         };
       } catch (error) {
         console.error('Error connecting AI provider:', error);
-        setConnectionStatus('invalid');
+        setConnectionStatus(hasExistingLocalCredentials ? previousConnectionStatus : 'invalid');
         return {
           ok: false,
           message: getProviderErrorMessage(providerId, error),
         };
       }
     },
-    [storedConfig, updateProfileMetadata, user],
+    [profile, safeClient, storedConfig, updateProfileMetadata, user],
   );
 
   const requestProviderLogin = useCallback(async (providerId: AIProviderId): Promise<AIProviderActionResult> => {

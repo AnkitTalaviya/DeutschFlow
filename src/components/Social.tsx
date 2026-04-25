@@ -9,6 +9,11 @@ import {
   Trophy, Users, Flame, Search, UserPlus, UserCheck,
   BookOpen, ContactIcon, X, ChevronDown, ChevronUp,
 } from 'lucide-react';
+import {
+  isContactImportSupported,
+  getContactImportUnavailableReason,
+  pickContacts,
+} from '../lib/contacts/contactImport';
 import { cn } from '../lib/utils';
 import { motion, AnimatePresence } from 'motion/react';
 import { useAuth } from '../hooks/useAuth';
@@ -254,7 +259,7 @@ function FriendsTab({ currentUser, profile, onProfileChange }: {
   const [searching, setSearching] = useState(false);
   const [contactsImporting, setContactsImporting] = useState(false);
   const [contactsError, setContactsError] = useState<string | null>(null);
-  const contactsSupported = 'contacts' in navigator && 'ContactsManager' in window;
+  const contactsSupported = isContactImportSupported();
 
   const fetchFollowing = useCallback(async () => {
     const uids = profile.following ?? [];
@@ -308,29 +313,30 @@ function FriendsTab({ currentUser, profile, onProfileChange }: {
   };
 
   const handleContactImport = async () => {
-    if (!contactsSupported) return;
     setContactsError(null);
     setContactsImporting(true);
     try {
-      const selected = await (navigator as any).contacts.select(['name', 'email'], { multiple: true });
-      const emails: string[] = selected.flatMap((c: any) => c.email ?? []);
-      if (!emails.length) { setContactsImporting(false); return; }
-
-      const results: UserProfile[] = [];
-      // Batch in groups of 10 (Firestore 'in' limit)
-      for (let i = 0; i < Math.min(emails.length, 30); i += 10) {
-        const batch = emails.slice(i, i + 10);
-        const snap = await getDocs(
-          query(collection(db, 'users'), where('email', 'in', batch))
-        );
-        snap.docs.forEach(d => {
-          if (d.id !== currentUser.uid) results.push({ id: d.id, ...d.data() } as UserProfile);
-        });
+      const result = await pickContacts();
+      if (result.ok) {
+        const found: UserProfile[] = [];
+        for (let i = 0; i < Math.min(result.emails.length, 30); i += 10) {
+          const batch = result.emails.slice(i, i + 10);
+          const snap = await getDocs(
+            query(collection(db, 'users'), where('email', 'in', batch))
+          );
+          snap.docs.forEach(d => {
+            if (d.id !== currentUser.uid) found.push({ id: d.id, ...d.data() } as UserProfile);
+          });
+        }
+        setSearchResults(found);
+        if (found.length === 0) setContactsError('No DeutschFlow users found in your contacts.');
+      } else {
+        // result.ok is false here; cast needed because TSC lacks strictNullChecks
+        const fail = result as Extract<typeof result, { ok: false }>;
+        if (fail.reason !== 'cancelled') setContactsError(fail.message);
       }
-      setSearchResults(results);
-      if (results.length === 0) setContactsError('No DeutschFlow users found in your contacts.');
-    } catch (err: any) {
-      if (err.name !== 'AbortError') setContactsError('Could not access contacts.');
+    } catch {
+      setContactsError('Something went wrong. Please try again.');
     }
     setContactsImporting(false);
   };
@@ -373,15 +379,22 @@ function FriendsTab({ currentUser, profile, onProfileChange }: {
           </button>
         </form>
 
-        {contactsSupported && (
+        {contactsSupported ? (
           <button
             onClick={handleContactImport}
             disabled={contactsImporting}
-            className="w-full flex items-center justify-center gap-2 py-3 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-2xl text-sm font-bold text-slate-600 dark:text-slate-400 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 transition-all"
+            className="w-full flex items-center justify-center gap-2 py-3 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-2xl text-sm font-bold text-slate-600 dark:text-slate-400 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 disabled:opacity-60 transition-all"
           >
             <ContactIcon size={15} />
             {contactsImporting ? 'Reading contacts…' : 'Find from Contacts'}
           </button>
+        ) : (
+          <div className="w-full flex items-start gap-2.5 py-3 px-4 bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 rounded-2xl">
+            <ContactIcon size={15} className="text-slate-400 dark:text-slate-500 mt-0.5 shrink-0" />
+            <p className="text-xs font-medium text-slate-400 dark:text-slate-500 leading-relaxed">
+              {getContactImportUnavailableReason()}
+            </p>
+          </div>
         )}
         {contactsError && (
           <p className="text-center text-xs text-rose-500 font-medium">{contactsError}</p>

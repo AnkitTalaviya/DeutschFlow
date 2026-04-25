@@ -6,6 +6,7 @@ import {
   aiSchemas,
   buildDailyVocabularyPrompt,
   buildDictionaryPrompt,
+  buildFlashcardEnrichmentPrompt,
   buildGrammarPrompt,
   buildStoryPrompt,
   buildStorySystemInstruction,
@@ -16,6 +17,7 @@ import {
 import type {
   AIDailyVocabularyEntry,
   AIDictionaryEntry,
+  AIFlashcardEnrichmentResult,
   AIGrammarExplanation,
   AIStoryResult,
   AIThemedVocabularyItem,
@@ -86,11 +88,19 @@ export function useAIClient() {
   );
 
   const generateDailyVocabulary = useCallback(
-    async ({ level }: { level: string }) => {
+    async ({
+      level,
+      count = 10,
+      excludeWords = [],
+    }: {
+      level: string;
+      count?: number;
+      excludeWords?: string[];
+    }) => {
       const activeClient = requireClient();
 
       return activeClient.generateJSON<AIDailyVocabularyEntry[]>({
-        prompt: buildDailyVocabularyPrompt(level),
+        prompt: buildDailyVocabularyPrompt({ level, count, excludeWords }),
         systemInstruction: buildStorySystemInstruction(level),
         responseSchema: aiSchemas.dailyVocabulary,
         schemaName: aiSchemaNames.dailyVocabulary,
@@ -155,6 +165,41 @@ export function useAIClient() {
     [requireClient],
   );
 
+  const enrichFlashcard = useCallback(
+    async ({
+      level,
+      word,
+    }: {
+      level: string;
+      word: string;
+    }) => {
+      const activeClient = requireClient();
+
+      return activeClient.generateJSON<AIFlashcardEnrichmentResult>({
+        prompt: buildFlashcardEnrichmentPrompt({ level, word }),
+        systemInstruction: buildStorySystemInstruction(level),
+        responseSchema: aiSchemas.flashcardEnrichment,
+        schemaName: aiSchemaNames.flashcardEnrichment,
+      });
+    },
+    [requireClient],
+  );
+
+  const generateFlashcardsByTheme = useCallback(
+    async ({
+      level,
+      theme,
+      count,
+    }: {
+      level: string;
+      theme: string;
+      count: number;
+    }) => {
+      return generateThemedVocabulary({ level, theme, count });
+    },
+    [generateThemedVocabulary],
+  );
+
   return {
     enrichWord,
     generateStory,
@@ -162,6 +207,8 @@ export function useAIClient() {
     generateDailyVocabulary,
     lookupDictionaryFallback,
     generateWordSuggestions,
+    enrichFlashcard,
+    generateFlashcardsByTheme,
     generateThemedVocabulary,
   };
 }

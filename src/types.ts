@@ -1,16 +1,65 @@
 import type { AIProviderProfileMetadata } from './lib/ai/types';
 
+export type CEFRLevel = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
+export type DailyGoalMinutes = 5 | 10 | 20 | 30;
+
+export type FlashcardArticle = 'der' | 'die' | 'das' | '';
+
+export type FlashcardGender = 'masculine' | 'feminine' | 'neuter' | '';
+
+export type FlashcardPartOfSpeech =
+  | 'noun'
+  | 'verb'
+  | 'adjective'
+  | 'adverb'
+  | 'phrase'
+  | 'other';
+
+export type SRSStatus = 'new' | 'learning' | 'learn_again' | 'mastered';
+
+export type FlashcardSource = 'manual' | 'custom' | 'ai' | 'theme' | 'dictionary' | 'imported';
+
+export interface FlashcardExample {
+  de: string;
+  en?: string;
+}
+
+export interface SRSReviewHistoryEntry {
+  reviewedAt: string;
+  rating: 'know' | 'learn_again';
+  quality: number;
+  intervalAfter: number;
+}
+
+export interface FlashcardDraft {
+  word: string;
+  translation: string;
+  article?: FlashcardArticle;
+  gender?: FlashcardGender;
+  partOfSpeech?: FlashcardPartOfSpeech;
+  pronunciation?: string;
+  example?: string;
+  examples?: FlashcardExample[];
+  level?: CEFRLevel;
+  theme?: string;
+  tags?: string[];
+  notes?: string;
+  isStarred?: boolean;
+  source?: FlashcardSource;
+}
+
 export interface UserProfile extends AIProviderProfileMetadata {
   id: string;
   email: string;
   displayName: string;
   photoURL: string;
-  level: 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
+  level: CEFRLevel;
   xp: number;
   streak: number;
   lastActive: string;
   lastStudyDate: string; // YYYY-MM-DD, for streak/todayWords reset
   badges: string[];
+  dailyGoalMinutes?: DailyGoalMinutes;
   allowFriendsToSeeVocab: boolean;
   following: string[];  // UIDs this user follows
   followers: string[];  // UIDs following this user
@@ -20,14 +69,31 @@ export interface UserProfile extends AIProviderProfileMetadata {
 export interface SRSItem {
   id: string;
   word: string;
+  normalizedWord?: string;
   translation: string;
+  article?: FlashcardArticle;
+  gender?: FlashcardGender;
+  partOfSpeech?: FlashcardPartOfSpeech;
   example?: string;
+  examples?: FlashcardExample[];
   pronunciation?: string;
+  level?: CEFRLevel;
+  theme?: string;
+  tags?: string[];
+  notes?: string;
   nextReview: string;
   interval: number;
   easeFactor: number;
   repetitionCount: number;
+  status?: SRSStatus;
+  mistakeCount?: number;
+  correctCount?: number;
+  reviewHistory?: SRSReviewHistoryEntry[];
+  lastReviewedAt?: string;
   isStarred?: boolean;
+  createdAt?: unknown;
+  updatedAt?: unknown;
+  source?: FlashcardSource;
 }
 
 export interface Story {
@@ -40,7 +106,17 @@ export interface Story {
   vocabIntroduced: string[];
 }
 
-export type AppView = 'dashboard' | 'learn' | 'srs' | 'social' | 'profile' | 'story' | 'quiz' | 'dictionary' | 'starred';
+export type AppView =
+  | 'dashboard'
+  | 'learn'
+  | 'srs'
+  | 'social'
+  | 'profile'
+  | 'story'
+  | 'quiz'
+  | 'dictionary'
+  | 'starred'
+  | 'phrasebook';
 
 export interface QuizQuestion {
   question: string;

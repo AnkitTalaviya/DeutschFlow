@@ -8,36 +8,50 @@ interface NavigationProps {
 }
 
 export function Navigation({ currentView, setView }: NavigationProps) {
-  const navItems: { view: AppView; icon: any; label: string }[] = [
+  const navItems: { view: AppView; icon: React.ComponentType<{ size: number; strokeWidth: number }>; label: string }[] = [
     { view: 'dashboard', icon: LayoutDashboard, label: 'Home' },
     { view: 'learn', icon: GraduationCap, label: 'Learn' },
     { view: 'srs', icon: Brain, label: 'Study' },
     { view: 'social', icon: Users2, label: 'Friends' },
-    { view: 'dictionary', icon: Book, label: 'Dictionary' },
+    { view: 'dictionary', icon: Book, label: 'Dict' },
     { view: 'profile', icon: User, label: 'Profile' },
   ];
 
+  const isActive = (view: AppView) => {
+    if (view === 'dictionary' && currentView === 'phrasebook') return true;
+    return currentView === view;
+  };
+
   return (
-    <nav className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-lg bg-white/80 dark:bg-slate-900/80 backdrop-blur-2xl border-t border-indigo-100 dark:border-slate-800 pb-safe z-50 transition-colors duration-300 rounded-t-[2rem] sm:rounded-t-none">
-      <div className="flex justify-around items-center h-16 px-2">
+    // Full-width bar so there are no transparent gaps on wide screens.
+    // Inner div centres the icons at max-w-4xl to match page content width.
+    <nav
+      className="fixed bottom-0 left-0 right-0 z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur-2xl border-t border-slate-200/80 dark:border-slate-800 transition-colors duration-300"
+      style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
+    >
+      <div className="max-w-4xl mx-auto flex justify-around items-center h-16 px-2 sm:px-4">
         {navItems.map(({ view, icon: Icon, label }) => (
           <button
             key={view}
             onClick={() => setView(view)}
             className={cn(
-              'flex flex-col items-center justify-center space-y-1 w-full h-full transition-all duration-300',
-              currentView === view
+              'flex flex-col items-center justify-center space-y-1 flex-1 h-full transition-all duration-200',
+              isActive(view)
                 ? 'text-indigo-600 dark:text-indigo-400 scale-105'
                 : 'text-slate-400 dark:text-slate-500 hover:text-slate-600 dark:hover:text-slate-300',
             )}
           >
-            <div className={cn(
-              'p-1.5 rounded-xl transition-colors',
-              currentView === view ? 'bg-indigo-50 dark:bg-indigo-900/30' : 'bg-transparent',
-            )}>
-              <Icon size={20} strokeWidth={currentView === view ? 2.5 : 2} />
+            <div
+              className={cn(
+                'p-1.5 rounded-xl transition-colors',
+                isActive(view) ? 'bg-indigo-50 dark:bg-indigo-900/30' : 'bg-transparent',
+              )}
+            >
+              <Icon size={20} strokeWidth={isActive(view) ? 2.5 : 2} />
             </div>
-            <span className="text-[9px] font-bold uppercase tracking-tight">{label}</span>
+            <span className="text-[9px] font-bold uppercase tracking-tight leading-none">
+              {label}
+            </span>
           </button>
         ))}
       </div>

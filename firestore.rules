@@ -28,7 +28,29 @@ service cloud.firestore {
                       request.resource.data.streak == 0;
       allow update: if isOwner(userId) && 
                       request.resource.data.diff(resource.data).affectedKeys()
-                      .hasOnly(['xp', 'streak', 'lastActive', 'badges', 'level', 'displayName', 'photoURL', 'allowFriendsToSeeVocab']);
+                      .hasOnly([
+                        'xp',
+                        'streak',
+                        'dailyGoalMinutes',
+                        'lastActive',
+                        'lastStudyDate',
+                        'todayWords',
+                        'badges',
+                        'level',
+                        'displayName',
+                        'photoURL',
+                        'allowFriendsToSeeVocab',
+                        'following',
+                        'followers',
+                        'selectedAIProvider',
+                        'selectedAIModel',
+                        'aiConnectionMode',
+                        'hasAIConfigured',
+                        'skippedAISetup',
+                        'aiValidationState',
+                        'aiValidationMessage',
+                        'aiLastValidatedAt'
+                      ]);
     }
 
     // SRS Items
@@ -48,6 +70,16 @@ service cloud.firestore {
 
     // Daily Vocab Sync
     match /users/{userId}/daily_vocab/{date} {
+      allow read, write: if isOwner(userId);
+    }
+
+    // Grammar progress
+    match /users/{userId}/grammar_progress/{topicId} {
+      allow read, write: if isOwner(userId);
+    }
+
+    // Phrasebook stars
+    match /users/{userId}/phrasebook_stars/{phraseId} {
       allow read, write: if isOwner(userId);
     }
 

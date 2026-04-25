@@ -24,6 +24,7 @@ export type AIFeatureId =
   | 'grammar_explanations'
   | 'daily_vocabulary'
   | 'dictionary_ai'
+  | 'flashcard_enrichment'
   | 'themed_flashcards'
   | 'word_suggestions';
 
@@ -202,19 +203,52 @@ export interface AIDailyVocabularyEntry {
   antonyms: string[];
 }
 
+export interface AIDictionaryExample {
+  german: string;
+  english: string;
+}
+
 export interface AIDictionaryEntry {
   word: string;
   translation: string;
   pronunciation: string;
   example: string;
   grammar: string;
+  synonyms?: string[];
+  antonyms?: string[];
+  examples?: AIDictionaryExample[];
 }
 
 export interface AIThemedVocabularyItem {
   word: string;
   translation: string;
   pronunciation: string;
-  example: string;
+  article?: 'der' | 'die' | 'das' | '';
+  gender?: 'masculine' | 'feminine' | 'neuter' | '';
+  partOfSpeech: 'noun' | 'verb' | 'adjective' | 'adverb' | 'phrase' | 'other';
+  level?: 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
+  theme?: string;
+  tags?: string[];
+  examples: Array<{
+    de: string;
+    en: string;
+  }>;
+}
+
+export interface AIFlashcardEnrichmentResult {
+  word: string;
+  translation: string;
+  article?: 'der' | 'die' | 'das' | '';
+  gender?: 'masculine' | 'feminine' | 'neuter' | '';
+  partOfSpeech: 'noun' | 'verb' | 'adjective' | 'adverb' | 'phrase' | 'other';
+  pronunciation: string;
+  level?: 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
+  theme?: string;
+  tags?: string[];
+  examples: Array<{
+    de: string;
+    en: string;
+  }>;
 }
 
 export interface AIProviderActionResult {

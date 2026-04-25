@@ -1,162 +1,276 @@
-import { useState, useEffect } from 'react';
-import { User, LogOut, Moon, Sun, ChevronRight, GraduationCap, Eye } from 'lucide-react';
-import { signOut, db } from '../lib/firebase';
+import { useEffect, useState, type ReactNode } from 'react';
+import {
+  Eye,
+  GraduationCap,
+  LogOut,
+  MoonStar,
+  Settings2,
+  SunMedium,
+  User,
+  Volume2,
+} from 'lucide-react';
 import { doc, updateDoc } from 'firebase/firestore';
+
+import { DAILY_GOAL_OPTIONS, CEFR_LEVELS } from '../data/cefrLevels';
 import { useAuth } from '../hooks/useAuth';
-import { GERMAN_LEVELS } from '../constants';
+import { db, signOut } from '../lib/firebase';
+import {
+  applyThemePreference,
+  getStoredAudioRate,
+  getStoredThemePreference,
+  setStoredAudioRate,
+  setStoredThemePreference,
+  type ThemePreference,
+} from '../lib/preferences';
 import { cn } from '../lib/utils';
 import { AIProviderStatusCard } from './AIProviderStatusCard';
 
-function Toggle({ on, onToggle }: { on: boolean; onToggle: () => void }) {
+function SettingBlock({
+  icon,
+  title,
+  description,
+  children,
+}: {
+  icon: ReactNode;
+  title: string;
+  description: string;
+  children: ReactNode;
+}) {
   return (
-    <button
-      onClick={onToggle}
-      className={cn(
-        'w-14 h-8 rounded-full p-1 transition-colors duration-300 relative',
-        on ? 'bg-indigo-600' : 'bg-slate-200 dark:bg-slate-700',
-      )}
-    >
-      <div className={cn(
-        'w-6 h-6 bg-white rounded-full shadow-sm transition-transform duration-300',
-        on ? 'translate-x-6' : 'translate-x-0',
-      )} />
-    </button>
+    <div className="space-y-4">
+      <div className="flex items-start gap-3">
+        <div className="rounded-2xl bg-slate-100 p-3 text-slate-700 dark:bg-slate-700 dark:text-slate-200">{icon}</div>
+        <div>
+          <h3 className="text-sm font-black text-slate-900 dark:text-white">{title}</h3>
+          <p className="mt-1 text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">{description}</p>
+        </div>
+      </div>
+      {children}
+    </div>
   );
 }
 
 export function Profile() {
   const { profile } = useAuth();
-  const [darkMode, setDarkMode] = useState(() => {
-    const saved = localStorage.getItem('theme');
-    return saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches);
-  });
+  const [themePreference, setThemePreference] = useState<ThemePreference>(getStoredThemePreference());
+  const [audioRate, setAudioRate] = useState(getStoredAudioRate());
 
   useEffect(() => {
-    document.documentElement.classList.toggle('dark', darkMode);
-    localStorage.setItem('theme', darkMode ? 'dark' : 'light');
-  }, [darkMode]);
+    const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
+    applyThemePreference(themePreference, mediaQuery);
+    setStoredThemePreference(themePreference);
+
+    const listener = () => {
+      if (themePreference === 'system') {
+        applyThemePreference(themePreference, mediaQuery);
+      }
+    };
+
+    mediaQuery.addEventListener('change', listener);
+    return () => mediaQuery.removeEventListener('change', listener);
+  }, [themePreference]);
+
+  useEffect(() => {
+    setStoredAudioRate(audioRate);
+  }, [audioRate]);
 
   const updateProfile = async (fields: Record<string, unknown>) => {
-    if (!profile) return;
+    if (!profile) {
+      return;
+    }
+
     try {
       await updateDoc(doc(db, 'users', profile.id), fields);
-    } catch (err) {
-      console.error('Error updating profile:', err);
+    } catch (error) {
+      console.error('Error updating profile:', error);
     }
   };
 
-  if (!profile) return null;
+  if (!profile) {
+    return null;
+  }
 
   return (
-    <div className="p-6 pb-24 space-y-8 max-w-lg mx-auto">
-      <header className="flex flex-col items-center space-y-4 pt-4">
-        <div className="relative">
-          <img
-            src={profile.photoURL || `https://api.dicebear.com/7.x/avataaars/svg?seed=${profile.id}`}
-            className="w-24 h-24 rounded-[2rem] border-4 border-white dark:border-slate-800 shadow-xl"
-            alt="Profile"
-          />
-          <div className="absolute -bottom-2 -right-2 bg-indigo-600 text-white p-2 rounded-xl shadow-lg ring-4 ring-white dark:ring-slate-900">
-            <User size={16} />
+    <div className="mx-auto max-w-3xl space-y-6 p-4 pb-28 sm:p-6 sm:pb-32">
+      <header className="rounded-[2rem] border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+        <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left">
+          <div className="relative">
+            <img
+              src={profile.photoURL || `https://api.dicebear.com/7.x/avataaars/svg?seed=${profile.id}`}
+              className="h-24 w-24 rounded-[2rem] border-4 border-white shadow-xl dark:border-slate-800"
+              alt="Profile"
+            />
+            <div className="absolute -bottom-2 -right-2 rounded-xl bg-indigo-600 p-2 text-white shadow-lg ring-4 ring-white dark:ring-slate-900">
+              <User size={16} />
+            </div>
           </div>
-        </div>
-        <div className="text-center">
-          <h1 className="text-xl font-black text-slate-800 dark:text-white tracking-tight">{profile.displayName}</h1>
-          <div className="flex items-center justify-center gap-3 mt-1">
-            <span className="text-[9px] font-black uppercase tracking-widest text-indigo-600 dark:text-indigo-400">{profile.level}</span>
-            <span className="text-[9px] text-slate-300 dark:text-slate-600">·</span>
-            <span className="text-[9px] font-black uppercase tracking-widest text-slate-400">{(profile.xp ?? 0).toLocaleString()} XP</span>
-            <span className="text-[9px] text-slate-300 dark:text-slate-600">·</span>
-            <span className="text-[9px] font-black uppercase tracking-widest text-orange-500">🔥 {profile.streak ?? 0}</span>
+          <div className="flex-1">
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Profile</p>
+            <h1 className="mt-1 text-2xl font-black tracking-tight text-slate-950 dark:text-white">{profile.displayName}</h1>
+            <div className="mt-3 flex flex-wrap items-center justify-center gap-2 sm:justify-start">
+              <span className="rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+                {profile.level}
+              </span>
+              <span className="rounded-full bg-slate-100 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                {(profile.xp ?? 0).toLocaleString()} XP
+              </span>
+              <span className="rounded-full bg-amber-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-amber-600 dark:bg-amber-950/40 dark:text-amber-300">
+                {profile.streak ?? 0} day streak
+              </span>
+            </div>
           </div>
         </div>
       </header>
 
-      {/* Settings */}
       <section className="space-y-3">
-        <h3 className="px-4 text-[10px] font-bold uppercase tracking-widest text-slate-400">Settings</h3>
-
-        <div className="bg-white dark:bg-slate-800 rounded-3xl border border-slate-100 dark:border-slate-700 shadow-sm overflow-hidden p-6 space-y-6">
-          {/* Level */}
-          <div className="space-y-3">
-            <div className="flex items-center space-x-3 mb-2">
-              <GraduationCap size={16} className="text-indigo-600" />
-              <span className="font-bold text-slate-800 dark:text-white text-sm">German Level</span>
-            </div>
+        <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Learning settings</p>
+        <div className="space-y-6 rounded-[2rem] border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <SettingBlock
+            icon={<GraduationCap size={18} />}
+            title="German level"
+            description="This controls grammar suggestions, flashcard defaults, stories, and daily recommendations."
+          >
             <div className="grid grid-cols-3 gap-2">
-              {GERMAN_LEVELS.map(lvl => (
+              {CEFR_LEVELS.map((level) => (
                 <button
-                  key={lvl}
-                  onClick={() => updateProfile({ level: lvl })}
+                  key={level}
+                  onClick={() => void updateProfile({ level })}
                   className={cn(
-                    'py-2 rounded-xl font-bold text-xs transition-all border',
-                    profile.level === lvl
-                      ? 'bg-indigo-600 border-indigo-600 text-white shadow-sm'
-                      : 'bg-slate-50 dark:bg-slate-700 border-transparent text-slate-400 hover:border-slate-200',
+                    'rounded-2xl border px-3 py-3 text-sm font-black transition-colors',
+                    profile.level === level
+                      ? 'border-indigo-600 bg-indigo-600 text-white'
+                      : 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300',
                   )}
                 >
-                  {lvl}
+                  {level}
                 </button>
               ))}
             </div>
-          </div>
+          </SettingBlock>
 
-          <div className="h-px bg-slate-50 dark:bg-slate-700 w-full" />
+          <div className="h-px bg-slate-100 dark:bg-slate-800" />
 
-          {/* Dark mode */}
-          <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-3">
-              <div className="w-10 h-10 bg-indigo-50 dark:bg-slate-700 rounded-xl flex items-center justify-center text-indigo-600 dark:text-indigo-400">
-                {darkMode ? <Moon size={20} /> : <Sun size={20} />}
-              </div>
-              <span className="font-bold text-slate-800 dark:text-white">Dark Mode</span>
+          <SettingBlock
+            icon={<Settings2 size={18} />}
+            title="Daily goal"
+            description="Used by the dashboard plan and daily progress tracking."
+          >
+            <div className="grid grid-cols-4 gap-2">
+              {DAILY_GOAL_OPTIONS.map((minutes) => (
+                <button
+                  key={minutes}
+                  onClick={() => void updateProfile({ dailyGoalMinutes: minutes })}
+                  className={cn(
+                    'rounded-2xl border px-3 py-3 text-sm font-black transition-colors',
+                    (profile.dailyGoalMinutes ?? 10) === minutes
+                      ? 'border-slate-950 bg-slate-950 text-white dark:border-indigo-500 dark:bg-indigo-500'
+                      : 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300',
+                  )}
+                >
+                  {minutes}m
+                </button>
+              ))}
             </div>
-            <Toggle on={darkMode} onToggle={() => setDarkMode(d => !d)} />
-          </div>
+          </SettingBlock>
 
-          <div className="h-px bg-slate-50 dark:bg-slate-700 w-full" />
+          <div className="h-px bg-slate-100 dark:bg-slate-800" />
 
-          {/* Friends vocab visibility */}
-          <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-3">
-              <div className="w-10 h-10 bg-emerald-50 dark:bg-emerald-900/20 rounded-xl flex items-center justify-center text-emerald-600 dark:text-emerald-400">
-                <Eye size={20} />
+          <SettingBlock
+            icon={<Volume2 size={18} />}
+            title="Audio speed"
+            description="Affects speech playback for words, phrases, and examples across the app."
+          >
+            <div className="space-y-3">
+              <input
+                type="range"
+                min="0.7"
+                max="1.1"
+                step="0.05"
+                value={audioRate}
+                onChange={(event) => setAudioRate(Number(event.target.value))}
+                className="w-full accent-indigo-600"
+              />
+              <div className="flex items-center justify-between text-xs font-bold uppercase tracking-[0.18em] text-slate-400 dark:text-slate-500">
+                <span>Slower</span>
+                <span>{audioRate.toFixed(2)}x</span>
+                <span>Faster</span>
+              </div>
+            </div>
+          </SettingBlock>
+
+          <div className="h-px bg-slate-100 dark:bg-slate-800" />
+
+          <SettingBlock
+            icon={themePreference === 'dark' ? <MoonStar size={18} /> : <SunMedium size={18} />}
+            title="Theme"
+            description="Choose between light, dark, or follow the system appearance."
+          >
+            <div className="grid grid-cols-3 gap-2">
+              {(['light', 'dark', 'system'] as ThemePreference[]).map((option) => (
+                <button
+                  key={option}
+                  onClick={() => setThemePreference(option)}
+                  className={cn(
+                    'rounded-2xl border px-3 py-3 text-sm font-black capitalize transition-colors',
+                    themePreference === option
+                      ? 'border-indigo-600 bg-indigo-600 text-white'
+                      : 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300',
+                  )}
+                >
+                  {option}
+                </button>
+              ))}
+            </div>
+          </SettingBlock>
+
+          <div className="h-px bg-slate-100 dark:bg-slate-800" />
+
+          <div className="flex items-center justify-between gap-4">
+            <div className="flex items-start gap-3">
+              <div className="rounded-2xl bg-emerald-50 p-3 text-emerald-600 dark:bg-emerald-950/40 dark:text-emerald-300">
+                <Eye size={18} />
               </div>
               <div>
-                <span className="font-bold text-slate-800 dark:text-white block leading-tight">Share Daily Words</span>
-                <span className="text-[10px] text-slate-400 font-medium">Let mutual friends see what you learned</span>
+                <h3 className="text-sm font-black text-slate-900 dark:text-white">Share daily words</h3>
+                <p className="mt-1 text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+                  Let mutual friends see your daily vocabulary highlights.
+                </p>
               </div>
             </div>
-            <Toggle
-              on={profile.allowFriendsToSeeVocab ?? true}
-              onToggle={() => updateProfile({ allowFriendsToSeeVocab: !(profile.allowFriendsToSeeVocab ?? true) })}
-            />
+            <button
+              onClick={() => void updateProfile({ allowFriendsToSeeVocab: !(profile.allowFriendsToSeeVocab ?? true) })}
+              className={cn(
+                'rounded-full px-4 py-2 text-[10px] font-black uppercase tracking-[0.22em] transition-colors',
+                profile.allowFriendsToSeeVocab ?? true
+                  ? 'bg-emerald-600 text-white'
+                  : 'bg-slate-200 text-slate-600 dark:bg-slate-800 dark:text-slate-300',
+              )}
+            >
+              {(profile.allowFriendsToSeeVocab ?? true) ? 'On' : 'Off'}
+            </button>
           </div>
         </div>
       </section>
 
       <AIProviderStatusCard />
 
-      {/* Account */}
       <section className="space-y-3">
-        <h3 className="px-4 text-[10px] font-bold uppercase tracking-widest text-slate-400">Account</h3>
+        <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Account</p>
         <button
           onClick={() => signOut()}
-          className="w-full bg-white dark:bg-slate-800 text-rose-600 p-4 rounded-2xl border border-slate-100 dark:border-slate-700 flex items-center justify-between group transition-all shadow-sm"
+          className="flex w-full items-center justify-between rounded-[2rem] border border-slate-200 bg-white p-5 text-rose-600 shadow-sm transition-colors hover:bg-rose-50 dark:border-slate-800 dark:bg-slate-900 dark:hover:bg-rose-950/20"
         >
-          <div className="flex items-center space-x-4">
-            <div className="w-10 h-10 bg-rose-50 dark:bg-rose-900/20 rounded-xl flex items-center justify-center text-rose-600">
+          <div className="flex items-center gap-3">
+            <div className="rounded-2xl bg-rose-50 p-3 dark:bg-rose-950/40">
               <LogOut size={18} />
             </div>
-            <span className="font-bold uppercase tracking-widest text-[10px]">Sign Out</span>
+            <div className="text-left">
+              <p className="text-sm font-black">Sign out</p>
+              <p className="mt-1 text-xs font-medium text-rose-500/80">Your synced learning data will remain in Firebase.</p>
+            </div>
           </div>
-          <ChevronRight size={18} className="text-slate-300" />
         </button>
       </section>
-
-      <div className="text-center pt-8">
-        <p className="text-[10px] font-black text-slate-300 dark:text-slate-600 uppercase tracking-[0.4em]">DeutschFlow AI v1.2</p>
-      </div>
     </div>
   );
 }

@@ -1,664 +1,703 @@
-import { useState, type FormEvent } from 'react';
-import { motion, AnimatePresence, useMotionValue, useTransform } from 'motion/react';
-import {
-  ArrowLeft,
-  Check,
-  X,
-  Volume2,
-  Star,
-  Loader2,
-  Brain,
-  Zap,
-  PlusCircle,
-  ArrowRight,
-} from 'lucide-react';
-import {
-  addDoc,
-  collection,
-  doc,
-  getDocs,
-  limit,
-  query,
-  serverTimestamp,
-  updateDoc,
-  where,
-} from 'firebase/firestore';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { addDoc, collection, doc, serverTimestamp, updateDoc } from 'firebase/firestore';
 import confetti from 'canvas-confetti';
+import { ArrowLeft, BookOpenText, Filter, Layers3, PlusCircle, RotateCcw, Sparkles, Star } from 'lucide-react';
 
-import { db } from '../lib/firebase';
-import { cn } from '../lib/utils';
+import { GERMAN_LEVELS } from '../constants';
 import { useAuth } from '../hooks/useAuth';
-import { useAIProvider } from '../hooks/useAIProvider';
-import { useAIClient } from '../hooks/useAIClient';
-import { SRSItem, AppView } from '../types';
-import { AIProviderGate } from './AIProviderGate';
+import { useFlashcardSession } from '../hooks/useFlashcardSession';
+import { useSpeechSynthesis } from '../hooks/useSpeechSynthesis';
+import { useSRSDeck } from '../hooks/useSRSDeck';
+import { db } from '../lib/firebase';
+import {
+  collectDeckThemes,
+  DEFAULT_DECK_FILTERS,
+  filterDeck,
+  isCardDue,
+  matchesDeckFilters,
+  sortDeckForStudy,
+  type DeckFiltersState,
+} from '../lib/srs/filters';
+import { buildDisplayWord, isFlashcardEditable } from '../lib/srs/defaults';
+import { getLocalISODate, getShiftedLocalISODate } from '../lib/date';
+import type { AppView, FlashcardDraft, SRSItem } from '../types';
+import { FlashcardCreateModal } from './flashcards/FlashcardCreateModal';
+import { FlashcardEmptyState } from './flashcards/FlashcardEmptyState';
+import { FlashcardFilters } from './flashcards/FlashcardFilters';
+import { FlashcardSessionComplete } from './flashcards/FlashcardSessionComplete';
+import { FlashcardStudy } from './flashcards/FlashcardStudy';
+import { FlashcardThemeGenerator } from './flashcards/FlashcardThemeGenerator';
+
+function triggerHaptic(pattern: number | number[]) {
+  if (typeof navigator !== 'undefined' && 'vibrate' in navigator) {
+    navigator.vibrate(pattern);
+  }
+}
+
+function buildSessionTitle(filters: DeckFiltersState) {
+  const labels: string[] = [];
+
+  if (filters.dueOnly) labels.push('Due');
+  if (filters.starredOnly) labels.push('Starred');
+  if (filters.status !== 'all') labels.push(filters.status.replace('_', ' '));
+  if (filters.level !== 'all') labels.push(filters.level);
+  if (filters.partOfSpeech !== 'all') labels.push(filters.partOfSpeech);
+  if (filters.theme) labels.push(filters.theme);
+
+  return labels.length > 0 ? labels.join(' · ') : 'All Flashcards';
+}
+
+type QuickPracticePreset = 'due' | 'new' | 'starred' | 'mastered';
+
+const QUICK_PRACTICE_STORAGE_PREFIX = 'deutschflow:srs:quick-practice';
+
+function getQuickPracticeStorageKey(userId: string) {
+  return `${QUICK_PRACTICE_STORAGE_PREFIX}:${userId}`;
+}
+
+function buildFiltersForPreset(preset: QuickPracticePreset): DeckFiltersState {
+  switch (preset) {
+    case 'due':
+      return { ...DEFAULT_DECK_FILTERS, dueOnly: true, status: 'all', starredOnly: false, theme: '', partOfSpeech: 'all', level: 'all' };
+    case 'new':
+      return { ...DEFAULT_DECK_FILTERS, dueOnly: false, status: 'new', starredOnly: false, theme: '', partOfSpeech: 'all', level: 'all' };
+    case 'starred':
+      return { ...DEFAULT_DECK_FILTERS, dueOnly: false, status: 'all', starredOnly: true, theme: '', partOfSpeech: 'all', level: 'all' };
+    case 'mastered':
+      return { ...DEFAULT_DECK_FILTERS, dueOnly: false, status: 'mastered', starredOnly: false, theme: '', partOfSpeech: 'all', level: 'all' };
+  }
+
+  return { ...DEFAULT_DECK_FILTERS };
+}
+
+function getMatchingDeck(items: SRSItem[], filters: DeckFiltersState) {
+  return sortDeckForStudy(items).filter((item) => matchesDeckFilters(item, filters));
+}
 
 export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   const { user, profile } = useAuth();
-  const { getFeatureAvailability, openSetup, formatProviderError } = useAIProvider();
-  const { generateThemedVocabulary } = useAIClient();
-  const [items, setItems] = useState<SRSItem[]>([]);
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [showAnswer, setShowAnswer] = useState(false);
-  const [loading, setLoading] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-  const [studyConfig, setStudyConfig] = useState<{ count: number; theme: string } | null>(null);
-  const [isCreatingCustom, setIsCreatingCustom] = useState(false);
-  const [customCard, setCustomCard] = useState({ word: '', translation: '', example: '' });
-  const [savingCustom, setSavingCustom] = useState(false);
-  const [sessionStats, setSessionStats] = useState({ forgot: 0, mastered: 0 });
-  const themedFeature = getFeatureAvailability('themed_flashcards');
+  const { items, loading, error, upsertCard, bulkAddCards, updateCard, toggleStar, reviewCard } = useSRSDeck();
+  const { speak, error: speechError, mobileTip } = useSpeechSynthesis();
+  const [filters, setFilters] = useState<DeckFiltersState>(DEFAULT_DECK_FILTERS);
+  const [activeQuickPreset, setActiveQuickPreset] = useState<QuickPracticePreset | null>(null);
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  const [sessionError, setSessionError] = useState<string | null>(null);
+  const [createModalOpen, setCreateModalOpen] = useState(false);
+  const [editingCard, setEditingCard] = useState<SRSItem | null>(null);
+  const completionKeyRef = useRef('');
 
-  const x = useMotionValue(0);
-  const rotate = useTransform(x, [-200, 200], [-25, 25]);
-  const opacity = useTransform(x, [-200, -150, 0, 150, 200], [0, 1, 1, 1, 0]);
-  const xInput = [-150, 0, 150];
-  const color = useTransform(x, xInput, ['#f43f5e', '#6366f1', '#10b981']);
+  const session = useFlashcardSession({
+    onReview: reviewCard,
+  });
 
-  const startStudy = async (count: number, theme: string) => {
-    if (!user) return;
+  const currentItemEditable = session.currentItem ? isFlashcardEditable(session.currentItem) : false;
 
-    setLoading(true);
-    setError(null);
-    setItems([]);
-    setCurrentIndex(0);
-    setShowAnswer(false);
+  const themes = useMemo(() => collectDeckThemes(items), [items]);
+  const filteredDeck = useMemo(() => filterDeck(items, filters), [items, filters]);
+  const fullFilteredDeck = useMemo(() => getMatchingDeck(items, filters), [items, filters]);
 
-    try {
-      if (theme === 'Review Due') {
-        const dueQuery = query(
-          collection(db, `users/${user.uid}/srs_items`),
-          where('nextReview', '<=', new Date().toISOString()),
-          limit(count),
-        );
-        const snapshot = await getDocs(dueQuery);
-        const fetched = snapshot.docs.map((entry) => ({ id: entry.id, ...entry.data() } as SRSItem));
-        setItems(fetched);
-      } else {
-        if (!themedFeature.enabled || !profile) {
-          openSetup(themedFeature.setupMode);
-          setLoading(false);
-          return;
-        }
+  const stats = useMemo(() => {
+    return {
+      due: items.filter((item) => isCardDue(item)).length,
+      newCards: items.filter((item) => item.status === 'new').length,
+      starred: items.filter((item) => item.isStarred).length,
+      learnAgain: items.filter((item) => item.status === 'learn_again').length,
+      mastered: items.filter((item) => item.status === 'mastered').length,
+    };
+  }, [items]);
 
-        const generated = await generateThemedVocabulary({
-          level: profile.level,
-          theme,
-          count,
-        });
-
-        const transientItems: SRSItem[] = (Array.isArray(generated) ? generated : []).map((value, index) => ({
-          id: `temp-${index}`,
-          word: value.word,
-          translation: value.translation,
-          pronunciation: value.pronunciation,
-          example: value.example,
-          nextReview: new Date().toISOString(),
-          interval: 1,
-          easeFactor: 2.5,
-          repetitionCount: 0,
-          isStarred: false,
-        }));
-        setItems(transientItems);
-      }
-
-      setStudyConfig({ count, theme });
-    } catch (studyError) {
-      console.error('Study start error:', studyError);
-      setError(formatProviderError(studyError));
-      setItems([]);
-    } finally {
-      setLoading(false);
-    }
-  };
-
-  const toggleStar = async (itemId: string, currentStarred: boolean) => {
-    if (!user) return;
-
-    if (itemId.startsWith('temp')) {
-      setItems((prev) => prev.map((item) => (item.id === itemId ? { ...item, isStarred: !currentStarred } : item)));
+  const persistQuickPracticePreset = (preset: QuickPracticePreset | null) => {
+    if (!user || typeof window === 'undefined') {
       return;
     }
 
-    try {
-      await updateDoc(doc(db, `users/${user.uid}/srs_items`, itemId), {
-        isStarred: !currentStarred,
-      });
-      setItems((prev) => prev.map((item) => (item.id === itemId ? { ...item, isStarred: !currentStarred } : item)));
-    } catch (starError) {
-      console.error('Error starring item:', starError);
+    const storageKey = getQuickPracticeStorageKey(user.uid);
+    if (preset) {
+      window.localStorage.setItem(storageKey, preset);
+      return;
     }
+
+    window.localStorage.removeItem(storageKey);
   };
 
-  const handleScore = async (quality: number) => {
-    if (items.length === 0 || !user) return;
+  const resetQuickPracticePreset = () => {
+    setActiveQuickPreset(null);
+    persistQuickPracticePreset(null);
+  };
 
-    const item = items[currentIndex];
+  const updateFilters = (patch: Partial<DeckFiltersState>) => {
+    setFilters((current) => ({ ...current, ...patch }));
+    resetQuickPracticePreset();
+    setSessionError(null);
+  };
 
-    if (quality >= 3) {
-      setSessionStats((prev) => ({ ...prev, mastered: prev.mastered + 1 }));
-    } else {
-      setSessionStats((prev) => ({ ...prev, forgot: prev.forgot + 1 }));
+  const resetFilters = () => {
+    setFilters({ ...DEFAULT_DECK_FILTERS });
+    resetQuickPracticePreset();
+    setSessionError(null);
+  };
+
+  const startStudyWithFilters = (nextFilters: DeckFiltersState) => {
+    const nextDeck = filterDeck(items, nextFilters);
+
+    if (nextDeck.length === 0) {
+      setSessionError('No flashcards match this practice group yet.');
+      return false;
     }
 
-    if (item.id.startsWith('temp')) {
+    setSessionError(null);
+    completionKeyRef.current = '';
+    session.startSession(nextDeck, { title: buildSessionTitle(nextFilters) });
+    return true;
+  };
+
+  const applyQuickPracticePreset = (preset: QuickPracticePreset) => {
+    const nextFilters = buildFiltersForPreset(preset);
+    setFilters(nextFilters);
+    setActiveQuickPreset(preset);
+    persistQuickPracticePreset(preset);
+    startStudyWithFilters(nextFilters);
+  };
+
+  useEffect(() => {
+    if (!user || typeof window === 'undefined') {
+      setActiveQuickPreset(null);
+      setFilters({ ...DEFAULT_DECK_FILTERS });
+      return;
+    }
+
+    const savedPreset = window.localStorage.getItem(getQuickPracticeStorageKey(user.uid));
+    if (
+      savedPreset === 'due' ||
+      savedPreset === 'new' ||
+      savedPreset === 'starred' ||
+      savedPreset === 'mastered'
+    ) {
+      setActiveQuickPreset(savedPreset);
+      setFilters(buildFiltersForPreset(savedPreset));
+      return;
+    }
+
+    setActiveQuickPreset(null);
+    setFilters({ ...DEFAULT_DECK_FILTERS });
+  }, [user]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined' || session.currentItem || createModalOpen || editingCard) {
+      return;
+    }
+
+    const nextIntent = window.sessionStorage.getItem('deutschflow:srs:intent');
+    if (nextIntent === 'create') {
+      window.sessionStorage.removeItem('deutschflow:srs:intent');
+      setCreateModalOpen(true);
+    }
+  }, [createModalOpen, editingCard, session.currentItem]);
+
+  useEffect(() => {
+    if (!session.currentItem || session.completed || createModalOpen || editingCard) {
+      return;
+    }
+
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.repeat) {
+        return;
+      }
+
+      if (event.code === 'Space') {
+        event.preventDefault();
+        triggerHaptic(10);
+        session.setFlipped(!session.flipped);
+        return;
+      }
+
+      if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        triggerHaptic([16, 24, 16]);
+        void session.answerCard('learn_again');
+        return;
+      }
+
+      if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        triggerHaptic(18);
+        void session.answerCard('know');
+        return;
+      }
+
+      if (event.key.toLowerCase() === 's') {
+        event.preventDefault();
+        void toggleStar(session.currentItem.id, !session.currentItem.isStarred);
+        session.patchItem(session.currentItem.id, { isStarred: !session.currentItem.isStarred });
+      }
+    };
+
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [createModalOpen, editingCard, session, toggleStar]);
+
+  useEffect(() => {
+    if (!session.completed || session.reviewLog.length === 0 || !user) {
+      return;
+    }
+
+    const completionKey = `${session.sessionTitle}:${session.reviewLog
+      .map((entry) => `${entry.itemId}:${entry.rating}`)
+      .join('|')}`;
+
+    if (completionKeyRef.current === completionKey) {
+      return;
+    }
+
+    completionKeyRef.current = completionKey;
+
+    const finalizeSession = async () => {
       try {
-        await addDoc(collection(db, `users/${user.uid}/srs_items`), {
-          word: item.word,
-          translation: item.translation,
-          pronunciation: item.pronunciation || '',
-          example: item.example,
-          interval: 1,
-          easeFactor: 2.5,
-          repetitionCount: quality >= 3 ? 1 : 0,
-          nextReview: new Date(Date.now() + 86400000).toISOString(),
-          isStarred: !!item.isStarred,
+        const knowCount = session.stats.knowCount;
+        const learnAgainCount = session.stats.learnAgainCount;
+        const xpEarned = session.stats.xpEarned;
+        const sessionWords = session.queue.map((item) => ({ word: item.word, translation: item.translation }));
+
+        await addDoc(collection(db, `users/${user.uid}/study_sessions`), {
+          date: new Date().toISOString(),
+          totalWords: session.reviewLog.length,
+          forgotCount: learnAgainCount,
+          masteredCount: knowCount,
+          theme: session.sessionTitle,
           createdAt: serverTimestamp(),
         });
-      } catch (saveError) {
-        console.error('Error adding new word to SRS:', saveError);
+
+        if (profile) {
+          const todayISO = getLocalISODate();
+          const yesterdayISO = getShiftedLocalISODate(-1);
+          const lastStudyDate = profile.lastStudyDate ?? '';
+          const isNewDay = lastStudyDate !== todayISO;
+          let newStreak = profile.streak ?? 0;
+
+          if (isNewDay) {
+            newStreak = lastStudyDate === yesterdayISO ? newStreak + 1 : 1;
+          }
+
+          const todayWords = isNewDay
+            ? sessionWords
+            : [...(profile.todayWords ?? []), ...sessionWords].slice(-50);
+
+          await updateDoc(doc(db, 'users', user.uid), {
+            xp: (profile.xp ?? 0) + xpEarned,
+            streak: newStreak,
+            lastActive: new Date().toISOString(),
+            lastStudyDate: todayISO,
+            todayWords,
+          });
+        }
+
+        confetti({
+          particleCount: 140,
+          spread: 72,
+          origin: { y: 0.6 },
+        });
+      } catch (completionError) {
+        console.error('Completing flashcard session failed:', completionError);
       }
-    } else {
-      let nextInterval = item.interval;
-      let nextEase = item.easeFactor;
+    };
 
-      if (quality >= 3) {
-        if (item.repetitionCount === 0) nextInterval = 1;
-        else if (item.repetitionCount === 1) nextInterval = 6;
-        else nextInterval = Math.round(item.interval * item.easeFactor);
+    void finalizeSession();
+  }, [profile, session.completed, session.queue, session.reviewLog, session.sessionTitle, session.stats, user]);
 
-        nextEase = Math.max(
-          1.3,
-          item.easeFactor + (0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02)),
-        );
-      } else {
-        nextInterval = 1;
-      }
-
-      const nextReview = new Date();
-      nextReview.setDate(nextReview.getDate() + nextInterval);
-
-      const itemRef = doc(db, `users/${user.uid}/srs_items`, item.id);
-      await updateDoc(itemRef, {
-        nextReview: nextReview.toISOString(),
-        interval: nextInterval,
-        easeFactor: nextEase,
-        repetitionCount: quality >= 3 ? item.repetitionCount + 1 : 0,
-        lastReviewed: serverTimestamp(),
-      });
-    }
-
-    if (currentIndex + 1 < items.length) {
-      setCurrentIndex(currentIndex + 1);
-      setShowAnswer(false);
-      x.set(0);
+  const startStudy = () => {
+    if (filteredDeck.length === 0) {
+      setSessionError('No flashcards match your current filters yet.');
       return;
     }
 
-    const finalMastered = quality >= 3 ? sessionStats.mastered + 1 : sessionStats.mastered;
-    const finalForgot = quality < 3 ? sessionStats.forgot + 1 : sessionStats.forgot;
+    setSessionError(null);
+    completionKeyRef.current = '';
+    session.startSession(filteredDeck, { title: buildSessionTitle(filters) });
+  };
 
-    try {
-      await addDoc(collection(db, `users/${user.uid}/study_sessions`), {
-        date: new Date().toISOString(),
-        totalWords: items.length,
-        forgotCount: finalForgot,
-        masteredCount: finalMastered,
-        theme: studyConfig?.theme || 'Custom',
-        createdAt: serverTimestamp(),
-      });
-    } catch (sessionError) {
-      console.error('Error saving session log:', sessionError);
+  const handleSaveDraft = async (draft: FlashcardDraft) => {
+    if (editingCard) {
+      const updated = await updateCard(editingCard.id, draft);
+      session.patchItem(editingCard.id, updated);
+      setEditingCard(null);
+      return;
     }
 
-    try {
-      const todayISO = new Date().toISOString().split('T')[0];
-      const yesterdayDate = new Date();
-      yesterdayDate.setDate(yesterdayDate.getDate() - 1);
-      const yesterdayISO = yesterdayDate.toISOString().split('T')[0];
-
-      const lastStudyDate = profile?.lastStudyDate ?? '';
-      const isNewDay = lastStudyDate !== todayISO;
-
-      let newStreak = profile?.streak ?? 0;
-      if (isNewDay) {
-        newStreak = lastStudyDate === yesterdayISO ? newStreak + 1 : 1;
-      }
-
-      const xpEarned = finalMastered * 10 + finalForgot * 2;
-      const sessionWords = items.map((entry) => ({ word: entry.word, translation: entry.translation }));
-      const todayWords = isNewDay ? sessionWords : [...(profile?.todayWords ?? []), ...sessionWords];
-
-      await updateDoc(doc(db, 'users', user.uid), {
-        xp: (profile?.xp ?? 0) + xpEarned,
-        streak: newStreak,
-        lastActive: new Date().toISOString(),
-        lastStudyDate: todayISO,
-        todayWords,
-      });
-    } catch (profileError) {
-      console.error('Error updating profile after session:', profileError);
-    }
-
-    confetti({
-      particleCount: 150,
-      spread: 70,
-      origin: { y: 0.6 },
+    await upsertCard({
+      ...draft,
+      level: draft.level ?? profile?.level ?? GERMAN_LEVELS[0],
     });
-    setView('dashboard');
   };
 
-  const onDragEnd = (_event: unknown, info: { offset: { x: number } }) => {
-    if (info.offset.x > 100) {
-      void handleScore(5);
-    } else if (info.offset.x < -100) {
-      void handleScore(1);
-    }
-  };
+  const handleSaveGeneratedCards = async (drafts: FlashcardDraft[], studyNow: boolean) => {
+    const result = await bulkAddCards(
+      drafts.map((draft) => ({
+        ...draft,
+        level: draft.level ?? profile?.level ?? GERMAN_LEVELS[0],
+      })),
+    );
 
-  const handleSaveCustom = async (event: FormEvent) => {
-    event.preventDefault();
-    if (!user || !customCard.word || !customCard.translation) return;
-
-    setSavingCustom(true);
-
-    try {
-      await addDoc(collection(db, `users/${user.uid}/srs_items`), {
-        ...customCard,
-        interval: 1,
-        easeFactor: 2.5,
-        repetitionCount: 0,
-        nextReview: new Date().toISOString(),
-        isStarred: true,
-        createdAt: serverTimestamp(),
+    if (studyNow && result.items.length > 0) {
+      completionKeyRef.current = '';
+      session.startSession(result.items, {
+        title: `${drafts[0]?.theme ?? 'Generated Deck'} · ${drafts[0]?.level ?? profile?.level ?? 'A1'}`,
       });
-      setCustomCard({ word: '', translation: '', example: '' });
-      setIsCreatingCustom(false);
-      confetti({ particleCount: 50, spread: 40 });
-    } catch (saveError) {
-      console.error('Error saving custom card:', saveError);
-    } finally {
-      setSavingCustom(false);
     }
   };
 
-  if (loading) {
+  if (session.completed) {
     return (
-      <div className="flex h-screen items-center justify-center bg-[#F0F4FF] dark:bg-slate-900">
-        <div className="space-y-4 text-center">
-          <Loader2 size={48} className="mx-auto animate-spin text-indigo-600" />
-          <p className="text-[10px] font-black uppercase tracking-widest text-indigo-600">Curating Session...</p>
-        </div>
+      <div className="mx-auto max-w-lg space-y-6 p-4 pb-24 sm:p-6">
+        <FlashcardSessionComplete
+          title={session.sessionTitle}
+          knowCount={session.stats.knowCount}
+          learnAgainCount={session.stats.learnAgainCount}
+          xpEarned={session.stats.xpEarned}
+          nextReviewSummary={session.nextReviewSummary}
+          canRetryMissed={session.missedCardIds.length > 0}
+          onRetryMissed={() => {
+            completionKeyRef.current = '';
+            session.retryMissedCards();
+          }}
+          onBackToHub={() => {
+            session.resetSession();
+            setSessionError(null);
+          }}
+        />
       </div>
     );
   }
 
-  if (!studyConfig) {
+  if (session.currentItem) {
     return (
-      <div className="mx-auto max-w-lg space-y-8 p-4 pb-24 transition-colors duration-300 sm:p-6">
-        <header className="space-y-2">
-          <div className="flex items-center justify-between">
-            <h1 className="text-3xl font-black leading-tight tracking-tight text-slate-900 dark:text-white">
-              Session
-            </h1>
-            <div className="flex items-center gap-2 rounded-full bg-slate-900 px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-white dark:bg-indigo-600">
-              <Brain size={12} /> Study Hub
-            </div>
-          </div>
-          <p className="text-[10px] font-bold uppercase tracking-widest leading-none text-slate-400 dark:text-slate-500">
-            Spaced Repetition Practice
-          </p>
-        </header>
+      <div className="mx-auto max-w-lg p-4 pb-24 sm:p-6">
+        <FlashcardStudy
+          title={session.sessionTitle}
+          item={session.currentItem}
+          queueLength={session.queue.length}
+          currentIndex={session.currentIndex}
+          progress={session.progress}
+          flipped={session.flipped}
+          pending={session.pending}
+          editable={currentItemEditable}
+          speechError={speechError}
+          speechTip={mobileTip}
+          onBack={() => {
+            session.resetSession();
+            setSessionError(null);
+          }}
+          onFlip={() => {
+            triggerHaptic(10);
+            session.setFlipped(!session.flipped);
+          }}
+          onRate={(rating) => {
+            triggerHaptic(rating === 'know' ? 18 : [16, 24, 16]);
+            void session.answerCard(rating);
+          }}
+          onToggleStar={() => {
+            const nextStarred = !session.currentItem?.isStarred;
+            void toggleStar(session.currentItem.id, nextStarred);
+            session.patchItem(session.currentItem.id, { isStarred: nextStarred });
+          }}
+          onEdit={() => {
+            if (currentItemEditable) {
+              setEditingCard(session.currentItem);
+            }
+          }}
+          onSpeakWord={() => {
+            speak(session.currentItem.word, { lang: 'de-DE' });
+          }}
+          onSpeakExample={(text) => {
+            speak(text, { lang: 'de-DE' });
+          }}
+        />
 
-        {error && (
-          <div className="rounded-2xl border border-rose-100 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-900/20 dark:text-rose-200">
-            {error}
+        <FlashcardCreateModal
+          open={Boolean(editingCard)}
+          title="Edit Flashcard"
+          submitLabel="Save Changes"
+          initialDraft={
+            editingCard
+              ? {
+                  word: editingCard.word,
+                  translation: editingCard.translation,
+                  article: editingCard.article,
+                  gender: editingCard.gender,
+                  partOfSpeech: editingCard.partOfSpeech,
+                  pronunciation: editingCard.pronunciation,
+                  examples: editingCard.examples,
+                  example: editingCard.example,
+                  level: editingCard.level,
+                  theme: editingCard.theme,
+                  tags: editingCard.tags,
+                  notes: editingCard.notes,
+                  isStarred: editingCard.isStarred,
+                  source: editingCard.source,
+                }
+              : {
+                  word: '',
+                  translation: '',
+                }
+          }
+          onClose={() => setEditingCard(null)}
+          onSave={handleSaveDraft}
+        />
+      </div>
+    );
+  }
+
+  return (
+    <div className="mx-auto max-w-lg space-y-6 p-4 pb-24 sm:p-6">
+      <header className="space-y-3">
+        <div className="flex items-center justify-between">
+          <div>
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-300">
+              Premium SRS
+            </p>
+            <h1 className="mt-1 text-3xl font-black tracking-tight text-slate-900 dark:text-white">Flashcards</h1>
+          </div>
+          <button
+            onClick={() => setView('dashboard')}
+            className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
+            aria-label="Back to dashboard"
+          >
+            <ArrowLeft size={18} />
+          </button>
+        </div>
+        <p className="text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+          Study due cards, build filtered sessions, create editable flashcards, and generate theme packs at your CEFR level.
+        </p>
+      </header>
+
+      <section className="grid grid-cols-2 gap-3">
+        {[
+          { label: 'Due', value: stats.due, icon: RotateCcw, preset: 'due' as const },
+          { label: 'New', value: stats.newCards, icon: PlusCircle, preset: 'new' as const },
+          { label: 'Starred', value: stats.starred, icon: Star, preset: 'starred' as const },
+          { label: 'Mastered', value: stats.mastered, icon: Sparkles, preset: 'mastered' as const },
+        ].map((entry) => {
+          const Icon = entry.icon;
+          const isActive = activeQuickPreset === entry.preset;
+          return (
+            <button
+              key={entry.label}
+              type="button"
+              onClick={() => applyQuickPracticePreset(entry.preset)}
+              disabled={loading || entry.value === 0}
+              aria-label={`Practice ${entry.label.toLowerCase()} flashcards`}
+              className={[
+                'rounded-[1.75rem] border p-4 text-left shadow-sm transition-all',
+                isActive
+                  ? 'border-indigo-200 bg-indigo-50 shadow-indigo-100 dark:border-indigo-800/60 dark:bg-indigo-950/30 dark:shadow-none'
+                  : 'border-slate-100 bg-white dark:border-slate-800 dark:bg-slate-900',
+                loading || entry.value === 0
+                  ? 'cursor-not-allowed opacity-60'
+                  : 'hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98]',
+              ].join(' ')}
+            >
+              <div className="flex items-center justify-between">
+                <div
+                  className={[
+                    'rounded-2xl p-3',
+                    isActive
+                      ? 'bg-indigo-600 text-white dark:bg-indigo-500'
+                      : 'bg-indigo-50 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300',
+                  ].join(' ')}
+                >
+                  <Icon size={18} />
+                </div>
+                <p className="text-2xl font-black text-slate-900 dark:text-white">{entry.value}</p>
+              </div>
+              <p className="mt-3 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+                {entry.label}
+              </p>
+            </button>
+          );
+        })}
+      </section>
+
+      <section className="space-y-4 rounded-[2rem] border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+        <div className="flex items-start justify-between gap-3">
+          <div>
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Session Builder</p>
+            <h2 className="mt-1 text-xl font-black tracking-tight text-slate-900 dark:text-white">Choose what to study</h2>
+            <p className="mt-2 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+              Mix due cards, level, theme, grammar category, and starred cards into a focused review session.
+            </p>
+          </div>
+          <button
+            onClick={() => setFiltersOpen(true)}
+            className="rounded-2xl bg-slate-100 p-3 text-slate-500 dark:bg-slate-800 dark:text-slate-400"
+            aria-label="Open flashcard filters"
+          >
+            <Filter size={18} />
+          </button>
+        </div>
+
+        <div className="flex flex-wrap gap-2">
+          {[
+            { label: 'Due Now', onClick: () => updateFilters({ dueOnly: true, status: 'all', starredOnly: false }) },
+            { label: 'New Cards', onClick: () => updateFilters({ dueOnly: false, status: 'new', starredOnly: false }) },
+            { label: 'Starred', onClick: () => updateFilters({ dueOnly: false, status: 'all', starredOnly: true }) },
+            { label: 'Learn Again', onClick: () => updateFilters({ dueOnly: false, status: 'learn_again', starredOnly: false }) },
+          ].map((entry) => (
+            <button
+              key={entry.label}
+              onClick={entry.onClick}
+              className="rounded-full bg-slate-100 px-4 py-2 text-xs font-bold uppercase tracking-widest text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
+            >
+              {entry.label}
+            </button>
+          ))}
+        </div>
+
+        <div className="flex flex-wrap gap-2">
+          {[
+            filters.dueOnly && 'Due',
+            filters.starredOnly && 'Starred',
+            filters.status !== 'all' ? filters.status.replace('_', ' ') : '',
+            filters.level !== 'all' ? filters.level : '',
+            filters.partOfSpeech !== 'all' ? filters.partOfSpeech : '',
+            filters.theme,
+          ]
+            .filter(Boolean)
+            .map((chip) => (
+              <span
+                key={chip}
+                className="rounded-full bg-indigo-50 px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300"
+              >
+                {chip}
+              </span>
+            ))}
+        </div>
+
+        {sessionError && (
+          <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
+            {sessionError}
           </div>
         )}
 
-        <section className="space-y-4">
-          <div className="flex items-center gap-4 px-1">
-            <h3 className="shrink-0 text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-              Discovery
-            </h3>
-            <div className="h-px flex-1 bg-slate-100 dark:bg-slate-800" />
-          </div>
+        <div className="grid gap-3 sm:grid-cols-2">
           <button
-            onClick={() => setIsCreatingCustom((current) => !current)}
-            className="group flex w-full items-center justify-between rounded-2xl border border-indigo-100 bg-indigo-50 p-5 text-left shadow-sm transition-all hover:bg-indigo-100 dark:border-indigo-900/40 dark:bg-indigo-900/30 dark:hover:bg-indigo-900/50"
+            onClick={startStudy}
+            disabled={loading || filteredDeck.length === 0}
+            className="rounded-2xl bg-slate-900 px-5 py-4 text-[10px] font-black uppercase tracking-widest text-white disabled:bg-slate-300 dark:bg-white dark:text-slate-900 dark:disabled:bg-slate-700 dark:disabled:text-slate-400"
           >
-            <div className="flex items-center gap-4">
-              <PlusCircle size={20} className="text-indigo-600 dark:text-indigo-400" />
-              <div>
-                <h4 className="mb-0.5 text-lg font-bold leading-tight text-slate-900 dark:text-white">Custom Flashcard</h4>
-                <p className="text-[9px] font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-300">
-                  Add your own words manually
-                </p>
-              </div>
-            </div>
-            <ArrowRight size={16} className="text-indigo-300 dark:text-indigo-700" />
+            Start Session ({filteredDeck.length})
           </button>
+          <button
+            onClick={() => setCreateModalOpen(true)}
+            className="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-5 py-4 text-[10px] font-black uppercase tracking-widest text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+          >
+            <PlusCircle size={16} />
+            Create Flashcard
+          </button>
+        </div>
+      </section>
 
-          <AnimatePresence>
-            {isCreatingCustom && (
-              <motion.form
-                initial={{ height: 0, opacity: 0 }}
-                animate={{ height: 'auto', opacity: 1 }}
-                exit={{ height: 0, opacity: 0 }}
-                onSubmit={(event) => {
-                  void handleSaveCustom(event);
-                }}
-                className="space-y-4 overflow-hidden rounded-3xl border border-indigo-100 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900"
+      {loading ? (
+        <div className="space-y-3">
+          {[0, 1, 2].map((index) => (
+            <div key={index} className="h-28 animate-pulse rounded-[1.75rem] bg-slate-100 dark:bg-slate-800" />
+          ))}
+        </div>
+      ) : error ? (
+        <FlashcardEmptyState title="Deck unavailable" description={error} />
+      ) : items.length === 0 ? (
+        <FlashcardEmptyState
+          title="Your flashcard deck is empty"
+          description="Create your first card manually, or generate a themed pack and save it to your SRS deck."
+          actionLabel="Create first card"
+          onAction={() => setCreateModalOpen(true)}
+        />
+      ) : filteredDeck.length === 0 ? (
+        <FlashcardEmptyState
+          title="No cards match these filters"
+          description="Try widening the filters, or create a few new cards before starting your next session."
+          actionLabel="Reset filters"
+          onAction={resetFilters}
+        />
+      ) : (
+        <section className="space-y-4 rounded-[2rem] border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <div className="flex items-center gap-3">
+            <div className="rounded-2xl bg-slate-100 p-3 text-slate-500 dark:bg-slate-800 dark:text-slate-400">
+              <Layers3 size={18} />
+            </div>
+            <div>
+              <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Session Preview</p>
+              <h3 className="text-xl font-black tracking-tight text-slate-900 dark:text-white">
+                {filteredDeck.length} cards ready
+              </h3>
+            </div>
+          </div>
+
+          <div className="space-y-3">
+            {filteredDeck.slice(0, 4).map((item) => (
+              <div
+                key={item.id}
+                className="flex items-center justify-between gap-3 rounded-2xl bg-slate-50 px-4 py-3 dark:bg-slate-800/70"
               >
-                <div className="space-y-1">
-                  <label className="px-1 text-[9px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                    German Word
-                  </label>
-                  <input
-                    required
-                    type="text"
-                    value={customCard.word}
-                    onChange={(event) => setCustomCard({ ...customCard, word: event.target.value })}
-                    placeholder="e.g. Fernweh"
-                    className="w-full rounded-xl border border-slate-100 bg-slate-50 p-3 font-bold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
-                  />
+                <div>
+                  <p className="font-bold text-slate-900 dark:text-white">{buildDisplayWord(item.word, item.article)}</p>
+                  <p className="text-sm text-slate-500 dark:text-slate-400">{item.translation}</p>
                 </div>
-                <div className="space-y-1">
-                  <label className="px-1 text-[9px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                    Translation
-                  </label>
-                  <input
-                    required
-                    type="text"
-                    value={customCard.translation}
-                    onChange={(event) => setCustomCard({ ...customCard, translation: event.target.value })}
-                    placeholder="e.g. Wanderlust"
-                    className="w-full rounded-xl border border-slate-100 bg-slate-50 p-3 font-bold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
-                  />
-                </div>
-                <div className="space-y-1">
-                  <label className="px-1 text-[9px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                    Example Sentence
-                  </label>
-                  <textarea
-                    value={customCard.example}
-                    onChange={(event) => setCustomCard({ ...customCard, example: event.target.value })}
-                    placeholder="e.g. Ich habe Fernweh nach den Alpen."
-                    className="w-full rounded-xl border border-slate-100 bg-slate-50 p-3 text-sm font-medium text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
-                    rows={2}
-                  />
-                </div>
-                <button
-                  disabled={savingCustom}
-                  className="flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 p-4 font-bold text-white transition-all hover:bg-indigo-700 disabled:bg-slate-200 dark:disabled:bg-slate-800"
-                >
-                  {savingCustom ? <Loader2 size={16} className="animate-spin" /> : <Check size={16} />}
-                  Save to Flashcards
-                </button>
-              </motion.form>
-            )}
-          </AnimatePresence>
-        </section>
-
-        <section className="space-y-4">
-          <div className="flex items-center gap-4 px-1">
-            <h3 className="shrink-0 text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-              Maintenance
-            </h3>
-            <div className="h-px flex-1 bg-slate-100 dark:bg-slate-800" />
-          </div>
-          <div className="space-y-6 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-            <p className="px-2 text-xs font-medium text-slate-400 dark:text-slate-500">Review words due for practice.</p>
-            <div className="grid grid-cols-4 gap-2">
-              {[5, 10, 15, 20].map((count) => (
-                <button
-                  key={count}
-                  onClick={() => {
-                    void startStudy(count, 'Review Due');
-                  }}
-                  className="rounded-xl border border-slate-100 bg-slate-50 py-4 text-lg font-bold text-slate-800 transition-all hover:bg-slate-900 hover:text-white dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-indigo-600"
-                >
-                  {count}
-                </button>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="space-y-4">
-          <div className="flex items-center gap-4 px-1">
-            <h3 className="shrink-0 text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-              New Learning
-            </h3>
-            <div className="h-px flex-1 bg-slate-100 dark:bg-slate-800" />
-          </div>
-          <AIProviderGate feature="themed_flashcards" mode="overlay">
-            <div className="grid grid-cols-1 gap-3">
-              {['At the Bakery', 'Daily Routine', 'Digital World', 'Nature & Climate', 'Emotional Health'].map(
-                (theme, index) => (
-                  <button
-                    key={theme}
-                    onClick={() => {
-                      void startStudy(10, theme);
-                    }}
-                    className="group flex items-center justify-between rounded-2xl border border-slate-100 bg-white p-5 text-left shadow-sm transition-all hover:border-indigo-600 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-400"
-                  >
-                    <div className="flex items-center gap-4">
-                      <div className="text-[10px] font-bold text-slate-300 dark:text-slate-700">0{index + 1}</div>
-                      <div>
-                        <h4 className="mb-0.5 text-lg font-bold leading-tight text-slate-900 dark:text-white">{theme}</h4>
-                        <p className="text-[9px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                          Level {profile?.level}
-                        </p>
-                      </div>
-                    </div>
-                    <Zap
-                      size={16}
-                      className="text-slate-200 transition-all group-hover:text-indigo-600 dark:text-slate-800 dark:group-hover:text-indigo-400"
-                    />
-                  </button>
-                ),
-              )}
-            </div>
-          </AIProviderGate>
-        </section>
-
-        <button
-          onClick={() => setView('dashboard')}
-          className="flex w-full items-center justify-center gap-2 py-4 text-[10px] font-bold uppercase tracking-widest text-slate-400 transition-colors hover:text-slate-900 dark:text-slate-600 dark:hover:text-slate-300"
-        >
-          <ArrowLeft size={12} /> Back to Dashboard
-        </button>
-      </div>
-    );
-  }
-
-  if (items.length === 0) {
-    return (
-      <div className="flex h-screen flex-col items-center justify-center space-y-6 bg-[#F0F4FF] p-6 text-center dark:bg-slate-900">
-        <div className="flex h-24 w-24 items-center justify-center rounded-[2.5rem] border-2 border-indigo-50 bg-white text-indigo-600 shadow-xl shadow-indigo-100/50 dark:border-slate-700 dark:bg-slate-800 dark:shadow-none">
-          <Brain size={48} className="text-rose-500" />
-        </div>
-        <div className="space-y-2">
-          <h2 className="text-3xl font-black italic tracking-tighter text-slate-800 dark:text-white">Queue Empty!</h2>
-          <p className="px-4 font-medium text-slate-400 dark:text-slate-500">
-            You do not have any flashcards due for review right now.
-          </p>
-        </div>
-        <div className="space-y-4 rounded-[2rem] border border-indigo-100 bg-indigo-50 p-6 dark:border-indigo-900/50 dark:bg-indigo-950/30">
-          <Zap size={24} className="mx-auto text-indigo-600" />
-          <p className="text-xs font-bold uppercase tracking-widest leading-relaxed text-indigo-900 dark:text-indigo-300">
-            {themedFeature.enabled
-              ? 'Why not learn some new words using a themed session?'
-              : 'Add a custom flashcard, or connect your AI provider to unlock themed sessions.'}
-          </p>
-          <button
-            onClick={() => {
-              if (themedFeature.enabled) {
-                setStudyConfig(null);
-              } else {
-                openSetup(themedFeature.setupMode);
-              }
-            }}
-            className="w-full rounded-2xl bg-indigo-600 p-4 text-[10px] font-black uppercase tracking-widest text-white shadow-lg shadow-indigo-200 dark:shadow-none"
-          >
-            {themedFeature.enabled ? 'Try a Theme' : 'Connect AI'}
-          </button>
-        </div>
-        <button
-          onClick={() => setView('dashboard')}
-          className="text-[10px] font-black uppercase tracking-widest text-slate-400 transition-colors hover:text-indigo-600"
-        >
-          Back to Dashboard
-        </button>
-      </div>
-    );
-  }
-
-  const currentItem = items[currentIndex];
-
-  return (
-    <div className="mx-auto flex h-screen max-w-lg flex-col overflow-hidden bg-[#F0F4FF] transition-colors duration-300 dark:bg-slate-900">
-      <header className="flex items-center space-x-4 border-b border-indigo-100 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-800">
-        <button
-          onClick={() => setView('dashboard')}
-          className="text-slate-400 transition-colors hover:text-indigo-600 dark:text-slate-500 dark:hover:text-indigo-400"
-        >
-          <ArrowLeft size={24} />
-        </button>
-        <div className="flex-1">
-          <div className="h-2 w-full overflow-hidden rounded-full bg-slate-100 dark:bg-slate-700">
-            <motion.div
-              className="h-full bg-indigo-600 dark:bg-indigo-500"
-              initial={{ width: 0 }}
-              animate={{ width: `${((currentIndex + 1) / items.length) * 100}%` }}
-            />
-          </div>
-        </div>
-        <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
-          {currentIndex + 1}/{items.length}
-        </span>
-      </header>
-
-      <main className="relative flex flex-1 flex-col items-center justify-center space-y-10 p-6">
-        <div
-          className="pointer-events-none absolute left-10 top-10 font-black text-rose-500 opacity-0 transition-opacity dark:text-rose-400"
-          style={{ opacity: x.get() < -50 ? 1 : 0 }}
-        >
-          RETRY
-        </div>
-        <div
-          className="pointer-events-none absolute right-10 top-10 font-black text-emerald-500 opacity-0 transition-opacity dark:text-emerald-400"
-          style={{ opacity: x.get() > 50 ? 1 : 0 }}
-        >
-          GOT IT
-        </div>
-
-        <AnimatePresence mode="popLayout">
-          <motion.div
-            key={currentItem.id}
-            drag="x"
-            dragConstraints={{ left: 0, right: 0 }}
-            onDragEnd={onDragEnd}
-            style={{ x, rotate, opacity, borderColor: color, perspective: 1000 }}
-            initial={{ scale: 0.8, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
-            exit={{ scale: 0.5, opacity: 0, x: x.get() < 0 ? -200 : 200 }}
-            className="relative aspect-[4/5] w-full cursor-grab preserve-3d active:cursor-grabbing"
-          >
-            <motion.div
-              animate={{ rotateY: showAnswer ? 180 : 0 }}
-              transition={{ type: 'spring', stiffness: 260, damping: 20 }}
-              className="relative h-full w-full preserve-3d"
-            >
-              <div className="absolute inset-0 backface-hidden flex flex-col items-center justify-center rounded-[2.5rem] border-4 border-white bg-white p-10 text-center shadow-2xl dark:border-slate-700 dark:bg-slate-800">
-                <div className="absolute right-10 top-10 flex space-x-2">
-                  <button
-                    onClick={(event) => {
-                      event.stopPropagation();
-                      void toggleStar(currentItem.id, !!currentItem.isStarred);
-                    }}
-                    className={cn(
-                      'rounded-xl p-2 transition-all',
-                      currentItem.isStarred
-                        ? 'bg-amber-100 text-amber-500 shadow-sm dark:bg-amber-900/30 dark:text-amber-400'
-                        : 'bg-slate-50 text-slate-300 dark:bg-slate-700 dark:text-slate-600',
-                    )}
-                  >
-                    <Star size={18} fill={currentItem.isStarred ? 'currentColor' : 'none'} />
-                  </button>
-                </div>
-
-                <div className="pointer-events-none select-none space-y-6">
-                  <h2 className="text-5xl font-black italic leading-none tracking-tighter text-slate-800 dark:text-white">
-                    {currentItem.word}
-                  </h2>
-                  <p className="text-[10px] font-black uppercase tracking-[0.3em] text-slate-300 dark:text-slate-600">
-                    TAP TO FLIP
-                  </p>
-                </div>
-
-                <button
-                  onClick={(event) => {
-                    event.stopPropagation();
-                    setShowAnswer(true);
-                  }}
-                  className="mt-12 rounded-2xl bg-indigo-600 px-10 py-4 text-[10px] font-black uppercase tracking-widest text-white shadow-lg shadow-indigo-100 transition-all hover:scale-105 active:scale-95 dark:bg-indigo-500 dark:shadow-none"
-                >
-                  Reveal Answer
-                </button>
-              </div>
-
-              <div className="absolute inset-0 backface-hidden flex flex-col items-center justify-center rounded-[2.5rem] border-4 border-indigo-500 bg-indigo-600 p-10 text-center text-white shadow-2xl [transform:rotateY(180deg)] dark:border-indigo-400 dark:bg-indigo-700">
-                <div className="pointer-events-none select-none space-y-6">
-                  <p className="text-[10px] font-black uppercase tracking-[0.3em] text-indigo-200 dark:text-indigo-400">
-                    TRANSLATION & PRONUNCIATION
-                  </p>
-                  <div className="space-y-1">
-                    <h3 className="text-4xl font-black italic leading-tight tracking-tight">{currentItem.translation}</h3>
-                    {currentItem.pronunciation && (
-                      <p className="animate-pulse text-xs font-bold uppercase tracking-widest text-indigo-300 dark:text-indigo-400">
-                        [{currentItem.pronunciation}]
-                      </p>
-                    )}
-                  </div>
-                  <div className="mx-auto h-px w-12 bg-indigo-400 opacity-30" />
-                  <p className="line-clamp-4 px-4 text-sm font-medium italic text-indigo-100">
-                    {currentItem.example || 'No example provided.'}
-                  </p>
-                </div>
-
-                <div className="absolute bottom-10 left-10 right-10 flex justify-between gap-4 opacity-50 grayscale">
-                  <div className="flex flex-col items-center">
-                    <X size={20} />
-                    <span className="text-[8px] font-bold">RETRY</span>
-                  </div>
-                  <div className="flex flex-col items-center">
-                    <Check size={20} />
-                    <span className="text-[8px] font-bold">GOT IT</span>
-                  </div>
+                <div className="flex flex-wrap justify-end gap-2">
+                  {item.partOfSpeech && (
+                    <span className="rounded-full bg-white px-3 py-1 text-[10px] font-black uppercase tracking-widest text-slate-500 dark:bg-slate-900 dark:text-slate-400">
+                      {item.partOfSpeech}
+                    </span>
+                  )}
+                  {item.theme && (
+                    <span className="rounded-full bg-white px-3 py-1 text-[10px] font-black uppercase tracking-widest text-indigo-600 dark:bg-slate-900 dark:text-indigo-300">
+                      {item.theme}
+                    </span>
+                  )}
                 </div>
               </div>
-            </motion.div>
+            ))}
+          </div>
+        </section>
+      )}
 
-            <button
-              onClick={(event) => {
-                event.stopPropagation();
-                const utterance = new SpeechSynthesisUtterance(currentItem.word);
-                utterance.lang = 'de-DE';
-                window.speechSynthesis.speak(utterance);
-              }}
-              className="absolute bottom-6 left-1/2 z-20 flex h-12 w-12 -translate-x-1/2 items-center justify-center rounded-2xl bg-white text-indigo-600 shadow-xl transition-all hover:bg-indigo-50 dark:bg-slate-700 dark:text-indigo-400 dark:hover:bg-slate-600"
-            >
-              <Volume2 size={24} />
-            </button>
-          </motion.div>
-        </AnimatePresence>
+      <FlashcardThemeGenerator
+        defaultLevel={profile?.level ?? 'A1'}
+        existingItems={items}
+        onSaveCards={handleSaveGeneratedCards}
+      />
 
-        <div className="select-none text-center text-[10px] font-black uppercase tracking-[0.3em] text-slate-300 dark:text-slate-600">
-          Swipe Left to Retry • Swipe Right for Got It
-        </div>
-      </main>
+      <button
+        onClick={() => setView('dashboard')}
+        className="flex w-full items-center justify-center gap-2 py-4 text-[10px] font-black uppercase tracking-widest text-slate-400 transition-colors hover:text-slate-900 dark:text-slate-600 dark:hover:text-slate-300"
+      >
+        <BookOpenText size={14} />
+        Back to Dashboard
+      </button>
+
+      <FlashcardFilters
+        open={filtersOpen}
+        filters={filters}
+        themes={themes}
+        matchCount={fullFilteredDeck.length}
+        onClose={() => setFiltersOpen(false)}
+        onChange={updateFilters}
+        onReset={resetFilters}
+      />
+
+      <FlashcardCreateModal
+        open={createModalOpen}
+        title="Create Flashcard"
+        submitLabel="Save Flashcard"
+        initialDraft={{
+          word: '',
+          translation: '',
+          level: profile?.level ?? 'A1',
+          examples: [{ de: '', en: '' }, { de: '', en: '' }],
+          isStarred: true,
+          source: 'custom',
+        }}
+        onClose={() => setCreateModalOpen(false)}
+        onSave={handleSaveDraft}
+      />
     </div>
   );
 }

@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Star, ArrowLeft, Volume2, Trash2, Search, Brain, Zap, Loader2, Sparkles } from 'lucide-react';
-import { collection, query, where, getDocs, updateDoc, doc, deleteDoc, orderBy } from 'firebase/firestore';
+import { Star, ArrowLeft, Volume2, Search, Brain, Loader2, Sparkles } from 'lucide-react';
+import { collection, query, where, getDocs, updateDoc, doc } from 'firebase/firestore';
 import { db } from '../lib/firebase';
 import { useAuth } from '../hooks/useAuth';
 import { SRSItem, AppView } from '../types';
@@ -20,10 +20,11 @@ export function StarredVocab({ setView }: { setView: (view: AppView) => void }) 
         const q = query(
           collection(db, `users/${user.uid}/srs_items`),
           where('isStarred', '==', true),
-          orderBy('word', 'asc')
         );
         const snapshot = await getDocs(q);
-        const fetched = snapshot.docs.map(d => ({ id: d.id, ...d.data() } as SRSItem));
+        const fetched = snapshot.docs
+          .map(d => ({ id: d.id, ...d.data() } as SRSItem))
+          .sort((a, b) => a.word.localeCompare(b.word, 'de', { sensitivity: 'base' }));
         setItems(fetched);
       } catch (err) {
         console.error("Error fetching starred vocab:", err);
