@@ -18,6 +18,20 @@ DeutschFlow is a mobile-first app that makes learning German engaging through **
 
 ---
 
+## Product Screenshots
+
+Screenshots use demo learning data so recruiters can quickly scan the product experience without needing a private account.
+
+| Dashboard | Flashcards | Grammar Path |
+|---|---|---|
+| <img src="docs/screenshots/dashboard.png" alt="DeutschFlow AI dashboard with streaks, XP, weekly progress chart, and learning actions" width="230" /> | <img src="docs/screenshots/flashcards.png" alt="DeutschFlow AI flashcard review screen with examples and spaced repetition actions" width="230" /> | <img src="docs/screenshots/grammar.png" alt="DeutschFlow AI grammar learning path with CEFR levels and grammar lesson popup" width="230" /> |
+
+| Story Reader | AI Provider Setup |
+|---|---|
+| <img src="docs/screenshots/story-reader.png" alt="DeutschFlow AI story reader with German text, translation, text size controls, and vocabulary extraction" width="230" /> | <img src="docs/screenshots/ai-provider.png" alt="DeutschFlow AI provider setup showing bring-your-own-AI options" width="230" /> |
+
+---
+
 ## What This App Does
 
 Think of DeutschFlow as your personal German tutor in your pocket.

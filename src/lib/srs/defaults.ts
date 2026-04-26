@@ -225,6 +225,7 @@ export function normalizeSRSItem(raw: Partial<SRSItem> & { id: string }): SRSIte
     createdAt: raw.createdAt,
     updatedAt: raw.updatedAt,
     source,
+    staticId: raw.staticId ?? '',
   };
 
   return item;
@@ -263,5 +264,6 @@ export function createSRSItemPayload(draft: FlashcardDraft & { level?: CEFRLevel
     lastReviewedAt: '',
     isStarred: Boolean(draft.isStarred),
     source: draft.source ?? 'custom',
+    staticId: draft.staticId ?? '',
   };
 }

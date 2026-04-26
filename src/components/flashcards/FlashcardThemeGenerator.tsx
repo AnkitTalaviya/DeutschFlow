@@ -1,13 +1,15 @@
-import { useMemo, useState } from 'react';
-import { ChevronDown, Loader2, Sparkles, WandSparkles } from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
+import { ChevronDown, Loader2, Sparkles, WandSparkles, ArrowLeft } from 'lucide-react';
 
-import { AIRestrictedNotice } from '../AIRestrictedNotice';
 import { GERMAN_LEVELS } from '../../constants';
 import { useAIClient } from '../../hooks/useAIClient';
 import { useAIProvider } from '../../hooks/useAIProvider';
 import { FLASHCARD_CARD_COUNTS, FLASHCARD_THEME_OPTIONS, mapAIFlashcardToDraft } from '../../lib/ai/flashcards';
 import { buildDuplicateKey } from '../../lib/srs/defaults';
 import type { CEFRLevel, FlashcardDraft, SRSItem } from '../../types';
+import { FlashcardSourceSelector } from './FlashcardSourceSelector';
+import { FlashcardPreviewList } from './FlashcardPreviewList';
+import { getRandomStaticFlashcards, convertStaticToSRSItem } from '../../lib/flashcards/staticDeck';
 
 interface FlashcardThemeGeneratorProps {
   defaultLevel: CEFRLevel;
@@ -22,15 +24,31 @@ export function FlashcardThemeGenerator({
 }: FlashcardThemeGeneratorProps) {
   const { generateFlashcardsByTheme } = useAIClient();
   const { getFeatureAvailability, openSetup } = useAIProvider();
+  
+  const feature = getFeatureAvailability('themed_flashcards');
+  
+  const [source, setSource] = useState<'static' | 'ai'>(feature.enabled ? 'ai' : 'static');
   const [level, setLevel] = useState<CEFRLevel>(defaultLevel);
   const [theme, setTheme] = useState<(typeof FLASHCARD_THEME_OPTIONS)[number]>('At the Bakery');
   const [count, setCount] = useState<(typeof FLASHCARD_CARD_COUNTS)[number]>(10);
+  
   const [loading, setLoading] = useState(false);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [message, setMessage] = useState<string | null>(null);
+  
+  const [previewCards, setPreviewCards] = useState<FlashcardDraft[] | null>(null);
 
-  const feature = getFeatureAvailability('themed_flashcards');
+  useEffect(() => {
+    setLevel(defaultLevel);
+  }, [defaultLevel]);
+
+  // When AI gets connected/disconnected
+  useEffect(() => {
+    if (!feature.enabled && source === 'ai') {
+      setSource('static');
+    }
+  }, [feature.enabled, source]);
 
   const existingKeys = useMemo(
     () =>
@@ -47,56 +65,152 @@ export function FlashcardThemeGenerator({
     [existingItems],
   );
 
-  const handleGenerate = async () => {
-    if (!feature.enabled) {
-      openSetup(feature.setupMode);
-      return;
-    }
+  const existingWords = useMemo(
+    () => existingItems.map(item => item.word),
+    [existingItems]
+  );
 
+  const handleGenerate = async () => {
     setLoading(true);
     setError(null);
     setMessage(null);
 
     try {
-      const result = await generateFlashcardsByTheme({ level, theme, count });
-      const mapped = result.map((entry) =>
-        mapAIFlashcardToDraft(entry, {
+      if (source === 'static') {
+        const staticCards = getRandomStaticFlashcards({
           level,
           theme,
-          source: 'theme',
-        }),
-      );
-
-      const deduped = mapped.filter((entry) => {
-        const key = buildDuplicateKey({
-          word: entry.word,
-          article: entry.article,
-          level: entry.level,
-          theme: entry.theme,
+          count,
+          excludeWords: existingWords
         });
-        return !existingKeys.has(key);
-      });
 
-      if (deduped.length === 0) {
-        setMessage('Everything in this generated pack is already in your deck. Try another theme or level.');
-        return;
+        if (staticCards.length === 0) {
+          setMessage(`No new static cards found for ${theme} at ${level}.`);
+          setLoading(false);
+          return;
+        }
+
+        const mapped = staticCards.map(c => convertStaticToSRSItem(c) as FlashcardDraft);
+        setPreviewCards(mapped);
+        
+        if (staticCards.length < count) {
+          setMessage(`Found ${staticCards.length} cards (requested ${count}).`);
+        }
+      } else {
+        // AI Generation
+        if (!feature.enabled) {
+          openSetup(feature.setupMode);
+          return;
+        }
+
+        const result = await generateFlashcardsByTheme({ level, theme, count });
+        const mapped = result.map((entry) =>
+          mapAIFlashcardToDraft(entry, {
+            level,
+            theme,
+            source: 'theme',
+          }),
+        );
+
+        const deduped = mapped.filter((entry) => {
+          const key = buildDuplicateKey({
+            word: entry.word,
+            article: entry.article,
+            level: entry.level,
+            theme: entry.theme,
+          });
+          return !existingKeys.has(key);
+        });
+
+        if (deduped.length === 0) {
+          setMessage('Everything in this generated pack is already in your deck. Try another theme or level.');
+          setLoading(false);
+          return;
+        }
+
+        setPreviewCards(deduped);
       }
-
-      setSaving(true);
-      await onSaveCards(deduped, true);
-      setMessage(
-        deduped.length < mapped.length
-          ? `Started a study session with ${deduped.length} fresh cards. Existing duplicates were skipped.`
-          : `Started a study session with ${deduped.length} fresh cards for ${theme}.`,
-      );
     } catch (generationError) {
       console.error('Generating themed flashcards failed:', generationError);
-      setError('Could not generate themed flashcards right now. Please try again in a moment.');
+      setError('Could not generate flashcards right now. Please try again in a moment.');
     } finally {
-      setSaving(false);
       setLoading(false);
     }
   };
+
+  const handleSave = async (studyNow: boolean) => {
+    if (!previewCards) return;
+    setSaving(true);
+    setError(null);
+    try {
+      await onSaveCards(previewCards, studyNow);
+      setPreviewCards(null);
+      setMessage(`Successfully saved ${previewCards.length} cards.`);
+    } catch (e) {
+      setError('Failed to save cards. Please try again.');
+      console.error(e);
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  const handleUpdatePreview = (index: number, patch: Partial<FlashcardDraft>) => {
+    if (!previewCards) return;
+    const next = [...previewCards];
+    next[index] = { ...next[index], ...patch };
+    setPreviewCards(next);
+  };
+
+  const handleRemovePreview = (index: number) => {
+    if (!previewCards) return;
+    const next = previewCards.filter((_, i) => i !== index);
+    if (next.length === 0) {
+      setPreviewCards(null);
+      setMessage('All cards removed from preview.');
+    } else {
+      setPreviewCards(next);
+    }
+  };
+
+  if (previewCards) {
+    return (
+      <div className="space-y-6">
+        <div className="flex items-center justify-between">
+          <button
+            onClick={() => setPreviewCards(null)}
+            className="flex items-center gap-2 text-sm font-semibold text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-colors"
+          >
+            <ArrowLeft size={16} />
+            Back to Options
+          </button>
+          <div className="flex gap-2">
+            <button
+              onClick={() => void handleSave(false)}
+              disabled={saving}
+              className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 disabled:opacity-50"
+            >
+              {saving ? 'Saving...' : 'Save Deck'}
+            </button>
+            <button
+              onClick={() => void handleSave(true)}
+              disabled={saving}
+              className="flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-bold text-white hover:bg-indigo-700 disabled:bg-indigo-400 dark:disabled:bg-indigo-800"
+            >
+              {saving ? <Loader2 size={14} className="animate-spin" /> : <Sparkles size={14} />}
+              Save & Study Now
+            </button>
+          </div>
+        </div>
+
+        <FlashcardPreviewList
+          cards={previewCards}
+          onChange={handleUpdatePreview}
+          onRemove={handleRemovePreview}
+          readOnly={source === 'static'}
+        />
+      </div>
+    );
+  }
 
   return (
     <section className="space-y-4">
@@ -107,124 +221,121 @@ export function FlashcardThemeGenerator({
         <div className="h-px flex-1 bg-slate-100 dark:bg-slate-800" />
       </div>
 
-      {!feature.enabled ? (
-        <AIRestrictedNotice
-          title="Connect your AI provider to auto-generate flashcards"
-          description="Theme packs use your connected AI model to create level-aware cards with examples."
-          reason={feature.reason}
-          ctaLabel={feature.ctaLabel}
-          onCta={() => openSetup(feature.setupMode)}
-        />
-      ) : (
-        <div className="space-y-4 rounded-[2rem] border border-slate-100 bg-white/90 p-5 shadow-[0_20px_60px_-30px_rgba(15,23,42,0.45)] backdrop-blur dark:border-slate-800 dark:bg-slate-900/95 dark:shadow-none">
-          <div className="flex items-start justify-between gap-3">
-            <div>
-              <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-300">
-                AI Theme Generator
-              </p>
-              <h3 className="mt-1 text-xl font-black tracking-tight text-slate-900 dark:text-white">
-                Build a fresh deck in seconds
-              </h3>
-              <p className="mt-2 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-                Pick a theme, match the learner level, and jump straight into study as soon as the deck is generated.
-              </p>
-            </div>
-            <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
-              <WandSparkles size={18} />
-            </div>
+      <div className="space-y-4 rounded-[2rem] border border-slate-100 bg-white/90 p-5 shadow-[0_20px_60px_-30px_rgba(15,23,42,0.45)] backdrop-blur dark:border-slate-800 dark:bg-slate-900/95 dark:shadow-none">
+        <div className="flex items-start justify-between gap-3">
+          <div>
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-300">
+              Deck Generator
+            </p>
+            <h3 className="mt-1 text-xl font-black tracking-tight text-slate-900 dark:text-white">
+              Build a fresh deck
+            </h3>
+            <p className="mt-2 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+              Pick a theme, match the learner level, and optionally use AI for completely unique examples.
+            </p>
           </div>
-
-          <div className="grid gap-4 sm:grid-cols-3">
-            <label className="space-y-2 sm:col-span-3">
-              <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
-                Theme
-              </span>
-              <div className="relative">
-                <select
-                  value={theme}
-                  onChange={(event) => setTheme(event.target.value as (typeof FLASHCARD_THEME_OPTIONS)[number])}
-                  className="w-full appearance-none rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 pr-10 text-sm font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
-                >
-                  {FLASHCARD_THEME_OPTIONS.map((entry) => (
-                    <option key={entry} value={entry}>
-                      {entry}
-                    </option>
-                  ))}
-                </select>
-                <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400" />
-              </div>
-            </label>
-
-            <label className="space-y-2">
-              <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Level</span>
-              <div className="relative">
-                <select
-                  value={level}
-                  onChange={(event) => setLevel(event.target.value as CEFRLevel)}
-                  className="w-full appearance-none rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 pr-10 text-sm font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
-                >
-                  {GERMAN_LEVELS.map((entry) => (
-                    <option key={entry} value={entry}>
-                      {entry}
-                    </option>
-                  ))}
-                </select>
-                <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400" />
-              </div>
-            </label>
-
-            <label className="space-y-2">
-              <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Card Count</span>
-              <div className="relative">
-                <select
-                  value={count}
-                  onChange={(event) => setCount(Number(event.target.value) as (typeof FLASHCARD_CARD_COUNTS)[number])}
-                  className="w-full appearance-none rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 pr-10 text-sm font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
-                >
-                  {FLASHCARD_CARD_COUNTS.map((entry) => (
-                    <option key={entry} value={entry}>
-                      {entry} cards
-                    </option>
-                  ))}
-                </select>
-                <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400" />
-              </div>
-            </label>
-
-            <div className="space-y-2">
-              <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Current Setup</span>
-              <div className="rounded-2xl bg-slate-50 px-4 py-3 text-sm font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-200">
-                {level} · {theme}
-              </div>
-            </div>
+          <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+            <WandSparkles size={18} />
           </div>
-
-          <button
-            onClick={() => void handleGenerate()}
-            disabled={loading || saving}
-            className="flex w-full items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-5 py-4 text-[10px] font-black uppercase tracking-widest text-white disabled:bg-slate-300 dark:disabled:bg-slate-700"
-          >
-            {loading ? <Loader2 size={16} className="animate-spin" /> : <Sparkles size={16} />}
-            {loading || saving ? 'Generating...' : `Generate And Start Study`}
-          </button>
-
-          {message && (
-            <div className="rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-700 dark:border-emerald-900/40 dark:bg-emerald-950/30 dark:text-emerald-300">
-              {message}
-            </div>
-          )}
-
-          {error && (
-            <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
-              {error}
-            </div>
-          )}
-
-          <p className="text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-            Generated cards are added to your SRS deck and the study session starts immediately.
-          </p>
         </div>
-      )}
+
+        <FlashcardSourceSelector
+          source={source}
+          onSourceChange={setSource}
+          aiConnected={feature.enabled}
+          onOpenSetup={() => openSetup(feature.setupMode)}
+        />
+
+        <div className="grid gap-4 sm:grid-cols-3">
+          <label className="space-y-2 sm:col-span-3">
+            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+              Theme
+            </span>
+            <div className="relative">
+              <select
+                value={theme}
+                onChange={(event) => setTheme(event.target.value as (typeof FLASHCARD_THEME_OPTIONS)[number])}
+                className="w-full appearance-none rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 pr-10 text-sm font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+              >
+                {FLASHCARD_THEME_OPTIONS.map((entry) => (
+                  <option key={entry} value={entry}>
+                    {entry}
+                  </option>
+                ))}
+              </select>
+              <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400" />
+            </div>
+          </label>
+
+          <label className="space-y-2">
+            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Level</span>
+            <div className="relative">
+              <select
+                value={level}
+                onChange={(event) => setLevel(event.target.value as CEFRLevel)}
+                className="w-full appearance-none rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 pr-10 text-sm font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+              >
+                {GERMAN_LEVELS.map((entry) => (
+                  <option key={entry} value={entry}>
+                    {entry}
+                  </option>
+                ))}
+              </select>
+              <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400" />
+            </div>
+          </label>
+
+          <label className="space-y-2">
+            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Card Count</span>
+            <div className="relative">
+              <select
+                value={count}
+                onChange={(event) => setCount(Number(event.target.value) as (typeof FLASHCARD_CARD_COUNTS)[number])}
+                className="w-full appearance-none rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 pr-10 text-sm font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+              >
+                {FLASHCARD_CARD_COUNTS.map((entry) => (
+                  <option key={entry} value={entry}>
+                    {entry} cards
+                  </option>
+                ))}
+              </select>
+              <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400" />
+            </div>
+          </label>
+
+          <div className="space-y-2">
+            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Current Setup</span>
+            <div className="min-h-[46px] rounded-2xl bg-slate-50 px-4 py-3 text-sm font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-200">
+              <span className="block truncate">{theme}</span>
+              <span className="mt-1 block text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
+                {source === 'static' ? 'STATIC' : 'AI'} / {level} / {count} cards
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <button
+          onClick={() => void handleGenerate()}
+          disabled={loading || saving}
+          className="flex w-full items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-5 py-4 text-[10px] font-black uppercase tracking-widest text-white disabled:bg-slate-300 dark:disabled:bg-slate-700"
+        >
+          {loading ? <Loader2 size={16} className="animate-spin" /> : <Sparkles size={16} />}
+          {loading ? 'Generating...' : `Preview Deck`}
+        </button>
+
+        {message && (
+          <div className="rounded-2xl border border-indigo-200 bg-indigo-50 px-4 py-3 text-sm font-medium text-indigo-700 dark:border-indigo-900/40 dark:bg-indigo-950/30 dark:text-indigo-300">
+            {message}
+          </div>
+        )}
+
+        {error && (
+          <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
+            {error}
+          </div>
+        )}
+
+      </div>
     </section>
   );
 }

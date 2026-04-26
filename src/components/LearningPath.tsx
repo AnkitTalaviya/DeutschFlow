@@ -27,6 +27,9 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
 
   // Ref to the detail section so we can scroll it into view when a level is selected
   const detailRef = useRef<HTMLDivElement>(null);
+  const levelButtonRefs = useRef<
+    Partial<Record<(typeof CEFR_LEVELS)[number], HTMLButtonElement | null>>
+  >({});
 
   const topics = useMemo(() => GRAMMAR_TOPICS_BY_LEVEL[browsingLevel], [browsingLevel]);
   const completedCount = topics.filter((t) => recordMap.get(t.id)?.completed).length;
@@ -40,6 +43,14 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
       return true;
     });
   }, [activeTopic]);
+
+  useEffect(() => {
+    levelButtonRefs.current[browsingLevel]?.scrollIntoView({
+      behavior: 'smooth',
+      block: 'nearest',
+      inline: 'center',
+    });
+  }, [browsingLevel]);
 
   if (!profile) return null;
 
@@ -120,7 +131,10 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
       </header>
 
       {/* Level selector — horizontal scroll, isolated stacking context */}
-      <section className="overflow-x-auto pb-2 -mx-4 px-4 sm:-mx-6 sm:px-6" style={{ isolation: 'isolate' }}>
+      <section
+        className="-mx-4 overflow-x-auto scroll-smooth snap-x snap-mandatory scroll-px-4 px-4 pb-2 sm:-mx-6 sm:px-6"
+        style={{ isolation: 'isolate' }}
+      >
         <div className="flex gap-3 w-max sm:w-auto sm:flex-wrap">
           {CEFR_LEVELS.map((level) => {
             const isActive = browsingLevel === level;
@@ -132,9 +146,12 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
             return (
               <button
                 key={level}
+                ref={(node) => {
+                  levelButtonRefs.current[level] = node;
+                }}
                 onClick={() => handleLevelSelect(level)}
                 className={cn(
-                  'min-w-[148px] rounded-[1.8rem] border p-4 text-left transition-all duration-200 relative',
+                  'relative min-w-[148px] snap-center rounded-[1.8rem] border p-4 text-left transition-all duration-200',
                   isActive
                     ? 'border-indigo-400 bg-indigo-50 dark:border-indigo-500 dark:bg-indigo-950/40 ring-2 ring-indigo-300/50 dark:ring-indigo-700/50 shadow-md'
                     : 'border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900 hover:border-indigo-200 hover:shadow-sm',

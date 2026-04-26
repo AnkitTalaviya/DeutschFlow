@@ -37,6 +37,10 @@
   .pr-safe {
     padding-right: env(safe-area-inset-right);
   }
+  .wrap-anywhere {
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
   /* Viewport height that accounts for mobile browser chrome */
   .min-h-dvh {
     min-height: 100dvh;

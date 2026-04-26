@@ -105,6 +105,7 @@ export function useSRSDeck() {
         notes: normalizeWhitespace(draft.notes ?? current.notes),
         isStarred: draft.isStarred ?? current.isStarred ?? false,
         source: draft.source ?? current.source ?? 'manual',
+        staticId: draft.staticId ?? current.staticId ?? '',
         updatedAt: serverTimestamp(),
       };
     },

@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { Eye, EyeOff, KeyRound, Link2, LogIn, Sparkles, X } from 'lucide-react';
 
 import { useAIProvider } from '../hooks/useAIProvider';
+import { useBodyScrollLock } from '../hooks/useBodyScrollLock';
 import { AIProviderSelector } from './AIProviderSelector';
 import { AIRestrictedNotice } from './AIRestrictedNotice';
 import { AI_PROVIDERS, resolveProviderModel } from '../lib/ai/providers';
@@ -38,6 +39,7 @@ export function AIProviderSetup() {
 
   const isOpen = setupState !== 'hidden';
   const canClose = setupState === 'manual';
+  useBodyScrollLock(isOpen);
 
   useEffect(() => {
     if (!isOpen) {

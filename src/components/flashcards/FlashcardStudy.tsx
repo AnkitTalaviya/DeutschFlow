@@ -1,4 +1,4 @@
-import { ArrowLeft, Check, Space, Star, Volume2, X } from 'lucide-react';
+import { ArrowLeft, Check, Space, X } from 'lucide-react';
 import { motion } from 'motion/react';
 
 import { cn } from '../../lib/utils';
@@ -45,26 +45,26 @@ export function FlashcardStudy({
   onSpeakExample,
 }: FlashcardStudyProps) {
   return (
-    <div className="space-y-6">
-      <header className="rounded-[2rem] border border-slate-100 bg-white/90 p-5 shadow-[0_20px_60px_-30px_rgba(15,23,42,0.45)] backdrop-blur dark:border-slate-800 dark:bg-slate-900/92 dark:shadow-none">
-        <div className="flex items-center gap-4">
+    <div className="space-y-4">
+      <header className="rounded-[1.5rem] border border-slate-100 bg-white/90 p-4 shadow-[0_18px_50px_-34px_rgba(15,23,42,0.45)] backdrop-blur dark:border-slate-800 dark:bg-slate-900/92 dark:shadow-none">
+        <div className="flex items-center gap-3">
           <button
             onClick={onBack}
-            className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
+            className="rounded-2xl bg-slate-100 p-2.5 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
             aria-label="Leave flashcard study session"
           >
             <ArrowLeft size={18} />
           </button>
           <div className="min-w-0 flex-1">
             <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Study Session</p>
-            <h2 className="truncate text-xl font-black tracking-tight text-slate-900 dark:text-white">{title}</h2>
+            <h2 className="truncate text-lg font-black tracking-tight text-slate-900 dark:text-white">{title}</h2>
           </div>
           <div className="rounded-full bg-slate-100 px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-slate-500 dark:bg-slate-800 dark:text-slate-400">
             {currentIndex + 1}/{queueLength}
           </div>
         </div>
 
-        <div className="mt-5 space-y-2">
+        <div className="mt-4 space-y-2">
           <div className="h-2 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
             <motion.div
               className="h-full rounded-full bg-indigo-600 dark:bg-indigo-400"
@@ -79,10 +79,9 @@ export function FlashcardStudy({
         </div>
       </header>
 
-      <div className="relative px-2 pt-4">
-        <div className="absolute inset-x-12 top-0 h-[95%] rounded-[2.75rem] bg-indigo-300/40 blur-3xl dark:bg-indigo-900/30" />
-        <div className="absolute inset-x-3 top-6 h-full rounded-[2.55rem] border border-white/60 bg-white/45 backdrop-blur dark:border-slate-700/70 dark:bg-slate-900/35" />
-        <div className="absolute inset-x-5 top-3 h-full rounded-[2.55rem] border border-white/80 bg-white/55 backdrop-blur dark:border-slate-700/80 dark:bg-slate-900/55" />
+      <div className="relative px-1 pt-2">
+        <div className="absolute inset-x-14 top-0 h-[72%] rounded-[2rem] bg-indigo-300/30 blur-2xl dark:bg-indigo-900/25" />
+        <div className="absolute inset-x-4 top-3 h-full rounded-[2rem] border border-white/70 bg-white/45 backdrop-blur dark:border-slate-700/70 dark:bg-slate-900/35" />
         <FlashcardCard
           item={item}
           flipped={flipped}
@@ -97,57 +96,57 @@ export function FlashcardStudy({
         />
       </div>
 
-      <div className="grid grid-cols-3 gap-3">
+      <div className="grid grid-cols-3 gap-2 sm:gap-3">
         <button
           onClick={() => onRate('learn_again')}
           disabled={pending}
-          className="flex items-center justify-center gap-2 rounded-2xl bg-rose-500 px-4 py-4 text-[10px] font-black uppercase tracking-widest text-white shadow-lg shadow-rose-500/20 transition-transform hover:-translate-y-0.5 disabled:bg-rose-300 disabled:shadow-none dark:disabled:bg-rose-900/40"
+          className="flex min-h-14 min-w-0 flex-col items-center justify-center gap-1 rounded-2xl bg-rose-500 px-2 py-3 text-center text-[10px] font-black uppercase leading-tight tracking-[0.14em] text-white shadow-lg shadow-rose-500/20 transition-transform hover:-translate-y-0.5 disabled:bg-rose-300 disabled:shadow-none dark:disabled:bg-rose-900/40 sm:flex-row sm:gap-2 sm:px-4 sm:py-4 sm:tracking-widest"
           aria-label={`Mark ${item.word} as learn again`}
         >
           <X size={16} />
-          Learn Again
+          <span className="wrap-anywhere">Learn Again</span>
         </button>
         <button
           onClick={onFlip}
           disabled={pending}
-          className="flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-4 text-[10px] font-black uppercase tracking-widest text-slate-700 shadow-sm transition-transform hover:-translate-y-0.5 disabled:border-slate-200 disabled:text-slate-400 disabled:shadow-none dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:disabled:text-slate-500"
+          className="flex min-h-14 min-w-0 flex-col items-center justify-center gap-1 rounded-2xl border border-slate-200 bg-white px-2 py-3 text-center text-[10px] font-black uppercase leading-tight tracking-[0.14em] text-slate-700 shadow-sm transition-transform hover:-translate-y-0.5 disabled:border-slate-200 disabled:text-slate-400 disabled:shadow-none dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:disabled:text-slate-500 sm:flex-row sm:gap-2 sm:px-4 sm:py-4 sm:tracking-widest"
           aria-label={`Flip ${item.word}`}
         >
           <Space size={16} />
-          {flipped ? 'Show Front' : 'Flip'}
+          <span className="wrap-anywhere">{flipped ? 'Show Front' : 'Flip'}</span>
         </button>
         <button
           onClick={() => onRate('know')}
           disabled={pending}
-          className="flex items-center justify-center gap-2 rounded-2xl bg-emerald-500 px-4 py-4 text-[10px] font-black uppercase tracking-widest text-white shadow-lg shadow-emerald-500/20 transition-transform hover:-translate-y-0.5 disabled:bg-emerald-300 disabled:shadow-none dark:disabled:bg-emerald-900/40"
+          className="flex min-h-14 min-w-0 flex-col items-center justify-center gap-1 rounded-2xl bg-emerald-500 px-2 py-3 text-center text-[10px] font-black uppercase leading-tight tracking-[0.14em] text-white shadow-lg shadow-emerald-500/20 transition-transform hover:-translate-y-0.5 disabled:bg-emerald-300 disabled:shadow-none dark:disabled:bg-emerald-900/40 sm:flex-row sm:gap-2 sm:px-4 sm:py-4 sm:tracking-widest"
           aria-label={`Mark ${item.word} as known`}
         >
           <Check size={16} />
-          I Know This
+          <span className="wrap-anywhere">I Know This</span>
         </button>
       </div>
 
-      <div className="rounded-[2rem] border border-slate-100 bg-white/90 p-4 shadow-sm backdrop-blur dark:border-slate-800 dark:bg-slate-900/92">
+      <div className="hidden rounded-[1.5rem] border border-slate-100 bg-white/90 p-3 shadow-sm backdrop-blur dark:border-slate-800 dark:bg-slate-900/92 sm:block">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-2 text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
             <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-3 py-1.5 dark:bg-slate-800">
-              <Volume2 size={12} /> German audio
+              German audio
             </span>
             <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-3 py-1.5 dark:bg-slate-800">
-              <Star size={12} /> Press S to star
+              Press S to star
             </span>
           </div>
           <div className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-            Keyboard: Left retry · Right know
+            Keyboard: Left retry / Right know
           </div>
         </div>
-
-        {(speechError || speechTip) && (
-          <p className={cn('mt-3 text-xs font-medium', speechError ? 'text-rose-500' : 'text-slate-500 dark:text-slate-400')}>
-            {speechError ?? speechTip}
-          </p>
-        )}
       </div>
+
+      {(speechError || speechTip) && (
+        <p className={cn('rounded-2xl bg-white/80 px-4 py-3 text-xs font-medium shadow-sm dark:bg-slate-900/80', speechError ? 'text-rose-500' : 'text-slate-500 dark:text-slate-400')}>
+          {speechError ?? speechTip}
+        </p>
+      )}
     </div>
   );
 }

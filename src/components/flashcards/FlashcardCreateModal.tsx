@@ -4,6 +4,7 @@ import { Bot, Loader2, Search, Sparkles, Star, Wand2, X } from 'lucide-react';
 import { GERMAN_LEVELS } from '../../constants';
 import { useAIClient } from '../../hooks/useAIClient';
 import { useAIProvider } from '../../hooks/useAIProvider';
+import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { cn } from '../../lib/utils';
 import { mapAIFlashcardToDraft, mapLookupResultToDraft } from '../../lib/ai/flashcards';
 import { languageService } from '../../services/language';
@@ -52,6 +53,7 @@ export function FlashcardCreateModal({
   const [error, setError] = useState<string | null>(null);
 
   const autofillFeature = getFeatureAvailability('flashcard_enrichment');
+  useBodyScrollLock(open);
 
   useEffect(() => {
     if (!open) {

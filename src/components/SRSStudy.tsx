@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { addDoc, collection, doc, serverTimestamp, updateDoc } from 'firebase/firestore';
 import confetti from 'canvas-confetti';
-import { ArrowLeft, BookOpenText, Filter, Layers3, PlusCircle, RotateCcw, Sparkles, Star } from 'lucide-react';
+import { ArrowLeft, BookOpenText, Filter, Layers3, PlusCircle, RotateCcw, Star } from 'lucide-react';
 
 import { GERMAN_LEVELS } from '../constants';
 import { useAuth } from '../hooks/useAuth';
@@ -44,10 +44,10 @@ function buildSessionTitle(filters: DeckFiltersState) {
   if (filters.partOfSpeech !== 'all') labels.push(filters.partOfSpeech);
   if (filters.theme) labels.push(filters.theme);
 
-  return labels.length > 0 ? labels.join(' · ') : 'All Flashcards';
+  return labels.length > 0 ? labels.join(' / ') : 'All Flashcards';
 }
 
-type QuickPracticePreset = 'due' | 'new' | 'starred' | 'mastered';
+type QuickPracticePreset = 'due' | 'new' | 'starred' | 'learn_again';
 
 const QUICK_PRACTICE_STORAGE_PREFIX = 'deutschflow:srs:quick-practice';
 
@@ -63,8 +63,8 @@ function buildFiltersForPreset(preset: QuickPracticePreset): DeckFiltersState {
       return { ...DEFAULT_DECK_FILTERS, dueOnly: false, status: 'new', starredOnly: false, theme: '', partOfSpeech: 'all', level: 'all' };
     case 'starred':
       return { ...DEFAULT_DECK_FILTERS, dueOnly: false, status: 'all', starredOnly: true, theme: '', partOfSpeech: 'all', level: 'all' };
-    case 'mastered':
-      return { ...DEFAULT_DECK_FILTERS, dueOnly: false, status: 'mastered', starredOnly: false, theme: '', partOfSpeech: 'all', level: 'all' };
+    case 'learn_again':
+      return { ...DEFAULT_DECK_FILTERS, dueOnly: false, status: 'learn_again', starredOnly: false, theme: '', partOfSpeech: 'all', level: 'all' };
   }
 
   return { ...DEFAULT_DECK_FILTERS };
@@ -102,7 +102,6 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
       newCards: items.filter((item) => item.status === 'new').length,
       starred: items.filter((item) => item.isStarred).length,
       learnAgain: items.filter((item) => item.status === 'learn_again').length,
-      mastered: items.filter((item) => item.status === 'mastered').length,
     };
   }, [items]);
 
@@ -167,12 +166,15 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     }
 
     const savedPreset = window.localStorage.getItem(getQuickPracticeStorageKey(user.uid));
-    if (
-      savedPreset === 'due' ||
-      savedPreset === 'new' ||
-      savedPreset === 'starred' ||
-      savedPreset === 'mastered'
-    ) {
+    if (savedPreset === 'mastered') {
+      const migratedPreset: QuickPracticePreset = 'learn_again';
+      window.localStorage.setItem(getQuickPracticeStorageKey(user.uid), migratedPreset);
+      setActiveQuickPreset(migratedPreset);
+      setFilters(buildFiltersForPreset(migratedPreset));
+      return;
+    }
+
+    if (savedPreset === 'due' || savedPreset === 'new' || savedPreset === 'starred' || savedPreset === 'learn_again') {
       setActiveQuickPreset(savedPreset);
       setFilters(buildFiltersForPreset(savedPreset));
       return;
@@ -340,7 +342,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     if (studyNow && result.items.length > 0) {
       completionKeyRef.current = '';
       session.startSession(result.items, {
-        title: `${drafts[0]?.theme ?? 'Generated Deck'} · ${drafts[0]?.level ?? profile?.level ?? 'A1'}`,
+        title: `${drafts[0]?.theme ?? 'Generated Deck'} / ${drafts[0]?.level ?? profile?.level ?? 'A1'}`,
       });
     }
   };
@@ -370,7 +372,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
 
   if (session.currentItem) {
     return (
-      <div className="mx-auto max-w-lg p-4 pb-24 sm:p-6">
+      <div className="mx-auto max-w-md p-3 pb-24 sm:p-5">
         <FlashcardStudy
           title={session.sessionTitle}
           item={session.currentItem}
@@ -474,7 +476,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
           { label: 'Due', value: stats.due, icon: RotateCcw, preset: 'due' as const },
           { label: 'New', value: stats.newCards, icon: PlusCircle, preset: 'new' as const },
           { label: 'Starred', value: stats.starred, icon: Star, preset: 'starred' as const },
-          { label: 'Mastered', value: stats.mastered, icon: Sparkles, preset: 'mastered' as const },
+          { label: 'Learn Again', value: stats.learnAgain, icon: RotateCcw, preset: 'learn_again' as const },
         ].map((entry) => {
           const Icon = entry.icon;
           const isActive = activeQuickPreset === entry.preset;

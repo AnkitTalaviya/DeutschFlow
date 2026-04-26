@@ -13,11 +13,14 @@ export type FlashcardPartOfSpeech =
   | 'adjective'
   | 'adverb'
   | 'phrase'
+  | 'preposition'
+  | 'question'
+  | 'number'
   | 'other';
 
 export type SRSStatus = 'new' | 'learning' | 'learn_again' | 'mastered';
 
-export type FlashcardSource = 'manual' | 'custom' | 'ai' | 'theme' | 'dictionary' | 'imported';
+export type FlashcardSource = 'manual' | 'custom' | 'ai' | 'theme' | 'dictionary' | 'imported' | 'static';
 
 export interface FlashcardExample {
   de: string;
@@ -46,6 +49,7 @@ export interface FlashcardDraft {
   notes?: string;
   isStarred?: boolean;
   source?: FlashcardSource;
+  staticId?: string;
 }
 
 export interface UserProfile extends AIProviderProfileMetadata {
@@ -94,6 +98,7 @@ export interface SRSItem {
   createdAt?: unknown;
   updatedAt?: unknown;
   source?: FlashcardSource;
+  staticId?: string;
 }
 
 export interface Story {

@@ -28,6 +28,16 @@ const MAIN_TABS = new Set<AppView>([
   'dashboard', 'learn', 'srs', 'social', 'dictionary', 'profile',
 ]);
 
+function SystemStatusBarBackdrop() {
+  return (
+    <div
+      aria-hidden="true"
+      className="pointer-events-none fixed inset-x-0 top-0 z-[60] bg-indigo-700 dark:bg-indigo-900"
+      style={{ height: 'env(safe-area-inset-top)' }}
+    />
+  );
+}
+
 function Landing() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -230,7 +240,7 @@ function MainLayout() {
     <div className="bg-slate-50 dark:bg-slate-950 min-h-dvh overflow-x-hidden relative text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
       <main
         className={cn(
-          'max-w-4xl mx-auto px-4 sm:px-6',
+          'max-w-4xl mx-auto px-4 pt-[calc(env(safe-area-inset-top)+1rem)] sm:px-6',
           // Bottom padding must clear the nav bar (4rem h-16) + safe area + extra breathing room
           showNav ? 'pb-[calc(4rem+env(safe-area-inset-bottom)+1.5rem)]' : 'pb-0',
         )}
@@ -256,10 +266,13 @@ function MainLayout() {
 
 export default function App() {
   return (
-    <AuthProvider>
-      <AIProviderProvider>
-        <MainLayout />
-      </AIProviderProvider>
-    </AuthProvider>
+    <>
+      <SystemStatusBarBackdrop />
+      <AuthProvider>
+        <AIProviderProvider>
+          <MainLayout />
+        </AIProviderProvider>
+      </AuthProvider>
+    </>
   );
 }

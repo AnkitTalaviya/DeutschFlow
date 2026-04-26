@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { type ComponentType, useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import {
   Sparkles,
@@ -14,6 +14,9 @@ import {
   Bookmark,
   BookmarkCheck,
   X,
+  AlignCenter,
+  AlignJustify,
+  AlignLeft,
 } from 'lucide-react';
 import {
   addDoc,
@@ -37,6 +40,31 @@ import { AIProviderGate } from './AIProviderGate';
 import type { AIStoryResult, AIWordEnrichment } from '../lib/ai/types';
 
 type StoryLength = 'short' | 'medium' | 'long';
+type StoryTextSize = 'text-lg' | 'text-xl' | 'text-2xl' | 'text-3xl';
+type StoryTextAlign = 'left' | 'center' | 'justify';
+
+const STORY_TEXT_SIZE_OPTIONS: Array<{ label: string; value: StoryTextSize }> = [
+  { label: 'S', value: 'text-lg' },
+  { label: 'M', value: 'text-xl' },
+  { label: 'L', value: 'text-2xl' },
+  { label: 'XL', value: 'text-3xl' },
+];
+
+const STORY_TEXT_ALIGN_OPTIONS: Array<{
+  icon: ComponentType<{ size: number }>;
+  label: string;
+  value: StoryTextAlign;
+}> = [
+  { icon: AlignLeft, label: 'Left', value: 'left' },
+  { icon: AlignCenter, label: 'Center', value: 'center' },
+  { icon: AlignJustify, label: 'Justify', value: 'justify' },
+];
+
+const STORY_TEXT_ALIGN_CLASS: Record<StoryTextAlign, string> = {
+  left: 'text-left',
+  center: 'text-center',
+  justify: 'text-justify',
+};
 
 export function AIStoryGenerator() {
   const { profile, user } = useAuth();
@@ -47,7 +75,8 @@ export function AIStoryGenerator() {
   const [story, setStory] = useState<AIStoryResult | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [fontSize, setFontSize] = useState<'text-xl' | 'text-2xl' | 'text-3xl' | 'text-4xl'>('text-2xl');
+  const [fontSize, setFontSize] = useState<StoryTextSize>('text-xl');
+  const [textAlign, setTextAlign] = useState<StoryTextAlign>('left');
   const [selection, setSelection] = useState<{ text: string; x: number; y: number } | null>(null);
   const [savingWord, setSavingWord] = useState(false);
   const [isReading, setIsReading] = useState(false);
@@ -335,7 +364,7 @@ export function AIStoryGenerator() {
                 <div className="flex items-center gap-4">
                   <Bookmark size={16} className="text-slate-200 group-hover:text-amber-500 dark:text-slate-700" />
                   <div>
-                    <h4 className="leading-tight font-bold text-slate-800 dark:text-white">{savedStory.title}</h4>
+                    <h4 className="wrap-anywhere leading-tight font-bold text-slate-800 dark:text-white">{savedStory.title}</h4>
                     <p className="text-[9px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
                       Saved Reading
                     </p>
@@ -360,7 +389,7 @@ export function AIStoryGenerator() {
                 <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl border border-slate-100 bg-white text-xl font-black text-indigo-600 shadow-sm dark:border-slate-700 dark:bg-slate-900 dark:text-indigo-400">
                   {story.title.charAt(0)}
                 </div>
-                <h2 className="mx-auto max-w-md text-3xl font-black leading-tight tracking-tight text-slate-900 dark:text-white sm:text-4xl">
+                <h2 className="wrap-anywhere mx-auto max-w-md text-3xl font-black leading-tight tracking-normal text-slate-900 dark:text-white sm:text-4xl">
                   {story.title}
                 </h2>
                 <div className="mt-6 flex justify-center gap-2">
@@ -374,7 +403,7 @@ export function AIStoryGenerator() {
               </header>
 
               <div className="space-y-12 p-6 sm:p-8 md:p-12" onMouseUp={handleTextSelection}>
-                <div className="flex items-center justify-between rounded-2xl border border-slate-100 bg-slate-50 p-3 dark:border-slate-700 dark:bg-slate-800">
+                <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-100 bg-slate-50 p-3 dark:border-slate-700 dark:bg-slate-800">
                   <div className="flex gap-2">
                     <button
                       onClick={isReading ? stopAudio : playStoryAudio}
@@ -404,21 +433,43 @@ export function AIStoryGenerator() {
                     </button>
                   </div>
 
-                  <div className="flex gap-1">
-                    {(['text-xl', 'text-2xl', 'text-3xl', 'text-4xl'] as const).map((size) => (
-                      <button
-                        key={size}
-                        onClick={() => setFontSize(size)}
-                        className={cn(
-                          'flex h-8 w-8 items-center justify-center rounded-lg transition-all',
-                          fontSize === size
-                            ? 'bg-indigo-600 text-white'
-                            : 'bg-white text-slate-400 hover:bg-slate-100 dark:bg-slate-700 dark:text-slate-500 dark:hover:bg-slate-600',
-                        )}
-                      >
-                        <TypeIcon size={14} />
-                      </button>
-                    ))}
+                  <div className="flex flex-wrap justify-end gap-2">
+                    <div className="flex items-center gap-1 rounded-xl bg-white p-1 dark:bg-slate-700">
+                      <TypeIcon size={14} className="ml-1 text-slate-400 dark:text-slate-500" />
+                      {STORY_TEXT_SIZE_OPTIONS.map(({ label, value }) => (
+                        <button
+                          key={value}
+                          onClick={() => setFontSize(value)}
+                          aria-label={`Set story text size to ${label}`}
+                          className={cn(
+                            'flex h-8 min-w-8 items-center justify-center rounded-lg px-2 text-[10px] font-black transition-all',
+                            fontSize === value
+                              ? 'bg-indigo-600 text-white'
+                              : 'text-slate-400 hover:bg-slate-100 dark:text-slate-500 dark:hover:bg-slate-600',
+                          )}
+                        >
+                          {label}
+                        </button>
+                      ))}
+                    </div>
+
+                    <div className="flex items-center gap-1 rounded-xl bg-white p-1 dark:bg-slate-700">
+                      {STORY_TEXT_ALIGN_OPTIONS.map(({ icon: Icon, label, value }) => (
+                        <button
+                          key={value}
+                          onClick={() => setTextAlign(value)}
+                          aria-label={`Align story text ${label.toLowerCase()}`}
+                          className={cn(
+                            'flex h-8 w-8 items-center justify-center rounded-lg transition-all',
+                            textAlign === value
+                              ? 'bg-indigo-600 text-white'
+                              : 'text-slate-400 hover:bg-slate-100 dark:text-slate-500 dark:hover:bg-slate-600',
+                          )}
+                        >
+                          <Icon size={14} />
+                        </button>
+                      ))}
+                    </div>
                   </div>
                 </div>
 
@@ -431,8 +482,9 @@ export function AIStoryGenerator() {
                   </div>
                   <p
                     className={cn(
-                      'select-text hyphens-auto text-justify font-semibold leading-relaxed transition-all selection:bg-indigo-100 dark:selection:bg-indigo-900',
+                      'wrap-anywhere select-text hyphens-auto font-semibold leading-relaxed transition-all selection:bg-indigo-100 dark:selection:bg-indigo-900',
                       fontSize,
+                      STORY_TEXT_ALIGN_CLASS[textAlign],
                     )}
                   >
                     {story.content}
@@ -446,7 +498,11 @@ export function AIStoryGenerator() {
                     </p>
                     <div className="h-px flex-1 bg-slate-50 dark:bg-slate-800" />
                   </div>
-                  <p className="hyphens-auto text-justify text-lg font-medium leading-relaxed text-slate-500 selection:bg-indigo-100 dark:text-slate-400 dark:selection:bg-indigo-900">
+                  <p className={cn(
+                    'wrap-anywhere hyphens-auto font-medium leading-relaxed text-slate-500 selection:bg-indigo-100 dark:text-slate-400 dark:selection:bg-indigo-900',
+                    fontSize,
+                    STORY_TEXT_ALIGN_CLASS[textAlign],
+                  )}>
                     {story.translation}
                   </p>
                 </section>
@@ -490,16 +546,16 @@ export function AIStoryGenerator() {
                         key={`${entry.word}-${index}`}
                         className="rounded-2xl border border-slate-100 bg-white p-5 shadow-sm transition-colors duration-300 dark:border-slate-800 dark:bg-slate-900"
                       >
-                        <div className="mb-1 flex items-start justify-between">
-                          <p className="text-lg leading-none font-bold text-slate-900 dark:text-white">{entry.word}</p>
-                          <span className="text-[9px] font-bold uppercase tracking-widest text-slate-400 italic dark:text-slate-500">
+                        <div className="mb-1 flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between">
+                          <p className="wrap-anywhere min-w-0 text-lg leading-tight font-bold text-slate-900 dark:text-white">{entry.word}</p>
+                          <span className="wrap-anywhere text-[9px] font-bold uppercase tracking-widest text-slate-400 italic dark:text-slate-500">
                             {entry.pronunciation}
                           </span>
                         </div>
-                        <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.05em] text-indigo-600 dark:text-indigo-400">
+                        <p className="wrap-anywhere mb-3 text-[10px] font-bold uppercase tracking-[0.05em] text-indigo-600 dark:text-indigo-400">
                           {entry.translation}
                         </p>
-                        <p className="text-xs leading-relaxed text-slate-500 dark:text-slate-400">"{entry.example}"</p>
+                        <p className="wrap-anywhere text-xs leading-relaxed text-slate-500 dark:text-slate-400">"{entry.example}"</p>
                       </div>
                     ))}
                   </div>
@@ -521,12 +577,12 @@ export function AIStoryGenerator() {
                         <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-slate-50 text-xs font-bold text-slate-400 dark:bg-slate-800 dark:text-slate-500">
                           {index + 1}
                         </div>
-                        <div className="space-y-1">
-                          <p className="text-base font-bold text-slate-900 dark:text-white">{entry.point}</p>
-                          <p className="text-xs leading-relaxed text-slate-500 dark:text-slate-400">
+                        <div className="min-w-0 space-y-1">
+                          <p className="wrap-anywhere text-base font-bold text-slate-900 dark:text-white">{entry.point}</p>
+                          <p className="wrap-anywhere text-xs leading-relaxed text-slate-500 dark:text-slate-400">
                             {entry.explanation}
                           </p>
-                          <p className="mt-2 inline-block rounded-lg bg-indigo-50 px-3 py-1.5 text-[10px] font-bold text-indigo-700 dark:bg-indigo-900/30 dark:text-indigo-300">
+                          <p className="wrap-anywhere mt-2 inline-block rounded-lg bg-indigo-50 px-3 py-1.5 text-[10px] font-bold text-indigo-700 dark:bg-indigo-900/30 dark:text-indigo-300">
                             {entry.usage_in_story}
                           </p>
                         </div>

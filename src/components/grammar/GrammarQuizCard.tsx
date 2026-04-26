@@ -80,7 +80,7 @@ export function GrammarQuizCard({
     <div className="space-y-4 rounded-[1.6rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950">
       <div>
         <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">{question.type.replace('_', ' ')}</p>
-        <p className="mt-2 text-sm font-black leading-relaxed text-slate-950 dark:text-white">{question.prompt}</p>
+        <p className="wrap-anywhere mt-2 text-sm font-black leading-relaxed text-slate-950 dark:text-white">{question.prompt}</p>
       </div>
 
       {question.type === 'multiple_choice' && (
@@ -90,7 +90,7 @@ export function GrammarQuizCard({
               key={option}
               onClick={() => setSelectedOption(option)}
               className={cn(
-                'rounded-2xl border px-4 py-3 text-left text-sm font-bold transition-colors',
+                'wrap-anywhere rounded-2xl border px-4 py-3 text-left text-sm font-bold transition-colors',
                 selectedOption === option
                   ? 'border-indigo-500 bg-indigo-50 text-indigo-700 dark:border-indigo-400 dark:bg-indigo-950/40 dark:text-indigo-200'
                   : 'border-slate-200 bg-white text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300',
@@ -122,7 +122,7 @@ export function GrammarQuizCard({
                     onClick={() =>
                       setOrderedTokens((current) => current.filter((_, currentIndex) => currentIndex !== index))
                     }
-                    className="rounded-full bg-indigo-600 px-3 py-1.5 text-xs font-black text-white"
+                    className="wrap-anywhere rounded-full bg-indigo-600 px-3 py-1.5 text-xs font-black text-white"
                   >
                     {token}
                   </button>
@@ -138,7 +138,7 @@ export function GrammarQuizCard({
               <button
                 key={`${token}-${index}`}
                 onClick={() => setOrderedTokens((current) => [...current, token])}
-                className="rounded-full bg-white px-3 py-1.5 text-xs font-black text-slate-700 shadow-sm dark:bg-slate-900 dark:text-slate-200"
+                className="wrap-anywhere rounded-full bg-white px-3 py-1.5 text-xs font-black text-slate-700 shadow-sm dark:bg-slate-900 dark:text-slate-200"
               >
                 {token}
               </button>
@@ -177,7 +177,7 @@ export function GrammarQuizCard({
             <CheckCircle2 size={16} />
             {isCorrect ? 'Correct' : 'Try again'}
           </div>
-          <p className="mt-2">{question.explanation}</p>
+          <p className="wrap-anywhere mt-2">{question.explanation}</p>
         </div>
       )}
     </div>

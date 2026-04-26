@@ -1,6 +1,7 @@
 import { SlidersHorizontal, X } from 'lucide-react';
 
 import { GERMAN_LEVELS } from '../../constants';
+import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { cn } from '../../lib/utils';
 import type { DeckFiltersState } from '../../lib/srs/filters';
 import type { FlashcardPartOfSpeech } from '../../types';
@@ -60,6 +61,8 @@ export function FlashcardFilters({
   onChange,
   onReset,
 }: FlashcardFiltersProps) {
+  useBodyScrollLock(open);
+
   return (
     <div
       className={cn(

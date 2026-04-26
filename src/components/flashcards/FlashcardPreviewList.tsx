@@ -8,9 +8,10 @@ interface FlashcardPreviewListProps {
   cards: FlashcardDraft[];
   onChange: (index: number, patch: Partial<FlashcardDraft>) => void;
   onRemove: (index: number) => void;
+  readOnly?: boolean;
 }
 
-export function FlashcardPreviewList({ cards, onChange, onRemove }: FlashcardPreviewListProps) {
+export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = false }: FlashcardPreviewListProps) {
   if (cards.length === 0) {
     return null;
   }
@@ -51,6 +52,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove }: FlashcardPre
                 German
               </span>
               <input
+                disabled={readOnly}
                 value={card.word}
                 onChange={(event) => onChange(index, { word: event.target.value })}
                 className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
@@ -62,6 +64,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove }: FlashcardPre
                 English
               </span>
               <input
+                disabled={readOnly}
                 value={card.translation}
                 onChange={(event) => onChange(index, { translation: event.target.value })}
                 className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
@@ -73,6 +76,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove }: FlashcardPre
                 Article
               </span>
               <select
+                disabled={readOnly}
                 value={card.article ?? ''}
                 onChange={(event) => onChange(index, { article: event.target.value as FlashcardDraft['article'] })}
                 className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
@@ -89,6 +93,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove }: FlashcardPre
                 Part Of Speech
               </span>
               <select
+                disabled={readOnly}
                 value={card.partOfSpeech ?? 'other'}
                 onChange={(event) =>
                   onChange(index, { partOfSpeech: event.target.value as FlashcardPartOfSpeech })
@@ -108,6 +113,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove }: FlashcardPre
                 Pronunciation
               </span>
               <input
+                disabled={readOnly}
                 value={card.pronunciation ?? ''}
                 onChange={(event) => onChange(index, { pronunciation: event.target.value })}
                 className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
@@ -121,6 +127,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove }: FlashcardPre
                     Example {exampleIndex + 1} (DE)
                   </span>
                   <textarea
+                    disabled={readOnly}
                     value={card.examples?.[exampleIndex]?.de ?? ''}
                     onChange={(event) => {
                       const nextExamples = [...(card.examples ?? [])];
@@ -140,6 +147,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove }: FlashcardPre
                     Example {exampleIndex + 1} (EN)
                   </span>
                   <textarea
+                    disabled={readOnly}
                     value={card.examples?.[exampleIndex]?.en ?? ''}
                     onChange={(event) => {
                       const nextExamples = [...(card.examples ?? [])];
