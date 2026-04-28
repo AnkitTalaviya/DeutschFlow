@@ -1,26 +1,43 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useCallback, useRef } from 'react';
+import { Capacitor } from '@capacitor/core';
+import { App as CapacitorApp } from '@capacitor/app';
 import { AuthProvider, useAuth } from './hooks/useAuth';
 import { signInWithGoogle } from './lib/firebase';
 import { Navigation } from './components/Navigation';
+import { NotificationBell } from './components/social/NotificationBell';
 import { Dashboard } from './components/Dashboard';
 import { SRSStudy } from './components/SRSStudy';
 import { AIStoryGenerator } from './components/AIStoryGenerator';
-import { Social } from './components/Social';
 import { PronunciationPractice } from './components/PronunciationPractice';
 import { DictionarySearch } from './components/DictionarySearch';
 import { Profile } from './components/Profile';
 import { LearningPath } from './components/LearningPath';
 import { StarredVocab } from './components/StarredVocab';
+import { Phrasebook } from './components/phrasebook/Phrasebook';
 import { AIProviderProvider } from './hooks/useAIProvider';
 import { AIProviderSetup } from './components/AIProviderSetup';
+import { modalRegistry } from './lib/navigation/modalRegistry';
 import { AppView } from './types';
 import { cn } from './lib/utils';
-import { LogIn, Rocket, ArrowLeft } from 'lucide-react';
+import { applyThemePreference, getStoredThemePreference } from './lib/preferences';
+import { LogIn, ArrowLeft } from 'lucide-react';
+import logo from './logo.png';
 import { motion, AnimatePresence } from 'motion/react';
+
+function SystemStatusBarBackdrop() {
+  return (
+    <div
+      aria-hidden="true"
+      className="pointer-events-none fixed inset-x-0 top-0 z-[60] bg-indigo-700 dark:bg-indigo-900"
+      style={{ height: 'env(safe-area-inset-top)' }}
+    />
+  );
+}
 
 function Landing() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+
   const handleSignIn = async () => {
     setLoading(true);
     setError(null);
@@ -31,7 +48,7 @@ function Landing() {
       if (e.code === 'auth/popup-closed-by-user') {
         setError('Sign-in was cancelled. Please try again.');
       } else if (e.code === 'auth/unauthorized-domain') {
-        setError('This domain is not authorized. Check Firebase Console → Authentication → Authorized domains.');
+        setError('This domain is not authorized. Check Firebase Console > Authentication > Authorized domains.');
       } else {
         setError(e.message || 'Sign-in failed. Please try again.');
       }
@@ -39,22 +56,26 @@ function Landing() {
   };
 
   return (
-    <div className="min-h-screen bg-white dark:bg-slate-950 flex flex-col items-center justify-center p-6 sm:p-8 space-y-12 text-center w-full max-w-lg mx-auto overflow-hidden transition-colors duration-300">
+    <div className="min-h-dvh bg-white dark:bg-slate-950 flex flex-col items-center justify-center p-6 sm:p-8 space-y-12 text-center w-full max-w-lg mx-auto overflow-hidden transition-colors duration-300">
       <div className="space-y-6">
-        <motion.div 
+        <motion.div
           initial={{ scale: 0.5, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
-          className="w-20 h-20 sm:w-24 sm:h-24 bg-indigo-600 rounded-[2rem] mx-auto flex items-center justify-center shadow-2xl shadow-indigo-500/20"
+          className="w-20 h-20 sm:w-24 sm:h-24 mx-auto"
         >
-          <Rocket size={40} className="text-white sm:size-48" strokeWidth={2.5} />
+          <img src={logo} alt="DeutschFlow AI" className="w-full h-full object-contain" />
         </motion.div>
         <div className="space-y-2">
-          <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">DeutschFlow <span className="text-indigo-600">AI</span></h1>
-          <p className="text-lg sm:text-xl font-medium text-slate-400 dark:text-slate-500">Advanced German learning, simplified.</p>
+          <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">
+            DeutschFlow <span className="text-indigo-600">AI</span>
+          </h1>
+          <p className="text-lg sm:text-xl font-medium text-slate-400 dark:text-slate-500">
+            Advanced German learning, simplified.
+          </p>
         </div>
       </div>
 
-      <motion.div 
+      <motion.div
         initial={{ scale: 0.9, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         transition={{ delay: 0.2 }}
@@ -69,7 +90,9 @@ function Landing() {
           <span>{loading ? 'Entering...' : 'Get Started'}</span>
         </button>
         {error && <p className="text-red-500 text-sm font-medium text-center">{error}</p>}
-        <p className="text-xs font-bold text-slate-300 dark:text-slate-700 uppercase tracking-[0.2em]">Sign in with Google to sync progress</p>
+        <p className="text-xs font-bold text-slate-300 dark:text-slate-700 uppercase tracking-[0.2em]">
+          Sign in with Google to sync progress
+        </p>
       </motion.div>
 
       <div className="absolute bottom-12 left-0 right-0 flex justify-center space-x-12 opacity-30 grayscale pointer-events-none">
@@ -82,28 +105,86 @@ function Landing() {
 }
 
 function MainLayout() {
-  const [view, setView] = useState<AppView>('dashboard');
+  const [view, setViewRaw] = useState<AppView>('dashboard');
   const { user, loading } = useAuth();
+  // Navigation history stack used by web and Android back navigation.
+  const historyRef = useRef<AppView[]>([]);
+  // Ref keeps back-button handler in sync with latest view without re-registering the listener
+  const viewRef = useRef<AppView>('dashboard');
 
-  // Initialize theme and handle system changes
+  // Wrap setView to maintain an in-app navigation history stack.
+  const setView = useCallback((nextView: AppView) => {
+    setViewRaw(prev => {
+      if (prev === nextView) {
+        return prev;
+      }
+
+      historyRef.current = [...historyRef.current, prev].slice(-30);
+      viewRef.current = nextView;
+      return nextView;
+    });
+  }, []);
+
+  // Pop the history stack and return to the previous view. Returns false if already at root.
+  const goBack = useCallback((): boolean => {
+    if (historyRef.current.length > 0) {
+      const prev = historyRef.current[historyRef.current.length - 1];
+      historyRef.current = historyRef.current.slice(0, -1);
+      viewRef.current = prev;
+      setViewRaw(prev);
+      return true;
+    }
+    return false;
+  }, []);
+
+  const replaceView = useCallback((nextView: AppView) => {
+    viewRef.current = nextView;
+    setViewRaw(nextView);
+  }, []);
+
+  const openSocialProfile = useCallback((uid: string) => {
+    if (typeof window !== 'undefined') {
+      window.sessionStorage.setItem('deutschflow:social:profileUid', uid);
+      window.dispatchEvent(new CustomEvent('deutschflow:open-social-profile', { detail: uid }));
+    }
+    setView('profile');
+  }, [setView]);
+
+  // Android back button priority: close modal, navigate back, go to dashboard, exit app.
+  useEffect(() => {
+    if (!Capacitor.isNativePlatform()) return;
+
+    let handle: { remove: () => void } | null = null;
+
+    CapacitorApp.addListener('backButton', () => {
+      if (modalRegistry.tryCloseTop()) return;
+      if (goBack()) return;
+      if (viewRef.current !== 'dashboard') {
+        replaceView('dashboard');
+        return;
+      }
+      CapacitorApp.exitApp();
+    }).then(h => {
+      handle = h;
+    });
+
+    return () => {
+      handle?.remove();
+    };
+  }, [goBack, replaceView]);
+
+  // Theme initialisation + system preference listener
   useEffect(() => {
     const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
-    
+
     const applyTheme = () => {
-      const savedTheme = localStorage.getItem('theme');
-      if (savedTheme === 'dark' || (!savedTheme && mediaQuery.matches)) {
-        document.documentElement.classList.add('dark');
-      } else {
-        document.documentElement.classList.remove('dark');
-      }
+      applyThemePreference(getStoredThemePreference(), mediaQuery);
     };
 
     applyTheme();
 
     const listener = () => {
-      if (!localStorage.getItem('theme')) {
-        applyTheme();
-      }
+      if (getStoredThemePreference() === 'system') applyTheme();
     };
 
     mediaQuery.addEventListener('change', listener);
@@ -112,8 +193,8 @@ function MainLayout() {
 
   if (loading) {
     return (
-      <div className="h-screen bg-white dark:bg-slate-950 flex flex-col items-center justify-center transition-colors duration-300">
-        <div className="w-12 h-12 border-4 border-blue-100 dark:border-slate-800 border-t-blue-600 rounded-full animate-spin"></div>
+      <div className="min-h-dvh bg-white dark:bg-slate-950 flex flex-col items-center justify-center transition-colors duration-300">
+        <div className="w-12 h-12 border-4 border-blue-100 dark:border-slate-800 border-t-blue-600 rounded-full animate-spin" />
       </div>
     );
   }
@@ -129,23 +210,30 @@ function MainLayout() {
       case 'profile':
         return <Profile />;
       case 'dictionary':
-        return <DictionarySearch />;
+        return <DictionarySearch setView={setView} />;
+      case 'phrasebook':
+        return <Phrasebook setView={setView} onBack={() => { goBack(); }} />;
       case 'starred':
         return <StarredVocab setView={setView} />;
       case 'story':
         return <AIStoryGenerator />;
-      case 'social':
-        return <Social />;
       case 'quiz':
         return (
-          <div className="p-6 h-[80vh] flex flex-col items-center justify-center space-y-12 max-w-lg mx-auto">
+          <div className="p-6 min-h-[80dvh] flex flex-col items-center justify-center space-y-12 max-w-lg mx-auto">
             <header className="text-center space-y-3">
-              <h1 className="text-4xl font-black text-slate-800 dark:text-white tracking-tighter italic">Speak Native</h1>
-              <p className="text-slate-400 dark:text-slate-500 font-medium">Perfect your German accent with AI analysis.</p>
+              <h1 className="text-4xl font-black text-slate-800 dark:text-white tracking-tighter italic">
+                Speak Native
+              </h1>
+              <p className="text-slate-400 dark:text-slate-500 font-medium">
+                Perfect your German accent with AI analysis.
+              </p>
             </header>
-            <PronunciationPractice word="Streichholzschächtelchen" pronunciation="Shtry-kh-holts-sh-hekh-tel-kh-en" />
-            <button 
-              onClick={() => setView('dashboard')} 
+            <PronunciationPractice
+              word="Streichholzschächtelchen"
+              pronunciation="Shtry-kh-holts-sh-hekh-tel-kh-en"
+            />
+            <button
+              onClick={() => setView('dashboard')}
               className="flex items-center space-x-2 text-slate-400 dark:text-slate-600 font-black uppercase tracking-widest text-[10px] hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
             >
               <ArrowLeft size={14} />
@@ -160,12 +248,17 @@ function MainLayout() {
     }
   };
 
+  const showNav = true;
+
   return (
-    <div className="bg-slate-50 dark:bg-slate-950 min-h-screen relative text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
-      <main className={cn(
-        "max-w-4xl mx-auto px-4 sm:px-6",
-        view !== 'srs' ? "pb-32 sm:pb-40" : "pb-0"
-      )}>
+    <div className="bg-slate-50 dark:bg-slate-950 min-h-dvh overflow-x-hidden relative text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
+      <main
+        className={cn(
+          'max-w-4xl mx-auto px-4 pt-[calc(env(safe-area-inset-top)+1rem)] sm:px-6',
+          // Bottom padding must clear the nav bar (4rem h-16) + safe area + extra breathing room
+          showNav ? 'pb-[calc(4rem+env(safe-area-inset-bottom)+1.5rem)]' : 'pb-0',
+        )}
+      >
         <AnimatePresence mode="wait">
           <motion.div
             key={view}
@@ -178,20 +271,23 @@ function MainLayout() {
           </motion.div>
         </AnimatePresence>
       </main>
-      
-      {view !== 'srs' && <Navigation currentView={view} setView={setView} />}
+
+      {view === 'profile' && <NotificationBell onOpenProfile={openSocialProfile} />}
+      {showNav && <Navigation currentView={view} setView={setView} />}
       <AIProviderSetup />
     </div>
   );
 }
 
-
 export default function App() {
   return (
-    <AuthProvider>
-      <AIProviderProvider>
-        <MainLayout />
-      </AIProviderProvider>
-    </AuthProvider>
+    <>
+      <SystemStatusBarBackdrop />
+      <AuthProvider>
+        <AIProviderProvider>
+          <MainLayout />
+        </AIProviderProvider>
+      </AuthProvider>
+    </>
   );
 }

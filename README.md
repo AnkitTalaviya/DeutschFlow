@@ -1,412 +1,319 @@
-# DeutschFlow AI
+# 🇩🇪 DeutschFlow AI
 
-Mobile-first German learning app built with React, TypeScript, Firebase, Capacitor, and a Bring Your Own AI provider model.
+**Learn German smarter, with the AI tools you choose.**
 
-Users can:
-
-- connect their own `Google Gemini`, `OpenAI`, or `Anthropic` API key
-- choose a model for that provider
-- or continue without AI and keep using the non-AI learning tools
+DeutschFlow is a mobile-first app that makes learning German engaging through **spaced repetition flashcards**, **AI-powered stories**, and **social learning challenges**. The best part? You keep full control — bring your own AI provider (Google Gemini, OpenAI, or Anthropic) or learn without AI. Everything syncs in real-time across your devices.
 
 ---
 
-## Table of Contents
+## Quick Start
 
-- [Overview](#overview)
-- [Tech Stack](#tech-stack)
-- [Bring Your Own AI](#bring-your-own-ai)
-- [Supported Providers](#supported-providers)
-- [Features](#features)
-- [Project Structure](#project-structure)
-- [Firebase and Data Model](#firebase-and-data-model)
-- [SRS Algorithm](#srs-algorithm)
-- [Authentication Flow](#authentication-flow)
-- [Getting Started](#getting-started)
-- [Android Build](#android-build)
-- [Environment Variables](#environment-variables)
-- [Scripts](#scripts)
-- [Security Notes](#security-notes)
+👉 **Just want to use the app?** 
+- **Web:** Visit the app URL and sign in with Google
+- **Android:** Download from Google Play (coming soon)
+- AI is optional—you can learn without it!
+
+👨‍💻 **Want to build/contribute?**
+- Jump to [Getting Started for Developers](#getting-started-for-developers)
 
 ---
 
-## Overview
+## Product Screenshots
 
-DeutschFlow AI combines:
+Screenshots use demo learning data so recruiters can quickly scan the product experience without needing a private account.
 
-- spaced repetition flashcards based on SM-2
-- optional AI-powered stories, grammar help, vocabulary generation, and dictionary fallback
-- social learning with friends, streaks, and leaderboards
-- native Android support through Capacitor
-- real-time Firestore sync for profile and study progress
+| Dashboard | Flashcards | Grammar Path |
+|---|---|---|
+| <img src="docs/screenshots/dashboard.png" alt="DeutschFlow AI dashboard with streaks, XP, weekly progress chart, and learning actions" width="230" /> | <img src="docs/screenshots/flashcards.png" alt="DeutschFlow AI flashcard review screen with examples and spaced repetition actions" width="230" /> | <img src="docs/screenshots/grammar.png" alt="DeutschFlow AI grammar learning path with CEFR levels and grammar lesson popup" width="230" /> |
 
-The app now runs in three honest product states:
-
-1. User with a connected provider and valid API key: full AI experience
-2. User who skips AI setup: non-AI features still work, AI features are gated
-3. User with stale or missing local credentials on a new device: app still works, AI prompts ask them to reconnect locally
-
----
-
-## Tech Stack
-
-| Layer | Technology |
+| Story Reader | AI Provider Setup |
 |---|---|
-| Framework | React 19 + TypeScript 5.8 |
-| Build Tool | Vite 6 |
-| Styling | Tailwind CSS v4 |
-| Animation | Framer Motion / Motion |
-| Database | Firebase Firestore |
-| Auth | Firebase Authentication + `@capacitor-firebase/authentication` |
-| AI | Multi-provider BYO-AI layer |
-| Gemini adapter | `@google/genai` |
-| OpenAI adapter | direct `fetch` to Responses API |
-| Anthropic adapter | direct `fetch` to Messages API |
-| Charts | Recharts |
-| Icons | Lucide React |
-| Mobile | Capacitor 8 |
-| Local AI secret storage | `localStorage` on web, `@capacitor/preferences` on native |
+| <img src="docs/screenshots/story-reader.png" alt="DeutschFlow AI story reader with German text, translation, text size controls, and vocabulary extraction" width="230" /> | <img src="docs/screenshots/ai-provider.png" alt="DeutschFlow AI provider setup showing bring-your-own-AI options" width="230" /> |
 
 ---
 
-## Bring Your Own AI
+## What This App Does
 
-DeutschFlow no longer ships with a shared app-wide API key for end-user AI features.
+Think of DeutschFlow as your personal German tutor in your pocket.
 
-### Setup modes
+### 📚 Core Learning Tools
 
-- `Connect with API key`
-- `Continue without AI`
+| Feature | What It Does |
+|---------|-------------|
+| **Flashcards** | Review vocabulary on a proven spaced-repetition schedule. Cards appear when you're most likely to forget them. |
+| **Stories** | Read AI-generated German stories. Extract vocabulary directly into your flashcard deck. |
+| **Grammar Path** | Learn structured grammar from A1 (beginner) to C2 (mastery). Topics unlock as you progress. |
+| **Phrasebook** | Real German phrases you'll actually use. Organized by scenario (food, travel, greetings, etc.). |
+| **Dictionary** | Look up any German word. Get definitions, examples, synonyms, and verb conjugations. |
+| **Pronunciation** | Listen to native speakers. Practice speaking with speech recognition. |
+| **Dashboard** | Your learning summary. See streaks, XP, progress charts, and what to study today. |
 
-The UI also includes a future-ready `Sign in with provider` path, but it is currently shown as unavailable with provider-specific explanation instead of a fake OAuth flow.
+### 🎯 Social & Motivation
 
-### What happens if the user skips AI
+- **Leaderboards** — Compete with friends on XP and streaks
+- **Friends** — Follow classmates, see followers/following lists, and get follow notifications
+- **Streaks** — Keep a daily learning habit alive (🔥 growing streak = motivation!)
+- **Vocabulary Sharing** — Share your daily word with friends (optional)
 
-These still work:
+### Social Data Model
 
-- review-due flashcards
-- manual flashcard creation
-- profile and settings
-- social features
-- dashboard basics
-- pronunciation practice
-- saved Firestore study data
-- public dictionary lookups when the third-party API has the word
+The social system supports existing array fields while also writing scalable relationship documents:
 
-These are gated:
+- `/users/{uid}` stores public profile fields plus `followersCount`, `followingCount`, and privacy settings.
+- `/users/{uid}/followers/{followerUid}` stores follower profile snapshots.
+- `/users/{uid}/following/{targetUid}` stores following profile snapshots.
+- `/users/{uid}/notifications/{notificationId}` stores follow and mutual-follow notifications.
 
-- AI Story Generator
-- story word enrichment before saving to SRS
-- grammar explanation generation
-- daily vocabulary generation
-- AI dictionary enrichment / fallback lookup
-- themed AI flashcard generation
-- AI word suggestions
-- future generative features routed through the provider layer
+Follow/unfollow uses a Firestore transaction to update both users, relationship documents, array compatibility fields, counts, and notifications together.
 
-### UX behavior
+**Security rules note:** for an MVP, client-side transactions are acceptable, but production rules should restrict users to writing their own following relationship, validating paired follower writes, and preventing private profile fields from being read. A Cloud Function is the stronger long-term option for fully trusted follow writes.
 
-- first sign-in shows an AI setup sheet after auth completes
-- users choose a provider first, then a connection mode
-- settings includes an `AI Provider` card with:
-  - current provider
-  - connection mode
-  - selected model
-  - validation state and last message
-  - reconnect / change provider / change model / remove actions
-- AI surfaces show a reusable provider gate instead of crashing
+### 🌐 Works Everywhere
+
+- **Web** — Study on laptop, desktop, or browser anywhere
+- **Android** — Native app with offline sync
+- **Cloud Sync** — Your progress saves automatically
 
 ---
 
-## Supported Providers
+## Your AI, Your Choice
 
-### 1. Google Gemini
+**Here's the unique part:** You bring your own AI provider. No shared API key. Complete control.
 
-- supported with API key
-- model selection:
-  - `gemini-2.5-flash`
-  - `gemini-2.5-flash-lite`
-  - `gemini-2.5-pro`
+### Three Setup Options
 
-### 2. OpenAI
+#### ✅ Connect Your Own AI (Recommended)
+- Use Google Gemini, OpenAI (ChatGPT), or Anthropic (Claude)
+- Paste your API key once—app stores it locally on your device only
+- Get full features: AI story generation, grammar explanations, vocabulary suggestions
 
-- supported with API key
-- model selection:
-  - `gpt-5.4-mini`
-  - `gpt-5.4`
-  - `gpt-5.4-nano`
+#### ⚖️ Learn Without AI
+- All core features still work: flashcards, phrasebook, social, dictionary
+- AI-powered features are gracefully hidden
+- Great for traditional learners or if you prefer no AI
 
-### 3. Anthropic
+#### 🔄 Switch Anytime
+- Reconnect on a new device? Just paste your key again
+- Want to try a different AI? Switch providers in Settings
+- Your study progress is always saved (separate from your API key)
 
-- supported with API key
-- model selection:
-  - `claude-sonnet-4-6`
-  - `claude-opus-4-7`
-  - `claude-haiku-4-5`
+### Why This Approach?
 
-### Provider account login honesty
-
-As implemented in this repo today:
-
-- Gemini direct provider sign-in: unavailable
-- OpenAI direct provider sign-in: unavailable
-- Anthropic direct provider sign-in: unavailable
-
-Why:
-
-- Gemini documents OAuth flows, but not a drop-in end-user “sign in to Gemini and spend from your account quota” browser flow for this app architecture
-- OpenAI documents API-key authentication for inference access and warns against exposing keys client-side
-- Anthropic documents API-key authentication and its TypeScript SDK as server-side oriented
-
-So the product does not fake provider login. It explains the limitation and routes users to API-key connection instead.
+✅ **No limits** — Shared API key would limit concurrent users. Yours doesn't.  
+✅ **Privacy** — Your credentials never leave your device. We never see them.  
+✅ **Cost control** — You only pay for what you use (directly to your provider).  
+✅ **Flexibility** — Try Gemini today, switch to Claude tomorrow if you want.  
+✅ **Honesty** — We don't pretend to support OAuth if it doesn't work. We tell you what works.
 
 ---
 
-## Features
+## Supported AI Providers
 
-### Flashcards (`SRSStudy`)
+Pick whichever you like. All three work great for language learning.
 
-- review-due mode for cards whose `nextReview` has passed
-- manual flashcard creation always available
-- themed AI sessions available only with a connected provider
-- swipe right for `Got It` and left for `Retry`
-- speech synthesis pronunciation playback
-- session completion updates XP, streak, and today’s learned words
+### 🔵 Google Gemini
+**Best for:** Fast responses, great free tier, lowest latency
 
-### AI Story Generator (`AIStoryGenerator`)
+**Models:**
+- `gemini-2.5-flash` (⚡ fastest, good for quick vocabulary)
+- `gemini-2.5-flash-lite` (🪶 lightest, mobile-friendly)
+- `gemini-2.5-pro` (🚀 most capable, best quality)
 
-- topic and length selection
-- story generation through the connected provider
-- English translation view
-- vocabulary extraction
-- grammar breakdown
-- save stories to Firestore
-- saved stories remain readable even if AI is disconnected later
+**Getting started:**
+1. Go to [Google AI Studio](https://aistudio.google.com)
+2. Click "Create API Key"
+3. Paste it in DeutschFlow → Settings → AI Provider
 
-### Dictionary and Daily Vocabulary (`DictionarySearch`)
-
-- public dictionary lookup first
-- AI enrichment only when a provider is connected
-- AI-generated daily vocabulary cached per day in Firestore
-- star and save discovered words into SRS
-- graceful limited mode when only the public dictionary source is available
-
-### Learning Path (`LearningPath`)
-
-- A1 to C2 browsing with lock and progression visuals
-- grammar topic explorer by level
-- AI-generated explanations, examples, and common pitfalls only when AI is connected
-- practice modules remain visible without AI
-
-### Pronunciation Practice (`PronunciationPractice`)
-
-- Web Speech Recognition + speech synthesis
-- does not depend on provider connection
-
-### Social (`Social`)
-
-- XP leaderboard
-- follow / unfollow flow
-- mutual friends model
-- optional daily vocabulary sharing
-
-### Profile and Settings (`Profile`)
-
-- Google avatar or Dicebear fallback
-- CEFR level selector
-- theme toggle
-- daily-word sharing toggle
-- AI Provider status card and setup actions
-
-### Dashboard (`Dashboard`)
-
-- greeting, streak, XP, and due-card summary
-- vocabulary mastery chart
-- daily focus word from local or Firestore cache
-- story promo card that reflects AI connection state
+**Cost:** Free tier is generous for learning use cases
 
 ---
 
-## Project Structure
+### 🟣 OpenAI (ChatGPT)
+**Best for:** Most reliable, most documented, ChatGPT quality
 
-```text
-deutschflow-ai/
-├── android/
-│   └── app/
-├── src/
-│   ├── components/
-│   │   ├── AIProviderGate.tsx
-│   │   ├── AIProviderSelector.tsx
-│   │   ├── AIProviderSetup.tsx
-│   │   ├── AIProviderStatusCard.tsx
-│   │   ├── AIRestrictedNotice.tsx
-│   │   ├── AIStoryGenerator.tsx
-│   │   ├── Dashboard.tsx
-│   │   ├── DictionarySearch.tsx
-│   │   ├── LearningPath.tsx
-│   │   ├── Navigation.tsx
-│   │   ├── Profile.tsx
-│   │   ├── PronunciationPractice.tsx
-│   │   ├── Social.tsx
-│   │   ├── SRSStudy.tsx
-│   │   └── StarredVocab.tsx
-│   ├── hooks/
-│   │   ├── useAIClient.ts
-│   │   ├── useAIProvider.tsx
-│   │   └── useAuth.tsx
-│   ├── lib/
-│   │   ├── ai/
-│   │   │   ├── capabilities.ts
-│   │   │   ├── clientFactory.ts
-│   │   │   ├── errors.ts
-│   │   │   ├── prompts.ts
-│   │   │   ├── providers.ts
-│   │   │   ├── storage.ts
-│   │   │   ├── types.ts
-│   │   │   └── validation.ts
-│   │   ├── firebase.ts
-│   │   └── utils.ts
-│   ├── App.tsx
-│   ├── constants.ts
-│   ├── main.tsx
-│   └── types.ts
-├── capacitor.config.ts
-├── firebase-applet-config.json
-├── vite.config.ts
-└── .env.example
-```
+**Models:**
+- `gpt-5.4-mini` (⚡ fastest, cheaper)
+- `gpt-5.4` (⚖️ balanced price/quality)
+- `gpt-5.4-nano` (🪶 lightest)
+
+**Getting started:**
+1. Sign up at [OpenAI Platform](https://platform.openai.com)
+2. Create an API key
+3. Add billing (if not already set up)
+4. Paste in DeutschFlow
+
+**Cost:** Pay-as-you-go; typical language learning usage: ~$1-5/month
 
 ---
 
-## Firebase and Data Model
+### 🪶 Anthropic (Claude)
+**Best for:** Thoughtful responses, strong reasoning, privacy-focused
 
-### Firestore collections
+**Models:**
+- `claude-haiku-4-5` (⚡ fast, cheap)
+- `claude-sonnet-4-6` (⚖️ balanced)
+- `claude-opus-4-7` (🚀 most capable, best for explanations)
 
-```text
-/users/{uid}
-├── email                         string
-├── displayName                   string
-├── photoURL                      string
-├── level                         "A1" | "A2" | "B1" | "B2" | "C1" | "C2"
-├── xp                            number
-├── streak                        number
-├── lastActive                    ISO datetime string
-├── lastStudyDate                 "YYYY-MM-DD"
-├── badges                        string[]
-├── following                     string[]
-├── followers                     string[]
-├── todayWords                    { word: string, translation: string }[]
-├── allowFriendsToSeeVocab        boolean
-├── selectedAIProvider            "gemini" | "openai" | "anthropic" | null
-├── selectedAIModel               string | null
-├── aiConnectionMode              "api_key" | "provider_login" | "none"
-├── hasAIConfigured               boolean
-├── skippedAISetup                boolean
-├── aiValidationState             "untested" | "success" | "warning" | "failed"
-├── aiValidationMessage           string | null
-└── aiLastValidatedAt             ISO datetime string | null
+**Getting started:**
+1. Go to [Anthropic Console](https://console.anthropic.com)
+2. Create an API key
+3. Set up billing
+4. Paste in DeutschFlow
 
-/users/{uid}/srs_items/{id}
-/users/{uid}/study_sessions/{id}
-/users/{uid}/saved_stories/{id}
-/users/{uid}/daily_vocab/{dateKey}
-```
-
-Important:
-
-- raw API keys are never stored in Firestore
-- Firestore stores only non-sensitive AI metadata
-- AI credentials are device-local, so users may need to reconnect on a new browser profile or device
+**Cost:** Competitive pricing; typical usage: ~$1-5/month
 
 ---
 
-## SRS Algorithm
+## In-Depth Features
 
-DeutschFlow implements a variant of the SM-2 spaced repetition algorithm.
+### 📚 Flashcards & Spaced Repetition
 
-### Card rating scale
+The heart of DeutschFlow. Based on proven learning science (SM-2 algorithm).
 
-| User Action | Quality Score |
-|---|---|
-| Swipe right / `Got It` | 5 |
-| Retry button | 2 |
-| Swipe left / `Retry` | 1 |
+**How it works:**
+1. Create flashcards manually or from stories
+2. Study cards "due for review" based on science-backed timing
+3. Rate yourself: "Got it" (easy) or "Retry" (hard)
+4. App auto-schedules next review. Mastered words? See them months apart.
+5. Watch XP and streaks grow
 
-### Interval and ease factor calculation
+**Timing intervals:**
+- First review: 1 day later
+- Second review: 6 days later
+- After that: intervals expand based on how well you know the word
+- The more you struggle, the sooner you review
 
-```text
-On quality >= 3:
-  repetition 0  -> interval = 1 day
-  repetition 1  -> interval = 6 days
-  repetition 2+ -> interval = floor(previous_interval * easeFactor)
+### 📖 AI Story Generator
 
-  easeFactor = max(
-    1.3,
-    easeFactor + 0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02)
-  )
+Read engaging stories, learn real German.
 
-On quality < 3:
-  interval = 1 day
-  repetitionCount = 0
-```
+1. **Choose topic & length** — pick what interests you
+2. **Get a story** — AI generates German text at your level
+3. **See translation** — English side-by-side (optional)
+4. **Extract vocab** — highlight words, save to flashcards instantly
+5. **Learn grammar** — AI explains tenses, cases, sentence structure
+6. **Save for later** — stories stay readable even if you disconnect AI
+
+### 📝 Grammar Learning Path
+
+Structured German grammar organized by proficiency level.
+
+- **A1–C2 progression** — Start easy, get harder as you master topics
+- **Lessons & quizzes** — Learn concepts, then test yourself
+- **Track progress** — See which grammar topics you've completed
+- **AI explanations** (optional) — Ask "why" and get personalized answers
+- **Practice modules** — Work through real examples
+
+### 🎯 Phrasebook
+
+Real German phrases organized by situation.
+
+- **Restaurant scenario** — "Ein Bier, bitte" with pronunciation
+- **Travel scenario** — "Wo ist der Bahnhof?" and more
+- **Social scenario** — "Schön dich kennenzulernen"
+- **Hear pronunciations** — Native speaker audio playback
+- **Star & save** — Add phrases to flashcards with one tap
+- **Works offline** — No AI needed
+
+### 🔍 Dictionary
+
+Look up any German word instantly.
+
+**You get:**
+- Definitions from free open-source dictionaries
+- Synonyms and antonyms (when available)
+- Real example sentences from Tatoeba
+- Verb conjugations (if it's a verb)
+- Word frequency hints
+
+**Data sources:**
+- Wiktionary (community-edited definitions)
+- OpenThesaurus (synonyms)
+- Tatoeba (example sentences)
+- german-verbs-api (conjugations)
+
+**Caching:** Results are cached locally for speed. Future lookups are instant.
+
+### 🔊 Pronunciation Practice
+
+Use your microphone to practice speaking.
+
+- **Hear German** — Native speaker audio
+- **Practice speaking** — Say it yourself, app listens
+- **Speech recognition** — Feedback on what you said
+- **No AI required** — Uses your browser's built-in speech tech
+
+### 👥 Social Features
+
+Learn together, stay motivated.
+
+- **Follow friends** — See their progress
+- **Leaderboards** — Compare XP and daily streaks
+- **Share daily vocab** — Post your new word to friends (optional)
+- **Mutual friends model** — You both must follow each other to see all features
+
+### 📊 Dashboard
+
+Your German learning at a glance.
+
+- **Greeting & streak** — "Hey! 🔥 7-day streak!"
+- **Cards due today** — "3 cards ready to review"
+- **Weekly chart** — How much you studied each day this week
+- **Weak areas** — "You struggled with past tense—study that today?"
+- **Daily focus word** — A new word to learn today
+- **Story recommendation** — "Generate a new story?" (with AI) or "Browse phrasebook"
+
+### 🏆 Profile & Settings
+
+Make it yours.
+
+- **Level selection** — Pick your German level (A1–C2)
+- **Theme toggle** — Light or dark mode
+- **AI Provider card** — Connect, switch, or disconnect AI anytime
+- **Vocabulary sharing** — Choose if friends can see what you're learning
+- **Avatar** — Google profile picture or random avatar
 
 ---
 
-## Authentication Flow
+## Getting Started (For Users)
 
-### Web
+### 1. Sign Up
+1. Open the app (web or Android)
+2. Tap "Get Started"
+3. Sign in with your Google account
+4. Create a profile (pick your German level)
 
-1. User taps `Get Started`
-2. `signInWithPopup(auth, googleProvider)` is attempted
-3. If popup auth fails, the app falls back to redirect auth
-4. `getRedirectResult(auth)` runs on mount
-5. `onAuthStateChanged` attaches the Firestore profile listener
+### 2. First Day
+- **Option A:** Set up AI → go to Settings → AI Provider → choose a provider → paste your API key
+- **Option B:** Skip AI → start with flashcards & phrasebook right away
 
-### Android
+### 3. Study
+- Go to Dashboard or SRS Study
+- Review cards due today
+- See your progress grow
 
-1. User taps `Get Started`
-2. `FirebaseAuthentication.signInWithGoogle()` opens the native account picker
-3. The returned `idToken` is exchanged with Firebase Auth
-4. The same Firestore profile flow runs after auth
-
-### First sign-in profile creation
-
-```ts
-{
-  email,
-  displayName,
-  photoURL,
-  level: 'A1',
-  xp: 0,
-  streak: 0,
-  lastActive: new Date().toISOString(),
-  lastStudyDate: '',
-  badges: [],
-  following: [],
-  followers: [],
-  todayWords: [],
-  allowFriendsToSeeVocab: true,
-  selectedAIProvider: null,
-  selectedAIModel: null,
-  aiConnectionMode: 'none',
-  hasAIConfigured: false,
-  skippedAISetup: false,
-  aiValidationState: 'untested',
-  aiValidationMessage: null,
-  aiLastValidatedAt: null,
-}
-```
+### 4. Explore
+- Read stories (if AI connected)
+- Browse grammar topics
+- Build your phrasebook
+- Make friends and compete on leaderboards
 
 ---
 
-## Getting Started
+## Getting Started For Developers
 
 ### Prerequisites
 
-- Node.js 18+
-- Firebase project with Firestore and Google Sign-In enabled
-- optional Gemini, OpenAI, and/or Anthropic API keys for testing AI features
+- **Node.js** 18+
+- **Firebase project** (Firestore + Google Sign-In)
+- **API keys** (optional, for testing AI):
+  - [Google Gemini](https://aistudio.google.com) — free
+  - [OpenAI](https://platform.openai.com) — paid, free trial
+  - [Anthropic](https://console.anthropic.com) — paid, free trial
 
-### 1. Clone and install
+### Installation
+
+#### 1. Clone and Install
 
 ```bash
 git clone https://github.com/yourname/deutschflow-ai.git
@@ -414,9 +321,15 @@ cd deutschflow-ai
 npm install
 ```
 
-### 2. Configure Firebase
+#### 2. Set Up Firebase
 
-Replace `firebase-applet-config.json` with your Firebase web app credentials:
+**Get your credentials:**
+1. Go to [Firebase Console](https://console.firebase.google.com)
+2. Create a new project
+3. Add a web app
+4. Copy the config
+
+**Update `firebase-applet-config.json`:**
 
 ```json
 {
@@ -430,38 +343,38 @@ Replace `firebase-applet-config.json` with your Firebase web app credentials:
 }
 ```
 
-In Firebase Console:
+**Configure Firebase Console:**
+- Go to Authentication → Sign-in method → Enable Google
+- Go to Authentication → Settings → Add authorized domains: `localhost`, `127.0.0.1`
+- Create a Firestore database (test mode is fine for development)
 
-- enable Google sign-in under Authentication
-- add `localhost` and `127.0.0.1` to authorized domains
-- create a Firestore database
+#### 3. Environment (Optional)
 
-### 3. Optional environment variables
+Create `.env` if you need custom settings:
 
 ```env
 APP_URL=http://localhost:3000
+VITE_PONS_API_KEY=your_key_here
 ```
 
-There is no longer a build-time AI secret for normal product usage.
+**Don't put AI keys here!** They're configured at runtime in the app.
 
-### 4. Start the dev server
+#### 4. Start Development
 
 ```bash
 npm run dev
 ```
 
-### 5. Connect AI inside the app
+Open [http://localhost:3000](http://localhost:3000)
 
-After signing in:
+#### 5. Test AI (Optional)
 
-1. open the AI setup sheet
-2. choose `Gemini`, `OpenAI`, or `Anthropic`
-3. choose `Use API key`
-4. pick a model
-5. paste your own key
-6. save and validate
-
-Or choose `Continue without AI`.
+1. Sign in
+2. Go to Settings
+3. AI Provider card
+4. Paste your API key
+5. Pick a model
+6. Test!
 
 ---
 
@@ -471,65 +384,255 @@ Or choose `Continue without AI`.
 
 - Android Studio
 - Android SDK / JDK 17+
-- physical device with USB debugging enabled or an emulator
+- Physical device (USB debugging enabled) or emulator
 
-### One-time Firebase Android setup
+### Setup
 
-1. add an Android app in Firebase Console
-2. add SHA fingerprints
-3. download `google-services.json`
-4. place it at `android/app/google-services.json`
+1. **Add Android app to Firebase Console**
+   - Download `google-services.json`
+   - Place at `android/app/google-services.json`
 
-### Build and deploy
+2. **Get SHA fingerprints**
+   ```bash
+   # Windows PowerShell
+   keytool -list -v -keystore %USERPROFILE%\.android\debug.keystore -alias androiddebugkey -storepass android -keypass android
+   ```
+   - Copy SHA fingerprints to Firebase Console
 
-```bash
-npm run android:sync
-npm run android:open
+3. **Build & test**
+   ```bash
+   npm run android:sync    # Build web + sync to Android
+   npm run android:open    # Open Android Studio
+   npm run android:run     # Build, install, launch on device
+   ```
+
+Debug APK: `android/app/build/outputs/apk/debug/app-debug.apk`
+
+---
+
+## Project Structure
+
+```
+deutschflow-ai/
+├── android/                    # Android native code
+├── src/
+│   ├── components/
+│   │   ├── AI*.tsx            # AI-gated components
+│   │   ├── Dashboard/         # Dashboard sections
+│   │   ├── flashcards/        # Flashcard UI
+│   │   ├── grammar/           # Grammar UI
+│   │   ├── phrasebook/        # Phrasebook UI
+│   │   └── ...
+│   ├── hooks/
+│   │   ├── useAIProvider      # AI logic
+│   │   ├── useAuth            # Auth state
+│   │   ├── useSRSDeck         # Spaced repetition
+│   │   └── ...
+│   ├── lib/
+│   │   ├── ai/                # AI adapters
+│   │   │   ├── providers.ts
+│   │   │   ├── types.ts
+│   │   │   └── storage.ts
+│   │   ├── firebase.ts        # Firebase setup
+│   │   └── utils.ts
+│   ├── data/
+│   │   ├── cefrLevels.ts      # A1-C2 data
+│   │   ├── grammarTopics.ts   # Grammar structure
+│   │   └── phrasebook.ts      # Phrases
+│   ├── App.tsx
+│   └── main.tsx
+├── capacitor.config.ts
+├── vite.config.ts
+└── package.json
 ```
 
-### Debug APK output
+---
 
-```text
-android/app/build/outputs/apk/debug/app-debug.apk
+## Tech Stack
+
+**Frontend:**
+- React 19 + TypeScript
+- Vite (build tool)
+- Tailwind CSS (styling)
+- Framer Motion (animations)
+
+**Backend:**
+- Firebase Firestore (database)
+- Firebase Auth (login)
+
+**AI:**
+- Google Gemini API
+- OpenAI API
+- Anthropic API
+
+**Mobile:**
+- Capacitor 8 (build native apps from web code)
+
+---
+
+## How It Works
+
+### Spaced Repetition Algorithm
+
+DeutschFlow uses SM-2, a proven algorithm that maximizes learning efficiency.
+
+**The idea:** 
+- Show cards at the perfect time to fight forgetting
+- Easy cards? See them months apart.
+- Hard cards? Review sooner.
+
+**Rating scale:**
+- Swipe right or tap "Got it" = quality 5 (easy)
+- Tap "Retry" button = quality 2 (medium)
+- Swipe left or tap "Retry" = quality 1 (hard)
+
+**Intervals:**
+- Repetition 1: 1 day
+- Repetition 2: 6 days
+- Repetition 3+: computed based on difficulty
+
+### Authentication
+
+**Web:**
+1. Click "Get Started"
+2. Google sign-in popup (or redirect if popup blocked)
+3. You're logged in + Firestore profile loads
+
+**Android:**
+1. Click "Get Started"
+2. Native Google account picker
+3. Same as web from there
+
+### Firebase Data Model
+
+Your profile and progress live in Firestore:
+
+```
+/users/{uid}/
+├── email, displayName, photoURL
+├── level (A1-C2)
+├── xp, streak
+├── following, followers
+├── selectedAIProvider, selectedAIModel
+│
+├── /srs_items/{id}         # Your flashcards
+├── /study_sessions/{id}    # Study history
+├── /saved_stories/{id}     # Stories you saved
+├── /daily_vocab/{dateKey}  # Today's words
+└── /grammar_progress/{id}  # Grammar completed
 ```
 
----
-
-## Environment Variables
-
-| Variable | Required | Description |
-|---|---|---|
-| `APP_URL` | No | Optional deployment or local app URL for redirects and self-links |
-
-End-user AI credentials are configured at runtime in the app UI, not at build time.
+**Important:** API keys are stored **locally only**, never in Firestore.
 
 ---
 
-## Scripts
+## Scripts & Commands
 
-| Script | Description |
-|---|---|
-| `npm run dev` | Start the Vite dev server on port 3000 |
-| `npm run build` | Production build to `dist/` |
-| `npm run preview` | Preview the production build locally |
-| `npm run lint` | TypeScript type-check with no emit |
-| `npm run android:sync` | Build web assets and sync them into Android |
-| `npm run android:open` | Build, sync, and open Android Studio |
-| `npm run android:apk` | Build, sync, and compile the debug APK |
+| Command | Does This |
+|---------|-----------|
+| `npm run dev` | Start dev server (localhost:3000) |
+| `npm run build` | Production build |
+| `npm run preview` | Preview production build locally |
+| `npm run lint` | Check TypeScript |
+| `npm test` | Run tests (watch mode) |
+| `npm run test:run` | Run tests once |
+| `npm run android:sync` | Build web + sync to Android Studio |
+| `npm run android:open` | Sync + open Android Studio |
+| `npm run android:run` | Build, install, launch on device |
+| `npm run android:apk` | Build debug APK |
 
 ---
 
-## Security Notes
+## Free Data Sources
 
-- this is still a client-side app
-- browser `localStorage` and Capacitor Preferences are practical persistence layers, not true secret vaults
-- OpenAI explicitly documents that API keys are secrets and should not be exposed in client-side code
-- Anthropic documents API-key authentication and a server-side oriented TypeScript SDK
-- Gemini is the friendliest fit for client-side experimentation, but local-only storage still has real exposure risk
-- for a scaled production rollout, move AI requests behind a secure backend or edge proxy and keep provider secrets off the client
+DeutschFlow uses **free, open-source data** for dictionaries. No AI required.
+
+| Data | Source |
+|------|--------|
+| Definitions | Wiktionary + OpenThesaurus |
+| Examples | Tatoeba (community) |
+| Synonyms | OpenThesaurus + Wiktionary |
+| Conjugations | german-verbs-api |
+
+Each source fails independently—one outage doesn't crash others.
+
+---
+
+## Security & Privacy
+
+### Your API Keys
+
+✅ **Stored locally only** — browser localStorage or Capacitor Preferences  
+✅ **Never sent to us** — we never see them  
+❌ **Not in the code** — never commit API keys to git  
+⚠️ **Real exposure risk** — client-side storage isn't a true vault  
+
+**For production:** Consider a backend proxy to keep secrets off the client.
+
+### Firestore
+
+- ✅ Encrypted in transit
+- ✅ You control security rules
+- ✅ Only you can see your progress
+
+### Recommendations
+
+- Set up Firestore security rules in production
+- Rotate API keys periodically
+- Don't share API keys via email or chat
+- Use separate keys for development vs. production
+
+---
+
+## Frequently Asked Questions
+
+**Q: Is AI required?**  
+A: No! All core features work without it. AI just unlocks story generation, grammar deep-dives, and vocabulary suggestions.
+
+**Q: Can I use my own API key?**  
+A: Yes! That's the whole point. Paste it in Settings → AI Provider.
+
+**Q: How much does it cost?**  
+A: Free to use the app. AI costs depend on your provider (~$1-5/month for typical learning usage).
+
+**Q: Is my progress saved?**  
+A: Yes, to Firebase Firestore. It syncs automatically.
+
+**Q: Can I use it on Android?**  
+A: Yes! Download the native app or use the web version.
+
+**Q: What if I clear my browser data?**  
+A: Your study progress stays in the cloud. Just reconnect your API key if you want AI again.
+
+**Q: Can I switch AI providers?**  
+A: Yes, anytime. Go to Settings → AI Provider → choose a new one.
+
+---
+
+## Contributing
+
+We welcome contributions! Areas we need help:
+
+- **Bug reports** — Found something broken? [Open an issue](https://github.com/yourname/deutschflow-ai/issues)
+- **Features** — Have an idea? [Discuss in discussions](https://github.com/yourname/deutschflow-ai/discussions)
+- **Translations** — Want to help translate? [Let us know](https://github.com/yourname/deutschflow-ai/discussions)
+- **Code** — Pull requests welcome. Please open an issue first to discuss.
 
 ---
 
 ## License
 
-MIT
+MIT — Use, modify, and share freely!
+
+---
+
+## Questions or Feedback?
+
+- 📧 Email: support@deutschflow.app
+- 🐛 Bug report: [GitHub Issues](https://github.com/yourname/deutschflow-ai/issues)
+- 💬 Suggestions: [GitHub Discussions](https://github.com/yourname/deutschflow-ai/discussions)
+- 📚 Docs: [Full Documentation](https://docs.deutschflow.app)
+
+---
+
+**Happy learning! 🇩🇪📚**

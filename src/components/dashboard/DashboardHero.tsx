@@ -1,0 +1,84 @@
+import { Clock3, Flame, Sparkles, Trophy } from 'lucide-react';
+import logo from '../../logo.png';
+
+interface DashboardHeroProps {
+  firstName: string;
+  level: string;
+  xp: number;
+  streak: number;
+  dueCount: number;
+  masteryPercent: number;
+  estimatedMinutesToday: number;
+  goalMinutes: number;
+}
+
+export function DashboardHero({
+  firstName,
+  level,
+  xp,
+  streak,
+  dueCount,
+  masteryPercent,
+  estimatedMinutesToday,
+  goalMinutes,
+}: DashboardHeroProps) {
+  const goalProgress = Math.min(100, Math.round((estimatedMinutesToday / Math.max(goalMinutes, 1)) * 100));
+
+  return (
+    <section className="overflow-hidden rounded-[2rem] border border-slate-200 bg-[radial-gradient(circle_at_top_left,_rgba(99,102,241,0.16),_transparent_38%),linear-gradient(180deg,_rgba(255,255,255,0.98),_rgba(248,250,252,0.92))] p-5 shadow-[0_25px_60px_-35px_rgba(15,23,42,0.35)] dark:border-slate-800 dark:bg-[radial-gradient(circle_at_top_left,_rgba(129,140,248,0.16),_transparent_40%),linear-gradient(180deg,_rgba(15,23,42,0.98),_rgba(2,6,23,0.96))] dark:shadow-none">
+      <div className="flex items-start justify-between gap-4">
+        <div className="space-y-3">
+          <div className="inline-flex items-center gap-2 rounded-full border border-indigo-100 bg-white/80 px-3 py-1 text-[10px] font-black uppercase tracking-[0.24em] text-indigo-600 shadow-sm dark:border-indigo-900/50 dark:bg-slate-900/70 dark:text-indigo-300">
+            <img src={logo} alt="DeutschFlow AI" className="w-4 h-4 object-contain" />
+            Daily Learning HQ
+          </div>
+          <div>
+            <h1 className="text-3xl font-black tracking-tight text-slate-950 dark:text-white">Hallo, {firstName}</h1>
+            <p className="mt-1 max-w-sm text-sm font-medium leading-relaxed text-slate-600 dark:text-slate-300">
+              Keep your German momentum strong with deliberate review, one focused grammar bite, and one practical phrase set.
+            </p>
+          </div>
+        </div>
+        <div className="rounded-2xl bg-slate-950 px-3 py-2 text-right text-white dark:bg-indigo-500">
+          <p className="text-[9px] font-black uppercase tracking-[0.22em] text-white/70">Level</p>
+          <p className="text-xl font-black">{level}</p>
+        </div>
+      </div>
+
+      <div className="mt-5 grid grid-cols-2 gap-3">
+        {[
+          { label: 'Daily Goal', value: `${estimatedMinutesToday}/${goalMinutes}m`, detail: `${goalProgress}% complete`, icon: Clock3, accent: 'text-indigo-600 dark:text-indigo-300' },
+          { label: 'Streak', value: `${streak} days`, detail: 'Consistency compounds', icon: Flame, accent: 'text-amber-500 dark:text-amber-300' },
+          { label: 'XP', value: `${xp.toLocaleString()}`, detail: 'Lifetime progress', icon: Trophy, accent: 'text-emerald-600 dark:text-emerald-300' },
+          { label: 'Due Now', value: `${dueCount}`, detail: `${masteryPercent}% mastery`, icon: Sparkles, accent: 'text-rose-600 dark:text-rose-300' },
+        ].map((item) => {
+          const Icon = item.icon;
+          return (
+            <div
+              key={item.label}
+              className="rounded-[1.5rem] border border-white/70 bg-white/85 p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900/85"
+            >
+              <div className="flex items-center justify-between gap-3">
+                <div>
+                  <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">{item.label}</p>
+                  <p className="mt-2 text-2xl font-black tracking-tight text-slate-950 dark:text-white">{item.value}</p>
+                  <p className="mt-1 text-xs font-medium text-slate-500 dark:text-slate-400">{item.detail}</p>
+                </div>
+                <div className={`rounded-2xl bg-slate-100 p-3 dark:bg-slate-800 ${item.accent}`}>
+                  <Icon size={18} />
+                </div>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
+      <div className="mt-5 h-2 overflow-hidden rounded-full bg-slate-200/80 dark:bg-slate-800">
+        <div
+          className="h-full rounded-full bg-gradient-to-r from-indigo-500 via-sky-500 to-emerald-500 transition-all"
+          style={{ width: `${goalProgress}%` }}
+        />
+      </div>
+    </section>
+  );
+}

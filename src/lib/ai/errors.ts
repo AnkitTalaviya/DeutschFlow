@@ -73,6 +73,22 @@ export function normalizeProviderError(providerId: AIProviderId, error: unknown)
     });
   }
 
+  if (
+    message.includes('503') ||
+    message.includes('high demand') ||
+    message.includes('temporarily unavailable') ||
+    message.includes('service unavailable') ||
+    message.includes('server overloaded') ||
+    message.includes('overloaded') ||
+    message.includes('try again later')
+  ) {
+    return new AIProviderRequestError({
+      providerId,
+      message: 'The provider is temporarily busy and could not serve the request.',
+      kind: 'provider_unavailable',
+    });
+  }
+
   if (message.includes('quota') || message.includes('resource exhausted') || message.includes('billing')) {
     return new AIProviderRequestError({
       providerId,
@@ -160,6 +176,14 @@ export function classifyProviderConnectionError(
         isBlocking: false,
         errorKind: normalized.kind,
       };
+    case 'provider_unavailable':
+      return {
+        state: 'warning',
+        message:
+          'The provider is temporarily busy right now. The key was still saved locally and should work again when demand drops.',
+        isBlocking: false,
+        errorKind: normalized.kind,
+      };
     default:
       return {
         state: 'warning',
@@ -180,7 +204,9 @@ export function getProviderErrorMessage(providerId: AIProviderId, error: unknown
     case 'quota_exceeded':
       return 'Your AI provider reported a quota or billing issue. Check your provider account and try again.';
     case 'rate_limited':
-      return 'Your AI provider is rate limiting requests right now. Please try again in a moment.';
+      return 'Your AI provider is rate limiting requests. The app retried automatically. Please wait 30 seconds and try again.';
+    case 'provider_unavailable':
+      return 'Your AI provider is temporarily busy right now. Please wait a little and try again.';
     case 'model_unavailable':
       return 'The selected model is unavailable for this account. Choose another model in AI Provider settings.';
     case 'network_issue':

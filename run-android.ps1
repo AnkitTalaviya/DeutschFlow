@@ -13,12 +13,14 @@ if (-not $devices) {
 }
 Write-Host "Device found." -ForegroundColor Green
 
+Set-Location $PROJECT
+
 Write-Host "Building web bundle..." -ForegroundColor Cyan
-npm run build --prefix $PROJECT
+npm run build
 if ($LASTEXITCODE -ne 0) { Write-Host "Web build failed." -ForegroundColor Red; exit 1 }
 
 Write-Host "Syncing Capacitor..." -ForegroundColor Cyan
-npx cap sync android --project $PROJECT
+npx cap sync android
 if ($LASTEXITCODE -ne 0) { Write-Host "Capacitor sync failed." -ForegroundColor Red; exit 1 }
 
 Write-Host "Building APK..." -ForegroundColor Cyan

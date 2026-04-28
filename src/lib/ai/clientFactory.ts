@@ -1,4 +1,4 @@
-import { GoogleGenAI } from '@google/genai';
+import { GoogleGenAI, type GenerateContentResponse } from '@google/genai';
 
 import { getProviderDefinition } from './capabilities';
 import { AIProviderRequestError, classifyProviderConnectionError } from './errors';
@@ -176,6 +176,40 @@ abstract class BaseAIClient implements AIClient {
   abstract generateJSON<T>(input: AIGenerateJsonInput): Promise<T>;
 }
 
+function isRetriableGeminiError(error: unknown) {
+  const msg = (error instanceof Error ? error.message : String(error)).toLowerCase();
+  return (
+    msg.includes('429') ||
+    msg.includes('503') ||
+    msg.includes('rate limit') ||
+    msg.includes('resource exhausted') ||
+    msg.includes('quota') ||
+    msg.includes('high demand') ||
+    msg.includes('temporarily unavailable') ||
+    msg.includes('service unavailable') ||
+    msg.includes('server overloaded') ||
+    msg.includes('overloaded')
+  );
+}
+
+async function withGeminiRetry<T>(fn: () => Promise<T>, maxRetries = 3): Promise<T> {
+  let attempt = 0;
+  while (true) {
+    try {
+      return await fn();
+    } catch (error) {
+      if (isRetriableGeminiError(error) && attempt < maxRetries) {
+        // Exponential backoff for transient quota and availability spikes: 2s, 4s, 8s
+        const delayMs = 2000 * Math.pow(2, attempt);
+        await new Promise(resolve => setTimeout(resolve, delayMs));
+        attempt++;
+      } else {
+        throw error;
+      }
+    }
+  }
+}
+
 class GeminiAIClient extends BaseAIClient {
   private readonly ai;
 
@@ -185,13 +219,15 @@ class GeminiAIClient extends BaseAIClient {
   }
 
   async generateText(input: AIGenerateTextInput) {
-    const response = await this.ai.models.generateContent({
-      model: input.model ?? this.selectedModel,
-      contents: input.prompt,
-      config: {
-        systemInstruction: input.systemInstruction,
-      },
-    });
+    const response = await withGeminiRetry<GenerateContentResponse>(() =>
+      this.ai.models.generateContent({
+        model: input.model ?? this.selectedModel,
+        contents: input.prompt,
+        config: {
+          systemInstruction: input.systemInstruction,
+        },
+      })
+    );
 
     if (!response.text) {
       throw new Error('The provider returned an empty response.');
@@ -201,15 +237,17 @@ class GeminiAIClient extends BaseAIClient {
   }
 
   async generateJSON<T>(input: AIGenerateJsonInput) {
-    const response = await this.ai.models.generateContent({
-      model: input.model ?? this.selectedModel,
-      contents: input.prompt,
-      config: {
-        systemInstruction: input.systemInstruction,
-        responseMimeType: 'application/json',
-        responseSchema: input.responseSchema as never,
-      },
-    });
+    const response = await withGeminiRetry<GenerateContentResponse>(() =>
+      this.ai.models.generateContent({
+        model: input.model ?? this.selectedModel,
+        contents: input.prompt,
+        config: {
+          systemInstruction: input.systemInstruction,
+          responseMimeType: 'application/json',
+          responseSchema: input.responseSchema as never,
+        },
+      })
+    );
 
     if (!response.text) {
       throw new Error('The provider returned an empty response.');

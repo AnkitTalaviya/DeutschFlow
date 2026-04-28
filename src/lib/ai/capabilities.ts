@@ -25,20 +25,15 @@ const GEMINI_MODELS: AIProviderModelOption[] = [
 
 const OPENAI_MODELS: AIProviderModelOption[] = [
   {
-    id: 'gpt-5.4-mini',
-    label: 'GPT-5.4 mini',
+    id: 'gpt-4o-mini',
+    label: 'GPT-4o mini',
     description: 'Recommended default for responsive, lower-cost German learning tasks.',
     recommended: true,
   },
   {
-    id: 'gpt-5.4',
-    label: 'GPT-5.4',
+    id: 'gpt-4o',
+    label: 'GPT-4o',
     description: 'Higher-intelligence option for richer stories and grammar detail.',
-  },
-  {
-    id: 'gpt-5.4-nano',
-    label: 'GPT-5.4 nano',
-    description: 'Fastest budget option for lighter suggestions and enrichment.',
   },
 ];
 
@@ -55,7 +50,7 @@ const ANTHROPIC_MODELS: AIProviderModelOption[] = [
     description: 'Highest-capability Claude option for complex reasoning tasks.',
   },
   {
-    id: 'claude-haiku-4-5',
+    id: 'claude-haiku-4-5-20251001',
     label: 'Claude Haiku 4.5',
     description: 'Fastest Claude option for lighter, lower-latency tasks.',
   },
@@ -85,7 +80,7 @@ export const AI_PROVIDERS: Record<AIProviderId, AIProviderDefinition> = {
     name: 'OpenAI',
     shortName: 'OpenAI',
     description: 'Connect your own OpenAI API key to power the same AI features through OpenAI models.',
-    defaultModel: 'gpt-5.4-mini',
+    defaultModel: 'gpt-4o-mini',
     models: OPENAI_MODELS,
     connectionModes: ['api_key'],
     status: 'supported',

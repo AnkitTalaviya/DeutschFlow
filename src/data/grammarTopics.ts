@@ -1,0 +1,2197 @@
+import type { CEFRLevel } from '../types';
+
+export type GrammarQuizType = 'multiple_choice' | 'fill_blank' | 'sentence_order';
+
+export interface GrammarExample {
+  german: string;
+  english: string;
+}
+
+export interface GrammarQuizQuestionDefinition {
+  id: string;
+  type: GrammarQuizType;
+  prompt: string;
+  options?: string[];
+  tokens?: string[];
+  correctAnswer: string | string[];
+  explanation: string;
+}
+
+export interface GrammarTopicDefinition {
+  id: string;
+  level: CEFRLevel;
+  title: string;
+  summary: string;
+  explanation: string;
+  whyItMatters: string;
+  commonMistakes: string[];
+  examples: GrammarExample[];
+  quickTip: string;
+  quiz: GrammarQuizQuestionDefinition[];
+}
+
+function createTopic(topic: GrammarTopicDefinition) {
+  return topic;
+}
+
+export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]> = {
+  A1: [
+    createTopic({
+      id: 'a1-articles',
+      level: 'A1',
+      title: 'Definite & Indefinite Articles',
+      summary: 'Learn when German nouns use der, die, das, ein, and eine.',
+      explanation:
+        'German nouns have grammatical gender — masculine, feminine, or neuter. The definite article (the) is der for masculine, die for feminine, and das for neuter. The indefinite article (a/an) is ein for masculine and neuter, and eine for feminine. Getting the base article right from the start makes every later grammar topic easier.',
+      whyItMatters: 'Articles signal noun gender and case — two things that affect adjective endings, pronouns, and preposition behaviour throughout the language.',
+      quickTip: 'Always learn every new noun together with its article: say "der Tisch" not "Tisch."',
+      commonMistakes: [
+        'Memorising Auto instead of das Auto, which makes adjective and case work harder later.',
+        'Mixing ein and eine because English does not force noun gender.',
+        'Dropping the article completely in short spoken answers.',
+      ],
+      examples: [
+        { german: 'Der Kaffee ist heiß.', english: 'The coffee is hot.' },
+        { german: 'Die Lehrerin ist sehr nett.', english: 'The teacher is very nice.' },
+        { german: 'Das Kind schläft.', english: 'The child is sleeping.' },
+        { german: 'Ich habe eine Tasche.', english: 'I have a bag.' },
+        { german: 'Er kauft ein Buch.', english: 'He is buying a book.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-articles-q1',
+          type: 'multiple_choice',
+          prompt: 'Which article matches the noun Buch?',
+          options: ['der', 'die', 'das'],
+          correctAnswer: 'das',
+          explanation: 'Buch is neuter, so the correct base article is das.',
+        },
+        {
+          id: 'a1-articles-q2',
+          type: 'fill_blank',
+          prompt: 'Complete the phrase: Ich habe ___ Katze.',
+          correctAnswer: 'eine',
+          explanation: 'Katze is feminine, so the indefinite article is eine.',
+        },
+        {
+          id: 'a1-articles-q3',
+          type: 'multiple_choice',
+          prompt: 'Which sentence uses the correct indefinite article? "Ich kaufe ___ Computer."',
+          options: ['ein', 'eine', 'der'],
+          correctAnswer: 'ein',
+          explanation: 'Computer is masculine (der), so the indefinite article is ein.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-present-tense',
+      level: 'A1',
+      title: 'Present Tense Verb Conjugation',
+      summary: 'Conjugate regular -en verbs in the present tense across all six persons.',
+      explanation:
+        'German verbs change their ending depending on the subject. For regular verbs drop the -en infinitive ending to get the stem, then add: -e (ich), -st (du), -t (er/sie/es), -en (wir), -t (ihr), -en (sie/Sie). Present tense covers current actions, habits, facts, and near-future plans.',
+      whyItMatters: 'Present tense is the backbone of beginner communication — without correct conjugation every sentence falls apart.',
+      quickTip: 'Chant all six forms of a new verb the day you learn it: lerne, lernst, lernt, lernen, lernt, lernen.',
+      commonMistakes: [
+        'Using the infinitive after ich — say ich lerne, not ich lernen.',
+        'Forgetting that du takes -st and ihr takes -t, not -en.',
+        'Applying regular endings to irregular verbs like sein or haben.',
+      ],
+      examples: [
+        { german: 'Ich lerne Deutsch.', english: 'I am learning German.' },
+        { german: 'Du spielst Gitarre.', english: 'You play guitar.' },
+        { german: 'Sie wohnt in Berlin.', english: 'She lives in Berlin.' },
+        { german: 'Wir arbeiten heute von zu Hause.', english: 'We are working from home today.' },
+        { german: 'Ihr macht die Hausaufgaben.', english: 'You all do the homework.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-present-q1',
+          type: 'multiple_choice',
+          prompt: 'Choose the correct form: Er ___ in Berlin.',
+          options: ['wohne', 'wohnt', 'wohnst'],
+          correctAnswer: 'wohnt',
+          explanation: 'Er/sie/es takes the third-person singular ending -t: wohnt.',
+        },
+        {
+          id: 'a1-present-q2',
+          type: 'sentence_order',
+          prompt: 'Put the sentence in the correct order.',
+          tokens: ['jeden', 'Deutsch', 'Tag', 'lernt', 'Sie'],
+          correctAnswer: ['Sie', 'lernt', 'jeden', 'Tag', 'Deutsch'],
+          explanation: 'The conjugated verb lernt stays in second position; the subject Sie comes first.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-sentence-structure',
+      level: 'A1',
+      title: 'Basic German Sentence Structure',
+      summary: 'German main clauses follow a Subject–Verb–Object baseline before any variation.',
+      explanation:
+        'In the simplest German sentences the subject comes first, the conjugated verb comes second, and the object or other information follows. This Subject–Verb–Object order is the foundation. Once you know it, you can learn inversions and subordinate clauses as deliberate departures from this base.',
+      whyItMatters: 'Knowing the default order helps you spot when something is moved for emphasis and when you are inside a different clause type.',
+      quickTip: 'Build every new sentence as Subject → Verb → Rest until inversion feels natural.',
+      commonMistakes: [
+        'Placing the verb at the end of a main clause — that only happens in subordinate clauses.',
+        'Putting the object before the verb without inverting the subject.',
+        'Omitting the subject pronoun because English sometimes drops it.',
+      ],
+      examples: [
+        { german: 'Ich kaufe Brot.', english: 'I am buying bread.' },
+        { german: 'Meine Schwester lernt Deutsch.', english: 'My sister is learning German.' },
+        { german: 'Wir essen jetzt Abendessen.', english: 'We are eating dinner now.' },
+        { german: 'Der Hund schläft auf dem Sofa.', english: 'The dog is sleeping on the sofa.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-sentence-structure-q1',
+          type: 'multiple_choice',
+          prompt: 'Which sentence follows correct SVO order?',
+          options: ['Brot kaufe ich.', 'Ich kaufe Brot.', 'Kaufe Brot ich.'],
+          correctAnswer: 'Ich kaufe Brot.',
+          explanation: 'Subject (Ich) + verb (kaufe) + object (Brot) is the standard SVO order.',
+        },
+        {
+          id: 'a1-sentence-structure-q2',
+          type: 'sentence_order',
+          prompt: 'Arrange into a correct German sentence.',
+          tokens: ['Kaffee', 'trinkt', 'Meine', 'Mutter'],
+          correctAnswer: ['Meine', 'Mutter', 'trinkt', 'Kaffee'],
+          explanation: 'Subject (Meine Mutter) first, conjugated verb (trinkt) second, object (Kaffee) last.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-v2-rule',
+      level: 'A1',
+      title: 'The Verb-Second (V2) Rule',
+      summary: 'In German main clauses the conjugated verb always occupies exactly the second position.',
+      explanation:
+        'German allows almost any element — a time expression, a place, an adverb — to move to the front of the sentence for emphasis. When this happens the subject and verb swap positions to keep the verb in slot 2. This is called inversion. The rule is strict: position 2, always, no matter what is in position 1.',
+      whyItMatters: 'Without V2 mastery, sentences like "Heute arbeite ich" look wrong but are perfectly natural German — and you will see them constantly.',
+      quickTip: 'Count the verb position every time you write a sentence. If it is not second, something needs to move.',
+      commonMistakes: [
+        'Keeping the subject in first position even after a fronted element, putting the verb in third place.',
+        'Confusing subordinate clauses (verb-final) with main clauses (verb-second).',
+        'Thinking inversion only applies to time words — it applies to anything in position 1.',
+      ],
+      examples: [
+        { german: 'Heute lerne ich Deutsch.', english: 'Today I am learning German.' },
+        { german: 'Um 8 Uhr fährt der Bus ab.', english: 'The bus departs at 8 o\'clock.' },
+        { german: 'In der Schule sprechen wir viel Deutsch.', english: 'In school we speak a lot of German.' },
+        { german: 'Morgen kaufe ich ein neues Buch.', english: 'Tomorrow I am buying a new book.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-v2-rule-q1',
+          type: 'sentence_order',
+          prompt: 'Put the words in the correct order (time word first).',
+          tokens: ['Deutsch', 'Heute', 'lerne', 'ich'],
+          correctAnswer: ['Heute', 'lerne', 'ich', 'Deutsch'],
+          explanation: 'Heute is in position 1, so the verb lerne stays in position 2 and subject ich follows.',
+        },
+        {
+          id: 'a1-v2-rule-q2',
+          type: 'multiple_choice',
+          prompt: 'Which sentence correctly applies the V2 rule after "Morgen"?',
+          options: ['Morgen ich gehe zur Schule.', 'Morgen gehe ich zur Schule.', 'Morgen zur Schule ich gehe.'],
+          correctAnswer: 'Morgen gehe ich zur Schule.',
+          explanation: 'After Morgen (position 1), the verb gehe takes position 2, then subject ich follows.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-yes-no-questions',
+      level: 'A1',
+      title: 'Yes/No Questions',
+      summary: 'Move the conjugated verb to position 1 to turn any statement into a yes/no question.',
+      explanation:
+        'Unlike English, German does not use a helper verb like do or does. Simply move the conjugated verb to the very first position and the subject follows. The answer is ja (yes) or nein (no). To contradict a negative statement or question use doch rather than ja.',
+      whyItMatters: 'Yes/no questions are among the first things you use in real conversation, and getting them right without reaching for do/does is an early confidence boost.',
+      quickTip: 'Take your statement, swap positions 1 and 2 (verb moves to front), add a question mark.',
+      commonMistakes: [
+        'Adding "Machst du" or "Tust du" instead of simply moving the verb to position 1.',
+        'Forgetting to place the subject directly after the fronted verb.',
+        'Saying nein in response to a negative question when you mean to agree — use doch.',
+      ],
+      examples: [
+        { german: 'Kommst du heute?', english: 'Are you coming today?' },
+        { german: 'Sprichst du Deutsch?', english: 'Do you speak German?' },
+        { german: 'Hat sie einen Bruder?', english: 'Does she have a brother?' },
+        { german: 'Arbeiten Sie morgen?', english: 'Are you working tomorrow?' },
+      ],
+      quiz: [
+        {
+          id: 'a1-yes-no-questions-q1',
+          type: 'multiple_choice',
+          prompt: 'How do you turn "Du trinkst Kaffee." into a yes/no question?',
+          options: ['Du trinkst Kaffee?', 'Trinkst du Kaffee?', 'Machst du Kaffee trinken?'],
+          correctAnswer: 'Trinkst du Kaffee?',
+          explanation: 'Move the verb trinkst to position 1, then place the subject du after it.',
+        },
+        {
+          id: 'a1-yes-no-questions-q2',
+          type: 'fill_blank',
+          prompt: '___ du morgen frei? (haben)',
+          correctAnswer: 'Hast',
+          explanation: 'haben conjugated for du is hast, and in a question it moves to position 1.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-w-questions',
+      level: 'A1',
+      title: 'W-Questions',
+      summary: 'Use question words (Wer, Was, Wo, Wann, Wie, Warum, Woher, Wohin) in position 1 with the verb in position 2.',
+      explanation:
+        'German question words all begin with W. The question word takes position 1, the conjugated verb takes position 2, and the subject follows. Wo asks about location, Wohin asks about direction to a place, and Woher asks about origin — these three must be kept distinct.',
+      whyItMatters: 'W-questions let you gather all the basic information you need in a conversation and are used every single day.',
+      quickTip: 'Wo? (where at) vs Wohin? (where to) vs Woher? (where from) — learn them as a trio.',
+      commonMistakes: [
+        'Mixing up Wo and Wohin: "Wo gehst du?" is wrong — use "Wohin gehst du?"',
+        'Putting the subject before the verb after the question word.',
+        'Translating "what kind of" as just Was instead of Was für ein/e.',
+      ],
+      examples: [
+        { german: 'Wer ist das?', english: 'Who is that?' },
+        { german: 'Was machst du?', english: 'What are you doing?' },
+        { german: 'Wo wohnst du?', english: 'Where do you live?' },
+        { german: 'Wann kommt der Bus?', english: 'When does the bus come?' },
+        { german: 'Wie heißt du?', english: 'What is your name?' },
+      ],
+      quiz: [
+        {
+          id: 'a1-w-questions-q1',
+          type: 'multiple_choice',
+          prompt: 'Which question word asks about a destination (direction to a place)?',
+          options: ['Wo', 'Woher', 'Wohin'],
+          correctAnswer: 'Wohin',
+          explanation: 'Wohin asks where someone is going TO. Wo asks about location, Woher asks about origin.',
+        },
+        {
+          id: 'a1-w-questions-q2',
+          type: 'sentence_order',
+          prompt: 'Arrange into a correct W-question.',
+          tokens: ['du', 'Wie', 'heißt'],
+          correctAnswer: ['Wie', 'heißt', 'du'],
+          explanation: 'Question word Wie in position 1, verb heißt in position 2, subject du after.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-nicht-negation',
+      level: 'A1',
+      title: 'Negation with nicht',
+      summary: 'nicht negates verbs, adjectives, adverbs, and definite-article nouns.',
+      explanation:
+        'nicht is the most flexible negation word. When negating the whole sentence it usually goes near the end. When negating a specific adjective or adverb it goes directly before that element. nicht does not replace articles — use kein for that.',
+      whyItMatters: 'Without nicht you cannot express that something is false, wrong, or absent — it is one of the first words every beginner must master.',
+      quickTip: 'When in doubt, place nicht at the very end of the clause — that is correct in the majority of simple sentences.',
+      commonMistakes: [
+        'Placing nicht before the verb when negating the whole sentence — it usually goes at the end or before the complement.',
+        'Using kein where nicht is needed (kein only works with nouns replacing an article).',
+        'Forgetting that nicht before a predicate adjective is perfectly correct: Das ist nicht schwer.',
+      ],
+      examples: [
+        { german: 'Ich lerne heute nicht.', english: 'I am not learning today.' },
+        { german: 'Das ist nicht schwer.', english: 'That is not difficult.' },
+        { german: 'Sie arbeitet nicht hier.', english: 'She does not work here.' },
+        { german: 'Ich kenne ihn nicht.', english: 'I do not know him.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-nicht-negation-q1',
+          type: 'multiple_choice',
+          prompt: 'Which sentence correctly negates "Ich gehe ins Kino."?',
+          options: ['Nicht ich gehe ins Kino.', 'Ich gehe nicht ins Kino.', 'Ich gehe ins nicht Kino.'],
+          correctAnswer: 'Ich gehe nicht ins Kino.',
+          explanation: 'nicht goes before the prepositional phrase (ins Kino) when negating the action.',
+        },
+        {
+          id: 'a1-nicht-negation-q2',
+          type: 'fill_blank',
+          prompt: 'Das ist ___ richtig.',
+          correctAnswer: 'nicht',
+          explanation: 'To negate the predicate adjective richtig, place nicht directly before it.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-kein-negation',
+      level: 'A1',
+      title: 'Negation with kein / keine',
+      summary: 'kein replaces ein/eine (and the zero article) to negate nouns.',
+      explanation:
+        'Where English says "not a" or "no," German uses kein. It declines exactly like the indefinite article ein: kein (masculine/neuter nominative), keine (feminine nominative), keine (plural). Use kein instead of nicht whenever the noun has an indefinite article or no article at all.',
+      whyItMatters: 'Confusing kein and nicht is one of the most common beginner errors — getting it right immediately makes negation sound natural.',
+      quickTip: 'If you can put ein/eine before the noun, use kein/keine to negate it.',
+      commonMistakes: [
+        'Saying "Ich habe nicht Hunger" instead of "Ich habe keinen Hunger."',
+        'Forgetting that kein agrees with gender: kein Mann, keine Frau, kein Kind.',
+        'Using kein with a definite article noun — say "Ich kenne den Mann nicht," not kein.',
+      ],
+      examples: [
+        { german: 'Ich habe kein Geld.', english: 'I have no money.' },
+        { german: 'Das ist keine gute Idee.', english: 'That is not a good idea.' },
+        { german: 'Hier gibt es keine Parkplätze.', english: 'There are no parking spaces here.' },
+        { german: 'Ich trinke keinen Alkohol.', english: 'I do not drink alcohol.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-kein-negation-q1',
+          type: 'multiple_choice',
+          prompt: 'Which is correct? "Ich habe ___ Zeit."',
+          options: ['keine', 'nicht', 'kein'],
+          correctAnswer: 'keine',
+          explanation: 'Zeit is feminine, so the form is keine (replacing eine Zeit).',
+        },
+        {
+          id: 'a1-kein-negation-q2',
+          type: 'fill_blank',
+          prompt: 'Er hat ___ Auto. (He has no car.)',
+          correctAnswer: 'kein',
+          explanation: 'Auto is neuter, so use kein (like ein but negated).',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-personal-pronouns',
+      level: 'A1',
+      title: 'Personal Pronouns',
+      summary: 'Learn the subject pronouns ich, du, er, sie, es, wir, ihr, sie, Sie.',
+      explanation:
+        'German has three third-person singular pronouns — er, sie, es — that match the grammatical gender of the noun they replace, not biological sex. Wir covers first-person plural, ihr is the informal second-person plural, and the formal Sie is always capitalised.',
+      whyItMatters: 'Pronouns appear in every sentence and determine verb conjugation — knowing them and their genders is non-negotiable from day one.',
+      quickTip: 'Replace every noun you know with its pronoun in practice sentences to build the habit automatically.',
+      commonMistakes: [
+        'Using er for all people regardless of grammatical gender.',
+        'Forgetting es for neuter nouns like das Kind or das Buch.',
+        'Writing sie (she or they) without enough context, causing ambiguity.',
+      ],
+      examples: [
+        { german: 'Ich lerne Deutsch.', english: 'I am learning German.' },
+        { german: 'Er kommt aus Berlin.', english: 'He comes from Berlin.' },
+        { german: 'Das Buch ist neu — es ist interessant.', english: 'The book is new — it is interesting.' },
+        { german: 'Wir fahren morgen nach München.', english: 'We are going to Munich tomorrow.' },
+        { german: 'Sie arbeiten zusammen.', english: 'They work together.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-personal-pronouns-q1',
+          type: 'multiple_choice',
+          prompt: '"Das Mädchen ist nett." Which pronoun replaces "das Mädchen"?',
+          options: ['er', 'sie', 'es'],
+          correctAnswer: 'es',
+          explanation: 'Mädchen is grammatically neuter (das), so the pronoun is es, even though biologically female.',
+        },
+        {
+          id: 'a1-personal-pronouns-q2',
+          type: 'fill_blank',
+          prompt: 'Meine Eltern kommen spät. ___ essen nicht zu Hause.',
+          correctAnswer: 'Sie',
+          explanation: 'Eltern (parents) is plural, so the plural pronoun sie (they) is used.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-du-sie-formality',
+      level: 'A1',
+      title: 'Du vs. Sie — Formal and Informal Address',
+      summary: 'Use du for friends, family, and peers; use Sie (capitalised) for strangers and professional contexts.',
+      explanation:
+        'German has a strict two-tier address system. Du is the informal second-person singular and implies closeness or equal social standing. Sie (always capitalised when formal) is used with strangers, customers, supervisors, and anyone you have not been invited to address informally. Using du with a stranger can feel presumptuous or rude.',
+      whyItMatters: 'Addressing someone incorrectly can create an awkward or offensive situation in professional settings — it signals social awareness.',
+      quickTip: 'Default to Sie with any adult you have just met; wait for them to offer the du.',
+      commonMistakes: [
+        'Using du with a shop assistant, teacher, or colleague you just met.',
+        'Writing sie (lowercase) when you mean the formal Sie (uppercase).',
+        'Switching between du and Sie for the same person within one conversation.',
+      ],
+      examples: [
+        { german: 'Wie heißt du?', english: 'What is your name? (informal)' },
+        { german: 'Wie heißen Sie?', english: 'What is your name? (formal)' },
+        { german: 'Kannst du mir helfen?', english: 'Can you help me? (informal)' },
+        { german: 'Können Sie mir helfen?', english: 'Can you help me? (formal)' },
+      ],
+      quiz: [
+        {
+          id: 'a1-du-sie-formality-q1',
+          type: 'multiple_choice',
+          prompt: 'You are meeting your new boss for the first time. Which greeting is correct?',
+          options: ['Wie heißt du?', 'Wie heißen Sie?', 'Wie ist dein Name?'],
+          correctAnswer: 'Wie heißen Sie?',
+          explanation: 'With a new boss you use the formal Sie form.',
+        },
+        {
+          id: 'a1-du-sie-formality-q2',
+          type: 'multiple_choice',
+          prompt: 'Which pronoun addresses a group of close friends?',
+          options: ['Sie', 'du', 'ihr'],
+          correctAnswer: 'ihr',
+          explanation: 'ihr is the informal plural "you" for addressing multiple friends or family members.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-possessive-articles',
+      level: 'A1',
+      title: 'Possessive Articles',
+      summary: 'mein, dein, sein, ihr, unser, euer, ihr/Ihr show ownership and agree with the noun they modify.',
+      explanation:
+        'Possessive articles work exactly like kein: they match the grammatical gender and case of the noun they precede, not the gender of the owner. So "my teacher" is meine Lehrerin (feminine) whether the speaker is male or female. The stems are: mein- (my), dein- (your inf.), sein- (his/its), ihr- (her/their), unser- (our), eu(e)r- (your pl.), ihr/Ihr (their/Your formal).',
+      whyItMatters: 'Possessives appear in almost every conversation about people, places, and belongings — they are essential vocabulary from day one.',
+      quickTip: 'Treat possessives exactly like kein for endings: kein Hund → mein Hund, keine Katze → meine Katze.',
+      commonMistakes: [
+        'Using sein for a female subject — sein refers to er/es, not sie.',
+        'Forgetting that euer loses the middle e before an ending: eure (not euere).',
+        'Confusing ihr (her/their) with Ihr (formal Your — always capitalised).',
+      ],
+      examples: [
+        { german: 'Mein Vater arbeitet in Hamburg.', english: 'My father works in Hamburg.' },
+        { german: 'Das ist seine Tasche.', english: 'That is his bag.' },
+        { german: 'Wo ist euer Auto?', english: 'Where is your car? (pl. informal)' },
+        { german: 'Ihr Koffer ist sehr schwer.', english: 'Your suitcase is very heavy. (formal)' },
+      ],
+      quiz: [
+        {
+          id: 'a1-possessive-articles-q1',
+          type: 'multiple_choice',
+          prompt: '"My sister" — which is correct?',
+          options: ['mein Schwester', 'meine Schwester', 'meinen Schwester'],
+          correctAnswer: 'meine Schwester',
+          explanation: 'Schwester is feminine, so the nominative possessive is meine.',
+        },
+        {
+          id: 'a1-possessive-articles-q2',
+          type: 'fill_blank',
+          prompt: 'Ist das ___ Buch? (your — informal singular, neuter)',
+          correctAnswer: 'dein',
+          explanation: 'dein is the informal singular possessive for neuter nouns in nominative.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-noun-gender',
+      level: 'A1',
+      title: 'Noun Gender — Rules and Tips',
+      summary: 'Every German noun is masculine (der), feminine (die), or neuter (das), with reliable ending clues.',
+      explanation:
+        'Noun gender cannot always be guessed from meaning, but endings provide reliable patterns: nouns ending in -ung, -heit, -keit, -schaft, -tion are always feminine; nouns ending in -chen or -lein are always neuter; many agent nouns ending in -er are masculine. Without a matching pattern the article must simply be memorised with the noun.',
+      whyItMatters: 'Gender is fundamental — articles, adjective endings, and case forms all depend on it, so knowing gender from day one saves endless corrections later.',
+      quickTip: 'When you learn a new noun, say it three times with its article out loud: der Tisch, der Tisch, der Tisch.',
+      commonMistakes: [
+        'Guessing gender from natural sex — das Baby and das Mädchen are neuter despite being people.',
+        'Ignoring the article when adding a noun to your vocabulary list.',
+        'Assuming all -er ending nouns are masculine — das Messer (knife) is neuter.',
+      ],
+      examples: [
+        { german: 'die Wohnung — feminine (-ung ending)', english: 'the apartment' },
+        { german: 'das Mädchen — neuter (-chen ending)', english: 'the girl' },
+        { german: 'der Lehrer — masculine (agent noun, -er)', english: 'the (male) teacher' },
+        { german: 'die Freiheit — feminine (-heit ending)', english: 'freedom' },
+      ],
+      quiz: [
+        {
+          id: 'a1-noun-gender-q1',
+          type: 'multiple_choice',
+          prompt: 'Which noun ending guarantees a feminine gender?',
+          options: ['-chen', '-ung', '-er'],
+          correctAnswer: '-ung',
+          explanation: 'Nouns ending in -ung are always feminine: die Zeitung, die Wohnung, die Meinung.',
+        },
+        {
+          id: 'a1-noun-gender-q2',
+          type: 'multiple_choice',
+          prompt: 'What is the grammatical gender of "Mädchen"?',
+          options: ['masculine', 'feminine', 'neuter'],
+          correctAnswer: 'neuter',
+          explanation: 'The suffix -chen makes any noun neuter, overriding natural sex.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-noun-plural',
+      level: 'A1',
+      title: 'Forming Plural Nouns',
+      summary: 'German plurals follow five patterns — the safest approach is to learn the plural with each noun.',
+      explanation:
+        'Unlike English which adds -s to almost everything, German uses at least five plural strategies: adding -e (Tisch → Tische), -er often with umlaut (Kind → Kinder), -(e)n (Frau → Frauen), -s for loanwords (Auto → Autos), or no change (Lehrer → Lehrer). Many patterns also add an umlaut on the stem vowel. The definite plural article is always die.',
+      whyItMatters: 'Plural forms affect verb agreement and adjective endings and appear in nearly every sentence about more than one thing.',
+      quickTip: 'Write the plural in parentheses every time you note a new noun: der Tisch (Tische), die Frau (Frauen).',
+      commonMistakes: [
+        'Adding -s to German nouns as if they were English.',
+        'Forgetting umlaut changes in plural — Mutter → Mütter, not Mutters.',
+        'Seeing plural die and thinking the noun is feminine.',
+      ],
+      examples: [
+        { german: 'die Bücher (from das Buch)', english: 'the books — adds -er + umlaut' },
+        { german: 'die Frauen (from die Frau)', english: 'the women — adds -en' },
+        { german: 'die Autos (from das Auto)', english: 'the cars — adds -s' },
+        { german: 'die Häuser (from das Haus)', english: 'the houses — adds -er + umlaut' },
+      ],
+      quiz: [
+        {
+          id: 'a1-noun-plural-q1',
+          type: 'multiple_choice',
+          prompt: 'What is the plural of das Kind?',
+          options: ['Kinds', 'Kinder', 'Kinde'],
+          correctAnswer: 'Kinder',
+          explanation: 'Kind belongs to the -er plural group, giving Kinder.',
+        },
+        {
+          id: 'a1-noun-plural-q2',
+          type: 'fill_blank',
+          prompt: 'Das ist ein Buch. Ich habe drei ___.',
+          correctAnswer: 'Bücher',
+          explanation: 'The plural of Buch is Bücher (adding -er with umlaut on the u).',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-nominative-case',
+      level: 'A1',
+      title: 'Nominative Case — The Subject',
+      summary: 'The nominative case marks the subject — who or what performs the action.',
+      explanation:
+        'In German the article signals grammatical role. The nominative is the "base" form you find in dictionaries. Definite articles in nominative: der (masculine), die (feminine), das (neuter), die (plural). Indefinite: ein (masculine/neuter), eine (feminine).',
+      whyItMatters: 'You use nominative every time you say who is doing something, which is every sentence with an active verb.',
+      quickTip: 'Ask "who or what is performing the action?" — that noun is in nominative.',
+      commonMistakes: [
+        'Using accusative den forms for the subject of the sentence.',
+        'Not recognising that plural die looks the same as feminine singular die.',
+        'Using object pronouns (mich) as subjects — use ich, du, er, sie, etc.',
+      ],
+      examples: [
+        { german: 'Der Hund bellt laut.', english: 'The dog barks loudly. (masculine nominative)' },
+        { german: 'Eine Frau wartet draußen.', english: 'A woman is waiting outside. (feminine nominative)' },
+        { german: 'Das Kind schläft.', english: 'The child is sleeping. (neuter nominative)' },
+        { german: 'Die Kinder spielen.', english: 'The children are playing. (plural nominative)' },
+      ],
+      quiz: [
+        {
+          id: 'a1-nominative-case-q1',
+          type: 'multiple_choice',
+          prompt: '"___ Mann liest." Which article is correct for the subject?',
+          options: ['Den', 'Dem', 'Der'],
+          correctAnswer: 'Der',
+          explanation: 'As the subject, the masculine noun takes the nominative article der.',
+        },
+        {
+          id: 'a1-nominative-case-q2',
+          type: 'fill_blank',
+          prompt: '___ Buch ist interessant. (the book — neuter)',
+          correctAnswer: 'Das',
+          explanation: 'Buch is neuter and as the subject takes the nominative article das.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-accusative-case',
+      level: 'A1',
+      title: 'Accusative Case — The Direct Object',
+      summary: 'The accusative marks the direct object — what the action directly affects.',
+      explanation:
+        'The accusative is mostly identical to the nominative except for masculine singular: der → den, ein → einen. Feminine, neuter, and plural forms stay unchanged from nominative. Accusative also applies after a set of prepositions: durch, für, gegen, ohne, um.',
+      whyItMatters: 'Without accusative you cannot correctly say "I see the man" vs "the man sees me" — getting the forms right changes the entire meaning.',
+      quickTip: 'Only masculine changes in accusative. Remember den as the signal word.',
+      commonMistakes: [
+        'Changing feminine or neuter articles in accusative when they do not change.',
+        'Forgetting ein → einen for masculine direct objects.',
+        'Confusing nominative and accusative when both subject and object are nouns.',
+      ],
+      examples: [
+        { german: 'Ich kaufe den Apfel.', english: 'I am buying the apple. (masculine → den)' },
+        { german: 'Ich sehe eine Katze.', english: 'I see a cat. (feminine eine — unchanged)' },
+        { german: 'Er liest das Buch.', english: 'He is reading the book. (neuter das — unchanged)' },
+        { german: 'Wir brauchen einen Computer.', english: 'We need a computer. (ein → einen)' },
+      ],
+      quiz: [
+        {
+          id: 'a1-accusative-case-q1',
+          type: 'multiple_choice',
+          prompt: '"Ich kaufe ___ Kaffee." (der Kaffee)',
+          options: ['der', 'den', 'dem'],
+          correctAnswer: 'den',
+          explanation: 'Kaffee is masculine. As direct object in accusative, der changes to den.',
+        },
+        {
+          id: 'a1-accusative-case-q2',
+          type: 'fill_blank',
+          prompt: 'Wir kaufen ___ Wohnung. (eine Wohnung — feminine)',
+          correctAnswer: 'eine',
+          explanation: 'Wohnung is feminine. Feminine accusative article is eine — unchanged from nominative.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-sein',
+      level: 'A1',
+      title: 'The Verb sein — To Be',
+      summary: 'sein is the most important irregular verb in German and must be memorised in all forms.',
+      explanation:
+        'sein is used for identity, origin, profession, states, and as a Perfekt and passive auxiliary. Its forms are completely irregular: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. There is no pattern to derive these from the infinitive — memorisation is the only route.',
+      whyItMatters: 'sein appears in virtually every conversation — you cannot say who you are, where you are from, how you feel, or describe anything without it.',
+      quickTip: 'Chant the full paradigm daily: bin — bist — ist — sind — seid — sind.',
+      commonMistakes: [
+        'Saying "ich ist" instead of "ich bin."',
+        'Using sein where haben is needed — German says Ich habe Hunger, not Ich bin hungrig for hunger.',
+        'Forgetting that ihr (you all) takes seid, not sind.',
+      ],
+      examples: [
+        { german: 'Ich bin Lehrerin.', english: 'I am a teacher.' },
+        { german: 'Du bist sehr müde.', english: 'You are very tired.' },
+        { german: 'Er ist aus Österreich.', english: 'He is from Austria.' },
+        { german: 'Wir sind gute Freunde.', english: 'We are good friends.' },
+        { german: 'Seid ihr fertig?', english: 'Are you all done?' },
+      ],
+      quiz: [
+        {
+          id: 'a1-sein-q1',
+          type: 'multiple_choice',
+          prompt: '"Sie (she) ___ Studentin."',
+          options: ['bin', 'bist', 'ist'],
+          correctAnswer: 'ist',
+          explanation: 'Third-person singular of sein is ist.',
+        },
+        {
+          id: 'a1-sein-q2',
+          type: 'fill_blank',
+          prompt: 'Wir ___ sehr glücklich.',
+          correctAnswer: 'sind',
+          explanation: 'First-person plural of sein is sind.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-haben',
+      level: 'A1',
+      title: 'The Verb haben — To Have',
+      summary: 'haben expresses possession and doubles as the Perfekt auxiliary for most verbs.',
+      explanation:
+        'haben expresses possession, relationships ("I have a sister"), and physical states (hunger, thirst, pain). Its forms: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben. The stem vowel changes in du and er forms — the b of haben disappears: hast and hat.',
+      whyItMatters: 'haben is in constant use — you need it for possession, physical states, and as the most common Perfekt auxiliary.',
+      quickTip: 'Note the irregularity: habe → hast → hat (the b drops in du and er/sie/es).',
+      commonMistakes: [
+        'Saying "ich hat" instead of "ich habe."',
+        'Forgetting haben as an auxiliary in Perfekt.',
+        'Confusing haben and sein as auxiliaries — most verbs take haben.',
+      ],
+      examples: [
+        { german: 'Ich habe zwei Geschwister.', english: 'I have two siblings.' },
+        { german: 'Hast du einen Stift?', english: 'Do you have a pen?' },
+        { german: 'Er hat Fieber.', english: 'He has a fever.' },
+        { german: 'Wir haben heute keine Zeit.', english: 'We have no time today.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-haben-q1',
+          type: 'multiple_choice',
+          prompt: '"Er ___ einen Bruder."',
+          options: ['habe', 'hast', 'hat'],
+          correctAnswer: 'hat',
+          explanation: 'Third-person singular of haben is hat.',
+        },
+        {
+          id: 'a1-haben-q2',
+          type: 'fill_blank',
+          prompt: 'Ich ___ Hunger.',
+          correctAnswer: 'habe',
+          explanation: 'First-person singular of haben is habe. Hunger is expressed with haben in German.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-irregular-present',
+      level: 'A1',
+      title: 'Irregular Present Tense — Stem-Vowel Changes',
+      summary: 'Many common German verbs change their stem vowel in the du and er/sie/es forms only.',
+      explanation:
+        'Three patterns cover most irregular present-tense verbs: a → ä (fahren → du fährst), e → ie (sehen → du siehst), e → i (sprechen → du sprichst). Only du and er/sie/es are affected — all other forms follow the regular pattern. These verbs must be learned individually when first encountered.',
+      whyItMatters: 'Most of the most useful German verbs are irregular in this way — learning the pattern early prevents consistent errors with verbs you use every day.',
+      quickTip: 'When you learn a new -en verb, always check the du and er forms in a dictionary or app.',
+      commonMistakes: [
+        'Applying the vowel change to all forms instead of just du and er/sie/es.',
+        'Using a regular ending where the vowel should change: "du fahrst" → should be "du fährst."',
+        'Not learning the irregular du/er forms when you first meet the verb.',
+      ],
+      examples: [
+        { german: 'du fährst, er fährt (fahren)', english: 'you drive, he drives' },
+        { german: 'du siehst, er sieht (sehen)', english: 'you see, he sees' },
+        { german: 'du sprichst, er spricht (sprechen)', english: 'you speak, he speaks' },
+        { german: 'du läufst, er läuft (laufen)', english: 'you run, he runs' },
+      ],
+      quiz: [
+        {
+          id: 'a1-irregular-present-q1',
+          type: 'multiple_choice',
+          prompt: '"du ___ heute in die Stadt." (fahren)',
+          options: ['fahrst', 'fahrenst', 'fahrest'],
+          correctAnswer: 'fahrst',
+          explanation: 'fahren has an a → ä change in du form: du fährst.',
+        },
+        {
+          id: 'a1-irregular-present-q2',
+          type: 'fill_blank',
+          prompt: 'Er ___ sehr gut Englisch. (sprechen)',
+          correctAnswer: 'spricht',
+          explanation: 'sprechen has an e → i change in er/sie/es form: er spricht.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-separable-verbs',
+      level: 'A1',
+      title: 'Separable Verbs',
+      summary: 'Separable verbs split: the conjugated verb stays in position 2, the prefix goes to the end of the clause.',
+      explanation:
+        'Prefixes like auf-, an-, aus-, ein-, mit-, vor-, zurück- attach to verbs to change their meaning. In a main clause the conjugated verb stays in position 2 as usual, but the prefix detaches and moves to the very end of the clause. With modal verbs or in subordinate clauses the verb stays whole in its infinitive form.',
+      whyItMatters: 'Separable verbs are everywhere in everyday German — not knowing the rule makes sentences end abruptly or sound incomplete.',
+      quickTip: 'Think of the prefix as a heavy package the verb drops off at the end of the sentence.',
+      commonMistakes: [
+        'Keeping the prefix attached: "Ich aufstehe" instead of "Ich stehe auf."',
+        'Moving the prefix to the middle of the sentence instead of the very end.',
+        'Forgetting to keep the prefix attached in infinitive structures: "Ich muss aufstehen" is correct.',
+      ],
+      examples: [
+        { german: 'Ich stehe um 7 Uhr auf.', english: 'I get up at 7 o\'clock. (aufstehen)' },
+        { german: 'Sie räumen ihr Zimmer auf.', english: 'They are tidying their room. (aufräumen)' },
+        { german: 'Wir kommen heute spät an.', english: 'We are arriving late today. (ankommen)' },
+        { german: 'Er macht das Licht aus.', english: 'He is turning off the light. (ausmachen)' },
+      ],
+      quiz: [
+        {
+          id: 'a1-separable-verbs-q1',
+          type: 'sentence_order',
+          prompt: 'Put in the correct order. (aufstehen)',
+          tokens: ['auf', 'Ich', 'stehe', 'um 7 Uhr'],
+          correctAnswer: ['Ich', 'stehe', 'um 7 Uhr', 'auf'],
+          explanation: 'The conjugated verb stehe is in position 2; the prefix auf goes to the end.',
+        },
+        {
+          id: 'a1-separable-verbs-q2',
+          type: 'multiple_choice',
+          prompt: 'Which sentence is correct for "ausmachen"?',
+          options: ['Er macht aus das Licht.', 'Er macht das Licht aus.', 'Er ausmacht das Licht.'],
+          correctAnswer: 'Er macht das Licht aus.',
+          explanation: 'The prefix aus moves to the END of the clause — not into the middle or left attached.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-modal-koennen',
+      level: 'A1',
+      title: 'Modal Verb: können (can / to be able to)',
+      summary: 'können expresses ability or possibility; the main verb goes to the end as an infinitive.',
+      explanation:
+        'können has irregular singular forms: kann (ich), kannst (du), kann (er/sie/es). The plural forms are regular: können (wir), könnt (ihr), können (sie/Sie). The main verb always goes to the very end of the clause as an infinitive.',
+      whyItMatters: 'können is one of the first modals you need to offer help, ask for permission, or say what you are able to do.',
+      quickTip: 'Modal (position 2) … infinitive (end). Always.',
+      commonMistakes: [
+        'Conjugating the main verb instead of leaving it as an infinitive.',
+        'Placing the infinitive in position 2 instead of the end.',
+        'Using können where dürfen (permission) or müssen (necessity) would be more appropriate.',
+      ],
+      examples: [
+        { german: 'Ich kann gut schwimmen.', english: 'I can swim well.' },
+        { german: 'Kannst du mir helfen?', english: 'Can you help me?' },
+        { german: 'Er kann nicht kommen.', english: 'He cannot come.' },
+        { german: 'Wir können heute das Museum besuchen.', english: 'We can visit the museum today.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-modal-koennen-q1',
+          type: 'multiple_choice',
+          prompt: '"Sie (she) ___ Deutsch sprechen."',
+          options: ['kann', 'kannst', 'könnt'],
+          correctAnswer: 'kann',
+          explanation: 'She takes the third-person singular form kann.',
+        },
+        {
+          id: 'a1-modal-koennen-q2',
+          type: 'fill_blank',
+          prompt: 'Ich kann leider nicht ___. (kommen)',
+          correctAnswer: 'kommen',
+          explanation: 'After a modal verb, the main verb stays in the infinitive at the end of the clause.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-modal-muessen',
+      level: 'A1',
+      title: 'Modal Verb: müssen (must / have to)',
+      summary: 'müssen expresses strong obligation or necessity.',
+      explanation:
+        'müssen signals that something is necessary or required. Singular forms: muss (ich), musst (du), muss (er/sie/es). Plural: müssen (wir), müsst (ihr), müssen (sie/Sie). Important: müssen nicht means "do not have to" (not necessary), NOT "must not" — for prohibition you need dürfen nicht.',
+      whyItMatters: 'müssen is essential for expressing obligations at work, home, and in daily life.',
+      quickTip: 'müssen nicht = do not have to. dürfen nicht = must not. They are very different!',
+      commonMistakes: [
+        'Translating "must not" as müssen nicht — use dürfen nicht for prohibition.',
+        'Conjugating the main verb instead of leaving it as an infinitive.',
+        'Confusing muss and musst: ich/er muss, du musst.',
+      ],
+      examples: [
+        { german: 'Ich muss morgen früh aufstehen.', english: 'I have to get up early tomorrow.' },
+        { german: 'Du musst das nicht machen.', english: 'You do not have to do that.' },
+        { german: 'Wir müssen jetzt gehen.', english: 'We have to go now.' },
+        { german: 'Muss er wirklich arbeiten?', english: 'Does he really have to work?' },
+      ],
+      quiz: [
+        {
+          id: 'a1-modal-muessen-q1',
+          type: 'multiple_choice',
+          prompt: '"Du ___ dein Zimmer aufräumen."',
+          options: ['muss', 'musst', 'müssen'],
+          correctAnswer: 'musst',
+          explanation: 'du takes the form musst.',
+        },
+        {
+          id: 'a1-modal-muessen-q2',
+          type: 'multiple_choice',
+          prompt: '"Sie müssen nicht zahlen" means:',
+          options: ['They must not pay.', 'They do not have to pay.', 'They want to pay.'],
+          correctAnswer: 'They do not have to pay.',
+          explanation: 'müssen nicht means it is not necessary, not that it is forbidden.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-modal-wollen',
+      level: 'A1',
+      title: 'Modal Verb: wollen (to want to)',
+      summary: 'wollen expresses personal intention or strong desire.',
+      explanation:
+        'wollen has irregular singular forms: will (ich), willst (du), will (er/sie/es). Plural: wollen (wir), wollt (ihr), wollen (sie/Sie). It conveys personal intention — using it in a formal context can sound blunt; prefer möchten in those situations.',
+      whyItMatters: 'wollen is one of the most frequently used modals for expressing personal goals and plans.',
+      quickTip: 'In formal situations prefer möchten over wollen — it sounds much more polite.',
+      commonMistakes: [
+        'Confusing will (wollen) with English will for future tense.',
+        'Using wollen in formal requests where möchten is more appropriate.',
+        'Forgetting that the main verb infinitive goes to the end of the clause.',
+      ],
+      examples: [
+        { german: 'Ich will Arzt werden.', english: 'I want to become a doctor.' },
+        { german: 'Was willst du essen?', english: 'What do you want to eat?' },
+        { german: 'Wir wollen ein Haus kaufen.', english: 'We want to buy a house.' },
+        { german: 'Will er wirklich schon gehen?', english: 'Does he really want to leave already?' },
+      ],
+      quiz: [
+        {
+          id: 'a1-modal-wollen-q1',
+          type: 'multiple_choice',
+          prompt: '"Er ___ nach Berlin fahren."',
+          options: ['wollen', 'will', 'willst'],
+          correctAnswer: 'will',
+          explanation: 'Third-person singular of wollen is will.',
+        },
+        {
+          id: 'a1-modal-wollen-q2',
+          type: 'fill_blank',
+          prompt: 'Ich ___ heute ins Kino gehen.',
+          correctAnswer: 'will',
+          explanation: 'First-person singular of wollen is will.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-modal-sollen',
+      level: 'A1',
+      title: 'Modal Verb: sollen (should / supposed to)',
+      summary: 'sollen expresses an external obligation — something someone else expects you to do.',
+      explanation:
+        'sollen indicates that a third party has asked, instructed, or assigned something. "Du sollst das machen" means someone told you to do it — the expectation comes from outside. Singular: soll (ich), sollst (du), soll (er/sie/es). Plural: sollen (wir), sollt (ihr), sollen (sie/Sie).',
+      whyItMatters: 'sollen lets you report instructions and talk about what is expected without needing long paraphrases.',
+      quickTip: 'Think of sollen as "supposed to" (external expectation) vs. müssen "have to" (factual necessity).',
+      commonMistakes: [
+        'Mixing sollen and müssen when the source of obligation matters.',
+        'Using sollen for personal desires — that is wollen or möchten.',
+        'Forgetting the infinitive goes to the end of the clause.',
+      ],
+      examples: [
+        { german: 'Du sollst um 8 Uhr da sein.', english: 'You are supposed to be there at 8.' },
+        { german: 'Er soll den Arzt anrufen.', english: 'He is supposed to call the doctor.' },
+        { german: 'Was soll ich tun?', english: 'What am I supposed to do?' },
+        { german: 'Die Kinder sollen jetzt schlafen.', english: 'The children are supposed to sleep now.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-modal-sollen-q1',
+          type: 'multiple_choice',
+          prompt: '"Ich ___ heute den Chef anrufen." (Your manager asked you to.)',
+          options: ['muss', 'soll', 'will'],
+          correctAnswer: 'soll',
+          explanation: 'sollen is used when the obligation comes from an external source such as your manager.',
+        },
+        {
+          id: 'a1-modal-sollen-q2',
+          type: 'fill_blank',
+          prompt: 'Was ___ ich hier machen?',
+          correctAnswer: 'soll',
+          explanation: 'First-person singular of sollen is soll, used to ask what one is supposed to do.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-modal-duerfen',
+      level: 'A1',
+      title: 'Modal Verb: dürfen (may / allowed to)',
+      summary: 'dürfen asks or grants permission — and its negative means must not.',
+      explanation:
+        'dürfen expresses permission. Singular: darf (ich), darfst (du), darf (er/sie/es). Plural: dürfen (wir), dürft (ihr), dürfen (sie/Sie). The negative dürfen nicht means must not / is not allowed — which is much stronger than müssen nicht (do not have to).',
+      whyItMatters: 'You need dürfen to ask for permission politely and to explain what is or is not allowed.',
+      quickTip: '"Darf ich?" is the polite permission question you will use constantly in shops, restaurants, and classrooms.',
+      commonMistakes: [
+        'Confusing dürfen nicht (forbidden) with müssen nicht (not necessary).',
+        'Using können instead of dürfen in formal permission contexts.',
+        'Forgetting that darf has no umlaut in the singular forms.',
+      ],
+      examples: [
+        { german: 'Darf ich hier fotografieren?', english: 'May I take photos here?' },
+        { german: 'Du darfst hier nicht rauchen.', english: 'You are not allowed to smoke here.' },
+        { german: 'Hier darf man parken.', english: 'Parking is allowed here.' },
+        { german: 'Dürfen wir reinkommen?', english: 'Are we allowed to come in?' },
+      ],
+      quiz: [
+        {
+          id: 'a1-modal-duerfen-q1',
+          type: 'multiple_choice',
+          prompt: '"Hier ___ man nicht parken."',
+          options: ['muss', 'darf', 'soll'],
+          correctAnswer: 'darf',
+          explanation: 'darf man nicht = it is not allowed. This is the correct way to express prohibition.',
+        },
+        {
+          id: 'a1-modal-duerfen-q2',
+          type: 'fill_blank',
+          prompt: 'Ich ___ heute früh gehen. (My boss said I may leave early.)',
+          correctAnswer: 'darf',
+          explanation: 'First-person singular of dürfen is darf.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-modal-moegen',
+      level: 'A1',
+      title: 'Modal Verb: mögen (to like)',
+      summary: 'mögen expresses liking something and is used without a following infinitive.',
+      explanation:
+        'mögen differs from other modals: it usually stands alone with a direct object, not with a second infinitive. Ich mag Kaffee means "I like coffee." Singular forms: mag (ich), magst (du), mag (er/sie/es). Plural: mögen, mögt, mögen. Do not confuse with möchten (would like), which does take an infinitive.',
+      whyItMatters: 'mögen is essential for expressing preferences about food, people, music, and activities from your very first conversations.',
+      quickTip: 'mögen + noun = "like something." möchten + infinitive = "would like to do something."',
+      commonMistakes: [
+        'Using mögen with an infinitive — for "would like to do," use möchten.',
+        'Confusing mag (ich mag) with kann (ich kann) — they look similar but mean different things.',
+        'Forgetting the plural form mögen vs. the infinitive/plural mögen (same spelling, different context).',
+      ],
+      examples: [
+        { german: 'Ich mag Schokolade.', english: 'I like chocolate.' },
+        { german: 'Magst du Hunde?', english: 'Do you like dogs?' },
+        { german: 'Sie mag keine laute Musik.', english: 'She does not like loud music.' },
+        { german: 'Wir mögen diesen Film sehr.', english: 'We like this film very much.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-modal-moegen-q1',
+          type: 'multiple_choice',
+          prompt: '"Er ___ keine Tomaten."',
+          options: ['mögen', 'mag', 'magst'],
+          correctAnswer: 'mag',
+          explanation: 'Third-person singular of mögen is mag.',
+        },
+        {
+          id: 'a1-modal-moegen-q2',
+          type: 'multiple_choice',
+          prompt: 'Which sentence uses mögen correctly?',
+          options: ['Ich mag essen Pizza.', 'Ich mag Pizza.', 'Ich mag Pizza essen wollen.'],
+          correctAnswer: 'Ich mag Pizza.',
+          explanation: 'mögen takes a direct noun object, not a following infinitive.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-moechten',
+      level: 'A1',
+      title: 'möchten — Would Like',
+      summary: 'möchten is the polite way to say "would like to" and is used constantly in everyday situations.',
+      explanation:
+        'möchten is technically the Konjunktiv II form of mögen, but it functions like an independent modal at A1 level. Forms: möchte (ich), möchtest (du), möchte (er/sie/es), möchten (wir), möchtet (ihr), möchten (sie/Sie). It takes an infinitive at the end of the clause, or can stand alone with a noun.',
+      whyItMatters: 'möchten is the most polite and natural way to order, request, or express desire in shops, restaurants, and casual conversation.',
+      quickTip: 'Use möchten wherever you would say "I\'d like" in English — it is always the polite choice.',
+      commonMistakes: [
+        'Using wollen in formal or service situations — möchten is significantly more polite.',
+        'Putting the infinitive in position 2 instead of the end.',
+        'Forgetting that möchte (not mögen) is used for "would like."',
+      ],
+      examples: [
+        { german: 'Ich möchte einen Kaffee, bitte.', english: 'I would like a coffee, please.' },
+        { german: 'Was möchtest du essen?', english: 'What would you like to eat?' },
+        { german: 'Wir möchten ein Zimmer reservieren.', english: 'We would like to reserve a room.' },
+        { german: 'Möchten Sie noch etwas?', english: 'Would you like anything else?' },
+      ],
+      quiz: [
+        {
+          id: 'a1-moechten-q1',
+          type: 'fill_blank',
+          prompt: 'Ich ___ bitte ein Glas Wasser.',
+          correctAnswer: 'möchte',
+          explanation: 'First-person singular of möchten is möchte.',
+        },
+        {
+          id: 'a1-moechten-q2',
+          type: 'multiple_choice',
+          prompt: 'You are ordering in a restaurant. Which is most appropriate?',
+          options: ['Ich will eine Pizza.', 'Ich möchte eine Pizza.', 'Ich brauche eine Pizza.'],
+          correctAnswer: 'Ich möchte eine Pizza.',
+          explanation: 'möchten is the polite, natural choice when ordering. wollen can sound demanding.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-gern',
+      level: 'A1',
+      title: 'gern — Expressing Likes and Preferences',
+      summary: 'Add gern after a verb to say you like doing something; nicht gern means you dislike it.',
+      explanation:
+        'gern is an adverb, not a verb. It goes after the conjugated verb (or at the end of the clause) to show enjoyment. Ich trinke gern Tee means "I like drinking tea." The comparative is lieber (prefer) and the superlative is am liebsten (like most).',
+      whyItMatters: 'gern is the most natural and idiomatic way to express enjoyment of activities — far more common than using mögen with a verb.',
+      quickTip: 'Add gern right after the conjugated verb: Ich spiele gern Fußball.',
+      commonMistakes: [
+        'Placing gern before the conjugated verb instead of after it.',
+        'Translating "I like to swim" as Ich mag schwimmen instead of Ich schwimme gern.',
+        'Forgetting nicht gern for dislikes and lieber for preferences.',
+      ],
+      examples: [
+        { german: 'Ich spiele gern Gitarre.', english: 'I like playing guitar.' },
+        { german: 'Er kocht nicht gern.', english: 'He does not like cooking.' },
+        { german: 'Wir fahren lieber mit dem Zug.', english: 'We prefer going by train.' },
+        { german: 'Sie liest am liebsten Krimis.', english: 'She likes reading crime novels most.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-gern-q1',
+          type: 'multiple_choice',
+          prompt: 'How do you say "I like swimming"?',
+          options: ['Ich mag schwimmen gern.', 'Ich schwimme gern.', 'Gern ich schwimme.'],
+          correctAnswer: 'Ich schwimme gern.',
+          explanation: 'gern follows the conjugated verb: Ich schwimme (verb) gern (adverb).',
+        },
+        {
+          id: 'a1-gern-q2',
+          type: 'fill_blank',
+          prompt: 'Ich esse ___ Salat, aber ich esse ___ gern Pommes. (prefer … not gern)',
+          correctAnswer: 'lieber',
+          explanation: 'lieber means "prefer / rather" and is the comparative of gern.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-imperative',
+      level: 'A1',
+      title: 'Imperative — Commands',
+      summary: 'Form commands differently for du, ihr, and Sie.',
+      explanation:
+        'The du-imperative drops the -en ending and the pronoun: lern! (learn!). Verbs with stem-vowel e→i/ie changes keep the change: sprich!, sieh! The ihr-imperative is identical to the present tense without the pronoun: lernt! The Sie-imperative adds Sie after the infinitive: Lernen Sie!',
+      whyItMatters: 'Commands are needed for instructions, recipes, directions, and invitations from the very first week of learning.',
+      quickTip: 'du: drop -en and drop "du." ihr: drop "ihr." Sie: infinitive + "Sie."',
+      commonMistakes: [
+        'Keeping the -en infinitive ending in the du-imperative: "Lernen!" instead of "Lern!"',
+        'Forgetting to keep vowel changes in du-imperative: "Sprechet!" instead of "Sprich!"',
+        'Using the wrong form for the audience — du-form to a group or Sie-form to a close friend.',
+      ],
+      examples: [
+        { german: 'Komm her!', english: 'Come here! (du)' },
+        { german: 'Kommt bitte rein!', english: 'Come in, please! (ihr)' },
+        { german: 'Kommen Sie bitte herein!', english: 'Please come in! (Sie)' },
+        { german: 'Sprich langsamer, bitte.', english: 'Speak more slowly, please. (du, irregular)' },
+      ],
+      quiz: [
+        {
+          id: 'a1-imperative-q1',
+          type: 'multiple_choice',
+          prompt: 'What is the du-imperative of "lernen"?',
+          options: ['Lernen!', 'Lernst!', 'Lern!'],
+          correctAnswer: 'Lern!',
+          explanation: 'Drop the -en infinitive ending and the pronoun du: Lern!',
+        },
+        {
+          id: 'a1-imperative-q2',
+          type: 'multiple_choice',
+          prompt: 'How do you formally tell someone to wait (warten)?',
+          options: ['Wart!', 'Wartet!', 'Warten Sie!'],
+          correctAnswer: 'Warten Sie!',
+          explanation: 'Formal Sie-imperative: infinitive (Warten) + Sie.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-perfekt-haben',
+      level: 'A1',
+      title: 'Perfekt with haben',
+      summary: 'Most German verbs form the spoken past tense with haben + past participle.',
+      explanation:
+        'Perfekt is the main spoken past tense in German. Most verbs use haben as the auxiliary. haben is conjugated and placed in position 2; the past participle (Partizip II) moves to the very end of the clause. For regular verbs the participle is ge- + stem + -(e)t (gemacht, gearbeitet).',
+      whyItMatters: 'Perfekt is how Germans talk about the past in everyday conversation — it is far more common than written Präteritum.',
+      quickTip: 'Two-part structure: haben (position 2) + … + Partizip II (end).',
+      commonMistakes: [
+        'Putting the participle in position 2 instead of the end.',
+        'Using sein instead of haben for transitive action verbs.',
+        'Forgetting ge- prefix: "Er hat arbeitet" instead of "Er hat gearbeitet."',
+      ],
+      examples: [
+        { german: 'Ich habe das Buch gelesen.', english: 'I read the book.' },
+        { german: 'Sie hat gestern viel gearbeitet.', english: 'She worked a lot yesterday.' },
+        { german: 'Wir haben einen Film geschaut.', english: 'We watched a film.' },
+        { german: 'Hast du schon gegessen?', english: 'Have you already eaten?' },
+      ],
+      quiz: [
+        {
+          id: 'a1-perfekt-haben-q1',
+          type: 'sentence_order',
+          prompt: 'Put in correct Perfekt order.',
+          tokens: ['habe', 'Ich', 'getrunken', 'Kaffee'],
+          correctAnswer: ['Ich', 'habe', 'Kaffee', 'getrunken'],
+          explanation: 'haben (habe) in position 2; participle (getrunken) at the end.',
+        },
+        {
+          id: 'a1-perfekt-haben-q2',
+          type: 'fill_blank',
+          prompt: 'Wir ___ das Spiel gewonnen.',
+          correctAnswer: 'haben',
+          explanation: 'First-person plural auxiliary for most Perfekt constructions is haben.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-perfekt-sein',
+      level: 'A1',
+      title: 'Perfekt with sein',
+      summary: 'Verbs of movement or change of state form Perfekt with sein instead of haben.',
+      explanation:
+        'A smaller but important group of verbs uses sein as the Perfekt auxiliary. These are mostly verbs describing movement from A to B (gehen, fahren, fliegen, laufen) or change of state (werden, wachsen, aufwachen). sein is conjugated and placed in position 2; the participle goes to the end.',
+      whyItMatters: 'Using haben where sein is required (or vice versa) is one of the most noticeable errors in spoken German.',
+      quickTip: 'Ask: does this verb express movement to a destination or a change of state? If yes, use sein.',
+      commonMistakes: [
+        'Using haben with gehen, kommen, fahren, fliegen — these all take sein.',
+        'Using sein with transitive verbs like kaufen, essen, trinken — these take haben.',
+        'Forgetting to conjugate sein — it stays irregular: bin, bist, ist, sind, seid, sind.',
+      ],
+      examples: [
+        { german: 'Ich bin nach Hause gegangen.', english: 'I went home.' },
+        { german: 'Wir sind mit dem Zug gefahren.', english: 'We travelled by train.' },
+        { german: 'Er ist früh aufgewacht.', english: 'He woke up early.' },
+        { german: 'Bist du schon angekommen?', english: 'Have you already arrived?' },
+      ],
+      quiz: [
+        {
+          id: 'a1-perfekt-sein-q1',
+          type: 'multiple_choice',
+          prompt: 'Which auxiliary is correct? "Sie ___ nach Berlin geflogen."',
+          options: ['hat', 'ist', 'war'],
+          correctAnswer: 'ist',
+          explanation: 'fliegen is a movement verb — it takes sein as the Perfekt auxiliary.',
+        },
+        {
+          id: 'a1-perfekt-sein-q2',
+          type: 'fill_blank',
+          prompt: 'Wir ___ gestern ins Kino gegangen.',
+          correctAnswer: 'sind',
+          explanation: 'gehen takes sein in Perfekt; wir form is sind.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-partizip-regular',
+      level: 'A1',
+      title: 'Regular Past Participles (Partizip II)',
+      summary: 'Regular verbs form the past participle with ge- + stem + -(e)t.',
+      explanation:
+        'For regular (weak) verbs: remove -en from the infinitive to get the stem, add ge- at the front and -(e)t at the end. machen → gemacht, arbeiten → gearbeitet (extra -e before -t when stem ends in -t/-d). Verbs with inseparable prefixes (be-, er-, ver-, ge-, ent-, emp-, miss-, zer-) skip the ge-: besuchen → besucht.',
+      whyItMatters: 'You need to form past participles correctly to use Perfekt, which is the everyday spoken past tense.',
+      quickTip: 'Regular pattern: ge + [stem] + t. If the stem ends in -t or -d, add -et instead of -t.',
+      commonMistakes: [
+        'Adding ge- to verbs with inseparable prefixes: "gebesucht" → should be "besucht."',
+        'Forgetting the -et form for stems ending in -t/-d: "arbeitet" → "gearbeitet" not "gearbeitt."',
+        'Confusing regular -t participles with irregular -en participles.',
+      ],
+      examples: [
+        { german: 'machen → gemacht', english: 'to do/make → done/made' },
+        { german: 'kaufen → gekauft', english: 'to buy → bought' },
+        { german: 'arbeiten → gearbeitet', english: 'to work → worked' },
+        { german: 'besuchen → besucht (no ge-!)', english: 'to visit → visited' },
+      ],
+      quiz: [
+        {
+          id: 'a1-partizip-regular-q1',
+          type: 'multiple_choice',
+          prompt: 'What is the Partizip II of "kaufen"?',
+          options: ['kauft', 'gekaufen', 'gekauft'],
+          correctAnswer: 'gekauft',
+          explanation: 'Regular pattern: ge + kauf + t = gekauft.',
+        },
+        {
+          id: 'a1-partizip-regular-q2',
+          type: 'fill_blank',
+          prompt: 'Er hat das Museum ___. (besuchen)',
+          correctAnswer: 'besucht',
+          explanation: 'besuchen has the inseparable prefix be-, so NO ge- is added: besucht.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-partizip-irregular',
+      level: 'A1',
+      title: 'Irregular Past Participles',
+      summary: 'Irregular (strong) verbs form the past participle with ge- + changed stem + -en.',
+      explanation:
+        'Strong verbs change their stem vowel and end in -en rather than -t: sehen → gesehen, schreiben → geschrieben, trinken → getrunken. The vowel change is often unpredictable and must be memorised. These verbs follow the same ge- rules — no ge- with inseparable prefixes.',
+      whyItMatters: 'The most common and useful verbs in German are irregular. Knowing their participles unlocks natural storytelling about the past.',
+      quickTip: 'Learn participles in a triple: infinitive → 3rd person present → Partizip II: sehen → sieht → gesehen.',
+      commonMistakes: [
+        'Applying the regular -t ending to irregular verbs: "getrunket" instead of "getrunken."',
+        'Not changing the stem vowel when required.',
+        'Forgetting to memorise these forms — there is no shortcut.',
+      ],
+      examples: [
+        { german: 'sehen → gesehen', english: 'to see → seen' },
+        { german: 'schreiben → geschrieben', english: 'to write → written' },
+        { german: 'trinken → getrunken', english: 'to drink → drunk' },
+        { german: 'fahren → gefahren', english: 'to drive/travel → driven' },
+      ],
+      quiz: [
+        {
+          id: 'a1-partizip-irregular-q1',
+          type: 'multiple_choice',
+          prompt: 'What is the Partizip II of "trinken"?',
+          options: ['getrinkt', 'getrunken', 'trinkt'],
+          correctAnswer: 'getrunken',
+          explanation: 'trinken is irregular: ge + trunk + en = getrunken.',
+        },
+        {
+          id: 'a1-partizip-irregular-q2',
+          type: 'fill_blank',
+          prompt: 'Ich habe den Brief ___. (schreiben)',
+          correctAnswer: 'geschrieben',
+          explanation: 'schreiben is irregular: geschrieben (stem vowel changes ei → ie).',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-word-order-tmp',
+      level: 'A1',
+      title: 'Time–Manner–Place Word Order',
+      summary: 'When adding adverbials, put Time before Manner before Place.',
+      explanation:
+        'When a German sentence contains multiple adverbials, they follow the sequence: Time (when?) → Manner (how?) → Place (where?). Ich fahre heute mit dem Bus in die Stadt. You do not have to include all three, but when you do, this is the natural order.',
+      whyItMatters: 'Getting adverbial order right immediately makes your sentences sound more natural and professional.',
+      quickTip: 'Remember TMP: Time – Manner – Place. Think "when, how, where" in that order.',
+      commonMistakes: [
+        'Putting Place before Time: "Ich fahre in die Stadt heute" sounds unnatural.',
+        'Treating TMP as a strict rule when style or emphasis can override it.',
+        'Forgetting that the conjugated verb must still be in position 2 before the adverbials.',
+      ],
+      examples: [
+        { german: 'Ich fahre heute mit dem Bus in die Stadt.', english: 'I am going to town today by bus.' },
+        { german: 'Sie geht morgen zu Fuß zur Arbeit.', english: 'She walks to work tomorrow.' },
+        { german: 'Er kommt um 8 Uhr mit dem Taxi an.', english: 'He arrives by taxi at 8 o\'clock.' },
+        { german: 'Wir essen heute Abend zusammen im Restaurant.', english: 'We are eating together at the restaurant tonight.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-word-order-tmp-q1',
+          type: 'sentence_order',
+          prompt: 'Order the adverbials correctly after the verb.',
+          tokens: ['Ich', 'fahre', 'in die Stadt', 'heute', 'mit dem Bus'],
+          correctAnswer: ['Ich', 'fahre', 'heute', 'mit dem Bus', 'in die Stadt'],
+          explanation: 'Time (heute) → Manner (mit dem Bus) → Place (in die Stadt).',
+        },
+        {
+          id: 'a1-word-order-tmp-q2',
+          type: 'multiple_choice',
+          prompt: 'Which order is correct?',
+          options: [
+            'Er fährt morgen schnell nach Berlin.',
+            'Er fährt nach Berlin morgen schnell.',
+            'Er fährt schnell morgen nach Berlin.',
+          ],
+          correctAnswer: 'Er fährt morgen schnell nach Berlin.',
+          explanation: 'Time (morgen) before Manner (schnell) before Place (nach Berlin).',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-inversion',
+      level: 'A1',
+      title: 'Inversion — Fronting Elements for Emphasis',
+      summary: 'Any element can move to position 1 for emphasis; the verb stays in position 2.',
+      explanation:
+        'German speakers regularly move time expressions, objects, or adverbs to the very front of the sentence to shift the emphasis or contrast. Whenever something other than the subject is in position 1, the subject and verb swap — verb stays fixed in position 2, subject shifts to position 3.',
+      whyItMatters: 'Inversion is what lets you say "Yesterday I was sick" and sound natural — it is used in every real German conversation.',
+      quickTip: 'Check every sentence: if position 1 is not the subject, the verb must still be second.',
+      commonMistakes: [
+        'Failing to invert after a fronted time or place expression.',
+        'Inverting inside a subordinate clause — inversion only applies to main clauses.',
+        'Thinking inversion changes meaning — it usually only changes emphasis.',
+      ],
+      examples: [
+        { german: 'Gestern war ich krank.', english: 'Yesterday I was ill. (time fronted)' },
+        { german: 'Das Buch habe ich schon gelesen.', english: 'The book I have already read. (object fronted)' },
+        { german: 'In Wien gibt es viele Kaffeehäuser.', english: 'In Vienna there are many coffee houses. (place fronted)' },
+        { german: 'Manchmal vergesse ich alles.', english: 'Sometimes I forget everything. (adverb fronted)' },
+      ],
+      quiz: [
+        {
+          id: 'a1-inversion-q1',
+          type: 'sentence_order',
+          prompt: 'Front "Gestern" — put in correct order.',
+          tokens: ['war', 'Gestern', 'ich', 'zu Hause'],
+          correctAnswer: ['Gestern', 'war', 'ich', 'zu Hause'],
+          explanation: 'Gestern (position 1) → war (verb, position 2) → ich (subject, position 3).',
+        },
+        {
+          id: 'a1-inversion-q2',
+          type: 'multiple_choice',
+          prompt: 'Which sentence correctly fronts the object?',
+          options: ['Den Kaffee ich trinke morgens.', 'Den Kaffee trinke ich morgens.', 'Den Kaffee ich morgens trinke.'],
+          correctAnswer: 'Den Kaffee trinke ich morgens.',
+          explanation: 'Object fronted → verb stays second (trinke) → subject (ich) follows.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-weil',
+      level: 'A1',
+      title: 'weil — Because Clauses',
+      summary: 'weil (because) introduces a subordinate clause where the verb moves to the very end.',
+      explanation:
+        'weil is a subordinating conjunction. When it introduces a clause, that clause is a subordinate clause and the conjugated verb must go to the very last position. The main clause and weil-clause are separated by a comma. This verb-final rule applies to all subordinating conjunctions.',
+      whyItMatters: 'weil is one of the most frequently used connectors — you need it to explain reasons in every conversation.',
+      quickTip: '"weil" = verb last. Say it, remember it, apply it every time.',
+      commonMistakes: [
+        'Keeping the verb in position 2 after weil — it must go to the end.',
+        'Forgetting the comma before weil.',
+        'Confusing weil (verb-last) with denn (verb stays second).',
+      ],
+      examples: [
+        { german: 'Ich lerne Deutsch, weil ich in Deutschland arbeite.', english: 'I am learning German because I work in Germany.' },
+        { german: 'Er kommt nicht, weil er krank ist.', english: 'He is not coming because he is ill.' },
+        { german: 'Wir fahren früh, weil wir einen Termin haben.', english: 'We are leaving early because we have an appointment.' },
+        { german: 'Sie lernt viel, weil die Prüfung schwer ist.', english: 'She studies a lot because the exam is hard.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-weil-q1',
+          type: 'multiple_choice',
+          prompt: 'Which weil-clause is grammatically correct?',
+          options: [
+            'Ich bin müde, weil ich arbeite viel.',
+            'Ich bin müde, weil ich viel arbeite.',
+            'Ich bin müde weil ich viel arbeite.',
+          ],
+          correctAnswer: 'Ich bin müde, weil ich viel arbeite.',
+          explanation: 'After weil the verb goes to the END: arbeite. A comma before weil is required.',
+        },
+        {
+          id: 'a1-weil-q2',
+          type: 'sentence_order',
+          prompt: 'Complete the weil-clause correctly.',
+          tokens: ['weil', 'es', 'ist', 'kalt'],
+          correctAnswer: ['weil', 'es', 'kalt', 'ist'],
+          explanation: 'In the weil-clause the verb ist moves to the final position.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-dass',
+      level: 'A1',
+      title: 'dass — That Clauses',
+      summary: 'dass introduces a subordinate clause (verb-final) after verbs of saying, thinking, and feeling.',
+      explanation:
+        'dass (that) is a subordinating conjunction like weil. It sends the verb to the end of its clause and requires a comma before it. It is commonly paired with verbs like sagen (say), denken (think), glauben (believe), hoffen (hope), and wissen (know).',
+      whyItMatters: 'dass lets you report what people say, think, and feel — a fundamental building block of natural conversation.',
+      quickTip: 'dass = verb last (same rule as weil). Always add a comma before dass.',
+      commonMistakes: [
+        'Keeping the verb in position 2 after dass.',
+        'Omitting the comma before dass.',
+        'Confusing dass (subordinating, verb-last) with das (the/that as article or pronoun).',
+      ],
+      examples: [
+        { german: 'Ich denke, dass das gut ist.', english: 'I think that is good.' },
+        { german: 'Sie sagt, dass sie müde ist.', english: 'She says she is tired.' },
+        { german: 'Ich weiß, dass du Recht hast.', english: 'I know that you are right.' },
+        { german: 'Wir hoffen, dass das Wetter schön wird.', english: 'We hope the weather will be nice.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-dass-q1',
+          type: 'multiple_choice',
+          prompt: 'Which sentence is correct?',
+          options: [
+            'Ich glaube, dass er kommt morgen.',
+            'Ich glaube, dass er morgen kommt.',
+            'Ich glaube dass er morgen kommt.',
+          ],
+          correctAnswer: 'Ich glaube, dass er morgen kommt.',
+          explanation: 'Verb (kommt) goes to the end of the dass-clause. Comma before dass is required.',
+        },
+        {
+          id: 'a1-dass-q2',
+          type: 'fill_blank',
+          prompt: 'Ich weiß, dass sie heute nicht ___ kann. (kommen)',
+          correctAnswer: 'kommen',
+          explanation: 'In a dass-clause the infinitive or conjugated verb goes last.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-und-aber-oder',
+      level: 'A1',
+      title: 'Coordinators: und, aber, oder, denn',
+      summary: 'These conjunctions join clauses without changing word order.',
+      explanation:
+        'und (and), aber (but), oder (or), and denn (because/for) are coordinating conjunctions. They link two main clauses of equal status and do NOT change the word order — position 2 stays position 2 in both clauses. This makes them different from subordinating conjunctions like weil, which send the verb to the end.',
+      whyItMatters: 'These four connectors are among the most used words in any language. Getting them right gives your sentences an immediate natural flow.',
+      quickTip: 'Coordinating conjunctions = no word-order change. Subordinating conjunctions (weil, dass) = verb to end.',
+      commonMistakes: [
+        'Sending the verb to the end after denn as if it were weil — denn does NOT do this.',
+        'Using aber where sondern (but rather) is needed after a negative.',
+        'Forgetting that oder can introduce a question-like tag: "Du kommst, oder?"',
+      ],
+      examples: [
+        { german: 'Ich lerne Deutsch, und er lernt Spanisch.', english: 'I am learning German, and he is learning Spanish.' },
+        { german: 'Ich mag Kaffee, aber ich trinke keinen Alkohol.', english: 'I like coffee, but I do not drink alcohol.' },
+        { german: 'Kommst du morgen, oder hast du keine Zeit?', english: 'Are you coming tomorrow, or do you have no time?' },
+        { german: 'Ich bleibe zu Hause, denn ich bin krank.', english: 'I am staying home, because I am ill.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-und-aber-oder-q1',
+          type: 'multiple_choice',
+          prompt: '"Ich bin müde, ___ ich gehe trotzdem ins Gym."',
+          options: ['weil', 'aber', 'dass'],
+          correctAnswer: 'aber',
+          explanation: 'aber (but) is the coordinating contrast connector — it does not change word order.',
+        },
+        {
+          id: 'a1-und-aber-oder-q2',
+          type: 'multiple_choice',
+          prompt: 'Which sentence uses denn correctly?',
+          options: [
+            'Ich esse viel, denn ich habe Hunger.',
+            'Ich esse viel, denn ich Hunger habe.',
+            'Ich esse viel, denn habe ich Hunger.',
+          ],
+          correctAnswer: 'Ich esse viel, denn ich habe Hunger.',
+          explanation: 'After denn word order stays normal: subject then verb.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-prepositions-accusative',
+      level: 'A1',
+      title: 'Accusative Prepositions',
+      summary: 'durch, für, gegen, ohne, um always require the accusative case.',
+      explanation:
+        'These five prepositions permanently take the accusative: durch (through), für (for), gegen (against/around), ohne (without), um (around/at [time]). The noun or pronoun that follows must be in accusative case. For masculine nouns this means den/einen/meinen etc.',
+      whyItMatters: 'Prepositions that always take accusative are easy to master — once memorised, no case decision is needed.',
+      quickTip: 'Memorise: durch – für – gegen – ohne – um. All accusative, every time.',
+      commonMistakes: [
+        'Using nominative after für: "Das ist für der Mann" → should be "für den Mann."',
+        'Confusing gegen (against) with gegenüber (opposite, takes dative).',
+        'Forgetting that um can mean both "around" and "at (time)" in accusative contexts.',
+      ],
+      examples: [
+        { german: 'Das ist für dich.', english: 'That is for you.' },
+        { german: 'Wir gehen durch den Park.', english: 'We are walking through the park.' },
+        { german: 'Ohne einen Regenschirm gehe ich nicht raus.', english: 'I am not going out without an umbrella.' },
+        { german: 'Das Spiel beginnt um 3 Uhr.', english: 'The game starts at 3 o\'clock.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-prepositions-accusative-q1',
+          type: 'multiple_choice',
+          prompt: '"Das Geschenk ist für ___ Mann." (der Mann)',
+          options: ['der', 'den', 'dem'],
+          correctAnswer: 'den',
+          explanation: 'für always takes accusative; masculine accusative = den.',
+        },
+        {
+          id: 'a1-prepositions-accusative-q2',
+          type: 'fill_blank',
+          prompt: 'Ich kann nicht ohne ___ leben. (mein Handy — neuter)',
+          correctAnswer: 'mein',
+          explanation: 'ohne takes accusative; neuter accusative indefinite article = ein → mein (unchanged for neuter).',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-prepositions-dative',
+      level: 'A1',
+      title: 'Dative Prepositions',
+      summary: 'aus, bei, mit, nach, seit, von, zu (and gegenüber) always require the dative case.',
+      explanation:
+        'These prepositions permanently take the dative: aus (from/out of), bei (at/near/with), mit (with/by), nach (after/to with city names), seit (since/for with time), von (from/of/by), zu (to). Dative articles: dem (masculine/neuter), der (feminine), den+n (plural).',
+      whyItMatters: 'These are among the most common prepositions in German — mit, von, zu, and nach appear in almost every real conversation.',
+      quickTip: 'Learn the list: aus–bei–mit–nach–seit–von–zu. Always dative, no exceptions.',
+      commonMistakes: [
+        'Using accusative after mit: "mit den Bus" is wrong — it should be "mit dem Bus."',
+        'Using nach for all destinations — use nach only with city and country names; use zu for people and most places.',
+        'Forgetting that seit + dative expresses duration up to now.',
+      ],
+      examples: [
+        { german: 'Ich fahre mit dem Bus.', english: 'I am going by bus.' },
+        { german: 'Sie kommt aus der Schweiz.', english: 'She comes from Switzerland.' },
+        { german: 'Wir gehen zum Arzt.', english: 'We are going to the doctor.' },
+        { german: 'Ich lerne seit einem Jahr Deutsch.', english: 'I have been learning German for a year.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-prepositions-dative-q1',
+          type: 'multiple_choice',
+          prompt: '"Ich fahre ___ dem Zug." Which preposition fits and keeps the correct case?',
+          options: ['mit', 'für', 'durch'],
+          correctAnswer: 'mit',
+          explanation: 'mit takes dative (dem Zug is dative masculine). für takes accusative.',
+        },
+        {
+          id: 'a1-prepositions-dative-q2',
+          type: 'fill_blank',
+          prompt: 'Wir gehen ___ Supermarkt. (to the — use zum)',
+          correctAnswer: 'zum',
+          explanation: 'zu + dem contracts to zum. Supermarkt is masculine, dative → dem.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-two-way-prepositions',
+      level: 'A1',
+      title: 'Two-Way Prepositions (an, auf, in, etc.)',
+      summary: 'an, auf, hinter, in, neben, über, unter, vor, zwischen take accusative for movement, dative for location.',
+      explanation:
+        'These nine prepositions change case depending on meaning. Accusative answers Wohin? (movement toward): Ich lege das Buch auf den Tisch. Dative answers Wo? (location/state): Das Buch liegt auf dem Tisch. A useful shorthand: motion → accusative, location → dative.',
+      whyItMatters: 'Two-way prepositions are unavoidable in everyday descriptions of place and movement — mastering them immediately improves accuracy.',
+      quickTip: 'Ask yourself: moving TO somewhere (Wohin?) → accusative. Already AT somewhere (Wo?) → dative.',
+      commonMistakes: [
+        'Using dative when describing movement to a place: "Ich gehe in dem Park" → "in den Park."',
+        'Using accusative when describing a static location: "Er sitzt auf den Stuhl" → "auf dem Stuhl."',
+        'Forgetting that in + dem → im (contraction) and in + das → ins.',
+      ],
+      examples: [
+        { german: 'Ich lege das Buch auf den Tisch.', english: 'I am putting the book onto the table. (Wohin? → acc.)' },
+        { german: 'Das Buch liegt auf dem Tisch.', english: 'The book is lying on the table. (Wo? → dat.)' },
+        { german: 'Er geht ins Kino.', english: 'He is going to the cinema. (in + das → ins)' },
+        { german: 'Er ist im Kino.', english: 'He is at the cinema. (in + dem → im)' },
+      ],
+      quiz: [
+        {
+          id: 'a1-two-way-prepositions-q1',
+          type: 'multiple_choice',
+          prompt: '"Das Kind läuft in ___ Garten." (der Garten — movement into)',
+          options: ['dem', 'den', 'der'],
+          correctAnswer: 'den',
+          explanation: 'Movement (Wohin?) after in → accusative. Masculine accusative = den.',
+        },
+        {
+          id: 'a1-two-way-prepositions-q2',
+          type: 'multiple_choice',
+          prompt: '"Die Katze schläft auf ___ Sofa." (das Sofa — location)',
+          options: ['das', 'dem', 'den'],
+          correctAnswer: 'dem',
+          explanation: 'Location (Wo?) after auf → dative. Neuter dative = dem.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-adjective-predicate',
+      level: 'A1',
+      title: 'Predicate Adjectives — No Endings',
+      summary: 'Adjectives after sein, werden, bleiben take no endings.',
+      explanation:
+        'When an adjective follows a linking verb like sein (be), werden (become), or bleiben (stay), it is a predicate adjective and has NO inflectional ending. Das Haus ist groß — not großes. This is the simplest adjective use and a reliable starting point before attributive endings.',
+      whyItMatters: 'Predicate adjectives are the easiest form to learn first — they cover the majority of descriptive statements at A1 level.',
+      quickTip: 'After ist/sind/war/wird — adjective has NO extra ending.',
+      commonMistakes: [
+        'Adding an ending to predicate adjectives: "Das ist ein großes" is wrong when standing alone.',
+        'Confusing predicate adjectives (no ending) with attributive adjectives (need ending).',
+        'Adding -e to adjectives after formal Sie: "Sie ist müde" — müde stays the same.',
+      ],
+      examples: [
+        { german: 'Das Haus ist groß.', english: 'The house is large.' },
+        { german: 'Die Suppe ist heiß.', english: 'The soup is hot.' },
+        { german: 'Er wird berühmt.', english: 'He is becoming famous.' },
+        { german: 'Das Kind bleibt ruhig.', english: 'The child stays calm.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-adjective-predicate-q1',
+          type: 'multiple_choice',
+          prompt: 'Which is correct? "Die Stadt ist ___."',
+          options: ['schöne', 'schöner', 'schön'],
+          correctAnswer: 'schön',
+          explanation: 'Predicate adjective after ist — no ending. schön stays schön.',
+        },
+        {
+          id: 'a1-adjective-predicate-q2',
+          type: 'fill_blank',
+          prompt: 'Das Wetter ist heute sehr ___. (warm)',
+          correctAnswer: 'warm',
+          explanation: 'After ist, the adjective takes no ending.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-adjective-attributive',
+      level: 'A1',
+      title: 'Attributive Adjective Endings',
+      summary: 'Adjectives placed before a noun must agree in gender, number, and case.',
+      explanation:
+        'When an adjective comes before a noun it takes an inflectional ending. With the definite article (der/die/das) the ending is mostly -e or -en (weak declension). Nominative masculine: der alte Mann. Nominative feminine: die alte Frau. Nominative neuter: das alte Buch. Most other forms take -en.',
+      whyItMatters: 'Attributive adjective endings are required in every description using an adjective before a noun — a very common structure.',
+      quickTip: 'With definite articles: nominative singular uses -e; everything else mostly uses -en.',
+      commonMistakes: [
+        'Using -e in all positions instead of -en for non-nominative forms.',
+        'Forgetting that indefinite article adjectives (with ein/eine) have slightly different endings.',
+        'Omitting the ending entirely and writing "der alt Mann."',
+      ],
+      examples: [
+        { german: 'der alte Mann', english: 'the old man (masc. nominative → -e)' },
+        { german: 'die alte Frau', english: 'the old woman (fem. nominative → -e)' },
+        { german: 'das alte Buch', english: 'the old book (neut. nominative → -e)' },
+        { german: 'Ich sehe den alten Mann.', english: 'I see the old man. (acc. masculine → -en)' },
+      ],
+      quiz: [
+        {
+          id: 'a1-adjective-attributive-q1',
+          type: 'multiple_choice',
+          prompt: '"___ neu___ Lehrer kommt morgen." (masculine nominative)',
+          options: ['Der neues', 'Der neue', 'Den neuen'],
+          correctAnswer: 'Der neue',
+          explanation: 'Masculine nominative with definite article: der + -e ending = der neue Lehrer.',
+        },
+        {
+          id: 'a1-adjective-attributive-q2',
+          type: 'fill_blank',
+          prompt: 'Ich kaufe das alt___ Buch. (neuter accusative, definite)',
+          correctAnswer: 'alte',
+          explanation: 'Neuter accusative with definite article uses -e. Wait — neuter nom. and acc. are the same → -e.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-numbers',
+      level: 'A1',
+      title: 'Numbers and Counting',
+      summary: 'Learn numbers 0–100 and beyond, including the compound pattern for 21–99.',
+      explanation:
+        'German numbers 0–12 are unique words. 13–19 follow the pattern: number + zehn (sechzehn, siebzehn). Multiples of 10 end in -zig (zwanzig, dreißig — note ß). Compound numbers 21–99 say the unit before the ten, joined with -und-: einundzwanzig (21), zweiundvierzig (42). Hundreds: hundert, tausend, eine Million.',
+      whyItMatters: 'Numbers are needed for prices, phone numbers, addresses, dates, times, and quantities from your very first day.',
+      quickTip: 'For 21–99: say the ones digit first + und + the tens digit: 35 = fünfunddreißig.',
+      commonMistakes: [
+        'Saying zwanzig-ein instead of einundzwanzig.',
+        'Misspelling dreißig with a z instead of ß.',
+        'Confusing sieben (7) and siebzehn (17) or siebzig (70) in fast speech.',
+      ],
+      examples: [
+        { german: 'Ich bin siebenundzwanzig Jahre alt.', english: 'I am 27 years old.' },
+        { german: 'Das kostet neunzehn Euro.', english: 'That costs 19 euros.' },
+        { german: 'Es gibt dreißig Tage im September.', english: 'There are 30 days in September.' },
+        { german: 'Meine Telefonnummer endet auf zweiundvierzig.', english: 'My phone number ends in 42.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-numbers-q1',
+          type: 'multiple_choice',
+          prompt: 'How do you say 35 in German?',
+          options: ['dreißigfünf', 'fünfunddreißig', 'fünfdreißig'],
+          correctAnswer: 'fünfunddreißig',
+          explanation: 'For 21–99: ones first + und + tens: fünf + und + dreißig = fünfunddreißig.',
+        },
+        {
+          id: 'a1-numbers-q2',
+          type: 'fill_blank',
+          prompt: 'Das kostet ___ Euro. (19)',
+          correctAnswer: 'neunzehn',
+          explanation: '9 (neun) + zehn = neunzehn.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-time-clock',
+      level: 'A1',
+      title: 'Telling the Time',
+      summary: 'Ask and answer "Wie spät ist es?" using official and colloquial time expressions.',
+      explanation:
+        'Official time uses 24-hour clock: Es ist vierzehn Uhr dreißig (14:30). Colloquial time uses half and quarter expressions: halb drei (2:30 — half TO three), Viertel nach zwei (2:15), Viertel vor drei (2:45). To ask: Wie spät ist es? or Wie viel Uhr ist es?',
+      whyItMatters: 'Telling and understanding the time is essential for appointments, transport, and daily planning.',
+      quickTip: 'halb drei = 2:30, NOT 3:30. Half three means half of the third hour is done — this trips up almost every English speaker.',
+      commonMistakes: [
+        'Interpreting halb drei as 3:30 instead of 2:30.',
+        'Saying Viertel zwei instead of Viertel nach zwei (2:15).',
+        'Mixing up vor (before) and nach (after) in time expressions.',
+      ],
+      examples: [
+        { german: 'Es ist drei Uhr.', english: 'It is 3 o\'clock.' },
+        { german: 'Es ist Viertel nach acht.', english: 'It is quarter past eight. (8:15)' },
+        { german: 'Es ist halb neun.', english: 'It is half past eight. (8:30)' },
+        { german: 'Es ist Viertel vor zehn.', english: 'It is quarter to ten. (9:45)' },
+      ],
+      quiz: [
+        {
+          id: 'a1-time-clock-q1',
+          type: 'multiple_choice',
+          prompt: 'What time is "halb vier"?',
+          options: ['4:30', '3:30', '4:15'],
+          correctAnswer: '3:30',
+          explanation: 'halb vier = half past three = 3:30. It means half the fourth hour has passed.',
+        },
+        {
+          id: 'a1-time-clock-q2',
+          type: 'fill_blank',
+          prompt: 'Viertel ___ sieben = 6:45.',
+          correctAnswer: 'vor',
+          explanation: 'Viertel vor sieben = quarter TO seven = 6:45.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-dates-days',
+      level: 'A1',
+      title: 'Days, Months, and Dates',
+      summary: 'Name the days of the week and months, and express dates using ordinal numbers.',
+      explanation:
+        'Days: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. Months: Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember. Dates use ordinal numbers: am ersten (1st), zweiten (2nd), dritten (3rd), vierten (4th)... zwanzigsten (20th), einundzwanzigsten (21st). All take dative after am.',
+      whyItMatters: 'Dates and days are needed for every appointment, travel booking, and social plan.',
+      quickTip: 'Written dates use a period after the number: 1. Januar. Spoken: am ersten Januar.',
+      commonMistakes: [
+        'Saying am erste instead of am ersten — the -en ending is required after am.',
+        'Using falsche ordinals: saying dritt instead of dritten.',
+        'Forgetting that März has an umlaut and special spelling.',
+      ],
+      examples: [
+        { german: 'Heute ist Montag, der erste März.', english: 'Today is Monday, the 1st of March.' },
+        { german: 'Mein Geburtstag ist am fünfzehnten Juli.', english: 'My birthday is on the 15th of July.' },
+        { german: 'Wir treffen uns am Freitag.', english: 'We are meeting on Friday.' },
+        { german: 'Das Konzert ist am dritten Oktober.', english: 'The concert is on the 3rd of October.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-dates-days-q1',
+          type: 'multiple_choice',
+          prompt: 'How do you say "on the 1st of January"?',
+          options: ['am erste Januar', 'am ersten Januar', 'den ersten Januar'],
+          correctAnswer: 'am ersten Januar',
+          explanation: 'am + ordinal in dative: am ersten (not erste — the -en ending is required).',
+        },
+        {
+          id: 'a1-dates-days-q2',
+          type: 'fill_blank',
+          prompt: 'Heute ist ___. (Wednesday)',
+          correctAnswer: 'Mittwoch',
+          explanation: 'Wednesday in German is Mittwoch.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-es-gibt',
+      level: 'A1',
+      title: 'es gibt — There Is / There Are',
+      summary: 'es gibt + accusative is the fixed expression for "there is" or "there are."',
+      explanation:
+        'es gibt never changes form — it does not agree with the noun following it. The noun after es gibt is always in the accusative case. It can refer to a single thing (es gibt einen Park) or multiple things (es gibt Parkplätze). The negative is es gibt kein/keine.',
+      whyItMatters: 'es gibt is one of the most used phrases for describing places, availability, and existence — essential from day one.',
+      quickTip: 'es gibt + accusative. Always. The verb never changes to es geben or es sind.',
+      commonMistakes: [
+        'Changing es gibt to agree with a plural noun: "es geben" is wrong.',
+        'Using nominative after es gibt instead of accusative.',
+        'Confusing es gibt (existence) with es ist/sind (pointing to something specific).',
+      ],
+      examples: [
+        { german: 'Es gibt einen Park in der Nähe.', english: 'There is a park nearby.' },
+        { german: 'Es gibt viele gute Restaurants hier.', english: 'There are many good restaurants here.' },
+        { german: 'Gibt es einen Arzt hier?', english: 'Is there a doctor here?' },
+        { german: 'Es gibt kein WLAN hier.', english: 'There is no Wi-Fi here.' },
+      ],
+      quiz: [
+        {
+          id: 'a1-es-gibt-q1',
+          type: 'multiple_choice',
+          prompt: '"Es ___ heute keine freien Plätze."',
+          options: ['geben', 'gibt', 'sind'],
+          correctAnswer: 'gibt',
+          explanation: 'es gibt never changes — even with plural nouns, the verb stays gibt.',
+        },
+        {
+          id: 'a1-es-gibt-q2',
+          type: 'fill_blank',
+          prompt: 'Es gibt ___ Supermarkt in der Nähe. (einen — masculine)',
+          correctAnswer: 'einen',
+          explanation: 'After es gibt, the noun is in accusative. Masculine accusative indefinite = einen.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-man',
+      level: 'A1',
+      title: 'man — Impersonal Subject',
+      summary: 'man means "one / people in general" and always takes a third-person singular verb.',
+      explanation:
+        'man is an impersonal pronoun used for general statements about what people do, what is customary, or what is allowed. It always takes the same verb form as er/sie/es. It is equivalent to English "you" or "one" in general statements and is very common in everyday German.',
+      whyItMatters: 'man is used constantly for giving advice, describing customs, and making general observations — learning it unlocks a huge range of natural phrases.',
+      quickTip: 'man + verb in 3rd-person singular. Never "men," never plural verb.',
+      commonMistakes: [
+        'Using the plural verb form with man: "Man können" is wrong — use "Man kann."',
+        'Confusing man (impersonal) with Mann (man, the masculine noun).',
+        'Overusing man where a specific subject would be more natural.',
+      ],
+      examples: [
+        { german: 'Man lernt Deutsch, indem man täglich übt.', english: 'You learn German by practising daily.' },
+        { german: 'Hier kann man gut essen.', english: 'You can eat well here.' },
+        { german: 'Man darf hier nicht parken.', english: 'One is not allowed to park here.' },
+        { german: 'Was macht man in so einer Situation?', english: 'What does one do in such a situation?' },
+      ],
+      quiz: [
+        {
+          id: 'a1-man-q1',
+          type: 'multiple_choice',
+          prompt: '"In Deutschland ___ man pünktlich sein."',
+          options: ['müssen', 'muss', 'musst'],
+          correctAnswer: 'muss',
+          explanation: 'man always takes the 3rd-person singular verb form: muss.',
+        },
+        {
+          id: 'a1-man-q2',
+          type: 'fill_blank',
+          prompt: 'Hier ___ man gut einkaufen.',
+          correctAnswer: 'kann',
+          explanation: 'können conjugated for man (3rd-person singular) = kann.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-dative-intro',
+      level: 'A1',
+      title: 'Introduction to the Dative Case',
+      summary: 'The dative marks the indirect object and is required after dative prepositions and certain verbs.',
+      explanation:
+        'The dative case answers "to whom?" or "for whom?" It marks the recipient or beneficiary of an action. Articles change: masculine/neuter dem, feminine der, plural den (+ -n added to nouns). Dative is also required after dative prepositions (mit, von, zu, aus, bei, nach, seit) and certain verbs (helfen, danken, gefallen).',
+      whyItMatters: 'Dative is the third pillar of the German case system and is needed for everyday verbs, prepositions, and indirect objects.',
+      quickTip: 'The key dative marker is dem for masculine/neuter and der for feminine. Think: "dem signals dative."',
+      commonMistakes: [
+        'Using accusative den instead of dative dem for masculine indirect objects.',
+        'Forgetting dative after verbs like helfen, danken, and gefallen.',
+        'Mixing up der (feminine dative) with der (masculine nominative).',
+      ],
+      examples: [
+        { german: 'Ich helfe meinem Bruder.', english: 'I am helping my brother. (dative)' },
+        { german: 'Sie dankt ihrer Lehrerin.', english: 'She thanks her teacher. (dative)' },
+        { german: 'Wir geben dem Kind ein Geschenk.', english: 'We give the child a gift. (indirect object)' },
+        { german: 'Das gefällt mir sehr.', english: 'I like that very much. (mir = dative)' },
+      ],
+      quiz: [
+        {
+          id: 'a1-dative-intro-q1',
+          type: 'multiple_choice',
+          prompt: '"Ich helfe ___ Bruder." (masculine dative)',
+          options: ['mein', 'meinen', 'meinem'],
+          correctAnswer: 'meinem',
+          explanation: 'helfen takes dative. Masculine dative possessive article = meinem.',
+        },
+        {
+          id: 'a1-dative-intro-q2',
+          type: 'fill_blank',
+          prompt: 'Das Buch gehört ___ Lehrerin. (der Lehrerin — feminine dative)',
+          correctAnswer: 'der',
+          explanation: 'Feminine dative definite article = der.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a1-cases-overview',
+      level: 'A1',
+      title: 'Case Overview — Nominative, Accusative, Dative',
+      summary: 'A summary table of how definite and indefinite articles change across the three main cases.',
+      explanation:
+        'German has four cases; at A1 level you focus on three. Nominative (subject): der/die/das/die, ein/eine/ein. Accusative (direct object): den/die/das/die, einen/eine/ein. Dative (indirect object): dem/der/dem/den, einem/einer/einem. Only masculine singular changes between nominative and accusative (der → den, ein → einen).',
+      whyItMatters: 'Seeing all three cases side by side reveals the system and shows that most forms are shared — the changes are smaller than they first appear.',
+      quickTip: 'The accusative-vs-nominative change only affects masculine singular. The dative consistently uses dem/der/dem.',
+      commonMistakes: [
+        'Thinking every case changes every form — most forms are shared across cases.',
+        'Forgetting that feminine and neuter remain the same in nominative and accusative.',
+        'Applying accusative endings where dative is needed or vice versa.',
+      ],
+      examples: [
+        { german: 'Der Mann (nom.) sieht den Mann (acc.).', english: 'The man sees the man. (masculine: der → den)' },
+        { german: 'Ich gebe dem Mann (dat.) das Buch.', english: 'I give the man the book. (dative: dem)' },
+        { german: 'Die Frau (nom.) kennt die Frau (acc.).', english: 'The woman knows the woman. (feminine unchanged)' },
+        { german: 'Sie hilft der Frau (dat.).', english: 'She helps the woman. (feminine dative: der)' },
+      ],
+      quiz: [
+        {
+          id: 'a1-cases-overview-q1',
+          type: 'multiple_choice',
+          prompt: 'Which case is used for the direct object?',
+          options: ['Nominative', 'Accusative', 'Dative'],
+          correctAnswer: 'Accusative',
+          explanation: 'The direct object (what the action directly affects) takes the accusative case.',
+        },
+        {
+          id: 'a1-cases-overview-q2',
+          type: 'multiple_choice',
+          prompt: '"Ich gebe ___ Kind ein Buch." (neuter dative)',
+          options: ['das', 'dem', 'den'],
+          correctAnswer: 'dem',
+          explanation: 'Indirect object → dative. Neuter dative definite article = dem.',
+        },
+      ],
+    }),
+  ],
+  A2: [
+    createTopic({
+      id: 'a2-perfekt',
+      level: 'A2',
+      title: 'Perfekt for Everyday Past Events',
+      summary: 'Describe finished actions in spoken German with haben/sein + participle.',
+      explanation:
+        'Perfekt is the most common spoken past tense. Most verbs use haben, while movement and state-change verbs often use sein.',
+      whyItMatters: 'If you want to talk about yesterday, last weekend, or what happened at work, Perfekt does most of the work.',
+      quickTip: 'Start by learning the helper verb first, then the participle shape.',
+      commonMistakes: [
+        'Using sein with verbs that still take haben.',
+        'Forgetting to send the participle to the end of the clause.',
+        'Mixing Präteritum and Perfekt randomly in everyday conversation.',
+      ],
+      examples: [
+        { german: 'Ich habe gestern lange gearbeitet.', english: 'I worked for a long time yesterday.' },
+        { german: 'Wir sind zu spät angekommen.', english: 'We arrived too late.' },
+      ],
+      quiz: [
+        {
+          id: 'a2-perfekt-q1',
+          type: 'multiple_choice',
+          prompt: 'Which helper verb is correct for gehen?',
+          options: ['haben', 'sein'],
+          correctAnswer: 'sein',
+          explanation: 'Gehen normally forms Perfekt with sein.',
+        },
+        {
+          id: 'a2-perfekt-q2',
+          type: 'fill_blank',
+          prompt: 'Complete the sentence: Ich ___ das Buch gelesen.',
+          correctAnswer: 'habe',
+          explanation: 'Lesen forms Perfekt with haben.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'a2-dative',
+      level: 'A2',
+      title: 'Dative Case',
+      summary: 'Use the dative for recipients, locations after some prepositions, and indirect objects.',
+      explanation:
+        'The dative often answers to whom, for whom, or where in certain structures. It changes articles and sometimes noun endings.',
+      whyItMatters: 'You need dative for common verbs like helfen, geben, danken, and for many everyday prepositions.',
+      quickTip: 'If something is given to someone, that someone is often in the dative.',
+      commonMistakes: [
+        'Using accusative after mit, bei, nach, and von.',
+        'Forgetting that masculine and neuter articles change to dem in singular.',
+        'Missing the -n ending on some plural nouns.',
+      ],
+      examples: [
+        { german: 'Ich helfe meinem Bruder.', english: 'I am helping my brother.' },
+        { german: 'Wir fahren mit dem Bus.', english: 'We are going by bus.' },
+      ],
+      quiz: [
+        {
+          id: 'a2-dative-q1',
+          type: 'multiple_choice',
+          prompt: 'Choose the correct phrase: mit ___ Auto',
+          options: ['das', 'dem', 'den'],
+          correctAnswer: 'dem',
+          explanation: 'Mit always takes the dative, so das Auto becomes dem Auto.',
+        },
+        {
+          id: 'a2-dative-q2',
+          type: 'sentence_order',
+          prompt: 'Build the correct sentence.',
+          tokens: ['meiner', 'Lehrerin', 'Ich', 'danke'],
+          correctAnswer: ['Ich', 'danke', 'meiner', 'Lehrerin'],
+          explanation: 'Danken takes a dative object, and the verb remains second.',
+        },
+      ],
+    }),
+  ],
+  B1: [
+    createTopic({
+      id: 'b1-relative-clauses',
+      level: 'B1',
+      title: 'Relative Clauses',
+      summary: 'Add extra information about people, things, and places with relative pronouns.',
+      explanation:
+        'Relative clauses let you connect ideas instead of using short repeated sentences. The relative pronoun matches the noun, while the verb moves to the end of the clause.',
+      whyItMatters: 'They make your speaking and writing more natural, informative, and advanced.',
+      quickTip: 'Find the noun first, then choose the pronoun that matches gender/number/case.',
+      commonMistakes: [
+        'Keeping the verb in second position inside the relative clause.',
+        'Choosing the pronoun only by gender and ignoring case.',
+        'Repeating the noun instead of linking with a pronoun.',
+      ],
+      examples: [
+        { german: 'Das ist der Mann, der hier arbeitet.', english: 'That is the man who works here.' },
+        { german: 'Ich suche eine Wohnung, die nicht zu teuer ist.', english: 'I am looking for an apartment that is not too expensive.' },
+      ],
+      quiz: [
+        {
+          id: 'b1-relative-q1',
+          type: 'multiple_choice',
+          prompt: 'Choose the correct pronoun: Das ist die Frau, ___ ich gestern getroffen habe.',
+          options: ['der', 'die', 'den'],
+          correctAnswer: 'die',
+          explanation: 'Frau is feminine singular, and the pronoun here is accusative feminine: die.',
+        },
+        {
+          id: 'b1-relative-q2',
+          type: 'fill_blank',
+          prompt: 'Complete the sentence: Das ist der Film, den wir gestern ___ .',
+          correctAnswer: 'gesehen haben',
+          explanation: 'In the relative clause, the verb moves to the end.',
+        },
+      ],
+    }),
+    createTopic({
+      id: 'b1-konjunktiv-ii',
+      level: 'B1',
+      title: 'Konjunktiv II',
+      summary: 'Express polite requests, wishes, and hypothetical situations.',
+      explanation:
+        'Konjunktiv II is used for unreal or less direct statements. In everyday German, würde + infinitive is often the most practical form to start with.',
+      whyItMatters: 'It helps you sound softer, more polite, and more nuanced.',
+      quickTip: 'If in doubt, start with würde + infinitive before memorizing every special form.',
+      commonMistakes: [
+        'Using straight present tense for polite requests and sounding too direct.',
+        'Mixing Konjunktiv II and future meaning.',
+        'Forgetting that some frequent verbs have special forms like hätte, wäre, könnte.',
+      ],
+      examples: [
+        { german: 'Ich würde gern einen Termin vereinbaren.', english: 'I would like to arrange an appointment.' },
+        { german: 'Wenn ich mehr Zeit hätte, würde ich mehr lesen.', english: 'If I had more time, I would read more.' },
+      ],
+      quiz: [
+        {
+          id: 'b1-k2-q1',
+          type: 'multiple_choice',
+          prompt: 'Which version sounds most polite?',
+          options: ['Ich will einen Termin.', 'Ich hätte gern einen Termin.', 'Ich bekomme einen Termin.'],
+          correctAnswer: 'Ich hätte gern einen Termin.',
+          explanation: 'Konjunktiv II softens the request and sounds more polite.',
+        },
+      ],
+    }),
+  ],
+  B2: [
+    createTopic({
+      id: 'b2-passive',
+      level: 'B2',
+      title: 'Passive Voice',
+      summary: 'Shift focus from who does the action to the action itself.',
+      explanation:
+        'Passive voice is common in formal communication, reports, processes, and bureaucracy. It is formed with werden + participle.',
+      whyItMatters: 'You will hear and read passive forms in offices, news, instructions, and academic contexts.',
+      quickTip: 'Ask yourself whether the actor matters. If not, passive can sound more natural.',
+      commonMistakes: [
+        'Using sein instead of werden for the action passive.',
+        'Forgetting the participle at the end.',
+        'Using passive when an active sentence would sound clearer.',
+      ],
+      examples: [
+        { german: 'Der Antrag wird heute bearbeitet.', english: 'The application is being processed today.' },
+        { german: 'Die Daten werden sicher gespeichert.', english: 'The data is stored securely.' },
+      ],
+      quiz: [
+        {
+          id: 'b2-passive-q1',
+          type: 'fill_blank',
+          prompt: 'Complete the passive sentence: Das Paket ___ morgen geliefert.',
+          correctAnswer: 'wird',
+          explanation: 'Present passive uses werden + participle.',
+        },
+      ],
+    }),
+  ],
+  C1: [
+    createTopic({
+      id: 'c1-connectors',
+      level: 'C1',
+      title: 'Nuanced Connectors',
+      summary: 'Link ideas precisely with advanced connectors and register-sensitive choices.',
+      explanation:
+        'At C1 level, learners need more than basic weil and obwohl. Fine distinctions between dennoch, hingegen, zumal, sofern, and insofern improve precision and style.',
+      whyItMatters: 'Connector choice changes tone, logic, and the professional feel of your German.',
+      quickTip: 'Track the exact logic you want: contrast, concession, cause, condition, or limitation.',
+      commonMistakes: [
+        'Using one connector for every kind of contrast.',
+        'Forgetting punctuation and verb placement after advanced connectors.',
+        'Choosing an overly formal connector in casual speech.',
+      ],
+      examples: [
+        { german: 'Die Frist ist kurz; dennoch schaffen wir es.', english: 'The deadline is short; nevertheless, we will manage it.' },
+        { german: 'Sofern alle Unterlagen vorliegen, kann der Antrag sofort bearbeitet werden.', english: 'Provided that all documents are available, the application can be processed immediately.' },
+      ],
+      quiz: [
+        {
+          id: 'c1-connectors-q1',
+          type: 'multiple_choice',
+          prompt: 'Which connector best expresses “provided that”?',
+          options: ['sofern', 'dennoch', 'folglich'],
+          correctAnswer: 'sofern',
+          explanation: 'Sofern introduces a formal condition.',
+        },
+      ],
+    }),
+  ],
+  C2: [
+    createTopic({
+      id: 'c2-style-register',
+      level: 'C2',
+      title: 'Register and Stylistic Control',
+      summary: 'Fine-tune tone, rhythm, idiom, and stylistic choices for native-level impact.',
+      explanation:
+        'At C2, the challenge is rarely simple correctness. It is choosing the most natural phrasing for the audience, medium, and social setting.',
+      whyItMatters: 'Register control separates very good German from truly polished German.',
+      quickTip: 'Ask not only “is it correct?” but also “would a native speaker say it this way here?”',
+      commonMistakes: [
+        'Using overly literal translations from English in formal writing.',
+        'Mixing bureaucratic phrasing with casual spoken rhythm.',
+        'Repeating the same advanced structure until it sounds forced.',
+      ],
+      examples: [
+        { german: 'Die Formulierung ist zwar korrekt, wirkt jedoch stilistisch etwas schwerfällig.', english: 'The phrasing is correct, but stylistically it feels somewhat clumsy.' },
+        { german: 'Im informellen Kontext wäre eine kürzere, direktere Variante natürlicher.', english: 'In an informal context, a shorter, more direct version would sound more natural.' },
+      ],
+      quiz: [
+        {
+          id: 'c2-register-q1',
+          type: 'multiple_choice',
+          prompt: 'What is the main focus at C2 level?',
+          options: ['Only memorizing more vocabulary', 'Register, nuance, and stylistic precision', 'Using longer sentences everywhere'],
+          correctAnswer: 'Register, nuance, and stylistic precision',
+          explanation: 'C2 is about control and appropriateness, not just size of vocabulary.',
+        },
+      ],
+    }),
+  ],
+};
+
+export const GRAMMAR_TOPIC_FLAT = Object.values(GRAMMAR_TOPICS_BY_LEVEL).flat();
+
+export function getGrammarTopicById(topicId: string) {
+  return GRAMMAR_TOPIC_FLAT.find((topic) => topic.id === topicId) ?? null;
+}
+
+export function getDailyGrammarBite(level: CEFRLevel, referenceDate = new Date()) {
+  const topics = GRAMMAR_TOPICS_BY_LEVEL[level];
+  if (!topics.length) {
+    return null;
+  }
+
+  const dayIndex = Math.floor(referenceDate.getTime() / (1000 * 60 * 60 * 24));
+  return topics[dayIndex % topics.length];
+}

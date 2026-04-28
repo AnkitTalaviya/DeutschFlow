@@ -24,6 +24,10 @@ export const AI_FEATURE_DETAILS: Record<AIFeatureId, { title: string; descriptio
     title: 'AI Dictionary Enrichment',
     description: 'Fill gaps when the public dictionary source is incomplete or missing.',
   },
+  flashcard_enrichment: {
+    title: 'Flashcard Autofill',
+    description: 'Auto-fill translations, grammar metadata, pronunciation, and examples for new cards.',
+  },
   themed_flashcards: {
     title: 'Themed AI Sessions',
     description: 'Create flashcard packs around topics like travel, routines, or emotions.',

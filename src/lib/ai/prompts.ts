@@ -2,7 +2,9 @@ import { AI_SYSTEM_PROMPT } from '../../constants';
 import type {
   AIDailyVocabularyEntry,
   AIDictionaryEntry,
+  AIFlashcardEnrichmentResult,
   AIGrammarExplanation,
+  AIStoryFocusWord,
   AIStoryResult,
   AIThemedVocabularyItem,
   AIWordEnrichment,
@@ -121,8 +123,61 @@ export const aiSchemas = {
       pronunciation: { type: 'string' },
       example: { type: 'string' },
       grammar: { type: 'string' },
+      synonyms: {
+        type: 'array',
+        items: { type: 'string' },
+      },
+      antonyms: {
+        type: 'array',
+        items: { type: 'string' },
+      },
+      examples: {
+        type: 'array',
+        items: {
+          type: 'object',
+          additionalProperties: false,
+          properties: {
+            german: { type: 'string' },
+            english: { type: 'string' },
+          },
+          required: ['german', 'english'],
+        },
+      },
     },
-    required: ['word', 'translation', 'pronunciation', 'example', 'grammar'],
+    required: ['word', 'translation', 'pronunciation', 'example', 'grammar', 'synonyms', 'antonyms', 'examples'],
+  } satisfies JSONSchema,
+  flashcardEnrichment: {
+    type: 'object',
+    additionalProperties: false,
+    properties: {
+      word: { type: 'string' },
+      translation: { type: 'string' },
+      article: { type: 'string' },
+      gender: { type: 'string' },
+      partOfSpeech: { type: 'string' },
+      pronunciation: { type: 'string' },
+      level: { type: 'string' },
+      theme: { type: 'string' },
+      tags: {
+        type: 'array',
+        items: { type: 'string' },
+      },
+      examples: {
+        type: 'array',
+        minItems: 1,
+        maxItems: 2,
+        items: {
+          type: 'object',
+          additionalProperties: false,
+          properties: {
+            de: { type: 'string' },
+            en: { type: 'string' },
+          },
+          required: ['de', 'en'],
+        },
+      },
+    },
+    required: ['word', 'translation', 'partOfSpeech', 'pronunciation', 'examples'],
   } satisfies JSONSchema,
   themedVocabulary: {
     type: 'array',
@@ -133,9 +188,25 @@ export const aiSchemas = {
         word: { type: 'string' },
         translation: { type: 'string' },
         pronunciation: { type: 'string' },
-        example: { type: 'string' },
+        article: { type: 'string' },
+        gender: { type: 'string' },
+        partOfSpeech: { type: 'string' },
+        examples: {
+          type: 'array',
+          minItems: 1,
+          maxItems: 2,
+          items: {
+            type: 'object',
+            additionalProperties: false,
+            properties: {
+              de: { type: 'string' },
+              en: { type: 'string' },
+            },
+            required: ['de', 'en'],
+          },
+        },
       },
-      required: ['word', 'translation', 'pronunciation', 'example'],
+      required: ['word', 'translation', 'partOfSpeech', 'pronunciation', 'examples'],
     },
   } satisfies JSONSchema,
   wordSuggestions: {
@@ -148,12 +219,14 @@ export function buildStoryPrompt({
   level,
   topic,
   length,
-  starredWords,
+  starredWords = [],
+  focusWords = [],
 }: {
   level: string;
   topic: string;
   length: 'short' | 'medium' | 'long';
-  starredWords: string[];
+  starredWords?: string[];
+  focusWords?: AIStoryFocusWord[];
 }) {
   const lengthContext = {
     short: 'roughly 50-80 words',
@@ -161,18 +234,45 @@ export function buildStoryPrompt({
     long: 'up to 400 words with a richer narrative arc',
   }[length];
 
+  const focusContext =
+    focusWords.length > 0
+      ? `Review vocabulary to recycle. Use these learner-specific weak/starred words naturally in the German story:
+${focusWords
+  .map((entry, index) => {
+    const reason =
+      entry.reason === 'learn_again_starred'
+        ? 'learn again and starred'
+        : entry.reason.replace('_', ' ');
+    const example = entry.example ? ` Existing example: "${entry.example}".` : '';
+    const mistakes = typeof entry.mistakeCount === 'number' && entry.mistakeCount > 0 ? ` Mistakes: ${entry.mistakeCount}.` : '';
+    return `${index + 1}. ${entry.word}${entry.translation ? ` = ${entry.translation}` : ''} (${reason}).${example}${mistakes}`;
+  })
+  .join('\n')}
+Practice instructions:
+- Use every review word at least once in a short story, and preferably twice in medium/long stories.
+- Make the story memorable, but do not create random disconnected sentences.
+- Put the review words first in the vocabulary list.
+- For every review word in the vocabulary list, create a fresh German example sentence with an English meaning. Do not simply copy the existing example.`
+      : '';
+
   const starredContext =
-    starredWords.length > 0
+    focusWords.length === 0 && starredWords.length > 0
       ? `Important: naturally include these German words in the story where appropriate: ${starredWords.join(', ')}.`
       : '';
 
+  const vocabularyRequirement =
+    focusWords.length > 0
+      ? '- vocabulary: include the review words first, then add any extra key words from the story; each item needs word, translation, pronunciation, example'
+      : '- vocabulary: exactly 5 key words from the story, each with word, translation, pronunciation, example';
+
   return `Create a ${length} German story (${lengthContext}) for a ${level} learner about "${topic}".
+${focusContext}
 ${starredContext}
 Return JSON with:
 - title
 - content
 - translation
-- vocabulary: exactly 5 key words from the story, each with word, translation, pronunciation, example
+${vocabularyRequirement}
 - grammar: an exhaustive list of major grammar points used in the story, each with point, explanation, usage_in_story
 Keep the German level accurate and pedagogically useful.
 Return valid JSON only.`;
@@ -218,15 +318,29 @@ Return JSON with:
 Return valid JSON only.`;
 }
 
-export function buildDailyVocabularyPrompt(level: string) {
-  return `Generate 8 common and useful German vocabulary words for a ${level} learner.
+export function buildDailyVocabularyPrompt({
+  level,
+  count,
+  excludeWords = [],
+}: {
+  level: string;
+  count: number;
+  excludeWords?: string[];
+}) {
+  const exclusionBlock =
+    excludeWords.length > 0
+      ? `Do not repeat any of these German words: ${excludeWords.join(', ')}.`
+      : '';
+
+  return `Generate exactly ${count} common and useful German vocabulary words for a ${level} learner.
+${exclusionBlock}
 For each item, return:
 - word
 - translation
 - pos
 - synonyms: 2 to 3 common synonyms
 - antonyms: 2 to 3 common antonyms
-Keep the list varied and practical.
+Keep the list varied, practical, and appropriate for CEFR level ${level}.
 Return valid JSON only.`;
 }
 
@@ -250,7 +364,15 @@ Current known data:
 - pronunciation: ${publicResult.pronunciation ?? ''}
 - example: ${publicResult.example ?? ''}
 - grammar: ${publicResult.grammar ?? ''}
-Return JSON with word, translation, pronunciation, example, grammar.
+Return JSON with:
+- word
+- translation
+- pronunciation: simplified English-style phonetics
+- grammar: short part-of-speech or grammar note
+- synonyms: 2 to 3 common synonyms
+- antonyms: 2 to 3 common antonyms
+- examples: 1 to 2 objects with german and english
+- example: the first German example sentence from the examples list
 Return valid JSON only.`;
   }
 
@@ -259,8 +381,11 @@ Return JSON with:
 - word
 - translation
 - pronunciation: simplified English-style phonetics
-- example: one natural German example sentence
 - grammar: short part-of-speech or grammar note
+- synonyms: 2 to 3 common synonyms
+- antonyms: 2 to 3 common antonyms
+- examples: 1 to 2 objects with german and english
+- example: the first German example sentence from the examples list
 Return valid JSON only.`;
 }
 
@@ -279,8 +404,34 @@ For each item return:
 - word
 - translation
 - pronunciation: simplified English-style phonetics
-- example: one natural German example sentence
+- article: der, die, das, or empty string when not needed
+- gender: masculine, feminine, neuter, or empty string when not needed
+- partOfSpeech: noun, verb, adjective, adverb, phrase, or other
+- examples: 1 to 2 natural German example sentences with English translations, as objects with de and en
 Use practical vocabulary from standard German usage.
+Return valid JSON only.`;
+}
+
+export function buildFlashcardEnrichmentPrompt({
+  level,
+  word,
+}: {
+  level: string;
+  word: string;
+}) {
+  return `Create a learner-ready German flashcard for the word or phrase "${word}" at CEFR level ${level}.
+Return JSON with:
+- word: normalized German word or phrase
+- translation: concise English translation
+- article: der, die, das, or empty string when not needed
+- gender: masculine, feminine, neuter, or empty string when not needed
+- partOfSpeech: noun, verb, adjective, adverb, phrase, or other
+- pronunciation: simplified English-style phonetics
+- level: best-fit CEFR level from A1, A2, B1, B2, C1, or C2
+- theme: short useful theme label when one is obvious, otherwise empty string
+- tags: 2 to 4 short practical tags
+- examples: 1 to 2 natural German example sentences with English translations, as objects with de and en
+Keep the wording practical, correct, and appropriate for level ${level}.
 Return valid JSON only.`;
 }
 
@@ -294,6 +445,7 @@ export const aiSchemaNames = {
   grammarExplanation: createSchemaName('grammar_explanation'),
   dailyVocabulary: createSchemaName('daily_vocabulary'),
   dictionaryLookup: createSchemaName('dictionary_lookup'),
+  flashcardEnrichment: createSchemaName('flashcard_enrichment'),
   themedVocabulary: createSchemaName('themed_vocabulary'),
   wordSuggestions: createSchemaName('word_suggestions'),
 };
@@ -304,6 +456,7 @@ export type PromptResultTypes = {
   grammarExplanation: AIGrammarExplanation;
   dailyVocabulary: AIDailyVocabularyEntry[];
   dictionaryLookup: AIDictionaryEntry;
+  flashcardEnrichment: AIFlashcardEnrichmentResult;
   themedVocabulary: AIThemedVocabularyItem[];
   wordSuggestions: string[];
 };

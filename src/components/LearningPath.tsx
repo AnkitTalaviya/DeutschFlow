@@ -1,419 +1,345 @@
-import { useState } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
-import {
-  GraduationCap,
-  Lock,
-  CheckCircle2,
-  ChevronRight,
-  Play,
-  BookOpen,
-  Loader2,
-  X,
-  Sparkles,
-  Languages,
-} from 'lucide-react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { ArrowLeft, BookCheck, CheckCircle2, GraduationCap, Sparkles, Star } from 'lucide-react';
 
-import { useAuth } from '../hooks/useAuth';
-import { useAIProvider } from '../hooks/useAIProvider';
+import { CEFR_LEVELS, CEFR_LEVEL_DETAILS } from '../data/cefrLevels';
+import { GRAMMAR_TOPICS_BY_LEVEL, type GrammarTopicDefinition } from '../data/grammarTopics';
 import { useAIClient } from '../hooks/useAIClient';
-import { LEARNING_UNITS, GERMAN_LEVELS, GRAMMAR_TOPICS } from '../constants';
-import { cn } from '../lib/utils';
-import { AppView } from '../types';
-import { AIProviderGate } from './AIProviderGate';
+import { useAIProvider } from '../hooks/useAIProvider';
+import { useAuth } from '../hooks/useAuth';
+import { useGrammarProgress } from '../hooks/useGrammarProgress';
 import type { AIGrammarExplanation } from '../lib/ai/types';
+import { modalRegistry } from '../lib/navigation/modalRegistry';
+import { cn } from '../lib/utils';
+import type { AppView } from '../types';
+import { GrammarTopicSheet } from './grammar/GrammarTopicSheet';
 
 export function LearningPath({ setView }: { setView: (view: AppView) => void }) {
   const { profile } = useAuth();
   const { getFeatureAvailability, openSetup, formatProviderError } = useAIProvider();
   const { explainGrammar } = useAIClient();
-  const [selectedGrammar, setSelectedGrammar] = useState<string | null>(null);
-  const [explanation, setExplanation] = useState<AIGrammarExplanation | null>(null);
-  const [loadingExplanation, setLoadingExplanation] = useState(false);
-  const [browsingLevel, setBrowsingLevel] = useState<string | null>(null);
+  const { recordMap, saveProgress } = useGrammarProgress();
+  const [browsingLevel, setBrowsingLevel] = useState(profile?.level ?? 'A1');
+  const [activeTopic, setActiveTopic] = useState<GrammarTopicDefinition | null>(null);
+  const [aiExplanation, setAIExplanation] = useState<AIGrammarExplanation | null>(null);
+  const [loadingAI, setLoadingAI] = useState(false);
+  const [quizScores, setQuizScores] = useState<Record<string, Record<string, number>>>({});
   const grammarFeature = getFeatureAvailability('grammar_explanations');
+
+  // Ref to the detail section so we can scroll it into view when a level is selected
+  const detailRef = useRef<HTMLDivElement>(null);
+  const levelButtonRefs = useRef<
+    Partial<Record<(typeof CEFR_LEVELS)[number], HTMLButtonElement | null>>
+  >({});
+
+  const topics = useMemo(() => GRAMMAR_TOPICS_BY_LEVEL[browsingLevel], [browsingLevel]);
+  const completedCount = topics.filter((t) => recordMap.get(t.id)?.completed).length;
+  const difficultCount = topics.filter((t) => recordMap.get(t.id)?.difficult).length;
+
+  // Register the topic sheet with the back-button modal registry so Android back closes it
+  useEffect(() => {
+    if (!activeTopic) return;
+    return modalRegistry.push(() => {
+      setActiveTopic(null);
+      return true;
+    });
+  }, [activeTopic]);
+
+  useEffect(() => {
+    levelButtonRefs.current[browsingLevel]?.scrollIntoView({
+      behavior: 'smooth',
+      block: 'nearest',
+      inline: 'center',
+    });
+  }, [browsingLevel]);
 
   if (!profile) return null;
 
-  const currentLevel = profile.level;
-  const currentLevelIndex = GERMAN_LEVELS.indexOf(currentLevel as (typeof GERMAN_LEVELS)[number]);
-  const activeLevel = browsingLevel || currentLevel;
-  const activeLevelIndex = GERMAN_LEVELS.indexOf(activeLevel as (typeof GERMAN_LEVELS)[number]);
+  const handleLevelSelect = (level: (typeof CEFR_LEVELS)[number]) => {
+    setBrowsingLevel(level);
+    // Scroll the stats/topics section into view after state update
+    setTimeout(() => {
+      detailRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 50);
+  };
 
-  const fetchGrammarExplanation = async (topic: string) => {
+  const requestAIDeepDive = async () => {
+    if (!activeTopic) return;
     if (!grammarFeature.enabled) {
       openSetup(grammarFeature.setupMode);
       return;
     }
-
-    setSelectedGrammar(topic);
-    setLoadingExplanation(true);
-    setExplanation(null);
-
+    setLoadingAI(true);
     try {
-      const data = await explainGrammar({
-        topic,
-        level: activeLevel,
+      const response = await explainGrammar({
+        topic: activeTopic.title,
+        level: activeTopic.level,
       });
-
-      setExplanation(data);
+      setAIExplanation(response);
     } catch (error) {
-      console.error('Error fetching grammar explanation:', error);
-      setExplanation({
-        topic,
+      setAIExplanation({
+        topic: activeTopic.title,
         explanation: formatProviderError(error),
         rules: [],
         examples: [],
         common_pitfalls: [],
       });
     } finally {
-      setLoadingExplanation(false);
+      setLoadingAI(false);
     }
   };
 
+  const handleScoreQuiz = async (questionId: string, score: number) => {
+    if (!activeTopic) return;
+    const nextTopicScores = {
+      ...(quizScores[activeTopic.id] ?? {}),
+      [questionId]: score,
+    };
+    setQuizScores((current) => ({ ...current, [activeTopic.id]: nextTopicScores }));
+    const answers = Object.values(nextTopicScores);
+    const average =
+      answers.length > 0
+        ? Math.round(answers.reduce((sum, v) => sum + v, 0) / answers.length)
+        : 0;
+    await saveProgress(activeTopic.id, { lastScore: average });
+  };
+
   return (
-    <div className="mx-auto max-w-lg space-y-12 p-4 pb-24 transition-colors duration-300 sm:p-6">
+    <div className="mx-auto max-w-3xl space-y-6 p-4 sm:p-6">
+      {/* Header */}
       <header className="space-y-4">
         <div className="flex items-center justify-between">
-          <div className="flex items-center space-x-2">
-            <GraduationCap size={28} className="text-indigo-600 shadow-sm dark:text-indigo-400" />
-            <h1 className="text-3xl font-black italic tracking-tighter text-slate-800 dark:text-white sm:text-4xl">
-              Learning Path
+          <div>
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+              Grammar path
+            </p>
+            <h1 className="mt-1 text-3xl font-black tracking-tight text-slate-950 dark:text-white">
+              Learn German with structure
             </h1>
           </div>
           <button
             onClick={() => setView('dashboard')}
-            className="flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-100 text-slate-400 transition-colors hover:text-indigo-600 dark:bg-slate-800 dark:text-slate-500"
+            className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
+            aria-label="Back to dashboard"
           >
-            <ChevronRight size={20} className="rotate-180" />
+            <ArrowLeft size={18} />
           </button>
         </div>
-        <p className="font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-          Your step-by-step masterclass in German, curated around progression and practical grammar.
+        <p className="max-w-2xl text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+          Follow a CEFR-based grammar map with static lessons, examples, common mistakes, and mini
+          quizzes. AI is optional for deeper explanation, not required for the path itself.
         </p>
       </header>
 
-      <section className="space-y-4">
-        <h3 className="px-1 text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
-          Proficiency Levels
-        </h3>
-        <div className="no-scrollbar flex gap-3 overflow-x-auto px-1 pb-4">
-          {GERMAN_LEVELS.map((level, index) => {
-            const isLocked = index > currentLevelIndex;
-            const isCompleted = index < currentLevelIndex;
-            const isActive = level === activeLevel;
-            const isUserLevel = level === currentLevel;
+      {/* Level selector — horizontal scroll, isolated stacking context */}
+      <section
+        className="-mx-4 overflow-x-auto scroll-smooth snap-x snap-mandatory scroll-px-4 px-4 pb-2 sm:-mx-6 sm:px-6"
+        style={{ isolation: 'isolate' }}
+      >
+        <div className="flex gap-3 w-max sm:w-auto sm:flex-wrap">
+          {CEFR_LEVELS.map((level) => {
+            const isActive = browsingLevel === level;
+            const isCurrent = profile.level === level;
+            const levelTopics = GRAMMAR_TOPICS_BY_LEVEL[level];
+            const levelCompleted = levelTopics.filter((t) => recordMap.get(t.id)?.completed).length;
+            const pct = Math.round((levelCompleted / levelTopics.length) * 100);
 
             return (
               <button
                 key={level}
-                onClick={() => setBrowsingLevel(level)}
+                ref={(node) => {
+                  levelButtonRefs.current[level] = node;
+                }}
+                onClick={() => handleLevelSelect(level)}
                 className={cn(
-                  'relative flex w-24 flex-shrink-0 flex-col items-center gap-3 rounded-[2rem] border-2 p-5 transition-all',
+                  'relative min-w-[148px] snap-center rounded-[1.8rem] border p-4 text-left transition-all duration-200',
                   isActive
-                    ? 'border-indigo-600 bg-indigo-600 shadow-xl shadow-indigo-100 dark:shadow-none'
-                    : isCompleted
-                      ? 'border-emerald-100 bg-emerald-50 text-emerald-600 dark:border-emerald-900/40 dark:bg-emerald-900/20 dark:text-emerald-400'
-                      : 'border-slate-100 bg-white text-slate-400 dark:border-slate-700 dark:bg-slate-800',
+                    ? 'border-indigo-400 bg-indigo-50 dark:border-indigo-500 dark:bg-indigo-950/40 ring-2 ring-indigo-300/50 dark:ring-indigo-700/50 shadow-md'
+                    : 'border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900 hover:border-indigo-200 hover:shadow-sm',
                 )}
               >
-                {isUserLevel && (
-                  <div className="absolute -right-1 -top-1 h-4 w-4 rounded-full border-2 border-white bg-amber-400 animate-pulse dark:border-slate-800" />
-                )}
-                <span
-                  className={cn(
-                    'text-xl font-black italic',
-                    isActive ? 'text-white' : 'text-slate-400 dark:text-slate-500',
-                  )}
-                >
-                  {level}
-                </span>
-                <div
-                  className={cn(
-                    'rounded-full p-1.5',
-                    isActive
-                      ? 'text-white'
-                      : isCompleted
-                        ? 'text-emerald-600 dark:text-emerald-400'
-                        : 'text-slate-300 dark:text-slate-700',
-                  )}
-                >
-                  {isCompleted ? (
-                    <CheckCircle2 size={16} />
-                  ) : isLocked ? (
-                    <Lock size={16} />
-                  ) : (
-                    <div className="h-4 w-4 animate-spin rounded-full border-2 border-dashed border-white" />
+                <div className="flex items-start justify-between gap-2">
+                  <div>
+                    <p className={cn(
+                      'text-2xl font-black tracking-tight',
+                      isActive ? 'text-indigo-700 dark:text-indigo-300' : 'text-slate-950 dark:text-white',
+                    )}>
+                      {level}
+                    </p>
+                    <p className="text-xs font-bold uppercase tracking-[0.18em] text-slate-400 dark:text-slate-500">
+                      {CEFR_LEVEL_DETAILS[level].label}
+                    </p>
+                  </div>
+                  {isCurrent && (
+                    <span className={cn(
+                      'rounded-full px-2.5 py-1 text-[9px] font-black uppercase tracking-[0.18em] shrink-0',
+                      isActive
+                        ? 'bg-indigo-600 text-white'
+                        : 'bg-slate-950 text-white dark:bg-indigo-500',
+                    )}>
+                      Current
+                    </span>
                   )}
                 </div>
+                {/* Progress bar */}
+                <div className="mt-3 h-1 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                  <div
+                    className={cn(
+                      'h-full rounded-full transition-all duration-300',
+                      isActive ? 'bg-indigo-500' : 'bg-slate-300 dark:bg-slate-600',
+                    )}
+                    style={{ width: `${pct}%` }}
+                  />
+                </div>
+                <p className={cn(
+                  'mt-2 text-[10px] font-black uppercase tracking-[0.2em]',
+                  isActive ? 'text-indigo-600 dark:text-indigo-300' : 'text-slate-400 dark:text-slate-500',
+                )}>
+                  {levelCompleted}/{levelTopics.length} complete
+                </p>
               </button>
             );
           })}
         </div>
       </section>
 
-      <section className="space-y-6">
-        <div className="flex items-center justify-between px-1">
-          <div className="flex items-center gap-2">
-            <h3 className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
-              Grammar Explorer
-            </h3>
-            <span className="rounded-md bg-indigo-50 px-2 py-0.5 text-[10px] font-black text-indigo-500 dark:bg-indigo-900/40">
-              {activeLevel}
+      {/* Level detail + stats — anchor for scroll-into-view */}
+      <div ref={detailRef} className="space-y-6">
+        <section className="grid gap-3 sm:grid-cols-[1fr_auto]">
+          <div className="rounded-[2rem] border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+            <div className="flex items-center gap-3">
+              <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+                <GraduationCap size={18} />
+              </div>
+              <div>
+                <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+                  {browsingLevel} focus
+                </p>
+                <h2 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">
+                  {CEFR_LEVEL_DETAILS[browsingLevel].learnerFocus}
+                </h2>
+              </div>
+            </div>
+            <p className="mt-4 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+              {CEFR_LEVEL_DETAILS[browsingLevel].summary}
+            </p>
+          </div>
+
+          <div className="flex sm:flex-col gap-3">
+            <div className="flex-1 sm:flex-none rounded-[1.8rem] border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900 min-w-[96px]">
+              <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+                Done
+              </p>
+              <p className="mt-2 text-3xl font-black tracking-tight text-slate-950 dark:text-white">
+                {completedCount}
+              </p>
+            </div>
+            <div className="flex-1 sm:flex-none rounded-[1.8rem] border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900 min-w-[96px]">
+              <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+                Hard
+              </p>
+              <p className="mt-2 text-3xl font-black tracking-tight text-slate-950 dark:text-white">
+                {difficultCount}
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* Topics list */}
+        <section className="space-y-4">
+          <div className="flex items-center justify-between px-1">
+            <div>
+              <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+                Topics
+              </p>
+              <h2 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">
+                Learn one thing properly
+              </h2>
+            </div>
+            <span className="rounded-full bg-slate-950 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-white dark:bg-indigo-500">
+              Static first
             </span>
           </div>
-          <span className="rounded-full bg-amber-50 px-3 py-1 text-[10px] font-bold text-amber-600 dark:bg-amber-900/30 dark:text-amber-400">
-            AI Optional
-          </span>
-        </div>
 
-        {!grammarFeature.enabled && <AIProviderGate feature="grammar_explanations" />}
-
-        <div className="grid grid-cols-1 gap-3">
-          {(GRAMMAR_TOPICS[activeLevel] || []).map((topic, index) => (
-            <motion.button
-              key={topic}
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: index * 0.05 }}
-              onClick={() => {
-                if (grammarFeature.enabled) {
-                  void fetchGrammarExplanation(topic);
-                } else {
-                  openSetup(grammarFeature.setupMode);
-                }
-              }}
-              className={cn(
-                'flex items-center justify-between rounded-3xl border border-slate-100 bg-white p-5 text-left shadow-sm transition-all dark:border-slate-800 dark:bg-slate-900',
-                grammarFeature.enabled ? 'hover:border-indigo-200 dark:hover:border-indigo-900' : 'opacity-80',
-              )}
-            >
-              <div className="flex items-center gap-4">
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-slate-50 text-slate-400 dark:bg-slate-800">
-                  <BookOpen size={18} />
-                </div>
-                <span className="font-bold tracking-tight text-slate-800 dark:text-slate-100">{topic}</span>
-              </div>
-              <ChevronRight size={16} className="text-slate-300" />
-            </motion.button>
-          ))}
-        </div>
-      </section>
-
-      {activeLevelIndex <= currentLevelIndex && (
-        <section className="space-y-6">
-          <h3 className="px-1 text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
-            Practice Modules
-          </h3>
-          <div className="space-y-4">
-            {(LEARNING_UNITS[activeLevel] || []).map((unit, index) => (
-              <motion.div
-                key={unit.id}
-                initial={{ x: -20, opacity: 0 }}
-                animate={{ x: 0, opacity: 1 }}
-                transition={{ delay: index * 0.1 }}
-                className="group flex cursor-pointer items-center gap-4 rounded-[2.5rem] border border-indigo-50 bg-white p-5 shadow-sm transition-all hover:border-indigo-200 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-900/50 sm:gap-6 sm:p-6"
-              >
-                <div className="flex h-14 w-14 items-center justify-center rounded-[1.5rem] bg-slate-50 text-2xl shadow-inner transition-transform group-hover:scale-110 dark:bg-slate-800 sm:h-16 sm:w-16 sm:text-3xl">
-                  {unit.icon}
-                </div>
-                <div className="min-w-0 flex-1">
-                  <h4 className="truncate text-lg font-black italic tracking-tight text-slate-800 dark:text-white sm:text-xl">
-                    {unit.title}
-                  </h4>
-                  <p className="line-clamp-1 text-xs font-medium text-slate-400 dark:text-slate-500 sm:text-sm">
-                    {unit.description}
-                  </p>
-                  <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-slate-50 dark:bg-slate-800">
-                    <div className="h-full w-1/3 rounded-full bg-indigo-600 dark:bg-indigo-500" />
-                  </div>
-                </div>
+          <div className="grid gap-3">
+            {topics.map((topic) => {
+              const progress = recordMap.get(topic.id);
+              return (
                 <button
-                  onClick={() => setView('quiz')}
-                  className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-indigo-600 text-white shadow-lg shadow-indigo-100 transition-transform hover:rotate-12 dark:bg-indigo-500 dark:shadow-none sm:h-12 sm:w-12"
+                  key={topic.id}
+                  onClick={() => {
+                    setActiveTopic(topic);
+                    setAIExplanation(null);
+                  }}
+                  className="rounded-[1.8rem] border border-slate-200 bg-white p-5 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-indigo-200 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-900/50"
                 >
-                  <Play size={18} fill="currentColor" />
-                </button>
-              </motion.div>
-            ))}
-
-            {activeLevelIndex < currentLevelIndex && (LEARNING_UNITS[activeLevel]?.length || 0) === 0 && (
-              <p className="py-10 text-center text-sm italic text-slate-400">
-                No practice modules are available for this legacy level.
-              </p>
-            )}
-          </div>
-        </section>
-      )}
-
-      {activeLevelIndex > currentLevelIndex && (
-        <section className="space-y-4">
-          <h3 className="px-1 text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
-            Unreached Territory
-          </h3>
-          <div className="space-y-4 rounded-[2.5rem] border border-dashed border-slate-200 bg-slate-100 p-8 text-center dark:border-slate-800 dark:bg-slate-900/50">
-            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-white text-slate-300 dark:bg-slate-800 dark:text-slate-700">
-              <Lock size={28} />
-            </div>
-            <div>
-              <h4 className="text-lg font-black uppercase tracking-widest italic text-slate-400 dark:text-slate-600">
-                Advance to Unlock Units
-              </h4>
-              <p className="px-8 text-xs font-medium leading-relaxed text-slate-400 dark:text-slate-500">
-                You can browse grammar for reference, but units stay locked until you master {currentLevel}.
-              </p>
-            </div>
-          </div>
-        </section>
-      )}
-
-      <AnimatePresence>
-        {selectedGrammar && (
-          <div className="fixed inset-0 z-50 flex items-end justify-center bg-slate-950/80 p-0 backdrop-blur-md sm:items-center sm:p-4">
-            <motion.div
-              initial={{ y: '100%' }}
-              animate={{ y: 0 }}
-              exit={{ y: '100%' }}
-              className="no-scrollbar relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-t-[3rem] bg-white p-6 shadow-2xl dark:bg-slate-900 sm:max-h-[85vh] sm:rounded-[3rem] sm:p-12"
-            >
-              <button
-                onClick={() => setSelectedGrammar(null)}
-                className="absolute right-6 top-6 z-10 flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-50 text-slate-400 transition-colors hover:text-rose-500 dark:bg-slate-800 sm:right-8 sm:top-8 sm:h-12 sm:w-12"
-              >
-                <X size={20} />
-              </button>
-
-              {loadingExplanation ? (
-                <div className="flex flex-col items-center justify-center space-y-6 py-20 sm:py-24">
-                  <div className="relative">
-                    <Loader2 size={40} className="animate-spin text-indigo-600" />
-                    <Sparkles size={16} className="absolute right-0 top-0 animate-bounce text-amber-400" />
-                  </div>
-                  <p className="text-center text-lg font-black text-slate-800 animate-pulse dark:text-white sm:text-xl">
-                    Linguist AI is thinking...
-                  </p>
-                  <p className="text-center text-[10px] italic text-slate-400 sm:text-xs">
-                    Analyzing lesson guidance for {selectedGrammar}
-                  </p>
-                </div>
-              ) : explanation ? (
-                <div className="space-y-8 sm:space-y-10">
-                  <header className="space-y-3 pr-12 sm:space-y-4">
-                    <div className="flex items-center gap-2">
-                      <div className="h-1.5 w-1.5 rounded-full bg-indigo-600" />
-                      <p className="text-[9px] font-black uppercase tracking-widest leading-none text-slate-400 sm:text-[10px]">
-                        Level {activeLevel} Grammar
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="min-w-0">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <h3 className="text-lg font-black tracking-tight text-slate-950 dark:text-white">
+                          {topic.title}
+                        </h3>
+                        {progress?.completed && (
+                          <CheckCircle2 size={16} className="text-emerald-500 shrink-0" />
+                        )}
+                        {progress?.difficult && (
+                          <Star
+                            size={16}
+                            className="text-amber-500 shrink-0"
+                            fill="currentColor"
+                          />
+                        )}
+                      </div>
+                      <p className="mt-2 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+                        {topic.summary}
                       </p>
                     </div>
-                    <h2 className="text-3xl font-black italic leading-tight tracking-tight text-slate-900 dark:text-white sm:text-4xl">
-                      {explanation.topic}
-                    </h2>
-                    <p className="text-base font-medium leading-relaxed text-slate-500 dark:text-slate-400 sm:text-lg">
-                      {explanation.explanation}
-                    </p>
-                  </header>
-
-                  <div className="grid grid-cols-1 gap-6 md:grid-cols-2 sm:gap-8">
-                    <section className="space-y-3 sm:space-y-4">
-                      <div className="flex items-center gap-2">
-                        <CheckCircle2 size={16} className="text-emerald-500" />
-                        <h4 className="text-[9px] font-black uppercase tracking-widest text-slate-400 sm:text-[10px]">
-                          Key Rules
-                        </h4>
-                      </div>
-                      <ul className="space-y-2 sm:space-y-3">
-                        {explanation.rules.map((rule, index) => (
-                          <li
-                            key={`${rule}-${index}`}
-                            className="flex items-start gap-3 rounded-xl bg-slate-50 p-3 text-xs leading-snug font-bold tracking-tight text-slate-700 dark:bg-slate-800/50 dark:text-slate-200 sm:rounded-2xl sm:p-4 sm:text-sm"
-                          >
-                            <span className="shrink-0 text-indigo-600">•</span>
-                            {rule}
-                          </li>
-                        ))}
-                      </ul>
-                    </section>
-
-                    <section className="space-y-3 sm:space-y-4">
-                      <div className="flex items-center gap-2">
-                        <XCircleIcon size={16} className="text-rose-500" />
-                        <h4 className="text-[9px] font-black uppercase tracking-widest text-slate-400 sm:text-[10px]">
-                          Common Pitfalls
-                        </h4>
-                      </div>
-                      <ul className="space-y-2 sm:space-y-3">
-                        {explanation.common_pitfalls.map((pitfall, index) => (
-                          <li
-                            key={`${pitfall}-${index}`}
-                            className="flex items-start gap-3 rounded-xl bg-rose-50/50 p-3 text-xs leading-snug font-bold tracking-tight text-rose-700 dark:bg-rose-900/10 dark:text-rose-400 sm:rounded-2xl sm:p-4 sm:text-sm"
-                          >
-                            <span className="shrink-0 text-[10px] sm:text-xs">!</span>
-                            {pitfall}
-                          </li>
-                        ))}
-                      </ul>
-                    </section>
+                    <div className="rounded-2xl bg-slate-100 p-3 text-slate-600 dark:bg-slate-800 dark:text-slate-300 shrink-0">
+                      {progress?.completed ? <BookCheck size={18} /> : <Sparkles size={18} />}
+                    </div>
                   </div>
 
-                  <section className="space-y-4 pt-2 sm:space-y-6 sm:pt-4">
-                    <div className="flex items-center gap-2">
-                      <Languages size={16} className="text-indigo-600" />
-                      <h4 className="text-[9px] font-black uppercase tracking-widest text-slate-400 sm:text-[10px]">
-                        Examples & Context
-                      </h4>
-                    </div>
-                    <div className="space-y-3 sm:space-y-4">
-                      {explanation.examples.map((example, index) => (
-                        <div
-                          key={`${example.german}-${index}`}
-                          className="space-y-1.5 rounded-2xl border border-indigo-100 bg-indigo-50/50 p-5 dark:border-indigo-800 dark:bg-indigo-900/20 sm:rounded-[2rem] sm:p-6 sm:space-y-2"
-                        >
-                          <p className="text-lg font-bold italic leading-tight text-indigo-900 dark:text-white sm:text-xl">
-                            "{example.german}"
-                          </p>
-                          <p className="text-[10px] font-bold uppercase tracking-tight text-indigo-400 sm:text-sm">
-                            {example.english}
-                          </p>
-                        </div>
-                      ))}
-                    </div>
-                  </section>
-
-                  <div className="flex flex-col items-center gap-6 pt-8 text-center">
-                    <div className="h-px w-24 bg-slate-100 dark:bg-slate-800" />
-                    <button
-                      onClick={() => setSelectedGrammar(null)}
-                      className="w-full rounded-3xl bg-slate-900 py-5 font-black text-white shadow-2xl shadow-indigo-500/20 transition-all hover:scale-105 active:scale-95 dark:bg-indigo-600"
-                    >
-                      Verstanden!
-                    </button>
+                  <div className="mt-4 flex flex-wrap gap-2">
+                    <span className="rounded-full bg-slate-100 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                      {topic.level}
+                    </span>
+                    {typeof progress?.lastScore === 'number' && (
+                      <span className="rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+                        Quiz {progress.lastScore}%
+                      </span>
+                    )}
                   </div>
-                </div>
-              ) : null}
-            </motion.div>
+                </button>
+              );
+            })}
           </div>
-        )}
-      </AnimatePresence>
-    </div>
-  );
-}
+        </section>
+      </div>
 
-function XCircleIcon({ size, className }: { size: number; className?: string }) {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width={size}
-      height={size}
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2.5"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className={className}
-    >
-      <circle cx="12" cy="12" r="10" />
-      <path d="m15 9-6 6" />
-      <path d="m9 9 6 6" />
-    </svg>
+      {/* Grammar topic sheet — portal-rendered, separate from motion.div transform context */}
+      {activeTopic && (
+        <GrammarTopicSheet
+          topic={activeTopic}
+          progress={recordMap.get(activeTopic.id)}
+          onClose={() => setActiveTopic(null)}
+          onToggleCompleted={() =>
+            void saveProgress(activeTopic.id, {
+              completed: !(recordMap.get(activeTopic.id)?.completed ?? false),
+            })
+          }
+          onToggleDifficult={() =>
+            void saveProgress(activeTopic.id, {
+              difficult: !(recordMap.get(activeTopic.id)?.difficult ?? false),
+            })
+          }
+          onScoreQuiz={(questionId, score) => void handleScoreQuiz(questionId, score)}
+          aiEnabled={grammarFeature.enabled}
+          aiReason={grammarFeature.reason}
+          aiLoading={loadingAI}
+          aiExplanation={aiExplanation}
+          onRequestAI={() => void requestAIDeepDive()}
+          onOpenAISetup={() => openSetup(grammarFeature.setupMode)}
+        />
+      )}
+    </div>
   );
 }

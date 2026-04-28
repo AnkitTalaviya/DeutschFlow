@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { Eye, EyeOff, KeyRound, Link2, LogIn, Sparkles, X } from 'lucide-react';
 
 import { useAIProvider } from '../hooks/useAIProvider';
+import { useBodyScrollLock } from '../hooks/useBodyScrollLock';
 import { AIProviderSelector } from './AIProviderSelector';
 import { AIRestrictedNotice } from './AIRestrictedNotice';
 import { AI_PROVIDERS, resolveProviderModel } from '../lib/ai/providers';
@@ -38,6 +39,7 @@ export function AIProviderSetup() {
 
   const isOpen = setupState !== 'hidden';
   const canClose = setupState === 'manual';
+  useBodyScrollLock(isOpen);
 
   useEffect(() => {
     if (!isOpen) {
@@ -59,6 +61,17 @@ export function AIProviderSetup() {
 
   const selectedProvider = AI_PROVIDERS[selectedProviderId];
   const selectedProviderModelOptions = selectedProvider.models;
+  const isUpdatingCurrentProvider =
+    storedConfig?.providerId === selectedProviderId && storedConfig.connectionMode === 'api_key';
+  const isSwitchingProvider =
+    Boolean(storedConfig?.providerId) && storedConfig?.providerId !== selectedProviderId;
+  const primaryActionLabel = saving
+    ? 'Validating and saving...'
+    : isUpdatingCurrentProvider
+      ? `Update ${selectedProvider.shortName} key`
+      : isSwitchingProvider
+        ? `Switch to ${selectedProvider.shortName}`
+        : `Connect ${selectedProvider.shortName}`;
   const keyValidation = useMemo(
     () => validateProviderApiKeyFormat(selectedProviderId, apiKey),
     [apiKey, selectedProviderId],
@@ -248,6 +261,12 @@ export function AIProviderSetup() {
                       </p>
                     </div>
 
+                    {isUpdatingCurrentProvider && (
+                      <div className="rounded-2xl border border-indigo-100 bg-indigo-50 px-4 py-3 text-sm font-medium text-indigo-700 dark:border-indigo-900/40 dark:bg-indigo-900/20 dark:text-indigo-200">
+                        A {selectedProvider.shortName} key is already saved on this device. Paste a new key here to replace it without removing the provider first.
+                      </div>
+                    )}
+
                     <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                       <label className="block space-y-2">
                         <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
@@ -255,7 +274,10 @@ export function AIProviderSetup() {
                         </span>
                         <select
                           value={selectedModel}
-                          onChange={(event) => setSelectedModel(event.target.value)}
+                          onChange={(event) => {
+                            setSelectedModel(event.target.value);
+                            setFeedback(null);
+                          }}
                           className="w-full rounded-2xl border border-slate-200 bg-white px-4 py-4 text-sm font-bold text-slate-900 outline-none transition-colors focus:border-indigo-500 dark:border-slate-700 dark:bg-slate-900 dark:text-white"
                         >
                           {selectedProviderModelOptions.map((model) => (
@@ -290,7 +312,10 @@ export function AIProviderSetup() {
                         <input
                           type={showKey ? 'text' : 'password'}
                           value={apiKey}
-                          onChange={(event) => setApiKey(event.target.value)}
+                          onChange={(event) => {
+                            setApiKey(event.target.value);
+                            setFeedback(null);
+                          }}
                           placeholder={selectedProvider.credentialPlaceholder}
                           className="min-w-0 flex-1 bg-transparent px-3 py-4 text-sm font-bold text-slate-900 outline-none placeholder:text-slate-300 dark:text-white dark:placeholder:text-slate-600"
                         />
@@ -354,7 +379,7 @@ export function AIProviderSetup() {
                       className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-slate-900 px-4 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-black disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100 dark:disabled:bg-slate-700 dark:disabled:text-slate-400"
                     >
                       <Link2 size={16} />
-                      <span>{saving ? 'Validating and saving...' : `Connect ${selectedProvider.shortName}`}</span>
+                      <span>{primaryActionLabel}</span>
                     </button>
                   </section>
                 )}
