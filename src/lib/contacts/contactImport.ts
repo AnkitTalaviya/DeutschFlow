@@ -1,3 +1,5 @@
+import { Capacitor } from '@capacitor/core';
+
 export type ContactImportResult =
   | { ok: true; emails: string[] }
   | {
@@ -7,6 +9,9 @@ export type ContactImportResult =
     };
 
 export function isContactImportSupported(): boolean {
+  // The web Contact Picker API (navigator.contacts.select) does not work inside
+  // a Capacitor WebView — it is a browser-only API.
+  if (Capacitor.isNativePlatform()) return false;
   return (
     typeof window !== 'undefined' &&
     window.isSecureContext &&
@@ -16,6 +21,9 @@ export function isContactImportSupported(): boolean {
 }
 
 export function getContactImportUnavailableReason(): string {
+  if (Capacitor.isNativePlatform()) {
+    return 'Search by name above to find friends.';
+  }
   if (typeof window === 'undefined') {
     return 'Not available in this environment.';
   }
@@ -23,7 +31,7 @@ export function getContactImportUnavailableReason(): string {
     return 'Contact access requires a secure (HTTPS) connection.';
   }
   if (!('contacts' in navigator) || typeof (navigator as any).contacts?.select !== 'function') {
-    return 'Contact import is not supported on this device or browser. Use search above instead.';
+    return 'Contact import is not supported on this browser. Search by name above.';
   }
   return 'Contact import is unavailable.';
 }

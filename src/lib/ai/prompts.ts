@@ -4,6 +4,7 @@ import type {
   AIDictionaryEntry,
   AIFlashcardEnrichmentResult,
   AIGrammarExplanation,
+  AIStoryFocusWord,
   AIStoryResult,
   AIThemedVocabularyItem,
   AIWordEnrichment,
@@ -218,12 +219,14 @@ export function buildStoryPrompt({
   level,
   topic,
   length,
-  starredWords,
+  starredWords = [],
+  focusWords = [],
 }: {
   level: string;
   topic: string;
   length: 'short' | 'medium' | 'long';
-  starredWords: string[];
+  starredWords?: string[];
+  focusWords?: AIStoryFocusWord[];
 }) {
   const lengthContext = {
     short: 'roughly 50-80 words',
@@ -231,18 +234,45 @@ export function buildStoryPrompt({
     long: 'up to 400 words with a richer narrative arc',
   }[length];
 
+  const focusContext =
+    focusWords.length > 0
+      ? `Review vocabulary to recycle. Use these learner-specific weak/starred words naturally in the German story:
+${focusWords
+  .map((entry, index) => {
+    const reason =
+      entry.reason === 'learn_again_starred'
+        ? 'learn again and starred'
+        : entry.reason.replace('_', ' ');
+    const example = entry.example ? ` Existing example: "${entry.example}".` : '';
+    const mistakes = typeof entry.mistakeCount === 'number' && entry.mistakeCount > 0 ? ` Mistakes: ${entry.mistakeCount}.` : '';
+    return `${index + 1}. ${entry.word}${entry.translation ? ` = ${entry.translation}` : ''} (${reason}).${example}${mistakes}`;
+  })
+  .join('\n')}
+Practice instructions:
+- Use every review word at least once in a short story, and preferably twice in medium/long stories.
+- Make the story memorable, but do not create random disconnected sentences.
+- Put the review words first in the vocabulary list.
+- For every review word in the vocabulary list, create a fresh German example sentence with an English meaning. Do not simply copy the existing example.`
+      : '';
+
   const starredContext =
-    starredWords.length > 0
+    focusWords.length === 0 && starredWords.length > 0
       ? `Important: naturally include these German words in the story where appropriate: ${starredWords.join(', ')}.`
       : '';
 
+  const vocabularyRequirement =
+    focusWords.length > 0
+      ? '- vocabulary: include the review words first, then add any extra key words from the story; each item needs word, translation, pronunciation, example'
+      : '- vocabulary: exactly 5 key words from the story, each with word, translation, pronunciation, example';
+
   return `Create a ${length} German story (${lengthContext}) for a ${level} learner about "${topic}".
+${focusContext}
 ${starredContext}
 Return JSON with:
 - title
 - content
 - translation
-- vocabulary: exactly 5 key words from the story, each with word, translation, pronunciation, example
+${vocabularyRequirement}
 - grammar: an exhaustive list of major grammar points used in the story, each with point, explanation, usage_in_story
 Keep the German level accurate and pedagogically useful.
 Return valid JSON only.`;

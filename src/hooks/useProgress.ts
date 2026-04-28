@@ -14,6 +14,7 @@ import {
   getTodayReviewCount,
   type StudySessionSummary,
 } from '../lib/progress/metrics';
+import { repairUserProgressFromSessions } from '../lib/progress/studyProgress';
 import { BADGE_DEFINITIONS } from '../data/badges';
 import { getGrammarTopicById } from '../data/grammarTopics';
 import type { SRSItem } from '../types';
@@ -44,6 +45,22 @@ export function useProgress(srsItems: SRSItem[]) {
       },
     );
   }, [user]);
+
+  useEffect(() => {
+    if (!user || !profile || sessionsLoading || studySessions.length === 0) {
+      return;
+    }
+
+    void repairUserProgressFromSessions({
+      uid: user.uid,
+      currentXp: profile.xp ?? 0,
+      currentStreak: profile.streak ?? 0,
+      currentLastStudyDate: profile.lastStudyDate,
+      sessions: studySessions,
+    }).catch((repairError) => {
+      console.error('Repairing user progress failed:', repairError);
+    });
+  }, [profile, sessionsLoading, studySessions, user]);
 
   const weeklyActivity = useMemo(() => buildWeeklyReviewData(studySessions), [studySessions]);
   const todayReviewCount = useMemo(() => getTodayReviewCount(studySessions), [studySessions]);

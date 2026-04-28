@@ -51,9 +51,22 @@ Think of DeutschFlow as your personal German tutor in your pocket.
 ### 🎯 Social & Motivation
 
 - **Leaderboards** — Compete with friends on XP and streaks
-- **Friends** — Follow classmates and see their progress
+- **Friends** — Follow classmates, see followers/following lists, and get follow notifications
 - **Streaks** — Keep a daily learning habit alive (🔥 growing streak = motivation!)
 - **Vocabulary Sharing** — Share your daily word with friends (optional)
+
+### Social Data Model
+
+The social system supports existing array fields while also writing scalable relationship documents:
+
+- `/users/{uid}` stores public profile fields plus `followersCount`, `followingCount`, and privacy settings.
+- `/users/{uid}/followers/{followerUid}` stores follower profile snapshots.
+- `/users/{uid}/following/{targetUid}` stores following profile snapshots.
+- `/users/{uid}/notifications/{notificationId}` stores follow and mutual-follow notifications.
+
+Follow/unfollow uses a Firestore transaction to update both users, relationship documents, array compatibility fields, counts, and notifications together.
+
+**Security rules note:** for an MVP, client-side transactions are acceptable, but production rules should restrict users to writing their own following relationship, validating paired follower writes, and preventing private profile fields from being read. A Cloud Function is the stronger long-term option for fully trusted follow writes.
 
 ### 🌐 Works Everywhere
 

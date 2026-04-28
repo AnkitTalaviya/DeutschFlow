@@ -28,6 +28,12 @@ function createDefaultProfileFields(): Omit<UserProfile, 'id'> {
     allowFriendsToSeeVocab: true,
     following: [],
     followers: [],
+    followersCount: 0,
+    followingCount: 0,
+    showFollowersList: true,
+    showFollowingList: true,
+    showStatsPublicly: false,
+    allowEmailSearch: false,
     todayWords: [],
     ...DEFAULT_AI_PROFILE_METADATA,
   };

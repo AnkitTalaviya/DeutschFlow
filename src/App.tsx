@@ -4,10 +4,10 @@ import { App as CapacitorApp } from '@capacitor/app';
 import { AuthProvider, useAuth } from './hooks/useAuth';
 import { signInWithGoogle } from './lib/firebase';
 import { Navigation } from './components/Navigation';
+import { NotificationBell } from './components/social/NotificationBell';
 import { Dashboard } from './components/Dashboard';
 import { SRSStudy } from './components/SRSStudy';
 import { AIStoryGenerator } from './components/AIStoryGenerator';
-import { Social } from './components/Social';
 import { PronunciationPractice } from './components/PronunciationPractice';
 import { DictionarySearch } from './components/DictionarySearch';
 import { Profile } from './components/Profile';
@@ -20,13 +20,9 @@ import { modalRegistry } from './lib/navigation/modalRegistry';
 import { AppView } from './types';
 import { cn } from './lib/utils';
 import { applyThemePreference, getStoredThemePreference } from './lib/preferences';
-import { LogIn, Rocket, ArrowLeft } from 'lucide-react';
+import { LogIn, ArrowLeft } from 'lucide-react';
+import logo from './logo.png';
 import { motion, AnimatePresence } from 'motion/react';
-
-// Views reachable from bottom nav — pressing back on these exits the app
-const MAIN_TABS = new Set<AppView>([
-  'dashboard', 'learn', 'srs', 'social', 'dictionary', 'profile',
-]);
 
 function SystemStatusBarBackdrop() {
   return (
@@ -52,7 +48,7 @@ function Landing() {
       if (e.code === 'auth/popup-closed-by-user') {
         setError('Sign-in was cancelled. Please try again.');
       } else if (e.code === 'auth/unauthorized-domain') {
-        setError('This domain is not authorized. Check Firebase Console → Authentication → Authorized domains.');
+        setError('This domain is not authorized. Check Firebase Console > Authentication > Authorized domains.');
       } else {
         setError(e.message || 'Sign-in failed. Please try again.');
       }
@@ -65,9 +61,9 @@ function Landing() {
         <motion.div
           initial={{ scale: 0.5, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
-          className="w-20 h-20 sm:w-24 sm:h-24 bg-indigo-600 rounded-[2rem] mx-auto flex items-center justify-center shadow-2xl shadow-indigo-500/20"
+          className="w-20 h-20 sm:w-24 sm:h-24 mx-auto"
         >
-          <Rocket size={40} className="text-white sm:size-48" strokeWidth={2.5} />
+          <img src={logo} alt="DeutschFlow AI" className="w-full h-full object-contain" />
         </motion.div>
         <div className="space-y-2">
           <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">
@@ -111,18 +107,20 @@ function Landing() {
 function MainLayout() {
   const [view, setViewRaw] = useState<AppView>('dashboard');
   const { user, loading } = useAuth();
-  // Navigation history stack for sub-screens (story, quiz, phrasebook, starred)
+  // Navigation history stack used by web and Android back navigation.
   const historyRef = useRef<AppView[]>([]);
+  // Ref keeps back-button handler in sync with latest view without re-registering the listener
+  const viewRef = useRef<AppView>('dashboard');
 
-  // Wrap setView to maintain a navigation history stack.
-  // Main tab switches reset the history; sub-screen navigations push to it.
+  // Wrap setView to maintain an in-app navigation history stack.
   const setView = useCallback((nextView: AppView) => {
     setViewRaw(prev => {
-      if (MAIN_TABS.has(nextView)) {
-        historyRef.current = [];
-      } else {
-        historyRef.current = [...historyRef.current, prev];
+      if (prev === nextView) {
+        return prev;
       }
+
+      historyRef.current = [...historyRef.current, prev].slice(-30);
+      viewRef.current = nextView;
       return nextView;
     });
   }, []);
@@ -132,13 +130,27 @@ function MainLayout() {
     if (historyRef.current.length > 0) {
       const prev = historyRef.current[historyRef.current.length - 1];
       historyRef.current = historyRef.current.slice(0, -1);
+      viewRef.current = prev;
       setViewRaw(prev);
       return true;
     }
     return false;
   }, []);
 
-  // Android back button — priority: close modal → navigate back → exit app
+  const replaceView = useCallback((nextView: AppView) => {
+    viewRef.current = nextView;
+    setViewRaw(nextView);
+  }, []);
+
+  const openSocialProfile = useCallback((uid: string) => {
+    if (typeof window !== 'undefined') {
+      window.sessionStorage.setItem('deutschflow:social:profileUid', uid);
+      window.dispatchEvent(new CustomEvent('deutschflow:open-social-profile', { detail: uid }));
+    }
+    setView('profile');
+  }, [setView]);
+
+  // Android back button priority: close modal, navigate back, go to dashboard, exit app.
   useEffect(() => {
     if (!Capacitor.isNativePlatform()) return;
 
@@ -147,6 +159,10 @@ function MainLayout() {
     CapacitorApp.addListener('backButton', () => {
       if (modalRegistry.tryCloseTop()) return;
       if (goBack()) return;
+      if (viewRef.current !== 'dashboard') {
+        replaceView('dashboard');
+        return;
+      }
       CapacitorApp.exitApp();
     }).then(h => {
       handle = h;
@@ -155,7 +171,7 @@ function MainLayout() {
     return () => {
       handle?.remove();
     };
-  }, [goBack]);
+  }, [goBack, replaceView]);
 
   // Theme initialisation + system preference listener
   useEffect(() => {
@@ -194,15 +210,13 @@ function MainLayout() {
       case 'profile':
         return <Profile />;
       case 'dictionary':
-        return <DictionarySearch />;
+        return <DictionarySearch setView={setView} />;
       case 'phrasebook':
-        return <Phrasebook setView={setView} />;
+        return <Phrasebook setView={setView} onBack={() => { goBack(); }} />;
       case 'starred':
         return <StarredVocab setView={setView} />;
       case 'story':
         return <AIStoryGenerator />;
-      case 'social':
-        return <Social />;
       case 'quiz':
         return (
           <div className="p-6 min-h-[80dvh] flex flex-col items-center justify-center space-y-12 max-w-lg mx-auto">
@@ -234,7 +248,7 @@ function MainLayout() {
     }
   };
 
-  const showNav = view !== 'srs';
+  const showNav = true;
 
   return (
     <div className="bg-slate-50 dark:bg-slate-950 min-h-dvh overflow-x-hidden relative text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
@@ -258,6 +272,7 @@ function MainLayout() {
         </AnimatePresence>
       </main>
 
+      {view === 'profile' && <NotificationBell onOpenProfile={openSocialProfile} />}
       {showNav && <Navigation currentView={view} setView={setView} />}
       <AIProviderSetup />
     </div>

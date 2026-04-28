@@ -161,6 +161,14 @@ export interface AIWordEnrichment {
   example: string;
 }
 
+export interface AIStoryFocusWord {
+  word: string;
+  translation?: string;
+  example?: string;
+  reason: 'learn_again' | 'starred' | 'learn_again_starred';
+  mistakeCount?: number;
+}
+
 export interface AIStoryVocabularyEntry {
   word: string;
   translation: string;

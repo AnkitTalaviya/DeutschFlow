@@ -6,7 +6,9 @@ import {
   MoonStar,
   Settings2,
   SunMedium,
+  Trophy,
   User,
+  UserSearch,
   Volume2,
 } from 'lucide-react';
 import { doc, updateDoc } from 'firebase/firestore';
@@ -14,6 +16,8 @@ import { doc, updateDoc } from 'firebase/firestore';
 import { DAILY_GOAL_OPTIONS, CEFR_LEVELS } from '../data/cefrLevels';
 import { useAuth } from '../hooks/useAuth';
 import { db, signOut } from '../lib/firebase';
+import { profileToSocialSummary } from '../lib/social/followService';
+import type { SocialListType } from '../lib/social/socialTypes';
 import {
   applyThemePreference,
   getStoredAudioRate,
@@ -24,6 +28,9 @@ import {
 } from '../lib/preferences';
 import { cn } from '../lib/utils';
 import { AIProviderStatusCard } from './AIProviderStatusCard';
+import { Social, type SocialTab } from './Social';
+import { SocialListPage } from './social/SocialListPage';
+import { UserProfileModal } from './social/UserProfileModal';
 
 function SettingBlock({
   icon,
@@ -54,6 +61,9 @@ export function Profile() {
   const { profile } = useAuth();
   const [themePreference, setThemePreference] = useState<ThemePreference>(getStoredThemePreference());
   const [audioRate, setAudioRate] = useState(getStoredAudioRate());
+  const [activeSocialList, setActiveSocialList] = useState<SocialListType | null>(null);
+  const [activeSocialPage, setActiveSocialPage] = useState<SocialTab | null>(null);
+  const [openProfileUid, setOpenProfileUid] = useState<string | null>(null);
 
   useEffect(() => {
     const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
@@ -74,6 +84,31 @@ export function Profile() {
     setStoredAudioRate(audioRate);
   }, [audioRate]);
 
+  useEffect(() => {
+    if (typeof window === 'undefined') {
+      return;
+    }
+
+    const openStoredProfile = () => {
+      const uid = window.sessionStorage.getItem('deutschflow:social:profileUid');
+      if (uid) {
+        window.sessionStorage.removeItem('deutschflow:social:profileUid');
+        setOpenProfileUid(uid);
+      }
+    };
+
+    const openFromEvent = (event: Event) => {
+      const uid = (event as CustomEvent<string>).detail;
+      if (uid) {
+        setOpenProfileUid(uid);
+      }
+    };
+
+    openStoredProfile();
+    window.addEventListener('deutschflow:open-social-profile', openFromEvent);
+    return () => window.removeEventListener('deutschflow:open-social-profile', openFromEvent);
+  }, []);
+
   const updateProfile = async (fields: Record<string, unknown>) => {
     if (!profile) {
       return;
@@ -90,8 +125,36 @@ export function Profile() {
     return null;
   }
 
+  const socialProfile = profileToSocialSummary(profile);
+
+  if (activeSocialList) {
+    return (
+      <SocialListPage
+        profile={socialProfile}
+        type={activeSocialList}
+        currentUid={profile.id}
+        onBack={() => setActiveSocialList(null)}
+        onOpenProfile={(uid) => {
+          setOpenProfileUid(uid);
+          setActiveSocialList(null);
+        }}
+      />
+    );
+  }
+
+  if (activeSocialPage) {
+    return (
+      <Social
+        initialTab={activeSocialPage}
+        lockedTab
+        onBack={() => setActiveSocialPage(null)}
+      />
+    );
+  }
+
   return (
-    <div className="mx-auto max-w-3xl space-y-6 p-4 pb-28 sm:p-6 sm:pb-32">
+    <>
+      <div className="mx-auto max-w-3xl space-y-6 p-4 pb-28 sm:p-6 sm:pb-32">
       <header className="rounded-[2rem] border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
         <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left">
           <div className="relative">
@@ -105,8 +168,7 @@ export function Profile() {
             </div>
           </div>
           <div className="flex-1">
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Profile</p>
-            <h1 className="mt-1 text-2xl font-black tracking-tight text-slate-950 dark:text-white">{profile.displayName}</h1>
+            <h1 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">{profile.displayName}</h1>
             <div className="mt-3 flex flex-wrap items-center justify-center gap-2 sm:justify-start">
               <span className="rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
                 {profile.level}
@@ -118,9 +180,59 @@ export function Profile() {
                 {profile.streak ?? 0} day streak
               </span>
             </div>
+            <div className="mt-5 grid max-w-sm grid-cols-2 gap-2">
+              <button
+                type="button"
+                onClick={() => setActiveSocialList('followers')}
+                className="rounded-2xl bg-slate-50 px-3 py-3 text-center transition-colors hover:bg-indigo-50 dark:bg-slate-800 dark:hover:bg-indigo-950/30"
+              >
+                <p className="text-lg font-black text-slate-950 dark:text-white">{socialProfile.followersCount}</p>
+                <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">Followers</p>
+              </button>
+              <button
+                type="button"
+                onClick={() => setActiveSocialList('following')}
+                className="rounded-2xl bg-slate-50 px-3 py-3 text-center transition-colors hover:bg-indigo-50 dark:bg-slate-800 dark:hover:bg-indigo-950/30"
+              >
+                <p className="text-lg font-black text-slate-950 dark:text-white">{socialProfile.followingCount}</p>
+                <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">Following</p>
+              </button>
+            </div>
           </div>
         </div>
       </header>
+
+      <section className="space-y-3">
+        <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Friends</p>
+        <div className="grid gap-3 rounded-[2rem] border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:grid-cols-2">
+          <button
+            type="button"
+            onClick={() => setActiveSocialPage('people')}
+            className="flex items-center gap-3 rounded-2xl bg-slate-50 p-4 text-left transition-colors hover:bg-indigo-50 dark:bg-slate-950 dark:hover:bg-indigo-950/30"
+          >
+            <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-indigo-600 text-white">
+              <UserSearch size={19} />
+            </span>
+            <span>
+              <span className="block text-sm font-black text-slate-900 dark:text-white">People Search</span>
+              <span className="mt-1 block text-xs font-medium text-slate-500 dark:text-slate-400">Find learners and follow them.</span>
+            </span>
+          </button>
+          <button
+            type="button"
+            onClick={() => setActiveSocialPage('league')}
+            className="flex items-center gap-3 rounded-2xl bg-slate-50 p-4 text-left transition-colors hover:bg-amber-50 dark:bg-slate-950 dark:hover:bg-amber-950/20"
+          >
+            <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-amber-500 text-white">
+              <Trophy size={19} />
+            </span>
+            <span>
+              <span className="block text-sm font-black text-slate-900 dark:text-white">League</span>
+              <span className="mt-1 block text-xs font-medium text-slate-500 dark:text-slate-400">Open XP ranking on its own page.</span>
+            </span>
+          </button>
+        </div>
+      </section>
 
       <section className="space-y-3">
         <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Learning settings</p>
@@ -223,8 +335,6 @@ export function Profile() {
             </div>
           </SettingBlock>
 
-          <div className="h-px bg-slate-100 dark:bg-slate-800" />
-
           <div className="flex items-center justify-between gap-4">
             <div className="flex items-start gap-3">
               <div className="rounded-2xl bg-emerald-50 p-3 text-emerald-600 dark:bg-emerald-950/40 dark:text-emerald-300">
@@ -266,11 +376,19 @@ export function Profile() {
             </div>
             <div className="text-left">
               <p className="text-sm font-black">Sign out</p>
-              <p className="mt-1 text-xs font-medium text-rose-500/80">Your synced learning data will remain in Firebase.</p>
             </div>
           </div>
         </button>
       </section>
-    </div>
+      </div>
+
+      {openProfileUid && (
+        <UserProfileModal
+          uid={openProfileUid}
+          onClose={() => setOpenProfileUid(null)}
+          onOpenProfile={setOpenProfileUid}
+        />
+      )}
+    </>
   );
 }

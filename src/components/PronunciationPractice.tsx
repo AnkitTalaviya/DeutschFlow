@@ -59,9 +59,9 @@ export function PronunciationPractice({ word, pronunciation, onComplete }: { wor
     <div className="bg-white dark:bg-slate-900 p-8 rounded-[40px] border border-gray-100 dark:border-slate-800 shadow-xl space-y-8 flex flex-col items-center text-center max-w-sm mx-auto transition-colors duration-300">
       <div className="space-y-2">
         <p className="text-[10px] font-black text-slate-400 dark:text-slate-500 uppercase tracking-widest">Listen & Repeat</p>
-        <h2 className="text-4xl font-black italic tracking-tight text-slate-900 dark:text-white">{word}</h2>
+        <h2 className="text-4xl font-black italic tracking-tight text-slate-900 dark:text-white break-all hyphens-auto w-full">{word}</h2>
         {pronunciation && (
-          <p className="text-sm font-bold text-indigo-400 dark:text-indigo-500 uppercase tracking-[0.2em] animate-pulse">
+          <p className="text-sm font-bold text-indigo-400 dark:text-indigo-500 uppercase tracking-[0.2em] animate-pulse break-words w-full">
             [{pronunciation}]
           </p>
         )}

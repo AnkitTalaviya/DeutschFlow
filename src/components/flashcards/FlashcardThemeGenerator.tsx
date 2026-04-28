@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ChevronDown, Loader2, Sparkles, WandSparkles, ArrowLeft } from 'lucide-react';
+import { ChevronDown, Database, Loader2, Sparkles, WandSparkles, ArrowLeft } from 'lucide-react';
 
 import { GERMAN_LEVELS } from '../../constants';
 import { useAIClient } from '../../hooks/useAIClient';
@@ -7,7 +7,6 @@ import { useAIProvider } from '../../hooks/useAIProvider';
 import { FLASHCARD_CARD_COUNTS, FLASHCARD_THEME_OPTIONS, mapAIFlashcardToDraft } from '../../lib/ai/flashcards';
 import { buildDuplicateKey } from '../../lib/srs/defaults';
 import type { CEFRLevel, FlashcardDraft, SRSItem } from '../../types';
-import { FlashcardSourceSelector } from './FlashcardSourceSelector';
 import { FlashcardPreviewList } from './FlashcardPreviewList';
 import { getRandomStaticFlashcards, convertStaticToSRSItem } from '../../lib/flashcards/staticDeck';
 
@@ -24,26 +23,25 @@ export function FlashcardThemeGenerator({
 }: FlashcardThemeGeneratorProps) {
   const { generateFlashcardsByTheme } = useAIClient();
   const { getFeatureAvailability, openSetup } = useAIProvider();
-  
+
   const feature = getFeatureAvailability('themed_flashcards');
-  
+
   const [source, setSource] = useState<'static' | 'ai'>(feature.enabled ? 'ai' : 'static');
   const [level, setLevel] = useState<CEFRLevel>(defaultLevel);
   const [theme, setTheme] = useState<(typeof FLASHCARD_THEME_OPTIONS)[number]>('At the Bakery');
   const [count, setCount] = useState<(typeof FLASHCARD_CARD_COUNTS)[number]>(10);
-  
+
   const [loading, setLoading] = useState(false);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [message, setMessage] = useState<string | null>(null);
-  
+
   const [previewCards, setPreviewCards] = useState<FlashcardDraft[] | null>(null);
 
   useEffect(() => {
     setLevel(defaultLevel);
   }, [defaultLevel]);
 
-  // When AI gets connected/disconnected
   useEffect(() => {
     if (!feature.enabled && source === 'ai') {
       setSource('static');
@@ -66,65 +64,49 @@ export function FlashcardThemeGenerator({
   );
 
   const existingWords = useMemo(
-    () => existingItems.map(item => item.word),
-    [existingItems]
+    () => existingItems.map((item) => item.word),
+    [existingItems],
   );
 
-  const handleGenerate = async () => {
+  const handleGenerate = async (selectedSource: 'static' | 'ai') => {
+    if (selectedSource === 'ai' && !feature.enabled) {
+      openSetup(feature.setupMode);
+      return;
+    }
+
+    setSource(selectedSource);
     setLoading(true);
     setError(null);
     setMessage(null);
 
     try {
-      if (source === 'static') {
-        const staticCards = getRandomStaticFlashcards({
-          level,
-          theme,
-          count,
-          excludeWords: existingWords
-        });
+      if (selectedSource === 'static') {
+        const staticCards = getRandomStaticFlashcards({ level, theme, count, excludeWords: existingWords });
 
         if (staticCards.length === 0) {
           setMessage(`No new static cards found for ${theme} at ${level}.`);
-          setLoading(false);
           return;
         }
 
-        const mapped = staticCards.map(c => convertStaticToSRSItem(c) as FlashcardDraft);
+        const mapped = staticCards.map((c) => convertStaticToSRSItem(c) as FlashcardDraft);
         setPreviewCards(mapped);
-        
+
         if (staticCards.length < count) {
           setMessage(`Found ${staticCards.length} cards (requested ${count}).`);
         }
       } else {
-        // AI Generation
-        if (!feature.enabled) {
-          openSetup(feature.setupMode);
-          return;
-        }
-
         const result = await generateFlashcardsByTheme({ level, theme, count });
         const mapped = result.map((entry) =>
-          mapAIFlashcardToDraft(entry, {
-            level,
-            theme,
-            source: 'theme',
-          }),
+          mapAIFlashcardToDraft(entry, { level, theme, source: 'theme' }),
         );
 
         const deduped = mapped.filter((entry) => {
-          const key = buildDuplicateKey({
-            word: entry.word,
-            article: entry.article,
-            level: entry.level,
-            theme: entry.theme,
-          });
+          const key = buildDuplicateKey({ word: entry.word, article: entry.article, level: entry.level, theme: entry.theme });
           return !existingKeys.has(key);
         });
 
         if (deduped.length === 0) {
           setMessage('Everything in this generated pack is already in your deck. Try another theme or level.');
-          setLoading(false);
           return;
         }
 
@@ -222,32 +204,15 @@ export function FlashcardThemeGenerator({
       </div>
 
       <div className="space-y-4 rounded-[2rem] border border-slate-100 bg-white/90 p-5 shadow-[0_20px_60px_-30px_rgba(15,23,42,0.45)] backdrop-blur dark:border-slate-800 dark:bg-slate-900/95 dark:shadow-none">
-        <div className="flex items-start justify-between gap-3">
-          <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-300">
-              Deck Generator
-            </p>
-            <h3 className="mt-1 text-xl font-black tracking-tight text-slate-900 dark:text-white">
-              Build a fresh deck
-            </h3>
-            <p className="mt-2 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-              Pick a theme, match the learner level, and optionally use AI for completely unique examples.
-            </p>
-          </div>
+        <div className="flex items-center justify-between gap-3">
+          <h3 className="text-xl font-black tracking-tight text-slate-900 dark:text-white">Build a fresh deck</h3>
           <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
             <WandSparkles size={18} />
           </div>
         </div>
 
-        <FlashcardSourceSelector
-          source={source}
-          onSourceChange={setSource}
-          aiConnected={feature.enabled}
-          onOpenSetup={() => openSetup(feature.setupMode)}
-        />
-
-        <div className="grid gap-4 sm:grid-cols-3">
-          <label className="space-y-2 sm:col-span-3">
+        <div className="grid gap-4 sm:grid-cols-2">
+          <label className="space-y-2 sm:col-span-2">
             <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
               Theme
             </span>
@@ -302,26 +267,35 @@ export function FlashcardThemeGenerator({
               <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400" />
             </div>
           </label>
-
-          <div className="space-y-2">
-            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Current Setup</span>
-            <div className="min-h-[46px] rounded-2xl bg-slate-50 px-4 py-3 text-sm font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-200">
-              <span className="block truncate">{theme}</span>
-              <span className="mt-1 block text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
-                {source === 'static' ? 'STATIC' : 'AI'} / {level} / {count} cards
-              </span>
-            </div>
-          </div>
         </div>
 
-        <button
-          onClick={() => void handleGenerate()}
-          disabled={loading || saving}
-          className="flex w-full items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-5 py-4 text-[10px] font-black uppercase tracking-widest text-white disabled:bg-slate-300 dark:disabled:bg-slate-700"
-        >
-          {loading ? <Loader2 size={16} className="animate-spin" /> : <Sparkles size={16} />}
-          {loading ? 'Generating...' : `Preview Deck`}
-        </button>
+        <div className="grid grid-cols-2 gap-3">
+          <button
+            onClick={() => void handleGenerate('static')}
+            disabled={loading || saving}
+            className="flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-[10px] font-black uppercase tracking-widest text-slate-700 transition-colors hover:bg-slate-50 disabled:opacity-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            {loading && source === 'static' ? (
+              <Loader2 size={14} className="animate-spin" />
+            ) : (
+              <Database size={14} />
+            )}
+            Pre-Generated
+          </button>
+
+          <button
+            onClick={() => void handleGenerate('ai')}
+            disabled={loading || saving}
+            className="flex items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-4 py-3 text-[10px] font-black uppercase tracking-widest text-white transition-colors hover:bg-indigo-700 disabled:opacity-50 dark:disabled:bg-indigo-800"
+          >
+            {loading && source === 'ai' ? (
+              <Loader2 size={14} className="animate-spin" />
+            ) : (
+              <Sparkles size={14} />
+            )}
+            {feature.enabled ? 'Generate with AI' : 'Connect AI'}
+          </button>
+        </div>
 
         {message && (
           <div className="rounded-2xl border border-indigo-200 bg-indigo-50 px-4 py-3 text-sm font-medium text-indigo-700 dark:border-indigo-900/40 dark:bg-indigo-950/30 dark:text-indigo-300">
@@ -334,7 +308,6 @@ export function FlashcardThemeGenerator({
             {error}
           </div>
         )}
-
       </div>
     </section>
   );

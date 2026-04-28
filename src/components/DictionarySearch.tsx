@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Search as SearchIcon, Volume2, Loader2, Sparkles, Star, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Search as SearchIcon, Volume2, Loader2, Sparkles, Star, ChevronLeft, ChevronRight, MessageSquareText } from 'lucide-react';
+import type { AppView } from '../types';
 import {
   addDoc,
   collection,
@@ -257,7 +258,7 @@ async function translateEnToDe(word: string): Promise<string | null> {
   }
 }
 
-export function DictionarySearch() {
+export function DictionarySearch({ setView }: { setView?: (view: AppView) => void }) {
   const { user, profile } = useAuth();
   const { client, getFeatureAvailability, formatProviderError } = useAIProvider();
   const { generateDailyVocabulary, generateWordSuggestions, lookupDictionaryFallback } = useAIClient();
@@ -904,16 +905,29 @@ export function DictionarySearch() {
 
   return (
     <div className="mx-auto max-w-lg space-y-8 p-4 pb-24 transition-colors duration-300 sm:p-6">
-      <header className="space-y-2">
+      <header className="space-y-3">
         <div className="flex items-center justify-between">
           <h1 className="text-3xl font-black leading-none tracking-tight text-slate-900 dark:text-white">Lexikon</h1>
           <div className="flex items-center gap-1.5 rounded-full bg-slate-900 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-white shadow-sm dark:bg-indigo-600">
             <Star size={10} fill="currentColor" /> {starredWords.size} Starred
           </div>
         </div>
-        <p className="text-[10px] font-bold uppercase tracking-widest leading-none text-slate-400 dark:text-slate-500">
-          Public dictionary + optional AI
-        </p>
+
+        <div className="flex gap-2">
+          <div className="flex items-center gap-1.5 rounded-full bg-indigo-600 px-4 py-2 text-[10px] font-black uppercase tracking-widest text-white">
+            <SearchIcon size={11} />
+            Dictionary
+          </div>
+          {setView && (
+            <button
+              onClick={() => setView('phrasebook')}
+              className="flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-[10px] font-black uppercase tracking-widest text-slate-500 transition-colors hover:border-indigo-300 hover:text-indigo-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400 dark:hover:border-indigo-600 dark:hover:text-indigo-400"
+            >
+              <MessageSquareText size={11} />
+              Real Life Scenarios
+            </button>
+          )}
+        </div>
       </header>
 
       <form

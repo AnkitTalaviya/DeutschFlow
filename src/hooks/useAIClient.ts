@@ -19,6 +19,7 @@ import type {
   AIDictionaryEntry,
   AIFlashcardEnrichmentResult,
   AIGrammarExplanation,
+  AIStoryFocusWord,
   AIStoryResult,
   AIThemedVocabularyItem,
   AIWordEnrichment,
@@ -55,16 +56,18 @@ export function useAIClient() {
       topic,
       length,
       starredWords,
+      focusWords,
     }: {
       level: string;
       topic: string;
       length: 'short' | 'medium' | 'long';
-      starredWords: string[];
+      starredWords?: string[];
+      focusWords?: AIStoryFocusWord[];
     }) => {
       const activeClient = requireClient();
 
       return activeClient.generateJSON<AIStoryResult>({
-        prompt: buildStoryPrompt({ level, topic, length, starredWords }),
+        prompt: buildStoryPrompt({ level, topic, length, starredWords, focusWords }),
         systemInstruction: buildStorySystemInstruction(level),
         responseSchema: aiSchemas.storyResult,
         schemaName: aiSchemaNames.storyResult,

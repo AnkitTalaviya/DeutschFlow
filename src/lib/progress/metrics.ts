@@ -6,6 +6,7 @@ export interface StudySessionSummary {
   totalWords?: number;
   forgotCount?: number;
   masteredCount?: number;
+  xpEarned?: number;
 }
 
 export interface GrammarProgressSummary {
@@ -87,4 +88,59 @@ export function getGrammarCompletionsToday(records: GrammarProgressSummary[], re
     const stamp = record.completedAt ?? record.updatedAt;
     return record.completed && typeof stamp === 'string' && stamp.slice(0, 10) === todayKey;
   }).length;
+}
+
+export function getSessionXp(session: StudySessionSummary) {
+  if (typeof session.xpEarned === 'number') {
+    return session.xpEarned;
+  }
+
+  return (session.masteredCount ?? 0) * 10 + (session.forgotCount ?? 0) * 2;
+}
+
+function shiftDateKey(dateKey: string, daysOffset: number) {
+  const [year, month, day] = dateKey.split('-').map(Number);
+  const date = new Date(year, month - 1, day);
+  date.setDate(date.getDate() + daysOffset);
+  return getLocalISODate(date);
+}
+
+export function getLifetimeXpFromSessions(sessions: StudySessionSummary[]) {
+  return sessions.reduce((sum, session) => sum + getSessionXp(session), 0);
+}
+
+export function getLatestStudyDateFromSessions(sessions: StudySessionSummary[]) {
+  return sessions
+    .map((session) => session.date?.slice(0, 10))
+    .filter((dateKey): dateKey is string => Boolean(dateKey))
+    .sort()
+    .at(-1) ?? '';
+}
+
+export function getActiveStreakFromSessions(sessions: StudySessionSummary[], referenceDate = new Date()) {
+  const studyDates = new Set(
+    sessions
+      .map((session) => session.date?.slice(0, 10))
+      .filter((dateKey): dateKey is string => Boolean(dateKey)),
+  );
+
+  if (studyDates.size === 0) {
+    return 0;
+  }
+
+  const todayKey = getLocalISODate(referenceDate);
+  const yesterdayKey = getShiftedLocalISODate(-1, referenceDate);
+  let cursor = studyDates.has(todayKey) ? todayKey : studyDates.has(yesterdayKey) ? yesterdayKey : '';
+
+  if (!cursor) {
+    return 0;
+  }
+
+  let streak = 0;
+  while (studyDates.has(cursor)) {
+    streak += 1;
+    cursor = shiftDateKey(cursor, -1);
+  }
+
+  return streak;
 }

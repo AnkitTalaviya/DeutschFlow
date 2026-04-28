@@ -1,4 +1,4 @@
-import { LayoutDashboard, Brain, Users2, GraduationCap, Book, User } from 'lucide-react';
+import { LayoutDashboard, Brain, GraduationCap, Book, User } from 'lucide-react';
 import { AppView } from '../types';
 import { cn } from '../lib/utils';
 
@@ -12,7 +12,6 @@ export function Navigation({ currentView, setView }: NavigationProps) {
     { view: 'dashboard', icon: LayoutDashboard, label: 'Home' },
     { view: 'learn', icon: GraduationCap, label: 'Learn' },
     { view: 'srs', icon: Brain, label: 'Study' },
-    { view: 'social', icon: Users2, label: 'Friends' },
     { view: 'dictionary', icon: Book, label: 'Dict' },
     { view: 'profile', icon: User, label: 'Profile' },
   ];
@@ -26,7 +25,7 @@ export function Navigation({ currentView, setView }: NavigationProps) {
     // Full-width bar so there are no transparent gaps on wide screens.
     // Inner div centres the icons at max-w-4xl to match page content width.
     <nav
-      className="fixed bottom-0 left-0 right-0 z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur-2xl border-t border-slate-200/80 dark:border-slate-800 transition-colors duration-300"
+      className="fixed bottom-0 left-0 right-0 z-[70] bg-white/98 dark:bg-slate-900/98 backdrop-blur-2xl border-t border-slate-200/80 shadow-[0_-18px_50px_-34px_rgba(15,23,42,0.55)] dark:border-slate-800 dark:shadow-none transition-colors duration-300"
       style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
     >
       <div className="max-w-4xl mx-auto flex justify-around items-center h-16 px-2 sm:px-4">

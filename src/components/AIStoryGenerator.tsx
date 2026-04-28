@@ -1,4 +1,4 @@
-import { type ComponentType, useEffect, useState } from 'react';
+import { type ComponentType, useEffect, useMemo, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import {
   Sparkles,
@@ -17,6 +17,8 @@ import {
   AlignCenter,
   AlignJustify,
   AlignLeft,
+  RotateCcw,
+  Star,
 } from 'lucide-react';
 import {
   addDoc,
@@ -24,7 +26,6 @@ import {
   deleteDoc,
   doc,
   getDocs,
-  limit,
   orderBy,
   query,
   serverTimestamp,
@@ -36,12 +37,18 @@ import { useAuth } from '../hooks/useAuth';
 import { cn } from '../lib/utils';
 import { useAIProvider } from '../hooks/useAIProvider';
 import { useAIClient } from '../hooks/useAIClient';
+import { useSRSDeck } from '../hooks/useSRSDeck';
 import { AIProviderGate } from './AIProviderGate';
-import type { AIStoryResult, AIWordEnrichment } from '../lib/ai/types';
+import { buildDisplayWord } from '../lib/srs/defaults';
+import type { AIStoryFocusWord, AIStoryResult, AIWordEnrichment } from '../lib/ai/types';
+import type { SRSItem } from '../types';
 
 type StoryLength = 'short' | 'medium' | 'long';
 type StoryTextSize = 'text-lg' | 'text-xl' | 'text-2xl' | 'text-3xl';
 type StoryTextAlign = 'left' | 'center' | 'justify';
+type StoryPracticeMode = 'topic' | 'review';
+
+const REVIEW_STORY_WORD_LIMIT = 5;
 
 const STORY_TEXT_SIZE_OPTIONS: Array<{ label: string; value: StoryTextSize }> = [
   { label: 'S', value: 'text-lg' },
@@ -66,13 +73,73 @@ const STORY_TEXT_ALIGN_CLASS: Record<StoryTextAlign, string> = {
   justify: 'text-justify',
 };
 
+function getReviewReason(item: SRSItem): AIStoryFocusWord['reason'] {
+  if (item.status === 'learn_again' && item.isStarred) {
+    return 'learn_again_starred';
+  }
+
+  return item.status === 'learn_again' ? 'learn_again' : 'starred';
+}
+
+function buildReviewCards(items: SRSItem[]) {
+  const seen = new Set<string>();
+
+  return [...items]
+    .filter((item) => item.status === 'learn_again' || item.isStarred)
+    .sort((left, right) => {
+      const leftLearnAgain = left.status === 'learn_again' ? 1 : 0;
+      const rightLearnAgain = right.status === 'learn_again' ? 1 : 0;
+      if (leftLearnAgain !== rightLearnAgain) {
+        return rightLearnAgain - leftLearnAgain;
+      }
+
+      const mistakeDelta = (right.mistakeCount ?? 0) - (left.mistakeCount ?? 0);
+      if (mistakeDelta !== 0) {
+        return mistakeDelta;
+      }
+
+      const leftStarred = left.isStarred ? 1 : 0;
+      const rightStarred = right.isStarred ? 1 : 0;
+      if (leftStarred !== rightStarred) {
+        return rightStarred - leftStarred;
+      }
+
+      return left.word.localeCompare(right.word, 'de', { sensitivity: 'base' });
+    })
+    .filter((item) => {
+      const key = (item.normalizedWord || `${item.article ?? ''} ${item.word}`).trim().toLocaleLowerCase('de');
+      if (seen.has(key)) {
+        return false;
+      }
+
+      seen.add(key);
+      return true;
+    })
+    .slice(0, REVIEW_STORY_WORD_LIMIT);
+}
+
+function mapCardToFocusWord(item: SRSItem): AIStoryFocusWord {
+  const primaryExample = item.examples?.find((example) => example.de.trim())?.de ?? item.example ?? '';
+
+  return {
+    word: buildDisplayWord(item.word, item.article),
+    translation: item.translation,
+    example: primaryExample,
+    reason: getReviewReason(item),
+    mistakeCount: item.mistakeCount,
+  };
+}
+
 export function AIStoryGenerator() {
   const { profile, user } = useAuth();
   const { getFeatureAvailability, openSetup, formatProviderError } = useAIProvider();
   const { enrichWord, generateStory: generateStoryFromProvider } = useAIClient();
+  const { items: srsItems, loading: srsLoading } = useSRSDeck();
   const [topic, setTopic] = useState('');
   const [length, setLength] = useState<StoryLength>('short');
+  const [practiceMode, setPracticeMode] = useState<StoryPracticeMode>('topic');
   const [story, setStory] = useState<AIStoryResult | null>(null);
+  const [activeFocusWords, setActiveFocusWords] = useState<AIStoryFocusWord[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [fontSize, setFontSize] = useState<StoryTextSize>('text-xl');
@@ -83,6 +150,11 @@ export function AIStoryGenerator() {
   const [savedStories, setSavedStories] = useState<AIStoryResult[]>([]);
   const storyFeature = getFeatureAvailability('story_generation');
   const storyWordFeature = getFeatureAvailability('story_word_enrichment');
+  const reviewCards = useMemo(() => buildReviewCards(srsItems), [srsItems]);
+  const starredWords = useMemo(
+    () => buildReviewCards(srsItems.filter((item) => item.isStarred)).map((item) => buildDisplayWord(item.word, item.article)),
+    [srsItems],
+  );
 
   useEffect(() => {
     const fetchStories = async () => {
@@ -100,6 +172,18 @@ export function AIStoryGenerator() {
 
     void fetchStories();
   }, [user]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') {
+      return;
+    }
+
+    const intent = window.sessionStorage.getItem('deutschflow:story:intent');
+    if (intent === 'review') {
+      window.sessionStorage.removeItem('deutschflow:story:intent');
+      setPracticeMode('review');
+    }
+  }, []);
 
   const toggleSaveStory = async () => {
     if (!story || !user) return;
@@ -216,7 +300,18 @@ export function AIStoryGenerator() {
   };
 
   const generateStory = async () => {
-    if (!topic || !profile || !user) return;
+    if (!profile || !user) return;
+
+    const trimmedTopic = topic.trim();
+    if (practiceMode === 'topic' && !trimmedTopic) {
+      return;
+    }
+
+    const focusWords = practiceMode === 'review' ? reviewCards.map(mapCardToFocusWord) : [];
+    if (practiceMode === 'review' && focusWords.length === 0) {
+      setError('Mark a few flashcards as Learn Again or Starred first, then generate a review story.');
+      return;
+    }
 
     if (!storyFeature.enabled) {
       openSetup(storyFeature.setupMode);
@@ -228,21 +323,20 @@ export function AIStoryGenerator() {
     setError(null);
 
     try {
-      const starredQuery = query(
-        collection(db, `users/${user.uid}/srs_items`),
-        where('isStarred', '==', true),
-        limit(5),
-      );
-      const starredSnapshot = await getDocs(starredQuery);
-      const starredWords = starredSnapshot.docs.map((entry) => entry.data().word as string);
+      const storyTopic =
+        practiceMode === 'review'
+          ? trimmedTopic || 'a memorable everyday situation that helps me remember difficult vocabulary'
+          : trimmedTopic;
 
       const data = await generateStoryFromProvider({
         level: profile.level,
-        topic,
+        topic: storyTopic,
         length,
-        starredWords,
+        starredWords: practiceMode === 'topic' ? starredWords : [],
+        focusWords,
       });
 
+      setActiveFocusWords(focusWords);
       setStory(data);
     } catch (providerError) {
       console.error('AI story error:', providerError);
@@ -251,6 +345,10 @@ export function AIStoryGenerator() {
       setLoading(false);
     }
   };
+
+  const generationDisabled =
+    loading ||
+    (practiceMode === 'topic' ? !topic.trim() : srsLoading || reviewCards.length === 0);
 
   return (
     <div className="mx-auto max-w-2xl space-y-8 p-6 pb-24">
@@ -273,16 +371,41 @@ export function AIStoryGenerator() {
         <AIProviderGate feature="story_generation" mode="overlay">
           <div className="space-y-6 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm transition-colors duration-300 dark:border-slate-800 dark:bg-slate-900">
             <div className="space-y-6">
+              <div className="grid grid-cols-2 gap-2 rounded-2xl bg-slate-50 p-1 dark:bg-slate-800">
+                {[
+                  { mode: 'topic' as const, label: 'Topic Story', icon: Wand2 },
+                  { mode: 'review' as const, label: 'Review Words', icon: RotateCcw },
+                ].map(({ mode, label, icon: Icon }) => (
+                  <button
+                    key={mode}
+                    type="button"
+                    onClick={() => {
+                      setPracticeMode(mode);
+                      setError(null);
+                    }}
+                    className={cn(
+                      'flex min-h-12 items-center justify-center gap-2 rounded-xl px-3 text-[10px] font-black uppercase tracking-widest transition-all',
+                      practiceMode === mode
+                        ? 'bg-white text-indigo-600 shadow-sm dark:bg-slate-900 dark:text-indigo-300'
+                        : 'text-slate-400 hover:text-slate-700 dark:text-slate-500 dark:hover:text-slate-200',
+                    )}
+                  >
+                    <Icon size={15} />
+                    {label}
+                  </button>
+                ))}
+              </div>
+
               <div className="space-y-2">
                 <label className="px-4 text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                  Narrative Topic
+                  {practiceMode === 'review' ? 'Optional Story Setting' : 'Narrative Topic'}
                 </label>
                 <div className="relative">
                   <input
                     type="text"
                     value={topic}
                     onChange={(event) => setTopic(event.target.value)}
-                    placeholder="The first snow in Munich..."
+                    placeholder={practiceMode === 'review' ? 'A scene where these words appear...' : 'The first snow in Munich...'}
                     className="w-full rounded-2xl border border-slate-100 bg-slate-50 p-4 pr-12 text-lg font-bold text-slate-900 placeholder:text-slate-300 transition-all focus:border-indigo-500 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white dark:placeholder:text-slate-600 dark:focus:bg-slate-900"
                   />
                   <div className="absolute right-4 top-1/2 -translate-y-1/2 text-indigo-300 dark:text-indigo-800">
@@ -290,6 +413,48 @@ export function AIStoryGenerator() {
                   </div>
                 </div>
               </div>
+
+              {practiceMode === 'review' && (
+                <section className="space-y-3 rounded-2xl border border-indigo-100 bg-indigo-50/60 p-4 dark:border-indigo-900/40 dark:bg-indigo-950/20">
+                  <div className="flex items-center justify-between gap-3">
+                    <div>
+                      <p className="text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:text-indigo-300">
+                        Learn Again + Starred
+                      </p>
+                      <p className="mt-1 text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+                        AI will recycle these words in the story and create fresh examples for them.
+                      </p>
+                    </div>
+                    <span className="rounded-full bg-white px-3 py-1 text-[10px] font-black text-indigo-600 dark:bg-slate-900 dark:text-indigo-300">
+                      {reviewCards.length}
+                    </span>
+                  </div>
+
+                  {srsLoading ? (
+                    <div className="h-10 animate-pulse rounded-xl bg-white/70 dark:bg-slate-900/60" />
+                  ) : reviewCards.length > 0 ? (
+                    <div className="flex flex-wrap gap-2">
+                      {reviewCards.map((item) => {
+                        const reason = getReviewReason(item);
+                        const Icon = reason === 'starred' ? Star : RotateCcw;
+                        return (
+                          <span
+                            key={item.id}
+                            className="inline-flex max-w-full items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-[10px] font-bold text-slate-600 shadow-sm dark:bg-slate-900 dark:text-slate-300"
+                          >
+                            <Icon size={12} className={reason === 'starred' ? 'text-amber-500' : 'text-rose-500'} />
+                            <span className="wrap-anywhere">{buildDisplayWord(item.word, item.article)}</span>
+                          </span>
+                        );
+                      })}
+                    </div>
+                  ) : (
+                    <p className="rounded-xl bg-white/80 px-3 py-2 text-xs font-medium text-slate-500 dark:bg-slate-900/70 dark:text-slate-400">
+                      No Learn Again or starred flashcards yet. Mark difficult cards first, then come back for a focused story.
+                    </p>
+                  )}
+                </section>
+              )}
 
               <div className="grid grid-cols-3 gap-3">
                 {(['short', 'medium', 'long'] as const).map((nextLength) => (
@@ -315,7 +480,7 @@ export function AIStoryGenerator() {
               onClick={() => {
                 void generateStory();
               }}
-              disabled={loading || !topic}
+              disabled={generationDisabled}
               className="flex w-full items-center justify-center space-x-3 rounded-xl bg-indigo-600 p-4 font-bold text-white transition-all active:scale-[0.98] hover:bg-indigo-700 disabled:bg-slate-100 disabled:text-slate-300 dark:disabled:bg-slate-800"
             >
               {loading ? (
@@ -325,7 +490,7 @@ export function AIStoryGenerator() {
                 </div>
               ) : (
                 <>
-                  <span>BEGIN STORY</span>
+                  <span>{practiceMode === 'review' ? 'CREATE REVIEW STORY' : 'BEGIN STORY'}</span>
                   <ArrowRight size={18} />
                 </>
               )}
@@ -392,13 +557,18 @@ export function AIStoryGenerator() {
                 <h2 className="wrap-anywhere mx-auto max-w-md text-3xl font-black leading-tight tracking-normal text-slate-900 dark:text-white sm:text-4xl">
                   {story.title}
                 </h2>
-                <div className="mt-6 flex justify-center gap-2">
+                <div className="mt-6 flex flex-wrap justify-center gap-2">
                   <span className="rounded-full bg-slate-900 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-white dark:bg-indigo-600">
                     {profile?.level}
                   </span>
                   <span className="rounded-full bg-indigo-100 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-300">
                     {length} format
                   </span>
+                  {activeFocusWords.length > 0 && (
+                    <span className="rounded-full bg-rose-100 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-rose-700 dark:bg-rose-900/30 dark:text-rose-300">
+                      {activeFocusWords.length} review words
+                    </span>
+                  )}
                 </div>
               </header>
 
@@ -472,6 +642,27 @@ export function AIStoryGenerator() {
                     </div>
                   </div>
                 </div>
+
+                {activeFocusWords.length > 0 && (
+                  <section className="space-y-3 rounded-2xl border border-rose-100 bg-rose-50/70 p-4 dark:border-rose-900/40 dark:bg-rose-950/20">
+                    <div className="flex items-center gap-2">
+                      <RotateCcw size={16} className="text-rose-500" />
+                      <p className="text-[10px] font-black uppercase tracking-[0.2em] text-rose-600 dark:text-rose-300">
+                        Repeated Review Vocabulary
+                      </p>
+                    </div>
+                    <div className="flex flex-wrap gap-2">
+                      {activeFocusWords.map((entry) => (
+                        <span
+                          key={`${entry.reason}-${entry.word}`}
+                          className="wrap-anywhere rounded-full bg-white px-3 py-1.5 text-[10px] font-bold text-slate-600 shadow-sm dark:bg-slate-900 dark:text-slate-300"
+                        >
+                          {entry.word}
+                        </span>
+                      ))}
+                    </div>
+                  </section>
+                )}
 
                 <section className="space-y-6 text-slate-800 dark:text-slate-200">
                   <div className="flex items-center gap-4">

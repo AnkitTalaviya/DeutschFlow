@@ -55,15 +55,22 @@ export interface FlashcardDraft {
 export interface UserProfile extends AIProviderProfileMetadata {
   id: string;
   email: string;
+  username?: string;
   displayName: string;
   photoURL: string;
   level: CEFRLevel;
   xp: number;
   streak: number;
+  followersCount?: number;
+  followingCount?: number;
   lastActive: string;
   lastStudyDate: string; // YYYY-MM-DD, for streak/todayWords reset
   badges: string[];
   dailyGoalMinutes?: DailyGoalMinutes;
+  showFollowersList?: boolean;
+  showFollowingList?: boolean;
+  showStatsPublicly?: boolean;
+  allowEmailSearch?: boolean;
   allowFriendsToSeeVocab: boolean;
   following: string[];  // UIDs this user follows
   followers: string[];  // UIDs following this user
@@ -115,7 +122,6 @@ export type AppView =
   | 'dashboard'
   | 'learn'
   | 'srs'
-  | 'social'
   | 'profile'
   | 'story'
   | 'quiz'

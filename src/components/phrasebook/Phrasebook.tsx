@@ -1,16 +1,15 @@
 import { useMemo, useState } from 'react';
 import { ArrowLeft, Check, Plus, Search, Star, Volume2 } from 'lucide-react';
 
-import { CEFR_LEVELS } from '../../data/cefrLevels';
 import { PHRASEBOOK_SCENARIOS } from '../../data/phrasebook';
 import { useAuth } from '../../hooks/useAuth';
 import { usePhrasebookStars } from '../../hooks/usePhrasebookStars';
 import { useSpeechSynthesis } from '../../hooks/useSpeechSynthesis';
 import { useSRSDeck } from '../../hooks/useSRSDeck';
 import { cn } from '../../lib/utils';
-import type { AppView, CEFRLevel } from '../../types';
+import type { AppView } from '../../types';
 
-export function Phrasebook({ setView }: { setView: (view: AppView) => void }) {
+export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => void; onBack?: () => void }) {
   const { profile } = useAuth();
   const { speak, error: speechError, mobileTip } = useSpeechSynthesis();
   const { upsertCard } = useSRSDeck();
@@ -19,7 +18,6 @@ export function Phrasebook({ setView }: { setView: (view: AppView) => void }) {
   const [query, setQuery] = useState('');
   const [savingPhraseId, setSavingPhraseId] = useState<string | null>(null);
 
-  const currentLevelIndex = profile ? CEFR_LEVELS.indexOf(profile.level) : 0;
   const activeScenario = PHRASEBOOK_SCENARIOS.find((scenario) => scenario.id === activeScenarioId) ?? PHRASEBOOK_SCENARIOS[0];
 
   const filteredPhrases = useMemo(() => {
@@ -66,23 +64,15 @@ export function Phrasebook({ setView }: { setView: (view: AppView) => void }) {
 
   return (
     <div className="mx-auto max-w-3xl space-y-6 p-4 pb-28 sm:p-6 sm:pb-32">
-      <header className="space-y-3">
-        <div className="flex items-center justify-between">
-          <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Offline-friendly</p>
-            <h1 className="mt-1 text-3xl font-black tracking-tight text-slate-950 dark:text-white">Phrasebook</h1>
-          </div>
-          <button
-            onClick={() => setView('dashboard')}
-            className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
-            aria-label="Back to dashboard"
-          >
-            <ArrowLeft size={18} />
-          </button>
-        </div>
-        <p className="max-w-2xl text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-          Learn practical German for real-life situations, star useful phrases, hear pronunciation, and send anything important straight into your flashcard deck.
-        </p>
+      <header className="flex items-center justify-between">
+        <h1 className="text-3xl font-black tracking-tight text-slate-950 dark:text-white">Phrasebook</h1>
+        <button
+          onClick={() => (onBack ? onBack() : setView('dashboard'))}
+          className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
+          aria-label="Go back"
+        >
+          <ArrowLeft size={18} />
+        </button>
       </header>
 
       <section className="rounded-[2rem] border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
@@ -115,20 +105,10 @@ export function Phrasebook({ setView }: { setView: (view: AppView) => void }) {
       </section>
 
       <section className="space-y-4 rounded-[2rem] border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <div className="flex items-start justify-between gap-3">
-          <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Scenario</p>
-            <h2 className="mt-1 text-2xl font-black tracking-tight text-slate-950 dark:text-white">{activeScenario.label}</h2>
-            <p className="mt-2 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">{activeScenario.description}</p>
-          </div>
-          <span className="rounded-full bg-emerald-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-emerald-600 dark:bg-emerald-950/40 dark:text-emerald-300">
-            No AI needed
-          </span>
-        </div>
+        <h2 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">{activeScenario.label}</h2>
 
         <div className="space-y-3">
           {filteredPhrases.map((phrase) => {
-            const suggested = CEFR_LEVELS.indexOf(phrase.level) <= currentLevelIndex;
             const starred = isStarred(activeScenario.id, phrase.id);
 
             return (
@@ -143,11 +123,6 @@ export function Phrasebook({ setView }: { setView: (view: AppView) => void }) {
                       <span className="rounded-full bg-white px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-slate-500 dark:bg-slate-900 dark:text-slate-300">
                         {phrase.level}
                       </span>
-                      {suggested && (
-                        <span className="rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
-                          Matches your level
-                        </span>
-                      )}
                     </div>
                     <p className="text-sm font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">{phrase.english}</p>
                     {phrase.pronunciation && (

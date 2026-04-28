@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ArrowRight, BookOpen, Brain, Languages, Star } from 'lucide-react';
+import { ArrowRight, BookOpen, Brain, Languages, Sparkles, Star } from 'lucide-react';
 
 import { getDailyVocabularyCacheKey, getLegacyDailyVocabularyCacheKey } from '../lib/date';
 import { cn } from '../lib/utils';
@@ -186,7 +186,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
             </div>
           </div>
           <p className="mt-3 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-            Practice useful phrases for restaurants, housing, doctor visits, transport, work, and emergencies without using AI.
+            Practice useful phrases for restaurants, housing, doctor visits, transport, work, and emergencies.
           </p>
         </button>
       </section>
@@ -228,14 +228,11 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         )}
       >
         <div className="flex items-start justify-between gap-3">
-          <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-white/70">
-              {storyFeature.enabled ? 'AI reading' : 'AI optional'}
-            </p>
-            <h2 className="mt-1 text-2xl font-black tracking-tight">Story practice</h2>
-          </div>
+          <h2 className="text-2xl font-black tracking-tight">Story practice</h2>
           {storyFeature.enabled && (
-            <span className="rounded-full bg-white/15 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em]">Uses AI</span>
+            <div className="rounded-full bg-white/15 p-2 text-white">
+              <Sparkles size={14} />
+            </div>
           )}
         </div>
         <p className="mt-3 max-w-xl text-sm font-medium leading-relaxed text-white/80">

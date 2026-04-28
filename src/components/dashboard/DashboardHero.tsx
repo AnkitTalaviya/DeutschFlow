@@ -1,4 +1,5 @@
 import { Clock3, Flame, Sparkles, Trophy } from 'lucide-react';
+import logo from '../../logo.png';
 
 interface DashboardHeroProps {
   firstName: string;
@@ -28,7 +29,7 @@ export function DashboardHero({
       <div className="flex items-start justify-between gap-4">
         <div className="space-y-3">
           <div className="inline-flex items-center gap-2 rounded-full border border-indigo-100 bg-white/80 px-3 py-1 text-[10px] font-black uppercase tracking-[0.24em] text-indigo-600 shadow-sm dark:border-indigo-900/50 dark:bg-slate-900/70 dark:text-indigo-300">
-            <Sparkles size={12} />
+            <img src={logo} alt="DeutschFlow AI" className="w-4 h-4 object-contain" />
             Daily Learning HQ
           </div>
           <div>

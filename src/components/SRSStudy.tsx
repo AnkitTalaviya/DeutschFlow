@@ -1,14 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { addDoc, collection, doc, serverTimestamp, updateDoc } from 'firebase/firestore';
 import confetti from 'canvas-confetti';
-import { ArrowLeft, BookOpenText, Filter, Layers3, PlusCircle, RotateCcw, Star } from 'lucide-react';
+import { ArrowLeft, BookOpenText, Filter, Layers3, PlusCircle, RotateCcw, Sparkles, Star } from 'lucide-react';
 
 import { GERMAN_LEVELS } from '../constants';
 import { useAuth } from '../hooks/useAuth';
 import { useFlashcardSession } from '../hooks/useFlashcardSession';
 import { useSpeechSynthesis } from '../hooks/useSpeechSynthesis';
 import { useSRSDeck } from '../hooks/useSRSDeck';
-import { db } from '../lib/firebase';
 import {
   collectDeckThemes,
   DEFAULT_DECK_FILTERS,
@@ -19,7 +17,7 @@ import {
   type DeckFiltersState,
 } from '../lib/srs/filters';
 import { buildDisplayWord, isFlashcardEditable } from '../lib/srs/defaults';
-import { getLocalISODate, getShiftedLocalISODate } from '../lib/date';
+import { recordFlashcardStudyCompletion } from '../lib/progress/studyProgress';
 import type { AppView, FlashcardDraft, SRSItem } from '../types';
 import { FlashcardCreateModal } from './flashcards/FlashcardCreateModal';
 import { FlashcardEmptyState } from './flashcards/FlashcardEmptyState';
@@ -260,38 +258,15 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
         const xpEarned = session.stats.xpEarned;
         const sessionWords = session.queue.map((item) => ({ word: item.word, translation: item.translation }));
 
-        await addDoc(collection(db, `users/${user.uid}/study_sessions`), {
-          date: new Date().toISOString(),
+        await recordFlashcardStudyCompletion({
+          uid: user.uid,
+          sessionTitle: session.sessionTitle,
           totalWords: session.reviewLog.length,
           forgotCount: learnAgainCount,
           masteredCount: knowCount,
-          theme: session.sessionTitle,
-          createdAt: serverTimestamp(),
+          xpEarned,
+          sessionWords,
         });
-
-        if (profile) {
-          const todayISO = getLocalISODate();
-          const yesterdayISO = getShiftedLocalISODate(-1);
-          const lastStudyDate = profile.lastStudyDate ?? '';
-          const isNewDay = lastStudyDate !== todayISO;
-          let newStreak = profile.streak ?? 0;
-
-          if (isNewDay) {
-            newStreak = lastStudyDate === yesterdayISO ? newStreak + 1 : 1;
-          }
-
-          const todayWords = isNewDay
-            ? sessionWords
-            : [...(profile.todayWords ?? []), ...sessionWords].slice(-50);
-
-          await updateDoc(doc(db, 'users', user.uid), {
-            xp: (profile.xp ?? 0) + xpEarned,
-            streak: newStreak,
-            lastActive: new Date().toISOString(),
-            lastStudyDate: todayISO,
-            todayWords,
-          });
-        }
 
         confetti({
           particleCount: 140,
@@ -304,7 +279,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     };
 
     void finalizeSession();
-  }, [profile, session.completed, session.queue, session.reviewLog, session.sessionTitle, session.stats, user]);
+  }, [session.completed, session.queue, session.reviewLog, session.sessionTitle, session.stats, user]);
 
   const startStudy = () => {
     if (filteredDeck.length === 0) {
@@ -349,7 +324,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
 
   if (session.completed) {
     return (
-      <div className="mx-auto max-w-lg space-y-6 p-4 pb-24 sm:p-6">
+      <div className="mx-auto max-w-lg space-y-6 p-4 sm:p-6">
         <FlashcardSessionComplete
           title={session.sessionTitle}
           knowCount={session.stats.knowCount}
@@ -372,7 +347,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
 
   if (session.currentItem) {
     return (
-      <div className="mx-auto max-w-md p-3 pb-24 sm:p-5">
+      <div className="mx-auto max-w-md p-3 sm:p-5">
         <FlashcardStudy
           title={session.sessionTitle}
           item={session.currentItem}
@@ -449,26 +424,16 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   }
 
   return (
-    <div className="mx-auto max-w-lg space-y-6 p-4 pb-24 sm:p-6">
-      <header className="space-y-3">
-        <div className="flex items-center justify-between">
-          <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-300">
-              Premium SRS
-            </p>
-            <h1 className="mt-1 text-3xl font-black tracking-tight text-slate-900 dark:text-white">Flashcards</h1>
-          </div>
-          <button
-            onClick={() => setView('dashboard')}
-            className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
-            aria-label="Back to dashboard"
-          >
-            <ArrowLeft size={18} />
-          </button>
-        </div>
-        <p className="text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-          Study due cards, build filtered sessions, create editable flashcards, and generate theme packs at your CEFR level.
-        </p>
+    <div className="mx-auto max-w-lg space-y-6 p-4 sm:p-6">
+      <header className="flex items-center justify-between">
+        <h1 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white">Flashcards</h1>
+        <button
+          onClick={() => setView('dashboard')}
+          className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
+          aria-label="Back to dashboard"
+        >
+          <ArrowLeft size={18} />
+        </button>
       </header>
 
       <section className="grid grid-cols-2 gap-3">
@@ -518,14 +483,38 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
         })}
       </section>
 
+      {(stats.learnAgain + stats.starred) > 0 && (
+        <button
+          type="button"
+          onClick={() => {
+            if (typeof window !== 'undefined') {
+              window.sessionStorage.setItem('deutschflow:story:intent', 'review');
+            }
+            setView('story');
+          }}
+          className="flex w-full items-center justify-between gap-4 rounded-[1.75rem] border border-indigo-100 bg-indigo-50 p-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-indigo-900/40 dark:bg-indigo-950/20"
+        >
+          <div className="flex min-w-0 items-center gap-3">
+            <div className="rounded-2xl bg-indigo-600 p-3 text-white">
+              <Sparkles size={18} />
+            </div>
+            <div className="min-w-0">
+              <p className="text-sm font-black text-slate-900 dark:text-white">Create review story</p>
+              <p className="mt-1 text-xs font-medium text-slate-500 dark:text-slate-400">
+                Practice Learn Again and starred words in one AI story with fresh examples.
+              </p>
+            </div>
+          </div>
+          <span className="shrink-0 rounded-full bg-white px-3 py-1 text-[10px] font-black text-indigo-600 dark:bg-slate-900 dark:text-indigo-300">
+            {stats.learnAgain + stats.starred}
+          </span>
+        </button>
+      )}
+
       <section className="space-y-4 rounded-[2rem] border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
         <div className="flex items-start justify-between gap-3">
           <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Session Builder</p>
-            <h2 className="mt-1 text-xl font-black tracking-tight text-slate-900 dark:text-white">Choose what to study</h2>
-            <p className="mt-2 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-              Mix due cards, level, theme, grammar category, and starred cards into a focused review session.
-            </p>
+            <h2 className="text-xl font-black tracking-tight text-slate-900 dark:text-white">Choose what to study</h2>
           </div>
           <button
             onClick={() => setFiltersOpen(true)}
