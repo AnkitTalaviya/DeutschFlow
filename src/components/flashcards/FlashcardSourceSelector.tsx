@@ -52,7 +52,7 @@ export function FlashcardSourceSelector({ source, onSourceChange, aiConnected, o
         {!aiConnected && (
           <div className="absolute inset-0 bg-slate-50/50 backdrop-blur-[1px] dark:bg-slate-950/50 z-10 flex flex-col items-center justify-center p-4 text-center">
              <p className="text-xs font-bold text-slate-600 dark:text-slate-300 mb-1">AI Locked</p>
-             <p className="text-[10px] text-slate-500 dark:text-slate-400">Click to connect provider</p>
+             <p className="text-[10px] text-slate-500 dark:text-slate-400">Click to add Gemini key</p>
           </div>
         )}
         <div className={clsx("rounded-lg p-2", source === 'ai' ? "bg-indigo-100 text-indigo-600 dark:bg-indigo-900/50 dark:text-indigo-400" : "bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400")}>

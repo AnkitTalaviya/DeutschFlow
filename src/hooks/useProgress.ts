@@ -1,9 +1,10 @@
-import { useEffect, useMemo, useState } from 'react';
-import { collection, onSnapshot } from 'firebase/firestore';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import type { RealtimeSubscription } from 'appwrite';
 
 import { useAuth } from './useAuth';
 import { useGrammarProgress } from './useGrammarProgress';
-import { db } from '../lib/firebase';
+import { COLLECTIONS, DATABASE_ID, databases, Query, realtime } from '../lib/appwrite';
+import { collectionChannel } from '../lib/appwrite/ids';
 import {
   buildWeakWords,
   buildWeeklyReviewData,
@@ -24,6 +25,7 @@ export function useProgress(srsItems: SRSItem[]) {
   const { records: grammarProgress, loading: grammarLoading } = useGrammarProgress();
   const [studySessions, setStudySessions] = useState<StudySessionSummary[]>([]);
   const [sessionsLoading, setSessionsLoading] = useState(true);
+  const subRef = useRef<RealtimeSubscription | null>(null);
 
   useEffect(() => {
     if (!user) {
@@ -32,24 +34,64 @@ export function useProgress(srsItems: SRSItem[]) {
       return;
     }
 
-    const sessionsRef = collection(db, `users/${user.uid}/study_sessions`);
-    return onSnapshot(
-      sessionsRef,
-      (snapshot) => {
-        setStudySessions(snapshot.docs.map((entry) => entry.data() as StudySessionSummary));
+    setSessionsLoading(true);
+    let cancelled = false;
+
+    const setup = async () => {
+      try {
+        const result = await databases.listDocuments({
+          databaseId: DATABASE_ID,
+          collectionId: COLLECTIONS.studySessions,
+          queries: [Query.equal('userId', user.uid), Query.limit(100)],
+        });
+
+        if (cancelled) return;
+        setStudySessions(result.documents.map((d) => d as unknown as StudySessionSummary));
         setSessionsLoading(false);
-      },
-      () => {
-        setStudySessions([]);
-        setSessionsLoading(false);
-      },
-    );
+
+        const sub = await realtime.subscribe(
+          collectionChannel(COLLECTIONS.studySessions),
+          (response) => {
+            const events = response.events;
+            const raw = response.payload as Record<string, unknown>;
+            const docId = raw.$id as string;
+
+            if (events.some((e) => e.includes('.create'))) {
+              setStudySessions((prev) => [...prev, raw as StudySessionSummary]);
+            } else if (events.some((e) => e.includes('.update'))) {
+              setStudySessions((prev) =>
+                prev.map((s) => ((s as any).$id === docId ? (raw as StudySessionSummary) : s)),
+              );
+            } else if (events.some((e) => e.includes('.delete'))) {
+              setStudySessions((prev) => prev.filter((s) => (s as any).$id !== docId));
+            }
+          },
+        );
+
+        if (cancelled) {
+          void sub.unsubscribe();
+        } else {
+          subRef.current = sub;
+        }
+      } catch {
+        if (!cancelled) {
+          setStudySessions([]);
+          setSessionsLoading(false);
+        }
+      }
+    };
+
+    void setup();
+
+    return () => {
+      cancelled = true;
+      void subRef.current?.unsubscribe();
+      subRef.current = null;
+    };
   }, [user]);
 
   useEffect(() => {
-    if (!user || !profile || sessionsLoading || studySessions.length === 0) {
-      return;
-    }
+    if (!user || !profile || sessionsLoading || studySessions.length === 0) return;
 
     void repairUserProgressFromSessions({
       uid: user.uid,
@@ -57,8 +99,8 @@ export function useProgress(srsItems: SRSItem[]) {
       currentStreak: profile.streak ?? 0,
       currentLastStudyDate: profile.lastStudyDate,
       sessions: studySessions,
-    }).catch((repairError) => {
-      console.error('Repairing user progress failed:', repairError);
+    }).catch((err) => {
+      console.error('Repairing user progress failed:', err);
     });
   }, [profile, sessionsLoading, studySessions, user]);
 
@@ -66,11 +108,7 @@ export function useProgress(srsItems: SRSItem[]) {
   const todayReviewCount = useMemo(() => getTodayReviewCount(studySessions), [studySessions]);
   const grammarCompletionsToday = useMemo(() => getGrammarCompletionsToday(grammarProgress), [grammarProgress]);
   const estimatedMinutesToday = useMemo(
-    () =>
-      getEstimatedLearningMinutes({
-        todayReviewCount,
-        grammarCompletionsToday,
-      }),
+    () => getEstimatedLearningMinutes({ todayReviewCount, grammarCompletionsToday }),
     [grammarCompletionsToday, todayReviewCount],
   );
 
@@ -85,6 +123,11 @@ export function useProgress(srsItems: SRSItem[]) {
           lastScore: record.lastScore ?? null,
           updatedAt: record.updatedAt ?? null,
           completedAt: record.completedAt ?? null,
+          quizBestScore: record.quizBestScore ?? null,
+          quizAttemptsCount: record.quizAttemptsCount ?? 0,
+          lastQuizScore: record.lastQuizScore ?? null,
+          lastQuizAt: record.lastQuizAt ?? null,
+          completedQuiz: Boolean(record.completedQuiz),
           topic: getGrammarTopicById(record.id),
         }))
         .filter((entry) => entry.topic),
@@ -92,20 +135,13 @@ export function useProgress(srsItems: SRSItem[]) {
   );
 
   const masteryPercent = useMemo(() => {
-    if (srsItems.length === 0) {
-      return 0;
-    }
-
+    if (srsItems.length === 0) return 0;
     const mastered = srsItems.filter((item) => item.status === 'mastered').length;
     return Math.round((mastered / srsItems.length) * 100);
   }, [srsItems]);
 
   const badgeDefinitions = useMemo(
-    () =>
-      BADGE_DEFINITIONS.map((badge) => ({
-        ...badge,
-        earned: Boolean(profile?.badges?.includes(badge.id)),
-      })),
+    () => BADGE_DEFINITIONS.map((badge) => ({ ...badge, earned: Boolean(profile?.badges?.includes(badge.id)) })),
     [profile?.badges],
   );
 

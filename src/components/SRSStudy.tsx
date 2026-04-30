@@ -18,7 +18,7 @@ import {
 } from '../lib/srs/filters';
 import { buildDisplayWord, isFlashcardEditable } from '../lib/srs/defaults';
 import { recordFlashcardStudyCompletion } from '../lib/progress/studyProgress';
-import type { AppView, FlashcardDraft, SRSItem } from '../types';
+import type { AppView, FlashcardDraft, SRSItem, SRSRating } from '../types';
 import { FlashcardCreateModal } from './flashcards/FlashcardCreateModal';
 import { FlashcardEmptyState } from './flashcards/FlashcardEmptyState';
 import { FlashcardFilters } from './flashcards/FlashcardFilters';
@@ -64,8 +64,6 @@ function buildFiltersForPreset(preset: QuickPracticePreset): DeckFiltersState {
     case 'learn_again':
       return { ...DEFAULT_DECK_FILTERS, dueOnly: false, status: 'learn_again', starredOnly: false, theme: '', partOfSpeech: 'all', level: 'all' };
   }
-
-  return { ...DEFAULT_DECK_FILTERS };
 }
 
 function getMatchingDeck(items: SRSItem[], filters: DeckFiltersState) {
@@ -211,17 +209,28 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
         return;
       }
 
+      // 1=Again, 2=Hard, 3=Good, 4=Easy  (keyboard shortcuts shown in UI hint)
+      const ratingKey: Record<string, SRSRating> = { '1': 'again', '2': 'hard', '3': 'good', '4': 'easy' };
+      if (ratingKey[event.key] && session.flipped) {
+        event.preventDefault();
+        const r = ratingKey[event.key]!;
+        triggerHaptic(r === 'again' ? [16, 24, 16] : 18);
+        void session.answerCard(r);
+        return;
+      }
+
+      // Arrow key fallback: ← Hard, → Good
       if (event.key === 'ArrowLeft') {
         event.preventDefault();
         triggerHaptic([16, 24, 16]);
-        void session.answerCard('learn_again');
+        void session.answerCard('hard');
         return;
       }
 
       if (event.key === 'ArrowRight') {
         event.preventDefault();
         triggerHaptic(18);
-        void session.answerCard('know');
+        void session.answerCard('good');
         return;
       }
 
@@ -327,14 +336,16 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
       <div className="mx-auto max-w-lg space-y-6 p-4 sm:p-6">
         <FlashcardSessionComplete
           title={session.sessionTitle}
-          knowCount={session.stats.knowCount}
-          learnAgainCount={session.stats.learnAgainCount}
+          againCount={session.stats.againCount}
+          hardCount={session.stats.hardCount}
+          goodCount={session.stats.goodCount}
+          easyCount={session.stats.easyCount}
           xpEarned={session.stats.xpEarned}
           nextReviewSummary={session.nextReviewSummary}
-          canRetryMissed={session.missedCardIds.length > 0}
-          onRetryMissed={() => {
+          canRetryAgain={session.againCardIds.length > 0}
+          onRetryAgain={() => {
             completionKeyRef.current = '';
-            session.retryMissedCards();
+            session.retryAgainCards();
           }}
           onBackToHub={() => {
             session.resetSession();
@@ -368,8 +379,12 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
             session.setFlipped(!session.flipped);
           }}
           onRate={(rating) => {
-            triggerHaptic(rating === 'know' ? 18 : [16, 24, 16]);
+            triggerHaptic(rating === 'again' ? [16, 24, 16] : 18);
             void session.answerCard(rating);
+          }}
+          onSuspendCard={async (item) => {
+            await reviewCard(item, 'again'); // persist lapse, then mark suspended
+            session.patchItem(item.id, { suspended: true, status: 'suspended' });
           }}
           onToggleStar={() => {
             const nextStarred = !session.currentItem?.isStarred;
@@ -543,16 +558,16 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
         </div>
 
         <div className="flex flex-wrap gap-2">
-          {[
-            filters.dueOnly && 'Due',
-            filters.starredOnly && 'Starred',
-            filters.status !== 'all' ? filters.status.replace('_', ' ') : '',
-            filters.level !== 'all' ? filters.level : '',
-            filters.partOfSpeech !== 'all' ? filters.partOfSpeech : '',
-            filters.theme,
-          ]
-            .filter(Boolean)
-            .map((chip) => (
+          {(
+            [
+              filters.dueOnly && 'Due',
+              filters.starredOnly && 'Starred',
+              filters.status !== 'all' ? filters.status.replace('_', ' ') : '',
+              filters.level !== 'all' ? filters.level : '',
+              filters.partOfSpeech !== 'all' ? filters.partOfSpeech : '',
+              filters.theme,
+            ].filter(Boolean) as string[]
+          ).map((chip) => (
               <span
                 key={chip}
                 className="rounded-full bg-indigo-50 px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300"

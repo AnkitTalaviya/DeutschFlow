@@ -238,7 +238,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         <p className="mt-3 max-w-xl text-sm font-medium leading-relaxed text-white/80">
           {storyFeature.enabled
             ? 'Generate a level-aware story, extract vocabulary, and keep your reading practice fresh.'
-            : 'Connect your AI provider when you want story generation. The rest of your learning flow keeps working without it.'}
+            : 'Add a Gemini API key when you want story generation. The rest of your learning flow keeps working without it.'}
         </p>
         <button
           onClick={() => setView(storyFeature.enabled ? 'story' : 'profile')}

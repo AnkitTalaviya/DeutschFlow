@@ -1,8 +1,8 @@
-import { useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 
 import { useAIProvider } from './useAIProvider';
 import { useAuth } from './useAuth';
-import { getDailyGrammarBite } from '../data/grammarTopics';
+import { getDailyGrammarBite, getDailyGrammarBiteAsync } from '../data/grammarTopics';
 import { buildDailyPlan } from '../lib/progress/dailyPlan';
 
 export function useDailyPlan({
@@ -17,6 +17,28 @@ export function useDailyPlan({
   const { profile } = useAuth();
   const { getFeatureAvailability } = useAIProvider();
   const storyFeature = getFeatureAvailability('story_generation');
+  const [lazyGrammarBite, setLazyGrammarBite] = useState<ReturnType<typeof getDailyGrammarBite>>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    const lazyGrammarLevel =
+      profile?.level === 'B2' || profile?.level === 'C1' || profile?.level === 'C2' ? profile.level : null;
+
+    if (!lazyGrammarLevel) {
+      setLazyGrammarBite(null);
+      return;
+    }
+
+    void getDailyGrammarBiteAsync(lazyGrammarLevel).then((grammarBite) => {
+      if (!cancelled) {
+        setLazyGrammarBite(grammarBite);
+      }
+    });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [profile?.level]);
 
   return useMemo(() => {
     if (!profile) {
@@ -27,7 +49,10 @@ export function useDailyPlan({
       };
     }
 
-    const grammarBite = getDailyGrammarBite(profile.level);
+    const grammarBite =
+      profile.level === 'B2' || profile.level === 'C1' || profile.level === 'C2'
+        ? lazyGrammarBite
+        : getDailyGrammarBite(profile.level);
     return {
       goalMinutes: profile.dailyGoalMinutes ?? 10,
       grammarBite,
@@ -41,5 +66,5 @@ export function useDailyPlan({
         storyGenerationEnabled: storyFeature.enabled,
       }),
     };
-  }, [dueCount, grammarCompletedToday, profile, storyFeature.enabled, todayReviewCount]);
+  }, [dueCount, grammarCompletedToday, lazyGrammarBite, profile, storyFeature.enabled, todayReviewCount]);
 }

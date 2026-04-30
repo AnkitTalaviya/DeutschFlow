@@ -41,7 +41,7 @@ const MAX_DAILY_EXCLUDE_WORDS = 120;
 const MIN_DAILY_EXCLUDE_WORDS = 40;
 const DAILY_BATCH_ATTEMPTS = 3;
 const DAILY_BATCH_GROWTH_STEP = 5;
-const NO_FRESH_DAILY_VOCABULARY_ERROR = 'No fresh vocabulary came back from the AI provider.';
+const NO_FRESH_DAILY_VOCABULARY_ERROR = 'No fresh vocabulary came back from Gemini.';
 
 function normalizeDailyWordKey(word: string) {
   return word.trim().toLocaleLowerCase();
@@ -280,6 +280,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
   const dailyWordsRef = useRef<AIDailyVocabularyEntry[]>([]);
   const dailyPrefetchPromiseRef = useRef<Promise<number> | null>(null);
   const dailyScopeRef = useRef<string | null>(null);
+  const dailyScopeLoadedRef = useRef<string | null>(null);
   const lastAutoPrefetchSignatureRef = useRef<string | null>(null);
   const dailyFeature = getFeatureAvailability('daily_vocabulary');
   const suggestionsFeature = getFeatureAvailability('word_suggestions');
@@ -494,10 +495,12 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
         setDailyWords([]);
         setDailyWordIndex(0);
         setDailyError(null);
+        dailyScopeLoadedRef.current = null;
         return;
       }
 
       const requestScope = `${user.uid}:${profile.level}`;
+      const isFirstLoadForScope = dailyScopeLoadedRef.current !== requestScope;
       const dailyDocId = getDailyVocabularyDocId(profile.level);
       const dailyDocRef = doc(db, `users/${user.uid}/daily_vocab`, dailyDocId);
       const dailyCacheKey = getDailyVocabularyCacheKey(profile.level);
@@ -516,7 +519,10 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
           if (parsedWords.length > 0 || !client) {
             dailyWordsRef.current = parsedWords;
             setDailyWords(parsedWords);
-            setDailyWordIndex(0);
+            if (isFirstLoadForScope) {
+              setDailyWordIndex(0);
+              dailyScopeLoadedRef.current = requestScope;
+            }
             persistDailyWords(profile.level, parsedWords);
             void topUpDailyVocabularyBuffer({
               existingWords: parsedWords,
@@ -540,7 +546,10 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
           if (storedWords.length > 0 || !client) {
             dailyWordsRef.current = storedWords;
             setDailyWords(storedWords);
-            setDailyWordIndex(0);
+            if (isFirstLoadForScope) {
+              setDailyWordIndex(0);
+              dailyScopeLoadedRef.current = requestScope;
+            }
             persistDailyWords(profile.level, storedWords);
             void topUpDailyVocabularyBuffer({
               existingWords: storedWords,
@@ -575,6 +584,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
         dailyWordsRef.current = initialWords;
         setDailyWords(initialWords);
         setDailyWordIndex(0);
+        dailyScopeLoadedRef.current = requestScope;
         persistDailyWords(profile.level, initialWords);
 
         // Keep Firestore limited to the initial batch for the day and store overflow locally.

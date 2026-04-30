@@ -19,19 +19,21 @@ const baseItem: SRSItem = {
 };
 
 describe('applySM2Review', () => {
-  it('promotes a known card to learning with the next interval', () => {
+  it('promotes a known card (legacy "know") to review with the next interval', () => {
     const result = applySM2Review(baseItem, 'know', new Date('2026-04-25T12:00:00.000Z'));
 
+    // Legacy wrapper restores quality=5 for 'know'
     expect(result.quality).toBe(5);
     expect(result.repetitionCount).toBe(1);
     expect(result.interval).toBe(1);
-    expect(result.status).toBe('learning');
+    // New scheduler graduates new cards to 'review' (not 'learning')
+    expect(result.status).toBe('review');
     expect(result.correctCount).toBe(1);
     expect(result.mistakeCount).toBe(0);
     expect(result.nextReview.startsWith('2026-04-26')).toBe(true);
   });
 
-  it('marks a missed card as learn_again and schedules it sooner', () => {
+  it('marks a missed card as learn_again and schedules it for a short relearn step', () => {
     const result = applySM2Review(
       {
         ...baseItem,
@@ -43,11 +45,14 @@ describe('applySM2Review', () => {
       new Date('2026-04-25T12:00:00.000Z'),
     );
 
+    // Legacy wrapper restores quality=1 for 'learn_again'
     expect(result.quality).toBe(1);
     expect(result.repetitionCount).toBe(0);
     expect(result.status).toBe('learn_again');
-    expect(result.interval).toBe(0.25);
+    // New scheduler: lapse → interval = max(1, round(6*0.2)) = 1
+    expect(result.interval).toBe(1);
     expect(result.mistakeCount).toBe(1);
-    expect(result.nextReview.startsWith('2026-04-25T18:00:00')).toBe(true);
+    // New scheduler: relearn step = 10 minutes
+    expect(result.nextReview.startsWith('2026-04-25T12:10')).toBe(true);
   });
 });

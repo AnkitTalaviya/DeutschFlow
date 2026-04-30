@@ -14,20 +14,22 @@ import { useAuth } from './useAuth';
 import { db } from '../lib/firebase';
 import { createAIClient } from '../lib/ai/clientFactory';
 import { getProviderErrorMessage } from '../lib/ai/errors';
-import {
-  AI_FEATURE_DETAILS,
-  AI_PROVIDERS,
-  getProviderDefinition,
-  getProviderName,
-  resolveProviderModel,
-} from '../lib/ai/providers';
+import { getGeminiStatusAfterErrorKind } from '../lib/ai/geminiKeyManager';
+import { AI_FEATURE_DETAILS, AI_PROVIDERS, getProviderName, resolveProviderModel } from '../lib/ai/providers';
 import {
   clearStoredAIProviderConfig,
+  createGeminiKeyEntry,
   getAIStorageMediumLabel,
   loadStoredAIProviderConfig,
+  normalizeGeminiConfig,
   saveStoredAIProviderConfig,
+  toPublicGeminiKeyEntry,
 } from '../lib/ai/storage';
-import { mergeValidationState, validateProviderApiKeyFormat } from '../lib/ai/validation';
+import {
+  mergeValidationState,
+  validateGeminiApiKey,
+  validateProviderApiKeyFormat,
+} from '../lib/ai/validation';
 import type {
   AIAvailability,
   AIClient,
@@ -39,19 +41,38 @@ import type {
   AIProviderProfileMetadata,
   AISetupFlowMode,
   AISetupState,
+  GeminiApiKeyEntry,
+  GeminiKeyStatus,
   StoredAIProviderConfig,
+  StoredGeminiApiKeyEntry,
 } from '../lib/ai/types';
 
 interface ConnectWithApiKeyInput {
-  providerId: AIProviderId;
+  providerId?: AIProviderId;
   apiKey: string;
   selectedModel?: string;
+  label?: string;
+}
+
+interface AddGeminiKeyInput {
+  apiKey: string;
+  label?: string;
+  selectedModel?: string;
+  validate?: boolean;
+}
+
+interface UpdateGeminiKeyInput {
+  keyId: string;
+  label?: string;
+  isDefault?: boolean;
 }
 
 interface AIProviderContextValue {
   loading: boolean;
   client: AIClient | null;
   storedConfig: StoredAIProviderConfig | null;
+  geminiKeys: GeminiApiKeyEntry[];
+  fallbackEnabled: boolean;
   connectionStatus: AIConnectionStatus;
   profileMetadata: AIProviderProfileMetadata;
   providerId: AIProviderId | null;
@@ -63,6 +84,14 @@ interface AIProviderContextValue {
   openSetup: (mode?: AISetupFlowMode) => void;
   closeSetup: () => void;
   connectWithApiKey: (input: ConnectWithApiKeyInput) => Promise<AIProviderActionResult>;
+  addGeminiKey: (input: AddGeminiKeyInput) => Promise<AIProviderActionResult>;
+  updateGeminiKey: (input: UpdateGeminiKeyInput) => Promise<void>;
+  removeGeminiKey: (keyId: string) => Promise<void>;
+  setDefaultGeminiKey: (keyId: string) => Promise<void>;
+  validateGeminiKey: (keyId: string) => Promise<AIProviderActionResult>;
+  validateAllGeminiKeys: () => Promise<AIProviderActionResult>;
+  setGeminiFallbackEnabled: (enabled: boolean) => Promise<void>;
+  setGeminiSelectedModel: (modelId: string) => Promise<void>;
   requestProviderLogin: (providerId: AIProviderId) => Promise<AIProviderActionResult>;
   removeProvider: () => Promise<void>;
   skipAISetup: () => Promise<void>;
@@ -72,20 +101,42 @@ interface AIProviderContextValue {
 
 const AIProviderContext = createContext<AIProviderContextValue | null>(null);
 
+function createEmptyGeminiConfig(selectedModel?: string | null): StoredAIProviderConfig {
+  const timestamp = new Date().toISOString();
+
+  return normalizeGeminiConfig({
+    providerId: 'gemini',
+    connectionMode: 'api_key',
+    selectedModel: resolveProviderModel('gemini', selectedModel),
+    keys: [],
+    fallbackEnabled: true,
+    hasApiKey: false,
+    createdAt: timestamp,
+    updatedAt: timestamp,
+    lastValidationState: 'untested',
+  });
+}
+
+function profileHasGeminiMetadata(profile: {
+  selectedAIProvider?: AIProviderId | null;
+  hasAIConfigured?: boolean;
+  hasGeminiConfigured?: boolean;
+} | null | undefined) {
+  return Boolean(profile?.hasGeminiConfigured || profile?.hasAIConfigured || profile?.selectedAIProvider === 'gemini');
+}
+
 function deriveConnectionStatus({
   storageLoading,
   storedConfig,
-  safeClientAvailable,
   profile,
 }: {
   storageLoading: boolean;
   storedConfig: StoredAIProviderConfig | null;
-  safeClientAvailable: boolean;
   profile:
     | {
         selectedAIProvider?: AIProviderId | null;
         hasAIConfigured?: boolean;
-        aiConnectionMode?: AIConnectionMode;
+        hasGeminiConfigured?: boolean;
       }
     | null
     | undefined;
@@ -94,23 +145,56 @@ function deriveConnectionStatus({
     return 'loading';
   }
 
-  if (storedConfig) {
-    if (storedConfig.connectionMode === 'provider_login') {
-      return 'unsupported_login';
-    }
-
-    if (!safeClientAvailable || storedConfig.lastValidationState === 'failed') {
-      return 'invalid';
-    }
-
-    return 'connected';
+  if (storedConfig && storedConfig.keys.length > 0) {
+    return storedConfig.keys.some((entry) => entry.status !== 'invalid') ? 'connected' : 'invalid';
   }
 
-  if (profile?.selectedAIProvider || profile?.hasAIConfigured) {
-    return profile.aiConnectionMode === 'provider_login' ? 'unsupported_login' : 'missing_local_credentials';
+  if (profileHasGeminiMetadata(profile)) {
+    return 'missing_local_credentials';
   }
 
   return 'disconnected';
+}
+
+function getKeyStatusFromValidation(
+  state: 'success' | 'warning' | 'failed' | 'untested',
+  errorKind?: string,
+): GeminiKeyStatus {
+  if (state === 'success') {
+    return 'valid';
+  }
+
+  if (state === 'failed') {
+    return 'invalid';
+  }
+
+  return getGeminiStatusAfterErrorKind(errorKind);
+}
+
+function buildProfileMetadataFromConfig({
+  config,
+  skippedAISetup,
+}: {
+  config: StoredAIProviderConfig | null;
+  skippedAISetup: boolean;
+}): AIProviderProfileMetadata {
+  const keyCount = config?.keys.length ?? 0;
+  const hasKeys = keyCount > 0;
+
+  return {
+    selectedAIProvider: hasKeys ? 'gemini' : null,
+    selectedAIModel: hasKeys ? config?.selectedModel ?? null : null,
+    aiConnectionMode: hasKeys ? 'api_key' : 'none',
+    hasAIConfigured: hasKeys,
+    hasGeminiConfigured: hasKeys,
+    numberOfKeys: keyCount,
+    defaultProvider: hasKeys ? 'gemini' : null,
+    fallbackEnabled: config?.fallbackEnabled ?? true,
+    skippedAISetup,
+    aiValidationState: config?.lastValidationState ?? 'untested',
+    aiValidationMessage: config?.lastValidationMessage ?? null,
+    aiLastValidatedAt: config?.lastValidatedAt ?? null,
+  };
 }
 
 export function AIProviderProvider({ children }: { children: ReactNode }) {
@@ -120,6 +204,52 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
   const [connectionStatus, setConnectionStatus] = useState<AIConnectionStatus>('loading');
   const [setupState, setSetupState] = useState<AISetupState>('hidden');
   const autoPromptedRef = useRef(false);
+
+  const updateProfileMetadata = useCallback(
+    async (fields: Partial<AIProviderProfileMetadata>) => {
+      if (!user) {
+        return;
+      }
+
+      try {
+        await updateDoc(doc(db, 'users', user.uid), fields);
+      } catch (error) {
+        console.error('Error updating Gemini metadata:', error);
+      }
+    },
+    [user],
+  );
+
+  const persistConfig = useCallback(
+    async (nextConfig: StoredAIProviderConfig | null, skippedAISetup = false) => {
+      if (!user) {
+        setStoredConfig(nextConfig);
+        setConnectionStatus('disconnected');
+        return;
+      }
+
+      if (nextConfig) {
+        const normalized = normalizeGeminiConfig(nextConfig);
+        await saveStoredAIProviderConfig(user.uid, normalized);
+        setStoredConfig(normalized);
+        setConnectionStatus(
+          deriveConnectionStatus({
+            storageLoading: false,
+            storedConfig: normalized,
+            profile,
+          }),
+        );
+        await updateProfileMetadata(buildProfileMetadataFromConfig({ config: normalized, skippedAISetup }));
+        return;
+      }
+
+      await clearStoredAIProviderConfig(user.uid);
+      setStoredConfig(null);
+      setConnectionStatus('disconnected');
+      await updateProfileMetadata(buildProfileMetadataFromConfig({ config: null, skippedAISetup }));
+    },
+    [profile, updateProfileMetadata, user],
+  );
 
   useEffect(() => {
     let cancelled = false;
@@ -143,7 +273,7 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
           setStoredConfig(nextConfig);
         }
       } catch (error) {
-        console.error('Error loading AI provider config:', error);
+        console.error('Error loading Gemini API key config:', error);
 
         if (!cancelled) {
           setStoredConfig(null);
@@ -164,55 +294,54 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
   }, [user]);
 
   const safeClient = useMemo(() => {
-    if (!storedConfig || storedConfig.connectionMode !== 'api_key' || !storedConfig.apiKey) {
+    if (!storedConfig || storedConfig.keys.length === 0) {
       return null;
     }
 
     try {
-      return createAIClient(storedConfig);
+      return createAIClient(storedConfig, (nextConfig) => persistConfig(nextConfig, false));
     } catch (error) {
-      console.error('Error creating AI client:', error);
+      console.error('Error creating Gemini client:', error);
       return null;
     }
-  }, [storedConfig]);
+  }, [persistConfig, storedConfig]);
 
-  const profileMetadata = useMemo<AIProviderProfileMetadata>(
-    () => ({
-      selectedAIProvider: storedConfig?.providerId ?? profile?.selectedAIProvider ?? null,
-      selectedAIModel: storedConfig?.selectedModel ?? profile?.selectedAIModel ?? null,
-      aiConnectionMode: storedConfig?.connectionMode ?? profile?.aiConnectionMode ?? 'none',
-      hasAIConfigured: Boolean(storedConfig) || Boolean(profile?.hasAIConfigured),
+  const profileMetadata = useMemo<AIProviderProfileMetadata>(() => {
+    const localMetadata = buildProfileMetadataFromConfig({
+      config: storedConfig,
       skippedAISetup: Boolean(profile?.skippedAISetup),
-      aiValidationState: mergeValidationState(
-        storedConfig?.lastValidationState,
-        profile?.aiValidationState,
-      ),
-      aiValidationMessage: storedConfig?.lastValidationMessage ?? profile?.aiValidationMessage ?? null,
-      aiLastValidatedAt: storedConfig?.lastValidatedAt ?? profile?.aiLastValidatedAt ?? null,
-    }),
-    [
-      profile?.aiLastValidatedAt,
-      profile?.aiValidationMessage,
-      profile?.aiValidationState,
-      profile?.aiConnectionMode,
-      profile?.hasAIConfigured,
-      profile?.selectedAIModel,
-      profile?.selectedAIProvider,
-      profile?.skippedAISetup,
-      storedConfig,
-    ],
-  );
+    });
+    const hasGeminiMetadata = profileHasGeminiMetadata(profile);
+
+    if (storedConfig) {
+      return localMetadata;
+    }
+
+    return {
+      selectedAIProvider: hasGeminiMetadata ? 'gemini' : null,
+      selectedAIModel: profile?.selectedAIModel ?? null,
+      aiConnectionMode: hasGeminiMetadata ? profile?.aiConnectionMode ?? 'api_key' : 'none',
+      hasAIConfigured: hasGeminiMetadata,
+      hasGeminiConfigured: Boolean(profile?.hasGeminiConfigured ?? hasGeminiMetadata),
+      numberOfKeys: typeof profile?.numberOfKeys === 'number' ? profile.numberOfKeys : 0,
+      defaultProvider: hasGeminiMetadata ? 'gemini' : null,
+      fallbackEnabled: profile?.fallbackEnabled ?? true,
+      skippedAISetup: Boolean(profile?.skippedAISetup),
+      aiValidationState: mergeValidationState(undefined, profile?.aiValidationState),
+      aiValidationMessage: profile?.aiValidationMessage ?? null,
+      aiLastValidatedAt: profile?.aiLastValidatedAt ?? null,
+    };
+  }, [profile, storedConfig]);
 
   useEffect(() => {
     setConnectionStatus(
       deriveConnectionStatus({
         storageLoading,
         storedConfig,
-        safeClientAvailable: Boolean(safeClient),
         profile,
       }),
     );
-  }, [profile, safeClient, storageLoading, storedConfig]);
+  }, [profile, storageLoading, storedConfig]);
 
   const providerId = profileMetadata.selectedAIProvider;
   const providerName = getProviderName(providerId);
@@ -223,12 +352,12 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
       return;
     }
 
-    if (storedConfig) {
+    if (storedConfig && storedConfig.keys.length > 0) {
       return;
     }
 
-    if (profile.selectedAIProvider || profile.hasAIConfigured) {
-      setSetupState(profile.aiConnectionMode === 'provider_login' ? 'manual' : 'reconnect');
+    if (profileHasGeminiMetadata(profile)) {
+      setSetupState('reconnect');
       autoPromptedRef.current = true;
       return;
     }
@@ -239,21 +368,6 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
     }
   }, [profile, storageLoading, storedConfig, user]);
 
-  const updateProfileMetadata = useCallback(
-    async (fields: Partial<AIProviderProfileMetadata>) => {
-      if (!user) {
-        return;
-      }
-
-      try {
-        await updateDoc(doc(db, 'users', user.uid), fields);
-      } catch (error) {
-        console.error('Error updating AI provider metadata:', error);
-      }
-    },
-    [user],
-  );
-
   const openSetup = useCallback((mode: AISetupFlowMode = 'manual') => {
     setSetupState(mode);
   }, []);
@@ -262,152 +376,326 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
     setSetupState('hidden');
   }, []);
 
-  const clearProviderState = useCallback(async () => {
-    if (!user) {
-      setStoredConfig(null);
-      setConnectionStatus('disconnected');
-      setSetupState('hidden');
-      return;
-    }
-
-    await clearStoredAIProviderConfig(user.uid);
-    setStoredConfig(null);
-    setConnectionStatus('disconnected');
-    setSetupState('hidden');
-    autoPromptedRef.current = true;
-  }, [user]);
-
-  const connectWithApiKey = useCallback(
-    async ({ providerId, apiKey, selectedModel }: ConnectWithApiKeyInput): Promise<AIProviderActionResult> => {
+  const addGeminiKey = useCallback(
+    async ({
+      apiKey,
+      label,
+      selectedModel: requestedModel,
+      validate = true,
+    }: AddGeminiKeyInput): Promise<AIProviderActionResult> => {
       if (!user) {
         return {
           ok: false,
-          message: 'You need to be signed in before connecting an AI provider.',
+          message: 'You need to be signed in before adding a Gemini API key.',
         };
       }
 
-      const validation = validateProviderApiKeyFormat(providerId, apiKey);
-      const previousConnectionStatus = deriveConnectionStatus({
-        storageLoading: false,
-        storedConfig,
-        safeClientAvailable: Boolean(safeClient),
-        profile,
-      });
-      const hasExistingLocalCredentials =
-        storedConfig?.connectionMode === 'api_key' && Boolean(storedConfig.apiKey);
-
-      if (validation.state === 'invalid') {
-        setConnectionStatus(hasExistingLocalCredentials ? previousConnectionStatus : 'disconnected');
+      const formatValidation = validateProviderApiKeyFormat('gemini', apiKey);
+      if (formatValidation.state === 'invalid') {
         return {
           ok: false,
-          message: validation.message ?? 'That API key format does not look right.',
+          message: formatValidation.message ?? 'That Gemini API key format does not look right.',
         };
       }
 
-      const resolvedModel = resolveProviderModel(providerId, selectedModel);
+      const baseConfig = storedConfig ?? createEmptyGeminiConfig(profile?.selectedAIModel);
+      const resolvedModel = resolveProviderModel('gemini', requestedModel ?? baseConfig.selectedModel);
       const timestamp = new Date().toISOString();
+      const keyCount = baseConfig.keys.length;
+      const entry = createGeminiKeyEntry({
+        apiKey: formatValidation.normalizedValue,
+        label: label || (keyCount === 0 ? 'Main key' : `Backup key ${keyCount}`),
+        status: 'untested',
+        isDefault: keyCount === 0,
+      });
+      let nextEntry: StoredGeminiApiKeyEntry = entry;
+      let lastValidationState: StoredAIProviderConfig['lastValidationState'] =
+        formatValidation.state === 'warning' ? 'warning' : 'untested';
+      let lastValidationMessage = formatValidation.message;
+      let lastValidatedAt = baseConfig.lastValidatedAt;
+      let actionOk = true;
 
-      const baseConfig: StoredAIProviderConfig = {
-        providerId,
-        connectionMode: 'api_key',
-        apiKey: validation.normalizedValue,
-        selectedModel: resolvedModel,
-        hasApiKey: true,
-        createdAt: storedConfig?.providerId === providerId ? storedConfig.createdAt : timestamp,
-        updatedAt: timestamp,
-        lastValidationState: 'untested',
-        lastValidationMessage: validation.message,
-        lastValidatedAt: storedConfig?.lastValidatedAt,
-      };
+      setConnectionStatus(validate ? 'checking' : 'connected');
 
-      setConnectionStatus('checking');
-
-      try {
-        const providerClient = createAIClient(baseConfig);
-        const connectionCheck = await providerClient.validateCredential();
-
-        const finalConfig: StoredAIProviderConfig = {
-          ...baseConfig,
-          lastValidationState: connectionCheck.state,
-          lastValidationMessage: connectionCheck.message,
+      if (validate) {
+        const liveValidation = await validateGeminiApiKey({
+          apiKey: entry.apiKey,
+          model: resolvedModel,
+        });
+        const status = getKeyStatusFromValidation(liveValidation.state, liveValidation.errorKind);
+        nextEntry = {
+          ...entry,
+          status,
           lastValidatedAt: timestamp,
+          cooldownUntil:
+            status === 'rate_limited' || status === 'quota_exceeded'
+              ? new Date(Date.now() + 5 * 60 * 1000).toISOString()
+              : undefined,
         };
-
-        if (!connectionCheck.isBlocking) {
-          await saveStoredAIProviderConfig(user.uid, finalConfig);
-          setStoredConfig(finalConfig);
-          setConnectionStatus('connected');
-          setSetupState('hidden');
-          autoPromptedRef.current = true;
-
-          await updateProfileMetadata({
-            selectedAIProvider: providerId,
-            selectedAIModel: resolvedModel,
-            aiConnectionMode: 'api_key',
-            hasAIConfigured: true,
-            skippedAISetup: false,
-            aiValidationState: connectionCheck.state,
-            aiValidationMessage: connectionCheck.message,
-            aiLastValidatedAt: timestamp,
-          });
-        } else {
-          setConnectionStatus(hasExistingLocalCredentials ? previousConnectionStatus : 'invalid');
-        }
-
-        return {
-          ok: !connectionCheck.isBlocking,
-          message: connectionCheck.message,
-          warning: connectionCheck.state === 'warning',
-        };
-      } catch (error) {
-        console.error('Error connecting AI provider:', error);
-        setConnectionStatus(hasExistingLocalCredentials ? previousConnectionStatus : 'invalid');
-        return {
-          ok: false,
-          message: getProviderErrorMessage(providerId, error),
-        };
+        lastValidationState = liveValidation.state;
+        lastValidationMessage = liveValidation.message;
+        lastValidatedAt = timestamp;
+        actionOk = !liveValidation.isBlocking;
       }
+
+      const nextConfig = normalizeGeminiConfig({
+        ...baseConfig,
+        selectedModel: resolvedModel,
+        keys: [...baseConfig.keys, nextEntry],
+        fallbackEnabled: baseConfig.fallbackEnabled ?? true,
+        lastSuccessfulKeyId: actionOk ? nextEntry.id : baseConfig.lastSuccessfulKeyId,
+        hasApiKey: true,
+        updatedAt: timestamp,
+        lastValidationState,
+        lastValidationMessage,
+        lastValidatedAt,
+      });
+
+      await persistConfig(nextConfig, false);
+      setSetupState('hidden');
+      autoPromptedRef.current = true;
+
+      return {
+        ok: actionOk,
+        warning: lastValidationState === 'warning',
+        message:
+          lastValidationMessage ??
+          (validate
+            ? 'Gemini API key saved and validated on this device.'
+            : 'Gemini API key saved locally on this device.'),
+      };
     },
-    [profile, safeClient, storedConfig, updateProfileMetadata, user],
+    [persistConfig, profile?.selectedAIModel, storedConfig, user],
   );
 
-  const requestProviderLogin = useCallback(async (providerId: AIProviderId): Promise<AIProviderActionResult> => {
-    const provider = getProviderDefinition(providerId);
+  const validateGeminiKey = useCallback(
+    async (keyId: string): Promise<AIProviderActionResult> => {
+      if (!storedConfig) {
+        return {
+          ok: false,
+          message: 'Add a Gemini API key first.',
+        };
+      }
 
+      const entry = storedConfig.keys.find((key) => key.id === keyId);
+      if (!entry) {
+        return {
+          ok: false,
+          message: 'That Gemini API key was not found on this device.',
+        };
+      }
+
+      setConnectionStatus('checking');
+      const timestamp = new Date().toISOString();
+      const liveValidation = await validateGeminiApiKey({
+        apiKey: entry.apiKey,
+        model: storedConfig.selectedModel,
+      });
+      const status = getKeyStatusFromValidation(liveValidation.state, liveValidation.errorKind);
+      const nextConfig = normalizeGeminiConfig({
+        ...storedConfig,
+        updatedAt: timestamp,
+        lastSuccessfulKeyId: liveValidation.isBlocking ? storedConfig.lastSuccessfulKeyId : entry.id,
+        lastValidationState: liveValidation.state,
+        lastValidationMessage: liveValidation.message,
+        lastValidatedAt: timestamp,
+        keys: storedConfig.keys.map((key) =>
+          key.id === keyId
+            ? {
+                ...key,
+                status,
+                lastValidatedAt: timestamp,
+                cooldownUntil:
+                  status === 'rate_limited' || status === 'quota_exceeded'
+                    ? new Date(Date.now() + 5 * 60 * 1000).toISOString()
+                    : undefined,
+              }
+            : key,
+        ),
+      });
+
+      await persistConfig(nextConfig, false);
+
+      return {
+        ok: !liveValidation.isBlocking,
+        warning: liveValidation.state === 'warning',
+        message: liveValidation.message,
+      };
+    },
+    [persistConfig, storedConfig],
+  );
+
+  const validateAllGeminiKeys = useCallback(async (): Promise<AIProviderActionResult> => {
+    if (!storedConfig || storedConfig.keys.length === 0) {
+      return {
+        ok: false,
+        message: 'Add a Gemini API key first.',
+      };
+    }
+
+    setConnectionStatus('checking');
+    let nextConfig = storedConfig;
+    let validCount = 0;
+    let warningCount = 0;
+
+    for (const entry of storedConfig.keys) {
+      const timestamp = new Date().toISOString();
+      const liveValidation = await validateGeminiApiKey({
+        apiKey: entry.apiKey,
+        model: storedConfig.selectedModel,
+      });
+      const status = getKeyStatusFromValidation(liveValidation.state, liveValidation.errorKind);
+
+      if (liveValidation.state === 'success') {
+        validCount += 1;
+      } else if (liveValidation.state === 'warning') {
+        warningCount += 1;
+      }
+
+      nextConfig = normalizeGeminiConfig({
+        ...nextConfig,
+        updatedAt: timestamp,
+        lastSuccessfulKeyId: liveValidation.isBlocking ? nextConfig.lastSuccessfulKeyId : entry.id,
+        lastValidationState: liveValidation.state,
+        lastValidationMessage: liveValidation.message,
+        lastValidatedAt: timestamp,
+        keys: nextConfig.keys.map((key) =>
+          key.id === entry.id
+            ? {
+                ...key,
+                status,
+                lastValidatedAt: timestamp,
+                cooldownUntil:
+                  status === 'rate_limited' || status === 'quota_exceeded'
+                    ? new Date(Date.now() + 5 * 60 * 1000).toISOString()
+                    : undefined,
+              }
+            : key,
+        ),
+      });
+    }
+
+    await persistConfig(nextConfig, false);
+
+    return {
+      ok: validCount > 0 || warningCount > 0,
+      warning: warningCount > 0,
+      message:
+        validCount > 0
+          ? `${validCount} Gemini key${validCount === 1 ? '' : 's'} validated successfully.`
+          : 'No Gemini keys validated successfully. Check the saved keys and try again.',
+    };
+  }, [persistConfig, storedConfig]);
+
+  const updateGeminiKey = useCallback(
+    async ({ keyId, label, isDefault }: UpdateGeminiKeyInput) => {
+      if (!storedConfig) {
+        return;
+      }
+
+      const timestamp = new Date().toISOString();
+      const nextConfig = normalizeGeminiConfig({
+        ...storedConfig,
+        updatedAt: timestamp,
+        keys: storedConfig.keys.map((entry) => ({
+          ...entry,
+          label: entry.id === keyId && typeof label === 'string' ? label : entry.label,
+          isDefault: typeof isDefault === 'boolean' ? entry.id === keyId && isDefault : entry.isDefault,
+        })),
+      });
+
+      await persistConfig(nextConfig, false);
+    },
+    [persistConfig, storedConfig],
+  );
+
+  const removeGeminiKey = useCallback(
+    async (keyId: string) => {
+      if (!storedConfig) {
+        return;
+      }
+
+      const timestamp = new Date().toISOString();
+      const remainingKeys = storedConfig.keys.filter((entry) => entry.id !== keyId);
+      const nextConfig = normalizeGeminiConfig({
+        ...storedConfig,
+        updatedAt: timestamp,
+        keys: remainingKeys,
+        lastSuccessfulKeyId:
+          storedConfig.lastSuccessfulKeyId === keyId ? undefined : storedConfig.lastSuccessfulKeyId,
+        hasApiKey: remainingKeys.length > 0,
+      });
+
+      await persistConfig(remainingKeys.length > 0 ? nextConfig : null, remainingKeys.length === 0);
+    },
+    [persistConfig, storedConfig],
+  );
+
+  const setDefaultGeminiKey = useCallback(
+    async (keyId: string) => {
+      await updateGeminiKey({ keyId, isDefault: true });
+    },
+    [updateGeminiKey],
+  );
+
+  const setGeminiFallbackEnabled = useCallback(
+    async (enabled: boolean) => {
+      const baseConfig = storedConfig ?? createEmptyGeminiConfig(profile?.selectedAIModel);
+      const nextConfig = normalizeGeminiConfig({
+        ...baseConfig,
+        fallbackEnabled: enabled,
+        updatedAt: new Date().toISOString(),
+      });
+
+      await persistConfig(nextConfig.keys.length > 0 ? nextConfig : null, Boolean(profile?.skippedAISetup));
+    },
+    [persistConfig, profile?.selectedAIModel, profile?.skippedAISetup, storedConfig],
+  );
+
+  const setGeminiSelectedModel = useCallback(
+    async (modelId: string) => {
+      const baseConfig = storedConfig ?? createEmptyGeminiConfig(profile?.selectedAIModel);
+      const nextConfig = normalizeGeminiConfig({
+        ...baseConfig,
+        selectedModel: resolveProviderModel('gemini', modelId),
+        updatedAt: new Date().toISOString(),
+      });
+
+      await persistConfig(nextConfig.keys.length > 0 ? nextConfig : null, Boolean(profile?.skippedAISetup));
+    },
+    [persistConfig, profile?.selectedAIModel, profile?.skippedAISetup, storedConfig],
+  );
+
+  const connectWithApiKey = useCallback(
+    async ({ apiKey, selectedModel: nextModel, label }: ConnectWithApiKeyInput): Promise<AIProviderActionResult> =>
+      addGeminiKey({
+        apiKey,
+        selectedModel: nextModel,
+        label,
+        validate: true,
+      }),
+    [addGeminiKey],
+  );
+
+  const requestProviderLogin = useCallback(async (): Promise<AIProviderActionResult> => {
     return {
       ok: false,
       unsupported: true,
-      message: provider.loginAvailabilityMessage,
+      message: 'Direct Google account sign-in is not available here. Add a Gemini API key instead.',
     };
   }, []);
 
   const removeProvider = useCallback(async () => {
-    await clearProviderState();
-    await updateProfileMetadata({
-      selectedAIProvider: null,
-      selectedAIModel: null,
-      aiConnectionMode: 'none',
-      hasAIConfigured: false,
-      skippedAISetup: true,
-      aiValidationState: 'untested',
-      aiValidationMessage: null,
-      aiLastValidatedAt: null,
-    });
-  }, [clearProviderState, updateProfileMetadata]);
+    await persistConfig(null, true);
+    setSetupState('hidden');
+    autoPromptedRef.current = true;
+  }, [persistConfig]);
 
   const skipAISetup = useCallback(async () => {
-    await clearProviderState();
-    await updateProfileMetadata({
-      selectedAIProvider: null,
-      selectedAIModel: null,
-      aiConnectionMode: 'none',
-      hasAIConfigured: false,
-      skippedAISetup: true,
-      aiValidationState: 'untested',
-      aiValidationMessage: null,
-      aiLastValidatedAt: null,
-    });
-  }, [clearProviderState, updateProfileMetadata]);
+    await persistConfig(null, true);
+    setSetupState('hidden');
+    autoPromptedRef.current = true;
+  }, [persistConfig]);
 
   const getFeatureAvailability = useCallback(
     (feature: keyof typeof AI_FEATURE_DETAILS): AIAvailability => {
@@ -427,23 +715,10 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
           feature,
           enabled: false,
           reason:
-            'This account has AI metadata, but this device does not have the saved credentials. Reconnect the provider locally to continue.',
-          ctaLabel: 'Reconnect provider',
+            'This account has Gemini metadata, but this device does not have the saved Gemini API keys. Add a key locally to continue.',
+          ctaLabel: 'Add Gemini key',
           setupMode: 'reconnect',
           blockedBy: 'missing_local_credentials',
-        };
-      }
-
-      if (connectionStatus === 'unsupported_login' || profileMetadata.aiConnectionMode === 'provider_login') {
-        return {
-          feature,
-          enabled: false,
-          reason: providerId
-            ? getProviderDefinition(providerId).loginAvailabilityMessage
-            : 'Direct provider sign-in is not currently supported here. Connect your API key instead.',
-          ctaLabel: 'Use API key instead',
-          setupMode: 'manual',
-          blockedBy: 'unsupported_login',
         };
       }
 
@@ -451,9 +726,8 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
         return {
           feature,
           enabled: false,
-          reason:
-            'Your saved AI credentials need attention on this device. Reconnect your provider or switch models to continue.',
-          ctaLabel: 'Reconnect provider',
+          reason: 'Your saved Gemini API keys need attention. Validate, update, or remove them to continue.',
+          ctaLabel: 'Check Gemini keys',
           setupMode: 'reconnect',
           blockedBy: 'invalid_credentials',
         };
@@ -462,18 +736,23 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
       return {
         feature,
         enabled: false,
-        reason: 'Connect Gemini, OpenAI, or Anthropic to use this feature.',
-        ctaLabel: 'Connect provider',
+        reason: 'Add a Gemini API key to use AI features.',
+        ctaLabel: 'Add Gemini key',
         setupMode: 'manual',
         blockedBy: 'no_provider',
       };
     },
-    [connectionStatus, profileMetadata.aiConnectionMode, providerId, safeClient],
+    [connectionStatus, safeClient],
   );
 
   const formatProviderError = useCallback(
-    (error: unknown) => getProviderErrorMessage(providerId ?? 'gemini', error),
-    [providerId],
+    (error: unknown) => getProviderErrorMessage('gemini', error),
+    [],
+  );
+
+  const geminiKeys = useMemo(
+    () => storedConfig?.keys.map(toPublicGeminiKeyEntry) ?? [],
+    [storedConfig],
   );
 
   const value = useMemo<AIProviderContextValue>(
@@ -481,6 +760,8 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
       loading: storageLoading,
       client: safeClient,
       storedConfig,
+      geminiKeys,
+      fallbackEnabled: storedConfig?.fallbackEnabled ?? profileMetadata.fallbackEnabled,
       connectionStatus,
       profileMetadata,
       providerId,
@@ -492,6 +773,14 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
       openSetup,
       closeSetup,
       connectWithApiKey,
+      addGeminiKey,
+      updateGeminiKey,
+      removeGeminiKey,
+      setDefaultGeminiKey,
+      validateGeminiKey,
+      validateAllGeminiKeys,
+      setGeminiFallbackEnabled,
+      setGeminiSelectedModel,
       requestProviderLogin,
       removeProvider,
       skipAISetup,
@@ -499,23 +788,33 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
       formatProviderError,
     }),
     [
-      safeClient,
-      storedConfig,
+      addGeminiKey,
+      closeSetup,
+      connectWithApiKey,
       connectionStatus,
+      formatProviderError,
+      geminiKeys,
+      getFeatureAvailability,
+      openSetup,
       profileMetadata,
       providerId,
       providerName,
-      selectedModel,
-      setupState,
-      openSetup,
-      closeSetup,
-      connectWithApiKey,
-      requestProviderLogin,
+      removeGeminiKey,
       removeProvider,
+      requestProviderLogin,
+      safeClient,
+      selectedModel,
+      setDefaultGeminiKey,
+      setGeminiFallbackEnabled,
+      setGeminiSelectedModel,
+      setupState,
       skipAISetup,
-      getFeatureAvailability,
-      formatProviderError,
       storageLoading,
+      storedConfig?.fallbackEnabled,
+      storedConfig,
+      updateGeminiKey,
+      validateAllGeminiKeys,
+      validateGeminiKey,
     ],
   );
 

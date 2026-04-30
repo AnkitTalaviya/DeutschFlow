@@ -1,9 +1,12 @@
-import { ArrowLeft, Check, Space, X } from 'lucide-react';
+import { useState } from 'react';
+import { ArrowLeft } from 'lucide-react';
 import { motion } from 'motion/react';
 
 import { cn } from '../../lib/utils';
-import type { SRSItem } from '../../types';
+import type { SRSItem, SRSRating } from '../../types';
 import { FlashcardCard } from './FlashcardCard';
+import { LeechWarningCard } from './LeechWarningCard';
+import { SRSDifficultyButtons } from './SRSDifficultyButtons';
 
 interface FlashcardStudyProps {
   title: string;
@@ -18,11 +21,12 @@ interface FlashcardStudyProps {
   speechTip?: string;
   onBack: () => void;
   onFlip: () => void;
-  onRate: (rating: 'learn_again' | 'know') => void;
+  onRate: (rating: SRSRating) => void;
   onToggleStar: () => void;
   onEdit: () => void;
   onSpeakWord: () => void;
   onSpeakExample: (text: string) => void;
+  onSuspendCard?: (item: SRSItem) => void;
 }
 
 export function FlashcardStudy({
@@ -43,7 +47,11 @@ export function FlashcardStudy({
   onEdit,
   onSpeakWord,
   onSpeakExample,
+  onSuspendCard,
 }: FlashcardStudyProps) {
+  const [leechDismissed, setLeechDismissed] = useState(false);
+  const showLeechWarning = item.leech && !leechDismissed && flipped;
+
   return (
     <div className="space-y-4">
       <header className="rounded-[1.5rem] border border-slate-100 bg-white/90 p-4 shadow-[0_18px_50px_-34px_rgba(15,23,42,0.45)] backdrop-blur dark:border-slate-800 dark:bg-slate-900/92 dark:shadow-none">
@@ -73,8 +81,8 @@ export function FlashcardStudy({
             />
           </div>
           <div className="flex items-center justify-between text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-            <span>Flip with tap or space</span>
-            <span>Swipe or use buttons</span>
+            <span>Tap card to flip</span>
+            <span>Swipe ← Again / → Good</span>
           </div>
         </div>
       </header>
@@ -96,48 +104,40 @@ export function FlashcardStudy({
         />
       </div>
 
-      <div className="grid grid-cols-3 gap-2 sm:gap-3">
-        <button
-          onClick={() => onRate('learn_again')}
-          disabled={pending}
-          className="flex min-h-14 min-w-0 flex-col items-center justify-center gap-1 rounded-2xl bg-rose-500 px-2 py-3 text-center text-[10px] font-black uppercase leading-tight tracking-[0.14em] text-white shadow-lg shadow-rose-500/20 transition-transform hover:-translate-y-0.5 disabled:bg-rose-300 disabled:shadow-none dark:disabled:bg-rose-900/40 sm:flex-row sm:gap-2 sm:px-4 sm:py-4 sm:tracking-widest"
-          aria-label={`Mark ${item.word} as learn again`}
-        >
-          <X size={16} />
-          <span className="wrap-anywhere">Learn Again</span>
-        </button>
-        <button
-          onClick={onFlip}
-          disabled={pending}
-          className="flex min-h-14 min-w-0 flex-col items-center justify-center gap-1 rounded-2xl border border-slate-200 bg-white px-2 py-3 text-center text-[10px] font-black uppercase leading-tight tracking-[0.14em] text-slate-700 shadow-sm transition-transform hover:-translate-y-0.5 disabled:border-slate-200 disabled:text-slate-400 disabled:shadow-none dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:disabled:text-slate-500 sm:flex-row sm:gap-2 sm:px-4 sm:py-4 sm:tracking-widest"
-          aria-label={`Flip ${item.word}`}
-        >
-          <Space size={16} />
-          <span className="wrap-anywhere">{flipped ? 'Show Front' : 'Flip'}</span>
-        </button>
-        <button
-          onClick={() => onRate('know')}
-          disabled={pending}
-          className="flex min-h-14 min-w-0 flex-col items-center justify-center gap-1 rounded-2xl bg-emerald-500 px-2 py-3 text-center text-[10px] font-black uppercase leading-tight tracking-[0.14em] text-white shadow-lg shadow-emerald-500/20 transition-transform hover:-translate-y-0.5 disabled:bg-emerald-300 disabled:shadow-none dark:disabled:bg-emerald-900/40 sm:flex-row sm:gap-2 sm:px-4 sm:py-4 sm:tracking-widest"
-          aria-label={`Mark ${item.word} as known`}
-        >
-          <Check size={16} />
-          <span className="wrap-anywhere">I Know This</span>
-        </button>
-      </div>
+      {showLeechWarning && onSuspendCard && (
+        <LeechWarningCard
+          item={item}
+          onSuspend={(i) => {
+            onSuspendCard(i);
+            setLeechDismissed(true);
+          }}
+          onDismiss={() => setLeechDismissed(true)}
+        />
+      )}
+
+      <SRSDifficultyButtons
+        item={item}
+        disabled={pending}
+        flipped={flipped}
+        onFlip={onFlip}
+        onRate={(rating) => {
+          setLeechDismissed(false);
+          onRate(rating);
+        }}
+      />
 
       <div className="hidden rounded-[1.5rem] border border-slate-100 bg-white/90 p-3 shadow-sm backdrop-blur dark:border-slate-800 dark:bg-slate-900/92 sm:block">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-2 text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
             <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-3 py-1.5 dark:bg-slate-800">
-              German audio
+              Space to flip
             </span>
             <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-3 py-1.5 dark:bg-slate-800">
-              Press S to star
+              S to star
             </span>
           </div>
           <div className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-            Keyboard: Left retry / Right know
+            Keys 1 Again · 2 Hard · 3 Good · 4 Easy
           </div>
         </div>
       </div>

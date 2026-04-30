@@ -18,7 +18,20 @@ export type FlashcardPartOfSpeech =
   | 'number'
   | 'other';
 
-export type SRSStatus = 'new' | 'learning' | 'learn_again' | 'mastered';
+// v2 primary rating — 4 levels
+export type SRSRating = 'again' | 'hard' | 'good' | 'easy';
+
+// Backward-compat union — old reviews stored 'know' / 'learn_again'
+export type SRSReviewRating = SRSRating | 'know' | 'learn_again';
+
+export type SRSStatus =
+  | 'new'
+  | 'learning'
+  | 'review'
+  | 'learn_again'
+  | 'mastered'
+  | 'suspended'
+  | 'leech';
 
 export type FlashcardSource = 'manual' | 'custom' | 'ai' | 'theme' | 'dictionary' | 'imported' | 'static';
 
@@ -29,9 +42,12 @@ export interface FlashcardExample {
 
 export interface SRSReviewHistoryEntry {
   reviewedAt: string;
-  rating: 'know' | 'learn_again';
+  rating: SRSReviewRating;
   quality: number;
   intervalAfter: number;
+  // v2 additions (optional for backward compat)
+  stabilityAfter?: number;
+  difficultyAfter?: number;
 }
 
 export interface FlashcardDraft {
@@ -64,7 +80,7 @@ export interface UserProfile extends AIProviderProfileMetadata {
   followersCount?: number;
   followingCount?: number;
   lastActive: string;
-  lastStudyDate: string; // YYYY-MM-DD, for streak/todayWords reset
+  lastStudyDate: string;
   badges: string[];
   dailyGoalMinutes?: DailyGoalMinutes;
   showFollowersList?: boolean;
@@ -72,8 +88,8 @@ export interface UserProfile extends AIProviderProfileMetadata {
   showStatsPublicly?: boolean;
   allowEmailSearch?: boolean;
   allowFriendsToSeeVocab: boolean;
-  following: string[];  // UIDs this user follows
-  followers: string[];  // UIDs following this user
+  following: string[];
+  followers: string[];
   todayWords: { word: string; translation: string }[];
 }
 
@@ -92,6 +108,7 @@ export interface SRSItem {
   theme?: string;
   tags?: string[];
   notes?: string;
+  // Scheduling (v1 fields — kept for compat)
   nextReview: string;
   interval: number;
   easeFactor: number;
@@ -101,6 +118,19 @@ export interface SRSItem {
   correctCount?: number;
   reviewHistory?: SRSReviewHistoryEntry[];
   lastReviewedAt?: string;
+  // v2 additions (all optional — migrate on first review)
+  dueDate?: string;
+  intervalDays?: number;
+  lapseCount?: number;
+  stability?: number;
+  difficulty?: number;
+  suspended?: boolean;
+  buriedUntil?: string;
+  leech?: boolean;
+  rootKey?: string;
+  relatedGroupId?: string;
+  lastSeenAt?: string;
+  // Metadata
   isStarred?: boolean;
   createdAt?: unknown;
   updatedAt?: unknown;
@@ -121,6 +151,8 @@ export interface Story {
 export type AppView =
   | 'dashboard'
   | 'learn'
+  | 'grammar-topic'
+  | 'grammar-quiz'
   | 'srs'
   | 'profile'
   | 'story'

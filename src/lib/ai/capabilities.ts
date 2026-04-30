@@ -5,7 +5,9 @@ import type {
   AIProviderModelOption,
 } from './types';
 
-const SHARED_TEXT_CAPABILITIES: AIProviderCapabilities = {
+export const GEMINI_PROVIDER_ID: AIProviderId = 'gemini';
+
+const GEMINI_CAPABILITIES: AIProviderCapabilities = {
   supportsStoryGeneration: true,
   supportsGrammarExplanation: true,
   supportsVocabularyGeneration: true,
@@ -14,126 +16,58 @@ const SHARED_TEXT_CAPABILITIES: AIProviderCapabilities = {
   supportsModelSelection: true,
 };
 
-const GEMINI_MODELS: AIProviderModelOption[] = [
+export const GEMINI_MODELS: AIProviderModelOption[] = [
   {
     id: 'gemini-2.5-flash',
     label: 'Gemini 2.5 Flash',
-    description: 'Balanced default for fast stories, vocab, and grammar help.',
+    description: 'Balanced default for fast stories, vocabulary, grammar help, and flashcard enrichment.',
     recommended: true,
-  },
-];
-
-const OPENAI_MODELS: AIProviderModelOption[] = [
-  {
-    id: 'gpt-4o-mini',
-    label: 'GPT-4o mini',
-    description: 'Recommended default for responsive, lower-cost German learning tasks.',
-    recommended: true,
-  },
-  {
-    id: 'gpt-4o',
-    label: 'GPT-4o',
-    description: 'Higher-intelligence option for richer stories and grammar detail.',
-  },
-];
-
-const ANTHROPIC_MODELS: AIProviderModelOption[] = [
-  {
-    id: 'claude-sonnet-4-6',
-    label: 'Claude Sonnet 4.6',
-    description: 'Recommended balance of speed and quality for most app flows.',
-    recommended: true,
-  },
-  {
-    id: 'claude-opus-4-7',
-    label: 'Claude Opus 4.7',
-    description: 'Highest-capability Claude option for complex reasoning tasks.',
-  },
-  {
-    id: 'claude-haiku-4-5-20251001',
-    label: 'Claude Haiku 4.5',
-    description: 'Fastest Claude option for lighter, lower-latency tasks.',
   },
 ];
 
 export const AI_PROVIDERS: Record<AIProviderId, AIProviderDefinition> = {
   gemini: {
-    id: 'gemini',
+    id: GEMINI_PROVIDER_ID,
     name: 'Google Gemini',
     shortName: 'Gemini',
-    description: 'Connect your own Google AI Studio key for stories, grammar help, vocabulary generation, and dictionary enrichment.',
+    description:
+      'Connect your Google GenAI key for stories, grammar help, vocabulary generation, and dictionary enrichment.',
     defaultModel: 'gemini-2.5-flash',
     models: GEMINI_MODELS,
     connectionModes: ['api_key'],
     status: 'supported',
     credentialLabel: 'Gemini API key',
     credentialPlaceholder: 'AIza...',
-    formatHelp: 'Gemini keys typically come from Google AI Studio and often begin with AIza.',
+    formatHelp: 'Gemini keys usually come from Google AI Studio and often begin with AIza.',
     loginAvailabilityMessage:
-      'Direct Gemini account sign-in is not available in this app. Google documents OAuth flows for developer-managed app credentials, not a drop-in end-user Gemini quota login for this client-only architecture.',
+      'Direct Google account sign-in for Gemini requests is not available in this client-only app. Add a Gemini API key instead.',
     clientUsageNote:
-      'Gemini is the best fit for this client-only build because Google ships a browser-friendly JavaScript SDK for Gemini API key access.',
-    capabilities: SHARED_TEXT_CAPABILITIES,
-  },
-  openai: {
-    id: 'openai',
-    name: 'OpenAI',
-    shortName: 'OpenAI',
-    description: 'Connect your own OpenAI API key to power the same AI features through OpenAI models.',
-    defaultModel: 'gpt-4o-mini',
-    models: OPENAI_MODELS,
-    connectionModes: ['api_key'],
-    status: 'supported',
-    credentialLabel: 'OpenAI API key',
-    credentialPlaceholder: 'sk-...',
-    formatHelp: 'OpenAI API keys usually begin with sk-.',
-    loginAvailabilityMessage:
-      'Direct OpenAI account sign-in is not currently available here. OpenAI documents API-key authentication for inference access, not an end-user OAuth flow that would let this app spend from a user ChatGPT/OpenAI account directly.',
-    clientUsageNote:
-      'OpenAI recommends keeping API keys off the client. This app can use a user-supplied key locally, but a backend proxy is safer for production scale.',
-    capabilities: SHARED_TEXT_CAPABILITIES,
-  },
-  anthropic: {
-    id: 'anthropic',
-    name: 'Anthropic',
-    shortName: 'Anthropic',
-    description: 'Connect your own Anthropic key to run AI features through Claude models.',
-    defaultModel: 'claude-sonnet-4-6',
-    models: ANTHROPIC_MODELS,
-    connectionModes: ['api_key'],
-    status: 'supported',
-    credentialLabel: 'Anthropic API key',
-    credentialPlaceholder: 'sk-ant-...',
-    formatHelp: 'Anthropic API keys usually begin with sk-ant-.',
-    loginAvailabilityMessage:
-      'Direct Anthropic account sign-in is not currently available here. Anthropic documents API key authentication for Claude API access, and its TypeScript SDK is documented for server-side JavaScript applications.',
-    clientUsageNote:
-      'This client build uses direct HTTPS requests for Anthropic instead of the server-focused SDK. It works with a user-supplied key, but a backend proxy remains the safer architecture.',
-    capabilities: SHARED_TEXT_CAPABILITIES,
+      'Gemini API keys are stored locally on this device and are never written to Firestore.',
+    capabilities: GEMINI_CAPABILITIES,
   },
 };
 
-export function getProviderDefinition(providerId: AIProviderId) {
+export function getProviderDefinition(providerId: AIProviderId = GEMINI_PROVIDER_ID) {
   return AI_PROVIDERS[providerId];
 }
 
-export function getProviderModels(providerId: AIProviderId) {
+export function getProviderModels(providerId: AIProviderId = GEMINI_PROVIDER_ID) {
   return AI_PROVIDERS[providerId].models;
 }
 
-export function getDefaultProviderModel(providerId: AIProviderId) {
+export function getDefaultProviderModel(providerId: AIProviderId = GEMINI_PROVIDER_ID) {
   return AI_PROVIDERS[providerId].defaultModel;
 }
 
 export function getProviderName(providerId: AIProviderId | null | undefined) {
-  return providerId ? AI_PROVIDERS[providerId]?.name ?? providerId : 'Not connected';
+  return providerId ? AI_PROVIDERS[providerId]?.name ?? 'Google Gemini' : 'Not connected';
 }
 
 export function isProviderModelSupported(providerId: AIProviderId, modelId: string) {
   return AI_PROVIDERS[providerId].models.some((model) => model.id === modelId);
 }
 
-export function resolveProviderModel(providerId: AIProviderId, modelId?: string | null) {
+export function resolveProviderModel(providerId: AIProviderId = GEMINI_PROVIDER_ID, modelId?: string | null) {
   if (modelId && isProviderModelSupported(providerId, modelId)) {
     return modelId;
   }

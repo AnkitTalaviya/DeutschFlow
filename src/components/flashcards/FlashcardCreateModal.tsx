@@ -133,7 +133,7 @@ export function FlashcardCreateModal({
 
     if (!autofillFeature.enabled) {
       setAutofilling(false);
-      setError('Connect an AI provider to generate flashcard details.');
+      setError('Add a Gemini API key to generate flashcard details.');
       return;
     }
 
@@ -150,7 +150,7 @@ export function FlashcardCreateModal({
           source: form.source ?? 'custom',
         }),
       );
-      setFeedback('Generated translation, pronunciation, grammar info, examples, and level details with your AI provider.');
+      setFeedback('Generated translation, pronunciation, grammar info, examples, and level details with Gemini.');
     } catch (autofillError) {
       console.error('AI flashcard generation failed:', autofillError);
 
@@ -240,8 +240,8 @@ export function FlashcardCreateModal({
                   </p>
                   <p className="text-xs text-slate-500 dark:text-slate-400">
                     {autofillFeature.enabled
-                      ? 'Use your connected provider to fill translation, pronunciation, CEFR level, and example sentences.'
-                      : 'Connect an AI provider to generate flashcard details, or use free dictionary data and finish manually.'}
+                      ? 'Use Gemini to fill translation, pronunciation, CEFR level, and example sentences.'
+                      : 'Add a Gemini API key to generate flashcard details, or use free dictionary data and finish manually.'}
                   </p>
                 </div>
               </div>

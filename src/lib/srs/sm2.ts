@@ -1,23 +1,26 @@
-import type { SRSItem, SRSReviewHistoryEntry, SRSStatus } from '../../types';
-import { SRS_INITIAL_INTERVAL, SRS_MASTERED_INTERVAL } from './defaults';
+/**
+ * Legacy SM2 wrapper — kept so old call-sites that pass 'know'/'learn_again'
+ * still compile. New code should call applyRating() from scheduler.ts directly.
+ */
+import type { SRSItem, SRSRating } from '../../types';
+import { SRS_INITIAL_INTERVAL } from './defaults';
+import { applyRating, type ScheduleResult } from './scheduler';
 
-export type SRSReviewRating = 'know' | 'learn_again';
+// Re-export the old local type name so imports from sm2.ts still work
+export type { SRSReviewRating } from '../../types';
 
-export interface SRSReviewResult {
-  quality: number;
-  nextReview: string;
-  interval: number;
-  easeFactor: number;
-  repetitionCount: number;
-  status: SRSStatus;
-  correctCount: number;
-  mistakeCount: number;
-  lastReviewedAt: string;
-  reviewHistory: SRSReviewHistoryEntry[];
+export interface SRSReviewResult extends ScheduleResult {}
+
+/** Map legacy 2-button ratings to the 4-button scale */
+function legacyToV2Rating(rating: 'know' | 'learn_again'): SRSRating {
+  return rating === 'know' ? 'good' : 'again';
 }
 
-export function getQualityForRating(rating: SRSReviewRating) {
-  return rating === 'know' ? 5 : 1;
+export function getQualityForRating(rating: 'know' | 'learn_again' | SRSRating) {
+  if (rating === 'know') return 5;
+  if (rating === 'learn_again') return 1;
+  const map: Record<SRSRating, number> = { again: 1, hard: 2, good: 4, easy: 5 };
+  return map[rating];
 }
 
 export function getNextReviewLabel(nextReview: string) {
@@ -34,56 +37,26 @@ export function getNextReviewLabel(nextReview: string) {
   });
 }
 
-export function applySM2Review(item: SRSItem, rating: SRSReviewRating, now = new Date()): SRSReviewResult {
-  const quality = getQualityForRating(rating);
-  let nextInterval = item.interval;
-  let nextEase = item.easeFactor;
-  let nextRepetitionCount = item.repetitionCount;
-  let status: SRSStatus = item.status ?? 'new';
-  let nextReviewDate = new Date(now);
+/** Legacy entry point — accepts old 'know'/'learn_again' or new 4-button ratings */
+export function applySM2Review(
+  item: SRSItem,
+  rating: 'know' | 'learn_again' | SRSRating,
+  now = new Date(),
+): SRSReviewResult {
+  const v2Rating: SRSRating =
+    rating === 'know' || rating === 'learn_again' ? legacyToV2Rating(rating) : rating;
 
-  if (rating === 'know') {
-    if (item.repetitionCount === 0) {
-      nextInterval = 1;
-    } else if (item.repetitionCount === 1) {
-      nextInterval = 6;
-    } else {
-      nextInterval = Math.max(1, Math.round(item.interval * item.easeFactor));
-    }
+  const result = applyRating(item, v2Rating, now);
 
-    nextEase = Math.max(
-      1.3,
-      item.easeFactor + (0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02)),
-    );
-    nextRepetitionCount = item.repetitionCount + 1;
-    nextReviewDate.setDate(nextReviewDate.getDate() + nextInterval);
-    status = nextInterval >= SRS_MASTERED_INTERVAL ? 'mastered' : 'learning';
-  } else {
-    nextInterval = 0.25;
-    nextEase = Math.max(1.3, item.easeFactor - 0.2);
-    nextRepetitionCount = 0;
-    nextReviewDate.setHours(nextReviewDate.getHours() + 6);
-    status = 'learn_again';
+  // Restore legacy quality values so old tests/callers see 5 for 'know', 1 for 'learn_again'
+  if (rating === 'know') result.quality = 5;
+  else if (rating === 'learn_again') result.quality = 1;
+
+  // Patch the legacy `interval` field to respect the SRS_INITIAL_INTERVAL floor
+  // that old callers expected for learn_again/again results
+  if (v2Rating === 'again' && (rating === 'learn_again')) {
+    result.interval = Math.max(SRS_INITIAL_INTERVAL * 0.25, Math.min(result.interval, SRS_INITIAL_INTERVAL));
   }
 
-  const reviewedAt = now.toISOString();
-  const reviewEntry: SRSReviewHistoryEntry = {
-    reviewedAt,
-    rating,
-    quality,
-    intervalAfter: nextInterval,
-  };
-
-  return {
-    quality,
-    nextReview: nextReviewDate.toISOString(),
-    interval: rating === 'learn_again' ? Math.max(0.25, Math.min(nextInterval, SRS_INITIAL_INTERVAL)) : nextInterval,
-    easeFactor: nextEase,
-    repetitionCount: nextRepetitionCount,
-    status,
-    correctCount: (item.correctCount ?? 0) + (rating === 'know' ? 1 : 0),
-    mistakeCount: (item.mistakeCount ?? 0) + (rating === 'learn_again' ? 1 : 0),
-    lastReviewedAt: reviewedAt,
-    reviewHistory: [...(item.reviewHistory ?? []), reviewEntry].slice(-30),
-  };
+  return result;
 }

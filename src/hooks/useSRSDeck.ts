@@ -1,16 +1,9 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
-import {
-  addDoc,
-  collection,
-  doc,
-  onSnapshot,
-  query,
-  serverTimestamp,
-  updateDoc,
-} from 'firebase/firestore';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import type { RealtimeSubscription } from 'appwrite';
 
 import { useAuth } from './useAuth';
-import { db } from '../lib/firebase';
+import { COLLECTIONS, DATABASE_ID, databases, ID, Permission, Query, realtime, Role } from '../lib/appwrite';
+import { collectionChannel } from '../lib/appwrite/ids';
 import {
   buildDuplicateKey,
   buildNormalizedWord,
@@ -24,8 +17,12 @@ import {
   normalizeSRSItem,
   normalizeWhitespace,
 } from '../lib/srs/defaults';
-import { applySM2Review, type SRSReviewRating } from '../lib/srs/sm2';
-import type { FlashcardDraft, SRSItem } from '../types';
+import { applyRating } from '../lib/srs/scheduler';
+import { applySM2Review } from '../lib/srs/sm2';
+import type { FlashcardDraft, SRSItem, SRSRating } from '../types';
+
+// Legacy alias so callers importing SRSReviewRating from useSRSDeck still compile
+export type { SRSReviewRating } from '../types';
 
 interface BulkAddResult {
   items: SRSItem[];
@@ -33,11 +30,46 @@ interface BulkAddResult {
   updated: number;
 }
 
+function normalizeDoc(doc: Record<string, unknown>): SRSItem {
+  return normalizeSRSItem({ id: doc.$id as string, ...(doc as Partial<SRSItem>) });
+}
+
+function sortItems(items: SRSItem[]): SRSItem[] {
+  return [...items].sort((a, b) => a.word.localeCompare(b.word, 'de', { sensitivity: 'base' }));
+}
+
+async function fetchAllItems(uid: string): Promise<SRSItem[]> {
+  const all: SRSItem[] = [];
+  let lastId: string | undefined;
+
+  for (;;) {
+    const queries = [
+      Query.equal('userId', uid),
+      Query.limit(100),
+      ...(lastId ? [Query.cursorAfter(lastId)] : []),
+    ];
+
+    const result = await databases.listDocuments({
+      databaseId: DATABASE_ID,
+      collectionId: COLLECTIONS.srsItems,
+      queries,
+    });
+
+    all.push(...result.documents.map((d) => normalizeDoc(d as unknown as Record<string, unknown>)));
+
+    if (result.documents.length < 100) break;
+    lastId = result.documents[result.documents.length - 1].$id;
+  }
+
+  return all;
+}
+
 export function useSRSDeck() {
   const { user, profile } = useAuth();
   const [items, setItems] = useState<SRSItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const subRef = useRef<RealtimeSubscription | null>(null);
 
   useEffect(() => {
     if (!user) {
@@ -48,25 +80,54 @@ export function useSRSDeck() {
     }
 
     setLoading(true);
-    const deckQuery = query(collection(db, `users/${user.uid}/srs_items`));
+    let cancelled = false;
 
-    return onSnapshot(
-      deckQuery,
-      (snapshot) => {
-        setItems(
-          snapshot.docs
-            .map((entry) => normalizeSRSItem({ id: entry.id, ...(entry.data() as Partial<SRSItem>) }))
-            .sort((left, right) => left.word.localeCompare(right.word, 'de', { sensitivity: 'base' })),
-        );
+    const setup = async () => {
+      try {
+        const initial = await fetchAllItems(user.uid);
+        if (cancelled) return;
+        setItems(sortItems(initial));
         setLoading(false);
         setError(null);
-      },
-      (deckError) => {
-        console.error('Error loading SRS deck:', deckError);
-        setLoading(false);
-        setError('Could not load your flashcards right now.');
-      },
-    );
+
+        const sub = await realtime.subscribe(
+          collectionChannel(COLLECTIONS.srsItems),
+          (response) => {
+            const events = response.events;
+            const raw = response.payload as Record<string, unknown>;
+            const docId = raw.$id as string;
+
+            if (events.some((e) => e.includes('.create'))) {
+              setItems((prev) => sortItems([...prev, normalizeDoc(raw)]));
+            } else if (events.some((e) => e.includes('.update'))) {
+              setItems((prev) => prev.map((item) => (item.id === docId ? normalizeDoc(raw) : item)));
+            } else if (events.some((e) => e.includes('.delete'))) {
+              setItems((prev) => prev.filter((item) => item.id !== docId));
+            }
+          },
+        );
+
+        if (cancelled) {
+          void sub.unsubscribe();
+        } else {
+          subRef.current = sub;
+        }
+      } catch (err) {
+        if (!cancelled) {
+          console.error('Error loading SRS deck:', err);
+          setLoading(false);
+          setError('Could not load your flashcards right now.');
+        }
+      }
+    };
+
+    void setup();
+
+    return () => {
+      cancelled = true;
+      void subRef.current?.unsubscribe();
+      subRef.current = null;
+    };
   }, [user]);
 
   const duplicateMap = useMemo(() => {
@@ -106,7 +167,7 @@ export function useSRSDeck() {
         isStarred: draft.isStarred ?? current.isStarred ?? false,
         source: draft.source ?? current.source ?? 'manual',
         staticId: draft.staticId ?? current.staticId ?? '',
-        updatedAt: serverTimestamp(),
+        updatedAt: new Date().toISOString(),
       };
     },
     [],
@@ -133,28 +194,41 @@ export function useSRSDeck() {
 
       if (existing) {
         const payload = buildMetadataPayload({ ...draft, level: resolvedLevel }, existing);
-        await updateDoc(doc(db, `users/${user.uid}/srs_items`, existing.id), payload);
+        await databases.updateDocument({
+          databaseId: DATABASE_ID,
+          collectionId: COLLECTIONS.srsItems,
+          documentId: existing.id,
+          data: payload,
+        });
         return {
           item: normalizeSRSItem({ ...existing, ...payload }),
           created: false,
         };
       }
 
+      const now = new Date().toISOString();
       const payload = createSRSItemPayload({ ...draft, level: resolvedLevel });
-      const createdAt = new Date().toISOString();
-      const entryRef = await addDoc(collection(db, `users/${user.uid}/srs_items`), {
-        ...payload,
-        createdAt: serverTimestamp(),
-        updatedAt: serverTimestamp(),
+      const docId = ID.unique();
+
+      await databases.createDocument({
+        databaseId: DATABASE_ID,
+        collectionId: COLLECTIONS.srsItems,
+        documentId: docId,
+        data: {
+          ...payload,
+          userId: user.uid,
+          createdAt: now,
+          updatedAt: now,
+        },
+        permissions: [
+          Permission.read(Role.user(user.uid)),
+          Permission.update(Role.user(user.uid)),
+          Permission.delete(Role.user(user.uid)),
+        ],
       });
 
       return {
-        item: normalizeSRSItem({
-          id: entryRef.id,
-          ...payload,
-          createdAt,
-          updatedAt: createdAt,
-        }),
+        item: normalizeSRSItem({ id: docId, ...payload, createdAt: now, updatedAt: now }),
         created: true,
       };
     },
@@ -177,11 +251,7 @@ export function useSRSDeck() {
         }
       }
 
-      return {
-        items: createdItems,
-        created,
-        updated,
-      };
+      return { items: createdItems, created, updated };
     },
     [upsertCard],
   );
@@ -198,7 +268,12 @@ export function useSRSDeck() {
       }
 
       const payload = buildMetadataPayload(draft, existing);
-      await updateDoc(doc(db, `users/${user.uid}/srs_items`, itemId), payload);
+      await databases.updateDocument({
+        databaseId: DATABASE_ID,
+        collectionId: COLLECTIONS.srsItems,
+        documentId: itemId,
+        data: payload,
+      });
 
       return normalizeSRSItem({ ...existing, ...payload });
     },
@@ -207,33 +282,43 @@ export function useSRSDeck() {
 
   const toggleStar = useCallback(
     async (itemId: string, nextValue?: boolean) => {
-      if (!user) {
-        return;
-      }
+      if (!user) return;
 
       const existing = items.find((item) => item.id === itemId);
-      if (!existing) {
-        return;
-      }
+      if (!existing) return;
 
-      await updateDoc(doc(db, `users/${user.uid}/srs_items`, itemId), {
-        isStarred: typeof nextValue === 'boolean' ? nextValue : !existing.isStarred,
-        updatedAt: serverTimestamp(),
+      await databases.updateDocument({
+        databaseId: DATABASE_ID,
+        collectionId: COLLECTIONS.srsItems,
+        documentId: itemId,
+        data: {
+          isStarred: typeof nextValue === 'boolean' ? nextValue : !existing.isStarred,
+          updatedAt: new Date().toISOString(),
+        },
       });
     },
     [items, user],
   );
 
   const reviewCard = useCallback(
-    async (item: SRSItem, rating: SRSReviewRating) => {
+    async (item: SRSItem, rating: SRSRating | 'know' | 'learn_again') => {
       if (!user) {
         throw new Error('You need to be signed in to review flashcards.');
       }
 
-      const result = applySM2Review(item, rating);
-      await updateDoc(doc(db, `users/${user.uid}/srs_items`, item.id), {
-        ...result,
-        updatedAt: serverTimestamp(),
+      const result =
+        rating === 'know' || rating === 'learn_again'
+          ? applySM2Review(item, rating)
+          : applyRating(item, rating);
+
+      await databases.updateDocument({
+        databaseId: DATABASE_ID,
+        collectionId: COLLECTIONS.srsItems,
+        documentId: item.id,
+        data: {
+          ...result,
+          updatedAt: new Date().toISOString(),
+        },
       });
 
       return result;

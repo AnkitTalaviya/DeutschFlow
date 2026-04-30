@@ -293,7 +293,7 @@ export function FlashcardThemeGenerator({
             ) : (
               <Sparkles size={14} />
             )}
-            {feature.enabled ? 'Generate with AI' : 'Connect AI'}
+            {feature.enabled ? 'Generate with AI' : 'Add Gemini key'}
           </button>
         </div>
 

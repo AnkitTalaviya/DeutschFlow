@@ -1,12 +1,4 @@
-import {
-  collection,
-  doc,
-  runTransaction,
-  serverTimestamp,
-  updateDoc,
-} from 'firebase/firestore';
-
-import { db } from '../firebase';
+import { COLLECTIONS, DATABASE_ID, databases, ID, Permission, Role } from '../appwrite';
 import { getLocalISODate, getShiftedLocalISODate } from '../date';
 import {
   getActiveStreakFromSessions,
@@ -40,52 +32,68 @@ export async function recordFlashcardStudyCompletion({
   xpEarned: number;
   sessionWords: Array<{ word: string; translation: string }>;
 }) {
-  const userRef = doc(db, 'users', uid);
-  const sessionRef = doc(collection(db, `users/${uid}/study_sessions`));
   const now = new Date();
   const nowISO = now.toISOString();
   const todayISO = getLocalISODate(now);
   const yesterdayISO = getShiftedLocalISODate(-1, now);
 
-  await runTransaction(db, async (transaction) => {
-    const userSnapshot = await transaction.get(userRef);
-    if (!userSnapshot.exists()) {
-      throw new Error('User profile could not be found.');
-    }
+  // Read current user profile
+  const userDoc = await databases.getDocument({
+    databaseId: DATABASE_ID,
+    collectionId: COLLECTIONS.users,
+    documentId: uid,
+  });
 
-    const profile = userSnapshot.data();
-    const currentXp = getNumber(profile.xp);
-    const currentStreak = getNumber(profile.streak);
-    const lastStudyDate = typeof profile.lastStudyDate === 'string' ? profile.lastStudyDate : '';
-    const isNewDay = lastStudyDate !== todayISO;
-    let nextStreak = currentStreak;
+  const profile = userDoc as unknown as Record<string, unknown>;
+  const currentXp = getNumber(profile.xp);
+  const currentStreak = getNumber(profile.streak);
+  const lastStudyDate = typeof profile.lastStudyDate === 'string' ? profile.lastStudyDate : '';
+  const isNewDay = lastStudyDate !== todayISO;
+  let nextStreak = currentStreak;
 
-    if (isNewDay) {
-      nextStreak = lastStudyDate === yesterdayISO ? currentStreak + 1 : 1;
-    } else if (nextStreak <= 0) {
-      nextStreak = 1;
-    }
+  if (isNewDay) {
+    nextStreak = lastStudyDate === yesterdayISO ? currentStreak + 1 : 1;
+  } else if (nextStreak <= 0) {
+    nextStreak = 1;
+  }
 
-    const existingWords = getArray<{ word: string; translation: string }>(profile.todayWords);
-    const todayWords = isNewDay ? sessionWords : [...existingWords, ...sessionWords].slice(-50);
+  const existingWords = getArray<{ word: string; translation: string }>(profile.todayWords);
+  const todayWords = isNewDay ? sessionWords : [...existingWords, ...sessionWords].slice(-50);
 
-    transaction.set(sessionRef, {
+  // Create study session document
+  await databases.createDocument({
+    databaseId: DATABASE_ID,
+    collectionId: COLLECTIONS.studySessions,
+    documentId: ID.unique(),
+    data: {
+      userId: uid,
       date: nowISO,
       totalWords,
       forgotCount,
       masteredCount,
       xpEarned,
       theme: sessionTitle,
-      createdAt: serverTimestamp(),
-    });
+      createdAt: nowISO,
+    },
+    permissions: [
+      Permission.read(Role.user(uid)),
+      Permission.update(Role.user(uid)),
+      Permission.delete(Role.user(uid)),
+    ],
+  });
 
-    transaction.update(userRef, {
+  // Update user profile
+  await databases.updateDocument({
+    databaseId: DATABASE_ID,
+    collectionId: COLLECTIONS.users,
+    documentId: uid,
+    data: {
       xp: currentXp + xpEarned,
       streak: nextStreak,
       lastActive: nowISO,
       lastStudyDate: todayISO,
       todayWords,
-    });
+    },
   });
 }
 
@@ -107,22 +115,19 @@ export async function repairUserProgressFromSessions({
   const recoveredLastStudyDate = getLatestStudyDateFromSessions(sessions);
   const patch: Record<string, number | string> = {};
 
-  if (recoveredXp > currentXp) {
-    patch.xp = recoveredXp;
-  }
-
-  if (recoveredStreak > currentStreak) {
-    patch.streak = recoveredStreak;
-  }
-
+  if (recoveredXp > currentXp) patch.xp = recoveredXp;
+  if (recoveredStreak > currentStreak) patch.streak = recoveredStreak;
   if (recoveredLastStudyDate && recoveredLastStudyDate > (currentLastStudyDate ?? '')) {
     patch.lastStudyDate = recoveredLastStudyDate;
   }
 
-  if (Object.keys(patch).length === 0) {
-    return false;
-  }
+  if (Object.keys(patch).length === 0) return false;
 
-  await updateDoc(doc(db, 'users', uid), patch);
+  await databases.updateDocument({
+    databaseId: DATABASE_ID,
+    collectionId: COLLECTIONS.users,
+    documentId: uid,
+    data: patch,
+  });
   return true;
 }

@@ -2,7 +2,7 @@ import { createPortal } from 'react-dom';
 import { Loader2, Sparkles, Star, X } from 'lucide-react';
 
 import { AIRestrictedNotice } from '../AIRestrictedNotice';
-import { GrammarQuizCard } from './GrammarQuizCard';
+import { QuizHistorySummary } from './QuizHistorySummary';
 import type { GrammarTopicDefinition } from '../../data/grammarTopics';
 import type { GrammarProgressRecord } from '../../hooks/useGrammarProgress';
 import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
@@ -14,13 +14,13 @@ interface GrammarTopicSheetProps {
   onClose: () => void;
   onToggleCompleted: () => void;
   onToggleDifficult: () => void;
-  onScoreQuiz: (questionId: string, score: number) => void;
+  onStartQuiz: () => void;
   aiEnabled: boolean;
   aiReason: string;
   aiLoading: boolean;
   aiExplanation: AIGrammarExplanation | null;
   onRequestAI: () => void;
-  onOpenAISetup: () => void;
+  onAISetup: () => void;
 }
 
 export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
@@ -30,13 +30,13 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
     onClose,
     onToggleCompleted,
     onToggleDifficult,
-    onScoreQuiz,
+    onStartQuiz,
     aiEnabled,
     aiReason,
     aiLoading,
     aiExplanation,
     onRequestAI,
-    onOpenAISetup,
+    onAISetup,
   } = props;
 
   useBodyScrollLock(true);
@@ -45,13 +45,15 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
   // not to the framer-motion parent that has an active CSS transform.
   return createPortal(
     <div
-      className="fixed inset-0 z-50 flex items-end justify-center overscroll-contain bg-slate-950/70 backdrop-blur-md sm:items-center sm:p-4"
+      className="fixed inset-0 z-[80] flex items-end justify-center overscroll-contain bg-slate-950/70 backdrop-blur-md sm:items-center sm:p-4"
       onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}
     >
-      <div className="relative mx-auto w-full max-w-3xl overflow-y-auto rounded-t-[2.5rem] bg-white p-5 shadow-2xl dark:bg-slate-900 sm:rounded-[2.5rem] sm:p-8"
+      <div
+        className="relative mx-auto w-full max-w-3xl overflow-y-auto rounded-t-[2.5rem] bg-white p-5 shadow-2xl dark:bg-slate-900 sm:rounded-[2.5rem] sm:p-8"
         style={{ maxHeight: '92dvh' }}
       >
         <div className="space-y-6">
+          {/* Header */}
           <header className="space-y-4">
             <div className="flex items-start justify-between gap-4">
               <div className="flex min-w-0 flex-wrap items-center gap-2">
@@ -61,6 +63,11 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
                 {progress?.completed && (
                   <span className="rounded-full bg-emerald-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-emerald-600 dark:bg-emerald-950/40 dark:text-emerald-300">
                     Completed
+                  </span>
+                )}
+                {progress?.completedQuiz && (
+                  <span className="rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+                    Quiz passed
                   </span>
                 )}
                 {progress?.difficult && (
@@ -77,6 +84,7 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
                 <X size={18} />
               </button>
             </div>
+
             <div>
               <h2 className="wrap-anywhere text-3xl font-black tracking-normal text-slate-950 dark:text-white">
                 {topic.title}
@@ -85,6 +93,7 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
                 {topic.summary}
               </p>
             </div>
+
             <div className="rounded-[1.6rem] bg-slate-50 p-4 dark:bg-slate-950">
               <p className="wrap-anywhere text-sm font-medium leading-relaxed text-slate-700 dark:text-slate-300">
                 {topic.explanation}
@@ -104,6 +113,7 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
             </div>
           </header>
 
+          {/* Examples + Common mistakes */}
           <section className="grid gap-4 md:grid-cols-2">
             <div className="space-y-3 rounded-[1.6rem] border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-950">
               <h3 className="text-sm font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
@@ -139,16 +149,9 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
             </div>
           </section>
 
+          {/* Quiz launcher */}
           <section className="space-y-4">
             <div className="flex items-center justify-between gap-3">
-              <div>
-                <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-                  Mini quiz
-                </p>
-                <h3 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">
-                  Check your understanding
-                </h3>
-              </div>
               <div className="flex flex-wrap gap-2">
                 <button
                   onClick={onToggleDifficult}
@@ -161,22 +164,19 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
                   onClick={onToggleCompleted}
                   className="rounded-full bg-slate-950 px-4 py-2 text-center text-[10px] font-black uppercase leading-tight tracking-[0.16em] text-white dark:bg-indigo-500"
                 >
-                  {progress?.completed ? 'Completed' : 'Mark complete'}
+                  {progress?.completed ? 'Completed ✓' : 'Mark complete'}
                 </button>
               </div>
             </div>
 
-            <div className="space-y-4">
-              {topic.quiz.map((question) => (
-                <GrammarQuizCard
-                  key={question.id}
-                  question={question}
-                  onScored={onScoreQuiz}
-                />
-              ))}
-            </div>
+            <QuizHistorySummary
+              progress={progress}
+              questionCount={topic.quiz.length}
+              onStartQuiz={onStartQuiz}
+            />
           </section>
 
+          {/* AI deep dive */}
           <section className="space-y-4 rounded-[1.8rem] border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-950">
             <div className="flex items-start justify-between gap-3">
               <div>
@@ -184,7 +184,7 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
                   AI deep dive
                 </p>
                 <h3 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">
-                  Need a simpler or deeper explanation?
+                  Need a deeper explanation?
                 </h3>
               </div>
               <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
@@ -204,7 +204,7 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
                   ) : (
                     <Sparkles size={14} />
                   )}
-                  {aiLoading ? 'Loading explanation' : 'Ask AI to explain more'}
+                  {aiLoading ? 'Loading…' : 'Ask AI to explain more'}
                 </button>
 
                 {aiExplanation && (
@@ -219,7 +219,7 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
                             key={rule}
                             className="wrap-anywhere text-sm font-medium text-slate-600 dark:text-slate-400"
                           >
-                            - {rule}
+                            – {rule}
                           </li>
                         ))}
                       </ul>
@@ -230,10 +230,10 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
             ) : (
               <AIRestrictedNotice
                 title="Connect AI for personalized grammar help"
-                description="The static lesson and quiz work without AI. Connect a provider if you want deeper explanations on demand."
+                description="The static lesson and quiz work without AI. Add a Gemini API key for deeper explanations."
                 reason={aiReason}
-                ctaLabel="Connect provider"
-                onCta={onOpenAISetup}
+                ctaLabel="Add Gemini key"
+                onCta={onAISetup}
               />
             )}
           </section>

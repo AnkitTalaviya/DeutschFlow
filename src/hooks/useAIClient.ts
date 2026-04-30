@@ -8,6 +8,7 @@ import {
   buildDictionaryPrompt,
   buildFlashcardEnrichmentPrompt,
   buildGrammarPrompt,
+  buildGrammarQuizQuestionPrompt,
   buildStoryPrompt,
   buildStorySystemInstruction,
   buildThemedVocabularyPrompt,
@@ -19,6 +20,7 @@ import type {
   AIDictionaryEntry,
   AIFlashcardEnrichmentResult,
   AIGrammarExplanation,
+  AIGrammarQuizQuestion,
   AIStoryFocusWord,
   AIStoryResult,
   AIThemedVocabularyItem,
@@ -30,7 +32,7 @@ export function useAIClient() {
 
   const requireClient = useCallback(() => {
     if (!client) {
-      throw new Error('No AI provider is connected on this device.');
+      throw new Error('No Gemini API key is connected on this device.');
     }
 
     return client;
@@ -188,6 +190,27 @@ export function useAIClient() {
     [requireClient],
   );
 
+  const generateQuizQuestion = useCallback(
+    async ({
+      topic,
+      level,
+      existingPrompts = [],
+    }: {
+      topic: string;
+      level: string;
+      existingPrompts?: string[];
+    }) => {
+      const activeClient = requireClient();
+      return activeClient.generateJSON<AIGrammarQuizQuestion>({
+        prompt: buildGrammarQuizQuestionPrompt({ topic, level, existingPrompts }),
+        systemInstruction: buildStorySystemInstruction(level),
+        responseSchema: aiSchemas.grammarQuizQuestion,
+        schemaName: aiSchemaNames.grammarQuizQuestion,
+      });
+    },
+    [requireClient],
+  );
+
   const generateFlashcardsByTheme = useCallback(
     async ({
       level,
@@ -207,6 +230,7 @@ export function useAIClient() {
     enrichWord,
     generateStory,
     explainGrammar,
+    generateQuizQuestion,
     generateDailyVocabulary,
     lookupDictionaryFallback,
     generateWordSuggestions,

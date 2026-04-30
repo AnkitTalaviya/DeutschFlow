@@ -4,6 +4,7 @@ import type {
   AIDictionaryEntry,
   AIFlashcardEnrichmentResult,
   AIGrammarExplanation,
+  AIGrammarQuizQuestion,
   AIStoryFocusWord,
   AIStoryResult,
   AIThemedVocabularyItem,
@@ -212,6 +213,17 @@ export const aiSchemas = {
   wordSuggestions: {
     type: 'array',
     items: { type: 'string' },
+  } satisfies JSONSchema,
+  grammarQuizQuestion: {
+    type: 'object',
+    additionalProperties: false,
+    properties: {
+      question: { type: 'string' },
+      options: { type: 'array', items: { type: 'string' } },
+      correctIndex: { type: 'integer' },
+      explanation: { type: 'string' },
+    },
+    required: ['question', 'options', 'correctIndex', 'explanation'],
   } satisfies JSONSchema,
 };
 
@@ -439,6 +451,30 @@ export function createSchemaName(base: string) {
   return `deutschflow_${base}`;
 }
 
+export function buildGrammarQuizQuestionPrompt({
+  topic,
+  level,
+  existingPrompts = [],
+}: {
+  topic: string;
+  level: string;
+  existingPrompts?: string[];
+}) {
+  const avoidBlock =
+    existingPrompts.length > 0
+      ? `Do not repeat these existing questions: ${existingPrompts.slice(0, 3).join(' | ')}.`
+      : '';
+  return `Generate one multiple-choice quiz question about the German grammar topic "${topic}" for a ${level} learner.
+${avoidBlock}
+The question must test practical usage with a realistic German sentence, not just definitions.
+Return JSON with:
+- question: the question prompt in English
+- options: array of exactly 3 or 4 short German answer strings
+- correctIndex: 0-based index of the correct option
+- explanation: one sentence explaining why the answer is correct
+Return valid JSON only.`;
+}
+
 export const aiSchemaNames = {
   wordEnrichment: createSchemaName('word_enrichment'),
   storyResult: createSchemaName('story_result'),
@@ -448,6 +484,7 @@ export const aiSchemaNames = {
   flashcardEnrichment: createSchemaName('flashcard_enrichment'),
   themedVocabulary: createSchemaName('themed_vocabulary'),
   wordSuggestions: createSchemaName('word_suggestions'),
+  grammarQuizQuestion: createSchemaName('grammar_quiz_question'),
 };
 
 export type PromptResultTypes = {
@@ -459,4 +496,5 @@ export type PromptResultTypes = {
   flashcardEnrichment: AIFlashcardEnrichmentResult;
   themedVocabulary: AIThemedVocabularyItem[];
   wordSuggestions: string[];
+  grammarQuizQuestion: AIGrammarQuizQuestion;
 };

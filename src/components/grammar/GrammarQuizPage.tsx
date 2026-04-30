@@ -1,0 +1,618 @@
+import { useEffect, useMemo, useState } from 'react';
+import {
+  AlertTriangle,
+  ArrowLeft,
+  CheckCircle2,
+  Flag,
+  Loader2,
+  RotateCcw,
+  SkipForward,
+  Sparkles,
+  X,
+  XCircle,
+} from 'lucide-react';
+
+import { getGrammarTopicById, type GrammarQuizQuestionDefinition } from '../../data/grammarTopics';
+import { useAIClient } from '../../hooks/useAIClient';
+import { useAIProvider } from '../../hooks/useAIProvider';
+import { useAuth } from '../../hooks/useAuth';
+import { useGrammarProgress } from '../../hooks/useGrammarProgress';
+import { useGrammarQuiz } from '../../hooks/useGrammarQuiz';
+import { saveQuizAttempt, updateTopicQuizProgress } from '../../lib/grammar/quizProgressService';
+import {
+  RATING_COLORS,
+  RATING_LABELS,
+  normalizeAnswer,
+} from '../../lib/grammar/quizScoring';
+import { modalRegistry } from '../../lib/navigation/modalRegistry';
+import { cn } from '../../lib/utils';
+import type { AppView } from '../../types';
+import { GRAMMAR_TOPIC_ID_KEY } from './GrammarTopicPage';
+
+const TYPE_LABELS: Record<string, string> = {
+  multiple_choice: 'Multiple Choice',
+  fill_blank: 'Fill in the Blank',
+  sentence_order: 'Sentence Builder',
+};
+
+function shuffleArray<T>(arr: T[]): T[] {
+  const out = [...arr];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [out[i], out[j]] = [out[j]!, out[i]!];
+  }
+  return out;
+}
+
+function shuffleQuestionOptions(q: GrammarQuizQuestionDefinition): GrammarQuizQuestionDefinition {
+  if (q.type === 'multiple_choice' && q.options) {
+    return { ...q, options: shuffleArray(q.options) };
+  }
+  if (q.type === 'sentence_order' && q.tokens) {
+    return { ...q, tokens: shuffleArray(q.tokens) };
+  }
+  return q;
+}
+
+interface GrammarQuizPageProps {
+  setView: (view: AppView) => void;
+  onBack: () => void;
+}
+
+export function GrammarQuizPage({ onBack }: GrammarQuizPageProps) {
+  const topicId = sessionStorage.getItem(GRAMMAR_TOPIC_ID_KEY) ?? '';
+  const topic = getGrammarTopicById(topicId);
+  const { user } = useAuth();
+  const { recordMap } = useGrammarProgress();
+  const { getFeatureAvailability, formatProviderError } = useAIProvider();
+  const { generateQuizQuestion } = useAIClient();
+  const progress = topic ? recordMap.get(topic.id) : undefined;
+  const grammarFeature = getFeatureAvailability('grammar_explanations');
+
+  // Static questions shuffled once at mount so order is stable per session
+  const [shuffledStatic] = useState<GrammarQuizQuestionDefinition[]>(() =>
+    (topic?.quiz ?? []).map(shuffleQuestionOptions),
+  );
+
+  // Extra AI-generated question appended at the end
+  const [extraQuestions, setExtraQuestions] = useState<GrammarQuizQuestionDefinition[]>([]);
+  const [aiLoading, setAILoading] = useState(false);
+  const [aiError, setAIError] = useState<string | null>(null);
+
+  const allQuestions = useMemo(
+    () => [...shuffledStatic, ...extraQuestions],
+    [shuffledStatic, extraQuestions],
+  );
+
+  const {
+    currentQuestion,
+    currentIndex,
+    totalQuestions,
+    phase,
+    currentUserAnswer,
+    setCurrentUserAnswer,
+    currentAnswerRecord,
+    answers,
+    result,
+    submitAnswer,
+    skipQuestion,
+    nextQuestion,
+    finishQuiz,
+    restart,
+  } = useGrammarQuiz({
+    questions: allQuestions,
+    topicId: topic?.id ?? '',
+    level: topic?.level ?? 'A1',
+  });
+
+  const staticCount = shuffledStatic.length;
+  const isLastStaticQuestion = staticCount > 0 && currentIndex === staticCount - 1;
+  const isAIQuestion = currentIndex >= staticCount;
+
+  const [showQuitConfirm, setShowQuitConfirm] = useState(false);
+  const [saved, setSaved] = useState(false);
+  const [orderedTokens, setOrderedTokens] = useState<string[]>([]);
+
+  useEffect(() => { setOrderedTokens([]); }, [currentIndex]);
+
+  useEffect(() => {
+    if (currentQuestion?.type === 'sentence_order') {
+      setCurrentUserAnswer(orderedTokens.join(' '));
+    }
+  }, [orderedTokens, currentQuestion?.type, setCurrentUserAnswer]);
+
+  // Intercept Android back during active quiz to show quit confirm
+  useEffect(() => {
+    if (phase === 'result') return;
+    return modalRegistry.push(() => {
+      setShowQuitConfirm(true);
+      return true;
+    });
+  }, [phase]);
+
+  const availableTokens = useMemo(() => {
+    if (!currentQuestion?.tokens) return [];
+    return currentQuestion.tokens.filter((token, index) => {
+      const usedCount = orderedTokens.filter((t) => t === token).length;
+      return usedCount < currentQuestion.tokens!.slice(0, index + 1).filter((t) => t === token).length;
+    });
+  }, [orderedTokens, currentQuestion]);
+
+  // Save result to Firestore once
+  useEffect(() => {
+    if (!result || saved || !user || !topic) return;
+    setSaved(true);
+    void (async () => {
+      try {
+        await saveQuizAttempt(user.uid, result);
+        await updateTopicQuizProgress(
+          user.uid,
+          topic.id,
+          result,
+          progress?.quizBestScore ?? null,
+          progress?.quizAttemptsCount ?? 0,
+        );
+      } catch { /* non-fatal */ }
+    })();
+  }, [result, saved, user, topic, progress]);
+
+  const handleLoadMoreWithAI = async () => {
+    if (!topic) return;
+    setAILoading(true);
+    setAIError(null);
+    try {
+      const aiQ = await generateQuizQuestion({
+        topic: topic.title,
+        level: topic.level,
+        existingPrompts: topic.quiz.map((q) => q.prompt),
+      });
+      // Clamp correctIndex defensively
+      const idx = Math.max(0, Math.min(aiQ.correctIndex, aiQ.options.length - 1));
+      const newQuestion: GrammarQuizQuestionDefinition = {
+        id: `${topic.id}-ai-bonus`,
+        type: 'multiple_choice',
+        prompt: aiQ.question,
+        options: aiQ.options,
+        correctAnswer: aiQ.options[idx] ?? aiQ.options[0],
+        explanation: aiQ.explanation,
+      };
+      setExtraQuestions([shuffleQuestionOptions(newQuestion)]);
+    } catch (err) {
+      setAIError(formatProviderError(err));
+    } finally {
+      setAILoading(false);
+    }
+  };
+
+  const handleRetry = () => {
+    setSaved(false);
+    setExtraQuestions([]);
+    setAIError(null);
+    restart();
+  };
+
+  const progressPercent =
+    totalQuestions > 0
+      ? Math.round(((currentIndex + (phase !== 'question' ? 1 : 0)) / totalQuestions) * 100)
+      : 0;
+
+  const wrongAnswers = answers.filter((a) => !a.isCorrect && !a.skipped);
+
+  if (!topic) {
+    return (
+      <div className="flex min-h-[50dvh] items-center justify-center p-6 text-center">
+        <div>
+          <p className="font-bold text-slate-500 dark:text-slate-400">Topic not found.</p>
+          <button onClick={onBack} className="mt-4 font-bold text-indigo-600 dark:text-indigo-400">
+            Go back
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  // ── RESULT SCREEN ──────────────────────────────────────────────────────────
+  if (phase === 'result' && result) {
+    return (
+      <div className="mx-auto max-w-xl space-y-6">
+        <div className="flex items-center justify-between">
+          <button
+            onClick={onBack}
+            className="rounded-2xl bg-slate-100 p-3 text-slate-500 dark:bg-slate-800 dark:text-slate-400"
+          >
+            <ArrowLeft size={18} />
+          </button>
+          <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+            Results
+          </p>
+          <div className="w-11" />
+        </div>
+
+        {/* Score circle */}
+        <div className="flex flex-col items-center gap-4 py-4">
+          <div className="relative flex items-center justify-center">
+            <svg className="h-36 w-36 -rotate-90" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="42" fill="none" stroke="currentColor"
+                className="text-slate-100 dark:text-slate-800" strokeWidth="8" />
+              <circle
+                cx="50" cy="50" r="42" fill="none" stroke="currentColor"
+                className={result.score >= 85 ? 'text-emerald-500' : result.score >= 65 ? 'text-amber-500' : 'text-rose-500'}
+                strokeWidth="8"
+                strokeDasharray={`${2 * Math.PI * 42}`}
+                strokeDashoffset={`${2 * Math.PI * 42 * (1 - result.score / 100)}`}
+                strokeLinecap="round"
+              />
+            </svg>
+            <div className="absolute text-center">
+              <p className="text-4xl font-black tracking-tight text-slate-950 dark:text-white">
+                {result.score}%
+              </p>
+            </div>
+          </div>
+          <span className={cn('rounded-full px-4 py-1.5 text-sm font-black uppercase tracking-[0.18em]', RATING_COLORS[result.rating])}>
+            {RATING_LABELS[result.rating]}
+          </span>
+          <p className="text-center text-sm font-medium text-slate-500 dark:text-slate-400">
+            {topic.title}
+          </p>
+        </div>
+
+        {/* Stats grid */}
+        <div className="grid grid-cols-3 gap-3">
+          <div className="rounded-[1.6rem] border border-emerald-100 bg-emerald-50 p-4 text-center dark:border-emerald-900/40 dark:bg-emerald-950/20">
+            <p className="text-2xl font-black text-emerald-700 dark:text-emerald-300">{result.correctCount}</p>
+            <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400">Correct</p>
+          </div>
+          <div className="rounded-[1.6rem] border border-rose-100 bg-rose-50 p-4 text-center dark:border-rose-900/40 dark:bg-rose-950/20">
+            <p className="text-2xl font-black text-rose-700 dark:text-rose-300">{result.wrongCount}</p>
+            <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-rose-600 dark:text-rose-400">Wrong</p>
+          </div>
+          <div className="rounded-[1.6rem] border border-slate-100 bg-slate-50 p-4 text-center dark:border-slate-800 dark:bg-slate-900">
+            <p className="text-2xl font-black text-slate-700 dark:text-slate-300">{result.skippedCount}</p>
+            <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-slate-500">Skipped</p>
+          </div>
+        </div>
+
+        {/* Wrong answers review */}
+        {wrongAnswers.length > 0 && (
+          <div className="space-y-3">
+            <h3 className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+              Review wrong answers
+            </h3>
+            {wrongAnswers.map((answer) => (
+              <div key={answer.questionId} className="rounded-[1.6rem] border border-rose-100 bg-rose-50 p-4 dark:border-rose-900/30 dark:bg-rose-950/15">
+                <p className="text-sm font-black text-slate-950 dark:text-white">{answer.prompt}</p>
+                {answer.userAnswer && (
+                  <p className="mt-2 text-sm font-medium text-rose-700 dark:text-rose-300">
+                    Your answer: {answer.userAnswer}
+                  </p>
+                )}
+                <p className="mt-1 text-sm font-bold text-emerald-700 dark:text-emerald-300">
+                  Correct: {answer.correctAnswer}
+                </p>
+                <p className="mt-2 text-xs font-medium leading-relaxed text-slate-600 dark:text-slate-400">
+                  {answer.explanation}
+                </p>
+              </div>
+            ))}
+          </div>
+        )}
+
+        {/* Actions */}
+        <div className="flex gap-3">
+          <button
+            onClick={onBack}
+            className="flex-1 rounded-2xl border border-slate-200 bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+          >
+            Back to Lesson
+          </button>
+          <button
+            onClick={handleRetry}
+            className="flex flex-1 items-center justify-center gap-2 rounded-2xl bg-indigo-600 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-indigo-700"
+          >
+            <RotateCcw size={14} />
+            Retry Quiz
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  // ── QUESTION SCREEN ────────────────────────────────────────────────────────
+  return (
+    <div className="mx-auto max-w-xl">
+      {/* Quit confirm overlay */}
+      {showQuitConfirm && (
+        <div className="fixed inset-0 z-[90] flex items-center justify-center bg-slate-950/80 p-6 backdrop-blur-sm">
+          <div className="w-full max-w-sm rounded-[2rem] bg-white p-6 shadow-2xl dark:bg-slate-900">
+            <div className="flex items-center gap-3">
+              <div className="rounded-2xl bg-amber-50 p-3 text-amber-600 dark:bg-amber-950/40 dark:text-amber-300">
+                <AlertTriangle size={20} />
+              </div>
+              <h3 className="text-xl font-black tracking-tight text-slate-950 dark:text-white">
+                Leave quiz?
+              </h3>
+            </div>
+            <p className="mt-4 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+              Your current attempt will not be saved. Progress is only saved when you finish all
+              questions.
+            </p>
+            <div className="mt-6 grid grid-cols-2 gap-3">
+              <button
+                onClick={() => setShowQuitConfirm(false)}
+                className="rounded-2xl border border-slate-200 bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+              >
+                Keep going
+              </button>
+              <button
+                onClick={onBack}
+                className="rounded-2xl bg-rose-600 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white"
+              >
+                Leave
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Progress bar */}
+      <div className="mb-5 flex items-center gap-3">
+        <button
+          onClick={() => setShowQuitConfirm(true)}
+          className="shrink-0 rounded-2xl bg-slate-100 p-2.5 text-slate-500 dark:bg-slate-800 dark:text-slate-400"
+          aria-label="Quit quiz"
+        >
+          <X size={16} />
+        </button>
+        <div className="flex-1">
+          <div className="h-2 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
+            <div
+              className="h-full rounded-full bg-indigo-600 transition-all duration-300"
+              style={{ width: `${progressPercent}%` }}
+            />
+          </div>
+        </div>
+        <p className="shrink-0 text-sm font-black text-slate-500 dark:text-slate-400">
+          {currentIndex + 1}/{totalQuestions}
+        </p>
+      </div>
+
+      {currentQuestion && (
+        <div className="space-y-5">
+          {/* Badges */}
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+              {topic.level}
+            </span>
+            <span className="rounded-full bg-slate-100 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+              {TYPE_LABELS[currentQuestion.type] ?? currentQuestion.type}
+            </span>
+            {isAIQuestion && (
+              <span className="inline-flex items-center gap-1 rounded-full bg-violet-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-violet-600 dark:bg-violet-950/40 dark:text-violet-300">
+                <Sparkles size={10} />
+                AI Bonus
+              </span>
+            )}
+          </div>
+
+          {/* Question card */}
+          <div className="rounded-[1.8rem] border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+            <p className="text-lg font-black leading-snug text-slate-950 dark:text-white">
+              {currentQuestion.prompt}
+            </p>
+          </div>
+
+          {/* ── Multiple choice ── */}
+          {currentQuestion.type === 'multiple_choice' && (
+            <div className="space-y-3">
+              {currentQuestion.options?.map((option) => {
+                const isSelected = currentUserAnswer === option;
+                const isAnswer = phase === 'feedback' && option === currentQuestion.correctAnswer;
+                const isWrong = phase === 'feedback' && isSelected && !currentAnswerRecord?.isCorrect;
+                return (
+                  <button
+                    key={option}
+                    disabled={phase === 'feedback'}
+                    onClick={() => setCurrentUserAnswer(option)}
+                    className={cn(
+                      'w-full rounded-2xl border px-5 py-4 text-left text-sm font-bold transition-all',
+                      phase === 'feedback' && isAnswer
+                        ? 'border-emerald-400 bg-emerald-50 text-emerald-700 dark:border-emerald-600 dark:bg-emerald-950/30 dark:text-emerald-300'
+                        : phase === 'feedback' && isWrong
+                        ? 'border-rose-400 bg-rose-50 text-rose-700 dark:border-rose-600 dark:bg-rose-950/30 dark:text-rose-300'
+                        : isSelected
+                        ? 'border-indigo-500 bg-indigo-50 text-indigo-700 dark:border-indigo-400 dark:bg-indigo-950/40 dark:text-indigo-200'
+                        : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300',
+                    )}
+                  >
+                    {option}
+                  </button>
+                );
+              })}
+            </div>
+          )}
+
+          {/* ── Fill in the blank ── */}
+          {currentQuestion.type === 'fill_blank' && (
+            <input
+              value={currentUserAnswer}
+              onChange={(e) => setCurrentUserAnswer(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' && currentUserAnswer && phase === 'question') submitAnswer();
+              }}
+              disabled={phase === 'feedback'}
+              placeholder="Type your answer…"
+              autoFocus
+              className={cn(
+                'w-full rounded-2xl border px-5 py-4 text-sm font-semibold outline-none transition-colors',
+                phase === 'feedback'
+                  ? currentAnswerRecord?.isCorrect
+                    ? 'border-emerald-400 bg-emerald-50 text-emerald-700 dark:border-emerald-600 dark:bg-emerald-950/30 dark:text-emerald-300'
+                    : 'border-rose-400 bg-rose-50 text-rose-700 dark:border-rose-600 dark:bg-rose-950/30 dark:text-rose-300'
+                  : 'border-slate-200 bg-white text-slate-900 focus:border-indigo-500 dark:border-slate-700 dark:bg-slate-900 dark:text-white',
+              )}
+            />
+          )}
+
+          {/* ── Sentence order ── */}
+          {currentQuestion.type === 'sentence_order' && (
+            <div className="space-y-4">
+              <div className={cn(
+                'min-h-16 rounded-2xl border-2 border-dashed px-4 py-3',
+                phase === 'feedback'
+                  ? currentAnswerRecord?.isCorrect
+                    ? 'border-emerald-400 bg-emerald-50 dark:border-emerald-600 dark:bg-emerald-950/20'
+                    : 'border-rose-400 bg-rose-50 dark:border-rose-600 dark:bg-rose-950/20'
+                  : 'border-slate-300 bg-slate-50 dark:border-slate-700 dark:bg-slate-900',
+              )}>
+                {orderedTokens.length > 0 ? (
+                  <div className="flex flex-wrap gap-2">
+                    {orderedTokens.map((token, index) => (
+                      <button
+                        key={`placed-${token}-${index}`}
+                        disabled={phase === 'feedback'}
+                        onClick={() => setOrderedTokens((prev) => prev.filter((_, i) => i !== index))}
+                        className="rounded-full bg-indigo-600 px-3 py-1.5 text-xs font-black text-white disabled:opacity-70"
+                      >
+                        {token}
+                      </button>
+                    ))}
+                  </div>
+                ) : (
+                  <p className="text-sm font-medium text-slate-400 dark:text-slate-500">
+                    Tap the words below to build the sentence.
+                  </p>
+                )}
+              </div>
+              {phase === 'question' && (
+                <div className="flex flex-wrap gap-2">
+                  {availableTokens.map((token, index) => (
+                    <button
+                      key={`avail-${token}-${index}`}
+                      onClick={() => setOrderedTokens((prev) => [...prev, token])}
+                      className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-black text-slate-700 shadow-sm dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+                    >
+                      {token}
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* ── Feedback panel ── */}
+          {phase === 'feedback' && currentAnswerRecord && (
+            <div className={cn(
+              'space-y-3 rounded-[1.6rem] border p-5',
+              currentAnswerRecord.isCorrect
+                ? 'border-emerald-200 bg-emerald-50 dark:border-emerald-900/40 dark:bg-emerald-950/20'
+                : 'border-rose-200 bg-rose-50 dark:border-rose-900/40 dark:bg-rose-950/20',
+            )}>
+              <div className="flex items-center gap-2">
+                {currentAnswerRecord.isCorrect
+                  ? <CheckCircle2 size={18} className="shrink-0 text-emerald-600 dark:text-emerald-400" />
+                  : <XCircle size={18} className="shrink-0 text-rose-600 dark:text-rose-400" />}
+                <p className={cn(
+                  'text-sm font-black uppercase tracking-[0.18em]',
+                  currentAnswerRecord.isCorrect
+                    ? 'text-emerald-700 dark:text-emerald-300'
+                    : 'text-rose-700 dark:text-rose-300',
+                )}>
+                  {currentAnswerRecord.skipped ? 'Skipped' : currentAnswerRecord.isCorrect ? 'Correct!' : 'Incorrect'}
+                </p>
+              </div>
+              {!currentAnswerRecord.isCorrect && !currentAnswerRecord.skipped && (
+                <div className="space-y-1">
+                  <p className="text-xs font-black uppercase tracking-[0.18em] text-rose-600 dark:text-rose-400">Your answer</p>
+                  <p className="text-sm font-medium text-rose-700 dark:text-rose-300">
+                    {normalizeAnswer(currentAnswerRecord.userAnswer) || '(empty)'}
+                  </p>
+                </div>
+              )}
+              {!currentAnswerRecord.isCorrect && (
+                <div className="space-y-1">
+                  <p className="text-xs font-black uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400">Correct answer</p>
+                  <p className="text-sm font-bold text-emerald-700 dark:text-emerald-300">
+                    {currentAnswerRecord.correctAnswer}
+                  </p>
+                </div>
+              )}
+              <div className="border-t border-current/10 pt-3">
+                <p className="text-xs font-black uppercase tracking-[0.18em] text-slate-500 dark:text-slate-400">Explanation</p>
+                <p className="mt-1 text-sm font-medium leading-relaxed text-slate-700 dark:text-slate-300">
+                  {currentAnswerRecord.explanation}
+                </p>
+              </div>
+            </div>
+          )}
+
+          {/* ── Action bar ── */}
+          <div className="space-y-3 pt-2">
+            <div className="flex gap-3">
+              {isAIQuestion && phase === 'question' ? (
+                /* Bonus AI question — single Finish Quiz button */
+                <button
+                  onClick={finishQuiz}
+                  className="flex flex-1 items-center justify-center gap-2 rounded-2xl bg-slate-950 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-slate-800 dark:bg-indigo-500 dark:hover:bg-indigo-400"
+                >
+                  <Flag size={14} />
+                  Finish Quiz
+                </button>
+              ) : phase === 'question' ? (
+                <>
+                  <button
+                    onClick={skipQuestion}
+                    className="flex items-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-slate-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300"
+                  >
+                    <SkipForward size={14} />
+                    Skip
+                  </button>
+                  <button
+                    onClick={submitAnswer}
+                    disabled={!currentUserAnswer}
+                    className="flex-1 rounded-2xl bg-indigo-600 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white transition-colors hover:bg-indigo-700 disabled:bg-slate-300 dark:disabled:bg-slate-700"
+                  >
+                    Check Answer
+                  </button>
+                </>
+              ) : (
+                /* feedback phase */
+                <button
+                  onClick={nextQuestion}
+                  className="flex-1 rounded-2xl bg-slate-950 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-slate-800 dark:bg-indigo-500 dark:hover:bg-indigo-400"
+                >
+                  {currentIndex === totalQuestions - 1 ? 'See Results →' : 'Next Question →'}
+                </button>
+              )}
+            </div>
+
+            {/* Load more with AI — shown on last static question after checking the answer */}
+            {isLastStaticQuestion && phase === 'feedback' && extraQuestions.length === 0 && (
+              <div className="space-y-2">
+                {grammarFeature.enabled ? (
+                  <button
+                    onClick={() => void handleLoadMoreWithAI()}
+                    disabled={aiLoading}
+                    className="flex w-full items-center justify-center gap-2 rounded-2xl border border-violet-200 bg-violet-50 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-violet-700 transition-colors hover:bg-violet-100 disabled:opacity-60 dark:border-violet-900/40 dark:bg-violet-950/20 dark:text-violet-300 dark:hover:bg-violet-950/30"
+                  >
+                    {aiLoading ? (
+                      <Loader2 size={14} className="animate-spin" />
+                    ) : (
+                      <Sparkles size={14} />
+                    )}
+                    {aiLoading ? 'Generating question…' : 'Load one more with AI'}
+                  </button>
+                ) : null}
+                {aiError && (
+                  <p className="text-center text-xs font-medium text-rose-600 dark:text-rose-400">
+                    {aiError}
+                  </p>
+                )}
+              </div>
+            )}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}

@@ -13,9 +13,14 @@ export interface GrammarProgressSummary {
   id: string;
   completed?: boolean;
   difficult?: boolean;
-  lastScore?: number;
-  updatedAt?: string;
-  completedAt?: string;
+  lastScore?: number | null;
+  updatedAt?: string | null;
+  completedAt?: string | null;
+  quizBestScore?: number | null;
+  quizAttemptsCount?: number;
+  lastQuizScore?: number | null;
+  lastQuizAt?: string | null;
+  completedQuiz?: boolean;
 }
 
 export function buildWeeklyReviewData(sessions: StudySessionSummary[]) {

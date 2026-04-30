@@ -12,6 +12,8 @@ import { PronunciationPractice } from './components/PronunciationPractice';
 import { DictionarySearch } from './components/DictionarySearch';
 import { Profile } from './components/Profile';
 import { LearningPath } from './components/LearningPath';
+import { GrammarTopicPage } from './components/grammar/GrammarTopicPage';
+import { GrammarQuizPage } from './components/grammar/GrammarQuizPage';
 import { StarredVocab } from './components/StarredVocab';
 import { Phrasebook } from './components/phrasebook/Phrasebook';
 import { AIProviderProvider } from './hooks/useAIProvider';
@@ -243,6 +245,10 @@ function MainLayout() {
         );
       case 'learn':
         return <LearningPath setView={setView} />;
+      case 'grammar-topic':
+        return <GrammarTopicPage setView={setView} onBack={() => goBack()} />;
+      case 'grammar-quiz':
+        return <GrammarQuizPage setView={setView} onBack={() => goBack()} />;
       default:
         return <Dashboard setView={setView} />;
     }

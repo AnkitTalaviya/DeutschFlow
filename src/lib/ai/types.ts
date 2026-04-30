@@ -1,4 +1,4 @@
-export type AIProviderId = 'gemini' | 'openai' | 'anthropic';
+export type AIProviderId = 'gemini';
 
 export type AIConnectionMode = 'api_key' | 'provider_login' | 'none';
 
@@ -35,6 +35,8 @@ export type AIProviderErrorKind =
   | 'network_issue'
   | 'model_unavailable'
   | 'provider_unavailable'
+  | 'safety_blocked'
+  | 'all_keys_unavailable'
   | 'unsupported_login'
   | 'unknown';
 
@@ -54,6 +56,30 @@ export interface AIProviderModelOption {
   label: string;
   description: string;
   recommended?: boolean;
+}
+
+export type GeminiKeyStatus =
+  | 'untested'
+  | 'valid'
+  | 'invalid'
+  | 'rate_limited'
+  | 'quota_exceeded'
+  | 'error';
+
+export interface GeminiApiKeyEntry {
+  id: string;
+  label: string;
+  maskedKey: string;
+  encryptedOrStoredKeyRef?: string;
+  status: GeminiKeyStatus;
+  lastValidatedAt?: string;
+  lastUsedAt?: string;
+  cooldownUntil?: string;
+  isDefault?: boolean;
+}
+
+export interface StoredGeminiApiKeyEntry extends GeminiApiKeyEntry {
+  apiKey: string;
 }
 
 export interface AIProviderDefinition {
@@ -78,6 +104,10 @@ export interface AIProviderProfileMetadata {
   selectedAIModel: string | null;
   aiConnectionMode: AIConnectionMode;
   hasAIConfigured: boolean;
+  hasGeminiConfigured: boolean;
+  numberOfKeys: number;
+  defaultProvider: AIProviderId | null;
+  fallbackEnabled: boolean;
   skippedAISetup: boolean;
   aiValidationState?: AIValidationState;
   aiValidationMessage?: string | null;
@@ -89,6 +119,10 @@ export const DEFAULT_AI_PROFILE_METADATA: AIProviderProfileMetadata = {
   selectedAIModel: null,
   aiConnectionMode: 'none',
   hasAIConfigured: false,
+  hasGeminiConfigured: false,
+  numberOfKeys: 0,
+  defaultProvider: null,
+  fallbackEnabled: true,
   skippedAISetup: false,
   aiValidationState: 'untested',
   aiValidationMessage: null,
@@ -98,8 +132,10 @@ export const DEFAULT_AI_PROFILE_METADATA: AIProviderProfileMetadata = {
 export interface StoredAIProviderConfig {
   providerId: AIProviderId;
   connectionMode: Exclude<AIConnectionMode, 'none'>;
-  apiKey?: string;
   selectedModel: string;
+  keys: StoredGeminiApiKeyEntry[];
+  fallbackEnabled: boolean;
+  lastSuccessfulKeyId?: string;
   hasApiKey: boolean;
   createdAt: string;
   updatedAt: string;
@@ -257,6 +293,13 @@ export interface AIFlashcardEnrichmentResult {
     de: string;
     en: string;
   }>;
+}
+
+export interface AIGrammarQuizQuestion {
+  question: string;
+  options: string[];
+  correctIndex: number;
+  explanation: string;
 }
 
 export interface AIProviderActionResult {

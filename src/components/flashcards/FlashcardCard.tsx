@@ -4,7 +4,7 @@ import { motion, useMotionValue, useTransform } from 'motion/react';
 
 import { buildDisplayWord } from '../../lib/srs/defaults';
 import { cn } from '../../lib/utils';
-import type { SRSItem } from '../../types';
+import type { SRSItem, SRSRating } from '../../types';
 
 interface FlashcardCardProps {
   item: SRSItem;
@@ -12,7 +12,7 @@ interface FlashcardCardProps {
   disabled?: boolean;
   editable?: boolean;
   onFlip: () => void;
-  onRate: (rating: 'learn_again' | 'know') => void;
+  onRate: (rating: SRSRating) => void;
   onToggleStar: () => void;
   onEdit: () => void;
   onSpeakWord: () => void;
@@ -107,12 +107,12 @@ export function FlashcardCard({
           }
 
           if (info.offset.x <= -swipeThreshold || info.velocity.x <= -flickVelocityThreshold) {
-            onRate('learn_again');
+            onRate('hard');
             return;
           }
 
           if (info.offset.x >= swipeThreshold || info.velocity.x >= flickVelocityThreshold) {
-            onRate('know');
+            onRate('good');
           }
         }}
         className={cn(
@@ -124,13 +124,13 @@ export function FlashcardCard({
           style={{ opacity: leftLabelOpacity }}
           className="pointer-events-none absolute left-4 top-4 z-20 rounded-full border border-rose-300 bg-rose-500/95 px-5 py-2.5 text-xs font-black uppercase tracking-[0.28em] text-white shadow-lg shadow-rose-500/25"
         >
-          Learn Again
+          Hard
         </motion.div>
         <motion.div
           style={{ opacity: rightLabelOpacity }}
           className="pointer-events-none absolute right-4 top-4 z-20 rounded-full border border-emerald-300 bg-emerald-500/95 px-5 py-2.5 text-xs font-black uppercase tracking-[0.28em] text-white shadow-lg shadow-emerald-500/25"
         >
-          I Know This
+          Good
         </motion.div>
 
         <motion.div

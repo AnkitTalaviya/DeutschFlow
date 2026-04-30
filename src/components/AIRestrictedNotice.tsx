@@ -19,7 +19,7 @@ export function AIRestrictedNotice({
   ctaLabel,
   onCta,
   className,
-  eyebrow = 'AI Provider Required',
+  eyebrow = 'Gemini Key Required',
 }: AIRestrictedNoticeProps) {
   return (
     <div

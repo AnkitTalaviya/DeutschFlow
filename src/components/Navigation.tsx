@@ -18,6 +18,7 @@ export function Navigation({ currentView, setView }: NavigationProps) {
 
   const isActive = (view: AppView) => {
     if (view === 'dictionary' && currentView === 'phrasebook') return true;
+    if (view === 'learn' && (currentView === 'grammar-topic' || currentView === 'grammar-quiz')) return true;
     return currentView === view;
   };
 
