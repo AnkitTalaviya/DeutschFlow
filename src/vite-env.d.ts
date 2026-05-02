@@ -1,6 +1,12 @@
 /// <reference types="vite/client" />
 
 interface ImportMetaEnv {
+  readonly VITE_APPWRITE_ENDPOINT?: string;
+  readonly VITE_APPWRITE_PROJECT_ID?: string;
+  readonly VITE_WEB_APP_URL?: string;
+  readonly VITE_PUBLIC_APP_URL?: string;
+  readonly VITE_MOBILE_OAUTH_CALLBACK_URL?: string;
+  readonly VITE_MOBILE_OAUTH_REDIRECT_URL?: string;
   readonly VITE_PONS_API_KEY?: string;
   readonly VITE_PONS_PROXY_URL?: string;
   // Free language data layer

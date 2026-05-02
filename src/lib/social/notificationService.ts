@@ -1,17 +1,6 @@
-import {
-  collection,
-  doc,
-  limit,
-  onSnapshot,
-  orderBy,
-  query,
-  updateDoc,
-  where,
-  writeBatch,
-} from 'firebase/firestore';
-
-import { db } from '../firebase';
+import { COLLECTIONS, DATABASE_ID, databases, ID, Permission, Query, Role } from '../appwrite';
 import type { SocialNotification } from './socialTypes';
+import type { SocialUserSummary } from './socialTypes';
 
 function mapNotification(id: string, data: Record<string, unknown>): SocialNotification {
   return {
@@ -26,41 +15,69 @@ function mapNotification(id: string, data: Record<string, unknown>): SocialNotif
   };
 }
 
-export function subscribeNotifications(uid: string, onChange: (notifications: SocialNotification[]) => void, onError: (error: Error) => void) {
-  return onSnapshot(
-    query(collection(db, `users/${uid}/notifications`), orderBy('createdAt', 'desc'), limit(40)),
-    (snapshot) => {
-      onChange(snapshot.docs.map((entry) => mapNotification(entry.id, entry.data())));
-    },
-    onError,
-  );
+export async function fetchNotifications(uid: string): Promise<SocialNotification[]> {
+  const result = await databases.listDocuments({
+    databaseId: DATABASE_ID,
+    collectionId: COLLECTIONS.notifications,
+    queries: [Query.equal('userId', uid), Query.orderDesc('createdAt'), Query.limit(40)],
+  });
+  return result.documents.map((d) => mapNotification(d.$id, d as unknown as Record<string, unknown>));
 }
 
-export function subscribeUnreadNotificationCount(uid: string, onChange: (count: number) => void, onError: (error: Error) => void) {
-  return onSnapshot(
-    query(collection(db, `users/${uid}/notifications`), where('read', '==', false), limit(50)),
-    (snapshot) => onChange(snapshot.size),
-    onError,
-  );
+export async function createFollowNotification({
+  targetUid,
+  actor,
+  mutual,
+}: {
+  targetUid: string;
+  actor: Pick<SocialUserSummary, 'uid' | 'displayName' | 'photoURL'>;
+  mutual?: boolean;
+}) {
+  await databases.createDocument({
+    databaseId: DATABASE_ID,
+    collectionId: COLLECTIONS.notifications,
+    documentId: ID.unique(),
+    data: {
+      userId: targetUid,
+      type: mutual ? 'mutual_follow' : 'follow',
+      actorUid: actor.uid,
+      actorDisplayName: actor.displayName,
+      actorPhotoURL: actor.photoURL,
+      message: mutual
+        ? `You and ${actor.displayName} are now friends`
+        : `${actor.displayName} started following you`,
+      read: false,
+      createdAt: new Date().toISOString(),
+    },
+    permissions: [
+      Permission.read(Role.users()),
+      Permission.update(Role.users()),
+      Permission.delete(Role.users()),
+    ],
+  });
 }
 
 export async function markNotificationRead(uid: string, notificationId: string) {
-  await updateDoc(doc(db, `users/${uid}/notifications`, notificationId), {
-    read: true,
+  await databases.updateDocument({
+    databaseId: DATABASE_ID,
+    collectionId: COLLECTIONS.notifications,
+    documentId: notificationId,
+    data: { read: true },
   });
 }
 
 export async function markAllNotificationsRead(uid: string, notifications: SocialNotification[]) {
-  const unread = notifications.filter((notification) => !notification.read);
-  if (unread.length === 0) {
-    return;
-  }
+  const unread = notifications.filter((n) => !n.read);
+  if (unread.length === 0) return;
 
-  const batch = writeBatch(db);
-  unread.forEach((notification) => {
-    batch.update(doc(db, `users/${uid}/notifications`, notification.id), {
-      read: true,
-    });
-  });
-  await batch.commit();
+  await Promise.all(
+    unread.map((n) =>
+      databases.updateDocument({
+        databaseId: DATABASE_ID,
+        collectionId: COLLECTIONS.notifications,
+        documentId: n.id,
+        data: { read: true },
+      }),
+    ),
+  );
 }

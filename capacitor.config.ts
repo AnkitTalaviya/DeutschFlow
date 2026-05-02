@@ -6,7 +6,7 @@ const config: CapacitorConfig = {
   webDir: 'dist',
   server: {
     androidScheme: 'http',
-    hostname: '127.0.0.1',
+    hostname: 'localhost',
   },
   android: {
     buildOptions: {
@@ -21,6 +21,9 @@ const config: CapacitorConfig = {
     FirebaseAuthentication: {
       skipNativeAuth: false,
       providers: ['google.com'],
+    },
+    Camera: {
+      permissions: ['camera'],
     },
   },
 };

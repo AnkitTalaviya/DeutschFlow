@@ -1,4 +1,4 @@
-import { LayoutDashboard, Brain, GraduationCap, Book, User } from 'lucide-react';
+import { LayoutDashboard, Brain, GraduationCap, Book, User, Users } from 'lucide-react';
 import { AppView } from '../types';
 import { cn } from '../lib/utils';
 
@@ -13,11 +13,13 @@ export function Navigation({ currentView, setView }: NavigationProps) {
     { view: 'learn', icon: GraduationCap, label: 'Learn' },
     { view: 'srs', icon: Brain, label: 'Study' },
     { view: 'dictionary', icon: Book, label: 'Dict' },
+    { view: 'find-friends', icon: Users, label: 'Friends' },
     { view: 'profile', icon: User, label: 'Profile' },
   ];
 
   const isActive = (view: AppView) => {
     if (view === 'dictionary' && currentView === 'phrasebook') return true;
+    if (view === 'find-friends' && currentView === 'qr-scanner') return true;
     if (view === 'learn' && (currentView === 'grammar-topic' || currentView === 'grammar-quiz')) return true;
     return currentView === view;
   };

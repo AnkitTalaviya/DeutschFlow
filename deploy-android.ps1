@@ -9,6 +9,9 @@
     "debug" (default) or "release".
     Release builds require signing keys configured in android/app/build.gradle.
 
+.PARAMETER BuildMode
+    "development" or "production". Controls which Vite env mode is used for the web bundle.
+
 .PARAMETER SkipWebBuild
     Skip the Vite build step and reuse the last dist/ output.
 
@@ -26,6 +29,9 @@
 param(
     [ValidateSet("debug", "release")]
     [string]$BuildType = "debug",
+
+    [ValidateSet("development", "production")]
+    [string]$BuildMode = "production",
 
     [switch]$SkipWebBuild,
     [switch]$NoLaunch,
@@ -55,6 +61,7 @@ function Fail {
 Write-Host ""
 Write-Host "  DeutschFlow AI -- Android Deploy" -ForegroundColor White
 Write-Host "  Build type : $BuildType" -ForegroundColor DarkGray
+Write-Host "  Build mode : $BuildMode" -ForegroundColor DarkGray
 Write-Host "  Project    : $PROJECT" -ForegroundColor DarkGray
 
 # ---- 1. Locate Android SDK ---------------------------------------------------
@@ -151,9 +158,10 @@ if ($SkipWebBuild) {
     }
     Warn "Skipping web build -- reusing existing dist/"
 } else {
-    Step "Building web bundle  (Vite production)"
+    Step "Building web bundle  (Vite $BuildMode)"
     $t = [System.Diagnostics.Stopwatch]::StartNew()
-    npm run build
+    $buildScript = if ($BuildMode -eq "development") { "build:dev" } else { "build:prod" }
+    npm run $buildScript
     if ($LASTEXITCODE -ne 0) { Fail "Vite build failed -- check output above." }
     $t.Stop()
     $distKB = [math]::Round((Get-ChildItem "dist" -Recurse | Measure-Object -Property Length -Sum).Sum / 1KB)
@@ -218,6 +226,7 @@ Write-Host ""
 Write-Host "  ========================================" -ForegroundColor DarkGreen
 Write-Host "  Deploy complete" -ForegroundColor Green
 Write-Host "  Build : $BuildType" -ForegroundColor DarkGreen
+Write-Host "  Mode  : $BuildMode" -ForegroundColor DarkGreen
 Write-Host "  APK   : $($APK.Name)" -ForegroundColor DarkGreen
 Write-Host "  App   : $APP_ID" -ForegroundColor DarkGreen
 Write-Host "  ========================================" -ForegroundColor DarkGreen

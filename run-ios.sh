@@ -3,7 +3,9 @@ set -euo pipefail
 
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 APP_ID="com.deutschflow.ai"
+OAUTH_CALLBACK_SCHEME="appwrite-callback-69f271140029d54acf58"
 TARGET_ID=""
+BUILD_MODE="development"
 OPEN_XCODE=false
 LIST_TARGETS=false
 SKIP_BUILD=false
@@ -17,6 +19,9 @@ Build, sync, install, and run DeutschFlow AI on a connected iPhone/iPad from mac
 
 Options:
   --target <device-id>  Run on a specific iOS device UDID.
+  --mode <mode>         Vite build mode: development or production. Default: development.
+  --dev                 Shortcut for --mode development.
+  --prod                Shortcut for --mode production.
   --list               List available iOS targets, then exit.
   --open               Build/sync, then open the iOS project in Xcode.
   --skip-build         Skip npm run build.
@@ -25,9 +30,10 @@ Options:
 
 Examples:
   ./run-ios.sh
+  ./run-ios.sh --prod
   ./run-ios.sh --list
   ./run-ios.sh --target 00008110-001234567890801E
-  ./run-ios.sh --open
+  ./run-ios.sh --open --mode production
 EOF
 }
 
@@ -48,6 +54,33 @@ require_command() {
     fail "Missing required command: $1"
     return 1
   fi
+}
+
+register_ios_oauth_scheme() {
+  local plist_path="$PROJECT_DIR/ios/App/App/Info.plist"
+
+  if [[ ! -f "$plist_path" ]]; then
+    return
+  fi
+
+  if /usr/libexec/PlistBuddy -c "Print :CFBundleURLTypes" "$plist_path" >/tmp/deutschflow_urltypes.txt 2>/dev/null; then
+    if grep -q "$OAUTH_CALLBACK_SCHEME" /tmp/deutschflow_urltypes.txt; then
+      success "iOS OAuth URL scheme already registered."
+    else
+      rm -f /tmp/deutschflow_urltypes.txt
+      fail "Info.plist already has URL types, but not $OAUTH_CALLBACK_SCHEME. Add it in Xcode under App > Info > URL Types."
+      exit 1
+    fi
+    rm -f /tmp/deutschflow_urltypes.txt
+    return
+  fi
+
+  /usr/libexec/PlistBuddy -c "Add :CFBundleURLTypes array" "$plist_path"
+  /usr/libexec/PlistBuddy -c "Add :CFBundleURLTypes:0 dict" "$plist_path"
+  /usr/libexec/PlistBuddy -c "Add :CFBundleURLTypes:0:CFBundleURLName string appwrite-oauth" "$plist_path"
+  /usr/libexec/PlistBuddy -c "Add :CFBundleURLTypes:0:CFBundleURLSchemes array" "$plist_path"
+  /usr/libexec/PlistBuddy -c "Add :CFBundleURLTypes:0:CFBundleURLSchemes:0 string $OAUTH_CALLBACK_SCHEME" "$plist_path"
+  success "Registered iOS OAuth URL scheme: $OAUTH_CALLBACK_SCHEME"
 }
 
 detect_ios_device() {
@@ -75,6 +108,31 @@ while [[ $# -gt 0 ]]; do
       fi
       TARGET_ID="$2"
       shift 2
+      ;;
+    --mode)
+      if [[ $# -lt 2 ]]; then
+        fail "--mode requires development or production."
+        exit 1
+      fi
+      case "$2" in
+        development|production)
+          BUILD_MODE="$2"
+          ;;
+        *)
+          fail "Invalid --mode value: $2"
+          print_usage
+          exit 1
+          ;;
+      esac
+      shift 2
+      ;;
+    --dev)
+      BUILD_MODE="development"
+      shift
+      ;;
+    --prod)
+      BUILD_MODE="production"
+      shift
       ;;
     --list)
       LIST_TARGETS=true
@@ -135,8 +193,12 @@ if [[ ! -d node_modules ]]; then
 fi
 
 if [[ "$SKIP_BUILD" == false ]]; then
-  log "Building web bundle..."
-  npm run build
+  log "Building web bundle ($BUILD_MODE)..."
+  if [[ "$BUILD_MODE" == "production" ]]; then
+    npm run build:prod
+  else
+    npm run build:dev
+  fi
 else
   log "Skipping web build."
 fi
@@ -152,6 +214,8 @@ if [[ "$SKIP_SYNC" == false ]]; then
 else
   log "Skipping Capacitor sync."
 fi
+
+register_ios_oauth_scheme
 
 if [[ "$OPEN_XCODE" == true ]]; then
   log "Opening iOS project in Xcode..."

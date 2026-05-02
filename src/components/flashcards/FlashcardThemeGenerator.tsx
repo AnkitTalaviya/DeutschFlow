@@ -129,7 +129,7 @@ export function FlashcardThemeGenerator({
       setPreviewCards(null);
       setMessage(`Successfully saved ${previewCards.length} cards.`);
     } catch (e) {
-      setError('Failed to save cards. Please try again.');
+      setError(e instanceof Error ? e.message : 'Failed to save cards. Please try again.');
       console.error(e);
     } finally {
       setSaving(false);
@@ -183,6 +183,12 @@ export function FlashcardThemeGenerator({
             </button>
           </div>
         </div>
+
+        {error && (
+          <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
+            {error}
+          </div>
+        )}
 
         <FlashcardPreviewList
           cards={previewCards}

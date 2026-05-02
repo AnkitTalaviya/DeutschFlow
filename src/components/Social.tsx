@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useState } from 'react';
-import { collection, getDocs, limit, orderBy, query } from 'firebase/firestore';
+import { COLLECTIONS, DATABASE_ID, databases, Query } from '../lib/appwrite';
 import { ArrowLeft, Flame, Search, Trophy, Users, UserSearch } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 
 import { useAuth } from '../hooks/useAuth';
-import { db } from '../lib/firebase';
-import { profileToSocialSummary, searchUsers } from '../lib/social/followService';
+import { profileToSocialSummary } from '../lib/social/followService';
+import { searchUsers } from '../lib/social/userSearchService';
 import type { SocialListType, SocialUserSummary } from '../lib/social/socialTypes';
 import { cn } from '../lib/utils';
 import type { UserProfile } from '../types';
@@ -76,9 +76,9 @@ export function Social({
 
   useEffect(() => {
     setLoadingLeague(true);
-    getDocs(query(collection(db, 'users'), orderBy('xp', 'desc'), limit(10)))
-      .then((snapshot) => {
-        setTopUsers(snapshot.docs.map((entry) => mapProfileDoc(entry.id, entry.data() as Partial<UserProfile>)));
+    databases.listDocuments({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.users, queries: [Query.orderDesc('xp'), Query.limit(10)] })
+      .then((result) => {
+        setTopUsers(result.documents.map((d) => mapProfileDoc(d.$id, d as unknown as Partial<UserProfile>)));
       })
       .catch((leagueError) => {
         console.error('Loading league failed:', leagueError);

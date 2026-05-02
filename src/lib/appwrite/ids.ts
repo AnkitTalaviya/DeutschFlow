@@ -1,4 +1,4 @@
-export const DATABASE_ID = import.meta.env.VITE_APPWRITE_DATABASE_ID as string;
+export const DATABASE_ID = 'deutschflow';
 
 /** Appwrite collection IDs — must match what you create in the Appwrite console */
 export const COLLECTIONS = {
@@ -11,6 +11,9 @@ export const COLLECTIONS = {
   notifications: 'notifications',
   userFollowing: 'user_following',
   userFollowers: 'user_followers',
+  usernameClaims: 'username_claims',
+  savedStories: 'saved_stories',
+  dailyVocab: 'daily_vocab',
 } as const;
 
 export type CollectionId = (typeof COLLECTIONS)[keyof typeof COLLECTIONS];

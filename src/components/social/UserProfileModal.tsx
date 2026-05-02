@@ -1,12 +1,14 @@
-import { useEffect, useState } from 'react';
-import { doc, onSnapshot } from 'firebase/firestore';
+import { useEffect, useRef, useState } from 'react';
+import type { RealtimeSubscription } from 'appwrite';
 import { X } from 'lucide-react';
 import { motion } from 'motion/react';
 
 import { useAuth } from '../../hooks/useAuth';
 import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { useFollowState } from '../../hooks/useFollowState';
-import { db } from '../../lib/firebase';
+import { COLLECTIONS, DATABASE_ID, databases, realtime } from '../../lib/appwrite';
+import { documentChannel } from '../../lib/appwrite/ids';
+import { parseJsonArray } from '../../lib/appwrite/json';
 import { profileToSocialSummary } from '../../lib/social/followService';
 import { canViewDailyWords } from '../../lib/social/privacy';
 import type { SocialListType, SocialUserSummary } from '../../lib/social/socialTypes';
@@ -29,21 +31,43 @@ export function UserProfileModal({
   const [profile, setProfile] = useState<SocialUserSummary | null>(null);
   const [loading, setLoading] = useState(true);
   const [activeList, setActiveList] = useState<SocialListType | null>(null);
+  const subRef = useRef<RealtimeSubscription | null>(null);
 
   useEffect(() => {
     setLoading(true);
-    return onSnapshot(
-      doc(db, 'users', uid),
-      (snapshot) => {
-        if (snapshot.exists()) {
-          setProfile(profileToSocialSummary({ id: snapshot.id, ...(snapshot.data() as Omit<UserProfile, 'id'>) } as UserProfile));
-        } else {
-          setProfile(null);
+    let cancelled = false;
+
+    const setup = async () => {
+      try {
+        const doc = await databases.getDocument({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.users, documentId: uid });
+        if (!cancelled) {
+          const raw = doc as unknown as Record<string, unknown>;
+          setProfile(profileToSocialSummary({ id: doc.$id, ...raw, todayWords: parseJsonArray(raw.todayWords) } as unknown as UserProfile));
+          setLoading(false);
         }
-        setLoading(false);
-      },
-      () => setLoading(false),
-    );
+
+        const sub = await realtime.subscribe(documentChannel(COLLECTIONS.users, uid), (response) => {
+          if (response.events.some((e) => e.includes('.update') || e.includes('.create'))) {
+            const raw = response.payload as unknown as Record<string, unknown>;
+            setProfile(profileToSocialSummary({ id: uid, ...raw, todayWords: parseJsonArray(raw.todayWords) } as unknown as UserProfile));
+          } else if (response.events.some((e) => e.includes('.delete'))) {
+            setProfile(null);
+          }
+        });
+
+        if (cancelled) void sub.unsubscribe();
+        else subRef.current = sub;
+      } catch {
+        if (!cancelled) { setProfile(null); setLoading(false); }
+      }
+    };
+
+    void setup();
+    return () => {
+      cancelled = true;
+      void subRef.current?.unsubscribe();
+      subRef.current = null;
+    };
   }, [uid]);
 
   const isSelf = followState.isSelf || user?.uid === uid;

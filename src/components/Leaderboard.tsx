@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
-import { collection, query, orderBy, limit, getDocs } from 'firebase/firestore';
-import { db } from '../lib/firebase';
+
+import { COLLECTIONS, DATABASE_ID, databases, Query } from '../lib/appwrite';
 import { UserProfile } from '../types';
 import { Trophy, Medal, Users, Flame } from 'lucide-react';
 import { cn } from '../lib/utils';
@@ -14,9 +14,12 @@ export function Leaderboard() {
 
   useEffect(() => {
     const fetchLeaderboard = async () => {
-      const q = query(collection(db, 'users'), orderBy('xp', 'desc'), limit(10));
-      const snapshot = await getDocs(q);
-      const fetched = snapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as UserProfile));
+      const result = await databases.listDocuments({
+        databaseId: DATABASE_ID,
+        collectionId: COLLECTIONS.users,
+        queries: [Query.orderDesc('xp'), Query.limit(10)],
+      });
+      const fetched = result.documents.map((d) => ({ id: d.$id, ...d } as unknown as UserProfile));
       setTopUsers(fetched);
       setLoading(false);
     };

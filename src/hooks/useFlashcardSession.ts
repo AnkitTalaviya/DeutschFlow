@@ -39,6 +39,7 @@ export function useFlashcardSession({
   const [completed, setCompleted] = useState(false);
   const [reviewLog, setReviewLog] = useState<SessionReviewLog[]>([]);
   const [againCardIds, setAgainCardIds] = useState<string[]>([]);
+  const [error, setError] = useState<string | null>(null);
 
   const startSession = useCallback((items: SRSItem[], options?: SessionStartOptions) => {
     setQueue(items);
@@ -49,6 +50,7 @@ export function useFlashcardSession({
     setCompleted(false);
     setReviewLog([]);
     setAgainCardIds([]);
+    setError(null);
   }, []);
 
   const resetSession = useCallback(() => {
@@ -59,6 +61,7 @@ export function useFlashcardSession({
     setCompleted(false);
     setReviewLog([]);
     setAgainCardIds([]);
+    setError(null);
   }, []);
 
   const currentItem = queue[currentIndex] ?? null;
@@ -70,7 +73,9 @@ export function useFlashcardSession({
         return;
       }
 
+      setFlipped(false);
       setPending(true);
+      setError(null);
 
       try {
         const result = await onReview(currentItem, rating);
@@ -117,6 +122,9 @@ export function useFlashcardSession({
           setCurrentIndex((prev) => prev + 1);
           setFlipped(false);
         }
+      } catch (reviewError) {
+        console.error('Reviewing flashcard failed:', reviewError);
+        setError(reviewError instanceof Error ? reviewError.message : 'Could not save this review. Please try again.');
       } finally {
         setPending(false);
       }
@@ -132,6 +140,18 @@ export function useFlashcardSession({
 
   const patchItem = useCallback((itemId: string, patch: Partial<SRSItem>) => {
     setQueue((prev) => prev.map((item) => (item.id === itemId ? { ...item, ...patch } : item)));
+  }, []);
+
+  const appendToSession = useCallback((items: SRSItem[]) => {
+    if (items.length === 0) {
+      return;
+    }
+
+    setQueue((prev) => {
+      const existingIds = new Set(prev.map((item) => item.id));
+      const nextItems = items.filter((item) => !existingIds.has(item.id));
+      return nextItems.length > 0 ? [...prev, ...nextItems] : prev;
+    });
   }, []);
 
   const stats = useMemo(() => {
@@ -170,6 +190,7 @@ export function useFlashcardSession({
     currentIndex,
     flipped,
     pending,
+    error,
     completed,
     progress,
     stats,
@@ -186,5 +207,6 @@ export function useFlashcardSession({
     // Legacy alias
     retryMissedCards: retryAgainCards,
     patchItem,
+    appendToSession,
   };
 }

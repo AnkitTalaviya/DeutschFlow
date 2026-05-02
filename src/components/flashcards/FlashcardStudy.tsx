@@ -16,6 +16,7 @@ interface FlashcardStudyProps {
   progress: number;
   flipped: boolean;
   pending: boolean;
+  error?: string | null;
   editable?: boolean;
   speechError?: string | null;
   speechTip?: string;
@@ -37,6 +38,7 @@ export function FlashcardStudy({
   progress,
   flipped,
   pending,
+  error,
   editable,
   speechError,
   speechTip,
@@ -82,7 +84,7 @@ export function FlashcardStudy({
           </div>
           <div className="flex items-center justify-between text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
             <span>Tap card to flip</span>
-            <span>Swipe ← Again / → Good</span>
+            <span>Swipe left Hard / right Good</span>
           </div>
         </div>
       </header>
@@ -103,6 +105,12 @@ export function FlashcardStudy({
           onSpeakExample={onSpeakExample}
         />
       </div>
+
+      {error && (
+        <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
+          {error}
+        </div>
+      )}
 
       {showLeechWarning && onSuspendCard && (
         <LeechWarningCard
@@ -137,7 +145,7 @@ export function FlashcardStudy({
             </span>
           </div>
           <div className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-            Keys 1 Again · 2 Hard · 3 Good · 4 Easy
+            Keys 1 Again / 2 Hard / 3 Good / 4 Easy
           </div>
         </div>
       </div>

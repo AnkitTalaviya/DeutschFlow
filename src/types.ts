@@ -72,6 +72,14 @@ export interface UserProfile extends AIProviderProfileMetadata {
   id: string;
   email: string;
   username?: string;
+  usernameLower?: string;
+  searchableName?: string;
+  usernameLocked?: boolean;
+  onboardingCompleted?: boolean;
+  inviteCode?: string;
+  inviteLink?: string;
+  university?: string;
+  city?: string;
   displayName: string;
   photoURL: string;
   level: CEFRLevel;
@@ -79,6 +87,7 @@ export interface UserProfile extends AIProviderProfileMetadata {
   streak: number;
   followersCount?: number;
   followingCount?: number;
+  createdAt?: string;
   lastActive: string;
   lastStudyDate: string;
   badges: string[];
@@ -155,6 +164,8 @@ export type AppView =
   | 'grammar-quiz'
   | 'srs'
   | 'profile'
+  | 'find-friends'
+  | 'qr-scanner'
   | 'story'
   | 'quiz'
   | 'dictionary'

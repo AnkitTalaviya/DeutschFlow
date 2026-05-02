@@ -1,7 +1,7 @@
-import { Flame, Users } from 'lucide-react';
+import { Flame, Lock, Users } from 'lucide-react';
 
 import { useAuth } from '../../hooks/useAuth';
-import { canViewStats } from '../../lib/social/privacy';
+import { canViewFollowersList, canViewFollowingList, canViewStats } from '../../lib/social/privacy';
 import type { SocialUserSummary } from '../../lib/social/socialTypes';
 import { FollowButton } from './FollowButton';
 import { UserAvatar } from './UserListItem';
@@ -18,6 +18,8 @@ export function UserProfileCard({
   const { user, profile: currentProfile } = useAuth();
   const isSelf = user?.uid === profile.uid;
   const statsVisible = canViewStats(profile, isSelf);
+  const followersVisible = isSelf || canViewFollowersList(profile);
+  const followingVisible = isSelf || canViewFollowingList(profile);
   const followersCount = profile.followersCount ?? profile.followers?.length ?? 0;
   const followingCount = profile.followingCount ?? profile.following?.length ?? 0;
   const currentFollowing = new Set(currentProfile?.following ?? []);
@@ -29,6 +31,7 @@ export function UserProfileCard({
         <UserAvatar user={profile} size="lg" />
         <div className="min-w-0 flex-1">
           <h2 className="wrap-anywhere text-2xl font-black tracking-tight text-slate-950 dark:text-white">{profile.displayName}</h2>
+          <p className="mt-1 text-sm font-bold text-indigo-600 dark:text-indigo-300">@{profile.username || profile.uid.slice(0, 8)}</p>
           <div className="mt-2 flex flex-wrap items-center gap-2">
             <span className="rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
               {profile.level}
@@ -53,17 +56,23 @@ export function UserProfileCard({
         <button
           type="button"
           onClick={onFollowers}
+          disabled={!followersVisible}
           className="rounded-2xl bg-slate-50 px-3 py-3 text-center dark:bg-slate-800"
         >
-          <p className="text-lg font-black text-slate-950 dark:text-white">{followersCount}</p>
+          <p className="flex items-center justify-center gap-1 text-lg font-black text-slate-950 dark:text-white">
+            {followersVisible ? followersCount : <Lock size={16} />}
+          </p>
           <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">Followers</p>
         </button>
         <button
           type="button"
           onClick={onFollowing}
+          disabled={!followingVisible}
           className="rounded-2xl bg-slate-50 px-3 py-3 text-center dark:bg-slate-800"
         >
-          <p className="text-lg font-black text-slate-950 dark:text-white">{followingCount}</p>
+          <p className="flex items-center justify-center gap-1 text-lg font-black text-slate-950 dark:text-white">
+            {followingVisible ? followingCount : <Lock size={16} />}
+          </p>
           <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">Following</p>
         </button>
         {!isSelf && (

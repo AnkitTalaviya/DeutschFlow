@@ -3,6 +3,10 @@ import type { CEFRLevel } from '../../types';
 export interface SocialUserSummary {
   uid: string;
   displayName: string;
+  username?: string;
+  usernameLower?: string;
+  inviteLink?: string;
+  inviteCode?: string;
   photoURL: string;
   level: CEFRLevel;
   xp?: number;
@@ -16,6 +20,10 @@ export interface SocialUserSummary {
   showFollowingList?: boolean;
   showStatsPublicly?: boolean;
   allowFriendsToSeeVocab?: boolean;
+  allowEmailSearch?: boolean;
+  university?: string;
+  city?: string;
+  lastActive?: unknown;
   followedAt?: unknown;
 }
 

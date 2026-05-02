@@ -1,8 +1,7 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Star, ArrowLeft, Volume2, Search, Brain, Loader2, Sparkles } from 'lucide-react';
-import { collection, query, where, getDocs, updateDoc, doc } from 'firebase/firestore';
-import { db } from '../lib/firebase';
+import { COLLECTIONS, DATABASE_ID, databases, Query } from '../lib/appwrite';
 import { useAuth } from '../hooks/useAuth';
 import { SRSItem, AppView } from '../types';
 import { cn } from '../lib/utils';
@@ -17,13 +16,13 @@ export function StarredVocab({ setView }: { setView: (view: AppView) => void }) 
     const fetchStarred = async () => {
       if (!user) return;
       try {
-        const q = query(
-          collection(db, `users/${user.uid}/srs_items`),
-          where('isStarred', '==', true),
-        );
-        const snapshot = await getDocs(q);
-        const fetched = snapshot.docs
-          .map(d => ({ id: d.id, ...d.data() } as SRSItem))
+        const result = await databases.listDocuments({
+          databaseId: DATABASE_ID,
+          collectionId: COLLECTIONS.srsItems,
+          queries: [Query.equal('userId', user.uid), Query.equal('isStarred', true), Query.limit(500)],
+        });
+        const fetched = result.documents
+          .map((d) => ({ id: d.$id, ...d } as unknown as SRSItem))
           .sort((a, b) => a.word.localeCompare(b.word, 'de', { sensitivity: 'base' }));
         setItems(fetched);
       } catch (err) {
@@ -39,8 +38,7 @@ export function StarredVocab({ setView }: { setView: (view: AppView) => void }) 
   const toggleStar = async (itemId: string, currentStarred: boolean) => {
     if (!user) return;
     try {
-      const itemRef = doc(db, `users/${user.uid}/srs_items`, itemId);
-      await updateDoc(itemRef, { isStarred: !currentStarred });
+      await databases.updateDocument({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.srsItems, documentId: itemId, data: { isStarred: !currentStarred } });
       setItems(prev => prev.filter(i => i.id !== itemId));
     } catch (err) {
       console.error("Error toggling star:", err);

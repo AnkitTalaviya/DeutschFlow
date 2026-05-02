@@ -2,7 +2,6 @@ import { useState, useEffect, useCallback, useRef } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { App as CapacitorApp } from '@capacitor/app';
 import { AuthProvider, useAuth } from './hooks/useAuth';
-import { signInWithGoogle } from './lib/firebase';
 import { Navigation } from './components/Navigation';
 import { NotificationBell } from './components/social/NotificationBell';
 import { Dashboard } from './components/Dashboard';
@@ -11,6 +10,8 @@ import { AIStoryGenerator } from './components/AIStoryGenerator';
 import { PronunciationPractice } from './components/PronunciationPractice';
 import { DictionarySearch } from './components/DictionarySearch';
 import { Profile } from './components/Profile';
+import { FindFriendsPage } from './components/social/FindFriendsPage';
+import { QRScannerPage } from './components/social/QRScannerPage';
 import { LearningPath } from './components/LearningPath';
 import { GrammarTopicPage } from './components/grammar/GrammarTopicPage';
 import { GrammarQuizPage } from './components/grammar/GrammarQuizPage';
@@ -19,9 +20,13 @@ import { Phrasebook } from './components/phrasebook/Phrasebook';
 import { AIProviderProvider } from './hooks/useAIProvider';
 import { AIProviderSetup } from './components/AIProviderSetup';
 import { modalRegistry } from './lib/navigation/modalRegistry';
+import { COLLECTIONS, DATABASE_ID, databases } from './lib/appwrite';
 import { AppView } from './types';
 import { cn } from './lib/utils';
 import { applyThemePreference, getStoredThemePreference } from './lib/preferences';
+import { parseInviteTarget } from './lib/social/inviteService';
+import { findUserByInviteTarget } from './lib/social/userSearchService';
+import { OnboardingFlow } from './components/onboarding/OnboardingFlow';
 import { LogIn, ArrowLeft } from 'lucide-react';
 import logo from './logo.png';
 import { motion, AnimatePresence } from 'motion/react';
@@ -37,23 +42,19 @@ function SystemStatusBarBackdrop() {
 }
 
 function Landing() {
+  const { signInWithGoogle, authError, clearAuthError } = useAuth();
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   const handleSignIn = async () => {
     setLoading(true);
     setError(null);
+    clearAuthError();
     try {
       await signInWithGoogle();
     } catch (e: any) {
       setLoading(false);
-      if (e.code === 'auth/popup-closed-by-user') {
-        setError('Sign-in was cancelled. Please try again.');
-      } else if (e.code === 'auth/unauthorized-domain') {
-        setError('This domain is not authorized. Check Firebase Console > Authentication > Authorized domains.');
-      } else {
-        setError(e.message || 'Sign-in failed. Please try again.');
-      }
+      setError(e.message || 'Sign-in failed. Please try again.');
     }
   };
 
@@ -91,7 +92,7 @@ function Landing() {
           <LogIn size={24} />
           <span>{loading ? 'Entering...' : 'Get Started'}</span>
         </button>
-        {error && <p className="text-red-500 text-sm font-medium text-center">{error}</p>}
+        {(error || authError) && <p className="text-red-500 text-sm font-medium text-center">{error || authError}</p>}
         <p className="text-xs font-bold text-slate-300 dark:text-slate-700 uppercase tracking-[0.2em]">
           Sign in with Google to sync progress
         </p>
@@ -108,7 +109,8 @@ function Landing() {
 
 function MainLayout() {
   const [view, setViewRaw] = useState<AppView>('dashboard');
-  const { user, loading } = useAuth();
+  const { user, loading, profile } = useAuth();
+  const [isOnboarding, setIsOnboarding] = useState(false);
   // Navigation history stack used by web and Android back navigation.
   const historyRef = useRef<AppView[]>([]);
   // Ref keeps back-button handler in sync with latest view without re-registering the listener
@@ -152,6 +154,27 @@ function MainLayout() {
     setView('profile');
   }, [setView]);
 
+  useEffect(() => {
+    const target = parseInviteTarget(window.location.href);
+    if (!target) return;
+
+    let cancelled = false;
+    findUserByInviteTarget(target)
+      .then((foundUser) => {
+        if (!cancelled && foundUser) {
+          openSocialProfile(foundUser.uid);
+          window.history.replaceState({}, '', window.location.origin);
+        }
+      })
+      .catch((error) => {
+        console.error('Invite link lookup failed:', error);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [openSocialProfile]);
+
   // Android back button priority: close modal, navigate back, go to dashboard, exit app.
   useEffect(() => {
     if (!Capacitor.isNativePlatform()) return;
@@ -174,6 +197,31 @@ function MainLayout() {
       handle?.remove();
     };
   }, [goBack, replaceView]);
+
+  // Show setup until the full first-time flow is completed.
+  useEffect(() => {
+    setIsOnboarding(Boolean(profile && !profile.onboardingCompleted));
+  }, [profile?.id, profile?.onboardingCompleted]);
+
+  const completeOnboarding = useCallback(async () => {
+    if (profile) {
+      try {
+        await databases.updateDocument({
+          databaseId: DATABASE_ID,
+          collectionId: COLLECTIONS.users,
+          documentId: profile.id,
+          data: {
+            onboardingCompleted: true,
+            updatedAt: new Date().toISOString(),
+          },
+        });
+      } catch (error) {
+        console.error('Could not mark onboarding complete:', error);
+      }
+    }
+
+    setIsOnboarding(false);
+  }, [profile]);
 
   // Theme initialisation + system preference listener
   useEffect(() => {
@@ -203,6 +251,10 @@ function MainLayout() {
 
   if (!user) return <Landing />;
 
+  if (isOnboarding) {
+    return <OnboardingFlow onComplete={() => void completeOnboarding()} />;
+  }
+
   const renderView = () => {
     switch (view) {
       case 'dashboard':
@@ -210,7 +262,11 @@ function MainLayout() {
       case 'srs':
         return <SRSStudy setView={setView} />;
       case 'profile':
-        return <Profile />;
+        return <Profile setView={setView} />;
+      case 'find-friends':
+        return <FindFriendsPage onBack={() => goBack()} onOpenQRScanner={() => setView('qr-scanner')} />;
+      case 'qr-scanner':
+        return <QRScannerPage onBack={() => goBack()} onOpenProfile={openSocialProfile} />;
       case 'dictionary':
         return <DictionarySearch setView={setView} />;
       case 'phrasebook':
@@ -230,10 +286,7 @@ function MainLayout() {
                 Perfect your German accent with AI analysis.
               </p>
             </header>
-            <PronunciationPractice
-              word="Streichholzschächtelchen"
-              pronunciation="Shtry-kh-holts-sh-hekh-tel-kh-en"
-            />
+            <PronunciationPractice />
             <button
               onClick={() => setView('dashboard')}
               className="flex items-center space-x-2 text-slate-400 dark:text-slate-600 font-black uppercase tracking-widest text-[10px] hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
@@ -280,7 +333,7 @@ function MainLayout() {
 
       {view === 'profile' && <NotificationBell onOpenProfile={openSocialProfile} />}
       {showNav && <Navigation currentView={view} setView={setView} />}
-      <AIProviderSetup />
+      {!isOnboarding && <AIProviderSetup />}
     </div>
   );
 }

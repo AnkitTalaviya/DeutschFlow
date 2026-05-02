@@ -8,10 +8,9 @@ import {
   useState,
   type ReactNode,
 } from 'react';
-import { doc, updateDoc } from 'firebase/firestore';
+import { COLLECTIONS, DATABASE_ID, databases } from '../lib/appwrite';
 
 import { useAuth } from './useAuth';
-import { db } from '../lib/firebase';
 import { createAIClient } from '../lib/ai/clientFactory';
 import { getProviderErrorMessage } from '../lib/ai/errors';
 import { getGeminiStatusAfterErrorKind } from '../lib/ai/geminiKeyManager';
@@ -212,7 +211,7 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
       }
 
       try {
-        await updateDoc(doc(db, 'users', user.uid), fields);
+        await databases.updateDocument({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.users, documentId: user.uid, data: fields });
       } catch (error) {
         console.error('Error updating Gemini metadata:', error);
       }

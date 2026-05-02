@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import type { RealtimeSubscription } from 'appwrite';
+import { AppwriteException, type RealtimeSubscription } from 'appwrite';
 
 import { useAuth } from './useAuth';
 import { COLLECTIONS, DATABASE_ID, databases, ID, Permission, Query, realtime, Role } from '../lib/appwrite';
 import { collectionChannel } from '../lib/appwrite/ids';
+import { parseJsonArray, stringifyJson } from '../lib/appwrite/json';
 import {
   buildDuplicateKey,
   buildNormalizedWord,
@@ -31,7 +32,68 @@ interface BulkAddResult {
 }
 
 function normalizeDoc(doc: Record<string, unknown>): SRSItem {
-  return normalizeSRSItem({ id: doc.$id as string, ...(doc as Partial<SRSItem>) });
+  return normalizeSRSItem({
+    id: doc.$id as string,
+    ...(doc as Partial<SRSItem>),
+    examples: parseJsonArray(doc.examples),
+    reviewHistory: parseJsonArray(doc.reviewHistory),
+  });
+}
+
+function toAppwrite(data: Record<string, unknown>): Record<string, unknown> {
+  const out = { ...data };
+  if ('examples' in out) out.examples = stringifyJson(out.examples);
+  if ('reviewHistory' in out) out.reviewHistory = stringifyJson(out.reviewHistory);
+  return out;
+}
+
+const LEGACY_SRS_WRITE_FIELDS = new Set([
+  'userId',
+  'word',
+  'translation',
+  'article',
+  'gender',
+  'partOfSpeech',
+  'pronunciation',
+  'example',
+  'level',
+  'tags',
+  'notes',
+  'isStarred',
+  'source',
+  'status',
+  'interval',
+  'easeFactor',
+  'nextReview',
+  'repetitionCount',
+  'mistakeCount',
+  'createdAt',
+  'updatedAt',
+]);
+
+function toLegacySRSData(data: Record<string, unknown>) {
+  return Object.fromEntries(
+    Object.entries(data).filter(([key]) => LEGACY_SRS_WRITE_FIELDS.has(key)),
+  );
+}
+
+function isUnknownAttributeError(error: unknown) {
+  return error instanceof AppwriteException && error.code === 400 && /Unknown attribute/i.test(error.message);
+}
+
+async function writeWithLegacyFallback<T>(
+  data: Record<string, unknown>,
+  write: (nextData: Record<string, unknown>) => Promise<T>,
+) {
+  try {
+    return await write(toAppwrite(data));
+  } catch (error) {
+    if (!isUnknownAttributeError(error)) {
+      throw error;
+    }
+
+    return write(toAppwrite(toLegacySRSData(data)));
+  }
 }
 
 function sortItems(items: SRSItem[]): SRSItem[] {
@@ -194,12 +256,14 @@ export function useSRSDeck() {
 
       if (existing) {
         const payload = buildMetadataPayload({ ...draft, level: resolvedLevel }, existing);
-        await databases.updateDocument({
-          databaseId: DATABASE_ID,
-          collectionId: COLLECTIONS.srsItems,
-          documentId: existing.id,
-          data: payload,
-        });
+        await writeWithLegacyFallback(payload, (data) =>
+          databases.updateDocument({
+            databaseId: DATABASE_ID,
+            collectionId: COLLECTIONS.srsItems,
+            documentId: existing.id,
+            data,
+          }),
+        );
         return {
           item: normalizeSRSItem({ ...existing, ...payload }),
           created: false,
@@ -210,22 +274,26 @@ export function useSRSDeck() {
       const payload = createSRSItemPayload({ ...draft, level: resolvedLevel });
       const docId = ID.unique();
 
-      await databases.createDocument({
-        databaseId: DATABASE_ID,
-        collectionId: COLLECTIONS.srsItems,
-        documentId: docId,
-        data: {
+      await writeWithLegacyFallback(
+        {
           ...payload,
           userId: user.uid,
           createdAt: now,
           updatedAt: now,
         },
-        permissions: [
-          Permission.read(Role.user(user.uid)),
-          Permission.update(Role.user(user.uid)),
-          Permission.delete(Role.user(user.uid)),
-        ],
-      });
+        (data) =>
+          databases.createDocument({
+            databaseId: DATABASE_ID,
+            collectionId: COLLECTIONS.srsItems,
+            documentId: docId,
+            data,
+            permissions: [
+              Permission.read(Role.user(user.uid)),
+              Permission.update(Role.user(user.uid)),
+              Permission.delete(Role.user(user.uid)),
+            ],
+          }),
+      );
 
       return {
         item: normalizeSRSItem({ id: docId, ...payload, createdAt: now, updatedAt: now }),
@@ -241,14 +309,23 @@ export function useSRSDeck() {
       let created = 0;
       let updated = 0;
 
-      for (const draft of drafts) {
-        const result = await upsertCard(draft);
-        createdItems.push(result.item);
-        if (result.created) {
-          created += 1;
+      const settledResults = await Promise.allSettled(drafts.map((draft) => upsertCard(draft)));
+
+      for (const result of settledResults) {
+        if (result.status === 'fulfilled') {
+          createdItems.push(result.value.item);
+          if (result.value.created) {
+            created += 1;
+          } else {
+            updated += 1;
+          }
         } else {
-          updated += 1;
+          console.error('Saving a flashcard failed:', result.reason);
         }
+      }
+
+      if (createdItems.length === 0) {
+        throw new Error('Could not save any flashcards from this deck.');
       }
 
       return { items: createdItems, created, updated };
@@ -268,12 +345,14 @@ export function useSRSDeck() {
       }
 
       const payload = buildMetadataPayload(draft, existing);
-      await databases.updateDocument({
-        databaseId: DATABASE_ID,
-        collectionId: COLLECTIONS.srsItems,
-        documentId: itemId,
-        data: payload,
-      });
+      await writeWithLegacyFallback(payload, (data) =>
+        databases.updateDocument({
+          databaseId: DATABASE_ID,
+          collectionId: COLLECTIONS.srsItems,
+          documentId: itemId,
+          data,
+        }),
+      );
 
       return normalizeSRSItem({ ...existing, ...payload });
     },
@@ -311,15 +390,28 @@ export function useSRSDeck() {
           ? applySM2Review(item, rating)
           : applyRating(item, rating);
 
-      await databases.updateDocument({
-        databaseId: DATABASE_ID,
-        collectionId: COLLECTIONS.srsItems,
-        documentId: item.id,
-        data: {
-          ...result,
-          updatedAt: new Date().toISOString(),
-        },
-      });
+      if (result.status === 'mastered') {
+        // Word is strong enough — no need to keep it in the database
+        await databases.deleteDocument({
+          databaseId: DATABASE_ID,
+          collectionId: COLLECTIONS.srsItems,
+          documentId: item.id,
+        });
+      } else {
+        await writeWithLegacyFallback(
+          {
+            ...result,
+            updatedAt: new Date().toISOString(),
+          },
+          (data) =>
+            databases.updateDocument({
+              databaseId: DATABASE_ID,
+              collectionId: COLLECTIONS.srsItems,
+              documentId: item.id,
+              data,
+            }),
+        );
+      }
 
       return result;
     },

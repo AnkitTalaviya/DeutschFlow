@@ -1,0 +1,2599 @@
+{
+    "projectId": "69f271140029d54acf58",
+    "projectName": "DeutschFlow AI",
+    "endpoint": "https://fra.cloud.appwrite.io/v1",
+    "databases": [
+        {
+            "$id": "deutschflow",
+            "name": "deutschflow",
+            "$createdAt": "2026-05-01T08:21:04.490+00:00",
+            "$updatedAt": "2026-05-01T08:30:00.285+00:00",
+            "enabled": true,
+            "type": "legacy",
+            "policies": [],
+            "archives": []
+        }
+    ],
+    "collections": [
+        {
+            "$id": "grammar_progress",
+            "$permissions": [
+                "create(\"users\")",
+                "read(\"users\")",
+                "update(\"users\")",
+                "delete(\"users\")"
+            ],
+            "databaseId": "deutschflow",
+            "name": "Grammar Progress",
+            "enabled": true,
+            "documentSecurity": true,
+            "attributes": [
+                {
+                    "key": "userId",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": true,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.495+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.495+00:00",
+                    "size": 36,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "topicId",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": true,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.495+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.495+00:00",
+                    "size": 128,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "completed",
+                    "type": "boolean",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.495+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.495+00:00",
+                    "default": null
+                },
+                {
+                    "key": "difficult",
+                    "type": "boolean",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.495+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.495+00:00",
+                    "default": null
+                },
+                {
+                    "key": "completedQuiz",
+                    "type": "boolean",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.495+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.495+00:00",
+                    "default": null
+                },
+                {
+                    "key": "lastScore",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.495+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.495+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "quizBestScore",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.495+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.495+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "quizAttemptsCount",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.495+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.495+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "lastQuizScore",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.495+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.495+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "lastQuizAt",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.495+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.495+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "updatedAt",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.495+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.495+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "completedAt",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.495+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.495+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                }
+            ],
+            "indexes": [
+                {
+                    "$id": "128983_12_idx_userId",
+                    "$createdAt": "2026-05-01T08:31:36.531+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.531+00:00",
+                    "key": "idx_userId",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId"
+                    ],
+                    "lengths": [
+                        0
+                    ],
+                    "orders": [
+                        "ASC"
+                    ]
+                },
+                {
+                    "$id": "128983_12_idx_userId_topicId",
+                    "$createdAt": "2026-05-01T08:31:36.531+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.531+00:00",
+                    "key": "idx_userId_topicId",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId",
+                        "topicId"
+                    ],
+                    "lengths": [
+                        0,
+                        0
+                    ],
+                    "orders": [
+                        "ASC",
+                        "ASC"
+                    ]
+                }
+            ],
+            "bytesMax": 65535,
+            "bytesUsed": 2515
+        },
+        {
+            "$id": "user_followers",
+            "$permissions": [
+                "create(\"users\")",
+                "read(\"users\")",
+                "update(\"users\")",
+                "delete(\"users\")"
+            ],
+            "databaseId": "deutschflow",
+            "name": "User Followers",
+            "enabled": true,
+            "documentSecurity": true,
+            "attributes": [
+                {
+                    "key": "userId",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": true,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.563+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.563+00:00",
+                    "size": 36,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "followerId",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": true,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.563+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.563+00:00",
+                    "size": 36,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "displayName",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.563+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.563+00:00",
+                    "size": 255,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "photoURL",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.563+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.563+00:00",
+                    "size": 512,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "level",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.563+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.563+00:00",
+                    "size": 10,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "followedAt",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.563+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.563+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                }
+            ],
+            "indexes": [
+                {
+                    "$id": "128983_13_idx_userId",
+                    "$createdAt": "2026-05-01T08:31:36.595+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.595+00:00",
+                    "key": "idx_userId",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId"
+                    ],
+                    "lengths": [
+                        0
+                    ],
+                    "orders": [
+                        "ASC"
+                    ]
+                },
+                {
+                    "$id": "128983_13_idx_userId_followerId",
+                    "$createdAt": "2026-05-01T08:31:36.595+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.595+00:00",
+                    "key": "idx_userId_followerId",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId",
+                        "followerId"
+                    ],
+                    "lengths": [
+                        0,
+                        0
+                    ],
+                    "orders": [
+                        "ASC",
+                        "ASC"
+                    ]
+                }
+            ],
+            "bytesMax": 65535,
+            "bytesUsed": 4726
+        },
+        {
+            "$id": "saved_stories",
+            "$permissions": [
+                "create(\"users\")",
+                "read(\"users\")",
+                "update(\"users\")",
+                "delete(\"users\")"
+            ],
+            "databaseId": "deutschflow",
+            "name": "Saved Stories",
+            "enabled": true,
+            "documentSecurity": true,
+            "attributes": [
+                {
+                    "key": "userId",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": true,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.506+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.506+00:00",
+                    "size": 36,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "title",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.506+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.506+00:00",
+                    "size": 512,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "content",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.506+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.506+00:00",
+                    "size": 65535,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "translation",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.506+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.506+00:00",
+                    "size": 65535,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "vocabulary",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.506+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.506+00:00",
+                    "size": 65535,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "grammar",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.506+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.506+00:00",
+                    "size": 65535,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "level",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.506+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.506+00:00",
+                    "size": 10,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "createdAt",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.506+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.506+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                }
+            ],
+            "indexes": [
+                {
+                    "$id": "128983_14_idx_userId",
+                    "$createdAt": "2026-05-01T08:31:36.543+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.543+00:00",
+                    "key": "idx_userId",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId"
+                    ],
+                    "lengths": [
+                        0
+                    ],
+                    "orders": [
+                        "ASC"
+                    ]
+                },
+                {
+                    "$id": "128983_14_idx_userId_createdAt",
+                    "$createdAt": "2026-05-01T08:31:36.543+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.543+00:00",
+                    "key": "idx_userId_createdAt",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId",
+                        "createdAt"
+                    ],
+                    "lengths": [
+                        0,
+                        0
+                    ],
+                    "orders": [
+                        "ASC",
+                        "ASC"
+                    ]
+                }
+            ],
+            "bytesMax": 65535,
+            "bytesUsed": 3640
+        },
+        {
+            "$id": "user_following",
+            "$permissions": [
+                "create(\"users\")",
+                "read(\"users\")",
+                "update(\"users\")",
+                "delete(\"users\")"
+            ],
+            "databaseId": "deutschflow",
+            "name": "User Following",
+            "enabled": true,
+            "documentSecurity": true,
+            "attributes": [
+                {
+                    "key": "userId",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": true,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.527+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.527+00:00",
+                    "size": 36,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "targetId",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": true,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.527+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.527+00:00",
+                    "size": 36,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "displayName",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.527+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.527+00:00",
+                    "size": 255,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "photoURL",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.527+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.527+00:00",
+                    "size": 512,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "level",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.527+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.527+00:00",
+                    "size": 10,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "followedAt",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.527+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.527+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                }
+            ],
+            "indexes": [
+                {
+                    "$id": "128983_15_idx_userId",
+                    "$createdAt": "2026-05-01T08:31:36.566+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.566+00:00",
+                    "key": "idx_userId",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId"
+                    ],
+                    "lengths": [
+                        0
+                    ],
+                    "orders": [
+                        "ASC"
+                    ]
+                },
+                {
+                    "$id": "128983_15_idx_userId_targetId",
+                    "$createdAt": "2026-05-01T08:31:36.566+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.566+00:00",
+                    "key": "idx_userId_targetId",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId",
+                        "targetId"
+                    ],
+                    "lengths": [
+                        0,
+                        0
+                    ],
+                    "orders": [
+                        "ASC",
+                        "ASC"
+                    ]
+                }
+            ],
+            "bytesMax": 65535,
+            "bytesUsed": 4726
+        },
+        {
+            "$id": "daily_vocab",
+            "$permissions": [
+                "create(\"users\")",
+                "read(\"users\")",
+                "update(\"users\")",
+                "delete(\"users\")"
+            ],
+            "databaseId": "deutschflow",
+            "name": "Daily Vocab",
+            "enabled": true,
+            "documentSecurity": true,
+            "attributes": [
+                {
+                    "key": "userId",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": true,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.557+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.557+00:00",
+                    "size": 36,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "date",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.557+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.557+00:00",
+                    "size": 32,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "level",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.557+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.557+00:00",
+                    "size": 10,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "words",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.557+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.557+00:00",
+                    "size": 65535,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "generatedAt",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.557+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.557+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                }
+            ],
+            "indexes": [
+                {
+                    "$id": "128983_16_idx_userId",
+                    "$createdAt": "2026-05-01T08:31:36.594+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.594+00:00",
+                    "key": "idx_userId",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId"
+                    ],
+                    "lengths": [
+                        0
+                    ],
+                    "orders": [
+                        "ASC"
+                    ]
+                }
+            ],
+            "bytesMax": 65535,
+            "bytesUsed": 1659
+        },
+        {
+            "$id": "grammar_quiz_attempts",
+            "$permissions": [
+                "create(\"users\")",
+                "read(\"users\")",
+                "update(\"users\")",
+                "delete(\"users\")"
+            ],
+            "databaseId": "deutschflow",
+            "name": "Grammar Quiz Attempts",
+            "enabled": true,
+            "documentSecurity": true,
+            "attributes": [
+                {
+                    "key": "userId",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": true,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.603+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.603+00:00",
+                    "size": 36,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "topicId",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": true,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.603+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.603+00:00",
+                    "size": 128,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "level",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.603+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.603+00:00",
+                    "size": 10,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "score",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.603+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.603+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "totalQuestions",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.603+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.603+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "correctCount",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.603+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.603+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "wrongCount",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.603+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.603+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "skippedCount",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.603+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.603+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "answers",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.603+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.603+00:00",
+                    "size": 65535,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "startedAt",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.603+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.603+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "completedAt",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.603+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.603+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "durationSeconds",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.603+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.603+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "rating",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.603+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.603+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                }
+            ],
+            "indexes": [
+                {
+                    "$id": "128983_17_idx_userId_topicId",
+                    "$createdAt": "2026-05-01T08:31:36.637+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.637+00:00",
+                    "key": "idx_userId_topicId",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId",
+                        "topicId"
+                    ],
+                    "lengths": [
+                        0,
+                        0
+                    ],
+                    "orders": [
+                        "ASC",
+                        "ASC"
+                    ]
+                }
+            ],
+            "bytesMax": 65535,
+            "bytesUsed": 2581
+        },
+        {
+            "$id": "srs_items",
+            "$permissions": [
+                "create(\"users\")",
+                "read(\"users\")",
+                "update(\"users\")",
+                "delete(\"users\")"
+            ],
+            "databaseId": "deutschflow",
+            "name": "SRS Items",
+            "enabled": true,
+            "documentSecurity": true,
+            "attributes": [
+                {
+                    "key": "userId",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": true,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "size": 36,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "word",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": true,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "size": 255,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "translation",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "size": 512,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "article",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "size": 10,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "gender",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "size": 10,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "partOfSpeech",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "pronunciation",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "size": 512,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "example",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "size": 1000,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "level",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "size": 10,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "tags",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": true,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "notes",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "size": 1000,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "isStarred",
+                    "type": "boolean",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "default": null
+                },
+                {
+                    "key": "source",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "status",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "size": 32,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "interval",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "easeFactor",
+                    "type": "double",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "min": null,
+                    "max": null,
+                    "default": null
+                },
+                {
+                    "key": "nextReview",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "repetitionCount",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "mistakeCount",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "createdAt",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "updatedAt",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.596+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.596+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "normalizedWord",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 255,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "theme",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 255,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "examples",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 8192,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "correctCount",
+                    "type": "integer",
+                    "required": false,
+                    "array": false,
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "reviewHistory",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 65535,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "lastReviewedAt",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "dueDate",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "intervalDays",
+                    "type": "integer",
+                    "required": false,
+                    "array": false,
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "lapseCount",
+                    "type": "integer",
+                    "required": false,
+                    "array": false,
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "stability",
+                    "type": "double",
+                    "required": false,
+                    "array": false,
+                    "min": null,
+                    "max": null,
+                    "default": null
+                },
+                {
+                    "key": "difficulty",
+                    "type": "double",
+                    "required": false,
+                    "array": false,
+                    "min": null,
+                    "max": null,
+                    "default": null
+                },
+                {
+                    "key": "suspended",
+                    "type": "boolean",
+                    "required": false,
+                    "array": false,
+                    "default": null
+                },
+                {
+                    "key": "leech",
+                    "type": "boolean",
+                    "required": false,
+                    "array": false,
+                    "default": null
+                },
+                {
+                    "key": "rootKey",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 128,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "relatedGroupId",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 128,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "lastSeenAt",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "staticId",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 255,
+                    "default": null,
+                    "encrypt": false
+                }
+            ],
+            "indexes": [
+                {
+                    "$id": "128983_18_idx_userId",
+                    "$createdAt": "2026-05-01T08:31:36.675+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.675+00:00",
+                    "key": "idx_userId",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId"
+                    ],
+                    "lengths": [
+                        0
+                    ],
+                    "orders": [
+                        "ASC"
+                    ]
+                },
+                {
+                    "$id": "128983_18_idx_userId_word",
+                    "$createdAt": "2026-05-01T08:31:36.675+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.675+00:00",
+                    "key": "idx_userId_word",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId",
+                        "word"
+                    ],
+                    "lengths": [
+                        0,
+                        0
+                    ],
+                    "orders": [
+                        "ASC",
+                        "ASC"
+                    ]
+                },
+                {
+                    "$id": "128983_18_idx_userId_isStarred",
+                    "$createdAt": "2026-05-01T08:31:36.675+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.675+00:00",
+                    "key": "idx_userId_isStarred",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId",
+                        "isStarred"
+                    ],
+                    "lengths": [
+                        0,
+                        0
+                    ],
+                    "orders": [
+                        "ASC",
+                        "ASC"
+                    ]
+                },
+                {
+                    "$id": "128983_18_idx_nextReview",
+                    "$createdAt": "2026-05-01T08:31:36.675+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.675+00:00",
+                    "key": "idx_nextReview",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "nextReview"
+                    ],
+                    "lengths": [
+                        0
+                    ],
+                    "orders": [
+                        "ASC"
+                    ]
+                }
+            ],
+            "bytesMax": 65535,
+            "bytesUsed": 15915
+        },
+        {
+            "$id": "study_sessions",
+            "$permissions": [
+                "create(\"users\")",
+                "read(\"users\")",
+                "update(\"users\")",
+                "delete(\"users\")"
+            ],
+            "databaseId": "deutschflow",
+            "name": "Study Sessions",
+            "enabled": true,
+            "documentSecurity": true,
+            "attributes": [
+                {
+                    "key": "userId",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": true,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.609+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.609+00:00",
+                    "size": 36,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "date",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.609+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.609+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "totalWords",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.609+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.609+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "forgotCount",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.609+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.609+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "masteredCount",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.609+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.609+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "xpEarned",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.609+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.609+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "theme",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.609+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.609+00:00",
+                    "size": 255,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "createdAt",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.609+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.609+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                }
+            ],
+            "indexes": [
+                {
+                    "$id": "128983_19_idx_userId",
+                    "$createdAt": "2026-05-01T08:31:36.660+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.660+00:00",
+                    "key": "idx_userId",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId"
+                    ],
+                    "lengths": [
+                        0
+                    ],
+                    "orders": [
+                        "ASC"
+                    ]
+                },
+                {
+                    "$id": "128983_19_idx_userId_date",
+                    "$createdAt": "2026-05-01T08:31:36.660+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.660+00:00",
+                    "key": "idx_userId_date",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId",
+                        "date"
+                    ],
+                    "lengths": [
+                        0,
+                        0
+                    ],
+                    "orders": [
+                        "ASC",
+                        "ASC"
+                    ]
+                }
+            ],
+            "bytesMax": 65535,
+            "bytesUsed": 2763
+        },
+        {
+            "$id": "users",
+            "$permissions": [
+                "create(\"users\")",
+                "read(\"users\")",
+                "update(\"users\")",
+                "delete(\"users\")"
+            ],
+            "databaseId": "deutschflow",
+            "name": "Users",
+            "enabled": true,
+            "documentSecurity": true,
+            "attributes": [
+                {
+                    "key": "xp",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.976+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.976+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "streak",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.976+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.976+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "dailyGoalMinutes",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.976+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.976+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "followersCount",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.976+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.976+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "followingCount",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.976+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.976+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "allowFriendsToSeeVocab",
+                    "type": "boolean",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.976+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.976+00:00",
+                    "default": null
+                },
+                {
+                    "key": "showFollowersList",
+                    "type": "boolean",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.976+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.976+00:00",
+                    "default": null
+                },
+                {
+                    "key": "showFollowingList",
+                    "type": "boolean",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.976+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.976+00:00",
+                    "default": null
+                },
+                {
+                    "key": "showStatsPublicly",
+                    "type": "boolean",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.976+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.976+00:00",
+                    "default": null
+                },
+                {
+                    "key": "allowEmailSearch",
+                    "type": "boolean",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.976+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.976+00:00",
+                    "default": null
+                },
+                {
+                    "key": "hasAIConfigured",
+                    "type": "boolean",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.976+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.976+00:00",
+                    "default": null
+                },
+                {
+                    "key": "hasGeminiConfigured",
+                    "type": "boolean",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.976+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.976+00:00",
+                    "default": null
+                },
+                {
+                    "key": "numberOfKeys",
+                    "type": "integer",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.976+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.976+00:00",
+                    "min": 0,
+                    "max": 9223372036854775807,
+                    "default": null
+                },
+                {
+                    "key": "fallbackEnabled",
+                    "type": "boolean",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.976+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.976+00:00",
+                    "default": null
+                },
+                {
+                    "key": "skippedAISetup",
+                    "type": "boolean",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.976+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.976+00:00",
+                    "default": null
+                },
+                {
+                    "key": "email",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:38:19.458+00:00",
+                    "$updatedAt": "2026-05-01T08:38:19.737+00:00",
+                    "size": 255,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "displayName",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:38:19.534+00:00",
+                    "$updatedAt": "2026-05-01T08:38:20.019+00:00",
+                    "size": 255,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "photoURL",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:38:19.623+00:00",
+                    "$updatedAt": "2026-05-01T08:38:20.332+00:00",
+                    "size": 512,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "level",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:38:19.703+00:00",
+                    "$updatedAt": "2026-05-01T08:38:20.669+00:00",
+                    "size": 10,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "lastActive",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:38:19.795+00:00",
+                    "$updatedAt": "2026-05-01T08:38:20.970+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "lastStudyDate",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:38:19.912+00:00",
+                    "$updatedAt": "2026-05-01T08:38:21.283+00:00",
+                    "size": 32,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "badges",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": true,
+                    "$createdAt": "2026-05-01T08:38:20.000+00:00",
+                    "$updatedAt": "2026-05-01T08:38:21.607+00:00",
+                    "size": 100,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "following",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": true,
+                    "$createdAt": "2026-05-01T08:38:20.079+00:00",
+                    "$updatedAt": "2026-05-01T08:38:21.861+00:00",
+                    "size": 36,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "followers",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": true,
+                    "$createdAt": "2026-05-01T08:38:20.158+00:00",
+                    "$updatedAt": "2026-05-01T08:38:22.138+00:00",
+                    "size": 36,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "todayWords",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:38:20.237+00:00",
+                    "$updatedAt": "2026-05-01T08:38:22.375+00:00",
+                    "size": 8192,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "selectedAIProvider",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:38:20.309+00:00",
+                    "$updatedAt": "2026-05-01T08:38:22.639+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "selectedAIModel",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:38:20.388+00:00",
+                    "$updatedAt": "2026-05-01T08:38:22.920+00:00",
+                    "size": 128,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "aiConnectionMode",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:38:20.473+00:00",
+                    "$updatedAt": "2026-05-01T08:38:23.191+00:00",
+                    "size": 32,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "defaultProvider",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:38:20.541+00:00",
+                    "$updatedAt": "2026-05-01T08:38:23.456+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "aiValidationState",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:38:20.638+00:00",
+                    "$updatedAt": "2026-05-01T08:38:23.792+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "aiValidationMessage",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:38:20.715+00:00",
+                    "$updatedAt": "2026-05-01T08:38:24.098+00:00",
+                    "size": 512,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "aiLastValidatedAt",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:38:20.803+00:00",
+                    "$updatedAt": "2026-05-01T08:38:24.361+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "updatedAt",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:38:20.902+00:00",
+                    "$updatedAt": "2026-05-01T08:38:24.699+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "username",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "usernameLower",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "searchableName",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 255,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "usernameLocked",
+                    "type": "boolean",
+                    "required": false,
+                    "array": false,
+                    "default": null
+                },
+                {
+                    "key": "inviteCode",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "inviteLink",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 512,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "createdAt",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "university",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 255,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "city",
+                    "type": "string",
+                    "required": false,
+                    "array": false,
+                    "size": 255,
+                    "default": null,
+                    "encrypt": false
+                }
+            ],
+            "indexes": [
+                {
+                    "$id": "128983_20_idx_xp",
+                    "$createdAt": "2026-05-01T08:31:37.015+00:00",
+                    "$updatedAt": "2026-05-01T08:31:37.015+00:00",
+                    "key": "idx_xp",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "xp"
+                    ],
+                    "lengths": [
+                        0
+                    ],
+                    "orders": [
+                        "DESC"
+                    ]
+                },
+                {
+                    "$id": "128983_20_idx_displayName",
+                    "$createdAt": "2026-05-01T08:38:25.209+00:00",
+                    "$updatedAt": "2026-05-01T08:38:25.788+00:00",
+                    "key": "idx_displayName",
+                    "type": "fulltext",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "displayName"
+                    ],
+                    "lengths": [
+                        0
+                    ],
+                    "orders": [
+                        "ASC"
+                    ]
+                },
+                {
+                    "key": "idx_usernameLower",
+                    "type": "key",
+                    "attributes": ["usernameLower"],
+                    "lengths": [0],
+                    "orders": ["ASC"]
+                },
+                {
+                    "key": "idx_searchableName",
+                    "type": "fulltext",
+                    "attributes": ["searchableName"],
+                    "lengths": [0],
+                    "orders": ["ASC"]
+                },
+                {
+                    "key": "idx_email",
+                    "type": "key",
+                    "attributes": ["email"],
+                    "lengths": [0],
+                    "orders": ["ASC"]
+                },
+                {
+                    "key": "idx_lastActive",
+                    "type": "key",
+                    "attributes": ["lastActive"],
+                    "lengths": [0],
+                    "orders": ["ASC"]
+                },
+                {
+                    "key": "idx_level_lastActive",
+                    "type": "key",
+                    "attributes": ["level", "lastActive"],
+                    "lengths": [0, 0],
+                    "orders": ["ASC", "ASC"]
+                },
+                {
+                    "key": "idx_university_lastActive",
+                    "type": "key",
+                    "attributes": ["university", "lastActive"],
+                    "lengths": [0, 0],
+                    "orders": ["ASC", "ASC"]
+                },
+                {
+                    "key": "idx_city_lastActive",
+                    "type": "key",
+                    "attributes": ["city", "lastActive"],
+                    "lengths": [0, 0],
+                    "orders": ["ASC", "ASC"]
+                }
+            ],
+            "bytesMax": 65535,
+            "bytesUsed": 42426
+        },
+        {
+            "$id": "notifications",
+            "$permissions": [
+                "create(\"users\")",
+                "read(\"users\")",
+                "update(\"users\")",
+                "delete(\"users\")"
+            ],
+            "databaseId": "deutschflow",
+            "name": "Notifications",
+            "enabled": true,
+            "documentSecurity": true,
+            "attributes": [
+                {
+                    "key": "userId",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": true,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.592+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.592+00:00",
+                    "size": 36,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "type",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.592+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.592+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "actorUid",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.592+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.592+00:00",
+                    "size": 36,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "actorDisplayName",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.592+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.592+00:00",
+                    "size": 255,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "actorPhotoURL",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.592+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.592+00:00",
+                    "size": 512,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "message",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.592+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.592+00:00",
+                    "size": 512,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "read",
+                    "type": "boolean",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.592+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.592+00:00",
+                    "default": null
+                },
+                {
+                    "key": "createdAt",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.592+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.592+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                }
+            ],
+            "indexes": [
+                {
+                    "$id": "128983_21_idx_userId",
+                    "$createdAt": "2026-05-01T08:31:36.628+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.628+00:00",
+                    "key": "idx_userId",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId"
+                    ],
+                    "lengths": [
+                        0
+                    ],
+                    "orders": [
+                        "ASC"
+                    ]
+                },
+                {
+                    "$id": "128983_21_idx_userId_createdAt",
+                    "$createdAt": "2026-05-01T08:31:36.628+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.628+00:00",
+                    "key": "idx_userId_createdAt",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId",
+                        "createdAt"
+                    ],
+                    "lengths": [
+                        0,
+                        0
+                    ],
+                    "orders": [
+                        "ASC",
+                        "ASC"
+                    ]
+                }
+            ],
+            "bytesMax": 65535,
+            "bytesUsed": 6993
+        },
+        {
+            "$id": "phrasebook_stars",
+            "$permissions": [
+                "create(\"users\")",
+                "read(\"users\")",
+                "update(\"users\")",
+                "delete(\"users\")"
+            ],
+            "databaseId": "deutschflow",
+            "name": "Phrasebook Stars",
+            "enabled": true,
+            "documentSecurity": true,
+            "attributes": [
+                {
+                    "key": "userId",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": true,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.712+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.712+00:00",
+                    "size": 36,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "starId",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": true,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.712+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.712+00:00",
+                    "size": 255,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "scenarioId",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.712+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.712+00:00",
+                    "size": 128,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "phraseId",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.712+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.712+00:00",
+                    "size": 128,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "german",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.712+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.712+00:00",
+                    "size": 1000,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "english",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.712+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.712+00:00",
+                    "size": 1000,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "level",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.712+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.712+00:00",
+                    "size": 10,
+                    "default": null,
+                    "encrypt": false
+                },
+                {
+                    "key": "createdAt",
+                    "type": "string",
+                    "status": "available",
+                    "error": "",
+                    "required": false,
+                    "array": false,
+                    "$createdAt": "2026-05-01T08:31:36.712+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.712+00:00",
+                    "size": 64,
+                    "default": null,
+                    "encrypt": false
+                }
+            ],
+            "indexes": [
+                {
+                    "$id": "128983_22_idx_userId",
+                    "$createdAt": "2026-05-01T08:31:36.754+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.754+00:00",
+                    "key": "idx_userId",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId"
+                    ],
+                    "lengths": [
+                        0
+                    ],
+                    "orders": [
+                        "ASC"
+                    ]
+                },
+                {
+                    "$id": "128983_22_idx_userId_starId",
+                    "$createdAt": "2026-05-01T08:31:36.754+00:00",
+                    "$updatedAt": "2026-05-01T08:31:36.754+00:00",
+                    "key": "idx_userId_starId",
+                    "type": "key",
+                    "status": "available",
+                    "error": "",
+                    "attributes": [
+                        "userId",
+                        "starId"
+                    ],
+                    "lengths": [
+                        0,
+                        0
+                    ],
+                    "orders": [
+                        "ASC",
+                        "ASC"
+                    ]
+                }
+            ],
+            "bytesMax": 65535,
+            "bytesUsed": 11561
+        }
+    ],
+    "functions": [
+        {
+            "$id": "deleteUserAccount",
+            "name": "deleteUserAccount",
+            "runtime": "node-22",
+            "execute": ["users"],
+            "events": [],
+            "schedule": "",
+            "timeout": 30,
+            "enabled": true,
+            "logging": true,
+            "entrypoint": "src/main.js",
+            "commands": "npm install",
+            "path": "functions/deleteUserAccount",
+            "scopes": []
+        },
+        {
+            "$id": "cleanupDeletedUsers",
+            "name": "cleanupDeletedUsers",
+            "runtime": "node-22",
+            "execute": ["any"],
+            "events": [],
+            "schedule": "0 3 * * *",
+            "timeout": 300,
+            "enabled": true,
+            "logging": true,
+            "entrypoint": "src/main.js",
+            "commands": "npm install",
+            "path": "functions/cleanupDeletedUsers",
+            "scopes": []
+        }
+    ]
+}

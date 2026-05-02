@@ -58,6 +58,9 @@ export function UserListItem({
               </span>
             )}
           </div>
+          <p className="mt-0.5 truncate text-xs font-bold text-indigo-600 dark:text-indigo-300">
+            @{user.username || user.uid.slice(0, 8)}
+          </p>
           <div className="mt-1 flex flex-wrap items-center gap-2 text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
             <span className="text-indigo-600 dark:text-indigo-300">{user.level}</span>
             {statsVisible && (

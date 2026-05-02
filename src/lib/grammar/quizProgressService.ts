@@ -1,4 +1,5 @@
 import { COLLECTIONS, DATABASE_ID, databases, ID, Permission, Query, Role } from '../../lib/appwrite';
+import { stringifyJson } from '../../lib/appwrite/json';
 import type { QuizResult } from './quizScoring';
 
 export async function saveQuizAttempt(uid: string, result: QuizResult): Promise<void> {
@@ -15,7 +16,7 @@ export async function saveQuizAttempt(uid: string, result: QuizResult): Promise<
       correctCount: result.correctCount,
       wrongCount: result.wrongCount,
       skippedCount: result.skippedCount,
-      answers: result.answers,
+      answers: stringifyJson(result.answers),
       startedAt: result.startedAt,
       completedAt: result.completedAt,
       durationSeconds: result.durationSeconds,

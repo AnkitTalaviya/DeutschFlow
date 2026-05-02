@@ -2,23 +2,12 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Search as SearchIcon, Volume2, Loader2, Sparkles, Star, ChevronLeft, ChevronRight, MessageSquareText } from 'lucide-react';
 import type { AppView } from '../types';
-import {
-  addDoc,
-  collection,
-  doc,
-  getDoc,
-  getDocs,
-  query,
-  serverTimestamp,
-  setDoc,
-  updateDoc,
-  where,
-} from 'firebase/firestore';
+import { COLLECTIONS, DATABASE_ID, databases, ID, Permission, Query, Role } from '../lib/appwrite';
+import { parseJsonArray, stringifyJson } from '../lib/appwrite/json';
 import confetti from 'canvas-confetti';
 
 import { getDailyVocabularyCacheKey, getDailyVocabularyDocId, getLegacyDailyVocabularyCacheKey } from '../lib/date';
 import { buildGermanDictionaryQueryCandidates } from '../lib/dictionaryQueries';
-import { db } from '../lib/firebase';
 import { useAuth } from '../hooks/useAuth';
 import { SRS_INITIAL_EASE, SRS_INITIAL_INTERVAL } from '../constants';
 import { cn } from '../lib/utils';
@@ -42,6 +31,36 @@ const MIN_DAILY_EXCLUDE_WORDS = 40;
 const DAILY_BATCH_ATTEMPTS = 3;
 const DAILY_BATCH_GROWTH_STEP = 5;
 const NO_FRESH_DAILY_VOCABULARY_ERROR = 'No fresh vocabulary came back from Gemini.';
+
+const SUGGESTION_POOL = [
+  'Krankenhaus', 'Vielleicht', 'Eichhörnchen', 'Fingerspitzengefühl',
+  'Schadenfreude', 'Weltanschauung', 'Zeitgeist', 'Verschlimmbessern',
+  'Fernweh', 'Torschlusspanik', 'Drachenfutter', 'Waldeinsamkeit',
+  'Sehnsucht', 'Zweisamkeit', 'Gemütlichkeit', 'Kuddelmuddel',
+  'Schlimmbesserung', 'Ohrwurm', 'Backpfeifengesicht', 'Kummerspeck',
+  'Verschlimmbessern', 'Frühjahrsmüdigkeit', 'Mitternacht', 'Abendbrot',
+  'Herbst', 'Geborgenheit', 'Lebensabschnittsgefährte', 'Treppenwitz',
+  'Handschuh', 'Schmetterling', 'Frosch', 'Regenbogen',
+  'Donner', 'Blitz', 'Augenblick', 'Weltschmerz',
+  'Sturm', 'Flugzeug', 'Reisefieber', 'Heimweh',
+  'Glühwürmchen', 'Sockenfalter', 'Nieselregen', 'Morgenmuffel',
+  'Naschkatze', 'Schlawiner', 'Sprachlos', 'Kopfkino',
+];
+
+function getDailySuggestions(): string[] {
+  const today = new Date();
+  const seed = today.getFullYear() * 10000 + (today.getMonth() + 1) * 100 + today.getDate();
+  let s = seed;
+  const shuffled = [...SUGGESTION_POOL];
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    s = (s * 1664525 + 1013904223) & 0xffffffff;
+    const j = Math.abs(s) % (i + 1);
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+  return shuffled.slice(0, 4);
+}
+
+const DAILY_SUGGESTIONS = getDailySuggestions();
 
 function normalizeDailyWordKey(word: string) {
   return word.trim().toLocaleLowerCase();
@@ -301,12 +320,12 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
     if (!user) return;
 
     const fetchStarred = async () => {
-      const starredQuery = query(
-        collection(db, `users/${user.uid}/srs_items`),
-        where('isStarred', '==', true),
-      );
-      const snapshot = await getDocs(starredQuery);
-      const starred = new Set(snapshot.docs.map((entry) => entry.data().word as string));
+      const starredResult = await databases.listDocuments({
+        databaseId: DATABASE_ID,
+        collectionId: COLLECTIONS.srsItems,
+        queries: [Query.equal('userId', user.uid), Query.equal('isStarred', true), Query.limit(500)],
+      });
+      const starred = new Set(starredResult.documents.map((d) => d.word as string));
       setStarredWords(starred);
     };
 
@@ -502,7 +521,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
       const requestScope = `${user.uid}:${profile.level}`;
       const isFirstLoadForScope = dailyScopeLoadedRef.current !== requestScope;
       const dailyDocId = getDailyVocabularyDocId(profile.level);
-      const dailyDocRef = doc(db, `users/${user.uid}/daily_vocab`, dailyDocId);
+      const dailyDocKey = `${user.uid}_${dailyDocId}`.slice(0, 36);
       const dailyCacheKey = getDailyVocabularyCacheKey(profile.level);
       const legacyCacheKey = getLegacyDailyVocabularyCacheKey(profile.level);
 
@@ -533,16 +552,18 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
           }
         }
 
-        const dailySnapshot = await getDoc(dailyDocRef);
+        let storedPayloadRaw: unknown = null;
+        try {
+          const dailyDoc = await databases.getDocument({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.dailyVocab, documentId: dailyDocKey });
+          storedPayloadRaw = (dailyDoc as unknown as Record<string, unknown>).words;
+        } catch { /* 404 = no doc yet */ }
         if (dailyScopeRef.current !== requestScope) {
           return;
         }
 
-        if (dailySnapshot.exists()) {
-          const storedPayload = dailySnapshot.data().words as unknown;
-          const storedWords = sanitizeDailyVocabularyEntries(
-            Array.isArray(storedPayload) ? (storedPayload as AIDailyVocabularyEntry[]) : [],
-          );
+        if (storedPayloadRaw !== null) {
+          const storedPayload = storedPayloadRaw as unknown;
+          const storedWords = sanitizeDailyVocabularyEntries(parseJsonArray<AIDailyVocabularyEntry>(storedPayload));
           if (storedWords.length > 0 || !client) {
             dailyWordsRef.current = storedWords;
             setDailyWords(storedWords);
@@ -589,11 +610,26 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
 
         // Keep Firestore limited to the initial batch for the day and store overflow locally.
         try {
-          await setDoc(dailyDocRef, {
-            date: dailyDocId,
-            level: profile.level,
-            words: initialWords,
-            createdAt: serverTimestamp(),
+          await databases.createDocument({
+            databaseId: DATABASE_ID,
+            collectionId: COLLECTIONS.dailyVocab,
+            documentId: dailyDocKey,
+            data: {
+              userId: user.uid,
+              date: dailyDocId,
+              level: profile.level,
+              words: stringifyJson(initialWords),
+              generatedAt: new Date().toISOString(),
+            },
+            permissions: [Permission.read(Role.user(user.uid)), Permission.update(Role.user(user.uid))],
+          }).catch(() => {
+            // If doc already exists (race condition), try update instead
+            return databases.updateDocument({
+              databaseId: DATABASE_ID,
+              collectionId: COLLECTIONS.dailyVocab,
+              documentId: dailyDocKey,
+              data: { words: stringifyJson(initialWords), generatedAt: new Date().toISOString() },
+            });
           });
         } catch (persistError) {
           console.warn('Could not persist the initial daily vocabulary batch:', persistError);
@@ -783,44 +819,64 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
     setAdding(true);
 
     try {
-      const existingQuery = query(collection(db, `users/${user.uid}/srs_items`), where('word', '==', result.word));
-      const existingSnapshot = await getDocs(existingQuery);
+      const existingDocs = await databases.listDocuments({
+        databaseId: DATABASE_ID,
+        collectionId: COLLECTIONS.srsItems,
+        queries: [Query.equal('userId', user.uid), Query.equal('word', result.word)],
+      });
 
       if (isStarred) {
-        const updatePromises = existingSnapshot.docs.map((entry) =>
-          updateDoc(doc(db, `users/${user.uid}/srs_items`, entry.id), {
-            isStarred: false,
-          }),
+        await Promise.all(
+          existingDocs.documents.map((entry) =>
+            databases.updateDocument({
+              databaseId: DATABASE_ID,
+              collectionId: COLLECTIONS.srsItems,
+              documentId: entry.$id,
+              data: { isStarred: false },
+            }),
+          ),
         );
-        await Promise.all(updatePromises);
 
         const nextStarred = new Set(starredWords);
         nextStarred.delete(result.word);
         setStarredWords(nextStarred);
       } else {
-        if (existingSnapshot.empty) {
-          await addDoc(collection(db, `users/${user.uid}/srs_items`), {
-            word: result.word,
-            translation: result.translation,
-            example: result.example,
-            pronunciation: result.pronunciation,
-            nextReview: new Date().toISOString(),
-            interval: SRS_INITIAL_INTERVAL,
-            easeFactor: SRS_INITIAL_EASE,
-            repetitionCount: 0,
-            isStarred: true,
-            createdAt: serverTimestamp(),
-          });
-        } else {
-          const updatePromises = existingSnapshot.docs.map((entry) =>
-            updateDoc(doc(db, `users/${user.uid}/srs_items`, entry.id), {
+        if (existingDocs.documents.length === 0) {
+          await databases.createDocument({
+            databaseId: DATABASE_ID,
+            collectionId: COLLECTIONS.srsItems,
+            documentId: ID.unique(),
+            data: {
+              userId: user.uid,
+              word: result.word,
               translation: result.translation,
               example: result.example,
               pronunciation: result.pronunciation,
+              nextReview: new Date().toISOString(),
+              interval: SRS_INITIAL_INTERVAL,
+              easeFactor: SRS_INITIAL_EASE,
+              repetitionCount: 0,
               isStarred: true,
-            }),
+              createdAt: new Date().toISOString(),
+            },
+            permissions: [Permission.read(Role.user(user.uid)), Permission.write(Role.user(user.uid))],
+          });
+        } else {
+          await Promise.all(
+            existingDocs.documents.map((entry) =>
+              databases.updateDocument({
+                databaseId: DATABASE_ID,
+                collectionId: COLLECTIONS.srsItems,
+                documentId: entry.$id,
+                data: {
+                  translation: result.translation,
+                  example: result.example,
+                  pronunciation: result.pronunciation,
+                  isStarred: true,
+                },
+              }),
+            ),
           );
-          await Promise.all(updatePromises);
         }
 
         const nextStarred = new Set(starredWords);
@@ -1232,12 +1288,13 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
                     </p>
                     <div className="flex gap-2">
                       {currentDailyWord.synonyms.map((synonym) => (
-                        <span
+                        <button
                           key={synonym}
-                          className="rounded-full bg-emerald-50/50 px-2 py-0.5 text-[10px] font-bold text-slate-500 dark:bg-emerald-900/10 dark:text-slate-400"
+                          onClick={() => void handleSearch(synonym)}
+                          className="rounded-full bg-emerald-50/50 px-2 py-0.5 text-[10px] font-bold text-slate-500 transition-colors hover:bg-emerald-100 hover:text-emerald-700 dark:bg-emerald-900/10 dark:text-slate-400 dark:hover:bg-emerald-900/30 dark:hover:text-emerald-300"
                         >
                           {synonym}
-                        </span>
+                        </button>
                       ))}
                     </div>
                   </div>
@@ -1250,12 +1307,13 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
                     </p>
                     <div className="flex gap-2">
                       {currentDailyWord.antonyms.map((antonym) => (
-                        <span
+                        <button
                           key={antonym}
-                          className="rounded-full bg-rose-50/50 px-2 py-0.5 text-[10px] font-bold text-slate-500 dark:bg-rose-900/10 dark:text-slate-400"
+                          onClick={() => void handleSearch(antonym)}
+                          className="rounded-full bg-rose-50/50 px-2 py-0.5 text-[10px] font-bold text-slate-500 transition-colors hover:bg-rose-100 hover:text-rose-700 dark:bg-rose-900/10 dark:text-slate-400 dark:hover:bg-rose-900/30 dark:hover:text-rose-300"
                         >
                           {antonym}
-                        </span>
+                        </button>
                       ))}
                     </div>
                   </div>
@@ -1273,7 +1331,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
       </section>
 
       <div className="grid grid-cols-2 gap-3 border-t border-slate-100 pt-8 dark:border-slate-800">
-        {['Krankenhaus', 'Vielleicht', 'Eichhörnchen', 'Fingerspitzengefühl'].map((word) => (
+        {DAILY_SUGGESTIONS.map((word) => (
           <button
             key={word}
             onClick={() => {

@@ -316,19 +316,20 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   };
 
   const handleSaveGeneratedCards = async (drafts: FlashcardDraft[], studyNow: boolean) => {
-    const result = await bulkAddCards(
-      drafts.map((draft) => ({
-        ...draft,
-        level: draft.level ?? profile?.level ?? GERMAN_LEVELS[0],
-      })),
-    );
+    const preparedDrafts = drafts.map((draft) => ({
+      ...draft,
+      level: draft.level ?? profile?.level ?? GERMAN_LEVELS[0],
+    }));
 
-    if (studyNow && result.items.length > 0) {
-      completionKeyRef.current = '';
-      session.startSession(result.items, {
-        title: `${drafts[0]?.theme ?? 'Generated Deck'} / ${drafts[0]?.level ?? profile?.level ?? 'A1'}`,
-      });
+    if (!studyNow) {
+      await bulkAddCards(preparedDrafts);
+      return;
     }
+
+    completionKeyRef.current = '';
+    const sessionTitle = `${drafts[0]?.theme ?? 'Generated Deck'} / ${drafts[0]?.level ?? profile?.level ?? 'A1'}`;
+    const result = await bulkAddCards(preparedDrafts);
+    session.startSession(result.items, { title: sessionTitle });
   };
 
   if (session.completed) {
@@ -367,6 +368,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
           progress={session.progress}
           flipped={session.flipped}
           pending={session.pending}
+          error={session.error}
           editable={currentItemEditable}
           speechError={speechError}
           speechTip={mobileTip}

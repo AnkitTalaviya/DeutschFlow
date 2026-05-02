@@ -1,8 +1,8 @@
 import { COLLECTIONS, DATABASE_ID, databases, ID, Permission, Query, Role } from '../appwrite';
+import { parseJsonArray } from '../appwrite/json';
 import type { CEFRLevel, UserProfile } from '../../types';
 import type { SocialUserSummary } from './socialTypes';
-
-const USER_SEARCH_LIMIT = 12;
+import { createFollowNotification } from './notificationService';
 
 function normalizeText(value?: string | null) {
   return value?.trim() ?? '';
@@ -22,11 +22,15 @@ function fromDoc(doc: Record<string, unknown>): SocialUserSummary {
   return {
     uid: doc.$id as string,
     displayName: normalizeText(doc.displayName as string) || 'DeutschFlow Learner',
+    username: normalizeText(doc.username as string),
+    usernameLower: normalizeText(doc.usernameLower as string),
+    inviteLink: normalizeText(doc.inviteLink as string),
+    inviteCode: normalizeText(doc.inviteCode as string),
     photoURL: normalizeText(doc.photoURL as string),
     level: (normalizeText(doc.level as string) || 'A1') as CEFRLevel,
     xp: typeof doc.xp === 'number' ? doc.xp : 0,
     streak: typeof doc.streak === 'number' ? doc.streak : 0,
-    todayWords: Array.isArray(doc.todayWords) ? doc.todayWords as SocialUserSummary['todayWords'] : [],
+    todayWords: parseJsonArray<NonNullable<SocialUserSummary['todayWords']>[number]>(doc.todayWords),
     followersCount: countFromStoredOrArray(doc.followersCount, followers, Array.isArray(doc.followers)),
     followingCount: countFromStoredOrArray(doc.followingCount, following, Array.isArray(doc.following)),
     followers,
@@ -35,6 +39,10 @@ function fromDoc(doc: Record<string, unknown>): SocialUserSummary {
     showFollowingList: (doc.showFollowingList as boolean) ?? true,
     showStatsPublicly: (doc.showStatsPublicly as boolean) ?? false,
     allowFriendsToSeeVocab: (doc.allowFriendsToSeeVocab as boolean) ?? true,
+    allowEmailSearch: (doc.allowEmailSearch as boolean) ?? false,
+    university: normalizeText(doc.university as string),
+    city: normalizeText(doc.city as string),
+    lastActive: doc.lastActive,
     followedAt: doc.followedAt,
   };
 }
@@ -45,6 +53,10 @@ export function profileToSocialSummary(profile: UserProfile): SocialUserSummary 
   return {
     uid: profile.id,
     displayName: profile.displayName || 'DeutschFlow Learner',
+    username: profile.username,
+    usernameLower: profile.usernameLower,
+    inviteLink: profile.inviteLink,
+    inviteCode: profile.inviteCode,
     photoURL: profile.photoURL || '',
     level: profile.level || 'A1',
     xp: profile.xp ?? 0,
@@ -58,39 +70,11 @@ export function profileToSocialSummary(profile: UserProfile): SocialUserSummary 
     showFollowingList: profile.showFollowingList ?? true,
     showStatsPublicly: profile.showStatsPublicly ?? false,
     allowFriendsToSeeVocab: profile.allowFriendsToSeeVocab ?? true,
+    allowEmailSearch: profile.allowEmailSearch ?? false,
+    university: profile.university ?? '',
+    city: profile.city ?? '',
+    lastActive: profile.lastActive,
   };
-}
-
-async function createNotification(
-  targetUid: string,
-  actor: SocialUserSummary,
-  type: 'follow' | 'mutual_follow',
-) {
-  const message =
-    type === 'mutual_follow'
-      ? `You and ${actor.displayName} are now friends`
-      : `${actor.displayName} started following you`;
-
-  await databases.createDocument({
-    databaseId: DATABASE_ID,
-    collectionId: COLLECTIONS.notifications,
-    documentId: ID.unique(),
-    data: {
-      userId: targetUid,
-      type,
-      actorUid: actor.uid,
-      actorDisplayName: actor.displayName,
-      actorPhotoURL: actor.photoURL,
-      message,
-      read: false,
-      createdAt: new Date().toISOString(),
-    },
-    permissions: [
-      Permission.read(Role.user(targetUid)),
-      Permission.update(Role.user(targetUid)),
-      Permission.delete(Role.user(targetUid)),
-    ],
-  });
 }
 
 export async function getSocialUser(uid: string) {
@@ -111,16 +95,17 @@ export async function followUser(currentUid: string, targetUid: string) {
     return { changed: false };
   }
 
-  // Check if already following
-  const alreadyFollowing = await databases.listDocuments({
-    databaseId: DATABASE_ID,
-    collectionId: COLLECTIONS.userFollowing,
-    queries: [Query.equal('userId', currentUid), Query.equal('targetId', targetUid), Query.limit(1)],
-  });
-  if (alreadyFollowing.total > 0) return { changed: false };
-
-  // Read both user profiles
-  const [currentDoc, targetDoc] = await Promise.all([
+  const [alreadyFollowing, existingFollowerDoc, currentDoc, targetDoc] = await Promise.all([
+    databases.listDocuments({
+      databaseId: DATABASE_ID,
+      collectionId: COLLECTIONS.userFollowing,
+      queries: [Query.equal('userId', currentUid), Query.equal('targetId', targetUid), Query.limit(1)],
+    }),
+    databases.listDocuments({
+      databaseId: DATABASE_ID,
+      collectionId: COLLECTIONS.userFollowers,
+      queries: [Query.equal('userId', targetUid), Query.equal('followerId', currentUid), Query.limit(1)],
+    }),
     databases.getDocument({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.users, documentId: currentUid }),
     databases.getDocument({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.users, documentId: targetUid }),
   ]);
@@ -133,64 +118,87 @@ export async function followUser(currentUid: string, targetUid: string) {
   const currentFollowing = getArray(currentData.following);
   const targetFollowers = getArray(targetData.followers);
   const now = new Date().toISOString();
+  const isAlreadyFollowing = alreadyFollowing.total > 0;
+  const isMutual = getArray(targetData.following).includes(currentUid);
 
-  // Check if mutual
-  const mutualCheck = await databases.listDocuments({
-    databaseId: DATABASE_ID,
-    collectionId: COLLECTIONS.userFollowing,
-    queries: [Query.equal('userId', targetUid), Query.equal('targetId', currentUid), Query.limit(1)],
-  });
-  const isMutual = mutualCheck.total > 0 || getArray(targetData.following).includes(currentUid);
-
-  // Write relationship docs
-  await Promise.all([
-    databases.createDocument({
+  const relationshipWrites: Promise<unknown>[] = [];
+  if (!isAlreadyFollowing) {
+    relationshipWrites.push(databases.createDocument({
       databaseId: DATABASE_ID,
       collectionId: COLLECTIONS.userFollowing,
       documentId: ID.unique(),
-      data: { userId: currentUid, targetId: targetUid, uid: targetUid, displayName: targetUser.displayName, photoURL: targetUser.photoURL, level: targetUser.level, followedAt: now },
-      permissions: [Permission.read(Role.user(currentUid)), Permission.delete(Role.user(currentUid))],
-    }),
-    databases.createDocument({
+      data: { userId: currentUid, targetId: targetUid, displayName: targetUser.displayName, photoURL: targetUser.photoURL, level: targetUser.level, followedAt: now } as Record<string, unknown>,
+      permissions: [Permission.read(Role.users()), Permission.delete(Role.user(currentUid))],
+    }));
+  }
+
+  if (existingFollowerDoc.total === 0) {
+    relationshipWrites.push(databases.createDocument({
       databaseId: DATABASE_ID,
       collectionId: COLLECTIONS.userFollowers,
       documentId: ID.unique(),
-      data: { userId: targetUid, followerId: currentUid, uid: currentUid, displayName: currentUser.displayName, photoURL: currentUser.photoURL, level: currentUser.level, followedAt: now },
-      permissions: [Permission.read(Role.user(targetUid)), Permission.delete(Role.user(targetUid))],
-    }),
-  ]);
+      data: { userId: targetUid, followerId: currentUid, displayName: currentUser.displayName, photoURL: currentUser.photoURL, level: currentUser.level, followedAt: now } as Record<string, unknown>,
+      permissions: [Permission.read(Role.users()), Permission.delete(Role.user(currentUid))],
+    }));
+  }
 
-  // Update follower/following counts in both user profiles
-  await Promise.all([
-    databases.updateDocument({
+  if (relationshipWrites.length > 0) {
+    await Promise.all(relationshipWrites);
+  }
+
+  const nextFollowing = [...new Set([...currentFollowing, targetUid])];
+  if (nextFollowing.length !== currentFollowing.length || currentData.followingCount !== nextFollowing.length) {
+    await databases.updateDocument({
       databaseId: DATABASE_ID,
       collectionId: COLLECTIONS.users,
       documentId: currentUid,
       data: {
-        following: [...new Set([...currentFollowing, targetUid])],
-        followingCount: currentFollowing.length + 1,
+        following: nextFollowing,
+        followingCount: nextFollowing.length,
         updatedAt: now,
       },
-    }),
-    databases.updateDocument({
+    });
+  }
+
+  await databases.updateDocument({
+    databaseId: DATABASE_ID,
+    collectionId: COLLECTIONS.users,
+    documentId: targetUid,
+    data: {
+      followers: [...new Set([...targetFollowers, currentUid])],
+      followersCount: [...new Set([...targetFollowers, currentUid])].length,
+      updatedAt: now,
+    },
+  }).catch(() => undefined);
+
+  if (!isAlreadyFollowing) {
+    await createFollowNotification({ targetUid, actor: currentUser, mutual: isMutual }).catch((notificationError) => {
+      console.warn('Follow notification was not created:', notificationError);
+    });
+  }
+
+  return { changed: !isAlreadyFollowing || nextFollowing.length !== currentFollowing.length };
+}
+
+export async function getFollowRelationshipState(currentUid: string, targetUid: string) {
+  if (!currentUid || !targetUid || currentUid === targetUid) {
+    return { isFollowing: false, followsMe: false };
+  }
+
+  const [followingResult, followerResult] = await Promise.all([
+    databases.listDocuments({
       databaseId: DATABASE_ID,
-      collectionId: COLLECTIONS.users,
-      documentId: targetUid,
-      data: {
-        followers: [...new Set([...targetFollowers, currentUid])],
-        followersCount: targetFollowers.length + 1,
-        updatedAt: now,
-      },
+      collectionId: COLLECTIONS.userFollowing,
+      queries: [Query.equal('userId', currentUid), Query.equal('targetId', targetUid), Query.limit(1)],
+    }),
+    databases.listDocuments({
+      databaseId: DATABASE_ID,
+      collectionId: COLLECTIONS.userFollowers,
+      queries: [Query.equal('userId', currentUid), Query.equal('followerId', targetUid), Query.limit(1)],
     }),
   ]);
 
-  // Send notification(s)
-  await createNotification(targetUid, currentUser, 'follow');
-  if (isMutual) {
-    await createNotification(targetUid, currentUser, 'mutual_follow');
-  }
-
-  return { changed: true };
+  return { isFollowing: followingResult.total > 0, followsMe: followerResult.total > 0 };
 }
 
 export async function unfollowUser(currentUid: string, targetUid: string) {
@@ -211,8 +219,6 @@ export async function unfollowUser(currentUid: string, targetUid: string) {
     }),
   ]);
 
-  if (followingResult.total === 0) return { changed: false };
-
   // Read user profiles to get current arrays
   const [currentDoc, targetDoc] = await Promise.all([
     databases.getDocument({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.users, documentId: currentUid }),
@@ -226,13 +232,14 @@ export async function unfollowUser(currentUid: string, targetUid: string) {
   const now = new Date().toISOString();
 
   // Delete relationship docs
-  const deleteOps: Promise<unknown>[] = [
-    databases.deleteDocument({
+  const deleteOps: Promise<unknown>[] = [];
+  if (followingResult.total > 0) {
+    deleteOps.push(databases.deleteDocument({
       databaseId: DATABASE_ID,
       collectionId: COLLECTIONS.userFollowing,
       documentId: followingResult.documents[0].$id,
-    }),
-  ];
+    }));
+  }
   if (followerResult.total > 0) {
     deleteOps.push(
       databases.deleteDocument({
@@ -242,25 +249,25 @@ export async function unfollowUser(currentUid: string, targetUid: string) {
       }),
     );
   }
-  await Promise.all(deleteOps);
+  if (deleteOps.length > 0) {
+    await Promise.allSettled(deleteOps);
+  }
 
-  // Update counts
-  await Promise.all([
-    databases.updateDocument({
-      databaseId: DATABASE_ID,
-      collectionId: COLLECTIONS.users,
-      documentId: currentUid,
-      data: { following: currentFollowing, followingCount: Math.max(0, currentFollowing.length), updatedAt: now },
-    }),
-    databases.updateDocument({
-      databaseId: DATABASE_ID,
-      collectionId: COLLECTIONS.users,
-      documentId: targetUid,
-      data: { followers: targetFollowers, followersCount: Math.max(0, targetFollowers.length), updatedAt: now },
-    }),
-  ]);
+  await databases.updateDocument({
+    databaseId: DATABASE_ID,
+    collectionId: COLLECTIONS.users,
+    documentId: currentUid,
+    data: { following: currentFollowing, followingCount: Math.max(0, currentFollowing.length), updatedAt: now },
+  });
 
-  return { changed: true };
+  await databases.updateDocument({
+    databaseId: DATABASE_ID,
+    collectionId: COLLECTIONS.users,
+    documentId: targetUid,
+    data: { followers: targetFollowers, followersCount: Math.max(0, targetFollowers.length), updatedAt: now },
+  }).catch(() => undefined);
+
+  return { changed: followingResult.total > 0 || getArray(currentData.following).includes(targetUid) };
 }
 
 export async function getRelationshipList(ownerUid: string, type: 'followers' | 'following') {
@@ -271,7 +278,7 @@ export async function getRelationshipList(ownerUid: string, type: 'followers' | 
     queries: [Query.equal('userId', ownerUid), Query.orderDesc('followedAt'), Query.limit(50)],
   });
 
-  return result.documents.map((d) => {
+  const entries = result.documents.map((d) => {
     const raw = d as unknown as Record<string, unknown>;
     return {
       uid: (type === 'following' ? raw.targetId : raw.followerId) as string,
@@ -281,44 +288,18 @@ export async function getRelationshipList(ownerUid: string, type: 'followers' | 
       followedAt: raw.followedAt,
     };
   });
-}
 
-export async function searchUsers(term: string, currentUid: string) {
-  const trimmed = term.trim();
-  if (!trimmed) return [];
+  if (entries.length === 0) return entries;
 
-  const lower = trimmed.toLowerCase();
-  const resultMap = new Map<string, SocialUserSummary>();
-
-  const [byName, byUsername] = await Promise.allSettled([
-    databases.listDocuments({
-      databaseId: DATABASE_ID,
-      collectionId: COLLECTIONS.users,
-      queries: [Query.startsWith('displayName', trimmed), Query.limit(USER_SEARCH_LIMIT)],
-    }),
-    databases.listDocuments({
-      databaseId: DATABASE_ID,
-      collectionId: COLLECTIONS.users,
-      queries: [Query.equal('username', lower), Query.limit(USER_SEARCH_LIMIT)],
-    }),
-  ]);
-
-  if (byName.status === 'fulfilled') {
-    byName.value.documents.forEach((d) => {
-      if (d.$id !== currentUid) {
-        resultMap.set(d.$id, fromDoc(d as unknown as Record<string, unknown>));
-      }
-    });
-  }
-  if (byUsername.status === 'fulfilled') {
-    byUsername.value.documents.forEach((d) => {
-      if (d.$id !== currentUid) {
-        resultMap.set(d.$id, fromDoc(d as unknown as Record<string, unknown>));
-      }
-    });
-  }
-
-  return Array.from(resultMap.values()).slice(0, USER_SEARCH_LIMIT);
+  // Filter out ghost users whose profile doc no longer exists
+  const uids = [...new Set(entries.map((e) => e.uid))];
+  const existingDocs = await databases.listDocuments({
+    databaseId: DATABASE_ID,
+    collectionId: COLLECTIONS.users,
+    queries: [Query.equal('$id', uids), Query.limit(uids.length)],
+  });
+  const existingUids = new Set(existingDocs.documents.map((d) => d.$id));
+  return entries.filter((e) => existingUids.has(e.uid));
 }
 
 export async function repairSocialCounts(uid: string, profile: Pick<UserProfile, 'followers' | 'following'>) {

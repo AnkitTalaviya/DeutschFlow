@@ -1,4 +1,5 @@
 import { COLLECTIONS, DATABASE_ID, databases, ID, Permission, Role } from '../appwrite';
+import { parseJsonArray, stringifyJson } from '../appwrite/json';
 import { getLocalISODate, getShiftedLocalISODate } from '../date';
 import {
   getActiveStreakFromSessions,
@@ -9,10 +10,6 @@ import {
 
 function getNumber(value: unknown) {
   return typeof value === 'number' && Number.isFinite(value) ? value : 0;
-}
-
-function getArray<T>(value: unknown): T[] {
-  return Array.isArray(value) ? value as T[] : [];
 }
 
 export async function recordFlashcardStudyCompletion({
@@ -57,7 +54,7 @@ export async function recordFlashcardStudyCompletion({
     nextStreak = 1;
   }
 
-  const existingWords = getArray<{ word: string; translation: string }>(profile.todayWords);
+  const existingWords = parseJsonArray<{ word: string; translation: string }>(profile.todayWords);
   const todayWords = isNewDay ? sessionWords : [...existingWords, ...sessionWords].slice(-50);
 
   // Create study session document
@@ -92,7 +89,7 @@ export async function recordFlashcardStudyCompletion({
       streak: nextStreak,
       lastActive: nowISO,
       lastStudyDate: todayISO,
-      todayWords,
+      todayWords: stringifyJson(todayWords),
     },
   });
 }

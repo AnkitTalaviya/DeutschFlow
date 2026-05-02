@@ -122,7 +122,7 @@ export function FlashcardCard({
       >
         <motion.div
           style={{ opacity: leftLabelOpacity }}
-          className="pointer-events-none absolute left-4 top-4 z-20 rounded-full border border-rose-300 bg-rose-500/95 px-5 py-2.5 text-xs font-black uppercase tracking-[0.28em] text-white shadow-lg shadow-rose-500/25"
+          className="pointer-events-none absolute left-4 top-4 z-20 rounded-full border border-yellow-300 bg-yellow-400/95 px-5 py-2.5 text-xs font-black uppercase tracking-[0.28em] text-yellow-900 shadow-lg shadow-yellow-400/25"
         >
           Hard
         </motion.div>
