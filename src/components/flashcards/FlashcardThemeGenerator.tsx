@@ -5,10 +5,11 @@ import { GERMAN_LEVELS } from '../../constants';
 import { useAIClient } from '../../hooks/useAIClient';
 import { useAIProvider } from '../../hooks/useAIProvider';
 import { FLASHCARD_CARD_COUNTS, FLASHCARD_THEME_OPTIONS, mapAIFlashcardToDraft } from '../../lib/ai/flashcards';
-import { buildDuplicateKey } from '../../lib/srs/defaults';
+import { flashcardRepository } from '../../lib/content/flashcardRepository';
+import { convertContentFlashcardToSRSItem } from '../../lib/flashcards/contentDeck';
+import { buildDuplicateKey, buildNormalizedWord } from '../../lib/srs/defaults';
 import type { CEFRLevel, FlashcardDraft, SRSItem } from '../../types';
 import { FlashcardPreviewList } from './FlashcardPreviewList';
-import { getRandomStaticFlashcards, convertStaticToSRSItem } from '../../lib/flashcards/staticDeck';
 
 interface FlashcardThemeGeneratorProps {
   defaultLevel: CEFRLevel;
@@ -81,14 +82,21 @@ export function FlashcardThemeGenerator({
 
     try {
       if (selectedSource === 'static') {
-        const staticCards = getRandomStaticFlashcards({ level, theme, count, excludeWords: existingWords });
+        const contentCards = await flashcardRepository.getFlashcards({ level, theme });
+        const normalizedExclude = existingWords.map((word) => buildNormalizedWord(word, ''));
+        const availableCards = contentCards.filter(
+          (card) => !normalizedExclude.includes(buildNormalizedWord(card.word, card.article ?? '')),
+        );
+        const staticCards = [...availableCards]
+          .sort(() => Math.random() - 0.5)
+          .slice(0, count);
 
         if (staticCards.length === 0) {
-          setMessage(`No new static cards found for ${theme} at ${level}.`);
+          setMessage(`No new backend cards found for ${theme} at ${level}.`);
           return;
         }
 
-        const mapped = staticCards.map((c) => convertStaticToSRSItem(c) as FlashcardDraft);
+        const mapped = staticCards.map((card) => convertContentFlashcardToSRSItem(card) as FlashcardDraft);
         setPreviewCards(mapped);
 
         if (staticCards.length < count) {

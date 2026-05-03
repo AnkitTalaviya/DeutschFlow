@@ -9,8 +9,6 @@
 - `inviteCode`, `inviteLink`
 - `level`, `xp`, `streak`, `followersCount`, `followingCount`
 - `createdAt`, `lastActive`, `updatedAt`
-- `allowEmailSearch`, `showStatsPublicly`, `showFollowersList`, `showFollowingList`
-- `allowFriendsToSeeVocab`, `university`, `city`
 - `following[]`, `followers[]`, `todayWords` JSON string
 
 `username_claims`
@@ -35,8 +33,8 @@
 
 - `users.usernameLower`: key index for prefix username search.
 - `users.searchableName`: fulltext index for display-name search.
-- `users.email`: key index for exact email search; results are filtered by `allowEmailSearch = true`.
-- `users.level + lastActive`, `university + lastActive`, `city + lastActive`: suggestion batches.
+- `users.email`: key index for exact email search.
+- `users.level + lastActive`: same-level suggestion batches.
 - `users.lastActive`, `users.xp`: recent and league-style fallbacks.
 - `user_following.userId + targetId`: follow state and duplicate protection.
 - `user_followers.userId + followerId`: follower list and reverse state.
@@ -50,7 +48,7 @@
 - Username rejects spaces, uppercase-only variants, and symbols outside `_`.
 - Search by `@username` works.
 - Search by display name works.
-- Exact email search only returns users with `allowEmailSearch` enabled.
+- Exact email search works for signed-in users.
 - Invite link opens the profile.
 - Invite code resolves in search and QR scanner.
 - QR code scan opens the profile.
@@ -58,7 +56,6 @@
 - Follow Back and Friends states appear correctly.
 - Followers/following lists persist after refresh.
 - Suggested users exclude current user and already-followed users.
-- Privacy toggles hide stats and lists where expected.
 - Notification bell shows follow notifications.
 
 ## Known Limitations

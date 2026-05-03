@@ -1,10 +1,10 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { ArrowLeft, Loader2, Sparkles, Star, Type } from 'lucide-react';
 
-import { getGrammarTopicById, getGrammarTopicByIdAsync } from '../../data/grammarTopics';
 import { useAIClient } from '../../hooks/useAIClient';
 import { useAIProvider } from '../../hooks/useAIProvider';
 import { useGrammarProgress } from '../../hooks/useGrammarProgress';
+import { useGrammarTopic } from '../../hooks/useGrammarTopics';
 import {
   LINE_SPACING_CLASSES,
   TEXT_SIZE_CLASSES,
@@ -24,10 +24,6 @@ interface GrammarTopicPageProps {
   onBack: () => void;
 }
 
-function isLazyGrammarTopic(topicId: string) {
-  return topicId.startsWith('b2-') || topicId.startsWith('c1-') || topicId.startsWith('c2-');
-}
-
 function estimateReadingTime(words: string): number {
   const count = words.trim().split(/\s+/).filter(Boolean).length;
   return Math.max(1, Math.ceil(count / 200));
@@ -35,9 +31,7 @@ function estimateReadingTime(words: string): number {
 
 export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
   const topicId = sessionStorage.getItem(GRAMMAR_TOPIC_ID_KEY) ?? '';
-  const initialTopic = getGrammarTopicById(topicId);
-  const [topic, setTopic] = useState(initialTopic);
-  const [topicLoading, setTopicLoading] = useState(Boolean(!initialTopic && isLazyGrammarTopic(topicId)));
+  const { topic, loading: topicLoading } = useGrammarTopic(topicId);
   const { recordMap, saveProgress } = useGrammarProgress();
   const { getFeatureAvailability, openSetup, formatProviderError } = useAIProvider();
   const { explainGrammar } = useAIClient();
@@ -49,40 +43,6 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
   const [aiError, setAIError] = useState<string | null>(null);
 
   const grammarFeature = getFeatureAvailability('grammar_explanations');
-
-  useEffect(() => {
-    let cancelled = false;
-    const syncTopic = getGrammarTopicById(topicId);
-
-    if (syncTopic) {
-      setTopic(syncTopic);
-      setTopicLoading(false);
-      return;
-    }
-
-    if (!isLazyGrammarTopic(topicId)) {
-      setTopic(null);
-      setTopicLoading(false);
-      return;
-    }
-
-    setTopicLoading(true);
-    void getGrammarTopicByIdAsync(topicId)
-      .then((loadedTopic) => {
-        if (!cancelled) {
-          setTopic(loadedTopic);
-        }
-      })
-      .finally(() => {
-        if (!cancelled) {
-          setTopicLoading(false);
-        }
-      });
-
-    return () => {
-      cancelled = true;
-    };
-  }, [topicId]);
 
   if (topicLoading) {
     return (
@@ -99,7 +59,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
     return (
       <div className="flex min-h-[50dvh] items-center justify-center p-6 text-center">
         <div>
-          <p className="font-bold text-slate-500 dark:text-slate-400">Topic not found.</p>
+          <p className="font-bold text-slate-500 dark:text-slate-400">This activity is coming soon.</p>
           <button onClick={onBack} className="mt-4 font-bold text-indigo-600 dark:text-indigo-400">
             Go back
           </button>

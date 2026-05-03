@@ -62,10 +62,14 @@ export function WeakAreasCard({
             weakGrammar.map((entry) => (
               <div key={entry.id} className="rounded-[1.3rem] bg-slate-50 px-4 py-3 dark:bg-slate-950">
                 <div className="flex items-center justify-between gap-3">
-                  <p className="font-black text-slate-900 dark:text-white">{entry.topic?.title}</p>
+                  <p className="font-black text-slate-900 dark:text-white">
+                    {entry.topic?.title ?? entry.id}
+                  </p>
                   {entry.difficult && <Star size={16} className="text-amber-500" fill="currentColor" />}
                 </div>
-                <p className="mt-1 text-xs font-medium text-slate-500 dark:text-slate-400">{entry.topic?.summary}</p>
+                <p className="mt-1 text-xs font-medium text-slate-500 dark:text-slate-400">
+                  {entry.topic?.summary ?? 'Open the grammar library to reload this backend topic.'}
+                </p>
               </div>
             ))
           ) : (

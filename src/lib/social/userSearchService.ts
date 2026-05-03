@@ -83,7 +83,7 @@ export async function searchUsers(term: string, currentUid: string): Promise<Soc
     searches.push(databases.listDocuments({
       databaseId: DATABASE_ID,
       collectionId: COLLECTIONS.users,
-      queries: [Query.equal('email', trimmed.toLowerCase()), Query.equal('allowEmailSearch', true), Query.limit(1)],
+      queries: [Query.equal('email', trimmed.toLowerCase()), Query.limit(1)],
     }));
   }
 
@@ -121,8 +121,6 @@ export async function getSuggestedUsers(currentProfile: UserProfile): Promise<So
 
   const settled = await Promise.allSettled([
     listSuggestedBatch([Query.equal('level', currentProfile.level), Query.orderDesc('lastActive')]),
-    currentProfile.university ? listSuggestedBatch([Query.equal('university', currentProfile.university), Query.orderDesc('lastActive')]) : Promise.resolve([]),
-    currentProfile.city ? listSuggestedBatch([Query.equal('city', currentProfile.city), Query.orderDesc('lastActive')]) : Promise.resolve([]),
     listSuggestedBatch([Query.orderDesc('lastActive')]),
     listSuggestedBatch([Query.orderDesc('xp')]),
   ]);

@@ -6,9 +6,9 @@ import { cn } from '../lib/utils';
 import { useAIProvider } from '../hooks/useAIProvider';
 import { useAuth } from '../hooks/useAuth';
 import { useDailyPlan } from '../hooks/useDailyPlan';
+import { useGrammarTopics } from '../hooks/useGrammarTopics';
 import { useProgress } from '../hooks/useProgress';
 import { useSRSDeck } from '../hooks/useSRSDeck';
-import { getDailyGrammarBite } from '../data/grammarTopics';
 import type { AppView } from '../types';
 import { DashboardHero } from './dashboard/DashboardHero';
 import { DailyPlanCard } from './dashboard/DailyPlanCard';
@@ -29,6 +29,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
   const { items } = useSRSDeck();
   const { getFeatureAvailability } = useAIProvider();
   const storyFeature = getFeatureAvailability('story_generation');
+  const { topics: dailyGrammarTopics } = useGrammarTopics(profile?.level ?? 'A1');
   const [dailyWords, setDailyWords] = useState<Array<{ word: string; translation: string }>>([]);
   const [dailyWordIndex, setDailyWordIndex] = useState(0);
 
@@ -39,7 +40,11 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
     todayReviewCount: progress.todayReviewCount,
     grammarCompletedToday: progress.grammarCompletionsToday,
   });
-  const grammarBite = useMemo(() => (profile ? getDailyGrammarBite(profile.level) : null), [profile]);
+  const grammarBite = useMemo(() => {
+    if (!dailyGrammarTopics.length) return null;
+    const dayIndex = Math.floor(Date.now() / (1000 * 60 * 60 * 24));
+    return dailyGrammarTopics[dayIndex % dailyGrammarTopics.length];
+  }, [dailyGrammarTopics]);
 
   useEffect(() => {
     if (!profile?.level) {

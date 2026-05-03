@@ -1,15 +1,11 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import {
   AtSign,
-  Eye,
   GraduationCap,
   LogOut,
-  MapPin,
   MoonStar,
   QrCode,
-  School,
   Settings2,
-  ShieldCheck,
   SunMedium,
   Trophy,
   User,
@@ -317,67 +313,6 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
               )}
               {usernameMessage && <p className="text-xs font-bold text-indigo-600 dark:text-indigo-300">{usernameMessage}</p>}
             </SettingBlock>
-
-            <div className="h-px bg-slate-100 dark:bg-slate-800" />
-
-            <SettingBlock
-              icon={<School size={18} />}
-              title="Discovery details"
-              description="Optional fields used for friend suggestions."
-            >
-              <div className="grid gap-2 sm:grid-cols-2">
-                <label className="relative">
-                  <School size={15} className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-300" />
-                  <input
-                    defaultValue={profile.university ?? ''}
-                    onBlur={(event) => void updateProfile({ university: event.target.value.trim(), updatedAt: new Date().toISOString() })}
-                    placeholder="University"
-                    className="h-12 w-full rounded-2xl border border-slate-200 bg-slate-50 pl-11 pr-4 text-sm font-bold outline-none focus:border-indigo-500 dark:border-slate-800 dark:bg-slate-950"
-                  />
-                </label>
-                <label className="relative">
-                  <MapPin size={15} className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-300" />
-                  <input
-                    defaultValue={profile.city ?? ''}
-                    onBlur={(event) => void updateProfile({ city: event.target.value.trim(), updatedAt: new Date().toISOString() })}
-                    placeholder="City"
-                    className="h-12 w-full rounded-2xl border border-slate-200 bg-slate-50 pl-11 pr-4 text-sm font-bold outline-none focus:border-indigo-500 dark:border-slate-800 dark:bg-slate-950"
-                  />
-                </label>
-              </div>
-            </SettingBlock>
-
-            <div className="h-px bg-slate-100 dark:bg-slate-800" />
-
-            <SettingBlock
-              icon={<ShieldCheck size={18} />}
-              title="Privacy"
-              description="Control how people can find you and what they can see."
-            >
-              <div className="grid gap-2 sm:grid-cols-2">
-                {[
-                  ['allowEmailSearch', 'Email search', profile.allowEmailSearch ?? false],
-                  ['showStatsPublicly', 'Show stats', profile.showStatsPublicly ?? true],
-                  ['showFollowersList', 'Followers list', profile.showFollowersList ?? true],
-                  ['showFollowingList', 'Following list', profile.showFollowingList ?? true],
-                ].map(([field, label, enabled]) => (
-                  <button
-                    key={field as string}
-                    type="button"
-                    onClick={() => void updateProfile({ [field as string]: !(enabled as boolean), updatedAt: new Date().toISOString() })}
-                    className={cn(
-                      'flex min-h-12 items-center justify-between rounded-2xl border px-4 text-left text-xs font-black uppercase tracking-widest transition-colors',
-                      enabled
-                        ? 'border-emerald-200 bg-emerald-50 text-emerald-700 dark:border-emerald-900/40 dark:bg-emerald-950/20 dark:text-emerald-300'
-                        : 'border-slate-200 bg-slate-50 text-slate-400 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-500',
-                    )}
-                  >
-                    <span>{label as string}</span>
-                    <span>{enabled ? 'On' : 'Off'}</span>
-                  </button>
-                ))}
-              </div>
-            </SettingBlock>
           </div>
 
           <div className="space-y-4">
@@ -495,31 +430,6 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
               ))}
             </div>
           </SettingBlock>
-
-          <div className="flex items-center justify-between gap-4">
-            <div className="flex items-start gap-3">
-              <div className="rounded-2xl bg-emerald-50 p-3 text-emerald-600 dark:bg-emerald-950/40 dark:text-emerald-300">
-                <Eye size={18} />
-              </div>
-              <div>
-                <h3 className="text-sm font-black text-slate-900 dark:text-white">Share daily words</h3>
-                <p className="mt-1 text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-                  Let mutual friends see your daily vocabulary highlights.
-                </p>
-              </div>
-            </div>
-            <button
-              onClick={() => void updateProfile({ allowFriendsToSeeVocab: !(profile.allowFriendsToSeeVocab ?? true) })}
-              className={cn(
-                'rounded-full px-4 py-2 text-[10px] font-black uppercase tracking-[0.22em] transition-colors',
-                profile.allowFriendsToSeeVocab ?? true
-                  ? 'bg-emerald-600 text-white'
-                  : 'bg-slate-200 text-slate-600 dark:bg-slate-800 dark:text-slate-300',
-              )}
-            >
-              {(profile.allowFriendsToSeeVocab ?? true) ? 'On' : 'Off'}
-            </button>
-          </div>
         </div>
       </section>
 

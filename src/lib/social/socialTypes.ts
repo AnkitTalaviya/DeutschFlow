@@ -16,13 +16,6 @@ export interface SocialUserSummary {
   followingCount?: number;
   followers?: string[];
   following?: string[];
-  showFollowersList?: boolean;
-  showFollowingList?: boolean;
-  showStatsPublicly?: boolean;
-  allowFriendsToSeeVocab?: boolean;
-  allowEmailSearch?: boolean;
-  university?: string;
-  city?: string;
   lastActive?: unknown;
   followedAt?: unknown;
 }

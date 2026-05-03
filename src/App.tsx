@@ -13,6 +13,7 @@ import { Profile } from './components/Profile';
 import { FindFriendsPage } from './components/social/FindFriendsPage';
 import { QRScannerPage } from './components/social/QRScannerPage';
 import { LearningPath } from './components/LearningPath';
+import { LearnPathPage } from './components/learn/LearnPathPage';
 import { GrammarTopicPage } from './components/grammar/GrammarTopicPage';
 import { GrammarQuizPage } from './components/grammar/GrammarQuizPage';
 import { StarredVocab } from './components/StarredVocab';
@@ -277,26 +278,35 @@ function MainLayout() {
         return <AIStoryGenerator />;
       case 'quiz':
         return (
-          <div className="p-6 min-h-[80dvh] flex flex-col items-center justify-center space-y-12 max-w-lg mx-auto">
-            <header className="text-center space-y-3">
-              <h1 className="text-4xl font-black text-slate-800 dark:text-white tracking-tighter italic">
+          <div className="max-w-lg mx-auto space-y-4 pt-2 px-1">
+            <header className="text-center space-y-1.5">
+              <h1 className="text-3xl font-black text-slate-800 dark:text-white tracking-tighter italic">
                 Speak Native
               </h1>
-              <p className="text-slate-400 dark:text-slate-500 font-medium">
+              <p className="text-slate-400 dark:text-slate-500 font-medium text-sm">
                 Perfect your German accent with AI analysis.
               </p>
             </header>
             <PronunciationPractice />
-            <button
-              onClick={() => setView('dashboard')}
-              className="flex items-center space-x-2 text-slate-400 dark:text-slate-600 font-black uppercase tracking-widest text-[10px] hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
-            >
-              <ArrowLeft size={14} />
-              <span>EXIT SESSION</span>
-            </button>
+            <div className="flex justify-center pb-2">
+              <button
+                onClick={() => setView('dashboard')}
+                className="flex items-center space-x-2 text-slate-400 dark:text-slate-600 font-black uppercase tracking-widest text-[10px] hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
+              >
+                <ArrowLeft size={14} />
+                <span>EXIT SESSION</span>
+              </button>
+            </div>
           </div>
         );
       case 'learn':
+        return (
+          <LearnPathPage
+            setView={setView}
+            onShowGrammarBrowser={() => setView('grammar-browser')}
+          />
+        );
+      case 'grammar-browser':
         return <LearningPath setView={setView} />;
       case 'grammar-topic':
         return <GrammarTopicPage setView={setView} onBack={() => goBack()} />;

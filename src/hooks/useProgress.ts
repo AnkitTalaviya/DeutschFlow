@@ -5,6 +5,7 @@ import { useAuth } from './useAuth';
 import { useGrammarProgress } from './useGrammarProgress';
 import { COLLECTIONS, DATABASE_ID, databases, Query, realtime } from '../lib/appwrite';
 import { collectionChannel } from '../lib/appwrite/ids';
+import { getAchievements, type AchievementDefinition } from '../lib/content/achievementsApi';
 import {
   buildWeakWords,
   buildWeeklyReviewData,
@@ -16,14 +17,13 @@ import {
   type StudySessionSummary,
 } from '../lib/progress/metrics';
 import { repairUserProgressFromSessions } from '../lib/progress/studyProgress';
-import { BADGE_DEFINITIONS } from '../data/badges';
-import { getGrammarTopicById } from '../data/grammarTopics';
 import type { SRSItem } from '../types';
 
 export function useProgress(srsItems: SRSItem[]) {
   const { user, profile } = useAuth();
   const { records: grammarProgress, loading: grammarLoading } = useGrammarProgress();
   const [studySessions, setStudySessions] = useState<StudySessionSummary[]>([]);
+  const [achievements, setAchievements] = useState<AchievementDefinition[]>([]);
   const [sessionsLoading, setSessionsLoading] = useState(true);
   const subRef = useRef<RealtimeSubscription | null>(null);
 
@@ -91,6 +91,27 @@ export function useProgress(srsItems: SRSItem[]) {
   }, [user]);
 
   useEffect(() => {
+    let cancelled = false;
+
+    void getAchievements()
+      .then((records) => {
+        if (!cancelled) {
+          setAchievements(records);
+        }
+      })
+      .catch((error) => {
+        console.error('Loading achievements failed:', error);
+        if (!cancelled) {
+          setAchievements([]);
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  useEffect(() => {
     if (!user || !profile || sessionsLoading || studySessions.length === 0) return;
 
     void repairUserProgressFromSessions({
@@ -128,9 +149,8 @@ export function useProgress(srsItems: SRSItem[]) {
           lastQuizScore: record.lastQuizScore ?? null,
           lastQuizAt: record.lastQuizAt ?? null,
           completedQuiz: Boolean(record.completedQuiz),
-          topic: getGrammarTopicById(record.id),
-        }))
-        .filter((entry) => entry.topic),
+          topic: null,
+        })),
     [grammarProgress],
   );
 
@@ -141,8 +161,8 @@ export function useProgress(srsItems: SRSItem[]) {
   }, [srsItems]);
 
   const badgeDefinitions = useMemo(
-    () => BADGE_DEFINITIONS.map((badge) => ({ ...badge, earned: Boolean(profile?.badges?.includes(badge.id)) })),
-    [profile?.badges],
+    () => achievements.map((badge) => ({ ...badge, earned: Boolean(profile?.badges?.includes(badge.id)) })),
+    [achievements, profile?.badges],
   );
 
   return {

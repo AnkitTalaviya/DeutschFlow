@@ -1,0 +1,80 @@
+[
+  {
+    "achievementId": "first_word",
+    "title": "First 10 Words",
+    "description": "Completed the first meaningful set of reviewed vocabulary.",
+    "icon": "first_word",
+    "condition": {
+      "milestone": "10 reviewed cards"
+    },
+    "xpReward": 25,
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.084Z"
+  },
+  {
+    "achievementId": "streak_7",
+    "title": "Seven-Day Rhythm",
+    "description": "Kept the learning habit alive for a full week.",
+    "icon": "streak_7",
+    "condition": {
+      "milestone": "7-day streak"
+    },
+    "xpReward": 25,
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.084Z"
+  },
+  {
+    "achievementId": "cards_100",
+    "title": "Review Builder",
+    "description": "Built real repetition momentum with consistent SRS practice.",
+    "icon": "cards_100",
+    "condition": {
+      "milestone": "100 reviewed cards"
+    },
+    "xpReward": 25,
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.084Z"
+  },
+  {
+    "achievementId": "story_reader",
+    "title": "Story Reader",
+    "description": "Finished the first saved reading story in German.",
+    "icon": "story_reader",
+    "condition": {
+      "milestone": "1 completed story"
+    },
+    "xpReward": 25,
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.084Z"
+  },
+  {
+    "achievementId": "grammar_foundations",
+    "title": "Grammar Foundations",
+    "description": "Marked the first grammar path topics complete.",
+    "icon": "grammar_foundations",
+    "condition": {
+      "milestone": "3 grammar topics complete"
+    },
+    "xpReward": 25,
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.084Z"
+  },
+  {
+    "achievementId": "phrasebook_ready",
+    "title": "Phrasebook Ready",
+    "description": "Starred useful ready-to-use survival German phrases.",
+    "icon": "phrasebook_ready",
+    "condition": {
+      "milestone": "5 starred phrases"
+    },
+    "xpReward": 25,
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.084Z"
+  }
+]

@@ -1,4 +1,4 @@
-import { MapPin, School, UserRoundCheck } from 'lucide-react';
+import { UserRoundCheck } from 'lucide-react';
 
 import { useFollowState } from '../../hooks/useFollowState';
 import { canViewStats } from '../../lib/social/privacy';
@@ -49,23 +49,6 @@ export function UserCard({
             {statsVisible && <span>{(user.xp ?? 0).toLocaleString()} XP</span>}
             {statsVisible && <span>{user.streak ?? 0} day streak</span>}
           </div>
-
-          {(user.university || user.city) && (
-            <div className="mt-3 flex flex-wrap gap-2 text-[10px] font-bold text-slate-400 dark:text-slate-500">
-              {user.university && (
-                <span className="inline-flex items-center gap-1">
-                  <School size={11} />
-                  {user.university}
-                </span>
-              )}
-              {user.city && (
-                <span className="inline-flex items-center gap-1">
-                  <MapPin size={11} />
-                  {user.city}
-                </span>
-              )}
-            </div>
-          )}
         </div>
       </button>
 

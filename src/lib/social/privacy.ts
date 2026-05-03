@@ -2,17 +2,17 @@ import type { UserProfile } from '../../types';
 import type { SocialUserSummary } from './socialTypes';
 
 export function canViewFollowersList(profile?: Partial<UserProfile | SocialUserSummary> | null) {
-  return Boolean(profile && (profile.showFollowersList ?? true));
+  return Boolean(profile);
 }
 
 export function canViewFollowingList(profile?: Partial<UserProfile | SocialUserSummary> | null) {
-  return Boolean(profile && (profile.showFollowingList ?? true));
+  return Boolean(profile);
 }
 
 export function canViewStats(profile?: Partial<UserProfile | SocialUserSummary> | null, isSelf = false) {
-  return isSelf || (profile?.showStatsPublicly ?? false);
+  return isSelf || Boolean(profile);
 }
 
 export function canViewDailyWords(profile?: Partial<UserProfile | SocialUserSummary> | null, isMutual = false, isSelf = false) {
-  return isSelf || (isMutual && (profile?.allowFriendsToSeeVocab ?? true));
+  return isSelf || (Boolean(profile) && isMutual);
 }

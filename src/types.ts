@@ -78,8 +78,6 @@ export interface UserProfile extends AIProviderProfileMetadata {
   onboardingCompleted?: boolean;
   inviteCode?: string;
   inviteLink?: string;
-  university?: string;
-  city?: string;
   displayName: string;
   photoURL: string;
   level: CEFRLevel;
@@ -92,11 +90,6 @@ export interface UserProfile extends AIProviderProfileMetadata {
   lastStudyDate: string;
   badges: string[];
   dailyGoalMinutes?: DailyGoalMinutes;
-  showFollowersList?: boolean;
-  showFollowingList?: boolean;
-  showStatsPublicly?: boolean;
-  allowEmailSearch?: boolean;
-  allowFriendsToSeeVocab: boolean;
   following: string[];
   followers: string[];
   todayWords: { word: string; translation: string }[];
@@ -160,6 +153,7 @@ export interface Story {
 export type AppView =
   | 'dashboard'
   | 'learn'
+  | 'grammar-browser'
   | 'grammar-topic'
   | 'grammar-quiz'
   | 'srs'

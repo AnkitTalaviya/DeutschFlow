@@ -5,13 +5,17 @@ let lockedScrollY = 0;
 let savedBodyStyles: {
   left: string;
   overflow: string;
+  overscrollBehavior: string;
   paddingRight: string;
   position: string;
   right: string;
   top: string;
   width: string;
 } | null = null;
-let savedHtmlOverscroll = '';
+let savedHtmlStyles: {
+  overflow: string;
+  overscrollBehavior: string;
+} | null = null;
 
 export function useBodyScrollLock(locked: boolean) {
   useEffect(() => {
@@ -26,13 +30,17 @@ export function useBodyScrollLock(locked: boolean) {
       savedBodyStyles = {
         left: body.style.left,
         overflow: body.style.overflow,
+        overscrollBehavior: body.style.overscrollBehavior,
         paddingRight: body.style.paddingRight,
         position: body.style.position,
         right: body.style.right,
         top: body.style.top,
         width: body.style.width,
       };
-      savedHtmlOverscroll = documentElement.style.overscrollBehavior;
+      savedHtmlStyles = {
+        overflow: documentElement.style.overflow,
+        overscrollBehavior: documentElement.style.overscrollBehavior,
+      };
 
       const scrollbarWidth = window.innerWidth - documentElement.clientWidth;
       body.style.position = 'fixed';
@@ -41,9 +49,11 @@ export function useBodyScrollLock(locked: boolean) {
       body.style.right = '0';
       body.style.width = '100%';
       body.style.overflow = 'hidden';
+      body.style.overscrollBehavior = 'none';
       if (scrollbarWidth > 0) {
         body.style.paddingRight = `${scrollbarWidth}px`;
       }
+      documentElement.style.overflow = 'hidden';
       documentElement.style.overscrollBehavior = 'none';
     }
 
@@ -59,10 +69,15 @@ export function useBodyScrollLock(locked: boolean) {
         body.style.right = savedBodyStyles.right;
         body.style.width = savedBodyStyles.width;
         body.style.overflow = savedBodyStyles.overflow;
+        body.style.overscrollBehavior = savedBodyStyles.overscrollBehavior;
         body.style.paddingRight = savedBodyStyles.paddingRight;
-        documentElement.style.overscrollBehavior = savedHtmlOverscroll;
+        if (savedHtmlStyles) {
+          documentElement.style.overflow = savedHtmlStyles.overflow;
+          documentElement.style.overscrollBehavior = savedHtmlStyles.overscrollBehavior;
+        }
         window.scrollTo(0, lockedScrollY);
         savedBodyStyles = null;
+        savedHtmlStyles = null;
       }
     };
   }, [locked]);

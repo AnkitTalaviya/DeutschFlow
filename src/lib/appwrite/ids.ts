@@ -14,6 +14,19 @@ export const COLLECTIONS = {
   usernameClaims: 'username_claims',
   savedStories: 'saved_stories',
   dailyVocab: 'daily_vocab',
+  learningChapterProgress: 'learning_chapter_progress',
+  learningLevels: 'learning_levels',
+  learningChapters: 'learning_chapters',
+  learningActivities: 'learning_activities',
+  grammarTopics: 'grammar_topics',
+  grammarQuizzes: 'grammar_quizzes',
+  vocabFlashcards: 'vocab_flashcards',
+  storyReadings: 'story_readings',
+  pronunciationPhrases: 'pronunciation_phrases',
+  listeningExercises: 'listening_exercises',
+  writingPrompts: 'writing_prompts',
+  phrasebookItems: 'phrasebook_items',
+  achievements: 'achievements',
 } as const;
 
 export type CollectionId = (typeof COLLECTIONS)[keyof typeof COLLECTIONS];

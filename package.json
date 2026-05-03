@@ -33,6 +33,11 @@
     "ios:run:dev": "bash ./run-ios.sh --mode development",
     "ios:run:prod": "bash ./run-ios.sh --mode production",
     "setup:appwrite": "node --env-file=.env scripts/setup-appwrite.mjs",
+    "seed:content": "node --env-file=.env --import tsx/esm scripts/seed-learning-content.mjs",
+    "seed:content:dry": "node --env-file=.env --import tsx/esm scripts/seed-learning-content.mjs --dry-run",
+    "content:export": "tsx scripts/export-static-content.ts",
+    "content:seed": "node --env-file=.env functions/seedLearningContent/src/main.js --local",
+    "content:validate": "node --env-file=.env functions/validateLearningContent/src/main.js --local",
     "deploy": "powershell -ExecutionPolicy Bypass -File deploy-android.ps1",
     "deploy:dev": "powershell -ExecutionPolicy Bypass -File deploy-android.ps1 -BuildMode development -BuildType debug",
     "deploy:prod": "powershell -ExecutionPolicy Bypass -File deploy-android.ps1 -BuildMode production -BuildType release",
@@ -45,6 +50,7 @@
     "test:ui": "vitest --ui"
   },
   "dependencies": {
+    "@capacitor-community/speech-recognition": "^7.0.1",
     "@capacitor-community/text-to-speech": "^8.0.0",
     "@capacitor/android": "^8.3.1",
     "@capacitor/app": "^8.1.0",

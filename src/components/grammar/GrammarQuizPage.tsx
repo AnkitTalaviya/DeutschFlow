@@ -12,18 +12,27 @@ import {
   XCircle,
 } from 'lucide-react';
 
-import { getGrammarTopicById, type GrammarQuizQuestionDefinition } from '../../data/grammarTopics';
+import type { GrammarQuizQuestionDefinition } from '../../data/grammarTopics';
 import { useAIClient } from '../../hooks/useAIClient';
 import { useAIProvider } from '../../hooks/useAIProvider';
 import { useAuth } from '../../hooks/useAuth';
+import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { useGrammarProgress } from '../../hooks/useGrammarProgress';
+import { useGrammarTopic } from '../../hooks/useGrammarTopics';
 import { useGrammarQuiz } from '../../hooks/useGrammarQuiz';
+import { learningPathRepository } from '../../lib/content/learningPathRepository';
 import { saveQuizAttempt, updateTopicQuizProgress } from '../../lib/grammar/quizProgressService';
 import {
   RATING_COLORS,
   RATING_LABELS,
   normalizeAnswer,
 } from '../../lib/grammar/quizScoring';
+import {
+  LEARN_QUIZ_INTENT_KEY,
+  LEARN_RETURN_CHAPTER_KEY,
+  type LearnQuizIntent,
+} from '../../lib/learn/activityIntents';
+import { recordLearningActivityProgress } from '../../lib/learn/progressService';
 import { modalRegistry } from '../../lib/navigation/modalRegistry';
 import { cn } from '../../lib/utils';
 import type { AppView } from '../../types';
@@ -54,14 +63,35 @@ function shuffleQuestionOptions(q: GrammarQuizQuestionDefinition): GrammarQuizQu
   return q;
 }
 
+function readLearningQuizIntent(topicId: string): LearnQuizIntent | null {
+  if (typeof window === 'undefined') {
+    return null;
+  }
+
+  const rawIntent = window.sessionStorage.getItem(LEARN_QUIZ_INTENT_KEY);
+  if (!rawIntent) {
+    return null;
+  }
+
+  try {
+    const intent = JSON.parse(rawIntent) as LearnQuizIntent;
+    return intent.topicId === topicId ? intent : null;
+  } catch {
+    window.sessionStorage.removeItem(LEARN_QUIZ_INTENT_KEY);
+    return null;
+  }
+}
+
 interface GrammarQuizPageProps {
   setView: (view: AppView) => void;
   onBack: () => void;
 }
 
-export function GrammarQuizPage({ onBack }: GrammarQuizPageProps) {
+type SaveStatus = 'idle' | 'saving' | 'saved' | 'error';
+
+export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
   const topicId = sessionStorage.getItem(GRAMMAR_TOPIC_ID_KEY) ?? '';
-  const topic = getGrammarTopicById(topicId);
+  const { topic, loading: topicLoading } = useGrammarTopic(topicId);
   const { user } = useAuth();
   const { recordMap } = useGrammarProgress();
   const { getFeatureAvailability, formatProviderError } = useAIProvider();
@@ -70,8 +100,9 @@ export function GrammarQuizPage({ onBack }: GrammarQuizPageProps) {
   const grammarFeature = getFeatureAvailability('grammar_explanations');
 
   // Static questions shuffled once at mount so order is stable per session
-  const [shuffledStatic] = useState<GrammarQuizQuestionDefinition[]>(() =>
-    (topic?.quiz ?? []).map(shuffleQuestionOptions),
+  const shuffledStatic = useMemo<GrammarQuizQuestionDefinition[]>(
+    () => (topic?.quiz ?? []).map(shuffleQuestionOptions),
+    [topic?.quiz],
   );
 
   // Extra AI-generated question appended at the end
@@ -111,7 +142,11 @@ export function GrammarQuizPage({ onBack }: GrammarQuizPageProps) {
 
   const [showQuitConfirm, setShowQuitConfirm] = useState(false);
   const [saved, setSaved] = useState(false);
+  const [saveStatus, setSaveStatus] = useState<SaveStatus>('idle');
   const [orderedTokens, setOrderedTokens] = useState<string[]>([]);
+  const [learningQuizIntent] = useState(() => readLearningQuizIntent(topicId));
+
+  useBodyScrollLock(showQuitConfirm);
 
   useEffect(() => { setOrderedTokens([]); }, [currentIndex]);
 
@@ -142,7 +177,11 @@ export function GrammarQuizPage({ onBack }: GrammarQuizPageProps) {
   useEffect(() => {
     if (!result || saved || !user || !topic) return;
     setSaved(true);
+    setSaveStatus('saving');
     void (async () => {
+      let grammarSaveFailed = false;
+      let learningSaveFailed = false;
+
       try {
         await saveQuizAttempt(user.uid, result);
         await updateTopicQuizProgress(
@@ -152,9 +191,36 @@ export function GrammarQuizPage({ onBack }: GrammarQuizPageProps) {
           progress?.quizBestScore ?? null,
           progress?.quizAttemptsCount ?? 0,
         );
-      } catch { /* non-fatal */ }
+      } catch (error) {
+        grammarSaveFailed = true;
+        console.error('Saving grammar quiz progress failed:', error);
+      }
+
+      if (!learningQuizIntent) {
+        setSaveStatus(grammarSaveFailed ? 'error' : 'saved');
+        return;
+      }
+
+      try {
+        const chapter = await learningPathRepository.getChapterById(learningQuizIntent.chapterId);
+        if (chapter) {
+          await recordLearningActivityProgress({
+            userId: user.uid,
+            chapter,
+            completedActivityId:
+              result.score >= learningQuizIntent.minQuizScore ? learningQuizIntent.activityId : undefined,
+            quizScore: result.score,
+          });
+        }
+        window.sessionStorage.removeItem(LEARN_QUIZ_INTENT_KEY);
+      } catch (error) {
+        learningSaveFailed = true;
+        console.error('Saving learning path quiz progress failed:', error);
+      }
+
+      setSaveStatus(learningSaveFailed || (!learningQuizIntent && grammarSaveFailed) ? 'error' : 'saved');
     })();
-  }, [result, saved, user, topic, progress]);
+  }, [result, saved, user, topic, progress, learningQuizIntent]);
 
   const handleLoadMoreWithAI = async () => {
     if (!topic) return;
@@ -184,25 +250,56 @@ export function GrammarQuizPage({ onBack }: GrammarQuizPageProps) {
     }
   };
 
-  const handleRetry = () => {
-    setSaved(false);
-    setExtraQuestions([]);
-    setAIError(null);
-    restart();
-  };
-
   const progressPercent =
     totalQuestions > 0
       ? Math.round(((currentIndex + (phase !== 'question' ? 1 : 0)) / totalQuestions) * 100)
       : 0;
 
   const wrongAnswers = answers.filter((a) => !a.isCorrect && !a.skipped);
+  const isSavingProgress = phase === 'result' && Boolean(result) && (saveStatus === 'idle' || saveStatus === 'saving');
+
+  const handleRetry = () => {
+    if (isSavingProgress) {
+      return;
+    }
+
+    setSaved(false);
+    setSaveStatus('idle');
+    setExtraQuestions([]);
+    setAIError(null);
+    restart();
+  };
+
+  const handleBackFromResult = () => {
+    if (isSavingProgress) {
+      return;
+    }
+
+    if (learningQuizIntent) {
+      window.sessionStorage.setItem(LEARN_RETURN_CHAPTER_KEY, learningQuizIntent.chapterId);
+      setView('learn');
+      return;
+    }
+
+    onBack();
+  };
+
+  if (topicLoading) {
+    return (
+      <div className="flex min-h-[50dvh] items-center justify-center p-6 text-center">
+        <div className="inline-flex items-center gap-3 rounded-2xl bg-slate-100 px-5 py-4 font-bold text-slate-600 dark:bg-slate-900 dark:text-slate-300">
+          <Loader2 size={18} className="animate-spin" />
+          Loading quiz...
+        </div>
+      </div>
+    );
+  }
 
   if (!topic) {
     return (
       <div className="flex min-h-[50dvh] items-center justify-center p-6 text-center">
         <div>
-          <p className="font-bold text-slate-500 dark:text-slate-400">Topic not found.</p>
+          <p className="font-bold text-slate-500 dark:text-slate-400">This quiz is coming soon.</p>
           <button onClick={onBack} className="mt-4 font-bold text-indigo-600 dark:text-indigo-400">
             Go back
           </button>
@@ -217,8 +314,9 @@ export function GrammarQuizPage({ onBack }: GrammarQuizPageProps) {
       <div className="mx-auto max-w-xl space-y-6">
         <div className="flex items-center justify-between">
           <button
-            onClick={onBack}
-            className="rounded-2xl bg-slate-100 p-3 text-slate-500 dark:bg-slate-800 dark:text-slate-400"
+            onClick={handleBackFromResult}
+            disabled={isSavingProgress}
+            className="rounded-2xl bg-slate-100 p-3 text-slate-500 disabled:opacity-50 dark:bg-slate-800 dark:text-slate-400"
           >
             <ArrowLeft size={18} />
           </button>
@@ -252,6 +350,22 @@ export function GrammarQuizPage({ onBack }: GrammarQuizPageProps) {
           <span className={cn('rounded-full px-4 py-1.5 text-sm font-black uppercase tracking-[0.18em]', RATING_COLORS[result.rating])}>
             {RATING_LABELS[result.rating]}
           </span>
+          {isSavingProgress && (
+            <p className="inline-flex items-center gap-2 rounded-full bg-indigo-50 px-4 py-2 text-[10px] font-black uppercase tracking-[0.18em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+              <Loader2 size={13} className="animate-spin" />
+              Saving progress
+            </p>
+          )}
+          {saveStatus === 'saved' && (
+            <p className="rounded-full bg-emerald-50 px-4 py-2 text-[10px] font-black uppercase tracking-[0.18em] text-emerald-600 dark:bg-emerald-950/40 dark:text-emerald-300">
+              Progress saved
+            </p>
+          )}
+          {saveStatus === 'error' && (
+            <p className="rounded-full bg-rose-50 px-4 py-2 text-[10px] font-black uppercase tracking-[0.18em] text-rose-600 dark:bg-rose-950/40 dark:text-rose-300">
+              Progress save failed
+            </p>
+          )}
           <p className="text-center text-sm font-medium text-slate-500 dark:text-slate-400">
             {topic.title}
           </p>
@@ -301,14 +415,16 @@ export function GrammarQuizPage({ onBack }: GrammarQuizPageProps) {
         {/* Actions */}
         <div className="flex gap-3">
           <button
-            onClick={onBack}
-            className="flex-1 rounded-2xl border border-slate-200 bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+            onClick={handleBackFromResult}
+            disabled={isSavingProgress}
+            className="flex-1 rounded-2xl border border-slate-200 bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-slate-700 disabled:cursor-not-allowed disabled:opacity-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
           >
-            Back to Lesson
+            {isSavingProgress ? 'Saving...' : 'Back to Lesson'}
           </button>
           <button
             onClick={handleRetry}
-            className="flex flex-1 items-center justify-center gap-2 rounded-2xl bg-indigo-600 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-indigo-700"
+            disabled={isSavingProgress}
+            className="flex flex-1 items-center justify-center gap-2 rounded-2xl bg-indigo-600 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-50"
           >
             <RotateCcw size={14} />
             Retry Quiz
@@ -323,7 +439,10 @@ export function GrammarQuizPage({ onBack }: GrammarQuizPageProps) {
     <div className="mx-auto max-w-xl">
       {/* Quit confirm overlay */}
       {showQuitConfirm && (
-        <div className="fixed inset-0 z-[90] flex items-center justify-center bg-slate-950/80 p-6 backdrop-blur-sm">
+        <div
+          className="fixed inset-0 z-[90] flex items-center justify-center overscroll-none bg-slate-950/80 p-6 backdrop-blur-sm"
+          onTouchMove={(e) => { if (e.target === e.currentTarget) e.preventDefault(); }}
+        >
           <div className="w-full max-w-sm rounded-[2rem] bg-white p-6 shadow-2xl dark:bg-slate-900">
             <div className="flex items-center gap-3">
               <div className="rounded-2xl bg-amber-50 p-3 text-amber-600 dark:bg-amber-950/40 dark:text-amber-300">

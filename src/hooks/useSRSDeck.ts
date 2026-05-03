@@ -77,22 +77,57 @@ function toLegacySRSData(data: Record<string, unknown>) {
   );
 }
 
-function isUnknownAttributeError(error: unknown) {
-  return error instanceof AppwriteException && error.code === 400 && /Unknown attribute/i.test(error.message);
+function getAppwriteLikeError(error: unknown) {
+  const code = error instanceof AppwriteException
+    ? error.code
+    : typeof (error as { code?: unknown })?.code === 'number'
+      ? (error as { code: number }).code
+      : undefined;
+  const message = error instanceof AppwriteException
+    ? error.message
+    : typeof (error as { message?: unknown })?.message === 'string'
+      ? (error as { message: string }).message
+      : '';
+
+  return { code, message };
+}
+
+function getUnknownAttribute(error: unknown) {
+  const { code, message } = getAppwriteLikeError(error);
+  if (code !== 400 || !/Unknown attribute/i.test(message)) {
+    return null;
+  }
+
+  return message.match(/Unknown attribute:\s*"([^"]+)"/i)?.[1] ?? null;
 }
 
 async function writeWithLegacyFallback<T>(
   data: Record<string, unknown>,
   write: (nextData: Record<string, unknown>) => Promise<T>,
 ) {
-  try {
-    return await write(toAppwrite(data));
-  } catch (error) {
-    if (!isUnknownAttributeError(error)) {
-      throw error;
-    }
+  const omitted = new Set<string>();
 
-    return write(toAppwrite(toLegacySRSData(data)));
+  for (let attempt = 0; attempt < 12; attempt += 1) {
+    const nextData = Object.fromEntries(
+      Object.entries(data).filter(([key]) => !omitted.has(key)),
+    );
+
+    try {
+      return await write(toAppwrite(nextData));
+    } catch (error) {
+      const unknownAttribute = getUnknownAttribute(error);
+      if (!unknownAttribute || omitted.has(unknownAttribute)) {
+        break;
+      }
+
+      omitted.add(unknownAttribute);
+    }
+  }
+
+  try {
+    return await write(toAppwrite(toLegacySRSData(data)));
+  } catch (error) {
+    throw error;
   }
 }
 

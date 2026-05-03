@@ -1,8 +1,8 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo } from 'react';
 
 import { useAIProvider } from './useAIProvider';
 import { useAuth } from './useAuth';
-import { getDailyGrammarBite, getDailyGrammarBiteAsync } from '../data/grammarTopics';
+import { useGrammarTopics } from './useGrammarTopics';
 import { buildDailyPlan } from '../lib/progress/dailyPlan';
 
 export function useDailyPlan({
@@ -17,28 +17,7 @@ export function useDailyPlan({
   const { profile } = useAuth();
   const { getFeatureAvailability } = useAIProvider();
   const storyFeature = getFeatureAvailability('story_generation');
-  const [lazyGrammarBite, setLazyGrammarBite] = useState<ReturnType<typeof getDailyGrammarBite>>(null);
-
-  useEffect(() => {
-    let cancelled = false;
-    const lazyGrammarLevel =
-      profile?.level === 'B2' || profile?.level === 'C1' || profile?.level === 'C2' ? profile.level : null;
-
-    if (!lazyGrammarLevel) {
-      setLazyGrammarBite(null);
-      return;
-    }
-
-    void getDailyGrammarBiteAsync(lazyGrammarLevel).then((grammarBite) => {
-      if (!cancelled) {
-        setLazyGrammarBite(grammarBite);
-      }
-    });
-
-    return () => {
-      cancelled = true;
-    };
-  }, [profile?.level]);
+  const { topics: grammarTopics } = useGrammarTopics(profile?.level ?? 'A1');
 
   return useMemo(() => {
     if (!profile) {
@@ -49,10 +28,9 @@ export function useDailyPlan({
       };
     }
 
-    const grammarBite =
-      profile.level === 'B2' || profile.level === 'C1' || profile.level === 'C2'
-        ? lazyGrammarBite
-        : getDailyGrammarBite(profile.level);
+    const grammarBite = grammarTopics.length
+      ? grammarTopics[Math.floor(Date.now() / (1000 * 60 * 60 * 24)) % grammarTopics.length]
+      : null;
     return {
       goalMinutes: profile.dailyGoalMinutes ?? 10,
       grammarBite,
@@ -66,5 +44,5 @@ export function useDailyPlan({
         storyGenerationEnabled: storyFeature.enabled,
       }),
     };
-  }, [dueCount, grammarCompletedToday, lazyGrammarBite, profile, storyFeature.enabled, todayReviewCount]);
+  }, [dueCount, grammarCompletedToday, grammarTopics, profile, storyFeature.enabled, todayReviewCount]);
 }

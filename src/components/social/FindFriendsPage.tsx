@@ -1,4 +1,4 @@
-import { ArrowLeft, QrCode, Search, ShieldCheck, UserPlus } from 'lucide-react';
+import { ArrowLeft, QrCode, Search, UserPlus } from 'lucide-react';
 import { useState } from 'react';
 
 import { useAuth } from '../../hooks/useAuth';
@@ -55,9 +55,9 @@ export function FindFriendsPage({
 
         <section className="grid gap-3 sm:grid-cols-3">
           {[
-            { icon: Search, title: 'Search', text: 'Username, display name, exact email if allowed' },
-            { icon: QrCode, title: 'QR Add', text: 'Scan a profile or invite code' },
-            { icon: ShieldCheck, title: 'Private', text: 'Email search is off until users allow it' },
+            { icon: Search, title: 'Search', text: 'Username, display name, or exact email' },
+            { icon: UserPlus, title: 'Invite', text: 'Share your link or invite code' },
+            { icon: QrCode, title: 'QR Add', text: 'Scan a profile QR code' },
           ].map(({ icon: Icon, title, text }) => (
             <div key={title} className="rounded-[1.5rem] border border-slate-100 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
               <Icon size={18} className="text-indigo-600 dark:text-indigo-300" />

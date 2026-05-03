@@ -1,0 +1,3082 @@
+[
+  {
+    "id": "a1-chapter-01-greetings",
+    "level": "A1",
+    "order": 1,
+    "title": "First German Words & Greetings",
+    "subtitle": "Say hello and build your first sentence.",
+    "realLifeGoal": "Greet people, say your name, and understand basic polite phrases.",
+    "estimatedMinutes": 55,
+    "difficulty": "easy",
+    "outcomes": [
+      "Use common greetings and polite phrases.",
+      "Recognize personal pronouns and simple main clauses.",
+      "Introduce yourself with ich heisse and ich bin."
+    ],
+    "grammarTopicIds": [
+      "a1-sentence-structure",
+      "a1-personal-pronouns",
+      "a1-sein",
+      "a1-du-sie-formality"
+    ],
+    "vocabThemes": [
+      "Greetings",
+      "Daily Conversation"
+    ],
+    "pronunciationFocus": [
+      "ich",
+      "ch",
+      "ei vs ie",
+      "polite intonation"
+    ],
+    "storyPrompt": {
+      "title": "Mein erster Tag in Deutschland",
+      "topic": "first greetings in Germany",
+      "level": "A1",
+      "fallbackStaticReadingId": "a1-reading-greetings"
+    },
+    "listeningPrompt": {
+      "title": "Greeting people politely",
+      "task": "Listen for hello, goodbye, please, thank you, and formal address."
+    },
+    "writingPrompt": {
+      "title": "Introduce yourself",
+      "prompt": "Write 3 short sentences: your name, where you are from, and one greeting.",
+      "minWords": 15
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a1-chapter-01-greetings-grammar",
+        "a1-chapter-01-greetings-flashcards",
+        "a1-chapter-01-greetings-quiz",
+        "a1-chapter-01-greetings-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 8
+    },
+    "chapterId": "a1-chapter-01-greetings",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a1-chapter-02-introducing-yourself",
+    "level": "A1",
+    "order": 2,
+    "title": "Introducing Yourself",
+    "subtitle": "Talk about name, origin, language, and basic facts.",
+    "realLifeGoal": "Introduce yourself in a class, office, or new social situation.",
+    "estimatedMinutes": 60,
+    "difficulty": "easy",
+    "unlockRequirement": {
+      "previousChapterId": "a1-chapter-01-greetings",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Ask and answer simple W-questions.",
+      "Use sein and haben for personal facts.",
+      "Choose du or Sie appropriately."
+    ],
+    "grammarTopicIds": [
+      "a1-w-questions",
+      "a1-yes-no-questions",
+      "a1-haben",
+      "a1-v2-rule"
+    ],
+    "vocabThemes": [
+      "Daily Conversation",
+      "Greetings"
+    ],
+    "pronunciationFocus": [
+      "w sound",
+      "sentence melody in questions",
+      "long vowels"
+    ],
+    "storyPrompt": {
+      "title": "Ich stelle mich vor",
+      "topic": "introducing yourself in a German course",
+      "level": "A1",
+      "fallbackStaticReadingId": "a1-reading-introductions"
+    },
+    "listeningPrompt": {
+      "title": "Names and countries",
+      "task": "Listen for name, country, language, and city."
+    },
+    "writingPrompt": {
+      "title": "My mini profile",
+      "prompt": "Write 4 sentences introducing yourself to a German teacher.",
+      "minWords": 20
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a1-chapter-02-introducing-yourself-grammar",
+        "a1-chapter-02-introducing-yourself-flashcards",
+        "a1-chapter-02-introducing-yourself-quiz",
+        "a1-chapter-02-introducing-yourself-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 8
+    },
+    "chapterId": "a1-chapter-02-introducing-yourself",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a1-chapter-03-family-people",
+    "level": "A1",
+    "order": 3,
+    "title": "Family & People",
+    "subtitle": "Talk about people, relationships, and simple descriptions.",
+    "realLifeGoal": "Describe your family and ask about other people.",
+    "estimatedMinutes": 65,
+    "difficulty": "easy",
+    "unlockRequirement": {
+      "previousChapterId": "a1-chapter-02-introducing-yourself",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use der, die, das with common people nouns.",
+      "Use possessive articles like mein and meine.",
+      "Describe people with simple adjectives."
+    ],
+    "grammarTopicIds": [
+      "a1-articles",
+      "a1-noun-gender",
+      "a1-possessive-articles",
+      "a1-adjective-predicate"
+    ],
+    "vocabThemes": [
+      "Family",
+      "Daily Conversation"
+    ],
+    "pronunciationFocus": [
+      "sch",
+      "st/sp",
+      "word stress in family words"
+    ],
+    "storyPrompt": {
+      "title": "Meine Familie",
+      "topic": "talking about family and people",
+      "level": "A1",
+      "fallbackStaticReadingId": "a1-reading-family"
+    },
+    "listeningPrompt": {
+      "title": "Family introductions",
+      "task": "Listen for family members, ages, and simple adjectives."
+    },
+    "writingPrompt": {
+      "title": "My family",
+      "prompt": "Write 5 short sentences about your family or people close to you.",
+      "minWords": 25
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a1-chapter-03-family-people-grammar",
+        "a1-chapter-03-family-people-flashcards",
+        "a1-chapter-03-family-people-quiz",
+        "a1-chapter-03-family-people-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 8
+    },
+    "chapterId": "a1-chapter-03-family-people",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a1-chapter-04-numbers-time-dates",
+    "level": "A1",
+    "order": 4,
+    "title": "Numbers, Time & Dates",
+    "subtitle": "Handle schedules, appointments, and simple quantities.",
+    "realLifeGoal": "Understand times, dates, prices, phone numbers, and appointments.",
+    "estimatedMinutes": 60,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "a1-chapter-03-family-people",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Count and recognize basic numbers.",
+      "Tell the time and understand dates.",
+      "Use simple time information in sentence order."
+    ],
+    "grammarTopicIds": [
+      "a1-numbers",
+      "a1-time-clock",
+      "a1-dates-days",
+      "a1-word-order-tmp"
+    ],
+    "vocabThemes": [
+      "Daily Conversation",
+      "Work"
+    ],
+    "pronunciationFocus": [
+      "z",
+      "ei",
+      "zw sounds",
+      "number rhythm"
+    ],
+    "storyPrompt": {
+      "title": "Mein Montag",
+      "topic": "a simple Monday schedule",
+      "level": "A1",
+      "fallbackStaticReadingId": "a1-reading-time"
+    },
+    "listeningPrompt": {
+      "title": "Appointment times",
+      "task": "Listen for days, clock times, and short schedule phrases."
+    },
+    "writingPrompt": {
+      "title": "My schedule",
+      "prompt": "Write 5 sentences about your day using times or days.",
+      "minWords": 25
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a1-chapter-04-numbers-time-dates-grammar",
+        "a1-chapter-04-numbers-time-dates-flashcards",
+        "a1-chapter-04-numbers-time-dates-quiz",
+        "a1-chapter-04-numbers-time-dates-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 8
+    },
+    "chapterId": "a1-chapter-04-numbers-time-dates",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a1-chapter-05-food-supermarket-cafe",
+    "level": "A1",
+    "order": 5,
+    "title": "Food, Supermarket & Cafe",
+    "subtitle": "Order, shop, pay, and ask politely.",
+    "realLifeGoal": "Buy food, order in a cafe, and understand simple checkout language.",
+    "estimatedMinutes": 65,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "a1-chapter-04-numbers-time-dates",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use accusative for direct objects.",
+      "Use moechten and gern for polite wants.",
+      "Use kein for negating nouns."
+    ],
+    "grammarTopicIds": [
+      "a1-accusative-case",
+      "a1-moechten",
+      "a1-gern",
+      "a1-kein-negation"
+    ],
+    "vocabThemes": [
+      "Food & Drinks",
+      "Daily Conversation"
+    ],
+    "pronunciationFocus": [
+      "oe sound in moechte",
+      "r after vowels",
+      "polite falling intonation"
+    ],
+    "storyPrompt": {
+      "title": "Im Cafe",
+      "topic": "ordering food and drinks in a cafe",
+      "level": "A1",
+      "fallbackStaticReadingId": "a1-reading-food"
+    },
+    "listeningPrompt": {
+      "title": "At the counter",
+      "task": "Listen for items, prices, please, and anything else."
+    },
+    "writingPrompt": {
+      "title": "My cafe order",
+      "prompt": "Write a short cafe order with at least 4 food or drink words.",
+      "minWords": 25
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a1-chapter-05-food-supermarket-cafe-grammar",
+        "a1-chapter-05-food-supermarket-cafe-flashcards",
+        "a1-chapter-05-food-supermarket-cafe-quiz",
+        "a1-chapter-05-food-supermarket-cafe-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 8
+    },
+    "chapterId": "a1-chapter-05-food-supermarket-cafe",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a1-chapter-06-daily-routine-hobbies",
+    "level": "A1",
+    "order": 6,
+    "title": "Daily Routine & Hobbies",
+    "subtitle": "Talk about regular actions and free time.",
+    "realLifeGoal": "Explain your day, your hobbies, and what you like doing.",
+    "estimatedMinutes": 70,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "a1-chapter-05-food-supermarket-cafe",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Conjugate present-tense verbs.",
+      "Use separable verbs for daily routine.",
+      "Use gern and moegen for likes."
+    ],
+    "grammarTopicIds": [
+      "a1-present-tense",
+      "a1-irregular-present",
+      "a1-separable-verbs",
+      "a1-modal-moegen"
+    ],
+    "vocabThemes": [
+      "Daily Conversation",
+      "Work"
+    ],
+    "pronunciationFocus": [
+      "verb endings -e, -st, -t",
+      "separable verb stress"
+    ],
+    "storyPrompt": {
+      "title": "Ein normaler Tag",
+      "topic": "daily routine and hobbies",
+      "level": "A1",
+      "fallbackStaticReadingId": "a1-reading-routine"
+    },
+    "listeningPrompt": {
+      "title": "Daily routine",
+      "task": "Listen for actions, times, and hobby words."
+    },
+    "writingPrompt": {
+      "title": "My day",
+      "prompt": "Write 6 short sentences about your normal day and one hobby.",
+      "minWords": 35
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a1-chapter-06-daily-routine-hobbies-grammar",
+        "a1-chapter-06-daily-routine-hobbies-flashcards",
+        "a1-chapter-06-daily-routine-hobbies-quiz",
+        "a1-chapter-06-daily-routine-hobbies-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 8
+    },
+    "chapterId": "a1-chapter-06-daily-routine-hobbies",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a1-chapter-07-city-directions-transport",
+    "level": "A1",
+    "order": 7,
+    "title": "City, Directions & Transport",
+    "subtitle": "Move around town and ask where things are.",
+    "realLifeGoal": "Ask for directions, understand simple route instructions, and talk about places.",
+    "estimatedMinutes": 65,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "a1-chapter-06-daily-routine-hobbies",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use es gibt for places.",
+      "Use dative and accusative prepositions in basic contexts.",
+      "Understand left, right, and straight ahead."
+    ],
+    "grammarTopicIds": [
+      "a1-es-gibt",
+      "a1-prepositions-dative",
+      "a1-prepositions-accusative",
+      "a1-two-way-prepositions"
+    ],
+    "vocabThemes": [
+      "City & Directions",
+      "Daily Conversation"
+    ],
+    "pronunciationFocus": [
+      "ue/oe sounds",
+      "links/rechts clarity",
+      "compound nouns"
+    ],
+    "storyPrompt": {
+      "title": "Wo ist der Bahnhof?",
+      "topic": "asking for directions to the train station",
+      "level": "A1",
+      "fallbackStaticReadingId": "a1-reading-city"
+    },
+    "listeningPrompt": {
+      "title": "Street directions",
+      "task": "Listen for left, right, straight ahead, next to, and station."
+    },
+    "writingPrompt": {
+      "title": "Directions to a place",
+      "prompt": "Write simple directions from your home to a nearby place.",
+      "minWords": 30
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a1-chapter-07-city-directions-transport-grammar",
+        "a1-chapter-07-city-directions-transport-flashcards",
+        "a1-chapter-07-city-directions-transport-quiz",
+        "a1-chapter-07-city-directions-transport-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 8
+    },
+    "chapterId": "a1-chapter-07-city-directions-transport",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a1-chapter-08-housing-apartment",
+    "level": "A1",
+    "order": 8,
+    "title": "Housing & Apartment",
+    "subtitle": "Describe where you live and what you need.",
+    "realLifeGoal": "Talk about an apartment, rooms, rent, and basic housing problems.",
+    "estimatedMinutes": 65,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "a1-chapter-07-city-directions-transport",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use dative for static location.",
+      "Use possessives for rooms and objects.",
+      "Use nicht and kein for simple problems."
+    ],
+    "grammarTopicIds": [
+      "a1-dative-intro",
+      "a1-cases-overview",
+      "a1-nicht-negation",
+      "a1-possessive-articles"
+    ],
+    "vocabThemes": [
+      "Ausländerbehörde / Visa",
+      "Daily Conversation"
+    ],
+    "pronunciationFocus": [
+      "wohn sound",
+      "ng in Wohnung",
+      "short vs long vowels"
+    ],
+    "storyPrompt": {
+      "title": "Meine Wohnung",
+      "topic": "describing a small apartment",
+      "level": "A1",
+      "fallbackStaticReadingId": "a1-reading-housing"
+    },
+    "listeningPrompt": {
+      "title": "Apartment description",
+      "task": "Listen for rooms, floor, rent, and simple problems."
+    },
+    "writingPrompt": {
+      "title": "My apartment",
+      "prompt": "Write 5 sentences about your room, apartment, or dream apartment.",
+      "minWords": 30
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a1-chapter-08-housing-apartment-grammar",
+        "a1-chapter-08-housing-apartment-flashcards",
+        "a1-chapter-08-housing-apartment-quiz",
+        "a1-chapter-08-housing-apartment-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 8
+    },
+    "chapterId": "a1-chapter-08-housing-apartment",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a1-chapter-09-doctor-health",
+    "level": "A1",
+    "order": 9,
+    "title": "Doctor & Health Basics",
+    "subtitle": "Say what hurts and understand simple advice.",
+    "realLifeGoal": "Make a basic doctor appointment and explain simple symptoms.",
+    "estimatedMinutes": 65,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "a1-chapter-08-housing-apartment",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use muessen and koennen for needs and ability.",
+      "Use imperative forms for advice.",
+      "Understand body and appointment phrases."
+    ],
+    "grammarTopicIds": [
+      "a1-modal-muessen",
+      "a1-modal-koennen",
+      "a1-imperative",
+      "a1-accusative-case"
+    ],
+    "vocabThemes": [
+      "Doctor Appointment",
+      "Daily Conversation"
+    ],
+    "pronunciationFocus": [
+      "arzt cluster",
+      "schmerz",
+      "formal advice intonation"
+    ],
+    "storyPrompt": {
+      "title": "Beim Arzt",
+      "topic": "a simple doctor appointment",
+      "level": "A1",
+      "fallbackStaticReadingId": "a1-reading-health"
+    },
+    "listeningPrompt": {
+      "title": "At the doctor",
+      "task": "Listen for symptoms, appointment time, and advice."
+    },
+    "writingPrompt": {
+      "title": "My symptoms",
+      "prompt": "Write a short message to a doctor saying what hurts and asking for an appointment.",
+      "minWords": 35
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a1-chapter-09-doctor-health-grammar",
+        "a1-chapter-09-doctor-health-flashcards",
+        "a1-chapter-09-doctor-health-quiz",
+        "a1-chapter-09-doctor-health-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 8
+    },
+    "chapterId": "a1-chapter-09-doctor-health",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a1-chapter-10-university-work",
+    "level": "A1",
+    "order": 10,
+    "title": "University & Work Basics",
+    "subtitle": "Handle simple school and office communication.",
+    "realLifeGoal": "Talk about your work or studies and understand basic office/classroom language.",
+    "estimatedMinutes": 70,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "a1-chapter-09-doctor-health",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use sollen, wollen, and duerfen in simple situations.",
+      "Use coordinators to connect basic ideas.",
+      "Read short office or class messages."
+    ],
+    "grammarTopicIds": [
+      "a1-modal-sollen",
+      "a1-modal-wollen",
+      "a1-modal-duerfen",
+      "a1-und-aber-oder"
+    ],
+    "vocabThemes": [
+      "Work",
+      "Daily Conversation"
+    ],
+    "pronunciationFocus": [
+      "wollen vs wohnen",
+      "ue in Buero",
+      "sentence stress in requests"
+    ],
+    "storyPrompt": {
+      "title": "Im Buero",
+      "topic": "a first day at work or university",
+      "level": "A1",
+      "fallbackStaticReadingId": "a1-reading-work"
+    },
+    "listeningPrompt": {
+      "title": "Office basics",
+      "task": "Listen for colleague, office, break, task, and permission."
+    },
+    "writingPrompt": {
+      "title": "Work or study message",
+      "prompt": "Write a short message saying where you work or study and what you need today.",
+      "minWords": 35
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a1-chapter-10-university-work-grammar",
+        "a1-chapter-10-university-work-flashcards",
+        "a1-chapter-10-university-work-quiz",
+        "a1-chapter-10-university-work-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 8
+    },
+    "chapterId": "a1-chapter-10-university-work",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a1-chapter-11-bureaucracy",
+    "level": "A1",
+    "order": 11,
+    "title": "Auslaenderbehoerde / German Bureaucracy Basics",
+    "subtitle": "Appointments, forms, documents, and polite office phrases.",
+    "realLifeGoal": "Survive a basic appointment at an office using simple German.",
+    "estimatedMinutes": 75,
+    "difficulty": "hard",
+    "unlockRequirement": {
+      "previousChapterId": "a1-chapter-10-university-work",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use dass and weil at recognition level.",
+      "Understand documents and appointment language.",
+      "Ask for repetition or clarification politely."
+    ],
+    "grammarTopicIds": [
+      "a1-dass",
+      "a1-weil",
+      "a1-inversion",
+      "a1-man"
+    ],
+    "vocabThemes": [
+      "Ausländerbehörde / Visa",
+      "Daily Conversation"
+    ],
+    "pronunciationFocus": [
+      "long compound words",
+      "behoerde rhythm",
+      "formal speech pace"
+    ],
+    "storyPrompt": {
+      "title": "Ein Termin beim Amt",
+      "topic": "a simple office appointment for documents",
+      "level": "A1",
+      "fallbackStaticReadingId": "a1-reading-bureaucracy"
+    },
+    "listeningPrompt": {
+      "title": "At the office counter",
+      "task": "Listen for passport, form, registration, appointment, and please wait."
+    },
+    "writingPrompt": {
+      "title": "Office appointment note",
+      "prompt": "Write a short note asking what documents you need for an appointment.",
+      "minWords": 40
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a1-chapter-11-bureaucracy-grammar",
+        "a1-chapter-11-bureaucracy-flashcards",
+        "a1-chapter-11-bureaucracy-quiz",
+        "a1-chapter-11-bureaucracy-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 8
+    },
+    "chapterId": "a1-chapter-11-bureaucracy",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a1-chapter-12-review-final",
+    "level": "A1",
+    "order": 12,
+    "title": "A1 Review & Final Challenge",
+    "subtitle": "Pull the whole A1 course together.",
+    "realLifeGoal": "Handle a simple day in Germany using greetings, shopping, travel, work, and appointments.",
+    "estimatedMinutes": 90,
+    "difficulty": "hard",
+    "unlockRequirement": {
+      "previousChapterId": "a1-chapter-11-bureaucracy",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Review A1 cases and word order.",
+      "Use Perfekt at recognition level.",
+      "Complete a final mixed practice set."
+    ],
+    "grammarTopicIds": [
+      "a1-cases-overview",
+      "a1-perfekt-haben",
+      "a1-perfekt-sein",
+      "a1-partizip-regular",
+      "a1-partizip-irregular"
+    ],
+    "vocabThemes": [
+      "Greetings",
+      "Food & Drinks",
+      "City & Directions",
+      "Doctor Appointment",
+      "Work",
+      "Ausländerbehörde / Visa"
+    ],
+    "pronunciationFocus": [
+      "mixed review",
+      "clear vowels",
+      "sentence rhythm"
+    ],
+    "storyPrompt": {
+      "title": "Ein Tag in Deutschland",
+      "topic": "a full beginner day in Germany",
+      "level": "A1",
+      "fallbackStaticReadingId": "a1-reading-review"
+    },
+    "listeningPrompt": {
+      "title": "A1 mixed listening",
+      "task": "Listen for greetings, time, food, directions, office words, and health phrases."
+    },
+    "writingPrompt": {
+      "title": "My A1 final text",
+      "prompt": "Write 8-10 simple sentences about a day in Germany using at least 3 A1 themes.",
+      "minWords": 55
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a1-chapter-12-review-final-grammar",
+        "a1-chapter-12-review-final-flashcards",
+        "a1-chapter-12-review-final-quiz",
+        "a1-chapter-12-review-final-writing"
+      ],
+      "minQuizScore": 75,
+      "minFlashcardsReviewed": 15
+    },
+    "chapterId": "a1-chapter-12-review-final",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a2-chapter-01-review-confidence",
+    "level": "A2",
+    "order": 1,
+    "title": "A2 Review & Everyday Confidence",
+    "subtitle": "Refresh A1 and speak in longer everyday sentences.",
+    "realLifeGoal": "Communicate naturally in basic daily situations without stopping to think.",
+    "estimatedMinutes": 60,
+    "difficulty": "easy",
+    "outcomes": [
+      "Use present tense and V2 word order confidently.",
+      "Recognize and use all four cases in simple sentences.",
+      "Hold a short conversation about daily topics."
+    ],
+    "grammarTopicIds": [
+      "a2-present-word-order-bridge",
+      "a2-main-clause-v2",
+      "a2-a1-case-bridge",
+      "a2-article-changes-map"
+    ],
+    "vocabThemes": [
+      "Daily Conversation",
+      "Greetings"
+    ],
+    "pronunciationFocus": [
+      "sentence rhythm",
+      "question intonation",
+      "final consonants"
+    ],
+    "storyPrompt": {
+      "title": "Neues Jahr, neue Routine",
+      "topic": "daily life and confidence in German",
+      "level": "A2",
+      "fallbackStaticReadingId": "a2-reading-review"
+    },
+    "listeningPrompt": {
+      "title": "Everyday small talk",
+      "task": "Listen for greetings, opinions, and simple daily descriptions."
+    },
+    "writingPrompt": {
+      "title": "My week in three sentences",
+      "prompt": "Write 3–4 sentences about your typical week in Germany.",
+      "minWords": 20
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a2-chapter-01-review-confidence-grammar",
+        "a2-chapter-01-review-confidence-flashcards",
+        "a2-chapter-01-review-confidence-quiz",
+        "a2-chapter-01-review-confidence-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 15
+    },
+    "chapterId": "a2-chapter-01-review-confidence",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a2-chapter-02-daily-routines",
+    "level": "A2",
+    "order": 2,
+    "title": "Daily Routines in More Detail",
+    "subtitle": "Describe your day, habits, and weekly schedule.",
+    "realLifeGoal": "Explain your daily routine, free-time activities, and how you spend your week.",
+    "estimatedMinutes": 65,
+    "difficulty": "easy",
+    "unlockRequirement": {
+      "previousChapterId": "a2-chapter-01-review-confidence",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use reflexive verbs for daily actions.",
+      "Use separable verbs in present tense and correctly place the prefix.",
+      "Add time expressions to create more detailed sentences."
+    ],
+    "grammarTopicIds": [
+      "a2-reflexive-verbs-core",
+      "a2-separable-verbs-present-perfekt",
+      "a2-inversion-time-place",
+      "a2-main-clause-v2"
+    ],
+    "vocabThemes": [
+      "Daily Conversation",
+      "Hobbies"
+    ],
+    "pronunciationFocus": [
+      "sich sound",
+      "separable verb stress",
+      "week and time words"
+    ],
+    "storyPrompt": {
+      "title": "Mein Alltag in Deutschland",
+      "topic": "daily routine and habits in Germany",
+      "level": "A2",
+      "fallbackStaticReadingId": "a2-reading-routine"
+    },
+    "listeningPrompt": {
+      "title": "A typical day",
+      "task": "Listen for reflexive verbs, times, and daily action words."
+    },
+    "writingPrompt": {
+      "title": "Describe your day",
+      "prompt": "Write 5 sentences about what you do on a typical weekday — use at least two separable verbs.",
+      "minWords": 30
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a2-chapter-02-daily-routines-grammar",
+        "a2-chapter-02-daily-routines-flashcards",
+        "a2-chapter-02-daily-routines-quiz",
+        "a2-chapter-02-daily-routines-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 15
+    },
+    "chapterId": "a2-chapter-02-daily-routines",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a2-chapter-03-shopping-prices",
+    "level": "A2",
+    "order": 3,
+    "title": "Shopping, Prices & Preferences",
+    "subtitle": "Shop confidently and express what you like.",
+    "realLifeGoal": "Buy clothes, food, or items and express preferences clearly.",
+    "estimatedMinutes": 65,
+    "difficulty": "easy",
+    "unlockRequirement": {
+      "previousChapterId": "a2-chapter-02-daily-routines",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use accusative case for shopping and direct objects.",
+      "Use kein and nicht for negation correctly.",
+      "Compare options using gern, lieber, and am liebsten."
+    ],
+    "grammarTopicIds": [
+      "a2-a1-case-bridge",
+      "a2-accusative-vs-dative",
+      "a2-nicht-position",
+      "a2-kein-cases",
+      "a2-gern-lieber-am-liebsten",
+      "a2-comparative-superlative-irregular"
+    ],
+    "vocabThemes": [
+      "Shopping",
+      "Daily Conversation"
+    ],
+    "pronunciationFocus": [
+      "lieber sound",
+      "price numbers",
+      "shopping phrases"
+    ],
+    "storyPrompt": {
+      "title": "Im Kaufhaus",
+      "topic": "shopping for clothes and comparing prices",
+      "level": "A2",
+      "fallbackStaticReadingId": "a2-reading-shopping"
+    },
+    "listeningPrompt": {
+      "title": "At the shop",
+      "task": "Listen for prices, colours, sizes, and preference words."
+    },
+    "writingPrompt": {
+      "title": "What do you prefer?",
+      "prompt": "Write 4–5 sentences comparing two things you buy regularly — use lieber and am liebsten.",
+      "minWords": 25
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a2-chapter-03-shopping-prices-grammar",
+        "a2-chapter-03-shopping-prices-flashcards",
+        "a2-chapter-03-shopping-prices-quiz",
+        "a2-chapter-03-shopping-prices-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 15
+    },
+    "chapterId": "a2-chapter-03-shopping-prices",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a2-chapter-04-food-restaurant",
+    "level": "A2",
+    "order": 4,
+    "title": "Food, Restaurant & Invitations",
+    "subtitle": "Order food, invite someone, and decline politely.",
+    "realLifeGoal": "Navigate restaurants, accept and decline invitations, and order with confidence.",
+    "estimatedMinutes": 65,
+    "difficulty": "easy",
+    "unlockRequirement": {
+      "previousChapterId": "a2-chapter-03-shopping-prices",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use modal verbs for requests and offers.",
+      "Use möchten and polite forms naturally.",
+      "Use dative with gefallen and helfen for opinions and offers."
+    ],
+    "grammarTopicIds": [
+      "a2-modal-verbs-deeper",
+      "a2-polite-requests-invitations-excuses",
+      "a2-dative-verbs",
+      "a2-imperative-politeness"
+    ],
+    "vocabThemes": [
+      "Food & Drinks",
+      "Restaurant & Café"
+    ],
+    "pronunciationFocus": [
+      "möchte and ö sound",
+      "polite falling intonation",
+      "restaurant phrases"
+    ],
+    "storyPrompt": {
+      "title": "Einladung zum Abendessen",
+      "topic": "inviting friends to dinner and ordering food",
+      "level": "A2",
+      "fallbackStaticReadingId": "a2-reading-restaurant"
+    },
+    "listeningPrompt": {
+      "title": "At the table",
+      "task": "Listen for food items, polite requests, and opinions about the meal."
+    },
+    "writingPrompt": {
+      "title": "Invite a friend",
+      "prompt": "Write a short message (4–5 sentences) inviting a friend to dinner and suggesting a restaurant.",
+      "minWords": 30
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a2-chapter-04-food-restaurant-grammar",
+        "a2-chapter-04-food-restaurant-flashcards",
+        "a2-chapter-04-food-restaurant-quiz",
+        "a2-chapter-04-food-restaurant-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 15
+    },
+    "chapterId": "a2-chapter-04-food-restaurant",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a2-chapter-05-travel-transport",
+    "level": "A2",
+    "order": 5,
+    "title": "Travel, Hotels & Transport Problems",
+    "subtitle": "Handle delays, hotels, and simple travel problems.",
+    "realLifeGoal": "Navigate public transport, book accommodation, and deal with travel issues.",
+    "estimatedMinutes": 70,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "a2-chapter-04-food-restaurant",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use Perfekt to describe what happened during travel.",
+      "Ask and answer questions with prepositions.",
+      "Use direction phrases to navigate confidently."
+    ],
+    "grammarTopicIds": [
+      "a2-perfekt-depth",
+      "a2-preposition-question-words",
+      "a2-two-way-prepositions-depth",
+      "a2-preposition-contractions",
+      "a2-inversion-time-place"
+    ],
+    "vocabThemes": [
+      "Travel & Train Station",
+      "Daily Conversation"
+    ],
+    "pronunciationFocus": [
+      "Bahnhof and travel words",
+      "question with wo and wohin",
+      "complaint phrases"
+    ],
+    "storyPrompt": {
+      "title": "Die Zugreise",
+      "topic": "a train journey with delays and problems",
+      "level": "A2",
+      "fallbackStaticReadingId": "a2-reading-travel"
+    },
+    "listeningPrompt": {
+      "title": "At the station",
+      "task": "Listen for platform numbers, departure times, and delay announcements."
+    },
+    "writingPrompt": {
+      "title": "A travel problem",
+      "prompt": "Write 4–5 sentences about a real or imaginary travel problem — use at least two Perfekt verbs.",
+      "minWords": 30
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a2-chapter-05-travel-transport-grammar",
+        "a2-chapter-05-travel-transport-flashcards",
+        "a2-chapter-05-travel-transport-quiz",
+        "a2-chapter-05-travel-transport-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 15
+    },
+    "chapterId": "a2-chapter-05-travel-transport",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a2-chapter-06-health-doctor",
+    "level": "A2",
+    "order": 6,
+    "title": "Health, Doctor & Pharmacy",
+    "subtitle": "Explain symptoms and follow medical instructions.",
+    "realLifeGoal": "Talk to a doctor, describe how you feel, and understand basic health advice.",
+    "estimatedMinutes": 65,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "a2-chapter-05-travel-transport",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use dative pronouns to describe body and pain.",
+      "Use müssen, sollen, and dürfen for medical instructions.",
+      "Use imperative for polite requests in formal settings."
+    ],
+    "grammarTopicIds": [
+      "a2-object-pronouns-review",
+      "a2-modal-verbs-deeper",
+      "a2-imperative-politeness",
+      "a2-dative-verbs"
+    ],
+    "vocabThemes": [
+      "Doctor Appointment",
+      "Body & Health"
+    ],
+    "pronunciationFocus": [
+      "Halsschmerzen and compound words",
+      "formal instructions",
+      "ü and ö in health words"
+    ],
+    "storyPrompt": {
+      "title": "Beim Arzt",
+      "topic": "visiting a doctor with symptoms and following advice",
+      "level": "A2",
+      "fallbackStaticReadingId": "a2-reading-health"
+    },
+    "listeningPrompt": {
+      "title": "Medical advice",
+      "task": "Listen for symptoms, doctor instructions, and medicine words."
+    },
+    "writingPrompt": {
+      "title": "A sick day",
+      "prompt": "Write 4–5 sentences describing how you feel today and what the doctor said.",
+      "minWords": 30
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a2-chapter-06-health-doctor-grammar",
+        "a2-chapter-06-health-doctor-flashcards",
+        "a2-chapter-06-health-doctor-quiz",
+        "a2-chapter-06-health-doctor-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 15
+    },
+    "chapterId": "a2-chapter-06-health-doctor",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a2-chapter-07-housing-neighbours",
+    "level": "A2",
+    "order": 7,
+    "title": "Housing, Neighbours & Repairs",
+    "subtitle": "Describe your flat and talk to your landlord.",
+    "realLifeGoal": "Explain apartment problems, describe rooms, and communicate with neighbours.",
+    "estimatedMinutes": 65,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "a2-chapter-06-health-doctor",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use two-way prepositions for location and direction.",
+      "Use es gibt to describe what exists.",
+      "Describe rooms and furniture using dative and accusative."
+    ],
+    "grammarTopicIds": [
+      "a2-two-way-prepositions-depth",
+      "a2-es-gibt-es-ist",
+      "a2-two-way-preposition-set"
+    ],
+    "vocabThemes": [
+      "Housing / Apartment",
+      "Daily Conversation"
+    ],
+    "pronunciationFocus": [
+      "Wohnzimmer and compound nouns",
+      "in/an/auf distinctions",
+      "repair vocabulary"
+    ],
+    "storyPrompt": {
+      "title": "Ärger mit dem Vermieter",
+      "topic": "a broken heating and writing to the landlord",
+      "level": "A2",
+      "fallbackStaticReadingId": "a2-reading-housing"
+    },
+    "listeningPrompt": {
+      "title": "Apartment description",
+      "task": "Listen for room names, furniture, and problem words."
+    },
+    "writingPrompt": {
+      "title": "Describe your room",
+      "prompt": "Write 5 sentences describing your room — where things are (dative) and where you put things (accusative).",
+      "minWords": 35
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a2-chapter-07-housing-neighbours-grammar",
+        "a2-chapter-07-housing-neighbours-flashcards",
+        "a2-chapter-07-housing-neighbours-quiz",
+        "a2-chapter-07-housing-neighbours-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 15
+    },
+    "chapterId": "a2-chapter-07-housing-neighbours",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a2-chapter-08-work-internship",
+    "level": "A2",
+    "order": 8,
+    "title": "Work, Internships & University Life",
+    "subtitle": "Talk about tasks, schedules, and professional contexts.",
+    "realLifeGoal": "Communicate in a workplace, write a simple email, and describe your tasks.",
+    "estimatedMinutes": 70,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "a2-chapter-07-housing-neighbours",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use verbs with prepositions correctly.",
+      "Use formal Sie in professional situations.",
+      "Describe tasks and schedules in simple German."
+    ],
+    "grammarTopicIds": [
+      "a2-verbs-with-prepositions",
+      "a2-imperative-politeness",
+      "a2-polite-requests-invitations-excuses"
+    ],
+    "vocabThemes": [
+      "Work",
+      "University"
+    ],
+    "pronunciationFocus": [
+      "formal register pronunciation",
+      "email phrases aloud",
+      "compound job titles"
+    ],
+    "storyPrompt": {
+      "title": "Das Praktikum",
+      "topic": "starting an internship and learning the workplace",
+      "level": "A2",
+      "fallbackStaticReadingId": "a2-reading-work"
+    },
+    "listeningPrompt": {
+      "title": "Work meeting",
+      "task": "Listen for task words, schedule phrases, and formal polite requests."
+    },
+    "writingPrompt": {
+      "title": "A short work email",
+      "prompt": "Write a short formal email (4–5 sentences) confirming an appointment or asking a question.",
+      "minWords": 35
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a2-chapter-08-work-internship-grammar",
+        "a2-chapter-08-work-internship-flashcards",
+        "a2-chapter-08-work-internship-quiz",
+        "a2-chapter-08-work-internship-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 15
+    },
+    "chapterId": "a2-chapter-08-work-internship",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a2-chapter-09-perfekt-past",
+    "level": "A2",
+    "order": 9,
+    "title": "Past Experiences with Perfekt",
+    "subtitle": "Tell stories about what happened.",
+    "realLifeGoal": "Talk about yesterday, last weekend, or past events using the correct past tense.",
+    "estimatedMinutes": 70,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "a2-chapter-08-work-internship",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Form Perfekt with haben for most verbs.",
+      "Form Perfekt with sein for movement and change verbs.",
+      "Use regular and common irregular past participles.",
+      "Put separable verbs into Perfekt correctly."
+    ],
+    "grammarTopicIds": [
+      "a2-perfekt-haben-vs-sein",
+      "a2-irregular-participles",
+      "a2-separable-inseparable-perfekt"
+    ],
+    "vocabThemes": [
+      "Daily Conversation",
+      "Hobbies"
+    ],
+    "pronunciationFocus": [
+      "ge- prefix in past participles",
+      "irregular participle stress",
+      "past tense narrative flow"
+    ],
+    "storyPrompt": {
+      "title": "Mein Wochenende",
+      "topic": "a weekend story told in Perfekt",
+      "level": "A2",
+      "fallbackStaticReadingId": "a2-reading-perfekt"
+    },
+    "listeningPrompt": {
+      "title": "What happened?",
+      "task": "Listen for Perfekt verbs and identify what happened and when."
+    },
+    "writingPrompt": {
+      "title": "My weekend story",
+      "prompt": "Write 6 sentences about what you did last weekend — use at least four different Perfekt verbs.",
+      "minWords": 40
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a2-chapter-09-perfekt-past-grammar",
+        "a2-chapter-09-perfekt-past-flashcards",
+        "a2-chapter-09-perfekt-past-quiz",
+        "a2-chapter-09-perfekt-past-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 15
+    },
+    "chapterId": "a2-chapter-09-perfekt-past",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a2-chapter-10-reasons-connectors",
+    "level": "A2",
+    "order": 10,
+    "title": "Giving Reasons with Weil / Denn / Deshalb",
+    "subtitle": "Connect ideas and explain your reasoning.",
+    "realLifeGoal": "Explain why you did something, link cause and effect, and sound more natural in conversation.",
+    "estimatedMinutes": 65,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "a2-chapter-09-perfekt-past",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use weil with verb-final word order.",
+      "Use denn with normal V2 word order.",
+      "Use deshalb with inverted subject-verb order.",
+      "Connect sentences smoothly using connectors."
+    ],
+    "grammarTopicIds": [
+      "a2-subordinate-clauses",
+      "a2-coordinate-connectors",
+      "a2-adverbial-connectors"
+    ],
+    "vocabThemes": [
+      "Daily Conversation",
+      "Work"
+    ],
+    "pronunciationFocus": [
+      "weil and deshalb sentence melody",
+      "subordinate clause pacing",
+      "connecting words"
+    ],
+    "storyPrompt": {
+      "title": "Warum lerne ich Deutsch?",
+      "topic": "reasons for learning German and living in Germany",
+      "level": "A2",
+      "fallbackStaticReadingId": "a2-reading-reasons"
+    },
+    "listeningPrompt": {
+      "title": "Explanations",
+      "task": "Listen for weil, denn, and deshalb in short explanations."
+    },
+    "writingPrompt": {
+      "title": "Explain three things",
+      "prompt": "Write 3 sentences using weil, denn, and deshalb — each explaining a different reason in your life.",
+      "minWords": 30
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a2-chapter-10-reasons-connectors-grammar",
+        "a2-chapter-10-reasons-connectors-flashcards",
+        "a2-chapter-10-reasons-connectors-quiz",
+        "a2-chapter-10-reasons-connectors-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 15
+    },
+    "chapterId": "a2-chapter-10-reasons-connectors",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a2-chapter-11-dative-real-life",
+    "level": "A2",
+    "order": 11,
+    "title": "Dative Case in Real Life",
+    "subtitle": "Use dative naturally in everyday phrases and conversations.",
+    "realLifeGoal": "Use dative pronouns, articles, and verbs correctly in daily German.",
+    "estimatedMinutes": 70,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "a2-chapter-10-reasons-connectors",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use dative articles (dem, der, einem, einer) correctly.",
+      "Use dative pronouns (mir, dir, ihm, ihr, uns, euch, ihnen).",
+      "Use common dative verbs: helfen, gefallen, gehören, geben, schenken.",
+      "Use dative prepositions: mit, bei, von, nach, seit, zu."
+    ],
+    "grammarTopicIds": [
+      "a2-article-changes-map",
+      "a2-accusative-vs-dative",
+      "a2-object-pronouns-review",
+      "a2-dative-verbs",
+      "a2-dative-prepositions"
+    ],
+    "vocabThemes": [
+      "Daily Conversation",
+      "Family"
+    ],
+    "pronunciationFocus": [
+      "dem and ihr distinctions",
+      "dative preposition rhythm",
+      "gefällt mir phrase"
+    ],
+    "storyPrompt": {
+      "title": "Hilfe unter Freunden",
+      "topic": "helping friends and using dative naturally",
+      "level": "A2",
+      "fallbackStaticReadingId": "a2-reading-dative"
+    },
+    "listeningPrompt": {
+      "title": "Dative in action",
+      "task": "Listen for dative pronouns and prepositions in everyday sentences."
+    },
+    "writingPrompt": {
+      "title": "Things that belong to me",
+      "prompt": "Write 5 sentences using dative verbs and pronouns — describe things that belong to you or that you give to others.",
+      "minWords": 35
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a2-chapter-11-dative-real-life-grammar",
+        "a2-chapter-11-dative-real-life-flashcards",
+        "a2-chapter-11-dative-real-life-quiz",
+        "a2-chapter-11-dative-real-life-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 15
+    },
+    "chapterId": "a2-chapter-11-dative-real-life",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a2-chapter-12-two-way-prepositions",
+    "level": "A2",
+    "order": 12,
+    "title": "Two-Way Prepositions: Location vs Direction",
+    "subtitle": "Master in/an/auf/über with dative and accusative.",
+    "realLifeGoal": "Describe where things are and where they go — fluently and correctly.",
+    "estimatedMinutes": 65,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "a2-chapter-11-dative-real-life",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use wo? + dative for location.",
+      "Use wohin? + accusative for direction.",
+      "Apply in, an, auf, über, unter, neben, vor, hinter correctly.",
+      "Describe a room using both location and direction."
+    ],
+    "grammarTopicIds": [
+      "a2-two-way-preposition-set",
+      "a2-two-way-prepositions-depth"
+    ],
+    "vocabThemes": [
+      "Housing / Apartment",
+      "City & Directions"
+    ],
+    "pronunciationFocus": [
+      "preposition linking words",
+      "dative vs accusative article contrast aloud",
+      "room descriptions"
+    ],
+    "storyPrompt": {
+      "title": "Mein Zimmer",
+      "topic": "describing a room with furniture and locations",
+      "level": "A2",
+      "fallbackStaticReadingId": "a2-reading-prepositions"
+    },
+    "listeningPrompt": {
+      "title": "Where is it?",
+      "task": "Listen for location and direction phrases using two-way prepositions."
+    },
+    "writingPrompt": {
+      "title": "My room layout",
+      "prompt": "Write 6 sentences describing where things are in your room (dative) and where you put things (accusative).",
+      "minWords": 40
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a2-chapter-12-two-way-prepositions-grammar",
+        "a2-chapter-12-two-way-prepositions-flashcards",
+        "a2-chapter-12-two-way-prepositions-quiz",
+        "a2-chapter-12-two-way-prepositions-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 15
+    },
+    "chapterId": "a2-chapter-12-two-way-prepositions",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a2-chapter-13-modal-verbs-polite",
+    "level": "A2",
+    "order": 13,
+    "title": "Modal Verbs & Polite Requests",
+    "subtitle": "Ask politely, explain rules, and talk about ability.",
+    "realLifeGoal": "Use all modal verbs naturally to negotiate, ask permission, and give instructions.",
+    "estimatedMinutes": 65,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "a2-chapter-12-two-way-prepositions",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use können, müssen, dürfen, sollen, wollen, and möchten correctly.",
+      "Send the infinitive to the end of the clause.",
+      "Ask polite questions using Könnten Sie or Darf ich.",
+      "Understand rules and instructions in everyday German."
+    ],
+    "grammarTopicIds": [
+      "a2-modal-verbs-deeper",
+      "a2-polite-requests-invitations-excuses"
+    ],
+    "vocabThemes": [
+      "Daily Conversation",
+      "Work"
+    ],
+    "pronunciationFocus": [
+      "könnten Sie phrase",
+      "darf ich intonation",
+      "modal verb final infinitive flow"
+    ],
+    "storyPrompt": {
+      "title": "Die Regeln im Wohnheim",
+      "topic": "rules in a student residence using modal verbs",
+      "level": "A2",
+      "fallbackStaticReadingId": "a2-reading-modal"
+    },
+    "listeningPrompt": {
+      "title": "Rules and requests",
+      "task": "Listen for modal verbs and identify what is allowed, required, or forbidden."
+    },
+    "writingPrompt": {
+      "title": "Rules at home",
+      "prompt": "Write 5 sentences about rules in your apartment or daily life — use at least three different modal verbs.",
+      "minWords": 35
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a2-chapter-13-modal-verbs-polite-grammar",
+        "a2-chapter-13-modal-verbs-polite-flashcards",
+        "a2-chapter-13-modal-verbs-polite-quiz",
+        "a2-chapter-13-modal-verbs-polite-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 15
+    },
+    "chapterId": "a2-chapter-13-modal-verbs-polite",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a2-chapter-14-comparing-opinions",
+    "level": "A2",
+    "order": 14,
+    "title": "Comparing Things & Giving Opinions",
+    "subtitle": "Compare options, express preferences, and give your view.",
+    "realLifeGoal": "Compare products, cities, or courses and give structured opinions in German.",
+    "estimatedMinutes": 65,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "a2-chapter-13-modal-verbs-polite",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Form comparatives: schneller, schöner, interessanter.",
+      "Form superlatives: am schnellsten, am schönsten.",
+      "Use opinion phrases: Ich finde, Ich denke, Meiner Meinung nach.",
+      "Back up opinions with weil or deshalb."
+    ],
+    "grammarTopicIds": [
+      "a2-comparative-superlative-irregular",
+      "a2-gern-lieber-am-liebsten",
+      "a2-adverbial-connectors"
+    ],
+    "vocabThemes": [
+      "Shopping",
+      "Daily Conversation"
+    ],
+    "pronunciationFocus": [
+      "comparative -er ending",
+      "am + superlative -sten",
+      "opinion phrase rhythm"
+    ],
+    "storyPrompt": {
+      "title": "Welche Stadt ist besser?",
+      "topic": "comparing German cities and giving opinions",
+      "level": "A2",
+      "fallbackStaticReadingId": "a2-reading-comparing"
+    },
+    "listeningPrompt": {
+      "title": "Preferences and opinions",
+      "task": "Listen for comparatives, superlatives, and opinion phrases."
+    },
+    "writingPrompt": {
+      "title": "Compare two things",
+      "prompt": "Write 5 sentences comparing two products, cities, or courses — use comparatives, superlatives, and one opinion phrase.",
+      "minWords": 35
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a2-chapter-14-comparing-opinions-grammar",
+        "a2-chapter-14-comparing-opinions-flashcards",
+        "a2-chapter-14-comparing-opinions-quiz",
+        "a2-chapter-14-comparing-opinions-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 15
+    },
+    "chapterId": "a2-chapter-14-comparing-opinions",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a2-chapter-15-future-plans",
+    "level": "A2",
+    "order": 15,
+    "title": "Appointments, Plans & Future Meaning",
+    "subtitle": "Make plans and talk about what is coming up.",
+    "realLifeGoal": "Arrange meetings, explain near-future intentions, and handle calendar language.",
+    "estimatedMinutes": 60,
+    "difficulty": "easy",
+    "unlockRequirement": {
+      "previousChapterId": "a2-chapter-14-comparing-opinions",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use present tense with future time expressions.",
+      "Introduce werden + infinitive for clear future statements.",
+      "Use calendar and appointment vocabulary naturally."
+    ],
+    "grammarTopicIds": [
+      "a2-future-present-werden",
+      "a2-inversion-time-place",
+      "a2-polite-requests-invitations-excuses"
+    ],
+    "vocabThemes": [
+      "Daily Conversation",
+      "Work"
+    ],
+    "pronunciationFocus": [
+      "next week and calendar phrases",
+      "werden pronunciation",
+      "appointment confirmation phrases"
+    ],
+    "storyPrompt": {
+      "title": "Pläne für nächste Woche",
+      "topic": "planning next week with appointments and intentions",
+      "level": "A2",
+      "fallbackStaticReadingId": "a2-reading-future"
+    },
+    "listeningPrompt": {
+      "title": "Making plans",
+      "task": "Listen for future time expressions and appointment phrases."
+    },
+    "writingPrompt": {
+      "title": "Next week plan",
+      "prompt": "Write 5 sentences about your plans for next week — use time expressions and at least one werden sentence.",
+      "minWords": 30
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a2-chapter-15-future-plans-grammar",
+        "a2-chapter-15-future-plans-flashcards",
+        "a2-chapter-15-future-plans-quiz",
+        "a2-chapter-15-future-plans-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 15
+    },
+    "chapterId": "a2-chapter-15-future-plans",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "a2-chapter-16-review-final",
+    "level": "A2",
+    "order": 16,
+    "title": "A2 Review & Final Challenge",
+    "subtitle": "Consolidate all A2 skills with mixed practice.",
+    "realLifeGoal": "Demonstrate A2-level German across all skill areas: grammar, vocab, writing, and listening.",
+    "estimatedMinutes": 90,
+    "difficulty": "hard",
+    "unlockRequirement": {
+      "previousChapterId": "a2-chapter-15-future-plans",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Apply A2 grammar across all topics.",
+      "Review 50+ A2 flashcards covering all chapter themes.",
+      "Pass a comprehensive A2 quiz at 75%+.",
+      "Write a structured paragraph of at least 60 words."
+    ],
+    "grammarTopicIds": [
+      "a2-present-word-order-bridge",
+      "a2-perfekt-haben-vs-sein",
+      "a2-article-changes-map",
+      "a2-accusative-vs-dative",
+      "a2-two-way-preposition-set",
+      "a2-modal-verbs-deeper",
+      "a2-comparative-superlative-irregular",
+      "a2-subordinate-clauses"
+    ],
+    "vocabThemes": [
+      "Daily Conversation",
+      "Food & Drinks",
+      "Travel & Train Station",
+      "Shopping",
+      "Work",
+      "Housing / Apartment",
+      "Doctor Appointment"
+    ],
+    "pronunciationFocus": [
+      "mixed A2 sounds",
+      "past tense flow",
+      "complex sentence rhythm"
+    ],
+    "storyPrompt": {
+      "title": "Ein Jahr in Deutschland",
+      "topic": "a year in Germany — all A2 skills combined",
+      "level": "A2",
+      "fallbackStaticReadingId": "a2-reading-final"
+    },
+    "listeningPrompt": {
+      "title": "A2 mixed listening",
+      "task": "Listen to a longer passage covering daily life, travel, and opinions."
+    },
+    "writingPrompt": {
+      "title": "A year in Germany",
+      "prompt": "Write 8–10 sentences about life in Germany. Use Perfekt, modal verbs, comparatives, and weil/deshalb at least once each.",
+      "minWords": 60
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "a2-chapter-16-review-final-grammar",
+        "a2-chapter-16-review-final-flashcards",
+        "a2-chapter-16-review-final-quiz",
+        "a2-chapter-16-review-final-writing"
+      ],
+      "minQuizScore": 75,
+      "minFlashcardsReviewed": 50
+    },
+    "chapterId": "a2-chapter-16-review-final",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b1-chapter-01-bridge-real-conversations",
+    "level": "B1",
+    "order": 1,
+    "title": "B1 Bridge: From Simple Sentences to Real Conversations",
+    "subtitle": "Upgrade your A2 foundations and start speaking at B1 level.",
+    "realLifeGoal": "Connect ideas into longer, more natural sentences and hold conversations beyond simple Q&A.",
+    "estimatedMinutes": 75,
+    "difficulty": "easy",
+    "outcomes": [
+      "Use subordinate clauses (weil, dass, obwohl) confidently.",
+      "Place verbs correctly in complex sentences.",
+      "Use key B1 connectors to link ideas smoothly.",
+      "Write a short self-introduction at B1 level."
+    ],
+    "grammarTopicIds": [
+      "b1-a2-cases-longer-sentences",
+      "b1-a2-subordinate-clause-review",
+      "b1-a2-adjectives-prepositions-bridge",
+      "b1-connector-effects"
+    ],
+    "vocabThemes": [
+      "Daily Conversation",
+      "Opinions"
+    ],
+    "pronunciationFocus": [
+      "compound sentence rhythm",
+      "verb-end intonation",
+      "connector stress"
+    ],
+    "storyPrompt": {
+      "title": "Ein neues Kapitel",
+      "topic": "daily life and progress in German at B1 level",
+      "level": "B1",
+      "fallbackStaticReadingId": "b1-reading-bridge"
+    },
+    "listeningPrompt": {
+      "title": "Connected everyday speech",
+      "task": "Listen for weil, deshalb, trotzdem, and obwohl as spoken connectors in context."
+    },
+    "writingPrompt": {
+      "title": "B1 self-introduction",
+      "prompt": "Write a short paragraph (40–60 words) introducing yourself at B1 level: who you are, where you live, what you do, and one goal for this year.",
+      "minWords": 40
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "b1-chapter-01-bridge-real-conversations-grammar",
+        "b1-chapter-01-bridge-real-conversations-flashcards",
+        "b1-chapter-01-bridge-real-conversations-quiz",
+        "b1-chapter-01-bridge-real-conversations-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 20
+    },
+    "chapterId": "b1-chapter-01-bridge-real-conversations",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b1-chapter-02-past-experiences",
+    "level": "B1",
+    "order": 2,
+    "title": "Talking About Past Experiences",
+    "subtitle": "Tell stories about what happened — with Perfekt, Präteritum, and time connectors.",
+    "realLifeGoal": "Narrate a personal story or explain what happened in the past without stopping to think about tense.",
+    "estimatedMinutes": 80,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "b1-chapter-01-bridge-real-conversations",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use Präteritum of sein, haben, and all modal verbs.",
+      "Distinguish Perfekt (spoken) vs Präteritum (written/sein/haben/modal).",
+      "Use time connectors: als, nachdem, bevor, während, seitdem.",
+      "Tell a short past story clearly."
+    ],
+    "grammarTopicIds": [
+      "b1-a2-past-tense-bridge",
+      "b1-perfekt-vs-praeteritum",
+      "b1-modal-praeteritum",
+      "b1-narration-time-connectors",
+      "b1-als-vs-wenn",
+      "b1-nachdem-bevor-waehrend-seitdem"
+    ],
+    "vocabThemes": [
+      "Hobbies",
+      "Travel & Train Station"
+    ],
+    "pronunciationFocus": [
+      "war/hatte stress",
+      "narrative pacing",
+      "-te ending in Präteritum"
+    ],
+    "storyPrompt": {
+      "title": "Ein schwieriger Tag in Deutschland",
+      "topic": "a difficult day navigating German bureaucracy",
+      "level": "B1",
+      "fallbackStaticReadingId": "b1-reading-past"
+    },
+    "listeningPrompt": {
+      "title": "A personal story",
+      "task": "Listen for Präteritum forms and time connectors that structure the narrative."
+    },
+    "writingPrompt": {
+      "title": "A memorable experience",
+      "prompt": "Write about a memorable day or experience in 50–70 words. Use at least two time connectors (als, nachdem, bevor) and Präteritum for sein and haben.",
+      "minWords": 50
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "b1-chapter-02-past-experiences-grammar",
+        "b1-chapter-02-past-experiences-flashcards",
+        "b1-chapter-02-past-experiences-quiz",
+        "b1-chapter-02-past-experiences-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 20
+    },
+    "chapterId": "b1-chapter-02-past-experiences",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b1-chapter-03-plans-goals-future",
+    "level": "B1",
+    "order": 3,
+    "title": "Plans, Goals & Future Intentions",
+    "subtitle": "Talk about what you will do, want to do, and hope for.",
+    "realLifeGoal": "Explain your near and longer-term plans clearly — for work, studies, or personal goals.",
+    "estimatedMinutes": 75,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "b1-chapter-02-past-experiences",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Express future plans using present tense with time markers.",
+      "Use werden + infinitive for predictions and formal future.",
+      "Use damit and um...zu to express purpose.",
+      "Describe your goals and plans in structured speech."
+    ],
+    "grammarTopicIds": [
+      "b1-obwohl-damit-sodass",
+      "b1-damit-vs-umzu-advanced",
+      "b1-zu-infinitive-expanded",
+      "b1-experiences-plans-problems"
+    ],
+    "vocabThemes": [
+      "Work",
+      "University"
+    ],
+    "pronunciationFocus": [
+      "werden pronunciation",
+      "purpose clause intonation",
+      "infinitive stress"
+    ],
+    "storyPrompt": {
+      "title": "Meine Pläne für das nächste Jahr",
+      "topic": "future plans for work, studies, and personal goals",
+      "level": "B1",
+      "fallbackStaticReadingId": "b1-reading-future"
+    },
+    "listeningPrompt": {
+      "title": "Plans and intentions",
+      "task": "Listen for purpose expressions (damit, um...zu) and future markers."
+    },
+    "writingPrompt": {
+      "title": "My next six months",
+      "prompt": "Write 50–70 words about your plans for the next six months. Include at least one damit-sentence and one um...zu-sentence.",
+      "minWords": 50
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "b1-chapter-03-plans-goals-future-grammar",
+        "b1-chapter-03-plans-goals-future-flashcards",
+        "b1-chapter-03-plans-goals-future-quiz",
+        "b1-chapter-03-plans-goals-future-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 20
+    },
+    "chapterId": "b1-chapter-03-plans-goals-future",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b1-chapter-04-opinions-reasons",
+    "level": "B1",
+    "order": 4,
+    "title": "Giving Opinions and Reasons",
+    "subtitle": "Express what you think and why — and back it up.",
+    "realLifeGoal": "State opinions clearly, support them with reasons, and compare advantages and disadvantages.",
+    "estimatedMinutes": 75,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "b1-chapter-03-plans-goals-future",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use weil, denn, deshalb, trotzdem correctly.",
+      "Introduce and support opinions with B1-level phrases.",
+      "Compare two options using einerseits...andererseits.",
+      "Write a short opinion paragraph with supporting reasons."
+    ],
+    "grammarTopicIds": [
+      "b1-connectors-consequence-contrast",
+      "b1-connectors-addition-limitation",
+      "b1-einerseits-text-flow",
+      "b1-everyday-opinions-agreement"
+    ],
+    "vocabThemes": [
+      "Opinions",
+      "Daily Conversation"
+    ],
+    "pronunciationFocus": [
+      "opinion phrase stress",
+      "denn vs weil intonation",
+      "contrast emphasis"
+    ],
+    "storyPrompt": {
+      "title": "Homeoffice — Fluch oder Segen?",
+      "topic": "pros and cons of working from home",
+      "level": "B1",
+      "fallbackStaticReadingId": "b1-reading-opinions"
+    },
+    "listeningPrompt": {
+      "title": "Opinions in conversation",
+      "task": "Listen for how speakers introduce and support opinions with connectors."
+    },
+    "writingPrompt": {
+      "title": "Your opinion on a daily topic",
+      "prompt": "Write a 50–70 word opinion paragraph on: Is learning German worth the effort? Use at least three different connectors (weil, deshalb, trotzdem or obwohl).",
+      "minWords": 50
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "b1-chapter-04-opinions-reasons-grammar",
+        "b1-chapter-04-opinions-reasons-flashcards",
+        "b1-chapter-04-opinions-reasons-quiz",
+        "b1-chapter-04-opinions-reasons-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 20
+    },
+    "chapterId": "b1-chapter-04-opinions-reasons",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b1-chapter-05-work-professional",
+    "level": "B1",
+    "order": 5,
+    "title": "Work, Internship & Professional Communication",
+    "subtitle": "Communicate professionally in German at work and in emails.",
+    "realLifeGoal": "Speak and write politely in a German-speaking workplace or internship from day one.",
+    "estimatedMinutes": 80,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "b1-chapter-04-opinions-reasons",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use formal Sie in professional contexts.",
+      "Make polite requests using Konjunktiv II.",
+      "Use verbs with prepositions in work contexts.",
+      "Write a professional email to a supervisor."
+    ],
+    "grammarTopicIds": [
+      "b1-konjunktiv-ii-polite",
+      "b1-wuerde-infinitive-fixed-forms",
+      "b1-verbs-with-prepositions-depth",
+      "b1-formal-emails-complaints"
+    ],
+    "vocabThemes": [
+      "Work",
+      "IT & Software Basics"
+    ],
+    "pronunciationFocus": [
+      "formal address stress",
+      "polite request intonation",
+      "Sie vs sie pronunciation context"
+    ],
+    "storyPrompt": {
+      "title": "Der erste Tag im Praktikum",
+      "topic": "first day at a German internship",
+      "level": "B1",
+      "fallbackStaticReadingId": "b1-reading-work"
+    },
+    "listeningPrompt": {
+      "title": "Professional conversation at work",
+      "task": "Listen for polite requests, Konjunktiv II forms, and formal address in workplace dialogue."
+    },
+    "writingPrompt": {
+      "title": "Email to your supervisor",
+      "prompt": "Write a formal email (50–70 words) to your supervisor asking for feedback on a task. Use formal Sie, Konjunktiv II for the request, and a proper email greeting and sign-off.",
+      "minWords": 50
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "b1-chapter-05-work-professional-grammar",
+        "b1-chapter-05-work-professional-flashcards",
+        "b1-chapter-05-work-professional-quiz",
+        "b1-chapter-05-work-professional-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 20
+    },
+    "chapterId": "b1-chapter-05-work-professional",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b1-chapter-06-university-study",
+    "level": "B1",
+    "order": 6,
+    "title": "University, Exams & Study Life",
+    "subtitle": "Navigate academic life in Germany with confidence.",
+    "realLifeGoal": "Talk about study problems, exams, and deadlines, and write to a professor professionally.",
+    "estimatedMinutes": 75,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "b1-chapter-05-work-professional",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use modal verbs for obligations and permissions in academic contexts.",
+      "Form indirect questions correctly.",
+      "Use subordinate clauses in written and spoken requests.",
+      "Ask a professor for help in formal German."
+    ],
+    "grammarTopicIds": [
+      "b1-a2-subordinate-clause-review",
+      "b1-indirect-questions-review",
+      "b1-reported-speech-dass",
+      "b1-reported-questions"
+    ],
+    "vocabThemes": [
+      "University",
+      "Work"
+    ],
+    "pronunciationFocus": [
+      "indirect question intonation",
+      "ob pronunciation",
+      "university term stress"
+    ],
+    "storyPrompt": {
+      "title": "Prüfungszeit",
+      "topic": "exam stress and asking a professor for help",
+      "level": "B1",
+      "fallbackStaticReadingId": "b1-reading-university"
+    },
+    "listeningPrompt": {
+      "title": "Student conversation about exams",
+      "task": "Listen for indirect questions, dass-clauses, and modal verbs expressing obligation."
+    },
+    "writingPrompt": {
+      "title": "Email to professor",
+      "prompt": "Write a formal email (50–70 words) to your professor asking about exam dates. Use an indirect question (ob/wann) and Konjunktiv II for politeness.",
+      "minWords": 50
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "b1-chapter-06-university-study-grammar",
+        "b1-chapter-06-university-study-flashcards",
+        "b1-chapter-06-university-study-quiz",
+        "b1-chapter-06-university-study-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 20
+    },
+    "chapterId": "b1-chapter-06-university-study",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b1-chapter-07-housing-contracts",
+    "level": "B1",
+    "order": 7,
+    "title": "Housing, Contracts & Neighbour Problems",
+    "subtitle": "Explain apartment issues, understand rental contracts, and contact your landlord.",
+    "realLifeGoal": "Handle real-life housing situations in German — repairs, noise, contracts, and complaints.",
+    "estimatedMinutes": 80,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "b1-chapter-06-university-study",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Understand dative and accusative prepositions in housing contexts.",
+      "Use relative clauses to describe apartments and conditions.",
+      "Use passive voice to describe repairs (intro).",
+      "Write a message to a landlord about a problem."
+    ],
+    "grammarTopicIds": [
+      "b1-relative-clauses-core",
+      "b1-relative-dative-plural",
+      "b1-passive-present-praeteritum",
+      "b1-da-wo-compounds"
+    ],
+    "vocabThemes": [
+      "Housing / Apartment",
+      "German Bureaucracy"
+    ],
+    "pronunciationFocus": [
+      "relative clause pause",
+      "passive construction rhythm",
+      "complaint tone"
+    ],
+    "storyPrompt": {
+      "title": "Ärger mit dem Vermieter",
+      "topic": "dealing with a broken heating and a slow landlord",
+      "level": "B1",
+      "fallbackStaticReadingId": "b1-reading-housing"
+    },
+    "listeningPrompt": {
+      "title": "Tenant-landlord conversation",
+      "task": "Listen for passive constructions and relative clauses used to describe the problem."
+    },
+    "writingPrompt": {
+      "title": "Message to landlord",
+      "prompt": "Write a formal message (50–70 words) to your landlord about a broken heater. Describe the problem, when it started, and request a repair. Use at least one passive sentence.",
+      "minWords": 50
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "b1-chapter-07-housing-contracts-grammar",
+        "b1-chapter-07-housing-contracts-flashcards",
+        "b1-chapter-07-housing-contracts-quiz",
+        "b1-chapter-07-housing-contracts-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 20
+    },
+    "chapterId": "b1-chapter-07-housing-contracts",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b1-chapter-08-health-insurance",
+    "level": "B1",
+    "order": 8,
+    "title": "Health, Insurance & Appointments",
+    "subtitle": "Describe symptoms, make appointments, and understand medical advice.",
+    "realLifeGoal": "Handle any health-related interaction in German — doctor, pharmacy, insurance — with confidence.",
+    "estimatedMinutes": 75,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "b1-chapter-07-housing-contracts",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use reflexive verbs in health contexts.",
+      "Use dative verbs: helfen, empfehlen, verschreiben.",
+      "Give and receive advice using sollen/sollte.",
+      "Describe symptoms clearly and make a doctor appointment."
+    ],
+    "grammarTopicIds": [
+      "b1-reflexive-verbs-with-prepositions",
+      "b1-everyday-advice",
+      "b1-appointments-symptoms-bureaucracy",
+      "b1-scheinen-anfangen-aufhoeren-versuchen"
+    ],
+    "vocabThemes": [
+      "Body & Health",
+      "Doctor Appointment"
+    ],
+    "pronunciationFocus": [
+      "symptom description pace",
+      "empfehlen/verschreiben stress",
+      "wh-question at appointment"
+    ],
+    "storyPrompt": {
+      "title": "Beim Hausarzt",
+      "topic": "a doctor visit with symptoms and advice",
+      "level": "B1",
+      "fallbackStaticReadingId": "b1-reading-health"
+    },
+    "listeningPrompt": {
+      "title": "Appointment at the doctor",
+      "task": "Listen for symptom descriptions, dative verbs, and advice phrases in a medical dialogue."
+    },
+    "writingPrompt": {
+      "title": "Describe how you feel",
+      "prompt": "Write 50–70 words about a time you were sick. Include symptoms, what the doctor said, and what you were advised to do. Use at least one sollte-sentence.",
+      "minWords": 50
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "b1-chapter-08-health-insurance-grammar",
+        "b1-chapter-08-health-insurance-flashcards",
+        "b1-chapter-08-health-insurance-quiz",
+        "b1-chapter-08-health-insurance-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 20
+    },
+    "chapterId": "b1-chapter-08-health-insurance",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b1-chapter-09-travel-complaints",
+    "level": "B1",
+    "order": 9,
+    "title": "Travel Problems, Complaints & Customer Service",
+    "subtitle": "Handle delays, cancellations, and complaints politely in German.",
+    "realLifeGoal": "Stay calm and communicate clearly when things go wrong while travelling or using services.",
+    "estimatedMinutes": 75,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "b1-chapter-08-health-insurance",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Make polite complaints using Konjunktiv II.",
+      "Use passive in official announcements.",
+      "Explain a problem with connectors and logical structure.",
+      "Write a polite complaint email."
+    ],
+    "grammarTopicIds": [
+      "b1-konjunktiv-ii-polite",
+      "b1-hypothetical-wenn",
+      "b1-passive-present-praeteritum",
+      "b1-connectors-consequence-contrast"
+    ],
+    "vocabThemes": [
+      "Travel & Train Station",
+      "City & Directions"
+    ],
+    "pronunciationFocus": [
+      "complaint intonation",
+      "polite vs frustrated tone",
+      "delay announcement style"
+    ],
+    "storyPrompt": {
+      "title": "Zugverspätung und Ärger",
+      "topic": "dealing with a delayed train and requesting compensation",
+      "level": "B1",
+      "fallbackStaticReadingId": "b1-reading-complaints"
+    },
+    "listeningPrompt": {
+      "title": "Station announcement and complaint",
+      "task": "Listen for passive constructions in official announcements and Konjunktiv II in polite complaints."
+    },
+    "writingPrompt": {
+      "title": "Complaint email to Deutsche Bahn",
+      "prompt": "Write a formal complaint email (60–80 words) about a train delay. Explain what happened, the impact it had, and request compensation. Use Konjunktiv II and at least one passive sentence.",
+      "minWords": 60
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "b1-chapter-09-travel-complaints-grammar",
+        "b1-chapter-09-travel-complaints-flashcards",
+        "b1-chapter-09-travel-complaints-quiz",
+        "b1-chapter-09-travel-complaints-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 20
+    },
+    "chapterId": "b1-chapter-09-travel-complaints",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b1-chapter-10-relative-clauses",
+    "level": "B1",
+    "order": 10,
+    "title": "Relative Clauses for Better Descriptions",
+    "subtitle": "Describe people, places, and objects more precisely and naturally.",
+    "realLifeGoal": "Add detail and texture to your German by connecting descriptions using relative clauses.",
+    "estimatedMinutes": 80,
+    "difficulty": "hard",
+    "unlockRequirement": {
+      "previousChapterId": "b1-chapter-09-travel-complaints",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Form relative clauses with correct gender and case agreement.",
+      "Use accusative and dative relative pronouns accurately.",
+      "Use relative pronouns with prepositions.",
+      "Describe a person, place, or situation using a relative clause."
+    ],
+    "grammarTopicIds": [
+      "b1-relative-clauses-core",
+      "b1-relative-dative-plural",
+      "b1-relative-pronouns-overview",
+      "b1-pronoun-reference-clarity"
+    ],
+    "vocabThemes": [
+      "City & Directions",
+      "Housing / Apartment"
+    ],
+    "pronunciationFocus": [
+      "relative clause pause pattern",
+      "den/dem/denen distinction",
+      "whose-clause flow"
+    ],
+    "storyPrompt": {
+      "title": "Die Wohnung, die ich gefunden habe",
+      "topic": "finding the perfect flat described with relative clauses",
+      "level": "B1",
+      "fallbackStaticReadingId": "b1-reading-relative"
+    },
+    "listeningPrompt": {
+      "title": "Describing people and places",
+      "task": "Listen for relative pronouns and pay attention to the gender and case used in each clause."
+    },
+    "writingPrompt": {
+      "title": "Describe your ideal apartment",
+      "prompt": "Write 50–70 words describing your ideal apartment using at least two relative clauses. Include one dative relative pronoun.",
+      "minWords": 50
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "b1-chapter-10-relative-clauses-grammar",
+        "b1-chapter-10-relative-clauses-flashcards",
+        "b1-chapter-10-relative-clauses-quiz",
+        "b1-chapter-10-relative-clauses-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 20
+    },
+    "chapterId": "b1-chapter-10-relative-clauses",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b1-chapter-11-konjunktiv-ii",
+    "level": "B1",
+    "order": 11,
+    "title": "Konjunktiv II for Polite Requests and Advice",
+    "subtitle": "Make polite requests, give advice, and talk about hypothetical situations.",
+    "realLifeGoal": "Sound naturally polite in German — at work, with strangers, and in formal situations.",
+    "estimatedMinutes": 80,
+    "difficulty": "hard",
+    "unlockRequirement": {
+      "previousChapterId": "b1-chapter-10-relative-clauses",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use könnte, würde, hätte, wäre for polite requests and hypotheticals.",
+      "Form wenn-sentences with Konjunktiv II.",
+      "Give advice using sollte.",
+      "Ask for help politely in work and everyday situations."
+    ],
+    "grammarTopicIds": [
+      "b1-konjunktiv-ii-polite",
+      "b1-hypothetical-wenn",
+      "b1-wishes-advice-unreal",
+      "b1-wuerde-infinitive-fixed-forms"
+    ],
+    "vocabThemes": [
+      "Daily Conversation",
+      "Work"
+    ],
+    "pronunciationFocus": [
+      "Konjunktiv II softening",
+      "wenn-clause pausing",
+      "advice tone"
+    ],
+    "storyPrompt": {
+      "title": "Was würdest du tun?",
+      "topic": "hypothetical situations and giving advice",
+      "level": "B1",
+      "fallbackStaticReadingId": "b1-reading-konjunktiv"
+    },
+    "listeningPrompt": {
+      "title": "Polite requests and hypotheticals",
+      "task": "Listen for könnte, würde, hätte, and wäre and notice how they change the tone."
+    },
+    "writingPrompt": {
+      "title": "Advice to a friend",
+      "prompt": "Write 50–70 words giving advice to a friend who is stressed about their German level. Use at least two sollte-sentences and one wenn-clause.",
+      "minWords": 50
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "b1-chapter-11-konjunktiv-ii-grammar",
+        "b1-chapter-11-konjunktiv-ii-flashcards",
+        "b1-chapter-11-konjunktiv-ii-quiz",
+        "b1-chapter-11-konjunktiv-ii-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 20
+    },
+    "chapterId": "b1-chapter-11-konjunktiv-ii",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b1-chapter-12-passive-voice",
+    "level": "B1",
+    "order": 12,
+    "title": "Passive Voice in Everyday and Official German",
+    "subtitle": "Understand official texts, signs, and announcements — and write like they do.",
+    "realLifeGoal": "Read and understand official German documents, signs, and instructions without confusion.",
+    "estimatedMinutes": 80,
+    "difficulty": "hard",
+    "unlockRequirement": {
+      "previousChapterId": "b1-chapter-11-konjunktiv-ii",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Form and use Vorgangspassiv: werden + Partizip II.",
+      "Use Passiv Perfekt: ist/sind + Partizip II + worden.",
+      "Combine passive with modal verbs.",
+      "Distinguish passive from man-sentences."
+    ],
+    "grammarTopicIds": [
+      "b1-passive-present-praeteritum",
+      "b1-passive-perfect",
+      "b1-passive-with-modals",
+      "b1-man-vs-passive"
+    ],
+    "vocabThemes": [
+      "German Bureaucracy",
+      "Ausländerbehörde / Visa"
+    ],
+    "pronunciationFocus": [
+      "worden vs geworden",
+      "passive announcement tone",
+      "müssen + werden rhythm"
+    ],
+    "storyPrompt": {
+      "title": "Wie wird ein Antrag bearbeitet?",
+      "topic": "official German processes described in passive voice",
+      "level": "B1",
+      "fallbackStaticReadingId": "b1-reading-passive"
+    },
+    "listeningPrompt": {
+      "title": "Official announcement with passive",
+      "task": "Listen for passive constructions in announcements and identify what is being done and to whom."
+    },
+    "writingPrompt": {
+      "title": "Describe a process",
+      "prompt": "Write 50–70 words describing how something is processed or organized (e.g. how a visa application works) using passive voice. Include at least one passive with a modal verb.",
+      "minWords": 50
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "b1-chapter-12-passive-voice-grammar",
+        "b1-chapter-12-passive-voice-flashcards",
+        "b1-chapter-12-passive-voice-quiz",
+        "b1-chapter-12-passive-voice-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 20
+    },
+    "chapterId": "b1-chapter-12-passive-voice",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b1-chapter-13-formal-emails",
+    "level": "B1",
+    "order": 13,
+    "title": "Formal Emails and Written Requests",
+    "subtitle": "Write polished, professional German emails for any formal situation.",
+    "realLifeGoal": "Write formal emails to German universities, employers, landlords, and government offices without errors.",
+    "estimatedMinutes": 75,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "b1-chapter-12-passive-voice",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use correct formal email structure (Betreff, Anrede, Hauptteil, Grußformel).",
+      "Use indirect questions in formal writing.",
+      "Use Konjunktiv II for polite requests in writing.",
+      "Adapt tone and language to the recipient."
+    ],
+    "grammarTopicIds": [
+      "b1-formal-emails-complaints",
+      "b1-indirect-questions-review",
+      "b1-konjunktiv-ii-polite",
+      "b1-reported-speech-dass"
+    ],
+    "vocabThemes": [
+      "Work",
+      "German Bureaucracy"
+    ],
+    "pronunciationFocus": [
+      "reading emails aloud",
+      "formal phrase rhythm",
+      "greeting pronunciation"
+    ],
+    "storyPrompt": {
+      "title": "Eine formelle E-Mail schreiben",
+      "topic": "writing a formal email for an internship application",
+      "level": "B1",
+      "fallbackStaticReadingId": "b1-reading-emails"
+    },
+    "listeningPrompt": {
+      "title": "Formal spoken requests",
+      "task": "Listen to formal spoken communication and notice phrases that also work in written emails."
+    },
+    "writingPrompt": {
+      "title": "Formal request email",
+      "prompt": "Write a formal email (60–80 words) to a company requesting an internship interview. Include: formal greeting, reason for writing, an indirect question, a polite request using Konjunktiv II, and a formal sign-off.",
+      "minWords": 60
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "b1-chapter-13-formal-emails-grammar",
+        "b1-chapter-13-formal-emails-flashcards",
+        "b1-chapter-13-formal-emails-quiz",
+        "b1-chapter-13-formal-emails-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 20
+    },
+    "chapterId": "b1-chapter-13-formal-emails",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b1-chapter-14-discussion-skills",
+    "level": "B1",
+    "order": 14,
+    "title": "Discussion Skills: Agreeing, Disagreeing, Explaining",
+    "subtitle": "Take part in structured discussions and support your view clearly.",
+    "realLifeGoal": "Contribute to discussions in class, at work, or in daily life — agreeing, disagreeing, and explaining your view.",
+    "estimatedMinutes": 75,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "b1-chapter-13-formal-emails",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use agreeing and disagreeing phrases naturally.",
+      "Structure a short spoken argument with connectors.",
+      "Compare two options using advantages and disadvantages.",
+      "Participate in a mini-debate in German."
+    ],
+    "grammarTopicIds": [
+      "b1-everyday-opinions-agreement",
+      "b1-connectors-addition-limitation",
+      "b1-paired-connectors",
+      "b1-einerseits-text-flow"
+    ],
+    "vocabThemes": [
+      "Opinions",
+      "Daily Conversation"
+    ],
+    "pronunciationFocus": [
+      "agreement vs disagreement intonation",
+      "raised emphasis for contrast",
+      "debate pacing"
+    ],
+    "storyPrompt": {
+      "title": "Sollte man soziale Medien begrenzen?",
+      "topic": "a classroom discussion about limiting social media",
+      "level": "B1",
+      "fallbackStaticReadingId": "b1-reading-discussion"
+    },
+    "listeningPrompt": {
+      "title": "Mini-discussion extract",
+      "task": "Listen for how speakers agree, disagree, give examples, and use einerseits/andererseits."
+    },
+    "writingPrompt": {
+      "title": "Discussion essay paragraph",
+      "prompt": "Write 60–80 words on whether young people should learn German. Present both sides (einerseits/andererseits) and give your own opinion with a reason.",
+      "minWords": 60
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "b1-chapter-14-discussion-skills-grammar",
+        "b1-chapter-14-discussion-skills-flashcards",
+        "b1-chapter-14-discussion-skills-quiz",
+        "b1-chapter-14-discussion-skills-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 20
+    },
+    "chapterId": "b1-chapter-14-discussion-skills",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b1-chapter-15-media-technology",
+    "level": "B1",
+    "order": 15,
+    "title": "Media, Technology & Society",
+    "subtitle": "Talk about apps, AI, social media, and digital life in German.",
+    "realLifeGoal": "Discuss technology and society topics in German — useful for work, studies, and everyday life.",
+    "estimatedMinutes": 75,
+    "difficulty": "medium",
+    "unlockRequirement": {
+      "previousChapterId": "b1-chapter-14-discussion-skills",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use verbs with prepositions in technology contexts.",
+      "Form dass/ob-clauses for opinions and reported speech.",
+      "Use passive to describe technological processes.",
+      "Write an opinion paragraph about learning with technology."
+    ],
+    "grammarTopicIds": [
+      "b1-verbs-with-prepositions-depth",
+      "b1-da-wo-compounds",
+      "b1-passive-with-modals",
+      "b1-reported-speech-dass"
+    ],
+    "vocabThemes": [
+      "IT & Software Basics",
+      "Opinions"
+    ],
+    "pronunciationFocus": [
+      "tech vocabulary stress",
+      "dass-clause rhythm",
+      "passive technology descriptions"
+    ],
+    "storyPrompt": {
+      "title": "Deutsch lernen mit Apps",
+      "topic": "technology and language learning in the digital age",
+      "level": "B1",
+      "fallbackStaticReadingId": "b1-reading-technology"
+    },
+    "listeningPrompt": {
+      "title": "Tech and society discussion",
+      "task": "Listen for verbs with prepositions, dass-clauses, and passive in a discussion about technology."
+    },
+    "writingPrompt": {
+      "title": "Opinion: Learning with apps",
+      "prompt": "Write 60–80 words giving your opinion on learning German with an app. Use at least one passive sentence, one dass-clause, and two different connectors.",
+      "minWords": 60
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "b1-chapter-15-media-technology-grammar",
+        "b1-chapter-15-media-technology-flashcards",
+        "b1-chapter-15-media-technology-quiz",
+        "b1-chapter-15-media-technology-writing"
+      ],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 20
+    },
+    "chapterId": "b1-chapter-15-media-technology",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b1-chapter-16-review-final-challenge",
+    "level": "B1",
+    "order": 16,
+    "title": "B1 Review & Final Challenge",
+    "subtitle": "Bring it all together and prove your B1 readiness.",
+    "realLifeGoal": "Demonstrate B1-level German across grammar, vocabulary, speaking, listening, and writing.",
+    "estimatedMinutes": 100,
+    "difficulty": "hard",
+    "unlockRequirement": {
+      "previousChapterId": "b1-chapter-15-media-technology",
+      "minCompletionPercent": 70,
+      "minQuizScore": 70
+    },
+    "outcomes": [
+      "Use past, present, and future tenses correctly in mixed context.",
+      "Apply relative clauses, Konjunktiv II, and passive voice in real sentences.",
+      "Write a structured paragraph combining multiple B1 grammar points.",
+      "Demonstrate B1 level readiness for oral and written communication."
+    ],
+    "grammarTopicIds": [
+      "b1-perfekt-vs-praeteritum",
+      "b1-konjunktiv-ii-polite",
+      "b1-passive-present-praeteritum",
+      "b1-relative-clauses-core",
+      "b1-connectors-consequence-contrast",
+      "b1-indirect-questions-review"
+    ],
+    "vocabThemes": [
+      "Daily Conversation",
+      "Work",
+      "University",
+      "German Bureaucracy"
+    ],
+    "pronunciationFocus": [
+      "connected speech fluency",
+      "formal vs informal register",
+      "B1 sentence complexity"
+    ],
+    "storyPrompt": {
+      "title": "Bereit für B2",
+      "topic": "reflecting on B1 progress and preparing for B2",
+      "level": "B1",
+      "fallbackStaticReadingId": "b1-reading-final"
+    },
+    "listeningPrompt": {
+      "title": "B1 mixed listening challenge",
+      "task": "Listen to a mixed-level conversation and identify grammar structures: past tense, passive, relative clauses, and Konjunktiv II."
+    },
+    "writingPrompt": {
+      "title": "B1 final writing challenge",
+      "prompt": "Write 80–100 words about what you have learned at B1 level and what your German goals are for the next year. Use past, present, relative clauses, and at least one Konjunktiv II sentence.",
+      "minWords": 80
+    },
+    "completionRules": {
+      "requiredActivityIds": [
+        "b1-chapter-16-review-final-challenge-grammar",
+        "b1-chapter-16-review-final-challenge-flashcards",
+        "b1-chapter-16-review-final-challenge-quiz",
+        "b1-chapter-16-review-final-challenge-writing",
+        "b1-chapter-16-review-final-challenge-listening"
+      ],
+      "minQuizScore": 75,
+      "minFlashcardsReviewed": 60
+    },
+    "chapterId": "b1-chapter-16-review-final-challenge",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b2-chapter-01",
+    "level": "B2",
+    "order": 1,
+    "title": "B2 Complex Arguments",
+    "subtitle": "Structured course content is coming next.",
+    "realLifeGoal": "B2 guided chapters will unlock after the A1 course model is expanded.",
+    "estimatedMinutes": 0,
+    "difficulty": "medium",
+    "outcomes": [
+      "This level is visible in the roadmap without showing broken content.",
+      "Grammar browser still contains static lessons for this level where available."
+    ],
+    "grammarTopicIds": [],
+    "vocabThemes": [],
+    "pronunciationFocus": [],
+    "storyPrompt": {
+      "title": "B2 sample story",
+      "topic": "B2 practice",
+      "level": "B2"
+    },
+    "listeningPrompt": {
+      "title": "B2 listening",
+      "task": "Practice activity coming soon."
+    },
+    "writingPrompt": {
+      "title": "B2 writing",
+      "prompt": "Practice activity coming soon.",
+      "minWords": 0
+    },
+    "completionRules": {
+      "requiredActivityIds": [],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 0
+    },
+    "chapterId": "b2-chapter-01",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "b2-chapter-02",
+    "level": "B2",
+    "order": 2,
+    "title": "B2 Professional Fluency",
+    "subtitle": "Structured course content is coming next.",
+    "realLifeGoal": "B2 guided chapters will unlock after the A1 course model is expanded.",
+    "estimatedMinutes": 0,
+    "difficulty": "medium",
+    "outcomes": [
+      "This level is visible in the roadmap without showing broken content.",
+      "Grammar browser still contains static lessons for this level where available."
+    ],
+    "grammarTopicIds": [],
+    "vocabThemes": [],
+    "pronunciationFocus": [],
+    "storyPrompt": {
+      "title": "B2 sample story",
+      "topic": "B2 practice",
+      "level": "B2"
+    },
+    "listeningPrompt": {
+      "title": "B2 listening",
+      "task": "Practice activity coming soon."
+    },
+    "writingPrompt": {
+      "title": "B2 writing",
+      "prompt": "Practice activity coming soon.",
+      "minWords": 0
+    },
+    "completionRules": {
+      "requiredActivityIds": [],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 0
+    },
+    "chapterId": "b2-chapter-02",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "c1-chapter-01",
+    "level": "C1",
+    "order": 1,
+    "title": "C1 Academic & Professional German",
+    "subtitle": "Structured course content is coming next.",
+    "realLifeGoal": "C1 guided chapters will unlock after the A1 course model is expanded.",
+    "estimatedMinutes": 0,
+    "difficulty": "medium",
+    "outcomes": [
+      "This level is visible in the roadmap without showing broken content.",
+      "Grammar browser still contains static lessons for this level where available."
+    ],
+    "grammarTopicIds": [],
+    "vocabThemes": [],
+    "pronunciationFocus": [],
+    "storyPrompt": {
+      "title": "C1 sample story",
+      "topic": "C1 practice",
+      "level": "C1"
+    },
+    "listeningPrompt": {
+      "title": "C1 listening",
+      "task": "Practice activity coming soon."
+    },
+    "writingPrompt": {
+      "title": "C1 writing",
+      "prompt": "Practice activity coming soon.",
+      "minWords": 0
+    },
+    "completionRules": {
+      "requiredActivityIds": [],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 0
+    },
+    "chapterId": "c1-chapter-01",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "c1-chapter-02",
+    "level": "C1",
+    "order": 2,
+    "title": "C1 Nuance, Register & Precision",
+    "subtitle": "Structured course content is coming next.",
+    "realLifeGoal": "C1 guided chapters will unlock after the A1 course model is expanded.",
+    "estimatedMinutes": 0,
+    "difficulty": "medium",
+    "outcomes": [
+      "This level is visible in the roadmap without showing broken content.",
+      "Grammar browser still contains static lessons for this level where available."
+    ],
+    "grammarTopicIds": [],
+    "vocabThemes": [],
+    "pronunciationFocus": [],
+    "storyPrompt": {
+      "title": "C1 sample story",
+      "topic": "C1 practice",
+      "level": "C1"
+    },
+    "listeningPrompt": {
+      "title": "C1 listening",
+      "task": "Practice activity coming soon."
+    },
+    "writingPrompt": {
+      "title": "C1 writing",
+      "prompt": "Practice activity coming soon.",
+      "minWords": 0
+    },
+    "completionRules": {
+      "requiredActivityIds": [],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 0
+    },
+    "chapterId": "c1-chapter-02",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "c2-chapter-01",
+    "level": "C2",
+    "order": 1,
+    "title": "C2 Near-Native Mastery",
+    "subtitle": "Structured course content is coming next.",
+    "realLifeGoal": "C2 guided chapters will unlock after the A1 course model is expanded.",
+    "estimatedMinutes": 0,
+    "difficulty": "medium",
+    "outcomes": [
+      "This level is visible in the roadmap without showing broken content.",
+      "Grammar browser still contains static lessons for this level where available."
+    ],
+    "grammarTopicIds": [],
+    "vocabThemes": [],
+    "pronunciationFocus": [],
+    "storyPrompt": {
+      "title": "C2 sample story",
+      "topic": "C2 practice",
+      "level": "C2"
+    },
+    "listeningPrompt": {
+      "title": "C2 listening",
+      "task": "Practice activity coming soon."
+    },
+    "writingPrompt": {
+      "title": "C2 writing",
+      "prompt": "Practice activity coming soon.",
+      "minWords": 0
+    },
+    "completionRules": {
+      "requiredActivityIds": [],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 0
+    },
+    "chapterId": "c2-chapter-01",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  },
+  {
+    "id": "c2-chapter-02",
+    "level": "C2",
+    "order": 2,
+    "title": "C2 Style, Idiom & Literature",
+    "subtitle": "Structured course content is coming next.",
+    "realLifeGoal": "C2 guided chapters will unlock after the A1 course model is expanded.",
+    "estimatedMinutes": 0,
+    "difficulty": "medium",
+    "outcomes": [
+      "This level is visible in the roadmap without showing broken content.",
+      "Grammar browser still contains static lessons for this level where available."
+    ],
+    "grammarTopicIds": [],
+    "vocabThemes": [],
+    "pronunciationFocus": [],
+    "storyPrompt": {
+      "title": "C2 sample story",
+      "topic": "C2 practice",
+      "level": "C2"
+    },
+    "listeningPrompt": {
+      "title": "C2 listening",
+      "task": "Practice activity coming soon."
+    },
+    "writingPrompt": {
+      "title": "C2 writing",
+      "prompt": "Practice activity coming soon.",
+      "minWords": 0
+    },
+    "completionRules": {
+      "requiredActivityIds": [],
+      "minQuizScore": 70,
+      "minFlashcardsReviewed": 0
+    },
+    "chapterId": "c2-chapter-02",
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.043Z"
+  }
+]

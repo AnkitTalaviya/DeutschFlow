@@ -37,6 +37,7 @@ type StoryTextSize = 'text-lg' | 'text-xl' | 'text-2xl' | 'text-3xl';
 type StoryTextAlign = 'left' | 'center' | 'justify';
 
 const REVIEW_STORY_WORD_LIMIT = 5;
+const LEARN_STORY_INTENT_KEY = 'deutschflow:story:learnPrompt';
 
 const STORY_TEXT_SIZE_OPTIONS: Array<{ label: string; value: StoryTextSize }> = [
   { label: 'S', value: 'text-lg' },
@@ -145,9 +146,34 @@ export function AIStoryGenerator() {
   const [savingWord, setSavingWord] = useState(false);
   const [isReading, setIsReading] = useState(false);
   const [savedStories, setSavedStories] = useState<AIStoryResult[]>([]);
+  const [autoGenerateFromIntent, setAutoGenerateFromIntent] = useState(false);
   const storyFeature = getFeatureAvailability('story_generation');
   const storyWordFeature = getFeatureAvailability('story_word_enrichment');
   const reviewCards = useMemo(() => buildReviewCards(srsItems), [srsItems]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') {
+      return;
+    }
+
+    const rawIntent = window.sessionStorage.getItem(LEARN_STORY_INTENT_KEY);
+    if (!rawIntent) {
+      return;
+    }
+
+    window.sessionStorage.removeItem(LEARN_STORY_INTENT_KEY);
+
+    try {
+      const intent = JSON.parse(rawIntent) as { title?: string; topic?: string; level?: string };
+      if (intent.topic) {
+        setTopic(intent.topic);
+      }
+      setLength('short');
+      setAutoGenerateFromIntent(Boolean(intent.topic));
+    } catch {
+      setTopic('');
+    }
+  }, []);
 
   useEffect(() => {
     const fetchStories = async () => {
@@ -322,6 +348,17 @@ export function AIStoryGenerator() {
       setLoading(false);
     }
   };
+
+  useEffect(() => {
+    if (!autoGenerateFromIntent || loading || srsLoading || !profile || !user) {
+      return;
+    }
+
+    setAutoGenerateFromIntent(false);
+    void generateStory();
+    // generateStory intentionally stays local to this component; this effect only fires once per learning intent.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [autoGenerateFromIntent, loading, profile, srsLoading, user]);
 
   const generationDisabled = loading || srsLoading;
 

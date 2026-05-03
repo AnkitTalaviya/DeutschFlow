@@ -116,7 +116,7 @@ export function FlashcardCard({
           }
         }}
         className={cn(
-          'relative h-[clamp(19rem,48dvh,28rem)] w-full touch-pan-y select-none sm:h-[clamp(22rem,54dvh,31rem)]',
+          'relative h-[clamp(17rem,42dvh,26rem)] w-full touch-pan-y select-none sm:h-[clamp(20rem,48dvh,29rem)]',
           disabled && 'pointer-events-none opacity-80',
         )}
       >

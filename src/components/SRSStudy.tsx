@@ -18,6 +18,11 @@ import {
 } from '../lib/srs/filters';
 import { buildDisplayWord, isFlashcardEditable } from '../lib/srs/defaults';
 import { recordFlashcardStudyCompletion } from '../lib/progress/studyProgress';
+import { flashcardRepository } from '../lib/content/flashcardRepository';
+import { learningPathRepository } from '../lib/content/learningPathRepository';
+import { convertContentFlashcardToSRSItem } from '../lib/flashcards/contentDeck';
+import { LEARN_DECK_INTENT_KEY, type LearnDeckIntent } from '../lib/learn/activityIntents';
+import { recordLearningActivityProgress } from '../lib/learn/progressService';
 import type { AppView, FlashcardDraft, SRSItem, SRSRating } from '../types';
 import { FlashcardCreateModal } from './flashcards/FlashcardCreateModal';
 import { FlashcardEmptyState } from './flashcards/FlashcardEmptyState';
@@ -81,6 +86,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   const [createModalOpen, setCreateModalOpen] = useState(false);
   const [editingCard, setEditingCard] = useState<SRSItem | null>(null);
   const completionKeyRef = useRef('');
+  const learningDeckIntentRef = useRef<LearnDeckIntent | null>(null);
 
   const session = useFlashcardSession({
     onReview: reviewCard,
@@ -142,6 +148,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
 
     setSessionError(null);
     completionKeyRef.current = '';
+    learningDeckIntentRef.current = null;
     session.startSession(nextDeck, { title: buildSessionTitle(nextFilters) });
     return true;
   };
@@ -191,6 +198,82 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
       setCreateModalOpen(true);
     }
   }, [createModalOpen, editingCard, session.currentItem]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined' || loading || session.currentItem || createModalOpen || editingCard) {
+      return;
+    }
+
+    const rawIntent = window.sessionStorage.getItem(LEARN_DECK_INTENT_KEY);
+    if (!rawIntent) {
+      return;
+    }
+
+    window.sessionStorage.removeItem(LEARN_DECK_INTENT_KEY);
+
+    let intent: LearnDeckIntent;
+    try {
+      intent = JSON.parse(rawIntent) as LearnDeckIntent;
+    } catch {
+      setSessionError('Could not read the learning deck request.');
+      return;
+    }
+
+    const level = intent.level ?? profile?.level ?? 'A1';
+    const themes = Array.isArray(intent.themes) ? intent.themes.filter(Boolean) : [];
+    const title = intent.chapterTitle ? `${intent.chapterTitle} Flashcards` : 'Learning Path Flashcards';
+    const existingDeck = sortDeckForStudy(items)
+      .filter((item) => item.level === level && themes.includes(item.theme ?? ''))
+      .slice(0, 20);
+
+    let cancelled = false;
+
+    void Promise.all(
+      themes.map((theme) => flashcardRepository.getFlashcards({ level, theme })),
+    )
+      .then((packs) => {
+        const existingWords = new Set(items.map((item) => item.word.toLowerCase()));
+        const contentCards = packs
+          .flat()
+          .filter((card) => !existingWords.has(card.word.toLowerCase()))
+          .slice(0, Math.max(0, 20 - existingDeck.length));
+
+        if (existingDeck.length > 0 && contentCards.length === 0) {
+          return { items: [] as typeof existingDeck, existingOnly: true };
+        }
+
+        if (contentCards.length === 0) {
+          throw new Error('No content flashcards are available for this chapter yet.');
+        }
+
+        const drafts = contentCards.map((card) => convertContentFlashcardToSRSItem(card) as FlashcardDraft);
+        return bulkAddCards(drafts).then((result) => ({ items: result.items, existingOnly: false }));
+      })
+      .then((result) => {
+        if (cancelled) {
+          return;
+        }
+
+        const studyDeck = result.existingOnly
+          ? existingDeck
+          : sortDeckForStudy([...existingDeck, ...result.items]).slice(0, 20);
+        setFilters({ ...DEFAULT_DECK_FILTERS, dueOnly: false, status: 'all', starredOnly: false, level, theme: themes[0] ?? '', partOfSpeech: 'all' });
+        setSessionError(null);
+        completionKeyRef.current = '';
+        learningDeckIntentRef.current = intent;
+        session.startSession(studyDeck, { title });
+      })
+      .catch((deckError) => {
+        console.error('Learning path flashcard load failed:', deckError);
+        if (!cancelled) {
+          setSessionError(deckError instanceof Error ? deckError.message : 'Could not load this chapter deck right now.');
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [bulkAddCards, createModalOpen, editingCard, items, loading, profile?.level, session, session.currentItem]);
 
   useEffect(() => {
     if (!session.currentItem || session.completed || createModalOpen || editingCard) {
@@ -261,12 +344,12 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     completionKeyRef.current = completionKey;
 
     const finalizeSession = async () => {
-      try {
-        const knowCount = session.stats.knowCount;
-        const learnAgainCount = session.stats.learnAgainCount;
-        const xpEarned = session.stats.xpEarned;
-        const sessionWords = session.queue.map((item) => ({ word: item.word, translation: item.translation }));
+      const knowCount = session.stats.knowCount;
+      const learnAgainCount = session.stats.learnAgainCount;
+      const xpEarned = session.stats.xpEarned;
+      const sessionWords = session.queue.map((item) => ({ word: item.word, translation: item.translation }));
 
+      try {
         await recordFlashcardStudyCompletion({
           uid: user.uid,
           sessionTitle: session.sessionTitle,
@@ -276,15 +359,33 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
           xpEarned,
           sessionWords,
         });
-
-        confetti({
-          particleCount: 140,
-          spread: 72,
-          origin: { y: 0.6 },
-        });
       } catch (completionError) {
         console.error('Completing flashcard session failed:', completionError);
       }
+
+      try {
+        const learningDeckIntent = learningDeckIntentRef.current;
+        if (learningDeckIntent?.chapterId) {
+          const chapter = await learningPathRepository.getChapterById(learningDeckIntent.chapterId);
+          if (chapter) {
+            await recordLearningActivityProgress({
+              userId: user.uid,
+              chapter,
+              flashcardsReviewedDelta: session.reviewLog.length,
+            });
+          }
+        }
+      } catch (learningProgressError) {
+        console.error('Saving learning path flashcard progress failed:', learningProgressError);
+      } finally {
+        learningDeckIntentRef.current = null;
+      }
+
+      confetti({
+        particleCount: 140,
+        spread: 72,
+        origin: { y: 0.6 },
+      });
     };
 
     void finalizeSession();
@@ -298,6 +399,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
 
     setSessionError(null);
     completionKeyRef.current = '';
+    learningDeckIntentRef.current = null;
     session.startSession(filteredDeck, { title: buildSessionTitle(filters) });
   };
 
@@ -327,6 +429,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     }
 
     completionKeyRef.current = '';
+    learningDeckIntentRef.current = null;
     const sessionTitle = `${drafts[0]?.theme ?? 'Generated Deck'} / ${drafts[0]?.level ?? profile?.level ?? 'A1'}`;
     const result = await bulkAddCards(preparedDrafts);
     session.startSession(result.items, { title: sessionTitle });
@@ -349,6 +452,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
             session.retryAgainCards();
           }}
           onBackToHub={() => {
+            learningDeckIntentRef.current = null;
             session.resetSession();
             setSessionError(null);
           }}
@@ -373,6 +477,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
           speechError={speechError}
           speechTip={mobileTip}
           onBack={() => {
+            learningDeckIntentRef.current = null;
             session.resetSession();
             setSessionError(null);
           }}

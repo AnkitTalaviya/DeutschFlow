@@ -35,13 +35,6 @@ function fromDoc(doc: Record<string, unknown>): SocialUserSummary {
     followingCount: countFromStoredOrArray(doc.followingCount, following, Array.isArray(doc.following)),
     followers,
     following,
-    showFollowersList: (doc.showFollowersList as boolean) ?? true,
-    showFollowingList: (doc.showFollowingList as boolean) ?? true,
-    showStatsPublicly: (doc.showStatsPublicly as boolean) ?? false,
-    allowFriendsToSeeVocab: (doc.allowFriendsToSeeVocab as boolean) ?? true,
-    allowEmailSearch: (doc.allowEmailSearch as boolean) ?? false,
-    university: normalizeText(doc.university as string),
-    city: normalizeText(doc.city as string),
     lastActive: doc.lastActive,
     followedAt: doc.followedAt,
   };
@@ -66,13 +59,6 @@ export function profileToSocialSummary(profile: UserProfile): SocialUserSummary 
     followingCount: countFromStoredOrArray(profile.followingCount, following, Array.isArray(profile.following)),
     followers,
     following,
-    showFollowersList: profile.showFollowersList ?? true,
-    showFollowingList: profile.showFollowingList ?? true,
-    showStatsPublicly: profile.showStatsPublicly ?? false,
-    allowFriendsToSeeVocab: profile.allowFriendsToSeeVocab ?? true,
-    allowEmailSearch: profile.allowEmailSearch ?? false,
-    university: profile.university ?? '',
-    city: profile.city ?? '',
     lastActive: profile.lastActive,
   };
 }
@@ -310,22 +296,6 @@ export async function repairSocialCounts(uid: string, profile: Pick<UserProfile,
     data: {
       followersCount: profile.followers?.length ?? 0,
       followingCount: profile.following?.length ?? 0,
-      showFollowersList: true,
-      showFollowingList: true,
-      showStatsPublicly: false,
-      allowEmailSearch: false,
     },
-  });
-}
-
-export async function updateSocialPrivacy(
-  uid: string,
-  fields: Partial<Pick<UserProfile, 'showFollowersList' | 'showFollowingList' | 'showStatsPublicly' | 'allowEmailSearch' | 'allowFriendsToSeeVocab'>>,
-) {
-  await databases.updateDocument({
-    databaseId: DATABASE_ID,
-    collectionId: COLLECTIONS.users,
-    documentId: uid,
-    data: { ...fields, updatedAt: new Date().toISOString() },
   });
 }

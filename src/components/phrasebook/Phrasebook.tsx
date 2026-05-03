@@ -1,28 +1,108 @@
-import { useMemo, useState } from 'react';
-import { ArrowLeft, Check, Plus, Search, Star, Volume2 } from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
+import { ArrowLeft, Check, Loader2, Plus, Search, Star, Volume2 } from 'lucide-react';
 
-import { PHRASEBOOK_SCENARIOS } from '../../data/phrasebook';
 import { useAuth } from '../../hooks/useAuth';
 import { usePhrasebookStars } from '../../hooks/usePhrasebookStars';
 import { useSpeechSynthesis } from '../../hooks/useSpeechSynthesis';
 import { useSRSDeck } from '../../hooks/useSRSDeck';
+import { getPhrasebookItems } from '../../lib/content/phrasebookApi';
 import { cn } from '../../lib/utils';
-import type { AppView } from '../../types';
+import type { AppView, CEFRLevel } from '../../types';
+
+const PHRASEBOOK_CATEGORIES = [
+  { id: 'greetings', label: 'Greetings' },
+  { id: 'supermarket', label: 'Supermarket' },
+  { id: 'restaurant', label: 'Restaurant' },
+  { id: 'housing', label: 'Housing' },
+  { id: 'university', label: 'University' },
+  { id: 'doctor', label: 'Doctor' },
+  { id: 'visa-office', label: 'Visa Office' },
+  { id: 'public-transport', label: 'Transport' },
+  { id: 'work', label: 'Work' },
+  { id: 'emergencies', label: 'Emergencies' },
+] as const;
+
+type PhrasebookCategoryId = (typeof PHRASEBOOK_CATEGORIES)[number]['id'];
+
+interface BackendPhrase {
+  id: string;
+  german: string;
+  english: string;
+  level: CEFRLevel;
+  pronunciation?: string;
+  tags?: string[];
+}
+
+function parseTags(value: unknown): string[] {
+  if (Array.isArray(value)) {
+    return value.filter((tag): tag is string => typeof tag === 'string');
+  }
+
+  if (typeof value !== 'string') {
+    return [];
+  }
+
+  try {
+    const parsed = JSON.parse(value || '[]');
+    return Array.isArray(parsed) ? parsed.filter((tag): tag is string => typeof tag === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+
+function normalizePhrase(raw: Record<string, unknown>): BackendPhrase {
+  return {
+    id: typeof raw.phraseId === 'string' ? raw.phraseId : typeof raw.$id === 'string' ? raw.$id : '',
+    german: typeof raw.german === 'string' ? raw.german : '',
+    english: typeof raw.english === 'string' ? raw.english : '',
+    level: (typeof raw.level === 'string' ? raw.level : 'A1') as CEFRLevel,
+    pronunciation: typeof raw.phonetic === 'string' ? raw.phonetic : undefined,
+    tags: parseTags(raw.tags),
+  };
+}
 
 export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => void; onBack?: () => void }) {
   const { profile } = useAuth();
   const { speak, error: speechError, mobileTip } = useSpeechSynthesis();
   const { upsertCard } = useSRSDeck();
   const { isStarred, toggleStar } = usePhrasebookStars();
-  const [activeScenarioId, setActiveScenarioId] = useState(PHRASEBOOK_SCENARIOS[0].id);
+  const [activeScenarioId, setActiveScenarioId] = useState<PhrasebookCategoryId>('greetings');
   const [query, setQuery] = useState('');
   const [savingPhraseId, setSavingPhraseId] = useState<string | null>(null);
+  const [phrases, setPhrases] = useState<BackendPhrase[]>([]);
+  const [loading, setLoading] = useState(true);
+  const activeScenario = PHRASEBOOK_CATEGORIES.find((scenario) => scenario.id === activeScenarioId) ?? PHRASEBOOK_CATEGORIES[0];
 
-  const activeScenario = PHRASEBOOK_SCENARIOS.find((scenario) => scenario.id === activeScenarioId) ?? PHRASEBOOK_SCENARIOS[0];
+  useEffect(() => {
+    let cancelled = false;
+    setLoading(true);
+
+    void getPhrasebookItems(activeScenarioId)
+      .then((items) => {
+        if (!cancelled) {
+          setPhrases(items.map(normalizePhrase));
+        }
+      })
+      .catch((error) => {
+        console.error('Loading phrasebook items failed:', error);
+        if (!cancelled) {
+          setPhrases([]);
+        }
+      })
+      .finally(() => {
+        if (!cancelled) {
+          setLoading(false);
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [activeScenarioId]);
 
   const filteredPhrases = useMemo(() => {
     const loweredQuery = query.trim().toLocaleLowerCase('de-DE');
-    return activeScenario.phrases.filter((phrase) => {
+    return phrases.filter((phrase) => {
       if (!loweredQuery) {
         return true;
       }
@@ -32,10 +112,10 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
         phrase.english.toLocaleLowerCase('en-US').includes(loweredQuery)
       );
     });
-  }, [activeScenario.phrases, query]);
+  }, [phrases, query]);
 
   const handleSavePhrase = async (phraseId: string) => {
-    const phrase = activeScenario.phrases.find((entry) => entry.id === phraseId);
+    const phrase = phrases.find((entry) => entry.id === phraseId);
     if (!phrase) {
       return;
     }
@@ -46,10 +126,10 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
         word: phrase.german,
         translation: phrase.english,
         pronunciation: phrase.pronunciation,
-        examples: phrase.example ? [{ de: phrase.example.de, en: phrase.example.en }] : [],
+        examples: [],
         level: phrase.level,
         theme: activeScenario.label,
-        tags: phrase.tags ?? [activeScenario.label],
+        tags: phrase.tags?.length ? phrase.tags : [activeScenario.label],
         isStarred: true,
         source: 'manual',
       });
@@ -87,7 +167,7 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
         </div>
 
         <div className="mt-4 flex gap-2 overflow-x-auto pb-1">
-          {PHRASEBOOK_SCENARIOS.map((scenario) => (
+          {PHRASEBOOK_CATEGORIES.map((scenario) => (
             <button
               key={scenario.id}
               onClick={() => setActiveScenarioId(scenario.id)}
@@ -108,72 +188,84 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
         <h2 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">{activeScenario.label}</h2>
 
         <div className="space-y-3">
-          {filteredPhrases.map((phrase) => {
-            const starred = isStarred(activeScenario.id, phrase.id);
+          {loading ? (
+            <div className="flex items-center justify-center gap-3 rounded-[1.6rem] border border-slate-100 bg-slate-50 p-8 text-sm font-bold text-slate-500 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-400">
+              <Loader2 size={18} className="animate-spin" />
+              Loading phrases...
+            </div>
+          ) : (
+            filteredPhrases.map((phrase) => {
+              const starred = isStarred(activeScenario.id, phrase.id);
 
-            return (
-              <div
-                key={phrase.id}
-                className="rounded-[1.6rem] border border-slate-100 bg-slate-50 p-4 shadow-sm dark:border-slate-800 dark:bg-slate-950"
-              >
-                <div className="flex items-start justify-between gap-3">
-                  <div className="space-y-2">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <h3 className="text-xl font-black tracking-tight text-slate-950 dark:text-white">{phrase.german}</h3>
-                      <span className="rounded-full bg-white px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-slate-500 dark:bg-slate-900 dark:text-slate-300">
-                        {phrase.level}
-                      </span>
-                    </div>
-                    <p className="text-sm font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">{phrase.english}</p>
-                    {phrase.pronunciation && (
-                      <p className="text-xs font-medium text-slate-500 dark:text-slate-400">/{phrase.pronunciation}/</p>
-                    )}
-                    {phrase.example && (
-                      <div className="rounded-2xl bg-white px-4 py-3 dark:bg-slate-900">
-                        <p className="text-sm font-medium text-slate-900 dark:text-white">{phrase.example.de}</p>
-                        <p className="mt-1 text-xs font-medium text-slate-500 dark:text-slate-400">{phrase.example.en}</p>
+              return (
+                <div
+                  key={phrase.id}
+                  className="rounded-[1.6rem] border border-slate-100 bg-slate-50 p-4 shadow-sm dark:border-slate-800 dark:bg-slate-950"
+                >
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="space-y-2">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <h3 className="text-xl font-black tracking-tight text-slate-950 dark:text-white">
+                          {phrase.german}
+                        </h3>
+                        <span className="rounded-full bg-white px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-slate-500 dark:bg-slate-900 dark:text-slate-300">
+                          {phrase.level}
+                        </span>
                       </div>
-                    )}
-                  </div>
-
-                  <div className="flex flex-col gap-2">
-                    <button
-                      onClick={() => speak(phrase.german, { lang: 'de-DE' })}
-                      className="rounded-2xl bg-white p-3 text-slate-600 shadow-sm transition-colors hover:text-indigo-600 dark:bg-slate-900 dark:text-slate-300 dark:hover:text-indigo-300"
-                      aria-label={`Play pronunciation for ${phrase.german}`}
-                    >
-                      <Volume2 size={16} />
-                    </button>
-                    <button
-                      onClick={() => void toggleStar(activeScenario.id, phrase)}
-                      className={cn(
-                        'rounded-2xl p-3 shadow-sm transition-colors',
-                        starred
-                          ? 'bg-amber-100 text-amber-600 dark:bg-amber-950/40 dark:text-amber-300'
-                          : 'bg-white text-slate-400 hover:text-amber-500 dark:bg-slate-900 dark:text-slate-400',
+                      <p className="text-sm font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+                        {phrase.english}
+                      </p>
+                      {phrase.pronunciation && (
+                        <p className="text-xs font-medium text-slate-500 dark:text-slate-400">/{phrase.pronunciation}/</p>
                       )}
-                      aria-label={starred ? `Remove ${phrase.german} from phrasebook stars` : `Star ${phrase.german}`}
-                    >
-                      <Star size={16} fill={starred ? 'currentColor' : 'none'} />
-                    </button>
-                    <button
-                      onClick={() => void handleSavePhrase(phrase.id)}
-                      disabled={savingPhraseId === phrase.id}
-                      className="rounded-2xl bg-slate-950 p-3 text-white transition-colors hover:bg-slate-800 disabled:bg-slate-300 dark:bg-indigo-500 dark:hover:bg-indigo-400 dark:disabled:bg-slate-700"
-                      aria-label={`Add ${phrase.german} to flashcards`}
-                    >
-                      {savingPhraseId === phrase.id ? <Check size={16} /> : <Plus size={16} />}
-                    </button>
+                    </div>
+
+                    <div className="flex flex-col gap-2">
+                      <button
+                        onClick={() => speak(phrase.german, { lang: 'de-DE' })}
+                        className="rounded-2xl bg-white p-3 text-slate-600 shadow-sm transition-colors hover:text-indigo-600 dark:bg-slate-900 dark:text-slate-300 dark:hover:text-indigo-300"
+                        aria-label={`Play pronunciation for ${phrase.german}`}
+                      >
+                        <Volume2 size={16} />
+                      </button>
+                      <button
+                        onClick={() => void toggleStar(activeScenario.id, {
+                          id: phrase.id,
+                          german: phrase.german,
+                          english: phrase.english,
+                          level: phrase.level,
+                          pronunciation: phrase.pronunciation,
+                          tags: phrase.tags,
+                        })}
+                        className={cn(
+                          'rounded-2xl p-3 shadow-sm transition-colors',
+                          starred
+                            ? 'bg-amber-100 text-amber-600 dark:bg-amber-950/40 dark:text-amber-300'
+                            : 'bg-white text-slate-400 hover:text-amber-500 dark:bg-slate-900 dark:text-slate-400',
+                        )}
+                        aria-label={starred ? `Remove ${phrase.german} from phrasebook stars` : `Star ${phrase.german}`}
+                      >
+                        <Star size={16} fill={starred ? 'currentColor' : 'none'} />
+                      </button>
+                      <button
+                        onClick={() => void handleSavePhrase(phrase.id)}
+                        disabled={savingPhraseId === phrase.id}
+                        className="rounded-2xl bg-slate-950 p-3 text-white transition-colors hover:bg-slate-800 disabled:bg-slate-300 dark:bg-indigo-500 dark:hover:bg-indigo-400 dark:disabled:bg-slate-700"
+                        aria-label={`Add ${phrase.german} to flashcards`}
+                      >
+                        {savingPhraseId === phrase.id ? <Check size={16} /> : <Plus size={16} />}
+                      </button>
+                    </div>
                   </div>
                 </div>
-              </div>
-            );
-          })}
+              );
+            })
+          )}
         </div>
 
-        {filteredPhrases.length === 0 && (
+        {!loading && filteredPhrases.length === 0 && (
           <div className="rounded-[1.6rem] border border-dashed border-slate-200 px-4 py-8 text-center text-sm font-medium text-slate-500 dark:border-slate-700 dark:text-slate-400">
-            No phrases match this search inside {activeScenario.label}.
+            This activity is coming soon.
           </div>
         )}
 

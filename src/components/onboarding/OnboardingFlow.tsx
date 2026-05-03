@@ -7,6 +7,7 @@ import {
   EyeOff,
   KeyRound,
   Loader2,
+  Palette,
   Save,
   Sparkles,
   UserCheck,
@@ -15,6 +16,7 @@ import {
 
 import { useAuth } from '../../hooks/useAuth';
 import { useAIProvider } from '../../hooks/useAIProvider';
+import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { useSuggestedUsers } from '../../hooks/useSuggestedUsers';
 import { validateUsername, normalizeUsername, changeUsernameOnce, suggestUsernameFromIdentity } from '../../lib/social/usernameService';
 import { validateGeminiApiKeyFormat } from '../../lib/ai/validation';
@@ -22,6 +24,7 @@ import { resolveProviderModel } from '../../lib/ai/providers';
 import { CEFR_LEVELS, CEFR_LEVEL_DETAILS } from '../../data/cefrLevels';
 import { COLLECTIONS, DATABASE_ID, databases } from '../../lib/appwrite';
 import { FollowButton } from '../social/FollowButton';
+import { AvatarPicker, buildAvatarOptions } from '../settings/AvatarPicker';
 import { cn } from '../../lib/utils';
 import type { CEFRLevel } from '../../types';
 import logo from '../../logo.png';
@@ -82,7 +85,7 @@ function UsernameStep({ onNext }: { onNext: () => void }) {
     <div className="space-y-8">
       <div className="space-y-2">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-400">
-          Step 1 of 4
+          Step 1 of 5
         </p>
         <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white">
           Choose your username
@@ -144,6 +147,124 @@ function UsernameStep({ onNext }: { onNext: () => void }) {
 
 // ── Step 2: Level ─────────────────────────────────────────────────────────────
 
+function AvatarStep({ onNext }: { onNext: () => void }) {
+  const { user, profile } = useAuth();
+  const fallbackAvatar = user ? buildAvatarOptions(user.uid)[0] : '';
+  const [selectedAvatar, setSelectedAvatar] = useState(profile?.photoURL || fallbackAvatar);
+  const [pickerOpen, setPickerOpen] = useState(false);
+  const [saving, setSaving] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!selectedAvatar && (profile?.photoURL || fallbackAvatar)) {
+      setSelectedAvatar(profile?.photoURL || fallbackAvatar);
+    }
+  }, [fallbackAvatar, profile?.photoURL, selectedAvatar]);
+
+  const saveAvatar = async (photoURL: string) => {
+    if (!user) return;
+    await databases.updateDocument({
+      databaseId: DATABASE_ID,
+      collectionId: COLLECTIONS.users,
+      documentId: user.uid,
+      data: {
+        photoURL,
+        updatedAt: new Date().toISOString(),
+      },
+    });
+    setSelectedAvatar(photoURL);
+  };
+
+  const handleContinue = async () => {
+    if (!user || !selectedAvatar) return;
+    setSaving(true);
+    setError(null);
+    try {
+      if (selectedAvatar !== profile?.photoURL) {
+        await saveAvatar(selectedAvatar);
+      }
+      onNext();
+    } catch {
+      setError('Could not save avatar. Please try again.');
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  return (
+    <>
+      <div className="space-y-8">
+        <div className="space-y-2">
+          <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-400">
+            Step 2 of 5
+          </p>
+          <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white">
+            Set your avatar
+          </h2>
+          <p className="text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+            Pick how you want to appear to friends, followers, and study partners.
+          </p>
+        </div>
+
+        <div className="flex flex-col items-center gap-5 rounded-[2rem] border border-slate-100 bg-white p-6 text-center shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <div className="relative">
+            <img
+              src={selectedAvatar}
+              alt="Selected avatar"
+              className="h-32 w-32 rounded-[2rem] border-4 border-white object-cover shadow-xl dark:border-slate-800"
+            />
+            <div className="absolute -bottom-2 -right-2 rounded-2xl bg-indigo-600 p-3 text-white shadow-lg ring-4 ring-white dark:ring-slate-900">
+              <Palette size={18} />
+            </div>
+          </div>
+
+          <div>
+            <p className="text-sm font-black text-slate-900 dark:text-white">
+              Make it yours
+            </p>
+            <p className="mt-1 text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+              Use a preset or customize hair, clothes, colors, and expression in Avatar Studio.
+            </p>
+          </div>
+
+          <button
+            type="button"
+            onClick={() => setPickerOpen(true)}
+            className="flex w-full items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-slate-50 px-5 py-3 text-xs font-black uppercase tracking-widest text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            <Palette size={16} />
+            Edit avatar
+          </button>
+        </div>
+
+        {error && (
+          <p className="rounded-2xl bg-rose-50 px-4 py-3 text-sm font-bold text-rose-600 dark:bg-rose-950/30 dark:text-rose-400">
+            {error}
+          </p>
+        )}
+
+        <button
+          onClick={() => void handleContinue()}
+          disabled={saving || !selectedAvatar}
+          className="flex w-full items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-700 dark:disabled:text-slate-500"
+        >
+          {saving ? <Loader2 size={16} className="animate-spin" /> : <ArrowRight size={16} />}
+          {saving ? 'Saving...' : 'Save avatar'}
+        </button>
+      </div>
+
+      {pickerOpen && user && (
+        <AvatarPicker
+          uid={user.uid}
+          currentPhotoURL={selectedAvatar}
+          onSelect={saveAvatar}
+          onClose={() => setPickerOpen(false)}
+        />
+      )}
+    </>
+  );
+}
+
 function LevelStep({ onNext }: { onNext: () => void }) {
   const { user, profile } = useAuth();
   const [selected, setSelected] = useState<CEFRLevel>((profile?.level as CEFRLevel) ?? 'A1');
@@ -169,7 +290,7 @@ function LevelStep({ onNext }: { onNext: () => void }) {
     <div className="space-y-8">
       <div className="space-y-2">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-400">
-          Step 2 of 4
+          Step 3 of 5
         </p>
         <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white">
           What's your level?
@@ -262,7 +383,7 @@ function KeysStep({ onNext }: { onNext: () => void }) {
     <div className="space-y-6">
       <div className="space-y-2">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-400">
-          Step 3 of 4
+          Step 4 of 5
         </p>
         <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white">
           Add Gemini API keys
@@ -372,7 +493,7 @@ function FriendsStep({ onComplete }: { onComplete: () => void }) {
     <div className="space-y-6">
       <div className="space-y-2">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-400">
-          Step 4 of 4
+          Step 5 of 5
         </p>
         <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white">
           Find your people
@@ -439,17 +560,20 @@ function FriendsStep({ onComplete }: { onComplete: () => void }) {
 // ── Main flow ─────────────────────────────────────────────────────────────────
 
 export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
+  useBodyScrollLock(true);
+
   const [step, setStep] = useState(1);
 
   const steps = [
     { label: 'Username' },
+    { label: 'Avatar' },
     { label: 'Level' },
     { label: 'API Keys' },
     { label: 'Friends' },
   ];
 
   return (
-    <div className="fixed inset-0 z-[80] flex flex-col bg-white dark:bg-slate-950 overflow-y-auto">
+    <div className="fixed inset-0 z-[80] flex flex-col overflow-y-auto overscroll-contain bg-white dark:bg-slate-950">
       {/* Header */}
       <div className="flex items-center justify-between px-6 pt-[calc(env(safe-area-inset-top)+1.25rem)] pb-4 shrink-0">
         <img src={logo} alt="DeutschFlow AI" className="h-8 w-8 object-contain" />
@@ -484,9 +608,10 @@ export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
               transition={{ duration: 0.22 }}
             >
               {step === 1 && <UsernameStep onNext={() => setStep(2)} />}
-              {step === 2 && <LevelStep onNext={() => setStep(3)} />}
-              {step === 3 && <KeysStep onNext={() => setStep(4)} />}
-              {step === 4 && <FriendsStep onComplete={onComplete} />}
+              {step === 2 && <AvatarStep onNext={() => setStep(3)} />}
+              {step === 3 && <LevelStep onNext={() => setStep(4)} />}
+              {step === 4 && <KeysStep onNext={() => setStep(5)} />}
+              {step === 5 && <FriendsStep onComplete={onComplete} />}
             </motion.div>
           </AnimatePresence>
         </div>

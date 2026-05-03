@@ -1,6 +1,4 @@
-export { BADGE_DEFINITIONS as BADGES } from './data/badges';
 export { CEFR_LEVELS as GERMAN_LEVELS } from './data/cefrLevels';
-export { GRAMMAR_TOPICS_BY_LEVEL as GRAMMAR_TOPICS } from './data/grammarTopics';
 export { SRS_INITIAL_EASE, SRS_INITIAL_INTERVAL } from './lib/srs/defaults';
 
 export const LEARNING_UNITS = {

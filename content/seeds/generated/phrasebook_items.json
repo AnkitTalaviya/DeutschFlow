@@ -1,0 +1,702 @@
+[
+  {
+    "phraseId": "greetings-hello",
+    "category": "greetings",
+    "level": "A1",
+    "german": "Guten Morgen.",
+    "english": "Good morning.",
+    "phonetic": "goo-ten mor-gen",
+    "tags": [
+      "Greetings"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "greetings-how-are-you",
+    "category": "greetings",
+    "level": "A1",
+    "german": "Wie geht es Ihnen?",
+    "english": "How are you?",
+    "phonetic": "vee gayt es ee-nen",
+    "tags": [
+      "Greetings"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "greetings-my-name",
+    "category": "greetings",
+    "level": "A1",
+    "german": "Ich heiße Ankit.",
+    "english": "My name is Ankit.",
+    "phonetic": "ikh HAI-seh an-kit",
+    "tags": [
+      "Greetings"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "greetings-repeat-please",
+    "category": "greetings",
+    "level": "A2",
+    "german": "Können Sie das bitte wiederholen?",
+    "english": "Could you repeat that, please?",
+    "phonetic": "",
+    "tags": [
+      "Greetings"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "greetings-speak-slower",
+    "category": "greetings",
+    "level": "A2",
+    "german": "Könnten Sie bitte langsamer sprechen?",
+    "english": "Could you speak more slowly, please?",
+    "phonetic": "",
+    "tags": [
+      "Greetings"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "supermarket-where-milk",
+    "category": "supermarket",
+    "level": "A1",
+    "german": "Wo finde ich die Milch?",
+    "english": "Where can I find the milk?",
+    "phonetic": "",
+    "tags": [
+      "Supermarket"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "supermarket-how-much",
+    "category": "supermarket",
+    "level": "A1",
+    "german": "Wie viel kostet das?",
+    "english": "How much does that cost?",
+    "phonetic": "",
+    "tags": [
+      "Supermarket"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "supermarket-pay-card",
+    "category": "supermarket",
+    "level": "A1",
+    "german": "Kann ich mit Karte bezahlen?",
+    "english": "Can I pay by card?",
+    "phonetic": "",
+    "tags": [
+      "Supermarket"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "supermarket-need-bag",
+    "category": "supermarket",
+    "level": "A2",
+    "german": "Ich brauche noch eine Tüte.",
+    "english": "I still need a bag.",
+    "phonetic": "",
+    "tags": [
+      "Supermarket"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "supermarket-ripe-fruit",
+    "category": "supermarket",
+    "level": "B1",
+    "german": "Sind diese Avocados schon reif?",
+    "english": "Are these avocados ripe yet?",
+    "phonetic": "",
+    "tags": [
+      "Supermarket"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "restaurant-table-two",
+    "category": "restaurant",
+    "level": "A1",
+    "german": "Wir hätten gern einen Tisch für zwei.",
+    "english": "We would like a table for two.",
+    "phonetic": "",
+    "tags": [
+      "Restaurant"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "restaurant-recommendation",
+    "category": "restaurant",
+    "level": "A2",
+    "german": "Was empfehlen Sie heute?",
+    "english": "What do you recommend today?",
+    "phonetic": "",
+    "tags": [
+      "Restaurant"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "restaurant-without-meat",
+    "category": "restaurant",
+    "level": "A2",
+    "german": "Gibt es das auch ohne Fleisch?",
+    "english": "Is that available without meat?",
+    "phonetic": "",
+    "tags": [
+      "Restaurant"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "restaurant-bill-please",
+    "category": "restaurant",
+    "level": "A1",
+    "german": "Die Rechnung, bitte.",
+    "english": "The bill, please.",
+    "phonetic": "",
+    "tags": [
+      "Restaurant"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "restaurant-separate-bill",
+    "category": "restaurant",
+    "level": "B1",
+    "german": "Könnten wir getrennt bezahlen?",
+    "english": "Could we pay separately?",
+    "phonetic": "",
+    "tags": [
+      "Restaurant"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "housing-is-available",
+    "category": "housing",
+    "level": "A2",
+    "german": "Ist die Wohnung noch frei?",
+    "english": "Is the apartment still available?",
+    "phonetic": "",
+    "tags": [
+      "Housing"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "housing-warm-rent",
+    "category": "housing",
+    "level": "B1",
+    "german": "Wie hoch ist die Warmmiete?",
+    "english": "How high is the warm rent?",
+    "phonetic": "",
+    "tags": [
+      "Housing"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "housing-heating-broken",
+    "category": "housing",
+    "level": "B1",
+    "german": "Die Heizung funktioniert nicht richtig.",
+    "english": "The heating is not working properly.",
+    "phonetic": "",
+    "tags": [
+      "Housing"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "housing-register-address",
+    "category": "housing",
+    "level": "A2",
+    "german": "Ich muss meine Adresse anmelden.",
+    "english": "I need to register my address.",
+    "phonetic": "",
+    "tags": [
+      "Housing"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "housing-move-in-date",
+    "category": "housing",
+    "level": "A2",
+    "german": "Ab wann könnte ich einziehen?",
+    "english": "From when could I move in?",
+    "phonetic": "",
+    "tags": [
+      "Housing"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "university-where-office",
+    "category": "university",
+    "level": "A2",
+    "german": "Wo ist das Studierendensekretariat?",
+    "english": "Where is the student office?",
+    "phonetic": "",
+    "tags": [
+      "University"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "university-office-hours",
+    "category": "university",
+    "level": "B1",
+    "german": "Wann haben Sie Sprechstunde?",
+    "english": "When are your office hours?",
+    "phonetic": "",
+    "tags": [
+      "University"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "university-deadline",
+    "category": "university",
+    "level": "A2",
+    "german": "Bis wann muss ich das abgeben?",
+    "english": "By when do I need to submit that?",
+    "phonetic": "",
+    "tags": [
+      "University"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "university-course-registration",
+    "category": "university",
+    "level": "A2",
+    "german": "Ich möchte mich für den Kurs anmelden.",
+    "english": "I would like to register for the course.",
+    "phonetic": "",
+    "tags": [
+      "University"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "university-need-extension",
+    "category": "university",
+    "level": "B2",
+    "german": "Könnte ich eine Fristverlängerung bekommen?",
+    "english": "Could I get an extension?",
+    "phonetic": "",
+    "tags": [
+      "University"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "doctor-need-appointment",
+    "category": "doctor",
+    "level": "A1",
+    "german": "Ich brauche einen Termin.",
+    "english": "I need an appointment.",
+    "phonetic": "",
+    "tags": [
+      "Doctor"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "doctor-have-pain",
+    "category": "doctor",
+    "level": "A2",
+    "german": "Ich habe seit gestern Schmerzen.",
+    "english": "I have had pain since yesterday.",
+    "phonetic": "",
+    "tags": [
+      "Doctor"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "doctor-taking-medicine",
+    "category": "doctor",
+    "level": "B1",
+    "german": "Ich nehme schon Medikamente dagegen.",
+    "english": "I am already taking medication for it.",
+    "phonetic": "",
+    "tags": [
+      "Doctor"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "doctor-allergic",
+    "category": "doctor",
+    "level": "B1",
+    "german": "Ich bin gegen Penicillin allergisch.",
+    "english": "I am allergic to penicillin.",
+    "phonetic": "",
+    "tags": [
+      "Doctor"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "doctor-sick-note",
+    "category": "doctor",
+    "level": "B1",
+    "german": "Könnten Sie mir eine Krankschreibung ausstellen?",
+    "english": "Could you issue me a sick note?",
+    "phonetic": "",
+    "tags": [
+      "Doctor"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "visa-office-appointment-confirmed",
+    "category": "visa-office",
+    "level": "A2",
+    "german": "Ich habe heute einen Termin.",
+    "english": "I have an appointment today.",
+    "phonetic": "",
+    "tags": [
+      "Visa Office"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "visa-office-missing-document",
+    "category": "visa-office",
+    "level": "B1",
+    "german": "Welches Dokument fehlt noch?",
+    "english": "Which document is still missing?",
+    "phonetic": "",
+    "tags": [
+      "Visa Office"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "visa-office-residence-permit",
+    "category": "visa-office",
+    "level": "B1",
+    "german": "Ich möchte meinen Aufenthaltstitel verlängern.",
+    "english": "I would like to extend my residence permit.",
+    "phonetic": "",
+    "tags": [
+      "Visa Office"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "visa-office-processing-time",
+    "category": "visa-office",
+    "level": "B1",
+    "german": "Wie lange dauert die Bearbeitung ungefähr?",
+    "english": "How long does the processing take approximately?",
+    "phonetic": "",
+    "tags": [
+      "Visa Office"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "visa-office-need-translation",
+    "category": "visa-office",
+    "level": "A2",
+    "german": "Muss das Dokument übersetzt werden?",
+    "english": "Does the document need to be translated?",
+    "phonetic": "",
+    "tags": [
+      "Visa Office"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "public-transport-which-platform",
+    "category": "public-transport",
+    "level": "A2",
+    "german": "Von welchem Gleis fährt der Zug ab?",
+    "english": "From which platform does the train depart?",
+    "phonetic": "",
+    "tags": [
+      "Public Transport"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "public-transport-ticket-to",
+    "category": "public-transport",
+    "level": "A1",
+    "german": "Ich brauche ein Ticket nach Berlin.",
+    "english": "I need a ticket to Berlin.",
+    "phonetic": "",
+    "tags": [
+      "Public Transport"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "public-transport-delay",
+    "category": "public-transport",
+    "level": "A2",
+    "german": "Hat der Zug Verspätung?",
+    "english": "Is the train delayed?",
+    "phonetic": "",
+    "tags": [
+      "Public Transport"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "public-transport-change-trains",
+    "category": "public-transport",
+    "level": "B1",
+    "german": "Muss ich in Hannover umsteigen?",
+    "english": "Do I need to change trains in Hanover?",
+    "phonetic": "",
+    "tags": [
+      "Public Transport"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "public-transport-where-exit",
+    "category": "public-transport",
+    "level": "A1",
+    "german": "Wo ist der Ausgang zur U-Bahn?",
+    "english": "Where is the exit to the subway?",
+    "phonetic": "",
+    "tags": [
+      "Public Transport"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "work-join-meeting",
+    "category": "work",
+    "level": "A2",
+    "german": "Ich komme gleich ins Meeting.",
+    "english": "I am joining the meeting shortly.",
+    "phonetic": "",
+    "tags": [
+      "Work"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "work-need-more-time",
+    "category": "work",
+    "level": "B1",
+    "german": "Ich brauche dafür noch etwas mehr Zeit.",
+    "english": "I need a little more time for that.",
+    "phonetic": "",
+    "tags": [
+      "Work"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "work-status-update",
+    "category": "work",
+    "level": "B1",
+    "german": "Hier ist ein kurzes Update zum aktuellen Stand.",
+    "english": "Here is a short update on the current status.",
+    "phonetic": "",
+    "tags": [
+      "Work"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "work-clarify-priority",
+    "category": "work",
+    "level": "B2",
+    "german": "Können wir die Prioritäten kurz abstimmen?",
+    "english": "Can we quickly align on the priorities?",
+    "phonetic": "",
+    "tags": [
+      "Work"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "work-share-doc",
+    "category": "work",
+    "level": "A2",
+    "german": "Ich schicke Ihnen das Dokument gleich zu.",
+    "english": "I will send you the document right away.",
+    "phonetic": "",
+    "tags": [
+      "Work"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "emergencies-need-help",
+    "category": "emergencies",
+    "level": "A1",
+    "german": "Bitte helfen Sie mir.",
+    "english": "Please help me.",
+    "phonetic": "",
+    "tags": [
+      "Emergencies"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "emergencies-call-ambulance",
+    "category": "emergencies",
+    "level": "A2",
+    "german": "Rufen Sie bitte einen Krankenwagen.",
+    "english": "Please call an ambulance.",
+    "phonetic": "",
+    "tags": [
+      "Emergencies"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "emergencies-lost-passport",
+    "category": "emergencies",
+    "level": "A2",
+    "german": "Ich habe meinen Pass verloren.",
+    "english": "I lost my passport.",
+    "phonetic": "",
+    "tags": [
+      "Emergencies"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "emergencies-wallet-stolen",
+    "category": "emergencies",
+    "level": "B1",
+    "german": "Meine Geldbörse wurde gestohlen.",
+    "english": "My wallet was stolen.",
+    "phonetic": "",
+    "tags": [
+      "Emergencies"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  },
+  {
+    "phraseId": "emergencies-where-police",
+    "category": "emergencies",
+    "level": "A2",
+    "german": "Wo ist die nächste Polizeistation?",
+    "english": "Where is the nearest police station?",
+    "phonetic": "",
+    "tags": [
+      "Emergencies"
+    ],
+    "isPublished": true,
+    "contentVersion": "2026-05-03",
+    "updatedAt": "2026-05-03T08:25:52.082Z"
+  }
+]
