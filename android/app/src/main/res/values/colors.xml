@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorPrimary">#4F46E5</color>
-    <color name="colorPrimaryDark">#4338CA</color>
-    <color name="colorAccent">#10B981</color>
-    <color name="statusBarColor">#4338CA</color>
-    <color name="navigationBarColor">#020617</color>
+    <color name="colorPrimary">#0E2547</color>
+    <color name="colorPrimaryDark">#0E2547</color>
+    <color name="colorAccent">#C9A24E</color>
+    <color name="statusBarColor">#0E2547</color>
+    <color name="navigationBarColor">#0E2547</color>
 </resources>

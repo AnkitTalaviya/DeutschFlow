@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260">
+  
+  
+  <g transform="translate(440 140)" text-anchor="middle">
+    <text x="0" y="0" font-family="&#39;Cormorant Garamond&#39;, Georgia, serif" font-weight="600" font-size="140" letter-spacing="-2">
+      <tspan fill="#0E2547">Deutsch</tspan><tspan fill="#0E2547" font-style="italic" font-weight="500" dx="4">Flow</tspan>
+    </text>
+    <g transform="translate(0 60)">
+      <line x1="-70" y1="0" x2="-22" y2="0" stroke="#0E2547" stroke-width="2"></line>
+      <text x="0" y="8" fill="#0E2547" font-family="&#39;Inter&#39;, sans-serif" font-weight="600" font-size="24" letter-spacing="10">AI</text>
+      <line x1="22" y1="0" x2="70" y2="0" stroke="#0E2547" stroke-width="2"></line>
+    </g>
+  </g>
+</svg>

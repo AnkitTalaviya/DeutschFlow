@@ -149,7 +149,7 @@ export function StreakCalendarModal({ open, onClose, streak, studySessions }: Pr
             <div className="grid grid-cols-3 gap-3 px-5 pb-5">
               {[
                 { label: 'Current', value: `${streak}d`, color: 'text-amber-500' },
-                { label: 'Longest', value: `${longestStreak}d`, color: 'text-indigo-500' },
+                { label: 'Longest', value: `${longestStreak}d`, color: 'text-[#0E2547] dark:text-[#C9A24E]' },
                 { label: 'Total Days', value: String(studyDates.size), color: 'text-emerald-500' },
               ].map(({ label, value, color }) => (
                 <div
@@ -214,7 +214,7 @@ export function StreakCalendarModal({ open, onClose, streak, studySessions }: Pr
                       className={cn(
                         'flex h-9 w-9 items-center justify-center rounded-xl text-sm font-bold transition-colors',
                         hasStudy && 'bg-amber-400 text-white shadow-sm shadow-amber-400/30',
-                        !hasStudy && isToday && 'ring-2 ring-indigo-500 text-indigo-600 dark:text-indigo-300',
+                        !hasStudy && isToday && 'ring-2 ring-[#0E2547] text-[#0E2547] dark:ring-[#C9A24E] dark:text-[#C9A24E]',
                         !hasStudy && !isToday && !isFuture && 'text-slate-500 dark:text-slate-400',
                         isFuture && 'text-slate-200 dark:text-slate-700',
                       )}
@@ -237,7 +237,7 @@ export function StreakCalendarModal({ open, onClose, streak, studySessions }: Pr
                 Studied
               </span>
               <span className="flex items-center gap-1.5">
-                <span className="inline-flex h-4 w-4 items-center justify-center rounded ring-2 ring-indigo-500 text-[8px] font-black text-indigo-500">T</span>
+                <span className="inline-flex h-4 w-4 items-center justify-center rounded ring-2 ring-[#0E2547] text-[8px] font-black text-[#0E2547] dark:ring-[#C9A24E] dark:text-[#C9A24E]">T</span>
                 Today
               </span>
             </div>

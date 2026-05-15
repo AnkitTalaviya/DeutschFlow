@@ -36,7 +36,7 @@ import { parseInviteTarget } from './lib/social/inviteService';
 import { findUserByInviteTarget } from './lib/social/userSearchService';
 import { OnboardingFlow } from './components/onboarding/OnboardingFlow';
 import { LogIn, ArrowLeft } from 'lucide-react';
-import logo from './logo.png';
+import logo from './assets/icon-mark.svg?url';
 import { motion, AnimatePresence } from 'motion/react';
 import { InstallAppButton } from './components/InstallAppButton';
 import { OpenInPWABanner } from './components/OpenInPWABanner';
@@ -45,7 +45,7 @@ function SystemStatusBarBackdrop() {
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none fixed inset-x-0 top-0 z-[60] bg-indigo-700 dark:bg-indigo-900"
+      className="pointer-events-none fixed inset-x-0 top-0 z-[60] bg-[#0E2547]"
       style={{ height: 'env(safe-area-inset-top)' }}
     />
   );
@@ -80,7 +80,7 @@ function Landing() {
         </motion.div>
         <div className="space-y-2">
           <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">
-            DeutschFlow <span className="text-indigo-600">AI</span>
+            DeutschFlow <span className="text-[#C9A24E]">AI</span>
           </h1>
           <p className="text-lg sm:text-xl font-medium text-slate-400 dark:text-slate-500">
             Advanced German learning, simplified.

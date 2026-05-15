@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 880">
+  
+  <rect width="720" height="880" fill="#0A0A0A"></rect>
+  <g transform="translate(220 60)">
+    <path fill-rule="evenodd" fill="#FFFFFF" d="M 28 16 L 28 304 L 36 304 L 36 296 L 150 296 C 232 296, 268 232, 268 160 C 268 88, 232 24, 150 24 L 36 24 L 36 16 Z M 70 64 L 150 64 C 206 64, 228 112, 228 160 C 228 208, 206 256, 150 256 L 70 256 Z"></path><g fill="#FFFFFF">
+    <path d="M 14 16 L 78 16 L 78 30 L 60 30 C 50 30, 42 24, 36 16 Z"></path>
+    <path d="M 14 304 L 78 304 L 78 290 L 60 290 C 50 290, 42 296, 36 304 Z"></path>
+  </g>
+    <g transform="translate(58 116)"><g fill="#FFFFFF">
+    <rect x="6" y="118" width="168" height="10"></rect>
+    <rect x="2" y="128" width="176" height="6"></rect>
+    <rect x="18" y="36" width="16" height="82"></rect>
+    <rect x="50" y="36" width="16" height="82"></rect>
+    <rect x="82" y="36" width="16" height="82"></rect>
+    <rect x="114" y="36" width="16" height="82"></rect>
+    <rect x="146" y="36" width="16" height="82"></rect>
+    <rect x="6" y="26" width="168" height="10"></rect>
+    <rect x="22" y="10" width="136" height="16"></rect>
+    <rect x="70" y="2" width="40" height="6"></rect>
+    <rect x="62" y="-8" width="3" height="10"></rect>
+    <rect x="70" y="-10" width="3" height="12"></rect>
+    <rect x="78" y="-10" width="3" height="12"></rect>
+    <rect x="86" y="-10" width="3" height="12"></rect>
+    <rect x="100" y="-12" width="4" height="14"></rect>
+  </g></g>
+    <g transform="translate(42 70) scale(0.65)"><g>
+    <path fill="#0A0A0A" d="M 0 0 C 20 -6, 60 -6, 90 0 L 90 10 C 60 4, 20 4, 0 10 Z"></path>
+    <path fill="#D8232A" d="M 4 14 C 24 8, 64 8, 94 14 L 94 24 C 64 18, 24 18, 4 24 Z"></path>
+    <path fill="#C9A24E" d="M 8 28 C 28 22, 68 22, 98 28 L 98 38 C 68 32, 28 32, 8 38 Z"></path>
+  </g></g>
+  </g>
+  <g transform="translate(180 320)"><g>
+    <path fill="#FFFFFF" opacity="0.35" d="M 178 14 L 182 14 L 182 96 L 178 96 Z"></path>
+    <path fill="#FFFFFF" d="M 8 30 C 60 22, 120 18, 178 20 L 180 96 C 130 92, 70 96, 20 106 Z"></path>
+    <path fill="#FFFFFF" opacity="0.85" d="M 22 22 C 70 16, 130 12, 178 14 L 178 22 C 130 20, 70 24, 22 30 Z"></path>
+    <path fill="#FFFFFF" opacity="0.7" d="M 40 14 C 90 10, 140 8, 178 10 L 178 16 C 140 14, 90 16, 40 20 Z"></path>
+    <path fill="#C9A24E" d="M 352 30 C 300 22, 240 18, 182 20 L 180 96 C 230 92, 290 96, 340 106 Z"></path>
+    <path fill="#C9A24E" opacity="0.85" d="M 338 22 C 290 16, 230 12, 182 14 L 182 22 C 230 20, 290 24, 338 30 Z"></path>
+    <path fill="#C9A24E" opacity="0.7" d="M 320 14 C 270 10, 220 8, 182 10 L 182 16 C 220 14, 270 16, 320 20 Z"></path>
+  </g></g>
+  <g transform="translate(360 530)" text-anchor="middle">
+    <text x="0" y="0" font-family="&#39;Cormorant Garamond&#39;, Georgia, serif" font-weight="600" font-size="104" letter-spacing="-1">
+      <tspan fill="#FFFFFF">Deutsch</tspan><tspan fill="#C9A24E" font-style="italic" font-weight="500" dx="2">Flow</tspan>
+    </text>
+    <g transform="translate(0 60)">
+      <line x1="-90" y1="0" x2="-30" y2="0" stroke="#C9A24E" stroke-width="2"></line>
+      <text x="0" y="8" fill="#C9A24E" font-family="&#39;Inter&#39;, sans-serif" font-weight="600" font-size="28" letter-spacing="8">AI</text>
+      <line x1="30" y1="0" x2="90" y2="0" stroke="#C9A24E" stroke-width="2"></line>
+    </g>
+    <text x="0" y="180" fill="#FFFFFF" font-family="&#39;Inter&#39;, sans-serif" font-weight="500" font-size="22" letter-spacing="6">LERNEN · VERSTEHEN · ANWENDEN</text>
+  </g>
+</svg>

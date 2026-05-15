@@ -79,7 +79,7 @@ export function WeeklyLearningChart({
       {/* Mini stats */}
       <div className="flex items-center gap-4 text-xs font-bold">
         <span className="flex items-center gap-1.5">
-          <span className="h-2.5 w-2.5 rounded-full bg-indigo-500" />
+          <span className="h-2.5 w-2.5 rounded-full bg-[#0E2547]" />
           <span className="text-slate-500 dark:text-slate-400">
             {totalReviewed} reviewed
           </span>
@@ -94,7 +94,7 @@ export function WeeklyLearningChart({
           <button
             type="button"
             onClick={() => setWeekOffset(0)}
-            className="ml-auto text-[10px] font-black uppercase tracking-wider text-indigo-500 dark:text-indigo-400"
+            className="ml-auto text-[10px] font-black uppercase tracking-wider text-[#C9A24E]"
           >
             Back to now
           </button>
@@ -107,8 +107,8 @@ export function WeeklyLearningChart({
           <AreaChart data={data}>
             <defs>
               <linearGradient id="reviewedGradient" x1="0" x2="0" y1="0" y2="1">
-                <stop offset="0%" stopColor="#6366f1" stopOpacity={0.35} />
-                <stop offset="100%" stopColor="#6366f1" stopOpacity={0} />
+                <stop offset="0%" stopColor="#0E2547" stopOpacity={0.35} />
+                <stop offset="100%" stopColor="#0E2547" stopOpacity={0} />
               </linearGradient>
               <linearGradient id="retainedGradient" x1="0" x2="0" y1="0" y2="1">
                 <stop offset="0%" stopColor="#10b981" stopOpacity={0.28} />
@@ -139,7 +139,7 @@ export function WeeklyLearningChart({
             <Area
               type="monotone"
               dataKey="reviewed"
-              stroke="#6366f1"
+              stroke="#0E2547"
               fill="url(#reviewedGradient)"
               strokeWidth={2.5}
             />

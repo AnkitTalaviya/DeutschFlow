@@ -27,7 +27,7 @@ import { FollowButton } from '../social/FollowButton';
 import { AvatarPicker, buildAvatarOptions } from '../settings/AvatarPicker';
 import { cn } from '../../lib/utils';
 import type { CEFRLevel } from '../../types';
-import logo from '../../logo.png';
+import logo from '../../assets/icon-mark.svg?url';
 
 interface OnboardingFlowProps {
   onComplete: () => void;

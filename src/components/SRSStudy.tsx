@@ -549,7 +549,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
 
   const PRESETS = [
     { preset: 'due' as const,         label: 'Due',         count: stats.due,        color: 'text-rose-600 bg-rose-50 dark:text-rose-300 dark:bg-rose-950/40' },
-    { preset: 'new' as const,         label: 'New',         count: stats.newCards,   color: 'text-indigo-600 bg-indigo-50 dark:text-indigo-300 dark:bg-indigo-950/40' },
+    { preset: 'new' as const,         label: 'New',         count: stats.newCards,   color: 'text-[#0E2547] bg-[#0E2547]/8 dark:text-[#C9A24E] dark:bg-[#C9A24E]/10' },
     { preset: 'starred' as const,     label: 'Starred',     count: stats.starred,    color: 'text-amber-600 bg-amber-50 dark:text-amber-300 dark:bg-amber-950/40' },
     { preset: 'learn_again' as const, label: 'Learn Again', count: stats.learnAgain, color: 'text-orange-600 bg-orange-50 dark:text-orange-300 dark:bg-orange-950/40' },
   ];
@@ -572,7 +572,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
           <button
             type="button"
             onClick={() => setCreateModalOpen(true)}
-            className="rounded-2xl bg-indigo-600 p-3 text-white transition-colors hover:bg-indigo-700"
+            className="rounded-2xl bg-[#0E2547] p-3 text-white transition-colors hover:bg-[#0b1d39]"
             aria-label="Add flashcard"
           >
             <PlusCircle size={18} />
@@ -584,7 +584,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
       <motion.section
         initial={{ opacity: 0, y: -8 }}
         animate={{ opacity: 1, y: 0 }}
-        className="overflow-hidden rounded-[2rem] bg-gradient-to-br from-indigo-600 to-indigo-700 p-5 text-white shadow-lg shadow-indigo-500/20 dark:from-indigo-700 dark:to-indigo-900"
+        className="overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#0E2547] to-[#0b1d39] p-5 text-white shadow-lg shadow-[#0E2547]/30"
       >
         <div className="flex items-center justify-between mb-4">
           <div className="flex items-center gap-2">
@@ -634,7 +634,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
               <button
                 type="button"
                 onClick={() => applyQuickPracticePreset('due')}
-                className="flex-1 rounded-2xl bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-indigo-700 transition-colors hover:bg-indigo-50 active:scale-[0.98]"
+                className="flex-1 rounded-2xl bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-[#0E2547] transition-colors hover:bg-[#FAF6EC] active:scale-[0.98]"
               >
                 Review {stats.due} due
               </button>
@@ -643,7 +643,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
                 type="button"
                 onClick={startStudy}
                 disabled={filteredDeck.length === 0}
-                className="flex-1 rounded-2xl bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-indigo-700 disabled:opacity-50"
+                className="flex-1 rounded-2xl bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-[#0E2547] disabled:opacity-50"
               >
                 Study All ({items.length})
               </button>
@@ -713,7 +713,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
                   className={[
                     'flex items-center justify-between rounded-[1.6rem] border px-4 py-3.5 text-left transition-all',
                     isActive
-                      ? 'border-indigo-200 bg-indigo-50 dark:border-indigo-800/60 dark:bg-indigo-950/30'
+                      ? 'border-[#C9A24E]/30 bg-[#0E2547]/5 dark:border-[#C9A24E]/30 dark:bg-[#C9A24E]/5'
                       : 'border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900',
                     count === 0
                       ? 'cursor-not-allowed opacity-40'
@@ -752,10 +752,10 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
             }
             setView('story');
           }}
-          className="flex w-full items-center justify-between gap-4 rounded-[2rem] border border-slate-200 bg-white px-5 py-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-indigo-200 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
+          className="flex w-full items-center justify-between gap-4 rounded-[2rem] border border-slate-200 bg-white px-5 py-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#C9A24E]/30 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
         >
           <div className="flex items-center gap-3 min-w-0">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-indigo-600 text-white">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#0E2547] text-white">
               <Sparkles size={18} />
             </div>
             <div className="min-w-0">
@@ -766,7 +766,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
               </p>
             </div>
           </div>
-          <span className="shrink-0 rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+          <span className="shrink-0 rounded-full bg-[#C9A24E]/15 px-3 py-1 text-[10px] font-black text-[#0E2547] dark:bg-[#C9A24E]/10 dark:text-[#C9A24E]">
             {stats.learnAgain + stats.starred} words
           </span>
         </motion.button>

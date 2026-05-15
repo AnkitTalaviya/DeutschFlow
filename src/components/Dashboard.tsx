@@ -20,7 +20,7 @@ import type { AppView } from '../types';
 import { StreakCalendarModal } from './dashboard/StreakCalendarModal';
 import { WeeklyLearningChart } from './dashboard/WeeklyLearningChart';
 import { WeakAreasCard } from './dashboard/WeakAreasCard';
-import logo from '../logo.png';
+import logo from '../assets/icon-mark.svg?url';
 
 function queueCreateFlashcardIntent() {
   if (typeof window !== 'undefined') {
@@ -118,7 +118,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
       <motion.section
         initial={{ opacity: 0, y: -8 }}
         animate={{ opacity: 1, y: 0 }}
-        className="rounded-[2rem] overflow-hidden bg-gradient-to-br from-indigo-600 to-indigo-700 dark:from-indigo-700 dark:to-indigo-900 p-5 text-white shadow-lg shadow-indigo-500/20"
+        className="rounded-[2rem] overflow-hidden bg-gradient-to-br from-[#0E2547] to-[#0b1d39] p-5 text-white shadow-lg shadow-[#0E2547]/30"
       >
         {/* Top row: brand + level */}
         <div className="flex items-center justify-between mb-4">
@@ -189,7 +189,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
           <div className={cn(
             'flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl',
             dueCount > 0
-              ? 'bg-indigo-600 text-white'
+              ? 'bg-[#0E2547] text-white'
               : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300',
           )}>
             <Brain size={20} />
@@ -244,7 +244,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
               sub: storyFeature.enabled ? 'Generate now' : 'Needs AI key',
               icon: Sparkles,
               color: storyFeature.enabled
-                ? 'text-indigo-600 bg-indigo-50 dark:text-indigo-300 dark:bg-indigo-950/40'
+                ? 'text-[#0E2547] bg-[#0E2547]/8 dark:text-[#C9A24E] dark:bg-[#C9A24E]/10'
                 : 'text-slate-400 bg-slate-100 dark:text-slate-500 dark:bg-slate-800',
               view: (storyFeature.enabled ? 'story' : 'profile') as AppView,
               badge: storyFeature.enabled ? 'AI' : undefined,
@@ -267,7 +267,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
             <button
               key={label}
               onClick={() => setView(view)}
-              className="relative flex flex-col items-center gap-2 rounded-[1.8rem] border border-slate-200 bg-white py-4 px-2 text-center shadow-sm transition-all hover:-translate-y-0.5 hover:border-indigo-200 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-900/50"
+              className="relative flex flex-col items-center gap-2 rounded-[1.8rem] border border-slate-200 bg-white py-4 px-2 text-center shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#C9A24E]/30 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-[#C9A24E]/20"
             >
               <div className={cn('rounded-2xl p-3', color)}>
                 <Icon size={18} />
@@ -277,7 +277,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
                 <p className="text-[10px] font-medium text-slate-400 dark:text-slate-500 mt-0.5 leading-tight">{sub}</p>
               </div>
               {badge && (
-                <span className="absolute right-2 top-2 rounded-full bg-indigo-600 px-1.5 py-0.5 text-[8px] font-black uppercase tracking-wider text-white">
+                <span className="absolute right-2 top-2 rounded-full bg-[#C9A24E] px-1.5 py-0.5 text-[8px] font-black uppercase tracking-wider text-[#0E2547]">
                   {badge}
                 </span>
               )}
@@ -361,10 +361,10 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         {/* Create flashcard quick action */}
         <button
           onClick={() => { queueCreateFlashcardIntent(); setView('srs'); }}
-          className="w-full flex items-center justify-between gap-4 rounded-[2rem] border border-slate-200 bg-white px-5 py-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-indigo-200 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
+          className="w-full flex items-center justify-between gap-4 rounded-[2rem] border border-slate-200 bg-white px-5 py-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#C9A24E]/30 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
         >
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-[#0E2547]/8 text-[#0E2547] dark:bg-[#C9A24E]/10 dark:text-[#C9A24E]">
               <Brain size={16} />
             </div>
             <div>

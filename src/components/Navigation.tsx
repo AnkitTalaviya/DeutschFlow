@@ -39,14 +39,14 @@ export function Navigation({ currentView, setView }: NavigationProps) {
             className={cn(
               'flex flex-col items-center justify-center space-y-1 flex-1 h-full transition-all duration-200',
               isActive(view)
-                ? 'text-indigo-600 dark:text-indigo-400 scale-105'
+                ? 'text-[#0E2547] dark:text-[#C9A24E] scale-105'
                 : 'text-slate-400 dark:text-slate-500 hover:text-slate-600 dark:hover:text-slate-300',
             )}
           >
             <div
               className={cn(
                 'p-1.5 rounded-xl transition-colors',
-                isActive(view) ? 'bg-indigo-50 dark:bg-indigo-900/30' : 'bg-transparent',
+                isActive(view) ? 'bg-[#0E2547]/8 dark:bg-[#C9A24E]/10' : 'bg-transparent',
               )}
             >
               <Icon size={20} strokeWidth={isActive(view) ? 2.5 : 2} />

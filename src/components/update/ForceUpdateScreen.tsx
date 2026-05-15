@@ -4,7 +4,7 @@ import { App as CapacitorApp } from '@capacitor/app';
 import { Browser } from '@capacitor/browser';
 import { motion } from 'motion/react';
 import { ArrowUpCircle, Smartphone } from 'lucide-react';
-import logo from '../../logo.png';
+import logo from '../../assets/icon-mark.svg?url';
 import { useVersion } from '../../context/VersionContext';
 
 export function ForceUpdateScreen() {
@@ -52,15 +52,15 @@ export function ForceUpdateScreen() {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.35 }}
-      className="fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-gradient-to-br from-indigo-950 via-slate-900 to-violet-950 px-6 text-center"
+      className="fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-gradient-to-br from-[#0E2547] via-[#0b1d39] to-[#05101c] px-6 text-center"
       // Prevent any touch events reaching the app behind this screen
       style={{ touchAction: 'none' }}
     >
       {/* Ambient blobs */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="absolute -top-40 -left-40 h-80 w-80 rounded-full bg-indigo-600/25 blur-3xl animate-pulse" />
-        <div className="absolute -bottom-40 -right-40 h-80 w-80 rounded-full bg-violet-600/25 blur-3xl animate-pulse [animation-delay:1.2s]" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-64 w-64 rounded-full bg-indigo-800/20 blur-3xl animate-pulse [animation-delay:0.6s]" />
+        <div className="absolute -top-40 -left-40 h-80 w-80 rounded-full bg-[#C9A24E]/15 blur-3xl animate-pulse" />
+        <div className="absolute -bottom-40 -right-40 h-80 w-80 rounded-full bg-[#C9A24E]/10 blur-3xl animate-pulse [animation-delay:1.2s]" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-64 w-64 rounded-full bg-white/5 blur-3xl animate-pulse [animation-delay:0.6s]" />
       </div>
 
       <div className="relative z-10 flex flex-col items-center gap-7 max-w-xs w-full">
@@ -83,9 +83,9 @@ export function ForceUpdateScreen() {
           initial={{ scale: 0.6, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
           transition={{ type: 'spring', stiffness: 280, damping: 22, delay: 0.15 }}
-          className="flex items-center justify-center w-16 h-16 rounded-2xl bg-indigo-500/20 ring-1 ring-indigo-400/30 shadow-lg shadow-indigo-900/50"
+          className="flex items-center justify-center w-16 h-16 rounded-2xl bg-[#C9A24E]/20 ring-1 ring-[#C9A24E]/30 shadow-lg shadow-black/50"
         >
-          <ArrowUpCircle className="text-indigo-300" size={32} />
+          <ArrowUpCircle className="text-[#C9A24E]" size={32} />
         </motion.div>
 
         {/* Heading + message */}
@@ -135,7 +135,7 @@ export function ForceUpdateScreen() {
           animate={{ y: 0, opacity: 1 }}
           transition={{ delay: 0.45 }}
           onClick={handleUpdate}
-          className="w-full flex items-center justify-center gap-3 rounded-2xl bg-indigo-500 hover:bg-indigo-400 active:scale-[0.97] px-6 py-4 font-black text-white text-base shadow-2xl shadow-indigo-900/60 transition-all duration-150"
+          className="w-full flex items-center justify-center gap-3 rounded-2xl bg-[#C9A24E] hover:bg-[#d4af5f] active:scale-[0.97] px-6 py-4 font-black text-[#0E2547] text-base shadow-2xl shadow-black/40 transition-all duration-150"
         >
           <Smartphone size={20} />
           Update Now
