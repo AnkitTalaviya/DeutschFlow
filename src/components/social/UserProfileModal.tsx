@@ -8,6 +8,7 @@ import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { useFollowState } from '../../hooks/useFollowState';
 import { COLLECTIONS, DATABASE_ID, databases, realtime } from '../../lib/appwrite';
 import { documentChannel } from '../../lib/appwrite/ids';
+import { Query } from 'appwrite';
 import { parseJsonArray } from '../../lib/appwrite/json';
 import { profileToSocialSummary } from '../../lib/social/followService';
 import { canViewDailyWords } from '../../lib/social/privacy';
@@ -39,17 +40,41 @@ export function UserProfileModal({
 
     const setup = async () => {
       try {
-        const doc = await databases.getDocument({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.users, documentId: uid });
+        const [doc, followersRes, followingRes] = await Promise.all([
+          databases.getDocument({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.users, documentId: uid }),
+          databases.listDocuments({
+            databaseId: DATABASE_ID,
+            collectionId: COLLECTIONS.userFollowers,
+            queries: [Query.equal('userId', uid), Query.limit(1)],
+          }),
+          databases.listDocuments({
+            databaseId: DATABASE_ID,
+            collectionId: COLLECTIONS.userFollowing,
+            queries: [Query.equal('userId', uid), Query.limit(1)],
+          }),
+        ]);
         if (!cancelled) {
           const raw = doc as unknown as Record<string, unknown>;
-          setProfile(profileToSocialSummary({ id: doc.$id, ...raw, todayWords: parseJsonArray(raw.todayWords) } as unknown as UserProfile));
+          const summary = profileToSocialSummary({ id: doc.$id, ...raw, todayWords: parseJsonArray(raw.todayWords) } as unknown as UserProfile);
+          // Override counts with live values from relationship collections — profile doc can be stale
+          summary.followersCount = followersRes.total;
+          summary.followingCount = followingRes.total;
+          setProfile(summary);
           setLoading(false);
         }
 
-        const sub = await realtime.subscribe(documentChannel(COLLECTIONS.users, uid), (response) => {
+        const sub = await realtime.subscribe(documentChannel(COLLECTIONS.users, uid), async (response) => {
           if (response.events.some((e) => e.includes('.update') || e.includes('.create'))) {
             const raw = response.payload as unknown as Record<string, unknown>;
-            setProfile(profileToSocialSummary({ id: uid, ...raw, todayWords: parseJsonArray(raw.todayWords) } as unknown as UserProfile));
+            const summary = profileToSocialSummary({ id: uid, ...raw, todayWords: parseJsonArray(raw.todayWords) } as unknown as UserProfile);
+            // Re-fetch live counts on every profile update
+            const [fwrs, fwng] = await Promise.all([
+              databases.listDocuments({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.userFollowers, queries: [Query.equal('userId', uid), Query.limit(1)] }),
+              databases.listDocuments({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.userFollowing, queries: [Query.equal('userId', uid), Query.limit(1)] }),
+            ]).catch(() => [null, null]);
+            if (fwrs) summary.followersCount = fwrs.total;
+            if (fwng) summary.followingCount = fwng.total;
+            setProfile(summary);
           } else if (response.events.some((e) => e.includes('.delete'))) {
             setProfile(null);
           }
