@@ -113,6 +113,7 @@ export function useDailyTip(): UseDailyTipReturn {
           queries: [
             Query.equal('userId', user.uid),
             Query.equal('date', todayDate()),
+            Query.equal('level', profile.level),
             Query.limit(1),
           ],
         });
