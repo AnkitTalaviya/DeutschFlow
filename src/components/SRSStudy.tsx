@@ -231,15 +231,23 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     void Promise.all(
       themes.map((theme) => flashcardRepository.getFlashcards({ level, theme })),
     )
-      .then((packs) => {
+      .then(async (packs) => {
         const existingWords = new Set(items.map((item) => item.word.toLowerCase()));
-        const contentCards = packs
+        let contentCards = packs
           .flat()
           .filter((card) => !existingWords.has(card.word.toLowerCase()))
           .slice(0, Math.max(0, 20 - existingDeck.length));
 
         if (existingDeck.length > 0 && contentCards.length === 0) {
           return { items: [] as typeof existingDeck, existingOnly: true };
+        }
+
+        if (contentCards.length === 0) {
+          // Theme-specific cards not found — fall back to level-wide cards
+          const fallbackPack = await flashcardRepository.getFlashcards({ level });
+          contentCards = fallbackPack
+            .filter((card) => !existingWords.has(card.word.toLowerCase()))
+            .slice(0, 20);
         }
 
         if (contentCards.length === 0) {
@@ -292,28 +300,18 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
         return;
       }
 
-      // 1=Again, 2=Hard, 3=Good, 4=Easy  (keyboard shortcuts shown in UI hint)
-      const ratingKey: Record<string, SRSRating> = { '1': 'again', '2': 'hard', '3': 'good', '4': 'easy' };
-      if (ratingKey[event.key] && session.flipped) {
-        event.preventDefault();
-        const r = ratingKey[event.key]!;
-        triggerHaptic(r === 'again' ? [16, 24, 16] : 18);
-        void session.answerCard(r);
-        return;
-      }
-
-      // Arrow key fallback: ← Hard, → Good
-      if (event.key === 'ArrowLeft') {
+      // ← Hard, → Known
+      if (event.key === 'ArrowLeft' && session.flipped) {
         event.preventDefault();
         triggerHaptic([16, 24, 16]);
         void session.answerCard('hard');
         return;
       }
 
-      if (event.key === 'ArrowRight') {
+      if (event.key === 'ArrowRight' && session.flipped) {
         event.preventDefault();
         triggerHaptic(18);
-        void session.answerCard('good');
+        session.skipCard();
         return;
       }
 
@@ -440,17 +438,10 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
       <div className="mx-auto max-w-lg space-y-6 p-4 sm:p-6">
         <FlashcardSessionComplete
           title={session.sessionTitle}
-          againCount={session.stats.againCount}
           hardCount={session.stats.hardCount}
-          goodCount={session.stats.goodCount}
-          easyCount={session.stats.easyCount}
+          knownCount={session.stats.knownCount}
           xpEarned={session.stats.xpEarned}
           nextReviewSummary={session.nextReviewSummary}
-          canRetryAgain={session.againCardIds.length > 0}
-          onRetryAgain={() => {
-            completionKeyRef.current = '';
-            session.retryAgainCards();
-          }}
           onBackToHub={() => {
             learningDeckIntentRef.current = null;
             session.resetSession();
@@ -463,7 +454,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
 
   if (session.currentItem) {
     return (
-      <div className="mx-auto max-w-md p-3 sm:p-5">
+      <div className="mx-auto max-w-md">
         <FlashcardStudy
           title={session.sessionTitle}
           item={session.currentItem}
@@ -486,8 +477,12 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
             session.setFlipped(!session.flipped);
           }}
           onRate={(rating) => {
-            triggerHaptic(rating === 'again' ? [16, 24, 16] : 18);
+            triggerHaptic([16, 24, 16]);
             void session.answerCard(rating);
+          }}
+          onKnown={() => {
+            triggerHaptic(18);
+            session.skipCard();
           }}
           onSuspendCard={async (item) => {
             await reviewCard(item, 'again'); // persist lapse, then mark suspended

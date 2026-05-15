@@ -29,6 +29,7 @@ import { useAIClient } from '../hooks/useAIClient';
 import { useSRSDeck } from '../hooks/useSRSDeck';
 import { AIProviderGate } from './AIProviderGate';
 import { buildDisplayWord } from '../lib/srs/defaults';
+import { LEARN_STORY_INTENT_KEY } from '../lib/learn/activityIntents';
 import type { AIStoryFocusWord, AIStoryResult, AIWordEnrichment } from '../lib/ai/types';
 import type { SRSItem } from '../types';
 
@@ -37,7 +38,6 @@ type StoryTextSize = 'text-lg' | 'text-xl' | 'text-2xl' | 'text-3xl';
 type StoryTextAlign = 'left' | 'center' | 'justify';
 
 const REVIEW_STORY_WORD_LIMIT = 5;
-const LEARN_STORY_INTENT_KEY = 'deutschflow:story:learnPrompt';
 
 const STORY_TEXT_SIZE_OPTIONS: Array<{ label: string; value: StoryTextSize }> = [
   { label: 'S', value: 'text-lg' },
@@ -165,11 +165,12 @@ export function AIStoryGenerator() {
 
     try {
       const intent = JSON.parse(rawIntent) as { title?: string; topic?: string; level?: string };
-      if (intent.topic) {
-        setTopic(intent.topic);
+      const intentTopic = [intent.title, intent.topic].filter(Boolean).join(': ');
+      if (intentTopic) {
+        setTopic(intentTopic);
       }
       setLength('short');
-      setAutoGenerateFromIntent(Boolean(intent.topic));
+      setAutoGenerateFromIntent(Boolean(intentTopic));
     } catch {
       setTopic('');
     }

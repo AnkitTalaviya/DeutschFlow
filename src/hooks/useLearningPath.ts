@@ -76,7 +76,9 @@ export function useLearningPath(): LearningPathData {
   const [selectedLevel, setSelectedLevel] = useState<CEFRLevel>((profile?.level as CEFRLevel) ?? 'A1');
   const [chaptersForLevel, setChaptersForLevel] = useState<LearningChapter[]>([]);
   const [storedProgress, setStoredProgress] = useState<LearningChapterProgress[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [progressLoading, setProgressLoading] = useState(true);
+  const [chaptersLoading, setChaptersLoading] = useState(true);
+  const loading = progressLoading || chaptersLoading;
 
   useEffect(() => {
     const profileLevel = profile?.level as CEFRLevel | undefined;
@@ -88,12 +90,12 @@ export function useLearningPath(): LearningPathData {
   useEffect(() => {
     if (!user) {
       setStoredProgress([]);
-      setLoading(false);
+      setProgressLoading(false);
       return;
     }
 
     let cancelled = false;
-    setLoading(true);
+    setProgressLoading(true);
 
     void listLearningChapterProgress(user.uid)
       .then((records) => {
@@ -109,7 +111,7 @@ export function useLearningPath(): LearningPathData {
       })
       .finally(() => {
         if (!cancelled) {
-          setLoading(false);
+          setProgressLoading(false);
         }
       });
 
@@ -120,7 +122,7 @@ export function useLearningPath(): LearningPathData {
 
   useEffect(() => {
     let cancelled = false;
-    setLoading(true);
+    setChaptersLoading(true);
 
     void learningPathRepository.getChaptersForLevel(selectedLevel)
       .then((chapters) => {
@@ -136,7 +138,7 @@ export function useLearningPath(): LearningPathData {
       })
       .finally(() => {
         if (!cancelled) {
-          setLoading(false);
+          setChaptersLoading(false);
         }
       });
 
@@ -194,7 +196,7 @@ export function useLearningPath(): LearningPathData {
         status: unlocked ? stored.status === 'locked' ? 'ready' : stored.status : 'locked',
       });
 
-      next.set(chapter.id, unlocked ? merged : { ...merged, status: 'locked' });
+      next.set(chapter.id, unlocked ? merged : { ...merged, status: 'locked', completionPercent: 0 });
     }
 
     return next;

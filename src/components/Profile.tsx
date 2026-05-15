@@ -21,15 +21,20 @@ import { changeUsernameOnce, normalizeUsername, suggestUsernameFromIdentity, val
 import type { SocialListType } from '../lib/social/socialTypes';
 import type { AppView } from '../types';
 import {
+  applyThemeAccent,
   applyThemePreference,
   getStoredAudioRate,
+  getStoredThemeAccent,
   getStoredThemePreference,
   setStoredAudioRate,
+  setStoredThemeAccent,
   setStoredThemePreference,
+  type ThemeAccent,
   type ThemePreference,
 } from '../lib/preferences';
 import { cn } from '../lib/utils';
 import { AIProviderStatusCard } from './AIProviderStatusCard';
+// import { BillingStatusCard } from './billing/BillingStatusCard';
 import { Social, type SocialTab } from './Social';
 import { InviteFriendCard } from './social/InviteFriendCard';
 import { ProfileQRCode } from './social/ProfileQRCode';
@@ -66,6 +71,7 @@ function SettingBlock({
 export function Profile({ setView }: { setView?: (view: AppView) => void } = {}) {
   const { profile, signOut } = useAuth();
   const [themePreference, setThemePreference] = useState<ThemePreference>(getStoredThemePreference());
+  const [themeAccent, setThemeAccent] = useState<ThemeAccent>(getStoredThemeAccent());
   const [audioRate, setAudioRate] = useState(getStoredAudioRate());
   const [activeSocialList, setActiveSocialList] = useState<SocialListType | null>(null);
   const [activeSocialPage, setActiveSocialPage] = useState<SocialTab | null>(null);
@@ -88,6 +94,11 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
     mediaQuery.addEventListener('change', listener);
     return () => mediaQuery.removeEventListener('change', listener);
   }, [themePreference]);
+
+  useEffect(() => {
+    applyThemeAccent(themeAccent);
+    setStoredThemeAccent(themeAccent);
+  }, [themeAccent]);
 
   useEffect(() => {
     setStoredAudioRate(audioRate);
@@ -409,31 +420,79 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
           <div className="h-px bg-slate-100 dark:bg-slate-800" />
 
           <SettingBlock
-            icon={themePreference === 'dark' ? <MoonStar size={18} /> : <SunMedium size={18} />}
-            title="Theme"
-            description="Choose between light, dark, or follow the system appearance."
+            icon={themePreference === 'dark' || themePreference === 'obsidian' ? <MoonStar size={18} /> : <SunMedium size={18} />}
+            title="Appearance"
+            description="Pick a base theme. Paper and Obsidian are optimised for long reading sessions."
           >
-            <div className="grid grid-cols-3 gap-2">
-              {(['light', 'dark', 'system'] as ThemePreference[]).map((option) => (
+            {/* Mode row */}
+            <div className="grid grid-cols-5 gap-1.5">
+              {([
+                { id: 'light',    label: 'Light',    preview: 'bg-white border-slate-200' },
+                { id: 'paper',    label: 'Paper',    preview: 'bg-[#F5F0E8] border-[#DDD4C2]' },
+                { id: 'dark',     label: 'Dark',     preview: 'bg-slate-900 border-slate-700' },
+                { id: 'obsidian', label: 'Void',     preview: 'bg-[#06080F] border-slate-800' },
+                { id: 'system',   label: 'Auto',     preview: 'bg-gradient-to-br from-white to-slate-900 border-slate-300' },
+              ] as { id: ThemePreference; label: string; preview: string }[]).map(({ id, label, preview }) => (
                 <button
-                  key={option}
-                  onClick={() => setThemePreference(option)}
-                  className={cn(
-                    'rounded-2xl border px-3 py-3 text-sm font-black capitalize transition-colors',
-                    themePreference === option
-                      ? 'border-indigo-600 bg-indigo-600 text-white'
-                      : 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300',
-                  )}
+                  key={id}
+                  onClick={() => setThemePreference(id)}
+                  className="flex flex-col items-center gap-1.5 group"
                 >
-                  {option}
+                  <div className={cn(
+                    'w-full aspect-video rounded-xl border-2 transition-all',
+                    preview,
+                    themePreference === id
+                      ? 'border-indigo-600 ring-2 ring-indigo-600/30 scale-105'
+                      : 'opacity-70 group-hover:opacity-100',
+                  )} />
+                  <span className={cn(
+                    'text-[10px] font-black uppercase tracking-wider transition-colors',
+                    themePreference === id ? 'text-indigo-600' : 'text-slate-400 dark:text-slate-500',
+                  )}>
+                    {label}
+                  </span>
                 </button>
               ))}
+            </div>
+
+            {/* Accent colour row */}
+            <div className="space-y-2 pt-1">
+              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
+                Accent Colour
+              </p>
+              <div className="flex gap-3">
+                {([
+                  { id: 'indigo',  label: 'Indigo',  hex: '#6366F1' },
+                  { id: 'violet',  label: 'Violet',  hex: '#8B5CF6' },
+                  { id: 'emerald', label: 'Emerald', hex: '#10B981' },
+                  { id: 'amber',   label: 'Amber',   hex: '#F59E0B' },
+                ] as { id: ThemeAccent; label: string; hex: string }[]).map(({ id, label, hex }) => (
+                  <button
+                    key={id}
+                    onClick={() => setThemeAccent(id)}
+                    title={label}
+                    className={cn(
+                      'relative flex h-9 w-9 items-center justify-center rounded-full border-2 transition-all',
+                      themeAccent === id
+                        ? 'border-slate-900 dark:border-white scale-110 ring-2 ring-offset-2 ring-slate-300 dark:ring-slate-700'
+                        : 'border-transparent hover:scale-105',
+                    )}
+                    style={{ backgroundColor: hex }}
+                  >
+                    {themeAccent === id && (
+                      <span className="text-white font-black text-xs">✓</span>
+                    )}
+                  </button>
+                ))}
+              </div>
             </div>
           </SettingBlock>
         </div>
       </section>
 
       <AIProviderStatusCard />
+
+      {/* <BillingStatusCard onViewPricing={() => setView?.('billing')} /> */}
 
       <section className="space-y-3">
         <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Account</p>

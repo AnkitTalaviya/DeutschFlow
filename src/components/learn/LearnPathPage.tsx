@@ -6,6 +6,7 @@ import type { LearningChapter } from '../../data/learn';
 import { useLearningPath } from '../../hooks/useLearningPath';
 import { learningPathRepository } from '../../lib/content/learningPathRepository';
 import { LEARN_RETURN_CHAPTER_KEY } from '../../lib/learn/activityIntents';
+import { modalRegistry } from '../../lib/navigation/modalRegistry';
 import type { AppView } from '../../types';
 import { ChapterDetailPage } from './ChapterDetailPage';
 import { LevelSelector } from './LevelSelector';
@@ -35,6 +36,14 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
   const [selectedChapter, setSelectedChapter] = useState<LearningChapter | null>(null);
   const selectedProgress = selectedChapter ? progressMap.get(selectedChapter.id) : null;
   const levelDetail = CEFR_LEVEL_DETAILS[selectedLevel];
+
+  useEffect(() => {
+    if (!selectedChapter) return;
+    return modalRegistry.push(() => {
+      setSelectedChapter(null);
+      return true;
+    });
+  }, [selectedChapter]);
 
   useEffect(() => {
     if (typeof window === 'undefined') {

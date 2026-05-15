@@ -32,6 +32,7 @@ export function useGrammarTopics(level?: CEFRLevel): UseGrammarTopicsResult {
       })
       .catch((err) => {
         if (!cancelled) {
+          console.error('[useGrammarTopics] Failed to load topics:', err);
           setError(err instanceof Error ? err.message : 'Failed to load grammar topics');
         }
       })

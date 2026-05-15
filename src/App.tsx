@@ -2,6 +2,9 @@ import { useState, useEffect, useCallback, useRef } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { App as CapacitorApp } from '@capacitor/app';
 import { AuthProvider, useAuth } from './hooks/useAuth';
+import { VersionProvider } from './context/VersionContext';
+import { VersionGate } from './components/update/VersionGate';
+import { isForceUpdateBlocking } from './lib/version/forceUpdateState';
 import { Navigation } from './components/Navigation';
 import { NotificationBell } from './components/social/NotificationBell';
 import { Dashboard } from './components/Dashboard';
@@ -19,6 +22,8 @@ import { GrammarQuizPage } from './components/grammar/GrammarQuizPage';
 import { StarredVocab } from './components/StarredVocab';
 import { Phrasebook } from './components/phrasebook/Phrasebook';
 import { AIProviderProvider } from './hooks/useAIProvider';
+// import { BillingProvider } from './hooks/useBilling';
+// import { PricingPage } from './components/billing/PricingPage';
 import { AIProviderSetup } from './components/AIProviderSetup';
 import { modalRegistry } from './lib/navigation/modalRegistry';
 import { COLLECTIONS, DATABASE_ID, databases } from './lib/appwrite';
@@ -183,6 +188,9 @@ function MainLayout() {
     let handle: { remove: () => void } | null = null;
 
     CapacitorApp.addListener('backButton', () => {
+      // ForceUpdateScreen registers its own listener that also fires;
+      // this guard prevents exitApp() from firing while force-update is shown.
+      if (isForceUpdateBlocking) return;
       if (modalRegistry.tryCloseTop()) return;
       if (goBack()) return;
       if (viewRef.current !== 'dashboard') {
@@ -312,6 +320,8 @@ function MainLayout() {
         return <GrammarTopicPage setView={setView} onBack={() => goBack()} />;
       case 'grammar-quiz':
         return <GrammarQuizPage setView={setView} onBack={() => goBack()} />;
+      // case 'billing':
+      //   return <PricingPage onBack={() => goBack()} />;
       default:
         return <Dashboard setView={setView} />;
     }
@@ -350,13 +360,15 @@ function MainLayout() {
 
 export default function App() {
   return (
-    <>
+    <VersionProvider>
       <SystemStatusBarBackdrop />
       <AuthProvider>
         <AIProviderProvider>
           <MainLayout />
         </AIProviderProvider>
       </AuthProvider>
-    </>
+      {/* VersionGate renders above all app content — force-update is z-9999 */}
+      <VersionGate />
+    </VersionProvider>
   );
 }

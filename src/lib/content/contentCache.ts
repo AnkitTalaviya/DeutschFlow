@@ -46,6 +46,10 @@ export function writeContentCache<T>(key: string, value: T, contentVersion?: str
   window.localStorage.setItem(keyFor(key), JSON.stringify(record));
 }
 
+function isEmptyContent(value: unknown): boolean {
+  return Array.isArray(value) && value.length === 0;
+}
+
 export async function staleWhileRevalidate<T>(
   key: string,
   loader: () => Promise<T>,
@@ -53,7 +57,9 @@ export async function staleWhileRevalidate<T>(
 ): Promise<T> {
   const cached = readContentCache<T>(key);
 
-  if (cached) {
+  // Don't serve an empty array from cache — always re-fetch so seeded content
+  // becomes visible without needing a manual cache clear.
+  if (cached !== null && !isEmptyContent(cached)) {
     void loader()
       .then((fresh) => {
         writeContentCache(key, fresh);
@@ -66,6 +72,9 @@ export async function staleWhileRevalidate<T>(
   }
 
   const fresh = await loader();
-  writeContentCache(key, fresh);
+  // Only persist non-empty content so the next visit doesn't serve a stale blank.
+  if (!isEmptyContent(fresh)) {
+    writeContentCache(key, fresh);
+  }
   return fresh;
 }

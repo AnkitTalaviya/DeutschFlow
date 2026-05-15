@@ -158,6 +158,7 @@ export type AppView =
   | 'grammar-quiz'
   | 'srs'
   | 'profile'
+  | 'billing'
   | 'find-friends'
   | 'qr-scanner'
   | 'story'

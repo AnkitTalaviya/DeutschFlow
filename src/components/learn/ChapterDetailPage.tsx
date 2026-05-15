@@ -6,10 +6,16 @@ import {
   Headphones,
   HelpCircle,
   Layers3,
+  Loader2,
   Mic,
+  MicOff,
   PenLine,
   Sparkles,
+  Square,
+  Volume2,
 } from 'lucide-react';
+import { Capacitor } from '@capacitor/core';
+import { SpeechRecognition } from '@capacitor-community/speech-recognition';
 
 import type { GrammarTopicDefinition } from '../../data/grammarTopics';
 import type { LearningChapter, LearningChapterProgress } from '../../data/learn';
@@ -25,13 +31,25 @@ import {
 import { buildChapterListeningLines, buildChapterPronunciationItems } from '../../lib/learn/activityPayloads';
 import { safeResolveChapter } from '../../lib/learn/contentValidation';
 import { cn } from '../../lib/utils';
+import { useAIClient } from '../../hooks/useAIClient';
 import { useAIProvider } from '../../hooks/useAIProvider';
+import { useSpeechSynthesis } from '../../hooks/useSpeechSynthesis';
 import type { AppView } from '../../types';
 import { GRAMMAR_TOPIC_ID_KEY } from '../grammar/GrammarTopicPage';
 import { ActivityCard } from './ActivityCard';
 import { ProgressBar } from './ProgressBar';
 
-type ActivePanel = 'grammar' | 'story' | 'listening' | 'writing' | 'speaking' | null;
+type ActivePanel = 'grammar' | 'quiz' | 'story' | 'listening' | 'writing' | 'speaking' | null;
+
+interface SpeechRecognitionLike {
+  lang: string;
+  continuous: boolean;
+  interimResults: boolean;
+  onresult: ((event: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null;
+  onerror: (() => void) | null;
+  onend: (() => void) | null;
+  start: () => void;
+}
 
 const ACTIVITY_ANCHOR = {
   grammar: 'grammar',
@@ -61,9 +79,19 @@ export function ChapterDetailPage({
   onCompleteActivity,
   onTouchChapter,
 }: ChapterDetailPageProps) {
-  const { getFeatureAvailability, openSetup } = useAIProvider();
+  const { getFeatureAvailability, openSetup, formatProviderError } = useAIProvider();
+  const { generateText } = useAIClient();
+  const { speak, stop, error: speechError, mobileTip } = useSpeechSynthesis();
+  const [listeningRate, setListeningRate] = useState(1.0);
   const [activePanel, setActivePanel] = useState<ActivePanel>(null);
   const [writingText, setWritingText] = useState('');
+  const [writingFeedback, setWritingFeedback] = useState<string | null>(null);
+  const [writingChecking, setWritingChecking] = useState(false);
+  const [speakingTranscript, setSpeakingTranscript] = useState('');
+  const [speakingFeedback, setSpeakingFeedback] = useState<string | null>(null);
+  const [speakingChecking, setSpeakingChecking] = useState(false);
+  const [speakingListening, setSpeakingListening] = useState(false);
+  const [speakingError, setSpeakingError] = useState<string | null>(null);
   const [grammarTopics, setGrammarTopics] = useState<GrammarTopicDefinition[]>([]);
   const [grammarLoading, setGrammarLoading] = useState(false);
   const [staticReading, setStaticReading] = useState<StaticReading | null>(null);
@@ -73,6 +101,7 @@ export function ChapterDetailPage({
   const pronunciationItems = useMemo(() => buildChapterPronunciationItems(chapter), [chapter]);
   const listeningLines = useMemo(() => buildChapterListeningLines(chapter), [chapter]);
   const storyFeature = getFeatureAvailability('story_generation');
+  const aiFeedbackFeature = getFeatureAvailability('grammar_explanations');
   const locked = progress.status === 'locked';
   const completedActivityIds = new Set(progress.completedActivityIds);
 
@@ -137,7 +166,7 @@ export function ChapterDetailPage({
     const topics = await loadGrammarTopics();
     const firstTopic = topics[0];
     if (!firstTopic) {
-      setActivePanel('grammar');
+      setActivePanel('quiz');
       return;
     }
 
@@ -201,6 +230,7 @@ export function ChapterDetailPage({
           level: chapter.level,
         }),
       );
+      markActivity(`${chapter.id}-${ACTIVITY_ANCHOR.story}`, { storyCompleted: true });
       setView('story');
       return;
     }
@@ -222,10 +252,14 @@ export function ChapterDetailPage({
     }
 
     switch (activity.type) {
-      case 'grammar':
-        void loadGrammarTopics();
+      case 'grammar': {
         setActivePanel('grammar');
+        const topics = await loadGrammarTopics();
+        if (topics.length === 1) {
+          openGrammarTopic(topics[0].id);
+        }
         break;
+      }
       case 'flashcards':
         loadFlashcards();
         break;
@@ -252,6 +286,7 @@ export function ChapterDetailPage({
         break;
       case 'listening':
         setActivePanel('listening');
+        void loadStaticStory();
         markActivity(activity.id);
         break;
       case 'writing':
@@ -259,7 +294,6 @@ export function ChapterDetailPage({
         break;
       case 'speaking':
         setActivePanel('speaking');
-        markActivity(activity.id);
         break;
     }
   };
@@ -270,6 +304,161 @@ export function ChapterDetailPage({
     }
 
     markActivity(`${chapter.id}-${ACTIVITY_ANCHOR.writing}`, { writingCompleted: true });
+  };
+
+  const playListeningPractice = async () => {
+    const reading = staticReading ?? await loadStaticStory();
+    const listeningText = [
+      reading?.content ?? chapter.listeningPrompt.title,
+      ...(reading ? [] : listeningLines),
+    ].join('. ');
+
+    await speak(listeningText, { lang: 'de-DE', rate: listeningRate });
+  };
+
+  const checkWritingWithAI = async () => {
+    if (!writingText.trim()) {
+      return;
+    }
+
+    if (!aiFeedbackFeature.enabled) {
+      openSetup(aiFeedbackFeature.setupMode);
+      return;
+    }
+
+    setWritingChecking(true);
+    setWritingFeedback(null);
+    try {
+      const feedback = await generateText({
+        level: chapter.level,
+        prompt: [
+          `You are a German language teacher grading a CEFR ${chapter.level} writing task.`,
+          `Chapter: ${chapter.title}`,
+          `Writing prompt: ${chapter.writingPrompt.prompt}`,
+          `Minimum words required: ${chapter.writingPrompt.minWords}`,
+          `Student answer:\n${writingText}`,
+          '',
+          'Give your feedback as plain readable text (no JSON, no code blocks). Use this structure:',
+          'Score: [X/100]',
+          'Mistakes: [list each error]',
+          'Corrected version: [rewrite the student text correctly]',
+          'Tip: [one actionable improvement suggestion]',
+        ].join('\n'),
+      });
+      setWritingFeedback(feedback.trim());
+      markActivity(`${chapter.id}-${ACTIVITY_ANCHOR.writing}`, { writingCompleted: true });
+    } catch (error) {
+      setWritingFeedback(formatProviderError(error));
+    } finally {
+      setWritingChecking(false);
+    }
+  };
+
+  const startSpeakingRecording = async () => {
+    setSpeakingError(null);
+    setSpeakingFeedback(null);
+    setSpeakingTranscript('');
+
+    if (Capacitor.isNativePlatform()) {
+      try {
+        const { available } = await SpeechRecognition.available();
+        if (!available) {
+          setSpeakingError('Speech recognition is not available on this device.');
+          return;
+        }
+
+        const currentPermission = await SpeechRecognition.checkPermissions();
+        let permission = currentPermission.speechRecognition;
+        if (permission !== 'granted') {
+          permission = (await SpeechRecognition.requestPermissions()).speechRecognition;
+        }
+
+        if (permission !== 'granted') {
+          setSpeakingError('Microphone permission is blocked. Allow microphone access and try again.');
+          return;
+        }
+
+        setSpeakingListening(true);
+        const response = await SpeechRecognition.start({
+          language: 'de-DE',
+          maxResults: 3,
+          prompt: 'Sprechen Sie jetzt',
+          partialResults: false,
+          popup: false,
+        });
+        setSpeakingTranscript(response.matches?.[0] ?? '');
+      } catch (error) {
+        setSpeakingError(error instanceof Error ? error.message : 'Speech recognition could not start.');
+      } finally {
+        setSpeakingListening(false);
+      }
+      return;
+    }
+
+    const WebSpeechRecognition = (window as unknown as {
+      webkitSpeechRecognition?: new () => SpeechRecognitionLike;
+      SpeechRecognition?: new () => SpeechRecognitionLike;
+    }).webkitSpeechRecognition || (window as unknown as { SpeechRecognition?: new () => SpeechRecognitionLike }).SpeechRecognition;
+
+    if (!WebSpeechRecognition) {
+      setSpeakingError('Speech recognition is not available in this browser.');
+      return;
+    }
+
+    const recognition = new WebSpeechRecognition();
+    recognition.lang = 'de-DE';
+    recognition.continuous = false;
+    recognition.interimResults = false;
+    recognition.onresult = (event) => {
+      setSpeakingTranscript(event.results[0]?.[0]?.transcript ?? '');
+      setSpeakingListening(false);
+    };
+    recognition.onerror = () => {
+      setSpeakingError('Speech recognition could not start. Check microphone permission and try again.');
+      setSpeakingListening(false);
+    };
+    recognition.onend = () => setSpeakingListening(false);
+
+    setSpeakingListening(true);
+    recognition.start();
+  };
+
+  const checkSpeakingWithAI = async () => {
+    if (!speakingTranscript.trim()) {
+      return;
+    }
+
+    if (!aiFeedbackFeature.enabled) {
+      openSetup(aiFeedbackFeature.setupMode);
+      return;
+    }
+
+    setSpeakingChecking(true);
+    setSpeakingFeedback(null);
+    try {
+      const feedback = await generateText({
+        level: chapter.level,
+        prompt: [
+          `You are a German language teacher rating a spoken German transcript for CEFR ${chapter.level}.`,
+          `Chapter: ${chapter.title}`,
+          `Speaking goal: ${chapter.realLifeGoal}`,
+          `Transcript:\n${speakingTranscript}`,
+          '',
+          'Give your feedback as plain readable text (no JSON, no code blocks). Use this structure:',
+          'Score: [X/100]',
+          'Fluency: [notes on fluency and delivery]',
+          'Errors: [list grammar and vocabulary errors]',
+          'Corrected version: [rewrite the transcript correctly]',
+          'Drill: [one speaking exercise to improve]',
+        ].join('\n'),
+      });
+      setSpeakingFeedback(feedback.trim());
+      markActivity(`${chapter.id}-${ACTIVITY_ANCHOR.speaking}`);
+    } catch (error) {
+      setSpeakingFeedback(formatProviderError(error));
+    } finally {
+      setSpeakingChecking(false);
+    }
   };
 
   return (
@@ -434,8 +623,15 @@ export function ChapterDetailPage({
                   ))}
                 </div>
               ) : (
-                <FallbackMessage />
+                <FallbackMessage message="No grammar topics in this chapter." />
               )}
+            </div>
+          )}
+
+          {activePanel === 'quiz' && (
+            <div className="space-y-3">
+              <PanelTitle icon={HelpCircle} title="Grammar Quiz" />
+              <FallbackMessage message="No grammar topics available for this chapter. Open the Grammar activity first to load topics." />
             </div>
           )}
 
@@ -454,7 +650,7 @@ export function ChapterDetailPage({
                   </p>
                 </div>
               ) : (
-                <FallbackMessage />
+                <FallbackMessage message="No story content available for this chapter." />
               )}
             </div>
           )}
@@ -464,16 +660,75 @@ export function ChapterDetailPage({
               <PanelTitle icon={Headphones} title={chapter.listeningPrompt.title} />
               <PracticeBox>
                 <p>{chapter.listeningPrompt.task}</p>
-                <div className="mt-4 space-y-2">
-                  {listeningLines.map((line) => (
-                    <div
-                      key={line}
-                      className="rounded-xl border border-slate-100 bg-slate-50 px-3 py-2 text-slate-800 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
-                    >
-                      {line}
-                    </div>
-                  ))}
+                <div className="mt-3 flex flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => void playListeningPractice()}
+                    className="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-4 py-2.5 text-[10px] font-black uppercase tracking-widest text-white transition-colors hover:bg-indigo-700"
+                  >
+                    <Volume2 size={14} />
+                    Listen
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => void stop()}
+                    className="inline-flex items-center gap-2 rounded-2xl bg-slate-200 px-4 py-2.5 text-[10px] font-black uppercase tracking-widest text-slate-700 transition-colors hover:bg-slate-300 dark:bg-slate-700 dark:text-slate-200 dark:hover:bg-slate-600"
+                  >
+                    <Square size={12} />
+                    Stop
+                  </button>
                 </div>
+                <div className="mt-2 flex items-center gap-2">
+                  <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">Speed</span>
+                  <div className="flex gap-1">
+                    {([0.5, 0.75, 1.0, 1.25, 1.5] as const).map((rate) => (
+                      <button
+                        key={rate}
+                        type="button"
+                        onClick={() => setListeningRate(rate)}
+                        className={cn(
+                          'rounded-lg px-2 py-1 text-[10px] font-black transition-colors',
+                          listeningRate === rate
+                            ? 'bg-indigo-600 text-white'
+                            : 'bg-slate-100 text-slate-500 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700',
+                        )}
+                      >
+                        {rate === 1.0 ? '1×' : `${rate}×`}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+                {storyLoading ? (
+                  <p className="mt-4 text-sm font-black text-slate-400">Loading listening story...</p>
+                ) : staticReading ? (
+                  <div className="mt-4 rounded-2xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-700 dark:bg-slate-950">
+                    <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">
+                      Listening text
+                    </p>
+                    <p className="mt-2 text-sm font-black leading-6 text-slate-800 dark:text-slate-100">
+                      {staticReading.content}
+                    </p>
+                    <p className="mt-3 text-xs font-semibold leading-5 text-slate-500 dark:text-slate-400">
+                      {staticReading.translation}
+                    </p>
+                  </div>
+                ) : (
+                  <div className="mt-4 space-y-2">
+                    {listeningLines.map((line) => (
+                      <div
+                        key={line}
+                        className="rounded-xl border border-slate-100 bg-slate-50 px-3 py-2 text-slate-800 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+                      >
+                        {line}
+                      </div>
+                    ))}
+                  </div>
+                )}
+                {(speechError || mobileTip) && (
+                  <p className="mt-3 rounded-2xl bg-slate-50 px-4 py-3 text-xs font-medium text-slate-500 dark:bg-slate-950 dark:text-slate-400">
+                    {speechError ?? mobileTip}
+                  </p>
+                )}
               </PracticeBox>
             </div>
           )}
@@ -502,6 +757,20 @@ export function ChapterDetailPage({
                 >
                   Save Writing
                 </button>
+                <button
+                  type="button"
+                  onClick={() => void checkWritingWithAI()}
+                  disabled={writingChecking || !writingText.trim()}
+                  className="ml-2 inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-4 py-2.5 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-800"
+                >
+                  {writingChecking ? <Loader2 size={14} className="animate-spin" /> : <Sparkles size={14} />}
+                  Check with AI
+                </button>
+                {writingFeedback && (
+                  <div className="mt-4 whitespace-pre-wrap rounded-2xl border border-indigo-100 bg-indigo-50 p-4 text-sm font-semibold leading-6 text-slate-700 dark:border-indigo-900/40 dark:bg-indigo-950/20 dark:text-slate-200">
+                    {writingFeedback}
+                  </div>
+                )}
               </PracticeBox>
             </div>
           )}
@@ -516,6 +785,44 @@ export function ChapterDetailPage({
                 <p className="mt-3">
                   Include at least three vocabulary words from {chapter.vocabThemes.join(', ') || chapter.level}.
                 </p>
+                <div className="mt-4 flex flex-wrap gap-2">
+                  <button
+                    type="button"
+                    onClick={() => void startSpeakingRecording()}
+                    disabled={speakingListening}
+                    className="inline-flex items-center gap-2 rounded-2xl bg-slate-900 px-4 py-2.5 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-slate-800 disabled:cursor-not-allowed disabled:bg-slate-300 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200 dark:disabled:bg-slate-800 dark:disabled:text-slate-500"
+                  >
+                    {speakingListening ? <MicOff size={14} /> : <Mic size={14} />}
+                    {speakingListening ? 'Listening...' : 'Record'}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => void checkSpeakingWithAI()}
+                    disabled={speakingChecking || !speakingTranscript.trim()}
+                    className="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-4 py-2.5 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-800"
+                  >
+                    {speakingChecking ? <Loader2 size={14} className="animate-spin" /> : <Sparkles size={14} />}
+                    Check with AI
+                  </button>
+                </div>
+                {speakingTranscript && (
+                  <div className="mt-4 rounded-2xl bg-slate-50 p-4 dark:bg-slate-950">
+                    <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">Transcript</p>
+                    <p className="mt-2 text-sm font-black text-slate-800 dark:text-slate-100">
+                      {speakingTranscript}
+                    </p>
+                  </div>
+                )}
+                {speakingError && (
+                  <p className="mt-3 rounded-2xl bg-rose-50 px-4 py-3 text-xs font-medium text-rose-600 dark:bg-rose-950/30 dark:text-rose-300">
+                    {speakingError}
+                  </p>
+                )}
+                {speakingFeedback && (
+                  <div className="mt-4 whitespace-pre-wrap rounded-2xl border border-indigo-100 bg-indigo-50 p-4 text-sm font-semibold leading-6 text-slate-700 dark:border-indigo-900/40 dark:bg-indigo-950/20 dark:text-slate-200">
+                    {speakingFeedback}
+                  </div>
+                )}
               </PracticeBox>
             </div>
           )}
@@ -544,10 +851,10 @@ function PracticeBox({ children }: { children: ReactNode }) {
   );
 }
 
-function FallbackMessage() {
+function FallbackMessage({ message = 'Practice activity coming soon.' }: { message?: string }) {
   return (
     <PracticeBox>
-      Practice activity coming soon.
+      {message}
     </PracticeBox>
   );
 }

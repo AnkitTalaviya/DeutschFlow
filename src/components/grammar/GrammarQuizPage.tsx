@@ -3,7 +3,6 @@ import {
   AlertTriangle,
   ArrowLeft,
   CheckCircle2,
-  Flag,
   Loader2,
   RotateCcw,
   SkipForward,
@@ -128,7 +127,6 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
     submitAnswer,
     skipQuestion,
     nextQuestion,
-    finishQuiz,
     restart,
   } = useGrammarQuiz({
     questions: allQuestions,
@@ -309,6 +307,54 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
   }
 
   // ── RESULT SCREEN ──────────────────────────────────────────────────────────
+  if (!currentQuestion && totalQuestions === 0) {
+    return (
+      <div className="mx-auto flex min-h-[50dvh] max-w-xl items-center justify-center p-6 text-center">
+        <div className="rounded-[2rem] border border-slate-100 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+            <Sparkles size={20} />
+          </div>
+          <h2 className="mt-4 text-xl font-black tracking-tight text-slate-950 dark:text-white">
+            Quiz is being prepared
+          </h2>
+          <p className="mt-2 text-sm font-semibold leading-6 text-slate-500 dark:text-slate-400">
+            {topic.title} does not have saved quiz questions yet. You can generate a practice question with AI.
+          </p>
+          <div className="mt-5 flex flex-col gap-3 sm:flex-row">
+            {grammarFeature.enabled && (
+              <button
+                type="button"
+                onClick={() => void handleLoadMoreWithAI()}
+                disabled={aiLoading}
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-4 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white transition-colors hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-300"
+              >
+                {aiLoading ? <Loader2 size={14} className="animate-spin" /> : <Sparkles size={14} />}
+                {aiLoading ? 'Generating...' : 'Generate Quiz'}
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={onBack}
+              className="flex-1 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+            >
+              Go Back
+            </button>
+          </div>
+          {!grammarFeature.enabled && (
+            <p className="mt-4 text-xs font-medium text-slate-500 dark:text-slate-400">
+              AI is not configured, so this quiz will appear after content is seeded.
+            </p>
+          )}
+          {aiError && (
+            <p className="mt-4 text-xs font-medium text-rose-600 dark:text-rose-400">
+              {aiError}
+            </p>
+          )}
+        </div>
+      </div>
+    );
+  }
+
   if (phase === 'result' && result) {
     return (
       <div className="mx-auto max-w-xl space-y-6">
@@ -668,16 +714,7 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
           {/* ── Action bar ── */}
           <div className="space-y-3 pt-2">
             <div className="flex gap-3">
-              {isAIQuestion && phase === 'question' ? (
-                /* Bonus AI question — single Finish Quiz button */
-                <button
-                  onClick={finishQuiz}
-                  className="flex flex-1 items-center justify-center gap-2 rounded-2xl bg-slate-950 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-slate-800 dark:bg-indigo-500 dark:hover:bg-indigo-400"
-                >
-                  <Flag size={14} />
-                  Finish Quiz
-                </button>
-              ) : phase === 'question' ? (
+              {phase === 'question' ? (
                 <>
                   <button
                     onClick={skipQuestion}

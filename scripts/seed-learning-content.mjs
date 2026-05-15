@@ -195,10 +195,13 @@ async function loadLearningData() {
   const { A1_LEARNING_CHAPTERS, A1_STATIC_READINGS } = await import('../src/data/learn/a1LearningPath.ts');
   const { A2_LEARNING_CHAPTERS, A2_STATIC_READINGS } = await import('../src/data/learn/a2LearningPath.ts');
   const { B1_LEARNING_CHAPTERS, B1_STATIC_READINGS } = await import('../src/data/learn/b1LearningPath.ts');
+  const { B2_LEARNING_CHAPTERS, B2_STATIC_READINGS } = await import('../src/data/learn/b2LearningPath.ts');
+  const { C1_LEARNING_CHAPTERS, C1_STATIC_READINGS } = await import('../src/data/learn/c1/c1LearningPath.ts');
+  const { C2_LEARNING_CHAPTERS, C2_STATIC_READINGS } = await import('../src/data/learn/c2/c2LearningPath.ts');
 
   return {
-    chapters: { A1: A1_LEARNING_CHAPTERS, A2: A2_LEARNING_CHAPTERS, B1: B1_LEARNING_CHAPTERS },
-    readings: { ...A1_STATIC_READINGS, ...A2_STATIC_READINGS, ...B1_STATIC_READINGS },
+    chapters: { A1: A1_LEARNING_CHAPTERS, A2: A2_LEARNING_CHAPTERS, B1: B1_LEARNING_CHAPTERS, B2: B2_LEARNING_CHAPTERS, C1: C1_LEARNING_CHAPTERS, C2: C2_LEARNING_CHAPTERS },
+    readings: { ...A1_STATIC_READINGS, ...A2_STATIC_READINGS, ...B1_STATIC_READINGS, ...B2_STATIC_READINGS, ...C1_STATIC_READINGS, ...C2_STATIC_READINGS },
   };
 }
 

@@ -3,6 +3,7 @@ import { ArrowLeft, Loader2, Sparkles, Star, Type } from 'lucide-react';
 
 import { useAIClient } from '../../hooks/useAIClient';
 import { useAIProvider } from '../../hooks/useAIProvider';
+import { useAuth } from '../../hooks/useAuth';
 import { useGrammarProgress } from '../../hooks/useGrammarProgress';
 import { useGrammarTopic } from '../../hooks/useGrammarTopics';
 import {
@@ -11,6 +12,9 @@ import {
   useReadingPreferences,
 } from '../../hooks/useReadingPreferences';
 import type { AIGrammarExplanation } from '../../lib/ai/types';
+import { learningPathRepository } from '../../lib/content/learningPathRepository';
+import { LEARN_RETURN_CHAPTER_KEY } from '../../lib/learn/activityIntents';
+import { recordLearningActivityProgress } from '../../lib/learn/progressService';
 import { cn } from '../../lib/utils';
 import type { AppView } from '../../types';
 import { AIRestrictedNotice } from '../AIRestrictedNotice';
@@ -32,6 +36,7 @@ function estimateReadingTime(words: string): number {
 export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
   const topicId = sessionStorage.getItem(GRAMMAR_TOPIC_ID_KEY) ?? '';
   const { topic, loading: topicLoading } = useGrammarTopic(topicId);
+  const { user } = useAuth();
   const { recordMap, saveProgress } = useGrammarProgress();
   const { getFeatureAvailability, openSetup, formatProviderError } = useAIProvider();
   const { explainGrammar } = useAIClient();
@@ -82,6 +87,25 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
 
   const handleStartQuiz = () => {
     setView('grammar-quiz');
+  };
+
+  const handleMarkComplete = async () => {
+    const nextCompleted = !progress?.completed;
+    await saveProgress(topic.id, { completed: nextCompleted });
+
+    if (nextCompleted && user) {
+      const chapterId = window.sessionStorage.getItem(LEARN_RETURN_CHAPTER_KEY);
+      if (chapterId) {
+        const chapter = await learningPathRepository.getChapterById(chapterId);
+        if (chapter) {
+          void recordLearningActivityProgress({
+            userId: user.uid,
+            chapter,
+            completedActivityId: `${chapterId}-grammar`,
+          });
+        }
+      }
+    }
   };
 
   const requestAI = async () => {
@@ -261,7 +285,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
           {progress?.difficult ? 'Marked difficult' : 'Mark difficult'}
         </button>
         <button
-          onClick={() => void saveProgress(topic.id, { completed: !progress?.completed })}
+          onClick={() => void handleMarkComplete()}
           className={cn(
             'rounded-full px-4 py-2 text-[10px] font-black uppercase tracking-[0.16em]',
             progress?.completed

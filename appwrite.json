@@ -2594,6 +2594,66 @@
             "commands": "npm install",
             "path": "functions/cleanupDeletedUsers",
             "scopes": []
+        },
+        {
+            "$id": "aiProxyGenerate",
+            "name": "aiProxyGenerate",
+            "runtime": "node-22",
+            "execute": ["users"],
+            "events": [],
+            "schedule": "",
+            "timeout": 30,
+            "enabled": true,
+            "logging": true,
+            "entrypoint": "src/main.js",
+            "commands": "npm install",
+            "path": "functions/aiProxyGenerate",
+            "scopes": ["databases.read", "databases.write"]
+        },
+        {
+            "$id": "createCheckoutSession",
+            "name": "createCheckoutSession",
+            "runtime": "node-22",
+            "execute": ["users"],
+            "events": [],
+            "schedule": "",
+            "timeout": 30,
+            "enabled": true,
+            "logging": true,
+            "entrypoint": "src/main.js",
+            "commands": "npm install",
+            "path": "functions/createCheckoutSession",
+            "scopes": ["databases.read"]
+        },
+        {
+            "$id": "createPortalSession",
+            "name": "createPortalSession",
+            "runtime": "node-22",
+            "execute": ["users"],
+            "events": [],
+            "schedule": "",
+            "timeout": 30,
+            "enabled": true,
+            "logging": true,
+            "entrypoint": "src/main.js",
+            "commands": "npm install",
+            "path": "functions/createPortalSession",
+            "scopes": ["databases.read"]
+        },
+        {
+            "$id": "stripeWebhook",
+            "name": "stripeWebhook",
+            "runtime": "node-22",
+            "execute": ["any"],
+            "events": [],
+            "schedule": "",
+            "timeout": 30,
+            "enabled": true,
+            "logging": true,
+            "entrypoint": "src/main.js",
+            "commands": "npm install",
+            "path": "functions/stripeWebhook",
+            "scopes": ["databases.read", "databases.write"]
         }
     ]
 }

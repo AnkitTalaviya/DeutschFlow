@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Network Security Configuration for DeutschFlow AI
+  - Blocks all cleartext (HTTP) traffic in production
+  - Allows cleartext only to localhost for Capacitor dev server
+  - Enforces HTTPS for all production backend communication
+-->
+<network-security-config>
+
+    <!-- Production domains — HTTPS only, no cleartext -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">fra.cloud.appwrite.io</domain>
+        <domain includeSubdomains="true">generativelanguage.googleapis.com</domain>
+        <domain includeSubdomains="true">deutschflow.app</domain>
+        <domain includeSubdomains="true">api.stripe.com</domain>
+        <domain includeSubdomains="true">play.google.com</domain>
+    </domain-config>
+
+    <!-- Capacitor dev server — cleartext allowed only on localhost -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">localhost</domain>
+        <domain includeSubdomains="false">10.0.2.2</domain>
+    </domain-config>
+
+    <!-- Default: block cleartext for all other domains -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+</network-security-config>

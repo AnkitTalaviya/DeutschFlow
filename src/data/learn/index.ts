@@ -2,6 +2,9 @@ import type { CEFRLevel } from '../../types';
 import { A1_LEARNING_CHAPTERS } from './a1LearningPath';
 import { A2_LEARNING_CHAPTERS } from './a2LearningPath';
 import { B1_LEARNING_CHAPTERS } from './b1LearningPath';
+import { B2_LEARNING_CHAPTERS } from './b2LearningPath';
+import { C1_LEARNING_CHAPTERS } from './c1/c1LearningPath';
+import { C2_LEARNING_CHAPTERS } from './c2/c2LearningPath';
 import type { LearningChapter } from './learningPathTypes';
 
 function placeholderChapter(level: Exclude<CEFRLevel, 'A1'>, order: number, title: string): LearningChapter {
@@ -34,18 +37,9 @@ export const LEARNING_CHAPTERS_BY_LEVEL: Record<CEFRLevel, LearningChapter[]> = 
   A1: A1_LEARNING_CHAPTERS,
   A2: A2_LEARNING_CHAPTERS,
   B1: B1_LEARNING_CHAPTERS,
-  B2: [
-    placeholderChapter('B2', 1, 'B2 Complex Arguments'),
-    placeholderChapter('B2', 2, 'B2 Professional Fluency'),
-  ],
-  C1: [
-    placeholderChapter('C1', 1, 'C1 Academic & Professional German'),
-    placeholderChapter('C1', 2, 'C1 Nuance, Register & Precision'),
-  ],
-  C2: [
-    placeholderChapter('C2', 1, 'C2 Near-Native Mastery'),
-    placeholderChapter('C2', 2, 'C2 Style, Idiom & Literature'),
-  ],
+  B2: B2_LEARNING_CHAPTERS,
+  C1: C1_LEARNING_CHAPTERS,
+  C2: C2_LEARNING_CHAPTERS,
 };
 
 export const ALL_LEARNING_CHAPTERS = Object.values(LEARNING_CHAPTERS_BY_LEVEL)
@@ -67,5 +61,8 @@ export function getLearningChapter(chapterId: string) {
 export * from './a1LearningPath';
 export * from './a2LearningPath';
 export * from './b1LearningPath';
+export * from './b2LearningPath';
+export * from './c1/c1LearningPath';
+export * from './c2/c2LearningPath';
 export * from './learningPathTypes';
 

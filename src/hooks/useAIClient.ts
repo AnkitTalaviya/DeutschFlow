@@ -38,6 +38,18 @@ export function useAIClient() {
     return client;
   }, [client]);
 
+  const generateText = useCallback(
+    async ({ prompt, level = 'A2' }: { prompt: string; level?: string }) => {
+      const activeClient = requireClient();
+
+      return activeClient.generateText({
+        prompt,
+        systemInstruction: buildStorySystemInstruction(level),
+      });
+    },
+    [requireClient],
+  );
+
   const enrichWord = useCallback(
     async ({ word, level }: { word: string; level: string }) => {
       const activeClient = requireClient();
@@ -227,6 +239,7 @@ export function useAIClient() {
   );
 
   return {
+    generateText,
     enrichWord,
     generateStory,
     explainGrammar,

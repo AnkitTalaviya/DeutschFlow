@@ -49,7 +49,7 @@ function TopicCard({
             {progress?.difficult && <Star size={16} className="shrink-0 text-amber-500" fill="currentColor" />}
           </div>
           <p className="mt-2 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-            {topic.summary || 'This grammar lesson is available from the backend content library.'}
+            {topic.summary || 'This grammar lesson is available from the content library.'}
           </p>
         </div>
         <div className="shrink-0 rounded-2xl bg-slate-100 p-3 text-slate-600 dark:bg-slate-800 dark:text-slate-300">
@@ -98,7 +98,7 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
   const [searchQuery, setSearchQuery] = useState('');
   const detailRef = useRef<HTMLDivElement>(null);
   const levelButtonRefs = useRef<Partial<Record<CEFRLevel, HTMLButtonElement | null>>>({});
-  const { topics, loading } = useGrammarTopics(browsingLevel);
+  const { topics, loading, error: topicsError } = useGrammarTopics(browsingLevel);
   const {
     results: searchResults,
     loading: searchLoading,
@@ -146,7 +146,7 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
               Grammar library
             </p>
             <h1 className="mt-1 text-3xl font-black tracking-tight text-slate-950 dark:text-white">
-              Backend content lessons
+              Grammar content lessons
             </h1>
           </div>
           <button
@@ -345,6 +345,11 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
                     <Loader2 size={18} className="animate-spin" />
                     Loading {browsingLevel} grammar topics...
                   </div>
+                ) : topicsError ? (
+                  <div className="rounded-[1.8rem] border border-rose-200 bg-rose-50 p-6 text-center dark:border-rose-900/40 dark:bg-rose-950/20">
+                    <p className="text-sm font-black text-rose-600 dark:text-rose-400">Failed to load grammar topics</p>
+                    <p className="mt-1 text-xs font-medium text-rose-500 dark:text-rose-500">{topicsError}</p>
+                  </div>
                 ) : topics.length > 0 ? (
                   topics.map((topic) => (
                     <TopicCard
@@ -356,7 +361,7 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
                   ))
                 ) : (
                   <div className="rounded-[1.8rem] border border-dashed border-slate-200 bg-white p-6 text-center text-sm font-bold text-slate-400 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-500">
-                    This activity is coming soon.
+                    No grammar topics found for {browsingLevel}. Content may still be loading.
                   </div>
                 )}
               </div>

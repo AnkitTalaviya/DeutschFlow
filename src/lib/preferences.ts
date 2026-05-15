@@ -1,48 +1,80 @@
-export type ThemePreference = 'light' | 'dark' | 'system';
+// 'paper' = warm cream light, 'obsidian' = deep true-dark
+export type ThemeMode = 'light' | 'dark' | 'system' | 'paper' | 'obsidian';
+// Kept as alias so existing imports of ThemePreference continue to compile
+export type ThemePreference = ThemeMode;
 
-const THEME_STORAGE_KEY = 'deutschflow:theme-preference';
-const AUDIO_RATE_STORAGE_KEY = 'deutschflow:audio-rate';
+export type ThemeAccent = 'indigo' | 'violet' | 'emerald' | 'amber';
 
-export function getStoredThemePreference(): ThemePreference {
-  if (typeof window === 'undefined') {
-    return 'system';
-  }
+const THEME_MODE_KEY    = 'deutschflow:theme-mode';
+const THEME_ACCENT_KEY  = 'deutschflow:theme-accent';
+const LEGACY_THEME_KEY  = 'deutschflow:theme-preference';
+const AUDIO_RATE_KEY    = 'deutschflow:audio-rate';
 
-  const rawValue = window.localStorage.getItem(THEME_STORAGE_KEY);
-  return rawValue === 'light' || rawValue === 'dark' || rawValue === 'system' ? rawValue : 'system';
+// ── Mode ──────────────────────────────────────────────────────
+
+function isValidMode(v: string | null): v is ThemeMode {
+  return v === 'light' || v === 'dark' || v === 'system' || v === 'paper' || v === 'obsidian';
 }
 
-export function setStoredThemePreference(value: ThemePreference) {
-  if (typeof window === 'undefined') {
-    return;
-  }
-
-  window.localStorage.setItem(THEME_STORAGE_KEY, value);
+export function getStoredThemePreference(): ThemeMode {
+  if (typeof window === 'undefined') return 'system';
+  const raw = localStorage.getItem(THEME_MODE_KEY) ?? localStorage.getItem(LEGACY_THEME_KEY);
+  return isValidMode(raw) ? raw : 'system';
 }
 
-export function applyThemePreference(value: ThemePreference, mediaQuery?: MediaQueryList) {
-  if (typeof document === 'undefined') {
-    return;
-  }
+export function setStoredThemePreference(value: ThemeMode) {
+  if (typeof window === 'undefined') return;
+  localStorage.setItem(THEME_MODE_KEY, value);
+}
 
+// ── Accent ────────────────────────────────────────────────────
+
+function isValidAccent(v: string | null): v is ThemeAccent {
+  return v === 'indigo' || v === 'violet' || v === 'emerald' || v === 'amber';
+}
+
+export function getStoredThemeAccent(): ThemeAccent {
+  if (typeof window === 'undefined') return 'indigo';
+  const raw = localStorage.getItem(THEME_ACCENT_KEY);
+  return isValidAccent(raw) ? raw : 'indigo';
+}
+
+export function setStoredThemeAccent(value: ThemeAccent) {
+  if (typeof window === 'undefined') return;
+  localStorage.setItem(THEME_ACCENT_KEY, value);
+}
+
+// ── Apply ─────────────────────────────────────────────────────
+
+export function applyThemePreference(mode: ThemeMode, mediaQuery?: MediaQueryList) {
+  if (typeof document === 'undefined') return;
+
+  const html = document.documentElement;
   const prefersDark = mediaQuery?.matches ?? window.matchMedia('(prefers-color-scheme: dark)').matches;
-  const shouldUseDark = value === 'dark' || (value === 'system' && prefersDark);
-  document.documentElement.classList.toggle('dark', shouldUseDark);
+  const resolved = mode === 'system' ? (prefersDark ? 'dark' : 'light') : mode;
+
+  const isDark = resolved === 'dark' || resolved === 'obsidian';
+  html.classList.toggle('dark', isDark);
+  html.dataset.mode = resolved;
+
+  // Sync accent from storage so a single call rehydrates both
+  html.dataset.accent = getStoredThemeAccent();
 }
 
-export function getStoredAudioRate() {
-  if (typeof window === 'undefined') {
-    return 0.92;
-  }
+export function applyThemeAccent(accent: ThemeAccent) {
+  if (typeof document === 'undefined') return;
+  document.documentElement.dataset.accent = accent;
+}
 
-  const rawValue = Number(window.localStorage.getItem(AUDIO_RATE_STORAGE_KEY) ?? '0.92');
-  return Number.isFinite(rawValue) && rawValue >= 0.6 && rawValue <= 1.2 ? rawValue : 0.92;
+// ── Audio rate ────────────────────────────────────────────────
+
+export function getStoredAudioRate(): number {
+  if (typeof window === 'undefined') return 0.92;
+  const raw = Number(localStorage.getItem(AUDIO_RATE_KEY) ?? '0.92');
+  return Number.isFinite(raw) && raw >= 0.6 && raw <= 1.2 ? raw : 0.92;
 }
 
 export function setStoredAudioRate(value: number) {
-  if (typeof window === 'undefined') {
-    return;
-  }
-
-  window.localStorage.setItem(AUDIO_RATE_STORAGE_KEY, `${value}`);
+  if (typeof window === 'undefined') return;
+  localStorage.setItem(AUDIO_RATE_KEY, `${value}`);
 }

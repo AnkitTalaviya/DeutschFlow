@@ -36,6 +36,7 @@ android/app/src/main/assets/public/
 # Local signing material
 *.jks
 *.keystore
+android/keystore.properties
 
 # Scratch / test scripts
 test-gemini.js

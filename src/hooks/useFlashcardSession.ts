@@ -39,6 +39,7 @@ export function useFlashcardSession({
   const [completed, setCompleted] = useState(false);
   const [reviewLog, setReviewLog] = useState<SessionReviewLog[]>([]);
   const [againCardIds, setAgainCardIds] = useState<string[]>([]);
+  const [knownCount, setKnownCount] = useState(0);
   const [error, setError] = useState<string | null>(null);
 
   const startSession = useCallback((items: SRSItem[], options?: SessionStartOptions) => {
@@ -50,6 +51,7 @@ export function useFlashcardSession({
     setCompleted(false);
     setReviewLog([]);
     setAgainCardIds([]);
+    setKnownCount(0);
     setError(null);
   }, []);
 
@@ -61,6 +63,7 @@ export function useFlashcardSession({
     setCompleted(false);
     setReviewLog([]);
     setAgainCardIds([]);
+    setKnownCount(0);
     setError(null);
   }, []);
 
@@ -98,7 +101,7 @@ export function useFlashcardSession({
         if (rating === 'again') {
           setAgainCardIds((prev) => (prev.includes(currentItem.id) ? prev : [...prev, currentItem.id]));
 
-          // Re-insert 'again' card 3 positions ahead (or at end if near end)
+          // Re-insert 'again' card 3 positions ahead
           setQueue((prev) => {
             const rest = prev.map((item) => (item.id === updatedItem.id ? updatedItem : item));
             const currentPos = currentIndex;
@@ -108,7 +111,6 @@ export function useFlashcardSession({
             return without;
           });
 
-          // Stay at currentIndex (the next card is now there)
           setFlipped(false);
         } else {
           setQueue((prev) => prev.map((item) => (item.id === updatedItem.id ? updatedItem : item)));
@@ -131,6 +133,19 @@ export function useFlashcardSession({
     },
     [currentIndex, currentItem, onReview, pending, queue.length],
   );
+
+  const skipCard = useCallback(() => {
+    if (!currentItem || pending) return;
+
+    setFlipped(false);
+    setKnownCount((prev) => prev + 1);
+
+    if (currentIndex >= queue.length - 1) {
+      setCompleted(true);
+      return;
+    }
+    setCurrentIndex((prev) => prev + 1);
+  }, [currentIndex, currentItem, pending, queue.length]);
 
   const retryAgainCards = useCallback(() => {
     const againItems = queue.filter((item) => againCardIds.includes(item.id));
@@ -155,22 +170,20 @@ export function useFlashcardSession({
   }, []);
 
   const stats = useMemo(() => {
-    const againCount = reviewLog.filter((e) => e.rating === 'again').length;
     const hardCount = reviewLog.filter((e) => e.rating === 'hard').length;
-    const goodCount = reviewLog.filter((e) => e.rating === 'good').length;
-    const easyCount = reviewLog.filter((e) => e.rating === 'easy').length;
     return {
-      againCount,
       hardCount,
-      goodCount,
-      easyCount,
-      // Legacy names kept so FlashcardSessionComplete still compiles
-      knowCount: goodCount + easyCount,
-      learnAgainCount: againCount,
-      xpEarned: easyCount * 15 + goodCount * 10 + hardCount * 5 + againCount * 2,
-      reviewedCount: reviewLog.length,
+      knownCount,
+      // Legacy compat fields
+      againCount: 0,
+      goodCount: knownCount,
+      easyCount: 0,
+      knowCount: knownCount,
+      learnAgainCount: hardCount,
+      xpEarned: hardCount * 5,
+      reviewedCount: hardCount + knownCount,
     };
-  }, [reviewLog]);
+  }, [knownCount, reviewLog]);
 
   const nextReviewSummary = useMemo(() => {
     if (reviewLog.length === 0) {
@@ -203,6 +216,7 @@ export function useFlashcardSession({
     resetSession,
     setFlipped,
     answerCard,
+    skipCard,
     retryAgainCards,
     // Legacy alias
     retryMissedCards: retryAgainCards,

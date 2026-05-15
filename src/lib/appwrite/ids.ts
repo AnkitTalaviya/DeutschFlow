@@ -27,6 +27,10 @@ export const COLLECTIONS = {
   writingPrompts: 'writing_prompts',
   phrasebookItems: 'phrasebook_items',
   achievements: 'achievements',
+  subscriptions: 'subscriptions',
+  aiUsage: 'ai_usage',
+  /** Remote version config — document ID: mobile_version_config */
+  appConfig: 'app_config',
 } as const;
 
 export type CollectionId = (typeof COLLECTIONS)[keyof typeof COLLECTIONS];

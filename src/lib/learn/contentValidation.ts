@@ -41,9 +41,9 @@ export function safeResolveChapterActivities(chapter: LearningChapter): Resolved
   const hasStoryRef = Boolean(chapter.storyPrompt.fallbackStaticReadingId || chapter.storyPrompt.topic);
 
   return chapter.activities.map((activity) => {
+    // Grammar and quiz are always clickable — panel shows "no topics" when empty.
     const unavailable =
-      (activity.type === 'grammar' || activity.type === 'quiz') ? !hasGrammarRefs
-      : activity.type === 'flashcards' ? !hasVocabRefs
+      activity.type === 'flashcards' ? !hasVocabRefs
       : activity.type === 'story' ? !hasStoryRef
       : false;
 
@@ -53,7 +53,7 @@ export function safeResolveChapterActivities(chapter: LearningChapter): Resolved
       available: !unavailable,
       comingSoon: unavailable,
       buttonLabel: unavailable ? 'Coming Soon' : activity.buttonLabel,
-      description: unavailable ? 'Practice activity coming soon.' : activity.description,
+      description: unavailable ? 'Content not yet available for this chapter.' : activity.description,
     };
   });
 }

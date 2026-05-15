@@ -37,7 +37,8 @@ function parseJson<T>(raw: RawDoc, key: string, fallback: T): T {
 }
 
 function isMissingContentCollection(error: unknown) {
-  return error instanceof AppwriteException && (error.code === 404 || error.code === 401);
+  // 404 = collection not yet created (graceful empty); 401/403 = real auth/permission errors — let those propagate.
+  return error instanceof AppwriteException && error.code === 404;
 }
 
 export function normalizeLearningChapter(raw: RawDoc): LearningChapter {
@@ -156,6 +157,28 @@ export async function listPublished(collectionId: string, queries: string[] = []
     if (isMissingContentCollection(error)) {
       return [];
     }
+    // Log the real error so it's visible in dev tools / logcat.
+    console.error(`[listPublished] ${collectionId} query failed:`, error);
+    throw error;
+  }
+}
+
+// Fetches all documents in a collection without the isPublished filter.
+// Used as a diagnostic fallback when listPublished returns nothing.
+export async function listAll(collectionId: string, queries: string[] = []) {
+  try {
+    const hasLimit = queries.some((q) => q.startsWith('limit('));
+    const result = await databases.listDocuments({
+      databaseId: DATABASE_ID,
+      collectionId,
+      queries: [...(hasLimit ? [] : [Query.limit(CONTENT_LIMIT)]), ...queries],
+    });
+    return result.documents as unknown as RawDoc[];
+  } catch (error) {
+    if (isMissingContentCollection(error)) {
+      return [];
+    }
+    console.error(`[listAll] ${collectionId} query failed:`, error);
     throw error;
   }
 }

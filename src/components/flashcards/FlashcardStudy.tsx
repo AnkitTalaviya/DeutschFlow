@@ -23,6 +23,7 @@ interface FlashcardStudyProps {
   onBack: () => void;
   onFlip: () => void;
   onRate: (rating: SRSRating) => void;
+  onKnown: () => void;
   onToggleStar: () => void;
   onEdit: () => void;
   onSpeakWord: () => void;
@@ -45,6 +46,7 @@ export function FlashcardStudy({
   onBack,
   onFlip,
   onRate,
+  onKnown,
   onToggleStar,
   onEdit,
   onSpeakWord,
@@ -55,43 +57,50 @@ export function FlashcardStudy({
   const showLeechWarning = item.leech && !leechDismissed && flipped;
 
   return (
-    <div className="space-y-4">
-      <header className="rounded-[1.5rem] border border-slate-100 bg-white/90 p-4 shadow-[0_18px_50px_-34px_rgba(15,23,42,0.45)] backdrop-blur dark:border-slate-800 dark:bg-slate-900/92 dark:shadow-none">
+    <div className="flex min-h-[100dvh] flex-col gap-3 p-3 sm:gap-4 sm:p-4">
+      {/* ── Header ── */}
+      <header className="shrink-0 rounded-[1.5rem] border border-slate-100 bg-white/95 px-4 py-3 shadow-sm backdrop-blur dark:border-slate-800 dark:bg-slate-900/95">
         <div className="flex items-center gap-3">
           <button
             onClick={onBack}
-            className="rounded-2xl bg-slate-100 p-2.5 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
+            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-slate-100 text-slate-500 transition-colors hover:bg-slate-200 active:scale-90 dark:bg-slate-800 dark:text-slate-400"
             aria-label="Leave flashcard study session"
           >
-            <ArrowLeft size={18} />
+            <ArrowLeft size={17} />
           </button>
           <div className="min-w-0 flex-1">
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Study Session</p>
-            <h2 className="truncate text-lg font-black tracking-tight text-slate-900 dark:text-white">{title}</h2>
+            <p className="text-[9px] font-black uppercase tracking-[0.28em] text-slate-400 dark:text-slate-500">
+              Study Session
+            </p>
+            <h2 className="truncate text-base font-black tracking-tight text-slate-900 dark:text-white">
+              {title}
+            </h2>
           </div>
-          <div className="rounded-full bg-slate-100 px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-slate-500 dark:bg-slate-800 dark:text-slate-400">
+          <span className="shrink-0 rounded-full bg-slate-100 px-2.5 py-1 text-[10px] font-black uppercase tracking-widest text-slate-500 dark:bg-slate-800 dark:text-slate-400">
             {currentIndex + 1}/{queueLength}
-          </div>
+          </span>
         </div>
 
-        <div className="mt-4 space-y-2">
-          <div className="h-2 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
+        {/* Progress bar */}
+        <div className="mt-3 space-y-1.5">
+          <div className="h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
             <motion.div
               className="h-full rounded-full bg-indigo-600 dark:bg-indigo-400"
               initial={false}
-              animate={{ width: `${Math.max(6, progress * 100)}%` }}
+              animate={{ width: `${Math.max(5, progress * 100)}%` }}
+              transition={{ type: 'spring', stiffness: 180, damping: 24 }}
             />
           </div>
-          <div className="flex items-center justify-between text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-            <span>Tap card to flip</span>
-            <span>Swipe left Hard / right Good</span>
+          {/* One-line hint — short enough not to wrap at 320px */}
+          <div className="flex items-center justify-between text-[9px] font-bold uppercase tracking-[0.2em] text-slate-400 dark:text-slate-600">
+            <span>Tap to flip</span>
+            <span>← Hard · Known →</span>
           </div>
         </div>
       </header>
 
-      <div className="relative px-1 pt-2">
-        <div className="absolute inset-x-14 top-0 h-[72%] rounded-[2rem] bg-indigo-300/30 blur-2xl dark:bg-indigo-900/25" />
-        <div className="absolute inset-x-4 top-3 h-full rounded-[2rem] border border-white/70 bg-white/45 backdrop-blur dark:border-slate-700/70 dark:bg-slate-900/35" />
+      {/* ── Card ── */}
+      <div className="shrink-0">
         <FlashcardCard
           item={item}
           flipped={flipped}
@@ -99,6 +108,7 @@ export function FlashcardStudy({
           editable={editable}
           onFlip={onFlip}
           onRate={onRate}
+          onKnown={onKnown}
           onToggleStar={onToggleStar}
           onEdit={onEdit}
           onSpeakWord={onSpeakWord}
@@ -106,52 +116,58 @@ export function FlashcardStudy({
         />
       </div>
 
+      {/* ── Error banner ── */}
       {error && (
-        <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
+        <div className="shrink-0 rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
           {error}
         </div>
       )}
 
+      {/* ── Leech warning ── */}
       {showLeechWarning && onSuspendCard && (
         <LeechWarningCard
           item={item}
-          onSuspend={(i) => {
-            onSuspendCard(i);
-            setLeechDismissed(true);
-          }}
+          onSuspend={(i) => { onSuspendCard(i); setLeechDismissed(true); }}
           onDismiss={() => setLeechDismissed(true)}
         />
       )}
 
-      <SRSDifficultyButtons
-        item={item}
-        disabled={pending}
-        flipped={flipped}
-        onFlip={onFlip}
-        onRate={(rating) => {
-          setLeechDismissed(false);
-          onRate(rating);
-        }}
-      />
+      {/* ── Rating buttons ── */}
+      <div className="shrink-0">
+        <SRSDifficultyButtons
+          item={item}
+          disabled={pending}
+          flipped={flipped}
+          onFlip={onFlip}
+          onRate={(rating) => { setLeechDismissed(false); onRate(rating); }}
+          onKnown={() => { setLeechDismissed(false); onKnown(); }}
+        />
+      </div>
 
-      <div className="hidden rounded-[1.5rem] border border-slate-100 bg-white/90 p-3 shadow-sm backdrop-blur dark:border-slate-800 dark:bg-slate-900/92 sm:block">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="flex flex-wrap items-center gap-2 text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-            <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-3 py-1.5 dark:bg-slate-800">
-              Space to flip
-            </span>
-            <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-3 py-1.5 dark:bg-slate-800">
-              S to star
-            </span>
+      {/* ── Desktop keyboard hints ── */}
+      <div className="hidden shrink-0 rounded-[1.25rem] border border-slate-100 bg-white/90 px-4 py-2.5 shadow-sm backdrop-blur dark:border-slate-800 dark:bg-slate-900/90 sm:block">
+        <div className="flex items-center justify-between gap-4 text-[9px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+          <div className="flex items-center gap-2">
+            <span className="rounded-lg bg-slate-100 px-2.5 py-1.5 dark:bg-slate-800">Space</span>
+            <span>Flip</span>
+            <span className="ml-2 rounded-lg bg-slate-100 px-2.5 py-1.5 dark:bg-slate-800">S</span>
+            <span>Star</span>
           </div>
-          <div className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-            Keys 1 Again / 2 Hard / 3 Good / 4 Easy
+          <div className="flex items-center gap-2">
+            <span className="rounded-lg bg-yellow-100 px-2.5 py-1.5 text-yellow-700 dark:bg-yellow-900/30 dark:text-yellow-400">←</span>
+            <span>Hard</span>
+            <span className="ml-1 rounded-lg bg-emerald-100 px-2.5 py-1.5 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-400">→</span>
+            <span>Known</span>
           </div>
         </div>
       </div>
 
+      {/* ── Speech hint ── */}
       {(speechError || speechTip) && (
-        <p className={cn('rounded-2xl bg-white/80 px-4 py-3 text-xs font-medium shadow-sm dark:bg-slate-900/80', speechError ? 'text-rose-500' : 'text-slate-500 dark:text-slate-400')}>
+        <p className={cn(
+          'shrink-0 rounded-2xl bg-white/80 px-4 py-3 text-xs font-medium shadow-sm dark:bg-slate-900/80',
+          speechError ? 'text-rose-500' : 'text-slate-500 dark:text-slate-400',
+        )}>
           {speechError ?? speechTip}
         </p>
       )}
