@@ -44,3 +44,4 @@ test-gemini.mjs
 puppeteer-final2.mjs
 screenshot-srs.mjs
 screenshots-srs/
+.vercel

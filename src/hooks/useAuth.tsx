@@ -4,7 +4,7 @@ import { Browser } from '@capacitor/browser';
 import { Capacitor } from '@capacitor/core';
 import type { Models, RealtimeSubscription } from 'appwrite';
 
-import { account, COLLECTIONS, DATABASE_ID, databases, OAuthProvider, Permission, realtime, Role } from '../lib/appwrite';
+import { account, COLLECTIONS, DATABASE_ID, databases, OAuthProvider, Permission, realtime, Role, persistSession, restoreSession, clearSession } from '../lib/appwrite';
 import { parseJsonArray, stringifyJson } from '../lib/appwrite/json';
 import { buildMobileOAuth2TokenUrl, getOAuthRedirectUrl, readMobileOAuthCallback } from '../lib/appwrite/oauth';
 import { getLocalISODate, getShiftedLocalISODate } from '../lib/date';
@@ -153,6 +153,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [authError, setAuthError] = useState<string | null>(null);
   const subRef = useRef<RealtimeSubscription | null>(null);
   const processedOAuthUrlsRef = useRef(new Set<string>());
+  const userRef = useRef<AppUser | null>(null);
 
   const clearAuthError = useCallback(() => {
     setAuthError(null);
@@ -232,13 +233,14 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const loadCurrentUser = useCallback(async () => {
     const u = await account.get();
     const appUser = mapAppwriteUser(u);
+    userRef.current = appUser;
     setUser(appUser);
     setAuthError(null);
     await subscribeProfile(appUser.uid, appUser);
     return appUser;
   }, [subscribeProfile]);
 
-  // Check existing session on mount
+  // Check existing session on mount and whenever the app comes back into focus
   useEffect(() => {
     let cancelled = false;
 
@@ -248,19 +250,83 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         await loadCurrentUser();
       } catch {
         if (!cancelled) {
+          userRef.current = null;
           setUser(null);
           setProfile(null);
-          setLoading(false);
         }
       } finally {
         if (!cancelled) setLoading(false);
       }
     };
 
-    void checkSession();
+    // Handle web OAuth callback: createOAuth2Token redirects back with ?userId=&secret= in URL
+    const completeWebOAuthCallback = async (): Promise<boolean> => {
+      if (Capacitor.isNativePlatform()) return false;
+      const params = new URLSearchParams(window.location.search);
+      const userId = params.get('userId');
+      const secret = params.get('secret');
+      if (!userId || !secret) return false;
+
+      // Remove the OAuth params from the URL immediately so a refresh doesn't replay it
+      window.history.replaceState({}, '', window.location.pathname);
+
+      try {
+        // Exchange the OAuth2 token via our server function. The server uses an
+        // API key so Appwrite returns session.secret — stored and used as
+        // X-Appwrite-Session header, which works on iOS Safari without cookies.
+        let sessionSecret = '';
+        try {
+          const resp = await fetch('/api/session', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ userId, secret }),
+          });
+          if (resp.ok) {
+            const data = await resp.json() as { secret?: string };
+            sessionSecret = data.secret ?? '';
+          }
+        } catch {
+          // /api/session unavailable (e.g. local dev) — fall back to direct call
+        }
+
+        if (!sessionSecret) {
+          // Fallback: direct browser call (works on Chrome/desktop, may fail on iOS Safari)
+          await account.createSession({ userId, secret });
+        }
+
+        persistSession(sessionSecret);
+        if (!cancelled) await loadCurrentUser();
+      } catch (err) {
+        if (!cancelled) {
+          setUser(null);
+          setProfile(null);
+          setAuthError(err instanceof Error ? err.message : 'Sign-in failed. Please try again.');
+        }
+      } finally {
+        if (!cancelled) setLoading(false);
+      }
+      return true;
+    };
+
+    const init = async () => {
+      // Restore session header from localStorage so account.get() works on refresh
+      restoreSession();
+      const handledOAuth = await completeWebOAuthCallback();
+      if (!handledOAuth) await checkSession();
+    };
+
+    void init();
+
+    // Re-check session only when not logged in (e.g. PWA resumes after OAuth in Safari)
+    // Skip if already logged in — avoids tearing down and recreating the WebSocket on every app switch
+    const onVisible = () => {
+      if (document.visibilityState === 'visible' && !userRef.current) void checkSession();
+    };
+    document.addEventListener('visibilitychange', onVisible);
 
     return () => {
       cancelled = true;
+      document.removeEventListener('visibilitychange', onVisible);
       void subRef.current?.unsubscribe();
     };
   }, [loadCurrentUser]);
@@ -327,7 +393,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     }
 
     const redirectUrl = getOAuthRedirectUrl();
-    account.createOAuth2Session({ provider: OAuthProvider.Google, success: redirectUrl, failure: redirectUrl });
+    // createOAuth2Token redirects back with ?userId=&secret= so we can explicitly create
+    // the session ourselves — avoids iOS Safari cross-origin cookie (ITP) issues
+    account.createOAuth2Token({ provider: OAuthProvider.Google, success: redirectUrl, failure: redirectUrl });
   }, []);
 
   const signOut = useCallback(async () => {
@@ -338,6 +406,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     } catch {
       // Session may already be gone (expired or account deleted) — still clear local state
     }
+    clearSession();
+    userRef.current = null;
     setUser(null);
     setProfile(null);
     setAuthError(null);

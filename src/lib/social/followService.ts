@@ -258,10 +258,11 @@ export async function unfollowUser(currentUid: string, targetUid: string) {
 
 export async function getRelationshipList(ownerUid: string, type: 'followers' | 'following') {
   const collectionId = type === 'following' ? COLLECTIONS.userFollowing : COLLECTIONS.userFollowers;
+  // $createdAt is always indexed in Appwrite — followedAt is not indexed in these collections
   const result = await databases.listDocuments({
     databaseId: DATABASE_ID,
     collectionId,
-    queries: [Query.equal('userId', ownerUid), Query.orderDesc('followedAt'), Query.limit(50)],
+    queries: [Query.equal('userId', ownerUid), Query.orderDesc('$createdAt'), Query.limit(50)],
   });
 
   const entries = result.documents.map((d) => {
@@ -271,21 +272,38 @@ export async function getRelationshipList(ownerUid: string, type: 'followers' | 
       displayName: (raw.displayName as string) || 'DeutschFlow Learner',
       photoURL: (raw.photoURL as string) || '',
       level: ((raw.level as string) || 'A1') as CEFRLevel,
-      followedAt: raw.followedAt,
+      username: undefined as string | undefined,
+      followedAt: raw.followedAt ?? raw.$createdAt,
     };
   });
 
   if (entries.length === 0) return entries;
 
-  // Filter out ghost users whose profile doc no longer exists
+  // Batch-fetch user profiles to get current usernames (relationship docs don't store username)
   const uids = [...new Set(entries.map((e) => e.uid))];
-  const existingDocs = await databases.listDocuments({
-    databaseId: DATABASE_ID,
-    collectionId: COLLECTIONS.users,
-    queries: [Query.equal('$id', uids), Query.limit(uids.length)],
-  });
-  const existingUids = new Set(existingDocs.documents.map((d) => d.$id));
-  return entries.filter((e) => existingUids.has(e.uid));
+  try {
+    const profileDocs = await databases.listDocuments({
+      databaseId: DATABASE_ID,
+      collectionId: COLLECTIONS.users,
+      queries: [Query.equal('$id', uids), Query.limit(uids.length)],
+    });
+    const byUid = new Map(
+      profileDocs.documents.map((d) => [d.$id, d as unknown as Record<string, unknown>]),
+    );
+    return entries.map((e) => {
+      const p = byUid.get(e.uid);
+      if (!p) return e;
+      return {
+        ...e,
+        username: (p.username as string) || undefined,
+        displayName: (p.displayName as string) || e.displayName,
+        photoURL: (p.photoURL as string) || e.photoURL,
+        level: ((p.level as string) || e.level) as CEFRLevel,
+      };
+    });
+  } catch {
+    return entries;
+  }
 }
 
 export async function repairSocialCounts(uid: string, profile: Pick<UserProfile, 'followers' | 'following'>) {

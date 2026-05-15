@@ -38,6 +38,8 @@ import { OnboardingFlow } from './components/onboarding/OnboardingFlow';
 import { LogIn, ArrowLeft } from 'lucide-react';
 import logo from './logo.png';
 import { motion, AnimatePresence } from 'motion/react';
+import { InstallAppButton } from './components/InstallAppButton';
+import { OpenInPWABanner } from './components/OpenInPWABanner';
 
 function SystemStatusBarBackdrop() {
   return (
@@ -101,6 +103,7 @@ function Landing() {
           <span>{loading ? 'Entering...' : 'Get Started'}</span>
         </button>
         {(error || authError) && <p className="text-red-500 text-sm font-medium text-center">{error || authError}</p>}
+        <InstallAppButton variant="landing" />
         <p className="text-xs font-bold text-slate-300 dark:text-slate-700 uppercase tracking-[0.2em]">
           Sign in with Google to sync progress
         </p>
@@ -372,6 +375,7 @@ export default function App() {
           <MainLayout />
         </AIProviderProvider>
       </AuthProvider>
+      <OpenInPWABanner />
       {/* VersionGate renders above all app content — force-update is z-9999 */}
       <VersionGate />
     </VersionProvider>

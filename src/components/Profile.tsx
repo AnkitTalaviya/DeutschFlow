@@ -44,6 +44,8 @@ import { SocialListPage } from './social/SocialListPage';
 import { UserProfileModal } from './social/UserProfileModal';
 import { DeleteAccountSection } from './settings/DeleteAccountSection';
 import { AvatarPicker } from './settings/AvatarPicker';
+import { InstallAppButton } from './InstallAppButton';
+import { useRelationshipCounts } from '../hooks/useRelationshipCounts';
 
 function SettingBlock({
   icon,
@@ -82,6 +84,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
   const [usernameDraft, setUsernameDraft] = useState('');
   const [usernameMessage, setUsernameMessage] = useState<string | null>(null);
   const [showAvatarPicker, setShowAvatarPicker] = useState(false);
+  const realCounts = useRelationshipCounts(profile?.id);
 
   useEffect(() => {
     const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
@@ -247,7 +250,9 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                 onClick={() => setActiveSocialList('followers')}
                 className="rounded-2xl bg-slate-50 px-3 py-3 text-center transition-colors hover:bg-indigo-50 dark:bg-slate-800 dark:hover:bg-indigo-950/30"
               >
-                <p className="text-lg font-black text-slate-950 dark:text-white">{socialProfile.followersCount}</p>
+                <p className="text-lg font-black text-slate-950 dark:text-white">
+                  {realCounts.followersCount ?? socialProfile.followersCount}
+                </p>
                 <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">Followers</p>
               </button>
               <button
@@ -255,7 +260,9 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                 onClick={() => setActiveSocialList('following')}
                 className="rounded-2xl bg-slate-50 px-3 py-3 text-center transition-colors hover:bg-indigo-50 dark:bg-slate-800 dark:hover:bg-indigo-950/30"
               >
-                <p className="text-lg font-black text-slate-950 dark:text-white">{socialProfile.followingCount}</p>
+                <p className="text-lg font-black text-slate-950 dark:text-white">
+                  {realCounts.followingCount ?? socialProfile.followingCount}
+                </p>
                 <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">Following</p>
               </button>
             </div>
@@ -526,6 +533,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
       <section className="space-y-3">
         <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Account</p>
         <div className="flex flex-col gap-3">
+          <InstallAppButton variant="settings" />
           <button
             onClick={() => signOut()}
             className="flex w-full items-center justify-between rounded-[2rem] border border-slate-200 bg-white p-5 text-rose-600 shadow-sm transition-colors hover:bg-rose-50 dark:border-slate-800 dark:bg-slate-900 dark:hover:bg-rose-950/20"
