@@ -35,6 +35,7 @@ import { applyThemePreference, getStoredThemePreference } from './lib/preference
 import { parseInviteTarget } from './lib/social/inviteService';
 import { findUserByInviteTarget } from './lib/social/userSearchService';
 import { OnboardingFlow } from './components/onboarding/OnboardingFlow';
+import { SplashScreen } from './components/SplashScreen';
 import { LogIn, ArrowLeft } from 'lucide-react';
 import logo from './assets/icon-mark.svg?url';
 import { motion, AnimatePresence } from 'motion/react';
@@ -366,7 +367,20 @@ function MainLayout() {
   );
 }
 
+function useSplash() {
+  const [show, setShow] = useState(() => {
+    try { return !sessionStorage.getItem('df:splashed'); } catch { return false; }
+  });
+  const complete = useCallback(() => {
+    try { sessionStorage.setItem('df:splashed', '1'); } catch { /* noop */ }
+    setShow(false);
+  }, []);
+  return { show, complete };
+}
+
 export default function App() {
+  const { show: showSplash, complete: onSplashComplete } = useSplash();
+
   return (
     <VersionProvider>
       <SystemStatusBarBackdrop />
@@ -378,6 +392,7 @@ export default function App() {
       <OpenInPWABanner />
       {/* VersionGate renders above all app content — force-update is z-9999 */}
       <VersionGate />
+      {showSplash && <SplashScreen onComplete={onSplashComplete} />}
     </VersionProvider>
   );
 }

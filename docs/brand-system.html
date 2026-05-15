@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DeutschFlow AI — Brand System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  html, body { margin: 0; padding: 0; font-family: 'Inter', system-ui, sans-serif; }
+  /* Token chips */
+  .swatch {
+    display: flex; flex-direction: column; gap: 8px;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  .swatch .chip {
+    height: 88px; border-radius: 10px;
+    box-shadow: inset 0 0 0 1px rgba(0,0,0,0.06);
+  }
+  .swatch .name { font-size: 13px; font-weight: 600; color: #1a1a1a; }
+  .swatch .hex  { font-size: 11px; color: #6b6b6b; letter-spacing: 0.04em; }
+
+  /* Artboard pads */
+  .pad {
+    width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
+    box-sizing: border-box; padding: 24px;
+  }
+  .pad.cream { background: #FAF6EC; }
+  .pad.white { background: #FFFFFF; }
+  .pad.navy  { background: #0E2547; }
+  .pad.black { background: #0A0A0A; }
+  .pad.gold  { background: #C9A24E; }
+  .pad.checker {
+    background-color: #fff;
+    background-image:
+      linear-gradient(45deg, #e6e6e6 25%, transparent 25%),
+      linear-gradient(-45deg, #e6e6e6 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, #e6e6e6 75%),
+      linear-gradient(-45deg, transparent 75%, #e6e6e6 75%);
+    background-size: 18px 18px;
+    background-position: 0 0, 0 9px, 9px -9px, -9px 0;
+  }
+
+  /* Favicon row */
+  .favicon-row { display: flex; align-items: center; gap: 32px; padding: 20px; }
+  .favicon-row .item { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .favicon-row .item .lbl { font-size: 11px; color: #6b6b6b; letter-spacing: 0.06em; text-transform: uppercase; }
+
+  /* Type spec */
+  .type-spec {
+    padding: 36px; font-family: 'Inter', system-ui, sans-serif; color: #0E2547;
+  }
+  .type-spec .row { padding: 14px 0; border-bottom: 1px solid rgba(14,37,71,0.08); }
+  .type-spec .row:last-child { border-bottom: 0; }
+  .type-spec .label { font-size: 11px; color: #8a8a8a; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 6px; }
+  .type-spec .specimen-serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+  .type-spec .specimen-sans { font-family: 'Inter', system-ui, sans-serif; }
+
+  /* iOS round corner clipping */
+  .ios-clip { border-radius: 22.37%; overflow: hidden; }
+
+  /* Construction grid overlay */
+  .with-grid { position: relative; }
+  .with-grid::after {
+    content: ""; position: absolute; inset: 12px;
+    background-image:
+      linear-gradient(rgba(216,35,42,0.18) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(216,35,42,0.18) 1px, transparent 1px);
+    background-size: 32px 32px;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+
+<div id="root"></div>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<script type="text/babel" src="design-canvas.jsx"></script>
+<script type="text/babel" src="marks.jsx"></script>
+
+<script type="text/babel">
+const {
+  DF_COLORS, DLetter, DSerifs, BrandenburgGate, FlagRibbon, OpenBook,
+  IconMark, PrimaryLockup, HorizontalLockup, Wordmark,
+  Favicon, AndroidAdaptive, IOSIcon,
+} = window;
+
+// Helper: render an SVG component scaled to fit an artboard
+function Fit({ children, padding = 0 }) {
+  return (
+    <div style={{
+      width: '100%', height: '100%',
+      display: 'flex', alignItems: 'center', justifyContent: 'center',
+      boxSizing: 'border-box', padding,
+    }}>
+      <div style={{ width: '100%', height: '100%' }}>
+        {React.cloneElement(children, {
+          style: { width: '100%', height: '100%', display: 'block' },
+        })}
+      </div>
+    </div>
+  );
+}
+
+// Color swatch
+function Swatch({ name, hex, fg = '#fff' }) {
+  return (
+    <div className="swatch">
+      <div className="chip" style={{ background: hex }} />
+      <div>
+        <div className="name">{name}</div>
+        <div className="hex">{hex.toUpperCase()}</div>
+      </div>
+    </div>
+  );
+}
+
+function App() {
+  return (
+    <DesignCanvas>
+
+      {/* ─── HERO ─────────────────────────────────────────── */}
+      <DCSection
+        id="hero"
+        title="DeutschFlow AI — Primary Lockup"
+        subtitle="The full brand mark. Use this anywhere you need the complete identity."
+      >
+        <DCArtboard id="hero-cream" label="Primary · Cream" width={760} height={920}>
+          <div className="pad cream">
+            <PrimaryLockup />
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="hero-construction" label="Construction" width={760} height={920}>
+          <div className="pad cream with-grid">
+            <PrimaryLockup />
+          </div>
+        </DCArtboard>
+      </DCSection>
+
+      {/* ─── LOCKUPS ─────────────────────────────────────── */}
+      <DCSection
+        id="lockups"
+        title="Lockups"
+        subtitle="Stacked, horizontal, icon-only, wordmark-only. Use the smallest one that tells the story."
+      >
+        <DCArtboard id="lock-horiz" label="Horizontal" width={1120} height={400}>
+          <div className="pad cream">
+            <HorizontalLockup />
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="lock-stacked-compact" label="Stacked · Compact" width={480} height={560}>
+          <div className="pad cream" style={{ padding: 32 }}>
+            <PrimaryLockup withTagline={false} />
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="lock-icon" label="Icon Mark" width={400} height={400}>
+          <div className="pad cream">
+            <IconMark />
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="lock-wordmark" label="Wordmark" width={760} height={300}>
+          <div className="pad cream">
+            <Wordmark />
+          </div>
+        </DCArtboard>
+      </DCSection>
+
+      {/* ─── COLOR MODES ─────────────────────────────────── */}
+      <DCSection
+        id="modes"
+        title="Color Modes"
+        subtitle="Light, dark, monochrome, and inverted treatments. Pick by background contrast, not preference."
+      >
+        <DCArtboard id="mode-light" label="Light Mode" width={460} height={560}>
+          <div className="pad cream">
+            <PrimaryLockup withTagline={false} />
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="mode-dark" label="Dark Mode" width={460} height={560}>
+          <div className="pad navy">
+            <PrimaryLockup
+              navy={DF_COLORS.cream}
+              gold={DF_COLORS.gold}
+              withTagline={false}
+            />
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="mode-onblack" label="On Black" width={460} height={560}>
+          <div className="pad black">
+            <PrimaryLockup
+              navy="#FFFFFF"
+              gold={DF_COLORS.gold}
+              withTagline={false}
+            />
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="mode-gold" label="On Gold" width={460} height={560}>
+          <div className="pad gold">
+            <PrimaryLockup
+              navy={DF_COLORS.navy}
+              gold={DF_COLORS.navy}
+              withTagline={false}
+            />
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="mode-mono-dark" label="Monochrome · Navy" width={460} height={560}>
+          <div className="pad cream">
+            <PrimaryLockup
+              navy={DF_COLORS.navy}
+              gold={DF_COLORS.navy}
+              withTagline={false}
+            />
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="mode-mono-light" label="Monochrome · White" width={460} height={560}>
+          <div className="pad navy">
+            <PrimaryLockup
+              navy="#FFFFFF"
+              gold="#FFFFFF"
+              withTagline={false}
+            />
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="mode-mono-black" label="Monochrome · Black" width={460} height={560}>
+          <div className="pad white">
+            <PrimaryLockup
+              navy="#0A0A0A"
+              gold="#0A0A0A"
+              withTagline={false}
+            />
+          </div>
+        </DCArtboard>
+      </DCSection>
+
+      {/* ─── TRANSPARENCY CHECK ─────────────────────────── */}
+      <DCSection
+        id="transparency"
+        title="Transparent Backgrounds"
+        subtitle="Same SVG with a checker behind it — confirms no baked-in background fills."
+      >
+        <DCArtboard id="trans-full" label="Full Mark · Transparent" width={520} height={620}>
+          <div className="pad checker">
+            <PrimaryLockup withTagline={false} />
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="trans-icon" label="Icon · Transparent" width={420} height={420}>
+          <div className="pad checker">
+            <IconMark />
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="trans-horiz" label="Horizontal · Transparent" width={1080} height={360}>
+          <div className="pad checker">
+            <HorizontalLockup />
+          </div>
+        </DCArtboard>
+      </DCSection>
+
+      {/* ─── APP ICONS ──────────────────────────────────── */}
+      <DCSection
+        id="appicons"
+        title="App Icons"
+        subtitle="iOS rounded square, Android adaptive (full bleed + safe zone), favicon. Production-sized."
+      >
+        <DCArtboard id="ios-1024" label="iOS · 1024×1024" width={520} height={520}>
+          <div className="pad" style={{ background: '#eceae3' }}>
+            <div className="ios-clip" style={{ width: '100%', height: '100%' }}>
+              <IOSIcon />
+            </div>
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="ios-safe" label="iOS · Safe Area Preview" width={520} height={520}>
+          <div className="pad" style={{ background: '#eceae3' }}>
+            <div className="ios-clip" style={{ width: '100%', height: '100%' }}>
+              <IOSIcon showSafe={true} />
+            </div>
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="ios-tile" label="iOS · Springboard Tile" width={520} height={620}>
+          <div className="pad" style={{ background: '#1c1c1e', flexDirection: 'column', gap: 14 }}>
+            <div className="ios-clip" style={{ width: '60%', aspectRatio: '1', boxShadow: '0 18px 40px rgba(0,0,0,0.55)' }}>
+              <IOSIcon />
+            </div>
+            <div style={{ color: '#fff', fontSize: 17, fontFamily: 'Inter', fontWeight: 500, letterSpacing: '0.01em' }}>
+              DeutschFlow
+            </div>
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="android-circle" label="Android · Circle Mask" width={520} height={520}>
+          <div className="pad" style={{ background: '#eceae3' }}>
+            <div style={{ width: '100%', height: '100%', borderRadius: '50%', overflow: 'hidden', boxShadow: '0 10px 24px rgba(0,0,0,0.18)' }}>
+              <AndroidAdaptive />
+            </div>
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="android-squircle" label="Android · Squircle Mask" width={520} height={520}>
+          <div className="pad" style={{ background: '#eceae3' }}>
+            <div style={{ width: '100%', height: '100%', borderRadius: '28%', overflow: 'hidden', boxShadow: '0 10px 24px rgba(0,0,0,0.18)' }}>
+              <AndroidAdaptive />
+            </div>
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="android-safe" label="Android · Safe Zone" width={520} height={520}>
+          <div className="pad" style={{ background: '#eceae3' }}>
+            <div style={{ width: '100%', height: '100%', borderRadius: 16, overflow: 'hidden', boxShadow: '0 10px 24px rgba(0,0,0,0.18)' }}>
+              <AndroidAdaptive showSafe={true} />
+            </div>
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="favicon-set" label="Favicon · Size Test" width={760} height={260}>
+          <div className="favicon-row pad" style={{ background: '#FAF6EC' }}>
+            <div className="item">
+              <div style={{ width: 96, height: 96 }}><Favicon /></div>
+              <div className="lbl">96px</div>
+            </div>
+            <div className="item">
+              <div style={{ width: 64, height: 64 }}><Favicon /></div>
+              <div className="lbl">64px</div>
+            </div>
+            <div className="item">
+              <div style={{ width: 32, height: 32 }}><Favicon /></div>
+              <div className="lbl">32px</div>
+            </div>
+            <div className="item">
+              <div style={{ width: 16, height: 16 }}><Favicon /></div>
+              <div className="lbl">16px</div>
+            </div>
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="favicon-dark" label="Favicon · Dark" width={420} height={260}>
+          <div className="favicon-row pad" style={{ background: '#0E2547' }}>
+            <div className="item">
+              <div style={{ width: 96, height: 96 }}><Favicon fg="#FAF6EC" bg="#16315A" /></div>
+              <div className="lbl" style={{ color: '#a8b5c8' }}>96px</div>
+            </div>
+            <div className="item">
+              <div style={{ width: 64, height: 64 }}><Favicon fg="#FAF6EC" bg="#16315A" /></div>
+              <div className="lbl" style={{ color: '#a8b5c8' }}>64px</div>
+            </div>
+            <div className="item">
+              <div style={{ width: 32, height: 32 }}><Favicon fg="#FAF6EC" bg="#16315A" /></div>
+              <div className="lbl" style={{ color: '#a8b5c8' }}>32px</div>
+            </div>
+          </div>
+        </DCArtboard>
+      </DCSection>
+
+      {/* ─── SCALE TEST ─────────────────────────────────── */}
+      <DCSection
+        id="scale"
+        title="Scale Test"
+        subtitle="Same icon at 12px → 256px. The mark must read clearly at every size."
+      >
+        <DCArtboard id="scale-row" label="Icon · Across Scale" width={1080} height={320}>
+          <div className="pad" style={{ background: '#FAF6EC', alignItems: 'flex-end', gap: 32 }}>
+            {[256, 128, 96, 64, 48, 32, 24, 16, 12].map((s) => (
+              <div key={s} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8 }}>
+                <div style={{ width: s, height: s, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  {s >= 40 ? <IconMark /> : <Favicon />}
+                </div>
+                <div style={{ fontSize: 10, color: '#6b6b6b', letterSpacing: '0.06em' }}>{s}px</div>
+              </div>
+            ))}
+          </div>
+        </DCArtboard>
+      </DCSection>
+
+      {/* ─── PRIMITIVES ─────────────────────────────────── */}
+      <DCSection
+        id="primitives"
+        title="Brand Primitives"
+        subtitle="The building blocks. Each is a clean, standalone SVG layer."
+      >
+        <DCArtboard id="prim-d" label="The D" width={360} height={400}>
+          <div className="pad cream">
+            <svg viewBox="0 0 280 320" style={{ width: '100%', height: '100%' }}>
+              <DLetter />
+              <DSerifs />
+            </svg>
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="prim-gate" label="Gate" width={360} height={400}>
+          <div className="pad cream">
+            <svg viewBox="-10 -20 200 160" style={{ width: '100%', height: '100%' }}>
+              <BrandenburgGate />
+            </svg>
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="prim-book" label="Book" width={520} height={300}>
+          <div className="pad cream">
+            <svg viewBox="0 0 360 110" style={{ width: '100%', height: '100%' }}>
+              <OpenBook />
+            </svg>
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="prim-flag" label="Flag Ribbon" width={300} height={300}>
+          <div className="pad cream">
+            <svg viewBox="-10 -10 120 60" style={{ width: '100%', height: '100%' }}>
+              <FlagRibbon />
+            </svg>
+          </div>
+        </DCArtboard>
+      </DCSection>
+
+      {/* ─── COLOR + TYPE TOKENS ────────────────────────── */}
+      <DCSection
+        id="tokens"
+        title="Brand Tokens"
+        subtitle="Colors and typography. Use these exact values across all surfaces."
+      >
+        <DCArtboard id="palette" label="Color Palette" width={760} height={420}>
+          <div className="pad" style={{ background: '#fff', padding: 36 }}>
+            <div style={{
+              display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 20, width: '100%',
+            }}>
+              <Swatch name="Tiefblau · Navy" hex="#0E2547" />
+              <Swatch name="Gold" hex="#C9A24E" />
+              <Swatch name="Flaggenrot · Red" hex="#D8232A" />
+              <Swatch name="Tinte · Black" hex="#0A0A0A" />
+              <Swatch name="Pergament · Cream" hex="#FAF6EC" />
+              <Swatch name="Papier · White" hex="#FFFFFF" />
+              <Swatch name="Tiefblau · Hi" hex="#16315A" />
+              <Swatch name="Gold · Lo" hex="#A8842F" />
+            </div>
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="type" label="Typography" width={760} height={520}>
+          <div className="type-spec pad" style={{ background: '#fff', alignItems: 'stretch' }}>
+            <div style={{ width: '100%' }}>
+              <div className="row">
+                <div className="label">Display · Serif · Cormorant Garamond 600</div>
+                <div className="specimen-serif" style={{ fontSize: 56, color: '#0E2547', fontWeight: 600, letterSpacing: '-0.02em' }}>
+                  Deutsch<span style={{ color: '#C9A24E', fontStyle: 'italic', fontWeight: 500 }}>Flow</span>
+                </div>
+              </div>
+              <div className="row">
+                <div className="label">Heading · Serif · Cormorant Garamond 500</div>
+                <div className="specimen-serif" style={{ fontSize: 32, color: '#0E2547', fontWeight: 500 }}>
+                  Lernen. Verstehen. Anwenden.
+                </div>
+              </div>
+              <div className="row">
+                <div className="label">Eyebrow · Sans · Inter 500 · Tracked 0.4em</div>
+                <div className="specimen-sans" style={{ fontSize: 14, color: '#C9A24E', fontWeight: 600, letterSpacing: '0.4em', textTransform: 'uppercase' }}>
+                  AI — Powered Learning
+                </div>
+              </div>
+              <div className="row">
+                <div className="label">Body · Sans · Inter 400</div>
+                <div className="specimen-sans" style={{ fontSize: 16, color: '#0E2547', lineHeight: 1.5 }}>
+                  Eine moderne, KI-gestützte Lern-App für die deutsche Sprache —
+                  klar, elegant und auf jedem Niveau zu Hause.
+                </div>
+              </div>
+            </div>
+          </div>
+        </DCArtboard>
+      </DCSection>
+
+      {/* ─── USAGE / SURFACES ──────────────────────────── */}
+      <DCSection
+        id="surfaces"
+        title="In Context"
+        subtitle="The brand in real surfaces — splash, banner, badge."
+      >
+        <DCArtboard id="surface-splash" label="App Splash" width={400} height={780}>
+          <div className="pad" style={{ background: 'linear-gradient(180deg, #FAF6EC 0%, #F2E9D2 100%)', flexDirection: 'column', padding: 0 }}>
+            <div style={{ flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', width: '100%' }}>
+              <div style={{ width: '78%' }}>
+                <PrimaryLockup withTagline={true} />
+              </div>
+            </div>
+            <div style={{ padding: 24, fontSize: 12, color: '#0E2547', opacity: 0.6, letterSpacing: '0.18em' }}>
+              VERSION 1.0
+            </div>
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="surface-banner" label="Marketing Banner" width={1080} height={300}>
+          <div className="pad" style={{ background: '#0E2547', padding: 0, alignItems: 'stretch' }}>
+            <div style={{
+              flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+              padding: '32px 56px', color: '#fff',
+            }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 28 }}>
+                <div style={{ width: 110, height: 110 }}>
+                  <IconMark navy="#FAF6EC" gold={DF_COLORS.gold} />
+                </div>
+                <div>
+                  <div style={{ fontFamily: 'Cormorant Garamond, serif', fontSize: 56, fontWeight: 600, letterSpacing: '-0.02em', lineHeight: 1 }}>
+                    Deutsch<span style={{ color: '#C9A24E', fontStyle: 'italic', fontWeight: 500 }}>Flow</span>
+                  </div>
+                  <div style={{ fontFamily: 'Inter', fontSize: 13, color: '#C9A24E', letterSpacing: '0.4em', marginTop: 10 }}>
+                    AI — LERNEN. VERSTEHEN. ANWENDEN.
+                  </div>
+                </div>
+              </div>
+              <div style={{
+                fontFamily: 'Inter', fontSize: 14, fontWeight: 600,
+                color: '#0E2547', background: '#C9A24E', padding: '14px 22px',
+                borderRadius: 6, letterSpacing: '0.06em',
+              }}>
+                Jetzt herunterladen →
+              </div>
+            </div>
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="surface-badge" label="App Store Hero" width={780} height={420}>
+          <div className="pad" style={{ background: '#FAF6EC', padding: 0 }}>
+            <div style={{ display: 'flex', gap: 36, alignItems: 'center', padding: 40, width: '100%' }}>
+              <div className="ios-clip" style={{ width: 180, height: 180, boxShadow: '0 14px 32px rgba(14,37,71,0.25)', flexShrink: 0 }}>
+                <IOSIcon />
+              </div>
+              <div style={{ flex: 1 }}>
+                <div style={{ fontFamily: 'Cormorant Garamond, serif', fontSize: 56, fontWeight: 600, color: '#0E2547', letterSpacing: '-0.02em', lineHeight: 1.05 }}>
+                  Deutsch<span style={{ color: '#C9A24E', fontStyle: 'italic', fontWeight: 500 }}>Flow</span> <span style={{ color: '#C9A24E', fontSize: 28, verticalAlign: 'middle', letterSpacing: '0.3em' }}>AI</span>
+                </div>
+                <div style={{ fontFamily: 'Inter', fontSize: 15, color: '#0E2547', opacity: 0.7, marginTop: 8, letterSpacing: '0.01em' }}>
+                  Master German with elegance — AI-powered lessons, conversation,
+                  and reading for every level.
+                </div>
+                <div style={{ display: 'flex', gap: 10, marginTop: 18 }}>
+                  <div style={{ fontFamily: 'Inter', fontSize: 12, fontWeight: 600, color: '#0E2547', background: 'transparent', border: '1px solid #0E2547', padding: '6px 12px', borderRadius: 999 }}>
+                    A1 — C2
+                  </div>
+                  <div style={{ fontFamily: 'Inter', fontSize: 12, fontWeight: 600, color: '#C9A24E', background: 'transparent', border: '1px solid #C9A24E', padding: '6px 12px', borderRadius: 999 }}>
+                    KI · AI
+                  </div>
+                  <div style={{ fontFamily: 'Inter', fontSize: 12, fontWeight: 600, color: '#0E2547', background: 'transparent', border: '1px solid #0E2547', padding: '6px 12px', borderRadius: 999 }}>
+                    🇩🇪 Made in Berlin
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </DCArtboard>
+      </DCSection>
+
+    </DesignCanvas>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+</script>
+
+</body>
+</html>
