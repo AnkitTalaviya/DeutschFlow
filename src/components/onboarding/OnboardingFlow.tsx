@@ -576,7 +576,7 @@ export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
     <div className="fixed inset-0 z-[80] flex flex-col overflow-y-auto overscroll-contain bg-white dark:bg-slate-950">
       {/* Header */}
       <div className="flex items-center justify-between px-6 pt-[calc(env(safe-area-inset-top)+1.25rem)] pb-4 shrink-0">
-        <img src={logo} alt="DeutschFlow AI" className="h-8 w-8 object-contain" />
+        <img src={logo} alt="DeutschFlow AI" className="h-8 w-8 object-contain dark:brightness-0 dark:invert" />
 
         {/* Step dots */}
         <div className="flex items-center gap-2">

@@ -74,7 +74,7 @@ export function ForceUpdateScreen() {
           <img
             src={logo}
             alt="DeutschFlow AI"
-            className="w-20 h-20 object-contain drop-shadow-2xl"
+            className="w-20 h-20 object-contain drop-shadow-2xl brightness-0 invert"
           />
         </motion.div>
 

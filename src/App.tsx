@@ -76,7 +76,7 @@ function Landing() {
           animate={{ scale: 1, opacity: 1 }}
           className="w-20 h-20 sm:w-24 sm:h-24 mx-auto"
         >
-          <img src={logo} alt="DeutschFlow AI" className="w-full h-full object-contain" />
+          <img src={logo} alt="DeutschFlow AI" className="w-full h-full object-contain dark:brightness-0 dark:invert" />
         </motion.div>
         <div className="space-y-2">
           <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">
