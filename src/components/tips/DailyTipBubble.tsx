@@ -36,6 +36,13 @@ function TipModal({
   setView: (v: AppView) => void;
 }) {
   const { tip, state, markHelpful, toggleSaved, regenerate } = useDailyTip();
+
+  // Lock body scroll while modal is mounted
+  useEffect(() => {
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => { document.body.style.overflow = prev; };
+  }, []);
   const [sharing, setSharing] = useState(false);
   const [rateState, setRateState] = useState<'helpful' | 'not-helpful' | null>(
     tip?.helpful == null ? null : tip.helpful ? 'helpful' : 'not-helpful',
