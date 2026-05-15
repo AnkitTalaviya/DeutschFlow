@@ -103,10 +103,14 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
           {dueCount > 0 && (
             <>
               <span className="text-white/30">·</span>
-              <span className="flex items-center gap-1.5 text-rose-300">
+              <button
+                type="button"
+                onClick={() => setView('srs')}
+                className="flex items-center gap-1.5 text-rose-300 underline-offset-2 hover:underline active:opacity-70 transition-opacity"
+              >
                 <Brain size={14} />
                 {dueCount} due
-              </span>
+              </button>
             </>
           )}
         </div>
