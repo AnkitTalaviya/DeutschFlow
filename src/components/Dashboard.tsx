@@ -16,6 +16,7 @@ import { useGrammarTopics } from '../hooks/useGrammarTopics';
 import { useProgress } from '../hooks/useProgress';
 import { useSRSDeck } from '../hooks/useSRSDeck';
 import type { AppView } from '../types';
+import { StreakCalendarModal } from './dashboard/StreakCalendarModal';
 import { WeeklyLearningChart } from './dashboard/WeeklyLearningChart';
 import { WeakAreasCard } from './dashboard/WeakAreasCard';
 import logo from '../logo.png';
@@ -34,6 +35,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
   const { topics: dailyGrammarTopics } = useGrammarTopics(profile?.level ?? 'A1');
   const [dailyWords, setDailyWords] = useState<Array<{ word: string; translation: string }>>([]);
   const [dailyWordIndex, setDailyWordIndex] = useState(0);
+  const [streakCalendarOpen, setStreakCalendarOpen] = useState(false);
 
   const dueCount = useMemo(
     () => items.filter((item) => new Date(item.nextReview) <= new Date()).length,
@@ -117,10 +119,14 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
 
         {/* Stats row */}
         <div className="mt-3 flex items-center gap-4 text-sm font-bold text-white/80">
-          <span className="flex items-center gap-1.5">
+          <button
+            type="button"
+            onClick={() => setStreakCalendarOpen(true)}
+            className="flex items-center gap-1.5 transition-opacity active:opacity-70"
+          >
             <Flame size={14} className="text-amber-300" />
             {profile.streak ?? 0}d streak
-          </span>
+          </button>
           <span className="text-white/30">·</span>
           <span className="flex items-center gap-1.5">
             <Trophy size={14} className="text-yellow-300" />
@@ -373,6 +379,13 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
           <WeakAreasCard weakWords={progress.weakWords} weakGrammar={progress.weakGrammar} />
         </motion.div>
       )}
+
+      <StreakCalendarModal
+        open={streakCalendarOpen}
+        onClose={() => setStreakCalendarOpen(false)}
+        streak={profile.streak ?? 0}
+        studySessions={progress.studySessions}
+      />
     </div>
   );
 }
