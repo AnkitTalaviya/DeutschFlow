@@ -382,7 +382,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.2 }}
       >
-        <WeeklyLearningChart data={progress.weeklyActivity} />
+        <WeeklyLearningChart studySessions={progress.studySessions} />
       </motion.div>
 
       {/* ── Weak Areas ──────────────────────────────────────────────── */}

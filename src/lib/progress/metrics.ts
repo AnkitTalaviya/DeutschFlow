@@ -23,16 +23,22 @@ export interface GrammarProgressSummary {
   completedQuiz?: boolean;
 }
 
-export function buildWeeklyReviewData(sessions: StudySessionSummary[]) {
+/**
+ * Build 7 data points for a given week.
+ * weekOffset=0 → current week (today is the last day)
+ * weekOffset=1 → previous week, weekOffset=2 → two weeks ago, …
+ */
+export function buildWeeklyReviewData(sessions: StudySessionSummary[], weekOffset = 0) {
+  const shift = weekOffset * -7;
   return Array.from({ length: 7 }, (_, index) => {
-    const dateKey = getShiftedLocalISODate(index - 6);
+    const dateKey = getShiftedLocalISODate(index - 6 + shift);
     const matchingSessions = sessions.filter((session) => session.date?.slice(0, 10) === dateKey);
     const reviewed = matchingSessions.reduce((sum, session) => sum + (session.totalWords ?? 0), 0);
     const retained = matchingSessions.reduce((sum, session) => sum + (session.masteredCount ?? 0), 0);
 
     return {
       date: dateKey,
-      label: dateKey.slice(5),
+      label: dateKey.slice(5), // MM-DD
       reviewed,
       retained,
     };
