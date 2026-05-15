@@ -143,10 +143,11 @@ public class VocabWidgetProvider extends AppWidgetProvider {
         if (!prefs.getBoolean(KEY_AUTO_ROTATE, true)) return;
         AlarmManager alarm = (AlarmManager) ctx.getSystemService(Context.ALARM_SERVICE);
         if (alarm == null) return;
+        long fiveMinutes = 5 * 60 * 1000L;
         alarm.setInexactRepeating(
             AlarmManager.RTC,
-            System.currentTimeMillis() + AlarmManager.INTERVAL_FIVE_MINUTES,
-            AlarmManager.INTERVAL_FIVE_MINUTES,
+            System.currentTimeMillis() + fiveMinutes,
+            fiveMinutes,
             autoNextPendingIntent(ctx)
         );
     }
