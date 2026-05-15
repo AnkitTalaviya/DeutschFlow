@@ -4,20 +4,38 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:background="@drawable/widget_background"
-    android:padding="16dp"
-    android:gravity="center_horizontal">
+    android:padding="14dp">
 
-    <!-- Header -->
-    <TextView
+    <!-- Header: brand label + auto-rotate toggle -->
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="🇩🇪 DeutschFlow AI"
-        android:textColor="#A5B4FC"
-        android:textSize="9sp"
-        android:textAllCaps="false"
-        android:letterSpacing="0.08" />
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
 
-    <!-- Word + translation (tappable — opens app) -->
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="🇩🇪 DeutschFlow AI"
+            android:textColor="#818CF8"
+            android:textSize="9sp"
+            android:letterSpacing="0.06" />
+
+        <TextView
+            android:id="@+id/widget_btn_auto"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:text="⏸"
+            android:textColor="#818CF8"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:background="@drawable/widget_btn_bg"
+            android:contentDescription="Toggle auto-rotate" />
+
+    </LinearLayout>
+
+    <!-- Word + translation (tappable → open app) -->
     <LinearLayout
         android:id="@+id/widget_word_container"
         android:layout_width="match_parent"
@@ -25,8 +43,8 @@
         android:layout_weight="1"
         android:orientation="vertical"
         android:gravity="center"
-        android:layout_marginTop="2dp"
-        android:layout_marginBottom="2dp">
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="4dp">
 
         <TextView
             android:id="@+id/widget_word"
@@ -34,7 +52,7 @@
             android:layout_height="wrap_content"
             android:text="Schmetterling"
             android:textColor="#FFFFFF"
-            android:textSize="22sp"
+            android:textSize="21sp"
             android:textStyle="bold"
             android:gravity="center"
             android:maxLines="1"
@@ -46,33 +64,48 @@
             android:layout_height="wrap_content"
             android:text="butterfly"
             android:textColor="#94A3B8"
-            android:textSize="13sp"
+            android:textSize="12sp"
             android:gravity="center"
-            android:layout_marginTop="3dp"
+            android:layout_marginTop="2dp"
             android:maxLines="1"
             android:ellipsize="end" />
 
     </LinearLayout>
 
-    <!-- Navigation row -->
+    <!-- Navigation row: ★  ‹  1/10  ›  -->
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="36dp"
+        android:layout_height="34dp"
         android:orientation="horizontal"
         android:gravity="center_vertical">
 
+        <!-- Star -->
+        <TextView
+            android:id="@+id/widget_btn_star"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:text="☆"
+            android:textColor="#64748B"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:background="@drawable/widget_btn_bg"
+            android:contentDescription="Star this word" />
+
+        <!-- Prev -->
         <TextView
             android:id="@+id/widget_btn_prev"
-            android:layout_width="36dp"
-            android:layout_height="36dp"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
             android:text="‹"
             android:textColor="#A5B4FC"
             android:textSize="22sp"
             android:textStyle="bold"
             android:gravity="center"
             android:background="@drawable/widget_btn_bg"
+            android:layout_marginStart="6dp"
             android:contentDescription="Previous word" />
 
+        <!-- Counter -->
         <TextView
             android:id="@+id/widget_counter"
             android:layout_width="0dp"
@@ -84,10 +117,11 @@
             android:textStyle="bold"
             android:gravity="center" />
 
+        <!-- Next -->
         <TextView
             android:id="@+id/widget_btn_next"
-            android:layout_width="36dp"
-            android:layout_height="36dp"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
             android:text="›"
             android:textColor="#A5B4FC"
             android:textSize="22sp"

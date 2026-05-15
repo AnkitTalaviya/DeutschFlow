@@ -12,39 +12,54 @@ import com.getcapacitor.PluginMethod;
 import com.getcapacitor.annotation.CapacitorPlugin;
 
 /**
- * Capacitor bridge that lets the web layer push vocabulary data into
- * SharedPreferences so the home-screen widget can read it without the
- * app being open.
+ * Capacitor bridge between the web layer and the home-screen widget.
  *
  * JS usage:
  *   import { VocabWidget } from '../plugins/VocabWidget';
  *   await VocabWidget.setWords({ wordsJson: JSON.stringify([{word, translation}]) });
+ *   const { starredJson } = await VocabWidget.getStarredWords();
  */
 @CapacitorPlugin(name = "VocabWidget")
 public class VocabWidgetPlugin extends Plugin {
 
+    /** Push today's vocabulary into SharedPreferences and refresh all widget instances. */
     @PluginMethod
     public void setWords(PluginCall call) {
         String wordsJson = call.getString("wordsJson", "[]");
+        Context ctx = getContext();
 
-        Context context = getContext();
-        SharedPreferences prefs = context.getSharedPreferences(
-            VocabWidgetProvider.PREFS_NAME, Context.MODE_PRIVATE
-        );
+        SharedPreferences prefs = ctx.getSharedPreferences(
+            VocabWidgetProvider.PREFS_NAME, Context.MODE_PRIVATE);
         prefs.edit()
             .putString(VocabWidgetProvider.KEY_WORDS_JSON, wordsJson)
             .putInt(VocabWidgetProvider.KEY_INDEX, 0)
             .apply();
 
-        // Push updated data to every active widget instance
-        AppWidgetManager manager = AppWidgetManager.getInstance(context);
-        int[] ids = manager.getAppWidgetIds(
-            new ComponentName(context, VocabWidgetProvider.class)
-        );
-        for (int id : ids) {
-            VocabWidgetProvider.updateWidget(context, manager, id);
-        }
+        // Kick auto-rotate alarm if it isn't running yet
+        VocabWidgetProvider.scheduleAutoRotate(ctx);
+
+        // Refresh every active widget instance
+        AppWidgetManager mgr = AppWidgetManager.getInstance(ctx);
+        int[] ids = mgr.getAppWidgetIds(new ComponentName(ctx, VocabWidgetProvider.class));
+        for (int id : ids) VocabWidgetProvider.updateWidget(ctx, mgr, id);
 
         call.resolve();
+    }
+
+    /**
+     * Return words starred directly from the widget so the web layer can sync
+     * them to Appwrite (e.g. on app launch).
+     * Returns: { starredJson: "[{word, translation}, ...]" }
+     */
+    @PluginMethod
+    public void getStarredWords(PluginCall call) {
+        Context ctx = getContext();
+        SharedPreferences prefs = ctx.getSharedPreferences(
+            VocabWidgetProvider.PREFS_NAME, Context.MODE_PRIVATE);
+        String starredJson = prefs.getString(VocabWidgetProvider.KEY_STARRED_JSON, "[]");
+
+        JSObject result = new JSObject();
+        result.put("starredJson", starredJson);
+        call.resolve(result);
     }
 }

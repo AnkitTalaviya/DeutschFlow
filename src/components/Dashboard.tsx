@@ -69,6 +69,25 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
     } catch { setDailyWords([]); setDailyWordIndex(0); }
   }, [profile?.level]);
 
+  // Sync words starred from the widget into the SRS starred list
+  useEffect(() => {
+    if (!Capacitor.isNativePlatform()) return;
+    VocabWidget.getStarredWords()
+      .then(({ starredJson }) => {
+        const words: Array<{ word: string; translation: string }> = JSON.parse(starredJson);
+        if (!words.length) return;
+        const existing = new Set<string>(
+          JSON.parse(window.localStorage.getItem('deutschflow:starred') ?? '[]'),
+        );
+        let changed = false;
+        words.forEach(({ word }) => { if (!existing.has(word)) { existing.add(word); changed = true; } });
+        if (changed) window.localStorage.setItem('deutschflow:starred', JSON.stringify([...existing]));
+      })
+      .catch(() => undefined);
+  // Run once on mount
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   if (!profile) return null;
 
   const dailyWord = dailyWords[dailyWordIndex] ?? null;

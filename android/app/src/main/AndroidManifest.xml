@@ -43,6 +43,9 @@
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
                 <action android:name="com.deutschflow.ai.WIDGET_NEXT" />
                 <action android:name="com.deutschflow.ai.WIDGET_PREV" />
+                <action android:name="com.deutschflow.ai.WIDGET_AUTO_NEXT" />
+                <action android:name="com.deutschflow.ai.WIDGET_TOGGLE_AUTO" />
+                <action android:name="com.deutschflow.ai.WIDGET_TOGGLE_STAR" />
             </intent-filter>
             <meta-data
                 android:name="android.appwidget.provider"

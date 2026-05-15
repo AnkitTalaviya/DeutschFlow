@@ -1,13 +1,15 @@
 import { registerPlugin } from '@capacitor/core';
 
 export interface VocabWidgetPlugin {
+  /** Push today's vocab to the widget (words JSON array). */
   setWords(options: { wordsJson: string }): Promise<void>;
+  /** Fetch words starred directly from the widget to sync to Appwrite. */
+  getStarredWords(): Promise<{ starredJson: string }>;
 }
 
-// On web/iOS this is a no-op stub; the real implementation lives in
-// android/app/src/main/java/com/deutschflow/ai/VocabWidgetPlugin.java
 export const VocabWidget = registerPlugin<VocabWidgetPlugin>('VocabWidget', {
   web: {
     setWords: async () => { /* no-op outside Android */ },
+    getStarredWords: async () => ({ starredJson: '[]' }),
   },
 });
