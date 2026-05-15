@@ -1,26 +1,28 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import {
   AtSign,
+  Flame,
   GraduationCap,
   Lightbulb,
   LogOut,
   MoonStar,
   QrCode,
+  Search,
   Settings2,
   SunMedium,
   Trophy,
   User,
-  UserSearch,
   Volume2,
 } from 'lucide-react';
-import { COLLECTIONS, DATABASE_ID, databases } from '../lib/appwrite';
+import { COLLECTIONS, DATABASE_ID, databases, Query } from '../lib/appwrite';
 
 import { DAILY_GOAL_OPTIONS, CEFR_LEVELS } from '../data/cefrLevels';
 import { useAuth } from '../hooks/useAuth';
+import { useUserSearch } from '../hooks/useUserSearch';
 import { profileToSocialSummary } from '../lib/social/followService';
 import { changeUsernameOnce, normalizeUsername, suggestUsernameFromIdentity, validateUsername } from '../lib/social/usernameService';
-import type { SocialListType } from '../lib/social/socialTypes';
-import type { AppView } from '../types';
+import type { SocialListType, SocialUserSummary } from '../lib/social/socialTypes';
+import type { AppView, UserProfile } from '../types';
 import {
   applyThemeAccent,
   applyThemePreference,
@@ -36,16 +38,21 @@ import {
 import { cn } from '../lib/utils';
 import { AIProviderStatusCard } from './AIProviderStatusCard';
 import { useDailyTip } from '../hooks/useDailyTip';
-// import { BillingStatusCard } from './billing/BillingStatusCard';
-import { Social, type SocialTab } from './Social';
 import { InviteFriendCard } from './social/InviteFriendCard';
 import { ProfileQRCode } from './social/ProfileQRCode';
 import { SocialListPage } from './social/SocialListPage';
 import { UserProfileModal } from './social/UserProfileModal';
+import { UserSearchBar } from './social/UserSearchBar';
+import { UserSearchResults } from './social/UserSearchResults';
+import { SuggestedFriends } from './social/SuggestedFriends';
 import { DeleteAccountSection } from './settings/DeleteAccountSection';
 import { AvatarPicker } from './settings/AvatarPicker';
 import { InstallAppButton } from './InstallAppButton';
 import { useRelationshipCounts } from '../hooks/useRelationshipCounts';
+
+function mapProfileDoc(id: string, data: Partial<UserProfile>): SocialUserSummary {
+  return profileToSocialSummary({ id, ...(data as Omit<UserProfile, 'id'>) } as UserProfile);
+}
 
 function SettingBlock({
   icon,
@@ -72,19 +79,97 @@ function SettingBlock({
   );
 }
 
+function LeagueList({
+  currentUid,
+  users,
+  loading,
+  onOpenProfile,
+}: {
+  currentUid: string;
+  users: SocialUserSummary[];
+  loading: boolean;
+  onOpenProfile: (uid: string) => void;
+}) {
+  if (loading) {
+    return (
+      <div className="space-y-2">
+        {[0, 1, 2, 3].map((i) => (
+          <div key={i} className="h-16 animate-pulse rounded-2xl bg-slate-100 dark:bg-slate-800" />
+        ))}
+      </div>
+    );
+  }
+
+  if (users.length === 0) {
+    return (
+      <div className="rounded-[2rem] border border-dashed border-slate-200 bg-white p-8 text-center dark:border-slate-800 dark:bg-slate-900">
+        <Trophy size={32} className="mx-auto text-slate-300 dark:text-slate-700" />
+        <p className="mt-3 text-sm font-bold text-slate-500">No entries yet.</p>
+      </div>
+    );
+  }
+
+  const medals = ['🥇', '🥈', '🥉'];
+
+  return (
+    <div className="overflow-hidden rounded-[2rem] border border-slate-100 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
+      {users.map((entry, index) => (
+        <button
+          key={entry.uid}
+          type="button"
+          onClick={() => onOpenProfile(entry.uid)}
+          className={cn(
+            'flex w-full items-center gap-3 px-4 py-3 text-left transition-colors',
+            index < users.length - 1 && 'border-b border-slate-50 dark:border-slate-800/60',
+            entry.uid === currentUid
+              ? 'bg-[#0E2547] text-white'
+              : 'hover:bg-slate-50 dark:hover:bg-slate-800',
+          )}
+        >
+          <div className={cn(
+            'flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-sm font-black',
+            entry.uid === currentUid ? 'bg-white/15' : 'bg-slate-100 text-slate-500 dark:bg-slate-800',
+          )}>
+            {index < 3 ? medals[index] : <span>{index + 1}</span>}
+          </div>
+          <div className="min-w-0 flex-1">
+            <p className={cn('truncate text-sm font-black', entry.uid === currentUid ? 'text-white' : 'text-slate-900 dark:text-white')}>
+              {entry.displayName}
+            </p>
+            <p className={cn('text-[10px] font-black uppercase tracking-widest', entry.uid === currentUid ? 'text-[#C9A24E]' : 'text-[#0E2547] dark:text-[#C9A24E]')}>
+              {entry.level}
+            </p>
+          </div>
+          <div className="text-right">
+            <p className={cn('text-base font-black leading-none', entry.uid === currentUid ? 'text-white' : 'text-[#0E2547] dark:text-[#C9A24E]')}>
+              {(entry.xp ?? 0).toLocaleString()}
+            </p>
+            <p className={cn('inline-flex items-center gap-0.5 text-[10px] font-bold', entry.uid === currentUid ? 'text-orange-200' : 'text-orange-500')}>
+              <Flame size={9} fill="currentColor" />
+              {entry.streak ?? 0}
+            </p>
+          </div>
+        </button>
+      ))}
+    </div>
+  );
+}
+
 export function Profile({ setView }: { setView?: (view: AppView) => void } = {}) {
-  const { profile, signOut } = useAuth();
+  const { user, profile, signOut } = useAuth();
   const [themePreference, setThemePreference] = useState<ThemePreference>(getStoredThemePreference());
   const [themeAccent, setThemeAccent] = useState<ThemeAccent>(getStoredThemeAccent());
   const [audioRate, setAudioRate] = useState(getStoredAudioRate());
   const { tipsEnabled, setTipsEnabled } = useDailyTip();
   const [activeSocialList, setActiveSocialList] = useState<SocialListType | null>(null);
-  const [activeSocialPage, setActiveSocialPage] = useState<SocialTab | null>(null);
   const [openProfileUid, setOpenProfileUid] = useState<string | null>(null);
   const [usernameDraft, setUsernameDraft] = useState('');
   const [usernameMessage, setUsernameMessage] = useState<string | null>(null);
   const [showAvatarPicker, setShowAvatarPicker] = useState(false);
+  const [leagueUsers, setLeagueUsers] = useState<SocialUserSummary[]>([]);
+  const [loadingLeague, setLoadingLeague] = useState(true);
   const realCounts = useRelationshipCounts(profile?.id);
+  const { query, setQuery, results, loading: searchLoading, error: searchError, recentSearches } = useUserSearch(user?.uid);
 
   useEffect(() => {
     const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
@@ -111,9 +196,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
   }, [audioRate]);
 
   useEffect(() => {
-    if (typeof window === 'undefined') {
-      return;
-    }
+    if (typeof window === 'undefined') return;
 
     const openStoredProfile = () => {
       const uid = window.sessionStorage.getItem('deutschflow:social:profileUid');
@@ -125,9 +208,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
 
     const openFromEvent = (event: Event) => {
       const uid = (event as CustomEvent<string>).detail;
-      if (uid) {
-        setOpenProfileUid(uid);
-      }
+      if (uid) setOpenProfileUid(uid);
     };
 
     openStoredProfile();
@@ -135,11 +216,22 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
     return () => window.removeEventListener('deutschflow:open-social-profile', openFromEvent);
   }, []);
 
-  const updateProfile = async (fields: Record<string, unknown>) => {
-    if (!profile) {
-      return;
-    }
+  useEffect(() => {
+    setLoadingLeague(true);
+    databases.listDocuments({
+      databaseId: DATABASE_ID,
+      collectionId: COLLECTIONS.users,
+      queries: [Query.orderDesc('xp'), Query.limit(10)],
+    })
+      .then((result) => {
+        setLeagueUsers(result.documents.map((d) => mapProfileDoc(d.$id, d as unknown as Partial<UserProfile>)));
+      })
+      .catch((err) => console.error('League load failed:', err))
+      .finally(() => setLoadingLeague(false));
+  }, []);
 
+  const updateProfile = async (fields: Record<string, unknown>) => {
+    if (!profile) return;
     try {
       await databases.updateDocument({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.users, documentId: profile.id, data: fields });
     } catch (error) {
@@ -147,9 +239,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
     }
   };
 
-  if (!profile) {
-    return null;
-  }
+  if (!profile || !user) return null;
 
   const socialProfile = profileToSocialSummary(profile);
   const cleanUsernameDraft = normalizeUsername(usernameDraft);
@@ -162,13 +252,8 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
       setUsernameMessage(validation);
       return;
     }
-
     try {
-      await changeUsernameOnce({
-        uid: profile.id,
-        currentUsername: profile.username,
-        nextUsername: cleanUsernameDraft,
-      });
+      await changeUsernameOnce({ uid: profile.id, currentUsername: profile.username, nextUsername: cleanUsernameDraft });
       setUsernameMessage('Username updated.');
       setUsernameDraft('');
     } catch (error) {
@@ -191,365 +276,373 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
     );
   }
 
-  if (activeSocialPage) {
-    return (
-      <Social
-        initialTab={activeSocialPage}
-        lockedTab
-        onBack={() => setActiveSocialPage(null)}
-      />
-    );
-  }
-
   return (
     <>
       <div className="mx-auto max-w-3xl space-y-6 p-4 pb-28 sm:p-6 sm:pb-32">
-      <header className="rounded-[2rem] border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left">
-          <div className="relative">
-            <button
-              type="button"
-              onClick={() => setShowAvatarPicker(true)}
-              className="group relative block h-24 w-24 rounded-[2rem] focus:outline-none"
-              aria-label="Change avatar"
-            >
-              <img
-                src={profile.photoURL || `https://api.dicebear.com/7.x/avataaars/svg?seed=${profile.id}`}
-                className="h-24 w-24 rounded-[2rem] border-4 border-white shadow-xl dark:border-slate-800"
-                alt="Profile"
-              />
-              <span className="absolute inset-0 flex items-center justify-center rounded-[2rem] bg-black/0 transition-colors group-hover:bg-black/20">
-                <span className="rounded-xl bg-black/60 px-2 py-1 text-[9px] font-black uppercase tracking-widest text-white opacity-0 transition-opacity group-hover:opacity-100">
-                  Change
-                </span>
-              </span>
-            </button>
-            <div className="absolute -bottom-2 -right-2 rounded-xl bg-indigo-600 p-2 text-white shadow-lg ring-4 ring-white dark:ring-slate-900">
-              <User size={16} />
-            </div>
-          </div>
-          <div className="flex-1">
-            <h1 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">{profile.displayName}</h1>
-            <p className="mt-1 text-sm font-bold text-indigo-600 dark:text-indigo-300">
-              {profile.username ? `@${profile.username}` : 'Choose your username'}
-            </p>
-            <div className="mt-3 flex flex-wrap items-center justify-center gap-2 sm:justify-start">
-              <span className="rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
-                {profile.level}
-              </span>
-              <span className="rounded-full bg-slate-100 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-                {(profile.xp ?? 0).toLocaleString()} XP
-              </span>
-              <span className="rounded-full bg-amber-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-amber-600 dark:bg-amber-950/40 dark:text-amber-300">
-                {profile.streak ?? 0} day streak
-              </span>
-            </div>
-            <div className="mt-5 grid max-w-sm grid-cols-2 gap-2">
+
+        {/* ── Hero card ── */}
+        <header className="overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#0E2547] to-[#0b1d39] p-6 shadow-xl shadow-[#0E2547]/20">
+          <div className="flex flex-col items-center gap-5 text-center sm:flex-row sm:text-left">
+            <div className="relative shrink-0">
               <button
                 type="button"
-                onClick={() => setActiveSocialList('followers')}
-                className="rounded-2xl bg-slate-50 px-3 py-3 text-center transition-colors hover:bg-indigo-50 dark:bg-slate-800 dark:hover:bg-indigo-950/30"
+                onClick={() => setShowAvatarPicker(true)}
+                className="group relative block h-24 w-24 rounded-[2rem] focus:outline-none"
+                aria-label="Change avatar"
               >
-                <p className="text-lg font-black text-slate-950 dark:text-white">
-                  {realCounts.followersCount ?? socialProfile.followersCount}
-                </p>
-                <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">Followers</p>
-              </button>
-              <button
-                type="button"
-                onClick={() => setActiveSocialList('following')}
-                className="rounded-2xl bg-slate-50 px-3 py-3 text-center transition-colors hover:bg-indigo-50 dark:bg-slate-800 dark:hover:bg-indigo-950/30"
-              >
-                <p className="text-lg font-black text-slate-950 dark:text-white">
-                  {realCounts.followingCount ?? socialProfile.followingCount}
-                </p>
-                <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">Following</p>
-              </button>
-            </div>
-          </div>
-        </div>
-      </header>
-
-      <section className="space-y-3">
-        <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Friends</p>
-        <div className="grid gap-3 rounded-[2rem] border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:grid-cols-2">
-          <button
-            type="button"
-            onClick={() => (setView ? setView('find-friends') : setActiveSocialPage('people'))}
-            className="flex items-center gap-3 rounded-2xl bg-slate-50 p-4 text-left transition-colors hover:bg-indigo-50 dark:bg-slate-950 dark:hover:bg-indigo-950/30"
-          >
-            <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-indigo-600 text-white">
-              <UserSearch size={19} />
-            </span>
-            <span>
-              <span className="block text-sm font-black text-slate-900 dark:text-white">People Search</span>
-              <span className="mt-1 block text-xs font-medium text-slate-500 dark:text-slate-400">Find learners, invite friends, and scan QR codes.</span>
-            </span>
-          </button>
-          <button
-            type="button"
-            onClick={() => setActiveSocialPage('league')}
-            className="flex items-center gap-3 rounded-2xl bg-slate-50 p-4 text-left transition-colors hover:bg-amber-50 dark:bg-slate-950 dark:hover:bg-amber-950/20"
-          >
-            <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-amber-500 text-white">
-              <Trophy size={19} />
-            </span>
-            <span>
-              <span className="block text-sm font-black text-slate-900 dark:text-white">League</span>
-              <span className="mt-1 block text-xs font-medium text-slate-500 dark:text-slate-400">Open XP ranking on its own page.</span>
-            </span>
-          </button>
-        </div>
-      </section>
-
-      <section className="space-y-3">
-        <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Social identity</p>
-        <div className="grid gap-4 lg:grid-cols-[1fr_0.85fr]">
-          <div className="space-y-6 rounded-[2rem] border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-            <SettingBlock
-              icon={<AtSign size={18} />}
-              title="Username"
-              description="Set the handle people use to find you. We suggest one, but you choose the final username."
-            >
-              <div className="flex gap-2">
-                <input
-                  value={usernameDraft}
-                  onChange={(event) => setUsernameDraft(event.target.value)}
-                  placeholder={usernamePlaceholder}
-                  className="h-12 min-w-0 flex-1 rounded-2xl border border-slate-200 bg-slate-50 px-4 text-sm font-bold text-slate-950 outline-none focus:border-indigo-500 dark:border-slate-800 dark:bg-slate-950 dark:text-white"
+                <img
+                  src={profile.photoURL || `https://api.dicebear.com/7.x/avataaars/svg?seed=${profile.id}`}
+                  className="h-24 w-24 rounded-[2rem] border-4 border-white/20 shadow-xl"
+                  alt="Profile"
                 />
+                <span className="absolute inset-0 flex items-center justify-center rounded-[2rem] bg-black/0 transition-colors group-hover:bg-black/25">
+                  <span className="rounded-xl bg-black/60 px-2 py-1 text-[9px] font-black uppercase tracking-widest text-white opacity-0 transition-opacity group-hover:opacity-100">
+                    Change
+                  </span>
+                </span>
+              </button>
+              <div className="absolute -bottom-2 -right-2 rounded-xl bg-[#C9A24E] p-2 text-[#0E2547] shadow-lg ring-4 ring-[#0E2547]">
+                <User size={16} />
+              </div>
+            </div>
+            <div className="flex-1 min-w-0">
+              <h1 className="text-2xl font-black tracking-tight text-white">{profile.displayName}</h1>
+              <p className="mt-1 text-sm font-bold text-[#C9A24E]">
+                {profile.username ? `@${profile.username}` : 'Choose your username'}
+              </p>
+              <div className="mt-3 flex flex-wrap items-center justify-center gap-2 sm:justify-start">
+                <span className="rounded-full bg-white/10 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-white">
+                  {profile.level}
+                </span>
+                <span className="rounded-full bg-white/10 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-white">
+                  {(profile.xp ?? 0).toLocaleString()} XP
+                </span>
+                <span className="rounded-full bg-amber-400/20 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-amber-300">
+                  {profile.streak ?? 0} day streak
+                </span>
+              </div>
+              <div className="mt-5 grid max-w-sm grid-cols-2 gap-2">
                 <button
                   type="button"
-                  onClick={() => void updateUsername()}
-                  disabled={!usernameDraft.trim()}
-                  className="rounded-2xl bg-indigo-600 px-4 text-[10px] font-black uppercase tracking-widest text-white disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-800"
+                  onClick={() => setActiveSocialList('followers')}
+                  className="rounded-2xl bg-white/10 px-3 py-3 text-center transition-colors hover:bg-white/20"
                 >
-                  Save
+                  <p className="text-lg font-black text-white">{realCounts.followersCount ?? socialProfile.followersCount}</p>
+                  <p className="text-[10px] font-black uppercase tracking-widest text-white/60">Followers</p>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setActiveSocialList('following')}
+                  className="rounded-2xl bg-white/10 px-3 py-3 text-center transition-colors hover:bg-white/20"
+                >
+                  <p className="text-lg font-black text-white">{realCounts.followingCount ?? socialProfile.followingCount}</p>
+                  <p className="text-[10px] font-black uppercase tracking-widest text-white/60">Following</p>
                 </button>
               </div>
-              {usernameDraft && (
-                <p className="text-xs font-bold text-slate-400 dark:text-slate-500">
-                  Preview: @{cleanUsernameDraft || 'username'}
-                </p>
-              )}
-              {usernameMessage && <p className="text-xs font-bold text-indigo-600 dark:text-indigo-300">{usernameMessage}</p>}
-            </SettingBlock>
-          </div>
-
-          <div className="space-y-4">
-            <InviteFriendCard profile={socialProfile} />
-            <ProfileQRCode profile={socialProfile} />
-            <button
-              type="button"
-              onClick={() => setView?.('qr-scanner')}
-              className="flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl bg-slate-950 text-[10px] font-black uppercase tracking-widest text-white dark:bg-white dark:text-slate-950"
-            >
-              <QrCode size={15} />
-              Scan friend QR
-            </button>
-          </div>
-        </div>
-      </section>
-
-      <section className="space-y-3">
-        <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Learning settings</p>
-        <div className="space-y-6 rounded-[2rem] border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-          <SettingBlock
-            icon={<GraduationCap size={18} />}
-            title="German level"
-            description="This controls grammar suggestions, flashcard defaults, stories, and daily recommendations."
-          >
-            <div className="grid grid-cols-3 gap-2">
-              {CEFR_LEVELS.map((level) => (
-                <button
-                  key={level}
-                  onClick={() => void updateProfile({ level })}
-                  className={cn(
-                    'rounded-2xl border px-3 py-3 text-sm font-black transition-colors',
-                    profile.level === level
-                      ? 'border-indigo-600 bg-indigo-600 text-white'
-                      : 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300',
-                  )}
-                >
-                  {level}
-                </button>
-              ))}
             </div>
-          </SettingBlock>
+          </div>
+        </header>
 
-          <div className="h-px bg-slate-100 dark:bg-slate-800" />
-
-          <SettingBlock
-            icon={<Settings2 size={18} />}
-            title="Daily goal"
-            description="Used by the dashboard plan and daily progress tracking."
-          >
-            <div className="grid grid-cols-4 gap-2">
-              {DAILY_GOAL_OPTIONS.map((minutes) => (
-                <button
-                  key={minutes}
-                  onClick={() => void updateProfile({ dailyGoalMinutes: minutes })}
-                  className={cn(
-                    'rounded-2xl border px-3 py-3 text-sm font-black transition-colors',
-                    (profile.dailyGoalMinutes ?? 10) === minutes
-                      ? 'border-slate-950 bg-slate-950 text-white dark:border-indigo-500 dark:bg-indigo-500'
-                      : 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300',
-                  )}
-                >
-                  {minutes}m
-                </button>
-              ))}
-            </div>
-          </SettingBlock>
-
-          <div className="h-px bg-slate-100 dark:bg-slate-800" />
-
-          <SettingBlock
-            icon={<Volume2 size={18} />}
-            title="Audio speed"
-            description="Affects speech playback for words, phrases, and examples across the app."
-          >
-            <div className="space-y-3">
-              <input
-                type="range"
-                min="0.7"
-                max="1.1"
-                step="0.05"
-                value={audioRate}
-                onChange={(event) => setAudioRate(Number(event.target.value))}
-                className="w-full accent-indigo-600"
-              />
-              <div className="flex items-center justify-between text-xs font-bold uppercase tracking-[0.18em] text-slate-400 dark:text-slate-500">
-                <span>Slower</span>
-                <span>{audioRate.toFixed(2)}x</span>
-                <span>Faster</span>
+        {/* ── Community (search + suggested) ── */}
+        <section className="space-y-3">
+          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Community</p>
+          <div className="space-y-4 rounded-[2rem] border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+            <div className="flex items-center gap-3 px-1">
+              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-2xl bg-[#0E2547] text-white">
+                <Search size={16} />
+              </div>
+              <div>
+                <p className="text-sm font-black text-slate-900 dark:text-white">Find learners</p>
+                <p className="text-xs font-medium text-slate-500 dark:text-slate-400">Search by username or display name</p>
               </div>
             </div>
-          </SettingBlock>
-
-          <div className="h-px bg-slate-100 dark:bg-slate-800" />
-
-          <SettingBlock
-            icon={<Lightbulb size={18} />}
-            title="Daily tips"
-            description="Receive one AI-generated German learning tip each day on your dashboard."
-          >
-            <button
-              type="button"
-              role="switch"
-              aria-checked={tipsEnabled}
-              onClick={() => setTipsEnabled(!tipsEnabled)}
-              className={cn(
-                'relative inline-flex h-7 w-12 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200',
-                tipsEnabled ? 'bg-indigo-600' : 'bg-slate-200 dark:bg-slate-700',
-              )}
-            >
-              <span
-                className={cn(
-                  'pointer-events-none inline-block h-6 w-6 transform rounded-full bg-white shadow-lg ring-0 transition duration-200',
-                  tipsEnabled ? 'translate-x-5' : 'translate-x-0',
-                )}
-              />
-            </button>
-          </SettingBlock>
-
-          <div className="h-px bg-slate-100 dark:bg-slate-800" />
-
-          <SettingBlock
-            icon={themePreference === 'dark' || themePreference === 'obsidian' ? <MoonStar size={18} /> : <SunMedium size={18} />}
-            title="Appearance"
-            description="Pick a base theme. Paper and Obsidian are optimised for long reading sessions."
-          >
-            {/* Mode row */}
-            <div className="grid grid-cols-5 gap-1.5">
-              {([
-                { id: 'light',    label: 'Light',    preview: 'bg-white border-slate-200' },
-                { id: 'paper',    label: 'Paper',    preview: 'bg-[#F5F0E8] border-[#DDD4C2]' },
-                { id: 'dark',     label: 'Dark',     preview: 'bg-slate-900 border-slate-700' },
-                { id: 'obsidian', label: 'Void',     preview: 'bg-[#06080F] border-slate-800' },
-                { id: 'system',   label: 'Auto',     preview: 'bg-gradient-to-br from-white to-slate-900 border-slate-300' },
-              ] as { id: ThemePreference; label: string; preview: string }[]).map(({ id, label, preview }) => (
-                <button
-                  key={id}
-                  onClick={() => setThemePreference(id)}
-                  className="flex flex-col items-center gap-1.5 group"
-                >
-                  <div className={cn(
-                    'w-full aspect-video rounded-xl border-2 transition-all',
-                    preview,
-                    themePreference === id
-                      ? 'border-indigo-600 ring-2 ring-indigo-600/30 scale-105'
-                      : 'opacity-70 group-hover:opacity-100',
-                  )} />
-                  <span className={cn(
-                    'text-[10px] font-black uppercase tracking-wider transition-colors',
-                    themePreference === id ? 'text-indigo-600' : 'text-slate-400 dark:text-slate-500',
-                  )}>
-                    {label}
-                  </span>
-                </button>
-              ))}
-            </div>
-
-            {/* Accent colour row */}
-            <div className="space-y-2 pt-1">
-              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
-                Accent Colour
-              </p>
-              <div className="flex gap-3">
-                {([
-                  { id: 'indigo',  label: 'Indigo',  hex: '#6366F1' },
-                  { id: 'violet',  label: 'Violet',  hex: '#8B5CF6' },
-                  { id: 'emerald', label: 'Emerald', hex: '#10B981' },
-                  { id: 'amber',   label: 'Amber',   hex: '#F59E0B' },
-                ] as { id: ThemeAccent; label: string; hex: string }[]).map(({ id, label, hex }) => (
+            <UserSearchBar value={query} onChange={setQuery} loading={searchLoading} />
+            {recentSearches.length > 0 && !query && (
+              <div className="flex flex-wrap gap-2">
+                {recentSearches.map((entry) => (
                   <button
-                    key={id}
-                    onClick={() => setThemeAccent(id)}
-                    title={label}
-                    className={cn(
-                      'relative flex h-9 w-9 items-center justify-center rounded-full border-2 transition-all',
-                      themeAccent === id
-                        ? 'border-slate-900 dark:border-white scale-110 ring-2 ring-offset-2 ring-slate-300 dark:ring-slate-700'
-                        : 'border-transparent hover:scale-105',
-                    )}
-                    style={{ backgroundColor: hex }}
+                    key={entry}
+                    type="button"
+                    onClick={() => setQuery(entry)}
+                    className="rounded-full bg-slate-100 px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-slate-500 dark:bg-slate-800 dark:text-slate-300"
                   >
-                    {themeAccent === id && (
-                      <span className="text-white font-black text-xs">✓</span>
-                    )}
+                    {entry}
                   </button>
                 ))}
               </div>
+            )}
+          </div>
+
+          <UserSearchResults
+            query={query}
+            users={results}
+            currentUid={user.uid}
+            loading={searchLoading}
+            error={searchError}
+            onOpenProfile={setOpenProfileUid}
+          />
+
+          {!query.trim() && (
+            <SuggestedFriends profile={profile} onOpenProfile={setOpenProfileUid} />
+          )}
+        </section>
+
+        {/* ── League ── */}
+        <section className="space-y-3">
+          <div className="flex items-center justify-between px-1">
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">League</p>
+            <div className="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-widest text-[#C9A24E]">
+              <Trophy size={12} />
+              Top 10 XP
             </div>
-          </SettingBlock>
-        </div>
-      </section>
+          </div>
+          <LeagueList currentUid={user.uid} users={leagueUsers} loading={loadingLeague} onOpenProfile={setOpenProfileUid} />
+        </section>
 
-      <AIProviderStatusCard />
-
-      {/* <BillingStatusCard onViewPricing={() => setView?.('billing')} /> */}
-
-      <section className="space-y-3">
-        <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Account</p>
-        <div className="flex flex-col gap-3">
-          <InstallAppButton variant="settings" />
-          <button
-            onClick={() => signOut()}
-            className="flex w-full items-center justify-between rounded-[2rem] border border-slate-200 bg-white p-5 text-rose-600 shadow-sm transition-colors hover:bg-rose-50 dark:border-slate-800 dark:bg-slate-900 dark:hover:bg-rose-950/20"
-          >
-            <div className="flex items-center gap-3">
-              <div className="rounded-2xl bg-rose-50 p-3 dark:bg-rose-950/40">
-                <LogOut size={18} />
-              </div>
-              <div className="text-left">
-                <p className="text-sm font-black">Sign out</p>
-              </div>
+        {/* ── Connect ── */}
+        <section className="space-y-3">
+          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Connect</p>
+          <div className="grid gap-4 lg:grid-cols-[1fr_0.85fr]">
+            <div className="space-y-6 rounded-[2rem] border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+              <SettingBlock
+                icon={<AtSign size={18} />}
+                title="Username"
+                description="Set the handle people use to find you. We suggest one, but you choose the final username."
+              >
+                <div className="flex gap-2">
+                  <input
+                    value={usernameDraft}
+                    onChange={(e) => setUsernameDraft(e.target.value)}
+                    placeholder={usernamePlaceholder}
+                    className="h-12 min-w-0 flex-1 rounded-2xl border border-slate-200 bg-slate-50 px-4 text-sm font-bold text-slate-950 outline-none focus:border-[#0E2547] dark:border-slate-800 dark:bg-slate-950 dark:text-white"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => void updateUsername()}
+                    disabled={!usernameDraft.trim()}
+                    className="rounded-2xl bg-[#0E2547] px-4 text-[10px] font-black uppercase tracking-widest text-white disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-800"
+                  >
+                    Save
+                  </button>
+                </div>
+                {usernameDraft && (
+                  <p className="text-xs font-bold text-slate-400 dark:text-slate-500">
+                    Preview: @{cleanUsernameDraft || 'username'}
+                  </p>
+                )}
+                {usernameMessage && <p className="text-xs font-bold text-[#0E2547] dark:text-[#C9A24E]">{usernameMessage}</p>}
+              </SettingBlock>
             </div>
-          </button>
-          <DeleteAccountSection />
-        </div>
-      </section>
+
+            <div className="space-y-4">
+              <InviteFriendCard profile={socialProfile} />
+              <ProfileQRCode profile={socialProfile} />
+              <button
+                type="button"
+                onClick={() => setView?.('qr-scanner')}
+                className="flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl bg-slate-950 text-[10px] font-black uppercase tracking-widest text-white dark:bg-white dark:text-slate-950"
+              >
+                <QrCode size={15} />
+                Scan friend QR
+              </button>
+            </div>
+          </div>
+        </section>
+
+        {/* ── Learning settings ── */}
+        <section className="space-y-3">
+          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Learning settings</p>
+          <div className="space-y-6 rounded-[2rem] border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+            <SettingBlock
+              icon={<GraduationCap size={18} />}
+              title="German level"
+              description="This controls grammar suggestions, flashcard defaults, stories, and daily recommendations."
+            >
+              <div className="grid grid-cols-3 gap-2">
+                {CEFR_LEVELS.map((level) => (
+                  <button
+                    key={level}
+                    onClick={() => void updateProfile({ level })}
+                    className={cn(
+                      'rounded-2xl border px-3 py-3 text-sm font-black transition-colors',
+                      profile.level === level
+                        ? 'border-[#0E2547] bg-[#0E2547] text-white'
+                        : 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300',
+                    )}
+                  >
+                    {level}
+                  </button>
+                ))}
+              </div>
+            </SettingBlock>
+
+            <div className="h-px bg-slate-100 dark:bg-slate-800" />
+
+            <SettingBlock
+              icon={<Settings2 size={18} />}
+              title="Daily goal"
+              description="Used by the dashboard plan and daily progress tracking."
+            >
+              <div className="grid grid-cols-4 gap-2">
+                {DAILY_GOAL_OPTIONS.map((minutes) => (
+                  <button
+                    key={minutes}
+                    onClick={() => void updateProfile({ dailyGoalMinutes: minutes })}
+                    className={cn(
+                      'rounded-2xl border px-3 py-3 text-sm font-black transition-colors',
+                      (profile.dailyGoalMinutes ?? 10) === minutes
+                        ? 'border-slate-950 bg-slate-950 text-white dark:border-[#0E2547] dark:bg-[#0E2547]'
+                        : 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300',
+                    )}
+                  >
+                    {minutes}m
+                  </button>
+                ))}
+              </div>
+            </SettingBlock>
+
+            <div className="h-px bg-slate-100 dark:bg-slate-800" />
+
+            <SettingBlock
+              icon={<Volume2 size={18} />}
+              title="Audio speed"
+              description="Affects speech playback for words, phrases, and examples across the app."
+            >
+              <div className="space-y-3">
+                <input
+                  type="range"
+                  min="0.7"
+                  max="1.1"
+                  step="0.05"
+                  value={audioRate}
+                  onChange={(e) => setAudioRate(Number(e.target.value))}
+                  className="w-full accent-[#0E2547]"
+                />
+                <div className="flex items-center justify-between text-xs font-bold uppercase tracking-[0.18em] text-slate-400 dark:text-slate-500">
+                  <span>Slower</span>
+                  <span>{audioRate.toFixed(2)}x</span>
+                  <span>Faster</span>
+                </div>
+              </div>
+            </SettingBlock>
+
+            <div className="h-px bg-slate-100 dark:bg-slate-800" />
+
+            <SettingBlock
+              icon={<Lightbulb size={18} />}
+              title="Daily tips"
+              description="Receive one AI-generated German learning tip each day on your dashboard."
+            >
+              <button
+                type="button"
+                role="switch"
+                aria-checked={tipsEnabled}
+                onClick={() => setTipsEnabled(!tipsEnabled)}
+                className={cn(
+                  'relative inline-flex h-7 w-12 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200',
+                  tipsEnabled ? 'bg-[#0E2547]' : 'bg-slate-200 dark:bg-slate-700',
+                )}
+              >
+                <span
+                  className={cn(
+                    'pointer-events-none inline-block h-6 w-6 transform rounded-full bg-white shadow-lg ring-0 transition duration-200',
+                    tipsEnabled ? 'translate-x-5' : 'translate-x-0',
+                  )}
+                />
+              </button>
+            </SettingBlock>
+
+            <div className="h-px bg-slate-100 dark:bg-slate-800" />
+
+            <SettingBlock
+              icon={themePreference === 'dark' || themePreference === 'obsidian' ? <MoonStar size={18} /> : <SunMedium size={18} />}
+              title="Appearance"
+              description="Pick a base theme. Paper and Obsidian are optimised for long reading sessions."
+            >
+              <div className="grid grid-cols-5 gap-1.5">
+                {([
+                  { id: 'light',    label: 'Light',   preview: 'bg-white border-slate-200' },
+                  { id: 'paper',    label: 'Paper',   preview: 'bg-[#F5F0E8] border-[#DDD4C2]' },
+                  { id: 'dark',     label: 'Dark',    preview: 'bg-slate-900 border-slate-700' },
+                  { id: 'obsidian', label: 'Void',    preview: 'bg-[#06080F] border-slate-800' },
+                  { id: 'system',   label: 'Auto',    preview: 'bg-gradient-to-br from-white to-slate-900 border-slate-300' },
+                ] as { id: ThemePreference; label: string; preview: string }[]).map(({ id, label, preview }) => (
+                  <button
+                    key={id}
+                    onClick={() => setThemePreference(id)}
+                    className="flex flex-col items-center gap-1.5 group"
+                  >
+                    <div className={cn(
+                      'w-full aspect-video rounded-xl border-2 transition-all',
+                      preview,
+                      themePreference === id
+                        ? 'border-[#0E2547] ring-2 ring-[#0E2547]/30 scale-105'
+                        : 'opacity-70 group-hover:opacity-100',
+                    )} />
+                    <span className={cn(
+                      'text-[10px] font-black uppercase tracking-wider transition-colors',
+                      themePreference === id ? 'text-[#0E2547] dark:text-[#C9A24E]' : 'text-slate-400 dark:text-slate-500',
+                    )}>
+                      {label}
+                    </span>
+                  </button>
+                ))}
+              </div>
+
+              <div className="space-y-2 pt-1">
+                <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">Accent Colour</p>
+                <div className="flex gap-3">
+                  {([
+                    { id: 'indigo',  label: 'Indigo',  hex: '#6366F1' },
+                    { id: 'violet',  label: 'Violet',  hex: '#8B5CF6' },
+                    { id: 'emerald', label: 'Emerald', hex: '#10B981' },
+                    { id: 'amber',   label: 'Amber',   hex: '#F59E0B' },
+                  ] as { id: ThemeAccent; label: string; hex: string }[]).map(({ id, label, hex }) => (
+                    <button
+                      key={id}
+                      onClick={() => setThemeAccent(id)}
+                      title={label}
+                      className={cn(
+                        'relative flex h-9 w-9 items-center justify-center rounded-full border-2 transition-all',
+                        themeAccent === id
+                          ? 'border-slate-900 dark:border-white scale-110 ring-2 ring-offset-2 ring-slate-300 dark:ring-slate-700'
+                          : 'border-transparent hover:scale-105',
+                      )}
+                      style={{ backgroundColor: hex }}
+                    >
+                      {themeAccent === id && <span className="text-white font-black text-xs">✓</span>}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </SettingBlock>
+          </div>
+        </section>
+
+        <AIProviderStatusCard />
+
+        {/* ── Account ── */}
+        <section className="space-y-3">
+          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Account</p>
+          <div className="flex flex-col gap-3">
+            <InstallAppButton variant="settings" />
+            <button
+              onClick={() => signOut()}
+              className="flex w-full items-center justify-between rounded-[2rem] border border-slate-200 bg-white p-5 text-rose-600 shadow-sm transition-colors hover:bg-rose-50 dark:border-slate-800 dark:bg-slate-900 dark:hover:bg-rose-950/20"
+            >
+              <div className="flex items-center gap-3">
+                <div className="rounded-2xl bg-rose-50 p-3 dark:bg-rose-950/40">
+                  <LogOut size={18} />
+                </div>
+                <div className="text-left">
+                  <p className="text-sm font-black">Sign out</p>
+                  <p className="text-xs font-medium text-slate-400 dark:text-slate-500">{profile.email}</p>
+                </div>
+              </div>
+            </button>
+            <DeleteAccountSection />
+          </div>
+        </section>
       </div>
 
       {openProfileUid && (

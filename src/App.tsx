@@ -13,7 +13,6 @@ import { AIStoryGenerator } from './components/AIStoryGenerator';
 import { PronunciationPractice } from './components/PronunciationPractice';
 import { DictionarySearch } from './components/DictionarySearch';
 import { Profile } from './components/Profile';
-import { FindFriendsPage } from './components/social/FindFriendsPage';
 import { QRScannerPage } from './components/social/QRScannerPage';
 import { LearningPath } from './components/LearningPath';
 import { LearnPathPage } from './components/learn/LearnPathPage';
@@ -278,8 +277,6 @@ function MainLayout() {
         return <SRSStudy setView={setView} />;
       case 'profile':
         return <Profile setView={setView} />;
-      case 'find-friends':
-        return <FindFriendsPage onBack={() => goBack()} onOpenQRScanner={() => setView('qr-scanner')} />;
       case 'qr-scanner':
         return <QRScannerPage onBack={() => goBack()} onOpenProfile={openSocialProfile} />;
       case 'dictionary':
