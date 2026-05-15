@@ -23,6 +23,7 @@ import { StarredVocab } from './components/StarredVocab';
 import { Phrasebook } from './components/phrasebook/Phrasebook';
 import { AIProviderProvider } from './hooks/useAIProvider';
 import { TipHistoryPage } from './components/tips/TipHistoryPage';
+import { DailyTipBubble } from './components/tips/DailyTipBubble';
 // import { BillingProvider } from './hooks/useBilling';
 // import { PricingPage } from './components/billing/PricingPage';
 import { AIProviderSetup } from './components/AIProviderSetup';
@@ -356,6 +357,7 @@ function MainLayout() {
 
       {view === 'profile' && <NotificationBell onOpenProfile={openSocialProfile} />}
       {showNav && <Navigation currentView={view} setView={setView} />}
+      {!isOnboarding && <DailyTipBubble setView={setView} />}
       {!isOnboarding && <AIProviderSetup />}
     </div>
   );

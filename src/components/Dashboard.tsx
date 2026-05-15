@@ -15,7 +15,6 @@ import { DailyPlanCard } from './dashboard/DailyPlanCard';
 import { QuickActionsGrid } from './dashboard/QuickActionsGrid';
 import { WeeklyLearningChart } from './dashboard/WeeklyLearningChart';
 import { WeakAreasCard } from './dashboard/WeakAreasCard';
-import { DailyTipCard } from './tips/DailyTipCard';
 
 function queueCreateFlashcardIntent() {
   if (typeof window === 'undefined') {
@@ -209,8 +208,6 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
           </div>
         </section>
       )}
-
-      <DailyTipCard setView={setView} />
 
       <QuickActionsGrid
         onOpenView={setView}
