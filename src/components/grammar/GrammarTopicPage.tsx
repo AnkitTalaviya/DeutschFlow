@@ -15,6 +15,7 @@ import type { AIGrammarExplanation } from '../../lib/ai/types';
 import { learningPathRepository } from '../../lib/content/learningPathRepository';
 import { LEARN_RETURN_CHAPTER_KEY } from '../../lib/learn/activityIntents';
 import { recordLearningActivityProgress } from '../../lib/learn/progressService';
+import { ACTIVITY_XP, claimDailyReward, recordActivity } from '../../lib/progress/activityRewards';
 import { cn } from '../../lib/utils';
 import type { AppView } from '../../types';
 import { AIRestrictedNotice } from '../AIRestrictedNotice';
@@ -94,6 +95,16 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
     await saveProgress(topic.id, { completed: nextCompleted });
 
     if (nextCompleted && user) {
+      // Award XP for completing a grammar reading — once per topic per day
+      if (claimDailyReward(`grammar_read:${topic.id}`)) {
+        void recordActivity({
+          uid: user.uid,
+          activityType: 'grammar_read',
+          theme: `grammar:${topic.id}`,
+          xpEarned: ACTIVITY_XP.grammar_read,
+        });
+      }
+
       const chapterId = window.sessionStorage.getItem(LEARN_RETURN_CHAPTER_KEY);
       if (chapterId) {
         const chapter = await learningPathRepository.getChapterById(chapterId);

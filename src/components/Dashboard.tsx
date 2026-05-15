@@ -11,6 +11,7 @@ import { cn } from '../lib/utils';
 import { useAIProvider } from '../hooks/useAIProvider';
 import { VocabWidget } from '../plugins/VocabWidget';
 import { useAuth } from '../hooks/useAuth';
+import { ACTIVITY_XP, claimDailyReward, recordActivity } from '../lib/progress/activityRewards';
 import { useDailyPlan } from '../hooks/useDailyPlan';
 import { useGrammarTopics } from '../hooks/useGrammarTopics';
 import { useProgress } from '../hooks/useProgress';
@@ -28,7 +29,7 @@ function queueCreateFlashcardIntent() {
 }
 
 export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
-  const { profile } = useAuth();
+  const { profile, user } = useAuth();
   const { items } = useSRSDeck();
   const { getFeatureAvailability } = useAIProvider();
   const storyFeature = getFeatureAvailability('story_generation');
@@ -36,6 +37,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
   const [dailyWords, setDailyWords] = useState<Array<{ word: string; translation: string }>>([]);
   const [dailyWordIndex, setDailyWordIndex] = useState(0);
   const [streakCalendarOpen, setStreakCalendarOpen] = useState(false);
+  const [vocabBrowseCount, setVocabBrowseCount] = useState(0);
 
   const dueCount = useMemo(
     () => items.filter((item) => new Date(item.nextReview) <= new Date()).length,
@@ -70,6 +72,19 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
       }
     } catch { setDailyWords([]); setDailyWordIndex(0); }
   }, [profile?.level]);
+
+  // Award vocab XP after browsing ≥3 different daily words (once per day)
+  useEffect(() => {
+    if (!user || dailyWords.length === 0 || vocabBrowseCount < Math.min(3, dailyWords.length)) return;
+    if (claimDailyReward('vocab')) {
+      void recordActivity({
+        uid: user.uid,
+        activityType: 'vocab',
+        theme: 'vocab:daily',
+        xpEarned: ACTIVITY_XP.vocab_reviewed,
+      });
+    }
+  }, [vocabBrowseCount, dailyWords.length, user]);
 
   // Sync words starred from the widget into the SRS starred list
   useEffect(() => {
@@ -310,6 +325,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
                 onClick={(e) => {
                   e.stopPropagation();
                   setDailyWordIndex((i) => (i + 1) % dailyWords.length);
+                  setVocabBrowseCount((c) => c + 1);
                 }}
                 className="rounded-xl border border-slate-200 px-2.5 py-1.5 text-[10px] font-black uppercase tracking-wider text-slate-500 dark:border-slate-700 dark:text-slate-400"
               >

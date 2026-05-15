@@ -21,6 +21,7 @@ import { useGrammarTopic } from '../../hooks/useGrammarTopics';
 import { useGrammarQuiz } from '../../hooks/useGrammarQuiz';
 import { learningPathRepository } from '../../lib/content/learningPathRepository';
 import { saveQuizAttempt, updateTopicQuizProgress } from '../../lib/grammar/quizProgressService';
+import { claimDailyReward, quizXp, recordActivity } from '../../lib/progress/activityRewards';
 import {
   RATING_COLORS,
   RATING_LABELS,
@@ -189,6 +190,15 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
           progress?.quizBestScore ?? null,
           progress?.quizAttemptsCount ?? 0,
         );
+        // Award XP for quiz attempt — once per quiz per day, tiered by score
+        if (claimDailyReward(`grammar_quiz:${topic.id}`)) {
+          void recordActivity({
+            uid: user.uid,
+            activityType: 'grammar_quiz',
+            theme: `quiz:${topic.id}:${result.score}`,
+            xpEarned: quizXp(result.score),
+          });
+        }
       } catch (error) {
         grammarSaveFailed = true;
         console.error('Saving grammar quiz progress failed:', error);

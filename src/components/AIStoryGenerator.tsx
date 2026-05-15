@@ -30,6 +30,7 @@ import { useSRSDeck } from '../hooks/useSRSDeck';
 import { AIProviderGate } from './AIProviderGate';
 import { buildDisplayWord } from '../lib/srs/defaults';
 import { LEARN_STORY_INTENT_KEY } from '../lib/learn/activityIntents';
+import { ACTIVITY_XP, claimDailyReward, recordActivity } from '../lib/progress/activityRewards';
 import type { AIStoryFocusWord, AIStoryResult, AIWordEnrichment } from '../lib/ai/types';
 import type { SRSItem } from '../types';
 
@@ -342,6 +343,15 @@ export function AIStoryGenerator() {
 
       setActiveFocusWords(focusWords);
       setStory(data);
+      // Award XP for generating a story — once per day
+      if (claimDailyReward('story')) {
+        void recordActivity({
+          uid: user.uid,
+          activityType: 'story',
+          theme: `story:${data.title.slice(0, 50)}`,
+          xpEarned: ACTIVITY_XP.story,
+        });
+      }
     } catch (providerError) {
       console.error('AI story error:', providerError);
       setError(formatProviderError(providerError));
