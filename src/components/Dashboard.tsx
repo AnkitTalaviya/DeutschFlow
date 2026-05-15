@@ -5,9 +5,11 @@ import {
 } from 'lucide-react';
 import { motion } from 'motion/react';
 
+import { Capacitor } from '@capacitor/core';
 import { getDailyVocabularyCacheKey, getLegacyDailyVocabularyCacheKey } from '../lib/date';
 import { cn } from '../lib/utils';
 import { useAIProvider } from '../hooks/useAIProvider';
+import { VocabWidget } from '../plugins/VocabWidget';
 import { useAuth } from '../hooks/useAuth';
 import { useDailyPlan } from '../hooks/useDailyPlan';
 import { useGrammarTopics } from '../hooks/useGrammarTopics';
@@ -57,8 +59,13 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
     if (!saved) { setDailyWords([]); setDailyWordIndex(0); return; }
     try {
       const parsed = JSON.parse(saved);
-      setDailyWords(Array.isArray(parsed) ? parsed : []);
+      const words = Array.isArray(parsed) ? parsed : [];
+      setDailyWords(words);
       setDailyWordIndex(0);
+      // Push to Android widget (no-op on web/iOS)
+      if (Capacitor.isNativePlatform() && words.length > 0) {
+        VocabWidget.setWords({ wordsJson: JSON.stringify(words) }).catch(() => undefined);
+      }
     } catch { setDailyWords([]); setDailyWordIndex(0); }
   }, [profile?.level]);
 

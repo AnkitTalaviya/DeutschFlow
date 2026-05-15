@@ -4,4 +4,5 @@
     <string name="title_activity_main">DeutschFlow AI</string>
     <string name="package_name">com.deutschflow.ai</string>
     <string name="custom_url_scheme">com.deutschflow.ai</string>
+    <string name="widget_description">Shows your daily German vocabulary on the home screen</string>
 </resources>

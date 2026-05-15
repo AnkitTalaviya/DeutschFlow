@@ -9,11 +9,13 @@ import android.view.Window;
 import com.getcapacitor.BridgeActivity;
 
 public class MainActivity extends BridgeActivity {
+
     private static final int STATUS_BAR_COLOR = Color.parseColor("#4338CA");
     private static final int NAVIGATION_BAR_COLOR = Color.parseColor("#020617");
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        registerPlugin(VocabWidgetPlugin.class);
         super.onCreate(savedInstanceState);
         applySystemBarTheme();
     }

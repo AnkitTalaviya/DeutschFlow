@@ -34,6 +34,21 @@
 
         </activity>
 
+        <!-- Home-screen vocabulary widget -->
+        <receiver
+            android:name=".VocabWidgetProvider"
+            android:exported="true"
+            android:label="DeutschFlow Vocab">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.deutschflow.ai.WIDGET_NEXT" />
+                <action android:name="com.deutschflow.ai.WIDGET_PREV" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/vocab_widget_info" />
+        </receiver>
+
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.fileprovider"
