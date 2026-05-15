@@ -8,7 +8,7 @@ import { TIP_CATEGORY_META } from '../../types';
 import type { DailyTip } from '../../types';
 import { cn } from '../../lib/utils';
 
-const APP_LINK = 'https://deutschflow.app';
+const APP_LINK = 'https://deutschflow-ai.vercel.app/';
 
 function buildShareText(tip: DailyTip): string {
   const meta = TIP_CATEGORY_META[tip.category];
