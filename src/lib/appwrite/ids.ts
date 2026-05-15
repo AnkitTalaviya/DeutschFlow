@@ -31,6 +31,7 @@ export const COLLECTIONS = {
   aiUsage: 'ai_usage',
   /** Remote version config — document ID: mobile_version_config */
   appConfig: 'app_config',
+  dailyTips: 'daily_tips',
 } as const;
 
 export type CollectionId = (typeof COLLECTIONS)[keyof typeof COLLECTIONS];

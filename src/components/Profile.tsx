@@ -2,6 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react';
 import {
   AtSign,
   GraduationCap,
+  Lightbulb,
   LogOut,
   MoonStar,
   QrCode,
@@ -34,6 +35,7 @@ import {
 } from '../lib/preferences';
 import { cn } from '../lib/utils';
 import { AIProviderStatusCard } from './AIProviderStatusCard';
+import { useDailyTip } from '../hooks/useDailyTip';
 // import { BillingStatusCard } from './billing/BillingStatusCard';
 import { Social, type SocialTab } from './Social';
 import { InviteFriendCard } from './social/InviteFriendCard';
@@ -73,6 +75,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
   const [themePreference, setThemePreference] = useState<ThemePreference>(getStoredThemePreference());
   const [themeAccent, setThemeAccent] = useState<ThemeAccent>(getStoredThemeAccent());
   const [audioRate, setAudioRate] = useState(getStoredAudioRate());
+  const { tipsEnabled, setTipsEnabled } = useDailyTip();
   const [activeSocialList, setActiveSocialList] = useState<SocialListType | null>(null);
   const [activeSocialPage, setActiveSocialPage] = useState<SocialTab | null>(null);
   const [openProfileUid, setOpenProfileUid] = useState<string | null>(null);
@@ -415,6 +418,32 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                 <span>Faster</span>
               </div>
             </div>
+          </SettingBlock>
+
+          <div className="h-px bg-slate-100 dark:bg-slate-800" />
+
+          <SettingBlock
+            icon={<Lightbulb size={18} />}
+            title="Daily tips"
+            description="Receive one AI-generated German learning tip each day on your dashboard."
+          >
+            <button
+              type="button"
+              role="switch"
+              aria-checked={tipsEnabled}
+              onClick={() => setTipsEnabled(!tipsEnabled)}
+              className={cn(
+                'relative inline-flex h-7 w-12 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200',
+                tipsEnabled ? 'bg-indigo-600' : 'bg-slate-200 dark:bg-slate-700',
+              )}
+            >
+              <span
+                className={cn(
+                  'pointer-events-none inline-block h-6 w-6 transform rounded-full bg-white shadow-lg ring-0 transition duration-200',
+                  tipsEnabled ? 'translate-x-5' : 'translate-x-0',
+                )}
+              />
+            </button>
           </SettingBlock>
 
           <div className="h-px bg-slate-100 dark:bg-slate-800" />

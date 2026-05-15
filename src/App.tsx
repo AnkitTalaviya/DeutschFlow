@@ -22,6 +22,7 @@ import { GrammarQuizPage } from './components/grammar/GrammarQuizPage';
 import { StarredVocab } from './components/StarredVocab';
 import { Phrasebook } from './components/phrasebook/Phrasebook';
 import { AIProviderProvider } from './hooks/useAIProvider';
+import { TipHistoryPage } from './components/tips/TipHistoryPage';
 // import { BillingProvider } from './hooks/useBilling';
 // import { PricingPage } from './components/billing/PricingPage';
 import { AIProviderSetup } from './components/AIProviderSetup';
@@ -320,6 +321,8 @@ function MainLayout() {
         return <GrammarTopicPage setView={setView} onBack={() => goBack()} />;
       case 'grammar-quiz':
         return <GrammarQuizPage setView={setView} onBack={() => goBack()} />;
+      case 'daily-tips':
+        return <TipHistoryPage onBack={() => goBack()} />;
       // case 'billing':
       //   return <PricingPage onBack={() => goBack()} />;
       default:

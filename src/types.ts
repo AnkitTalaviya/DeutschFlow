@@ -165,7 +165,64 @@ export type AppView =
   | 'quiz'
   | 'dictionary'
   | 'starred'
-  | 'phrasebook';
+  | 'phrasebook'
+  | 'daily-tips';
+
+export const TIP_CATEGORIES = [
+  'grammar',
+  'vocabulary',
+  'idioms',
+  'pronunciation',
+  'sentence-patterns',
+  'daily-expressions',
+  'common-mistakes',
+  'cultural-context',
+  'memory-tricks',
+  'word-differences',
+  'speaking',
+  'listening',
+  'writing',
+] as const;
+
+export type TipCategory = (typeof TIP_CATEGORIES)[number];
+
+export const TIP_CATEGORY_META: Record<TipCategory, { label: string; emoji: string; color: string }> = {
+  grammar:             { label: 'Grammar',            emoji: '📝', color: 'indigo' },
+  vocabulary:          { label: 'Vocabulary',          emoji: '📚', color: 'violet' },
+  idioms:              { label: 'Idioms',              emoji: '💬', color: 'amber' },
+  pronunciation:       { label: 'Pronunciation',       emoji: '🗣️', color: 'rose' },
+  'sentence-patterns': { label: 'Sentence Patterns',  emoji: '🔤', color: 'sky' },
+  'daily-expressions': { label: 'Daily Expressions',  emoji: '☀️', color: 'orange' },
+  'common-mistakes':   { label: 'Common Mistakes',    emoji: '⚠️', color: 'red' },
+  'cultural-context':  { label: 'Cultural Context',   emoji: '🇩🇪', color: 'emerald' },
+  'memory-tricks':     { label: 'Memory Tricks',      emoji: '🧠', color: 'purple' },
+  'word-differences':  { label: 'Word Differences',   emoji: '🔀', color: 'teal' },
+  speaking:            { label: 'Speaking',            emoji: '🎙️', color: 'pink' },
+  listening:           { label: 'Listening',           emoji: '👂', color: 'cyan' },
+  writing:             { label: 'Writing',             emoji: '✍️', color: 'lime' },
+};
+
+export interface TipExample {
+  german: string;
+  english: string;
+  note?: string;
+}
+
+export interface DailyTip {
+  id: string;
+  userId: string;
+  date: string; // YYYY-MM-DD
+  level: CEFRLevel;
+  category: TipCategory;
+  title: string;
+  tip: string;
+  examples: TipExample[];
+  memoryTrick?: string;
+  proTip?: string;
+  helpful?: boolean | null;
+  saved: boolean;
+  createdAt: string;
+}
 
 export interface QuizQuestion {
   question: string;
