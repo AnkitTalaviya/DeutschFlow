@@ -41,3 +41,6 @@ android/keystore.properties
 # Scratch / test scripts
 test-gemini.js
 test-gemini.mjs
+puppeteer-final2.mjs
+screenshot-srs.mjs
+screenshots-srs/
