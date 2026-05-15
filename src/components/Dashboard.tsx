@@ -123,7 +123,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         {/* Top row: brand + level */}
         <div className="flex items-center justify-between mb-4">
           <div className="flex items-center gap-2">
-            <img src={logo} alt="" className="w-6 h-6 object-contain opacity-90" />
+            <img src={logo} alt="" className="w-6 h-6 object-contain opacity-90 brightness-0 invert" />
             <span className="text-[10px] font-black uppercase tracking-[0.22em] text-white/70">DeutschFlow AI</span>
           </div>
           <span className="rounded-xl bg-white/15 px-3 py-1 text-sm font-black">{profile.level}</span>
