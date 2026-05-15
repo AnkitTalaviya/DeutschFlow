@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import confetti from 'canvas-confetti';
-import { ArrowLeft, BookOpenText, Filter, Layers3, PlusCircle, RotateCcw, Sparkles, Star } from 'lucide-react';
+import { motion } from 'motion/react';
+import { Brain, CheckCircle2, Filter, PlusCircle, RefreshCw, Sparkles, Star } from 'lucide-react';
 
 import { GERMAN_LEVELS } from '../constants';
 import { useAuth } from '../hooks/useAuth';
@@ -16,7 +17,7 @@ import {
   sortDeckForStudy,
   type DeckFiltersState,
 } from '../lib/srs/filters';
-import { buildDisplayWord, isFlashcardEditable } from '../lib/srs/defaults';
+import { isFlashcardEditable } from '../lib/srs/defaults';
 import { recordFlashcardStudyCompletion } from '../lib/progress/studyProgress';
 import { flashcardRepository } from '../lib/content/flashcardRepository';
 import { learningPathRepository } from '../lib/content/learningPathRepository';
@@ -540,68 +541,210 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     );
   }
 
+  const masteryPercent = items.length
+    ? Math.round((items.filter((i) => i.status === 'mastered').length / items.length) * 100)
+    : 0;
+
+  const allCaughtUp = !loading && items.length > 0 && stats.due === 0;
+
+  const PRESETS = [
+    { preset: 'due' as const,         label: 'Due',         count: stats.due,        color: 'text-rose-600 bg-rose-50 dark:text-rose-300 dark:bg-rose-950/40' },
+    { preset: 'new' as const,         label: 'New',         count: stats.newCards,   color: 'text-indigo-600 bg-indigo-50 dark:text-indigo-300 dark:bg-indigo-950/40' },
+    { preset: 'starred' as const,     label: 'Starred',     count: stats.starred,    color: 'text-amber-600 bg-amber-50 dark:text-amber-300 dark:bg-amber-950/40' },
+    { preset: 'learn_again' as const, label: 'Learn Again', count: stats.learnAgain, color: 'text-orange-600 bg-orange-50 dark:text-orange-300 dark:bg-orange-950/40' },
+  ];
+
   return (
-    <div className="mx-auto max-w-lg space-y-6 p-4 sm:p-6">
+    <div className="mx-auto max-w-lg space-y-5 px-1 pt-2 pb-28">
+
+      {/* ── Header ─────────────────────────────────────────────────── */}
       <header className="flex items-center justify-between">
-        <h1 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white">Flashcards</h1>
-        <button
-          onClick={() => setView('dashboard')}
-          className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
-          aria-label="Back to dashboard"
-        >
-          <ArrowLeft size={18} />
-        </button>
+        <h1 className="text-3xl font-black tracking-tight text-slate-950 dark:text-white">Flashcards</h1>
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setFiltersOpen(true)}
+            className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400"
+            aria-label="Filters"
+          >
+            <Filter size={18} />
+          </button>
+          <button
+            type="button"
+            onClick={() => setCreateModalOpen(true)}
+            className="rounded-2xl bg-indigo-600 p-3 text-white transition-colors hover:bg-indigo-700"
+            aria-label="Add flashcard"
+          >
+            <PlusCircle size={18} />
+          </button>
+        </div>
       </header>
 
-      <section className="grid grid-cols-2 gap-3">
-        {[
-          { label: 'Due', value: stats.due, icon: RotateCcw, preset: 'due' as const },
-          { label: 'New', value: stats.newCards, icon: PlusCircle, preset: 'new' as const },
-          { label: 'Starred', value: stats.starred, icon: Star, preset: 'starred' as const },
-          { label: 'Learn Again', value: stats.learnAgain, icon: RotateCcw, preset: 'learn_again' as const },
-        ].map((entry) => {
-          const Icon = entry.icon;
-          const isActive = activeQuickPreset === entry.preset;
-          return (
-            <button
-              key={entry.label}
-              type="button"
-              onClick={() => applyQuickPracticePreset(entry.preset)}
-              disabled={loading || entry.value === 0}
-              aria-label={`Practice ${entry.label.toLowerCase()} flashcards`}
-              className={[
-                'rounded-[1.75rem] border p-4 text-left shadow-sm transition-all',
-                isActive
-                  ? 'border-indigo-200 bg-indigo-50 shadow-indigo-100 dark:border-indigo-800/60 dark:bg-indigo-950/30 dark:shadow-none'
-                  : 'border-slate-100 bg-white dark:border-slate-800 dark:bg-slate-900',
-                loading || entry.value === 0
-                  ? 'cursor-not-allowed opacity-60'
-                  : 'hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98]',
-              ].join(' ')}
-            >
-              <div className="flex items-center justify-between">
-                <div
+      {/* ── Hero card ──────────────────────────────────────────────── */}
+      <motion.section
+        initial={{ opacity: 0, y: -8 }}
+        animate={{ opacity: 1, y: 0 }}
+        className="overflow-hidden rounded-[2rem] bg-gradient-to-br from-indigo-600 to-indigo-700 p-5 text-white shadow-lg shadow-indigo-500/20 dark:from-indigo-700 dark:to-indigo-900"
+      >
+        <div className="flex items-center justify-between mb-4">
+          <div className="flex items-center gap-2">
+            <div className="rounded-xl bg-white/15 p-2">
+              <Brain size={16} />
+            </div>
+            <span className="text-[10px] font-black uppercase tracking-[0.22em] text-white/70">SRS Deck</span>
+          </div>
+          <span className="rounded-xl bg-white/15 px-3 py-1 text-sm font-black">
+            {items.length} cards
+          </span>
+        </div>
+
+        {allCaughtUp ? (
+          <div className="flex items-center gap-3 mb-4">
+            <CheckCircle2 size={28} className="text-emerald-300 shrink-0" />
+            <div>
+              <p className="text-xl font-black leading-tight">All caught up!</p>
+              <p className="text-sm font-medium text-white/70 mt-0.5">No cards due right now. Come back later or study ahead.</p>
+            </div>
+          </div>
+        ) : (
+          <div className="mb-4">
+            <p className="text-3xl font-black tracking-tight">
+              {loading ? '—' : stats.due > 0 ? `${stats.due} due` : 'No cards due'}
+            </p>
+            <p className="mt-1 text-sm font-medium text-white/70">
+              {masteryPercent}% mastered · {stats.newCards} new · {stats.learnAgain} to revisit
+            </p>
+          </div>
+        )}
+
+        {/* Mastery progress bar */}
+        <div className="mb-4 space-y-1">
+          <div className="h-1.5 overflow-hidden rounded-full bg-white/20">
+            <div
+              className="h-full rounded-full bg-white/80 transition-all duration-700"
+              style={{ width: `${masteryPercent}%` }}
+            />
+          </div>
+        </div>
+
+        {/* Primary CTA */}
+        {!loading && (
+          <div className="flex gap-2">
+            {stats.due > 0 ? (
+              <button
+                type="button"
+                onClick={() => applyQuickPracticePreset('due')}
+                className="flex-1 rounded-2xl bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-indigo-700 transition-colors hover:bg-indigo-50 active:scale-[0.98]"
+              >
+                Review {stats.due} due
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={startStudy}
+                disabled={filteredDeck.length === 0}
+                className="flex-1 rounded-2xl bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-indigo-700 disabled:opacity-50"
+              >
+                Study All ({items.length})
+              </button>
+            )}
+            {stats.due > 0 && items.length > stats.due && (
+              <button
+                type="button"
+                onClick={startStudy}
+                className="rounded-2xl bg-white/15 px-4 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-white/25 active:scale-[0.98]"
+              >
+                All
+              </button>
+            )}
+          </div>
+        )}
+      </motion.section>
+
+      {/* ── Error ──────────────────────────────────────────────────── */}
+      {sessionError && (
+        <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
+          {sessionError}
+        </div>
+      )}
+
+      {/* ── Loading skeleton ───────────────────────────────────────── */}
+      {loading && (
+        <div className="space-y-3">
+          {[0, 1, 2].map((i) => (
+            <div key={i} className="h-16 animate-pulse rounded-[1.75rem] bg-slate-100 dark:bg-slate-800" />
+          ))}
+        </div>
+      )}
+
+      {/* ── Empty / error states ───────────────────────────────────── */}
+      {!loading && error && (
+        <FlashcardEmptyState title="Deck unavailable" description={error} />
+      )}
+      {!loading && !error && items.length === 0 && (
+        <FlashcardEmptyState
+          title="Your flashcard deck is empty"
+          description="Create your first card manually, or generate a themed pack below."
+          actionLabel="Create first card"
+          onAction={() => setCreateModalOpen(true)}
+        />
+      )}
+
+      {/* ── Quick practice presets ─────────────────────────────────── */}
+      {!loading && items.length > 0 && (
+        <motion.section
+          initial={{ opacity: 0, y: 6 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.05 }}
+          className="space-y-2"
+        >
+          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+            Quick Practice
+          </p>
+          <div className="grid grid-cols-2 gap-2.5">
+            {PRESETS.map(({ preset, label, count, color }) => {
+              const isActive = activeQuickPreset === preset;
+              return (
+                <button
+                  key={preset}
+                  type="button"
+                  onClick={() => applyQuickPracticePreset(preset)}
+                  disabled={count === 0}
                   className={[
-                    'rounded-2xl p-3',
+                    'flex items-center justify-between rounded-[1.6rem] border px-4 py-3.5 text-left transition-all',
                     isActive
-                      ? 'bg-indigo-600 text-white dark:bg-indigo-500'
-                      : 'bg-indigo-50 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300',
+                      ? 'border-indigo-200 bg-indigo-50 dark:border-indigo-800/60 dark:bg-indigo-950/30'
+                      : 'border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900',
+                    count === 0
+                      ? 'cursor-not-allowed opacity-40'
+                      : 'hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98]',
                   ].join(' ')}
                 >
-                  <Icon size={18} />
-                </div>
-                <p className="text-2xl font-black text-slate-900 dark:text-white">{entry.value}</p>
-              </div>
-              <p className="mt-3 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
-                {entry.label}
-              </p>
-            </button>
-          );
-        })}
-      </section>
+                  <div>
+                    <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
+                      {label}
+                    </p>
+                    <p className="mt-0.5 text-2xl font-black text-slate-950 dark:text-white">{count}</p>
+                  </div>
+                  <div className={`rounded-xl p-2 ${color}`}>
+                    {preset === 'due'         && <RefreshCw size={15} />}
+                    {preset === 'new'         && <Brain size={15} />}
+                    {preset === 'starred'     && <Star size={15} />}
+                    {preset === 'learn_again' && <RefreshCw size={15} />}
+                  </div>
+                </button>
+              );
+            })}
+          </div>
+        </motion.section>
+      )}
 
-      {(stats.learnAgain + stats.starred) > 0 && (
-        <button
+      {/* ── AI review story ────────────────────────────────────────── */}
+      {!loading && (stats.learnAgain + stats.starred) > 0 && (
+        <motion.button
+          initial={{ opacity: 0, y: 6 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.1 }}
           type="button"
           onClick={() => {
             if (typeof window !== 'undefined') {
@@ -609,178 +752,40 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
             }
             setView('story');
           }}
-          className="flex w-full items-center justify-between gap-4 rounded-[1.75rem] border border-indigo-100 bg-indigo-50 p-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-indigo-900/40 dark:bg-indigo-950/20"
+          className="flex w-full items-center justify-between gap-4 rounded-[2rem] border border-slate-200 bg-white px-5 py-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-indigo-200 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
         >
-          <div className="flex min-w-0 items-center gap-3">
-            <div className="rounded-2xl bg-indigo-600 p-3 text-white">
+          <div className="flex items-center gap-3 min-w-0">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-indigo-600 text-white">
               <Sparkles size={18} />
             </div>
             <div className="min-w-0">
-              <p className="text-sm font-black text-slate-900 dark:text-white">Create review story</p>
-              <p className="mt-1 text-xs font-medium text-slate-500 dark:text-slate-400">
-                Practice Learn Again and starred words in one AI story with fresh examples.
+              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">AI Review</p>
+              <p className="font-black text-slate-950 dark:text-white">Generate a review story</p>
+              <p className="text-xs font-medium text-slate-500 dark:text-slate-400 mt-0.5">
+                Reinforce weak words in context
               </p>
             </div>
           </div>
-          <span className="shrink-0 rounded-full bg-white px-3 py-1 text-[10px] font-black text-indigo-600 dark:bg-slate-900 dark:text-indigo-300">
-            {stats.learnAgain + stats.starred}
+          <span className="shrink-0 rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+            {stats.learnAgain + stats.starred} words
           </span>
-        </button>
+        </motion.button>
       )}
 
-      <section className="space-y-4 rounded-[2rem] border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <div className="flex items-start justify-between gap-3">
-          <div>
-            <h2 className="text-xl font-black tracking-tight text-slate-900 dark:text-white">Choose what to study</h2>
-          </div>
-          <button
-            onClick={() => setFiltersOpen(true)}
-            className="rounded-2xl bg-slate-100 p-3 text-slate-500 dark:bg-slate-800 dark:text-slate-400"
-            aria-label="Open flashcard filters"
-          >
-            <Filter size={18} />
-          </button>
-        </div>
-
-        <div className="flex flex-wrap gap-2">
-          {[
-            { label: 'Due Now', onClick: () => updateFilters({ dueOnly: true, status: 'all', starredOnly: false }) },
-            { label: 'New Cards', onClick: () => updateFilters({ dueOnly: false, status: 'new', starredOnly: false }) },
-            { label: 'Starred', onClick: () => updateFilters({ dueOnly: false, status: 'all', starredOnly: true }) },
-            { label: 'Learn Again', onClick: () => updateFilters({ dueOnly: false, status: 'learn_again', starredOnly: false }) },
-          ].map((entry) => (
-            <button
-              key={entry.label}
-              onClick={entry.onClick}
-              className="rounded-full bg-slate-100 px-4 py-2 text-xs font-bold uppercase tracking-widest text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
-            >
-              {entry.label}
-            </button>
-          ))}
-        </div>
-
-        <div className="flex flex-wrap gap-2">
-          {(
-            [
-              filters.dueOnly && 'Due',
-              filters.starredOnly && 'Starred',
-              filters.status !== 'all' ? filters.status.replace('_', ' ') : '',
-              filters.level !== 'all' ? filters.level : '',
-              filters.partOfSpeech !== 'all' ? filters.partOfSpeech : '',
-              filters.theme,
-            ].filter(Boolean) as string[]
-          ).map((chip) => (
-              <span
-                key={chip}
-                className="rounded-full bg-indigo-50 px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300"
-              >
-                {chip}
-              </span>
-            ))}
-        </div>
-
-        {sessionError && (
-          <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
-            {sessionError}
-          </div>
-        )}
-
-        <div className="grid gap-3 sm:grid-cols-2">
-          <button
-            onClick={startStudy}
-            disabled={loading || filteredDeck.length === 0}
-            className="rounded-2xl bg-slate-900 px-5 py-4 text-[10px] font-black uppercase tracking-widest text-white disabled:bg-slate-300 dark:bg-white dark:text-slate-900 dark:disabled:bg-slate-700 dark:disabled:text-slate-400"
-          >
-            Start Session ({filteredDeck.length})
-          </button>
-          <button
-            onClick={() => setCreateModalOpen(true)}
-            className="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-5 py-4 text-[10px] font-black uppercase tracking-widest text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
-          >
-            <PlusCircle size={16} />
-            Create Flashcard
-          </button>
-        </div>
-      </section>
-
-      {loading ? (
-        <div className="space-y-3">
-          {[0, 1, 2].map((index) => (
-            <div key={index} className="h-28 animate-pulse rounded-[1.75rem] bg-slate-100 dark:bg-slate-800" />
-          ))}
-        </div>
-      ) : error ? (
-        <FlashcardEmptyState title="Deck unavailable" description={error} />
-      ) : items.length === 0 ? (
-        <FlashcardEmptyState
-          title="Your flashcard deck is empty"
-          description="Create your first card manually, or generate a themed pack and save it to your SRS deck."
-          actionLabel="Create first card"
-          onAction={() => setCreateModalOpen(true)}
-        />
-      ) : filteredDeck.length === 0 ? (
-        <FlashcardEmptyState
-          title="No cards match these filters"
-          description="Try widening the filters, or create a few new cards before starting your next session."
-          actionLabel="Reset filters"
-          onAction={resetFilters}
-        />
-      ) : (
-        <section className="space-y-4 rounded-[2rem] border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-          <div className="flex items-center gap-3">
-            <div className="rounded-2xl bg-slate-100 p-3 text-slate-500 dark:bg-slate-800 dark:text-slate-400">
-              <Layers3 size={18} />
-            </div>
-            <div>
-              <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Session Preview</p>
-              <h3 className="text-xl font-black tracking-tight text-slate-900 dark:text-white">
-                {filteredDeck.length} cards ready
-              </h3>
-            </div>
-          </div>
-
-          <div className="space-y-3">
-            {filteredDeck.slice(0, 4).map((item) => (
-              <div
-                key={item.id}
-                className="flex items-center justify-between gap-3 rounded-2xl bg-slate-50 px-4 py-3 dark:bg-slate-800/70"
-              >
-                <div>
-                  <p className="font-bold text-slate-900 dark:text-white">{buildDisplayWord(item.word, item.article)}</p>
-                  <p className="text-sm text-slate-500 dark:text-slate-400">{item.translation}</p>
-                </div>
-                <div className="flex flex-wrap justify-end gap-2">
-                  {item.partOfSpeech && (
-                    <span className="rounded-full bg-white px-3 py-1 text-[10px] font-black uppercase tracking-widest text-slate-500 dark:bg-slate-900 dark:text-slate-400">
-                      {item.partOfSpeech}
-                    </span>
-                  )}
-                  {item.theme && (
-                    <span className="rounded-full bg-white px-3 py-1 text-[10px] font-black uppercase tracking-widest text-indigo-600 dark:bg-slate-900 dark:text-indigo-300">
-                      {item.theme}
-                    </span>
-                  )}
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
-      )}
-
-      <FlashcardThemeGenerator
-        defaultLevel={profile?.level ?? 'A1'}
-        existingItems={items}
-        onSaveCards={handleSaveGeneratedCards}
-      />
-
-      <button
-        onClick={() => setView('dashboard')}
-        className="flex w-full items-center justify-center gap-2 py-4 text-[10px] font-black uppercase tracking-widest text-slate-400 transition-colors hover:text-slate-900 dark:text-slate-600 dark:hover:text-slate-300"
+      {/* ── AI theme generator ─────────────────────────────────────── */}
+      <motion.div
+        initial={{ opacity: 0, y: 6 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.15 }}
       >
-        <BookOpenText size={14} />
-        Back to Dashboard
-      </button>
+        <FlashcardThemeGenerator
+          defaultLevel={profile?.level ?? 'A1'}
+          existingItems={items}
+          onSaveCards={handleSaveGeneratedCards}
+        />
+      </motion.div>
 
+      {/* ── Modals ─────────────────────────────────────────────────── */}
       <FlashcardFilters
         open={filtersOpen}
         filters={filters}
