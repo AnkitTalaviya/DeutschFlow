@@ -2,6 +2,120 @@
     "projectId": "69f271140029d54acf58",
     "projectName": "DeutschFlow AI",
     "endpoint": "https://fra.cloud.appwrite.io/v1",
+    "functions": [
+        {
+            "$id": "deleteUserAccount",
+            "name": "deleteUserAccount",
+            "runtime": "node-22",
+            "execute": [
+                "users"
+            ],
+            "events": [],
+            "schedule": "",
+            "timeout": 30,
+            "enabled": true,
+            "logging": true,
+            "entrypoint": "src/main.js",
+            "commands": "npm install",
+            "path": "functions/deleteUserAccount",
+            "scopes": []
+        },
+        {
+            "$id": "cleanupDeletedUsers",
+            "name": "cleanupDeletedUsers",
+            "runtime": "node-22",
+            "execute": [
+                "any"
+            ],
+            "events": [],
+            "schedule": "0 3 * * *",
+            "timeout": 300,
+            "enabled": true,
+            "logging": true,
+            "entrypoint": "src/main.js",
+            "commands": "npm install",
+            "path": "functions/cleanupDeletedUsers",
+            "scopes": []
+        },
+        {
+            "$id": "aiProxyGenerate",
+            "name": "aiProxyGenerate",
+            "runtime": "node-22",
+            "execute": [
+                "users"
+            ],
+            "events": [],
+            "schedule": "",
+            "timeout": 30,
+            "enabled": true,
+            "logging": true,
+            "entrypoint": "src/main.js",
+            "commands": "npm install",
+            "path": "functions/aiProxyGenerate",
+            "scopes": [
+                "databases.read",
+                "databases.write"
+            ]
+        },
+        {
+            "$id": "createCheckoutSession",
+            "name": "createCheckoutSession",
+            "runtime": "node-22",
+            "execute": [
+                "users"
+            ],
+            "events": [],
+            "schedule": "",
+            "timeout": 30,
+            "enabled": true,
+            "logging": true,
+            "entrypoint": "src/main.js",
+            "commands": "npm install",
+            "path": "functions/createCheckoutSession",
+            "scopes": [
+                "databases.read"
+            ]
+        },
+        {
+            "$id": "createPortalSession",
+            "name": "createPortalSession",
+            "runtime": "node-22",
+            "execute": [
+                "users"
+            ],
+            "events": [],
+            "schedule": "",
+            "timeout": 30,
+            "enabled": true,
+            "logging": true,
+            "entrypoint": "src/main.js",
+            "commands": "npm install",
+            "path": "functions/createPortalSession",
+            "scopes": [
+                "databases.read"
+            ]
+        },
+        {
+            "$id": "stripeWebhook",
+            "name": "stripeWebhook",
+            "runtime": "node-22",
+            "execute": [
+                "any"
+            ],
+            "events": [],
+            "schedule": "",
+            "timeout": 30,
+            "enabled": true,
+            "logging": true,
+            "entrypoint": "src/main.js",
+            "commands": "npm install",
+            "path": "functions/stripeWebhook",
+            "scopes": [
+                "databases.read",
+                "databases.write"
+            ]
+        }
+    ],
     "databases": [
         {
             "$id": "deutschflow",
@@ -2191,51 +2305,102 @@
                 {
                     "key": "idx_usernameLower",
                     "type": "key",
-                    "attributes": ["usernameLower"],
-                    "lengths": [0],
-                    "orders": ["ASC"]
+                    "attributes": [
+                        "usernameLower"
+                    ],
+                    "lengths": [
+                        0
+                    ],
+                    "orders": [
+                        "ASC"
+                    ]
                 },
                 {
                     "key": "idx_searchableName",
                     "type": "fulltext",
-                    "attributes": ["searchableName"],
-                    "lengths": [0],
-                    "orders": ["ASC"]
+                    "attributes": [
+                        "searchableName"
+                    ],
+                    "lengths": [
+                        0
+                    ],
+                    "orders": [
+                        "ASC"
+                    ]
                 },
                 {
                     "key": "idx_email",
                     "type": "key",
-                    "attributes": ["email"],
-                    "lengths": [0],
-                    "orders": ["ASC"]
+                    "attributes": [
+                        "email"
+                    ],
+                    "lengths": [
+                        0
+                    ],
+                    "orders": [
+                        "ASC"
+                    ]
                 },
                 {
                     "key": "idx_lastActive",
                     "type": "key",
-                    "attributes": ["lastActive"],
-                    "lengths": [0],
-                    "orders": ["ASC"]
+                    "attributes": [
+                        "lastActive"
+                    ],
+                    "lengths": [
+                        0
+                    ],
+                    "orders": [
+                        "ASC"
+                    ]
                 },
                 {
                     "key": "idx_level_lastActive",
                     "type": "key",
-                    "attributes": ["level", "lastActive"],
-                    "lengths": [0, 0],
-                    "orders": ["ASC", "ASC"]
+                    "attributes": [
+                        "level",
+                        "lastActive"
+                    ],
+                    "lengths": [
+                        0,
+                        0
+                    ],
+                    "orders": [
+                        "ASC",
+                        "ASC"
+                    ]
                 },
                 {
                     "key": "idx_university_lastActive",
                     "type": "key",
-                    "attributes": ["university", "lastActive"],
-                    "lengths": [0, 0],
-                    "orders": ["ASC", "ASC"]
+                    "attributes": [
+                        "university",
+                        "lastActive"
+                    ],
+                    "lengths": [
+                        0,
+                        0
+                    ],
+                    "orders": [
+                        "ASC",
+                        "ASC"
+                    ]
                 },
                 {
                     "key": "idx_city_lastActive",
                     "type": "key",
-                    "attributes": ["city", "lastActive"],
-                    "lengths": [0, 0],
-                    "orders": ["ASC", "ASC"]
+                    "attributes": [
+                        "city",
+                        "lastActive"
+                    ],
+                    "lengths": [
+                        0,
+                        0
+                    ],
+                    "orders": [
+                        "ASC",
+                        "ASC"
+                    ]
                 }
             ],
             "bytesMax": 65535,
@@ -2562,98 +2727,6 @@
             ],
             "bytesMax": 65535,
             "bytesUsed": 11561
-        }
-    ],
-    "functions": [
-        {
-            "$id": "deleteUserAccount",
-            "name": "deleteUserAccount",
-            "runtime": "node-22",
-            "execute": ["users"],
-            "events": [],
-            "schedule": "",
-            "timeout": 30,
-            "enabled": true,
-            "logging": true,
-            "entrypoint": "src/main.js",
-            "commands": "npm install",
-            "path": "functions/deleteUserAccount",
-            "scopes": []
-        },
-        {
-            "$id": "cleanupDeletedUsers",
-            "name": "cleanupDeletedUsers",
-            "runtime": "node-22",
-            "execute": ["any"],
-            "events": [],
-            "schedule": "0 3 * * *",
-            "timeout": 300,
-            "enabled": true,
-            "logging": true,
-            "entrypoint": "src/main.js",
-            "commands": "npm install",
-            "path": "functions/cleanupDeletedUsers",
-            "scopes": []
-        },
-        {
-            "$id": "aiProxyGenerate",
-            "name": "aiProxyGenerate",
-            "runtime": "node-22",
-            "execute": ["users"],
-            "events": [],
-            "schedule": "",
-            "timeout": 30,
-            "enabled": true,
-            "logging": true,
-            "entrypoint": "src/main.js",
-            "commands": "npm install",
-            "path": "functions/aiProxyGenerate",
-            "scopes": ["databases.read", "databases.write"]
-        },
-        {
-            "$id": "createCheckoutSession",
-            "name": "createCheckoutSession",
-            "runtime": "node-22",
-            "execute": ["users"],
-            "events": [],
-            "schedule": "",
-            "timeout": 30,
-            "enabled": true,
-            "logging": true,
-            "entrypoint": "src/main.js",
-            "commands": "npm install",
-            "path": "functions/createCheckoutSession",
-            "scopes": ["databases.read"]
-        },
-        {
-            "$id": "createPortalSession",
-            "name": "createPortalSession",
-            "runtime": "node-22",
-            "execute": ["users"],
-            "events": [],
-            "schedule": "",
-            "timeout": 30,
-            "enabled": true,
-            "logging": true,
-            "entrypoint": "src/main.js",
-            "commands": "npm install",
-            "path": "functions/createPortalSession",
-            "scopes": ["databases.read"]
-        },
-        {
-            "$id": "stripeWebhook",
-            "name": "stripeWebhook",
-            "runtime": "node-22",
-            "execute": ["any"],
-            "events": [],
-            "schedule": "",
-            "timeout": 30,
-            "enabled": true,
-            "logging": true,
-            "entrypoint": "src/main.js",
-            "commands": "npm install",
-            "path": "functions/stripeWebhook",
-            "scopes": ["databases.read", "databases.write"]
         }
     ]
 }
