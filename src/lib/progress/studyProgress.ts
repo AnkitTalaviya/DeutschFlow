@@ -113,7 +113,7 @@ export async function repairUserProgressFromSessions({
   const patch: Record<string, number | string> = {};
 
   if (recoveredXp > currentXp) patch.xp = recoveredXp;
-  if (recoveredStreak > currentStreak) patch.streak = recoveredStreak;
+  if (recoveredStreak !== currentStreak) patch.streak = recoveredStreak;
   if (recoveredLastStudyDate && recoveredLastStudyDate > (currentLastStudyDate ?? '')) {
     patch.lastStudyDate = recoveredLastStudyDate;
   }

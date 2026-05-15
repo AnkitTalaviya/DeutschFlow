@@ -7,6 +7,7 @@ import type { Models, RealtimeSubscription } from 'appwrite';
 import { account, COLLECTIONS, DATABASE_ID, databases, OAuthProvider, Permission, realtime, Role } from '../lib/appwrite';
 import { parseJsonArray, stringifyJson } from '../lib/appwrite/json';
 import { buildMobileOAuth2TokenUrl, getOAuthRedirectUrl, readMobileOAuthCallback } from '../lib/appwrite/oauth';
+import { getLocalISODate, getShiftedLocalISODate } from '../lib/date';
 import { buildInitialUsernameFields, buildMissingUsernameFields, normalizeSearchText } from '../lib/social/usernameService';
 import { DEFAULT_AI_PROFILE_METADATA } from '../lib/ai/types';
 import type { UserProfile } from '../types';
@@ -111,7 +112,14 @@ function normalizeProfile(raw: Record<string, unknown>, uid: string): UserProfil
     photoURL: typeof raw.photoURL === 'string' ? raw.photoURL : '',
     level: (raw.level as UserProfile['level']) ?? 'A1',
     xp: typeof raw.xp === 'number' ? raw.xp : 0,
-    streak: typeof raw.streak === 'number' ? raw.streak : 0,
+    streak: (() => {
+      const rawStreak = typeof raw.streak === 'number' ? raw.streak : 0;
+      const lastStudyDate = typeof raw.lastStudyDate === 'string' ? raw.lastStudyDate : '';
+      if (!lastStudyDate) return rawStreak;
+      const isActiveStreak =
+        lastStudyDate === getLocalISODate() || lastStudyDate === getShiftedLocalISODate(-1);
+      return isActiveStreak ? rawStreak : 0;
+    })(),
     dailyGoalMinutes: (raw.dailyGoalMinutes as UserProfile['dailyGoalMinutes']) ?? 10,
     lastActive: typeof raw.lastActive === 'string' ? raw.lastActive : new Date().toISOString(),
     lastStudyDate: typeof raw.lastStudyDate === 'string' ? raw.lastStudyDate : '',
