@@ -88,9 +88,15 @@ Write-Host "  SDK        : $SdkDir" -ForegroundColor DarkGray
 Write-Host "  Java       : $env:JAVA_HOME" -ForegroundColor DarkGray
 
 Step "Checking connected Android device"
+# Run adb devices with ErrorActionPreference relaxed — adb writes daemon startup
+# messages to stderr which PowerShell 5.1 wraps as NativeCommandError objects.
+$prev = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
 $deviceLines = & $ADB devices 2>&1
-$devices = $deviceLines | Where-Object { $_ -match "^\S+\s+device$" }
-$unauthorized = $deviceLines | Where-Object { $_ -match "^\S+\s+unauthorized$" }
+$ErrorActionPreference = $prev
+# Filter to actual device/unauthorized lines (ignore daemon messages and header)
+$devices      = $deviceLines | Where-Object { $_ -is [string] -and $_ -match "^\S+\s+device$" }
+$unauthorized = $deviceLines | Where-Object { $_ -is [string] -and $_ -match "^\S+\s+unauthorized$" }
 
 if ($unauthorized) {
     Warn "A connected device is unauthorized. Tap Allow on the USB debugging dialog."
