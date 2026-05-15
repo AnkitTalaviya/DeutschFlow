@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 
 import { COLLECTIONS, DATABASE_ID, databases, Query } from '../lib/appwrite';
 
-export function useRelationshipCounts(uid?: string) {
+export function useRelationshipCounts(uid?: string, refreshKey?: number) {
   const [followersCount, setFollowersCount] = useState<number | null>(null);
   const [followingCount, setFollowingCount] = useState<number | null>(null);
 
@@ -30,7 +30,7 @@ export function useRelationshipCounts(uid?: string) {
       })
       .then((r) => setFollowingCount(r.total))
       .catch(() => {});
-  }, [uid]);
+  }, [uid, refreshKey]);
 
   return { followersCount, followingCount };
 }

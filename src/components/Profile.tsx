@@ -168,7 +168,8 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
   const [showAvatarPicker, setShowAvatarPicker] = useState(false);
   const [leagueUsers, setLeagueUsers] = useState<SocialUserSummary[]>([]);
   const [loadingLeague, setLoadingLeague] = useState(true);
-  const realCounts = useRelationshipCounts(profile?.id);
+  const [countRefreshKey, setCountRefreshKey] = useState(0);
+  const realCounts = useRelationshipCounts(profile?.id, countRefreshKey);
   const { query, setQuery, results, loading: searchLoading, error: searchError, recentSearches } = useUserSearch(user?.uid);
 
   useEffect(() => {
@@ -267,7 +268,10 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
         profile={socialProfile}
         type={activeSocialList}
         currentUid={profile.id}
-        onBack={() => setActiveSocialList(null)}
+        onBack={() => {
+          setActiveSocialList(null);
+          setCountRefreshKey((k) => k + 1);
+        }}
         onOpenProfile={(uid) => {
           setOpenProfileUid(uid);
           setActiveSocialList(null);
@@ -648,7 +652,10 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
       {openProfileUid && (
         <UserProfileModal
           uid={openProfileUid}
-          onClose={() => setOpenProfileUid(null)}
+          onClose={() => {
+            setOpenProfileUid(null);
+            setCountRefreshKey((k) => k + 1);
+          }}
           onOpenProfile={setOpenProfileUid}
         />
       )}
