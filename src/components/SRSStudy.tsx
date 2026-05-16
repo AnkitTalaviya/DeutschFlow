@@ -94,34 +94,32 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   const sessionXpRef = useRef(0);
   const [sessionDisplayXp, setSessionDisplayXp] = useState(0);
 
+  // Helper — award XP silently (no toast) and add to session totals
+  const addCardXp = useCallback((eventType: Parameters<typeof ls.trackEvent>[0]) => {
+    const award = ls.trackEvent(eventType, undefined, true); // silent: no per-card toast
+    if (award) {
+      sessionXpRef.current += award.finalXp;
+      setSessionDisplayXp((prev) => prev + award.finalXp);
+    }
+  }, [ls]);
+
   const reviewWithXp = useCallback(async (item: SRSItem, rating: SRSRating) => {
     ls.signalInteraction();
     const result = await reviewCard(item, rating);
 
-    // Award per-card XP via the session engine (applies attention multiplier + daily cap)
     const eventType =
       rating === 'easy'  ? 'flashcard_easy'
       : rating === 'good'  ? 'flashcard_good'
       : rating === 'hard'  ? 'flashcard_hard'
       : 'flashcard_again';
 
-    const cardAward = ls.trackEvent(eventType);
-    if (cardAward) {
-      sessionXpRef.current += cardAward.finalXp;
-      setSessionDisplayXp((prev) => prev + cardAward.finalXp);
-    }
+    addCardXp(eventType);
 
     // Extra mastery bonus when the card graduates to mastered
-    if (result.status === 'mastered') {
-      const masteryAward = ls.trackEvent('flashcard_mastered');
-      if (masteryAward) {
-        sessionXpRef.current += masteryAward.finalXp;
-        setSessionDisplayXp((prev) => prev + masteryAward.finalXp);
-      }
-    }
+    if (result.status === 'mastered') addCardXp('flashcard_mastered');
 
     return result;
-  }, [ls, reviewCard]);
+  }, [ls, reviewCard, addCardXp]);
 
   const session = useFlashcardSession({
     onReview: reviewWithXp,
@@ -348,6 +346,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
       if (event.key === 'ArrowRight' && session.flipped) {
         event.preventDefault();
         triggerHaptic(18);
+        addCardXp('flashcard_easy');
         session.skipCard();
         return;
       }
@@ -523,6 +522,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
           }}
           onKnown={() => {
             triggerHaptic(18);
+            addCardXp('flashcard_easy'); // right swipe = knew it = easy XP
             session.skipCard();
           }}
           onSuspendCard={async (item) => {

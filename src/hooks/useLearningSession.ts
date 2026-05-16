@@ -77,8 +77,12 @@ function stopTick() {
 // ── Public API ────────────────────────────────────────────────────────────────
 
 export interface LearningSessionAPI {
-  /** Award XP for a learning event. Returns the award, or null if capped / bot-like. */
-  trackEvent: (eventType: XpEventType, customXp?: number) => XpAward | null;
+  /**
+   * Award XP for a learning event.
+   * Pass `silent: true` to accumulate XP without triggering the XpToast
+   * (e.g. per-card flashcard events that should only show total at the end).
+   */
+  trackEvent: (eventType: XpEventType, customXp?: number, silent?: boolean) => XpAward | null;
 
   /** Signal any user interaction (tap, scroll, keystroke, flip). */
   signalInteraction: () => void;
@@ -139,12 +143,13 @@ export function useLearningSession(): LearningSessionAPI {
   const trackEvent = useCallback((
     eventType: XpEventType,
     customXp?: number,
+    silent?: boolean,
   ): XpAward | null => {
     if (!_session) return null;
 
     const { session, award } = awardEventXp(_session, eventType, _isPremium, customXp);
-    // Pass award so setSession updates _latestAward and notifies all subscribers
-    setSession(session, award ?? null);
+    // silent=true: update session state but don't touch _latestAward (no toast fires)
+    setSession(session, silent ? undefined : (award ?? null));
 
     return award;
   }, []);
