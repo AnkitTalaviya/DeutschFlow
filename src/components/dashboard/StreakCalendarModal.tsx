@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { ChevronLeft, ChevronRight, Flame, X } from 'lucide-react';
 import { cn } from '../../lib/utils';
+import { getLocalISODate } from '../../lib/date';
 import type { StudySessionSummary } from '../../lib/progress/metrics';
 
 interface Props {
@@ -74,7 +75,7 @@ export function StreakCalendarModal({ open, onClose, streak, studySessions }: Pr
   const studyDates = useMemo(
     () => new Set(
       studySessions
-        .map((s) => s.date?.slice(0, 10))
+        .map((s) => s.date ? getLocalISODate(new Date(s.date)) : null)
         .filter((d): d is string => Boolean(d)),
     ),
     [studySessions],

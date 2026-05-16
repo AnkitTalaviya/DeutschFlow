@@ -1,6 +1,13 @@
 import { getLocalISODate, getShiftedLocalISODate } from '../date';
 import type { SRSItem } from '../../types';
 
+// Sessions store `date` as a UTC ISO timestamp. This converts it to the
+// user's local calendar date so comparisons match getLocalISODate().
+function sessionLocalDate(session: StudySessionSummary): string | undefined {
+  if (!session.date) return undefined;
+  return getLocalISODate(new Date(session.date));
+}
+
 export interface StudySessionSummary {
   date?: string;
   totalWords?: number;
@@ -32,7 +39,7 @@ export function buildWeeklyReviewData(sessions: StudySessionSummary[], weekOffse
   const shift = weekOffset * -7;
   return Array.from({ length: 7 }, (_, index) => {
     const dateKey = getShiftedLocalISODate(index - 6 + shift);
-    const matchingSessions = sessions.filter((session) => session.date?.slice(0, 10) === dateKey);
+    const matchingSessions = sessions.filter((session) => sessionLocalDate(session) === dateKey);
     const reviewed = matchingSessions.reduce((sum, session) => sum + (session.totalWords ?? 0), 0);
     const retained = matchingSessions.reduce((sum, session) => sum + (session.masteredCount ?? 0), 0);
 
@@ -69,7 +76,7 @@ export function buildWeakWords(items: SRSItem[]) {
 export function getTodayReviewCount(sessions: StudySessionSummary[], referenceDate = new Date()) {
   const todayKey = getLocalISODate(referenceDate);
   return sessions
-    .filter((session) => session.date?.slice(0, 10) === todayKey)
+    .filter((session) => sessionLocalDate(session) === todayKey)
     .reduce((sum, session) => sum + (session.totalWords ?? 0), 0);
 }
 
@@ -122,7 +129,7 @@ export function getLifetimeXpFromSessions(sessions: StudySessionSummary[]) {
 
 export function getLatestStudyDateFromSessions(sessions: StudySessionSummary[]) {
   return sessions
-    .map((session) => session.date?.slice(0, 10))
+    .map((session) => sessionLocalDate(session))
     .filter((dateKey): dateKey is string => Boolean(dateKey))
     .sort()
     .at(-1) ?? '';
@@ -131,7 +138,7 @@ export function getLatestStudyDateFromSessions(sessions: StudySessionSummary[]) 
 export function getActiveStreakFromSessions(sessions: StudySessionSummary[], referenceDate = new Date()) {
   const studyDates = new Set(
     sessions
-      .map((session) => session.date?.slice(0, 10))
+      .map((session) => sessionLocalDate(session))
       .filter((dateKey): dateKey is string => Boolean(dateKey)),
   );
 
