@@ -79,7 +79,7 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
   if (selectedChapter && loading) {
     return (
       <div className="mx-auto flex min-h-[50dvh] max-w-3xl items-center justify-center pb-8">
-        <div className="inline-flex items-center gap-3 rounded-3xl border border-slate-100 bg-white px-5 py-4 text-sm font-black text-slate-500 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
+        <div className="inline-flex items-center gap-3 rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white px-5 py-4 text-sm font-bold text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A] dark:text-[rgba(250,246,236,0.55)]">
           <Loader2 size={18} className="animate-spin" />
           Loading lesson progress...
         </div>
@@ -104,14 +104,14 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
     <div className="mx-auto max-w-3xl space-y-5 pb-8">
       <header className="flex items-center justify-between gap-3 pt-2">
         <div className="flex min-w-0 items-center gap-3">
-          <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-2xl bg-slate-900 text-white dark:bg-white dark:text-slate-950">
+          <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-2xl bg-[#0E2547] text-[#FAF6EC] dark:bg-[#C9A24E] dark:text-[#0E2547]">
             <GraduationCap size={20} />
           </div>
           <div className="min-w-0">
-            <h1 className="truncate text-2xl font-black tracking-tight text-slate-900 dark:text-white">
+            <h1 className="truncate text-2xl font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]">
               Learning Path
             </h1>
-            <p className="text-xs font-bold text-slate-400 dark:text-slate-500">
+            <p className="text-xs font-bold text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
               Chapter-based German course, A1 to C2
             </p>
           </div>
@@ -119,7 +119,7 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
         <button
           type="button"
           onClick={onShowGrammarBrowser}
-          className="inline-flex flex-shrink-0 items-center gap-1.5 rounded-2xl border border-slate-200 bg-white px-3 py-2 text-[10px] font-black uppercase tracking-widest text-slate-500 transition-colors hover:text-slate-900 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400 dark:hover:text-white"
+          className="inline-flex flex-shrink-0 items-center gap-1.5 rounded-full border border-[rgba(14,37,71,0.10)] bg-white px-3 py-2 text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.55)] transition-colors hover:text-[#0E2547] dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A] dark:text-[rgba(250,246,236,0.55)] dark:hover:text-[#FAF6EC]"
         >
           <BookOpen size={13} />
           Library
@@ -128,16 +128,16 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
 
       <LevelSelector selectedLevel={selectedLevel} onSelect={setSelectedLevel} />
 
-      <section className="rounded-[1.75rem] border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+      <section className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-5 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div className="min-w-0 flex-1">
-            <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
+            <p className="text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               {selectedLevel} · {levelDetail.label}
             </p>
-            <h2 className="mt-1 text-2xl font-black tracking-tight text-slate-900 dark:text-white">
+            <h2 className="mt-1 text-2xl font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]">
               {courseTitle}
             </h2>
-            <p className="mt-2 text-sm font-semibold leading-6 text-slate-600 dark:text-slate-300">
+            <p className="mt-2 text-sm font-semibold leading-6 text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               {selectedLevel === 'A1'
                 ? 'A complete beginner path with grammar, flashcards, pronunciation, reading, listening, writing, and quiz practice.'
                 : selectedLevel === 'A2'
@@ -147,9 +147,9 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
                 : 'This level is staged without broken links while the full course content is being expanded.'}
             </p>
           </div>
-          <div className="rounded-2xl bg-slate-50 px-4 py-3 text-right dark:bg-slate-800">
-            <p className="text-2xl font-black text-slate-900 dark:text-white">{levelSummary.pct}%</p>
-            <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
+          <div className="rounded-2xl bg-[#FAF6EC] px-4 py-3 text-right dark:bg-[#0E2547]">
+            <p className="text-2xl font-black text-[#0E2547] dark:text-[#FAF6EC]">{levelSummary.pct}%</p>
+            <p className="text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               {levelSummary.completed}/{levelSummary.total}
             </p>
           </div>
@@ -162,16 +162,16 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
       <section>
         <div className="mb-3 flex items-end justify-between gap-3">
           <div>
-            <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
+            <p className="text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               Chapters
             </p>
-            <p className="mt-1 text-sm font-bold text-slate-600 dark:text-slate-300">
+            <p className="mt-1 text-sm font-bold text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               Start a chapter, then load only the activity you want.
             </p>
           </div>
         </div>
         {loading ? (
-          <div className="flex items-center justify-center rounded-3xl border border-slate-100 bg-white py-12 text-slate-400 dark:border-slate-800 dark:bg-slate-900">
+          <div className="flex items-center justify-center rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white py-12 text-[rgba(14,37,71,0.38)] dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
             <Loader2 size={24} className="animate-spin" />
           </div>
         ) : (

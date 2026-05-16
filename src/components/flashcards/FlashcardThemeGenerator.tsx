@@ -17,6 +17,8 @@ interface FlashcardThemeGeneratorProps {
   onSaveCards: (cards: FlashcardDraft[], studyNow: boolean) => Promise<void>;
 }
 
+const selectCls = 'w-full appearance-none rounded-xl border border-[rgba(14,37,71,0.15)] bg-[#FAF6EC] px-4 py-3 pr-10 text-sm font-semibold text-[#0E2547] focus:border-[#C9A24E] focus:outline-none dark:border-[rgba(250,246,236,0.15)] dark:bg-[rgba(250,246,236,0.05)] dark:text-[#FAF6EC]';
+
 export function FlashcardThemeGenerator({
   defaultLevel,
   existingItems,
@@ -168,7 +170,7 @@ export function FlashcardThemeGenerator({
         <div className="flex items-center justify-between">
           <button
             onClick={() => setPreviewCards(null)}
-            className="flex items-center gap-2 text-sm font-semibold text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-colors"
+            className="flex items-center gap-2 text-sm font-semibold text-[rgba(14,37,71,0.55)] transition-colors hover:text-[#0E2547] dark:text-[rgba(250,246,236,0.55)] dark:hover:text-[#FAF6EC]"
           >
             <ArrowLeft size={16} />
             Back to Options
@@ -177,14 +179,14 @@ export function FlashcardThemeGenerator({
             <button
               onClick={() => void handleSave(false)}
               disabled={saving}
-              className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 disabled:opacity-50"
+              className="rounded-full border border-[rgba(14,37,71,0.15)] bg-white px-4 py-2 text-xs font-bold text-[rgba(14,37,71,0.70)] transition-colors hover:bg-[#FAF6EC] disabled:opacity-50 dark:border-[rgba(250,246,236,0.15)] dark:bg-[rgba(250,246,236,0.05)] dark:text-[rgba(250,246,236,0.70)]"
             >
               {saving ? 'Saving...' : 'Save Deck'}
             </button>
             <button
               onClick={() => void handleSave(true)}
               disabled={saving}
-              className="flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-bold text-white hover:bg-indigo-700 disabled:bg-indigo-400 dark:disabled:bg-indigo-800"
+              className="flex items-center gap-2 rounded-full bg-[#0E2547] px-4 py-2 text-xs font-bold text-[#FAF6EC] transition-colors hover:opacity-90 disabled:opacity-50 dark:bg-[#C9A24E] dark:text-[#0E2547]"
             >
               {saving ? <Loader2 size={14} className="animate-spin" /> : <Sparkles size={14} />}
               Save & Study Now
@@ -193,7 +195,7 @@ export function FlashcardThemeGenerator({
         </div>
 
         {error && (
-          <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
+          <div className="rounded-xl border border-[rgba(179,35,42,0.25)] bg-[rgba(179,35,42,0.08)] px-4 py-3 text-sm font-medium text-[#B3232A]">
             {error}
           </div>
         )}
@@ -211,74 +213,68 @@ export function FlashcardThemeGenerator({
   return (
     <section className="space-y-4">
       <div className="flex items-center gap-4 px-1">
-        <h3 className="shrink-0 text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+        <h3 className="shrink-0 text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
           Theme Decks
         </h3>
-        <div className="h-px flex-1 bg-slate-100 dark:bg-slate-800" />
+        <div className="h-px flex-1 bg-[rgba(14,37,71,0.10)] dark:bg-[rgba(250,246,236,0.10)]" />
       </div>
 
-      <div className="space-y-4 rounded-[2rem] border border-slate-100 bg-white/90 p-5 shadow-[0_20px_60px_-30px_rgba(15,23,42,0.45)] backdrop-blur dark:border-slate-800 dark:bg-slate-900/95 dark:shadow-none">
+      <div className="space-y-4 rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-5 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
         <div className="flex items-center justify-between gap-3">
-          <h3 className="text-xl font-black tracking-tight text-slate-900 dark:text-white">Build a fresh deck</h3>
-          <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+          <h3 className="font-serif text-xl font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]">Build a fresh deck</h3>
+          <div className="flex h-10 w-10 items-center justify-center rounded-full border border-[rgba(201,162,78,0.30)] text-[#C9A24E]">
             <WandSparkles size={18} />
           </div>
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2">
           <label className="space-y-2 sm:col-span-2">
-            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+            <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               Theme
             </span>
             <div className="relative">
               <select
                 value={theme}
                 onChange={(event) => setTheme(event.target.value as (typeof FLASHCARD_THEME_OPTIONS)[number])}
-                className="w-full appearance-none rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 pr-10 text-sm font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                className={selectCls}
               >
                 {FLASHCARD_THEME_OPTIONS.map((entry) => (
-                  <option key={entry} value={entry}>
-                    {entry}
-                  </option>
+                  <option key={entry} value={entry}>{entry}</option>
                 ))}
               </select>
-              <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400" />
+              <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-[rgba(14,37,71,0.38)]" />
             </div>
           </label>
 
           <label className="space-y-2">
-            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Level</span>
+            <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">Level</span>
             <div className="relative">
               <select
                 value={level}
                 onChange={(event) => setLevel(event.target.value as CEFRLevel)}
-                className="w-full appearance-none rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 pr-10 text-sm font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                className={selectCls}
               >
                 {GERMAN_LEVELS.map((entry) => (
-                  <option key={entry} value={entry}>
-                    {entry}
-                  </option>
+                  <option key={entry} value={entry}>{entry}</option>
                 ))}
               </select>
-              <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400" />
+              <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-[rgba(14,37,71,0.38)]" />
             </div>
           </label>
 
           <label className="space-y-2">
-            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Card Count</span>
+            <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">Card Count</span>
             <div className="relative">
               <select
                 value={count}
                 onChange={(event) => setCount(Number(event.target.value) as (typeof FLASHCARD_CARD_COUNTS)[number])}
-                className="w-full appearance-none rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 pr-10 text-sm font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                className={selectCls}
               >
                 {FLASHCARD_CARD_COUNTS.map((entry) => (
-                  <option key={entry} value={entry}>
-                    {entry} cards
-                  </option>
+                  <option key={entry} value={entry}>{entry} cards</option>
                 ))}
               </select>
-              <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400" />
+              <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-[rgba(14,37,71,0.38)]" />
             </div>
           </label>
         </div>
@@ -287,7 +283,7 @@ export function FlashcardThemeGenerator({
           <button
             onClick={() => void handleGenerate('static')}
             disabled={loading || saving}
-            className="flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-[10px] font-black uppercase tracking-widest text-slate-700 transition-colors hover:bg-slate-50 disabled:opacity-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+            className="flex items-center justify-center gap-2 rounded-full border border-[rgba(14,37,71,0.15)] bg-white px-4 py-3 text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.70)] transition-colors hover:bg-[#FAF6EC] disabled:opacity-50 dark:border-[rgba(250,246,236,0.15)] dark:bg-[rgba(250,246,236,0.05)] dark:text-[rgba(250,246,236,0.70)]"
           >
             {loading && source === 'static' ? (
               <Loader2 size={14} className="animate-spin" />
@@ -300,7 +296,7 @@ export function FlashcardThemeGenerator({
           <button
             onClick={() => void handleGenerate('ai')}
             disabled={loading || saving}
-            className="flex items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-4 py-3 text-[10px] font-black uppercase tracking-widest text-white transition-colors hover:bg-indigo-700 disabled:opacity-50 dark:disabled:bg-indigo-800"
+            className="flex items-center justify-center gap-2 rounded-full bg-[#0E2547] px-4 py-3 text-[10px] font-bold uppercase tracking-widest text-[#FAF6EC] transition-colors hover:opacity-90 disabled:opacity-50 dark:bg-[#C9A24E] dark:text-[#0E2547]"
           >
             {loading && source === 'ai' ? (
               <Loader2 size={14} className="animate-spin" />
@@ -312,13 +308,13 @@ export function FlashcardThemeGenerator({
         </div>
 
         {message && (
-          <div className="rounded-2xl border border-indigo-200 bg-indigo-50 px-4 py-3 text-sm font-medium text-indigo-700 dark:border-indigo-900/40 dark:bg-indigo-950/30 dark:text-indigo-300">
+          <div className="rounded-xl border border-[rgba(201,162,78,0.25)] bg-[rgba(201,162,78,0.08)] px-4 py-3 text-sm font-medium text-[#C9A24E]">
             {message}
           </div>
         )}
 
         {error && (
-          <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
+          <div className="rounded-xl border border-[rgba(179,35,42,0.25)] bg-[rgba(179,35,42,0.08)] px-4 py-3 text-sm font-medium text-[#B3232A]">
             {error}
           </div>
         )}

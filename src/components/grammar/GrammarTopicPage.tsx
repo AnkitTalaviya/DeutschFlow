@@ -53,7 +53,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
   if (topicLoading) {
     return (
       <div className="flex min-h-[50dvh] items-center justify-center p-6 text-center">
-        <div className="inline-flex items-center gap-3 rounded-2xl bg-slate-100 px-5 py-4 font-bold text-slate-600 dark:bg-slate-900 dark:text-slate-300">
+        <div className="inline-flex items-center gap-3 rounded-2xl bg-[#FAF6EC] px-5 py-4 font-bold text-[#0E2547] dark:bg-[#16315A] dark:text-[#FAF6EC]">
           <Loader2 size={18} className="animate-spin" />
           Loading grammar topic...
         </div>
@@ -65,8 +65,8 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
     return (
       <div className="flex min-h-[50dvh] items-center justify-center p-6 text-center">
         <div>
-          <p className="font-bold text-slate-500 dark:text-slate-400">This activity is coming soon.</p>
-          <button onClick={onBack} className="mt-4 font-bold text-indigo-600 dark:text-indigo-400">
+          <p className="font-bold text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">This activity is coming soon.</p>
+          <button onClick={onBack} className="mt-4 font-bold text-[#C9A24E]">
             Go back
           </button>
         </div>
@@ -142,14 +142,14 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
       <header className="flex items-center gap-3">
         <button
           onClick={onBack}
-          className="shrink-0 rounded-2xl bg-slate-100 p-3 text-slate-500 dark:bg-slate-800 dark:text-slate-400"
+          className="shrink-0 rounded-full border border-[rgba(14,37,71,0.10)] w-9 h-9 flex items-center justify-center text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)]"
           aria-label="Back"
         >
           <ArrowLeft size={18} />
         </button>
 
         <div className="flex min-w-0 flex-1 flex-wrap items-center gap-2">
-          <span className="rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+          <span className="rounded-full bg-[#FAF6EC] px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-[#C9A24E] dark:bg-[#0E2547] dark:text-[#C9A24E]">
             {topic.level}
           </span>
           {progress?.completed && (
@@ -158,12 +158,12 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
             </span>
           )}
           {progress?.completedQuiz && (
-            <span className="rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+            <span className="rounded-full bg-[#FAF6EC] px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-[#0E2547] dark:bg-[#0E2547] dark:text-[#C9A24E]">
               Quiz passed
             </span>
           )}
           {progress?.difficult && (
-            <span className="rounded-full bg-amber-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-amber-600 dark:bg-amber-950/40 dark:text-amber-300">
+            <span className="rounded-full bg-amber-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-[#C9A24E] dark:bg-amber-950/40 dark:text-[#C9A24E]">
               Difficult
             </span>
           )}
@@ -172,10 +172,10 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
         <button
           onClick={() => setShowControls((v) => !v)}
           className={cn(
-            'shrink-0 rounded-2xl p-3 transition-colors',
+            'shrink-0 rounded-full border w-9 h-9 flex items-center justify-center transition-colors',
             showControls
-              ? 'bg-indigo-50 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300'
-              : 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400',
+              ? 'border-[#C9A24E] text-[#C9A24E] bg-amber-50 dark:bg-amber-950/20'
+              : 'border-[rgba(14,37,71,0.10)] text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)]',
           )}
           aria-label="Reading settings"
         >
@@ -194,42 +194,42 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
 
       {/* ── Title + meta ───────────────────────────────────────────────────── */}
       <div className="space-y-2">
-        <h1 className="wrap-anywhere text-3xl font-black tracking-tight text-slate-950 dark:text-white">
+        <h1 className="wrap-anywhere text-3xl font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]">
           {topic.title}
         </h1>
-        <p className={cn('wrap-anywhere font-medium text-slate-500 dark:text-slate-400', textClass)}>
+        <p className={cn('wrap-anywhere font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]', textClass)}>
           {topic.summary}
         </p>
-        <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+        <p className="text-[10px] font-black uppercase tracking-[0.22em] text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
           ~{readingMinutes} min read · {topic.quiz.length} quiz questions
         </p>
       </div>
 
       {/* ── Explanation card ───────────────────────────────────────────────── */}
-      <section className="space-y-4 rounded-[1.6rem] bg-slate-50 p-5 dark:bg-slate-900">
+      <section className="space-y-4 rounded-2xl bg-[#FAF6EC] p-5 dark:bg-[#0E2547]">
         {topic.explanation.split('\n\n').filter(Boolean).map((para, i) => (
           <p
             key={i}
-            className={cn('wrap-anywhere font-medium text-slate-700 dark:text-slate-300', textClass)}
+            className={cn('wrap-anywhere font-medium text-[#0E2547] dark:text-[#FAF6EC]', textClass)}
           >
             {para}
           </p>
         ))}
 
-        <div className="space-y-3 border-t border-slate-200 pt-4 dark:border-slate-800">
+        <div className="space-y-3 border-t border-[rgba(14,37,71,0.10)] pt-4 dark:border-[rgba(250,246,236,0.10)]">
           <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+            <p className="text-[10px] font-black uppercase tracking-[0.22em] text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               Why it matters
             </p>
-            <p className={cn('mt-1 wrap-anywhere font-medium text-slate-600 dark:text-slate-400', textClass)}>
+            <p className={cn('mt-1 wrap-anywhere font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]', textClass)}>
               {topic.whyItMatters}
             </p>
           </div>
           <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:text-indigo-300">
+            <p className="text-[10px] font-black uppercase tracking-[0.22em] text-[#C9A24E]">
               Quick tip
             </p>
-            <p className={cn('mt-1 wrap-anywhere font-medium text-slate-600 dark:text-slate-400', textClass)}>
+            <p className={cn('mt-1 wrap-anywhere font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]', textClass)}>
               {topic.quickTip}
             </p>
           </div>
@@ -239,19 +239,19 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
       {/* ── Examples ───────────────────────────────────────────────────────── */}
       {prefs.showExamples && topic.examples.length > 0 && (
         <section className="space-y-3">
-          <h2 className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+          <h2 className="text-[10px] font-black uppercase tracking-[0.22em] text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
             Examples
           </h2>
           {topic.examples.map((ex) => (
             <div
               key={ex.german}
-              className="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900"
+              className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-4 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]"
             >
-              <p className={cn('wrap-anywhere font-bold text-slate-950 dark:text-white', textClass)}>
+              <p className={cn('wrap-anywhere font-bold text-[#0E2547] dark:text-[#FAF6EC]', textClass)}>
                 {ex.german}
               </p>
               {prefs.showTranslations && (
-                <p className={cn('mt-1 wrap-anywhere font-medium text-slate-500 dark:text-slate-400', textClass)}>
+                <p className={cn('mt-1 wrap-anywhere font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]', textClass)}>
                   {ex.english}
                 </p>
               )}
@@ -263,7 +263,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
       {/* ── Common mistakes ────────────────────────────────────────────────── */}
       {topic.commonMistakes.length > 0 && (
         <section className="space-y-3">
-          <h2 className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+          <h2 className="text-[10px] font-black uppercase tracking-[0.22em] text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
             Common mistakes
           </h2>
           <ul className="space-y-2">
@@ -286,12 +286,12 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
       <section className="flex flex-wrap gap-2">
         <button
           onClick={() => void saveProgress(topic.id, { difficult: !progress?.difficult })}
-          className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-[10px] font-black uppercase tracking-[0.16em] text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300"
+          className="inline-flex items-center gap-2 rounded-full border border-[rgba(14,37,71,0.10)] bg-white px-4 py-2 text-[10px] font-black uppercase tracking-[0.16em] text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A] dark:text-[rgba(250,246,236,0.55)]"
         >
           <Star
             size={12}
             fill={progress?.difficult ? 'currentColor' : 'none'}
-            className="text-amber-500"
+            className="text-[#C9A24E]"
           />
           {progress?.difficult ? 'Marked difficult' : 'Mark difficult'}
         </button>
@@ -300,8 +300,8 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
           className={cn(
             'rounded-full px-4 py-2 text-[10px] font-black uppercase tracking-[0.16em]',
             progress?.completed
-              ? 'bg-emerald-600 text-white'
-              : 'bg-slate-950 text-white dark:bg-indigo-500',
+              ? 'bg-[#3B7A4D] text-white'
+              : 'bg-[#0E2547] text-[#FAF6EC] dark:bg-[#C9A24E] dark:text-[#0E2547]',
           )}
         >
           {progress?.completed ? 'Completed ✓' : 'Mark complete'}
@@ -318,17 +318,17 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
       )}
 
       {/* ── AI deep dive ───────────────────────────────────────────────────── */}
-      <section className="rounded-[1.8rem] border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-950">
+      <section className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-5 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
         <div className="flex items-start justify-between gap-3">
           <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+            <p className="text-[10px] font-black uppercase tracking-[0.22em] text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               AI deep dive
             </p>
-            <h3 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">
+            <h3 className="mt-1 text-xl font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]">
               Need a deeper explanation?
             </h3>
           </div>
-          <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+          <div className="rounded-full border border-[rgba(14,37,71,0.10)] w-9 h-9 flex items-center justify-center text-[#C9A24E] dark:border-[rgba(250,246,236,0.10)]">
             <Sparkles size={18} />
           </div>
         </div>
@@ -338,7 +338,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
             <button
               onClick={() => void requestAI()}
               disabled={aiLoading}
-              className="mt-4 inline-flex items-center gap-2 rounded-full bg-indigo-600 px-4 py-2 text-[10px] font-black uppercase tracking-[0.22em] text-white disabled:bg-slate-300 dark:disabled:bg-slate-700"
+              className="mt-4 inline-flex items-center gap-2 rounded-full bg-[#C9A24E] px-4 py-2 text-[10px] font-black uppercase tracking-[0.22em] text-[#0E2547] disabled:bg-[rgba(14,37,71,0.10)] disabled:text-[rgba(14,37,71,0.38)] dark:disabled:bg-[rgba(250,246,236,0.10)] dark:disabled:text-[rgba(250,246,236,0.38)]"
             >
               {aiLoading ? (
                 <Loader2 size={14} className="animate-spin" />
@@ -349,14 +349,14 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
             </button>
 
             {aiError && (
-              <p className="mt-3 text-sm font-medium text-rose-600 dark:text-rose-400">
+              <p className="mt-3 text-sm font-medium text-[#B3232A] dark:text-rose-400">
                 {aiError}
               </p>
             )}
 
             {aiExplanation && (
-              <div className="mt-4 space-y-3 rounded-[1.4rem] bg-slate-50 p-4 dark:bg-slate-900">
-                <p className={cn('wrap-anywhere font-medium text-slate-700 dark:text-slate-300', textClass)}>
+              <div className="mt-4 space-y-3 rounded-2xl bg-[#FAF6EC] p-4 dark:bg-[#0E2547]">
+                <p className={cn('wrap-anywhere font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]', textClass)}>
                   {aiExplanation.explanation}
                 </p>
                 {aiExplanation.rules.length > 0 && (
@@ -364,7 +364,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
                     {aiExplanation.rules.slice(0, 3).map((rule) => (
                       <li
                         key={rule}
-                        className={cn('wrap-anywhere font-medium text-slate-600 dark:text-slate-400', textClass)}
+                        className={cn('wrap-anywhere font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]', textClass)}
                       >
                         – {rule}
                       </li>

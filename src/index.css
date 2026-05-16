@@ -133,8 +133,35 @@
   }
 }
 
+@layer utilities {
+  .df-eyebrow {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: 10px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: #C9A24E;
+  }
+  .df-gold-rule::before {
+    content: '';
+    display: block;
+    height: 1px;
+    background: #C9A24E;
+    opacity: 0.9;
+    margin-bottom: 2px;
+  }
+  .df-gold-rule::after {
+    content: '';
+    display: block;
+    height: 0.5px;
+    background: #C9A24E;
+    opacity: 0.4;
+  }
+}
+
 @layer base {
   body {
-    @apply transition-colors duration-300 font-sans text-slate-900 bg-white overscroll-none;
+    @apply transition-colors duration-300 font-sans text-[#0E2547] bg-[#FAF6EC] overscroll-none;
+    @apply dark:text-[#FAF6EC] dark:bg-[#0E2547];
   }
 }

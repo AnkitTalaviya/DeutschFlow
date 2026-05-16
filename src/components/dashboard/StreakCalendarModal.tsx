@@ -125,21 +125,21 @@ export function StreakCalendarModal({ open, onClose, streak, studySessions }: Pr
             animate={{ y: 0 }}
             exit={{ y: '100%' }}
             transition={{ type: 'spring', damping: 30, stiffness: 350 }}
-            className="fixed inset-x-0 bottom-0 z-50 max-h-[88vh] overflow-y-auto rounded-t-3xl bg-white pb-[env(safe-area-inset-bottom)] dark:bg-slate-900"
+            className="fixed inset-x-0 bottom-0 z-50 max-h-[88vh] overflow-y-auto rounded-t-3xl bg-white pb-[env(safe-area-inset-bottom)] dark:bg-[#16315A]"
           >
             {/* Drag handle */}
-            <div className="mx-auto mt-3 h-1 w-10 rounded-full bg-slate-200 dark:bg-slate-700" />
+            <div className="mx-auto mt-3 h-1 w-10 rounded-full bg-[rgba(14,37,71,0.10)] dark:bg-[rgba(250,246,236,0.10)]" />
 
             {/* Header */}
             <div className="flex items-center justify-between px-5 pt-4 pb-3">
               <div className="flex items-center gap-2">
-                <Flame size={20} className="text-amber-500" />
-                <h2 className="text-lg font-black text-slate-950 dark:text-white">Streak History</h2>
+                <Flame size={20} className="text-[#C9A24E]" />
+                <h2 className="text-lg font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]">Streak History</h2>
               </div>
               <button
                 type="button"
                 onClick={onClose}
-                className="rounded-full bg-slate-100 p-2 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
+                className="rounded-full border border-[rgba(14,37,71,0.10)] p-2 text-[rgba(14,37,71,0.55)] transition-colors hover:bg-[#FAF6EC] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)] dark:hover:bg-[#0E2547]"
               >
                 <X size={18} />
               </button>
@@ -148,16 +148,16 @@ export function StreakCalendarModal({ open, onClose, streak, studySessions }: Pr
             {/* Stats row */}
             <div className="grid grid-cols-3 gap-3 px-5 pb-5">
               {[
-                { label: 'Current', value: `${streak}d`, color: 'text-amber-500' },
+                { label: 'Current', value: `${streak}d`, color: 'text-[#C9A24E]' },
                 { label: 'Longest', value: `${longestStreak}d`, color: 'text-[#0E2547] dark:text-[#C9A24E]' },
-                { label: 'Total Days', value: String(studyDates.size), color: 'text-emerald-500' },
+                { label: 'Total Days', value: String(studyDates.size), color: 'text-[#3B7A4D]' },
               ].map(({ label, value, color }) => (
                 <div
                   key={label}
-                  className="rounded-2xl bg-slate-50 p-3 text-center dark:bg-slate-800"
+                  className="rounded-2xl bg-[#FAF6EC] p-3 text-center dark:bg-[#0E2547]"
                 >
                   <p className={cn('text-2xl font-black', color)}>{value}</p>
-                  <p className="mt-0.5 text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                  <p className="mt-0.5 text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
                     {label}
                   </p>
                 </div>
@@ -169,18 +169,18 @@ export function StreakCalendarModal({ open, onClose, streak, studySessions }: Pr
               <button
                 type="button"
                 onClick={prevMonth}
-                className="rounded-full p-2 text-slate-500 transition-colors hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800"
+                className="rounded-full p-2 text-[rgba(14,37,71,0.55)] transition-colors hover:bg-[#FAF6EC] dark:text-[rgba(250,246,236,0.55)] dark:hover:bg-[#0E2547]"
               >
                 <ChevronLeft size={18} />
               </button>
-              <span className="text-sm font-black text-slate-800 dark:text-slate-100">
+              <span className="text-sm font-bold text-[#0E2547] dark:text-[#FAF6EC]">
                 {MONTHS[viewMonth]} {viewYear}
               </span>
               <button
                 type="button"
                 onClick={nextMonth}
                 disabled={isCurrentMonth}
-                className="rounded-full p-2 text-slate-500 transition-colors hover:bg-slate-100 disabled:opacity-25 dark:text-slate-400 dark:hover:bg-slate-800"
+                className="rounded-full p-2 text-[rgba(14,37,71,0.55)] transition-colors hover:bg-[#FAF6EC] disabled:opacity-25 dark:text-[rgba(250,246,236,0.55)] dark:hover:bg-[#0E2547]"
               >
                 <ChevronRight size={18} />
               </button>
@@ -191,7 +191,7 @@ export function StreakCalendarModal({ open, onClose, streak, studySessions }: Pr
               {DOW_LABELS.map((label, i) => (
                 <div
                   key={i}
-                  className="text-center text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500"
+                  className="text-center text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]"
                 >
                   {label}
                 </div>
@@ -213,10 +213,10 @@ export function StreakCalendarModal({ open, onClose, streak, studySessions }: Pr
                     <div
                       className={cn(
                         'flex h-9 w-9 items-center justify-center rounded-xl text-sm font-bold transition-colors',
-                        hasStudy && 'bg-amber-400 text-white shadow-sm shadow-amber-400/30',
+                        hasStudy && 'bg-[#C9A24E] text-white',
                         !hasStudy && isToday && 'ring-2 ring-[#0E2547] text-[#0E2547] dark:ring-[#C9A24E] dark:text-[#C9A24E]',
-                        !hasStudy && !isToday && !isFuture && 'text-slate-500 dark:text-slate-400',
-                        isFuture && 'text-slate-200 dark:text-slate-700',
+                        !hasStudy && !isToday && !isFuture && 'text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]',
+                        isFuture && 'text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]',
                       )}
                     >
                       {hasStudy ? (
@@ -231,9 +231,9 @@ export function StreakCalendarModal({ open, onClose, streak, studySessions }: Pr
             </div>
 
             {/* Legend */}
-            <div className="flex items-center justify-center gap-5 px-5 pb-6 text-[11px] font-medium text-slate-500 dark:text-slate-400">
+            <div className="flex items-center justify-center gap-5 px-5 pb-6 text-[11px] font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               <span className="flex items-center gap-1.5">
-                <span className="inline-flex h-4 w-4 items-center justify-center rounded bg-amber-400 text-[9px]">🔥</span>
+                <span className="inline-flex h-4 w-4 items-center justify-center rounded bg-[#C9A24E] text-[9px]">🔥</span>
                 Studied
               </span>
               <span className="flex items-center gap-1.5">

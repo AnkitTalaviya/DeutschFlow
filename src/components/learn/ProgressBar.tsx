@@ -10,12 +10,11 @@ export function ProgressBar({ value, className, barClassName }: ProgressBarProps
   const safeValue = Math.max(0, Math.min(100, value));
 
   return (
-    <div className={cn('h-2 w-full overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800', className)}>
+    <div className={cn('h-2 w-full overflow-hidden rounded-full bg-[rgba(14,37,71,0.10)] dark:bg-[rgba(250,246,236,0.10)]', className)}>
       <div
-        className={cn('h-full rounded-full bg-emerald-500 transition-all duration-500', barClassName)}
+        className={cn('h-full rounded-full bg-[#3B7A4D] transition-all duration-500', barClassName)}
         style={{ width: `${safeValue}%` }}
       />
     </div>
   );
 }
-

@@ -95,10 +95,10 @@ export function ForceUpdateScreen() {
           transition={{ delay: 0.25 }}
           className="space-y-2.5"
         >
-          <h1 className="text-2xl font-black text-white tracking-tight leading-tight">
+          <h1 className="font-serif text-2xl font-semibold text-[#FAF6EC] tracking-tight leading-tight">
             {title}
           </h1>
-          <p className="text-slate-300 text-sm font-medium leading-relaxed">
+          <p className="text-[rgba(250,246,236,0.70)] text-sm font-medium leading-relaxed">
             {message}
           </p>
         </motion.div>
@@ -111,19 +111,19 @@ export function ForceUpdateScreen() {
           className="w-full rounded-2xl bg-white/5 ring-1 ring-white/10 px-5 py-4 space-y-3"
         >
           <div className="flex items-center justify-between">
-            <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">
+            <span className="text-xs font-semibold text-[rgba(250,246,236,0.55)] uppercase tracking-wider">
               Installed
             </span>
-            <span className="text-sm font-black font-mono text-rose-400">
+            <span className="text-sm font-bold font-mono text-[#B3232A]">
               v{currentVersion || '—'}
             </span>
           </div>
           <div className="h-px w-full bg-white/10" />
           <div className="flex items-center justify-between">
-            <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">
+            <span className="text-xs font-semibold text-[rgba(250,246,236,0.55)] uppercase tracking-wider">
               Required
             </span>
-            <span className="text-sm font-black font-mono text-emerald-400">
+            <span className="text-sm font-bold font-mono text-[#3B7A4D]">
               v{latestVersion || '—'}
             </span>
           </div>
@@ -145,7 +145,7 @@ export function ForceUpdateScreen() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.65 }}
-          className="text-[11px] text-slate-500 font-semibold uppercase tracking-widest"
+          className="text-[11px] text-[rgba(250,246,236,0.38)] font-semibold uppercase tracking-widest"
         >
           DeutschFlow AI · Mandatory Update
         </motion.p>

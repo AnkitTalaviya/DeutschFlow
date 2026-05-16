@@ -1,7 +1,7 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import {
-  ArrowRight, BookOpen, Brain, ChevronRight,
-  Flame, GraduationCap, Mic2, Sparkles, Star, Trophy, MessageSquare,
+  ArrowRight, BookOpen, Bell, Brain, ChevronRight,
+  GraduationCap, Mic2, Sparkles, Star, MessageSquare,
 } from 'lucide-react';
 import { motion } from 'motion/react';
 
@@ -20,7 +20,33 @@ import type { AppView } from '../types';
 import { StreakCalendarModal } from './dashboard/StreakCalendarModal';
 import { WeeklyLearningChart } from './dashboard/WeeklyLearningChart';
 import { WeakAreasCard } from './dashboard/WeakAreasCard';
-import logo from '../assets/icon-mark.svg?url';
+
+function EditorialHeader({ right }: { right?: ReactNode }) {
+  return (
+    <div className="flex items-center justify-between px-5 h-11">
+      <div className="flex items-center gap-2.5">
+        <svg width="22" height="22" viewBox="0 0 40 40">
+          <rect x="1" y="1" width="38" height="38" rx="9" fill="currentColor" className="text-[#0E2547] dark:text-[#FAF6EC]"/>
+          <path d="M11 10h10c5 0 9 4.4 9 10s-4 10-9 10H11V10Zm5 4v12h4.5c2.7 0 4.7-2.6 4.7-6S23.2 14 20.5 14H16Z" fill="#C9A24E"/>
+          <rect x="10" y="9" width="3" height="1.5" fill="#C9A24E"/>
+          <rect x="10" y="29.5" width="3" height="1.5" fill="#C9A24E"/>
+        </svg>
+        <span className="font-serif text-lg font-semibold tracking-[-0.01em] text-[#0E2547] dark:text-[#FAF6EC]">
+          Deutsch<em className="text-[#C9A24E] not-italic font-medium">Flow</em>
+        </span>
+      </div>
+      {right}
+    </div>
+  );
+}
+
+function LevelChip({ level }: { level: string }) {
+  return (
+    <span className="font-sans font-bold text-[11px] tracking-[0.14em] px-2.5 py-1 rounded-[4px] bg-[rgba(201,162,78,0.18)] text-[#A8842F] dark:text-[#E0BC6B] border border-[rgba(201,162,78,0.40)]">
+      {level}
+    </span>
+  );
+}
 
 function queueCreateFlashcardIntent() {
   if (typeof window !== 'undefined') {
@@ -111,214 +137,145 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
   const firstName = profile.displayName.split(' ')[0] || 'Learner';
   const goalProgress = Math.min(100, Math.round((progress.estimatedMinutesToday / Math.max(dailyPlan.goalMinutes, 1)) * 100));
 
-  return (
-    <div className="mx-auto max-w-lg space-y-5 px-1 pt-2 pb-28">
+  const today = new Date();
+  const dayName = today.toLocaleDateString('en-US', { weekday: 'long' });
+  const dateStr = today.toLocaleDateString('en-US', { month: 'long', day: 'numeric' });
 
-      {/* ── Hero ─────────────────────────────────────────────────────── */}
-      <motion.section
-        initial={{ opacity: 0, y: -8 }}
-        animate={{ opacity: 1, y: 0 }}
-        className="rounded-[2rem] overflow-hidden bg-gradient-to-br from-[#0E2547] to-[#0b1d39] p-5 text-white shadow-lg shadow-[#0E2547]/30"
-      >
-        {/* Top row: brand + level */}
-        <div className="flex items-center justify-between mb-4">
-          <div className="flex items-center gap-2">
-            <img src={logo} alt="" className="w-6 h-6 object-contain opacity-90 brightness-0 invert" />
-            <span className="text-[10px] font-black uppercase tracking-[0.22em] text-white/70">DeutschFlow AI</span>
+  return (
+    <div className="mx-auto max-w-lg bg-[#FAF6EC] dark:bg-[#0E2547] min-h-screen">
+      {/* Status bar spacer */}
+      <div className="h-14" />
+
+      {/* Editorial Header */}
+      <EditorialHeader
+        right={
+          <div className="flex items-center gap-3">
+            <button
+              type="button"
+              onClick={() => setStreakCalendarOpen(true)}
+              className="flex items-center justify-center w-9 h-9 rounded-full border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] text-[#0E2547] dark:text-[#FAF6EC]"
+              aria-label="Notifications"
+            >
+              <Bell size={16} />
+            </button>
+            <LevelChip level={profile.level} />
           </div>
-          <span className="rounded-xl bg-white/15 px-3 py-1 text-sm font-black">{profile.level}</span>
+        }
+      />
+
+      {/* Scrollable content */}
+      <div className="px-5 pb-28 space-y-6 mt-4">
+
+        {/* Eyebrow date */}
+        <div>
+          <p className="df-eyebrow">{dayName} · {dateStr}</p>
+          <h1 className="mt-1 font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]" style={{ fontSize: '38px', lineHeight: 1.1 }}>
+            Guten Morgen,{' '}
+            <em style={{ fontStyle: 'italic', color: '#C9A24E' }}>{firstName}.</em>
+          </h1>
         </div>
 
-        {/* Greeting */}
-        <h1 className="text-2xl font-black tracking-tight">Hallo, {firstName} 👋</h1>
-
         {/* Stats row */}
-        <div className="mt-3 flex items-center gap-4 text-sm font-bold text-white/80">
+        <div className="grid grid-cols-3 divide-x divide-[rgba(14,37,71,0.10)] dark:divide-[rgba(250,246,236,0.10)]">
           <button
             type="button"
             onClick={() => setStreakCalendarOpen(true)}
-            className="flex items-center gap-1.5 transition-opacity active:opacity-70"
+            className="flex flex-col items-center py-3 gap-0.5 transition-opacity active:opacity-70"
           >
-            <Flame size={14} className="text-amber-300" />
-            {profile.streak ?? 0}d streak
+            <span className="font-serif text-[28px] font-semibold leading-none text-[#0E2547] dark:text-[#FAF6EC]">{profile.streak ?? 0}</span>
+            <span className="df-eyebrow" style={{ letterSpacing: '0.18em' }}>Streak</span>
           </button>
-          <span className="text-white/30">·</span>
-          <span className="flex items-center gap-1.5">
-            <Trophy size={14} className="text-yellow-300" />
-            {(profile.xp ?? 0).toLocaleString()} XP
-          </span>
-          {dueCount > 0 && (
-            <>
-              <span className="text-white/30">·</span>
-              <button
-                type="button"
-                onClick={() => setView('srs')}
-                className="flex items-center gap-1.5 text-rose-300 underline-offset-2 hover:underline active:opacity-70 transition-opacity"
-              >
-                <Brain size={14} />
-                {dueCount} due
-              </button>
-            </>
-          )}
-        </div>
-
-        {/* Progress bar */}
-        <div className="mt-4 space-y-1.5">
-          <div className="flex items-center justify-between text-[10px] font-black uppercase tracking-wider text-white/60">
-            <span>Today's goal</span>
-            <span>{progress.estimatedMinutesToday}/{dailyPlan.goalMinutes}m · {goalProgress}%</span>
+          <div className="flex flex-col items-center py-3 gap-0.5">
+            <span className="font-serif text-[28px] font-semibold leading-none text-[#0E2547] dark:text-[#FAF6EC]">{(profile.xp ?? 0).toLocaleString()}</span>
+            <span className="df-eyebrow" style={{ letterSpacing: '0.18em' }}>XP</span>
           </div>
-          <div className="h-1.5 overflow-hidden rounded-full bg-white/20">
-            <div
-              className="h-full rounded-full bg-white/80 transition-all duration-700"
-              style={{ width: `${goalProgress}%` }}
-            />
+          <div className="flex flex-col items-center py-3 gap-0.5">
+            <span className="font-serif text-[28px] font-semibold leading-none text-[#0E2547] dark:text-[#FAF6EC]">{progress.estimatedMinutesToday}<span className="text-base font-sans">m</span></span>
+            <span className="df-eyebrow" style={{ letterSpacing: '0.18em' }}>Today</span>
           </div>
         </div>
-      </motion.section>
 
-      {/* ── Primary CTA ──────────────────────────────────────────────── */}
-      <motion.button
-        initial={{ opacity: 0, y: 6 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.05 }}
-        onClick={() => setView('srs')}
-        className="w-full flex items-center justify-between gap-4 rounded-[2rem] border border-slate-200 bg-white px-5 py-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
-      >
-        <div className="flex items-center gap-4">
-          <div className={cn(
-            'flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl',
-            dueCount > 0
-              ? 'bg-[#0E2547] text-white'
-              : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300',
-          )}>
-            <Brain size={20} />
-          </div>
-          <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-              {dueCount > 0 ? 'Continue Learning' : 'Flashcards'}
-            </p>
-            <p className="mt-0.5 font-black text-slate-950 dark:text-white">
-              {dueCount > 0 ? `${dueCount} cards due now` : 'Queue is clear — great work!'}
-            </p>
-          </div>
-        </div>
-        <ArrowRight size={18} className="shrink-0 text-slate-300 dark:text-slate-600" />
-      </motion.button>
+        {/* Gold rule divider */}
+        <div className="df-gold-rule" />
 
-      {/* ── Feature Grid ─────────────────────────────────────────────── */}
-      <motion.section
-        initial={{ opacity: 0, y: 6 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.1 }}
-        className="space-y-2"
-      >
-        <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
-          All Features
-        </p>
-        <div className="grid grid-cols-3 gap-2.5">
-          {[
-            {
-              label: 'Learn Path',
-              sub: 'Grammar & lessons',
-              icon: GraduationCap,
-              color: 'text-emerald-600 bg-emerald-50 dark:text-emerald-300 dark:bg-emerald-950/40',
-              view: 'learn' as AppView,
-            },
-            {
-              label: 'Dictionary',
-              sub: 'Search & save',
-              icon: BookOpen,
-              color: 'text-amber-600 bg-amber-50 dark:text-amber-300 dark:bg-amber-950/40',
-              view: 'dictionary' as AppView,
-            },
-            {
-              label: 'Phrasebook',
-              sub: 'Real scenarios',
-              icon: MessageSquare,
-              color: 'text-sky-600 bg-sky-50 dark:text-sky-300 dark:bg-sky-950/40',
-              view: 'phrasebook' as AppView,
-            },
-            {
-              label: 'AI Stories',
-              sub: storyFeature.enabled ? 'Generate now' : 'Needs AI key',
-              icon: Sparkles,
-              color: storyFeature.enabled
-                ? 'text-[#0E2547] bg-[#0E2547]/8 dark:text-[#C9A24E] dark:bg-[#C9A24E]/10'
-                : 'text-slate-400 bg-slate-100 dark:text-slate-500 dark:bg-slate-800',
-              view: (storyFeature.enabled ? 'story' : 'profile') as AppView,
-              badge: storyFeature.enabled ? 'AI' : undefined,
-            },
-            {
-              label: 'Pronunciation',
-              sub: 'Speak & compare',
-              icon: Mic2,
-              color: 'text-rose-600 bg-rose-50 dark:text-rose-300 dark:bg-rose-950/40',
-              view: 'quiz' as AppView,
-            },
-            {
-              label: 'Starred',
-              sub: 'Saved words',
-              icon: Star,
-              color: 'text-yellow-600 bg-yellow-50 dark:text-yellow-300 dark:bg-yellow-950/40',
-              view: 'starred' as AppView,
-            },
-          ].map(({ label, sub, icon: Icon, color, view, badge }) => (
-            <button
-              key={label}
-              onClick={() => setView(view)}
-              className="relative flex flex-col items-center gap-2 rounded-[1.8rem] border border-slate-200 bg-white py-4 px-2 text-center shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#C9A24E]/30 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-[#C9A24E]/20"
-            >
-              <div className={cn('rounded-2xl p-3', color)}>
-                <Icon size={18} />
-              </div>
-              <div>
-                <p className="text-xs font-black text-slate-900 dark:text-white leading-tight">{label}</p>
-                <p className="text-[10px] font-medium text-slate-400 dark:text-slate-500 mt-0.5 leading-tight">{sub}</p>
-              </div>
-              {badge && (
-                <span className="absolute right-2 top-2 rounded-full bg-[#C9A24E] px-1.5 py-0.5 text-[8px] font-black uppercase tracking-wider text-[#0E2547]">
-                  {badge}
-                </span>
+        {/* Daily Plan card */}
+        <motion.div
+          initial={{ opacity: 0, y: 8 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="bg-white dark:bg-[#16315A] rounded-2xl border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] overflow-hidden"
+        >
+          <div className="px-5 pt-5 pb-4">
+            <div className="flex items-center justify-between mb-3">
+              <p className="df-eyebrow">Heute · Dein Plan</p>
+              <span className="font-sans text-[11px] font-semibold text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">{goalProgress}%</span>
+            </div>
+            <p className="font-serif text-[#0E2547] dark:text-[#FAF6EC] font-semibold" style={{ fontSize: '18px', lineHeight: 1.3 }}>
+              {dueCount > 0 ? (
+                <><em style={{ color: '#C9A24E', fontStyle: 'italic' }}>{dueCount} Karten</em> stehen zur Wiederholung bereit.</>
+              ) : (
+                <>Keine Karten fällig — <em style={{ color: '#C9A24E', fontStyle: 'italic' }}>weiter so!</em></>
               )}
+            </p>
+            {/* Progress bar */}
+            <div className="mt-4 h-0.5 bg-[rgba(14,37,71,0.10)] dark:bg-[rgba(250,246,236,0.10)] rounded-full overflow-hidden">
+              <div className="h-full bg-[#C9A24E] transition-all duration-700" style={{ width: `${goalProgress}%` }} />
+            </div>
+          </div>
+
+          {/* Task rows */}
+          {[
+            { n: '01', label: dueCount > 0 ? `${dueCount} Flashcards wiederholen` : 'Flashcards — alles erledigt', done: dueCount === 0, onClick: () => setView('srs') },
+            { n: '02', label: grammarBite?.title ?? 'Grammatik-Lektion', done: false, onClick: () => setView('learn') },
+            { n: '03', label: 'Tagesvokabular ansehen', done: false, onClick: () => setView('dictionary') },
+          ].map(({ n, label, done, onClick }) => (
+            <button
+              key={n}
+              type="button"
+              onClick={onClick}
+              className="w-full flex items-center gap-4 px-5 py-3.5 border-t border-[rgba(14,37,71,0.06)] dark:border-[rgba(250,246,236,0.06)] transition-colors hover:bg-[rgba(201,162,78,0.04)]"
+            >
+              <span className="font-serif text-[13px] font-semibold italic text-[#C9A24E] shrink-0 w-6">{n}</span>
+              <span className={cn(
+                'flex-1 text-sm font-medium text-left',
+                done ? 'text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)] line-through' : 'text-[#0E2547] dark:text-[#FAF6EC]'
+              )}>{label}</span>
+              <ChevronRight size={14} className="text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)] shrink-0" />
             </button>
           ))}
-        </div>
-      </motion.section>
+        </motion.div>
 
-      {/* ── Today Snapshot ───────────────────────────────────────────── */}
-      <motion.section
-        initial={{ opacity: 0, y: 6 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.15 }}
-        className="space-y-2"
-      >
-        <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
-          Today
-        </p>
-
-        {/* Word of the day */}
-        <button
-          onClick={() => setView('dictionary')}
-          className="w-full flex items-center justify-between gap-4 rounded-[2rem] border border-slate-200 bg-white px-5 py-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-amber-200 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
+        {/* Weekly chart card */}
+        <motion.div
+          initial={{ opacity: 0, y: 8 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.05 }}
+          className="bg-white dark:bg-[#16315A] rounded-2xl border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] p-5"
         >
-          <div className="flex items-center gap-3 min-w-0">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-amber-50 text-amber-600 dark:bg-amber-950/40 dark:text-amber-300">
-              <BookOpen size={16} />
-            </div>
-            <div className="min-w-0">
-              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">Word of the day</p>
-              {dailyWord ? (
-                <>
-                  <p className="font-black text-slate-950 dark:text-white truncate">{dailyWord.word}</p>
-                  <p className="text-xs font-medium text-slate-500 dark:text-slate-400 truncate">{dailyWord.translation}</p>
-                </>
-              ) : (
-                <p className="font-black text-slate-400 dark:text-slate-500">Open dictionary to load words</p>
-              )}
-            </div>
-          </div>
-          <div className="flex items-center gap-2 shrink-0">
+          <p className="df-eyebrow mb-4">Diese Woche</p>
+          <WeeklyLearningChart studySessions={progress.studySessions} />
+        </motion.div>
+
+        {/* 2-column bottom row */}
+        <motion.div
+          initial={{ opacity: 0, y: 8 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.1 }}
+          className="grid grid-cols-2 gap-3"
+        >
+          {/* Daily Word card */}
+          <button
+            onClick={() => setView('dictionary')}
+            className="bg-white dark:bg-[#16315A] rounded-2xl border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] p-4 text-left transition-colors hover:border-[rgba(201,162,78,0.40)]"
+          >
+            <p className="df-eyebrow mb-2">Wort des Tages</p>
+            {dailyWord ? (
+              <>
+                <p className="font-serif text-[20px] font-semibold text-[#0E2547] dark:text-[#FAF6EC] leading-tight">{dailyWord.word}</p>
+                <p className="text-xs font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)] mt-1">{dailyWord.translation}</p>
+              </>
+            ) : (
+              <p className="text-xs font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">Wörterbuch öffnen</p>
+            )}
             {dailyWords.length > 1 && (
               <button
                 type="button"
@@ -327,74 +284,130 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
                   setDailyWordIndex((i) => (i + 1) % dailyWords.length);
                   setVocabBrowseCount((c) => c + 1);
                 }}
-                className="rounded-xl border border-slate-200 px-2.5 py-1.5 text-[10px] font-black uppercase tracking-wider text-slate-500 dark:border-slate-700 dark:text-slate-400"
+                className="mt-3 text-[10px] font-semibold tracking-[0.14em] uppercase text-[#C9A24E]"
               >
-                Next
+                Nächstes →
               </button>
             )}
-            <ChevronRight size={16} className="text-slate-300 dark:text-slate-600" />
-          </div>
-        </button>
+          </button>
 
-        {/* Grammar bite */}
-        <button
-          onClick={() => setView('learn')}
-          className="w-full flex items-center justify-between gap-4 rounded-[2rem] border border-slate-200 bg-white px-5 py-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-emerald-200 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
-        >
-          <div className="flex items-center gap-3 min-w-0">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-600 dark:bg-emerald-950/40 dark:text-emerald-300">
-              <GraduationCap size={16} />
+          {/* Story card */}
+          <button
+            onClick={() => setView(storyFeature.enabled ? 'story' : 'profile')}
+            className="bg-[#0E2547] dark:bg-[#16315A] rounded-2xl border border-[rgba(201,162,78,0.30)] p-4 text-left relative overflow-hidden transition-opacity active:opacity-80"
+          >
+            <div className="absolute top-2 right-2">
+              <span className="font-serif text-[56px] font-semibold italic text-[rgba(201,162,78,0.18)] leading-none select-none">A</span>
             </div>
-            <div className="min-w-0">
-              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">Grammar bite</p>
-              <p className="font-black text-slate-950 dark:text-white truncate">
-                {grammarBite?.title ?? 'Open your learning path'}
-              </p>
-              {grammarBite?.summary && (
-                <p className="text-xs font-medium text-slate-500 dark:text-slate-400 truncate">{grammarBite.summary}</p>
+            <p className="df-eyebrow mb-2">KI-Geschichten</p>
+            <p className="font-serif text-[16px] font-semibold text-[#FAF6EC] leading-tight relative z-10">
+              {storyFeature.enabled ? (
+                <>Neue <em style={{ color: '#C9A24E', fontStyle: 'italic' }}>Geschichte</em> erstellen</>
+              ) : (
+                <>KI-Schlüssel <em style={{ color: '#C9A24E', fontStyle: 'italic' }}>einrichten</em></>
               )}
-            </div>
-          </div>
-          <ChevronRight size={16} className="shrink-0 text-slate-300 dark:text-slate-600" />
-        </button>
+            </p>
+            <p className="text-[10px] font-medium text-[rgba(250,246,236,0.55)] mt-1 relative z-10">
+              {storyFeature.enabled ? 'Immersives Lesen' : 'Gemini API benötigt'}
+            </p>
+          </button>
+        </motion.div>
 
-        {/* Create flashcard quick action */}
-        <button
-          onClick={() => { queueCreateFlashcardIntent(); setView('srs'); }}
-          className="w-full flex items-center justify-between gap-4 rounded-[2rem] border border-slate-200 bg-white px-5 py-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#C9A24E]/30 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
+        {/* Features grid */}
+        <motion.section
+          initial={{ opacity: 0, y: 6 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.15 }}
+          className="space-y-3"
         >
-          <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-[#0E2547]/8 text-[#0E2547] dark:bg-[#C9A24E]/10 dark:text-[#C9A24E]">
-              <Brain size={16} />
-            </div>
-            <div>
-              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">Quick add</p>
-              <p className="font-black text-slate-950 dark:text-white">Create a flashcard</p>
-            </div>
+          <p className="df-eyebrow">Alle Funktionen</p>
+          <div className="grid grid-cols-3 gap-2.5">
+            {[
+              { label: 'Lernpfad', sub: 'Grammatik', icon: GraduationCap, view: 'learn' as AppView },
+              { label: 'Wörterbuch', sub: 'Suche & Speichern', icon: BookOpen, view: 'dictionary' as AppView },
+              { label: 'Phrasebook', sub: 'Alltagssätze', icon: MessageSquare, view: 'phrasebook' as AppView },
+              { label: 'KI Storys', sub: storyFeature.enabled ? 'Jetzt generieren' : 'Schlüssel nötig', icon: Sparkles, view: (storyFeature.enabled ? 'story' : 'profile') as AppView, badge: storyFeature.enabled ? 'AI' : undefined },
+              { label: 'Aussprache', sub: 'Sprechen & Vergleich', icon: Mic2, view: 'quiz' as AppView },
+              { label: 'Gespeichert', sub: 'Markierte Wörter', icon: Star, view: 'starred' as AppView },
+            ].map(({ label, sub, icon: Icon, view, badge }) => (
+              <button
+                key={label}
+                onClick={() => setView(view)}
+                className="relative flex flex-col items-center gap-2 rounded-2xl border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] bg-white dark:bg-[#16315A] py-4 px-2 text-center transition-all hover:border-[rgba(201,162,78,0.40)]"
+              >
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[rgba(14,37,71,0.06)] dark:bg-[rgba(250,246,236,0.06)] text-[#0E2547] dark:text-[#FAF6EC]">
+                  <Icon size={16} />
+                </div>
+                <div>
+                  <p className="text-[11px] font-semibold text-[#0E2547] dark:text-[#FAF6EC] leading-tight">{label}</p>
+                  <p className="text-[9px] font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)] mt-0.5 leading-tight">{sub}</p>
+                </div>
+                {badge && (
+                  <span className="absolute right-1.5 top-1.5 rounded-sm bg-[#C9A24E] px-1 py-0.5 text-[8px] font-bold uppercase tracking-wider text-[#0E2547]">
+                    {badge}
+                  </span>
+                )}
+              </button>
+            ))}
           </div>
-          <ChevronRight size={16} className="shrink-0 text-slate-300 dark:text-slate-600" />
-        </button>
-      </motion.section>
+        </motion.section>
 
-      {/* ── Weekly Activity ──────────────────────────────────────────── */}
-      <motion.div
-        initial={{ opacity: 0, y: 6 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.2 }}
-      >
-        <WeeklyLearningChart studySessions={progress.studySessions} />
-      </motion.div>
+        {/* Weak Areas */}
+        {(progress.weakWords.length > 0 || progress.weakGrammar.length > 0) && (
+          <motion.div
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.2 }}
+          >
+            <WeakAreasCard weakWords={progress.weakWords} weakGrammar={progress.weakGrammar} />
+          </motion.div>
+        )}
 
-      {/* ── Weak Areas ──────────────────────────────────────────────── */}
-      {(progress.weakWords.length > 0 || progress.weakGrammar.length > 0) && (
+        {/* Flashcard quick actions */}
         <motion.div
           initial={{ opacity: 0, y: 6 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.25 }}
+          transition={{ delay: 0.22 }}
+          className="space-y-2"
         >
-          <WeakAreasCard weakWords={progress.weakWords} weakGrammar={progress.weakGrammar} />
+          <motion.button
+            onClick={() => setView('srs')}
+            className="w-full flex items-center justify-between gap-4 rounded-2xl border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] bg-white dark:bg-[#16315A] px-5 py-4 text-left transition-colors hover:border-[rgba(201,162,78,0.40)]"
+          >
+            <div className="flex items-center gap-4">
+              <div className={cn(
+                'flex h-11 w-11 shrink-0 items-center justify-center rounded-xl',
+                dueCount > 0 ? 'bg-[#0E2547] dark:bg-[#C9A24E] text-white dark:text-[#0E2547]' : 'bg-[rgba(14,37,71,0.06)] dark:bg-[rgba(250,246,236,0.06)] text-[#0E2547] dark:text-[#FAF6EC]',
+              )}>
+                <Brain size={18} />
+              </div>
+              <div>
+                <p className="df-eyebrow mb-0.5">{dueCount > 0 ? 'Weiterlernen' : 'Flashcards'}</p>
+                <p className="text-sm font-semibold text-[#0E2547] dark:text-[#FAF6EC]">
+                  {dueCount > 0 ? `${dueCount} Karten fällig` : 'Alles erledigt — super!'}
+                </p>
+              </div>
+            </div>
+            <ArrowRight size={16} className="shrink-0 text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]" />
+          </motion.button>
+
+          <button
+            onClick={() => { queueCreateFlashcardIntent(); setView('srs'); }}
+            className="w-full flex items-center justify-between gap-4 rounded-2xl border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] bg-white dark:bg-[#16315A] px-5 py-4 text-left transition-colors hover:border-[rgba(201,162,78,0.40)]"
+          >
+            <div className="flex items-center gap-4">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[rgba(14,37,71,0.06)] dark:bg-[rgba(250,246,236,0.06)] text-[#0E2547] dark:text-[#FAF6EC]">
+                <Brain size={18} />
+              </div>
+              <div>
+                <p className="df-eyebrow mb-0.5">Schnellzugang</p>
+                <p className="text-sm font-semibold text-[#0E2547] dark:text-[#FAF6EC]">Karteikarte erstellen</p>
+              </div>
+            </div>
+            <ChevronRight size={16} className="shrink-0 text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]" />
+          </button>
         </motion.div>
-      )}
+      </div>
 
       <StreakCalendarModal
         open={streakCalendarOpen}

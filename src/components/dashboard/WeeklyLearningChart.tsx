@@ -36,18 +36,18 @@ export function WeeklyLearningChart({
   const isCurrentWeek = weekOffset === 0;
 
   return (
-    <section className="space-y-4 rounded-[2rem] border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+    <section className="space-y-4 rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-5 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
       {/* Header row */}
       <div className="flex items-start justify-between gap-3">
         <div>
-          <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+          <p className="text-[10px] font-black uppercase tracking-[0.25em] text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
             Weekly Activity
           </p>
-          <h2 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">
+          <h2 className="mt-1 text-xl font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]">
             {isCurrentWeek ? 'This week' : dateRange}
           </h2>
           {isCurrentWeek && (
-            <p className="mt-0.5 text-xs font-medium text-slate-400 dark:text-slate-500">
+            <p className="mt-0.5 text-xs font-medium text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
               {dateRange}
             </p>
           )}
@@ -59,7 +59,7 @@ export function WeeklyLearningChart({
             type="button"
             onClick={() => setWeekOffset((w) => Math.min(w + 1, MAX_WEEKS_BACK))}
             disabled={weekOffset >= MAX_WEEKS_BACK}
-            className="rounded-xl bg-slate-100 p-2 text-slate-500 transition-colors hover:bg-slate-200 disabled:opacity-25 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
+            className="rounded-full border border-[rgba(14,37,71,0.10)] p-2 text-[rgba(14,37,71,0.55)] transition-colors hover:bg-[#FAF6EC] disabled:opacity-25 dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)] dark:hover:bg-[#0E2547]"
             aria-label="Previous week"
           >
             <ChevronLeft size={16} />
@@ -68,7 +68,7 @@ export function WeeklyLearningChart({
             type="button"
             onClick={() => setWeekOffset((w) => Math.max(w - 1, 0))}
             disabled={isCurrentWeek}
-            className="rounded-xl bg-slate-100 p-2 text-slate-500 transition-colors hover:bg-slate-200 disabled:opacity-25 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
+            className="rounded-full border border-[rgba(14,37,71,0.10)] p-2 text-[rgba(14,37,71,0.55)] transition-colors hover:bg-[#FAF6EC] disabled:opacity-25 dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)] dark:hover:bg-[#0E2547]"
             aria-label="Next week"
           >
             <ChevronRight size={16} />
@@ -79,14 +79,14 @@ export function WeeklyLearningChart({
       {/* Mini stats */}
       <div className="flex items-center gap-4 text-xs font-bold">
         <span className="flex items-center gap-1.5">
-          <span className="h-2.5 w-2.5 rounded-full bg-[#0E2547]" />
-          <span className="text-slate-500 dark:text-slate-400">
+          <span className="h-2.5 w-2.5 rounded-full bg-[#0E2547] dark:bg-[#FAF6EC]" />
+          <span className="text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
             {totalReviewed} reviewed
           </span>
         </span>
         <span className="flex items-center gap-1.5">
-          <span className="h-2.5 w-2.5 rounded-full bg-emerald-500" />
-          <span className="text-slate-500 dark:text-slate-400">
+          <span className="h-2.5 w-2.5 rounded-full bg-[#3B7A4D]" />
+          <span className="text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
             {totalRetained} retained
           </span>
         </span>

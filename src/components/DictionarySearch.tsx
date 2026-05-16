@@ -970,27 +970,39 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
   const displayExamples = freeExamples.length > 0 ? freeExamples.slice(0, 3) : ponsExamples;
 
   return (
-    <div className="mx-auto max-w-lg space-y-8 p-4 pb-24 transition-colors duration-300 sm:p-6">
-      <header className="space-y-3">
+    <div className="mx-auto max-w-lg space-y-6 bg-[#FAF6EC] dark:bg-[#0E2547] min-h-screen p-5 pb-24">
+      {/* Status bar spacer */}
+      <div className="h-9" />
+
+      <header className="space-y-4">
         <div className="flex items-center justify-between">
-          <h1 className="text-3xl font-black leading-none tracking-tight text-slate-900 dark:text-white">Lexikon</h1>
-          <div className="flex items-center gap-1.5 rounded-full bg-slate-900 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-white shadow-sm dark:bg-indigo-600">
-            <Star size={10} fill="currentColor" /> {starredWords.size} Starred
+          <div>
+            <p className="df-eyebrow mb-1">Wörterbuch</p>
+            <h1 className="font-serif text-[32px] font-semibold tracking-[-0.02em] leading-none text-[#0E2547] dark:text-[#FAF6EC]">
+              Deutsch<em className="text-[#C9A24E] not-italic">Flow</em>
+            </h1>
           </div>
+          <button
+            onClick={() => setView?.('srs')}
+            className="flex items-center gap-1.5 font-sans font-bold text-[11px] tracking-[0.14em] uppercase px-2.5 py-1 rounded-[4px] bg-[rgba(201,162,78,0.18)] text-[#A8842F] dark:text-[#E0BC6B] border border-[rgba(201,162,78,0.40)]"
+          >
+            <Star size={10} fill="currentColor" /> {starredWords.size}
+          </button>
         </div>
 
+        {/* Tab row */}
         <div className="flex gap-2">
-          <div className="flex items-center gap-1.5 rounded-full bg-indigo-600 px-4 py-2 text-[10px] font-black uppercase tracking-widest text-white">
+          <div className="flex items-center gap-1.5 rounded-full bg-[#0E2547] dark:bg-[#C9A24E] px-4 py-2 text-[10px] font-bold uppercase tracking-[0.12em] text-[#FAF6EC] dark:text-[#0E2547]">
             <SearchIcon size={11} />
-            Dictionary
+            Lexikon
           </div>
           {setView && (
             <button
               onClick={() => setView('phrasebook')}
-              className="flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-[10px] font-black uppercase tracking-widest text-slate-500 transition-colors hover:border-indigo-300 hover:text-indigo-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400 dark:hover:border-indigo-600 dark:hover:text-indigo-400"
+              className="flex items-center gap-1.5 rounded-full border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] bg-white dark:bg-[rgba(250,246,236,0.04)] px-4 py-2 text-[10px] font-bold uppercase tracking-[0.12em] text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)] transition-colors"
             >
               <MessageSquareText size={11} />
-              Real Life Scenarios
+              Redewendungen
             </button>
           )}
         </div>
@@ -1003,7 +1015,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
         }}
         className="group relative z-20"
       >
-        <div className="flex overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-sm transition-all group-focus-within:border-indigo-600 group-focus-within:bg-white dark:border-slate-700 dark:bg-slate-800 dark:group-focus-within:border-indigo-400 dark:group-focus-within:bg-slate-900">
+        <div className="flex overflow-hidden rounded-xl border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] bg-white dark:bg-[#16315A] transition-all group-focus-within:border-[rgba(201,162,78,0.60)]">
           <input
             type="text"
             value={queryStr}
@@ -1012,15 +1024,15 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
               if (result) setResult(null);
             }}
             onFocus={() => queryStr.trim().length > 1 && suggestions.length > 0 && setShowSuggestions(true)}
-            placeholder="Search in German or English..."
-            className="flex-1 bg-transparent p-4 text-lg font-bold text-slate-900 placeholder:text-slate-300 focus:outline-none dark:text-white dark:placeholder:text-slate-600"
+            placeholder="Auf Deutsch oder Englisch suchen..."
+            className="flex-1 bg-transparent px-4 py-3.5 text-base font-medium text-[#0E2547] dark:text-[#FAF6EC] placeholder:text-[rgba(14,37,71,0.30)] dark:placeholder:text-[rgba(250,246,236,0.30)] focus:outline-none"
           />
           <button
             type="submit"
             disabled={loading}
-            className="flex items-center justify-center bg-slate-900 px-6 text-white transition-colors hover:bg-black disabled:bg-slate-200 dark:bg-indigo-600 dark:hover:bg-indigo-700 dark:disabled:bg-slate-800"
+            className="flex items-center justify-center bg-[#C9A24E] px-5 text-[#0E2547] transition-colors hover:bg-[#E0BC6B] disabled:opacity-50"
           >
-            {loading ? <Loader2 size={20} className="animate-spin text-slate-400" /> : <SearchIcon size={20} />}
+            {loading ? <Loader2 size={18} className="animate-spin" /> : <SearchIcon size={18} />}
           </button>
         </div>
 
@@ -1030,7 +1042,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
               initial={{ opacity: 0, y: -5 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -5 }}
-              className="absolute left-0 right-0 top-full z-50 mt-2 overflow-hidden rounded-xl border border-slate-200 bg-white p-1 shadow-xl dark:border-slate-700 dark:bg-slate-900"
+              className="absolute left-0 right-0 top-full z-50 mt-2 overflow-hidden rounded-xl border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] bg-white dark:bg-[#16315A] p-1"
             >
               {suggestions.map((suggestion, index) => (
                 <button
@@ -1039,10 +1051,10 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
                   onClick={() => {
                     void handleSearch(suggestion);
                   }}
-                  className="flex w-full items-center gap-3 rounded-lg p-3 text-left transition-colors hover:bg-slate-50 dark:hover:bg-slate-800"
+                  className="flex w-full items-center gap-3 rounded-lg p-3 text-left transition-colors hover:bg-[rgba(201,162,78,0.06)]"
                 >
-                  <Sparkles size={12} className="text-indigo-400 dark:text-indigo-500" />
-                  <span className="text-sm font-bold text-slate-700 dark:text-slate-300">{suggestion}</span>
+                  <Sparkles size={12} className="text-[#C9A24E]" />
+                  <span className="font-serif text-sm font-semibold text-[#0E2547] dark:text-[#FAF6EC]">{suggestion}</span>
                 </button>
               ))}
             </motion.div>
@@ -1051,12 +1063,12 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
       </form>
 
       {error && (
-        <p className="text-center text-[10px] font-bold uppercase tracking-widest text-rose-500">{error}</p>
+        <p className="text-center text-[10px] font-bold uppercase tracking-widest text-[#B3232A]">{error}</p>
       )}
 
       {translatedFrom && result && (
-        <p className="text-center text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-          Translated from English: {translatedFrom}
+        <p className="text-center text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
+          Übersetzt aus dem Englischen: {translatedFrom}
         </p>
       )}
 
@@ -1066,57 +1078,57 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
             initial={{ y: 20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: -20, opacity: 0 }}
-            className="group space-y-4 rounded-2xl border border-slate-100 bg-white p-5 shadow-sm transition-all dark:border-slate-800 dark:bg-slate-900"
+            className="group space-y-4 rounded-2xl border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] bg-white dark:bg-[#16315A] p-5 transition-all"
           >
             <div className="flex items-start justify-between gap-3">
-              <div className="space-y-2">
-                <h4 className="text-xl font-black tracking-tight text-slate-800 dark:text-white">
+              <div className="space-y-1.5">
+                <h4 className="font-serif text-[28px] font-semibold tracking-[-0.02em] leading-none text-[#0E2547] dark:text-[#FAF6EC]">
                   {searchedQuery}
                 </h4>
                 <aside className="flex flex-wrap items-center gap-3">
                   {result.pronunciation && (
-                    <p className="font-mono text-sm text-indigo-600 dark:text-indigo-400">
+                    <p className="font-mono text-sm text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
                       {result.pronunciation}
                     </p>
                   )}
                   {result.word !== (searchedQuery || result.word) && (
-                    <p className="text-sm font-semibold text-slate-600 dark:text-slate-300">
+                    <p className="font-serif text-sm font-medium italic text-[#C9A24E]">
                       {result.word}
                     </p>
                   )}
                 </aside>
               </div>
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-1.5">
                 <button
                   onClick={() => {
                     void toggleStar();
                   }}
                   disabled={adding}
                   className={cn(
-                    'rounded-lg p-2 transition-all hover:bg-slate-50 dark:hover:bg-slate-800',
+                    'flex h-9 w-9 items-center justify-center rounded-full border transition-all',
                     starredWords.has(result.word)
-                      ? 'text-amber-500'
-                      : 'text-slate-200 hover:text-amber-500 dark:text-slate-700',
+                      ? 'border-[rgba(201,162,78,0.5)] bg-[rgba(201,162,78,0.12)] text-[#C9A24E]'
+                      : 'border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]',
                   )}
                 >
-                  <Star size={18} fill={starredWords.has(result.word) ? 'currentColor' : 'none'} />
+                  <Star size={16} fill={starredWords.has(result.word) ? 'currentColor' : 'none'} />
                 </button>
                 <button
                   onClick={playPronunciation}
-                  className="rounded-lg p-2 text-indigo-600 transition-all hover:bg-slate-50 dark:text-indigo-400 dark:hover:bg-slate-800"
+                  className="flex h-9 w-9 items-center justify-center rounded-full bg-[#C9A24E] text-[#0E2547] transition-all hover:bg-[#E0BC6B] active:scale-90"
                 >
-                  <Volume2 size={18} />
+                  <Volume2 size={16} />
                 </button>
               </div>
             </div>
 
             {speechTip && (
-              <p className="text-xs font-medium text-amber-600 dark:text-amber-400">
+              <p className="text-xs font-medium text-[#C9A24E]">
                 {speechTip}
               </p>
             )}
 
-            <div className="space-y-4 border-t border-slate-50 pt-3 dark:border-slate-800/50">
+            <div className="space-y-4 border-t border-[rgba(14,37,71,0.06)] dark:border-[rgba(250,246,236,0.06)] pt-3">
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
                   <p className="text-sm font-bold text-slate-500 dark:text-slate-400 sm:text-base">

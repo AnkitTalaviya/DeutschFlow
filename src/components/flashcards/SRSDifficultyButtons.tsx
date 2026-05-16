@@ -26,48 +26,76 @@ export function SRSDifficultyButtons({
           onClick={onFlip}
           disabled={disabled}
           className={cn(
-            'flex w-full items-center justify-center rounded-2xl border border-slate-200 bg-white py-4 text-[11px] font-black uppercase tracking-[0.22em] text-slate-600 shadow-sm transition-all',
-            'hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-md active:scale-[0.98]',
-            'disabled:opacity-50 disabled:shadow-none',
-            'dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300',
+            'flex w-full items-center justify-center rounded-full bg-[#0E2547] dark:bg-[#C9A24E] py-4 text-[11px] font-bold uppercase tracking-[0.22em] text-[#FAF6EC] dark:text-[#0E2547] transition-all',
+            'active:scale-[0.98] disabled:opacity-50',
           )}
           aria-label="Flip card to see answer"
         >
-          Show Answer
+          Antwort zeigen
         </button>
       )}
 
-      {/* Hard / Known — visible after flip */}
+      {/* Grade buttons — visible after flip */}
       {flipped && (
-        <div className="grid grid-cols-2 gap-3">
-          {/* Hard */}
+        <div className="grid grid-cols-4 gap-2">
+          {/* Nochmal */}
+          <button
+            onClick={() => onRate('again')}
+            disabled={disabled}
+            className={cn(
+              'flex flex-col items-center justify-center gap-1 rounded-xl py-3 transition-all active:scale-[0.97]',
+              'bg-[#B3232A] text-white',
+              'disabled:opacity-50',
+            )}
+            aria-label={`Mark ${item.word} as Again`}
+          >
+            <span className="text-[12px] font-bold tracking-[-0.005em]">Nochmal</span>
+            <span className="font-mono text-[9px] opacity-75">&lt;1m</span>
+          </button>
+
+          {/* Schwer */}
           <button
             onClick={() => onRate('hard')}
             disabled={disabled}
             className={cn(
-              'flex flex-col items-center justify-center gap-1 rounded-2xl py-4 shadow-lg transition-all active:scale-[0.97]',
-              'bg-amber-400 text-amber-900 shadow-amber-400/30',
-              'hover:-translate-y-0.5 hover:bg-amber-500 hover:shadow-amber-500/35',
-              'disabled:opacity-50 disabled:shadow-none disabled:translate-y-0',
+              'flex flex-col items-center justify-center gap-1 rounded-xl py-3 transition-all active:scale-[0.97]',
+              'bg-[#FBF8F1] dark:bg-[rgba(250,246,236,0.08)] text-[#0E2547] dark:text-[#FAF6EC] border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)]',
+              'disabled:opacity-50',
             )}
-            aria-label={`Mark ${item.word} as Hard — save and review in a future session`}
+            aria-label={`Mark ${item.word} as Hard`}
           >
-            <span className="text-[13px] font-black uppercase tracking-[0.18em]">Hard</span>
+            <span className="text-[12px] font-bold tracking-[-0.005em]">Schwer</span>
+            <span className="font-mono text-[9px] opacity-60">6m</span>
           </button>
 
-          {/* Known */}
+          {/* Gut */}
+          <button
+            onClick={() => onRate('good')}
+            disabled={disabled}
+            className={cn(
+              'flex flex-col items-center justify-center gap-1 rounded-xl py-3 transition-all active:scale-[0.97]',
+              'bg-[#FBF8F1] dark:bg-[rgba(250,246,236,0.08)] text-[#0E2547] dark:text-[#FAF6EC] border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)]',
+              'disabled:opacity-50',
+            )}
+            aria-label={`Mark ${item.word} as Good`}
+          >
+            <span className="text-[12px] font-bold tracking-[-0.005em]">Gut</span>
+            <span className="font-mono text-[9px] opacity-60">1d</span>
+          </button>
+
+          {/* Leicht / Known */}
           <button
             onClick={onKnown}
             disabled={disabled}
             className={cn(
-              'flex items-center justify-center rounded-2xl py-4 shadow-lg transition-all active:scale-[0.97]',
-              'bg-emerald-500 text-white shadow-emerald-500/30',
-              'hover:-translate-y-0.5 hover:bg-emerald-600 hover:shadow-emerald-600/35',
-              'disabled:opacity-50 disabled:shadow-none disabled:translate-y-0',
+              'flex flex-col items-center justify-center gap-1 rounded-xl py-3 transition-all active:scale-[0.97]',
+              'bg-[#3B7A4D] text-white',
+              'disabled:opacity-50',
             )}
-            aria-label={`Mark ${item.word} as Known — skip without saving`}
+            aria-label={`Mark ${item.word} as Known`}
           >
-            <span className="text-[13px] font-black uppercase tracking-[0.18em]">Known</span>
+            <span className="text-[12px] font-bold tracking-[-0.005em]">Leicht</span>
+            <span className="font-mono text-[9px] opacity-75">4d</span>
           </button>
         </div>
       )}

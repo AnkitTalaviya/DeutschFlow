@@ -69,51 +69,94 @@ function Landing() {
   };
 
   return (
-    <div className="min-h-dvh bg-white dark:bg-slate-950 flex flex-col items-center justify-center p-6 sm:p-8 space-y-12 text-center w-full max-w-lg mx-auto overflow-hidden transition-colors duration-300">
-      <div className="space-y-6">
+    <div className="min-h-dvh bg-[#FAF6EC] dark:bg-[#0E2547] flex flex-col items-center justify-center relative overflow-hidden transition-colors duration-300">
+      {/* Decorative gate ornament */}
+      <svg
+        className="pointer-events-none absolute top-0 right-0 opacity-[0.06]"
+        width="280"
+        height="280"
+        viewBox="0 0 280 280"
+        fill="none"
+        aria-hidden
+      >
+        <circle cx="240" cy="40" r="140" stroke="#C9A24E" strokeWidth="1.5" />
+        <circle cx="240" cy="40" r="100" stroke="#C9A24E" strokeWidth="1" />
+        <circle cx="240" cy="40" r="60" stroke="#C9A24E" strokeWidth="0.5" />
+      </svg>
+
+      {/* Gold horizontal rule top */}
+      <div className="absolute top-0 left-0 right-0 h-0.5 bg-[#C9A24E] opacity-60" />
+
+      <div className="w-full max-w-sm px-6 py-12 space-y-10 text-center relative z-10">
+        {/* Brandmark */}
         <motion.div
-          initial={{ scale: 0.5, opacity: 0 }}
+          initial={{ scale: 0.7, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
-          className="w-20 h-20 sm:w-24 sm:h-24 mx-auto"
+          transition={{ duration: 0.5, ease: 'easeOut' }}
+          className="flex flex-col items-center gap-5"
         >
-          <img src={logo} alt="DeutschFlow AI" className="w-full h-full object-contain dark:brightness-0 dark:invert" />
+          <svg width="48" height="48" viewBox="0 0 40 40">
+            <rect x="1" y="1" width="38" height="38" rx="9" fill="currentColor" className="text-[#0E2547] dark:text-[#FAF6EC]"/>
+            <path d="M11 10h10c5 0 9 4.4 9 10s-4 10-9 10H11V10Zm5 4v12h4.5c2.7 0 4.7-2.6 4.7-6S23.2 14 20.5 14H16Z" fill="#C9A24E"/>
+            <rect x="10" y="9" width="3" height="1.5" fill="#C9A24E"/>
+            <rect x="10" y="29.5" width="3" height="1.5" fill="#C9A24E"/>
+          </svg>
+
+          <div className="space-y-2">
+            <h1 className="font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]" style={{ fontSize: '44px', lineHeight: 1 }}>
+              Deutsch<em style={{ fontStyle: 'italic', color: '#C9A24E' }}>Flow</em>
+            </h1>
+            <p className="df-eyebrow">KI-gestütztes Deutschlernen</p>
+          </div>
         </motion.div>
-        <div className="space-y-2">
-          <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">
-            DeutschFlow <span className="text-[#C9A24E]">AI</span>
-          </h1>
-          <p className="text-lg sm:text-xl font-medium text-slate-400 dark:text-slate-500">
-            Advanced German learning, simplified.
+
+        {/* Gold double rule */}
+        <div className="df-gold-rule" />
+
+        {/* Tagline */}
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.15, duration: 0.4 }}
+        >
+          <p className="font-serif text-[#0E2547] dark:text-[#FAF6EC] font-semibold" style={{ fontSize: '22px', lineHeight: 1.3 }}>
+            Fortgeschrittenes Deutschlernen,{' '}
+            <em style={{ fontStyle: 'italic', color: '#C9A24E' }}>vereinfacht.</em>
           </p>
+        </motion.div>
+
+        {/* CTA */}
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.3 }}
+          className="space-y-4"
+        >
+          <button
+            onClick={handleSignIn}
+            disabled={loading}
+            className="w-full flex items-center justify-center gap-3 rounded-full bg-[#0E2547] dark:bg-[#FAF6EC] py-4 font-bold text-[11px] uppercase tracking-[0.2em] text-white dark:text-[#0E2547] transition-all active:scale-[0.97] disabled:opacity-50 hover:bg-[#16315A] dark:hover:bg-[#F2E9D2]"
+          >
+            <LogIn size={18} />
+            <span>{loading ? 'Wird geladen...' : 'Jetzt starten'}</span>
+          </button>
+          {(error || authError) && <p className="text-[#B3232A] text-sm font-medium text-center">{error || authError}</p>}
+          <InstallAppButton variant="landing" />
+          <p className="text-[10px] font-semibold tracking-[0.2em] uppercase text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
+            Mit Google anmelden · Fortschritt synchronisieren
+          </p>
+        </motion.div>
+
+        {/* Decorative CEFR levels */}
+        <div className="flex justify-center gap-8 opacity-20 pointer-events-none select-none">
+          <span className="font-serif text-xl italic text-[#0E2547] dark:text-[#FAF6EC]">A1</span>
+          <span className="font-serif text-xl italic text-[#C9A24E]">B2</span>
+          <span className="font-serif text-xl italic text-[#0E2547] dark:text-[#FAF6EC]">C1</span>
         </div>
       </div>
 
-      <motion.div
-        initial={{ scale: 0.9, opacity: 0 }}
-        animate={{ scale: 1, opacity: 1 }}
-        transition={{ delay: 0.2 }}
-        className="w-full space-y-4"
-      >
-        <button
-          onClick={handleSignIn}
-          disabled={loading}
-          className="w-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 hover:bg-black dark:hover:bg-slate-100 disabled:bg-slate-200 dark:disabled:bg-slate-800 p-5 rounded-3xl font-black text-lg flex items-center justify-center space-x-3 transition-all active:scale-95 shadow-xl shadow-slate-200 dark:shadow-none"
-        >
-          <LogIn size={24} />
-          <span>{loading ? 'Entering...' : 'Get Started'}</span>
-        </button>
-        {(error || authError) && <p className="text-red-500 text-sm font-medium text-center">{error || authError}</p>}
-        <InstallAppButton variant="landing" />
-        <p className="text-xs font-bold text-slate-300 dark:text-slate-700 uppercase tracking-[0.2em]">
-          Sign in with Google to sync progress
-        </p>
-      </motion.div>
-
-      <div className="absolute bottom-12 left-0 right-0 flex justify-center space-x-12 opacity-30 grayscale pointer-events-none">
-        <span className="text-2xl font-black italic">A1</span>
-        <span className="text-2xl font-black italic">B2</span>
-        <span className="text-2xl font-black italic">C1</span>
-      </div>
+      {/* Gold bottom rule */}
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-[#C9A24E] opacity-40" />
     </div>
   );
 }

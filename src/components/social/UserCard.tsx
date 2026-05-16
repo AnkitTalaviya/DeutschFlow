@@ -19,7 +19,7 @@ export function UserCard({
   const statsVisible = canViewStats(user, currentUid === user.uid);
 
   return (
-    <article className="rounded-[1.75rem] border border-slate-100 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+    <article className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-4 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
       <button
         type="button"
         onClick={() => onOpenProfile?.(user.uid)}
@@ -29,21 +29,21 @@ export function UserCard({
         <div className="min-w-0 flex-1">
           <div className="flex items-start justify-between gap-2">
             <div className="min-w-0">
-              <p className="truncate text-sm font-black text-slate-950 dark:text-white">{user.displayName}</p>
-              <p className="truncate text-xs font-bold text-indigo-600 dark:text-indigo-300">
+              <p className="truncate text-sm font-bold text-[#0E2547] dark:text-[#FAF6EC]">{user.displayName}</p>
+              <p className="truncate text-xs font-medium text-[#C9A24E]">
                 @{user.username || user.uid.slice(0, 8)}
               </p>
             </div>
             {followState.isMutual && (
-              <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-emerald-50 px-2 py-1 text-[9px] font-black uppercase tracking-widest text-emerald-600 dark:bg-emerald-950/30 dark:text-emerald-300">
+              <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-[rgba(59,122,77,0.12)] px-2 py-1 text-[9px] font-bold uppercase tracking-widest text-[#3B7A4D] dark:bg-[rgba(59,122,77,0.20)] dark:text-[#5BAF75]">
                 <UserRoundCheck size={10} />
                 Friends
               </span>
             )}
           </div>
 
-          <div className="mt-3 flex flex-wrap items-center gap-2 text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
-            <span className="rounded-full bg-indigo-50 px-2.5 py-1 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+          <div className="mt-3 flex flex-wrap items-center gap-2 text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
+            <span className="rounded-full bg-[rgba(14,37,71,0.08)] px-2.5 py-1 text-[#0E2547] dark:bg-[rgba(201,162,78,0.15)] dark:text-[#C9A24E]">
               {user.level}
             </span>
             {statsVisible && <span>{(user.xp ?? 0).toLocaleString()} XP</span>}

@@ -1,5 +1,4 @@
-import { useState } from 'react';
-import { Sparkles, Loader2 } from 'lucide-react';
+import { Sparkles } from 'lucide-react';
 import { useBilling } from '../../hooks/useBilling';
 import { BILLING_PLANS } from '../../lib/billing/billingTypes';
 import { cn } from '../../lib/utils';
@@ -11,68 +10,42 @@ interface UpgradePromptProps {
 }
 
 export function UpgradePrompt({ feature, className, onViewPricing }: UpgradePromptProps) {
-  const { upgrade } = useBilling();
-  const [loading, setLoading] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-
+  const { upgrade: _upgrade } = useBilling();
   const plan = BILLING_PLANS.pro;
-
-  const handleUpgrade = async () => {
-    setLoading(true);
-    setError(null);
-    try {
-      await upgrade('pro');
-    } catch (e) {
-      setError(e instanceof Error ? e.message : 'Could not start checkout.');
-      setLoading(false);
-    }
-  };
 
   return (
     <div
       className={cn(
-        'rounded-[1.5rem] border border-indigo-100 bg-gradient-to-br from-indigo-50 to-violet-50 p-5 dark:border-indigo-900/40 dark:from-indigo-950/30 dark:to-violet-950/20',
+        'rounded-2xl border border-[rgba(201,162,78,0.25)] bg-[rgba(201,162,78,0.06)] p-5 dark:border-[rgba(201,162,78,0.20)] dark:bg-[rgba(201,162,78,0.08)]',
         className,
       )}
     >
       <div className="flex items-start gap-3">
-        <div className="rounded-xl bg-indigo-600 p-2 text-white">
+        <div className="flex h-10 w-10 items-center justify-center rounded-full border border-[rgba(201,162,78,0.30)] text-[#C9A24E]">
           <Sparkles size={16} />
         </div>
         <div className="flex-1 space-y-1">
-          <p className="text-sm font-black text-slate-900 dark:text-white">
+          <p className="font-serif text-sm font-semibold text-[#0E2547] dark:text-[#FAF6EC]">
             {feature ? `${feature} requires Pro` : 'Upgrade to Pro'}
           </p>
-          <p className="text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+          <p className="text-xs font-medium leading-relaxed text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
             Get {plan.aiRequestsPerMonth} AI requests/month — no API key needed.
             ${(plan.priceMonthly / 100).toFixed(2)}/mo or ${((plan.priceAnnual ?? 0) / 100).toFixed(2)}/yr.
           </p>
         </div>
       </div>
 
-      <div className="mt-4 flex flex-wrap gap-2">
-        {/* <button
-          type="button"
-          onClick={() => void handleUpgrade()}
-          disabled={loading}
-          className="flex items-center gap-2 rounded-2xl bg-indigo-600 px-4 py-2.5 text-[11px] font-black uppercase tracking-widest text-white shadow-sm transition-colors hover:bg-indigo-700 disabled:opacity-60"
-        >
-          {loading ? <Loader2 size={13} className="animate-spin" /> : <Sparkles size={13} />}
-          Upgrade to Pro
-        </button> */}
-
-        {onViewPricing && (
+      {onViewPricing && (
+        <div className="mt-4">
           <button
             type="button"
             onClick={onViewPricing}
-            className="rounded-2xl border border-slate-200 px-4 py-2.5 text-[11px] font-black uppercase tracking-widest text-slate-600 transition-colors hover:bg-slate-50 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+            className="rounded-full border border-[rgba(14,37,71,0.15)] px-4 py-2.5 text-[11px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.70)] transition-colors hover:bg-[#FAF6EC] dark:border-[rgba(250,246,236,0.15)] dark:text-[rgba(250,246,236,0.70)] dark:hover:bg-[rgba(250,246,236,0.05)]"
           >
             View Plans
           </button>
-        )}
-      </div>
-
-      {error && <p className="mt-2 text-[10px] font-bold text-rose-500">{error}</p>}
+        </div>
+      )}
     </div>
   );
 }

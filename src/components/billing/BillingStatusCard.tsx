@@ -18,11 +18,11 @@ export function BillingStatusCard({ onViewPricing }: BillingStatusCardProps) {
   if (loading) {
     return (
       <section className="space-y-3">
-        <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+        <p className="px-1 text-[10px] font-bold uppercase tracking-[0.25em] text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
           AI Access & Billing
         </p>
-        <div className="animate-pulse rounded-[2rem] border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
-          <div className="h-4 w-32 rounded-full bg-slate-100 dark:bg-slate-800" />
+        <div className="animate-pulse rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-6 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
+          <div className="h-4 w-32 rounded-full bg-[rgba(14,37,71,0.06)] dark:bg-[rgba(250,246,236,0.06)]" />
         </div>
       </section>
     );
@@ -30,27 +30,27 @@ export function BillingStatusCard({ onViewPricing }: BillingStatusCardProps) {
 
   return (
     <section className="space-y-3">
-      <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+      <p className="px-1 text-[10px] font-bold uppercase tracking-[0.25em] text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
         AI Access & Billing
       </p>
 
-      <div className="space-y-4 rounded-[2rem] border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+      <div className="space-y-4 rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-6 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
         <div className="flex items-start gap-3">
-          <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-400">
+          <div className="flex h-10 w-10 items-center justify-center rounded-full border border-[rgba(201,162,78,0.30)] text-[#C9A24E]">
             {hasPaidPlan ? <Sparkles size={18} /> : <CreditCard size={18} />}
           </div>
           <div className="flex-1">
-            <h3 className="text-sm font-black text-slate-900 dark:text-white">
+            <h3 className="font-serif text-sm font-semibold text-[#0E2547] dark:text-[#FAF6EC]">
               {hasPaidPlan ? `${planDef.name} Plan` : 'Free Plan'}
             </h3>
-            <p className="mt-0.5 text-xs font-medium text-slate-500 dark:text-slate-400">
+            <p className="mt-0.5 text-xs font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               {hasPaidPlan
                 ? `${planDef.aiRequestsPerMonth} AI requests/month via DeutschFlow servers`
                 : 'Add a Gemini API key to use AI features for free'}
             </p>
 
             {hasPaidPlan && subscription?.currentPeriodEnd && (
-              <p className="mt-1 text-[10px] font-bold text-slate-400">
+              <p className="mt-1 text-[10px] font-bold text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
                 Renews{' '}
                 {new Date(subscription.currentPeriodEnd).toLocaleDateString(undefined, {
                   month: 'long',
@@ -62,7 +62,7 @@ export function BillingStatusCard({ onViewPricing }: BillingStatusCardProps) {
             )}
 
             {hasPaidPlan && planDef.priceMonthly > 0 && (
-              <p className="mt-1 text-[10px] font-bold text-slate-400">
+              <p className="mt-1 text-[10px] font-bold text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
                 {formatPrice(planDef.priceMonthly)}/mo
               </p>
             )}

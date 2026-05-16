@@ -14,34 +14,34 @@ export function UsageMeter({ used, limit, className }: UsageMeterProps) {
   return (
     <div className={cn('space-y-1.5', className)}>
       <div className="flex items-center justify-between text-xs font-bold">
-        <span className="text-slate-500 dark:text-slate-400">AI requests this month</span>
+        <span className="text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">AI requests this month</span>
         <span
           className={cn(
             isCritical
-              ? 'text-rose-600 dark:text-rose-400'
+              ? 'text-[#B3232A]'
               : isHigh
-                ? 'text-amber-600 dark:text-amber-400'
-                : 'text-slate-700 dark:text-slate-200',
+                ? 'text-[#C9A24E]'
+                : 'text-[#0E2547] dark:text-[#FAF6EC]',
           )}
         >
           {used} / {limit}
         </span>
       </div>
-      <div className="h-2 w-full overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
+      <div className="h-2 w-full overflow-hidden rounded-full bg-[rgba(14,37,71,0.10)] dark:bg-[rgba(250,246,236,0.10)]">
         <div
           className={cn(
             'h-full rounded-full transition-all duration-500',
             isCritical
-              ? 'bg-rose-500'
+              ? 'bg-[#B3232A]'
               : isHigh
-                ? 'bg-amber-500'
-                : 'bg-indigo-500',
+                ? 'bg-[#C9A24E]'
+                : 'bg-[#3B7A4D]',
           )}
           style={{ width: `${percent}%` }}
         />
       </div>
       {isCritical && (
-        <p className="text-[10px] font-bold text-rose-500 dark:text-rose-400">
+        <p className="text-[10px] font-bold text-[#B3232A]">
           Almost at your monthly limit — consider upgrading to Pro Annual for more.
         </p>
       )}

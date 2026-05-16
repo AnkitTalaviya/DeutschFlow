@@ -293,30 +293,30 @@ export function PronunciationPractice() {
     <div className="flex flex-col items-center gap-5">
       {/* Difficulty toggle */}
       {customPool ? (
-        <div className="max-w-sm rounded-2xl bg-indigo-50 px-4 py-3 text-center dark:bg-indigo-950/30">
-          <p className="text-[9px] font-black uppercase tracking-[0.24em] text-indigo-500 dark:text-indigo-300">
+        <div className="max-w-sm rounded-2xl border border-[rgba(14,37,71,0.10)] bg-[#FAF6EC] px-4 py-3 text-center dark:border-[rgba(250,246,236,0.10)] dark:bg-[#0E2547]">
+          <p className="text-[9px] font-black uppercase tracking-[0.24em] text-[#C9A24E]">
             Chapter Focus
           </p>
-          <p className="mt-1 text-xs font-bold text-slate-600 dark:text-slate-300">
+          <p className="mt-1 text-xs font-bold text-[#0E2547] dark:text-[#FAF6EC]">
             {learnIntent?.chapterTitle}
           </p>
           {learnIntent?.focus?.length ? (
-            <p className="mt-1 text-[11px] font-medium text-slate-400 dark:text-slate-500">
+            <p className="mt-1 text-[11px] font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               {learnIntent.focus.join(' · ')}
             </p>
           ) : null}
         </div>
       ) : (
-        <div className="grid grid-cols-2 gap-1.5 rounded-2xl bg-slate-100 p-1 dark:bg-slate-800">
+        <div className="grid grid-cols-2 gap-1.5 rounded-2xl border border-[rgba(14,37,71,0.10)] bg-[#FAF6EC] p-1 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#0E2547]">
           {(['normal', 'hard'] as const).map((d) => (
             <button
               key={d}
               onClick={() => switchDifficulty(d)}
               className={cn(
-                'rounded-xl px-6 py-2.5 text-[10px] font-black uppercase tracking-widest transition-all',
+                'rounded-full px-6 py-2.5 text-[10px] font-black uppercase tracking-widest transition-all',
                 difficulty === d
-                  ? 'bg-white text-indigo-600 shadow-sm dark:bg-slate-900 dark:text-indigo-300'
-                  : 'text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300',
+                  ? 'bg-[#0E2547] text-[#FAF6EC] dark:bg-[#C9A24E] dark:text-[#0E2547]'
+                  : 'text-[rgba(14,37,71,0.38)] hover:text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.38)] dark:hover:text-[rgba(250,246,236,0.55)]',
               )}
             >
               {d === 'normal' ? 'Normal' : 'Hard'}
@@ -326,29 +326,29 @@ export function PronunciationPractice() {
       )}
 
       {/* Card */}
-      <div className="w-full max-w-sm rounded-[2.5rem] border border-slate-100 bg-white p-6 shadow-xl dark:border-slate-800 dark:bg-slate-900">
+      <div className="w-full max-w-sm rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-6 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
         <div className="flex flex-col items-center gap-4 text-center">
-          <p className="text-[9px] font-black uppercase tracking-[0.28em] text-slate-400 dark:text-slate-500">
+          <p className="text-[9px] font-black uppercase tracking-[0.28em] text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
             {customPool
               ? `${learnIntent?.level ?? level} · Focused`
               : `${level} · ${difficulty === 'hard' ? 'Hard' : 'Normal'}`}
           </p>
 
           <div className="space-y-2">
-            <h2 className="wrap-anywhere text-4xl font-black italic tracking-tight text-slate-900 dark:text-white">
+            <h2 className="wrap-anywhere text-4xl font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]">
               {currentItem.word}
             </h2>
-            <p className="text-sm font-bold tracking-[0.18em] text-indigo-400 dark:text-indigo-500">
+            <p className="text-sm font-bold tracking-[0.18em] text-[#C9A24E]">
               [{currentItem.pronunciation}]
             </p>
-            <p className="text-xs font-medium text-slate-400 dark:text-slate-500">
+            <p className="text-xs font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               {currentItem.translation}
             </p>
           </div>
 
           <button
             onClick={() => void playAudio()}
-            className="flex items-center gap-2 rounded-2xl border border-slate-100 bg-slate-50 px-5 py-2.5 text-sm font-bold text-indigo-600 transition-colors hover:bg-indigo-50 dark:border-slate-700 dark:bg-slate-800 dark:text-indigo-300 dark:hover:bg-slate-700"
+            className="flex items-center gap-2 rounded-full border border-[rgba(14,37,71,0.10)] bg-[#FAF6EC] px-5 py-2.5 text-sm font-bold text-[#0E2547] transition-colors hover:border-[#C9A24E] hover:text-[#C9A24E] dark:border-[rgba(250,246,236,0.10)] dark:bg-[#0E2547] dark:text-[#FAF6EC] dark:hover:border-[#C9A24E] dark:hover:text-[#C9A24E]"
           >
             <Volume2 size={18} />
             Play audio
@@ -358,8 +358,8 @@ export function PronunciationPractice() {
             <p className={cn(
               'rounded-2xl px-4 py-3 text-xs font-medium',
               speechError
-                ? 'bg-rose-50 text-rose-600 dark:bg-rose-950/30 dark:text-rose-300'
-                : 'bg-slate-50 text-slate-500 dark:bg-slate-800/70 dark:text-slate-400',
+                ? 'border border-[#B3232A]/20 bg-[#B3232A]/10 text-[#B3232A] dark:bg-[#B3232A]/20 dark:text-red-300'
+                : 'border border-[rgba(14,37,71,0.10)] bg-[#FAF6EC] text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:bg-[#0E2547] dark:text-[rgba(250,246,236,0.55)]',
             )}>
               {speechError ?? mobileTip}
             </p>
@@ -372,25 +372,25 @@ export function PronunciationPractice() {
               onClick={() => void toggleListening()}
               disabled={!recognitionSupported}
               className={cn(
-                'relative flex h-24 w-24 items-center justify-center rounded-full shadow-lg transition-all',
+                'relative flex h-24 w-24 items-center justify-center rounded-full transition-all',
                 !recognitionSupported
-                  ? 'cursor-not-allowed bg-slate-300 dark:bg-slate-700'
+                  ? 'cursor-not-allowed bg-[rgba(14,37,71,0.10)] dark:bg-[rgba(250,246,236,0.10)]'
                   : isListening
-                  ? 'bg-red-500'
+                  ? 'bg-[#B3232A]'
                   : result === 'success'
-                    ? 'bg-emerald-500'
+                    ? 'bg-[#3B7A4D]'
                     : result === 'fail'
-                      ? 'bg-rose-500'
-                      : 'bg-indigo-600 hover:bg-indigo-700',
+                      ? 'bg-[#B3232A]'
+                      : 'bg-[#0E2547] hover:opacity-90 dark:bg-[#C9A24E]',
               )}
             >
-              {isListening ? <MicOff size={32} className="text-white" /> : <Mic size={32} className="text-white" />}
+              {isListening ? <MicOff size={32} className="text-white" /> : <Mic size={32} className={cn('text-white', !recognitionSupported && 'dark:text-[#0E2547]')} />}
               {isListening && (
                 <motion.div
                   initial={{ scale: 1, opacity: 0.6 }}
                   animate={{ scale: 1.7, opacity: 0 }}
                   transition={{ repeat: Infinity, duration: 1.4 }}
-                  className="absolute inset-0 rounded-full bg-red-400"
+                  className="absolute inset-0 rounded-full bg-[#B3232A]/60"
                 />
               )}
             </motion.button>
@@ -399,44 +399,44 @@ export function PronunciationPractice() {
           {/* Feedback */}
           <div className="flex flex-col items-center gap-2">
             {isListening && (
-              <p className="animate-bounce text-sm font-bold text-indigo-600 dark:text-indigo-400">
+              <p className="animate-bounce text-sm font-bold text-[#C9A24E]">
                 Sprechen Sie jetzt…
               </p>
             )}
             {transcript && !isListening && (
-              <div className="w-full max-w-xs rounded-2xl bg-slate-50 px-4 py-3 text-left dark:bg-slate-800/80">
-                <p className="text-[9px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+              <div className="w-full max-w-xs rounded-2xl border border-[rgba(14,37,71,0.10)] bg-[#FAF6EC] px-4 py-3 text-left dark:border-[rgba(250,246,236,0.10)] dark:bg-[#0E2547]">
+                <p className="text-[9px] font-black uppercase tracking-[0.22em] text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
                   I heard
                 </p>
-                <p className="mt-1 text-sm font-black text-slate-800 dark:text-slate-100">
+                <p className="mt-1 text-sm font-black text-[#0E2547] dark:text-[#FAF6EC]">
                   "{transcript}"
                 </p>
                 {recognitionGuesses.length > 1 && (
-                  <p className="mt-1 text-[11px] font-medium text-slate-400 dark:text-slate-500">
+                  <p className="mt-1 text-[11px] font-medium text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
                     Other guesses: {recognitionGuesses.slice(1).map((guess) => `"${guess}"`).join(', ')}
                   </p>
                 )}
               </div>
             )}
             {result === 'success' && (
-              <div className="flex items-center gap-2 font-black uppercase tracking-widest text-emerald-500 dark:text-emerald-400">
+              <div className="flex items-center gap-2 font-black uppercase tracking-widest text-[#3B7A4D] dark:text-emerald-300">
                 <CheckCircle2 size={18} />
                 <span className="text-sm">Exzellent!</span>
               </div>
             )}
             {result === 'fail' && (
               <>
-                <div className="flex items-center gap-2 font-black uppercase tracking-widest text-rose-500 dark:text-rose-400">
+                <div className="flex items-center gap-2 font-black uppercase tracking-widest text-[#B3232A] dark:text-red-300">
                   <XCircle size={18} />
                   <span className="text-sm">Versuchen Sie es noch einmal</span>
                 </div>
-                <p className="max-w-xs text-xs font-medium text-slate-400 dark:text-slate-500">
+                <p className="max-w-xs text-xs font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
                   Target: "{currentItem.word}". Try matching the first sound and rhythm.
                 </p>
               </>
             )}
             {recognitionError && !isListening && (
-              <p className="max-w-xs text-xs font-medium text-rose-500 dark:text-rose-400">
+              <p className="max-w-xs text-xs font-medium text-[#B3232A] dark:text-red-300">
                 {recognitionError}
               </p>
             )}
@@ -447,7 +447,7 @@ export function PronunciationPractice() {
       {/* Next word */}
       <button
         onClick={() => loadNext()}
-        className="flex items-center gap-2 rounded-2xl border border-slate-100 bg-white px-6 py-3 text-[10px] font-black uppercase tracking-widest text-slate-500 shadow-sm transition-all hover:border-indigo-200 hover:text-indigo-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400 dark:hover:text-indigo-400"
+        className="flex items-center gap-2 rounded-full border border-[rgba(14,37,71,0.10)] bg-white px-6 py-3 text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.55)] transition-all hover:border-[#C9A24E] hover:text-[#C9A24E] dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A] dark:text-[rgba(250,246,236,0.55)] dark:hover:border-[#C9A24E] dark:hover:text-[#C9A24E]"
       >
         {customPool ? 'Next focus word' : 'Next word'}
         <ArrowRight size={14} />

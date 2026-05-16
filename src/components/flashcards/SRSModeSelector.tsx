@@ -10,7 +10,7 @@ interface SRSModeSelectorProps {
 export function SRSModeSelector({ selected, counts, onChange }: SRSModeSelectorProps) {
   return (
     <div className="space-y-2">
-      <p className="text-[10px] font-black uppercase tracking-[0.26em] text-slate-400 dark:text-slate-500">
+      <p className="text-[10px] font-bold uppercase tracking-[0.26em] text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
         Study mode
       </p>
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
@@ -25,33 +25,33 @@ export function SRSModeSelector({ selected, counts, onChange }: SRSModeSelectorP
               className={cn(
                 'flex flex-col items-start gap-1 rounded-2xl border p-3 text-left transition-all',
                 isSelected
-                  ? 'border-indigo-300 bg-indigo-50 dark:border-indigo-700 dark:bg-indigo-950/40'
-                  : 'border-slate-200 bg-white hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900/50',
+                  ? 'border-[#C9A24E] bg-[rgba(201,162,78,0.08)] dark:border-[#C9A24E] dark:bg-[rgba(201,162,78,0.12)]'
+                  : 'border-[rgba(14,37,71,0.10)] bg-white hover:border-[rgba(14,37,71,0.20)] dark:border-[rgba(250,246,236,0.10)] dark:bg-[rgba(250,246,236,0.04)]',
               )}
             >
               <div className="flex w-full items-center justify-between gap-2">
                 <span
                   className={cn(
-                    'text-[10px] font-black uppercase tracking-[0.18em]',
+                    'text-[10px] font-bold uppercase tracking-[0.18em]',
                     isSelected
-                      ? 'text-indigo-600 dark:text-indigo-400'
-                      : 'text-slate-700 dark:text-slate-300',
+                      ? 'text-[#C9A24E]'
+                      : 'text-[#0E2547] dark:text-[#FAF6EC]',
                   )}
                 >
                   {mode.label}
                 </span>
                 <span
                   className={cn(
-                    'shrink-0 rounded-full px-2 py-0.5 text-[10px] font-black tabular-nums',
+                    'shrink-0 rounded-full px-2 py-0.5 text-[10px] font-bold tabular-nums',
                     isSelected
-                      ? 'bg-indigo-600 text-white'
-                      : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-400',
+                      ? 'bg-[#C9A24E] text-[#0E2547]'
+                      : 'bg-[rgba(14,37,71,0.08)] text-[rgba(14,37,71,0.70)] dark:bg-[rgba(250,246,236,0.08)] dark:text-[rgba(250,246,236,0.70)]',
                   )}
                 >
                   {count}
                 </span>
               </div>
-              <p className="text-[10px] font-medium leading-tight text-slate-500 dark:text-slate-400">
+              <p className="text-[10px] font-medium leading-tight text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
                 {mode.description}
               </p>
             </button>

@@ -113,8 +113,8 @@ export function VersionControlPanel() {
   if (!isAdmin(user?.email)) {
     return (
       <div className="flex flex-col items-center justify-center py-16 gap-4 text-center">
-        <Shield className="text-slate-300 dark:text-slate-700" size={48} />
-        <p className="text-slate-500 dark:text-slate-400 font-semibold text-sm">
+        <Shield className="text-[rgba(14,37,71,0.25)] dark:text-[rgba(250,246,236,0.25)]" size={48} />
+        <p className="text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)] font-semibold text-sm">
           Admin access required.
         </p>
       </div>
@@ -124,7 +124,7 @@ export function VersionControlPanel() {
   if (loading) {
     return (
       <div className="flex items-center justify-center py-16">
-        <div className="w-8 h-8 border-4 border-indigo-100 dark:border-slate-800 border-t-indigo-600 rounded-full animate-spin" />
+        <div className="w-8 h-8 border-4 border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] border-t-[#C9A24E] rounded-full animate-spin" />
       </div>
     );
   }
@@ -134,14 +134,14 @@ export function VersionControlPanel() {
       {/* Header */}
       <div className="flex items-center justify-between">
         <div>
-          <h2 className="text-xl font-black text-slate-900 dark:text-white">Version Control</h2>
-          <p className="text-xs text-slate-400 font-semibold mt-0.5">
+          <h2 className="font-serif text-xl font-semibold text-[#0E2547] dark:text-[#FAF6EC]">Version Control</h2>
+          <p className="text-xs text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)] font-semibold mt-0.5">
             Changes take effect immediately for all clients
           </p>
         </div>
         <button
           onClick={loadConfig}
-          className="flex items-center gap-1.5 text-xs font-bold text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
+          className="flex items-center gap-1.5 text-xs font-bold text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)] hover:text-[#C9A24E] dark:hover:text-[#C9A24E] transition-colors"
         >
           <RefreshCw size={14} />
           Refresh
@@ -150,9 +150,9 @@ export function VersionControlPanel() {
 
       {/* Error banner */}
       {errorMsg && (
-        <div className="flex items-start gap-2 rounded-2xl bg-rose-50 dark:bg-rose-900/20 border border-rose-200 dark:border-rose-800 p-3">
-          <AlertTriangle size={16} className="text-rose-500 mt-0.5 shrink-0" />
-          <p className="text-sm text-rose-700 dark:text-rose-300 font-medium">{errorMsg}</p>
+        <div className="flex items-start gap-2 rounded-2xl bg-[rgba(179,35,42,0.08)] border border-[rgba(179,35,42,0.25)] p-3">
+          <AlertTriangle size={16} className="text-[#B3232A] mt-0.5 shrink-0" />
+          <p className="text-sm text-[#B3232A] font-medium">{errorMsg}</p>
         </div>
       )}
 
@@ -192,10 +192,10 @@ export function VersionControlPanel() {
       <Section title="Update Policy" icon="🔒">
         <div className="flex items-center justify-between py-2">
           <div>
-            <p className="text-sm font-bold text-slate-800 dark:text-slate-100">
+            <p className="text-sm font-bold text-[#0E2547] dark:text-[#FAF6EC]">
               Force update enabled
             </p>
-            <p className="text-xs text-slate-400 font-medium mt-0.5">
+            <p className="text-xs text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)] font-medium mt-0.5">
               When off, only soft prompts are shown — app is never blocked
             </p>
           </div>
@@ -203,8 +203,8 @@ export function VersionControlPanel() {
             onClick={() => set('forceUpdateEnabled', !config.forceUpdateEnabled)}
             className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors ${
               config.forceUpdateEnabled
-                ? 'bg-indigo-600'
-                : 'bg-slate-200 dark:bg-slate-700'
+                ? 'bg-[#0E2547] dark:bg-[#C9A24E]'
+                : 'bg-[rgba(14,37,71,0.15)] dark:bg-[rgba(250,246,236,0.15)]'
             }`}
           >
             <span
@@ -246,7 +246,7 @@ export function VersionControlPanel() {
 
       {/* Last updated */}
       {config.updatedAt && (
-        <p className="text-xs text-slate-400 font-medium text-center">
+        <p className="text-xs text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)] font-medium text-center">
           Last saved: {new Date(config.updatedAt).toLocaleString()}
         </p>
       )}
@@ -255,7 +255,7 @@ export function VersionControlPanel() {
       <button
         onClick={handleSave}
         disabled={saveStatus === 'saving'}
-        className="w-full flex items-center justify-center gap-2 rounded-2xl bg-indigo-600 hover:bg-indigo-500 disabled:bg-indigo-300 dark:disabled:bg-indigo-900 text-white font-black py-4 text-sm transition-all active:scale-[0.98] shadow-lg shadow-indigo-600/25"
+        className="w-full flex items-center justify-center gap-2 rounded-full bg-[#0E2547] hover:bg-[#0a1d3a] disabled:opacity-50 dark:bg-[#C9A24E] dark:hover:bg-[#d4af5f] text-[#FAF6EC] dark:text-[#0E2547] font-bold py-4 text-sm transition-all active:scale-[0.98]"
       >
         {saveStatus === 'saving' ? (
           <>
@@ -290,9 +290,9 @@ function Section({
   children: React.ReactNode;
 }) {
   return (
-    <div className="rounded-2xl bg-white dark:bg-slate-900 ring-1 ring-black/5 dark:ring-white/10 overflow-hidden">
-      <div className="px-4 py-3 bg-slate-50 dark:bg-slate-800/60 border-b border-slate-100 dark:border-slate-800">
-        <h3 className="text-xs font-black text-slate-600 dark:text-slate-300 uppercase tracking-wider">
+    <div className="rounded-2xl border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] bg-white dark:bg-[#16315A] overflow-hidden">
+      <div className="px-4 py-3 bg-[rgba(14,37,71,0.04)] dark:bg-[rgba(250,246,236,0.04)] border-b border-[rgba(14,37,71,0.08)] dark:border-[rgba(250,246,236,0.08)]">
+        <h3 className="text-[10px] font-bold text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)] uppercase tracking-[0.15em]">
           {icon} {title}
         </h3>
       </div>
@@ -314,10 +314,10 @@ function Field({
 }) {
   return (
     <div className="space-y-1">
-      <label className="text-xs font-bold text-slate-500 dark:text-slate-400">
+      <label className="text-xs font-bold text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
         {label}
         {hint && (
-          <span className="ml-1.5 font-medium text-slate-400 dark:text-slate-600">
+          <span className="ml-1.5 font-medium text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
             — {hint}
           </span>
         )}
@@ -326,7 +326,7 @@ function Field({
         type="text"
         value={value}
         onChange={e => onChange(e.target.value)}
-        className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2.5 text-sm font-mono font-semibold text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all"
+        className="w-full rounded-xl border border-[rgba(14,37,71,0.15)] dark:border-[rgba(250,246,236,0.15)] bg-[#FAF6EC] dark:bg-[rgba(250,246,236,0.04)] px-3 py-2.5 text-sm font-mono font-semibold text-[#0E2547] dark:text-[#FAF6EC] focus:outline-none focus:border-[#C9A24E] transition-all"
       />
     </div>
   );
@@ -343,12 +343,12 @@ function TextareaField({
 }) {
   return (
     <div className="space-y-1">
-      <label className="text-xs font-bold text-slate-500 dark:text-slate-400">{label}</label>
+      <label className="text-xs font-bold text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">{label}</label>
       <textarea
         value={value}
         onChange={e => onChange(e.target.value)}
         rows={3}
-        className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2.5 text-sm font-medium text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all resize-none"
+        className="w-full rounded-xl border border-[rgba(14,37,71,0.15)] dark:border-[rgba(250,246,236,0.15)] bg-[#FAF6EC] dark:bg-[rgba(250,246,236,0.04)] px-3 py-2.5 text-sm font-medium text-[#0E2547] dark:text-[#FAF6EC] focus:outline-none focus:border-[#C9A24E] transition-all resize-none"
       />
     </div>
   );

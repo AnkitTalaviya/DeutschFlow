@@ -24,29 +24,29 @@ export function AIRestrictedNotice({
   return (
     <div
       className={cn(
-        'w-full rounded-3xl border border-dashed border-indigo-200 bg-indigo-50/70 p-6 text-left shadow-sm backdrop-blur-sm dark:border-indigo-900/50 dark:bg-indigo-950/20',
+        'w-full rounded-2xl border border-dashed border-[rgba(201,162,78,0.30)] bg-[rgba(201,162,78,0.06)] p-6 text-left dark:border-[rgba(201,162,78,0.20)] dark:bg-[rgba(201,162,78,0.08)]',
         className,
       )}
     >
       <div className="flex items-start gap-4">
-        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white text-indigo-600 shadow-sm dark:bg-slate-900 dark:text-indigo-400">
+        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[rgba(201,162,78,0.30)] text-[#C9A24E]">
           <Bot size={20} />
         </div>
 
         <div className="flex-1 space-y-3">
           <div className="space-y-1">
-            <p className="text-[10px] font-bold uppercase tracking-widest text-indigo-500 dark:text-indigo-300">
+            <p className="text-[10px] font-bold uppercase tracking-widest text-[#C9A24E]">
               {eyebrow}
             </p>
-            <h3 className="text-lg font-black tracking-tight text-slate-900 dark:text-white">{title}</h3>
-            <p className="text-sm font-medium leading-relaxed text-slate-600 dark:text-slate-300">{description}</p>
-            <p className="text-xs font-medium text-slate-500 dark:text-slate-400">{reason}</p>
+            <h3 className="font-serif text-lg font-semibold tracking-[-0.01em] text-[#0E2547] dark:text-[#FAF6EC]">{title}</h3>
+            <p className="text-sm font-medium leading-relaxed text-[rgba(14,37,71,0.70)] dark:text-[rgba(250,246,236,0.70)]">{description}</p>
+            <p className="text-xs font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">{reason}</p>
           </div>
 
           {ctaLabel && onCta && (
             <button
               onClick={onCta}
-              className="inline-flex items-center gap-2 rounded-2xl bg-slate-900 px-4 py-3 text-xs font-bold uppercase tracking-widest text-white transition-all hover:bg-black dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100"
+              className="inline-flex items-center gap-2 rounded-full bg-[#0E2547] px-4 py-3 text-xs font-bold uppercase tracking-widest text-[#FAF6EC] transition-all hover:opacity-90 dark:bg-[#C9A24E] dark:text-[#0E2547]"
             >
               <Link2 size={14} />
               <span>{ctaLabel}</span>

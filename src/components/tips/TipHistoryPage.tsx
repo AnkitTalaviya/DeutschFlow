@@ -26,8 +26,6 @@ function buildShareText(tip: DailyTip): string {
   ].join('\n').trim();
 }
 
-// ── Full-tip modal ────────────────────────────────────────────────────────────
-
 function TipDetailModal({
   tip,
   onClose,
@@ -44,7 +42,6 @@ function TipDetailModal({
   );
   const [sharing, setSharing] = useState(false);
 
-  // Lock body scroll
   useEffect(() => {
     const prev = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
@@ -90,7 +87,7 @@ function TipDetailModal({
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
       className="fixed inset-0 z-[200] flex items-end justify-center sm:items-center p-4 pb-[calc(4rem+env(safe-area-inset-bottom)+0.5rem)] sm:pb-4"
-      style={{ backgroundColor: 'rgba(0,0,0,0.5)' }}
+      style={{ backgroundColor: 'rgba(14,37,71,0.55)' }}
       onClick={onClose}
     >
       <motion.div
@@ -98,31 +95,31 @@ function TipDetailModal({
         animate={{ y: 0, opacity: 1, scale: 1 }}
         exit={{ y: 40, opacity: 0, scale: 0.97 }}
         transition={{ type: 'spring', damping: 28, stiffness: 320 }}
-        className="relative w-full max-w-md rounded-[2rem] bg-white dark:bg-slate-900 shadow-2xl overflow-hidden"
+        className="relative w-full max-w-md rounded-3xl bg-white dark:bg-[#16315A] shadow-2xl overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Close */}
         <button
           onClick={onClose}
-          className="absolute right-4 top-4 z-10 rounded-2xl p-2 text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300 transition-colors"
+          className="absolute right-4 top-4 z-10 rounded-full border border-[rgba(14,37,71,0.10)] w-9 h-9 flex items-center justify-center text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)] transition-colors"
         >
           <X size={18} />
         </button>
 
         {/* Header */}
         <div className="flex items-start gap-3 p-5 pb-3 pr-12">
-          <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300 shrink-0">
+          <div className="rounded-full border border-[rgba(201,162,78,0.30)] w-10 h-10 flex items-center justify-center text-[#C9A24E] shrink-0">
             <Lightbulb size={18} />
           </div>
           <div className="min-w-0">
             <div className="flex items-center gap-2 flex-wrap mb-1">
-              <span className="text-[10px] font-black uppercase tracking-wider text-slate-400 dark:text-slate-500">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
                 {new Date(tip.date).toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' })}
               </span>
-              <span className="rounded-full bg-indigo-50 px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+              <span className="rounded-full bg-[rgba(14,37,71,0.08)] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#0E2547] dark:bg-[rgba(201,162,78,0.15)] dark:text-[#C9A24E]">
                 {tip.level}
               </span>
-              <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+              <span className="rounded-full bg-[rgba(14,37,71,0.06)] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[rgba(14,37,71,0.55)] dark:bg-[rgba(250,246,236,0.06)] dark:text-[rgba(250,246,236,0.55)]">
                 {meta.emoji} {meta.label}
               </span>
             </div>
@@ -131,22 +128,22 @@ function TipDetailModal({
 
         {/* Body */}
         <div className="px-5 space-y-4 max-h-[55vh] overflow-y-auto pb-2">
-          <h3 className="text-xl font-black tracking-tight text-slate-950 dark:text-white leading-snug">
+          <h3 className="font-serif text-xl font-semibold tracking-[-0.01em] text-[#0E2547] dark:text-[#FAF6EC] leading-snug">
             {tip.title}
           </h3>
 
-          <p className="text-sm font-medium leading-relaxed text-slate-600 dark:text-slate-300">
+          <p className="text-sm font-medium leading-relaxed text-[rgba(14,37,71,0.70)] dark:text-[rgba(250,246,236,0.70)]">
             {tip.tip}
           </p>
 
           {tip.examples.length > 0 && (
             <div className="space-y-2">
               {tip.examples.map((ex, i) => (
-                <div key={i} className="rounded-2xl bg-slate-50 px-4 py-3 dark:bg-slate-800">
-                  <p className="font-black text-slate-900 dark:text-white text-sm">{ex.german}</p>
-                  <p className="text-xs font-medium text-slate-500 dark:text-slate-400 mt-0.5">{ex.english}</p>
+                <div key={i} className="rounded-xl bg-[#FAF6EC] px-4 py-3 dark:bg-[rgba(250,246,236,0.05)]">
+                  <p className="font-serif font-semibold text-[#0E2547] dark:text-[#FAF6EC] text-sm">{ex.german}</p>
+                  <p className="text-xs font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)] mt-0.5">{ex.english}</p>
                   {ex.note && (
-                    <p className="text-[11px] font-bold text-indigo-500 dark:text-indigo-300 mt-1">{ex.note}</p>
+                    <p className="text-[11px] font-bold text-[#C9A24E] mt-1">{ex.note}</p>
                   )}
                 </div>
               ))}
@@ -154,35 +151,35 @@ function TipDetailModal({
           )}
 
           {tip.memoryTrick && (
-            <div className="flex gap-3 rounded-2xl bg-amber-50 px-4 py-3 dark:bg-amber-950/20">
-              <Lightbulb size={16} className="text-amber-500 dark:text-amber-400 shrink-0 mt-0.5" />
+            <div className="flex gap-3 rounded-xl bg-[rgba(201,162,78,0.10)] px-4 py-3 dark:bg-[rgba(201,162,78,0.15)]">
+              <Lightbulb size={16} className="text-[#C9A24E] shrink-0 mt-0.5" />
               <div>
-                <p className="text-[10px] font-black uppercase tracking-wider text-amber-600 dark:text-amber-400">Memory Trick</p>
-                <p className="text-xs font-medium text-amber-800 dark:text-amber-200 mt-1 leading-relaxed">{tip.memoryTrick}</p>
+                <p className="text-[10px] font-bold uppercase tracking-wider text-[#A8842F] dark:text-[#C9A24E]">Memory Trick</p>
+                <p className="text-xs font-medium text-[rgba(14,37,71,0.80)] dark:text-[rgba(250,246,236,0.80)] mt-1 leading-relaxed">{tip.memoryTrick}</p>
               </div>
             </div>
           )}
 
           {tip.proTip && (
-            <div className="flex gap-3 rounded-2xl bg-indigo-50 px-4 py-3 dark:bg-indigo-950/20">
-              <Zap size={16} className="text-indigo-500 dark:text-indigo-400 shrink-0 mt-0.5" />
+            <div className="flex gap-3 rounded-xl bg-[rgba(14,37,71,0.05)] px-4 py-3 dark:bg-[rgba(250,246,236,0.05)]">
+              <Zap size={16} className="text-[#0E2547] dark:text-[#C9A24E] shrink-0 mt-0.5" />
               <div>
-                <p className="text-[10px] font-black uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Pro Tip</p>
-                <p className="text-xs font-medium text-indigo-800 dark:text-indigo-200 mt-1 leading-relaxed">{tip.proTip}</p>
+                <p className="text-[10px] font-bold uppercase tracking-wider text-[rgba(14,37,71,0.55)] dark:text-[#C9A24E]">Pro Tip</p>
+                <p className="text-xs font-medium text-[rgba(14,37,71,0.80)] dark:text-[rgba(250,246,236,0.80)] mt-1 leading-relaxed">{tip.proTip}</p>
               </div>
             </div>
           )}
         </div>
 
         {/* Footer */}
-        <div className="flex items-center gap-2 px-5 py-4 border-t border-slate-100 dark:border-slate-800 mt-2">
+        <div className="flex items-center gap-2 px-5 py-4 border-t border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] mt-2">
           <button
             onClick={() => handleRate(true)}
             className={cn(
-              'flex items-center gap-1.5 rounded-2xl px-3 py-2 text-xs font-black transition-colors',
+              'flex items-center gap-1.5 rounded-full px-3 py-2 text-xs font-bold transition-colors',
               rateState === 'helpful'
-                ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300'
-                : 'bg-slate-100 text-slate-500 hover:bg-emerald-50 hover:text-emerald-600 dark:bg-slate-800 dark:text-slate-400',
+                ? 'bg-[rgba(59,122,77,0.12)] text-[#3B7A4D] dark:bg-[rgba(59,122,77,0.20)] dark:text-[#5BAF75]'
+                : 'bg-[rgba(14,37,71,0.06)] text-[rgba(14,37,71,0.55)] hover:bg-[rgba(59,122,77,0.08)] hover:text-[#3B7A4D] dark:bg-[rgba(250,246,236,0.06)] dark:text-[rgba(250,246,236,0.55)]',
             )}
           >
             <ThumbsUp size={13} />
@@ -191,10 +188,10 @@ function TipDetailModal({
           <button
             onClick={() => handleRate(false)}
             className={cn(
-              'flex items-center gap-1.5 rounded-2xl px-3 py-2 text-xs font-black transition-colors',
+              'flex items-center gap-1.5 rounded-full px-3 py-2 text-xs font-bold transition-colors',
               rateState === 'not-helpful'
-                ? 'bg-rose-100 text-rose-700 dark:bg-rose-950/40 dark:text-rose-300'
-                : 'bg-slate-100 text-slate-500 hover:bg-rose-50 hover:text-rose-600 dark:bg-slate-800 dark:text-slate-400',
+                ? 'bg-[rgba(179,35,42,0.10)] text-[#B3232A] dark:bg-[rgba(179,35,42,0.15)] dark:text-[#E05A62]'
+                : 'bg-[rgba(14,37,71,0.06)] text-[rgba(14,37,71,0.55)] hover:bg-[rgba(179,35,42,0.06)] hover:text-[#B3232A] dark:bg-[rgba(250,246,236,0.06)] dark:text-[rgba(250,246,236,0.55)]',
             )}
           >
             <ThumbsDown size={13} />
@@ -205,10 +202,10 @@ function TipDetailModal({
           <button
             onClick={handleToggleSave}
             className={cn(
-              'rounded-2xl p-2 transition-colors',
+              'rounded-full p-2 transition-colors',
               saved
-                ? 'text-indigo-600 dark:text-indigo-300'
-                : 'text-slate-400 hover:text-indigo-600 dark:text-slate-500 dark:hover:text-indigo-300',
+                ? 'text-[#C9A24E]'
+                : 'text-[rgba(14,37,71,0.38)] hover:text-[#C9A24E] dark:text-[rgba(250,246,236,0.38)] dark:hover:text-[#C9A24E]',
             )}
             title={saved ? 'Remove bookmark' : 'Bookmark'}
           >
@@ -217,12 +214,12 @@ function TipDetailModal({
 
           <button
             onClick={handleShare}
-            className="relative rounded-2xl p-2 text-slate-400 hover:text-indigo-600 dark:text-slate-500 dark:hover:text-indigo-300 transition-colors"
+            className="relative rounded-full p-2 text-[rgba(14,37,71,0.38)] hover:text-[#C9A24E] dark:text-[rgba(250,246,236,0.38)] dark:hover:text-[#C9A24E] transition-colors"
             title="Share"
           >
             <Share2 size={18} />
             {sharing && (
-              <span className="absolute -top-7 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-lg bg-slate-900 px-2 py-1 text-[10px] font-bold text-white dark:bg-white dark:text-slate-900">
+              <span className="absolute -top-7 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-lg bg-[#0E2547] px-2 py-1 text-[10px] font-bold text-white dark:bg-[#FAF6EC] dark:text-[#0E2547]">
                 Copied!
               </span>
             )}
@@ -233,8 +230,6 @@ function TipDetailModal({
   );
 }
 
-// ── Compact row ───────────────────────────────────────────────────────────────
-
 function TipRow({ tip, onClick }: { tip: DailyTip; onClick: () => void }) {
   const meta = TIP_CATEGORY_META[tip.category];
 
@@ -244,32 +239,27 @@ function TipRow({ tip, onClick }: { tip: DailyTip; onClick: () => void }) {
       initial={{ opacity: 0, y: 4 }}
       animate={{ opacity: 1, y: 0 }}
       onClick={onClick}
-      className="w-full flex items-center gap-3 px-4 py-3.5 text-left rounded-2xl bg-white border border-slate-200 dark:bg-slate-900 dark:border-slate-800 hover:border-indigo-200 dark:hover:border-indigo-900/50 transition-colors"
+      className="w-full flex items-center gap-3 px-4 py-3.5 text-left rounded-2xl bg-white border border-[rgba(14,37,71,0.10)] dark:bg-[#16315A] dark:border-[rgba(250,246,236,0.10)] hover:border-[#C9A24E]/40 dark:hover:border-[#C9A24E]/40 transition-colors"
     >
-      {/* Category emoji pill */}
       <span className="shrink-0 text-base">{meta.emoji}</span>
 
-      {/* Title + meta */}
       <div className="flex-1 min-w-0">
-        <p className="text-sm font-black text-slate-900 dark:text-white truncate">{tip.title}</p>
-        <p className="text-[10px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mt-0.5">
+        <p className="text-sm font-semibold text-[#0E2547] dark:text-[#FAF6EC] truncate">{tip.title}</p>
+        <p className="text-[10px] font-bold uppercase tracking-wider text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)] mt-0.5">
           {new Date(tip.date).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}
           {' · '}{tip.level}
           {' · '}{meta.label}
         </p>
       </div>
 
-      {/* Saved indicator */}
       {tip.saved && (
-        <BookmarkCheck size={15} className="shrink-0 text-indigo-500 dark:text-indigo-300" />
+        <BookmarkCheck size={15} className="shrink-0 text-[#C9A24E]" />
       )}
 
-      <ChevronRight size={15} className="shrink-0 text-slate-300 dark:text-slate-600" />
+      <ChevronRight size={15} className="shrink-0 text-[rgba(14,37,71,0.20)] dark:text-[rgba(250,246,236,0.20)]" />
     </motion.button>
   );
 }
-
-// ── Page ──────────────────────────────────────────────────────────────────────
 
 export function TipHistoryPage({ onBack }: { onBack: () => void }) {
   const { user } = useAuth();
@@ -292,7 +282,6 @@ export function TipHistoryPage({ onBack }: { onBack: () => void }) {
       if (bookmarkedOnly) return updated.filter((t) => t.saved);
       return updated;
     });
-    // Keep selected in sync
     setSelected((prev) => prev?.id === id ? { ...prev, saved } : prev);
   };
 
@@ -303,13 +292,13 @@ export function TipHistoryPage({ onBack }: { onBack: () => void }) {
         <div className="flex items-center gap-3">
           <button
             onClick={onBack}
-            className="rounded-2xl bg-white border border-slate-200 p-2.5 text-slate-500 dark:bg-slate-900 dark:border-slate-800 dark:text-slate-300"
+            className="rounded-full border border-[rgba(14,37,71,0.10)] w-10 h-10 flex items-center justify-center text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)]"
           >
             <ArrowLeft size={18} />
           </button>
           <div>
-            <h1 className="text-2xl font-black tracking-tight text-slate-900 dark:text-white">Tip History</h1>
-            <p className="text-xs font-medium text-slate-400 dark:text-slate-500">Your past German learning tips</p>
+            <h1 className="font-serif text-2xl font-semibold tracking-[-0.01em] text-[#0E2547] dark:text-[#FAF6EC]">Tip History</h1>
+            <p className="text-xs font-medium text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">Your past German learning tips</p>
           </div>
         </div>
 
@@ -323,18 +312,18 @@ export function TipHistoryPage({ onBack }: { onBack: () => void }) {
               key={String(id)}
               onClick={() => setBookmarkedOnly(id)}
               className={cn(
-                'flex items-center gap-1.5 rounded-2xl px-4 py-2 text-xs font-black transition-colors',
+                'flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-bold transition-colors',
                 bookmarkedOnly === id
-                  ? 'bg-indigo-600 text-white'
-                  : 'bg-white border border-slate-200 text-slate-600 dark:bg-slate-900 dark:border-slate-800 dark:text-slate-300',
+                  ? 'bg-[#0E2547] text-[#FAF6EC] dark:bg-[#C9A24E] dark:text-[#0E2547]'
+                  : 'bg-white border border-[rgba(14,37,71,0.10)] text-[rgba(14,37,71,0.70)] dark:bg-[#16315A] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.70)]',
               )}
             >
               {label}
             </button>
           ))}
           <div className="flex-1 flex justify-end items-center gap-1.5">
-            <Filter size={13} className="text-slate-400" />
-            <span className="text-xs font-bold text-slate-400">{tips.length}</span>
+            <Filter size={13} className="text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]" />
+            <span className="text-xs font-bold text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">{tips.length}</span>
           </div>
         </div>
 
@@ -342,16 +331,16 @@ export function TipHistoryPage({ onBack }: { onBack: () => void }) {
         {loading ? (
           <div className="space-y-2">
             {[1, 2, 3, 4, 5].map((i) => (
-              <div key={i} className="h-16 animate-pulse rounded-2xl bg-white dark:bg-slate-900" />
+              <div key={i} className="h-16 animate-pulse rounded-2xl bg-white dark:bg-[#16315A]" />
             ))}
           </div>
         ) : tips.length === 0 ? (
-          <div className="rounded-[2rem] border border-dashed border-slate-200 dark:border-slate-700 p-10 text-center">
+          <div className="rounded-2xl border border-dashed border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] p-10 text-center">
             <p className="text-2xl mb-2">📚</p>
-            <p className="font-black text-slate-900 dark:text-white">
+            <p className="font-serif font-semibold text-[#0E2547] dark:text-[#FAF6EC]">
               {bookmarkedOnly ? 'No saved tips yet' : 'No tips yet'}
             </p>
-            <p className="text-sm text-slate-400 dark:text-slate-500 mt-1">
+            <p className="text-sm text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)] mt-1">
               {bookmarkedOnly
                 ? 'Bookmark tips to find them here.'
                 : 'Your daily tips will appear here.'}
@@ -366,7 +355,6 @@ export function TipHistoryPage({ onBack }: { onBack: () => void }) {
         )}
       </div>
 
-      {/* Detail modal */}
       <AnimatePresence>
         {selected && (
           <TipDetailModal

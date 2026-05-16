@@ -195,32 +195,37 @@ export function FlashcardCreateModal({
     }
   };
 
+  const inputCls = 'w-full rounded-xl border border-[rgba(14,37,71,0.15)] bg-[#FAF6EC] px-4 py-3 font-semibold text-[#0E2547] focus:border-[#C9A24E] focus:outline-none dark:border-[rgba(250,246,236,0.15)] dark:bg-[rgba(250,246,236,0.05)] dark:text-[#FAF6EC]';
+
   return (
     <div
       className={cn(
         'fixed inset-0 z-50 transition-all',
-        open ? 'pointer-events-auto bg-slate-950/45' : 'pointer-events-none bg-transparent',
+        open ? 'pointer-events-auto bg-[#0E2547]/50 backdrop-blur-sm' : 'pointer-events-none bg-transparent',
       )}
       aria-hidden={!open}
     >
       <div className="absolute inset-0" onClick={onClose} />
       <div
         className={cn(
-          'absolute bottom-0 left-0 right-0 max-h-[92vh] overflow-y-auto rounded-t-[2rem] border border-slate-200 bg-white p-5 shadow-2xl transition-transform dark:border-slate-800 dark:bg-slate-950',
+          'absolute bottom-0 left-0 right-0 max-h-[92vh] overflow-y-auto rounded-t-3xl border border-[rgba(14,37,71,0.10)] bg-white p-5 shadow-2xl transition-transform dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]',
           open ? 'translate-y-0' : 'translate-y-full',
         )}
       >
+        {/* Drag handle */}
+        <div className="mx-auto mb-4 h-1 w-10 rounded-full bg-[rgba(14,37,71,0.10)] dark:bg-[rgba(250,246,236,0.10)]" />
+
         <div className="flex items-start justify-between gap-4">
           <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-300">Flashcard Studio</p>
-            <h2 className="mt-1 text-2xl font-black tracking-tight text-slate-900 dark:text-white">{title}</h2>
-            <p className="mt-2 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+            <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#C9A24E]">Flashcard Studio</p>
+            <h2 className="mt-1 font-serif text-2xl font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]">{title}</h2>
+            <p className="mt-2 text-sm font-medium leading-relaxed text-[rgba(14,37,71,0.70)] dark:text-[rgba(250,246,236,0.70)]">
               Start with a German word or phrase, then generate details or edit everything by hand.
             </p>
           </div>
           <button
             onClick={onClose}
-            className="rounded-2xl bg-slate-100 p-3 text-slate-500 dark:bg-slate-800 dark:text-slate-400"
+            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[rgba(14,37,71,0.10)] text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)]"
             aria-label="Close flashcard modal"
           >
             <X size={18} />
@@ -228,17 +233,17 @@ export function FlashcardCreateModal({
         </div>
 
         <div className="mt-5 space-y-4">
-          <div className="rounded-3xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-900">
+          <div className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-[#FAF6EC] p-4 dark:border-[rgba(250,246,236,0.10)] dark:bg-[rgba(250,246,236,0.04)]">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-3">
-                <div className="rounded-2xl bg-white p-3 text-indigo-600 shadow-sm dark:bg-slate-800 dark:text-indigo-300">
+                <div className="flex h-10 w-10 items-center justify-center rounded-full border border-[rgba(201,162,78,0.30)] text-[#C9A24E]">
                   {autofillFeature.enabled ? <Sparkles size={18} /> : <Bot size={18} />}
                 </div>
                 <div>
-                  <p className="text-sm font-bold text-slate-900 dark:text-white">
+                  <p className="text-sm font-bold text-[#0E2547] dark:text-[#FAF6EC]">
                     {autofillFeature.enabled ? 'Generate with AI is ready' : 'Manual mode still works'}
                   </p>
-                  <p className="text-xs text-slate-500 dark:text-slate-400">
+                  <p className="text-xs text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
                     {autofillFeature.enabled
                       ? 'Use Gemini to fill translation, pronunciation, CEFR level, and example sentences.'
                       : 'Add a Gemini API key to generate flashcard details, or use free dictionary data and finish manually.'}
@@ -248,7 +253,7 @@ export function FlashcardCreateModal({
               {!autofillFeature.enabled && (
                 <button
                   onClick={() => openSetup(autofillFeature.setupMode)}
-                  className="rounded-2xl bg-slate-900 px-4 py-3 text-[10px] font-black uppercase tracking-widest text-white dark:bg-white dark:text-slate-900"
+                  className="rounded-full bg-[#0E2547] px-4 py-2.5 text-[10px] font-bold uppercase tracking-widest text-[#FAF6EC] dark:bg-[#C9A24E] dark:text-[#0E2547]"
                 >
                   Connect AI
                 </button>
@@ -258,13 +263,13 @@ export function FlashcardCreateModal({
 
           <div className="grid gap-3 sm:grid-cols-2">
             <label className="space-y-1 sm:col-span-2">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">German Word Or Phrase</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">German Word Or Phrase</span>
               <div className="flex gap-2">
                 <input
                   value={form.word}
                   onChange={(event) => setForm((current) => ({ ...current, word: event.target.value }))}
                   placeholder="e.g. der Termin verschieben"
-                  className="flex-1 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                  className={inputCls}
                 />
               </div>
             </label>
@@ -272,7 +277,7 @@ export function FlashcardCreateModal({
               <button
                 onClick={() => void handleAIGenerate()}
                 disabled={autofilling || !form.word.trim()}
-                className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-4 py-3 text-[10px] font-black uppercase tracking-widest text-white shadow-lg shadow-indigo-200 transition-transform hover:-translate-y-0.5 disabled:bg-slate-300 disabled:shadow-none dark:shadow-none dark:disabled:bg-slate-700"
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-[#0E2547] px-4 py-3 text-[10px] font-bold uppercase tracking-widest text-[#FAF6EC] transition-transform hover:-translate-y-0.5 disabled:opacity-40 dark:bg-[#C9A24E] dark:text-[#0E2547]"
               >
                 {autofilling ? <Loader2 size={16} className="animate-spin" /> : <Wand2 size={16} />}
                 Generate with AI
@@ -280,7 +285,7 @@ export function FlashcardCreateModal({
               <button
                 onClick={() => void handleDictionaryFill()}
                 disabled={autofilling || !form.word.trim()}
-                className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-[10px] font-black uppercase tracking-widest text-slate-700 transition-colors hover:bg-slate-50 disabled:border-slate-200 disabled:text-slate-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800 dark:disabled:text-slate-500"
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-[rgba(14,37,71,0.15)] bg-white px-4 py-3 text-[10px] font-bold uppercase tracking-widest text-[#0E2547] transition-colors hover:bg-[#FAF6EC] disabled:opacity-40 dark:border-[rgba(250,246,236,0.15)] dark:bg-[rgba(250,246,236,0.05)] dark:text-[#FAF6EC]"
               >
                 <Search size={16} />
                 Use Free Sources
@@ -288,30 +293,22 @@ export function FlashcardCreateModal({
             </div>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Translation</span>
-              <input
-                value={form.translation}
-                onChange={(event) => setForm((current) => ({ ...current, translation: event.target.value }))}
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
-              />
+              <span className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">Translation</span>
+              <input value={form.translation} onChange={(event) => setForm((current) => ({ ...current, translation: event.target.value }))} className={inputCls} />
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Pronunciation</span>
-              <input
-                value={form.pronunciation ?? ''}
-                onChange={(event) => setForm((current) => ({ ...current, pronunciation: event.target.value }))}
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
-              />
+              <span className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">Pronunciation</span>
+              <input value={form.pronunciation ?? ''} onChange={(event) => setForm((current) => ({ ...current, pronunciation: event.target.value }))} className={inputCls} />
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Article / Gender</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">Article / Gender</span>
               <div className="grid grid-cols-2 gap-2">
                 <select
                   value={form.article ?? ''}
                   onChange={(event) => setForm((current) => ({ ...current, article: event.target.value as FlashcardDraft['article'] }))}
-                  className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                  className={inputCls}
                 >
                   <option value="">None</option>
                   <option value="der">der</option>
@@ -321,7 +318,7 @@ export function FlashcardCreateModal({
                 <select
                   value={form.gender ?? ''}
                   onChange={(event) => setForm((current) => ({ ...current, gender: event.target.value as FlashcardDraft['gender'] }))}
-                  className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                  className={inputCls}
                 >
                   <option value="">None</option>
                   <option value="masculine">masculine</option>
@@ -332,46 +329,38 @@ export function FlashcardCreateModal({
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Part Of Speech</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">Part Of Speech</span>
               <select
                 value={form.partOfSpeech ?? 'other'}
                 onChange={(event) => setForm((current) => ({ ...current, partOfSpeech: event.target.value as FlashcardPartOfSpeech }))}
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                className={inputCls}
               >
                 {PARTS_OF_SPEECH.map((entry) => (
-                  <option key={entry} value={entry}>
-                    {entry}
-                  </option>
+                  <option key={entry} value={entry}>{entry}</option>
                 ))}
               </select>
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Theme</span>
-              <input
-                value={form.theme ?? ''}
-                onChange={(event) => setForm((current) => ({ ...current, theme: event.target.value }))}
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
-              />
+              <span className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">Theme</span>
+              <input value={form.theme ?? ''} onChange={(event) => setForm((current) => ({ ...current, theme: event.target.value }))} className={inputCls} />
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Level</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">Level</span>
               <select
                 value={form.level ?? initialDraft.level ?? 'A1'}
                 onChange={(event) => setForm((current) => ({ ...current, level: event.target.value as FlashcardDraft['level'] }))}
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                className={inputCls}
               >
                 {GERMAN_LEVELS.map((entry) => (
-                  <option key={entry} value={entry}>
-                    {entry}
-                  </option>
+                  <option key={entry} value={entry}>{entry}</option>
                 ))}
               </select>
             </label>
 
             <label className="space-y-1 sm:col-span-2">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Tags</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">Tags</span>
               <input
                 value={Array.isArray(form.tags) ? form.tags.join(', ') : ''}
                 onChange={(event) =>
@@ -381,56 +370,50 @@ export function FlashcardCreateModal({
                   }))
                 }
                 placeholder="travel, exam, work"
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                className={inputCls}
               />
             </label>
 
             {[0, 1].map((exampleIndex) => (
               <div key={exampleIndex} className="grid gap-3 sm:col-span-2 sm:grid-cols-2">
                 <label className="space-y-1">
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Example {exampleIndex + 1} (DE)</span>
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">Example {exampleIndex + 1} (DE)</span>
                   <textarea
                     rows={2}
                     value={form.examples?.[exampleIndex]?.de ?? ''}
                     onChange={(event) => {
                       const nextExamples = [...(form.examples ?? [{ de: '', en: '' }, { de: '', en: '' }])];
-                      nextExamples[exampleIndex] = {
-                        de: event.target.value,
-                        en: nextExamples[exampleIndex]?.en ?? '',
-                      };
+                      nextExamples[exampleIndex] = { de: event.target.value, en: nextExamples[exampleIndex]?.en ?? '' };
                       setForm((current) => ({ ...current, examples: nextExamples }));
                     }}
-                    className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                    className={inputCls}
                   />
                 </label>
 
                 <label className="space-y-1">
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Example {exampleIndex + 1} (EN)</span>
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">Example {exampleIndex + 1} (EN)</span>
                   <textarea
                     rows={2}
                     value={form.examples?.[exampleIndex]?.en ?? ''}
                     onChange={(event) => {
                       const nextExamples = [...(form.examples ?? [{ de: '', en: '' }, { de: '', en: '' }])];
-                      nextExamples[exampleIndex] = {
-                        de: nextExamples[exampleIndex]?.de ?? '',
-                        en: event.target.value,
-                      };
+                      nextExamples[exampleIndex] = { de: nextExamples[exampleIndex]?.de ?? '', en: event.target.value };
                       setForm((current) => ({ ...current, examples: nextExamples }));
                     }}
-                    className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                    className={inputCls}
                   />
                 </label>
               </div>
             ))}
 
             <label className="space-y-1 sm:col-span-2">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Note</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">Note</span>
               <textarea
                 rows={2}
                 value={form.notes ?? ''}
                 onChange={(event) => setForm((current) => ({ ...current, notes: event.target.value }))}
                 placeholder="Optional note for future reviews"
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                className={inputCls}
               />
             </label>
           </div>
@@ -438,10 +421,10 @@ export function FlashcardCreateModal({
           <button
             onClick={() => setForm((current) => ({ ...current, isStarred: !current.isStarred }))}
             className={cn(
-              'inline-flex items-center gap-2 rounded-2xl px-4 py-3 text-[10px] font-black uppercase tracking-widest transition-colors',
+              'inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-[10px] font-bold uppercase tracking-widest transition-colors',
               form.isStarred
-                ? 'bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-300'
-                : 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400',
+                ? 'bg-[rgba(201,162,78,0.15)] text-[#C9A24E]'
+                : 'border border-[rgba(14,37,71,0.10)] text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)]',
             )}
           >
             <Star size={16} fill={form.isStarred ? 'currentColor' : 'none'} />
@@ -449,13 +432,13 @@ export function FlashcardCreateModal({
           </button>
 
           {feedback && (
-            <div className="rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-700 dark:border-emerald-900/40 dark:bg-emerald-950/30 dark:text-emerald-300">
+            <div className="rounded-xl border border-[rgba(59,122,77,0.25)] bg-[rgba(59,122,77,0.08)] px-4 py-3 text-sm font-medium text-[#3B7A4D] dark:border-[rgba(59,122,77,0.20)] dark:text-[rgba(59,122,77,0.90)]">
               {feedback}
             </div>
           )}
 
           {error && (
-            <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
+            <div className="rounded-xl border border-[rgba(179,35,42,0.25)] bg-[rgba(179,35,42,0.08)] px-4 py-3 text-sm font-medium text-[#B3232A] dark:border-[rgba(179,35,42,0.20)]">
               {error}
             </div>
           )}
@@ -463,14 +446,14 @@ export function FlashcardCreateModal({
           <div className="flex gap-3">
             <button
               onClick={onClose}
-              className="flex-1 rounded-2xl border border-slate-200 bg-white px-4 py-4 text-[10px] font-black uppercase tracking-widest text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+              className="flex-1 rounded-full border border-[rgba(14,37,71,0.15)] bg-[#FAF6EC] px-4 py-3.5 text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.70)] dark:border-[rgba(250,246,236,0.15)] dark:bg-[rgba(250,246,236,0.05)] dark:text-[rgba(250,246,236,0.70)]"
             >
               Cancel
             </button>
             <button
               onClick={() => void handleSave()}
               disabled={saving || !form.word.trim() || !form.translation.trim()}
-              className="flex-1 rounded-2xl bg-indigo-600 px-4 py-4 text-[10px] font-black uppercase tracking-widest text-white disabled:bg-slate-300 dark:disabled:bg-slate-700"
+              className="flex-1 rounded-full bg-[#0E2547] px-4 py-3.5 text-[10px] font-bold uppercase tracking-widest text-[#FAF6EC] disabled:opacity-40 dark:bg-[#C9A24E] dark:text-[#0E2547]"
             >
               {saving ? 'Saving...' : submitLabel}
             </button>

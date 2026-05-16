@@ -463,72 +463,72 @@ export function ChapterDetailPage({
 
   return (
     <div className="mx-auto max-w-3xl space-y-5 pb-8">
-      <header className="sticky top-0 z-10 -mx-4 bg-slate-50/95 px-4 py-3 backdrop-blur dark:bg-slate-950/95 sm:-mx-6 sm:px-6">
+      <header className="sticky top-0 z-10 -mx-4 bg-[#FAF6EC]/95 px-4 py-3 backdrop-blur dark:bg-[#0E2547]/95 sm:-mx-6 sm:px-6">
         <div className="flex items-center gap-3">
           <button
             type="button"
             onClick={onBack}
             aria-label="Back to course"
-            className="flex h-10 w-10 items-center justify-center rounded-2xl bg-white text-slate-600 shadow-sm transition-colors hover:text-slate-900 dark:bg-slate-900 dark:text-slate-300 dark:hover:text-white"
+            className="rounded-full border border-[rgba(14,37,71,0.10)] w-9 h-9 flex items-center justify-center text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)]"
           >
             <ArrowLeft size={18} />
           </button>
           <div className="min-w-0">
-            <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
+            <p className="text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
               {chapter.level} Course · Chapter {chapter.order}
             </p>
-            <h1 className="truncate text-lg font-black tracking-tight text-slate-900 dark:text-white">
+            <h1 className="truncate text-lg font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]">
               {chapter.title}
             </h1>
           </div>
         </div>
       </header>
 
-      <section className="rounded-[1.75rem] border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+      <section className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-5 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div className="min-w-0 flex-1">
-            <p className="text-xs font-black uppercase tracking-widest text-emerald-600 dark:text-emerald-300">
+            <p className="text-xs font-black uppercase tracking-widest text-[#3B7A4D] dark:text-emerald-300">
               Real-life goal
             </p>
-            <h2 className="mt-2 text-2xl font-black tracking-tight text-slate-900 dark:text-white">
+            <h2 className="mt-2 text-2xl font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]">
               {chapter.subtitle}
             </h2>
-            <p className="mt-2 text-sm font-semibold leading-6 text-slate-600 dark:text-slate-300">
+            <p className="mt-2 text-sm font-semibold leading-6 text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               {chapter.realLifeGoal}
             </p>
           </div>
-          <div className="rounded-2xl bg-slate-50 px-4 py-3 text-right dark:bg-slate-800">
-            <p className="text-2xl font-black text-slate-900 dark:text-white">{progress.completionPercent}%</p>
-            <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
+          <div className="rounded-2xl bg-[#FAF6EC] px-4 py-3 text-right dark:bg-[#0E2547]">
+            <p className="text-2xl font-black text-[#0E2547] dark:text-[#FAF6EC]">{progress.completionPercent}%</p>
+            <p className="text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               Complete
             </p>
           </div>
         </div>
         <ProgressBar value={progress.completionPercent} className="mt-4" />
         <div className="mt-4 flex flex-wrap gap-2">
-          <span className="rounded-full bg-slate-100 px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-slate-500 dark:bg-slate-800 dark:text-slate-400">
+          <span className="rounded-full border border-[rgba(14,37,71,0.10)] px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)]">
             {chapter.estimatedMinutes} min
           </span>
-          <span className="rounded-full bg-slate-100 px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-slate-500 dark:bg-slate-800 dark:text-slate-400">
+          <span className="rounded-full border border-[rgba(14,37,71,0.10)] px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)]">
             {chapter.difficulty}
           </span>
           {locked && (
-            <span className="rounded-full bg-amber-100 px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-amber-700 dark:bg-amber-900/30 dark:text-amber-300">
+            <span className="rounded-full bg-amber-100 px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-[#C9A24E] dark:bg-amber-900/30 dark:text-[#C9A24E]">
               Locked
             </span>
           )}
         </div>
       </section>
 
-      <section className="rounded-[1.75rem] border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
+      <section className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-5 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
+        <p className="text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
           You will learn
         </p>
         <div className="mt-4 grid gap-2 sm:grid-cols-2">
           {chapter.outcomes.map((outcome) => (
-            <div key={outcome} className="flex gap-2 rounded-2xl bg-slate-50 p-3 dark:bg-slate-800/70">
-              <CheckCircle2 size={15} className="mt-0.5 flex-shrink-0 text-emerald-500" />
-              <p className="text-xs font-semibold leading-5 text-slate-600 dark:text-slate-300">{outcome}</p>
+            <div key={outcome} className="flex gap-2 rounded-2xl bg-[#FAF6EC] p-3 dark:bg-[#0E2547]">
+              <CheckCircle2 size={15} className="mt-0.5 flex-shrink-0 text-[#3B7A4D]" />
+              <p className="text-xs font-semibold leading-5 text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">{outcome}</p>
             </div>
           ))}
         </div>
@@ -537,10 +537,10 @@ export function ChapterDetailPage({
       <section className="space-y-3">
         <div className="flex items-center justify-between gap-3">
           <div>
-            <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
+            <p className="text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               Activities
             </p>
-            <p className="mt-1 text-sm font-bold text-slate-600 dark:text-slate-300">
+            <p className="mt-1 text-sm font-bold text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               Content opens only when you choose an activity.
             </p>
           </div>
@@ -558,16 +558,16 @@ export function ChapterDetailPage({
             ))}
           </div>
         ) : (
-          <div className="rounded-3xl border border-dashed border-slate-200 bg-white p-6 text-center dark:border-slate-800 dark:bg-slate-900">
-            <p className="text-sm font-bold text-slate-500 dark:text-slate-400">
+          <div className="rounded-2xl border border-dashed border-[rgba(14,37,71,0.10)] bg-white p-6 text-center dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
+            <p className="text-sm font-bold text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               Practice activity coming soon.
             </p>
           </div>
         )}
       </section>
 
-      <section className="rounded-[1.75rem] border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
+      <section className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-5 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
+        <p className="text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
           Completion Checklist
         </p>
         <div className="mt-4 space-y-2">
@@ -576,22 +576,22 @@ export function ChapterDetailPage({
             const done = completedActivityIds.has(activityId);
             return (
               <div key={activityId} className="flex items-center gap-2 text-sm font-bold">
-                <CheckCircle2 size={16} className={done ? 'text-emerald-500' : 'text-slate-300 dark:text-slate-700'} />
-                <span className={done ? 'text-slate-800 dark:text-slate-100' : 'text-slate-500 dark:text-slate-500'}>
+                <CheckCircle2 size={16} className={done ? 'text-[#3B7A4D]' : 'text-[rgba(14,37,71,0.10)] dark:text-[rgba(250,246,236,0.10)]'} />
+                <span className={done ? 'text-[#0E2547] dark:text-[#FAF6EC]' : 'text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]'}>
                   {activity?.title ?? 'Required activity'}
                 </span>
               </div>
             );
           })}
           <div className="flex items-center gap-2 text-sm font-bold">
-            <HelpCircle size={16} className={progress.quizBestScore >= chapter.completionRules.minQuizScore ? 'text-emerald-500' : 'text-slate-300 dark:text-slate-700'} />
-            <span className="text-slate-500 dark:text-slate-500">
+            <HelpCircle size={16} className={progress.quizBestScore >= chapter.completionRules.minQuizScore ? 'text-[#3B7A4D]' : 'text-[rgba(14,37,71,0.10)] dark:text-[rgba(250,246,236,0.10)]'} />
+            <span className="text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
               Quiz score {progress.quizBestScore}% / {chapter.completionRules.minQuizScore}%
             </span>
           </div>
           <div className="flex items-center gap-2 text-sm font-bold">
-            <Layers3 size={16} className={progress.flashcardsReviewed >= chapter.completionRules.minFlashcardsReviewed ? 'text-emerald-500' : 'text-slate-300 dark:text-slate-700'} />
-            <span className="text-slate-500 dark:text-slate-500">
+            <Layers3 size={16} className={progress.flashcardsReviewed >= chapter.completionRules.minFlashcardsReviewed ? 'text-[#3B7A4D]' : 'text-[rgba(14,37,71,0.10)] dark:text-[rgba(250,246,236,0.10)]'} />
+            <span className="text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
               Flashcards reviewed {progress.flashcardsReviewed} / {chapter.completionRules.minFlashcardsReviewed}
             </span>
           </div>
@@ -601,7 +601,7 @@ export function ChapterDetailPage({
       {activePanel && (
         <section
           ref={panelRef}
-          className="scroll-mt-20 rounded-[1.75rem] border border-indigo-100 bg-indigo-50 p-5 shadow-sm dark:border-indigo-900/40 dark:bg-indigo-950/20"
+          className="scroll-mt-20 rounded-2xl border border-[rgba(14,37,71,0.10)] bg-[#FAF6EC] p-5 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#0E2547]"
         >
           {activePanel === 'grammar' && (
             <div className="space-y-3">
@@ -615,7 +615,7 @@ export function ChapterDetailPage({
                       key={topic.id}
                       type="button"
                       onClick={() => openGrammarTopic(topic.id)}
-                      className="flex w-full items-center justify-between gap-3 rounded-2xl bg-white px-4 py-3 text-left text-sm font-black text-slate-800 shadow-sm transition-colors hover:text-indigo-600 dark:bg-slate-900 dark:text-slate-100 dark:hover:text-indigo-300"
+                      className="flex w-full items-center justify-between gap-3 rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white px-4 py-3 text-left text-sm font-bold text-[#0E2547] transition-colors hover:text-[#C9A24E] dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A] dark:text-[#FAF6EC] dark:hover:text-[#C9A24E]"
                     >
                       {topic.title}
                       <BookOpen size={15} className="text-slate-400" />
@@ -664,7 +664,7 @@ export function ChapterDetailPage({
                   <button
                     type="button"
                     onClick={() => void playListeningPractice()}
-                    className="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-4 py-2.5 text-[10px] font-black uppercase tracking-widest text-white transition-colors hover:bg-indigo-700"
+                    className="inline-flex items-center gap-2 rounded-full bg-[#0E2547] px-4 py-2.5 text-[10px] font-black uppercase tracking-widest text-[#FAF6EC] transition-colors dark:bg-[#C9A24E] dark:text-[#0E2547]"
                   >
                     <Volume2 size={14} />
                     Listen
@@ -672,14 +672,14 @@ export function ChapterDetailPage({
                   <button
                     type="button"
                     onClick={() => void stop()}
-                    className="inline-flex items-center gap-2 rounded-2xl bg-slate-200 px-4 py-2.5 text-[10px] font-black uppercase tracking-widest text-slate-700 transition-colors hover:bg-slate-300 dark:bg-slate-700 dark:text-slate-200 dark:hover:bg-slate-600"
+                    className="inline-flex items-center gap-2 rounded-full border border-[rgba(14,37,71,0.10)] bg-white px-4 py-2.5 text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.55)] transition-colors dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A] dark:text-[rgba(250,246,236,0.55)]"
                   >
                     <Square size={12} />
                     Stop
                   </button>
                 </div>
                 <div className="mt-2 flex items-center gap-2">
-                  <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">Speed</span>
+                  <span className="text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">Speed</span>
                   <div className="flex gap-1">
                     {([0.5, 0.75, 1.0, 1.25, 1.5] as const).map((rate) => (
                       <button
@@ -689,8 +689,8 @@ export function ChapterDetailPage({
                         className={cn(
                           'rounded-lg px-2 py-1 text-[10px] font-black transition-colors',
                           listeningRate === rate
-                            ? 'bg-indigo-600 text-white'
-                            : 'bg-slate-100 text-slate-500 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700',
+                            ? 'bg-[#C9A24E] text-[#0E2547]'
+                            : 'bg-[rgba(14,37,71,0.05)] text-[rgba(14,37,71,0.55)] hover:bg-[rgba(14,37,71,0.10)] dark:bg-[rgba(250,246,236,0.05)] dark:text-[rgba(250,246,236,0.55)] dark:hover:bg-[rgba(250,246,236,0.10)]',
                         )}
                       >
                         {rate === 1.0 ? '1×' : `${rate}×`}
@@ -701,14 +701,14 @@ export function ChapterDetailPage({
                 {storyLoading ? (
                   <p className="mt-4 text-sm font-black text-slate-400">Loading listening story...</p>
                 ) : staticReading ? (
-                  <div className="mt-4 rounded-2xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-700 dark:bg-slate-950">
-                    <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">
+                  <div className="mt-4 rounded-2xl border border-[rgba(14,37,71,0.10)] bg-[#FAF6EC] p-4 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#0E2547]">
+                    <p className="text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
                       Listening text
                     </p>
-                    <p className="mt-2 text-sm font-black leading-6 text-slate-800 dark:text-slate-100">
+                    <p className="mt-2 text-sm font-bold leading-6 text-[#0E2547] dark:text-[#FAF6EC]">
                       {staticReading.content}
                     </p>
-                    <p className="mt-3 text-xs font-semibold leading-5 text-slate-500 dark:text-slate-400">
+                    <p className="mt-3 text-xs font-semibold leading-5 text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
                       {staticReading.translation}
                     </p>
                   </div>
@@ -717,7 +717,7 @@ export function ChapterDetailPage({
                     {listeningLines.map((line) => (
                       <div
                         key={line}
-                        className="rounded-xl border border-slate-100 bg-slate-50 px-3 py-2 text-slate-800 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+                        className="rounded-xl border border-[rgba(14,37,71,0.10)] bg-[#FAF6EC] px-3 py-2 text-[#0E2547] dark:border-[rgba(250,246,236,0.10)] dark:bg-[#0E2547] dark:text-[#FAF6EC]"
                       >
                         {line}
                       </div>
@@ -725,7 +725,7 @@ export function ChapterDetailPage({
                   </div>
                 )}
                 {(speechError || mobileTip) && (
-                  <p className="mt-3 rounded-2xl bg-slate-50 px-4 py-3 text-xs font-medium text-slate-500 dark:bg-slate-950 dark:text-slate-400">
+                  <p className="mt-3 rounded-2xl bg-[#FAF6EC] px-4 py-3 text-xs font-medium text-[rgba(14,37,71,0.55)] dark:bg-[#0E2547] dark:text-[rgba(250,246,236,0.55)]">
                     {speechError ?? mobileTip}
                   </p>
                 )}
@@ -742,7 +742,7 @@ export function ChapterDetailPage({
                   value={writingText}
                   onChange={(event) => setWritingText(event.target.value)}
                   rows={5}
-                  className="mt-4 w-full resize-none rounded-2xl border border-slate-200 bg-white p-3 text-sm font-medium text-slate-800 outline-none transition-colors focus:border-indigo-400 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+                  className="mt-4 w-full resize-none rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-3 text-sm font-medium text-[#0E2547] outline-none transition-colors focus:border-[#C9A24E] dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A] dark:text-[#FAF6EC]"
                   placeholder={`Minimum ${chapter.writingPrompt.minWords} words`}
                 />
                 <button
@@ -751,8 +751,8 @@ export function ChapterDetailPage({
                   className={cn(
                     'mt-3 rounded-2xl px-4 py-2.5 text-xs font-black uppercase tracking-widest transition-colors',
                     writingText.trim().split(/\s+/).filter(Boolean).length >= chapter.writingPrompt.minWords
-                      ? 'bg-slate-900 text-white hover:bg-slate-800 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200'
-                      : 'cursor-not-allowed bg-slate-100 text-slate-400 dark:bg-slate-800 dark:text-slate-600',
+                      ? 'bg-[#0E2547] text-[#FAF6EC] hover:opacity-90 dark:bg-[#C9A24E] dark:text-[#0E2547]'
+                      : 'cursor-not-allowed bg-[rgba(14,37,71,0.05)] text-[rgba(14,37,71,0.38)] dark:bg-[rgba(250,246,236,0.05)] dark:text-[rgba(250,246,236,0.38)]',
                   )}
                 >
                   Save Writing
@@ -761,13 +761,13 @@ export function ChapterDetailPage({
                   type="button"
                   onClick={() => void checkWritingWithAI()}
                   disabled={writingChecking || !writingText.trim()}
-                  className="ml-2 inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-4 py-2.5 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-800"
+                  className="ml-2 inline-flex items-center gap-2 rounded-full bg-[#C9A24E] px-4 py-2.5 text-xs font-black uppercase tracking-widest text-[#0E2547] transition-colors hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-40"
                 >
                   {writingChecking ? <Loader2 size={14} className="animate-spin" /> : <Sparkles size={14} />}
                   Check with AI
                 </button>
                 {writingFeedback && (
-                  <div className="mt-4 whitespace-pre-wrap rounded-2xl border border-indigo-100 bg-indigo-50 p-4 text-sm font-semibold leading-6 text-slate-700 dark:border-indigo-900/40 dark:bg-indigo-950/20 dark:text-slate-200">
+                  <div className="mt-4 whitespace-pre-wrap rounded-2xl border border-[rgba(14,37,71,0.10)] bg-[#FAF6EC] p-4 text-sm font-semibold leading-6 text-[#0E2547] dark:border-[rgba(250,246,236,0.10)] dark:bg-[#0E2547] dark:text-[#FAF6EC]">
                     {writingFeedback}
                   </div>
                 )}
@@ -790,7 +790,7 @@ export function ChapterDetailPage({
                     type="button"
                     onClick={() => void startSpeakingRecording()}
                     disabled={speakingListening}
-                    className="inline-flex items-center gap-2 rounded-2xl bg-slate-900 px-4 py-2.5 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-slate-800 disabled:cursor-not-allowed disabled:bg-slate-300 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200 dark:disabled:bg-slate-800 dark:disabled:text-slate-500"
+                    className="inline-flex items-center gap-2 rounded-full bg-[#0E2547] px-4 py-2.5 text-xs font-black uppercase tracking-widest text-[#FAF6EC] transition-colors hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-40 dark:bg-[#FAF6EC] dark:text-[#0E2547]"
                   >
                     {speakingListening ? <MicOff size={14} /> : <Mic size={14} />}
                     {speakingListening ? 'Listening...' : 'Record'}
@@ -799,16 +799,16 @@ export function ChapterDetailPage({
                     type="button"
                     onClick={() => void checkSpeakingWithAI()}
                     disabled={speakingChecking || !speakingTranscript.trim()}
-                    className="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-4 py-2.5 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-800"
+                    className="inline-flex items-center gap-2 rounded-full bg-[#C9A24E] px-4 py-2.5 text-xs font-black uppercase tracking-widest text-[#0E2547] transition-colors hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-40"
                   >
                     {speakingChecking ? <Loader2 size={14} className="animate-spin" /> : <Sparkles size={14} />}
                     Check with AI
                   </button>
                 </div>
                 {speakingTranscript && (
-                  <div className="mt-4 rounded-2xl bg-slate-50 p-4 dark:bg-slate-950">
-                    <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">Transcript</p>
-                    <p className="mt-2 text-sm font-black text-slate-800 dark:text-slate-100">
+                  <div className="mt-4 rounded-2xl bg-[#FAF6EC] p-4 dark:bg-[#0E2547]">
+                    <p className="text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">Transcript</p>
+                    <p className="mt-2 text-sm font-bold text-[#0E2547] dark:text-[#FAF6EC]">
                       {speakingTranscript}
                     </p>
                   </div>
@@ -819,7 +819,7 @@ export function ChapterDetailPage({
                   </p>
                 )}
                 {speakingFeedback && (
-                  <div className="mt-4 whitespace-pre-wrap rounded-2xl border border-indigo-100 bg-indigo-50 p-4 text-sm font-semibold leading-6 text-slate-700 dark:border-indigo-900/40 dark:bg-indigo-950/20 dark:text-slate-200">
+                  <div className="mt-4 whitespace-pre-wrap rounded-2xl border border-[rgba(14,37,71,0.10)] bg-[#FAF6EC] p-4 text-sm font-semibold leading-6 text-[#0E2547] dark:border-[rgba(250,246,236,0.10)] dark:bg-[#0E2547] dark:text-[#FAF6EC]">
                     {speakingFeedback}
                   </div>
                 )}
@@ -835,17 +835,17 @@ export function ChapterDetailPage({
 function PanelTitle({ icon: Icon, title }: { icon: ComponentType<{ size?: number; className?: string }>; title: string }) {
   return (
     <div className="flex items-center gap-2">
-      <span className="flex h-9 w-9 items-center justify-center rounded-2xl bg-white text-indigo-600 dark:bg-slate-900 dark:text-indigo-300">
+      <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[rgba(14,37,71,0.10)] bg-white text-[#C9A24E] dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
         <Icon size={16} />
       </span>
-      <h3 className="text-base font-black text-slate-900 dark:text-white">{title}</h3>
+      <h3 className="text-base font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]">{title}</h3>
     </div>
   );
 }
 
 function PracticeBox({ children }: { children: ReactNode }) {
   return (
-    <div className="rounded-2xl bg-white p-4 text-sm font-semibold leading-6 text-slate-700 shadow-sm dark:bg-slate-900 dark:text-slate-200">
+    <div className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-4 text-sm font-semibold leading-6 text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A] dark:text-[rgba(250,246,236,0.55)]">
       {children}
     </div>
   );

@@ -30,14 +30,14 @@ export function ManageBillingButton({ className }: ManageBillingButtonProps) {
         onClick={() => void handleClick()}
         disabled={loading}
         className={cn(
-          'flex items-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-xs font-black uppercase tracking-widest text-slate-700 shadow-sm transition-colors hover:bg-slate-50 disabled:opacity-60 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700',
+          'flex items-center gap-2 rounded-full border border-[rgba(14,37,71,0.15)] bg-white px-4 py-3 text-xs font-bold uppercase tracking-widest text-[#0E2547] shadow-sm transition-colors hover:bg-[#FAF6EC] disabled:opacity-60 dark:border-[rgba(250,246,236,0.15)] dark:bg-[rgba(250,246,236,0.04)] dark:text-[#FAF6EC] dark:hover:bg-[rgba(250,246,236,0.08)]',
           className,
         )}
       >
         {loading ? <Loader2 size={14} className="animate-spin" /> : <ExternalLink size={14} />}
         Manage Billing
       </button>
-      {error && <p className="text-[10px] font-bold text-rose-500">{error}</p>}
+      {error && <p className="text-[10px] font-bold text-[#B3232A]">{error}</p>}
     </div>
   );
 }

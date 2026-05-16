@@ -10,11 +10,11 @@ interface RecommendedNextProps {
 export function RecommendedNext({ chapter, onOpen }: RecommendedNextProps) {
   if (!chapter) {
     return (
-      <section className="rounded-3xl border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
+      <section className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-5 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
+        <p className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
           Recommended Next
         </p>
-        <p className="mt-2 text-sm font-bold text-slate-600 dark:text-slate-300">
+        <p className="mt-2 text-sm font-bold text-[rgba(14,37,71,0.70)] dark:text-[rgba(250,246,236,0.70)]">
           This level is clear for now. Review flashcards or switch levels when you are ready.
         </p>
       </section>
@@ -25,24 +25,23 @@ export function RecommendedNext({ chapter, onOpen }: RecommendedNextProps) {
     <button
       type="button"
       onClick={() => onOpen(chapter)}
-      className="flex w-full items-center gap-4 rounded-3xl border border-emerald-100 bg-emerald-50 p-5 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md active:scale-[0.99] dark:border-emerald-900/40 dark:bg-emerald-950/20"
+      className="flex w-full items-center gap-4 rounded-2xl border border-[rgba(59,122,77,0.25)] bg-[rgba(59,122,77,0.06)] p-5 text-left transition-all hover:-translate-y-0.5 hover:shadow-md active:scale-[0.99] dark:border-[rgba(59,122,77,0.20)] dark:bg-[rgba(59,122,77,0.08)]"
     >
-      <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-2xl bg-white text-emerald-600 dark:bg-emerald-950 dark:text-emerald-300">
+      <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full border border-[rgba(59,122,77,0.30)] text-[#3B7A4D]">
         <Sparkles size={18} />
       </span>
       <span className="min-w-0 flex-1">
-        <span className="block text-[10px] font-black uppercase tracking-widest text-emerald-700 dark:text-emerald-300">
+        <span className="block text-[10px] font-bold uppercase tracking-widest text-[#3B7A4D]">
           Recommended Next
         </span>
-        <span className="mt-1 block text-sm font-black text-slate-900 dark:text-white">
+        <span className="mt-1 block font-serif text-sm font-semibold text-[#0E2547] dark:text-[#FAF6EC]">
           Chapter {chapter.order}: {chapter.title}
         </span>
-        <span className="mt-0.5 block text-xs font-medium text-slate-600 dark:text-slate-400">
+        <span className="mt-0.5 block text-xs font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
           {chapter.realLifeGoal}
         </span>
       </span>
-      <ArrowRight size={18} className="flex-shrink-0 text-emerald-600 dark:text-emerald-300" />
+      <ArrowRight size={18} className="flex-shrink-0 text-[#3B7A4D]" />
     </button>
   );
 }
-

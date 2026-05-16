@@ -26,22 +26,22 @@ export function UserProfileCard({
   const mutualCount = (profile.followers ?? []).filter((uid) => currentFollowing.has(uid)).length;
 
   return (
-    <section className="rounded-[2rem] border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+    <section className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-5 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
         <UserAvatar user={profile} size="lg" />
         <div className="min-w-0 flex-1">
-          <h2 className="wrap-anywhere text-2xl font-black tracking-tight text-slate-950 dark:text-white">{profile.displayName}</h2>
-          <p className="mt-1 text-sm font-bold text-indigo-600 dark:text-indigo-300">@{profile.username || profile.uid.slice(0, 8)}</p>
+          <h2 className="wrap-anywhere font-serif text-2xl font-semibold tracking-[-0.01em] text-[#0E2547] dark:text-[#FAF6EC]">{profile.displayName}</h2>
+          <p className="mt-1 text-sm font-medium text-[#C9A24E]">@{profile.username || profile.uid.slice(0, 8)}</p>
           <div className="mt-2 flex flex-wrap items-center gap-2">
-            <span className="rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+            <span className="rounded-full bg-[rgba(14,37,71,0.08)] px-3 py-1 text-[10px] font-bold uppercase tracking-[0.22em] text-[#0E2547] dark:bg-[rgba(201,162,78,0.15)] dark:text-[#C9A24E]">
               {profile.level}
             </span>
             {statsVisible && (
               <>
-                <span className="rounded-full bg-slate-100 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                <span className="rounded-full bg-[rgba(14,37,71,0.06)] px-3 py-1 text-[10px] font-bold uppercase tracking-[0.22em] text-[rgba(14,37,71,0.70)] dark:bg-[rgba(250,246,236,0.06)] dark:text-[rgba(250,246,236,0.70)]">
                   {(profile.xp ?? 0).toLocaleString()} XP
                 </span>
-                <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-amber-600 dark:bg-amber-950/40 dark:text-amber-300">
+                <span className="inline-flex items-center gap-1 rounded-full bg-[rgba(201,162,78,0.12)] px-3 py-1 text-[10px] font-bold uppercase tracking-[0.22em] text-[#A8842F] dark:bg-[rgba(201,162,78,0.18)] dark:text-[#C9A24E]">
                   <Flame size={11} fill="currentColor" />
                   {profile.streak ?? 0}
                 </span>
@@ -57,31 +57,31 @@ export function UserProfileCard({
           type="button"
           onClick={onFollowers}
           disabled={!followersVisible}
-          className="rounded-2xl bg-slate-50 px-3 py-3 text-center dark:bg-slate-800"
+          className="rounded-xl bg-[#FAF6EC] px-3 py-3 text-center dark:bg-[rgba(250,246,236,0.05)]"
         >
-          <p className="flex items-center justify-center gap-1 text-lg font-black text-slate-950 dark:text-white">
+          <p className="flex items-center justify-center gap-1 font-serif text-lg font-semibold text-[#0E2547] dark:text-[#FAF6EC]">
             {followersVisible ? followersCount : <Lock size={16} />}
           </p>
-          <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">Followers</p>
+          <p className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">Followers</p>
         </button>
         <button
           type="button"
           onClick={onFollowing}
           disabled={!followingVisible}
-          className="rounded-2xl bg-slate-50 px-3 py-3 text-center dark:bg-slate-800"
+          className="rounded-xl bg-[#FAF6EC] px-3 py-3 text-center dark:bg-[rgba(250,246,236,0.05)]"
         >
-          <p className="flex items-center justify-center gap-1 text-lg font-black text-slate-950 dark:text-white">
+          <p className="flex items-center justify-center gap-1 font-serif text-lg font-semibold text-[#0E2547] dark:text-[#FAF6EC]">
             {followingVisible ? followingCount : <Lock size={16} />}
           </p>
-          <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">Following</p>
+          <p className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">Following</p>
         </button>
         {!isSelf && (
-          <div className="rounded-2xl bg-emerald-50 px-3 py-3 text-center dark:bg-emerald-950/20">
-            <p className="inline-flex items-center justify-center gap-1 text-lg font-black text-emerald-700 dark:text-emerald-300">
+          <div className="rounded-xl bg-[rgba(59,122,77,0.10)] px-3 py-3 text-center dark:bg-[rgba(59,122,77,0.15)]">
+            <p className="inline-flex items-center justify-center gap-1 font-serif text-lg font-semibold text-[#3B7A4D] dark:text-[#5BAF75]">
               <Users size={16} />
               {mutualCount}
             </p>
-            <p className="text-[10px] font-black uppercase tracking-widest text-emerald-600/70 dark:text-emerald-300/70">Mutual</p>
+            <p className="text-[10px] font-bold uppercase tracking-widest text-[#3B7A4D]/70 dark:text-[#5BAF75]/70">Mutual</p>
           </div>
         )}
       </div>

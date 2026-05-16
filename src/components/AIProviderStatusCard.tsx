@@ -71,36 +71,36 @@ export function AIProviderStatusCard() {
 
   return (
     <div className="space-y-3">
-      <h3 className="px-4 text-[10px] font-bold uppercase tracking-widest text-slate-400">Google Gemini</h3>
+      <h3 className="px-4 text-[10px] font-bold uppercase tracking-[0.25em] text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">Google Gemini</h3>
 
-      <div className="rounded-3xl border border-slate-100 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-800">
+      <div className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-6 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
         <div className="flex items-start justify-between gap-4">
           <div className="flex items-start gap-4">
-            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-600 dark:bg-indigo-900/30 dark:text-indigo-400">
+            <div className="flex h-12 w-12 items-center justify-center rounded-full border border-[rgba(201,162,78,0.30)] text-[#C9A24E]">
               <KeyRound size={20} />
             </div>
 
             <div className="space-y-2">
               <div className="flex flex-wrap items-center gap-2">
-                <h4 className="text-base font-black tracking-tight text-slate-900 dark:text-white">
+                <h4 className="font-serif text-base font-semibold tracking-tight text-[#0E2547] dark:text-[#FAF6EC]">
                   Google Gemini API Keys
                 </h4>
                 <span
                   className={cn(
-                    'rounded-full px-2 py-1 text-[9px] font-black uppercase tracking-widest',
+                    'rounded-full px-2 py-1 text-[9px] font-bold uppercase tracking-widest',
                     status.tone === 'success' &&
-                      'bg-emerald-50 text-emerald-600 dark:bg-emerald-900/20 dark:text-emerald-300',
+                      'bg-[rgba(59,122,77,0.10)] text-[#3B7A4D]',
                     status.tone === 'warning' &&
-                      'bg-amber-50 text-amber-600 dark:bg-amber-900/20 dark:text-amber-300',
+                      'bg-[rgba(201,162,78,0.10)] text-[#C9A24E]',
                     status.tone === 'neutral' &&
-                      'bg-slate-100 text-slate-500 dark:bg-slate-700 dark:text-slate-300',
+                      'bg-[rgba(14,37,71,0.06)] text-[rgba(14,37,71,0.55)] dark:bg-[rgba(250,246,236,0.06)] dark:text-[rgba(250,246,236,0.55)]',
                   )}
                 >
                   {loading ? 'Loading' : status.label}
                 </span>
               </div>
 
-              <p className="text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+              <p className="text-xs font-medium leading-relaxed text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
                 {status.description}
               </p>
             </div>
@@ -108,38 +108,38 @@ export function AIProviderStatusCard() {
         </div>
 
         <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
-          <div className="rounded-2xl bg-slate-50 p-4 dark:bg-slate-900/70">
-            <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+          <div className="rounded-2xl bg-[rgba(14,37,71,0.04)] p-4 dark:bg-[rgba(250,246,236,0.04)]">
+            <p className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
               Setup
             </p>
             <div className="mt-2 space-y-2">
-              <p className="text-sm font-bold text-slate-800 dark:text-slate-100">
+              <p className="text-sm font-bold text-[#0E2547] dark:text-[#FAF6EC]">
                 Model: {selectedModel ?? 'Not selected'}
               </p>
-              <p className="text-sm font-bold text-slate-800 dark:text-slate-100">
+              <p className="text-sm font-bold text-[#0E2547] dark:text-[#FAF6EC]">
                 Keys: {geminiKeys.length}
               </p>
-              <p className="text-sm font-bold text-slate-800 dark:text-slate-100">
+              <p className="text-sm font-bold text-[#0E2547] dark:text-[#FAF6EC]">
                 Fallback: {fallbackEnabled ? 'Enabled' : 'Disabled'}
               </p>
             </div>
           </div>
 
-          <div className="rounded-2xl bg-slate-50 p-4 dark:bg-slate-900/70">
-            <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+          <div className="rounded-2xl bg-[rgba(14,37,71,0.04)] p-4 dark:bg-[rgba(250,246,236,0.04)]">
+            <p className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
               Validation
             </p>
             <div className="mt-2 flex items-center gap-2">
               {validationState === 'success' ? (
-                <CheckCircle2 size={16} className="text-emerald-500" />
+                <CheckCircle2 size={16} className="text-[#3B7A4D]" />
               ) : validationState === 'warning' ? (
-                <ShieldCheck size={16} className="text-amber-500" />
+                <ShieldCheck size={16} className="text-[#C9A24E]" />
               ) : validationState === 'failed' ? (
-                <AlertTriangle size={16} className="text-rose-500" />
+                <AlertTriangle size={16} className="text-[#B3232A]" />
               ) : (
-                <Sparkles size={16} className="text-slate-400" />
+                <Sparkles size={16} className="text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]" />
               )}
-              <span className="text-sm font-bold text-slate-800 dark:text-slate-100">
+              <span className="text-sm font-bold text-[#0E2547] dark:text-[#FAF6EC]">
                 {validationState === 'success'
                   ? 'Validated'
                   : validationState === 'warning'
@@ -149,29 +149,29 @@ export function AIProviderStatusCard() {
                       : 'Not validated yet'}
               </span>
             </div>
-            <p className="mt-2 text-xs font-medium text-slate-500 dark:text-slate-400">
+            <p className="mt-2 text-xs font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               {validationMessage ?? 'No validation note has been recorded yet.'}
             </p>
-            <p className="mt-2 text-xs font-medium text-slate-500 dark:text-slate-400">
+            <p className="mt-2 text-xs font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               {lastValidatedAt
                 ? `Last check: ${new Date(lastValidatedAt).toLocaleString()}`
                 : 'No live validation timestamp is available yet.'}
             </p>
           </div>
 
-          <div className="rounded-2xl bg-slate-50 p-4 dark:bg-slate-900/70 sm:col-span-2">
-            <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+          <div className="rounded-2xl bg-[rgba(14,37,71,0.04)] p-4 dark:bg-[rgba(250,246,236,0.04)] sm:col-span-2">
+            <p className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
               Local keys
             </p>
             <div className="mt-2 grid gap-2 sm:grid-cols-2">
-              <p className="text-sm font-bold text-slate-800 dark:text-slate-100">
+              <p className="text-sm font-bold text-[#0E2547] dark:text-[#FAF6EC]">
                 Default: {defaultKey?.label ?? 'None'}
               </p>
-              <p className="text-sm font-bold text-slate-800 dark:text-slate-100">
+              <p className="text-sm font-bold text-[#0E2547] dark:text-[#FAF6EC]">
                 Active: {activeKey?.label ?? 'None yet'}
               </p>
             </div>
-            <p className="mt-2 text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+            <p className="mt-2 text-xs font-medium leading-relaxed text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
               Keys are saved in {storageLocationLabel}. Raw keys are never written to Firestore.
             </p>
           </div>
@@ -180,7 +180,7 @@ export function AIProviderStatusCard() {
         <div className="mt-6 flex flex-wrap gap-3">
           <button
             onClick={() => openSetup(connectionStatus === 'missing_local_credentials' ? 'reconnect' : 'manual')}
-            className="inline-flex items-center gap-2 rounded-2xl bg-slate-900 px-4 py-3 text-xs font-bold uppercase tracking-widest text-white transition-all hover:bg-black dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100"
+            className="inline-flex items-center gap-2 rounded-full bg-[#0E2547] px-4 py-3 text-xs font-bold uppercase tracking-widest text-[#FAF6EC] transition-all hover:bg-[#0a1d3a] dark:bg-[#C9A24E] dark:text-[#0E2547] dark:hover:bg-[#d4af5f]"
           >
             <Link2 size={14} />
             <span>{geminiKeys.length > 0 ? 'Manage keys' : 'Add Gemini key'}</span>
@@ -188,7 +188,7 @@ export function AIProviderStatusCard() {
 
           <button
             onClick={() => openSetup(connectionStatus === 'missing_local_credentials' ? 'reconnect' : 'manual')}
-            className="inline-flex items-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-xs font-bold uppercase tracking-widest text-slate-600 transition-all hover:border-slate-300 hover:text-slate-900 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:text-white"
+            className="inline-flex items-center gap-2 rounded-full border border-[rgba(14,37,71,0.15)] bg-white px-4 py-3 text-xs font-bold uppercase tracking-widest text-[rgba(14,37,71,0.70)] transition-all hover:text-[#0E2547] dark:border-[rgba(250,246,236,0.15)] dark:bg-[rgba(250,246,236,0.04)] dark:text-[rgba(250,246,236,0.70)] dark:hover:text-[#FAF6EC]"
           >
             <Settings2 size={14} />
             <span>Change model</span>
@@ -197,7 +197,7 @@ export function AIProviderStatusCard() {
           {(geminiKeys.length > 0 || connectionStatus === 'missing_local_credentials' || connectionStatus === 'invalid') && (
             <button
               onClick={() => openSetup(connectionStatus === 'missing_local_credentials' ? 'reconnect' : 'manual')}
-              className="inline-flex items-center gap-2 rounded-2xl border border-amber-100 bg-amber-50 px-4 py-3 text-xs font-bold uppercase tracking-widest text-amber-700 transition-all hover:bg-amber-100 dark:border-amber-900/40 dark:bg-amber-900/20 dark:text-amber-300 dark:hover:bg-amber-900/30"
+              className="inline-flex items-center gap-2 rounded-full border border-[rgba(201,162,78,0.25)] bg-[rgba(201,162,78,0.08)] px-4 py-3 text-xs font-bold uppercase tracking-widest text-[#C9A24E] transition-all hover:bg-[rgba(201,162,78,0.15)]"
             >
               <RefreshCcw size={14} />
               <span>Validate keys</span>
@@ -209,7 +209,7 @@ export function AIProviderStatusCard() {
               onClick={() => {
                 void removeProvider();
               }}
-              className="inline-flex items-center gap-2 rounded-2xl border border-rose-100 bg-rose-50 px-4 py-3 text-xs font-bold uppercase tracking-widest text-rose-600 transition-all hover:bg-rose-100 dark:border-rose-900/40 dark:bg-rose-900/20 dark:text-rose-300 dark:hover:bg-rose-900/30"
+              className="inline-flex items-center gap-2 rounded-full border border-[rgba(179,35,42,0.20)] bg-[rgba(179,35,42,0.08)] px-4 py-3 text-xs font-bold uppercase tracking-widest text-[#B3232A] transition-all hover:bg-[rgba(179,35,42,0.15)]"
             >
               <Trash2 size={14} />
               <span>Remove all keys</span>
@@ -221,7 +221,7 @@ export function AIProviderStatusCard() {
               onClick={() => {
                 void skipAISetup();
               }}
-              className="inline-flex items-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-xs font-bold uppercase tracking-widest text-slate-500 transition-all hover:border-slate-300 hover:text-slate-900 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:text-white"
+              className="inline-flex items-center gap-2 rounded-full border border-[rgba(14,37,71,0.15)] bg-white px-4 py-3 text-xs font-bold uppercase tracking-widest text-[rgba(14,37,71,0.55)] transition-all hover:text-[#0E2547] dark:border-[rgba(250,246,236,0.15)] dark:bg-[rgba(250,246,236,0.04)] dark:text-[rgba(250,246,236,0.55)] dark:hover:text-[#FAF6EC]"
             >
               <span>Continue without AI</span>
             </button>

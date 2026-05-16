@@ -18,10 +18,10 @@ export function LevelSelector({ selectedLevel, onSelect }: LevelSelectorProps) {
           aria-selected={selectedLevel === level}
           onClick={() => onSelect(level)}
           className={cn(
-            'min-w-14 flex-shrink-0 rounded-2xl px-4 py-2 text-xs font-black transition-colors',
+            'min-w-14 flex-shrink-0 rounded-full px-4 py-2 text-xs font-bold transition-colors',
             selectedLevel === level
-              ? 'bg-slate-900 text-white shadow-sm dark:bg-white dark:text-slate-950'
-              : 'bg-white text-slate-500 hover:text-slate-900 dark:bg-slate-900 dark:text-slate-400 dark:hover:text-white',
+              ? 'bg-[#0E2547] text-[#FAF6EC] shadow-sm dark:bg-[#C9A24E] dark:text-[#0E2547]'
+              : 'bg-white text-[rgba(14,37,71,0.55)] hover:text-[#0E2547] dark:bg-[#16315A] dark:text-[rgba(250,246,236,0.55)] dark:hover:text-[#FAF6EC]',
           )}
         >
           {level}
@@ -30,4 +30,3 @@ export function LevelSelector({ selectedLevel, onSelect }: LevelSelectorProps) {
     </div>
   );
 }
-

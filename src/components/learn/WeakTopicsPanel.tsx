@@ -9,11 +9,11 @@ interface WeakTopicsPanelProps {
 export function WeakTopicsPanel({ topics }: WeakTopicsPanelProps) {
   if (topics.length === 0) {
     return (
-      <section className="rounded-3xl border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
+      <section className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-5 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
+        <p className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
           Weak Topics
         </p>
-        <p className="mt-2 text-sm font-bold text-slate-600 dark:text-slate-300">
+        <p className="mt-2 text-sm font-bold text-[rgba(14,37,71,0.70)] dark:text-[rgba(250,246,236,0.70)]">
           No weak topics yet. Your review list will appear here after quizzes and flashcards.
         </p>
       </section>
@@ -21,10 +21,10 @@ export function WeakTopicsPanel({ topics }: WeakTopicsPanelProps) {
   }
 
   return (
-    <section className="rounded-3xl border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+    <section className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-5 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
       <div className="flex items-center gap-2">
-        <AlertCircle size={16} className="text-amber-500" />
-        <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
+        <AlertCircle size={16} className="text-[#C9A24E]" />
+        <p className="text-[10px] font-bold uppercase tracking-widest text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
           Weak Topics
         </p>
       </div>
@@ -32,14 +32,13 @@ export function WeakTopicsPanel({ topics }: WeakTopicsPanelProps) {
         {topics.map((topic) => (
           <div
             key={topic.id}
-            className="flex items-center justify-between gap-3 rounded-2xl bg-slate-50 px-3 py-2.5 dark:bg-slate-800/70"
+            className="flex items-center justify-between gap-3 rounded-xl bg-[#FAF6EC] px-3 py-2.5 dark:bg-[rgba(250,246,236,0.04)]"
           >
-            <span className="text-xs font-black text-slate-700 dark:text-slate-200">{topic.title}</span>
-            <span className="text-[10px] font-bold text-slate-400 dark:text-slate-500">{topic.reason}</span>
+            <span className="text-xs font-bold text-[#0E2547] dark:text-[#FAF6EC]">{topic.title}</span>
+            <span className="text-[10px] font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">{topic.reason}</span>
           </div>
         ))}
       </div>
     </section>
   );
 }
-

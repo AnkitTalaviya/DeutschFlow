@@ -288,20 +288,24 @@ function LevelStep({ onNext }: { onNext: () => void }) {
 
   return (
     <div className="space-y-8">
-      <div className="space-y-2">
-        <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-400">
-          Step 3 of 5
-        </p>
-        <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white">
-          What's your level?
+      {/* Header */}
+      <div className="space-y-3">
+        <p className="df-eyebrow">Schritt 02 · 04</p>
+        <h2 className="font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]" style={{ fontSize: '36px', lineHeight: 1.1 }}>
+          Wähle dein{' '}
+          <em style={{ fontStyle: 'italic', color: '#C9A24E' }}>Niveau.</em>
         </h2>
-        <p className="text-slate-500 dark:text-slate-400 text-sm font-medium leading-relaxed">
-          We'll tailor vocabulary, stories, and grammar exercises to match where you are right now.
+        <p className="text-sm font-medium leading-relaxed text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
+          Wir passen Vokabular, Geschichten und Grammatikübungen an deinen Stand an.
         </p>
       </div>
 
-      <div className="grid grid-cols-2 gap-3">
-        {CEFR_LEVELS.map((level) => {
+      {/* Gold double-rule divider */}
+      <div className="df-gold-rule" />
+
+      {/* Level options list */}
+      <div className="space-y-0 rounded-2xl border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] bg-white dark:bg-[#16315A] overflow-hidden">
+        {CEFR_LEVELS.map((level, idx) => {
           const detail = CEFR_LEVEL_DETAILS[level];
           const isSelected = selected === level;
           return (
@@ -309,36 +313,72 @@ function LevelStep({ onNext }: { onNext: () => void }) {
               key={level}
               onClick={() => setSelected(level)}
               className={cn(
-                'flex flex-col items-start gap-1 rounded-2xl border-2 p-4 text-left transition-all',
+                'w-full flex items-center gap-4 px-5 py-4 text-left transition-colors',
+                idx > 0 && 'border-t border-[rgba(14,37,71,0.06)] dark:border-[rgba(250,246,236,0.06)]',
                 isSelected
-                  ? 'border-indigo-600 bg-indigo-50 dark:border-indigo-500 dark:bg-indigo-950/30'
-                  : 'border-slate-200 bg-white hover:border-slate-300 dark:border-slate-700 dark:bg-slate-900 dark:hover:border-slate-600',
+                  ? 'bg-[rgba(201,162,78,0.08)] dark:bg-[rgba(201,162,78,0.08)]'
+                  : 'hover:bg-[rgba(14,37,71,0.02)] dark:hover:bg-[rgba(250,246,236,0.02)]',
               )}
+              style={isSelected ? { borderLeft: '2px solid #C9A24E' } : { borderLeft: '2px solid transparent' }}
             >
-              <span className={cn('text-lg font-black', isSelected ? 'text-indigo-600 dark:text-indigo-400' : 'text-slate-900 dark:text-white')}>
+              {/* Level code */}
+              <span className={cn(
+                'font-serif text-xl font-semibold w-10 shrink-0',
+                isSelected ? 'text-[#C9A24E]' : 'text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]'
+              )}>
                 {level}
               </span>
-              <span className={cn('text-[11px] font-bold', isSelected ? 'text-indigo-500 dark:text-indigo-400' : 'text-slate-500 dark:text-slate-400')}>
-                {detail.label}
-              </span>
+              {/* Divider */}
+              <div className="w-px h-8 bg-[rgba(14,37,71,0.10)] dark:bg-[rgba(250,246,236,0.10)] shrink-0" />
+              {/* Title + subtitle */}
+              <div className="flex-1 min-w-0">
+                <p className={cn(
+                  'text-sm font-semibold leading-tight',
+                  isSelected ? 'text-[#0E2547] dark:text-[#FAF6EC]' : 'text-[rgba(14,37,71,0.70)] dark:text-[rgba(250,246,236,0.70)]'
+                )}>
+                  {detail.label}
+                </p>
+                <p className="text-[11px] font-medium text-[rgba(14,37,71,0.45)] dark:text-[rgba(250,246,236,0.45)] mt-0.5 leading-tight">
+                  {detail.learnerFocus}
+                </p>
+              </div>
+              {/* Radio circle */}
+              <div className={cn(
+                'h-5 w-5 rounded-full border-2 flex items-center justify-center shrink-0 transition-all',
+                isSelected
+                  ? 'border-[#C9A24E] bg-[rgba(201,162,78,0.18)]'
+                  : 'border-[rgba(14,37,71,0.20)] dark:border-[rgba(250,246,236,0.20)]'
+              )}>
+                {isSelected && <div className="h-2.5 w-2.5 rounded-full bg-[#C9A24E]" />}
+              </div>
             </button>
           );
         })}
       </div>
 
+      {/* Level description */}
       {selected && (
-        <p className="rounded-2xl border border-slate-100 bg-slate-50 px-4 py-3 text-xs font-medium leading-relaxed text-slate-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
+        <p className="rounded-xl border border-[rgba(14,37,71,0.08)] dark:border-[rgba(250,246,236,0.08)] bg-white dark:bg-[#16315A] px-4 py-3 text-[11px] font-medium leading-relaxed text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
           {CEFR_LEVEL_DETAILS[selected].summary}
         </p>
       )}
 
+      {/* Navy pill CTA */}
       <button
         onClick={() => void handleNext()}
         disabled={saving}
-        className="flex w-full items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-indigo-700 disabled:opacity-70"
+        className="flex w-full items-center justify-center gap-2 rounded-full bg-[#0E2547] dark:bg-[#C9A24E] px-8 py-4 text-[11px] font-bold uppercase tracking-[0.2em] text-white dark:text-[#0E2547] transition-all hover:opacity-90 disabled:opacity-50"
       >
-        {saving ? <Loader2 size={16} className="animate-spin" /> : <ArrowRight size={16} />}
-        {saving ? 'Saving...' : `Continue as ${selected}`}
+        {saving ? <Loader2 size={15} className="animate-spin" /> : <ArrowRight size={15} />}
+        {saving ? 'Wird gespeichert...' : `Weiter als ${selected}`}
+      </button>
+
+      {/* Skip link */}
+      <button
+        onClick={onNext}
+        className="block w-full text-center font-serif text-sm italic underline underline-offset-4 text-[rgba(14,37,71,0.45)] dark:text-[rgba(250,246,236,0.45)] transition-colors hover:text-[#C9A24E]"
+      >
+        Später anpassen
       </button>
     </div>
   );
@@ -573,31 +613,53 @@ export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
   ];
 
   return (
-    <div className="fixed inset-0 z-[80] flex flex-col overflow-y-auto overscroll-contain bg-white dark:bg-slate-950">
-      {/* Header */}
-      <div className="flex items-center justify-between px-6 pt-[calc(env(safe-area-inset-top)+1.25rem)] pb-4 shrink-0">
-        <img src={logo} alt="DeutschFlow AI" className="h-8 w-8 object-contain dark:brightness-0 dark:invert" />
+    <div className="fixed inset-0 z-[80] flex flex-col overflow-y-auto overscroll-contain bg-[#FAF6EC] dark:bg-[#0E2547]">
+      {/* Subtle gate ornament */}
+      <svg
+        className="pointer-events-none absolute top-0 right-0 opacity-[0.06]"
+        width="220"
+        height="220"
+        viewBox="0 0 220 220"
+        fill="none"
+        aria-hidden
+      >
+        <circle cx="180" cy="40" r="100" stroke="#C9A24E" strokeWidth="1.5" />
+        <circle cx="180" cy="40" r="70" stroke="#C9A24E" strokeWidth="1" />
+        <circle cx="180" cy="40" r="40" stroke="#C9A24E" strokeWidth="0.5" />
+      </svg>
 
-        {/* Step dots */}
+      {/* Header */}
+      <div className="flex items-center justify-between px-6 pt-[calc(env(safe-area-inset-top)+1.25rem)] pb-4 shrink-0 relative z-10">
+        {/* Brandmark + wordmark */}
+        <div className="flex items-center gap-2.5">
+          <svg width="22" height="22" viewBox="0 0 40 40">
+            <rect x="1" y="1" width="38" height="38" rx="9" fill="currentColor" className="text-[#0E2547] dark:text-[#FAF6EC]"/>
+            <path d="M11 10h10c5 0 9 4.4 9 10s-4 10-9 10H11V10Zm5 4v12h4.5c2.7 0 4.7-2.6 4.7-6S23.2 14 20.5 14H16Z" fill="#C9A24E"/>
+            <rect x="10" y="9" width="3" height="1.5" fill="#C9A24E"/>
+            <rect x="10" y="29.5" width="3" height="1.5" fill="#C9A24E"/>
+          </svg>
+          <span className="font-serif text-base font-semibold tracking-[-0.01em] text-[#0E2547] dark:text-[#FAF6EC]">
+            Deutsch<em className="text-[#C9A24E] not-italic font-medium">Flow</em>
+          </span>
+        </div>
+
+        {/* Gold progress hairline */}
         <div className="flex items-center gap-2">
           {steps.map((s, i) => (
             <div
               key={s.label}
-              className={cn(
-                'h-2 rounded-full transition-all duration-300',
-                i + 1 === step
-                  ? 'w-6 bg-indigo-600'
-                  : i + 1 < step
-                    ? 'w-2 bg-indigo-300 dark:bg-indigo-700'
-                    : 'w-2 bg-slate-200 dark:bg-slate-800',
-              )}
+              className="h-0.5 rounded-full transition-all duration-300"
+              style={{
+                width: i + 1 === step ? 24 : 8,
+                backgroundColor: i + 1 <= step ? '#C9A24E' : 'rgba(14,37,71,0.15)',
+              }}
             />
           ))}
         </div>
       </div>
 
       {/* Step content */}
-      <div className="flex-1 flex items-start justify-center px-6 py-8">
+      <div className="flex-1 flex items-start justify-center px-6 py-8 relative z-10">
         <div className="w-full max-w-md">
           <AnimatePresence mode="wait">
             <motion.div

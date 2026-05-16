@@ -374,48 +374,62 @@ export function AIStoryGenerator() {
   const generationDisabled = loading || srsLoading;
 
   return (
-    <div className="mx-auto max-w-2xl space-y-8 p-6 pb-24">
-      <header className="space-y-2 text-center sm:text-left">
-        <div className="mb-1 inline-flex items-center space-x-2 rounded-full border border-indigo-100 bg-indigo-50 px-3 py-1 dark:border-slate-800 dark:bg-indigo-900/30">
-          <Sparkles size={14} className="text-indigo-600 dark:text-indigo-400" />
-          <span className="text-[10px] font-bold uppercase tracking-widest leading-none text-indigo-700 dark:text-indigo-300">
-            {storyFeature.enabled ? 'AI Powered' : 'Bring Your Own AI'}
-          </span>
-        </div>
-        <h1 className="text-3xl font-black leading-none tracking-tight text-slate-900 dark:text-white sm:text-4xl">
-          German Stories
-        </h1>
-        <p className="text-sm font-medium text-slate-500 dark:text-slate-400">
-          Immersive reading practice for {profile?.level} proficiency.
-        </p>
-      </header>
+    <div className="mx-auto max-w-2xl bg-[#FAF6EC] dark:bg-[#0E2547] min-h-screen">
+      {/* Status bar spacer */}
+      <div className="h-14" />
 
-      {!story && (
-        <AIProviderGate feature="story_generation" mode="overlay">
-          <div className="space-y-6 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm transition-colors duration-300 dark:border-slate-800 dark:bg-slate-900">
-            <div className="space-y-6">
-              <div className="space-y-2">
-                <label className="px-4 text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                  Story Topic <span className="normal-case tracking-normal text-slate-300 dark:text-slate-600">(optional)</span>
-                </label>
+      {/* Top editorial bar */}
+      <div className="flex items-center justify-between px-5 h-11 mb-4">
+        <div>
+          <p className="df-eyebrow mb-0.5">Geschichte · {profile?.level ?? 'A2'}</p>
+          <h1 className="font-serif text-xl font-semibold tracking-[-0.01em] text-[#0E2547] dark:text-[#FAF6EC]">
+            Deutsche <em style={{ color: '#C9A24E', fontStyle: 'italic' }}>Geschichten</em>
+          </h1>
+        </div>
+        {story && (
+          <button
+            onClick={toggleSaveStory}
+            className={cn(
+              'flex h-9 w-9 items-center justify-center rounded-full border transition-all',
+              savedStories.some((saved) => saved.title === story.title)
+                ? 'border-[rgba(201,162,78,0.40)] bg-[rgba(201,162,78,0.18)] text-[#C9A24E]'
+                : 'border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]',
+            )}
+          >
+            {savedStories.some((saved) => saved.title === story.title) ? (
+              <BookmarkCheck size={16} />
+            ) : (
+              <Bookmark size={16} />
+            )}
+          </button>
+        )}
+      </div>
+
+      <div className="px-5 pb-24 space-y-6">
+
+        {!story && (
+          <AIProviderGate feature="story_generation" mode="overlay">
+            <div className="space-y-5 rounded-2xl border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] bg-white dark:bg-[#16315A] p-5">
+              <div className="space-y-3">
+                <p className="df-eyebrow">Thema der Geschichte <span className="normal-case tracking-normal font-normal text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">(optional)</span></p>
                 <div className="relative">
                   <input
                     type="text"
                     value={topic}
                     onChange={(e) => setTopic(e.target.value)}
-                    placeholder="The first snow in Munich..."
-                    className="w-full rounded-2xl border border-slate-100 bg-slate-50 p-4 pr-12 text-lg font-bold text-slate-900 placeholder:text-slate-300 transition-all focus:border-indigo-500 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white dark:placeholder:text-slate-600 dark:focus:bg-slate-900"
+                    placeholder="Der erste Schnee in München..."
+                    className="w-full rounded-xl border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] bg-[#FAF6EC] dark:bg-[#0E2547] p-4 pr-12 text-base font-medium text-[#0E2547] dark:text-[#FAF6EC] placeholder:text-[rgba(14,37,71,0.38)] dark:placeholder:text-[rgba(250,246,236,0.38)] focus:border-[rgba(201,162,78,0.60)] focus:outline-none transition-colors"
                   />
-                  <div className="absolute right-4 top-1/2 -translate-y-1/2 text-indigo-300 dark:text-indigo-800">
-                    <Wand2 size={20} />
+                  <div className="absolute right-4 top-1/2 -translate-y-1/2 text-[rgba(201,162,78,0.50)]">
+                    <Wand2 size={18} />
                   </div>
                 </div>
-                <div className="grid grid-cols-2 gap-2 pt-1">
-                  {['Evening in Berlin', 'Alpine Mystery', 'The Lost Letter', 'Coffee House Culture'].map((seedTopic) => (
+                <div className="grid grid-cols-2 gap-2">
+                  {['Abend in Berlin', 'Alpines Geheimnis', 'Der verlorene Brief', 'Kaffeehauskultur'].map((seedTopic) => (
                     <button
                       key={seedTopic}
                       onClick={() => setTopic(seedTopic)}
-                      className="rounded-xl border border-slate-100 bg-white py-3 text-[9px] font-bold uppercase tracking-widest text-slate-400 transition-all hover:border-indigo-200 hover:text-indigo-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-500 dark:hover:text-indigo-400"
+                      className="rounded-lg border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] bg-[#FBF8F1] dark:bg-[rgba(250,246,236,0.04)] py-2.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)] transition-colors hover:border-[rgba(201,162,78,0.40)] hover:text-[#C9A24E]"
                     >
                       {seedTopic}
                     </button>
@@ -423,25 +437,24 @@ export function AIStoryGenerator() {
                 </div>
               </div>
 
-              <section className="space-y-3 rounded-2xl border border-indigo-100 bg-indigo-50/60 p-4 dark:border-indigo-900/40 dark:bg-indigo-950/20">
+              {/* Focus Words */}
+              <section className="space-y-3 rounded-xl border border-[rgba(201,162,78,0.20)] bg-[rgba(201,162,78,0.06)] p-4">
                 <div className="flex items-center justify-between gap-3">
                   <div>
-                    <p className="text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:text-indigo-300">
-                      Focus Words
-                    </p>
-                    <p className="mt-1 text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-                      Weak, hard, and starred words from your history — woven into the story automatically.
+                    <p className="df-eyebrow mb-0.5">Fokuswörter</p>
+                    <p className="text-[11px] font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)] leading-relaxed">
+                      Schwache und markierte Wörter aus deiner Geschichte eingewebt.
                     </p>
                   </div>
                   {reviewCards.length > 0 && (
-                    <span className="shrink-0 rounded-full bg-white px-3 py-1 text-[10px] font-black text-indigo-600 dark:bg-slate-900 dark:text-indigo-300">
+                    <span className="shrink-0 font-sans font-bold text-[10px] tracking-[0.14em] px-2 py-1 rounded-sm bg-[rgba(201,162,78,0.18)] text-[#A8842F] dark:text-[#E0BC6B] border border-[rgba(201,162,78,0.40)]">
                       {reviewCards.length}
                     </span>
                   )}
                 </div>
 
                 {srsLoading ? (
-                  <div className="h-10 animate-pulse rounded-xl bg-white/70 dark:bg-slate-900/60" />
+                  <div className="h-8 animate-pulse rounded-lg bg-[rgba(201,162,78,0.10)]" />
                 ) : reviewCards.length > 0 ? (
                   <div className="flex flex-wrap gap-2">
                     {reviewCards.map((item) => {
@@ -450,351 +463,331 @@ export function AIStoryGenerator() {
                       return (
                         <span
                           key={item.id}
-                          className="inline-flex max-w-full items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-[10px] font-bold text-slate-600 shadow-sm dark:bg-slate-900 dark:text-slate-300"
+                          className="inline-flex max-w-full items-center gap-1.5 rounded-full bg-white dark:bg-[#0E2547] px-3 py-1.5 text-[10px] font-medium text-[#0E2547] dark:text-[#FAF6EC] border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)]"
                         >
-                          <Icon size={12} className={reason === 'starred' ? 'text-amber-500' : 'text-rose-500'} />
+                          <Icon size={11} className={reason === 'starred' ? 'text-[#C9A24E]' : 'text-[#B3232A]'} />
                           <span className="wrap-anywhere">{buildDisplayWord(item.word, item.article)}</span>
                         </span>
                       );
                     })}
                   </div>
                 ) : (
-                  <p className="rounded-xl bg-white/80 px-3 py-2 text-xs font-medium text-slate-500 dark:bg-slate-900/70 dark:text-slate-400">
-                    No weak or starred words yet — keep studying and they'll appear here. A general story will be generated at your level.
+                  <p className="rounded-lg bg-white/80 dark:bg-[rgba(250,246,236,0.06)] px-3 py-2 text-[11px] font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
+                    Noch keine schwachen oder markierten Wörter — eine allgemeine Geschichte wird erstellt.
                   </p>
                 )}
               </section>
 
-              <div className="grid grid-cols-3 gap-3">
+              {/* Length */}
+              <div className="grid grid-cols-3 gap-2">
                 {(['short', 'medium', 'long'] as const).map((nextLength) => (
                   <button
                     key={nextLength}
                     onClick={() => setLength(nextLength)}
                     className={cn(
-                      'rounded-xl border p-3 text-[10px] font-bold uppercase tracking-widest transition-all',
+                      'rounded-xl border py-2.5 text-[10px] font-bold uppercase tracking-[0.18em] transition-all',
                       length === nextLength
-                        ? 'border-indigo-600 bg-indigo-600 text-white shadow-md shadow-indigo-100 dark:shadow-none'
-                        : 'border-slate-100 bg-white text-slate-400 hover:border-indigo-200 dark:border-slate-700 dark:bg-slate-800',
+                        ? 'border-[#0E2547] bg-[#0E2547] dark:border-[#C9A24E] dark:bg-[#C9A24E] text-white dark:text-[#0E2547]'
+                        : 'border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] bg-[#FBF8F1] dark:bg-[rgba(250,246,236,0.04)] text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]',
                     )}
                   >
-                    {nextLength === 'short' && 'Short'}
-                    {nextLength === 'medium' && 'Medium'}
-                    {nextLength === 'long' && 'Full'}
+                    {nextLength === 'short' && 'Kurz'}
+                    {nextLength === 'medium' && 'Mittel'}
+                    {nextLength === 'long' && 'Lang'}
                   </button>
                 ))}
               </div>
-            </div>
 
-            <button
-              onClick={() => void generateStory()}
-              disabled={generationDisabled}
-              className="flex w-full items-center justify-center space-x-3 rounded-xl bg-indigo-600 p-4 font-bold text-white transition-all active:scale-[0.98] hover:bg-indigo-700 disabled:bg-slate-100 disabled:text-slate-300 dark:disabled:bg-slate-800"
-            >
-              {loading ? (
-                <div className="flex items-center gap-2">
-                  <Loader2 size={20} className="animate-spin" />
-                  <span className="text-sm font-bold tracking-widest">CRAFTING STORY...</span>
-                </div>
-              ) : (
-                <>
-                  <span>CREATE STORY</span>
-                  <ArrowRight size={18} />
-                </>
-              )}
-            </button>
-          </div>
-        </AIProviderGate>
-      )}
-
-      {savedStories.length > 0 && !story && (
-        <section className="space-y-4">
-          <div className="flex items-center gap-4 px-1">
-            <h3 className="shrink-0 text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-              Archived Stories
-            </h3>
-            <div className="h-px flex-1 bg-slate-100 dark:bg-slate-800" />
-          </div>
-          <div className="grid grid-cols-1 gap-3">
-            {savedStories.map((savedStory, index) => (
+              {/* Generate button */}
               <button
-                key={`${savedStory.title}-${index}`}
-                onClick={() => setStory(savedStory)}
-                className="group flex items-center justify-between rounded-2xl border border-slate-100 bg-white p-5 text-left shadow-sm transition-all hover:border-indigo-600 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-400"
+                onClick={() => void generateStory()}
+                disabled={generationDisabled}
+                className="flex w-full items-center justify-center gap-3 rounded-xl bg-[#0E2547] dark:bg-[#C9A24E] py-4 font-bold text-white dark:text-[#0E2547] transition-all active:scale-[0.98] disabled:opacity-40"
               >
-                <div className="flex items-center gap-4">
-                  <Bookmark size={16} className="text-slate-200 group-hover:text-amber-500 dark:text-slate-700" />
-                  <div>
-                    <h4 className="wrap-anywhere leading-tight font-bold text-slate-800 dark:text-white">{savedStory.title}</h4>
-                    <p className="text-[9px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                      Saved Reading
-                    </p>
-                  </div>
-                </div>
-                <ChevronDown size={16} className="-rotate-90 text-slate-200" />
+                {loading ? (
+                  <>
+                    <Loader2 size={18} className="animate-spin" />
+                    <span className="text-[11px] font-bold uppercase tracking-[0.2em]">Geschichte wird erstellt...</span>
+                  </>
+                ) : (
+                  <>
+                    <span className="text-[11px] font-bold uppercase tracking-[0.2em]">Geschichte erstellen</span>
+                    <ArrowRight size={16} />
+                  </>
+                )}
               </button>
-            ))}
-          </div>
-        </section>
-      )}
+            </div>
+          </AIProviderGate>
+        )}
 
-      <AnimatePresence>
-        {story && (
-          <motion.div
-            initial={{ y: 20, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            className="space-y-8"
-          >
-            <article className="overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-xl transition-colors duration-300 dark:border-slate-800 dark:bg-slate-900">
-              <header className="relative overflow-hidden border-b border-slate-100 bg-slate-50 p-8 text-center dark:border-slate-800 dark:bg-slate-800/50 md:p-12">
-                <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl border border-slate-100 bg-white text-xl font-black text-indigo-600 shadow-sm dark:border-slate-700 dark:bg-slate-900 dark:text-indigo-400">
-                  {story.title.charAt(0)}
-                </div>
-                <h2 className="wrap-anywhere mx-auto max-w-md text-3xl font-black leading-tight tracking-normal text-slate-900 dark:text-white sm:text-4xl">
-                  {story.title}
-                </h2>
-                <div className="mt-6 flex flex-wrap justify-center gap-2">
-                  <span className="rounded-full bg-slate-900 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-white dark:bg-indigo-600">
-                    {profile?.level}
-                  </span>
-                  <span className="rounded-full bg-indigo-100 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-300">
-                    {length} format
-                  </span>
-                  {activeFocusWords.length > 0 && (
-                    <span className="rounded-full bg-rose-100 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-rose-700 dark:bg-rose-900/30 dark:text-rose-300">
-                      {activeFocusWords.length} review words
+        {savedStories.length > 0 && !story && (
+          <section className="space-y-3">
+            <p className="df-eyebrow">Gespeicherte Geschichten</p>
+            <div className="space-y-2">
+              {savedStories.map((savedStory, index) => (
+                <button
+                  key={`${savedStory.title}-${index}`}
+                  onClick={() => setStory(savedStory)}
+                  className="group flex w-full items-center justify-between rounded-2xl border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] bg-white dark:bg-[#16315A] p-4 text-left transition-colors hover:border-[rgba(201,162,78,0.40)]"
+                >
+                  <div className="flex items-center gap-3">
+                    <Bookmark size={14} className="text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)] group-hover:text-[#C9A24E] transition-colors" />
+                    <div>
+                      <h4 className="wrap-anywhere text-sm font-semibold text-[#0E2547] dark:text-[#FAF6EC] leading-tight">{savedStory.title}</h4>
+                      <p className="df-eyebrow mt-0.5">Gespeicherte Lektüre</p>
+                    </div>
+                  </div>
+                  <ChevronDown size={14} className="-rotate-90 text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]" />
+                </button>
+              ))}
+            </div>
+          </section>
+        )}
+
+        <AnimatePresence>
+          {story && (
+            <motion.div
+              initial={{ y: 20, opacity: 0 }}
+              animate={{ y: 0, opacity: 1 }}
+              className="space-y-6"
+            >
+              {/* Story article */}
+              <article className="overflow-hidden rounded-2xl border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] bg-white dark:bg-[#16315A]">
+                {/* Story header */}
+                <header className="relative border-b border-[rgba(14,37,71,0.06)] dark:border-[rgba(250,246,236,0.06)] bg-[#0E2547] dark:bg-[rgba(14,37,71,0.60)] p-8 text-center">
+                  {/* Drop cap */}
+                  <div className="absolute top-4 left-6">
+                    <em className="font-serif text-[64px] font-semibold italic text-[rgba(201,162,78,0.25)] leading-none select-none">
+                      {story.title.charAt(0)}
+                    </em>
+                  </div>
+                  <h2 className="wrap-anywhere mx-auto max-w-md font-serif text-[28px] font-semibold leading-tight tracking-[-0.01em] text-[#FAF6EC]">
+                    {story.title}
+                  </h2>
+                  <div className="mt-4 flex flex-wrap justify-center gap-2">
+                    <span className="font-sans font-bold text-[10px] tracking-[0.14em] px-2.5 py-1 rounded-[4px] bg-[rgba(201,162,78,0.18)] text-[#E0BC6B] border border-[rgba(201,162,78,0.40)]">
+                      {profile?.level}
                     </span>
+                    <span className="font-sans font-bold text-[10px] tracking-[0.14em] px-2.5 py-1 rounded-[4px] bg-[rgba(250,246,236,0.12)] text-[rgba(250,246,236,0.70)] border border-[rgba(250,246,236,0.20)]">
+                      {length === 'short' ? 'kurz' : length === 'medium' ? 'mittel' : 'lang'}
+                    </span>
+                    {activeFocusWords.length > 0 && (
+                      <span className="font-sans font-bold text-[10px] tracking-[0.14em] px-2.5 py-1 rounded-[4px] bg-[rgba(179,35,42,0.20)] text-[rgba(250,120,120,0.90)] border border-[rgba(179,35,42,0.30)]">
+                        {activeFocusWords.length} Wörter
+                      </span>
+                    )}
+                  </div>
+                </header>
+
+                <div className="space-y-8 p-5 sm:p-6" onMouseUp={handleTextSelection}>
+                  {/* Controls strip */}
+                  <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[rgba(14,37,71,0.08)] dark:border-[rgba(250,246,236,0.08)] bg-[#FBF8F1] dark:bg-[rgba(250,246,236,0.04)] p-2.5">
+                    <div className="flex gap-2">
+                      <button
+                        onClick={isReading ? stopAudio : playStoryAudio}
+                        className={cn(
+                          'flex h-9 w-9 items-center justify-center rounded-lg transition-all',
+                          isReading
+                            ? 'bg-[#B3232A] text-white'
+                            : 'bg-[#0E2547] dark:bg-[#C9A24E] text-white dark:text-[#0E2547]',
+                        )}
+                      >
+                        {isReading ? <X size={16} /> : <Volume2 size={16} />}
+                      </button>
+                    </div>
+
+                    <div className="flex flex-wrap gap-2">
+                      <div className="flex items-center gap-1 rounded-lg border border-[rgba(14,37,71,0.08)] dark:border-[rgba(250,246,236,0.08)] bg-white dark:bg-[#0E2547] p-1">
+                        <TypeIcon size={12} className="ml-1 text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]" />
+                        {STORY_TEXT_SIZE_OPTIONS.map(({ label, value }) => (
+                          <button
+                            key={value}
+                            onClick={() => setFontSize(value)}
+                            aria-label={`Set story text size to ${label}`}
+                            className={cn(
+                              'flex h-7 min-w-7 items-center justify-center rounded px-1.5 text-[9px] font-bold transition-all',
+                              fontSize === value
+                                ? 'bg-[#0E2547] dark:bg-[#C9A24E] text-white dark:text-[#0E2547]'
+                                : 'text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]',
+                            )}
+                          >
+                            {label}
+                          </button>
+                        ))}
+                      </div>
+
+                      <div className="flex items-center gap-1 rounded-lg border border-[rgba(14,37,71,0.08)] dark:border-[rgba(250,246,236,0.08)] bg-white dark:bg-[#0E2547] p-1">
+                        {STORY_TEXT_ALIGN_OPTIONS.map(({ icon: Icon, label, value }) => (
+                          <button
+                            key={value}
+                            onClick={() => setTextAlign(value)}
+                            aria-label={`Align story text ${label.toLowerCase()}`}
+                            className={cn(
+                              'flex h-7 w-7 items-center justify-center rounded transition-all',
+                              textAlign === value
+                                ? 'bg-[#0E2547] dark:bg-[#C9A24E] text-white dark:text-[#0E2547]'
+                                : 'text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]',
+                            )}
+                          >
+                            <Icon size={12} />
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Focus words */}
+                  {activeFocusWords.length > 0 && (
+                    <section className="space-y-3 rounded-xl border border-[rgba(179,35,42,0.20)] bg-[rgba(179,35,42,0.05)] p-4">
+                      <div className="flex items-center gap-2">
+                        <RotateCcw size={14} className="text-[#B3232A]" />
+                        <p className="df-eyebrow">Wiederholungsvokabular</p>
+                      </div>
+                      <div className="flex flex-wrap gap-2">
+                        {activeFocusWords.map((entry) => (
+                          <span
+                            key={`${entry.reason}-${entry.word}`}
+                            className="wrap-anywhere rounded-full border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] bg-white dark:bg-[#0E2547] px-3 py-1 text-[10px] font-medium text-[#0E2547] dark:text-[#FAF6EC]"
+                          >
+                            {entry.word}
+                          </span>
+                        ))}
+                      </div>
+                    </section>
                   )}
-                </div>
-              </header>
 
-              <div className="space-y-12 p-6 sm:p-8 md:p-12" onMouseUp={handleTextSelection}>
-                <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-100 bg-slate-50 p-3 dark:border-slate-700 dark:bg-slate-800">
-                  <div className="flex gap-2">
-                    <button
-                      onClick={isReading ? stopAudio : playStoryAudio}
+                  {/* German text */}
+                  <section className="space-y-4">
+                    <p className="df-eyebrow">Deutscher Text</p>
+                    <div className="h-px bg-[#C9A24E] opacity-40" />
+                    <p
                       className={cn(
-                        'flex h-10 w-10 items-center justify-center rounded-xl transition-all',
-                        isReading
-                          ? 'bg-rose-500 text-white'
-                          : 'bg-indigo-600 text-white shadow-md shadow-indigo-100 dark:shadow-none',
+                        'wrap-anywhere select-text hyphens-auto font-semibold leading-relaxed transition-all text-[#0E2547] dark:text-[#FAF6EC]',
+                        'selection:bg-[rgba(201,162,78,0.20)]',
+                        fontSize,
+                        STORY_TEXT_ALIGN_CLASS[textAlign],
                       )}
                     >
-                      {isReading ? <X size={18} /> : <Volume2 size={18} />}
-                    </button>
-                    <button
-                      onClick={toggleSaveStory}
-                      className={cn(
-                        'flex h-10 w-10 items-center justify-center rounded-xl border transition-all',
-                        savedStories.some((saved) => saved.title === story.title)
-                          ? 'border-amber-100 bg-amber-50 text-amber-500 dark:border-amber-800 dark:bg-amber-900/30'
-                          : 'border-slate-100 bg-white text-slate-400 hover:text-amber-500 dark:border-slate-600 dark:bg-slate-700',
-                      )}
+                      {story.content}
+                    </p>
+                  </section>
+
+                  {/* Translation */}
+                  <section className="space-y-4 border-t border-[rgba(14,37,71,0.06)] dark:border-[rgba(250,246,236,0.06)] pt-6">
+                    <p className="df-eyebrow">Übersetzung</p>
+                    <div
+                      className="border-l-2 border-[#C9A24E] pl-4"
                     >
-                      {savedStories.some((saved) => saved.title === story.title) ? (
-                        <BookmarkCheck size={18} />
-                      ) : (
-                        <Bookmark size={18} />
-                      )}
-                    </button>
-                  </div>
-
-                  <div className="flex flex-wrap justify-end gap-2">
-                    <div className="flex items-center gap-1 rounded-xl bg-white p-1 dark:bg-slate-700">
-                      <TypeIcon size={14} className="ml-1 text-slate-400 dark:text-slate-500" />
-                      {STORY_TEXT_SIZE_OPTIONS.map(({ label, value }) => (
-                        <button
-                          key={value}
-                          onClick={() => setFontSize(value)}
-                          aria-label={`Set story text size to ${label}`}
-                          className={cn(
-                            'flex h-8 min-w-8 items-center justify-center rounded-lg px-2 text-[10px] font-black transition-all',
-                            fontSize === value
-                              ? 'bg-indigo-600 text-white'
-                              : 'text-slate-400 hover:bg-slate-100 dark:text-slate-500 dark:hover:bg-slate-600',
-                          )}
-                        >
-                          {label}
-                        </button>
-                      ))}
-                    </div>
-
-                    <div className="flex items-center gap-1 rounded-xl bg-white p-1 dark:bg-slate-700">
-                      {STORY_TEXT_ALIGN_OPTIONS.map(({ icon: Icon, label, value }) => (
-                        <button
-                          key={value}
-                          onClick={() => setTextAlign(value)}
-                          aria-label={`Align story text ${label.toLowerCase()}`}
-                          className={cn(
-                            'flex h-8 w-8 items-center justify-center rounded-lg transition-all',
-                            textAlign === value
-                              ? 'bg-indigo-600 text-white'
-                              : 'text-slate-400 hover:bg-slate-100 dark:text-slate-500 dark:hover:bg-slate-600',
-                          )}
-                        >
-                          <Icon size={14} />
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-
-                {activeFocusWords.length > 0 && (
-                  <section className="space-y-3 rounded-2xl border border-rose-100 bg-rose-50/70 p-4 dark:border-rose-900/40 dark:bg-rose-950/20">
-                    <div className="flex items-center gap-2">
-                      <RotateCcw size={16} className="text-rose-500" />
-                      <p className="text-[10px] font-black uppercase tracking-[0.2em] text-rose-600 dark:text-rose-300">
-                        Repeated Review Vocabulary
+                      <p className={cn(
+                        'wrap-anywhere hyphens-auto font-medium leading-relaxed italic text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]',
+                        'selection:bg-[rgba(201,162,78,0.20)]',
+                        fontSize,
+                        STORY_TEXT_ALIGN_CLASS[textAlign],
+                      )}>
+                        {story.translation}
                       </p>
                     </div>
-                    <div className="flex flex-wrap gap-2">
-                      {activeFocusWords.map((entry) => (
-                        <span
-                          key={`${entry.reason}-${entry.word}`}
-                          className="wrap-anywhere rounded-full bg-white px-3 py-1.5 text-[10px] font-bold text-slate-600 shadow-sm dark:bg-slate-900 dark:text-slate-300"
+                  </section>
+                </div>
+
+                {/* Word selection tooltip */}
+                <AnimatePresence>
+                  {selection && storyWordFeature.enabled && (
+                    <motion.button
+                      initial={{ scale: 0.8, opacity: 0, y: 10 }}
+                      animate={{ scale: 1, opacity: 1, y: 0 }}
+                      exit={{ scale: 0.8, opacity: 0 }}
+                      onClick={() => { void saveSelectedWord(); }}
+                      style={{
+                        position: 'fixed',
+                        left: selection.x,
+                        top: selection.y,
+                        zIndex: 50,
+                        transform: 'translateX(-50%)',
+                      }}
+                      className="flex items-center gap-2 rounded-full bg-[#0E2547] px-4 py-2 text-xs font-bold text-white shadow-2xl ring-4 ring-white dark:ring-[#0E2547]"
+                    >
+                      {savingWord ? <Loader2 size={12} className="animate-spin" /> : <PlusCircle size={12} />}
+                      <span>Zu SRS hinzufügen</span>
+                    </motion.button>
+                  )}
+                </AnimatePresence>
+
+                {/* Vocabulary & Grammar breakdown */}
+                <div className="space-y-8 border-t border-[rgba(14,37,71,0.06)] dark:border-[rgba(250,246,236,0.06)] bg-[#FBF8F1] dark:bg-[rgba(250,246,236,0.03)] p-5 sm:p-6">
+                  <section className="space-y-4">
+                    <div className="flex items-center gap-2">
+                      <ListChecks size={15} className="text-[#C9A24E]" />
+                      <p className="df-eyebrow">Vokabelauszug</p>
+                    </div>
+                    <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
+                      {story.vocabulary.map((entry, index) => (
+                        <div
+                          key={`${entry.word}-${index}`}
+                          className="rounded-xl border border-[rgba(14,37,71,0.08)] dark:border-[rgba(250,246,236,0.08)] bg-white dark:bg-[#16315A] p-4"
                         >
-                          {entry.word}
-                        </span>
+                          <div className="mb-1 flex flex-col gap-0.5 sm:flex-row sm:items-start sm:justify-between">
+                            <p className="wrap-anywhere min-w-0 font-serif text-[17px] font-semibold leading-tight text-[#0E2547] dark:text-[#FAF6EC]">{entry.word}</p>
+                            <span className="wrap-anywhere text-[9px] font-medium italic text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
+                              {entry.pronunciation}
+                            </span>
+                          </div>
+                          <p className="wrap-anywhere mb-2 df-eyebrow">
+                            {entry.translation}
+                          </p>
+                          <p className="wrap-anywhere text-[11px] leading-relaxed text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">"{entry.example}"</p>
+                        </div>
                       ))}
                     </div>
                   </section>
-                )}
 
-                <section className="space-y-6 text-slate-800 dark:text-slate-200">
-                  <div className="flex items-center gap-4">
-                    <p className="shrink-0 text-[10px] font-bold uppercase tracking-[0.2em] text-indigo-300 dark:text-indigo-800">
-                      German Text
-                    </p>
-                    <div className="h-px flex-1 bg-indigo-50 dark:bg-slate-800" />
-                  </div>
-                  <p
-                    className={cn(
-                      'wrap-anywhere select-text hyphens-auto font-semibold leading-relaxed transition-all selection:bg-indigo-100 dark:selection:bg-indigo-900',
-                      fontSize,
-                      STORY_TEXT_ALIGN_CLASS[textAlign],
-                    )}
-                  >
-                    {story.content}
-                  </p>
-                </section>
-
-                <section className="space-y-6 border-t border-slate-50 pt-8 dark:border-slate-800">
-                  <div className="flex items-center gap-4">
-                    <p className="shrink-0 text-[10px] font-bold uppercase tracking-[0.2em] text-slate-300 dark:text-slate-600">
-                      Translation
-                    </p>
-                    <div className="h-px flex-1 bg-slate-50 dark:bg-slate-800" />
-                  </div>
-                  <p className={cn(
-                    'wrap-anywhere hyphens-auto font-medium leading-relaxed text-slate-500 selection:bg-indigo-100 dark:text-slate-400 dark:selection:bg-indigo-900',
-                    fontSize,
-                    STORY_TEXT_ALIGN_CLASS[textAlign],
-                  )}>
-                    {story.translation}
-                  </p>
-                </section>
-              </div>
-
-              <AnimatePresence>
-                {selection && storyWordFeature.enabled && (
-                  <motion.button
-                    initial={{ scale: 0.8, opacity: 0, y: 10 }}
-                    animate={{ scale: 1, opacity: 1, y: 0 }}
-                    exit={{ scale: 0.8, opacity: 0 }}
-                    onClick={() => {
-                      void saveSelectedWord();
-                    }}
-                    style={{
-                      position: 'fixed',
-                      left: selection.x,
-                      top: selection.y,
-                      zIndex: 50,
-                      transform: 'translateX(-50%)',
-                    }}
-                    className="flex items-center gap-2 rounded-full bg-indigo-600 px-4 py-2 text-xs font-bold text-white shadow-2xl ring-4 ring-white dark:ring-slate-900"
-                  >
-                    {savingWord ? <Loader2 size={14} className="animate-spin" /> : <PlusCircle size={14} />}
-                    <span>Add to SRS</span>
-                  </motion.button>
-                )}
-              </AnimatePresence>
-
-              <div className="space-y-12 border-t border-slate-100 bg-slate-50 p-6 dark:border-slate-800 dark:bg-slate-800/50 sm:p-8 md:p-12">
-                <section className="space-y-8">
-                  <div className="flex items-center gap-2">
-                    <ListChecks size={18} className="text-indigo-600 dark:text-indigo-400" />
-                    <h3 className="text-[10px] font-bold uppercase tracking-[0.1em] text-slate-600 dark:text-slate-400">
-                      Vocabulary Extraction
-                    </h3>
-                  </div>
-                  <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-                    {story.vocabulary.map((entry, index) => (
-                      <div
-                        key={`${entry.word}-${index}`}
-                        className="rounded-2xl border border-slate-100 bg-white p-5 shadow-sm transition-colors duration-300 dark:border-slate-800 dark:bg-slate-900"
-                      >
-                        <div className="mb-1 flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between">
-                          <p className="wrap-anywhere min-w-0 text-lg leading-tight font-bold text-slate-900 dark:text-white">{entry.word}</p>
-                          <span className="wrap-anywhere text-[9px] font-bold uppercase tracking-widest text-slate-400 italic dark:text-slate-500">
-                            {entry.pronunciation}
-                          </span>
+                  <section className="space-y-4">
+                    <div className="flex items-center gap-2">
+                      <GraduationCap size={15} className="text-[#C9A24E]" />
+                      <p className="df-eyebrow">Grammatikanalyse</p>
+                    </div>
+                    <div className="space-y-3">
+                      {story.grammar.map((entry, index) => (
+                        <div
+                          key={`${entry.point}-${index}`}
+                          className="flex gap-3 rounded-xl border border-[rgba(14,37,71,0.08)] dark:border-[rgba(250,246,236,0.08)] bg-white dark:bg-[#16315A] p-4"
+                        >
+                          <em className="font-serif text-[14px] italic text-[#C9A24E] shrink-0 mt-0.5">
+                            {String(index + 1).padStart(2, '0')}
+                          </em>
+                          <div className="min-w-0 space-y-1">
+                            <p className="wrap-anywhere text-sm font-semibold text-[#0E2547] dark:text-[#FAF6EC]">{entry.point}</p>
+                            <p className="wrap-anywhere text-[11px] leading-relaxed text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
+                              {entry.explanation}
+                            </p>
+                            <p className="wrap-anywhere mt-1.5 inline-block rounded-lg border border-[rgba(201,162,78,0.30)] bg-[rgba(201,162,78,0.08)] px-2.5 py-1 text-[10px] font-medium text-[#A8842F] dark:text-[#E0BC6B]">
+                              {entry.usage_in_story}
+                            </p>
+                          </div>
                         </div>
-                        <p className="wrap-anywhere mb-3 text-[10px] font-bold uppercase tracking-[0.05em] text-indigo-600 dark:text-indigo-400">
-                          {entry.translation}
-                        </p>
-                        <p className="wrap-anywhere text-xs leading-relaxed text-slate-500 dark:text-slate-400">"{entry.example}"</p>
-                      </div>
-                    ))}
-                  </div>
-                </section>
+                      ))}
+                    </div>
+                  </section>
+                </div>
+              </article>
 
-                <section className="space-y-8">
-                  <div className="flex items-center gap-2">
-                    <GraduationCap size={18} className="text-rose-600 dark:text-rose-400" />
-                    <h3 className="text-[10px] font-bold uppercase tracking-[0.1em] text-slate-600 dark:text-slate-400">
-                      Grammar Breakdown
-                    </h3>
-                  </div>
-                  <div className="space-y-4">
-                    {story.grammar.map((entry, index) => (
-                      <div
-                        key={`${entry.point}-${index}`}
-                        className="flex gap-4 rounded-2xl border border-slate-100 bg-white p-5 shadow-sm transition-colors duration-300 dark:border-slate-800 dark:bg-slate-900"
-                      >
-                        <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-slate-50 text-xs font-bold text-slate-400 dark:bg-slate-800 dark:text-slate-500">
-                          {index + 1}
-                        </div>
-                        <div className="min-w-0 space-y-1">
-                          <p className="wrap-anywhere text-base font-bold text-slate-900 dark:text-white">{entry.point}</p>
-                          <p className="wrap-anywhere text-xs leading-relaxed text-slate-500 dark:text-slate-400">
-                            {entry.explanation}
-                          </p>
-                          <p className="wrap-anywhere mt-2 inline-block rounded-lg bg-indigo-50 px-3 py-1.5 text-[10px] font-bold text-indigo-700 dark:bg-indigo-900/30 dark:text-indigo-300">
-                            {entry.usage_in_story}
-                          </p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </section>
-              </div>
-            </article>
+              <button
+                onClick={() => setStory(null)}
+                className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#0E2547] dark:bg-[#C9A24E] py-4 text-[11px] font-bold uppercase tracking-[0.18em] text-white dark:text-[#0E2547] transition-all hover:opacity-90 active:scale-[0.98]"
+              >
+                <span>Neue Geschichte verfassen</span>
+                <Wand2 size={15} />
+              </button>
+            </motion.div>
+          )}
+        </AnimatePresence>
 
-            <button
-              onClick={() => setStory(null)}
-              className="flex w-full items-center justify-center space-x-2 rounded-2xl bg-slate-900 p-5 text-sm font-bold text-white shadow-lg shadow-indigo-500/10 transition-all hover:bg-slate-800 dark:bg-indigo-600 dark:hover:bg-indigo-700"
-            >
-              <span>Compose New Story</span>
-              <Wand2 size={16} />
-            </button>
-          </motion.div>
+        {error && (
+          <div className="rounded-2xl border border-[rgba(179,35,42,0.30)] bg-[rgba(179,35,42,0.06)] px-4 py-3 text-sm font-medium text-[#B3232A]">
+            {error}
+          </div>
         )}
-      </AnimatePresence>
-
-      {error && (
-        <div className="rounded-2xl border border-rose-100 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-900/20 dark:text-rose-200">
-          {error}
-        </div>
-      )}
+      </div>
     </div>
   );
 }

@@ -145,24 +145,24 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
   return (
     <div className="mx-auto max-w-3xl space-y-6 p-4 pb-28 sm:p-6 sm:pb-32">
       <header className="flex items-center justify-between">
-        <h1 className="text-3xl font-black tracking-tight text-slate-950 dark:text-white">Phrasebook</h1>
+        <h1 className="text-3xl font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]">Phrasebook</h1>
         <button
           onClick={() => (onBack ? onBack() : setView('dashboard'))}
-          className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
+          className="rounded-full border border-[rgba(14,37,71,0.10)] w-9 h-9 flex items-center justify-center text-[rgba(14,37,71,0.55)] transition-colors dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)]"
           aria-label="Go back"
         >
           <ArrowLeft size={18} />
         </button>
       </header>
 
-      <section className="rounded-[2rem] border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <div className="flex items-center gap-3 rounded-[1.4rem] border border-slate-200 bg-slate-50 px-4 py-3 dark:border-slate-800 dark:bg-slate-950">
-          <Search size={16} className="text-slate-400" />
+      <section className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-5 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
+        <div className="flex items-center gap-3 rounded-2xl border border-[rgba(14,37,71,0.10)] bg-[#FAF6EC] px-4 py-3 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#0E2547]">
+          <Search size={16} className="text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]" />
           <input
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="Search within this scenario"
-            className="w-full bg-transparent text-sm font-medium text-slate-900 outline-none placeholder:text-slate-400 dark:text-white"
+            className="w-full bg-transparent text-sm font-medium text-[#0E2547] outline-none placeholder:text-[rgba(14,37,71,0.38)] dark:text-[#FAF6EC] dark:placeholder:text-[rgba(250,246,236,0.38)]"
           />
         </div>
 
@@ -174,8 +174,8 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
               className={cn(
                 'shrink-0 rounded-full px-4 py-2 text-[10px] font-black uppercase tracking-[0.22em] transition-colors',
                 activeScenarioId === scenario.id
-                  ? 'bg-slate-950 text-white dark:bg-indigo-500'
-                  : 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-300',
+                  ? 'bg-[#0E2547] text-[#FAF6EC] dark:bg-[#C9A24E] dark:text-[#0E2547]'
+                  : 'border border-[rgba(14,37,71,0.10)] text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)]',
               )}
             >
               {scenario.label}
@@ -184,12 +184,12 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
         </div>
       </section>
 
-      <section className="space-y-4 rounded-[2rem] border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <h2 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">{activeScenario.label}</h2>
+      <section className="space-y-4 rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-5 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
+        <h2 className="text-2xl font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]">{activeScenario.label}</h2>
 
         <div className="space-y-3">
           {loading ? (
-            <div className="flex items-center justify-center gap-3 rounded-[1.6rem] border border-slate-100 bg-slate-50 p-8 text-sm font-bold text-slate-500 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-400">
+            <div className="flex items-center justify-center gap-3 rounded-2xl border border-[rgba(14,37,71,0.10)] bg-[#FAF6EC] p-8 text-sm font-bold text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:bg-[#0E2547] dark:text-[rgba(250,246,236,0.55)]">
               <Loader2 size={18} className="animate-spin" />
               Loading phrases...
             </div>
@@ -200,30 +200,30 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
               return (
                 <div
                   key={phrase.id}
-                  className="rounded-[1.6rem] border border-slate-100 bg-slate-50 p-4 shadow-sm dark:border-slate-800 dark:bg-slate-950"
+                  className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-[#FAF6EC] p-4 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#0E2547]"
                 >
                   <div className="flex items-start justify-between gap-3">
                     <div className="space-y-2">
                       <div className="flex flex-wrap items-center gap-2">
-                        <h3 className="text-xl font-black tracking-tight text-slate-950 dark:text-white">
+                        <h3 className="text-xl font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]">
                           {phrase.german}
                         </h3>
-                        <span className="rounded-full bg-white px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-slate-500 dark:bg-slate-900 dark:text-slate-300">
+                        <span className="rounded-full border border-[rgba(14,37,71,0.10)] bg-white px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A] dark:text-[rgba(250,246,236,0.55)]">
                           {phrase.level}
                         </span>
                       </div>
-                      <p className="text-sm font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+                      <p className="text-sm font-bold uppercase tracking-wide text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
                         {phrase.english}
                       </p>
                       {phrase.pronunciation && (
-                        <p className="text-xs font-medium text-slate-500 dark:text-slate-400">/{phrase.pronunciation}/</p>
+                        <p className="text-xs font-medium text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">/{phrase.pronunciation}/</p>
                       )}
                     </div>
 
                     <div className="flex flex-col gap-2">
                       <button
                         onClick={() => speak(phrase.german, { lang: 'de-DE' })}
-                        className="rounded-2xl bg-white p-3 text-slate-600 shadow-sm transition-colors hover:text-indigo-600 dark:bg-slate-900 dark:text-slate-300 dark:hover:text-indigo-300"
+                        className="rounded-full border border-[rgba(14,37,71,0.10)] w-9 h-9 flex items-center justify-center text-[rgba(14,37,71,0.55)] transition-colors hover:text-[#C9A24E] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)]"
                         aria-label={`Play pronunciation for ${phrase.german}`}
                       >
                         <Volume2 size={16} />
@@ -238,10 +238,10 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
                           tags: phrase.tags,
                         })}
                         className={cn(
-                          'rounded-2xl p-3 shadow-sm transition-colors',
+                          'rounded-full w-9 h-9 flex items-center justify-center transition-colors',
                           starred
-                            ? 'bg-amber-100 text-amber-600 dark:bg-amber-950/40 dark:text-amber-300'
-                            : 'bg-white text-slate-400 hover:text-amber-500 dark:bg-slate-900 dark:text-slate-400',
+                            ? 'border border-[#C9A24E] text-[#C9A24E]'
+                            : 'border border-[rgba(14,37,71,0.10)] text-[rgba(14,37,71,0.38)] hover:text-[#C9A24E] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.38)]',
                         )}
                         aria-label={starred ? `Remove ${phrase.german} from phrasebook stars` : `Star ${phrase.german}`}
                       >
@@ -250,7 +250,7 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
                       <button
                         onClick={() => void handleSavePhrase(phrase.id)}
                         disabled={savingPhraseId === phrase.id}
-                        className="rounded-2xl bg-slate-950 p-3 text-white transition-colors hover:bg-slate-800 disabled:bg-slate-300 dark:bg-indigo-500 dark:hover:bg-indigo-400 dark:disabled:bg-slate-700"
+                        className="rounded-full border border-[rgba(14,37,71,0.10)] w-9 h-9 flex items-center justify-center bg-[#0E2547] text-[#FAF6EC] transition-colors hover:opacity-90 disabled:opacity-40 dark:bg-[#C9A24E] dark:text-[#0E2547] dark:border-transparent"
                         aria-label={`Add ${phrase.german} to flashcards`}
                       >
                         {savingPhraseId === phrase.id ? <Check size={16} /> : <Plus size={16} />}
@@ -264,7 +264,7 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
         </div>
 
         {!loading && filteredPhrases.length === 0 && (
-          <div className="rounded-[1.6rem] border border-dashed border-slate-200 px-4 py-8 text-center text-sm font-medium text-slate-500 dark:border-slate-700 dark:text-slate-400">
+          <div className="rounded-2xl border border-dashed border-[rgba(14,37,71,0.10)] px-4 py-8 text-center text-sm font-medium text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)]">
             This activity is coming soon.
           </div>
         )}

@@ -40,8 +40,10 @@ export function ActivityCard({ activity, completed, locked, onAction }: Activity
   return (
     <article
       className={cn(
-        'rounded-3xl border bg-white p-4 shadow-sm transition-colors dark:bg-slate-900',
-        disabled ? 'border-slate-100 opacity-70 dark:border-slate-800' : 'border-slate-100 dark:border-slate-800',
+        'rounded-2xl border bg-white p-4 transition-colors dark:bg-[#16315A]',
+        disabled
+          ? 'border-[rgba(14,37,71,0.10)] opacity-70 dark:border-[rgba(250,246,236,0.10)]'
+          : 'border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)]',
         completed && 'border-emerald-200 bg-emerald-50/70 dark:border-emerald-900/60 dark:bg-emerald-950/20',
       )}
     >
@@ -50,10 +52,10 @@ export function ActivityCard({ activity, completed, locked, onAction }: Activity
           className={cn(
             'flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-2xl',
             completed
-              ? 'bg-emerald-100 text-emerald-600 dark:bg-emerald-900/40 dark:text-emerald-300'
+              ? 'bg-emerald-100 text-[#3B7A4D] dark:bg-emerald-900/40 dark:text-emerald-300'
               : disabled
-              ? 'bg-slate-100 text-slate-400 dark:bg-slate-800 dark:text-slate-500'
-              : 'bg-indigo-50 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300',
+              ? 'bg-[rgba(14,37,71,0.05)] text-[rgba(14,37,71,0.38)] dark:bg-[rgba(250,246,236,0.05)] dark:text-[rgba(250,246,236,0.38)]'
+              : 'bg-[#FAF6EC] text-[#C9A24E] dark:bg-[#0E2547] dark:text-[#C9A24E]',
           )}
         >
           {locked ? <Lock size={18} /> : completed ? <CheckCircle2 size={18} /> : <Icon size={18} />}
@@ -61,23 +63,23 @@ export function ActivityCard({ activity, completed, locked, onAction }: Activity
 
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-2">
-            <h3 className="text-sm font-black text-slate-900 dark:text-white">{activity.title}</h3>
+            <h3 className="text-sm font-bold text-[#0E2547] dark:text-[#FAF6EC]">{activity.title}</h3>
             <span
               className={cn(
                 'rounded-full px-2 py-0.5 text-[9px] font-black uppercase tracking-widest',
                 activity.required
-                  ? 'bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-300'
-                  : 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400',
+                  ? 'bg-amber-100 text-[#C9A24E] dark:bg-amber-900/30 dark:text-[#C9A24E]'
+                  : 'border border-[rgba(14,37,71,0.10)] text-[rgba(14,37,71,0.38)] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.38)]',
               )}
             >
               {activity.required ? 'Required' : 'Optional'}
             </span>
           </div>
-          <p className="mt-1 text-xs font-medium leading-5 text-slate-500 dark:text-slate-400">
+          <p className="mt-1 text-xs font-medium leading-5 text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
             {activity.description}
           </p>
           <div className="mt-3 flex items-center justify-between gap-3">
-            <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
+            <span className="text-[10px] font-black uppercase tracking-widest text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
               {activity.estimatedMinutes} min
             </span>
             <button
@@ -85,12 +87,12 @@ export function ActivityCard({ activity, completed, locked, onAction }: Activity
               disabled={disabled}
               onClick={onAction}
               className={cn(
-                'inline-flex items-center gap-1.5 rounded-2xl px-3 py-2 text-[10px] font-black uppercase tracking-widest transition-colors',
+                'inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-[10px] font-black uppercase tracking-widest transition-colors',
                 disabled
-                  ? 'cursor-not-allowed bg-slate-100 text-slate-400 dark:bg-slate-800 dark:text-slate-600'
+                  ? 'cursor-not-allowed bg-[rgba(14,37,71,0.05)] text-[rgba(14,37,71,0.38)] dark:bg-[rgba(250,246,236,0.05)] dark:text-[rgba(250,246,236,0.38)]'
                   : completed
-                  ? 'bg-emerald-600 text-white hover:bg-emerald-700'
-                  : 'bg-slate-900 text-white hover:bg-slate-800 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200',
+                  ? 'bg-[#3B7A4D] text-white hover:opacity-90'
+                  : 'bg-[#0E2547] text-[#FAF6EC] hover:opacity-90 dark:bg-[#C9A24E] dark:text-[#0E2547]',
               )}
             >
               <Play size={12} />
@@ -102,4 +104,3 @@ export function ActivityCard({ activity, completed, locked, onAction }: Activity
     </article>
   );
 }
-

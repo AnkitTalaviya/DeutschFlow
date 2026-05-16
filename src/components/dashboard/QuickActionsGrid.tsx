@@ -33,8 +33,8 @@ export function QuickActionsGrid({
   return (
     <section className="space-y-4">
       <div className="px-1">
-        <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Quick Actions</p>
-        <h2 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">Jump into focused practice</h2>
+        <p className="text-[10px] font-black uppercase tracking-[0.25em] text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">Quick Actions</p>
+        <h2 className="mt-1 text-xl font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]">Jump into focused practice</h2>
       </div>
 
       <div className="grid grid-cols-2 gap-3">
@@ -44,10 +44,10 @@ export function QuickActionsGrid({
             <button
               key={action.id}
               onClick={() => (action.onClick ? action.onClick() : onOpenView(action.view))}
-              className="rounded-[1.6rem] border border-slate-200 bg-white p-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#C9A24E]/30 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-[#C9A24E]/20"
+              className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-4 text-left transition-all hover:-translate-y-0.5 hover:border-[#C9A24E]/30 hover:shadow-md dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A] dark:hover:border-[#C9A24E]/20"
             >
               <div className="flex items-start justify-between gap-2">
-                <div className="rounded-2xl bg-slate-100 p-3 text-slate-700 dark:bg-slate-800 dark:text-slate-200">
+                <div className="rounded-2xl bg-[#FAF6EC] p-3 text-[#0E2547] dark:bg-[#0E2547] dark:text-[#FAF6EC]">
                   <Icon size={18} />
                 </div>
                 {action.usesAI && (
@@ -56,8 +56,8 @@ export function QuickActionsGrid({
                   </span>
                 )}
               </div>
-              <p className="mt-4 text-sm font-black leading-tight text-slate-950 dark:text-white">{action.label}</p>
-              <p className="mt-1 text-xs font-medium text-slate-500 dark:text-slate-400">{action.subtitle}</p>
+              <p className="mt-4 text-sm font-bold leading-tight text-[#0E2547] dark:text-[#FAF6EC]">{action.label}</p>
+              <p className="mt-1 text-xs font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">{action.subtitle}</p>
             </button>
           );
         })}

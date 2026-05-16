@@ -11,15 +11,15 @@ interface ReadingControlsProps {
 
 export function ReadingControls({ prefs, onChange, onClose }: ReadingControlsProps) {
   return (
-    <div className="rounded-[1.8rem] border border-slate-200 bg-white p-5 shadow-lg dark:border-slate-800 dark:bg-slate-900">
+    <div className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-5 shadow-lg dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
       <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2 text-slate-700 dark:text-slate-200">
+        <div className="flex items-center gap-2 text-[#0E2547] dark:text-[#FAF6EC]">
           <Type size={15} />
-          <p className="text-sm font-black uppercase tracking-[0.2em]">Reading settings</p>
+          <p className="text-[10px] font-bold uppercase tracking-[0.2em]">Reading settings</p>
         </div>
         <button
           onClick={onClose}
-          className="rounded-xl bg-slate-100 p-2 text-slate-500 dark:bg-slate-800 dark:text-slate-300"
+          className="rounded-full border border-[rgba(14,37,71,0.10)] w-8 h-8 flex items-center justify-center text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)]"
           aria-label="Close reading settings"
         >
           <X size={14} />
@@ -29,7 +29,7 @@ export function ReadingControls({ prefs, onChange, onClose }: ReadingControlsPro
       <div className="mt-4 space-y-4">
         {/* Text size */}
         <div>
-          <p className="mb-2 text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
+          <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
             Text size
           </p>
           <div className="flex gap-2">
@@ -40,10 +40,10 @@ export function ReadingControls({ prefs, onChange, onClose }: ReadingControlsPro
                   key={size}
                   onClick={() => onChange({ textSize: size })}
                   className={cn(
-                    'flex-1 rounded-xl py-2 text-sm font-black transition-colors',
+                    'flex-1 rounded-xl py-2 text-sm font-bold transition-colors',
                     prefs.textSize === size
-                      ? 'bg-indigo-600 text-white'
-                      : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300',
+                      ? 'bg-[#0E2547] text-[#FAF6EC] dark:bg-[#C9A24E] dark:text-[#0E2547]'
+                      : 'bg-[rgba(14,37,71,0.06)] text-[rgba(14,37,71,0.70)] dark:bg-[rgba(250,246,236,0.06)] dark:text-[rgba(250,246,236,0.70)]',
                   )}
                 >
                   {label}
@@ -55,7 +55,7 @@ export function ReadingControls({ prefs, onChange, onClose }: ReadingControlsPro
 
         {/* Line spacing */}
         <div>
-          <p className="mb-2 text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
+          <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
             Line spacing
           </p>
           <div className="flex gap-2">
@@ -66,10 +66,10 @@ export function ReadingControls({ prefs, onChange, onClose }: ReadingControlsPro
                   key={spacing}
                   onClick={() => onChange({ lineSpacing: spacing })}
                   className={cn(
-                    'flex-1 rounded-xl py-2 text-[10px] font-black uppercase tracking-[0.12em] transition-colors',
+                    'flex-1 rounded-xl py-2 text-[10px] font-bold uppercase tracking-[0.12em] transition-colors',
                     prefs.lineSpacing === spacing
-                      ? 'bg-indigo-600 text-white'
-                      : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300',
+                      ? 'bg-[#0E2547] text-[#FAF6EC] dark:bg-[#C9A24E] dark:text-[#0E2547]'
+                      : 'bg-[rgba(14,37,71,0.06)] text-[rgba(14,37,71,0.70)] dark:bg-[rgba(250,246,236,0.06)] dark:text-[rgba(250,246,236,0.70)]',
                   )}
                 >
                   {label}
@@ -90,13 +90,13 @@ export function ReadingControls({ prefs, onChange, onClose }: ReadingControlsPro
             <button
               key={key}
               onClick={() => onChange({ [key]: !prefs[key] })}
-              className="flex w-full items-center justify-between rounded-xl bg-slate-50 px-4 py-2.5 dark:bg-slate-800"
+              className="flex w-full items-center justify-between rounded-xl bg-[rgba(14,37,71,0.04)] px-4 py-2.5 dark:bg-[rgba(250,246,236,0.05)]"
             >
-              <span className="text-sm font-bold text-slate-700 dark:text-slate-200">{label}</span>
+              <span className="text-sm font-medium text-[#0E2547] dark:text-[#FAF6EC]">{label}</span>
               <div
                 className={cn(
                   'relative h-5 w-9 rounded-full transition-colors',
-                  prefs[key] ? 'bg-indigo-600' : 'bg-slate-300 dark:bg-slate-600',
+                  prefs[key] ? 'bg-[#0E2547] dark:bg-[#C9A24E]' : 'bg-[rgba(14,37,71,0.20)] dark:bg-[rgba(250,246,236,0.20)]',
                 )}
               >
                 <div

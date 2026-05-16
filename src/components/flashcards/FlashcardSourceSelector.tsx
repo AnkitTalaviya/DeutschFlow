@@ -1,6 +1,5 @@
-import { useEffect, useMemo, useState } from 'react';
 import { Database, Sparkles } from 'lucide-react';
-import { clsx } from 'clsx';
+import { cn } from '../../lib/utils';
 
 interface FlashcardSourceSelectorProps {
   source: 'static' | 'ai';
@@ -14,21 +13,29 @@ export function FlashcardSourceSelector({ source, onSourceChange, aiConnected, o
     <div className="grid gap-3 sm:grid-cols-2">
       <button
         onClick={() => onSourceChange('static')}
-        className={clsx(
-          "flex flex-col items-start gap-2 rounded-2xl border p-4 text-left transition-all",
+        className={cn(
+          'flex flex-col items-start gap-2 rounded-2xl border p-4 text-left transition-all',
           source === 'static'
-            ? "border-indigo-600 bg-indigo-50 ring-1 ring-indigo-600 dark:border-indigo-500 dark:bg-indigo-950/30 dark:ring-indigo-500"
-            : "border-slate-200 bg-white hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-slate-700"
+            ? 'border-[#C9A24E] bg-[rgba(201,162,78,0.08)] dark:border-[#C9A24E] dark:bg-[rgba(201,162,78,0.12)]'
+            : 'border-[rgba(14,37,71,0.10)] bg-white hover:border-[rgba(14,37,71,0.20)] dark:border-[rgba(250,246,236,0.10)] dark:bg-[rgba(250,246,236,0.04)]',
         )}
       >
-        <div className={clsx("rounded-lg p-2", source === 'static' ? "bg-indigo-100 text-indigo-600 dark:bg-indigo-900/50 dark:text-indigo-400" : "bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400")}>
-          <Database size={18} />
+        <div className={cn(
+          'flex h-9 w-9 items-center justify-center rounded-full border',
+          source === 'static'
+            ? 'border-[rgba(201,162,78,0.30)] text-[#C9A24E]'
+            : 'border-[rgba(14,37,71,0.10)] text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)]',
+        )}>
+          <Database size={16} />
         </div>
         <div>
-          <h4 className={clsx("text-sm font-bold", source === 'static' ? "text-indigo-900 dark:text-indigo-100" : "text-slate-900 dark:text-white")}>
+          <h4 className={cn(
+            'text-sm font-bold',
+            source === 'static' ? 'text-[#0E2547] dark:text-[#FAF6EC]' : 'text-[#0E2547] dark:text-[#FAF6EC]',
+          )}>
             Pre-generated Deck
           </h4>
-          <p className={clsx("mt-1 text-xs", source === 'static' ? "text-indigo-700 dark:text-indigo-300" : "text-slate-500 dark:text-slate-400")}>
+          <p className="mt-1 text-xs font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
             Free, instant, and offline-friendly static vocabulary.
           </p>
         </div>
@@ -42,27 +49,32 @@ export function FlashcardSourceSelector({ source, onSourceChange, aiConnected, o
           }
           onSourceChange('ai');
         }}
-        className={clsx(
-          "relative flex flex-col items-start gap-2 rounded-2xl border p-4 text-left transition-all overflow-hidden",
+        className={cn(
+          'relative flex flex-col items-start gap-2 rounded-2xl border p-4 text-left transition-all overflow-hidden',
           source === 'ai'
-            ? "border-indigo-600 bg-indigo-50 ring-1 ring-indigo-600 dark:border-indigo-500 dark:bg-indigo-950/30 dark:ring-indigo-500"
-            : "border-slate-200 bg-white hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-slate-700"
+            ? 'border-[#C9A24E] bg-[rgba(201,162,78,0.08)] dark:border-[#C9A24E] dark:bg-[rgba(201,162,78,0.12)]'
+            : 'border-[rgba(14,37,71,0.10)] bg-white hover:border-[rgba(14,37,71,0.20)] dark:border-[rgba(250,246,236,0.10)] dark:bg-[rgba(250,246,236,0.04)]',
         )}
       >
         {!aiConnected && (
-          <div className="absolute inset-0 bg-slate-50/50 backdrop-blur-[1px] dark:bg-slate-950/50 z-10 flex flex-col items-center justify-center p-4 text-center">
-             <p className="text-xs font-bold text-slate-600 dark:text-slate-300 mb-1">AI Locked</p>
-             <p className="text-[10px] text-slate-500 dark:text-slate-400">Click to add Gemini key</p>
+          <div className="absolute inset-0 z-10 flex flex-col items-center justify-center bg-[#FAF6EC]/60 p-4 text-center backdrop-blur-[1px] dark:bg-[#16315A]/60">
+            <p className="text-xs font-bold text-[#0E2547] dark:text-[#FAF6EC] mb-1">AI Locked</p>
+            <p className="text-[10px] text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">Click to add Gemini key</p>
           </div>
         )}
-        <div className={clsx("rounded-lg p-2", source === 'ai' ? "bg-indigo-100 text-indigo-600 dark:bg-indigo-900/50 dark:text-indigo-400" : "bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400")}>
-          <Sparkles size={18} />
+        <div className={cn(
+          'flex h-9 w-9 items-center justify-center rounded-full border',
+          source === 'ai'
+            ? 'border-[rgba(201,162,78,0.30)] text-[#C9A24E]'
+            : 'border-[rgba(14,37,71,0.10)] text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)]',
+        )}>
+          <Sparkles size={16} />
         </div>
         <div>
-          <h4 className={clsx("text-sm font-bold", source === 'ai' ? "text-indigo-900 dark:text-indigo-100" : "text-slate-900 dark:text-white")}>
+          <h4 className="text-sm font-bold text-[#0E2547] dark:text-[#FAF6EC]">
             Generate with AI
           </h4>
-          <p className={clsx("mt-1 text-xs", source === 'ai' ? "text-indigo-700 dark:text-indigo-300" : "text-slate-500 dark:text-slate-400")}>
+          <p className="mt-1 text-xs font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
             Fresh, custom AI-generated flashcards using your API key.
           </p>
         </div>

@@ -17,18 +17,18 @@ export function FlashcardEmptyState({
   icon: Icon = Brain,
 }: FlashcardEmptyStateProps) {
   return (
-    <div className="rounded-[2rem] border border-slate-100 bg-white p-6 text-center shadow-sm dark:border-slate-800 dark:bg-slate-900">
-      <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-[1.5rem] bg-indigo-50 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-400">
-        <Icon size={28} />
+    <div className="rounded-2xl border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] bg-white dark:bg-[#16315A] p-8 text-center">
+      <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[rgba(201,162,78,0.14)] text-[#C9A24E] mb-4">
+        <Icon size={26} />
       </div>
-      <div className="mt-4 space-y-2">
-        <h3 className="text-xl font-black tracking-tight text-slate-900 dark:text-white">{title}</h3>
-        <p className="text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">{description}</p>
+      <div className="space-y-2">
+        <h3 className="font-serif text-xl font-semibold tracking-[-0.01em] text-[#0E2547] dark:text-[#FAF6EC]">{title}</h3>
+        <p className="text-sm font-medium leading-relaxed text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">{description}</p>
       </div>
       {actionLabel && onAction && (
         <button
           onClick={onAction}
-          className="mt-5 inline-flex items-center justify-center rounded-2xl bg-slate-900 px-5 py-3 text-[10px] font-black uppercase tracking-widest text-white transition-colors hover:bg-black dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100"
+          className="mt-6 inline-flex items-center justify-center rounded-full bg-[#0E2547] dark:bg-[#C9A24E] px-6 py-3 text-[11px] font-bold uppercase tracking-[0.08em] text-[#FAF6EC] dark:text-[#0E2547] transition-colors hover:opacity-90 active:scale-[0.98]"
         >
           {actionLabel}
         </button>

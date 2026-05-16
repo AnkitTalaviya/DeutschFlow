@@ -24,10 +24,8 @@ export function Navigation({ currentView, setView }: NavigationProps) {
   };
 
   return (
-    // Full-width bar so there are no transparent gaps on wide screens.
-    // Inner div centres the icons at max-w-4xl to match page content width.
     <nav
-      className="fixed bottom-0 left-0 right-0 z-[70] bg-white/98 dark:bg-slate-900/98 backdrop-blur-2xl border-t border-slate-200/80 shadow-[0_-18px_50px_-34px_rgba(15,23,42,0.55)] dark:border-slate-800 dark:shadow-none transition-colors duration-300"
+      className="fixed bottom-0 left-0 right-0 z-[70] bg-white/95 dark:bg-[#0E2547]/95 backdrop-blur-2xl border-t border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] transition-colors duration-300"
       style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
     >
       <div className="max-w-4xl mx-auto flex justify-around items-center h-16 px-2 sm:px-4">
@@ -36,21 +34,17 @@ export function Navigation({ currentView, setView }: NavigationProps) {
             key={view}
             onClick={() => setView(view)}
             className={cn(
-              'flex flex-col items-center justify-center space-y-1 flex-1 h-full transition-all duration-200',
+              'relative flex flex-col items-center justify-center gap-1.5 flex-1 h-full transition-all duration-200',
               isActive(view)
-                ? 'text-[#0E2547] dark:text-[#C9A24E] scale-105'
-                : 'text-slate-400 dark:text-slate-500 hover:text-slate-600 dark:hover:text-slate-300',
+                ? 'text-[#0E2547] dark:text-[#FAF6EC]'
+                : 'text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]',
             )}
           >
-            <div
-              className={cn(
-                'p-1.5 rounded-xl transition-colors',
-                isActive(view) ? 'bg-[#0E2547]/8 dark:bg-[#C9A24E]/10' : 'bg-transparent',
-              )}
-            >
-              <Icon size={20} strokeWidth={isActive(view) ? 2.5 : 2} />
-            </div>
-            <span className="text-[9px] font-bold uppercase tracking-tight leading-none">
+            {isActive(view) && (
+              <span className="absolute top-0 w-1 h-1 rounded-full bg-[#C9A24E]" />
+            )}
+            <Icon size={20} strokeWidth={isActive(view) ? 2.5 : 2} />
+            <span className="text-[9px] font-bold uppercase tracking-[0.06em] leading-none">
               {label}
             </span>
           </button>

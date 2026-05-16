@@ -30,23 +30,23 @@ export function Leaderboard() {
   if (loading) {
     return (
       <div className="p-6 flex flex-col items-center justify-center min-h-[400px] space-y-4">
-        <Trophy size={48} className="text-indigo-100 animate-bounce" />
-        <p className="text-indigo-300 font-black uppercase tracking-[0.3em] text-[10px]">Loading League...</p>
+        <Trophy size={48} className="text-[rgba(14,37,71,0.10)] dark:text-[rgba(250,246,236,0.10)] animate-bounce" />
+        <p className="text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)] font-black uppercase tracking-[0.3em] text-[10px]">Loading League...</p>
       </div>
     );
   }
 
   return (
-    <div className="p-4 sm:p-6 pb-24 space-y-8 max-w-lg mx-auto transition-colors duration-300">
+    <div className="p-4 sm:p-6 pb-24 space-y-8 max-w-lg mx-auto">
       <header className="space-y-1">
         <div className="flex items-center space-x-2">
-           <Trophy size={28} className="text-yellow-500 shadow-sm" />
-           <h1 className="text-3xl sm:text-4xl font-black text-slate-800 dark:text-white tracking-tighter italic">Friends League</h1>
+           <Trophy size={28} className="text-[#C9A24E]" />
+           <h1 className="text-3xl sm:text-4xl font-serif font-semibold tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]">Friends League</h1>
         </div>
-        <p className="text-slate-500 dark:text-slate-400 font-medium">Climb the ranks and master German!</p>
+        <p className="text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)] font-medium">Climb the ranks and master German!</p>
       </header>
 
-      <div className="bg-white dark:bg-slate-900 rounded-[2.5rem] border border-white dark:border-slate-800 shadow-xl overflow-hidden p-1 sm:p-2">
+      <div className="bg-white dark:bg-[#16315A] rounded-2xl border border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] overflow-hidden p-1 sm:p-2">
         <div className="space-y-1">
           {topUsers.map((user, index) => (
             <motion.div
@@ -55,33 +55,33 @@ export function Leaderboard() {
               animate={{ x: 0, opacity: 1 }}
               transition={{ delay: index * 0.05 }}
               className={cn(
-                "flex items-center gap-3 sm:gap-4 p-4 sm:p-5 rounded-[2rem] transition-all",
-                user.id === currentUser?.uid 
-                  ? "bg-indigo-600 text-white shadow-lg shadow-indigo-100 dark:shadow-none scale-[1.02]" 
-                  : "hover:bg-slate-50 dark:hover:bg-slate-800"
+                "flex items-center gap-3 sm:gap-4 p-4 sm:p-5 rounded-2xl transition-all",
+                user.id === currentUser?.uid
+                  ? "bg-[#0E2547] text-[#FAF6EC] dark:bg-[#C9A24E] dark:text-[#0E2547] scale-[1.02]"
+                  : "hover:bg-[#FAF6EC] dark:hover:bg-[#0E2547]"
               )}
             >
               <div className={cn(
-                "w-10 h-10 rounded-2xl flex items-center justify-center font-black text-sm shadow-sm shrink-0",
-                index === 0 ? "bg-yellow-400 text-yellow-900 ring-4 ring-yellow-50 dark:ring-yellow-900/20" :
-                index === 1 ? "bg-slate-200 text-slate-600 ring-4 ring-slate-50 dark:ring-slate-700/20" :
-                index === 2 ? "bg-orange-200 text-orange-800 ring-4 ring-orange-50 dark:ring-orange-900/20" :
-                user.id === currentUser?.uid ? "bg-indigo-500/50 text-white" : "bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500"
+                "w-10 h-10 rounded-2xl flex items-center justify-center font-black text-sm shrink-0",
+                index === 0 ? "bg-[#C9A24E] text-[#0E2547]" :
+                index === 1 ? "bg-[rgba(14,37,71,0.10)] text-[rgba(14,37,71,0.55)] dark:bg-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)]" :
+                index === 2 ? "bg-amber-200 text-amber-800" :
+                user.id === currentUser?.uid ? "bg-[rgba(250,246,236,0.20)] text-[#FAF6EC] dark:bg-[rgba(14,37,71,0.20)] dark:text-[#0E2547]" : "bg-[rgba(14,37,71,0.05)] dark:bg-[rgba(250,246,236,0.05)] text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]"
               )}>
                 {index + 1}
               </div>
 
               <div className="flex-1 min-w-0">
                 <p className={cn(
-                  "font-black text-base sm:text-lg truncate tracking-tight italic uppercase",
-                  user.id === currentUser?.uid ? "text-white" : "text-slate-800 dark:text-slate-200"
+                  "font-bold text-base sm:text-lg truncate tracking-tight",
+                  user.id === currentUser?.uid ? "text-[#FAF6EC] dark:text-[#0E2547]" : "text-[#0E2547] dark:text-[#FAF6EC]"
                 )}>
                   {user.displayName}
                 </p>
                 <div className="flex items-center gap-2">
                   <span className={cn(
                     "text-[10px] font-black uppercase tracking-widest",
-                    user.id === currentUser?.uid ? "text-indigo-200" : "text-indigo-600 dark:text-indigo-400"
+                    user.id === currentUser?.uid ? "text-[rgba(250,246,236,0.70)] dark:text-[rgba(14,37,71,0.70)]" : "text-[#C9A24E]"
                   )}>
                     Level {user.level}
                   </span>
@@ -90,7 +90,7 @@ export function Leaderboard() {
                       <Flame size={12} className="text-orange-500 fill-orange-500" />
                       <span className={cn(
                         "text-[10px] font-bold",
-                        user.id === currentUser?.uid ? "text-orange-200" : "text-orange-500"
+                        user.id === currentUser?.uid ? "text-orange-200 dark:text-orange-700" : "text-orange-500"
                       )}>{user.streak}</span>
                     </div>
                   )}
@@ -100,13 +100,13 @@ export function Leaderboard() {
               <div className="text-right shrink-0">
                 <p className={cn(
                   "text-xl sm:text-2xl font-black tracking-tighter leading-none",
-                  user.id === currentUser?.uid ? "text-white" : "text-indigo-600 dark:text-indigo-400"
+                  user.id === currentUser?.uid ? "text-[#FAF6EC] dark:text-[#0E2547]" : "text-[#C9A24E]"
                 )}>
                   {user.xp.toLocaleString()}
                 </p>
                 <p className={cn(
                   "text-[9px] font-black uppercase tracking-widest",
-                  user.id === currentUser?.uid ? "text-indigo-300" : "text-slate-300 dark:text-slate-600"
+                  user.id === currentUser?.uid ? "text-[rgba(250,246,236,0.55)] dark:text-[rgba(14,37,71,0.55)]" : "text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]"
                 )}>XP</p>
               </div>
             </motion.div>
@@ -115,9 +115,9 @@ export function Leaderboard() {
       </div>
 
       {topUsers.length === 0 && !loading && (
-        <div className="text-center py-20 animate-pulse bg-white dark:bg-slate-900 rounded-[3rem] border border-indigo-50 dark:border-slate-800 border-dashed">
-           <Users size={64} className="mx-auto text-indigo-50 dark:text-slate-800 mb-4" />
-           <p className="text-indigo-200 dark:text-slate-700 font-black uppercase tracking-[0.2em] text-[10px]">No entries yet</p>
+        <div className="text-center py-20 bg-white dark:bg-[#16315A] rounded-2xl border border-dashed border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)]">
+           <Users size={64} className="mx-auto text-[rgba(14,37,71,0.10)] dark:text-[rgba(250,246,236,0.10)] mb-4" />
+           <p className="text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)] font-black uppercase tracking-[0.2em] text-[10px]">No entries yet</p>
         </div>
       )}
     </div>

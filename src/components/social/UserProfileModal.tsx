@@ -56,7 +56,6 @@ export function UserProfileModal({
         if (!cancelled) {
           const raw = doc as unknown as Record<string, unknown>;
           const summary = profileToSocialSummary({ id: doc.$id, ...raw, todayWords: parseJsonArray(raw.todayWords), completedGrammarTopics: parseJsonArray(raw.completedGrammarTopics) } as unknown as UserProfile);
-          // Override counts with live values from relationship collections — profile doc can be stale
           summary.followersCount = followersRes.total;
           summary.followingCount = followingRes.total;
           setProfile(summary);
@@ -67,7 +66,6 @@ export function UserProfileModal({
           if (response.events.some((e) => e.includes('.update') || e.includes('.create'))) {
             const raw = response.payload as unknown as Record<string, unknown>;
             const summary = profileToSocialSummary({ id: uid, ...raw, todayWords: parseJsonArray(raw.todayWords), completedGrammarTopics: parseJsonArray(raw.completedGrammarTopics) } as unknown as UserProfile);
-            // Re-fetch live counts on every profile update
             const [fwrs, fwng] = await Promise.all([
               databases.listDocuments({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.userFollowers, queries: [Query.equal('userId', uid), Query.limit(1)] }),
               databases.listDocuments({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.userFollowing, queries: [Query.equal('userId', uid), Query.limit(1)] }),
@@ -107,21 +105,25 @@ export function UserProfileModal({
 
   return (
     <>
-      <div className="fixed inset-0 z-[85] flex items-end justify-center bg-slate-950/45 p-3 backdrop-blur-sm sm:items-center">
+      <div className="fixed inset-0 z-[85] flex items-end justify-center bg-[#0E2547]/50 p-3 backdrop-blur-sm sm:items-center">
         <motion.section
           initial={{ y: 40, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: 40, opacity: 0 }}
-          className="max-h-[86dvh] w-full max-w-xl overflow-y-auto rounded-[2rem] border border-slate-100 bg-slate-50 p-4 shadow-2xl dark:border-slate-800 dark:bg-slate-950"
+          className="max-h-[86dvh] w-full max-w-xl overflow-y-auto rounded-3xl border border-[rgba(14,37,71,0.10)] bg-[#FAF6EC] p-4 shadow-2xl dark:border-[rgba(250,246,236,0.10)] dark:bg-[#0E2547]"
         >
           <div className="mb-3 flex justify-end">
-            <button type="button" onClick={onClose} className="rounded-2xl bg-white p-2.5 text-slate-500 shadow-sm dark:bg-slate-900 dark:text-slate-300">
+            <button
+              type="button"
+              onClick={onClose}
+              className="rounded-full border border-[rgba(14,37,71,0.10)] w-10 h-10 flex items-center justify-center text-[rgba(14,37,71,0.55)] dark:border-[rgba(250,246,236,0.10)] dark:text-[rgba(250,246,236,0.55)]"
+            >
               <X size={18} />
             </button>
           </div>
 
           {loading ? (
-            <div className="h-56 animate-pulse rounded-[2rem] bg-white dark:bg-slate-900" />
+            <div className="h-56 animate-pulse rounded-2xl bg-white dark:bg-[#16315A]" />
           ) : profile ? (
             <div className="space-y-4">
               <UserProfileCard
@@ -131,18 +133,18 @@ export function UserProfileModal({
               />
 
               {canSeeWords && (
-                <section className="rounded-[2rem] border border-slate-100 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
-                  <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400">Learned today</p>
+                <section className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-5 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
+                  <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">Learned today</p>
                   {todayWords.length > 0 ? (
                     <div className="mt-3 flex flex-wrap gap-2">
                       {todayWords.map((entry, index) => (
-                        <span key={`${entry.word}-${index}`} className="rounded-full bg-[#0E2547]/8 px-3 py-1.5 text-xs font-bold text-[#0E2547] dark:bg-[#C9A24E]/15 dark:text-[#C9A24E]">
+                        <span key={`${entry.word}-${index}`} className="rounded-full bg-[rgba(14,37,71,0.06)] px-3 py-1.5 text-xs font-medium text-[#0E2547] dark:bg-[rgba(201,162,78,0.15)] dark:text-[#C9A24E]">
                           {entry.word} / {entry.translation}
                         </span>
                       ))}
                     </div>
                   ) : (
-                    <p className="mt-3 rounded-2xl border border-dashed border-slate-200 bg-slate-50 px-4 py-3 text-xs font-bold text-slate-400 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-500">
+                    <p className="mt-3 rounded-xl border border-dashed border-[rgba(14,37,71,0.10)] bg-[#FAF6EC] px-4 py-3 text-xs font-medium text-[rgba(14,37,71,0.38)] dark:border-[rgba(250,246,236,0.10)] dark:bg-[rgba(250,246,236,0.04)] dark:text-[rgba(250,246,236,0.38)]">
                       No words shared today yet.
                     </p>
                   )}
@@ -150,16 +152,16 @@ export function UserProfileModal({
               )}
 
               {canSeeWords && completedGrammarTopics.length > 0 && (
-                <section className="rounded-[2rem] border border-slate-100 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+                <section className="rounded-2xl border border-[rgba(14,37,71,0.10)] bg-white p-5 dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A]">
                   <div className="flex items-center gap-2">
-                    <BookOpen size={13} className="text-slate-400" />
-                    <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400">Grammar completed</p>
+                    <BookOpen size={13} className="text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]" />
+                    <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">Grammar completed</p>
                   </div>
                   <div className="mt-3 flex flex-wrap gap-2">
                     {completedGrammarTopics.slice(0, 10).map((title) => (
                       <span
                         key={title}
-                        className="rounded-full bg-amber-50 px-3 py-1.5 text-xs font-bold text-amber-700 dark:bg-amber-950/30 dark:text-amber-300"
+                        className="rounded-full bg-[rgba(201,162,78,0.12)] px-3 py-1.5 text-xs font-medium text-[#A8842F] dark:bg-[rgba(201,162,78,0.18)] dark:text-[#C9A24E]"
                       >
                         {title}
                       </span>
@@ -169,15 +171,15 @@ export function UserProfileModal({
               )}
             </div>
           ) : (
-            <div className="rounded-[2rem] bg-white p-8 text-center dark:bg-slate-900">
-              <p className="text-sm font-bold text-slate-500">This profile could not be found.</p>
+            <div className="rounded-2xl bg-white p-8 text-center dark:bg-[#16315A]">
+              <p className="text-sm font-medium text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">This profile could not be found.</p>
             </div>
           )}
         </motion.section>
       </div>
 
       {profile && activeList && (
-        <div className="fixed inset-0 z-[90] overflow-y-auto bg-slate-50 dark:bg-slate-950">
+        <div className="fixed inset-0 z-[90] overflow-y-auto bg-[#FAF6EC] dark:bg-[#0E2547]">
           <SocialListPage
             profile={profile}
             type={activeList}

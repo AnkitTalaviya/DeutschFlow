@@ -12,15 +12,15 @@ export function DeleteAccountSection() {
       <button
         type="button"
         onClick={() => setShowConfirm(true)}
-        className="flex w-full items-center justify-between rounded-[2rem] border border-rose-200 bg-white p-5 text-rose-600 shadow-sm transition-colors hover:bg-rose-50 dark:border-rose-900/30 dark:bg-slate-900 dark:hover:bg-rose-950/20"
+        className="flex w-full items-center justify-between rounded-2xl border border-[rgba(179,35,42,0.25)] bg-white p-5 text-[#B3232A] transition-colors hover:bg-[rgba(179,35,42,0.05)] dark:border-[rgba(179,35,42,0.30)] dark:bg-[#16315A] dark:hover:bg-[rgba(179,35,42,0.10)]"
       >
         <div className="flex items-center gap-3">
-          <div className="rounded-2xl bg-rose-50 p-3 dark:bg-rose-950/40">
+          <div className="rounded-full w-10 h-10 flex items-center justify-center bg-[rgba(179,35,42,0.10)] dark:bg-[rgba(179,35,42,0.15)]">
             <Trash2 size={18} />
           </div>
           <div className="text-left">
-            <p className="text-sm font-black">Delete account</p>
-            <p className="mt-0.5 text-xs font-medium text-rose-400 dark:text-rose-500">
+            <p className="text-sm font-bold">Delete account</p>
+            <p className="mt-0.5 text-xs font-medium text-[rgba(179,35,42,0.70)]">
               Permanently remove all data
             </p>
           </div>

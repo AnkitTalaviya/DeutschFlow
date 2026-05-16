@@ -68,15 +68,15 @@ export function FlashcardCard({
       {/* Swipe labels */}
       <motion.div
         style={{ opacity: leftOpacity, scale: leftScale }}
-        className="pointer-events-none absolute left-4 top-4 z-20 rounded-full border-2 border-yellow-400 bg-yellow-400 px-4 py-2 text-[11px] font-black uppercase tracking-[0.22em] text-yellow-900 shadow-xl shadow-yellow-400/30"
+        className="pointer-events-none absolute left-4 top-4 z-20 rounded-full border border-[#B3232A] bg-[#B3232A] px-4 py-2 text-[11px] font-bold uppercase tracking-[0.22em] text-white"
       >
-        Hard
+        Schwer
       </motion.div>
       <motion.div
         style={{ opacity: rightOpacity, scale: rightScale }}
-        className="pointer-events-none absolute right-4 top-4 z-20 rounded-full border-2 border-emerald-400 bg-emerald-500 px-4 py-2 text-[11px] font-black uppercase tracking-[0.22em] text-white shadow-xl shadow-emerald-500/30"
+        className="pointer-events-none absolute right-4 top-4 z-20 rounded-full border border-[#3B7A4D] bg-[#3B7A4D] px-4 py-2 text-[11px] font-bold uppercase tracking-[0.22em] text-white"
       >
-        Known
+        Bekannt
       </motion.div>
 
       {/* Draggable wrapper */}
@@ -117,23 +117,20 @@ export function FlashcardCard({
             tabIndex={0}
             onClick={handleCardClick}
             onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onFlip(); } }}
-            className="absolute inset-0 flex flex-col overflow-hidden rounded-[2rem] border border-slate-200/70 bg-white [backface-visibility:hidden] dark:border-slate-700/50 dark:bg-slate-900"
-            style={{ boxShadow: '0 4px 6px -1px rgba(0,0,0,0.07), 0 16px 48px -10px rgba(15,23,42,0.16)' }}
+            className="absolute inset-0 flex flex-col overflow-hidden rounded-[2rem] border border-[rgba(14,37,71,0.10)] bg-white dark:border-[rgba(250,246,236,0.10)] dark:bg-[#16315A] [backface-visibility:hidden]"
+            style={{ boxShadow: '0 1px 0 rgba(14,37,71,0.04), 0 14px 30px -22px rgba(14,37,71,0.18)' }}
             aria-label={`Flip flashcard for ${item.word}`}
           >
-            {/* Top gradient accent */}
-            <div className="pointer-events-none absolute inset-x-0 top-0 h-28 rounded-t-[2rem] bg-gradient-to-b from-indigo-50/80 to-transparent dark:from-indigo-950/25" />
-
             {/* ── Row 1: meta badges + star ── */}
             <div className="relative flex shrink-0 items-center justify-between gap-2 px-5 pt-5">
               <div className="flex flex-wrap gap-1.5">
                 {item.partOfSpeech && (
-                  <span className="rounded-full border border-indigo-100 bg-indigo-50 px-2.5 py-1 text-[9px] font-black uppercase tracking-[0.2em] text-indigo-600 dark:border-indigo-900/50 dark:bg-indigo-950/40 dark:text-indigo-300">
+                  <span className="df-eyebrow" style={{ letterSpacing: '0.18em' }}>
                     {item.partOfSpeech}
                   </span>
                 )}
                 {item.level && (
-                  <span className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 text-[9px] font-black uppercase tracking-[0.2em] text-slate-500 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-400">
+                  <span className="font-sans font-bold text-[9px] tracking-[0.14em] uppercase px-2 py-0.5 rounded-[4px] bg-[rgba(201,162,78,0.14)] text-[#A8842F] dark:text-[#E0BC6B] border border-[rgba(201,162,78,0.30)]">
                     {item.level}
                   </span>
                 )}
@@ -143,60 +140,61 @@ export function FlashcardCard({
                 onClick={(e) => { e.stopPropagation(); onToggleStar(); }}
                 aria-label={item.isStarred ? `Unstar ${item.word}` : `Star ${item.word}`}
                 className={cn(
-                  'shrink-0 rounded-xl border p-2 transition-all active:scale-90',
+                  'shrink-0 flex h-8 w-8 items-center justify-center rounded-full border transition-all active:scale-90',
                   item.isStarred
-                    ? 'border-amber-200 bg-amber-50 text-amber-500 dark:border-amber-800/50 dark:bg-amber-900/25 dark:text-amber-300'
-                    : 'border-slate-200 bg-white text-slate-300 hover:text-amber-400 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-600',
+                    ? 'border-[rgba(201,162,78,0.5)] bg-[rgba(201,162,78,0.12)] text-[#C9A24E]'
+                    : 'border-[rgba(14,37,71,0.10)] dark:border-[rgba(250,246,236,0.10)] text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]',
                 )}
               >
-                <Star size={17} fill={item.isStarred ? 'currentColor' : 'none'} />
+                <Star size={14} fill={item.isStarred ? 'currentColor' : 'none'} />
               </button>
             </div>
 
             {/* ── Row 2: word (grows to fill space) ── */}
-            <div className="relative flex min-h-0 flex-1 flex-col items-center justify-center gap-2.5 px-5 py-3 text-center">
+            <div className="relative flex min-h-0 flex-1 flex-col items-start justify-center gap-2 px-6 py-3">
               {item.article && (
-                <span className="rounded-full bg-slate-900 px-4 py-1.5 text-xs font-black uppercase tracking-[0.16em] text-white dark:bg-white dark:text-slate-900">
+                <span className="font-serif text-[18px] font-medium italic text-[#C9A24E]">
                   {item.article}
                 </span>
               )}
               <h2
                 className={cn(
-                  'wrap-anywhere max-w-full font-black leading-[0.96] tracking-tight text-slate-950 dark:text-white',
+                  'wrap-anywhere max-w-full font-serif font-semibold leading-[1.0] tracking-[-0.02em] text-[#0E2547] dark:text-[#FAF6EC]',
                   getWordSizeClass(displayWord),
                 )}
               >
                 {displayWord}
               </h2>
-              {item.gender && !item.article && (
-                <span className="rounded-full border border-slate-200 bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-500 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-400">
-                  {item.gender}
-                </span>
-              )}
               {item.pronunciation && (
-                <p className="text-sm font-medium text-slate-400 dark:text-slate-500">
-                  /{item.pronunciation}/
+                <p className="font-mono text-xs text-[rgba(14,37,71,0.55)] dark:text-[rgba(250,246,236,0.55)]">
+                  {item.pronunciation}
                 </p>
               )}
               {item.theme && (
-                <span className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-[9px] font-black uppercase tracking-[0.18em] text-emerald-700 dark:border-emerald-900/50 dark:bg-emerald-950/30 dark:text-emerald-300">
+                <span className="font-sans font-bold text-[9px] tracking-[0.14em] uppercase px-2.5 py-1 rounded-[4px] bg-[rgba(59,122,77,0.12)] text-[#3B7A4D] border border-[rgba(59,122,77,0.25)]">
                   {item.theme}
                 </span>
               )}
             </div>
 
-            {/* ── Row 3: audio + flip hint (always at bottom, never overlaps) ── */}
-            <div className="flex shrink-0 items-center justify-between gap-3 px-5 pb-5">
+            {/* Gold corner ornament */}
+            <div className="pointer-events-none absolute bottom-14 right-5 flex flex-col gap-0.5 items-end">
+              <div className="h-px w-7 bg-[#C9A24E] opacity-70" />
+              <div className="h-px w-3.5 bg-[#C9A24E] opacity-40" />
+            </div>
+
+            {/* ── Row 3: audio + flip hint ── */}
+            <div className="flex shrink-0 items-center gap-3 px-5 pb-5 border-t border-[rgba(14,37,71,0.06)] dark:border-[rgba(250,246,236,0.06)] pt-3 mt-2">
               <button
                 type="button"
                 onClick={(e) => { e.stopPropagation(); onSpeakWord(); }}
                 aria-label={`Play German audio for ${item.word}`}
-                className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-indigo-600 transition-all hover:border-indigo-200 hover:bg-indigo-50 active:scale-90 dark:border-slate-700 dark:bg-slate-800 dark:text-indigo-400"
+                className="flex h-10 w-10 items-center justify-center rounded-full bg-[#C9A24E] text-[#0E2547] transition-all active:scale-90 shadow-[0_4px_12px_rgba(201,162,78,0.35)]"
               >
-                <Volume2 size={18} />
+                <Volume2 size={16} />
               </button>
-              <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-slate-400 dark:text-slate-600">
-                Tap to flip
+              <p className="flex-1 text-center text-[10px] font-bold uppercase tracking-[0.22em] text-[rgba(14,37,71,0.38)] dark:text-[rgba(250,246,236,0.38)]">
+                Tippen, um umzudrehen
               </p>
             </div>
           </div>
@@ -207,25 +205,16 @@ export function FlashcardCard({
             tabIndex={0}
             onClick={handleCardClick}
             onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onFlip(); } }}
-            className="absolute inset-0 flex flex-col overflow-hidden rounded-[2rem] [backface-visibility:hidden] [transform:rotateY(180deg)]"
-            style={{
-              background: 'linear-gradient(145deg, #4f46e5 0%, #6d28d9 60%, #5b21b6 100%)',
-              boxShadow: '0 4px 6px -1px rgba(79,70,229,0.2), 0 20px 56px -12px rgba(79,70,229,0.55)',
-            }}
+            className="absolute inset-0 flex flex-col overflow-hidden rounded-[2rem] bg-[#0E2547] [backface-visibility:hidden] [transform:rotateY(180deg)]"
             aria-label={`Flip flashcard back for ${item.word}`}
           >
-            {/* Glass radial highlight */}
-            <div className="pointer-events-none absolute inset-0 rounded-[2rem] bg-[radial-gradient(ellipse_80%_50%_at_50%_0%,rgba(255,255,255,0.14),transparent)]" />
-
             {/* ── Row 1: translation + star ── */}
             <div className="flex shrink-0 items-start justify-between gap-3 px-5 pt-5">
               <div className="min-w-0 flex-1">
-                <p className="mb-1 text-[9px] font-black uppercase tracking-[0.3em] text-indigo-200/70">
-                  English
-                </p>
+                <p className="df-eyebrow mb-1">Bedeutung</p>
                 <h3
                   className={cn(
-                    'wrap-anywhere font-black leading-tight text-white',
+                    'wrap-anywhere font-serif font-semibold leading-tight text-[#FAF6EC] tracking-[-0.01em]',
                     getTranslationSizeClass(item.translation),
                   )}
                 >
@@ -237,33 +226,33 @@ export function FlashcardCard({
                 onClick={(e) => { e.stopPropagation(); onToggleStar(); }}
                 aria-label={item.isStarred ? `Unstar ${item.word}` : `Star ${item.word}`}
                 className={cn(
-                  'shrink-0 rounded-xl border p-2 transition-all active:scale-90',
+                  'shrink-0 flex h-8 w-8 items-center justify-center rounded-full border transition-all active:scale-90',
                   item.isStarred
-                    ? 'border-amber-300/50 bg-white/20 text-amber-300'
-                    : 'border-white/15 bg-white/8 text-white/40 hover:text-white/70',
+                    ? 'border-[rgba(201,162,78,0.5)] bg-[rgba(201,162,78,0.18)] text-[#C9A24E]'
+                    : 'border-[rgba(250,246,236,0.15)] text-[rgba(250,246,236,0.40)]',
                 )}
               >
-                <Star size={17} fill={item.isStarred ? 'currentColor' : 'none'} />
+                <Star size={14} fill={item.isStarred ? 'currentColor' : 'none'} />
               </button>
             </div>
 
             {/* Divider */}
-            <div className="mx-5 mt-4 shrink-0 border-t border-white/15" />
+            <div className="mx-5 mt-4 shrink-0 border-t border-[rgba(250,246,236,0.12)]" />
 
             {/* ── Row 2: examples (scrollable, never clips) ── */}
             <div className="min-h-0 flex-1 touch-pan-y space-y-2.5 overflow-y-auto overscroll-contain px-5 py-3">
               {examples.map((example, idx) => (
                 <div
                   key={`${example.de}-${idx}`}
-                  className="rounded-2xl border border-white/12 bg-white/10 p-3.5 backdrop-blur-sm"
+                  className="border-l-2 border-[#C9A24E] pl-3"
                 >
                   <div className="flex items-start justify-between gap-2.5">
                     <div className="min-w-0">
-                      <p className="wrap-anywhere text-[13px] font-semibold leading-relaxed text-white">
-                        {example.de}
+                      <p className="wrap-anywhere font-serif text-[13px] font-medium italic leading-relaxed text-[#FAF6EC]">
+                        „{example.de}"
                       </p>
                       {example.en && (
-                        <p className="wrap-anywhere mt-1 text-xs leading-relaxed text-indigo-100/75">
+                        <p className="wrap-anywhere mt-1 text-[11px] leading-relaxed text-[rgba(250,246,236,0.55)]">
                           {example.en}
                         </p>
                       )}
@@ -272,16 +261,16 @@ export function FlashcardCard({
                       type="button"
                       onClick={(e) => { e.stopPropagation(); onSpeakExample(example.de); }}
                       aria-label={`Play German example ${idx + 1}`}
-                      className="mt-0.5 shrink-0 rounded-xl border border-white/15 bg-white/10 p-1.5 text-white/70 transition-colors hover:bg-white/20 hover:text-white"
+                      className="mt-0.5 shrink-0 flex h-7 w-7 items-center justify-center rounded-full border border-[rgba(250,246,236,0.18)] bg-[rgba(250,246,236,0.08)] text-[rgba(250,246,236,0.60)] transition-colors hover:bg-[rgba(250,246,236,0.15)]"
                     >
-                      <Volume2 size={14} />
+                      <Volume2 size={12} />
                     </button>
                   </div>
                 </div>
               ))}
               {examples.length === 0 && (
-                <div className="rounded-2xl border border-white/10 bg-white/8 p-4 text-center text-sm font-medium text-indigo-100/60">
-                  No examples saved yet.
+                <div className="p-4 text-center text-sm font-medium text-[rgba(250,246,236,0.40)]">
+                  Noch keine Beispiele gespeichert.
                 </div>
               )}
             </div>
@@ -292,16 +281,16 @@ export function FlashcardCard({
                 <button
                   type="button"
                   onClick={(e) => { e.stopPropagation(); onEdit(); }}
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-white/15 px-3 py-2 text-[10px] font-black uppercase tracking-[0.14em] text-white transition-all hover:bg-white/25 active:scale-95"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-[rgba(250,246,236,0.18)] bg-[rgba(250,246,236,0.08)] px-3 py-2 text-[10px] font-bold uppercase tracking-[0.14em] text-[rgba(250,246,236,0.70)] transition-all hover:bg-[rgba(250,246,236,0.15)] active:scale-95"
                 >
-                  <Edit3 size={13} />
-                  Edit
+                  <Edit3 size={12} />
+                  Bearbeiten
                 </button>
               ) : (
                 <div />
               )}
-              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-indigo-200/60">
-                Swipe to rate
+              <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[rgba(250,246,236,0.38)]">
+                Wischen zum Bewerten
               </p>
             </div>
           </div>
