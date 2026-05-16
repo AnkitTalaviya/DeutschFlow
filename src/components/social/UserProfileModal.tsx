@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { RealtimeSubscription } from 'appwrite';
-import { X } from 'lucide-react';
+import { BookOpen, X } from 'lucide-react';
 import { motion } from 'motion/react';
 
 import { useAuth } from '../../hooks/useAuth';
@@ -55,7 +55,7 @@ export function UserProfileModal({
         ]);
         if (!cancelled) {
           const raw = doc as unknown as Record<string, unknown>;
-          const summary = profileToSocialSummary({ id: doc.$id, ...raw, todayWords: parseJsonArray(raw.todayWords) } as unknown as UserProfile);
+          const summary = profileToSocialSummary({ id: doc.$id, ...raw, todayWords: parseJsonArray(raw.todayWords), completedGrammarTopics: parseJsonArray(raw.completedGrammarTopics) } as unknown as UserProfile);
           // Override counts with live values from relationship collections — profile doc can be stale
           summary.followersCount = followersRes.total;
           summary.followingCount = followingRes.total;
@@ -66,7 +66,7 @@ export function UserProfileModal({
         const sub = await realtime.subscribe(documentChannel(COLLECTIONS.users, uid), async (response) => {
           if (response.events.some((e) => e.includes('.update') || e.includes('.create'))) {
             const raw = response.payload as unknown as Record<string, unknown>;
-            const summary = profileToSocialSummary({ id: uid, ...raw, todayWords: parseJsonArray(raw.todayWords) } as unknown as UserProfile);
+            const summary = profileToSocialSummary({ id: uid, ...raw, todayWords: parseJsonArray(raw.todayWords), completedGrammarTopics: parseJsonArray(raw.completedGrammarTopics) } as unknown as UserProfile);
             // Re-fetch live counts on every profile update
             const [fwrs, fwng] = await Promise.all([
               databases.listDocuments({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.userFollowers, queries: [Query.equal('userId', uid), Query.limit(1)] }),
@@ -103,6 +103,7 @@ export function UserProfileModal({
   const isMutual = currentFollowsProfile && profileFollowsCurrent;
   const canSeeWords = profile ? canViewDailyWords(profile, isMutual, isSelf) : false;
   const todayWords = profile?.todayWords ?? [];
+  const completedGrammarTopics = profile?.completedGrammarTopics ?? [];
 
   return (
     <>
@@ -135,7 +136,7 @@ export function UserProfileModal({
                   {todayWords.length > 0 ? (
                     <div className="mt-3 flex flex-wrap gap-2">
                       {todayWords.map((entry, index) => (
-                        <span key={`${entry.word}-${index}`} className="rounded-full bg-indigo-50 px-3 py-1.5 text-xs font-bold text-indigo-700 dark:bg-indigo-950/30 dark:text-indigo-300">
+                        <span key={`${entry.word}-${index}`} className="rounded-full bg-[#0E2547]/8 px-3 py-1.5 text-xs font-bold text-[#0E2547] dark:bg-[#C9A24E]/15 dark:text-[#C9A24E]">
                           {entry.word} / {entry.translation}
                         </span>
                       ))}
@@ -145,6 +146,25 @@ export function UserProfileModal({
                       No words shared today yet.
                     </p>
                   )}
+                </section>
+              )}
+
+              {canSeeWords && completedGrammarTopics.length > 0 && (
+                <section className="rounded-[2rem] border border-slate-100 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+                  <div className="flex items-center gap-2">
+                    <BookOpen size={13} className="text-slate-400" />
+                    <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400">Grammar completed</p>
+                  </div>
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    {completedGrammarTopics.slice(0, 10).map((title) => (
+                      <span
+                        key={title}
+                        className="rounded-full bg-amber-50 px-3 py-1.5 text-xs font-bold text-amber-700 dark:bg-amber-950/30 dark:text-amber-300"
+                      >
+                        {title}
+                      </span>
+                    ))}
+                  </div>
                 </section>
               )}
             </div>

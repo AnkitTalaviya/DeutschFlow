@@ -12,6 +12,7 @@ export interface SocialUserSummary {
   xp?: number;
   streak?: number;
   todayWords?: Array<{ word: string; translation: string }>;
+  completedGrammarTopics?: string[];
   followersCount?: number;
   followingCount?: number;
   followers?: string[];

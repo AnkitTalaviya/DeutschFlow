@@ -93,6 +93,7 @@ export interface UserProfile extends AIProviderProfileMetadata {
   following: string[];
   followers: string[];
   todayWords: { word: string; translation: string }[];
+  completedGrammarTopics?: string[];
 }
 
 export interface SRSItem {

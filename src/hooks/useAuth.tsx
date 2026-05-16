@@ -130,6 +130,7 @@ function normalizeProfile(raw: Record<string, unknown>, uid: string): UserProfil
     followingCount: typeof raw.followingCount === 'number' ? raw.followingCount : 0,
     createdAt: typeof raw.createdAt === 'string' ? raw.createdAt : undefined,
     todayWords: parseJsonArray<UserProfile['todayWords'][number]>(raw.todayWords),
+    completedGrammarTopics: parseJsonArray<string>(raw.completedGrammarTopics),
     // AI provider metadata
     selectedAIProvider: raw.selectedAIProvider as UserProfile['selectedAIProvider'],
     selectedAIModel: typeof raw.selectedAIModel === 'string' ? raw.selectedAIModel : null,
