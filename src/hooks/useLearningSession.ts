@@ -4,7 +4,7 @@
 // score and daily-cap accounting are consistent across the whole app session.
 // The 10-second tick and the Appwrite focus-XP write run exactly once.
 
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { useAuth } from './useAuth';
 import {
   createLearningSession,
@@ -22,10 +22,11 @@ import type { XpEventType } from '../lib/progress/xpEngine';
 
 // ── Module-level singleton ────────────────────────────────────────────────────
 
-let _session:    LearningSessionState | null = null;
-let _uid:        string | null = null;
-let _isPremium   = false;
-let _tickHandle: ReturnType<typeof setInterval> | null = null;
+let _session:     LearningSessionState | null = null;
+let _uid:         string | null = null;
+let _isPremium    = false;
+let _tickHandle:  ReturnType<typeof setInterval> | null = null;
+let _latestAward: XpAward | null = null;   // shared across all hook instances
 
 // Subscribers that want to re-render when the session changes
 const _subscribers = new Set<() => void>();
@@ -34,8 +35,9 @@ function notify() {
   _subscribers.forEach((fn) => fn());
 }
 
-function setSession(s: LearningSessionState) {
+function setSession(s: LearningSessionState, award?: XpAward | null) {
   _session = s;
+  if (award !== undefined) _latestAward = award;
   notify();
 }
 
@@ -52,8 +54,7 @@ function startTick() {
 
     const ticked = tickSession(_session);
     const { session: withFocus, award } = awardFocusXp(ticked, _isPremium);
-    _session = withFocus;
-    notify();
+    setSession(withFocus, award ?? null);
 
     if (award && _uid) {
       void recordActivity({
@@ -107,7 +108,6 @@ export interface LearningSessionAPI {
 export function useLearningSession(): LearningSessionAPI {
   const { user } = useAuth();
   const [, forceRender] = useState(0);
-  const latestAwardRef = useRef<XpAward | null>(null);
 
   // Subscribe this component instance to global session updates
   useEffect(() => {
@@ -143,12 +143,8 @@ export function useLearningSession(): LearningSessionAPI {
     if (!_session) return null;
 
     const { session, award } = awardEventXp(_session, eventType, _isPremium, customXp);
-    setSession(session);
-
-    if (award) {
-      latestAwardRef.current = award;
-      forceRender((n) => n + 1);
-    }
+    // Pass award so setSession updates _latestAward and notifies all subscribers
+    setSession(session, award ?? null);
 
     return award;
   }, []);
@@ -171,7 +167,7 @@ export function useLearningSession(): LearningSessionAPI {
     signalScreenSwitch,
     sessionXp:     _session?.totalXpEarned ?? 0,
     attentionScore:_session?.attentionScore ?? 1.0,
-    latestAward:   latestAwardRef.current,
+    latestAward:   _latestAward,
     isPaused:      _session?.isPaused ?? false,
     isCapReached:  hasReachedDailyCap(_isPremium),
     todayXp:       getTodayXpEarned(),

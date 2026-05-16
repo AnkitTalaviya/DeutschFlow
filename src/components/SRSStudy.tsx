@@ -90,8 +90,9 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   const [editingCard, setEditingCard] = useState<SRSItem | null>(null);
   const completionKeyRef = useRef('');
   const learningDeckIntentRef = useRef<LearnDeckIntent | null>(null);
-  // Accumulate session XP so we can write the correct total to Appwrite at end
+  // Accumulate session XP — ref for async finalizeSession, state for the completion screen
   const sessionXpRef = useRef(0);
+  const [sessionDisplayXp, setSessionDisplayXp] = useState(0);
 
   const reviewWithXp = useCallback(async (item: SRSItem, rating: SRSRating) => {
     ls.signalInteraction();
@@ -105,12 +106,18 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
       : 'flashcard_again';
 
     const cardAward = ls.trackEvent(eventType);
-    if (cardAward) sessionXpRef.current += cardAward.finalXp;
+    if (cardAward) {
+      sessionXpRef.current += cardAward.finalXp;
+      setSessionDisplayXp((prev) => prev + cardAward.finalXp);
+    }
 
     // Extra mastery bonus when the card graduates to mastered
     if (result.status === 'mastered') {
       const masteryAward = ls.trackEvent('flashcard_mastered');
-      if (masteryAward) sessionXpRef.current += masteryAward.finalXp;
+      if (masteryAward) {
+        sessionXpRef.current += masteryAward.finalXp;
+        setSessionDisplayXp((prev) => prev + masteryAward.finalXp);
+      }
     }
 
     return result;
@@ -175,6 +182,8 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     }
 
     setSessionError(null);
+    sessionXpRef.current = 0;
+    setSessionDisplayXp(0);
     completionKeyRef.current = '';
     learningDeckIntentRef.current = null;
     session.startSession(nextDeck, { title: buildSessionTitle(nextFilters) });
@@ -426,6 +435,8 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     }
 
     setSessionError(null);
+    sessionXpRef.current = 0;
+    setSessionDisplayXp(0);
     completionKeyRef.current = '';
     learningDeckIntentRef.current = null;
     session.startSession(filteredDeck, { title: buildSessionTitle(filters) });
@@ -470,7 +481,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
           title={session.sessionTitle}
           hardCount={session.stats.hardCount}
           knownCount={session.stats.knownCount}
-          xpEarned={session.stats.xpEarned}
+          xpEarned={sessionDisplayXp > 0 ? sessionDisplayXp : session.stats.xpEarned}
           nextReviewSummary={session.nextReviewSummary}
           onBackToHub={() => {
             learningDeckIntentRef.current = null;
