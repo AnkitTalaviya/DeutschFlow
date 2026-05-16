@@ -1,4 +1,4 @@
-import { type ComponentType, useEffect, useMemo, useState } from 'react';
+import { type ComponentType, useEffect, useMemo, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import {
   Sparkles,
@@ -30,7 +30,8 @@ import { useSRSDeck } from '../hooks/useSRSDeck';
 import { AIProviderGate } from './AIProviderGate';
 import { buildDisplayWord } from '../lib/srs/defaults';
 import { LEARN_STORY_INTENT_KEY } from '../lib/learn/activityIntents';
-import { ACTIVITY_XP, claimDailyReward, recordActivity } from '../lib/progress/activityRewards';
+import { claimDailyReward, recordActivity } from '../lib/progress/activityRewards';
+import { useLearningSession } from '../hooks/useLearningSession';
 import type { AIStoryFocusWord, AIStoryResult, AIWordEnrichment } from '../lib/ai/types';
 import type { SRSItem } from '../types';
 
@@ -135,6 +136,9 @@ export function AIStoryGenerator() {
   const { getFeatureAvailability, openSetup, formatProviderError } = useAIProvider();
   const { enrichWord, generateStory: generateStoryFromProvider } = useAIClient();
   const { items: srsItems, loading: srsLoading, upsertCard } = useSRSDeck();
+  const ls = useLearningSession();
+  // Track when the story appeared so we can validate reading time
+  const storyShownAtRef = useRef<number | null>(null);
   const [topic, setTopic] = useState('');
   const [length, setLength] = useState<StoryLength>('short');
   const [story, setStory] = useState<AIStoryResult | null>(null);
@@ -343,15 +347,9 @@ export function AIStoryGenerator() {
 
       setActiveFocusWords(focusWords);
       setStory(data);
-      // Award XP for generating a story — once per day
-      if (claimDailyReward('story')) {
-        void recordActivity({
-          uid: user.uid,
-          activityType: 'story',
-          theme: `story:${data.title.slice(0, 50)}`,
-          xpEarned: ACTIVITY_XP.story,
-        });
-      }
+      storyShownAtRef.current = Date.now();
+      ls.signalInteraction();
+      // XP is awarded when the user has actually read the story (see readStory handler below)
     } catch (providerError) {
       console.error('AI story error:', providerError);
       setError(formatProviderError(providerError));
@@ -370,6 +368,24 @@ export function AIStoryGenerator() {
     // generateStory intentionally stays local to this component; this effect only fires once per learning intent.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [autoGenerateFromIntent, loading, profile, srsLoading, user]);
+
+  // Award story XP once the user has spent ≥ 60 s reading a story
+  useEffect(() => {
+    if (!story || !user) return;
+    storyShownAtRef.current = storyShownAtRef.current ?? Date.now();
+    const timer = setTimeout(() => {
+      if (!claimDailyReward('story')) return;
+      const award = ls.trackEvent('story_completed');
+      void recordActivity({
+        uid: user.uid,
+        activityType: 'story',
+        theme: `story:${story.title.slice(0, 50)}`,
+        xpEarned: award?.finalXp ?? 20,
+      });
+    }, 60_000); // 60 s on the story page = meaningful read
+    return () => clearTimeout(timer);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [story, user]);
 
   const generationDisabled = loading || srsLoading;
 

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import confetti from 'canvas-confetti';
 import { motion } from 'motion/react';
 import { Brain, CheckCircle2, Filter, PlusCircle, RefreshCw, Sparkles, Star } from 'lucide-react';
@@ -6,6 +6,7 @@ import { Brain, CheckCircle2, Filter, PlusCircle, RefreshCw, Sparkles, Star } fr
 import { GERMAN_LEVELS } from '../constants';
 import { useAuth } from '../hooks/useAuth';
 import { useFlashcardSession } from '../hooks/useFlashcardSession';
+import { useLearningSession } from '../hooks/useLearningSession';
 import { useSpeechSynthesis } from '../hooks/useSpeechSynthesis';
 import { useSRSDeck } from '../hooks/useSRSDeck';
 import {
@@ -80,6 +81,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   const { user, profile } = useAuth();
   const { items, loading, error, upsertCard, bulkAddCards, updateCard, toggleStar, reviewCard } = useSRSDeck();
   const { speak, error: speechError, mobileTip } = useSpeechSynthesis();
+  const ls = useLearningSession();
   const [filters, setFilters] = useState<DeckFiltersState>(DEFAULT_DECK_FILTERS);
   const [activeQuickPreset, setActiveQuickPreset] = useState<QuickPracticePreset | null>(null);
   const [filtersOpen, setFiltersOpen] = useState(false);
@@ -88,9 +90,34 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   const [editingCard, setEditingCard] = useState<SRSItem | null>(null);
   const completionKeyRef = useRef('');
   const learningDeckIntentRef = useRef<LearnDeckIntent | null>(null);
+  // Accumulate session XP so we can write the correct total to Appwrite at end
+  const sessionXpRef = useRef(0);
+
+  const reviewWithXp = useCallback(async (item: SRSItem, rating: SRSRating) => {
+    ls.signalInteraction();
+    const result = await reviewCard(item, rating);
+
+    // Award per-card XP via the session engine (applies attention multiplier + daily cap)
+    const eventType =
+      rating === 'easy'  ? 'flashcard_easy'
+      : rating === 'good'  ? 'flashcard_good'
+      : rating === 'hard'  ? 'flashcard_hard'
+      : 'flashcard_again';
+
+    const cardAward = ls.trackEvent(eventType);
+    if (cardAward) sessionXpRef.current += cardAward.finalXp;
+
+    // Extra mastery bonus when the card graduates to mastered
+    if (result.status === 'mastered') {
+      const masteryAward = ls.trackEvent('flashcard_mastered');
+      if (masteryAward) sessionXpRef.current += masteryAward.finalXp;
+    }
+
+    return result;
+  }, [ls, reviewCard]);
 
   const session = useFlashcardSession({
-    onReview: reviewCard,
+    onReview: reviewWithXp,
   });
 
   const currentItemEditable = session.currentItem ? isFlashcardEditable(session.currentItem) : false;
@@ -345,7 +372,9 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     const finalizeSession = async () => {
       const knowCount = session.stats.knowCount;
       const learnAgainCount = session.stats.learnAgainCount;
-      const xpEarned = session.stats.xpEarned;
+      // Use XP accumulated per-card via the session engine (attention-adjusted)
+      const xpEarned = sessionXpRef.current > 0 ? sessionXpRef.current : session.stats.xpEarned;
+      sessionXpRef.current = 0;
       const sessionWords = session.queue.map((item) => ({ word: item.word, translation: item.translation }));
 
       try {

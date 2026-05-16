@@ -5,8 +5,9 @@ import { Capacitor } from '@capacitor/core';
 import { SpeechRecognition } from '@capacitor-community/speech-recognition';
 import { cn } from '../lib/utils';
 import { useAuth } from '../hooks/useAuth';
+import { useLearningSession } from '../hooks/useLearningSession';
 import { useSpeechSynthesis } from '../hooks/useSpeechSynthesis';
-import { ACTIVITY_XP, claimDailyReward, PRONUNCIATION_BATCH, recordActivity } from '../lib/progress/activityRewards';
+import { claimDailyReward, PRONUNCIATION_BATCH, recordActivity } from '../lib/progress/activityRewards';
 import { getPronunciationWords, type PronunciationDifficulty, type PronunciationItem } from '../data/pronunciationWords';
 import type { CEFRLevel } from '../types';
 
@@ -29,6 +30,7 @@ function pickRandom<T>(arr: T[], exclude?: T): T {
 export function PronunciationPractice() {
   const { profile, user } = useAuth();
   const { speak, error: speechError, mobileTip } = useSpeechSynthesis();
+  const ls = useLearningSession();
   const nativeSpeechRecognition = Capacitor.isNativePlatform();
   const level = (profile?.level as CEFRLevel) ?? 'A1';
 
@@ -45,9 +47,11 @@ export function PronunciationPractice() {
   const [recognitionSupported, setRecognitionSupported] = useState(nativeSpeechRecognition);
   const [recognitionError, setRecognitionError] = useState<string | null>(null);
   const recognitionRef = useRef<any>(null);
-  // Track successes to award XP every PRONUNCIATION_BATCH correct answers
+  // Batch Appwrite writes: fire once per PRONUNCIATION_BATCH successes (avoid write spam)
   const pronunciationSuccessRef = useRef(0);
   const pronunciationAwardCountRef = useRef(0);
+  // Accumulate XP for the current Appwrite batch
+  const batchXpRef = useRef(0);
   const customPool = learnIntent?.items?.length ? learnIntent.items : null;
   const activePool = customPool ?? getPronunciationWords(level, difficulty);
 
@@ -125,23 +129,32 @@ export function PronunciationPractice() {
     const outcome = spoken.includes(firstTarget) ? 'success' : 'fail';
     setResult(outcome);
 
+    ls.signalInteraction();
+
+    // Award per-attempt XP immediately (shown in toast, capped by attention score)
+    const eventType = outcome === 'success' ? 'pronunciation_success' : 'pronunciation_fail';
+    const award = ls.trackEvent(eventType);
+    if (award) batchXpRef.current += award.finalXp;
+
+    // Write to Appwrite only every PRONUNCIATION_BATCH successes to avoid write spam
     if (outcome === 'success' && user) {
       pronunciationSuccessRef.current += 1;
       const batchesDue = Math.floor(pronunciationSuccessRef.current / PRONUNCIATION_BATCH);
       if (batchesDue > pronunciationAwardCountRef.current) {
         pronunciationAwardCountRef.current = batchesDue;
-        // Cap at a few awards per day so it can't be farmed indefinitely
         if (claimDailyReward(`pronunciation:${batchesDue}`)) {
+          const batchXp = batchXpRef.current;
+          batchXpRef.current = 0;
           void recordActivity({
             uid: user.uid,
             activityType: 'pronunciation',
             theme: `pronunciation:session:${batchesDue}`,
-            xpEarned: ACTIVITY_XP.pronunciation_session,
+            xpEarned: batchXp > 0 ? batchXp : 15,
           });
         }
       }
     }
-  }, [currentItem.word, user]);
+  }, [currentItem.word, ls, user]);
 
   useEffect(() => {
     if (nativeSpeechRecognition) {

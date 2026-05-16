@@ -1,0 +1,75 @@
+// Floating XP notification — shows "+12 XP • Focused Learning" for 2.2 s.
+// Multiple awards are queued and shown one at a time.
+
+import { useEffect, useRef, useState } from 'react';
+import { AnimatePresence, motion } from 'motion/react';
+import { Zap } from 'lucide-react';
+import type { XpAward } from '../../lib/progress/learningSession';
+
+interface QueuedToast {
+  award: XpAward;
+  id:    number;
+}
+
+let _seq = 0;
+
+interface XpToastProps {
+  /** The most recent XpAward. Toast fires whenever this reference changes. */
+  award: XpAward | null;
+}
+
+export function XpToast({ award }: XpToastProps) {
+  const [queue, setQueue]     = useState<QueuedToast[]>([]);
+  const lastSeenRef           = useRef<XpAward | null>(null);
+
+  // Enqueue a new toast when `award` reference changes
+  useEffect(() => {
+    if (!award || award === lastSeenRef.current) return;
+    lastSeenRef.current = award;
+    setQueue((prev) => [...prev, { award, id: ++_seq }]);
+  }, [award]);
+
+  // Auto-dismiss the front of the queue after 2.2 s
+  useEffect(() => {
+    if (queue.length === 0) return;
+    const timer = setTimeout(
+      () => setQueue((prev) => prev.slice(1)),
+      2_200,
+    );
+    return () => clearTimeout(timer);
+  }, [queue]);
+
+  const current = queue[0] ?? null;
+
+  return (
+    <div
+      aria-live="polite"
+      aria-atomic="true"
+      className="pointer-events-none fixed left-1/2 top-[4.5rem] z-[70] -translate-x-1/2"
+    >
+      <AnimatePresence mode="wait">
+        {current && (
+          <motion.div
+            key={current.id}
+            initial={{ opacity: 0, y: -14, scale: 0.86 }}
+            animate={{ opacity: 1, y: 0,   scale: 1    }}
+            exit={{    opacity: 0, y: -10,  scale: 0.92 }}
+            transition={{ type: 'spring', stiffness: 420, damping: 30 }}
+            className="flex items-center gap-2 rounded-full bg-slate-900/90 px-4 py-2.5 shadow-2xl shadow-black/25 backdrop-blur-md dark:bg-white/10 dark:shadow-black/50"
+          >
+            <Zap
+              size={15}
+              className="shrink-0 fill-amber-400 text-amber-400"
+            />
+            <span className="text-sm font-bold leading-none text-white">
+              +{current.award.finalXp} XP
+            </span>
+            <span className="text-sm leading-none text-white/55">
+              • {current.award.label}
+            </span>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </div>
+  );
+}

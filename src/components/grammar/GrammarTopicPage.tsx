@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, Loader2, Sparkles, Star, Type } from 'lucide-react';
 
 import { useAIClient } from '../../hooks/useAIClient';
@@ -6,6 +6,7 @@ import { useAIProvider } from '../../hooks/useAIProvider';
 import { useAuth } from '../../hooks/useAuth';
 import { useGrammarProgress } from '../../hooks/useGrammarProgress';
 import { useGrammarTopic } from '../../hooks/useGrammarTopics';
+import { useLearningSession } from '../../hooks/useLearningSession';
 import {
   LINE_SPACING_CLASSES,
   TEXT_SIZE_CLASSES,
@@ -15,7 +16,7 @@ import type { AIGrammarExplanation } from '../../lib/ai/types';
 import { learningPathRepository } from '../../lib/content/learningPathRepository';
 import { LEARN_RETURN_CHAPTER_KEY } from '../../lib/learn/activityIntents';
 import { recordLearningActivityProgress } from '../../lib/learn/progressService';
-import { ACTIVITY_XP, claimDailyReward, recordActivity } from '../../lib/progress/activityRewards';
+import { claimDailyReward, recordActivity } from '../../lib/progress/activityRewards';
 import { cn } from '../../lib/utils';
 import type { AppView } from '../../types';
 import { AIRestrictedNotice } from '../AIRestrictedNotice';
@@ -34,6 +35,9 @@ function estimateReadingTime(words: string): number {
   return Math.max(1, Math.ceil(count / 200));
 }
 
+// Minimum seconds on page before grammar reading XP is awarded
+const MIN_READ_SECONDS = 30;
+
 export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
   const topicId = sessionStorage.getItem(GRAMMAR_TOPIC_ID_KEY) ?? '';
   const { topic, loading: topicLoading } = useGrammarTopic(topicId);
@@ -42,11 +46,20 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
   const { getFeatureAvailability, openSetup, formatProviderError } = useAIProvider();
   const { explainGrammar } = useAIClient();
   const { prefs, setPrefs } = useReadingPreferences();
+  const ls = useLearningSession();
+  // Track when the user arrived on this page for reading-time validation
+  const pageOpenedAtRef = useRef(Date.now());
 
   const [showControls, setShowControls] = useState(false);
   const [aiExplanation, setAIExplanation] = useState<AIGrammarExplanation | null>(null);
   const [aiLoading, setAILoading] = useState(false);
   const [aiError, setAIError] = useState<string | null>(null);
+
+  // Signal interactions when user opens the AI explanation or controls
+  useEffect(() => {
+    ls.signalInteraction();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [showControls, aiExplanation]);
 
   const grammarFeature = getFeatureAvailability('grammar_explanations');
 
@@ -95,13 +108,15 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
     await saveProgress(topic.id, { completed: nextCompleted });
 
     if (nextCompleted && user) {
-      // Award XP for completing a grammar reading — once per topic per day
-      if (claimDailyReward(`grammar_read:${topic.id}`)) {
+      // Only award grammar XP when the user actually spent time reading
+      const readSeconds = (Date.now() - pageOpenedAtRef.current) / 1_000;
+      if (readSeconds >= MIN_READ_SECONDS && claimDailyReward(`grammar_read:${topic.id}`)) {
+        const award = ls.trackEvent('grammar_section_read');
         void recordActivity({
           uid: user.uid,
           activityType: 'grammar_read',
           theme: `grammar:${topic.id}`,
-          xpEarned: ACTIVITY_XP.grammar_read,
+          xpEarned: award?.finalXp ?? 8,
         });
       }
 

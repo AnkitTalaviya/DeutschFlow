@@ -1,0 +1,179 @@
+// Global singleton learning-session hook.
+//
+// All components share the same LearningSessionState so that the attention
+// score and daily-cap accounting are consistent across the whole app session.
+// The 10-second tick and the Appwrite focus-XP write run exactly once.
+
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { useAuth } from './useAuth';
+import {
+  createLearningSession,
+  tickSession,
+  recordInteraction,
+  recordScreenSwitch,
+  awardEventXp,
+  awardFocusXp,
+  type LearningSessionState,
+  type XpAward,
+} from '../lib/progress/learningSession';
+import { recordActivity } from '../lib/progress/activityRewards';
+import { hasReachedDailyCap, getTodayXpEarned, DAILY_XP_CAP_FREE } from '../lib/progress/xpEngine';
+import type { XpEventType } from '../lib/progress/xpEngine';
+
+// ── Module-level singleton ────────────────────────────────────────────────────
+
+let _session:    LearningSessionState | null = null;
+let _uid:        string | null = null;
+let _isPremium   = false;
+let _tickHandle: ReturnType<typeof setInterval> | null = null;
+
+// Subscribers that want to re-render when the session changes
+const _subscribers = new Set<() => void>();
+
+function notify() {
+  _subscribers.forEach((fn) => fn());
+}
+
+function setSession(s: LearningSessionState) {
+  _session = s;
+  notify();
+}
+
+function ensureSession(userId: string) {
+  if (!_session || _session.userId !== userId) {
+    _session = createLearningSession(userId);
+  }
+}
+
+function startTick() {
+  if (_tickHandle !== null) return;
+  _tickHandle = setInterval(() => {
+    if (!_session || !_uid) return;
+
+    const ticked = tickSession(_session);
+    const { session: withFocus, award } = awardFocusXp(ticked, _isPremium);
+    _session = withFocus;
+    notify();
+
+    if (award && _uid) {
+      void recordActivity({
+        uid:          _uid,
+        activityType: 'focus_time',
+        theme:        `focus:time:${withFocus.focusRoundsEarned}`,
+        xpEarned:     award.finalXp,
+      });
+    }
+  }, 10_000);
+}
+
+function stopTick() {
+  if (_tickHandle !== null) {
+    clearInterval(_tickHandle);
+    _tickHandle = null;
+  }
+}
+
+// ── Public API ────────────────────────────────────────────────────────────────
+
+export interface LearningSessionAPI {
+  /** Award XP for a learning event. Returns the award, or null if capped / bot-like. */
+  trackEvent: (eventType: XpEventType, customXp?: number) => XpAward | null;
+
+  /** Signal any user interaction (tap, scroll, keystroke, flip). */
+  signalInteraction: () => void;
+
+  /** Call each time the app navigates to a different view. */
+  signalScreenSwitch: () => void;
+
+  /** Total XP earned this session (post-multiplier, post-cap). */
+  sessionXp: number;
+
+  /** Attention quality (0–1). */
+  attentionScore: number;
+
+  /** The most recent XpAward — watch for changes to drive XpToast. */
+  latestAward: XpAward | null;
+
+  /** True while the idle timer has paused active-time accumulation. */
+  isPaused: boolean;
+
+  /** True when today's XP cap is exhausted. */
+  isCapReached: boolean;
+
+  /** XP earned today across all sessions. */
+  todayXp: number;
+}
+
+export function useLearningSession(): LearningSessionAPI {
+  const { user } = useAuth();
+  const [, forceRender] = useState(0);
+  const latestAwardRef = useRef<XpAward | null>(null);
+
+  // Subscribe this component instance to global session updates
+  useEffect(() => {
+    const cb = () => forceRender((n) => n + 1);
+    _subscribers.add(cb);
+    return () => { _subscribers.delete(cb); };
+  }, []);
+
+  // Initialise / update global uid + premium flag; start the tick
+  useEffect(() => {
+    _uid       = user?.uid ?? null;
+    _isPremium = false; // extend when billing is wired up
+
+    if (_uid) {
+      ensureSession(_uid);
+      startTick();
+    } else {
+      stopTick();
+    }
+
+    return () => {
+      // Do NOT stop the tick on component unmount — it is global.
+      // It is only stopped when the user logs out (uid → null).
+    };
+  }, [user?.uid]);
+
+  // ── Actions ───────────────────────────────────────────────────────────────
+
+  const trackEvent = useCallback((
+    eventType: XpEventType,
+    customXp?: number,
+  ): XpAward | null => {
+    if (!_session) return null;
+
+    const { session, award } = awardEventXp(_session, eventType, _isPremium, customXp);
+    setSession(session);
+
+    if (award) {
+      latestAwardRef.current = award;
+      forceRender((n) => n + 1);
+    }
+
+    return award;
+  }, []);
+
+  const signalInteraction = useCallback(() => {
+    if (!_session) return;
+    setSession(recordInteraction(_session));
+  }, []);
+
+  const signalScreenSwitch = useCallback(() => {
+    if (!_session) return;
+    setSession(recordScreenSwitch(_session));
+  }, []);
+
+  // ── Snapshot ──────────────────────────────────────────────────────────────
+
+  return {
+    trackEvent,
+    signalInteraction,
+    signalScreenSwitch,
+    sessionXp:     _session?.totalXpEarned ?? 0,
+    attentionScore:_session?.attentionScore ?? 1.0,
+    latestAward:   latestAwardRef.current,
+    isPaused:      _session?.isPaused ?? false,
+    isCapReached:  hasReachedDailyCap(_isPremium),
+    todayXp:       getTodayXpEarned(),
+  };
+}

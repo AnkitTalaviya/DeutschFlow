@@ -8,7 +8,8 @@ export type ActivityType =
   | 'grammar_quiz'
   | 'story'
   | 'pronunciation'
-  | 'vocab';
+  | 'vocab'
+  | 'focus_time';
 
 // ── XP table ───────────────────────────────────────────────────────────────
 

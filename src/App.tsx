@@ -26,6 +26,9 @@ import { DailyTipBubble } from './components/tips/DailyTipBubble';
 // import { BillingProvider } from './hooks/useBilling';
 // import { PricingPage } from './components/billing/PricingPage';
 import { AIProviderSetup } from './components/AIProviderSetup';
+import { XpToast } from './components/xp/XpToast';
+import { StreakBadge } from './components/xp/StreakBadge';
+import { useLearningSession } from './hooks/useLearningSession';
 import { modalRegistry } from './lib/navigation/modalRegistry';
 import { COLLECTIONS, DATABASE_ID, databases } from './lib/appwrite';
 import { AppView } from './types';
@@ -127,7 +130,9 @@ function MainLayout() {
   // Ref keeps back-button handler in sync with latest view without re-registering the listener
   const viewRef = useRef<AppView>('dashboard');
 
-  // Wrap setView to maintain an in-app navigation history stack.
+  const ls = useLearningSession();
+
+  // Wrap setView to maintain an in-app navigation history stack and track screen switches.
   const setView = useCallback((nextView: AppView) => {
     setViewRaw(prev => {
       if (prev === nextView) {
@@ -136,8 +141,11 @@ function MainLayout() {
 
       historyRef.current = [...historyRef.current, prev].slice(-30);
       viewRef.current = nextView;
+      ls.signalScreenSwitch();
       return nextView;
     });
+  // ls is a stable singleton — no need to include in deps
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   // Pop the history stack and return to the previous view. Returns false if already at root.
@@ -360,6 +368,8 @@ function MainLayout() {
       {showNav && <Navigation currentView={view} setView={setView} />}
       {!isOnboarding && <DailyTipBubble setView={setView} />}
       {!isOnboarding && <AIProviderSetup />}
+      <XpToast award={ls.latestAward} />
+      <StreakBadge streak={profile?.streak ?? 0} />
     </div>
   );
 }
