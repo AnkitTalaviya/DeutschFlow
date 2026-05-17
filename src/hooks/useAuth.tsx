@@ -407,11 +407,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     } catch {
       // Session may already be gone (expired or account deleted) — still clear local state
     }
+    // clearSession also wipes sessionStorage (per-user game state, intents, etc.)
     clearSession();
-    userRef.current = null;
-    setUser(null);
-    setProfile(null);
-    setAuthError(null);
+    // Reload the webview so the Appwrite Realtime WebSocket singleton is fully destroyed.
+    // Without this, switching accounts on the same device causes a WebSocket error because
+    // the stale socket tries to reconnect under the old session credentials.
+    window.location.reload();
   }, []);
 
   return (

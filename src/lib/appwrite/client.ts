@@ -63,4 +63,6 @@ export function clearSession() {
     localStorage.removeItem('cookieFallback');
     client.setSession('');
   } catch {}
+  // Clear all per-user sessionStorage (game intents, dismissed challenges, etc.)
+  try { sessionStorage.clear(); } catch {}
 }
