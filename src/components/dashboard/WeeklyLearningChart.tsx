@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis } from 'recharts';
 import { buildWeeklyReviewData, type StudySessionSummary } from '../../lib/progress/metrics';
@@ -23,6 +24,7 @@ export function WeeklyLearningChart({
 }: {
   studySessions: StudySessionSummary[];
 }) {
+  const { t } = useTranslation();
   const [weekOffset, setWeekOffset] = useState(0);
 
   const data = useMemo(
@@ -41,10 +43,10 @@ export function WeeklyLearningChart({
       <div className="flex items-start justify-between gap-3">
         <div>
           <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
-            Weekly Activity
+            {t('weeklyChart.title')}
           </p>
           <h2 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">
-            {isCurrentWeek ? 'This week' : dateRange}
+            {isCurrentWeek ? t('weeklyChart.thisWeek') : dateRange}
           </h2>
           {isCurrentWeek && (
             <p className="mt-0.5 text-xs font-medium text-slate-400 dark:text-slate-500">
@@ -60,7 +62,7 @@ export function WeeklyLearningChart({
             onClick={() => setWeekOffset((w) => Math.min(w + 1, MAX_WEEKS_BACK))}
             disabled={weekOffset >= MAX_WEEKS_BACK}
             className="rounded-xl bg-slate-100 p-2 text-slate-500 transition-colors hover:bg-slate-200 disabled:opacity-25 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
-            aria-label="Previous week"
+            aria-label={t('weeklyChart.previousWeek')}
           >
             <ChevronLeft size={16} />
           </button>
@@ -69,7 +71,7 @@ export function WeeklyLearningChart({
             onClick={() => setWeekOffset((w) => Math.max(w - 1, 0))}
             disabled={isCurrentWeek}
             className="rounded-xl bg-slate-100 p-2 text-slate-500 transition-colors hover:bg-slate-200 disabled:opacity-25 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
-            aria-label="Next week"
+            aria-label={t('weeklyChart.nextWeek')}
           >
             <ChevronRight size={16} />
           </button>
@@ -81,13 +83,13 @@ export function WeeklyLearningChart({
         <span className="flex items-center gap-1.5">
           <span className="h-2.5 w-2.5 rounded-full bg-[#0E2547]" />
           <span className="text-slate-500 dark:text-slate-400">
-            {totalReviewed} reviewed
+            {t('weeklyChart.reviewedCount', { count: totalReviewed })}
           </span>
         </span>
         <span className="flex items-center gap-1.5">
           <span className="h-2.5 w-2.5 rounded-full bg-emerald-500" />
           <span className="text-slate-500 dark:text-slate-400">
-            {totalRetained} retained
+            {t('weeklyChart.retainedCount', { count: totalRetained })}
           </span>
         </span>
         {!isCurrentWeek && (
@@ -96,7 +98,7 @@ export function WeeklyLearningChart({
             onClick={() => setWeekOffset(0)}
             className="ml-auto text-[10px] font-black uppercase tracking-wider text-[#C9A24E]"
           >
-            Back to now
+            {t('weeklyChart.backToNow')}
           </button>
         )}
       </div>
@@ -132,7 +134,7 @@ export function WeeklyLearningChart({
               }}
               formatter={(value: number, name: string) => [
                 value,
-                name === 'reviewed' ? 'Reviewed' : 'Retained',
+                name === 'reviewed' ? t('weeklyChart.reviewed') : t('weeklyChart.retained'),
               ]}
               labelFormatter={(label) => `Date: ${label}`}
             />

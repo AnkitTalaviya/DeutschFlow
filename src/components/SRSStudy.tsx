@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import confetti from 'canvas-confetti';
 import { motion } from 'motion/react';
 import { Brain, CheckCircle2, Filter, PlusCircle, RefreshCw, Sparkles, Star } from 'lucide-react';
@@ -78,6 +79,7 @@ function getMatchingDeck(items: SRSItem[], filters: DeckFiltersState) {
 }
 
 export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
+  const { t } = useTranslation();
   const { user, profile } = useAuth();
   const { items, loading, error, upsertCard, bulkAddCards, updateCard, toggleStar, reviewCard } = useSRSDeck();
   const { speak, error: speechError, mobileTip } = useSpeechSynthesis();
@@ -549,8 +551,8 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
 
         <FlashcardCreateModal
           open={Boolean(editingCard)}
-          title="Edit Flashcard"
-          submitLabel="Save Changes"
+          title={t('srs.editFlashcard')}
+          submitLabel={t('srs.saveChanges')}
           initialDraft={
             editingCard
               ? {
@@ -588,10 +590,10 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   const allCaughtUp = !loading && items.length > 0 && stats.due === 0;
 
   const PRESETS = [
-    { preset: 'due' as const,         label: 'Due',         count: stats.due,        color: 'text-rose-600 bg-rose-50 dark:text-rose-300 dark:bg-rose-950/40' },
-    { preset: 'new' as const,         label: 'New',         count: stats.newCards,   color: 'text-[#0E2547] bg-[#0E2547]/8 dark:text-[#C9A24E] dark:bg-[#C9A24E]/10' },
-    { preset: 'starred' as const,     label: 'Starred',     count: stats.starred,    color: 'text-amber-600 bg-amber-50 dark:text-amber-300 dark:bg-amber-950/40' },
-    { preset: 'learn_again' as const, label: 'Learn Again', count: stats.learnAgain, color: 'text-orange-600 bg-orange-50 dark:text-orange-300 dark:bg-orange-950/40' },
+    { preset: 'due' as const,         label: t('srs.preset.due'),         count: stats.due,        color: 'text-rose-600 bg-rose-50 dark:text-rose-300 dark:bg-rose-950/40' },
+    { preset: 'new' as const,         label: t('srs.preset.new'),         count: stats.newCards,   color: 'text-[#0E2547] bg-[#0E2547]/8 dark:text-[#C9A24E] dark:bg-[#C9A24E]/10' },
+    { preset: 'starred' as const,     label: t('srs.preset.starred'),     count: stats.starred,    color: 'text-amber-600 bg-amber-50 dark:text-amber-300 dark:bg-amber-950/40' },
+    { preset: 'learn_again' as const, label: t('srs.preset.learnAgain'), count: stats.learnAgain, color: 'text-orange-600 bg-orange-50 dark:text-orange-300 dark:bg-orange-950/40' },
   ];
 
   return (
@@ -599,7 +601,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
 
       {/* ── Header ─────────────────────────────────────────────────── */}
       <header className="flex items-center justify-between">
-        <h1 className="text-3xl font-black tracking-tight text-slate-950 dark:text-white">Flashcards</h1>
+        <h1 className="text-3xl font-black tracking-tight text-slate-950 dark:text-white">{t('srs.title')}</h1>
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -631,10 +633,10 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
             <div className="rounded-xl bg-white/15 p-2">
               <Brain size={16} />
             </div>
-            <span className="text-[10px] font-black uppercase tracking-[0.22em] text-white/70">SRS Deck</span>
+            <span className="text-[10px] font-black uppercase tracking-[0.22em] text-white/70">{t('srs.deckLabel')}</span>
           </div>
           <span className="rounded-xl bg-white/15 px-3 py-1 text-sm font-black">
-            {items.length} cards
+            {t('srs.cardsCount', { count: items.length })}
           </span>
         </div>
 
@@ -642,17 +644,17 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
           <div className="flex items-center gap-3 mb-4">
             <CheckCircle2 size={28} className="text-emerald-300 shrink-0" />
             <div>
-              <p className="text-xl font-black leading-tight">All caught up!</p>
-              <p className="text-sm font-medium text-white/70 mt-0.5">No cards due right now. Come back later or study ahead.</p>
+              <p className="text-xl font-black leading-tight">{t('srs.allCaughtUp')}</p>
+              <p className="text-sm font-medium text-white/70 mt-0.5">{t('srs.allCaughtUpStudy')}</p>
             </div>
           </div>
         ) : (
           <div className="mb-4">
             <p className="text-3xl font-black tracking-tight">
-              {loading ? '—' : stats.due > 0 ? `${stats.due} due` : 'No cards due'}
+              {loading ? '—' : stats.due > 0 ? t('srs.dueCount', { count: stats.due }) : t('srs.noCardsDue')}
             </p>
             <p className="mt-1 text-sm font-medium text-white/70">
-              {masteryPercent}% mastered · {stats.newCards} new · {stats.learnAgain} to revisit
+              {t('srs.masteryStats', { mastery: masteryPercent, new: stats.newCards, revisit: stats.learnAgain })}
             </p>
           </div>
         )}
@@ -676,7 +678,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
                 onClick={() => applyQuickPracticePreset('due')}
                 className="flex-1 rounded-2xl bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-[#0E2547] transition-colors hover:bg-[#FAF6EC] active:scale-[0.98]"
               >
-                Review {stats.due} due
+                {t('srs.reviewDue', { count: stats.due })}
               </button>
             ) : (
               <button
@@ -685,7 +687,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
                 disabled={filteredDeck.length === 0}
                 className="flex-1 rounded-2xl bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-[#0E2547] disabled:opacity-50"
               >
-                Study All ({items.length})
+                {t('srs.studyAll', { count: items.length })}
               </button>
             )}
             {stats.due > 0 && items.length > stats.due && (
@@ -694,7 +696,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
                 onClick={startStudy}
                 className="rounded-2xl bg-white/15 px-4 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-white/25 active:scale-[0.98]"
               >
-                All
+                {t('srs.all')}
               </button>
             )}
           </div>
@@ -719,13 +721,13 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
 
       {/* ── Empty / error states ───────────────────────────────────── */}
       {!loading && error && (
-        <FlashcardEmptyState title="Deck unavailable" description={error} />
+        <FlashcardEmptyState title={t('srs.deckUnavailable')} description={error} />
       )}
       {!loading && !error && items.length === 0 && (
         <FlashcardEmptyState
-          title="Your flashcard deck is empty"
-          description="Create your first card manually, or generate a themed pack below."
-          actionLabel="Create first card"
+          title={t('srs.deckEmpty')}
+          description={t('srs.deckEmptyDesc')}
+          actionLabel={t('srs.createFirstCard')}
           onAction={() => setCreateModalOpen(true)}
         />
       )}
@@ -739,7 +741,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
           className="space-y-2"
         >
           <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
-            Quick Practice
+            {t('srs.quickPractice')}
           </p>
           <div className="grid grid-cols-2 gap-2.5">
             {PRESETS.map(({ preset, label, count, color }) => {
@@ -799,15 +801,15 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
               <Sparkles size={18} />
             </div>
             <div className="min-w-0">
-              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">AI Review</p>
-              <p className="font-black text-slate-950 dark:text-white">Generate a review story</p>
+              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">{t('srs.aiReview')}</p>
+              <p className="font-black text-slate-950 dark:text-white">{t('srs.generateReviewStory')}</p>
               <p className="text-xs font-medium text-slate-500 dark:text-slate-400 mt-0.5">
-                Reinforce weak words in context
+                {t('srs.reinforceWeakWords')}
               </p>
             </div>
           </div>
           <span className="shrink-0 rounded-full bg-[#C9A24E]/15 px-3 py-1 text-[10px] font-black text-[#0E2547] dark:bg-[#C9A24E]/10 dark:text-[#C9A24E]">
-            {stats.learnAgain + stats.starred} words
+            {t('srs.wordsCount', { count: stats.learnAgain + stats.starred })}
           </span>
         </motion.button>
       )}
@@ -838,8 +840,8 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
 
       <FlashcardCreateModal
         open={createModalOpen}
-        title="Create Flashcard"
-        submitLabel="Save Flashcard"
+        title={t('srs.createFlashcard')}
+        submitLabel={t('srs.saveFlashcard')}
         initialDraft={{
           word: '',
           translation: '',

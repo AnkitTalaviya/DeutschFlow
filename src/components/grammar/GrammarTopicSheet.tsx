@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { createPortal } from 'react-dom';
 import { Loader2, Sparkles, Star, X } from 'lucide-react';
 
@@ -40,6 +41,7 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
   } = props;
 
   useBodyScrollLock(true);
+  const { t } = useTranslation();
 
   // Render via portal so `position: fixed` is relative to the viewport,
   // not to the framer-motion parent that has an active CSS transform.
@@ -62,17 +64,17 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
                 </span>
                 {progress?.completed && (
                   <span className="rounded-full bg-emerald-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-emerald-600 dark:bg-emerald-950/40 dark:text-emerald-300">
-                    Completed
+                    {t('grammarTopic.completed')}
                   </span>
                 )}
                 {progress?.completedQuiz && (
                   <span className="rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
-                    Quiz passed
+                    {t('grammarTopic.quizPassed')}
                   </span>
                 )}
                 {progress?.difficult && (
                   <span className="rounded-full bg-amber-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-amber-600 dark:bg-amber-950/40 dark:text-amber-300">
-                    Difficult
+                    {t('grammarTopic.difficult')}
                   </span>
                 )}
               </div>
@@ -99,13 +101,13 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
                 {topic.explanation}
               </p>
               <p className="mt-3 text-xs font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-                Why it matters
+                {t('grammarTopic.whyItMatters')}
               </p>
               <p className="wrap-anywhere mt-1 text-sm font-medium leading-relaxed text-slate-600 dark:text-slate-400">
                 {topic.whyItMatters}
               </p>
               <p className="mt-3 text-xs font-black uppercase tracking-[0.22em] text-indigo-600 dark:text-indigo-300">
-                Quick tip
+                {t('grammarTopic.quickTip')}
               </p>
               <p className="wrap-anywhere mt-1 text-sm font-medium leading-relaxed text-slate-600 dark:text-slate-400">
                 {topic.quickTip}
@@ -117,7 +119,7 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
           <section className="grid gap-4 md:grid-cols-2">
             <div className="space-y-3 rounded-[1.6rem] border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-950">
               <h3 className="text-sm font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
-                Examples
+                {t('grammarTopic.examples')}
               </h3>
               {topic.examples.map((example) => (
                 <div
@@ -134,7 +136,7 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
 
             <div className="space-y-3 rounded-[1.6rem] border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-950">
               <h3 className="text-sm font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
-                Common mistakes
+                {t('grammarTopic.commonMistakes')}
               </h3>
               <ul className="space-y-2">
                 {topic.commonMistakes.map((mistake) => (
@@ -158,13 +160,13 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
                   className="inline-flex items-center justify-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-center text-[10px] font-black uppercase leading-tight tracking-[0.16em] text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300"
                 >
                   <Star size={12} fill={progress?.difficult ? 'currentColor' : 'none'} />
-                  {progress?.difficult ? 'Marked difficult' : 'Mark difficult'}
+                  {progress?.difficult ? t('grammarTopic.markedDifficult') : t('grammarTopic.markDifficult')}
                 </button>
                 <button
                   onClick={onToggleCompleted}
                   className="rounded-full bg-slate-950 px-4 py-2 text-center text-[10px] font-black uppercase leading-tight tracking-[0.16em] text-white dark:bg-indigo-500"
                 >
-                  {progress?.completed ? 'Completed ✓' : 'Mark complete'}
+                  {progress?.completed ? t('grammarTopic.completedCheck') : t('grammarTopic.markComplete')}
                 </button>
               </div>
             </div>
@@ -181,10 +183,10 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
             <div className="flex items-start justify-between gap-3">
               <div>
                 <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-                  AI deep dive
+                  {t('grammarTopic.aiDeepDive')}
                 </p>
                 <h3 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">
-                  Need a deeper explanation?
+                  {t('grammarTopic.deeperExplanation')}
                 </h3>
               </div>
               <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
@@ -204,7 +206,7 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
                   ) : (
                     <Sparkles size={14} />
                   )}
-                  {aiLoading ? 'Loading…' : 'Ask AI to explain more'}
+                  {aiLoading ? t('common.loading') : t('grammarTopic.askAI')}
                 </button>
 
                 {aiExplanation && (
@@ -229,10 +231,10 @@ export function GrammarTopicSheet(props: GrammarTopicSheetProps) {
               </>
             ) : (
               <AIRestrictedNotice
-                title="Connect AI for personalized grammar help"
-                description="The static lesson and quiz work without AI. Add a Gemini API key for deeper explanations."
+                title={t('grammarTopic.connectAITitle')}
+                description={t('grammarTopic.connectAIDesc')}
                 reason={aiReason}
-                ctaLabel="Add Gemini key"
+                ctaLabel={t('grammarTopic.addGeminiKey')}
                 onCta={onAISetup}
               />
             )}

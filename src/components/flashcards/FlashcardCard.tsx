@@ -1,4 +1,5 @@
 import { useRef } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Edit3, Star, Volume2 } from 'lucide-react';
 import { motion, useMotionValue, useTransform } from 'motion/react';
 
@@ -47,6 +48,7 @@ export function FlashcardCard({
   onSpeakWord,
   onSpeakExample,
 }: FlashcardCardProps) {
+  const { t } = useTranslation();
   const suppressTapRef = useRef(false);
   const x = useMotionValue(0);
   const rotate = useTransform(x, [-140, 0, 140], [-7, 0, 7]);
@@ -70,13 +72,13 @@ export function FlashcardCard({
         style={{ opacity: leftOpacity, scale: leftScale }}
         className="pointer-events-none absolute left-4 top-4 z-20 rounded-full border-2 border-yellow-400 bg-yellow-400 px-4 py-2 text-[11px] font-black uppercase tracking-[0.22em] text-yellow-900 shadow-xl shadow-yellow-400/30"
       >
-        Hard
+        {t('srs.hard')}
       </motion.div>
       <motion.div
         style={{ opacity: rightOpacity, scale: rightScale }}
         className="pointer-events-none absolute right-4 top-4 z-20 rounded-full border-2 border-emerald-400 bg-emerald-500 px-4 py-2 text-[11px] font-black uppercase tracking-[0.22em] text-white shadow-xl shadow-emerald-500/30"
       >
-        Known
+        {t('srs.known')}
       </motion.div>
 
       {/* Draggable wrapper */}
@@ -196,7 +198,7 @@ export function FlashcardCard({
                 <Volume2 size={18} />
               </button>
               <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-slate-400 dark:text-slate-600">
-                Tap to flip
+                {t('srs.tapToFlip')}
               </p>
             </div>
           </div>
@@ -221,7 +223,7 @@ export function FlashcardCard({
             <div className="flex shrink-0 items-start justify-between gap-3 px-5 pt-5">
               <div className="min-w-0 flex-1">
                 <p className="mb-1 text-[9px] font-black uppercase tracking-[0.3em] text-indigo-200/70">
-                  English
+                  {t('common.english', { defaultValue: 'English' })}
                 </p>
                 <h3
                   className={cn(
@@ -281,7 +283,7 @@ export function FlashcardCard({
               ))}
               {examples.length === 0 && (
                 <div className="rounded-2xl border border-white/10 bg-white/8 p-4 text-center text-sm font-medium text-indigo-100/60">
-                  No examples saved yet.
+                  {t('srs.noExamples')}
                 </div>
               )}
             </div>
@@ -295,13 +297,13 @@ export function FlashcardCard({
                   className="inline-flex items-center gap-1.5 rounded-xl bg-white/15 px-3 py-2 text-[10px] font-black uppercase tracking-[0.14em] text-white transition-all hover:bg-white/25 active:scale-95"
                 >
                   <Edit3 size={13} />
-                  Edit
+                  {t('srs.edit')}
                 </button>
               ) : (
                 <div />
               )}
               <p className="text-[10px] font-black uppercase tracking-[0.2em] text-indigo-200/60">
-                Swipe to rate
+                {t('srs.swipeToRate')}
               </p>
             </div>
           </div>

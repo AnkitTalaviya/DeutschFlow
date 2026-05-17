@@ -1,4 +1,5 @@
 import { LayoutDashboard, Brain, GraduationCap, Book, User } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import { AppView } from '../types';
 import { cn } from '../lib/utils';
 
@@ -8,12 +9,14 @@ interface NavigationProps {
 }
 
 export function Navigation({ currentView, setView }: NavigationProps) {
+  const { t } = useTranslation();
+
   const navItems: { view: AppView; icon: React.ComponentType<{ size: number; strokeWidth: number }>; label: string }[] = [
-    { view: 'dashboard', icon: LayoutDashboard, label: 'Home' },
-    { view: 'learn', icon: GraduationCap, label: 'Learn' },
-    { view: 'srs', icon: Brain, label: 'Study' },
-    { view: 'dictionary', icon: Book, label: 'Dict' },
-    { view: 'profile', icon: User, label: 'Profile' },
+    { view: 'dashboard', icon: LayoutDashboard, label: t('nav.home') },
+    { view: 'learn', icon: GraduationCap, label: t('nav.learn') },
+    { view: 'srs', icon: Brain, label: t('nav.study') },
+    { view: 'dictionary', icon: Book, label: t('nav.dict') },
+    { view: 'profile', icon: User, label: t('nav.profile') },
   ];
 
   const isActive = (view: AppView) => {
@@ -24,8 +27,6 @@ export function Navigation({ currentView, setView }: NavigationProps) {
   };
 
   return (
-    // Full-width bar so there are no transparent gaps on wide screens.
-    // Inner div centres the icons at max-w-4xl to match page content width.
     <nav
       className="fixed bottom-0 left-0 right-0 z-[70] bg-white/98 dark:bg-slate-900/98 backdrop-blur-2xl border-t border-slate-200/80 shadow-[0_-18px_50px_-34px_rgba(15,23,42,0.55)] dark:border-slate-800 dark:shadow-none transition-colors duration-300"
       style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}

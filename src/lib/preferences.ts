@@ -78,3 +78,20 @@ export function setStoredAudioRate(value: number) {
   if (typeof window === 'undefined') return;
   localStorage.setItem(AUDIO_RATE_KEY, `${value}`);
 }
+
+// ── Language ──────────────────────────────────────────────────
+
+export type AppLanguage = 'en' | 'de';
+
+const LANGUAGE_KEY = 'deutschflow:language';
+
+export function getStoredLanguage(): AppLanguage {
+  if (typeof window === 'undefined') return 'en';
+  const raw = localStorage.getItem(LANGUAGE_KEY);
+  return raw === 'de' ? 'de' : 'en';
+}
+
+export function setStoredLanguage(value: AppLanguage) {
+  if (typeof window === 'undefined') return;
+  localStorage.setItem(LANGUAGE_KEY, value);
+}

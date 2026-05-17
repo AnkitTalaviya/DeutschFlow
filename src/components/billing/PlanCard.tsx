@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Check, Loader2, Star } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import { useBilling } from '../../hooks/useBilling';
 import { formatPrice, type BillingPlan, type BillingPlanId } from '../../lib/billing/billingTypes';
 import { cn } from '../../lib/utils';
@@ -11,6 +12,7 @@ interface PlanCardProps {
 }
 
 export function PlanCard({ plan, isCurrent, billingCycle = 'monthly' }: PlanCardProps) {
+  const { t } = useTranslation();
   const { upgrade } = useBilling();
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -31,7 +33,7 @@ export function PlanCard({ plan, isCurrent, billingCycle = 'monthly' }: PlanCard
     try {
       await upgrade(targetPlanId);
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Could not start checkout.');
+      setError(e instanceof Error ? e.message : t('billing.couldNotCheckout'));
       setLoading(false);
     }
   };
@@ -49,7 +51,7 @@ export function PlanCard({ plan, isCurrent, billingCycle = 'monthly' }: PlanCard
         <div className="absolute -top-3 left-1/2 -translate-x-1/2">
           <span className="flex items-center gap-1 rounded-full bg-amber-400 px-3 py-1 text-[10px] font-black uppercase tracking-widest text-amber-900">
             <Star size={10} fill="currentColor" />
-            Most Popular
+            {t('billing.mostPopular')}
           </span>
         </div>
       )}
@@ -71,7 +73,7 @@ export function PlanCard({ plan, isCurrent, billingCycle = 'monthly' }: PlanCard
               plan.popular ? 'text-white' : 'text-slate-900 dark:text-white',
             )}
           >
-            {displayPrice === 0 ? 'Free' : formatPrice(displayPrice)}
+            {displayPrice === 0 ? t('billing.freeForever') : formatPrice(displayPrice)}
           </span>
           {displayPrice > 0 && (
             <span
@@ -80,7 +82,7 @@ export function PlanCard({ plan, isCurrent, billingCycle = 'monthly' }: PlanCard
                 plan.popular ? 'text-indigo-200' : 'text-slate-400',
               )}
             >
-              /mo
+              {t('billing.perMonth')}
             </span>
           )}
         </div>
@@ -92,7 +94,7 @@ export function PlanCard({ plan, isCurrent, billingCycle = 'monthly' }: PlanCard
               plan.popular ? 'text-indigo-200' : 'text-slate-400',
             )}
           >
-            Billed {formatPrice(plan.priceAnnual)}/yr
+            {t('billing.billedAnnually', { price: formatPrice(plan.priceAnnual) })}
           </p>
         )}
 
@@ -135,11 +137,11 @@ export function PlanCard({ plan, isCurrent, billingCycle = 'monthly' }: PlanCard
                 : 'border-slate-200 bg-slate-50 text-slate-400 dark:border-slate-700 dark:bg-slate-800',
             )}
           >
-            Current Plan
+            {t('billing.currentPlan')}
           </div>
         ) : isFree ? (
           <div className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-center text-[11px] font-black uppercase tracking-widest text-slate-400 dark:border-slate-700 dark:bg-slate-800">
-            Free Forever
+            {t('billing.freeForever')}
           </div>
         ) : (
           <button
@@ -156,7 +158,7 @@ export function PlanCard({ plan, isCurrent, billingCycle = 'monthly' }: PlanCard
             {loading ? (
               <Loader2 size={14} className="mx-auto animate-spin" />
             ) : (
-              `Get ${plan.name}`
+              t('billing.getPlan', { name: plan.name })
             )}
           </button>
         )}

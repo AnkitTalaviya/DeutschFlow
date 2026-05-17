@@ -1,4 +1,5 @@
 import { Bot, Link2 } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 import { cn } from '../lib/utils';
 
@@ -19,8 +20,10 @@ export function AIRestrictedNotice({
   ctaLabel,
   onCta,
   className,
-  eyebrow = 'Gemini Key Required',
+  eyebrow,
 }: AIRestrictedNoticeProps) {
+  const { t } = useTranslation();
+  const resolvedEyebrow = eyebrow ?? t('settings.geminiKeyRequired');
   return (
     <div
       className={cn(
@@ -36,7 +39,7 @@ export function AIRestrictedNotice({
         <div className="flex-1 space-y-3">
           <div className="space-y-1">
             <p className="text-[10px] font-bold uppercase tracking-widest text-indigo-500 dark:text-indigo-300">
-              {eyebrow}
+              {resolvedEyebrow}
             </p>
             <h3 className="text-lg font-black tracking-tight text-slate-900 dark:text-white">{title}</h3>
             <p className="text-sm font-medium leading-relaxed text-slate-600 dark:text-slate-300">{description}</p>

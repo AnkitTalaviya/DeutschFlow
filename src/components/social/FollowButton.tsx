@@ -1,24 +1,26 @@
 import { Loader2, UserCheck, UserPlus, Users, X } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 import { useFollowState } from '../../hooks/useFollowState';
 import { cn } from '../../lib/utils';
 import type { FollowButtonLabel } from '../../lib/social/socialTypes';
 
-function getFollowLabel({
-  isFollowing,
-  followsMe,
-}: {
-  isFollowing: boolean;
-  followsMe: boolean;
-}): FollowButtonLabel {
-  if (isFollowing && followsMe) return 'Friends';
-  if (isFollowing) return 'Following';
-  if (followsMe) return 'Follow Back';
-  return 'Follow';
-}
-
 export function FollowButton({ targetUid, compact = false }: { targetUid: string; compact?: boolean }) {
+  const { t } = useTranslation();
   const followState = useFollowState(targetUid);
+
+  function getFollowLabel({
+    isFollowing,
+    followsMe,
+  }: {
+    isFollowing: boolean;
+    followsMe: boolean;
+  }): FollowButtonLabel {
+    if (isFollowing && followsMe) return t('social.friends') as FollowButtonLabel;
+    if (isFollowing) return t('social.following') as FollowButtonLabel;
+    if (followsMe) return t('social.followBack') as FollowButtonLabel;
+    return t('social.follow') as FollowButtonLabel;
+  }
 
   if (followState.isSelf) {
     return null;

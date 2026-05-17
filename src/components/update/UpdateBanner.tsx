@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Capacitor } from '@capacitor/core';
 import { Browser } from '@capacitor/browser';
 import { AnimatePresence, motion } from 'motion/react';
@@ -20,6 +21,7 @@ function isBannerDismissed(): boolean {
  * dismissed the modal but you still want a visible nudge.
  */
 export function UpdateBanner() {
+  const { t } = useTranslation();
   const { needsSoftUpdate, config } = useVersion();
   const [dismissed, setDismissed] = useState(isBannerDismissed);
 
@@ -53,17 +55,17 @@ export function UpdateBanner() {
         >
           <ArrowUpCircle size={15} className="shrink-0 opacity-90" />
           <span className="flex-1 text-xs font-bold truncate">
-            Update available — get the latest DeutschFlow AI
+            {t('update.bannerText')}
           </span>
           <button
             onClick={handleUpdate}
             className="shrink-0 text-xs font-black underline underline-offset-2 hover:no-underline transition-all"
           >
-            Update
+            {t('update.updateNow')}
           </button>
           <button
             onClick={handleDismiss}
-            aria-label="Dismiss banner"
+            aria-label={t('common.close')}
             className="shrink-0 opacity-70 hover:opacity-100 transition-opacity"
           >
             <X size={14} />

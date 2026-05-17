@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { Sparkles, Loader2 } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import { useBilling } from '../../hooks/useBilling';
-import { BILLING_PLANS } from '../../lib/billing/billingTypes';
+import { BILLING_PLANS, formatPrice } from '../../lib/billing/billingTypes';
 import { cn } from '../../lib/utils';
 
 interface UpgradePromptProps {
@@ -11,6 +12,7 @@ interface UpgradePromptProps {
 }
 
 export function UpgradePrompt({ feature, className, onViewPricing }: UpgradePromptProps) {
+  const { t } = useTranslation();
   const { upgrade } = useBilling();
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -23,7 +25,7 @@ export function UpgradePrompt({ feature, className, onViewPricing }: UpgradeProm
     try {
       await upgrade('pro');
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Could not start checkout.');
+      setError(e instanceof Error ? e.message : t('billing.couldNotCheckout'));
       setLoading(false);
     }
   };
@@ -41,11 +43,14 @@ export function UpgradePrompt({ feature, className, onViewPricing }: UpgradeProm
         </div>
         <div className="flex-1 space-y-1">
           <p className="text-sm font-black text-slate-900 dark:text-white">
-            {feature ? `${feature} requires Pro` : 'Upgrade to Pro'}
+            {feature ? t('billing.requiresPro', { feature }) : t('billing.upgradeToPro')}
           </p>
           <p className="text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-            Get {plan.aiRequestsPerMonth} AI requests/month — no API key needed.
-            ${(plan.priceMonthly / 100).toFixed(2)}/mo or ${((plan.priceAnnual ?? 0) / 100).toFixed(2)}/yr.
+            {t('billing.upgradeDesc', {
+              count: plan.aiRequestsPerMonth,
+              monthly: formatPrice(plan.priceMonthly),
+              annual: formatPrice(plan.priceAnnual ?? 0),
+            })}
           </p>
         </div>
       </div>
@@ -67,7 +72,7 @@ export function UpgradePrompt({ feature, className, onViewPricing }: UpgradeProm
             onClick={onViewPricing}
             className="rounded-2xl border border-slate-200 px-4 py-2.5 text-[11px] font-black uppercase tracking-widest text-slate-600 transition-colors hover:bg-slate-50 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
           >
-            View Plans
+            {t('billing.viewPlans')}
           </button>
         )}
       </div>

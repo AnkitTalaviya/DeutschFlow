@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { AlertTriangle, X } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'motion/react';
 import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { cn } from '../../lib/utils';
@@ -15,7 +16,7 @@ const CONFIRM_WORD = 'DELETE';
 
 export function DeleteAccountConfirm({ loading, error, onConfirm, onCancel }: Props) {
   useBodyScrollLock(true);
-
+  const { t } = useTranslation();
   const [input, setInput] = useState('');
   const confirmed = input === CONFIRM_WORD;
 
@@ -41,7 +42,7 @@ export function DeleteAccountConfirm({ loading, error, onConfirm, onCancel }: Pr
               <div className="rounded-2xl bg-rose-50 p-3 text-rose-600 dark:bg-rose-950/40 dark:text-rose-400">
                 <AlertTriangle size={20} />
               </div>
-              <h2 className="text-lg font-black text-slate-900 dark:text-white">Delete Account</h2>
+              <h2 className="text-lg font-black text-slate-900 dark:text-white">{t('settings.deleteAccount')}</h2>
             </div>
             {!loading && (
               <button
@@ -55,19 +56,19 @@ export function DeleteAccountConfirm({ loading, error, onConfirm, onCancel }: Pr
 
           <div className="space-y-4 px-6 pb-6">
             <div className="rounded-2xl bg-rose-50 p-4 text-sm text-rose-800 dark:bg-rose-950/30 dark:text-rose-300">
-              <p className="font-black">This action is permanent and cannot be undone.</p>
+              <p className="font-black">{t('settings.deletePermanent')}</p>
               <ul className="mt-2 space-y-1 font-medium text-rose-700 dark:text-rose-400">
-                <li>• All flashcards and study progress</li>
-                <li>• Grammar history and quiz results</li>
-                <li>• Saved stories and phrasebook stars</li>
-                <li>• Social connections (followers &amp; following)</li>
-                <li>• Your username and profile</li>
+                <li>• {t('settings.deleteDataFlashcards')}</li>
+                <li>• {t('settings.deleteDataGrammar')}</li>
+                <li>• {t('settings.deleteDataStories')}</li>
+                <li>• {t('settings.deleteDataSocial')}</li>
+                <li>• {t('settings.deleteDataProfile')}</li>
               </ul>
             </div>
 
             <div className="space-y-2">
               <label className="text-xs font-black uppercase tracking-[0.18em] text-slate-500 dark:text-slate-400">
-                Type <span className="text-rose-600">{CONFIRM_WORD}</span> to confirm
+                {t('settings.deleteTypeWord')} <span className="text-rose-600">{CONFIRM_WORD}</span> {t('settings.deleteToConfirm')}
               </label>
               <input
                 value={input}
@@ -92,7 +93,7 @@ export function DeleteAccountConfirm({ loading, error, onConfirm, onCancel }: Pr
                 disabled={loading}
                 className="flex-1 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-black text-slate-600 transition-colors hover:bg-slate-100 disabled:opacity-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300"
               >
-                Cancel
+                {t('common.cancel')}
               </button>
               <button
                 onClick={onConfirm}
@@ -107,10 +108,10 @@ export function DeleteAccountConfirm({ loading, error, onConfirm, onCancel }: Pr
                 {loading ? (
                   <span className="flex items-center justify-center gap-2">
                     <span className="inline-block h-4 w-4 animate-spin rounded-full border-2 border-white/30 border-t-white" />
-                    Deleting…
+                    {t('settings.deletingButton')}
                   </span>
                 ) : (
-                  'Delete forever'
+                  t('settings.deleteForever')
                 )}
               </button>
             </div>

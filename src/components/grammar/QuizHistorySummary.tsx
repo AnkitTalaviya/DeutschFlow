@@ -1,8 +1,9 @@
+import { useTranslation } from 'react-i18next';
 import { Trophy } from 'lucide-react';
 
 import type { GrammarProgressRecord } from '../../hooks/useGrammarProgress';
 import { cn } from '../../lib/utils';
-import { RATING_COLORS, RATING_LABELS, getRating } from '../../lib/grammar/quizScoring';
+import { RATING_COLORS, getRating } from '../../lib/grammar/quizScoring';
 
 interface QuizHistorySummaryProps {
   progress: GrammarProgressRecord | undefined;
@@ -11,6 +12,7 @@ interface QuizHistorySummaryProps {
 }
 
 export function QuizHistorySummary({ progress, questionCount, onStartQuiz }: QuizHistorySummaryProps) {
+  const { t } = useTranslation();
   const hasAttempts = (progress?.quizAttemptsCount ?? 0) > 0;
   const bestScore = progress?.quizBestScore ?? null;
   const lastScore = progress?.lastQuizScore ?? null;
@@ -21,13 +23,13 @@ export function QuizHistorySummary({ progress, questionCount, onStartQuiz }: Qui
       <div className="flex items-start justify-between gap-3">
         <div>
           <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-            Quiz
+            {t('grammarTopic.quizLabel')}
           </p>
           <h3 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">
-            Test your knowledge
+            {t('grammarTopic.testKnowledge')}
           </h3>
           <p className="mt-1 text-sm font-medium text-slate-500 dark:text-slate-400">
-            {questionCount} question{questionCount !== 1 ? 's' : ''} · all types
+            {t('grammarTopic.questionsFull', { count: questionCount })}
           </p>
         </div>
         <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
@@ -42,7 +44,7 @@ export function QuizHistorySummary({ progress, questionCount, onStartQuiz }: Qui
               {bestScore !== null ? `${bestScore}%` : '—'}
             </p>
             <p className="mt-0.5 text-[10px] font-black uppercase tracking-[0.18em] text-slate-400 dark:text-slate-500">
-              Best
+              {t('grammarTopic.best')}
             </p>
           </div>
           <div className="rounded-2xl bg-slate-50 px-3 py-2.5 text-center dark:bg-slate-900">
@@ -50,7 +52,7 @@ export function QuizHistorySummary({ progress, questionCount, onStartQuiz }: Qui
               {lastScore !== null ? `${lastScore}%` : '—'}
             </p>
             <p className="mt-0.5 text-[10px] font-black uppercase tracking-[0.18em] text-slate-400 dark:text-slate-500">
-              Last
+              {t('grammarTopic.last')}
             </p>
           </div>
           <div className="rounded-2xl bg-slate-50 px-3 py-2.5 text-center dark:bg-slate-900">
@@ -58,7 +60,7 @@ export function QuizHistorySummary({ progress, questionCount, onStartQuiz }: Qui
               {attempts}
             </p>
             <p className="mt-0.5 text-[10px] font-black uppercase tracking-[0.18em] text-slate-400 dark:text-slate-500">
-              Tries
+              {t('grammarTopic.tries')}
             </p>
           </div>
         </div>
@@ -72,7 +74,7 @@ export function QuizHistorySummary({ progress, questionCount, onStartQuiz }: Qui
               RATING_COLORS[getRating(bestScore)],
             )}
           >
-            {RATING_LABELS[getRating(bestScore)]}
+            {t(`grammarTopic.rating_${getRating(bestScore)}`, { defaultValue: getRating(bestScore) })}
           </span>
         </div>
       )}
@@ -81,7 +83,7 @@ export function QuizHistorySummary({ progress, questionCount, onStartQuiz }: Qui
         onClick={onStartQuiz}
         className="mt-4 w-full rounded-2xl bg-indigo-600 py-3 text-[10px] font-black uppercase tracking-[0.22em] text-white transition-colors hover:bg-indigo-700 dark:hover:bg-indigo-500"
       >
-        {hasAttempts ? 'Retry Quiz' : 'Start Quiz →'}
+        {hasAttempts ? t('grammarQuiz.retakeQuiz') : t('grammarTopic.startQuiz')}
       </button>
     </div>
   );

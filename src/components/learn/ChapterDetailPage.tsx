@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type ComponentType, type ReactNode } from 'react';
+import { useTranslation } from 'react-i18next';
 import {
   ArrowLeft,
   BookOpen,
@@ -79,6 +80,7 @@ export function ChapterDetailPage({
   onCompleteActivity,
   onTouchChapter,
 }: ChapterDetailPageProps) {
+  const { t } = useTranslation();
   const { getFeatureAvailability, openSetup, formatProviderError } = useAIProvider();
   const { generateText } = useAIClient();
   const { speak, stop, error: speechError, mobileTip } = useSpeechSynthesis();
@@ -488,7 +490,7 @@ export function ChapterDetailPage({
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div className="min-w-0 flex-1">
             <p className="text-xs font-black uppercase tracking-widest text-emerald-600 dark:text-emerald-300">
-              Real-life goal
+              {t('chapterDetail.realLifeGoal')}
             </p>
             <h2 className="mt-2 text-2xl font-black tracking-tight text-slate-900 dark:text-white">
               {chapter.subtitle}
@@ -500,7 +502,7 @@ export function ChapterDetailPage({
           <div className="rounded-2xl bg-slate-50 px-4 py-3 text-right dark:bg-slate-800">
             <p className="text-2xl font-black text-slate-900 dark:text-white">{progress.completionPercent}%</p>
             <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
-              Complete
+              {t('chapterDetail.complete')}
             </p>
           </div>
         </div>
@@ -514,7 +516,7 @@ export function ChapterDetailPage({
           </span>
           {locked && (
             <span className="rounded-full bg-amber-100 px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-amber-700 dark:bg-amber-900/30 dark:text-amber-300">
-              Locked
+              {t('chapterDetail.locked')}
             </span>
           )}
         </div>
@@ -522,7 +524,7 @@ export function ChapterDetailPage({
 
       <section className="rounded-[1.75rem] border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
         <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
-          You will learn
+          {t('chapterDetail.youWillLearn')}
         </p>
         <div className="mt-4 grid gap-2 sm:grid-cols-2">
           {chapter.outcomes.map((outcome) => (
@@ -538,10 +540,10 @@ export function ChapterDetailPage({
         <div className="flex items-center justify-between gap-3">
           <div>
             <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
-              Activities
+              {t('chapterDetail.activities')}
             </p>
             <p className="mt-1 text-sm font-bold text-slate-600 dark:text-slate-300">
-              Content opens only when you choose an activity.
+              {t('chapterDetail.activitiesHint')}
             </p>
           </div>
         </div>
@@ -560,7 +562,7 @@ export function ChapterDetailPage({
         ) : (
           <div className="rounded-3xl border border-dashed border-slate-200 bg-white p-6 text-center dark:border-slate-800 dark:bg-slate-900">
             <p className="text-sm font-bold text-slate-500 dark:text-slate-400">
-              Practice activity coming soon.
+              {t('chapterDetail.comingSoon')}
             </p>
           </div>
         )}
@@ -568,7 +570,7 @@ export function ChapterDetailPage({
 
       <section className="rounded-[1.75rem] border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
         <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
-          Completion Checklist
+          {t('chapterDetail.completionChecklist')}
         </p>
         <div className="mt-4 space-y-2">
           {chapter.completionRules.requiredActivityIds.map((activityId) => {
@@ -578,7 +580,7 @@ export function ChapterDetailPage({
               <div key={activityId} className="flex items-center gap-2 text-sm font-bold">
                 <CheckCircle2 size={16} className={done ? 'text-emerald-500' : 'text-slate-300 dark:text-slate-700'} />
                 <span className={done ? 'text-slate-800 dark:text-slate-100' : 'text-slate-500 dark:text-slate-500'}>
-                  {activity?.title ?? 'Required activity'}
+                  {activity?.title ?? t('chapterDetail.requiredActivity')}
                 </span>
               </div>
             );
@@ -586,13 +588,13 @@ export function ChapterDetailPage({
           <div className="flex items-center gap-2 text-sm font-bold">
             <HelpCircle size={16} className={progress.quizBestScore >= chapter.completionRules.minQuizScore ? 'text-emerald-500' : 'text-slate-300 dark:text-slate-700'} />
             <span className="text-slate-500 dark:text-slate-500">
-              Quiz score {progress.quizBestScore}% / {chapter.completionRules.minQuizScore}%
+              {t('chapterDetail.quizScore', { score: progress.quizBestScore, min: chapter.completionRules.minQuizScore })}
             </span>
           </div>
           <div className="flex items-center gap-2 text-sm font-bold">
             <Layers3 size={16} className={progress.flashcardsReviewed >= chapter.completionRules.minFlashcardsReviewed ? 'text-emerald-500' : 'text-slate-300 dark:text-slate-700'} />
             <span className="text-slate-500 dark:text-slate-500">
-              Flashcards reviewed {progress.flashcardsReviewed} / {chapter.completionRules.minFlashcardsReviewed}
+              {t('chapterDetail.flashcardsReviewed', { count: progress.flashcardsReviewed, min: chapter.completionRules.minFlashcardsReviewed })}
             </span>
           </div>
         </div>
@@ -605,9 +607,9 @@ export function ChapterDetailPage({
         >
           {activePanel === 'grammar' && (
             <div className="space-y-3">
-              <PanelTitle icon={BookOpen} title="Grammar lessons" />
+              <PanelTitle icon={BookOpen} title={t('chapterDetail.grammarLessons')} />
               {grammarLoading ? (
-                <PracticeBox>Loading grammar lessons...</PracticeBox>
+                <PracticeBox>{t('chapterDetail.loadingGrammar')}</PracticeBox>
               ) : grammarTopics.length > 0 ? (
                 <div className="space-y-2">
                   {grammarTopics.map((topic) => (
@@ -623,15 +625,15 @@ export function ChapterDetailPage({
                   ))}
                 </div>
               ) : (
-                <FallbackMessage message="No grammar topics in this chapter." />
+                <FallbackMessage message={t('chapterDetail.noGrammarTopics')} />
               )}
             </div>
           )}
 
           {activePanel === 'quiz' && (
             <div className="space-y-3">
-              <PanelTitle icon={HelpCircle} title="Grammar Quiz" />
-              <FallbackMessage message="No grammar topics available for this chapter. Open the Grammar activity first to load topics." />
+              <PanelTitle icon={HelpCircle} title={t('chapterDetail.grammarQuizTitle')} />
+              <FallbackMessage message={t('chapterDetail.noGrammarForQuiz')} />
             </div>
           )}
 
@@ -639,7 +641,7 @@ export function ChapterDetailPage({
             <div className="space-y-3">
               <PanelTitle icon={Sparkles} title={staticReading?.title ?? chapter.storyPrompt.title} />
               {storyLoading ? (
-                <PracticeBox>Loading story...</PracticeBox>
+                <PracticeBox>{t('chapterDetail.loadingStory')}</PracticeBox>
               ) : staticReading ? (
                 <div className="rounded-2xl bg-white p-4 shadow-sm dark:bg-slate-900">
                   <p className="text-base font-semibold leading-7 text-slate-800 dark:text-slate-100">
@@ -650,7 +652,7 @@ export function ChapterDetailPage({
                   </p>
                 </div>
               ) : (
-                <FallbackMessage message="No story content available for this chapter." />
+                <FallbackMessage message={t('chapterDetail.noStory')} />
               )}
             </div>
           )}
@@ -667,7 +669,7 @@ export function ChapterDetailPage({
                     className="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-4 py-2.5 text-[10px] font-black uppercase tracking-widest text-white transition-colors hover:bg-indigo-700"
                   >
                     <Volume2 size={14} />
-                    Listen
+                    {t('chapterDetail.listen')}
                   </button>
                   <button
                     type="button"
@@ -675,11 +677,11 @@ export function ChapterDetailPage({
                     className="inline-flex items-center gap-2 rounded-2xl bg-slate-200 px-4 py-2.5 text-[10px] font-black uppercase tracking-widest text-slate-700 transition-colors hover:bg-slate-300 dark:bg-slate-700 dark:text-slate-200 dark:hover:bg-slate-600"
                   >
                     <Square size={12} />
-                    Stop
+                    {t('chapterDetail.stop')}
                   </button>
                 </div>
                 <div className="mt-2 flex items-center gap-2">
-                  <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">Speed</span>
+                  <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">{t('chapterDetail.speed')}</span>
                   <div className="flex gap-1">
                     {([0.5, 0.75, 1.0, 1.25, 1.5] as const).map((rate) => (
                       <button
@@ -699,11 +701,11 @@ export function ChapterDetailPage({
                   </div>
                 </div>
                 {storyLoading ? (
-                  <p className="mt-4 text-sm font-black text-slate-400">Loading listening story...</p>
+                  <p className="mt-4 text-sm font-black text-slate-400">{t('chapterDetail.loadingListening')}</p>
                 ) : staticReading ? (
                   <div className="mt-4 rounded-2xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-700 dark:bg-slate-950">
                     <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">
-                      Listening text
+                      {t('chapterDetail.listeningText')}
                     </p>
                     <p className="mt-2 text-sm font-black leading-6 text-slate-800 dark:text-slate-100">
                       {staticReading.content}
@@ -743,7 +745,7 @@ export function ChapterDetailPage({
                   onChange={(event) => setWritingText(event.target.value)}
                   rows={5}
                   className="mt-4 w-full resize-none rounded-2xl border border-slate-200 bg-white p-3 text-sm font-medium text-slate-800 outline-none transition-colors focus:border-indigo-400 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
-                  placeholder={`Minimum ${chapter.writingPrompt.minWords} words`}
+                  placeholder={t('chapterDetail.minWords', { count: chapter.writingPrompt.minWords })}
                 />
                 <button
                   type="button"
@@ -755,7 +757,7 @@ export function ChapterDetailPage({
                       : 'cursor-not-allowed bg-slate-100 text-slate-400 dark:bg-slate-800 dark:text-slate-600',
                   )}
                 >
-                  Save Writing
+                  {t('chapterDetail.saveWriting')}
                 </button>
                 <button
                   type="button"
@@ -764,7 +766,7 @@ export function ChapterDetailPage({
                   className="ml-2 inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-4 py-2.5 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-800"
                 >
                   {writingChecking ? <Loader2 size={14} className="animate-spin" /> : <Sparkles size={14} />}
-                  Check with AI
+                  {t('chapterDetail.checkWithAI')}
                 </button>
                 {writingFeedback && (
                   <div className="mt-4 whitespace-pre-wrap rounded-2xl border border-indigo-100 bg-indigo-50 p-4 text-sm font-semibold leading-6 text-slate-700 dark:border-indigo-900/40 dark:bg-indigo-950/20 dark:text-slate-200">
@@ -777,13 +779,13 @@ export function ChapterDetailPage({
 
           {activePanel === 'speaking' && (
             <div className="space-y-3">
-              <PanelTitle icon={Mic} title="Speaking roleplay" />
+              <PanelTitle icon={Mic} title={t('chapterDetail.speakingRoleplay')} />
               <PracticeBox>
                 <p>
-                  Speak for 60 seconds about this chapter goal: {chapter.realLifeGoal}
+                  {t('chapterDetail.speakFor60s', { goal: chapter.realLifeGoal })}
                 </p>
                 <p className="mt-3">
-                  Include at least three vocabulary words from {chapter.vocabThemes.join(', ') || chapter.level}.
+                  {t('chapterDetail.includeVocab', { themes: chapter.vocabThemes.join(', ') || chapter.level })}
                 </p>
                 <div className="mt-4 flex flex-wrap gap-2">
                   <button
@@ -793,7 +795,7 @@ export function ChapterDetailPage({
                     className="inline-flex items-center gap-2 rounded-2xl bg-slate-900 px-4 py-2.5 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-slate-800 disabled:cursor-not-allowed disabled:bg-slate-300 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200 dark:disabled:bg-slate-800 dark:disabled:text-slate-500"
                   >
                     {speakingListening ? <MicOff size={14} /> : <Mic size={14} />}
-                    {speakingListening ? 'Listening...' : 'Record'}
+                    {speakingListening ? t('chapterDetail.listening') : t('chapterDetail.record')}
                   </button>
                   <button
                     type="button"
@@ -802,12 +804,12 @@ export function ChapterDetailPage({
                     className="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-4 py-2.5 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-800"
                   >
                     {speakingChecking ? <Loader2 size={14} className="animate-spin" /> : <Sparkles size={14} />}
-                    Check with AI
+                    {t('chapterDetail.checkWithAI')}
                   </button>
                 </div>
                 {speakingTranscript && (
                   <div className="mt-4 rounded-2xl bg-slate-50 p-4 dark:bg-slate-950">
-                    <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">Transcript</p>
+                    <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">{t('chapterDetail.transcript')}</p>
                     <p className="mt-2 text-sm font-black text-slate-800 dark:text-slate-100">
                       {speakingTranscript}
                     </p>

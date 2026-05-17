@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { ArrowLeft, Check, Loader2, Plus, Search, Star, Volume2 } from 'lucide-react';
 
 import { useAuth } from '../../hooks/useAuth';
@@ -62,6 +63,7 @@ function normalizePhrase(raw: Record<string, unknown>): BackendPhrase {
 }
 
 export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => void; onBack?: () => void }) {
+  const { t } = useTranslation();
   const { profile } = useAuth();
   const { speak, error: speechError, mobileTip } = useSpeechSynthesis();
   const { upsertCard } = useSRSDeck();
@@ -145,7 +147,7 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
   return (
     <div className="mx-auto max-w-3xl space-y-6 p-4 pb-28 sm:p-6 sm:pb-32">
       <header className="flex items-center justify-between">
-        <h1 className="text-3xl font-black tracking-tight text-slate-950 dark:text-white">Phrasebook</h1>
+        <h1 className="text-3xl font-black tracking-tight text-slate-950 dark:text-white">{t('phrasebook.title')}</h1>
         <button
           onClick={() => (onBack ? onBack() : setView('dashboard'))}
           className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
@@ -161,7 +163,7 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
           <input
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="Search within this scenario"
+            placeholder={t('phrasebook.searchPlaceholder')}
             className="w-full bg-transparent text-sm font-medium text-slate-900 outline-none placeholder:text-slate-400 dark:text-white"
           />
         </div>
@@ -178,20 +180,20 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
                   : 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-300',
               )}
             >
-              {scenario.label}
+              {t(`phrasebook.categories.${scenario.id}`, { defaultValue: scenario.label })}
             </button>
           ))}
         </div>
       </section>
 
       <section className="space-y-4 rounded-[2rem] border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <h2 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">{activeScenario.label}</h2>
+        <h2 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">{t(`phrasebook.categories.${activeScenario.id}`, { defaultValue: activeScenario.label })}</h2>
 
         <div className="space-y-3">
           {loading ? (
             <div className="flex items-center justify-center gap-3 rounded-[1.6rem] border border-slate-100 bg-slate-50 p-8 text-sm font-bold text-slate-500 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-400">
               <Loader2 size={18} className="animate-spin" />
-              Loading phrases...
+              {t('phrasebook.loading')}
             </div>
           ) : (
             filteredPhrases.map((phrase) => {
@@ -265,7 +267,7 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
 
         {!loading && filteredPhrases.length === 0 && (
           <div className="rounded-[1.6rem] border border-dashed border-slate-200 px-4 py-8 text-center text-sm font-medium text-slate-500 dark:border-slate-700 dark:text-slate-400">
-            This activity is coming soon.
+            {t('phrasebook.comingSoon')}
           </div>
         )}
 

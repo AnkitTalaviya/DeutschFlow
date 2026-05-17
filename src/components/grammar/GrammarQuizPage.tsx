@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import {
   AlertTriangle,
   ArrowLeft,
@@ -40,11 +41,13 @@ import { cn } from '../../lib/utils';
 import type { AppView } from '../../types';
 import { GRAMMAR_TOPIC_ID_KEY } from './GrammarTopicPage';
 
-const TYPE_LABELS: Record<string, string> = {
-  multiple_choice: 'Multiple Choice',
-  fill_blank: 'Fill in the Blank',
-  sentence_order: 'Sentence Builder',
-};
+function getTypeLabels(t: (key: string) => string): Record<string, string> {
+  return {
+    multiple_choice: t('grammarQuiz.multipleChoice'),
+    fill_blank: t('grammarQuiz.fillBlank'),
+    sentence_order: t('grammarQuiz.sentenceBuilder'),
+  };
+}
 
 function shuffleArray<T>(arr: T[]): T[] {
   const out = [...arr];
@@ -92,6 +95,8 @@ interface GrammarQuizPageProps {
 type SaveStatus = 'idle' | 'saving' | 'saved' | 'error';
 
 export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
+  const { t } = useTranslation();
+  const TYPE_LABELS = getTypeLabels(t);
   const topicId = sessionStorage.getItem(GRAMMAR_TOPIC_ID_KEY) ?? '';
   const { topic, loading: topicLoading } = useGrammarTopic(topicId);
   const { user, profile } = useAuth();
@@ -310,7 +315,7 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
       <div className="flex min-h-[50dvh] items-center justify-center p-6 text-center">
         <div className="inline-flex items-center gap-3 rounded-2xl bg-slate-100 px-5 py-4 font-bold text-slate-600 dark:bg-slate-900 dark:text-slate-300">
           <Loader2 size={18} className="animate-spin" />
-          Loading quiz...
+          {t('grammarQuiz.loading')}
         </div>
       </div>
     );
@@ -320,9 +325,9 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
     return (
       <div className="flex min-h-[50dvh] items-center justify-center p-6 text-center">
         <div>
-          <p className="font-bold text-slate-500 dark:text-slate-400">This quiz is coming soon.</p>
+          <p className="font-bold text-slate-500 dark:text-slate-400">{t('common.comingSoon')}</p>
           <button onClick={onBack} className="mt-4 font-bold text-indigo-600 dark:text-indigo-400">
-            Go back
+            {t('common.back')}
           </button>
         </div>
       </div>
@@ -338,10 +343,10 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
             <Sparkles size={20} />
           </div>
           <h2 className="mt-4 text-xl font-black tracking-tight text-slate-950 dark:text-white">
-            Quiz is being prepared
+            {t('grammarQuiz.beingPrepared')}
           </h2>
           <p className="mt-2 text-sm font-semibold leading-6 text-slate-500 dark:text-slate-400">
-            {topic.title} does not have saved quiz questions yet. You can generate a practice question with AI.
+            {t('grammarQuiz.noSavedQuestions', { title: topic.title })}
           </p>
           <div className="mt-5 flex flex-col gap-3 sm:flex-row">
             {grammarFeature.enabled && (
@@ -352,7 +357,7 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
                 className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-4 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white transition-colors hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-300"
               >
                 {aiLoading ? <Loader2 size={14} className="animate-spin" /> : <Sparkles size={14} />}
-                {aiLoading ? 'Generating...' : 'Generate Quiz'}
+                {aiLoading ? t('grammarQuiz.generatingQuiz') : t('grammarQuiz.generateQuiz')}
               </button>
             )}
             <button
@@ -360,12 +365,12 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
               onClick={onBack}
               className="flex-1 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
             >
-              Go Back
+              {t('common.back')}
             </button>
           </div>
           {!grammarFeature.enabled && (
             <p className="mt-4 text-xs font-medium text-slate-500 dark:text-slate-400">
-              AI is not configured, so this quiz will appear after content is seeded.
+              {t('grammarQuiz.noAIContent')}
             </p>
           )}
           {aiError && (
@@ -390,7 +395,7 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
             <ArrowLeft size={18} />
           </button>
           <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
-            Results
+            {t('grammarQuiz.results')}
           </p>
           <div className="w-11" />
         </div>
@@ -422,17 +427,17 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
           {isSavingProgress && (
             <p className="inline-flex items-center gap-2 rounded-full bg-indigo-50 px-4 py-2 text-[10px] font-black uppercase tracking-[0.18em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
               <Loader2 size={13} className="animate-spin" />
-              Saving progress
+              {t('grammarQuiz.savingProgress')}
             </p>
           )}
           {saveStatus === 'saved' && (
             <p className="rounded-full bg-emerald-50 px-4 py-2 text-[10px] font-black uppercase tracking-[0.18em] text-emerald-600 dark:bg-emerald-950/40 dark:text-emerald-300">
-              Progress saved
+              {t('grammarQuiz.progressSaved')}
             </p>
           )}
           {saveStatus === 'error' && (
             <p className="rounded-full bg-rose-50 px-4 py-2 text-[10px] font-black uppercase tracking-[0.18em] text-rose-600 dark:bg-rose-950/40 dark:text-rose-300">
-              Progress save failed
+              {t('grammarQuiz.progressSaveFailed')}
             </p>
           )}
           <p className="text-center text-sm font-medium text-slate-500 dark:text-slate-400">
@@ -444,15 +449,15 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
         <div className="grid grid-cols-3 gap-3">
           <div className="rounded-[1.6rem] border border-emerald-100 bg-emerald-50 p-4 text-center dark:border-emerald-900/40 dark:bg-emerald-950/20">
             <p className="text-2xl font-black text-emerald-700 dark:text-emerald-300">{result.correctCount}</p>
-            <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400">Correct</p>
+            <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400">{t('grammarQuiz.correctCount')}</p>
           </div>
           <div className="rounded-[1.6rem] border border-rose-100 bg-rose-50 p-4 text-center dark:border-rose-900/40 dark:bg-rose-950/20">
             <p className="text-2xl font-black text-rose-700 dark:text-rose-300">{result.wrongCount}</p>
-            <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-rose-600 dark:text-rose-400">Wrong</p>
+            <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-rose-600 dark:text-rose-400">{t('grammarQuiz.wrongCount')}</p>
           </div>
           <div className="rounded-[1.6rem] border border-slate-100 bg-slate-50 p-4 text-center dark:border-slate-800 dark:bg-slate-900">
             <p className="text-2xl font-black text-slate-700 dark:text-slate-300">{result.skippedCount}</p>
-            <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-slate-500">Skipped</p>
+            <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-slate-500">{t('grammarQuiz.skippedCount')}</p>
           </div>
         </div>
 
@@ -460,18 +465,18 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
         {wrongAnswers.length > 0 && (
           <div className="space-y-3">
             <h3 className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-              Review wrong answers
+              {t('grammarQuiz.reviewWrongAnswers')}
             </h3>
             {wrongAnswers.map((answer) => (
               <div key={answer.questionId} className="rounded-[1.6rem] border border-rose-100 bg-rose-50 p-4 dark:border-rose-900/30 dark:bg-rose-950/15">
                 <p className="text-sm font-black text-slate-950 dark:text-white">{answer.prompt}</p>
                 {answer.userAnswer && (
                   <p className="mt-2 text-sm font-medium text-rose-700 dark:text-rose-300">
-                    Your answer: {answer.userAnswer}
+                    {t('grammarQuiz.yourAnswer')}: {answer.userAnswer}
                   </p>
                 )}
                 <p className="mt-1 text-sm font-bold text-emerald-700 dark:text-emerald-300">
-                  Correct: {answer.correctAnswer}
+                  {t('grammarQuiz.correctAnswer')}: {answer.correctAnswer}
                 </p>
                 <p className="mt-2 text-xs font-medium leading-relaxed text-slate-600 dark:text-slate-400">
                   {answer.explanation}
@@ -488,7 +493,7 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
             disabled={isSavingProgress}
             className="flex-1 rounded-2xl border border-slate-200 bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-slate-700 disabled:cursor-not-allowed disabled:opacity-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
           >
-            {isSavingProgress ? 'Saving...' : 'Back to Lesson'}
+            {isSavingProgress ? t('grammarQuiz.saving') : t('grammarQuiz.backToLesson')}
           </button>
           <button
             onClick={handleRetry}
@@ -496,7 +501,7 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
             className="flex flex-1 items-center justify-center gap-2 rounded-2xl bg-indigo-600 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-50"
           >
             <RotateCcw size={14} />
-            Retry Quiz
+            {t('grammarQuiz.retakeQuiz')}
           </button>
         </div>
       </div>
@@ -518,25 +523,24 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
                 <AlertTriangle size={20} />
               </div>
               <h3 className="text-xl font-black tracking-tight text-slate-950 dark:text-white">
-                Leave quiz?
+                {t('grammarQuiz.leaveQuiz')}
               </h3>
             </div>
             <p className="mt-4 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-              Your current attempt will not be saved. Progress is only saved when you finish all
-              questions.
+              {t('grammarQuiz.leaveDesc')}
             </p>
             <div className="mt-6 grid grid-cols-2 gap-3">
               <button
                 onClick={() => setShowQuitConfirm(false)}
                 className="rounded-2xl border border-slate-200 bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
               >
-                Keep going
+                {t('grammarQuiz.keepGoing')}
               </button>
               <button
                 onClick={onBack}
                 className="rounded-2xl bg-rose-600 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white"
               >
-                Leave
+                {t('grammarQuiz.leave')}
               </button>
             </div>
           </div>
@@ -578,7 +582,7 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
             {isAIQuestion && (
               <span className="inline-flex items-center gap-1 rounded-full bg-violet-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-violet-600 dark:bg-violet-950/40 dark:text-violet-300">
                 <Sparkles size={10} />
-                AI Bonus
+                {t('grammarQuiz.aiBonus')}
               </span>
             )}
           </div>
@@ -629,7 +633,7 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
                 if (e.key === 'Enter' && currentUserAnswer && phase === 'question') submitAnswer();
               }}
               disabled={phase === 'feedback'}
-              placeholder="Type your answer…"
+              placeholder={t('grammarQuiz.typeAnswer')}
               autoFocus
               className={cn(
                 'w-full rounded-2xl border px-5 py-4 text-sm font-semibold outline-none transition-colors',
@@ -668,7 +672,7 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
                   </div>
                 ) : (
                   <p className="text-sm font-medium text-slate-400 dark:text-slate-500">
-                    Tap the words below to build the sentence.
+                    {t('grammarQuiz.tapWords')}
                   </p>
                 )}
               </div>
@@ -706,12 +710,12 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
                     ? 'text-emerald-700 dark:text-emerald-300'
                     : 'text-rose-700 dark:text-rose-300',
                 )}>
-                  {currentAnswerRecord.skipped ? 'Skipped' : currentAnswerRecord.isCorrect ? 'Correct!' : 'Incorrect'}
+                  {currentAnswerRecord.skipped ? t('grammarQuiz.skippedLabel') : currentAnswerRecord.isCorrect ? t('grammarQuiz.correct') : t('grammarQuiz.incorrect')}
                 </p>
               </div>
               {!currentAnswerRecord.isCorrect && !currentAnswerRecord.skipped && (
                 <div className="space-y-1">
-                  <p className="text-xs font-black uppercase tracking-[0.18em] text-rose-600 dark:text-rose-400">Your answer</p>
+                  <p className="text-xs font-black uppercase tracking-[0.18em] text-rose-600 dark:text-rose-400">{t('grammarQuiz.yourAnswer')}</p>
                   <p className="text-sm font-medium text-rose-700 dark:text-rose-300">
                     {normalizeAnswer(currentAnswerRecord.userAnswer) || '(empty)'}
                   </p>
@@ -719,14 +723,14 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
               )}
               {!currentAnswerRecord.isCorrect && (
                 <div className="space-y-1">
-                  <p className="text-xs font-black uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400">Correct answer</p>
+                  <p className="text-xs font-black uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400">{t('grammarQuiz.correctAnswer')}</p>
                   <p className="text-sm font-bold text-emerald-700 dark:text-emerald-300">
                     {currentAnswerRecord.correctAnswer}
                   </p>
                 </div>
               )}
               <div className="border-t border-current/10 pt-3">
-                <p className="text-xs font-black uppercase tracking-[0.18em] text-slate-500 dark:text-slate-400">Explanation</p>
+                <p className="text-xs font-black uppercase tracking-[0.18em] text-slate-500 dark:text-slate-400">{t('grammarQuiz.explanation')}</p>
                 <p className="mt-1 text-sm font-medium leading-relaxed text-slate-700 dark:text-slate-300">
                   {currentAnswerRecord.explanation}
                 </p>
@@ -744,14 +748,14 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
                     className="flex items-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-slate-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300"
                   >
                     <SkipForward size={14} />
-                    Skip
+                    {t('common.skip')}
                   </button>
                   <button
                     onClick={submitAnswer}
                     disabled={!currentUserAnswer}
                     className="flex-1 rounded-2xl bg-indigo-600 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white transition-colors hover:bg-indigo-700 disabled:bg-slate-300 dark:disabled:bg-slate-700"
                   >
-                    Check Answer
+                    {t('grammarQuiz.checkAnswer')}
                   </button>
                 </>
               ) : (
@@ -760,7 +764,7 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
                   onClick={nextQuestion}
                   className="flex-1 rounded-2xl bg-slate-950 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-slate-800 dark:bg-indigo-500 dark:hover:bg-indigo-400"
                 >
-                  {currentIndex === totalQuestions - 1 ? 'See Results →' : 'Next Question →'}
+                  {currentIndex === totalQuestions - 1 ? t('grammarQuiz.seeResults') : t('grammarQuiz.nextQuestion')}
                 </button>
               )}
             </div>
@@ -779,7 +783,7 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
                     ) : (
                       <Sparkles size={14} />
                     )}
-                    {aiLoading ? 'Generating question…' : 'Load one more with AI'}
+                    {aiLoading ? t('grammarQuiz.generating') : t('grammarQuiz.loadMoreAI')}
                   </button>
                 ) : null}
                 {aiError && (

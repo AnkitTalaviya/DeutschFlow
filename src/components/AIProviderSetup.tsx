@@ -15,6 +15,7 @@ import {
   X,
 } from 'lucide-react';
 
+import { useTranslation } from 'react-i18next';
 import { useAIProvider } from '../hooks/useAIProvider';
 import { useBodyScrollLock } from '../hooks/useBodyScrollLock';
 import { getGeminiPublicStatusLabel } from '../lib/ai/geminiKeyManager';
@@ -22,8 +23,6 @@ import { AI_PROVIDERS, resolveProviderModel } from '../lib/ai/providers';
 import { validateGeminiApiKeyFormat } from '../lib/ai/validation';
 import { cn } from '../lib/utils';
 
-const RESPONSIBLE_USAGE_NOTE =
-  'Use API keys that belong to you or that you are authorized to use. Respect Google AI Studio terms, quotas, and rate limits. Automatic fallback is designed for legitimate backup keys, not for bypassing usage policies.';
 
 function getStatusTone(status: string) {
   switch (status) {
@@ -41,6 +40,7 @@ function getStatusTone(status: string) {
 }
 
 export function AIProviderSetup() {
+  const { t } = useTranslation();
   const {
     setupState,
     closeSetup,
@@ -156,10 +156,10 @@ export function AIProviderSetup() {
 
   const title =
     setupState === 'reconnect'
-      ? 'Reconnect Google Gemini'
+      ? t('aiSetup.reconnectTitle')
       : setupState === 'required'
-        ? 'Add Google Gemini'
-        : 'Google Gemini API Keys';
+        ? t('aiSetup.addTitle')
+        : t('aiSetup.keysTitle');
 
   return (
     <AnimatePresence>
@@ -175,7 +175,7 @@ export function AIProviderSetup() {
               <button
                 onClick={closeSetup}
                 className="absolute right-5 top-5 z-10 flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-100 text-slate-500 transition-colors hover:text-slate-900 dark:bg-slate-800 dark:text-slate-400 dark:hover:text-white"
-                aria-label="Close Gemini settings"
+                aria-label={t('aiSetup.closeGeminiSettings')}
               >
                 <X size={18} />
               </button>
@@ -187,20 +187,19 @@ export function AIProviderSetup() {
                   <div className="inline-flex items-center gap-2 rounded-full border border-indigo-100 bg-indigo-50 px-3 py-1 dark:border-indigo-900/40 dark:bg-indigo-900/20">
                     <Sparkles size={14} className="text-indigo-600 dark:text-indigo-400" />
                     <span className="text-[10px] font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-300">
-                      Google GenAI
+                      {t('aiSetup.googleGenAI')}
                     </span>
                   </div>
                   <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white">{title}</h2>
                   <p className="text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-                    DeutschFlow stays usable without AI. Add a Gemini API key when you want generated stories,
-                    grammar explanations, themed flashcards, and vocabulary enrichment.
+                    {t('aiSetup.setupDesc')}
                   </p>
                 </div>
 
                 <section className="grid gap-4 md:grid-cols-[1fr_auto]">
                   <label className="block space-y-2">
                     <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                      Gemini model
+                      {t('aiSetup.geminiModel')}
                     </span>
                     <select
                       value={selectedModel}
@@ -230,13 +229,13 @@ export function AIProviderSetup() {
                   >
                     <div className="min-w-0">
                       <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                        Fallback
+                        {t('aiSetup.fallbackLabel')}
                       </p>
                       <p className="mt-1 text-sm font-bold text-slate-900 dark:text-white">
-                        Automatic key rotation
+                        {t('aiSetup.autoKeyRotation')}
                       </p>
                       <p className="mt-1 text-xs font-medium text-slate-500 dark:text-slate-400">
-                        {fallbackEnabled ? 'Backup keys will be tried when the active key is limited.' : 'Only the default key will be used.'}
+                        {fallbackEnabled ? t('aiSetup.fallbackEnabledDesc') : t('aiSetup.fallbackDisabledDesc')}
                       </p>
                     </div>
                     <button
@@ -252,10 +251,10 @@ export function AIProviderSetup() {
                       )}
                       role="switch"
                       aria-pressed={fallbackEnabled}
-                      aria-label="Toggle Gemini automatic fallback"
+                      aria-label={t('aiSetup.toggleFallback')}
                     >
                       <span className="text-[10px] font-black uppercase tracking-widest">
-                        {fallbackEnabled ? 'Enabled' : 'Off'}
+                        {fallbackEnabled ? t('aiSetup.enabled') : t('aiSetup.off')}
                       </span>
                       <span
                         className={cn(
@@ -278,10 +277,10 @@ export function AIProviderSetup() {
                   <div className="flex flex-wrap items-center justify-between gap-3">
                     <div>
                       <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                        Saved keys
+                        {t('aiSetup.savedKeys')}
                       </p>
                       <h3 className="mt-1 text-lg font-black tracking-tight text-slate-900 dark:text-white">
-                        Gemini API Keys
+                        {t('aiSetup.keysTitle')}
                       </h3>
                     </div>
                     <button
@@ -291,13 +290,13 @@ export function AIProviderSetup() {
                       className="inline-flex items-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-xs font-bold uppercase tracking-widest text-slate-600 transition-colors hover:border-slate-300 hover:text-slate-900 disabled:cursor-not-allowed disabled:text-slate-300 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:text-white dark:disabled:text-slate-600"
                     >
                       {validatingAll ? <Loader2 size={14} className="animate-spin" /> : <RefreshCcw size={14} />}
-                      <span>Validate all</span>
+                      <span>{t('aiSetup.validateAll')}</span>
                     </button>
                   </div>
 
                   {geminiKeys.length === 0 ? (
                     <div className="rounded-2xl border border-dashed border-slate-200 bg-white p-5 text-sm font-medium text-slate-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400">
-                      No Gemini keys saved yet. Static flashcards, grammar, phrasebook, and manual cards still work.
+                      {t('aiSetup.noKeysSaved')}
                     </div>
                   ) : (
                     <div className="space-y-3">
@@ -323,19 +322,19 @@ export function AIProviderSetup() {
                                   </span>
                                   {key.isDefault && (
                                     <span className="rounded-full bg-indigo-50 px-2.5 py-1 text-[9px] font-black uppercase tracking-widest text-indigo-600 dark:bg-indigo-900/20 dark:text-indigo-300">
-                                      Default
+                                      {t('aiSetup.defaultBadge')}
                                     </span>
                                   )}
                                   {isActive && (
                                     <span className="rounded-full bg-emerald-50 px-2.5 py-1 text-[9px] font-black uppercase tracking-widest text-emerald-600 dark:bg-emerald-900/20 dark:text-emerald-300">
-                                      Active
+                                      {t('aiSetup.activeBadge')}
                                     </span>
                                   )}
                                 </div>
 
                                 <label className="block space-y-1">
                                   <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                                    Label
+                                    {t('aiSetup.labelField')}
                                   </span>
                                   <input
                                     defaultValue={key.label}
@@ -353,7 +352,7 @@ export function AIProviderSetup() {
                                   <span>{key.maskedKey}</span>
                                   {key.cooldownUntil && (
                                     <span className="text-xs font-medium text-amber-600 dark:text-amber-300">
-                                      Cooldown until {new Date(key.cooldownUntil).toLocaleTimeString()}
+                                      {t('aiSetup.cooldownUntil', { time: new Date(key.cooldownUntil).toLocaleTimeString() })}
                                     </span>
                                   )}
                                 </div>
@@ -367,7 +366,7 @@ export function AIProviderSetup() {
                                     className="inline-flex items-center gap-2 rounded-2xl border border-slate-200 px-3 py-2 text-[10px] font-black uppercase tracking-widest text-slate-600 dark:border-slate-700 dark:text-slate-300"
                                   >
                                     <Star size={13} />
-                                    Default
+                                    {t('aiSetup.makeDefault')}
                                   </button>
                                 )}
                                 <button
@@ -377,7 +376,7 @@ export function AIProviderSetup() {
                                   className="inline-flex items-center gap-2 rounded-2xl border border-emerald-100 bg-emerald-50 px-3 py-2 text-[10px] font-black uppercase tracking-widest text-emerald-700 disabled:text-emerald-300 dark:border-emerald-900/40 dark:bg-emerald-900/20 dark:text-emerald-300"
                                 >
                                   {isValidating ? <Loader2 size={13} className="animate-spin" /> : <CheckCircle2 size={13} />}
-                                  Validate
+                                  {t('aiSetup.validate')}
                                 </button>
                                 <button
                                   type="button"
@@ -385,7 +384,7 @@ export function AIProviderSetup() {
                                   className="inline-flex items-center gap-2 rounded-2xl border border-rose-100 bg-rose-50 px-3 py-2 text-[10px] font-black uppercase tracking-widest text-rose-600 dark:border-rose-900/40 dark:bg-rose-900/20 dark:text-rose-300"
                                 >
                                   <Trash2 size={13} />
-                                  Remove
+                                  {t('aiSetup.remove')}
                                 </button>
                               </div>
                             </div>
@@ -399,17 +398,17 @@ export function AIProviderSetup() {
                 <section className="space-y-4 rounded-3xl border border-slate-100 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
                   <div>
                     <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                      Add key
+                      {t('aiSetup.addKey')}
                     </p>
                     <h3 className="mt-1 text-lg font-black tracking-tight text-slate-900 dark:text-white">
-                      Save a Gemini API key
+                      {t('aiSetup.saveAKey')}
                     </h3>
                   </div>
 
                   <div className="grid gap-3 sm:grid-cols-[0.8fr_1.2fr]">
                     <label className="block space-y-2">
                       <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                        Label
+                        {t('aiSetup.labelField')}
                       </span>
                       <input
                         value={keyLabel}
@@ -417,14 +416,14 @@ export function AIProviderSetup() {
                           setKeyLabel(event.target.value);
                           setFeedback(null);
                         }}
-                        placeholder={geminiKeys.length === 0 ? 'Main key' : `Backup key ${geminiKeys.length}`}
+                        placeholder={geminiKeys.length === 0 ? t('aiSetup.mainKeyLabel') : t('aiSetup.backupKeyLabel', { n: geminiKeys.length })}
                         className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-sm font-bold text-slate-900 outline-none focus:border-indigo-500 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
                       />
                     </label>
 
                     <label className="block space-y-2">
                       <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                        Gemini API key
+                        {t('aiSetup.geminiAPIKeyField')}
                       </span>
                       <div className="flex items-center overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-sm focus-within:border-indigo-500 dark:border-slate-700 dark:bg-slate-950">
                         <div className="pl-4 text-slate-400 dark:text-slate-500">
@@ -444,7 +443,7 @@ export function AIProviderSetup() {
                           type="button"
                           onClick={() => setShowKey((current) => !current)}
                           className="pr-4 text-slate-400 transition-colors hover:text-slate-700 dark:text-slate-500 dark:hover:text-slate-200"
-                          aria-label={showKey ? 'Hide key' : 'Show key'}
+                          aria-label={showKey ? t('aiSetup.hideKey') : t('aiSetup.showKey')}
                         >
                           {showKey ? <EyeOff size={16} /> : <Eye size={16} />}
                         </button>
@@ -458,8 +457,7 @@ export function AIProviderSetup() {
                             keyValidation.state === 'invalid' && 'text-rose-500 dark:text-rose-400',
                           )}
                         >
-                          {keyValidation.message ??
-                            'The key format looks good. DeutschFlow will run a lightweight validation before saving.'}
+                          {keyValidation.message ?? t('aiSetup.keyFormatGood')}
                         </p>
                       )}
                     </label>
@@ -490,28 +488,28 @@ export function AIProviderSetup() {
                     className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-slate-900 px-4 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-black disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100 dark:disabled:bg-slate-700 dark:disabled:text-slate-400"
                   >
                     {saving ? <Loader2 size={16} className="animate-spin" /> : <Save size={16} />}
-                    <span>{saving ? 'Saving and validating...' : 'Save key'}</span>
+                    <span>{saving ? t('aiSetup.savingValidating') : t('aiSetup.saveKey')}</span>
                   </button>
                 </section>
 
                 <section className="grid gap-3 sm:grid-cols-2">
                   <div className="rounded-2xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950">
                     <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                      Storage
+                      {t('aiSetup.storage')}
                     </p>
                     <p className="mt-2 text-sm font-bold text-slate-800 dark:text-slate-100">{storageLocationLabel}</p>
                     <p className="mt-2 text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-                      Raw keys stay on this device only. Firestore stores only non-sensitive Gemini metadata.
+                      {t('aiSetup.storageDesc')}
                     </p>
                   </div>
 
                   <div className="rounded-2xl border border-indigo-100 bg-indigo-50 p-4 dark:border-indigo-900/40 dark:bg-indigo-950/20">
                     <div className="flex items-center gap-2 text-indigo-600 dark:text-indigo-300">
                       <ShieldCheck size={16} />
-                      <p className="text-[10px] font-bold uppercase tracking-widest">Responsible usage</p>
+                      <p className="text-[10px] font-bold uppercase tracking-widest">{t('aiSetup.responsibleUsage')}</p>
                     </div>
                     <p className="mt-2 text-xs font-medium leading-relaxed text-indigo-700 dark:text-indigo-200">
-                      {RESPONSIBLE_USAGE_NOTE}
+                      {t('aiSetup.responsibleUsageNote')}
                     </p>
                   </div>
                 </section>

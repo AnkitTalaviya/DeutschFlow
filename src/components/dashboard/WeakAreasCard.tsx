@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { AlertTriangle, BookCheck, Star } from 'lucide-react';
 
 import { buildDisplayWord } from '../../lib/srs/defaults';
@@ -12,6 +13,7 @@ export function WeakAreasCard({
   weakWords: SRSItem[];
   weakGrammar: Array<GrammarProgressRecord & { topic: GrammarTopicDefinition | null }>;
 }) {
+  const { t } = useTranslation();
   return (
     <section className="grid gap-4 sm:grid-cols-2">
       <div className="rounded-[2rem] border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
@@ -20,8 +22,8 @@ export function WeakAreasCard({
             <AlertTriangle size={18} />
           </div>
           <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Weak Words</p>
-            <h2 className="mt-1 text-lg font-black tracking-tight text-slate-950 dark:text-white">Needs another pass</h2>
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('weakAreas.weakWords')}</p>
+            <h2 className="mt-1 text-lg font-black tracking-tight text-slate-950 dark:text-white">{t('weakAreas.needsPass')}</h2>
           </div>
         </div>
 
@@ -34,13 +36,13 @@ export function WeakAreasCard({
                   <p className="text-xs font-medium text-slate-500 dark:text-slate-400">{item.translation}</p>
                 </div>
                 <span className="rounded-full bg-rose-100 px-2.5 py-1 text-[10px] font-black uppercase tracking-[0.18em] text-rose-700 dark:bg-rose-950/40 dark:text-rose-300">
-                  {item.mistakeCount ?? 0} misses
+                  {t('weakAreas.misses', { count: item.mistakeCount ?? 0 })}
                 </span>
               </div>
             ))
           ) : (
             <p className="rounded-[1.3rem] bg-slate-50 px-4 py-5 text-sm font-medium text-slate-500 dark:bg-slate-950 dark:text-slate-400">
-              No obvious weak-card cluster right now. Your deck is balancing out nicely.
+              {t('weakAreas.noClusters')}
             </p>
           )}
         </div>
@@ -52,8 +54,8 @@ export function WeakAreasCard({
             <BookCheck size={18} />
           </div>
           <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Grammar Watchlist</p>
-            <h2 className="mt-1 text-lg font-black tracking-tight text-slate-950 dark:text-white">Topics to revisit</h2>
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('weakAreas.grammarWatchlist')}</p>
+            <h2 className="mt-1 text-lg font-black tracking-tight text-slate-950 dark:text-white">{t('weakAreas.topicsToRevisit')}</h2>
           </div>
         </div>
 
@@ -68,13 +70,13 @@ export function WeakAreasCard({
                   {entry.difficult && <Star size={16} className="text-amber-500" fill="currentColor" />}
                 </div>
                 <p className="mt-1 text-xs font-medium text-slate-500 dark:text-slate-400">
-                  {entry.topic?.summary ?? 'Open the grammar library to reload this backend topic.'}
+                  {entry.topic?.summary ?? t('weakAreas.openLibrary')}
                 </p>
               </div>
             ))
           ) : (
             <p className="rounded-[1.3rem] bg-slate-50 px-4 py-5 text-sm font-medium text-slate-500 dark:bg-slate-950 dark:text-slate-400">
-              Mark tricky grammar topics as difficult and they will appear here.
+              {t('weakAreas.markDifficult')}
             </p>
           )}
         </div>

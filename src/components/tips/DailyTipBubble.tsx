@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Bookmark, BookmarkCheck, Lightbulb, RefreshCw, Share2, ThumbsDown, ThumbsUp, X, Zap, History } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { useDailyTip } from '../../hooks/useDailyTip';
@@ -35,6 +36,7 @@ function TipModal({
   onClose: () => void;
   setView: (v: AppView) => void;
 }) {
+  const { t } = useTranslation();
   const { tip, state, markHelpful, toggleSaved, regenerate } = useDailyTip();
 
   // Lock body scroll while modal is mounted
@@ -108,7 +110,7 @@ function TipModal({
               <div className="h-3 w-4/6 rounded bg-slate-100 dark:bg-slate-800" />
             </div>
             <p className="text-xs text-slate-400 text-center pt-1">
-              {state === 'generating' ? 'Generating your tip…' : 'Loading…'}
+              {state === 'generating' ? t('tips.generating') : t('tips.loading')}
             </p>
           </div>
         )}
@@ -116,15 +118,15 @@ function TipModal({
         {state === 'no-ai' && (
           <div className="p-6 text-center space-y-3">
             <p className="text-3xl">✨</p>
-            <p className="font-black text-slate-900 dark:text-white">AI key needed</p>
+            <p className="font-black text-slate-900 dark:text-white">{t('tips.aiKeyNeeded')}</p>
             <p className="text-sm text-slate-500 dark:text-slate-400">
-              Set up a Gemini API key to unlock daily tips.
+              {t('tips.aiKeyDesc')}
             </p>
             <button
               onClick={() => { onClose(); setView('profile'); }}
               className="mt-2 inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-5 py-2.5 text-xs font-black uppercase tracking-widest text-white"
             >
-              Go to Settings
+              {t('tips.goToSettings')}
             </button>
           </div>
         )}
@@ -145,7 +147,7 @@ function TipModal({
                     {meta.emoji} {meta.label}
                   </span>
                 </div>
-                <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">Today's Tip</p>
+                <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">{t('tips.dailyTip')}</p>
               </div>
             </div>
 
@@ -177,7 +179,7 @@ function TipModal({
                 <div className="flex gap-3 rounded-2xl bg-amber-50 px-4 py-3 dark:bg-amber-950/20">
                   <Lightbulb size={16} className="text-amber-500 dark:text-amber-400 shrink-0 mt-0.5" />
                   <div>
-                    <p className="text-[10px] font-black uppercase tracking-wider text-amber-600 dark:text-amber-400">Memory Trick</p>
+                    <p className="text-[10px] font-black uppercase tracking-wider text-amber-600 dark:text-amber-400">{t('tips.memoryTrick')}</p>
                     <p className="text-xs font-medium text-amber-800 dark:text-amber-200 mt-1 leading-relaxed">{tip.memoryTrick}</p>
                   </div>
                 </div>
@@ -187,7 +189,7 @@ function TipModal({
                 <div className="flex gap-3 rounded-2xl bg-indigo-50 px-4 py-3 dark:bg-indigo-950/20">
                   <Zap size={16} className="text-indigo-500 dark:text-indigo-400 shrink-0 mt-0.5" />
                   <div>
-                    <p className="text-[10px] font-black uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Pro Tip</p>
+                    <p className="text-[10px] font-black uppercase tracking-wider text-indigo-600 dark:text-indigo-400">{t('tips.proTip')}</p>
                     <p className="text-xs font-medium text-indigo-800 dark:text-indigo-200 mt-1 leading-relaxed">{tip.proTip}</p>
                   </div>
                 </div>
@@ -206,7 +208,7 @@ function TipModal({
                 )}
               >
                 <ThumbsUp size={13} />
-                <span>Helpful</span>
+                <span>{t('tips.helpful')}</span>
               </button>
               <button
                 onClick={() => handleRate(false)}
@@ -251,7 +253,7 @@ function TipModal({
                 <Share2 size={18} />
                 {sharing && (
                   <span className="absolute -top-7 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-lg bg-slate-900 px-2 py-1 text-[10px] font-bold text-white dark:bg-white dark:text-slate-900">
-                    Copied!
+                    {t('tips.copied')}
                   </span>
                 )}
               </button>

@@ -2,6 +2,7 @@
 // Multiple awards are queued and shown one at a time.
 
 import { useEffect, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion } from 'motion/react';
 import { Zap } from 'lucide-react';
 import type { XpAward } from '../../lib/progress/learningSession';
@@ -19,6 +20,7 @@ interface XpToastProps {
 }
 
 export function XpToast({ award }: XpToastProps) {
+  const { t } = useTranslation();
   const [queue, setQueue]     = useState<QueuedToast[]>([]);
   const lastSeenRef           = useRef<XpAward | null>(null);
 
@@ -62,10 +64,10 @@ export function XpToast({ award }: XpToastProps) {
               className="shrink-0 fill-amber-400 text-amber-400"
             />
             <span className="text-sm font-bold leading-none text-white">
-              +{current.award.finalXp} XP
+              {t('xp.plusXp', { xp: current.award.finalXp })}
             </span>
             <span className="text-sm leading-none text-white/55">
-              • {current.award.label}
+              • {t(`xp.events.${current.award.eventType}`, { defaultValue: current.award.label })}
             </span>
           </motion.div>
         )}

@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { cn } from '../../lib/utils';
 import { SESSION_MODES, type SessionMode } from '../../lib/srs/queueBuilder';
 
@@ -8,10 +9,11 @@ interface SRSModeSelectorProps {
 }
 
 export function SRSModeSelector({ selected, counts, onChange }: SRSModeSelectorProps) {
+  const { t } = useTranslation();
   return (
     <div className="space-y-2">
       <p className="text-[10px] font-black uppercase tracking-[0.26em] text-slate-400 dark:text-slate-500">
-        Study mode
+        {t('srs.studyMode')}
       </p>
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
         {SESSION_MODES.map((mode) => {
@@ -38,7 +40,7 @@ export function SRSModeSelector({ selected, counts, onChange }: SRSModeSelectorP
                       : 'text-slate-700 dark:text-slate-300',
                   )}
                 >
-                  {mode.label}
+                  {t(`srs.mode_${mode.mode}_label`, { defaultValue: mode.label })}
                 </span>
                 <span
                   className={cn(
@@ -52,7 +54,7 @@ export function SRSModeSelector({ selected, counts, onChange }: SRSModeSelectorP
                 </span>
               </div>
               <p className="text-[10px] font-medium leading-tight text-slate-500 dark:text-slate-400">
-                {mode.description}
+                {t(`srs.mode_${mode.mode}_desc`, { defaultValue: mode.description })}
               </p>
             </button>
           );

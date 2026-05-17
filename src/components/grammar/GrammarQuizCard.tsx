@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { CheckCircle2, RotateCcw } from 'lucide-react';
 
 import { cn } from '../../lib/utils';
@@ -15,6 +16,7 @@ export function GrammarQuizCard({
   question: GrammarQuizQuestionDefinition;
   onScored: (questionId: string, score: number) => void;
 }) {
+  const { t } = useTranslation();
   const [selectedOption, setSelectedOption] = useState('');
   const [typedAnswer, setTypedAnswer] = useState('');
   const [orderedTokens, setOrderedTokens] = useState<string[]>([]);
@@ -79,7 +81,7 @@ export function GrammarQuizCard({
   return (
     <div className="space-y-4 rounded-[1.6rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950">
       <div>
-        <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">{question.type.replace('_', ' ')}</p>
+        <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">{t(`grammarQuiz.type_${question.type}`, { defaultValue: question.type.replace('_', ' ') })}</p>
         <p className="wrap-anywhere mt-2 text-sm font-black leading-relaxed text-slate-950 dark:text-white">{question.prompt}</p>
       </div>
 
@@ -106,7 +108,7 @@ export function GrammarQuizCard({
         <input
           value={typedAnswer}
           onChange={(event) => setTypedAnswer(event.target.value)}
-          placeholder="Type your answer"
+          placeholder={t('grammarQuiz.typeAnswer')}
           className="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-900 outline-none focus:border-indigo-500 dark:border-slate-800 dark:bg-slate-900 dark:text-white"
         />
       )}
@@ -129,7 +131,7 @@ export function GrammarQuizCard({
                 ))}
               </div>
             ) : (
-              <p className="text-sm font-medium text-slate-400 dark:text-slate-500">Tap tokens below to build the sentence.</p>
+              <p className="text-sm font-medium text-slate-400 dark:text-slate-500">{t('grammarQuiz.tapWords')}</p>
             )}
           </div>
 
@@ -153,14 +155,14 @@ export function GrammarQuizCard({
           disabled={!resolvedAnswer}
           className="rounded-full bg-slate-950 px-4 py-2 text-[10px] font-black uppercase tracking-[0.22em] text-white disabled:bg-slate-300 dark:bg-indigo-500 dark:disabled:bg-slate-700"
         >
-          Check answer
+          {t('grammarQuiz.checkAnswer')}
         </button>
         <button
           onClick={reset}
           className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-[10px] font-black uppercase tracking-[0.22em] text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
         >
           <RotateCcw size={12} />
-          Reset
+          {t('srs.resetFilters')}
         </button>
       </div>
 
@@ -175,7 +177,7 @@ export function GrammarQuizCard({
         >
           <div className="flex items-center gap-2 font-black">
             <CheckCircle2 size={16} />
-            {isCorrect ? 'Correct' : 'Try again'}
+            {isCorrect ? t('grammarQuiz.correctCount') : t('grammarQuiz.tryAgain')}
           </div>
           <p className="wrap-anywhere mt-2">{question.explanation}</p>
         </div>

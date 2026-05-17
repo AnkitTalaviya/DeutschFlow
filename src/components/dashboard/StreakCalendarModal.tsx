@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion } from 'motion/react';
 import { ChevronLeft, ChevronRight, Flame, X } from 'lucide-react';
 import { cn } from '../../lib/utils';
@@ -12,11 +13,10 @@ interface Props {
   studySessions: StudySessionSummary[];
 }
 
-const MONTHS = [
-  'January', 'February', 'March', 'April', 'May', 'June',
-  'July', 'August', 'September', 'October', 'November', 'December',
-];
-const DOW_LABELS = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
+const MONTH_KEYS = [
+  'january','february','march','april','may','june',
+  'july','august','september','october','november','december',
+] as const;
 
 function getLongestStreak(dates: Set<string>): number {
   if (dates.size === 0) return 0;
@@ -49,6 +49,9 @@ function toDateStr(year: number, month: number, day: number): string {
 }
 
 export function StreakCalendarModal({ open, onClose, streak, studySessions }: Props) {
+  const { t } = useTranslation();
+  const MONTHS    = MONTH_KEYS.map((k) => t(`streak.months.${k}`));
+  const DOW_LABELS: string[] = t('streak.dow', { returnObjects: true }) as string[];
   const today = new Date();
   const todayStr = toDateStr(today.getFullYear(), today.getMonth(), today.getDate());
 
@@ -135,7 +138,7 @@ export function StreakCalendarModal({ open, onClose, streak, studySessions }: Pr
             <div className="flex items-center justify-between px-5 pt-4 pb-3">
               <div className="flex items-center gap-2">
                 <Flame size={20} className="text-amber-500" />
-                <h2 className="text-lg font-black text-slate-950 dark:text-white">Streak History</h2>
+                <h2 className="text-lg font-black text-slate-950 dark:text-white">{t('streak.history')}</h2>
               </div>
               <button
                 type="button"
@@ -149,9 +152,9 @@ export function StreakCalendarModal({ open, onClose, streak, studySessions }: Pr
             {/* Stats row */}
             <div className="grid grid-cols-3 gap-3 px-5 pb-5">
               {[
-                { label: 'Current', value: `${streak}d`, color: 'text-amber-500' },
-                { label: 'Longest', value: `${longestStreak}d`, color: 'text-[#0E2547] dark:text-[#C9A24E]' },
-                { label: 'Total Days', value: String(studyDates.size), color: 'text-emerald-500' },
+                { label: t('streak.current'),   value: `${streak}d`,          color: 'text-amber-500' },
+                { label: t('streak.longest'),   value: `${longestStreak}d`,   color: 'text-[#0E2547] dark:text-[#C9A24E]' },
+                { label: t('streak.totalDays'), value: String(studyDates.size), color: 'text-emerald-500' },
               ].map(({ label, value, color }) => (
                 <div
                   key={label}
@@ -170,6 +173,7 @@ export function StreakCalendarModal({ open, onClose, streak, studySessions }: Pr
               <button
                 type="button"
                 onClick={prevMonth}
+                aria-label={t('weeklyChart.previousWeek')}
                 className="rounded-full p-2 text-slate-500 transition-colors hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800"
               >
                 <ChevronLeft size={18} />
@@ -181,6 +185,7 @@ export function StreakCalendarModal({ open, onClose, streak, studySessions }: Pr
                 type="button"
                 onClick={nextMonth}
                 disabled={isCurrentMonth}
+                aria-label={t('weeklyChart.nextWeek')}
                 className="rounded-full p-2 text-slate-500 transition-colors hover:bg-slate-100 disabled:opacity-25 dark:text-slate-400 dark:hover:bg-slate-800"
               >
                 <ChevronRight size={18} />
@@ -235,11 +240,11 @@ export function StreakCalendarModal({ open, onClose, streak, studySessions }: Pr
             <div className="flex items-center justify-center gap-5 px-5 pb-6 text-[11px] font-medium text-slate-500 dark:text-slate-400">
               <span className="flex items-center gap-1.5">
                 <span className="inline-flex h-4 w-4 items-center justify-center rounded bg-amber-400 text-[9px]">🔥</span>
-                Studied
+                {t('streak.studied')}
               </span>
               <span className="flex items-center gap-1.5">
                 <span className="inline-flex h-4 w-4 items-center justify-center rounded ring-2 ring-[#0E2547] text-[8px] font-black text-[#0E2547] dark:ring-[#C9A24E] dark:text-[#C9A24E]">T</span>
-                Today
+                {t('streak.today')}
               </span>
             </div>
           </motion.div>

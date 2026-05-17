@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { X, Type } from 'lucide-react';
 
 import type { ReadingPreferences } from '../../hooks/useReadingPreferences';
@@ -10,12 +11,13 @@ interface ReadingControlsProps {
 }
 
 export function ReadingControls({ prefs, onChange, onClose }: ReadingControlsProps) {
+  const { t } = useTranslation();
   return (
     <div className="rounded-[1.8rem] border border-slate-200 bg-white p-5 shadow-lg dark:border-slate-800 dark:bg-slate-900">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-2 text-slate-700 dark:text-slate-200">
           <Type size={15} />
-          <p className="text-sm font-black uppercase tracking-[0.2em]">Reading settings</p>
+          <p className="text-sm font-black uppercase tracking-[0.2em]">{t('grammarTopic.readingSettings')}</p>
         </div>
         <button
           onClick={onClose}
@@ -30,7 +32,7 @@ export function ReadingControls({ prefs, onChange, onClose }: ReadingControlsPro
         {/* Text size */}
         <div>
           <p className="mb-2 text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
-            Text size
+            {t('grammarTopic.textSize')}
           </p>
           <div className="flex gap-2">
             {(['small', 'medium', 'large', 'xl'] as const).map((size) => {
@@ -56,11 +58,11 @@ export function ReadingControls({ prefs, onChange, onClose }: ReadingControlsPro
         {/* Line spacing */}
         <div>
           <p className="mb-2 text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
-            Line spacing
+            {t('grammarTopic.lineSpacing')}
           </p>
           <div className="flex gap-2">
             {(['compact', 'comfortable', 'spacious'] as const).map((spacing) => {
-              const label = { compact: 'Compact', comfortable: 'Normal', spacious: 'Wide' }[spacing];
+              const label = t(`grammarTopic.spacing_${spacing}`, { defaultValue: spacing });
               return (
                 <button
                   key={spacing}
@@ -83,9 +85,9 @@ export function ReadingControls({ prefs, onChange, onClose }: ReadingControlsPro
         <div className="space-y-2">
           {(
             [
-              { key: 'showExamples', label: 'Show examples' },
-              { key: 'showTranslations', label: 'Show English translations' },
-            ] as const
+              { key: 'showExamples' as const, label: t('grammarTopic.showExamples') },
+              { key: 'showTranslations' as const, label: t('grammarTopic.showTranslations') },
+            ]
           ).map(({ key, label }) => (
             <button
               key={key}

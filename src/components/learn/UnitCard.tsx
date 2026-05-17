@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { CheckCircle2, ChevronRight, Clock, Lock, PlayCircle } from 'lucide-react';
 
 import type { LearningChapter, LearningChapterProgress } from '../../data/learn';
@@ -12,6 +13,7 @@ interface UnitCardProps {
 }
 
 export function UnitCard({ chapter, progress, isRecommended, onClick }: UnitCardProps) {
+  const { t } = useTranslation();
   const locked = progress.status === 'locked';
   const completed = progress.status === 'completed';
   const inProgress = progress.status === 'in_progress';
@@ -48,11 +50,11 @@ export function UnitCard({ chapter, progress, isRecommended, onClick }: UnitCard
             <div className="min-w-0">
               <div className="flex flex-wrap items-center gap-2">
                 <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
-                  Chapter {chapter.order}
+                  {t('learnPath.chapter', { order: chapter.order })}
                 </p>
                 {isRecommended && !locked && (
                   <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[9px] font-black uppercase tracking-widest text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300">
-                    Next
+                    {t('learnPath.next')}
                   </span>
                 )}
               </div>
@@ -87,9 +89,9 @@ export function UnitCard({ chapter, progress, isRecommended, onClick }: UnitCard
               <Clock size={11} />
               {chapter.estimatedMinutes} min
             </span>
-            <span>{chapter.activities.length} activities</span>
-            {inProgress && <span>Continue</span>}
-            {locked && <span>Complete previous chapter</span>}
+            <span>{t('learnPath.activities', { count: chapter.activities.length })}</span>
+            {inProgress && <span>{t('learnPath.continue')}</span>}
+            {locked && <span>{t('learnPath.completePrevious')}</span>}
           </div>
         </div>
       </div>

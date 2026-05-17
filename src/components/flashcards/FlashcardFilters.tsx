@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { SlidersHorizontal, X } from 'lucide-react';
 
 import { GERMAN_LEVELS } from '../../constants';
@@ -62,6 +63,7 @@ export function FlashcardFilters({
   onReset,
 }: FlashcardFiltersProps) {
   useBodyScrollLock(open);
+  const { t } = useTranslation();
 
   return (
     <div
@@ -84,8 +86,8 @@ export function FlashcardFilters({
               <SlidersHorizontal size={18} />
             </div>
             <div>
-              <h3 className="text-lg font-black tracking-tight text-slate-900 dark:text-white">Deck Filters</h3>
-              <p className="text-sm font-medium text-slate-500 dark:text-slate-400">{matchCount} cards match right now</p>
+              <h3 className="text-lg font-black tracking-tight text-slate-900 dark:text-white">{t('srs.deckFilters')}</h3>
+              <p className="text-sm font-medium text-slate-500 dark:text-slate-400">{t('srs.cardsMatch', { count: matchCount })}</p>
             </div>
           </div>
           <button
@@ -99,29 +101,29 @@ export function FlashcardFilters({
 
         <div className="space-y-5">
           <section className="space-y-3">
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Review Mode</p>
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('srs.reviewMode')}</p>
             <div className="flex flex-wrap gap-2">
               <FilterChip
                 active={filters.dueOnly}
-                label="Due Now"
+                label={t('srs.dueNow')}
                 onClick={() => onChange({ dueOnly: !filters.dueOnly })}
               />
               <FilterChip
                 active={filters.starredOnly}
-                label="Starred"
+                label={t('srs.starred')}
                 onClick={() => onChange({ starredOnly: !filters.starredOnly })}
               />
             </div>
           </section>
 
           <section className="space-y-3">
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Status</p>
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('srs.filterStatus')}</p>
             <div className="flex flex-wrap gap-2">
               {STATUS_OPTIONS.map((status) => (
                 <FilterChip
                   key={status}
                   active={filters.status === status}
-                  label={status === 'all' ? 'All' : status.replace('_', ' ')}
+                  label={status === 'all' ? t('srs.filterAll') : t(`srs.status_${status}`, { defaultValue: status.replace('_', ' ') })}
                   onClick={() => onChange({ status })}
                 />
               ))}
@@ -129,13 +131,13 @@ export function FlashcardFilters({
           </section>
 
           <section className="space-y-3">
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Part Of Speech</p>
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('srs.filterPartOfSpeech')}</p>
             <div className="flex flex-wrap gap-2">
               {PARTS_OF_SPEECH.map((entry) => (
                 <FilterChip
                   key={entry}
                   active={filters.partOfSpeech === entry}
-                  label={entry === 'all' ? 'All' : entry}
+                  label={entry === 'all' ? t('srs.filterAll') : t(`srs.pos_${entry}`, { defaultValue: entry })}
                   onClick={() => onChange({ partOfSpeech: entry })}
                 />
               ))}
@@ -143,11 +145,11 @@ export function FlashcardFilters({
           </section>
 
           <section className="space-y-3">
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Level</p>
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('srs.filterLevel')}</p>
             <div className="flex flex-wrap gap-2">
               <FilterChip
                 active={filters.level === 'all'}
-                label="All"
+                label={t('srs.filterAll')}
                 onClick={() => onChange({ level: 'all' })}
               />
               {GERMAN_LEVELS.map((level) => (
@@ -162,9 +164,9 @@ export function FlashcardFilters({
           </section>
 
           <section className="space-y-3">
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Theme</p>
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('srs.filterTheme')}</p>
             <div className="flex flex-wrap gap-2">
-              <FilterChip active={!filters.theme} label="Any Theme" onClick={() => onChange({ theme: '' })} />
+              <FilterChip active={!filters.theme} label={t('srs.anyTheme')} onClick={() => onChange({ theme: '' })} />
               {themes.map((theme) => (
                 <FilterChip
                   key={theme}
@@ -177,7 +179,7 @@ export function FlashcardFilters({
           </section>
 
           <section className="space-y-3">
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Session Size</p>
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('srs.sessionSize')}</p>
             <div className="flex flex-wrap gap-2">
               {LIMIT_OPTIONS.map((limit) => (
                 <FilterChip
@@ -196,13 +198,13 @@ export function FlashcardFilters({
             onClick={onReset}
             className="flex-1 rounded-2xl border border-slate-200 bg-white px-4 py-4 text-[10px] font-black uppercase tracking-widest text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
           >
-            Reset
+            {t('srs.resetFilters')}
           </button>
           <button
             onClick={onClose}
             className="flex-1 rounded-2xl bg-indigo-600 px-4 py-4 text-[10px] font-black uppercase tracking-widest text-white"
           >
-            Apply Filters
+            {t('srs.applyFilters')}
           </button>
         </div>
       </div>

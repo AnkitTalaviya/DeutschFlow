@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { ChevronDown, Database, Loader2, Sparkles, WandSparkles, ArrowLeft } from 'lucide-react';
 
 import { GERMAN_LEVELS } from '../../constants';
@@ -22,6 +23,7 @@ export function FlashcardThemeGenerator({
   existingItems,
   onSaveCards,
 }: FlashcardThemeGeneratorProps) {
+  const { t } = useTranslation();
   const { generateFlashcardsByTheme } = useAIClient();
   const { getFeatureAvailability, openSetup } = useAIProvider();
 
@@ -92,7 +94,7 @@ export function FlashcardThemeGenerator({
           .slice(0, count);
 
         if (staticCards.length === 0) {
-          setMessage(`No new backend cards found for ${theme} at ${level}.`);
+          setMessage(t('srs.noThemeCards', { theme, level }));
           return;
         }
 
@@ -100,7 +102,7 @@ export function FlashcardThemeGenerator({
         setPreviewCards(mapped);
 
         if (staticCards.length < count) {
-          setMessage(`Found ${staticCards.length} cards (requested ${count}).`);
+          setMessage(t('srs.foundCards', { found: staticCards.length, requested: count }));
         }
       } else {
         const result = await generateFlashcardsByTheme({ level, theme, count });
@@ -114,7 +116,7 @@ export function FlashcardThemeGenerator({
         });
 
         if (deduped.length === 0) {
-          setMessage('Everything in this generated pack is already in your deck. Try another theme or level.');
+          setMessage(t('srs.allDupes'));
           return;
         }
 
@@ -122,7 +124,7 @@ export function FlashcardThemeGenerator({
       }
     } catch (generationError) {
       console.error('Generating themed flashcards failed:', generationError);
-      setError('Could not generate flashcards right now. Please try again in a moment.');
+      setError(t('srs.genFailed'));
     } finally {
       setLoading(false);
     }
@@ -135,9 +137,9 @@ export function FlashcardThemeGenerator({
     try {
       await onSaveCards(previewCards, studyNow);
       setPreviewCards(null);
-      setMessage(`Successfully saved ${previewCards.length} cards.`);
+      setMessage(t('srs.savedCards', { count: previewCards.length }));
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Failed to save cards. Please try again.');
+      setError(e instanceof Error ? e.message : t('srs.batchSaveFail'));
       console.error(e);
     } finally {
       setSaving(false);
@@ -156,7 +158,7 @@ export function FlashcardThemeGenerator({
     const next = previewCards.filter((_, i) => i !== index);
     if (next.length === 0) {
       setPreviewCards(null);
-      setMessage('All cards removed from preview.');
+      setMessage(t('srs.allCardsRemoved'));
     } else {
       setPreviewCards(next);
     }
@@ -171,7 +173,7 @@ export function FlashcardThemeGenerator({
             className="flex items-center gap-2 text-sm font-semibold text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-colors"
           >
             <ArrowLeft size={16} />
-            Back to Options
+            {t('srs.backToOptions')}
           </button>
           <div className="flex gap-2">
             <button
@@ -179,7 +181,7 @@ export function FlashcardThemeGenerator({
               disabled={saving}
               className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 disabled:opacity-50"
             >
-              {saving ? 'Saving...' : 'Save Deck'}
+              {saving ? t('srs.saving') : t('srs.saveDeck')}
             </button>
             <button
               onClick={() => void handleSave(true)}
@@ -187,7 +189,7 @@ export function FlashcardThemeGenerator({
               className="flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-bold text-white hover:bg-indigo-700 disabled:bg-indigo-400 dark:disabled:bg-indigo-800"
             >
               {saving ? <Loader2 size={14} className="animate-spin" /> : <Sparkles size={14} />}
-              Save & Study Now
+              {t('srs.saveAndStudyNow')}
             </button>
           </div>
         </div>
@@ -212,14 +214,14 @@ export function FlashcardThemeGenerator({
     <section className="space-y-4">
       <div className="flex items-center gap-4 px-1">
         <h3 className="shrink-0 text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-          Theme Decks
+          {t('srs.themeDecks')}
         </h3>
         <div className="h-px flex-1 bg-slate-100 dark:bg-slate-800" />
       </div>
 
       <div className="space-y-4 rounded-[2rem] border border-slate-100 bg-white/90 p-5 shadow-[0_20px_60px_-30px_rgba(15,23,42,0.45)] backdrop-blur dark:border-slate-800 dark:bg-slate-900/95 dark:shadow-none">
         <div className="flex items-center justify-between gap-3">
-          <h3 className="text-xl font-black tracking-tight text-slate-900 dark:text-white">Build a fresh deck</h3>
+          <h3 className="text-xl font-black tracking-tight text-slate-900 dark:text-white">{t('srs.buildFreshDeck')}</h3>
           <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
             <WandSparkles size={18} />
           </div>
@@ -228,7 +230,7 @@ export function FlashcardThemeGenerator({
         <div className="grid gap-4 sm:grid-cols-2">
           <label className="space-y-2 sm:col-span-2">
             <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
-              Theme
+              {t('srs.filterTheme')}
             </span>
             <div className="relative">
               <select
@@ -247,7 +249,7 @@ export function FlashcardThemeGenerator({
           </label>
 
           <label className="space-y-2">
-            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Level</span>
+            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('srs.filterLevel')}</span>
             <div className="relative">
               <select
                 value={level}
@@ -265,7 +267,7 @@ export function FlashcardThemeGenerator({
           </label>
 
           <label className="space-y-2">
-            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Card Count</span>
+            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('srs.cardCount')}</span>
             <div className="relative">
               <select
                 value={count}
@@ -274,7 +276,7 @@ export function FlashcardThemeGenerator({
               >
                 {FLASHCARD_CARD_COUNTS.map((entry) => (
                   <option key={entry} value={entry}>
-                    {entry} cards
+                    {t('srs.cardCountOption', { count: entry })}
                   </option>
                 ))}
               </select>
@@ -294,7 +296,7 @@ export function FlashcardThemeGenerator({
             ) : (
               <Database size={14} />
             )}
-            Pre-Generated
+            {t('srs.preGenerated')}
           </button>
 
           <button
@@ -307,7 +309,7 @@ export function FlashcardThemeGenerator({
             ) : (
               <Sparkles size={14} />
             )}
-            {feature.enabled ? 'Generate with AI' : 'Add Gemini key'}
+            {feature.enabled ? t('srs.generateWithAI') : t('srs.addGeminiKey')}
           </button>
         </div>
 

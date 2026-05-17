@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Bot, Loader2, Search, Sparkles, Star, Wand2, X } from 'lucide-react';
 
 import { GERMAN_LEVELS } from '../../constants';
@@ -52,6 +53,7 @@ export function FlashcardCreateModal({
   const [feedback, setFeedback] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
 
+  const { t } = useTranslation();
   const autofillFeature = getFeatureAvailability('flashcard_enrichment');
   useBodyScrollLock(open);
 
@@ -112,10 +114,10 @@ export function FlashcardCreateModal({
           source: form.source ?? 'custom',
         }),
       );
-      setFeedback('Filled what I could from public dictionary sources. You can finish the rest manually.');
+      setFeedback(t('srs.dictFillOk'));
     } catch (autofillError) {
       console.error('Dictionary flashcard fill failed:', autofillError);
-      setError('I could not fill this card from public sources right now. You can still create it manually.');
+      setError(t('srs.dictFillFail'));
     } finally {
       setAutofilling(false);
     }
@@ -133,7 +135,7 @@ export function FlashcardCreateModal({
 
     if (!autofillFeature.enabled) {
       setAutofilling(false);
-      setError('Add a Gemini API key to generate flashcard details.');
+      setError(t('srs.needGeminiKey'));
       return;
     }
 
@@ -150,7 +152,7 @@ export function FlashcardCreateModal({
           source: form.source ?? 'custom',
         }),
       );
-      setFeedback('Generated translation, pronunciation, grammar info, examples, and level details with Gemini.');
+      setFeedback(t('srs.aiFillOk'));
     } catch (autofillError) {
       console.error('AI flashcard generation failed:', autofillError);
 
@@ -168,9 +170,9 @@ export function FlashcardCreateModal({
             source: form.source ?? 'custom',
           }),
         );
-        setFeedback('AI was unavailable, so I filled what I could from public dictionary sources.');
+        setFeedback(t('srs.aiFallback'));
       } catch {
-        setError('I could not generate flashcard details right now. You can still create the card manually.');
+        setError(t('srs.aiFillFail'));
       }
     } finally {
       setAutofilling(false);
@@ -189,7 +191,7 @@ export function FlashcardCreateModal({
       onClose();
     } catch (saveError) {
       console.error('Saving flashcard failed:', saveError);
-      setError('Could not save this flashcard right now.');
+      setError(t('srs.saveFail'));
     } finally {
       setSaving(false);
     }
@@ -212,10 +214,10 @@ export function FlashcardCreateModal({
       >
         <div className="flex items-start justify-between gap-4">
           <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-300">Flashcard Studio</p>
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-300">{t('srs.flashcardStudio')}</p>
             <h2 className="mt-1 text-2xl font-black tracking-tight text-slate-900 dark:text-white">{title}</h2>
             <p className="mt-2 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-              Start with a German word or phrase, then generate details or edit everything by hand.
+              {t('srs.flashcardStudioDesc')}
             </p>
           </div>
           <button
@@ -236,12 +238,10 @@ export function FlashcardCreateModal({
                 </div>
                 <div>
                   <p className="text-sm font-bold text-slate-900 dark:text-white">
-                    {autofillFeature.enabled ? 'Generate with AI is ready' : 'Manual mode still works'}
+                    {autofillFeature.enabled ? t('srs.aiReady') : t('srs.manualMode')}
                   </p>
                   <p className="text-xs text-slate-500 dark:text-slate-400">
-                    {autofillFeature.enabled
-                      ? 'Use Gemini to fill translation, pronunciation, CEFR level, and example sentences.'
-                      : 'Add a Gemini API key to generate flashcard details, or use free dictionary data and finish manually.'}
+                    {autofillFeature.enabled ? t('srs.aiReadyDesc') : t('srs.manualModeDesc')}
                   </p>
                 </div>
               </div>
@@ -250,7 +250,7 @@ export function FlashcardCreateModal({
                   onClick={() => openSetup(autofillFeature.setupMode)}
                   className="rounded-2xl bg-slate-900 px-4 py-3 text-[10px] font-black uppercase tracking-widest text-white dark:bg-white dark:text-slate-900"
                 >
-                  Connect AI
+                  {t('srs.connectAI')}
                 </button>
               )}
             </div>
@@ -258,7 +258,7 @@ export function FlashcardCreateModal({
 
           <div className="grid gap-3 sm:grid-cols-2">
             <label className="space-y-1 sm:col-span-2">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">German Word Or Phrase</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.germanWord')}</span>
               <div className="flex gap-2">
                 <input
                   value={form.word}
@@ -275,7 +275,7 @@ export function FlashcardCreateModal({
                 className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-4 py-3 text-[10px] font-black uppercase tracking-widest text-white shadow-lg shadow-indigo-200 transition-transform hover:-translate-y-0.5 disabled:bg-slate-300 disabled:shadow-none dark:shadow-none dark:disabled:bg-slate-700"
               >
                 {autofilling ? <Loader2 size={16} className="animate-spin" /> : <Wand2 size={16} />}
-                Generate with AI
+                {t('srs.generateWithAI')}
               </button>
               <button
                 onClick={() => void handleDictionaryFill()}
@@ -283,12 +283,12 @@ export function FlashcardCreateModal({
                 className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-[10px] font-black uppercase tracking-widest text-slate-700 transition-colors hover:bg-slate-50 disabled:border-slate-200 disabled:text-slate-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800 dark:disabled:text-slate-500"
               >
                 <Search size={16} />
-                Use Free Sources
+                {t('srs.useFreeSources')}
               </button>
             </div>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Translation</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.translation')}</span>
               <input
                 value={form.translation}
                 onChange={(event) => setForm((current) => ({ ...current, translation: event.target.value }))}
@@ -297,7 +297,7 @@ export function FlashcardCreateModal({
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Pronunciation</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.pronunciation')}</span>
               <input
                 value={form.pronunciation ?? ''}
                 onChange={(event) => setForm((current) => ({ ...current, pronunciation: event.target.value }))}
@@ -306,14 +306,14 @@ export function FlashcardCreateModal({
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Article / Gender</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.articleGender')}</span>
               <div className="grid grid-cols-2 gap-2">
                 <select
                   value={form.article ?? ''}
                   onChange={(event) => setForm((current) => ({ ...current, article: event.target.value as FlashcardDraft['article'] }))}
                   className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
                 >
-                  <option value="">None</option>
+                  <option value="">{t('srs.none')}</option>
                   <option value="der">der</option>
                   <option value="die">die</option>
                   <option value="das">das</option>
@@ -323,7 +323,7 @@ export function FlashcardCreateModal({
                   onChange={(event) => setForm((current) => ({ ...current, gender: event.target.value as FlashcardDraft['gender'] }))}
                   className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
                 >
-                  <option value="">None</option>
+                  <option value="">{t('srs.none')}</option>
                   <option value="masculine">masculine</option>
                   <option value="feminine">feminine</option>
                   <option value="neuter">neuter</option>
@@ -332,7 +332,7 @@ export function FlashcardCreateModal({
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Part Of Speech</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.partOfSpeech')}</span>
               <select
                 value={form.partOfSpeech ?? 'other'}
                 onChange={(event) => setForm((current) => ({ ...current, partOfSpeech: event.target.value as FlashcardPartOfSpeech }))}
@@ -347,7 +347,7 @@ export function FlashcardCreateModal({
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Theme</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.theme')}</span>
               <input
                 value={form.theme ?? ''}
                 onChange={(event) => setForm((current) => ({ ...current, theme: event.target.value }))}
@@ -356,7 +356,7 @@ export function FlashcardCreateModal({
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Level</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.level')}</span>
               <select
                 value={form.level ?? initialDraft.level ?? 'A1'}
                 onChange={(event) => setForm((current) => ({ ...current, level: event.target.value as FlashcardDraft['level'] }))}
@@ -371,7 +371,7 @@ export function FlashcardCreateModal({
             </label>
 
             <label className="space-y-1 sm:col-span-2">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Tags</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.tags')}</span>
               <input
                 value={Array.isArray(form.tags) ? form.tags.join(', ') : ''}
                 onChange={(event) =>
@@ -388,7 +388,7 @@ export function FlashcardCreateModal({
             {[0, 1].map((exampleIndex) => (
               <div key={exampleIndex} className="grid gap-3 sm:col-span-2 sm:grid-cols-2">
                 <label className="space-y-1">
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Example {exampleIndex + 1} (DE)</span>
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.exampleDE', { n: exampleIndex + 1 })}</span>
                   <textarea
                     rows={2}
                     value={form.examples?.[exampleIndex]?.de ?? ''}
@@ -405,7 +405,7 @@ export function FlashcardCreateModal({
                 </label>
 
                 <label className="space-y-1">
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Example {exampleIndex + 1} (EN)</span>
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.exampleEN', { n: exampleIndex + 1 })}</span>
                   <textarea
                     rows={2}
                     value={form.examples?.[exampleIndex]?.en ?? ''}
@@ -424,12 +424,12 @@ export function FlashcardCreateModal({
             ))}
 
             <label className="space-y-1 sm:col-span-2">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">Note</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.noteLabel')}</span>
               <textarea
                 rows={2}
                 value={form.notes ?? ''}
                 onChange={(event) => setForm((current) => ({ ...current, notes: event.target.value }))}
-                placeholder="Optional note for future reviews"
+                placeholder={t('srs.notePlaceholder')}
                 className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
               />
             </label>
@@ -445,7 +445,7 @@ export function FlashcardCreateModal({
             )}
           >
             <Star size={16} fill={form.isStarred ? 'currentColor' : 'none'} />
-            {form.isStarred ? 'Starred' : 'Star this card'}
+            {form.isStarred ? t('srs.starred') : t('srs.starThisCard')}
           </button>
 
           {feedback && (
@@ -465,7 +465,7 @@ export function FlashcardCreateModal({
               onClick={onClose}
               className="flex-1 rounded-2xl border border-slate-200 bg-white px-4 py-4 text-[10px] font-black uppercase tracking-widest text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
             >
-              Cancel
+              {t('srs.cancel')}
             </button>
             <button
               onClick={() => void handleSave()}

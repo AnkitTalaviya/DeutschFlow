@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { ArrowLeft, Bookmark, BookmarkCheck, ChevronRight, Filter, Lightbulb, Share2, ThumbsDown, ThumbsUp, X, Zap } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { useAuth } from '../../hooks/useAuth';
@@ -37,6 +38,7 @@ function TipDetailModal({
   onClose: () => void;
   onToggleSave: (id: string, saved: boolean) => void;
 }) {
+  const { t } = useTranslation();
   const meta = TIP_CATEGORY_META[tip.category];
   const [saved, setSaved] = useState(tip.saved);
   const [rateState, setRateState] = useState<'helpful' | 'not-helpful' | null>(
@@ -157,7 +159,7 @@ function TipDetailModal({
             <div className="flex gap-3 rounded-2xl bg-amber-50 px-4 py-3 dark:bg-amber-950/20">
               <Lightbulb size={16} className="text-amber-500 dark:text-amber-400 shrink-0 mt-0.5" />
               <div>
-                <p className="text-[10px] font-black uppercase tracking-wider text-amber-600 dark:text-amber-400">Memory Trick</p>
+                <p className="text-[10px] font-black uppercase tracking-wider text-amber-600 dark:text-amber-400">{t('tips.memoryTrick')}</p>
                 <p className="text-xs font-medium text-amber-800 dark:text-amber-200 mt-1 leading-relaxed">{tip.memoryTrick}</p>
               </div>
             </div>
@@ -167,7 +169,7 @@ function TipDetailModal({
             <div className="flex gap-3 rounded-2xl bg-indigo-50 px-4 py-3 dark:bg-indigo-950/20">
               <Zap size={16} className="text-indigo-500 dark:text-indigo-400 shrink-0 mt-0.5" />
               <div>
-                <p className="text-[10px] font-black uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Pro Tip</p>
+                <p className="text-[10px] font-black uppercase tracking-wider text-indigo-600 dark:text-indigo-400">{t('tips.proTip')}</p>
                 <p className="text-xs font-medium text-indigo-800 dark:text-indigo-200 mt-1 leading-relaxed">{tip.proTip}</p>
               </div>
             </div>
@@ -186,7 +188,7 @@ function TipDetailModal({
             )}
           >
             <ThumbsUp size={13} />
-            <span>Helpful</span>
+            <span>{t('tips.helpful')}</span>
           </button>
           <button
             onClick={() => handleRate(false)}
@@ -223,7 +225,7 @@ function TipDetailModal({
             <Share2 size={18} />
             {sharing && (
               <span className="absolute -top-7 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-lg bg-slate-900 px-2 py-1 text-[10px] font-bold text-white dark:bg-white dark:text-slate-900">
-                Copied!
+                {t('tips.copied')}
               </span>
             )}
           </button>
@@ -272,6 +274,7 @@ function TipRow({ tip, onClick }: { tip: DailyTip; onClick: () => void }) {
 // ── Page ──────────────────────────────────────────────────────────────────────
 
 export function TipHistoryPage({ onBack }: { onBack: () => void }) {
+  const { t } = useTranslation();
   const { user } = useAuth();
   const [tips, setTips] = useState<DailyTip[]>([]);
   const [loading, setLoading] = useState(true);
@@ -308,16 +311,16 @@ export function TipHistoryPage({ onBack }: { onBack: () => void }) {
             <ArrowLeft size={18} />
           </button>
           <div>
-            <h1 className="text-2xl font-black tracking-tight text-slate-900 dark:text-white">Tip History</h1>
-            <p className="text-xs font-medium text-slate-400 dark:text-slate-500">Your past German learning tips</p>
+            <h1 className="text-2xl font-black tracking-tight text-slate-900 dark:text-white">{t('tips.historyTitle')}</h1>
+            <p className="text-xs font-medium text-slate-400 dark:text-slate-500">{t('tips.historySubtitle')}</p>
           </div>
         </div>
 
         {/* Filter */}
         <div className="flex gap-2">
           {[
-            { id: false, label: 'All Tips' },
-            { id: true, label: '🔖 Saved' },
+            { id: false, label: t('tips.allTips') },
+            { id: true, label: `🔖 ${t('tips.saved')}` },
           ].map(({ id, label }) => (
             <button
               key={String(id)}
@@ -349,12 +352,12 @@ export function TipHistoryPage({ onBack }: { onBack: () => void }) {
           <div className="rounded-[2rem] border border-dashed border-slate-200 dark:border-slate-700 p-10 text-center">
             <p className="text-2xl mb-2">📚</p>
             <p className="font-black text-slate-900 dark:text-white">
-              {bookmarkedOnly ? 'No saved tips yet' : 'No tips yet'}
+              {bookmarkedOnly ? t('tips.noSavedTips') : t('tips.noTipsYet')}
             </p>
             <p className="text-sm text-slate-400 dark:text-slate-500 mt-1">
               {bookmarkedOnly
-                ? 'Bookmark tips to find them here.'
-                : 'Your daily tips will appear here.'}
+                ? t('tips.noSavedTipsDesc')
+                : t('tips.noTipsDesc')}
             </p>
           </div>
         ) : (

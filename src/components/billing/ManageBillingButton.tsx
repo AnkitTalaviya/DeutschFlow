@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { ExternalLink, Loader2 } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import { useBilling } from '../../hooks/useBilling';
 import { cn } from '../../lib/utils';
 
@@ -8,6 +9,7 @@ interface ManageBillingButtonProps {
 }
 
 export function ManageBillingButton({ className }: ManageBillingButtonProps) {
+  const { t } = useTranslation();
   const { managePortal } = useBilling();
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -18,7 +20,7 @@ export function ManageBillingButton({ className }: ManageBillingButtonProps) {
     try {
       await managePortal();
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Could not open billing portal.');
+      setError(e instanceof Error ? e.message : t('billing.couldNotOpenPortal'));
       setLoading(false);
     }
   };
@@ -35,7 +37,7 @@ export function ManageBillingButton({ className }: ManageBillingButtonProps) {
         )}
       >
         {loading ? <Loader2 size={14} className="animate-spin" /> : <ExternalLink size={14} />}
-        Manage Billing
+        {t('billing.manageBilling')}
       </button>
       {error && <p className="text-[10px] font-bold text-rose-500">{error}</p>}
     </div>

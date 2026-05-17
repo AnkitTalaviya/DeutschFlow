@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'motion/react';
 
 interface SplashScreenProps {
@@ -76,6 +77,7 @@ const css = `
 `;
 
 export function SplashScreen({ onComplete }: SplashScreenProps) {
+  const { t } = useTranslation();
   const [visible, setVisible] = useState(true);
   const [canSkip, setCanSkip] = useState(false);
 
@@ -258,7 +260,7 @@ export function SplashScreen({ onComplete }: SplashScreenProps) {
                 className="absolute bottom-10 text-[11px] font-semibold uppercase tracking-[0.32em]"
                 style={{ color: 'rgba(14,37,71,0.35)' }}
               >
-                Tap to continue
+                {t('splash.tapToContinue')}
               </motion.p>
             )}
           </AnimatePresence>

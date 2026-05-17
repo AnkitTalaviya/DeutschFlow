@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { AlertCircle } from 'lucide-react';
 
 import type { WeakTopic } from '../../lib/learn/recommendationEngine';
@@ -7,14 +8,16 @@ interface WeakTopicsPanelProps {
 }
 
 export function WeakTopicsPanel({ topics }: WeakTopicsPanelProps) {
+  const { t } = useTranslation();
+
   if (topics.length === 0) {
     return (
       <section className="rounded-3xl border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
         <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
-          Weak Topics
+          {t('learnPath.weakTopics')}
         </p>
         <p className="mt-2 text-sm font-bold text-slate-600 dark:text-slate-300">
-          No weak topics yet. Your review list will appear here after quizzes and flashcards.
+          {t('learnPath.weakTopicsEmpty')}
         </p>
       </section>
     );
@@ -25,7 +28,7 @@ export function WeakTopicsPanel({ topics }: WeakTopicsPanelProps) {
       <div className="flex items-center gap-2">
         <AlertCircle size={16} className="text-amber-500" />
         <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
-          Weak Topics
+          {t('learnPath.weakTopics')}
         </p>
       </div>
       <div className="mt-4 space-y-2">

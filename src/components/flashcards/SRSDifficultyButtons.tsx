@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { cn } from '../../lib/utils';
 import type { SRSItem, SRSRating } from '../../types';
 
@@ -18,6 +19,7 @@ export function SRSDifficultyButtons({
   onFlip,
   flipped,
 }: SRSDifficultyButtonsProps) {
+  const { t } = useTranslation();
   return (
     <div>
       {/* Show answer button — visible before flip */}
@@ -33,7 +35,7 @@ export function SRSDifficultyButtons({
           )}
           aria-label="Flip card to see answer"
         >
-          Show Answer
+          {t('srs.showAnswer')}
         </button>
       )}
 
@@ -52,7 +54,7 @@ export function SRSDifficultyButtons({
             )}
             aria-label={`Mark ${item.word} as Hard — save and review in a future session`}
           >
-            <span className="text-[13px] font-black uppercase tracking-[0.18em]">Hard</span>
+            <span className="text-[13px] font-black uppercase tracking-[0.18em]">{t('srs.hard')}</span>
           </button>
 
           {/* Known */}
@@ -67,7 +69,7 @@ export function SRSDifficultyButtons({
             )}
             aria-label={`Mark ${item.word} as Known — skip without saving`}
           >
-            <span className="text-[13px] font-black uppercase tracking-[0.18em]">Known</span>
+            <span className="text-[13px] font-black uppercase tracking-[0.18em]">{t('srs.known')}</span>
           </button>
         </div>
       )}

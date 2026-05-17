@@ -1,4 +1,5 @@
 import { Clock3, Flame, Sparkles, Trophy } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import logo from '../../assets/icon-mark.svg?url';
 
 interface DashboardHeroProps {
@@ -22,6 +23,7 @@ export function DashboardHero({
   estimatedMinutesToday,
   goalMinutes,
 }: DashboardHeroProps) {
+  const { t } = useTranslation();
   const goalProgress = Math.min(100, Math.round((estimatedMinutesToday / Math.max(goalMinutes, 1)) * 100));
 
   return (
@@ -30,27 +32,27 @@ export function DashboardHero({
         <div className="space-y-3">
           <div className="inline-flex items-center gap-2 rounded-full border border-[#C9A24E]/30 bg-white/80 px-3 py-1 text-[10px] font-black uppercase tracking-[0.24em] text-[#0E2547] shadow-sm dark:border-[#C9A24E]/20 dark:bg-slate-900/70 dark:text-[#C9A24E]">
             <img src={logo} alt="DeutschFlow AI" className="w-4 h-4 object-contain dark:brightness-0 dark:invert" />
-            Daily Learning HQ
+            {t('dashboard.dailyLearningHQ')}
           </div>
           <div>
-            <h1 className="text-3xl font-black tracking-tight text-slate-950 dark:text-white">Hallo, {firstName}</h1>
+            <h1 className="text-3xl font-black tracking-tight text-slate-950 dark:text-white">{t('dashboard.greeting', { name: firstName })}</h1>
             <p className="mt-1 max-w-sm text-sm font-medium leading-relaxed text-slate-600 dark:text-slate-300">
-              Keep your German momentum strong with deliberate review, one focused grammar bite, and one practical phrase set.
+              {t('dashboard.heroDesc')}
             </p>
           </div>
         </div>
         <div className="rounded-2xl bg-[#0E2547] px-3 py-2 text-right text-white dark:bg-[#C9A24E] dark:text-[#0E2547]">
-          <p className="text-[9px] font-black uppercase tracking-[0.22em] text-white/70">Level</p>
+          <p className="text-[9px] font-black uppercase tracking-[0.22em] text-white/70">{t('dashboard.level')}</p>
           <p className="text-xl font-black">{level}</p>
         </div>
       </div>
 
       <div className="mt-5 grid grid-cols-2 gap-3">
         {[
-          { label: 'Daily Goal', value: `${estimatedMinutesToday}/${goalMinutes}m`, detail: `${goalProgress}% complete`, icon: Clock3, accent: 'text-[#0E2547] dark:text-[#C9A24E]' },
-          { label: 'Streak', value: `${streak} days`, detail: 'Consistency compounds', icon: Flame, accent: 'text-amber-500 dark:text-amber-300' },
-          { label: 'XP', value: `${xp.toLocaleString()}`, detail: 'Lifetime progress', icon: Trophy, accent: 'text-emerald-600 dark:text-emerald-300' },
-          { label: 'Due Now', value: `${dueCount}`, detail: `${masteryPercent}% mastery`, icon: Sparkles, accent: 'text-rose-600 dark:text-rose-300' },
+          { label: t('dashboard.statDailyGoal'), value: `${estimatedMinutesToday}/${goalMinutes}m`, detail: t('dashboard.goalComplete', { progress: goalProgress }), icon: Clock3, accent: 'text-[#0E2547] dark:text-[#C9A24E]' },
+          { label: t('dashboard.statStreak'), value: t('common.days', { count: streak }), detail: t('dashboard.consistencyCompounds'), icon: Flame, accent: 'text-amber-500 dark:text-amber-300' },
+          { label: t('dashboard.statXP'), value: xp.toLocaleString(), detail: t('dashboard.lifetimeProgress'), icon: Trophy, accent: 'text-emerald-600 dark:text-emerald-300' },
+          { label: t('dashboard.statDueNow'), value: `${dueCount}`, detail: t('dashboard.masteryPercent', { percent: masteryPercent }), icon: Sparkles, accent: 'text-rose-600 dark:text-rose-300' },
         ].map((item) => {
           const Icon = item.icon;
           return (

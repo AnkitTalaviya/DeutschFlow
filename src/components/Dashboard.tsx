@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import {
   ArrowRight, BookOpen, Brain, ChevronRight,
   Flame, GraduationCap, Mic2, Sparkles, Star, Trophy, MessageSquare,
@@ -29,6 +30,7 @@ function queueCreateFlashcardIntent() {
 }
 
 export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
+  const { t } = useTranslation();
   const { profile, user } = useAuth();
   const { items } = useSRSDeck();
   const { getFeatureAvailability } = useAIProvider();
@@ -130,7 +132,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         </div>
 
         {/* Greeting */}
-        <h1 className="text-2xl font-black tracking-tight">Hallo, {firstName} 👋</h1>
+        <h1 className="text-2xl font-black tracking-tight">{t('dashboard.greeting', { name: firstName })} 👋</h1>
 
         {/* Stats row */}
         <div className="mt-3 flex items-center gap-4 text-sm font-bold text-white/80">
@@ -140,7 +142,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
             className="flex items-center gap-1.5 transition-opacity active:opacity-70"
           >
             <Flame size={14} className="text-amber-300" />
-            {profile.streak ?? 0}d streak
+            {t('dashboard.streakDays', { count: profile.streak ?? 0 })}
           </button>
           <span className="text-white/30">·</span>
           <span className="flex items-center gap-1.5">
@@ -156,7 +158,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
                 className="flex items-center gap-1.5 text-rose-300 underline-offset-2 hover:underline active:opacity-70 transition-opacity"
               >
                 <Brain size={14} />
-                {dueCount} due
+                {t('dashboard.dueNow', { count: dueCount })}
               </button>
             </>
           )}
@@ -165,7 +167,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         {/* Progress bar */}
         <div className="mt-4 space-y-1.5">
           <div className="flex items-center justify-between text-[10px] font-black uppercase tracking-wider text-white/60">
-            <span>Today's goal</span>
+            <span>{t('dashboard.todayGoal')}</span>
             <span>{progress.estimatedMinutesToday}/{dailyPlan.goalMinutes}m · {goalProgress}%</span>
           </div>
           <div className="h-1.5 overflow-hidden rounded-full bg-white/20">
@@ -196,10 +198,10 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
           </div>
           <div>
             <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-              {dueCount > 0 ? 'Continue Learning' : 'Flashcards'}
+              {dueCount > 0 ? t('dashboard.continueStudying') : t('dashboard.flashcards')}
             </p>
             <p className="mt-0.5 font-black text-slate-950 dark:text-white">
-              {dueCount > 0 ? `${dueCount} cards due now` : 'Queue is clear — great work!'}
+              {dueCount > 0 ? t('dashboard.cardsDue', { count: dueCount }) : t('dashboard.queueClear')}
             </p>
           </div>
         </div>
@@ -214,51 +216,51 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         className="space-y-2"
       >
         <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
-          All Features
+          {t('dashboard.allFeatures')}
         </p>
         <div className="grid grid-cols-3 gap-2.5">
           {[
             {
-              label: 'Learn Path',
-              sub: 'Grammar & lessons',
+              label: t('dashboard.learnPath'),
+              sub: t('dashboard.grammarLessons'),
               icon: GraduationCap,
               color: 'text-emerald-600 bg-emerald-50 dark:text-emerald-300 dark:bg-emerald-950/40',
               view: 'learn' as AppView,
             },
             {
-              label: 'Dictionary',
-              sub: 'Search & save',
+              label: t('dashboard.dictionary'),
+              sub: t('dashboard.searchSave'),
               icon: BookOpen,
               color: 'text-amber-600 bg-amber-50 dark:text-amber-300 dark:bg-amber-950/40',
               view: 'dictionary' as AppView,
             },
             {
-              label: 'Phrasebook',
-              sub: 'Real scenarios',
+              label: t('dashboard.phrasebook'),
+              sub: t('dashboard.realScenarios'),
               icon: MessageSquare,
               color: 'text-sky-600 bg-sky-50 dark:text-sky-300 dark:bg-sky-950/40',
               view: 'phrasebook' as AppView,
             },
             {
-              label: 'AI Stories',
-              sub: storyFeature.enabled ? 'Generate now' : 'Needs AI key',
+              label: t('dashboard.aiStories'),
+              sub: storyFeature.enabled ? t('dashboard.generateNow') : t('common.needsAIKey'),
               icon: Sparkles,
               color: storyFeature.enabled
                 ? 'text-[#0E2547] bg-[#0E2547]/8 dark:text-[#C9A24E] dark:bg-[#C9A24E]/10'
                 : 'text-slate-400 bg-slate-100 dark:text-slate-500 dark:bg-slate-800',
               view: (storyFeature.enabled ? 'story' : 'profile') as AppView,
-              badge: storyFeature.enabled ? 'AI' : undefined,
+              badge: storyFeature.enabled ? t('common.ai') : undefined,
             },
             {
-              label: 'Pronunciation',
-              sub: 'Speak & compare',
+              label: t('dashboard.pronunciation'),
+              sub: t('dashboard.speakCompare'),
               icon: Mic2,
               color: 'text-rose-600 bg-rose-50 dark:text-rose-300 dark:bg-rose-950/40',
               view: 'quiz' as AppView,
             },
             {
-              label: 'Starred',
-              sub: 'Saved words',
+              label: t('dashboard.starred'),
+              sub: t('dashboard.savedWords'),
               icon: Star,
               color: 'text-yellow-600 bg-yellow-50 dark:text-yellow-300 dark:bg-yellow-950/40',
               view: 'starred' as AppView,
@@ -294,7 +296,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         className="space-y-2"
       >
         <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
-          Today
+          {t('dashboard.today')}
         </p>
 
         {/* Word of the day */}
@@ -307,14 +309,14 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
               <BookOpen size={16} />
             </div>
             <div className="min-w-0">
-              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">Word of the day</p>
+              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">{t('dashboard.wordOfDay')}</p>
               {dailyWord ? (
                 <>
                   <p className="font-black text-slate-950 dark:text-white truncate">{dailyWord.word}</p>
                   <p className="text-xs font-medium text-slate-500 dark:text-slate-400 truncate">{dailyWord.translation}</p>
                 </>
               ) : (
-                <p className="font-black text-slate-400 dark:text-slate-500">Open dictionary to load words</p>
+                <p className="font-black text-slate-400 dark:text-slate-500">{t('dashboard.openDictionary')}</p>
               )}
             </div>
           </div>
@@ -329,7 +331,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
                 }}
                 className="rounded-xl border border-slate-200 px-2.5 py-1.5 text-[10px] font-black uppercase tracking-wider text-slate-500 dark:border-slate-700 dark:text-slate-400"
               >
-                Next
+                {t('common.next')}
               </button>
             )}
             <ChevronRight size={16} className="text-slate-300 dark:text-slate-600" />
@@ -346,9 +348,9 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
               <GraduationCap size={16} />
             </div>
             <div className="min-w-0">
-              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">Grammar bite</p>
+              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">{t('dashboard.grammarBite')}</p>
               <p className="font-black text-slate-950 dark:text-white truncate">
-                {grammarBite?.title ?? 'Open your learning path'}
+                {grammarBite?.title ?? t('dashboard.openLearningPath')}
               </p>
               {grammarBite?.summary && (
                 <p className="text-xs font-medium text-slate-500 dark:text-slate-400 truncate">{grammarBite.summary}</p>
@@ -368,8 +370,8 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
               <Brain size={16} />
             </div>
             <div>
-              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">Quick add</p>
-              <p className="font-black text-slate-950 dark:text-white">Create a flashcard</p>
+              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">{t('dashboard.quickAdd')}</p>
+              <p className="font-black text-slate-950 dark:text-white">{t('dashboard.createFlashcard')}</p>
             </div>
           </div>
           <ChevronRight size={16} className="shrink-0 text-slate-300 dark:text-slate-600" />

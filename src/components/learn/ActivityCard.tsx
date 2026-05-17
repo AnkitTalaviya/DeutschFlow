@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import {
   BookOpen,
   CheckCircle2,
@@ -34,6 +35,7 @@ interface ActivityCardProps {
 }
 
 export function ActivityCard({ activity, completed, locked, onAction }: ActivityCardProps) {
+  const { t } = useTranslation();
   const Icon = ACTIVITY_ICONS[activity.type] ?? MessageCircle;
   const disabled = locked || !activity.available;
 
@@ -70,7 +72,7 @@ export function ActivityCard({ activity, completed, locked, onAction }: Activity
                   : 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400',
               )}
             >
-              {activity.required ? 'Required' : 'Optional'}
+              {activity.required ? t('learnPath.required') : t('learnPath.optional')}
             </span>
           </div>
           <p className="mt-1 text-xs font-medium leading-5 text-slate-500 dark:text-slate-400">
@@ -94,7 +96,7 @@ export function ActivityCard({ activity, completed, locked, onAction }: Activity
               )}
             >
               <Play size={12} />
-              {completed ? 'Review' : activity.buttonLabel}
+              {completed ? t('learnPath.review') : activity.buttonLabel}
             </button>
           </div>
         </div>

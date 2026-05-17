@@ -1,4 +1,5 @@
 import { Flame, Lock, Users } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 import { useAuth } from '../../hooks/useAuth';
 import { canViewFollowersList, canViewFollowingList, canViewStats } from '../../lib/social/privacy';
@@ -15,6 +16,7 @@ export function UserProfileCard({
   onFollowers: () => void;
   onFollowing: () => void;
 }) {
+  const { t } = useTranslation();
   const { user, profile: currentProfile } = useAuth();
   const isSelf = user?.uid === profile.uid;
   const statsVisible = canViewStats(profile, isSelf);
@@ -39,7 +41,7 @@ export function UserProfileCard({
             {statsVisible && (
               <>
                 <span className="rounded-full bg-slate-100 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-                  {(profile.xp ?? 0).toLocaleString()} XP
+                  {(profile.xp ?? 0).toLocaleString()} {t('common.xp')}
                 </span>
                 <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-amber-600 dark:bg-amber-950/40 dark:text-amber-300">
                   <Flame size={11} fill="currentColor" />
@@ -62,7 +64,7 @@ export function UserProfileCard({
           <p className="flex items-center justify-center gap-1 text-lg font-black text-slate-950 dark:text-white">
             {followersVisible ? followersCount : <Lock size={16} />}
           </p>
-          <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">Followers</p>
+          <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">{t('social.followers')}</p>
         </button>
         <button
           type="button"
@@ -73,7 +75,7 @@ export function UserProfileCard({
           <p className="flex items-center justify-center gap-1 text-lg font-black text-slate-950 dark:text-white">
             {followingVisible ? followingCount : <Lock size={16} />}
           </p>
-          <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">Following</p>
+          <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">{t('social.following')}</p>
         </button>
         {!isSelf && (
           <div className="rounded-2xl bg-emerald-50 px-3 py-3 text-center dark:bg-emerald-950/20">
@@ -81,7 +83,7 @@ export function UserProfileCard({
               <Users size={16} />
               {mutualCount}
             </p>
-            <p className="text-[10px] font-black uppercase tracking-widest text-emerald-600/70 dark:text-emerald-300/70">Mutual</p>
+            <p className="text-[10px] font-black uppercase tracking-widest text-emerald-600/70 dark:text-emerald-300/70">{t('social.mutual')}</p>
           </div>
         )}
       </div>

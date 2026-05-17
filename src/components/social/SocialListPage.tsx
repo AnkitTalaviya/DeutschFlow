@@ -1,4 +1,5 @@
 import { ArrowLeft, Users } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 import { useFollowersList } from '../../hooks/useFollowersList';
 import { useFollowingList } from '../../hooks/useFollowingList';
@@ -19,11 +20,12 @@ export function SocialListPage({
   onBack: () => void;
   onOpenProfile: (uid: string) => void;
 }) {
+  const { t } = useTranslation();
   const followers = useFollowersList(type === 'followers' ? profile.uid : undefined);
   const following = useFollowingList(type === 'following' ? profile.uid : undefined);
   const active = type === 'followers' ? followers : following;
-  const title = type === 'followers' ? 'Followers' : 'Following';
-  const empty = type === 'followers' ? 'No followers yet' : 'Not following anyone yet';
+  const title = type === 'followers' ? t('social.followers') : t('social.following');
+  const empty = type === 'followers' ? t('social.noFollowers') : t('social.noFollowing');
   const isPrivate =
     type === 'followers'
       ? !canViewFollowersList(profile) && currentUid !== profile.uid
@@ -37,7 +39,7 @@ export function SocialListPage({
             type="button"
             onClick={onBack}
             className="flex h-11 w-11 items-center justify-center rounded-2xl border border-slate-200 bg-white text-slate-600 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
-            aria-label="Back"
+            aria-label={t('common.back')}
           >
             <ArrowLeft size={19} />
           </button>
@@ -45,7 +47,7 @@ export function SocialListPage({
         </header>
         <div className="rounded-[2rem] border border-dashed border-slate-200 bg-white p-8 text-center dark:border-slate-800 dark:bg-slate-900">
           <Users size={36} className="mx-auto text-slate-300 dark:text-slate-700" />
-          <p className="mt-3 text-sm font-bold text-slate-500 dark:text-slate-400">This list is private.</p>
+          <p className="mt-3 text-sm font-bold text-slate-500 dark:text-slate-400">{t('social.listPrivate')}</p>
         </div>
       </div>
     );
@@ -58,7 +60,7 @@ export function SocialListPage({
           type="button"
           onClick={onBack}
           className="flex h-11 w-11 items-center justify-center rounded-2xl border border-slate-200 bg-white text-slate-600 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
-          aria-label="Back"
+          aria-label={t('common.back')}
         >
           <ArrowLeft size={19} />
         </button>

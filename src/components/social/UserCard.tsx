@@ -1,4 +1,5 @@
 import { UserRoundCheck } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 import { useFollowState } from '../../hooks/useFollowState';
 import { canViewStats } from '../../lib/social/privacy';
@@ -15,6 +16,7 @@ export function UserCard({
   currentUid?: string;
   onOpenProfile?: (uid: string) => void;
 }) {
+  const { t } = useTranslation();
   const followState = useFollowState(user.uid);
   const statsVisible = canViewStats(user, currentUid === user.uid);
 
@@ -37,7 +39,7 @@ export function UserCard({
             {followState.isMutual && (
               <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-emerald-50 px-2 py-1 text-[9px] font-black uppercase tracking-widest text-emerald-600 dark:bg-emerald-950/30 dark:text-emerald-300">
                 <UserRoundCheck size={10} />
-                Friends
+                {t('social.friends')}
               </span>
             )}
           </div>
@@ -46,8 +48,8 @@ export function UserCard({
             <span className="rounded-full bg-indigo-50 px-2.5 py-1 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
               {user.level}
             </span>
-            {statsVisible && <span>{(user.xp ?? 0).toLocaleString()} XP</span>}
-            {statsVisible && <span>{user.streak ?? 0} day streak</span>}
+            {statsVisible && <span>{(user.xp ?? 0).toLocaleString()} {t('common.xp')}</span>}
+            {statsVisible && <span>{t('profile.dayStreak', { count: user.streak ?? 0 })}</span>}
           </div>
         </div>
       </button>

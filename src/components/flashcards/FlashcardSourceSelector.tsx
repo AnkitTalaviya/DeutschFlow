@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Database, Sparkles } from 'lucide-react';
 import { clsx } from 'clsx';
 
@@ -10,6 +11,7 @@ interface FlashcardSourceSelectorProps {
 }
 
 export function FlashcardSourceSelector({ source, onSourceChange, aiConnected, onOpenSetup }: FlashcardSourceSelectorProps) {
+  const { t } = useTranslation();
   return (
     <div className="grid gap-3 sm:grid-cols-2">
       <button
@@ -26,10 +28,10 @@ export function FlashcardSourceSelector({ source, onSourceChange, aiConnected, o
         </div>
         <div>
           <h4 className={clsx("text-sm font-bold", source === 'static' ? "text-indigo-900 dark:text-indigo-100" : "text-slate-900 dark:text-white")}>
-            Pre-generated Deck
+            {t('srs.preGenDeck')}
           </h4>
           <p className={clsx("mt-1 text-xs", source === 'static' ? "text-indigo-700 dark:text-indigo-300" : "text-slate-500 dark:text-slate-400")}>
-            Free, instant, and offline-friendly static vocabulary.
+            {t('srs.preGenDesc')}
           </p>
         </div>
       </button>
@@ -51,8 +53,8 @@ export function FlashcardSourceSelector({ source, onSourceChange, aiConnected, o
       >
         {!aiConnected && (
           <div className="absolute inset-0 bg-slate-50/50 backdrop-blur-[1px] dark:bg-slate-950/50 z-10 flex flex-col items-center justify-center p-4 text-center">
-             <p className="text-xs font-bold text-slate-600 dark:text-slate-300 mb-1">AI Locked</p>
-             <p className="text-[10px] text-slate-500 dark:text-slate-400">Click to add Gemini key</p>
+             <p className="text-xs font-bold text-slate-600 dark:text-slate-300 mb-1">{t('srs.aiLocked')}</p>
+             <p className="text-[10px] text-slate-500 dark:text-slate-400">{t('srs.clickToAddGeminiKey')}</p>
           </div>
         )}
         <div className={clsx("rounded-lg p-2", source === 'ai' ? "bg-indigo-100 text-indigo-600 dark:bg-indigo-900/50 dark:text-indigo-400" : "bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400")}>
@@ -60,10 +62,10 @@ export function FlashcardSourceSelector({ source, onSourceChange, aiConnected, o
         </div>
         <div>
           <h4 className={clsx("text-sm font-bold", source === 'ai' ? "text-indigo-900 dark:text-indigo-100" : "text-slate-900 dark:text-white")}>
-            Generate with AI
+            {t('srs.generateWithAI')}
           </h4>
           <p className={clsx("mt-1 text-xs", source === 'ai' ? "text-indigo-700 dark:text-indigo-300" : "text-slate-500 dark:text-slate-400")}>
-            Fresh, custom AI-generated flashcards using your API key.
+            {t('srs.aiGenDesc')}
           </p>
         </div>
       </button>

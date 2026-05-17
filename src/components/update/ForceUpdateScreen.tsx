@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Capacitor } from '@capacitor/core';
 import { App as CapacitorApp } from '@capacitor/app';
 import { Browser } from '@capacitor/browser';
@@ -8,6 +9,7 @@ import logo from '../../assets/icon-mark.svg?url';
 import { useVersion } from '../../context/VersionContext';
 
 export function ForceUpdateScreen() {
+  const { t } = useTranslation();
   const { config, currentVersion, latestVersion } = useVersion();
 
   // Swallow the Android hardware back button — user MUST update.
@@ -42,10 +44,8 @@ export function ForceUpdateScreen() {
     }
   };
 
-  const title = config?.updateTitle ?? 'Update Required';
-  const message =
-    config?.updateMessage ??
-    'Please update DeutschFlow AI to the latest version to continue.';
+  const title = config?.updateTitle ?? t('update.defaultTitle');
+  const message = config?.updateMessage ?? t('update.defaultMessage');
 
   return (
     <motion.div
@@ -112,7 +112,7 @@ export function ForceUpdateScreen() {
         >
           <div className="flex items-center justify-between">
             <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">
-              Installed
+              {t('update.installed')}
             </span>
             <span className="text-sm font-black font-mono text-rose-400">
               v{currentVersion || '—'}
@@ -121,7 +121,7 @@ export function ForceUpdateScreen() {
           <div className="h-px w-full bg-white/10" />
           <div className="flex items-center justify-between">
             <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">
-              Required
+              {t('update.required')}
             </span>
             <span className="text-sm font-black font-mono text-emerald-400">
               v{latestVersion || '—'}
@@ -138,7 +138,7 @@ export function ForceUpdateScreen() {
           className="w-full flex items-center justify-center gap-3 rounded-2xl bg-[#C9A24E] hover:bg-[#d4af5f] active:scale-[0.97] px-6 py-4 font-black text-[#0E2547] text-base shadow-2xl shadow-black/40 transition-all duration-150"
         >
           <Smartphone size={20} />
-          Update Now
+          {t('update.updateNow')}
         </motion.button>
 
         <motion.p
@@ -147,7 +147,7 @@ export function ForceUpdateScreen() {
           transition={{ delay: 0.65 }}
           className="text-[11px] text-slate-500 font-semibold uppercase tracking-widest"
         >
-          DeutschFlow AI · Mandatory Update
+          {t('update.mandatoryFooter')}
         </motion.p>
       </div>
     </motion.div>

@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { ArrowRight, Sparkles } from 'lucide-react';
 
 import type { LearningChapter } from '../../data/learn';
@@ -8,14 +9,16 @@ interface RecommendedNextProps {
 }
 
 export function RecommendedNext({ chapter, onOpen }: RecommendedNextProps) {
+  const { t } = useTranslation();
+
   if (!chapter) {
     return (
       <section className="rounded-3xl border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
         <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
-          Recommended Next
+          {t('learnPath.recommendedNext')}
         </p>
         <p className="mt-2 text-sm font-bold text-slate-600 dark:text-slate-300">
-          This level is clear for now. Review flashcards or switch levels when you are ready.
+          {t('learnPath.levelClear')}
         </p>
       </section>
     );
@@ -32,10 +35,10 @@ export function RecommendedNext({ chapter, onOpen }: RecommendedNextProps) {
       </span>
       <span className="min-w-0 flex-1">
         <span className="block text-[10px] font-black uppercase tracking-widest text-emerald-700 dark:text-emerald-300">
-          Recommended Next
+          {t('learnPath.recommendedNext')}
         </span>
         <span className="mt-1 block text-sm font-black text-slate-900 dark:text-white">
-          Chapter {chapter.order}: {chapter.title}
+          {t('learnPath.chapter', { order: chapter.order })}: {chapter.title}
         </span>
         <span className="mt-0.5 block text-xs font-medium text-slate-600 dark:text-slate-400">
           {chapter.realLifeGoal}

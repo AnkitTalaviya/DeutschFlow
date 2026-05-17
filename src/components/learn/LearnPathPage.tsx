@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { BookOpen, GraduationCap, Loader2 } from 'lucide-react';
 
 import { CEFR_LEVEL_DETAILS } from '../../data/cefrLevels';
@@ -21,6 +22,7 @@ interface LearnPathPageProps {
 }
 
 export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPageProps) {
+  const { t } = useTranslation();
   const {
     selectedLevel,
     setSelectedLevel,
@@ -65,10 +67,10 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
 
   const courseTitle = useMemo(() => {
     if (selectedLevel === 'A1' || selectedLevel === 'A2' || selectedLevel === 'B1') {
-      return `${selectedLevel} Course`;
+      return t('learnPath.courseTitle', { level: selectedLevel });
     }
-    return `${selectedLevel} Roadmap`;
-  }, [selectedLevel]);
+    return t('learnPath.roadmapTitle', { level: selectedLevel });
+  }, [selectedLevel, t]);
 
   const openChapter = (chapter: LearningChapter) => {
     void learningPathRepository
@@ -81,7 +83,7 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
       <div className="mx-auto flex min-h-[50dvh] max-w-3xl items-center justify-center pb-8">
         <div className="inline-flex items-center gap-3 rounded-3xl border border-slate-100 bg-white px-5 py-4 text-sm font-black text-slate-500 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
           <Loader2 size={18} className="animate-spin" />
-          Loading lesson progress...
+          {t('learnPath.loadingProgress')}
         </div>
       </div>
     );
@@ -109,10 +111,10 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
           </div>
           <div className="min-w-0">
             <h1 className="truncate text-2xl font-black tracking-tight text-slate-900 dark:text-white">
-              Learning Path
+              {t('learnPath.title')}
             </h1>
             <p className="text-xs font-bold text-slate-400 dark:text-slate-500">
-              Chapter-based German course, A1 to C2
+              {t('learnPath.subtitle')}
             </p>
           </div>
         </div>
@@ -122,7 +124,7 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
           className="inline-flex flex-shrink-0 items-center gap-1.5 rounded-2xl border border-slate-200 bg-white px-3 py-2 text-[10px] font-black uppercase tracking-widest text-slate-500 transition-colors hover:text-slate-900 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400 dark:hover:text-white"
         >
           <BookOpen size={13} />
-          Library
+          {t('learnPath.library')}
         </button>
       </header>
 
@@ -139,12 +141,12 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
             </h2>
             <p className="mt-2 text-sm font-semibold leading-6 text-slate-600 dark:text-slate-300">
               {selectedLevel === 'A1'
-                ? 'A complete beginner path with grammar, flashcards, pronunciation, reading, listening, writing, and quiz practice.'
+                ? t('learnPath.descA1')
                 : selectedLevel === 'A2'
-                ? 'Continue from A1 with daily routines, past tense, modal verbs, comparison, and real-life German communication.'
+                ? t('learnPath.descA2')
                 : selectedLevel === 'B1'
-                ? 'Move beyond basics — narrate stories, give opinions, handle formal situations, and master passive and Konjunktiv II.'
-                : 'This level is staged without broken links while the full course content is being expanded.'}
+                ? t('learnPath.descB1')
+                : t('learnPath.descOther')}
             </p>
           </div>
           <div className="rounded-2xl bg-slate-50 px-4 py-3 text-right dark:bg-slate-800">
@@ -163,10 +165,10 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
         <div className="mb-3 flex items-end justify-between gap-3">
           <div>
             <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
-              Chapters
+              {t('learnPath.chapters')}
             </p>
             <p className="mt-1 text-sm font-bold text-slate-600 dark:text-slate-300">
-              Start a chapter, then load only the activity you want.
+              {t('learnPath.chaptersHint')}
             </p>
           </div>
         </div>

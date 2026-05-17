@@ -1,9 +1,11 @@
 import { useState } from 'react';
 import { Trash2 } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import { useDeleteAccount } from '../../hooks/useDeleteAccount';
 import { DeleteAccountConfirm } from './DeleteAccountConfirm';
 
 export function DeleteAccountSection() {
+  const { t } = useTranslation();
   const [showConfirm, setShowConfirm] = useState(false);
   const { deleteAccount, loading, error } = useDeleteAccount();
 
@@ -19,9 +21,9 @@ export function DeleteAccountSection() {
             <Trash2 size={18} />
           </div>
           <div className="text-left">
-            <p className="text-sm font-black">Delete account</p>
+            <p className="text-sm font-black">{t('settings.deleteAccountLabel')}</p>
             <p className="mt-0.5 text-xs font-medium text-rose-400 dark:text-rose-500">
-              Permanently remove all data
+              {t('settings.deleteAccountHint')}
             </p>
           </div>
         </div>

@@ -1,4 +1,5 @@
 import { Flame, Star, UserRoundCheck } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 import { useFollowState } from '../../hooks/useFollowState';
 import { canViewStats } from '../../lib/social/privacy';
@@ -31,6 +32,7 @@ export function UserListItem({
   currentUid?: string;
   onOpenProfile?: (uid: string) => void;
 }) {
+  const { t } = useTranslation();
   const followState = useFollowState(user.uid);
   const statsVisible = canViewStats(user, currentUid === user.uid);
 
@@ -48,13 +50,13 @@ export function UserListItem({
             {followState.isMutual && (
               <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-emerald-50 px-2 py-0.5 text-[9px] font-black uppercase tracking-widest text-emerald-600 dark:bg-emerald-950/30 dark:text-emerald-300">
                 <UserRoundCheck size={10} />
-                Mutual
+                {t('social.mutual')}
               </span>
             )}
             {!followState.isFollowing && followState.followsMe && (
               <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-amber-50 px-2 py-0.5 text-[9px] font-black uppercase tracking-widest text-amber-600 dark:bg-amber-950/30 dark:text-amber-300">
                 <Star size={10} />
-                Follows you
+                {t('social.followsYou')}
               </span>
             )}
           </div>
@@ -65,7 +67,7 @@ export function UserListItem({
             <span className="text-indigo-600 dark:text-indigo-300">{user.level}</span>
             {statsVisible && (
               <>
-                <span>{(user.xp ?? 0).toLocaleString()} XP</span>
+                <span>{(user.xp ?? 0).toLocaleString()} {t('common.xp')}</span>
                 <span className="inline-flex items-center gap-1 text-orange-500">
                   <Flame size={11} fill="currentColor" />
                   {user.streak ?? 0}

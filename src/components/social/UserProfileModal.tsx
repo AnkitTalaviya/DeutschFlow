@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { RealtimeSubscription } from 'appwrite';
 import { BookOpen, X } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import { motion } from 'motion/react';
 
 import { useAuth } from '../../hooks/useAuth';
@@ -27,6 +28,7 @@ export function UserProfileModal({
   onOpenProfile: (uid: string) => void;
 }) {
   useBodyScrollLock(true);
+  const { t } = useTranslation();
   const { user, profile: currentProfile } = useAuth();
   const followState = useFollowState(uid);
   const [profile, setProfile] = useState<SocialUserSummary | null>(null);
@@ -132,7 +134,7 @@ export function UserProfileModal({
 
               {canSeeWords && (
                 <section className="rounded-[2rem] border border-slate-100 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
-                  <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400">Learned today</p>
+                  <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400">{t('social.learnedToday')}</p>
                   {todayWords.length > 0 ? (
                     <div className="mt-3 flex flex-wrap gap-2">
                       {todayWords.map((entry, index) => (
@@ -143,7 +145,7 @@ export function UserProfileModal({
                     </div>
                   ) : (
                     <p className="mt-3 rounded-2xl border border-dashed border-slate-200 bg-slate-50 px-4 py-3 text-xs font-bold text-slate-400 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-500">
-                      No words shared today yet.
+                      {t('social.noWordsSharedToday')}
                     </p>
                   )}
                 </section>
@@ -153,7 +155,7 @@ export function UserProfileModal({
                 <section className="rounded-[2rem] border border-slate-100 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
                   <div className="flex items-center gap-2">
                     <BookOpen size={13} className="text-slate-400" />
-                    <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400">Grammar completed</p>
+                    <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400">{t('social.grammarCompleted')}</p>
                   </div>
                   <div className="mt-3 flex flex-wrap gap-2">
                     {completedGrammarTopics.slice(0, 10).map((title) => (
@@ -170,7 +172,7 @@ export function UserProfileModal({
             </div>
           ) : (
             <div className="rounded-[2rem] bg-white p-8 text-center dark:bg-slate-900">
-              <p className="text-sm font-bold text-slate-500">This profile could not be found.</p>
+              <p className="text-sm font-bold text-slate-500">{t('social.profileNotFound')}</p>
             </div>
           )}
         </motion.section>

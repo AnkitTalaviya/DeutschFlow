@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { ArrowLeft } from 'lucide-react';
 import { motion } from 'motion/react';
 
@@ -53,6 +54,7 @@ export function FlashcardStudy({
   onSpeakExample,
   onSuspendCard,
 }: FlashcardStudyProps) {
+  const { t } = useTranslation();
   const [leechDismissed, setLeechDismissed] = useState(false);
   const showLeechWarning = item.leech && !leechDismissed && flipped;
 
@@ -70,7 +72,7 @@ export function FlashcardStudy({
           </button>
           <div className="min-w-0 flex-1">
             <p className="text-[9px] font-black uppercase tracking-[0.28em] text-slate-400 dark:text-slate-500">
-              Study Session
+              {t('srs.studySession')}
             </p>
             <h2 className="truncate text-base font-black tracking-tight text-slate-900 dark:text-white">
               {title}
@@ -93,8 +95,8 @@ export function FlashcardStudy({
           </div>
           {/* One-line hint — short enough not to wrap at 320px */}
           <div className="flex items-center justify-between text-[9px] font-bold uppercase tracking-[0.2em] text-slate-400 dark:text-slate-600">
-            <span>Tap to flip</span>
-            <span>← Hard · Known →</span>
+            <span>{t('srs.tapToFlip')}</span>
+            <span>{t('srs.hardKnown')}</span>
           </div>
         </div>
       </header>
@@ -149,15 +151,15 @@ export function FlashcardStudy({
         <div className="flex items-center justify-between gap-4 text-[9px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
           <div className="flex items-center gap-2">
             <span className="rounded-lg bg-slate-100 px-2.5 py-1.5 dark:bg-slate-800">Space</span>
-            <span>Flip</span>
+            <span>{t('srs.flip')}</span>
             <span className="ml-2 rounded-lg bg-slate-100 px-2.5 py-1.5 dark:bg-slate-800">S</span>
-            <span>Star</span>
+            <span>{t('srs.star')}</span>
           </div>
           <div className="flex items-center gap-2">
             <span className="rounded-lg bg-yellow-100 px-2.5 py-1.5 text-yellow-700 dark:bg-yellow-900/30 dark:text-yellow-400">←</span>
-            <span>Hard</span>
+            <span>{t('srs.hard')}</span>
             <span className="ml-1 rounded-lg bg-emerald-100 px-2.5 py-1.5 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-400">→</span>
-            <span>Known</span>
+            <span>{t('srs.known')}</span>
           </div>
         </div>
       </div>

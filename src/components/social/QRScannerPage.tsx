@@ -1,6 +1,7 @@
 import type { IScannerControls } from '@zxing/browser';
 import { ArrowLeft, Camera, Keyboard } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Camera as CapacitorCamera } from '@capacitor/camera';
 import { Capacitor } from '@capacitor/core';
 
@@ -14,10 +15,11 @@ export function QRScannerPage({
   onBack: () => void;
   onOpenProfile: (uid: string) => void;
 }) {
+  const { t } = useTranslation();
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const controlsRef = useRef<IScannerControls | null>(null);
   const [manualValue, setManualValue] = useState('');
-  const [status, setStatus] = useState('Point the camera at a DeutschFlow QR code.');
+  const [status, setStatus] = useState(() => t('social.pointCameraAtQR'));
   const [scanning, setScanning] = useState(true);
   const [permissionGranted, setPermissionGranted] = useState<boolean | null>(null);
 
@@ -33,17 +35,17 @@ export function QRScannerPage({
       const granted = result.camera === 'granted';
       setPermissionGranted(granted);
       if (!granted) {
-        setStatus('Camera permission denied. Please enable it in your device settings.');
+        setStatus(t('social.cameraPermissionDenied'));
         setScanning(false);
       } else {
-        setStatus('Point the camera at a DeutschFlow QR code.');
+        setStatus(t('social.pointCameraAtQR'));
         setScanning(true);
       }
       return granted;
     } catch (err) {
       console.error('Failed to request camera permission:', err);
       setPermissionGranted(false);
-      setStatus('Could not request camera permission. Please enable it in your device settings.');
+      setStatus(t('social.couldNotRequestCamera'));
       setScanning(false);
       return false;
     }
@@ -68,14 +70,14 @@ export function QRScannerPage({
   const openScannedValue = async (value: string) => {
     const target = parseInviteTarget(value);
     if (!target) {
-      setStatus('That QR code is not a DeutschFlow invite.');
+      setStatus(t('social.notADeutschflowQR'));
       return;
     }
 
-    setStatus('Finding learner...');
+    setStatus(t('social.findingLearner'));
     const user = await findUserByInviteTarget(target);
     if (!user) {
-      setStatus('No learner found for that code.');
+      setStatus(t('social.noLearnerFound'));
       return;
     }
 
@@ -124,7 +126,7 @@ export function QRScannerPage({
         .catch((err) => {
           if (!mounted) return;
           console.error('QR scanner failed:', err);
-          setStatus('Camera access is unavailable. Paste an invite link or username below.');
+          setStatus(t('social.cameraUnavailable'));
           setScanning(false);
         });
     };
@@ -155,13 +157,13 @@ export function QRScannerPage({
           type="button"
           onClick={onBack}
           className="flex h-11 w-11 items-center justify-center rounded-2xl border border-slate-200 bg-white text-slate-600 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
-          aria-label="Back"
+          aria-label={t('common.back')}
         >
           <ArrowLeft size={19} />
         </button>
         <div>
-          <p className="text-xs font-black uppercase tracking-[0.2em] text-indigo-600 dark:text-indigo-300">QR code</p>
-          <h1 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">Scan to add</h1>
+          <p className="text-xs font-black uppercase tracking-[0.2em] text-indigo-600 dark:text-indigo-300">{t('social.qrCode')}</p>
+          <h1 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">{t('social.scanToAdd')}</h1>
         </div>
       </header>
 
@@ -172,7 +174,7 @@ export function QRScannerPage({
           ) : (
             <div className="flex h-full flex-col items-center justify-center gap-3 text-slate-500">
               <Camera size={42} />
-              <p className="text-sm font-bold">{permissionGranted === false ? 'Camera permission denied' : 'Camera paused'}</p>
+              <p className="text-sm font-bold">{permissionGranted === false ? t('social.cameraPermissionDenied') : t('social.cameraPaused')}</p>
             </div>
           )}
         </div>
@@ -184,7 +186,7 @@ export function QRScannerPage({
               onClick={() => void requestCameraPermission()}
               className="w-full rounded-2xl bg-indigo-600 px-4 py-2 text-xs font-black uppercase tracking-widest text-white hover:bg-indigo-700"
             >
-              Request Camera Permission
+              {t('social.requestCameraPermission')}
             </button>
           )}
           <div className="flex gap-2">
@@ -193,7 +195,7 @@ export function QRScannerPage({
               <input
                 value={manualValue}
                 onChange={(event) => setManualValue(event.target.value)}
-                placeholder="@username or invite link"
+                placeholder={t('social.usernamePlaceholder')}
                 className="h-12 w-full rounded-2xl border border-slate-100 bg-slate-50 pl-11 pr-3 text-sm font-bold outline-none focus:border-indigo-500 dark:border-slate-800 dark:bg-slate-950"
               />
             </div>
@@ -202,7 +204,7 @@ export function QRScannerPage({
               onClick={() => void openScannedValue(manualValue)}
               className="rounded-2xl bg-indigo-600 px-4 text-xs font-black uppercase tracking-widest text-white"
             >
-              Open
+              {t('social.open')}
             </button>
           </div>
         </div>

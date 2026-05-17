@@ -1,4 +1,5 @@
 import { Key, Sparkles } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import { useEntitlements } from '../../hooks/useEntitlements';
 import { useAIProvider } from '../../hooks/useAIProvider';
 import { cn } from '../../lib/utils';
@@ -10,6 +11,7 @@ interface ApiAccessChoiceProps {
 }
 
 export function ApiAccessChoice({ onAddKey, onViewPricing, className }: ApiAccessChoiceProps) {
+  const { t } = useTranslation();
   const { hasBYOKey, hasPaidPlan } = useEntitlements();
   const { openSetup } = useAIProvider();
 
@@ -50,11 +52,11 @@ export function ApiAccessChoice({ onAddKey, onViewPricing, className }: ApiAcces
               hasBYOKey ? 'text-indigo-700 dark:text-indigo-300' : 'text-slate-900 dark:text-white',
             )}
           >
-            BYO Gemini Key
-            {hasBYOKey && <span className="ml-2 text-indigo-500">✓ Active</span>}
+            {t('billing.byoKey')}
+            {hasBYOKey && <span className="ml-2 text-indigo-500">{t('billing.byoKeyActive')}</span>}
           </p>
           <p className="mt-0.5 text-[10px] font-medium leading-relaxed text-slate-400 dark:text-slate-500">
-            Unlimited AI, free. Requires your own Google AI Studio API key.
+            {t('billing.byoKeyDesc')}
           </p>
         </div>
       </button>
@@ -86,11 +88,11 @@ export function ApiAccessChoice({ onAddKey, onViewPricing, className }: ApiAcces
               hasPaidPlan ? 'text-indigo-700 dark:text-indigo-300' : 'text-slate-900 dark:text-white',
             )}
           >
-            DeutschFlow Pro
-            {hasPaidPlan && <span className="ml-2 text-indigo-500">✓ Active</span>}
+            {t('billing.deutschflowPro')}
+            {hasPaidPlan && <span className="ml-2 text-indigo-500">{t('billing.byoKeyActive')}</span>}
           </p>
           <p className="mt-0.5 text-[10px] font-medium leading-relaxed text-slate-400 dark:text-slate-500">
-            500 AI requests/month. No key required. $7.99/mo.
+            {t('billing.proDesc')}
           </p>
         </div>
       </button>

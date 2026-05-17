@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Check, Palette, Shuffle, SlidersHorizontal, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
+import { useTranslation } from 'react-i18next';
 import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { cn } from '../../lib/utils';
 
@@ -491,6 +492,7 @@ interface Props {
 
 export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props) {
   useBodyScrollLock(true);
+  const { t } = useTranslation();
 
   const avatarSections = useMemo(() => buildAvatarSections(uid), [uid]);
   const defaultSection = avatarSections.find((section) => section.options.includes(currentPhotoURL))?.id ?? avatarSections[0].id;
@@ -564,13 +566,13 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
           className="flex h-[min(72dvh,42rem)] w-full max-w-3xl flex-col gap-3 overflow-hidden rounded-[2rem] border border-slate-200 bg-white p-4 shadow-2xl dark:border-slate-800 dark:bg-slate-900 sm:h-[min(88dvh,760px)] sm:p-5"
         >
           <div className="flex shrink-0 items-center justify-between gap-3">
-            <h2 className="text-base font-black text-slate-900 dark:text-white">Choose avatar</h2>
+            <h2 className="text-base font-black text-slate-900 dark:text-white">{t('avatar.chooseAvatar')}</h2>
             {!saving && (
               <button
                 type="button"
                 onClick={onClose}
                 className="rounded-xl p-2 text-slate-400 transition-colors hover:bg-slate-100 hover:text-slate-600 dark:hover:bg-slate-800"
-                aria-label="Close avatar picker"
+                aria-label={t('avatar.closeAvatarPicker')}
               >
                 <X size={18} />
               </button>
@@ -590,7 +592,7 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
               )}
             >
               <Palette size={14} />
-              Presets
+              {t('avatar.presets')}
             </button>
             <button
               type="button"
@@ -604,7 +606,7 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
               )}
             >
               <SlidersHorizontal size={14} />
-              Studio
+              {t('avatar.studio')}
             </button>
           </div>
 
@@ -625,7 +627,7 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
                           : 'text-slate-500 hover:bg-white/70 dark:text-slate-400 dark:hover:bg-slate-800/70',
                       )}
                     >
-                      {section.label}
+                      {t(`avatar.section_${section.id}`)}
                     </button>
                   ))}
                 </div>
@@ -636,7 +638,7 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
                       key={url}
                       type="button"
                       onClick={() => setSelected(url)}
-                      aria-label={`Choose avatar ${index + 1}`}
+                      aria-label={t('avatar.chooseAvatarN', { n: index + 1 })}
                       aria-pressed={selected === url}
                       className={cn(
                         'relative aspect-square overflow-hidden rounded-2xl border-2 transition-all',
@@ -667,7 +669,7 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
                     className="flex min-h-11 w-full items-center justify-center gap-2 rounded-2xl bg-slate-950 px-4 text-[10px] font-black uppercase tracking-widest text-white transition-colors hover:bg-slate-800 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200"
                   >
                     <Shuffle size={14} />
-                    Shuffle
+                    {t('avatar.shuffle')}
                   </button>
                 </div>
 
@@ -685,49 +687,49 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
                             : 'border-slate-200 bg-slate-50 text-slate-500 hover:border-slate-300 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-300',
                         )}
                       >
-                        {option.label}
+                        {t(`avatar.presentation_${option.id}`)}
                       </button>
                     ))}
                   </div>
 
                   <div className="space-y-4">
                     <VisualOptionPicker
-                      label="Hair"
+                      label={t('avatar.hair')}
                       value={studioConfig.top}
                       options={topOptions}
                       getPreviewUrl={(top) => optionPreviewUrl({ top })}
                       onChange={(top) => updateStudio({ top })}
                     />
                     <VisualOptionPicker
-                      label="Clothes"
+                      label={t('avatar.clothes')}
                       value={studioConfig.clothing}
                       options={CLOTHING_OPTIONS}
                       getPreviewUrl={(clothing) => optionPreviewUrl({ clothing }, 'body')}
                       onChange={(clothing) => updateStudio({ clothing })}
                     />
                     <VisualOptionPicker
-                      label="Eyes"
+                      label={t('avatar.eyes')}
                       value={studioConfig.eyes}
                       options={EYE_OPTIONS}
                       getPreviewUrl={(eyes) => optionPreviewUrl({ eyes })}
                       onChange={(eyes) => updateStudio({ eyes })}
                     />
                     <VisualOptionPicker
-                      label="Mouth"
+                      label={t('avatar.mouth')}
                       value={studioConfig.mouth}
                       options={MOUTH_OPTIONS}
                       getPreviewUrl={(mouth) => optionPreviewUrl({ mouth })}
                       onChange={(mouth) => updateStudio({ mouth })}
                     />
                     <VisualOptionPicker
-                      label="Facial hair"
+                      label={t('avatar.facialHair')}
                       value={studioConfig.facialHair}
                       options={FACIAL_HAIR_OPTIONS}
                       getPreviewUrl={(facialHair) => optionPreviewUrl({ facialHair })}
                       onChange={(facialHair) => updateStudio({ facialHair })}
                     />
                     <VisualOptionPicker
-                      label="Accessory"
+                      label={t('avatar.accessory')}
                       value={studioConfig.accessories}
                       options={ACCESSORY_OPTIONS}
                       getPreviewUrl={(accessories) => optionPreviewUrl({ accessories })}
@@ -736,10 +738,10 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
                   </div>
 
                   <div className="grid gap-4 sm:grid-cols-2">
-                    <ColorPicker label="Skin" value={studioConfig.skinColor} options={SKIN_COLORS} onChange={(skinColor) => updateStudio({ skinColor })} />
-                    <ColorPicker label="Hair color" value={studioConfig.hairColor} options={HAIR_COLORS} onChange={(hairColor) => updateStudio({ hairColor })} />
-                    <ColorPicker label="Clothes color" value={studioConfig.clothesColor} options={CLOTHES_COLORS} onChange={(clothesColor) => updateStudio({ clothesColor })} />
-                    <ColorPicker label="Background" value={studioConfig.backgroundColor} options={BACKGROUND_COLORS} onChange={(backgroundColor) => updateStudio({ backgroundColor })} />
+                    <ColorPicker label={t('avatar.skin')} value={studioConfig.skinColor} options={SKIN_COLORS} onChange={(skinColor) => updateStudio({ skinColor })} />
+                    <ColorPicker label={t('avatar.hairColor')} value={studioConfig.hairColor} options={HAIR_COLORS} onChange={(hairColor) => updateStudio({ hairColor })} />
+                    <ColorPicker label={t('avatar.clothesColor')} value={studioConfig.clothesColor} options={CLOTHES_COLORS} onChange={(clothesColor) => updateStudio({ clothesColor })} />
+                    <ColorPicker label={t('avatar.background')} value={studioConfig.backgroundColor} options={BACKGROUND_COLORS} onChange={(backgroundColor) => updateStudio({ backgroundColor })} />
                   </div>
                 </div>
               </div>
@@ -753,7 +755,7 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
               disabled={saving}
               className="flex-1 rounded-2xl border border-slate-200 bg-slate-50 py-3 text-sm font-black text-slate-600 transition-colors hover:bg-slate-100 disabled:opacity-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300"
             >
-              Cancel
+              {t('common.cancel')}
             </button>
             <button
               type="button"
@@ -761,7 +763,7 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
               disabled={saving || !urlToSave}
               className="flex-1 rounded-2xl bg-indigo-600 py-3 text-sm font-black text-white transition-colors hover:bg-indigo-700 disabled:opacity-70 active:scale-95"
             >
-              {saving ? 'Saving...' : 'Save'}
+              {saving ? t('avatar.saving') : t('common.save')}
             </button>
           </div>
         </motion.div>

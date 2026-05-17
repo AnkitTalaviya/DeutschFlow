@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { ArrowLeft, Loader2, Sparkles, Star, Type } from 'lucide-react';
 
 import { useAIClient } from '../../hooks/useAIClient';
@@ -39,6 +40,7 @@ function estimateReadingTime(words: string): number {
 const MIN_READ_SECONDS = 30;
 
 export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
+  const { t } = useTranslation();
   const topicId = sessionStorage.getItem(GRAMMAR_TOPIC_ID_KEY) ?? '';
   const { topic, loading: topicLoading } = useGrammarTopic(topicId);
   const { user } = useAuth();
@@ -68,7 +70,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
       <div className="flex min-h-[50dvh] items-center justify-center p-6 text-center">
         <div className="inline-flex items-center gap-3 rounded-2xl bg-slate-100 px-5 py-4 font-bold text-slate-600 dark:bg-slate-900 dark:text-slate-300">
           <Loader2 size={18} className="animate-spin" />
-          Loading grammar topic...
+          {t('grammarTopic.loading')}
         </div>
       </div>
     );
@@ -78,9 +80,9 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
     return (
       <div className="flex min-h-[50dvh] items-center justify-center p-6 text-center">
         <div>
-          <p className="font-bold text-slate-500 dark:text-slate-400">This activity is coming soon.</p>
+          <p className="font-bold text-slate-500 dark:text-slate-400">{t('common.comingSoon')}</p>
           <button onClick={onBack} className="mt-4 font-bold text-indigo-600 dark:text-indigo-400">
-            Go back
+            {t('common.back')}
           </button>
         </div>
       </div>
@@ -169,17 +171,17 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
           </span>
           {progress?.completed && (
             <span className="rounded-full bg-emerald-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-emerald-600 dark:bg-emerald-950/40 dark:text-emerald-300">
-              Done
+              {t('grammarTopic.done')}
             </span>
           )}
           {progress?.completedQuiz && (
             <span className="rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
-              Quiz passed
+              {t('grammarTopic.quizPassed')}
             </span>
           )}
           {progress?.difficult && (
             <span className="rounded-full bg-amber-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-amber-600 dark:bg-amber-950/40 dark:text-amber-300">
-              Difficult
+              {t('grammarTopic.difficult')}
             </span>
           )}
         </div>
@@ -216,7 +218,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
           {topic.summary}
         </p>
         <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-          ~{readingMinutes} min read · {topic.quiz.length} quiz questions
+          {t('grammarTopic.readingQuiz', { min: readingMinutes, count: topic.quiz.length })}
         </p>
       </div>
 
@@ -234,7 +236,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
         <div className="space-y-3 border-t border-slate-200 pt-4 dark:border-slate-800">
           <div>
             <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-              Why it matters
+              {t('grammarTopic.whyItMatters')}
             </p>
             <p className={cn('mt-1 wrap-anywhere font-medium text-slate-600 dark:text-slate-400', textClass)}>
               {topic.whyItMatters}
@@ -242,7 +244,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
           </div>
           <div>
             <p className="text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:text-indigo-300">
-              Quick tip
+              {t('grammarTopic.quickTip')}
             </p>
             <p className={cn('mt-1 wrap-anywhere font-medium text-slate-600 dark:text-slate-400', textClass)}>
               {topic.quickTip}
@@ -255,7 +257,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
       {prefs.showExamples && topic.examples.length > 0 && (
         <section className="space-y-3">
           <h2 className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-            Examples
+            {t('grammarTopic.examples')}
           </h2>
           {topic.examples.map((ex) => (
             <div
@@ -279,7 +281,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
       {topic.commonMistakes.length > 0 && (
         <section className="space-y-3">
           <h2 className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-            Common mistakes
+            {t('grammarTopic.commonMistakes')}
           </h2>
           <ul className="space-y-2">
             {topic.commonMistakes.map((mistake) => (
@@ -308,7 +310,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
             fill={progress?.difficult ? 'currentColor' : 'none'}
             className="text-amber-500"
           />
-          {progress?.difficult ? 'Marked difficult' : 'Mark difficult'}
+          {progress?.difficult ? t('grammarTopic.markedDifficult') : t('grammarTopic.markDifficult')}
         </button>
         <button
           onClick={() => void handleMarkComplete()}
@@ -319,7 +321,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
               : 'bg-slate-950 text-white dark:bg-indigo-500',
           )}
         >
-          {progress?.completed ? 'Completed ✓' : 'Mark complete'}
+          {progress?.completed ? t('grammarTopic.completedCheck') : t('grammarTopic.markComplete')}
         </button>
       </section>
 
@@ -337,10 +339,10 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
         <div className="flex items-start justify-between gap-3">
           <div>
             <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-              AI deep dive
+              {t('grammarTopic.aiDeepDive')}
             </p>
             <h3 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">
-              Need a deeper explanation?
+              {t('grammarTopic.deeperExplanation')}
             </h3>
           </div>
           <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
@@ -360,7 +362,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
               ) : (
                 <Sparkles size={14} />
               )}
-              {aiLoading ? 'Loading…' : 'Ask AI to explain more'}
+              {aiLoading ? t('common.loading') : t('grammarTopic.askAI')}
             </button>
 
             {aiError && (
@@ -391,10 +393,10 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
           </>
         ) : (
           <AIRestrictedNotice
-            title="Connect AI for personalized grammar help"
-            description="The static lesson and quiz work without AI. Add a Gemini API key for deeper explanations."
+            title={t('grammarTopic.connectAITitle')}
+            description={t('grammarTopic.connectAIDesc')}
             reason={grammarFeature.reason}
-            ctaLabel="Add Gemini key"
+            ctaLabel={t('grammarTopic.addGeminiKey')}
             onCta={() => openSetup(grammarFeature.setupMode)}
           />
         )}

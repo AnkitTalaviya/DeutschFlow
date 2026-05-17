@@ -2,6 +2,7 @@
 // Appears when the user's streak increases (e.g. first activity of the day).
 
 import { useEffect, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion } from 'motion/react';
 
 interface StreakBadgeProps {
@@ -9,6 +10,7 @@ interface StreakBadgeProps {
 }
 
 export function StreakBadge({ streak }: StreakBadgeProps) {
+  const { t } = useTranslation();
   const prevStreakRef  = useRef<number | null>(null);
   const [celebrated, setCelebrated] = useState<number | null>(null);
 
@@ -53,10 +55,10 @@ export function StreakBadge({ streak }: StreakBadgeProps) {
             </span>
             <div className="leading-tight">
               <p className="text-[11px] font-black uppercase tracking-widest text-orange-100">
-                Streak Achieved
+                {t('streak.achieved')}
               </p>
               <p className="text-lg font-black leading-none text-white">
-                {celebrated} {celebrated === 1 ? 'Day' : 'Days'}
+                {t('common.days', { count: celebrated ?? 0 })}
               </p>
             </div>
           </motion.div>

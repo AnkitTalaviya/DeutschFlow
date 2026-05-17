@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { GripVertical, Trash2 } from 'lucide-react';
 
 import type { FlashcardDraft, FlashcardPartOfSpeech } from '../../types';
@@ -12,6 +13,7 @@ interface FlashcardPreviewListProps {
 }
 
 export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = false }: FlashcardPreviewListProps) {
+  const { t } = useTranslation();
   if (cards.length === 0) {
     return null;
   }
@@ -30,10 +32,10 @@ export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = fal
               </div>
               <div>
                 <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
-                  Preview {index + 1}
+                  {t('srs.preview', { n: index + 1 })}
                 </p>
                 <p className="text-sm font-medium text-slate-500 dark:text-slate-400">
-                  Edit anything before it goes into your SRS deck.
+                  {t('srs.previewHint')}
                 </p>
               </div>
             </div>
@@ -49,7 +51,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = fal
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <label className="space-y-1">
               <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                German
+                {t('common.german')}
               </span>
               <input
                 disabled={readOnly}
@@ -61,7 +63,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = fal
 
             <label className="space-y-1">
               <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                English
+                {t('common.english')}
               </span>
               <input
                 disabled={readOnly}
@@ -73,7 +75,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = fal
 
             <label className="space-y-1">
               <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                Article
+                {t('srs.article')}
               </span>
               <select
                 disabled={readOnly}
@@ -81,7 +83,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = fal
                 onChange={(event) => onChange(index, { article: event.target.value as FlashcardDraft['article'] })}
                 className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
               >
-                <option value="">None</option>
+                <option value="">{t('srs.none')}</option>
                 <option value="der">der</option>
                 <option value="die">die</option>
                 <option value="das">das</option>
@@ -90,7 +92,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = fal
 
             <label className="space-y-1">
               <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                Part Of Speech
+                {t('srs.filterPartOfSpeech')}
               </span>
               <select
                 disabled={readOnly}
@@ -102,7 +104,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = fal
               >
                 {PARTS_OF_SPEECH.map((entry) => (
                   <option key={entry} value={entry}>
-                    {entry}
+                    {t(`srs.pos_${entry}`, { defaultValue: entry })}
                   </option>
                 ))}
               </select>
@@ -110,7 +112,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = fal
 
             <label className="space-y-1 sm:col-span-2">
               <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                Pronunciation
+                {t('srs.pronunciation')}
               </span>
               <input
                 disabled={readOnly}
@@ -124,7 +126,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = fal
               <div key={exampleIndex} className="grid gap-3 sm:col-span-2 sm:grid-cols-2">
                 <label className="space-y-1">
                   <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                    Example {exampleIndex + 1} (DE)
+                    {t('srs.exampleDE', { n: exampleIndex + 1 })}
                   </span>
                   <textarea
                     disabled={readOnly}
@@ -144,7 +146,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = fal
 
                 <label className="space-y-1">
                   <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                    Example {exampleIndex + 1} (EN)
+                    {t('srs.exampleEN', { n: exampleIndex + 1 })}
                   </span>
                   <textarea
                     disabled={readOnly}

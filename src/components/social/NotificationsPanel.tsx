@@ -1,5 +1,6 @@
 import { Bell, CheckCheck, X } from 'lucide-react';
 import { motion } from 'motion/react';
+import { useTranslation } from 'react-i18next';
 
 import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { useNotifications } from '../../hooks/useNotifications';
@@ -13,6 +14,7 @@ export function NotificationsPanel({
   onOpenProfile: (uid: string) => void;
 }) {
   useBodyScrollLock(true);
+  const { t } = useTranslation();
   const { notifications, loading, error, markRead, markAllRead } = useNotifications();
   const unreadNotifications = notifications.filter((notification) => !notification.read);
 
@@ -26,15 +28,15 @@ export function NotificationsPanel({
       >
         <header className="flex items-center justify-between border-b border-slate-100 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
           <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.22em] text-indigo-500">Notifications</p>
-            <h2 className="text-lg font-black text-slate-900 dark:text-white">Social activity</h2>
+            <p className="text-[10px] font-black uppercase tracking-[0.22em] text-indigo-500">{t('social.notifications')}</p>
+            <h2 className="text-lg font-black text-slate-900 dark:text-white">{t('social.socialActivity')}</h2>
           </div>
           <div className="flex items-center gap-2">
             <button
               type="button"
               onClick={() => void markAllRead()}
               className="rounded-2xl bg-slate-100 p-2.5 text-slate-500 dark:bg-slate-800 dark:text-slate-300"
-              aria-label="Mark all notifications as read"
+              aria-label={t('social.markAllRead')}
             >
               <CheckCheck size={17} />
             </button>
@@ -54,7 +56,7 @@ export function NotificationsPanel({
           ) : error ? (
             <EmptyNotifications message={error} />
           ) : unreadNotifications.length === 0 ? (
-            <EmptyNotifications message="No notifications yet." />
+            <EmptyNotifications message={t('social.noNotificationsYet')} />
           ) : (
             unreadNotifications.map((notification) => (
               <button
@@ -77,7 +79,7 @@ export function NotificationsPanel({
                 <div className="min-w-0 flex-1">
                   <p className="wrap-anywhere text-sm font-bold text-slate-800 dark:text-slate-100">{notification.message}</p>
                   <p className="mt-1 text-[10px] font-black uppercase tracking-widest text-slate-400">
-                    {notification.type === 'mutual_follow' ? 'Mutual follow' : 'New follower'}
+                    {notification.type === 'mutual_follow' ? t('social.mutualFollow') : t('social.newFollower')}
                   </p>
                 </div>
                 {!notification.read && <span className="h-2.5 w-2.5 rounded-full bg-indigo-600" />}

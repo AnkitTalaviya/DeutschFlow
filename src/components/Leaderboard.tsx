@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { useTranslation } from 'react-i18next';
 
 import { COLLECTIONS, DATABASE_ID, databases, Query } from '../lib/appwrite';
 import { UserProfile } from '../types';
@@ -8,6 +9,7 @@ import { motion } from 'motion/react';
 import { useAuth } from '../hooks/useAuth';
 
 export function Leaderboard() {
+  const { t } = useTranslation();
   const [topUsers, setTopUsers] = useState<UserProfile[]>([]);
   const [loading, setLoading] = useState(true);
   const { user: currentUser } = useAuth();
@@ -31,7 +33,7 @@ export function Leaderboard() {
     return (
       <div className="p-6 flex flex-col items-center justify-center min-h-[400px] space-y-4">
         <Trophy size={48} className="text-indigo-100 animate-bounce" />
-        <p className="text-indigo-300 font-black uppercase tracking-[0.3em] text-[10px]">Loading League...</p>
+        <p className="text-indigo-300 font-black uppercase tracking-[0.3em] text-[10px]">{t('leaderboard.loading')}</p>
       </div>
     );
   }
@@ -41,9 +43,9 @@ export function Leaderboard() {
       <header className="space-y-1">
         <div className="flex items-center space-x-2">
            <Trophy size={28} className="text-yellow-500 shadow-sm" />
-           <h1 className="text-3xl sm:text-4xl font-black text-slate-800 dark:text-white tracking-tighter italic">Friends League</h1>
+           <h1 className="text-3xl sm:text-4xl font-black text-slate-800 dark:text-white tracking-tighter italic">{t('leaderboard.title')}</h1>
         </div>
-        <p className="text-slate-500 dark:text-slate-400 font-medium">Climb the ranks and master German!</p>
+        <p className="text-slate-500 dark:text-slate-400 font-medium">{t('leaderboard.subtitle')}</p>
       </header>
 
       <div className="bg-white dark:bg-slate-900 rounded-[2.5rem] border border-white dark:border-slate-800 shadow-xl overflow-hidden p-1 sm:p-2">
@@ -83,7 +85,7 @@ export function Leaderboard() {
                     "text-[10px] font-black uppercase tracking-widest",
                     user.id === currentUser?.uid ? "text-indigo-200" : "text-indigo-600 dark:text-indigo-400"
                   )}>
-                    Level {user.level}
+                    {t('dashboard.level')} {user.level}
                   </span>
                   {user.streak > 0 && (
                     <div className="flex items-center gap-1">
@@ -107,7 +109,7 @@ export function Leaderboard() {
                 <p className={cn(
                   "text-[9px] font-black uppercase tracking-widest",
                   user.id === currentUser?.uid ? "text-indigo-300" : "text-slate-300 dark:text-slate-600"
-                )}>XP</p>
+                )}>{t('common.xp')}</p>
               </div>
             </motion.div>
           ))}
@@ -117,7 +119,7 @@ export function Leaderboard() {
       {topUsers.length === 0 && !loading && (
         <div className="text-center py-20 animate-pulse bg-white dark:bg-slate-900 rounded-[3rem] border border-indigo-50 dark:border-slate-800 border-dashed">
            <Users size={64} className="mx-auto text-indigo-50 dark:text-slate-800 mb-4" />
-           <p className="text-indigo-200 dark:text-slate-700 font-black uppercase tracking-[0.2em] text-[10px]">No entries yet</p>
+           <p className="text-indigo-200 dark:text-slate-700 font-black uppercase tracking-[0.2em] text-[10px]">{t('leaderboard.noEntries')}</p>
         </div>
       )}
     </div>

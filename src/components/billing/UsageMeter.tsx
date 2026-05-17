@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { cn } from '../../lib/utils';
 
 interface UsageMeterProps {
@@ -7,6 +8,7 @@ interface UsageMeterProps {
 }
 
 export function UsageMeter({ used, limit, className }: UsageMeterProps) {
+  const { t } = useTranslation();
   const percent = limit > 0 ? Math.min(100, (used / limit) * 100) : 0;
   const isHigh = percent >= 80;
   const isCritical = percent >= 95;
@@ -14,7 +16,7 @@ export function UsageMeter({ used, limit, className }: UsageMeterProps) {
   return (
     <div className={cn('space-y-1.5', className)}>
       <div className="flex items-center justify-between text-xs font-bold">
-        <span className="text-slate-500 dark:text-slate-400">AI requests this month</span>
+        <span className="text-slate-500 dark:text-slate-400">{t('billing.aiRequestsThisMonth')}</span>
         <span
           className={cn(
             isCritical
@@ -42,7 +44,7 @@ export function UsageMeter({ used, limit, className }: UsageMeterProps) {
       </div>
       {isCritical && (
         <p className="text-[10px] font-bold text-rose-500 dark:text-rose-400">
-          Almost at your monthly limit — consider upgrading to Pro Annual for more.
+          {t('billing.nearLimit')}
         </p>
       )}
     </div>

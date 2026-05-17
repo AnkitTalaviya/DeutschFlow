@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Capacitor } from '@capacitor/core';
 import { Browser } from '@capacitor/browser';
 import { AnimatePresence, motion } from 'motion/react';
@@ -23,6 +24,7 @@ function recordDismissal(): void {
 // ─── Component ───────────────────────────────────────────────────────────────
 
 export function UpdateModal() {
+  const { t } = useTranslation();
   const { needsSoftUpdate, config, latestVersion, currentVersion } = useVersion();
   const [visible, setVisible] = useState(false);
 
@@ -52,7 +54,7 @@ export function UpdateModal() {
 
   const message =
     config?.webUpdateMessage ??
-    'A new version of DeutschFlow AI is available with improvements and bug fixes. Update for the best experience.';
+    t('update.webUpdateMessage');
 
   return (
     <AnimatePresence>
@@ -94,7 +96,7 @@ export function UpdateModal() {
                     </div>
                     <div>
                       <p className="font-black text-slate-900 dark:text-white text-sm leading-tight">
-                        New Version Available
+                        {t('update.newVersion')}
                       </p>
                       <div className="flex items-center gap-1.5 mt-0.5">
                         <span className="text-[11px] font-mono font-semibold text-slate-400 line-through">
@@ -110,7 +112,7 @@ export function UpdateModal() {
 
                   <button
                     onClick={handleDismiss}
-                    aria-label="Dismiss update prompt"
+                    aria-label={t('common.close')}
                     className="flex items-center justify-center w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors shrink-0"
                   >
                     <X size={16} />
@@ -129,18 +131,18 @@ export function UpdateModal() {
                     className="flex flex-1 items-center justify-center gap-2 rounded-2xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold text-sm py-3 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors active:scale-[0.97]"
                   >
                     <Bell size={14} />
-                    Later
+                    {t('update.later')}
                   </button>
                   <button
                     onClick={handleUpdate}
                     className="flex flex-[2] items-center justify-center rounded-2xl bg-indigo-600 hover:bg-indigo-500 text-white font-black text-sm py-3 transition-all active:scale-[0.97] shadow-lg shadow-indigo-600/25"
                   >
-                    Update Now
+                    {t('update.updateNow')}
                   </button>
                 </div>
 
                 <p className="text-center text-[10px] font-semibold text-slate-300 dark:text-slate-600 uppercase tracking-widest">
-                  You'll be reminded again in 24 hours
+                  {t('update.remindAgain')}
                 </p>
               </div>
             </div>

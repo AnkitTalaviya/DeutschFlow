@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import {
   ArrowLeft,
   BookCheck,
@@ -32,6 +33,7 @@ function TopicCard({
   progress: ReturnType<typeof useGrammarProgress>['recordMap'] extends Map<string, infer R> ? R | undefined : never;
   onOpen: (topic: GrammarTopicDefinition) => void;
 }) {
+  const { t } = useTranslation();
   const hasQuizScore = typeof progress?.quizBestScore === 'number';
 
   return (
@@ -49,7 +51,7 @@ function TopicCard({
             {progress?.difficult && <Star size={16} className="shrink-0 text-amber-500" fill="currentColor" />}
           </div>
           <p className="mt-2 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-            {topic.summary || 'This grammar lesson is available from the content library.'}
+            {topic.summary || t('learningPath.backendTopic')}
           </p>
         </div>
         <div className="shrink-0 rounded-2xl bg-slate-100 p-3 text-slate-600 dark:bg-slate-800 dark:text-slate-300">
@@ -83,7 +85,7 @@ function TopicCard({
         )}
         {topic.quiz.length > 0 && (
           <span className="rounded-full bg-slate-100 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-slate-500 dark:bg-slate-800 dark:text-slate-400">
-            {topic.quiz.length} questions
+            {t('grammarTopic.questions', { count: topic.quiz.length })}
           </span>
         )}
       </div>
@@ -92,6 +94,7 @@ function TopicCard({
 }
 
 export function LearningPath({ setView }: { setView: (view: AppView) => void }) {
+  const { t } = useTranslation();
   const { profile } = useAuth();
   const { recordMap } = useGrammarProgress();
   const [browsingLevel, setBrowsingLevel] = useState<CEFRLevel>(profile?.level ?? 'A1');
@@ -143,10 +146,10 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
         <div className="flex items-center justify-between">
           <div>
             <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
-              Grammar library
+              {t('learningPath.title')}
             </p>
             <h1 className="mt-1 text-3xl font-black tracking-tight text-slate-950 dark:text-white">
-              Grammar content lessons
+              {t('learningPath.subtitle')}
             </h1>
           </div>
           <button
@@ -170,7 +173,7 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
         <input
           value={searchQuery}
           onChange={(event) => setSearchQuery(event.target.value)}
-          placeholder="Search backend grammar topics..."
+          placeholder={t('learningPath.searchPlaceholder')}
           className="w-full rounded-2xl border border-slate-200 bg-white py-3 pl-10 pr-10 text-sm font-medium text-slate-900 placeholder:text-slate-400 focus:border-indigo-400 focus:outline-none dark:border-slate-800 dark:bg-slate-900 dark:text-white dark:placeholder:text-slate-500 dark:focus:border-indigo-500"
         />
         {isSearching && (
@@ -188,16 +191,16 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
         <section className="space-y-4">
           <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
             {searchLoading
-              ? 'Searching...'
+              ? t('learningPath.searching')
               : grammarSearchResults.length === 0
-                ? 'No results'
-                : `${grammarSearchResults.length} result${grammarSearchResults.length !== 1 ? 's' : ''}`}
+                ? t('learningPath.noResults')
+                : t('learningPath.results', { count: grammarSearchResults.length })}
           </p>
           <div className="grid gap-3">
             {searchLoading ? (
               <div className="flex items-center justify-center gap-3 rounded-[1.8rem] border border-slate-200 bg-white p-6 text-sm font-bold text-slate-500 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
                 <Loader2 size={18} className="animate-spin" />
-                Searching content...
+                {t('learningPath.searchingContent')}
               </div>
             ) : grammarSearchResults.length > 0 ? (
               grammarSearchResults.map((topic) => (
@@ -262,7 +265,7 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
                             isActive ? 'bg-indigo-600 text-white' : 'bg-slate-950 text-white dark:bg-indigo-500',
                           )}
                         >
-                          Current
+                          {t('learningPath.current')}
                         </span>
                       )}
                     </div>
@@ -278,7 +281,7 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
                         isActive ? 'text-indigo-600 dark:text-indigo-300' : 'text-slate-400 dark:text-slate-500',
                       )}
                     >
-                      {isActive && topics.length > 0 ? `${completedCount}/${topics.length} complete` : 'Tap to load'}
+                      {isActive && topics.length > 0 ? t('learningPath.completeProgress', { done: completedCount, total: topics.length }) : t('learningPath.tapToLoad')}
                     </p>
                   </button>
                 );
@@ -295,7 +298,7 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
                   </div>
                   <div>
                     <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
-                      {browsingLevel} focus
+                      {t('learningPath.levelFocus', { level: browsingLevel })}
                     </p>
                     <h2 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">
                       {CEFR_LEVEL_DETAILS[browsingLevel].learnerFocus}
@@ -310,7 +313,7 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
               <div className="flex gap-3 sm:flex-col">
                 <div className="min-w-[96px] flex-1 rounded-[1.8rem] border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:flex-none">
                   <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-                    Done
+                    {t('learningPath.done')}
                   </p>
                   <p className="mt-2 text-3xl font-black tracking-tight text-slate-950 dark:text-white">
                     {completedCount}
@@ -318,7 +321,7 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
                 </div>
                 <div className="min-w-[96px] flex-1 rounded-[1.8rem] border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:flex-none">
                   <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-                    Hard
+                    {t('srs.hard')}
                   </p>
                   <p className="mt-2 text-3xl font-black tracking-tight text-slate-950 dark:text-white">
                     {difficultCount}
@@ -331,10 +334,10 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
               <div className="flex items-center justify-between px-1">
                 <div>
                   <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
-                    Topics
+                    {t('learningPath.topics')}
                   </p>
                   <h2 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">
-                    Load one lesson at a time
+                    {t('learningPath.loadOneLessonAtATime')}
                   </h2>
                 </div>
               </div>
@@ -343,11 +346,11 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
                 {loading ? (
                   <div className="flex items-center justify-center gap-3 rounded-[1.8rem] border border-slate-200 bg-white p-6 text-sm font-bold text-slate-500 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
                     <Loader2 size={18} className="animate-spin" />
-                    Loading {browsingLevel} grammar topics...
+                    {t('learningPath.loadingTopics', { level: browsingLevel })}
                   </div>
                 ) : topicsError ? (
                   <div className="rounded-[1.8rem] border border-rose-200 bg-rose-50 p-6 text-center dark:border-rose-900/40 dark:bg-rose-950/20">
-                    <p className="text-sm font-black text-rose-600 dark:text-rose-400">Failed to load grammar topics</p>
+                    <p className="text-sm font-black text-rose-600 dark:text-rose-400">{t('learningPath.failedToLoad')}</p>
                     <p className="mt-1 text-xs font-medium text-rose-500 dark:text-rose-500">{topicsError}</p>
                   </div>
                 ) : topics.length > 0 ? (
@@ -361,7 +364,7 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
                   ))
                 ) : (
                   <div className="rounded-[1.8rem] border border-dashed border-slate-200 bg-white p-6 text-center text-sm font-bold text-slate-400 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-500">
-                    No grammar topics found for {browsingLevel}. Content may still be loading.
+                    {t('learningPath.noTopicsFound', { level: browsingLevel })}
                   </div>
                 )}
               </div>
