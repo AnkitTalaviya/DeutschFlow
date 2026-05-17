@@ -28,7 +28,9 @@
     "days": "{{count}} day",
     "days_plural": "{{count}} days",
     "english": "English",
-    "german": "German"
+    "german": "German",
+    "saving": "Saving…",
+    "remove": "Remove"
   },
   "splash": {
     "tagline": "LEARN · UNDERSTAND · APPLY",
@@ -336,7 +338,9 @@
     "noFreshVocab": "Could not find fresh vocabulary right now. Try again in a moment.",
     "noVocabYet": "No daily vocabulary is available yet. Try again in a moment.",
     "suggestion": "Suggestion",
-    "noGeminiResult": "No fresh vocabulary came back from Gemini."
+    "noGeminiResult": "No fresh vocabulary came back from Gemini.",
+    "starredBadge": "{{count}} Starred",
+    "speechTip": "Pronunciation audio is not available on this browser or device."
   },
   "wordDetail": {
     "meaning": "Meaning",
@@ -403,7 +407,8 @@
     "completePrevious": "Complete previous chapter",
     "required": "Required",
     "optional": "Optional",
-    "review": "Review"
+    "review": "Review",
+    "noChaptersYet": "No chapters yet."
   },
   "chapterDetail": {
     "realLifeGoal": "Real-life goal",
@@ -592,7 +597,14 @@
     "proTip": "Pro Tip",
     "loading": "Loading…",
     "generating": "Generating your tip…",
-    "copied": "Copied!"
+    "copied": "Copied!",
+    "dailyTipLabel": "Daily Tip",
+    "setupAiKey": "Set up your AI key to unlock daily tips",
+    "removeBookmark": "Remove bookmark",
+    "viewTipHistory": "View tip history",
+    "shareHeader": "🇩🇪 Daily German Tip ({{level}} level)",
+    "shareExamples": "Examples:",
+    "shareAppName": "Learn German with DeutschFlow AI"
   },
   "streak": {
     "achieved": "Streak Achieved",
@@ -676,7 +688,10 @@
     "findYourPeople": "Find your people",
     "findDesc": "Follow learners at your level to stay motivated and compare progress.",
     "noSuggestions": "No suggestions yet — check back after a few sessions.",
-    "startLearning": "Start learning"
+    "startLearning": "Start learning",
+    "usernameSaveFailed": "Could not save username. Please try again.",
+    "avatarSaveFailed": "Could not save avatar. Please try again.",
+    "selectedAvatar": "Selected avatar"
   },
   "aiStory": {
     "title": "AI Story",
@@ -686,7 +701,34 @@
     "noKey": "No AI key configured. Add a Gemini key in Profile → Settings.",
     "readingTime": "~{{min}} min read",
     "newStory": "New Story",
-    "level": "Level {{level}}"
+    "level": "Level {{level}}",
+    "germanStories": "German Stories",
+    "readingPractice": "Immersive reading practice for {{level}} proficiency.",
+    "aiPowered": "AI Powered",
+    "bringYourOwnAI": "Bring Your Own AI",
+    "storyTopic": "Story Topic",
+    "storyTopicOptional": "Story Topic (optional)",
+    "storyTopicPlaceholder": "The first snow in Munich...",
+    "focusWords": "Focus Words",
+    "focusWordsDesc": "Weak, hard, and starred words from your history — woven into the story automatically.",
+    "noFocusWords": "No weak or starred words yet — keep studying and they'll appear here. A general story will be generated at your level.",
+    "lengthShort": "Short",
+    "lengthMedium": "Medium",
+    "lengthFull": "Full",
+    "craftingStory": "CRAFTING STORY...",
+    "createStory": "CREATE STORY",
+    "archivedStories": "Archived Stories",
+    "savedReading": "Saved Reading",
+    "savedStory": "Saved Story",
+    "lengthFormat": "{{length}} format",
+    "reviewWords": "{{count}} review words",
+    "repeatedReview": "Repeated Review Vocabulary",
+    "germanText": "German Text",
+    "storyTranslation": "Translation",
+    "addToSRS": "Add to SRS",
+    "vocabularyExtraction": "Vocabulary Extraction",
+    "grammarBreakdown": "Grammar Breakdown",
+    "composeNew": "Compose New Story"
   },
   "pronunciation": {
     "title": "Speak Native",
@@ -697,7 +739,22 @@
     "score": "Score",
     "tryAgain": "Try Again",
     "nextWord": "Next Word",
-    "exitSession": "Exit session"
+    "exitSession": "Exit session",
+    "chapterFocus": "Chapter Focus",
+    "difficultyNormal": "Normal",
+    "difficultyHard": "Hard",
+    "focused": "Focused",
+    "playAudio": "Play audio",
+    "iHeard": "I heard",
+    "otherGuesses": "Other guesses: {{guesses}}",
+    "targetRetry": "Target: \"{{word}}\". Try matching the first sound and rhythm.",
+    "nextFocusWord": "Next focus word",
+    "speechUnavailable": "Speech recognition is not available on this device. You can still use the speaker to practice.",
+    "micBlocked": "Microphone permission is blocked. Allow microphone access for DeutschFlow AI in Android app settings.",
+    "noSpeechDetected": "I did not hear anything. Try again near the microphone.",
+    "speechFailed": "Speech recognition could not start on this device.",
+    "speechUnavailableYet": "Speech recognition is not available on this device yet. You can still use the speaker to practice.",
+    "speechCouldNotStart": "Speech recognition could not start. Check microphone permission and try again."
   },
   "install": {
     "addToHome": "Add to Home Screen",
@@ -816,7 +873,18 @@
     "searchPlaceholder": "Search @username, name, or exact email",
     "searchResults": "Search results",
     "noUsersFound": "No users found",
-    "profileNotFound": "This profile could not be found."
+    "profileNotFound": "This profile could not be found.",
+    "socialLearning": "Social learning",
+    "subtitle": "Follow learners, see mutual friends, and get notified when someone connects with you.",
+    "people": "People",
+    "league": "League",
+    "peopleSearch": "People Search",
+    "leagueTab": "League",
+    "findBtn": "Find",
+    "searchUnavailable": "Search is not available right now.",
+    "searchNamePlaceholder": "Search name or username",
+    "noLearnersFound": "No learners found.",
+    "noLeagueEntries": "No league entries yet."
   },
   "aiSetup": {
     "reconnectTitle": "Reconnect Google Gemini",
@@ -920,7 +988,30 @@
     "addGeminiKey": "Add Gemini key",
     "changeModel": "Change model",
     "validateKeys": "Validate keys",
-    "removeAllKeys": "Remove all keys"
+    "removeAllKeys": "Remove all keys",
+    "paste": "Paste",
+    "clipboardUnavailable": "Clipboard is not available in this browser.",
+    "clipboardEmpty": "Nothing was found on the clipboard.",
+    "clipboardNoKey": "No Gemini API key was found on the clipboard.",
+    "clipboardPasteSuccess": "Key pasted from clipboard. Click Save to validate and store it.",
+    "clipboardPermissionDenied": "Clipboard permission denied. Paste the key manually.",
+    "closeKeyHelp": "Close key help",
+    "keyHelpEyebrow": "Free to use",
+    "keyHelpTitle": "Get a free Gemini API key",
+    "keyHelpDesc": "Google AI Studio gives you a free Gemini API key in under 2 minutes — no payment required.",
+    "openAIStudio": "Open AI Studio",
+    "pasteCopiedKey": "Paste copied key",
+    "showSteps": "Show steps",
+    "keyHelpDialogTitle": "How to get your free Gemini key",
+    "keyHelpDialogDesc": "Follow these steps to create a free API key from Google AI Studio.",
+    "keyHelpStep1Title": "Open Google AI Studio",
+    "keyHelpStep1Desc": "Go to aistudio.google.com/app/apikey and sign in with your Google account.",
+    "keyHelpStep2Title": "Create an API key",
+    "keyHelpStep2Desc": "Click \"Create API key\", select a project (or create one), and copy the key that appears.",
+    "keyHelpStep3Title": "Paste it here",
+    "keyHelpStep3Desc": "Come back to DeutschFlow, paste the key in the field above, and click Save.",
+    "watchShortGuide": "Watch short guide",
+    "googleHelp": "Google help docs"
   },
   "avatar": {
     "chooseAvatar": "Choose avatar",

@@ -28,7 +28,9 @@
     "days": "{{count}} Tag",
     "days_plural": "{{count}} Tage",
     "english": "Englisch",
-    "german": "Deutsch"
+    "german": "Deutsch",
+    "saving": "Wird gespeichert…",
+    "remove": "Entfernen"
   },
   "splash": {
     "tagline": "LERNEN · VERSTEHEN · ANWENDEN",
@@ -336,7 +338,9 @@
     "noFreshVocab": "Kein aktuelles Vokabular gefunden. Gleich erneut versuchen.",
     "noVocabYet": "Noch kein Tagesvokabular verfügbar. Gleich erneut versuchen.",
     "suggestion": "Vorschlag",
-    "noGeminiResult": "Kein Vokabular von Gemini zurückgekommen."
+    "noGeminiResult": "Kein Vokabular von Gemini zurückgekommen.",
+    "starredBadge": "{{count}} Markiert",
+    "speechTip": "Aussprache-Audio ist in diesem Browser oder Gerät nicht verfügbar."
   },
   "wordDetail": {
     "meaning": "Bedeutung",
@@ -403,7 +407,8 @@
     "completePrevious": "Vorheriges Kapitel abschließen",
     "required": "Erforderlich",
     "optional": "Optional",
-    "review": "Wiederholen"
+    "review": "Wiederholen",
+    "noChaptersYet": "Noch keine Kapitel."
   },
   "chapterDetail": {
     "realLifeGoal": "Alltagsziel",
@@ -592,7 +597,14 @@
     "proTip": "Profi-Tipp",
     "loading": "Wird geladen…",
     "generating": "Tipp wird erstellt…",
-    "copied": "Kopiert!"
+    "copied": "Kopiert!",
+    "dailyTipLabel": "Täglicher Tipp",
+    "setupAiKey": "Richte deinen KI-Schlüssel ein, um tägliche Tipps freizuschalten",
+    "removeBookmark": "Lesezeichen entfernen",
+    "viewTipHistory": "Tippverlauf anzeigen",
+    "shareHeader": "🇩🇪 Täglicher Deutschtipp ({{level}}-Niveau)",
+    "shareExamples": "Beispiele:",
+    "shareAppName": "Deutsch lernen mit DeutschFlow AI"
   },
   "streak": {
     "achieved": "Serie erreicht",
@@ -676,7 +688,10 @@
     "findYourPeople": "Finde deine Lerngemeinschaft",
     "findDesc": "Folge Lernenden auf deinem Niveau, um motiviert zu bleiben und Fortschritte zu vergleichen.",
     "noSuggestions": "Noch keine Vorschläge — schau nach ein paar Sitzungen wieder vorbei.",
-    "startLearning": "Mit dem Lernen beginnen"
+    "startLearning": "Mit dem Lernen beginnen",
+    "usernameSaveFailed": "Benutzername konnte nicht gespeichert werden. Bitte versuche es erneut.",
+    "avatarSaveFailed": "Avatar konnte nicht gespeichert werden. Bitte versuche es erneut.",
+    "selectedAvatar": "Ausgewählter Avatar"
   },
   "aiStory": {
     "title": "KI-Geschichte",
@@ -686,7 +701,34 @@
     "noKey": "Kein KI-Schlüssel konfiguriert. Füge einen Gemini-Schlüssel unter Profil → Einstellungen hinzu.",
     "readingTime": "~{{min}} Min. Lesezeit",
     "newStory": "Neue Geschichte",
-    "level": "Niveau {{level}}"
+    "level": "Niveau {{level}}",
+    "germanStories": "Deutsche Geschichten",
+    "readingPractice": "Immersives Lesetraining für {{level}}-Niveau.",
+    "aiPowered": "KI-gestützt",
+    "bringYourOwnAI": "Eigene KI verwenden",
+    "storyTopic": "Geschichtsthema",
+    "storyTopicOptional": "Geschichtsthema (optional)",
+    "storyTopicPlaceholder": "Der erste Schnee in München...",
+    "focusWords": "Schwerpunktwörter",
+    "focusWordsDesc": "Schwache, schwierige und markierte Wörter aus deiner Geschichte — automatisch in die Geschichte eingewoben.",
+    "noFocusWords": "Noch keine schwachen oder markierten Wörter — lerne weiter und sie erscheinen hier. Eine allgemeine Geschichte wird für dein Niveau erstellt.",
+    "lengthShort": "Kurz",
+    "lengthMedium": "Mittel",
+    "lengthFull": "Lang",
+    "craftingStory": "GESCHICHTE WIRD ERSTELLT...",
+    "createStory": "GESCHICHTE ERSTELLEN",
+    "archivedStories": "Archivierte Geschichten",
+    "savedReading": "Gespeicherte Lektüre",
+    "savedStory": "Gespeicherte Geschichte",
+    "lengthFormat": "{{length}}-Format",
+    "reviewWords": "{{count}} Wiederholungswörter",
+    "repeatedReview": "Wiederholungsvokabular",
+    "germanText": "Deutscher Text",
+    "storyTranslation": "Übersetzung",
+    "addToSRS": "Zum SRS hinzufügen",
+    "vocabularyExtraction": "Vokabelextraktion",
+    "grammarBreakdown": "Grammatikanalyse",
+    "composeNew": "Neue Geschichte verfassen"
   },
   "pronunciation": {
     "title": "Wie ein Muttersprachler",
@@ -697,7 +739,22 @@
     "score": "Punktzahl",
     "tryAgain": "Nochmal versuchen",
     "nextWord": "Nächstes Wort",
-    "exitSession": "Sitzung beenden"
+    "exitSession": "Sitzung beenden",
+    "chapterFocus": "Kapitelübung",
+    "difficultyNormal": "Normal",
+    "difficultyHard": "Schwierig",
+    "focused": "Fokussiert",
+    "playAudio": "Audio abspielen",
+    "iHeard": "Ich hörte",
+    "otherGuesses": "Andere Vermutungen: {{guesses}}",
+    "targetRetry": "Ziel: \"{{word}}\". Versuche den ersten Laut und Rhythmus zu treffen.",
+    "nextFocusWord": "Nächstes Fokuswort",
+    "speechUnavailable": "Spracherkennung ist auf diesem Gerät nicht verfügbar. Du kannst trotzdem den Lautsprecher zum Üben verwenden.",
+    "micBlocked": "Mikrofonberechtigung ist blockiert. Erlaube den Mikrofonzugriff für DeutschFlow AI in den Android-App-Einstellungen.",
+    "noSpeechDetected": "Ich habe nichts gehört. Versuche es erneut näher am Mikrofon.",
+    "speechFailed": "Spracherkennung konnte auf diesem Gerät nicht gestartet werden.",
+    "speechUnavailableYet": "Spracherkennung ist auf diesem Gerät noch nicht verfügbar. Du kannst trotzdem den Lautsprecher zum Üben verwenden.",
+    "speechCouldNotStart": "Spracherkennung konnte nicht gestartet werden. Überprüfe die Mikrofonberechtigung und versuche es erneut."
   },
   "install": {
     "addToHome": "Zum Startbildschirm hinzufügen",
@@ -816,7 +873,18 @@
     "searchPlaceholder": "@Benutzername, Name oder exakte E-Mail suchen",
     "searchResults": "Suchergebnisse",
     "noUsersFound": "Keine Benutzer gefunden",
-    "profileNotFound": "Dieses Profil konnte nicht gefunden werden."
+    "profileNotFound": "Dieses Profil konnte nicht gefunden werden.",
+    "socialLearning": "Soziales Lernen",
+    "subtitle": "Folge Lernenden, sieh gemeinsame Freunde und erhalte Benachrichtigungen, wenn sich jemand mit dir verbindet.",
+    "people": "Personen",
+    "league": "Liga",
+    "peopleSearch": "Personensuche",
+    "leagueTab": "Liga",
+    "findBtn": "Suchen",
+    "searchUnavailable": "Suche ist gerade nicht verfügbar.",
+    "searchNamePlaceholder": "Name oder Benutzername suchen",
+    "noLearnersFound": "Keine Lernenden gefunden.",
+    "noLeagueEntries": "Noch keine Ligaeinträge."
   },
   "aiSetup": {
     "reconnectTitle": "Google Gemini erneut verbinden",
@@ -920,7 +988,30 @@
     "addGeminiKey": "Gemini-Schlüssel hinzufügen",
     "changeModel": "Modell ändern",
     "validateKeys": "Schlüssel validieren",
-    "removeAllKeys": "Alle Schlüssel entfernen"
+    "removeAllKeys": "Alle Schlüssel entfernen",
+    "paste": "Einfügen",
+    "clipboardUnavailable": "Zwischenablage ist in diesem Browser nicht verfügbar.",
+    "clipboardEmpty": "Nichts in der Zwischenablage gefunden.",
+    "clipboardNoKey": "Kein Gemini-API-Schlüssel in der Zwischenablage gefunden.",
+    "clipboardPasteSuccess": "Schlüssel aus Zwischenablage eingefügt. Klicke auf Speichern, um ihn zu validieren.",
+    "clipboardPermissionDenied": "Zugriff auf Zwischenablage verweigert. Schlüssel manuell einfügen.",
+    "closeKeyHelp": "Schlüsselhilfe schließen",
+    "keyHelpEyebrow": "Kostenlos nutzbar",
+    "keyHelpTitle": "Kostenlosen Gemini-API-Schlüssel erhalten",
+    "keyHelpDesc": "Google AI Studio gibt dir in unter 2 Minuten einen kostenlosen Gemini-API-Schlüssel — keine Zahlung nötig.",
+    "openAIStudio": "AI Studio öffnen",
+    "pasteCopiedKey": "Kopierten Schlüssel einfügen",
+    "showSteps": "Schritte anzeigen",
+    "keyHelpDialogTitle": "So erhältst du deinen kostenlosen Gemini-Schlüssel",
+    "keyHelpDialogDesc": "Folge diesen Schritten, um einen kostenlosen API-Schlüssel von Google AI Studio zu erstellen.",
+    "keyHelpStep1Title": "Google AI Studio öffnen",
+    "keyHelpStep1Desc": "Gehe zu aistudio.google.com/app/apikey und melde dich mit deinem Google-Konto an.",
+    "keyHelpStep2Title": "API-Schlüssel erstellen",
+    "keyHelpStep2Desc": "Klicke auf \"API-Schlüssel erstellen\", wähle ein Projekt und kopiere den angezeigten Schlüssel.",
+    "keyHelpStep3Title": "Hier einfügen",
+    "keyHelpStep3Desc": "Komm zurück zu DeutschFlow, füge den Schlüssel oben ein und klicke auf Speichern.",
+    "watchShortGuide": "Kurzanleitung ansehen",
+    "googleHelp": "Google-Hilfedokumentation"
   },
   "avatar": {
     "chooseAvatar": "Avatar wählen",

@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { motion } from 'motion/react';
+import { useTranslation } from 'react-i18next';
 import { Mic, MicOff, Volume2, CheckCircle2, XCircle, ArrowRight } from 'lucide-react';
 import { Capacitor } from '@capacitor/core';
 import { SpeechRecognition } from '@capacitor-community/speech-recognition';
@@ -28,6 +29,7 @@ function pickRandom<T>(arr: T[], exclude?: T): T {
 }
 
 export function PronunciationPractice() {
+  const { t } = useTranslation();
   const { profile, user } = useAuth();
   const { speak, error: speechError, mobileTip } = useSpeechSynthesis();
   const ls = useLearningSession();
@@ -165,13 +167,13 @@ export function PronunciationPractice() {
           if (cancelled) return;
           setRecognitionSupported(available);
           if (!available) {
-            setRecognitionError('Speech recognition is not available on this device. You can still use the speaker to practice.');
+            setRecognitionError(t('pronunciation.speechUnavailable'));
           }
         })
         .catch(() => {
           if (cancelled) return;
           setRecognitionSupported(false);
-          setRecognitionError('Speech recognition is not available on this device. You can still use the speaker to practice.');
+          setRecognitionError(t('pronunciation.speechUnavailable'));
         });
 
       return () => {
@@ -204,16 +206,16 @@ export function PronunciationPractice() {
       setIsListening(false);
       const errorCode = typeof event?.error === 'string' ? event.error : '';
       if (errorCode === 'not-allowed' || errorCode === 'service-not-allowed') {
-        setRecognitionError('Microphone permission is blocked. Allow microphone access for DeutschFlow AI in Android app settings.');
+        setRecognitionError(t('pronunciation.micBlocked'));
         return;
       }
 
       if (errorCode === 'no-speech') {
-        setRecognitionError('I did not hear anything. Try again near the microphone.');
+        setRecognitionError(t('pronunciation.noSpeechDetected'));
         return;
       }
 
-      setRecognitionError('Speech recognition could not start on this device.');
+      setRecognitionError(t('pronunciation.speechFailed'));
     };
     recognition.onend = () => setIsListening(false);
 
@@ -237,7 +239,7 @@ export function PronunciationPractice() {
         const { available } = await SpeechRecognition.available();
         if (!available) {
           setRecognitionSupported(false);
-          setRecognitionError('Speech recognition is not available on this device. You can still use the speaker to practice.');
+          setRecognitionError(t('pronunciation.speechUnavailable'));
           return;
         }
 
@@ -250,7 +252,7 @@ export function PronunciationPractice() {
         }
 
         if (speechPermission !== 'granted') {
-          setRecognitionError('Microphone permission is blocked. Allow microphone access for DeutschFlow AI in Android app settings.');
+          setRecognitionError(t('pronunciation.micBlocked'));
           return;
         }
 
@@ -268,7 +270,7 @@ export function PronunciationPractice() {
         evaluateTranscript(response.matches?.[0] ?? '', response.matches ?? []);
       } catch (error) {
         console.error('Native speech recognition failed:', error);
-        setRecognitionError(error instanceof Error ? error.message : 'Speech recognition could not start on this device.');
+        setRecognitionError(error instanceof Error ? error.message : t('pronunciation.speechFailed'));
       } finally {
         setIsListening(false);
       }
@@ -277,7 +279,7 @@ export function PronunciationPractice() {
 
     if (!recognitionRef.current) {
       setRecognitionSupported(false);
-      setRecognitionError('Speech recognition is not available on this device yet. You can still use the speaker to practice.');
+      setRecognitionError(t('pronunciation.speechUnavailableYet'));
       return;
     }
 
@@ -293,7 +295,7 @@ export function PronunciationPractice() {
         setIsListening(true);
       } catch {
         setIsListening(false);
-        setRecognitionError('Speech recognition could not start. Check microphone permission and try again.');
+        setRecognitionError(t('pronunciation.speechCouldNotStart'));
       }
     }
   };
@@ -308,7 +310,7 @@ export function PronunciationPractice() {
       {customPool ? (
         <div className="max-w-sm rounded-2xl bg-indigo-50 px-4 py-3 text-center dark:bg-indigo-950/30">
           <p className="text-[9px] font-black uppercase tracking-[0.24em] text-indigo-500 dark:text-indigo-300">
-            Chapter Focus
+            {t('pronunciation.chapterFocus')}
           </p>
           <p className="mt-1 text-xs font-bold text-slate-600 dark:text-slate-300">
             {learnIntent?.chapterTitle}
@@ -332,7 +334,7 @@ export function PronunciationPractice() {
                   : 'text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300',
               )}
             >
-              {d === 'normal' ? 'Normal' : 'Hard'}
+              {d === 'normal' ? t('pronunciation.difficultyNormal') : t('pronunciation.difficultyHard')}
             </button>
           ))}
         </div>
@@ -343,8 +345,8 @@ export function PronunciationPractice() {
         <div className="flex flex-col items-center gap-4 text-center">
           <p className="text-[9px] font-black uppercase tracking-[0.28em] text-slate-400 dark:text-slate-500">
             {customPool
-              ? `${learnIntent?.level ?? level} · Focused`
-              : `${level} · ${difficulty === 'hard' ? 'Hard' : 'Normal'}`}
+              ? `${learnIntent?.level ?? level} · ${t('pronunciation.focused')}`
+              : `${level} · ${difficulty === 'hard' ? t('pronunciation.difficultyHard') : t('pronunciation.difficultyNormal')}`}
           </p>
 
           <div className="space-y-2">
@@ -364,7 +366,7 @@ export function PronunciationPractice() {
             className="flex items-center gap-2 rounded-2xl border border-slate-100 bg-slate-50 px-5 py-2.5 text-sm font-bold text-indigo-600 transition-colors hover:bg-indigo-50 dark:border-slate-700 dark:bg-slate-800 dark:text-indigo-300 dark:hover:bg-slate-700"
           >
             <Volume2 size={18} />
-            Play audio
+            {t('pronunciation.playAudio')}
           </button>
 
           {(speechError || mobileTip) && (
@@ -419,14 +421,14 @@ export function PronunciationPractice() {
             {transcript && !isListening && (
               <div className="w-full max-w-xs rounded-2xl bg-slate-50 px-4 py-3 text-left dark:bg-slate-800/80">
                 <p className="text-[9px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-                  I heard
+                  {t('pronunciation.iHeard')}
                 </p>
                 <p className="mt-1 text-sm font-black text-slate-800 dark:text-slate-100">
                   "{transcript}"
                 </p>
                 {recognitionGuesses.length > 1 && (
                   <p className="mt-1 text-[11px] font-medium text-slate-400 dark:text-slate-500">
-                    Other guesses: {recognitionGuesses.slice(1).map((guess) => `"${guess}"`).join(', ')}
+                    {t('pronunciation.otherGuesses', { guesses: recognitionGuesses.slice(1).map((guess) => `"${guess}"`).join(', ') })}
                   </p>
                 )}
               </div>
@@ -444,7 +446,7 @@ export function PronunciationPractice() {
                   <span className="text-sm">Versuchen Sie es noch einmal</span>
                 </div>
                 <p className="max-w-xs text-xs font-medium text-slate-400 dark:text-slate-500">
-                  Target: "{currentItem.word}". Try matching the first sound and rhythm.
+                  {t('pronunciation.targetRetry', { word: currentItem.word })}
                 </p>
               </>
             )}
@@ -462,7 +464,7 @@ export function PronunciationPractice() {
         onClick={() => loadNext()}
         className="flex items-center gap-2 rounded-2xl border border-slate-100 bg-white px-6 py-3 text-[10px] font-black uppercase tracking-widest text-slate-500 shadow-sm transition-all hover:border-indigo-200 hover:text-indigo-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400 dark:hover:text-indigo-400"
       >
-        {customPool ? 'Next focus word' : 'Next word'}
+        {customPool ? t('pronunciation.nextFocusWord') : t('pronunciation.nextWord')}
         <ArrowRight size={14} />
       </button>
     </div>

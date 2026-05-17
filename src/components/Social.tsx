@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { COLLECTIONS, DATABASE_ID, databases, Query } from '../lib/appwrite';
 import { ArrowLeft, Flame, Search, Trophy, Users, UserSearch } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
+import { useTranslation } from 'react-i18next';
 
 import { useAuth } from '../hooks/useAuth';
 import { profileToSocialSummary } from '../lib/social/followService';
@@ -33,6 +34,7 @@ export function Social({
   lockedTab?: boolean;
   onBack?: () => void;
 } = {}) {
+  const { t } = useTranslation();
   const { user, profile } = useAuth();
   const [tab, setTab] = useState<SocialTab>(initialTab);
   const [activeList, setActiveList] = useState<SocialListType | null>(null);
@@ -104,7 +106,7 @@ export function Social({
       setSearchResults(await searchUsers(term, user.uid));
     } catch (error) {
       console.error('User search failed:', error);
-      setSearchError('Search is not available right now.');
+      setSearchError(t('social.searchUnavailable'));
     } finally {
       setSearching(false);
     }
@@ -132,12 +134,12 @@ export function Social({
           <div className="inline-flex items-center gap-2 rounded-full border border-indigo-100 bg-indigo-50 px-3 py-1 dark:border-indigo-900/40 dark:bg-indigo-950/30">
             <Users size={14} className="text-indigo-600 dark:text-indigo-300" />
             <span className="text-[10px] font-black uppercase tracking-[0.22em] text-indigo-700 dark:text-indigo-300">
-              Social learning
+              {t('social.socialLearning')}
             </span>
           </div>
-          <h1 className="text-3xl font-black tracking-tight text-slate-950 dark:text-white">Friends</h1>
+          <h1 className="text-3xl font-black tracking-tight text-slate-950 dark:text-white">{t('social.friends')}</h1>
           <p className="text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-            Follow learners, see mutual friends, and get notified when someone connects with you.
+            {t('social.subtitle')}
           </p>
         </header>
       )}
@@ -148,14 +150,14 @@ export function Social({
             type="button"
             onClick={onBack}
             className="flex h-11 w-11 items-center justify-center rounded-2xl border border-slate-200 bg-white text-slate-600 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
-            aria-label="Back"
+            aria-label={t('common.back')}
           >
             <ArrowLeft size={19} />
           </button>
           <div>
-            <p className="text-xs font-black uppercase tracking-[0.2em] text-indigo-600 dark:text-indigo-300">Friends</p>
+            <p className="text-xs font-black uppercase tracking-[0.2em] text-indigo-600 dark:text-indigo-300">{t('social.friends')}</p>
             <h1 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">
-              {tab === 'people' ? 'People Search' : 'League'}
+              {tab === 'people' ? t('social.peopleSearch') : t('social.league')}
             </h1>
           </div>
         </header>
@@ -172,8 +174,8 @@ export function Social({
       {!lockedTab && (
         <div className="grid grid-cols-2 gap-2 rounded-2xl bg-slate-100 p-1 dark:bg-slate-800">
           {[
-            { id: 'people' as const, label: 'People', icon: UserSearch },
-            { id: 'league' as const, label: 'League', icon: Trophy },
+            { id: 'people' as const, label: t('social.people'), icon: UserSearch },
+            { id: 'league' as const, label: t('social.league'), icon: Trophy },
           ].map(({ id, label, icon: Icon }) => (
             <button
               key={id}
@@ -201,7 +203,7 @@ export function Social({
               <input
                 value={searchQuery}
                 onChange={(event) => setSearchQuery(event.target.value)}
-                placeholder="Search name or username"
+                placeholder={t('social.searchNamePlaceholder')}
                 className="w-full rounded-2xl border border-slate-100 bg-white py-3 pl-11 pr-4 text-sm font-semibold text-slate-900 outline-none transition-colors focus:border-indigo-500 dark:border-slate-800 dark:bg-slate-900 dark:text-white"
               />
             </div>
@@ -210,7 +212,7 @@ export function Social({
               disabled={searching || !searchQuery.trim()}
               className="rounded-2xl bg-indigo-600 px-4 text-sm font-black text-white disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-800"
             >
-              {searching ? '...' : 'Find'}
+              {searching ? '...' : t('social.findBtn')}
             </button>
           </form>
 
@@ -223,7 +225,7 @@ export function Social({
           <AnimatePresence>
             {searchResults.length > 0 && (
               <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} className="space-y-3">
-                <p className="px-1 text-[10px] font-black uppercase tracking-[0.22em] text-slate-400">Search results</p>
+                <p className="px-1 text-[10px] font-black uppercase tracking-[0.22em] text-slate-400">{t('social.searchResults')}</p>
                 {searchResults.map((result) => (
                   <UserListItem key={result.uid} user={result} currentUid={user.uid} onOpenProfile={setOpenProfileUid} />
                 ))}
@@ -233,7 +235,7 @@ export function Social({
 
           {searchResults.length === 0 && searchQuery.trim() && !searching && !searchError && (
             <div className="rounded-[2rem] border border-dashed border-slate-200 bg-white p-6 text-center text-sm font-bold text-slate-400 dark:border-slate-800 dark:bg-slate-900">
-              No learners found.
+              {t('social.noLearnersFound')}
             </div>
           )}
         </section>
@@ -265,6 +267,8 @@ function LeagueTab({
   loading: boolean;
   onOpenProfile: (uid: string) => void;
 }) {
+  const { t } = useTranslation();
+
   if (loading) {
     return (
       <div className="space-y-3">
@@ -279,7 +283,7 @@ function LeagueTab({
     return (
       <div className="rounded-[2rem] border border-dashed border-slate-200 bg-white p-8 text-center dark:border-slate-800 dark:bg-slate-900">
         <Trophy size={36} className="mx-auto text-slate-300 dark:text-slate-700" />
-        <p className="mt-3 text-sm font-bold text-slate-500">No league entries yet.</p>
+        <p className="mt-3 text-sm font-bold text-slate-500">{t('social.noLeagueEntries')}</p>
       </div>
     );
   }

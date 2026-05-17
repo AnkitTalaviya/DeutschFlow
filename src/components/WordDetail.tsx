@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { BookOpen, GitFork, Lightbulb, MessageSquare, RefreshCw, Repeat2 } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import { cn } from '../lib/utils';
 import { languageService } from '../services/language';
 import type { WordLookupResult } from '../services/language';
@@ -74,7 +75,8 @@ function EmptyState({ message }: { message: string }) {
 // ── Tab panels ─────────────────────────────────────────────────────────────────
 
 function MeaningPanel({ data }: { data: WordLookupResult }) {
-  if (!data.definitions.length) return <EmptyState message="No definitions found." />;
+  const { t } = useTranslation();
+  if (!data.definitions.length) return <EmptyState message={t('wordDetail.noDefinitions')} />;
   return (
     <ul className="divide-y divide-slate-50 dark:divide-slate-800">
       {data.definitions.slice(0, 6).map((def, i) => (
@@ -123,7 +125,8 @@ function ChipList({
 }
 
 function ExamplesPanel({ data }: { data: WordLookupResult }) {
-  if (!data.examples.length) return <EmptyState message="No examples found." />;
+  const { t } = useTranslation();
+  if (!data.examples.length) return <EmptyState message={t('wordDetail.noExamples')} />;
   return (
     <ul className="space-y-3">
       {data.examples.map((ex, i) => (
@@ -145,14 +148,15 @@ function ExamplesPanel({ data }: { data: WordLookupResult }) {
 }
 
 function ConjugationPanel({ data }: { data: WordLookupResult }) {
+  const { t } = useTranslation();
   if (!data.conjugation) {
-    return <EmptyState message="Conjugation unavailable. Configure VITE_GERMAN_VERBS_API_BASE_URL to enable." />;
+    return <EmptyState message={t('wordDetail.conjugationUnavailable')} />;
   }
 
   const { forms } = data.conjugation;
   const tenseEntries = Object.entries(forms);
 
-  if (!tenseEntries.length) return <EmptyState message="No conjugation data available." />;
+  if (!tenseEntries.length) return <EmptyState message={t('wordDetail.noConjugation')} />;
 
   const TENSE_LABELS: Record<string, string> = {
     present: 'Present (Präsens)',
@@ -195,7 +199,8 @@ function ConjugationPanel({ data }: { data: WordLookupResult }) {
 }
 
 function RelatedPanel({ data }: { data: WordLookupResult }) {
-  if (!data.relatedWords.length) return <EmptyState message="No related words found." />;
+  const { t } = useTranslation();
+  if (!data.relatedWords.length) return <EmptyState message={t('wordDetail.noRelated')} />;
 
   const byRelation = data.relatedWords.reduce<Record<string, typeof data.relatedWords>>(
     (acc, rw) => {
@@ -231,6 +236,7 @@ function RelatedPanel({ data }: { data: WordLookupResult }) {
 }
 
 function SourcesPanel({ data }: { data: WordLookupResult }) {
+  const { t } = useTranslation();
   const sources = data.metadata.sourcesUsed;
   const descriptions: Record<string, string> = {
     openthesaurus: 'German synonyms — openthesaurus.de',
@@ -241,7 +247,7 @@ function SourcesPanel({ data }: { data: WordLookupResult }) {
 
   return (
     <div className="space-y-2 py-2">
-      {sources.length === 0 && <EmptyState message="No sources available." />}
+      {sources.length === 0 && <EmptyState message={t('wordDetail.noSources')} />}
       {sources.map((src) => (
         <div
           key={src}
@@ -252,8 +258,7 @@ function SourcesPanel({ data }: { data: WordLookupResult }) {
         </div>
       ))}
       <p className="pt-2 text-[10px] text-slate-300 dark:text-slate-600">
-        Cache hit: {data.metadata.cacheHit ? 'Yes' : 'No'} · Fetched:{' '}
-        {new Date(data.metadata.fetchedAt).toLocaleTimeString()}
+        {t('wordDetail.cacheHit', { hit: data.metadata.cacheHit ? 'Yes' : 'No', time: new Date(data.metadata.fetchedAt).toLocaleTimeString() })}
       </p>
     </div>
   );
@@ -266,6 +271,7 @@ interface WordDetailProps {
 }
 
 export function WordDetail({ word }: WordDetailProps) {
+  const { t } = useTranslation();
   const [activeTab, setActiveTab] = useState<TabId>('meaning');
   const [data, setData] = useState<WordLookupResult | null>(null);
   const [loading, setLoading] = useState(true);
@@ -299,7 +305,7 @@ export function WordDetail({ word }: WordDetailProps) {
     if (error) {
       return (
         <p className="py-6 text-center text-xs font-medium text-rose-500">
-          Could not load details: {error}
+          {t('wordDetail.couldNotLoad', { error })}
         </p>
       );
     }
@@ -307,8 +313,8 @@ export function WordDetail({ word }: WordDetailProps) {
 
     switch (activeTab) {
       case 'meaning':     return <MeaningPanel data={data} />;
-      case 'synonyms':    return <ChipList items={data.synonyms} emptyMessage="No synonyms found." />;
-      case 'antonyms':    return <ChipList items={data.antonyms} emptyMessage="No antonyms found yet." />;
+      case 'synonyms':    return <ChipList items={data.synonyms} emptyMessage={t('wordDetail.noSynonyms')} />;
+      case 'antonyms':    return <ChipList items={data.antonyms} emptyMessage={t('wordDetail.noAntonyms')} />;
       case 'examples':    return <ExamplesPanel data={data} />;
       case 'conjugation': return <ConjugationPanel data={data} />;
       case 'related':     return <RelatedPanel data={data} />;
@@ -338,7 +344,7 @@ export function WordDetail({ word }: WordDetailProps) {
               )}
             >
               <Icon size={12} />
-              {tab.label}
+              {t(`wordDetail.${tab.id}`)}
             </button>
           );
         })}

@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Smartphone, X } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 function isIOSSafari() {
   const ua = navigator.userAgent;
@@ -16,6 +17,7 @@ function isStandalone() {
 }
 
 export function OpenInPWABanner() {
+  const { t } = useTranslation();
   const [dismissed, setDismissed] = useState(false);
 
   // Only show on iOS Safari when NOT in standalone mode
@@ -26,7 +28,7 @@ export function OpenInPWABanner() {
       <div className="flex items-center gap-3 rounded-2xl bg-indigo-600 px-4 py-3 shadow-xl shadow-indigo-900/20 text-white max-w-lg mx-auto">
         <Smartphone size={18} className="flex-shrink-0 opacity-80" />
         <p className="text-sm font-semibold flex-1 leading-snug">
-          For the best experience, open from your Home Screen
+          {t('install.openFromHome')}
         </p>
         <button
           onClick={() => setDismissed(true)}

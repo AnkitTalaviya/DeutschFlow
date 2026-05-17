@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Bookmark, BookmarkCheck, RefreshCw, Share2, ThumbsDown, ThumbsUp, History, Sparkles, Lightbulb, Zap } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { useTranslation } from 'react-i18next';
 import { useDailyTip } from '../../hooks/useDailyTip';
 import { TIP_CATEGORY_META } from '../../types';
 import type { AppView } from '../../types';
@@ -8,7 +9,9 @@ import { cn } from '../../lib/utils';
 
 const APP_LINK = 'https://deutschflow-ai.vercel.app/';
 
-function buildShareText(tip: NonNullable<ReturnType<typeof useDailyTip>['tip']>): string {
+type TFunction = (key: string, opts?: Record<string, unknown>) => string;
+
+function buildShareText(tip: NonNullable<ReturnType<typeof useDailyTip>['tip']>, t: TFunction): string {
   const meta = TIP_CATEGORY_META[tip.category];
   const exLines = tip.examples
     .slice(0, 2)
@@ -16,16 +19,16 @@ function buildShareText(tip: NonNullable<ReturnType<typeof useDailyTip>['tip']>)
     .join('\n');
 
   return [
-    `🇩🇪 Daily German Tip (${tip.level} level)`,
+    t('tips.shareHeader', { level: tip.level }),
     '',
     `${meta.emoji} ${tip.title}`,
     '',
     tip.tip,
     '',
-    exLines ? `Examples:\n${exLines}` : '',
+    exLines ? `${t('tips.shareExamples')}\n${exLines}` : '',
     tip.memoryTrick ? `\n💡 ${tip.memoryTrick}` : '',
     '',
-    `Learn German with DeutschFlow AI`,
+    t('tips.shareAppName'),
     APP_LINK,
   ]
     .filter((l) => l !== undefined)
@@ -53,6 +56,7 @@ function Skeleton() {
 }
 
 export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
+  const { t } = useTranslation();
   const { tip, state, markHelpful, toggleSaved, regenerate } = useDailyTip();
   const [sharing, setSharing] = useState(false);
   const [rateState, setRateState] = useState<'helpful' | 'not-helpful' | null>(
@@ -70,8 +74,8 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
             <Sparkles size={18} />
           </div>
           <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Daily Tip</p>
-            <p className="text-sm font-black text-slate-900 dark:text-white">Set up your AI key to unlock daily tips</p>
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('tips.dailyTipLabel')}</p>
+            <p className="text-sm font-black text-slate-900 dark:text-white">{t('tips.setupAiKey')}</p>
           </div>
         </div>
       </div>
@@ -83,7 +87,7 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
   const meta = TIP_CATEGORY_META[tip.category];
 
   const handleShare = async () => {
-    const text = buildShareText(tip);
+    const text = buildShareText(tip, t as TFunction);
     if (navigator.share) {
       try { await navigator.share({ title: tip.title, text }); } catch { /* dismissed */ }
     } else {
@@ -115,7 +119,7 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
               <Sparkles size={18} />
             </div>
             <div className="min-w-0">
-              <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Today's Tip</p>
+              <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('tips.dailyTip')}</p>
               <div className="mt-0.5 flex items-center gap-2 flex-wrap">
                 <span className="inline-flex items-center gap-1 rounded-full bg-indigo-50 px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
                   {tip.level}
@@ -129,7 +133,7 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
           <button
             onClick={() => setView('daily-tips')}
             className="shrink-0 rounded-2xl border border-slate-200 p-2 text-slate-400 hover:text-indigo-600 dark:border-slate-700 dark:text-slate-500 dark:hover:text-indigo-300 transition-colors"
-            title="View tip history"
+            title={t('tips.viewTipHistory')}
           >
             <History size={16} />
           </button>
@@ -165,7 +169,7 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
             <div className="flex gap-3 rounded-2xl bg-amber-50 px-4 py-3 dark:bg-amber-950/20">
               <Lightbulb size={16} className="text-amber-500 dark:text-amber-400 shrink-0 mt-0.5" />
               <div>
-                <p className="text-[10px] font-black uppercase tracking-wider text-amber-600 dark:text-amber-400">Memory Trick</p>
+                <p className="text-[10px] font-black uppercase tracking-wider text-amber-600 dark:text-amber-400">{t('tips.memoryTrick')}</p>
                 <p className="text-xs font-medium text-amber-800 dark:text-amber-200 mt-1 leading-relaxed">{tip.memoryTrick}</p>
               </div>
             </div>
@@ -176,7 +180,7 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
             <div className="flex gap-3 rounded-2xl bg-indigo-50 px-4 py-3 dark:bg-indigo-950/20">
               <Zap size={16} className="text-indigo-500 dark:text-indigo-400 shrink-0 mt-0.5" />
               <div>
-                <p className="text-[10px] font-black uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Pro Tip</p>
+                <p className="text-[10px] font-black uppercase tracking-wider text-indigo-600 dark:text-indigo-400">{t('tips.proTip')}</p>
                 <p className="text-xs font-medium text-indigo-800 dark:text-indigo-200 mt-1 leading-relaxed">{tip.proTip}</p>
               </div>
             </div>
@@ -196,7 +200,7 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
             )}
           >
             <ThumbsUp size={13} />
-            <span>Helpful</span>
+            <span>{t('tips.helpful')}</span>
           </button>
           <button
             onClick={() => handleRate(false)}
@@ -221,7 +225,7 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
                 ? 'text-indigo-600 dark:text-indigo-300'
                 : 'text-slate-400 hover:text-indigo-600 dark:text-slate-500 dark:hover:text-indigo-300',
             )}
-            title={tip.saved ? 'Remove bookmark' : 'Bookmark'}
+            title={tip.saved ? t('tips.removeBookmark') : t('tips.bookmark')}
           >
             {tip.saved ? <BookmarkCheck size={18} /> : <Bookmark size={18} />}
           </button>
@@ -230,12 +234,12 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
           <button
             onClick={handleShare}
             className="rounded-2xl p-2 text-slate-400 hover:text-indigo-600 dark:text-slate-500 dark:hover:text-indigo-300 transition-colors relative"
-            title="Share"
+            title={t('tips.share')}
           >
             <Share2 size={18} />
             {sharing && (
               <span className="absolute -top-7 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-lg bg-slate-900 px-2 py-1 text-[10px] font-bold text-white dark:bg-white dark:text-slate-900">
-                Copied!
+                {t('tips.copied')}
               </span>
             )}
           </button>
@@ -244,7 +248,7 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
           <button
             onClick={regenerate}
             className="rounded-2xl p-2 text-slate-400 hover:text-indigo-600 dark:text-slate-500 dark:hover:text-indigo-300 transition-colors"
-            title="New tip"
+            title={t('tips.newTip')}
           >
             <RefreshCw size={18} />
           </button>

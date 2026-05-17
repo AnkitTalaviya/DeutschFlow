@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
+import { useTranslation } from 'react-i18next';
 import {
   ArrowRight,
   CheckCircle2,
@@ -36,6 +37,7 @@ interface OnboardingFlowProps {
 // ── Step 1: Username ──────────────────────────────────────────────────────────
 
 function UsernameStep({ onNext }: { onNext: () => void }) {
+  const { t } = useTranslation();
   const { user, profile } = useAuth();
   const [username, setUsername] = useState(() =>
     profile?.username || suggestUsernameFromIdentity(profile?.displayName, profile?.email),
@@ -75,7 +77,7 @@ function UsernameStep({ onNext }: { onNext: () => void }) {
       await changeUsernameOnce({ uid: user.uid, currentUsername: profile.username, nextUsername: normalized });
       onNext();
     } catch (e: any) {
-      setError(e.message ?? 'Could not save username. Please try again.');
+      setError(e.message ?? t('onboarding.usernameSaveFailed'));
     } finally {
       setSaving(false);
     }
@@ -85,13 +87,13 @@ function UsernameStep({ onNext }: { onNext: () => void }) {
     <div className="space-y-8">
       <div className="space-y-2">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-400">
-          Step 1 of 5
+          {t('onboarding.step', { current: 1, total: 5 })}
         </p>
         <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white">
-          Choose your username
+          {t('onboarding.chooseUsername')}
         </h2>
         <p className="text-slate-500 dark:text-slate-400 text-sm font-medium leading-relaxed">
-          This is how friends will find you. Edit the suggestion below, then save the handle you want.
+          {t('onboarding.usernameDesc')}
         </p>
       </div>
 
@@ -117,7 +119,7 @@ function UsernameStep({ onNext }: { onNext: () => void }) {
         {username && !validationError && (
           <p className="text-xs font-medium text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5">
             <CheckCircle2 size={13} />
-            @{normalized} looks good
+            {t('onboarding.usernameLooksGood', { username: normalized })}
           </p>
         )}
         {(validationError || error) && (
@@ -127,7 +129,7 @@ function UsernameStep({ onNext }: { onNext: () => void }) {
         )}
 
         <p className="text-[10px] font-medium text-slate-400 dark:text-slate-600">
-          3–20 characters, lowercase letters, numbers, and underscores only
+          {t('onboarding.usernameRules')}
         </p>
       </div>
 
@@ -138,7 +140,7 @@ function UsernameStep({ onNext }: { onNext: () => void }) {
           className="flex w-full items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-700 dark:disabled:text-slate-500"
         >
           {saving ? <Loader2 size={16} className="animate-spin" /> : <ArrowRight size={16} />}
-          {saving ? 'Saving...' : canContinueWithSavedUsername ? `Continue with @${savedUsername}` : 'Save username'}
+          {saving ? t('common.saving') : canContinueWithSavedUsername ? t('onboarding.continueWith', { username: savedUsername }) : t('onboarding.saveUsername')}
         </button>
       </div>
     </div>
@@ -148,6 +150,7 @@ function UsernameStep({ onNext }: { onNext: () => void }) {
 // ── Step 2: Level ─────────────────────────────────────────────────────────────
 
 function AvatarStep({ onNext }: { onNext: () => void }) {
+  const { t } = useTranslation();
   const { user, profile } = useAuth();
   const fallbackAvatar = user ? buildAvatarOptions(user.uid)[0] : '';
   const [selectedAvatar, setSelectedAvatar] = useState(profile?.photoURL || fallbackAvatar);
@@ -185,7 +188,7 @@ function AvatarStep({ onNext }: { onNext: () => void }) {
       }
       onNext();
     } catch {
-      setError('Could not save avatar. Please try again.');
+      setError(t('onboarding.avatarSaveFailed'));
     } finally {
       setSaving(false);
     }
@@ -196,13 +199,13 @@ function AvatarStep({ onNext }: { onNext: () => void }) {
       <div className="space-y-8">
         <div className="space-y-2">
           <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-400">
-            Step 2 of 5
+            {t('onboarding.step', { current: 2, total: 5 })}
           </p>
           <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white">
-            Set your avatar
+            {t('onboarding.setAvatar')}
           </h2>
           <p className="text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-            Pick how you want to appear to friends, followers, and study partners.
+            {t('onboarding.avatarDesc')}
           </p>
         </div>
 
@@ -210,7 +213,7 @@ function AvatarStep({ onNext }: { onNext: () => void }) {
           <div className="relative">
             <img
               src={selectedAvatar}
-              alt="Selected avatar"
+              alt={t('onboarding.selectedAvatar')}
               className="h-32 w-32 rounded-[2rem] border-4 border-white object-cover shadow-xl dark:border-slate-800"
             />
             <div className="absolute -bottom-2 -right-2 rounded-2xl bg-indigo-600 p-3 text-white shadow-lg ring-4 ring-white dark:ring-slate-900">
@@ -220,10 +223,10 @@ function AvatarStep({ onNext }: { onNext: () => void }) {
 
           <div>
             <p className="text-sm font-black text-slate-900 dark:text-white">
-              Make it yours
+              {t('onboarding.makeItYours')}
             </p>
             <p className="mt-1 text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-              Use a preset or customize hair, clothes, colors, and expression in Avatar Studio.
+              {t('onboarding.avatarStudioDesc')}
             </p>
           </div>
 
@@ -233,7 +236,7 @@ function AvatarStep({ onNext }: { onNext: () => void }) {
             className="flex w-full items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-slate-50 px-5 py-3 text-xs font-black uppercase tracking-widest text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
           >
             <Palette size={16} />
-            Edit avatar
+            {t('onboarding.editAvatar')}
           </button>
         </div>
 
@@ -249,7 +252,7 @@ function AvatarStep({ onNext }: { onNext: () => void }) {
           className="flex w-full items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-700 dark:disabled:text-slate-500"
         >
           {saving ? <Loader2 size={16} className="animate-spin" /> : <ArrowRight size={16} />}
-          {saving ? 'Saving...' : 'Save avatar'}
+          {saving ? t('common.saving') : t('onboarding.saveAvatar')}
         </button>
       </div>
 
@@ -266,6 +269,7 @@ function AvatarStep({ onNext }: { onNext: () => void }) {
 }
 
 function LevelStep({ onNext }: { onNext: () => void }) {
+  const { t } = useTranslation();
   const { user, profile } = useAuth();
   const [selected, setSelected] = useState<CEFRLevel>((profile?.level as CEFRLevel) ?? 'A1');
   const [saving, setSaving] = useState(false);
@@ -290,13 +294,13 @@ function LevelStep({ onNext }: { onNext: () => void }) {
     <div className="space-y-8">
       <div className="space-y-2">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-400">
-          Step 3 of 5
+          {t('onboarding.step', { current: 3, total: 5 })}
         </p>
         <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white">
-          What's your level?
+          {t('onboarding.whatsYourLevel')}
         </h2>
         <p className="text-slate-500 dark:text-slate-400 text-sm font-medium leading-relaxed">
-          We'll tailor vocabulary, stories, and grammar exercises to match where you are right now.
+          {t('onboarding.levelDesc')}
         </p>
       </div>
 
@@ -338,7 +342,7 @@ function LevelStep({ onNext }: { onNext: () => void }) {
         className="flex w-full items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-indigo-700 disabled:opacity-70"
       >
         {saving ? <Loader2 size={16} className="animate-spin" /> : <ArrowRight size={16} />}
-        {saving ? 'Saving...' : `Continue as ${selected}`}
+        {saving ? t('common.saving') : t('onboarding.continueAsLevel', { level: selected })}
       </button>
     </div>
   );
@@ -347,6 +351,7 @@ function LevelStep({ onNext }: { onNext: () => void }) {
 // ── Step 3: API Keys ──────────────────────────────────────────────────────────
 
 function KeysStep({ onNext }: { onNext: () => void }) {
+  const { t } = useTranslation();
   const { addGeminiKey, geminiKeys, storedConfig, removeGeminiKey, skipAISetup } = useAIProvider();
   const selectedModel = resolveProviderModel('gemini', storedConfig?.selectedModel ?? null);
 
@@ -383,13 +388,13 @@ function KeysStep({ onNext }: { onNext: () => void }) {
     <div className="space-y-6">
       <div className="space-y-2">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-400">
-          Step 4 of 5
+          {t('onboarding.step', { current: 4, total: 5 })}
         </p>
         <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white">
-          Add Gemini API keys
+          {t('onboarding.addGeminiKeys')}
         </h2>
         <p className="text-slate-500 dark:text-slate-400 text-sm font-medium leading-relaxed">
-          Unlock AI stories, grammar explanations, and themed flashcards. You can add multiple keys as backups — they rotate automatically if one hits a rate limit.
+          {t('onboarding.geminiDesc')}
         </p>
       </div>
 
@@ -407,7 +412,7 @@ function KeysStep({ onNext }: { onNext: () => void }) {
                 onClick={() => void removeGeminiKey(key.id)}
                 className="text-xs font-bold text-rose-400 hover:text-rose-600 transition-colors shrink-0"
               >
-                Remove
+                {t('common.remove')}
               </button>
             </div>
           ))}
@@ -417,13 +422,13 @@ function KeysStep({ onNext }: { onNext: () => void }) {
       {/* Add key form */}
       <div className="space-y-3 rounded-2xl border border-slate-100 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
         <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
-          {geminiKeys.length === 0 ? 'Add your first key' : 'Add another key'}
+          {geminiKeys.length === 0 ? t('onboarding.addFirstKey') : t('onboarding.addAnotherKey')}
         </p>
 
         <input
           value={keyLabel}
           onChange={(e) => setKeyLabel(e.target.value)}
-          placeholder={geminiKeys.length === 0 ? 'Main key' : `Backup key ${geminiKeys.length}`}
+          placeholder={geminiKeys.length === 0 ? t('onboarding.mainKey') : t('onboarding.backupKey', { n: geminiKeys.length })}
           className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-bold text-slate-900 outline-none focus:border-indigo-500 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
         />
 
@@ -459,7 +464,7 @@ function KeysStep({ onNext }: { onNext: () => void }) {
           className="flex w-full items-center justify-center gap-2 rounded-2xl bg-slate-900 px-4 py-3 text-xs font-black uppercase tracking-widest text-white transition-all hover:bg-black disabled:cursor-not-allowed disabled:bg-slate-100 disabled:text-slate-400 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100 dark:disabled:bg-slate-700 dark:disabled:text-slate-400"
         >
           {saving ? <Loader2 size={14} className="animate-spin" /> : <Save size={14} />}
-          {saving ? 'Validating...' : 'Save key'}
+          {saving ? t('onboarding.validating') : t('onboarding.saveKey')}
         </button>
       </div>
 
@@ -470,13 +475,13 @@ function KeysStep({ onNext }: { onNext: () => void }) {
           className="flex w-full items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-700 dark:disabled:text-slate-500"
         >
           <ArrowRight size={16} />
-          Continue{geminiKeys.length > 0 ? ` with ${geminiKeys.length} key${geminiKeys.length > 1 ? 's' : ''}` : ''}
+          {geminiKeys.length > 0 ? t('onboarding.continueWithKeys', { count: geminiKeys.length }) : t('common.continue')}
         </button>
         <button
           onClick={() => void handleSkip()}
           className="text-sm font-bold text-slate-400 dark:text-slate-600 hover:text-slate-600 dark:hover:text-slate-400 transition-colors"
         >
-          Skip — I'll add keys later
+          {t('onboarding.skipKeys')}
         </button>
       </div>
     </div>
@@ -486,6 +491,7 @@ function KeysStep({ onNext }: { onNext: () => void }) {
 // ── Step 4: Friend Suggestions ────────────────────────────────────────────────
 
 function FriendsStep({ onComplete }: { onComplete: () => void }) {
+  const { t } = useTranslation();
   const { profile } = useAuth();
   const { users, loading } = useSuggestedUsers(profile);
 
@@ -493,13 +499,13 @@ function FriendsStep({ onComplete }: { onComplete: () => void }) {
     <div className="space-y-6">
       <div className="space-y-2">
         <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-400">
-          Step 5 of 5
+          {t('onboarding.step', { current: 5, total: 5 })}
         </p>
         <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white">
-          Find your people
+          {t('onboarding.findYourPeople')}
         </h2>
         <p className="text-slate-500 dark:text-slate-400 text-sm font-medium leading-relaxed">
-          Follow learners at your level to stay motivated and compare progress.
+          {t('onboarding.findDesc')}
         </p>
       </div>
 
@@ -511,7 +517,7 @@ function FriendsStep({ onComplete }: { onComplete: () => void }) {
         <div className="rounded-2xl border border-dashed border-slate-200 dark:border-slate-700 py-10 text-center">
           <Users size={28} className="mx-auto text-slate-300 dark:text-slate-700" />
           <p className="mt-3 text-sm font-medium text-slate-400 dark:text-slate-600">
-            No suggestions yet — check back after a few sessions.
+            {t('onboarding.noSuggestions')}
           </p>
         </div>
       ) : (
@@ -551,7 +557,7 @@ function FriendsStep({ onComplete }: { onComplete: () => void }) {
         className="flex w-full items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-indigo-700"
       >
         <Sparkles size={16} />
-        Start learning
+        {t('onboarding.startLearning')}
       </button>
     </div>
   );

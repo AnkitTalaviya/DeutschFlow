@@ -1,5 +1,6 @@
 import { type ComponentType, useEffect, useMemo, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
+import { useTranslation } from 'react-i18next';
 import {
   Sparkles,
   Wand2,
@@ -66,7 +67,7 @@ const STORY_TEXT_ALIGN_CLASS: Record<StoryTextAlign, string> = {
 
 function normalizeStoredStory(raw: Record<string, unknown>): AIStoryResult {
   return {
-    title: typeof raw.title === 'string' ? raw.title : 'Saved Story',
+    title: typeof raw.title === 'string' ? raw.title : '',
     content: typeof raw.content === 'string' ? raw.content : '',
     translation: typeof raw.translation === 'string' ? raw.translation : '',
     vocabulary: parseJsonArray<AIStoryResult['vocabulary'][number]>(raw.vocabulary),
@@ -132,6 +133,7 @@ function mapCardToFocusWord(item: SRSItem): AIStoryFocusWord {
 }
 
 export function AIStoryGenerator() {
+  const { t } = useTranslation();
   const { profile, user } = useAuth();
   const { getFeatureAvailability, openSetup, formatProviderError } = useAIProvider();
   const { enrichWord, generateStory: generateStoryFromProvider } = useAIClient();
@@ -395,14 +397,14 @@ export function AIStoryGenerator() {
         <div className="mb-1 inline-flex items-center space-x-2 rounded-full border border-indigo-100 bg-indigo-50 px-3 py-1 dark:border-slate-800 dark:bg-indigo-900/30">
           <Sparkles size={14} className="text-indigo-600 dark:text-indigo-400" />
           <span className="text-[10px] font-bold uppercase tracking-widest leading-none text-indigo-700 dark:text-indigo-300">
-            {storyFeature.enabled ? 'AI Powered' : 'Bring Your Own AI'}
+            {storyFeature.enabled ? t('aiStory.aiPowered') : t('aiStory.bringYourOwnAI')}
           </span>
         </div>
         <h1 className="text-3xl font-black leading-none tracking-tight text-slate-900 dark:text-white sm:text-4xl">
-          German Stories
+          {t('aiStory.germanStories')}
         </h1>
         <p className="text-sm font-medium text-slate-500 dark:text-slate-400">
-          Immersive reading practice for {profile?.level} proficiency.
+          {t('aiStory.readingPractice', { level: profile?.level })}
         </p>
       </header>
 
@@ -412,14 +414,14 @@ export function AIStoryGenerator() {
             <div className="space-y-6">
               <div className="space-y-2">
                 <label className="px-4 text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                  Story Topic <span className="normal-case tracking-normal text-slate-300 dark:text-slate-600">(optional)</span>
+                  {t('aiStory.storyTopicOptional')}
                 </label>
                 <div className="relative">
                   <input
                     type="text"
                     value={topic}
                     onChange={(e) => setTopic(e.target.value)}
-                    placeholder="The first snow in Munich..."
+                    placeholder={t('aiStory.storyTopicPlaceholder')}
                     className="w-full rounded-2xl border border-slate-100 bg-slate-50 p-4 pr-12 text-lg font-bold text-slate-900 placeholder:text-slate-300 transition-all focus:border-indigo-500 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white dark:placeholder:text-slate-600 dark:focus:bg-slate-900"
                   />
                   <div className="absolute right-4 top-1/2 -translate-y-1/2 text-indigo-300 dark:text-indigo-800">
@@ -443,10 +445,10 @@ export function AIStoryGenerator() {
                 <div className="flex items-center justify-between gap-3">
                   <div>
                     <p className="text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:text-indigo-300">
-                      Focus Words
+                      {t('aiStory.focusWords')}
                     </p>
                     <p className="mt-1 text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-                      Weak, hard, and starred words from your history — woven into the story automatically.
+                      {t('aiStory.focusWordsDesc')}
                     </p>
                   </div>
                   {reviewCards.length > 0 && (
@@ -476,7 +478,7 @@ export function AIStoryGenerator() {
                   </div>
                 ) : (
                   <p className="rounded-xl bg-white/80 px-3 py-2 text-xs font-medium text-slate-500 dark:bg-slate-900/70 dark:text-slate-400">
-                    No weak or starred words yet — keep studying and they'll appear here. A general story will be generated at your level.
+                    {t('aiStory.noFocusWords')}
                   </p>
                 )}
               </section>
@@ -493,9 +495,9 @@ export function AIStoryGenerator() {
                         : 'border-slate-100 bg-white text-slate-400 hover:border-indigo-200 dark:border-slate-700 dark:bg-slate-800',
                     )}
                   >
-                    {nextLength === 'short' && 'Short'}
-                    {nextLength === 'medium' && 'Medium'}
-                    {nextLength === 'long' && 'Full'}
+                    {nextLength === 'short' && t('aiStory.lengthShort')}
+                    {nextLength === 'medium' && t('aiStory.lengthMedium')}
+                    {nextLength === 'long' && t('aiStory.lengthFull')}
                   </button>
                 ))}
               </div>
@@ -509,11 +511,11 @@ export function AIStoryGenerator() {
               {loading ? (
                 <div className="flex items-center gap-2">
                   <Loader2 size={20} className="animate-spin" />
-                  <span className="text-sm font-bold tracking-widest">CRAFTING STORY...</span>
+                  <span className="text-sm font-bold tracking-widest">{t('aiStory.craftingStory')}</span>
                 </div>
               ) : (
                 <>
-                  <span>CREATE STORY</span>
+                  <span>{t('aiStory.createStory')}</span>
                   <ArrowRight size={18} />
                 </>
               )}
@@ -526,7 +528,7 @@ export function AIStoryGenerator() {
         <section className="space-y-4">
           <div className="flex items-center gap-4 px-1">
             <h3 className="shrink-0 text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-              Archived Stories
+              {t('aiStory.archivedStories')}
             </h3>
             <div className="h-px flex-1 bg-slate-100 dark:bg-slate-800" />
           </div>
@@ -542,7 +544,7 @@ export function AIStoryGenerator() {
                   <div>
                     <h4 className="wrap-anywhere leading-tight font-bold text-slate-800 dark:text-white">{savedStory.title}</h4>
                     <p className="text-[9px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                      Saved Reading
+                      {t('aiStory.savedReading')}
                     </p>
                   </div>
                 </div>
@@ -573,11 +575,11 @@ export function AIStoryGenerator() {
                     {profile?.level}
                   </span>
                   <span className="rounded-full bg-indigo-100 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-300">
-                    {length} format
+                    {t('aiStory.lengthFormat', { length })}
                   </span>
                   {activeFocusWords.length > 0 && (
                     <span className="rounded-full bg-rose-100 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-rose-700 dark:bg-rose-900/30 dark:text-rose-300">
-                      {activeFocusWords.length} review words
+                      {t('aiStory.reviewWords', { count: activeFocusWords.length })}
                     </span>
                   )}
                 </div>
@@ -659,7 +661,7 @@ export function AIStoryGenerator() {
                     <div className="flex items-center gap-2">
                       <RotateCcw size={16} className="text-rose-500" />
                       <p className="text-[10px] font-black uppercase tracking-[0.2em] text-rose-600 dark:text-rose-300">
-                        Repeated Review Vocabulary
+                        {t('aiStory.repeatedReview')}
                       </p>
                     </div>
                     <div className="flex flex-wrap gap-2">
@@ -678,7 +680,7 @@ export function AIStoryGenerator() {
                 <section className="space-y-6 text-slate-800 dark:text-slate-200">
                   <div className="flex items-center gap-4">
                     <p className="shrink-0 text-[10px] font-bold uppercase tracking-[0.2em] text-indigo-300 dark:text-indigo-800">
-                      German Text
+                      {t('aiStory.germanText')}
                     </p>
                     <div className="h-px flex-1 bg-indigo-50 dark:bg-slate-800" />
                   </div>
@@ -696,7 +698,7 @@ export function AIStoryGenerator() {
                 <section className="space-y-6 border-t border-slate-50 pt-8 dark:border-slate-800">
                   <div className="flex items-center gap-4">
                     <p className="shrink-0 text-[10px] font-bold uppercase tracking-[0.2em] text-slate-300 dark:text-slate-600">
-                      Translation
+                      {t('aiStory.storyTranslation')}
                     </p>
                     <div className="h-px flex-1 bg-slate-50 dark:bg-slate-800" />
                   </div>
@@ -729,7 +731,7 @@ export function AIStoryGenerator() {
                     className="flex items-center gap-2 rounded-full bg-indigo-600 px-4 py-2 text-xs font-bold text-white shadow-2xl ring-4 ring-white dark:ring-slate-900"
                   >
                     {savingWord ? <Loader2 size={14} className="animate-spin" /> : <PlusCircle size={14} />}
-                    <span>Add to SRS</span>
+                    <span>{t('aiStory.addToSRS')}</span>
                   </motion.button>
                 )}
               </AnimatePresence>
@@ -739,7 +741,7 @@ export function AIStoryGenerator() {
                   <div className="flex items-center gap-2">
                     <ListChecks size={18} className="text-indigo-600 dark:text-indigo-400" />
                     <h3 className="text-[10px] font-bold uppercase tracking-[0.1em] text-slate-600 dark:text-slate-400">
-                      Vocabulary Extraction
+                      {t('aiStory.vocabularyExtraction')}
                     </h3>
                   </div>
                   <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
@@ -767,7 +769,7 @@ export function AIStoryGenerator() {
                   <div className="flex items-center gap-2">
                     <GraduationCap size={18} className="text-rose-600 dark:text-rose-400" />
                     <h3 className="text-[10px] font-bold uppercase tracking-[0.1em] text-slate-600 dark:text-slate-400">
-                      Grammar Breakdown
+                      {t('aiStory.grammarBreakdown')}
                     </h3>
                   </div>
                   <div className="space-y-4">
@@ -799,7 +801,7 @@ export function AIStoryGenerator() {
               onClick={() => setStory(null)}
               className="flex w-full items-center justify-center space-x-2 rounded-2xl bg-slate-900 p-5 text-sm font-bold text-white shadow-lg shadow-indigo-500/10 transition-all hover:bg-slate-800 dark:bg-indigo-600 dark:hover:bg-indigo-700"
             >
-              <span>Compose New Story</span>
+              <span>{t('aiStory.composeNew')}</span>
               <Wand2 size={16} />
             </button>
           </motion.div>

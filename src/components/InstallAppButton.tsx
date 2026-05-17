@@ -1,39 +1,29 @@
 import { useState } from 'react';
 import { Share, X, Smartphone } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import { usePWAInstall } from '../hooks/usePWAInstall';
 
 function IOSInstructionSheet({ onClose }: { onClose: () => void }) {
+  const { t } = useTranslation();
   return (
     <div className="fixed inset-0 z-50 flex items-end justify-center">
       <div className="absolute inset-0 bg-black/50 backdrop-blur-sm" onClick={onClose} />
       <div className="relative w-full max-w-lg rounded-t-[2rem] bg-white dark:bg-slate-900 p-6 pb-10 space-y-5 shadow-2xl">
         <div className="flex items-center justify-between">
-          <h2 className="text-base font-black text-slate-900 dark:text-white">Add to Home Screen</h2>
+          <h2 className="text-base font-black text-slate-900 dark:text-white">{t('install.addToHome')}</h2>
           <button onClick={onClose} className="rounded-full bg-slate-100 dark:bg-slate-800 p-2">
             <X size={16} className="text-slate-500" />
           </button>
         </div>
 
         <div className="space-y-4">
-          <Step number={1}>
-            Tap the{' '}
-            <span className="inline-flex items-center gap-1 font-black text-slate-900 dark:text-white">
-              <Share size={13} />
-              Share
-            </span>{' '}
-            button at the bottom of Safari
-          </Step>
-          <Step number={2}>
-            Scroll down and tap{' '}
-            <span className="font-black text-slate-900 dark:text-white">"Add to Home Screen"</span>
-          </Step>
-          <Step number={3}>
-            Tap <span className="font-black text-slate-900 dark:text-white">"Add"</span> — done!
-          </Step>
+          <Step number={1}>{t('install.step1')}</Step>
+          <Step number={2}>{t('install.step2')}</Step>
+          <Step number={3}>{t('install.step3')}</Step>
         </div>
 
         <p className="text-xs font-medium text-slate-400 dark:text-slate-500 text-center">
-          Must be opened in <span className="font-bold">Safari</span> to install
+          {t('install.safariOnly')}
         </p>
       </div>
     </div>
@@ -56,6 +46,7 @@ interface InstallAppButtonProps {
 }
 
 export function InstallAppButton({ variant = 'settings' }: InstallAppButtonProps) {
+  const { t } = useTranslation();
   const { state, prompt } = usePWAInstall();
   const [showSheet, setShowSheet] = useState(false);
 
@@ -77,7 +68,7 @@ export function InstallAppButton({ variant = 'settings' }: InstallAppButtonProps
           className="flex items-center gap-1.5 text-xs font-semibold text-slate-400 dark:text-slate-500 hover:text-indigo-500 dark:hover:text-indigo-400 transition-colors mx-auto"
         >
           <Smartphone size={13} />
-          Add to Home Screen
+          {t('install.addToHome')}
         </button>
         {showSheet && <IOSInstructionSheet onClose={() => setShowSheet(false)} />}
       </>
@@ -94,8 +85,8 @@ export function InstallAppButton({ variant = 'settings' }: InstallAppButtonProps
           <Smartphone size={16} className="text-indigo-600 dark:text-indigo-400" />
         </div>
         <div className="text-left">
-          <p className="text-sm font-bold text-slate-900 dark:text-white">Add to Home Screen</p>
-          <p className="text-xs font-medium text-slate-400 dark:text-slate-500">Install as an app on your device</p>
+          <p className="text-sm font-bold text-slate-900 dark:text-white">{t('install.addToHome')}</p>
+          <p className="text-xs font-medium text-slate-400 dark:text-slate-500">{t('install.installApp')}</p>
         </div>
       </button>
       {showSheet && <IOSInstructionSheet onClose={() => setShowSheet(false)} />}
