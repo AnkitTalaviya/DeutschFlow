@@ -24,7 +24,7 @@ import { recordFlashcardStudyCompletion } from '../lib/progress/studyProgress';
 import { flashcardRepository } from '../lib/content/flashcardRepository';
 import { learningPathRepository } from '../lib/content/learningPathRepository';
 import { convertContentFlashcardToSRSItem } from '../lib/flashcards/contentDeck';
-import { LEARN_DECK_INTENT_KEY, type LearnDeckIntent } from '../lib/learn/activityIntents';
+import { FRIEND_WORDS_INTENT_KEY, LEARN_DECK_INTENT_KEY, type FriendWordsIntent, type LearnDeckIntent } from '../lib/learn/activityIntents';
 import { recordLearningActivityProgress } from '../lib/learn/progressService';
 import type { AppView, FlashcardDraft, SRSItem, SRSRating } from '../types';
 import { FlashcardCreateModal } from './flashcards/FlashcardCreateModal';
@@ -319,6 +319,63 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
       cancelled = true;
     };
   }, [bulkAddCards, createModalOpen, editingCard, items, loading, profile?.level, session, session.currentItem]);
+
+  // Handle "learn friend's words" intent set by UserProfileModal
+  useEffect(() => {
+    if (typeof window === 'undefined' || loading || session.currentItem || createModalOpen || editingCard) return;
+
+    const rawIntent = window.sessionStorage.getItem(FRIEND_WORDS_INTENT_KEY);
+    if (!rawIntent) return;
+
+    window.sessionStorage.removeItem(FRIEND_WORDS_INTENT_KEY);
+
+    let intent: FriendWordsIntent;
+    try {
+      intent = JSON.parse(rawIntent) as FriendWordsIntent;
+    } catch {
+      setSessionError('Could not read the friend words request.');
+      return;
+    }
+
+    if (!intent.words.length) return;
+
+    const title = `${intent.friendName}'s Words`;
+    const existingWordSet = new Set(items.map((item) => item.word.toLowerCase()));
+
+    const newDrafts: FlashcardDraft[] = intent.words
+      .filter((w) => !existingWordSet.has(w.word.toLowerCase()))
+      .map((w) => ({ word: w.word, translation: w.translation, source: 'manual' as const }));
+
+    const existingItems = sortDeckForStudy(
+      items.filter((item) => intent.words.some((w) => w.word.toLowerCase() === item.word.toLowerCase()))
+    );
+
+    let cancelled = false;
+
+    if (newDrafts.length === 0) {
+      const deck = existingItems.slice(0, 20);
+      if (deck.length > 0) {
+        setSessionError(null);
+        session.startSession(deck, { title });
+      }
+      return;
+    }
+
+    void bulkAddCards(newDrafts)
+      .then((result) => {
+        if (cancelled) return;
+        const deck = sortDeckForStudy([...existingItems, ...result.items]).slice(0, 20);
+        setSessionError(null);
+        completionKeyRef.current = '';
+        learningDeckIntentRef.current = null;
+        session.startSession(deck, { title });
+      })
+      .catch((err: Error) => {
+        if (!cancelled) setSessionError(err.message);
+      });
+
+    return () => { cancelled = true; };
+  }, [bulkAddCards, createModalOpen, editingCard, items, loading, session]);
 
   useEffect(() => {
     if (!session.currentItem || session.completed || createModalOpen || editingCard) {

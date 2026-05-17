@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { RealtimeSubscription } from 'appwrite';
-import { BookOpen, X } from 'lucide-react';
+import { BookOpen, GraduationCap, X } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { motion } from 'motion/react';
 
@@ -13,6 +13,7 @@ import { Query } from 'appwrite';
 import { parseJsonArray } from '../../lib/appwrite/json';
 import { profileToSocialSummary } from '../../lib/social/followService';
 import { canViewDailyWords } from '../../lib/social/privacy';
+import { FRIEND_WORDS_INTENT_KEY, type FriendWordsIntent } from '../../lib/learn/activityIntents';
 import type { SocialListType, SocialUserSummary } from '../../lib/social/socialTypes';
 import type { UserProfile } from '../../types';
 import { SocialListPage } from './SocialListPage';
@@ -22,10 +23,12 @@ export function UserProfileModal({
   uid,
   onClose,
   onOpenProfile,
+  onLearnWords,
 }: {
   uid: string;
   onClose: () => void;
   onOpenProfile: (uid: string) => void;
+  onLearnWords?: () => void;
 }) {
   useBodyScrollLock(true);
   const { t } = useTranslation();
@@ -134,7 +137,27 @@ export function UserProfileModal({
 
               {canSeeWords && (
                 <section className="rounded-[2rem] border border-slate-100 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
-                  <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400">{t('social.learnedToday')}</p>
+                  <div className="flex items-center justify-between gap-3">
+                    <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400">{t('social.learnedToday')}</p>
+                    {todayWords.length > 0 && onLearnWords && (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const intent: FriendWordsIntent = {
+                            friendName: profile?.displayName ?? t('social.friend'),
+                            words: todayWords,
+                          };
+                          window.sessionStorage.setItem(FRIEND_WORDS_INTENT_KEY, JSON.stringify(intent));
+                          onClose();
+                          onLearnWords();
+                        }}
+                        className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-50 px-3 py-1.5 text-[10px] font-black uppercase tracking-wider text-indigo-600 transition-colors hover:bg-indigo-100 dark:bg-indigo-950/40 dark:text-indigo-300 dark:hover:bg-indigo-950/60"
+                      >
+                        <GraduationCap size={12} />
+                        {t('social.learnTheseWords')}
+                      </button>
+                    )}
+                  </div>
                   {todayWords.length > 0 ? (
                     <div className="mt-3 flex flex-wrap gap-2">
                       {todayWords.map((entry, index) => (

@@ -900,6 +900,8 @@
     "cameraPaused": "Camera paused",
     "learnedToday": "Learned today",
     "noWordsSharedToday": "No words shared today yet.",
+    "learnTheseWords": "Learn these",
+    "friend": "Friend",
     "grammarCompleted": "Grammar completed",
     "searchPlaceholder": "Search @username, name, or exact email",
     "searchResults": "Search results",

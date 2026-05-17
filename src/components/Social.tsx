@@ -9,7 +9,7 @@ import { profileToSocialSummary } from '../lib/social/followService';
 import { searchUsers } from '../lib/social/userSearchService';
 import type { SocialListType, SocialUserSummary } from '../lib/social/socialTypes';
 import { cn } from '../lib/utils';
-import type { UserProfile } from '../types';
+import type { AppView, UserProfile } from '../types';
 import { SocialListPage } from './social/SocialListPage';
 import { UserListItem } from './social/UserListItem';
 import { UserProfileCard } from './social/UserProfileCard';
@@ -27,12 +27,14 @@ export function Social({
   initialTab = 'people',
   lockedTab = false,
   onBack,
+  setView,
 }: {
   embedded?: boolean;
   showProfileCard?: boolean;
   initialTab?: SocialTab;
   lockedTab?: boolean;
   onBack?: () => void;
+  setView?: (view: AppView) => void;
 } = {}) {
   const { t } = useTranslation();
   const { user, profile } = useAuth();
@@ -249,6 +251,7 @@ export function Social({
             uid={openProfileUid}
             onClose={() => setOpenProfileUid(null)}
             onOpenProfile={setOpenProfileUid}
+            onLearnWords={setView ? () => { setOpenProfileUid(null); setView('srs'); } : undefined}
           />
         )}
       </AnimatePresence>

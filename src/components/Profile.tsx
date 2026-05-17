@@ -673,6 +673,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
             setCountRefreshKey((k) => k + 1);
           }}
           onOpenProfile={setOpenProfileUid}
+          onLearnWords={setView ? () => { setOpenProfileUid(null); setView('srs'); } : undefined}
         />
       )}
 
