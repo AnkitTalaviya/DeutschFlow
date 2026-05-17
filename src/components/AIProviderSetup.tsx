@@ -1,7 +1,10 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import {
   CheckCircle2,
+  CirclePlay,
+  ClipboardPaste,
+  ExternalLink,
   Eye,
   EyeOff,
   KeyRound,
@@ -12,6 +15,7 @@ import {
   Sparkles,
   Star,
   Trash2,
+  WandSparkles,
   X,
 } from 'lucide-react';
 
@@ -23,6 +27,10 @@ import { AI_PROVIDERS, resolveProviderModel } from '../lib/ai/providers';
 import { validateGeminiApiKeyFormat } from '../lib/ai/validation';
 import { cn } from '../lib/utils';
 
+const GOOGLE_AI_STUDIO_API_KEYS_URL = 'https://aistudio.google.com/app/apikey';
+const GEMINI_API_KEY_DOCS_URL = 'https://ai.google.dev/gemini-api/docs/api-key';
+const GEMINI_API_KEY_SHORT_URL = 'https://www.youtube.com/watch?v=Wl_LL-jAf3k';
+const GOOGLE_API_KEY_PATTERN = /^AIza[0-9A-Za-z_-]{35}$/;
 
 function getStatusTone(status: string) {
   switch (status) {
@@ -63,10 +71,11 @@ export function AIProviderSetup() {
   const [keyLabel, setKeyLabel] = useState('');
   const [apiKey, setApiKey] = useState('');
   const [selectedModel, setSelectedModel] = useState(resolveProviderModel('gemini', storedSelectedModel));
-  const [showKey, setShowKey] = useState(false);
+  const [showKey, setShowKey] = useState(true);
   const [saving, setSaving] = useState(false);
   const [validatingAll, setValidatingAll] = useState(false);
   const [validatingKeyId, setValidatingKeyId] = useState<string | null>(null);
+  const [showKeyHelp, setShowKeyHelp] = useState(false);
   const [feedback, setFeedback] = useState<{
     tone: 'neutral' | 'success' | 'error' | 'warning';
     text: string;
@@ -76,20 +85,23 @@ export function AIProviderSetup() {
   const canClose = setupState === 'manual';
   const models = AI_PROVIDERS.gemini.models;
   const keyValidation = validateGeminiApiKeyFormat(apiKey);
+  const suggestedKeyLabel = geminiKeys.length === 0 ? t('aiSetup.mainKeyLabel') : t('aiSetup.backupKeyLabel', { n: geminiKeys.length });
+  const saveButtonRef = useRef<HTMLButtonElement>(null);
 
   useBodyScrollLock(isOpen);
 
   useEffect(() => {
     if (!isOpen) {
+      setShowKeyHelp(false);
       return;
     }
 
     setSelectedModel(resolveProviderModel('gemini', storedConfig?.selectedModel ?? storedSelectedModel));
-    setKeyLabel('');
+    setKeyLabel(suggestedKeyLabel);
     setApiKey('');
-    setShowKey(false);
+    setShowKey(true);
     setFeedback(null);
-  }, [isOpen, storedConfig?.selectedModel, storedSelectedModel]);
+  }, [isOpen, storedConfig?.selectedModel, storedSelectedModel, suggestedKeyLabel]);
 
   const handleModelChange = async (modelId: string) => {
     setSelectedModel(modelId);
@@ -103,8 +115,8 @@ export function AIProviderSetup() {
 
     try {
       const result = await addGeminiKey({
-        apiKey,
-        label: keyLabel,
+        apiKey: keyValidation.normalizedValue ?? apiKey.trim(),
+        label: keyLabel.trim() || suggestedKeyLabel,
         selectedModel,
         validate: true,
       });
@@ -116,8 +128,8 @@ export function AIProviderSetup() {
 
       if (result.ok || result.warning) {
         setApiKey('');
-        setKeyLabel('');
-        setShowKey(false);
+        setKeyLabel(suggestedKeyLabel);
+        setShowKey(true);
       }
     } finally {
       setSaving(false);
@@ -151,6 +163,35 @@ export function AIProviderSetup() {
       });
     } finally {
       setValidatingAll(false);
+    }
+  };
+
+  const handlePasteFromClipboard = async () => {
+    if (typeof navigator === 'undefined' || !navigator.clipboard?.readText) {
+      setFeedback({ tone: 'warning', text: t('aiSetup.clipboardUnavailable') });
+      return;
+    }
+
+    try {
+      const pastedText = (await navigator.clipboard.readText()).trim();
+
+      if (!pastedText) {
+        setFeedback({ tone: 'warning', text: t('aiSetup.clipboardEmpty') });
+        return;
+      }
+
+      if (!GOOGLE_API_KEY_PATTERN.test(pastedText)) {
+        setFeedback({ tone: 'warning', text: t('aiSetup.clipboardNoKey') });
+        return;
+      }
+
+      setApiKey(pastedText);
+      setShowKey(true);
+      setKeyLabel((current) => current.trim() || suggestedKeyLabel);
+      setFeedback({ tone: 'success', text: t('aiSetup.clipboardPasteSuccess') });
+      window.requestAnimationFrame(() => saveButtonRef.current?.focus());
+    } catch {
+      setFeedback({ tone: 'warning', text: t('aiSetup.clipboardPermissionDenied') });
     }
   };
 
@@ -195,6 +236,53 @@ export function AIProviderSetup() {
                     {t('aiSetup.setupDesc')}
                   </p>
                 </div>
+
+                <section className="rounded-3xl border border-indigo-100 bg-indigo-50/70 p-4 dark:border-indigo-900/40 dark:bg-indigo-950/20">
+                  <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+                    <div className="flex items-start gap-3">
+                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white text-indigo-600 shadow-sm dark:bg-slate-900 dark:text-indigo-300">
+                        <WandSparkles size={19} />
+                      </div>
+                      <div>
+                        <p className="text-[10px] font-black uppercase tracking-widest text-indigo-500 dark:text-indigo-300">
+                          {t('aiSetup.keyHelpEyebrow')}
+                        </p>
+                        <h3 className="mt-1 text-base font-black text-slate-950 dark:text-white">{t('aiSetup.keyHelpTitle')}</h3>
+                        <p className="mt-1 max-w-xl text-xs font-medium leading-relaxed text-slate-600 dark:text-slate-300">
+                          {t('aiSetup.keyHelpDesc')}
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="flex flex-wrap gap-2">
+                      <a
+                        href={GOOGLE_AI_STUDIO_API_KEYS_URL}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-2 rounded-2xl bg-slate-950 px-4 py-3 text-[10px] font-black uppercase tracking-widest text-white transition-colors hover:bg-black dark:bg-white dark:text-slate-950 dark:hover:bg-slate-100"
+                      >
+                        <ExternalLink size={14} />
+                        {t('aiSetup.openAIStudio')}
+                      </a>
+                      <button
+                        type="button"
+                        onClick={() => void handlePasteFromClipboard()}
+                        className="inline-flex items-center gap-2 rounded-2xl border border-indigo-200 bg-white px-4 py-3 text-[10px] font-black uppercase tracking-widest text-indigo-700 transition-colors hover:border-indigo-300 dark:border-indigo-800 dark:bg-slate-900 dark:text-indigo-200"
+                      >
+                        <ClipboardPaste size={14} />
+                        {t('aiSetup.pasteCopiedKey')}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setShowKeyHelp(true)}
+                        className="inline-flex items-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-[10px] font-black uppercase tracking-widest text-slate-600 transition-colors hover:border-slate-300 hover:text-slate-900 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:text-white"
+                      >
+                        <CirclePlay size={14} />
+                        {t('aiSetup.showSteps')}
+                      </button>
+                    </div>
+                  </div>
+                </section>
 
                 <section className="grid gap-4 md:grid-cols-[1fr_auto]">
                   <label className="block space-y-2">
@@ -422,9 +510,19 @@ export function AIProviderSetup() {
                     </label>
 
                     <label className="block space-y-2">
-                      <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                        {t('aiSetup.geminiAPIKeyField')}
-                      </span>
+                      <div className="flex items-center justify-between gap-3">
+                        <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                          {t('aiSetup.geminiAPIKeyField')}
+                        </span>
+                        <button
+                          type="button"
+                          onClick={() => void handlePasteFromClipboard()}
+                          className="inline-flex items-center gap-1.5 text-[10px] font-black uppercase tracking-widest text-indigo-600 transition-colors hover:text-indigo-800 dark:text-indigo-300 dark:hover:text-indigo-200"
+                        >
+                          <ClipboardPaste size={12} />
+                          {t('aiSetup.paste')}
+                        </button>
+                      </div>
                       <div className="flex items-center overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-sm focus-within:border-indigo-500 dark:border-slate-700 dark:bg-slate-950">
                         <div className="pl-4 text-slate-400 dark:text-slate-500">
                           <KeyRound size={16} />
@@ -482,10 +580,17 @@ export function AIProviderSetup() {
                   )}
 
                   <button
+                    ref={saveButtonRef}
                     type="button"
                     onClick={() => void handleAddKey()}
-                    disabled={saving || keyValidation.state === 'invalid'}
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-slate-900 px-4 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-black disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100 dark:disabled:bg-slate-700 dark:disabled:text-slate-400"
+                    disabled={saving || keyValidation.state !== 'valid'}
+                    className={cn(
+                      'inline-flex w-full items-center justify-center gap-2 rounded-2xl px-4 py-4 text-sm font-black uppercase tracking-widest transition-all focus:outline-none focus:ring-4',
+                      keyValidation.state === 'valid'
+                        ? 'bg-[#0E2547] text-white shadow-lg shadow-[#0E2547]/20 hover:bg-[#091a33] focus:ring-[#0E2547]/25 dark:bg-[#C9A24E] dark:text-slate-950 dark:hover:bg-[#d7b75f] dark:focus:ring-[#C9A24E]/25'
+                        : 'bg-slate-200 text-slate-400 dark:bg-slate-700 dark:text-slate-400',
+                      (saving || keyValidation.state !== 'valid') && 'cursor-not-allowed shadow-none',
+                    )}
                   >
                     {saving ? <Loader2 size={16} className="animate-spin" /> : <Save size={16} />}
                     <span>{saving ? t('aiSetup.savingValidating') : t('aiSetup.saveKey')}</span>
@@ -519,7 +624,7 @@ export function AIProviderSetup() {
             <div className="border-t border-slate-100 bg-slate-50 px-5 py-4 dark:border-slate-800 dark:bg-slate-950/60 sm:px-8">
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                 <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
-                  Static learning mode keeps working without Gemini.
+                  {t('aiSetup.staticModeNote')}
                 </p>
                 <div className="flex gap-3">
                   {canClose && (
@@ -528,7 +633,7 @@ export function AIProviderSetup() {
                       onClick={closeSetup}
                       className="rounded-2xl border border-slate-200 px-4 py-3 text-xs font-bold uppercase tracking-widest text-slate-500 transition-all hover:border-slate-300 hover:text-slate-900 dark:border-slate-700 dark:text-slate-400 dark:hover:text-white"
                     >
-                      Close
+                      {t('common.close')}
                     </button>
                   )}
                   <button
@@ -538,12 +643,122 @@ export function AIProviderSetup() {
                     }}
                     className="rounded-2xl border border-slate-200 px-4 py-3 text-xs font-bold uppercase tracking-widest text-slate-600 transition-all hover:border-slate-300 hover:text-slate-900 dark:border-slate-700 dark:text-slate-300 dark:hover:text-white"
                   >
-                    Continue without AI
+                    {t('aiSetup.continueWithoutAI')}
                   </button>
                 </div>
               </div>
             </div>
           </motion.div>
+
+          <AnimatePresence>
+            {showKeyHelp && (
+              <div className="fixed inset-0 z-[80] flex items-end justify-center bg-slate-950/70 p-0 backdrop-blur-sm sm:items-center sm:p-4">
+                <motion.div
+                  initial={{ opacity: 0, y: 18, scale: 0.98 }}
+                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                  exit={{ opacity: 0, y: 18, scale: 0.98 }}
+                  role="dialog"
+                  aria-modal="true"
+                  aria-labelledby="gemini-key-help-title"
+                  className="relative w-full max-w-xl overflow-hidden rounded-t-[2rem] bg-white shadow-2xl dark:bg-slate-900 sm:rounded-[2rem]"
+                >
+                  <button
+                    type="button"
+                    onClick={() => setShowKeyHelp(false)}
+                    className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-100 text-slate-500 transition-colors hover:text-slate-900 dark:bg-slate-800 dark:text-slate-400 dark:hover:text-white"
+                    aria-label={t('aiSetup.closeKeyHelp')}
+                  >
+                    <X size={18} />
+                  </button>
+
+                  <div className="space-y-5 p-5 sm:p-6">
+                    <div className="pr-12">
+                      <p className="text-[10px] font-black uppercase tracking-widest text-indigo-500 dark:text-indigo-300">
+                        {t('aiSetup.keyHelpEyebrow')}
+                      </p>
+                      <h3 id="gemini-key-help-title" className="mt-2 text-2xl font-black tracking-tight text-slate-950 dark:text-white">
+                        {t('aiSetup.keyHelpDialogTitle')}
+                      </h3>
+                      <p className="mt-2 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+                        {t('aiSetup.keyHelpDialogDesc')}
+                      </p>
+                    </div>
+
+                    <div className="grid gap-3">
+                      {[
+                        {
+                          step: '1',
+                          title: t('aiSetup.keyHelpStep1Title'),
+                          desc: t('aiSetup.keyHelpStep1Desc'),
+                        },
+                        {
+                          step: '2',
+                          title: t('aiSetup.keyHelpStep2Title'),
+                          desc: t('aiSetup.keyHelpStep2Desc'),
+                        },
+                        {
+                          step: '3',
+                          title: t('aiSetup.keyHelpStep3Title'),
+                          desc: t('aiSetup.keyHelpStep3Desc'),
+                        },
+                      ].map((item) => (
+                        <div
+                          key={item.step}
+                          className="grid grid-cols-[2.5rem_1fr] gap-3 rounded-2xl border border-slate-100 bg-slate-50 p-3 dark:border-slate-800 dark:bg-slate-950"
+                        >
+                          <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-white text-sm font-black text-indigo-600 shadow-sm dark:bg-slate-900 dark:text-indigo-300">
+                            {item.step}
+                          </div>
+                          <div>
+                            <p className="text-sm font-black text-slate-900 dark:text-white">{item.title}</p>
+                            <p className="mt-1 text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">{item.desc}</p>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+
+                    <div className="grid gap-2 sm:grid-cols-2">
+                      <a
+                        href={GOOGLE_AI_STUDIO_API_KEYS_URL}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center justify-center gap-2 rounded-2xl bg-slate-950 px-4 py-3 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-black dark:bg-white dark:text-slate-950 dark:hover:bg-slate-100"
+                      >
+                        <ExternalLink size={14} />
+                        {t('aiSetup.openAIStudio')}
+                      </a>
+                      <a
+                        href={GEMINI_API_KEY_SHORT_URL}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-200 px-4 py-3 text-xs font-black uppercase tracking-widest text-slate-600 transition-colors hover:border-slate-300 hover:text-slate-900 dark:border-slate-700 dark:text-slate-300 dark:hover:text-white"
+                      >
+                        <CirclePlay size={14} />
+                        {t('aiSetup.watchShortGuide')}
+                      </a>
+                      <button
+                        type="button"
+                        onClick={() => void handlePasteFromClipboard()}
+                        className="inline-flex items-center justify-center gap-2 rounded-2xl border border-indigo-200 bg-indigo-50 px-4 py-3 text-xs font-black uppercase tracking-widest text-indigo-700 transition-colors hover:border-indigo-300 dark:border-indigo-800 dark:bg-indigo-950/30 dark:text-indigo-200"
+                      >
+                        <ClipboardPaste size={14} />
+                        {t('aiSetup.pasteCopiedKey')}
+                      </button>
+                      <a
+                        href={GEMINI_API_KEY_DOCS_URL}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-200 px-4 py-3 text-xs font-black uppercase tracking-widest text-slate-600 transition-colors hover:border-slate-300 hover:text-slate-900 dark:border-slate-700 dark:text-slate-300 dark:hover:text-white"
+                      >
+                        <ExternalLink size={14} />
+                        {t('aiSetup.googleHelp')}
+                      </a>
+                    </div>
+                  </div>
+                </motion.div>
+              </div>
+            )}
+          </AnimatePresence>
         </div>
       )}
     </AnimatePresence>

@@ -5,6 +5,7 @@ import type { AIConnectionCheckResult, AIKeyValidationResult, AIValidationState 
 
 export function validateGeminiApiKeyFormat(apiKey: string): AIKeyValidationResult {
   const normalizedValue = apiKey.trim();
+  const googleApiKeyPattern = /^AIza[0-9A-Za-z_-]{35}$/;
 
   if (!normalizedValue) {
     return {
@@ -14,21 +15,21 @@ export function validateGeminiApiKeyFormat(apiKey: string): AIKeyValidationResul
     };
   }
 
-  if (/^AIza[0-9A-Za-z\-_]{20,}$/.test(normalizedValue)) {
+  if (googleApiKeyPattern.test(normalizedValue)) {
     return { state: 'valid', normalizedValue };
   }
 
   if (normalizedValue.length >= 24) {
     return {
       state: 'warning',
-      message: 'This does not look like a typical Gemini key, but you can still validate it.',
+      message: 'Check this key before saving. Gemini keys usually start with AIza and are 39 characters long.',
       normalizedValue,
     };
   }
 
   return {
     state: 'invalid',
-    message: 'Gemini keys are usually longer and often start with AIza.',
+    message: 'Gemini keys usually start with AIza and are 39 characters long.',
     normalizedValue,
   };
 }

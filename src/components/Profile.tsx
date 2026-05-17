@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import i18n from '../lib/i18n';
 import {
   AtSign,
+  Check,
   Flame,
   Globe,
   GraduationCap,
@@ -10,7 +11,6 @@ import {
   LogOut,
   MoonStar,
   QrCode,
-  Search,
   Settings2,
   SunMedium,
   Trophy,
@@ -63,22 +63,20 @@ function mapProfileDoc(id: string, data: Partial<UserProfile>): SocialUserSummar
 function SettingBlock({
   icon,
   title,
-  description,
   children,
+  className,
 }: {
   icon: ReactNode;
   title: string;
-  description: string;
   children: ReactNode;
+  description?: string;
+  className?: string;
 }) {
   return (
-    <div className="space-y-4">
-      <div className="flex items-start gap-3">
-        <div className="rounded-2xl bg-slate-100 p-3 text-slate-700 dark:bg-slate-700 dark:text-slate-200">{icon}</div>
-        <div>
-          <h3 className="text-sm font-black text-slate-900 dark:text-white">{title}</h3>
-          <p className="mt-1 text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">{description}</p>
-        </div>
+    <div className={cn('rounded-2xl border border-slate-100 bg-slate-50/80 p-4 dark:border-slate-800 dark:bg-slate-950/60', className)}>
+      <div className="mb-3 flex items-center gap-2">
+        <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-white text-slate-700 shadow-sm dark:bg-slate-900 dark:text-slate-200">{icon}</div>
+        <h3 className="text-sm font-black text-slate-900 dark:text-white">{title}</h3>
       </div>
       {children}
     </div>
@@ -116,8 +114,6 @@ function LeagueList({
     );
   }
 
-  const medals = ['🥇', '🥈', '🥉'];
-
   return (
     <div className="overflow-hidden rounded-[2rem] border border-slate-100 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
       {users.map((entry, index) => (
@@ -137,7 +133,7 @@ function LeagueList({
             'flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-sm font-black',
             entry.uid === currentUid ? 'bg-white/15' : 'bg-slate-100 text-slate-500 dark:bg-slate-800',
           )}>
-            {index < 3 ? medals[index] : <span>{index + 1}</span>}
+            {index + 1}
           </div>
           <div className="min-w-0 flex-1">
             <p className={cn('truncate text-sm font-black', entry.uid === currentUid ? 'text-white' : 'text-slate-900 dark:text-white')}>
@@ -296,24 +292,24 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
 
   return (
     <>
-      <div className="mx-auto max-w-3xl space-y-6 p-4 pb-28 sm:p-6 sm:pb-32">
+      <div className="mx-auto max-w-3xl space-y-4 p-3 pb-28 sm:p-5 sm:pb-32">
 
         {/* ── Hero card ── */}
-        <header className="overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#0E2547] to-[#0b1d39] p-6 shadow-xl shadow-[#0E2547]/20">
-          <div className="flex flex-col items-center gap-5 text-center sm:flex-row sm:text-left">
+        <header className="overflow-hidden rounded-3xl bg-gradient-to-br from-[#0E2547] to-[#0b1d39] p-4 shadow-lg shadow-[#0E2547]/15 sm:p-5">
+          <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left">
             <div className="relative shrink-0">
               <button
                 type="button"
                 onClick={() => setShowAvatarPicker(true)}
-                className="group relative block h-24 w-24 rounded-[2rem] focus:outline-none"
+                className="group relative block h-20 w-20 rounded-3xl focus:outline-none"
                 aria-label="Change avatar"
               >
                 <img
                   src={profile.photoURL || `https://api.dicebear.com/7.x/avataaars/svg?seed=${profile.id}`}
-                  className="h-24 w-24 rounded-[2rem] border-4 border-white/20 shadow-xl"
+                  className="h-20 w-20 rounded-3xl border-4 border-white/20 shadow-xl"
                   alt="Profile"
                 />
-                <span className="absolute inset-0 flex items-center justify-center rounded-[2rem] bg-black/0 transition-colors group-hover:bg-black/25">
+                <span className="absolute inset-0 flex items-center justify-center rounded-3xl bg-black/0 transition-colors group-hover:bg-black/25">
                   <span className="rounded-xl bg-black/60 px-2 py-1 text-[9px] font-black uppercase tracking-widest text-white opacity-0 transition-opacity group-hover:opacity-100">
                     Change
                   </span>
@@ -324,7 +320,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
               </div>
             </div>
             <div className="flex-1 min-w-0">
-              <h1 className="text-2xl font-black tracking-tight text-white">{profile.displayName}</h1>
+              <h1 className="text-xl font-black tracking-tight text-white sm:text-2xl">{profile.displayName}</h1>
               <p className="mt-1 text-sm font-bold text-[#C9A24E]">
                 {profile.username ? `@${profile.username}` : t('profile.chooseUsername')}
               </p>
@@ -339,7 +335,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                   {t('profile.dayStreak', { count: profile.streak ?? 0 })}
                 </span>
               </div>
-              <div className="mt-5 grid max-w-sm grid-cols-2 gap-2">
+              <div className="mt-4 grid max-w-sm grid-cols-2 gap-2">
                 <button
                   type="button"
                   onClick={() => setActiveSocialList('followers')}
@@ -364,16 +360,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
         {/* ── Community (search + suggested) ── */}
         <section className="space-y-3">
           <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('profile.community')}</p>
-          <div className="space-y-4 rounded-[2rem] border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-            <div className="flex items-center gap-3 px-1">
-              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-2xl bg-[#0E2547] text-white">
-                <Search size={16} />
-              </div>
-              <div>
-                <p className="text-sm font-black text-slate-900 dark:text-white">{t('profile.findLearners')}</p>
-                <p className="text-xs font-medium text-slate-500 dark:text-slate-400">{t('profile.searchByUsername')}</p>
-              </div>
-            </div>
+          <div className="space-y-3 rounded-3xl border border-slate-200 bg-white p-3 shadow-sm dark:border-slate-800 dark:bg-slate-900">
             <UserSearchBar value={query} onChange={setQuery} loading={searchLoading} />
             {recentSearches.length > 0 && !query && (
               <div className="flex flex-wrap gap-2">
@@ -420,8 +407,8 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
         {/* ── Connect ── */}
         <section className="space-y-3">
           <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('profile.connect')}</p>
-          <div className="grid gap-4 lg:grid-cols-[1fr_0.85fr]">
-            <div className="space-y-6 rounded-[2rem] border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <div className="grid gap-3 lg:grid-cols-[1fr_0.85fr]">
+            <div>
               <SettingBlock
                 icon={<AtSign size={18} />}
                 title={t('profile.username')}
@@ -452,7 +439,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
               </SettingBlock>
             </div>
 
-            <div className="space-y-4">
+            <div className="space-y-3">
               <InviteFriendCard profile={socialProfile} />
               <ProfileQRCode profile={socialProfile} />
               <button
@@ -470,7 +457,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
         {/* ── Learning settings ── */}
         <section className="space-y-3">
           <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('profile.learningSettings')}</p>
-          <div className="space-y-6 rounded-[2rem] border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <div className="grid gap-3 md:grid-cols-2">
             <SettingBlock
               icon={<GraduationCap size={18} />}
               title={t('profile.germanLevel')}
@@ -493,8 +480,6 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                 ))}
               </div>
             </SettingBlock>
-
-            <div className="h-px bg-slate-100 dark:bg-slate-800" />
 
             <SettingBlock
               icon={<Settings2 size={18} />}
@@ -519,8 +504,6 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
               </div>
             </SettingBlock>
 
-            <div className="h-px bg-slate-100 dark:bg-slate-800" />
-
             <SettingBlock
               icon={<Volume2 size={18} />}
               title={t('profile.audioSpeed')}
@@ -543,8 +526,6 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                 </div>
               </div>
             </SettingBlock>
-
-            <div className="h-px bg-slate-100 dark:bg-slate-800" />
 
             <SettingBlock
               icon={<Lightbulb size={18} />}
@@ -570,12 +551,11 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
               </button>
             </SettingBlock>
 
-            <div className="h-px bg-slate-100 dark:bg-slate-800" />
-
             <SettingBlock
               icon={themePreference === 'dark' || themePreference === 'obsidian' ? <MoonStar size={18} /> : <SunMedium size={18} />}
               title={t('profile.appearance')}
               description={t('profile.appearanceDesc')}
+              className="md:col-span-2"
             >
               <div className="grid grid-cols-5 gap-1.5">
                 {([
@@ -628,14 +608,12 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                       )}
                       style={{ backgroundColor: hex }}
                     >
-                      {themeAccent === id && <span className="text-white font-black text-xs">✓</span>}
+                      {themeAccent === id && <Check size={14} className="text-white" strokeWidth={3} />}
                     </button>
                   ))}
                 </div>
               </div>
             </SettingBlock>
-            <div className="h-px bg-slate-100 dark:bg-slate-800" />
-
             <SettingBlock
               icon={<Globe size={18} />}
               title={t('profile.language')}
@@ -670,7 +648,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
             <InstallAppButton variant="settings" />
             <button
               onClick={() => signOut()}
-              className="flex w-full items-center justify-between rounded-[2rem] border border-slate-200 bg-white p-5 text-rose-600 shadow-sm transition-colors hover:bg-rose-50 dark:border-slate-800 dark:bg-slate-900 dark:hover:bg-rose-950/20"
+              className="flex w-full items-center justify-between rounded-3xl border border-slate-200 bg-white p-4 text-rose-600 shadow-sm transition-colors hover:bg-rose-50 dark:border-slate-800 dark:bg-slate-900 dark:hover:bg-rose-950/20"
             >
               <div className="flex items-center gap-3">
                 <div className="rounded-2xl bg-rose-50 p-3 dark:bg-rose-950/40">
