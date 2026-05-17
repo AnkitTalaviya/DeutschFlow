@@ -218,13 +218,10 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
       {/* ── Level selector + progress stats ── */}
       <section className="overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
         <div className="p-4 pb-3">
-          <div className="mb-3 flex items-center justify-between gap-2">
+          <div className="mb-3">
             <h4 className="text-sm font-black text-slate-700 dark:text-slate-200">
               {t('learnPath.yourLevel')}
             </h4>
-            <span className="text-xs font-medium text-slate-400 dark:text-slate-500">
-              {t('learnPath.tapToSwitch')}
-            </span>
           </div>
           <LevelSelector selectedLevel={selectedLevel} onSelect={setSelectedLevel} />
         </div>

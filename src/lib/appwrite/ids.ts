@@ -32,6 +32,12 @@ export const COLLECTIONS = {
   /** Remote version config — document ID: mobile_version_config */
   appConfig: 'app_config',
   dailyTips: 'daily_tips',
+  // Game challenges — create in Appwrite console with fields:
+  // challengerId (string), challengerName (string), challengerPhotoURL (string),
+  // challengeeId (string, indexed), gameType (string), difficulty (string),
+  // seed (integer), challengerScore (integer), challengeeScore (integer, optional),
+  // status (string: 'pending'|'completed'), createdAt (string)
+  gameChallenges: 'game_challenges',
 } as const;
 
 export type CollectionId = (typeof COLLECTIONS)[keyof typeof COLLECTIONS];

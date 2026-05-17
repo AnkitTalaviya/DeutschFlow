@@ -2,15 +2,23 @@ import { COLLECTIONS, DATABASE_ID, databases, ID, Permission, Query, Role } from
 import type { SocialNotification } from './socialTypes';
 import type { SocialUserSummary } from './socialTypes';
 
+function mapNotificationType(raw: unknown): SocialNotification['type'] {
+  if (raw === 'mutual_follow') return 'mutual_follow';
+  if (raw === 'game_challenge') return 'game_challenge';
+  if (raw === 'game_challenge_result') return 'game_challenge_result';
+  return 'follow';
+}
+
 function mapNotification(id: string, data: Record<string, unknown>): SocialNotification {
   return {
     id,
-    type: data.type === 'mutual_follow' ? 'mutual_follow' : 'follow',
+    type: mapNotificationType(data.type),
     actorUid: typeof data.actorUid === 'string' ? data.actorUid : '',
     actorDisplayName: typeof data.actorDisplayName === 'string' ? data.actorDisplayName : 'A learner',
     actorPhotoURL: typeof data.actorPhotoURL === 'string' ? data.actorPhotoURL : '',
     message: typeof data.message === 'string' ? data.message : 'You have a new notification',
     read: Boolean(data.read),
+    meta: typeof data.meta === 'string' ? data.meta : undefined,
     createdAt: data.createdAt,
   };
 }

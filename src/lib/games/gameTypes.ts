@@ -1,6 +1,17 @@
+export const GAME_CHALLENGE_ACCEPT_KEY = 'deutschflow:game:acceptedChallenge';
+
 export type GameType = 'word-duel' | 'spelling-bee' | 'word-scramble';
 export type GameDifficulty = 'easy' | 'medium' | 'hard';
 export type GameMode = 'computer' | 'challenge';
+
+export interface AcceptedChallengeIntent {
+  challengeId: string;
+  gameType: GameType;
+  seed: number;
+  difficulty: GameDifficulty;
+  challengerScore: number;
+  challengerName: string;
+}
 
 export interface GameWord {
   de: string;

@@ -24,6 +24,8 @@ import { Phrasebook } from './components/phrasebook/Phrasebook';
 import { AIProviderProvider } from './hooks/useAIProvider';
 import { TipHistoryPage } from './components/tips/TipHistoryPage';
 import { GamesHub } from './components/games/GamesHub';
+import { PendingChallengeModal } from './components/games/PendingChallengeModal';
+import { useGameChallenges } from './hooks/useGameChallenges';
 import { DailyTipBubble } from './components/tips/DailyTipBubble';
 // import { BillingProvider } from './hooks/useBilling';
 // import { PricingPage } from './components/billing/PricingPage';
@@ -133,6 +135,7 @@ function MainLayout() {
   const viewRef = useRef<AppView>('dashboard');
 
   const ls = useLearningSession();
+  const { challenges, dismissChallenge } = useGameChallenges();
 
   // Wrap setView to maintain an in-app navigation history stack and track screen switches.
   const setView = useCallback((nextView: AppView) => {
@@ -368,12 +371,21 @@ function MainLayout() {
         </AnimatePresence>
       </main>
 
-      {view === 'profile' && <NotificationBell onOpenProfile={openSocialProfile} />}
+      {view === 'profile' && <NotificationBell onOpenProfile={openSocialProfile} onOpenGames={() => setView('games')} />}
       {showNav && <Navigation currentView={view} setView={setView} />}
       {!isOnboarding && <DailyTipBubble setView={setView} />}
       {!isOnboarding && <AIProviderSetup />}
       <XpToast award={ls.latestAward} />
       <StreakBadge streak={profile?.streak ?? 0} />
+      <AnimatePresence>
+        {challenges.length > 0 && view !== 'games' && (
+          <PendingChallengeModal
+            challenges={challenges}
+            onAccept={() => setView('games')}
+            onDismiss={dismissChallenge}
+          />
+        )}
+      </AnimatePresence>
     </div>
   );
 }

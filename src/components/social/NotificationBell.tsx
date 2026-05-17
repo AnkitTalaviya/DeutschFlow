@@ -6,7 +6,7 @@ import { AnimatePresence } from 'motion/react';
 import { useNotifications } from '../../hooks/useNotifications';
 import { NotificationsPanel } from './NotificationsPanel';
 
-export function NotificationBell({ onOpenProfile }: { onOpenProfile: (uid: string) => void }) {
+export function NotificationBell({ onOpenProfile, onOpenGames }: { onOpenProfile: (uid: string) => void; onOpenGames?: () => void }) {
   const { t } = useTranslation();
   const [open, setOpen] = useState(false);
   const { unreadCount } = useNotifications();
@@ -32,6 +32,7 @@ export function NotificationBell({ onOpenProfile }: { onOpenProfile: (uid: strin
           <NotificationsPanel
             onClose={() => setOpen(false)}
             onOpenProfile={onOpenProfile}
+            onOpenGames={onOpenGames}
           />
         )}
       </AnimatePresence>

@@ -32,7 +32,7 @@ export type FollowButtonLabel = 'Follow' | 'Follow Back' | 'Following' | 'Friend
 
 export type SocialListType = 'followers' | 'following';
 
-export type SocialNotificationType = 'follow' | 'mutual_follow';
+export type SocialNotificationType = 'follow' | 'mutual_follow' | 'game_challenge' | 'game_challenge_result';
 
 export interface SocialNotification {
   id: string;
@@ -42,5 +42,21 @@ export interface SocialNotification {
   actorPhotoURL: string;
   message: string;
   read: boolean;
+  meta?: string; // JSON-encoded metadata (challengeId for game notifications)
   createdAt?: unknown;
+}
+
+export interface GameChallengeDoc {
+  id: string;
+  challengerId: string;
+  challengerName: string;
+  challengerPhotoURL: string;
+  challengeeId: string;
+  gameType: string;
+  difficulty: string;
+  seed: number;
+  challengerScore: number;
+  challengeeScore?: number;
+  status: 'pending' | 'completed';
+  createdAt: string;
 }

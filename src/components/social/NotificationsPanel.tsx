@@ -1,4 +1,4 @@
-import { Bell, CheckCheck, X } from 'lucide-react';
+import { Bell, CheckCheck, Gamepad2, X } from 'lucide-react';
 import { motion } from 'motion/react';
 import { useTranslation } from 'react-i18next';
 
@@ -9,9 +9,11 @@ import { UserAvatar } from './UserListItem';
 export function NotificationsPanel({
   onClose,
   onOpenProfile,
+  onOpenGames,
 }: {
   onClose: () => void;
   onOpenProfile: (uid: string) => void;
+  onOpenGames?: () => void;
 }) {
   useBodyScrollLock(true);
   const { t } = useTranslation();
@@ -58,33 +60,50 @@ export function NotificationsPanel({
           ) : unreadNotifications.length === 0 ? (
             <EmptyNotifications message={t('social.noNotificationsYet')} />
           ) : (
-            unreadNotifications.map((notification) => (
-              <button
-                key={notification.id}
-                type="button"
-                onClick={() => {
-                  void markRead(notification.id);
-                  onOpenProfile(notification.actorUid);
-                  onClose();
-                }}
-                className="flex w-full items-center gap-3 rounded-2xl bg-white p-3 text-left shadow-sm dark:bg-slate-900"
-              >
-                <UserAvatar
-                  user={{
-                    uid: notification.actorUid,
-                    displayName: notification.actorDisplayName,
-                    photoURL: notification.actorPhotoURL,
+            unreadNotifications.map((notification) => {
+              const isGameNotif = notification.type === 'game_challenge' || notification.type === 'game_challenge_result';
+              return (
+                <button
+                  key={notification.id}
+                  type="button"
+                  onClick={() => {
+                    void markRead(notification.id);
+                    if (isGameNotif) {
+                      onOpenGames?.();
+                    } else {
+                      onOpenProfile(notification.actorUid);
+                    }
+                    onClose();
                   }}
-                />
-                <div className="min-w-0 flex-1">
-                  <p className="wrap-anywhere text-sm font-bold text-slate-800 dark:text-slate-100">{notification.message}</p>
-                  <p className="mt-1 text-[10px] font-black uppercase tracking-widest text-slate-400">
-                    {notification.type === 'mutual_follow' ? t('social.mutualFollow') : t('social.newFollower')}
-                  </p>
-                </div>
-                {!notification.read && <span className="h-2.5 w-2.5 rounded-full bg-indigo-600" />}
-              </button>
-            ))
+                  className="flex w-full items-center gap-3 rounded-2xl bg-white p-3 text-left shadow-sm dark:bg-slate-900"
+                >
+                  {isGameNotif ? (
+                    <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-[#0E2547]">
+                      <Gamepad2 size={18} className="text-white" />
+                    </div>
+                  ) : (
+                    <UserAvatar
+                      user={{
+                        uid: notification.actorUid,
+                        displayName: notification.actorDisplayName,
+                        photoURL: notification.actorPhotoURL,
+                      }}
+                    />
+                  )}
+                  <div className="min-w-0 flex-1">
+                    <p className="wrap-anywhere text-sm font-bold text-slate-800 dark:text-slate-100">{notification.message}</p>
+                    <p className="mt-1 text-[10px] font-black uppercase tracking-widest text-slate-400">
+                      {notification.type === 'mutual_follow'
+                        ? t('social.mutualFollow')
+                        : isGameNotif
+                        ? t('nav.games')
+                        : t('social.newFollower')}
+                    </p>
+                  </div>
+                  {!notification.read && <span className="h-2.5 w-2.5 rounded-full bg-indigo-600" />}
+                </button>
+              );
+            })
           )}
         </div>
       </motion.section>
