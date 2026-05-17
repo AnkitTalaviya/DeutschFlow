@@ -1,4 +1,4 @@
-import { COLLECTIONS, DATABASE_ID, databases, ID, Permission, Query, Role } from '../appwrite';
+import { COLLECTIONS, DATABASE_ID, databases, ID, Query } from '../appwrite';
 import type { GameChallengeDoc, SocialUserSummary } from '../social/socialTypes';
 import type { GameDifficulty, GameType } from './gameTypes';
 
@@ -58,16 +58,6 @@ export async function sendGameChallenge({
       status: 'pending',
       createdAt: new Date().toISOString(),
     },
-    permissions: [
-      Permission.read(Role.user(challenger.uid)),
-      Permission.read(Role.user(challengeeId)),
-      Permission.update(Role.user(challengeeId)),
-      Permission.delete(Role.user(challenger.uid)),
-    ],
-  }).catch((err: unknown) => {
-    const msg = err instanceof Error ? err.message : JSON.stringify(err);
-    console.error('[sendGameChallenge] createDocument failed:', msg, err);
-    throw err;
   });
 
   // Send challenge notification to challengee
@@ -86,11 +76,6 @@ export async function sendGameChallenge({
       read: false,
       createdAt: new Date().toISOString(),
     },
-    permissions: [
-      Permission.read(Role.user(challengeeId)),
-      Permission.update(Role.user(challengeeId)),
-      Permission.delete(Role.user(challengeeId)),
-    ],
   }).catch(() => { /* notification is best-effort */ });
 }
 
@@ -165,10 +150,5 @@ export async function completeChallenge({
       read: false,
       createdAt: new Date().toISOString(),
     },
-    permissions: [
-      Permission.read(Role.user(challenge.challengerId)),
-      Permission.update(Role.user(challenge.challengerId)),
-      Permission.delete(Role.user(challenge.challengerId)),
-    ],
   }).catch(() => { /* best-effort */ });
 }
