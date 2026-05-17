@@ -423,7 +423,10 @@
     "tapToSwitch": "tippen zum Wechseln ›",
     "allChapters": "Alle Kapitel · {{level}}",
     "doneCount": "{{done}} von {{total}} geschafft",
-    "needsReview": "Wiederholung nötig"
+    "needsReview": "Wiederholung nötig",
+    "done": "Erledigt",
+    "ofChapters": "von {{total}}",
+    "chaptersCompleted": "Kapitel abgeschlossen"
   },
   "chapterDetail": {
     "realLifeGoal": "Alltagsziel",

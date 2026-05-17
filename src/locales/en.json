@@ -423,7 +423,10 @@
     "tapToSwitch": "tap to switch ›",
     "allChapters": "All chapters · {{level}}",
     "doneCount": "{{done}} of {{total}} done",
-    "needsReview": "Needs review"
+    "needsReview": "Needs review",
+    "done": "Done",
+    "ofChapters": "of {{total}}",
+    "chaptersCompleted": "chapters completed"
   },
   "chapterDetail": {
     "realLifeGoal": "Real-life goal",
