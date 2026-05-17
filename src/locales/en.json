@@ -30,7 +30,9 @@
     "english": "English",
     "german": "German",
     "saving": "Saving…",
-    "remove": "Remove"
+    "remove": "Remove",
+    "hide": "hide",
+    "show": "show"
   },
   "splash": {
     "tagline": "LEARN · UNDERSTAND · APPLY",
@@ -408,7 +410,20 @@
     "required": "Required",
     "optional": "Optional",
     "review": "Review",
-    "noChaptersYet": "No chapters yet."
+    "noChaptersYet": "No chapters yet.",
+    "greetingName": "Guten Tag, {{name}}!",
+    "greeting": "Guten Tag!",
+    "pickUpWhereLeft": "Pick up where you left off",
+    "continueChapter": "Continue · Chapter {{n}}",
+    "startChapter": "Start · Chapter {{n}}",
+    "continueLearning": "Continue learning",
+    "startLearning": "Start learning",
+    "levelComplete": "Level complete!",
+    "yourLevel": "Your level",
+    "tapToSwitch": "tap to switch ›",
+    "allChapters": "All chapters · {{level}}",
+    "doneCount": "{{done}} of {{total}} done",
+    "needsReview": "Needs review"
   },
   "chapterDetail": {
     "realLifeGoal": "Real-life goal",
@@ -442,7 +457,20 @@
     "record": "Record",
     "transcript": "Transcript",
     "listen": "Listen",
-    "stop": "Stop"
+    "stop": "Stop",
+    "completionRule": "Pass quiz ≥ {{score}}% and review {{count}} flashcards to complete ✓",
+    "done": "Done",
+    "notStarted": "Ready to begin",
+    "allDone": "All activities complete!",
+    "activitiesDone": "{{done}} of {{total}} activities done",
+    "typeGrammar": "Grammar",
+    "typeFlashcards": "Flashcards",
+    "typePronunciation": "Pronunciation",
+    "typeReading": "Reading",
+    "typeQuiz": "Quiz",
+    "typeListening": "Listening",
+    "typeWriting": "Writing",
+    "typeSpeaking": "Speaking"
   },
   "grammarTopic": {
     "markComplete": "Mark complete",

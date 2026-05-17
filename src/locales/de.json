@@ -30,7 +30,9 @@
     "english": "Englisch",
     "german": "Deutsch",
     "saving": "Wird gespeichert…",
-    "remove": "Entfernen"
+    "remove": "Entfernen",
+    "hide": "ausblenden",
+    "show": "anzeigen"
   },
   "splash": {
     "tagline": "LERNEN · VERSTEHEN · ANWENDEN",
@@ -408,7 +410,20 @@
     "required": "Erforderlich",
     "optional": "Optional",
     "review": "Wiederholen",
-    "noChaptersYet": "Noch keine Kapitel."
+    "noChaptersYet": "Noch keine Kapitel.",
+    "greetingName": "Guten Tag, {{name}}!",
+    "greeting": "Guten Tag!",
+    "pickUpWhereLeft": "Weitermachen, wo du aufgehört hast",
+    "continueChapter": "Weiter · Kapitel {{n}}",
+    "startChapter": "Start · Kapitel {{n}}",
+    "continueLearning": "Weiterlernen",
+    "startLearning": "Lernen starten",
+    "levelComplete": "Level abgeschlossen!",
+    "yourLevel": "Dein Level",
+    "tapToSwitch": "tippen zum Wechseln ›",
+    "allChapters": "Alle Kapitel · {{level}}",
+    "doneCount": "{{done}} von {{total}} geschafft",
+    "needsReview": "Wiederholung nötig"
   },
   "chapterDetail": {
     "realLifeGoal": "Alltagsziel",
@@ -442,7 +457,20 @@
     "record": "Aufnehmen",
     "transcript": "Transkript",
     "listen": "Anhören",
-    "stop": "Stopp"
+    "stop": "Stopp",
+    "completionRule": "Quiz ≥ {{score}}% bestehen und {{count}} Karteikarten wiederholen ✓",
+    "done": "Erledigt",
+    "notStarted": "Bereit zum Start",
+    "allDone": "Alle Aktivitäten abgeschlossen!",
+    "activitiesDone": "{{done}} von {{total}} Aktivitäten erledigt",
+    "typeGrammar": "Grammatik",
+    "typeFlashcards": "Karteikarten",
+    "typePronunciation": "Aussprache",
+    "typeReading": "Lesen",
+    "typeQuiz": "Quiz",
+    "typeListening": "Hören",
+    "typeWriting": "Schreiben",
+    "typeSpeaking": "Sprechen"
   },
   "grammarTopic": {
     "markComplete": "Als abgeschlossen markieren",

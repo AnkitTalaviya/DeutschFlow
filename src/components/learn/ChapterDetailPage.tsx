@@ -4,10 +4,14 @@ import {
   ArrowLeft,
   BookOpen,
   CheckCircle2,
+  ChevronDown,
+  ChevronUp,
   Headphones,
   HelpCircle,
   Layers3,
   Loader2,
+  Lock,
+  MessageCircle,
   Mic,
   MicOff,
   PenLine,
@@ -37,7 +41,7 @@ import { useAIProvider } from '../../hooks/useAIProvider';
 import { useSpeechSynthesis } from '../../hooks/useSpeechSynthesis';
 import type { AppView } from '../../types';
 import { GRAMMAR_TOPIC_ID_KEY } from '../grammar/GrammarTopicPage';
-import { ActivityCard } from './ActivityCard';
+// ActivityCard replaced by inline compact tiles
 import { ProgressBar } from './ProgressBar';
 
 type ActivePanel = 'grammar' | 'quiz' | 'story' | 'listening' | 'writing' | 'speaking' | null;
@@ -106,6 +110,43 @@ export function ChapterDetailPage({
   const aiFeedbackFeature = getFeatureAvailability('grammar_explanations');
   const locked = progress.status === 'locked';
   const completedActivityIds = new Set(progress.completedActivityIds);
+  const [openOutcomes, setOpenOutcomes] = useState(false);
+
+  const ACTIVITY_ICONS = {
+    grammar: BookOpen,
+    flashcards: Layers3,
+    pronunciation: Volume2,
+    story: BookOpen,
+    quiz: HelpCircle,
+    listening: Headphones,
+    writing: PenLine,
+    speaking: Mic,
+  } as const;
+
+  const ACTIVITY_TYPE_LABELS: Record<string, string> = {
+    grammar: t('chapterDetail.typeGrammar'),
+    flashcards: t('chapterDetail.typeFlashcards'),
+    pronunciation: t('chapterDetail.typePronunciation'),
+    story: t('chapterDetail.typeReading'),
+    quiz: t('chapterDetail.typeQuiz'),
+    listening: t('chapterDetail.typeListening'),
+    writing: t('chapterDetail.typeWriting'),
+    speaking: t('chapterDetail.typeSpeaking'),
+  };
+
+  const ACTIVITY_COLORS: Record<string, { icon: string; bg: string; border: string }> = {
+    grammar:       { icon: 'text-indigo-600 dark:text-indigo-300',  bg: 'bg-indigo-50 dark:bg-indigo-950/50',   border: 'border-indigo-100 dark:border-indigo-900/50' },
+    flashcards:    { icon: 'text-violet-600 dark:text-violet-300',  bg: 'bg-violet-50 dark:bg-violet-950/50',   border: 'border-violet-100 dark:border-violet-900/50' },
+    pronunciation: { icon: 'text-sky-600 dark:text-sky-300',        bg: 'bg-sky-50 dark:bg-sky-950/50',         border: 'border-sky-100 dark:border-sky-900/50' },
+    story:         { icon: 'text-amber-600 dark:text-amber-300',    bg: 'bg-amber-50 dark:bg-amber-950/50',     border: 'border-amber-100 dark:border-amber-900/50' },
+    quiz:          { icon: 'text-rose-600 dark:text-rose-300',      bg: 'bg-rose-50 dark:bg-rose-950/50',       border: 'border-rose-100 dark:border-rose-900/50' },
+    listening:     { icon: 'text-teal-600 dark:text-teal-300',      bg: 'bg-teal-50 dark:bg-teal-950/50',       border: 'border-teal-100 dark:border-teal-900/50' },
+    writing:       { icon: 'text-emerald-600 dark:text-emerald-300', bg: 'bg-emerald-50 dark:bg-emerald-950/50', border: 'border-emerald-100 dark:border-emerald-900/50' },
+    speaking:      { icon: 'text-orange-600 dark:text-orange-300',  bg: 'bg-orange-50 dark:bg-orange-950/50',   border: 'border-orange-100 dark:border-orange-900/50' },
+  };
+
+  const doneCount = completedActivityIds.size;
+  const totalCount = resolvedChapter.activities.length;
 
   useEffect(() => {
     void onTouchChapter(chapter);
@@ -464,100 +505,206 @@ export function ChapterDetailPage({
   };
 
   return (
-    <div className="mx-auto max-w-3xl space-y-5 pb-8">
+    <div className="mx-auto max-w-3xl space-y-4 pb-8">
+
+      {/* Sticky header */}
       <header className="sticky top-0 z-10 -mx-4 bg-slate-50/95 px-4 py-3 backdrop-blur dark:bg-slate-950/95 sm:-mx-6 sm:px-6">
         <div className="flex items-center gap-3">
           <button
             type="button"
             onClick={onBack}
             aria-label="Back to course"
-            className="flex h-10 w-10 items-center justify-center rounded-2xl bg-white text-slate-600 shadow-sm transition-colors hover:text-slate-900 dark:bg-slate-900 dark:text-slate-300 dark:hover:text-white"
+            className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-2xl bg-white text-slate-600 shadow-sm transition-colors hover:text-slate-900 dark:bg-slate-900 dark:text-slate-300 dark:hover:text-white"
           >
-            <ArrowLeft size={18} />
+            <ArrowLeft size={16} />
           </button>
-          <div className="min-w-0">
+          <div className="min-w-0 flex-1">
             <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
-              {chapter.level} Course · Chapter {chapter.order}
+              {chapter.level} · {t('learnPath.chapter', { order: chapter.order })}
             </p>
-            <h1 className="truncate text-lg font-black tracking-tight text-slate-900 dark:text-white">
+            <h1 className="truncate text-base font-black tracking-tight text-slate-900 dark:text-white">
               {chapter.title}
             </h1>
           </div>
+          <span className="flex-shrink-0 rounded-2xl bg-indigo-50 px-2.5 py-1 text-sm font-black text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-400">
+            {progress.completionPercent}%
+          </span>
         </div>
       </header>
 
-      <section className="rounded-[1.75rem] border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <div className="flex flex-wrap items-start justify-between gap-4">
-          <div className="min-w-0 flex-1">
-            <p className="text-xs font-black uppercase tracking-widest text-emerald-600 dark:text-emerald-300">
-              {t('chapterDetail.realLifeGoal')}
-            </p>
-            <h2 className="mt-2 text-2xl font-black tracking-tight text-slate-900 dark:text-white">
-              {chapter.subtitle}
-            </h2>
-            <p className="mt-2 text-sm font-semibold leading-6 text-slate-600 dark:text-slate-300">
-              {chapter.realLifeGoal}
-            </p>
+      {/* Chapter hero card */}
+      <section className="overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
+        {/* Top accent strip */}
+        <div className="h-1.5 w-full bg-gradient-to-r from-indigo-400 via-violet-400 to-indigo-500" />
+        <div className="p-5">
+          <div className="flex items-start justify-between gap-3">
+            <div className="min-w-0 flex-1">
+              <p className="text-[10px] font-black uppercase tracking-widest text-indigo-500 dark:text-indigo-400">
+                {t('chapterDetail.realLifeGoal')}
+              </p>
+              <h2 className="mt-1 text-lg font-black tracking-tight text-slate-900 dark:text-white">
+                {chapter.subtitle}
+              </h2>
+              <p className="mt-1.5 text-sm font-medium leading-5 text-slate-500 dark:text-slate-400">
+                {chapter.realLifeGoal}
+              </p>
+            </div>
+            <div className="flex flex-shrink-0 flex-col items-end gap-1.5">
+              <span className="rounded-full bg-slate-100 px-2.5 py-1 text-[10px] font-black text-slate-500 dark:bg-slate-800 dark:text-slate-400">
+                {chapter.estimatedMinutes} min
+              </span>
+              {locked && (
+                <span className="rounded-full bg-amber-100 px-2.5 py-1 text-[10px] font-black text-amber-700 dark:bg-amber-900/30 dark:text-amber-300">
+                  {t('chapterDetail.locked')}
+                </span>
+              )}
+            </div>
           </div>
-          <div className="rounded-2xl bg-slate-50 px-4 py-3 text-right dark:bg-slate-800">
-            <p className="text-2xl font-black text-slate-900 dark:text-white">{progress.completionPercent}%</p>
-            <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
-              {t('chapterDetail.complete')}
-            </p>
+
+          {/* Progress */}
+          <div className="mt-4">
+            <div className="mb-1.5 flex items-center justify-between gap-2">
+              <span className="text-[10px] font-bold text-slate-400 dark:text-slate-500">
+                {doneCount === 0
+                  ? t('chapterDetail.notStarted')
+                  : doneCount === totalCount
+                  ? t('chapterDetail.allDone')
+                  : t('chapterDetail.activitiesDone', { done: doneCount, total: totalCount })}
+              </span>
+              <span className="text-[10px] font-black text-slate-400 dark:text-slate-500">
+                {doneCount}/{totalCount}
+              </span>
+            </div>
+            <ProgressBar value={progress.completionPercent} className="h-2" />
           </div>
         </div>
-        <ProgressBar value={progress.completionPercent} className="mt-4" />
-        <div className="mt-4 flex flex-wrap gap-2">
-          <span className="rounded-full bg-slate-100 px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-slate-500 dark:bg-slate-800 dark:text-slate-400">
-            {chapter.estimatedMinutes} min
-          </span>
-          <span className="rounded-full bg-slate-100 px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-slate-500 dark:bg-slate-800 dark:text-slate-400">
-            {chapter.difficulty}
-          </span>
-          {locked && (
-            <span className="rounded-full bg-amber-100 px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-amber-700 dark:bg-amber-900/30 dark:text-amber-300">
-              {t('chapterDetail.locked')}
+      </section>
+
+      {/* Collapsible outcomes */}
+      {chapter.outcomes.length > 0 && (
+        <section className="overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <button
+            type="button"
+            onClick={() => setOpenOutcomes((v) => !v)}
+            className="flex w-full items-center justify-between gap-3 px-5 py-4 text-left transition-colors hover:bg-slate-50 dark:hover:bg-slate-800/50"
+          >
+            <span className="flex items-center gap-2.5">
+              <CheckCircle2 size={15} className="flex-shrink-0 text-emerald-500" />
+              <span className="text-sm font-black text-slate-900 dark:text-white">
+                {t('chapterDetail.youWillLearn')}
+              </span>
             </span>
+            <span className="flex items-center gap-1 text-[10px] font-medium text-slate-400 dark:text-slate-500">
+              {openOutcomes ? <ChevronUp size={13} /> : <ChevronDown size={13} />}
+              {openOutcomes ? t('common.hide') : t('common.show')}
+            </span>
+          </button>
+          {openOutcomes && (
+            <div className="border-t border-slate-50 px-5 pb-5 pt-4 dark:border-slate-800">
+              <ul className="grid gap-2 sm:grid-cols-2">
+                {chapter.outcomes.map((outcome) => (
+                  <li key={outcome} className="flex items-start gap-2.5">
+                    <span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-emerald-400" />
+                    <span className="text-xs font-medium leading-5 text-slate-600 dark:text-slate-300">
+                      {outcome}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </section>
+      )}
+
+      {/* Activity tiles */}
+      <section>
+        <div className="mb-3 flex items-center justify-between">
+          <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
+            {t('chapterDetail.activities')}
+          </p>
+          {doneCount > 0 && (
+            <p className="text-[10px] font-bold text-emerald-600 dark:text-emerald-400">
+              {doneCount}/{totalCount} {t('chapterDetail.done')}
+            </p>
           )}
         </div>
-      </section>
-
-      <section className="rounded-[1.75rem] border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
-          {t('chapterDetail.youWillLearn')}
-        </p>
-        <div className="mt-4 grid gap-2 sm:grid-cols-2">
-          {chapter.outcomes.map((outcome) => (
-            <div key={outcome} className="flex gap-2 rounded-2xl bg-slate-50 p-3 dark:bg-slate-800/70">
-              <CheckCircle2 size={15} className="mt-0.5 flex-shrink-0 text-emerald-500" />
-              <p className="text-xs font-semibold leading-5 text-slate-600 dark:text-slate-300">{outcome}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="space-y-3">
-        <div className="flex items-center justify-between gap-3">
-          <div>
-            <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
-              {t('chapterDetail.activities')}
-            </p>
-            <p className="mt-1 text-sm font-bold text-slate-600 dark:text-slate-300">
-              {t('chapterDetail.activitiesHint')}
-            </p>
-          </div>
-        </div>
         {resolvedChapter.activities.length > 0 ? (
-          <div className="grid gap-3 sm:grid-cols-2">
-            {resolvedChapter.activities.map((activity) => (
-              <ActivityCard
-                key={activity.id}
-                activity={activity}
-                locked={locked || activity.status === 'locked'}
-                completed={completedActivityIds.has(activity.id)}
-                onAction={() => void handleActivity(activity.id)}
-              />
-            ))}
+          <div className="grid grid-cols-2 gap-3">
+            {resolvedChapter.activities.map((activity) => {
+              const Icon = (ACTIVITY_ICONS as Record<string, React.ElementType>)[activity.type] ?? MessageCircle;
+              const typeLabel = ACTIVITY_TYPE_LABELS[activity.type] ?? activity.type;
+              const colors = ACTIVITY_COLORS[activity.type] ?? ACTIVITY_COLORS.grammar;
+              const done = completedActivityIds.has(activity.id);
+              const isActivityLocked = locked || activity.status === 'locked';
+              const disabled = isActivityLocked || !activity.available;
+              return (
+                <button
+                  key={activity.id}
+                  type="button"
+                  disabled={disabled}
+                  onClick={() => void handleActivity(activity.id)}
+                  className={cn(
+                    'flex flex-col gap-3 rounded-2xl border p-4 text-left transition-all active:scale-95',
+                    done
+                      ? 'border-emerald-200 bg-emerald-50/60 dark:border-emerald-900/50 dark:bg-emerald-950/20'
+                      : disabled
+                      ? 'cursor-not-allowed border-slate-100 bg-slate-50 opacity-55 dark:border-slate-800 dark:bg-slate-900/40'
+                      : cn('border-slate-100 bg-white shadow-sm hover:shadow-md dark:border-slate-800 dark:bg-slate-900', `hover:${colors.border}`),
+                  )}
+                >
+                  {/* Icon row: colored icon + type label + time */}
+                  <div className="flex items-center gap-2">
+                    <span
+                      className={cn(
+                        'flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-xl',
+                        done
+                          ? 'bg-emerald-100 text-emerald-600 dark:bg-emerald-900/40 dark:text-emerald-300'
+                          : disabled
+                          ? 'bg-slate-100 text-slate-400 dark:bg-slate-800 dark:text-slate-500'
+                          : cn(colors.bg, colors.icon),
+                      )}
+                    >
+                      {isActivityLocked ? <Lock size={14} /> : done ? <CheckCircle2 size={14} /> : <Icon size={14} />}
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <p className={cn(
+                        'truncate text-[10px] font-black uppercase tracking-widest',
+                        done ? 'text-emerald-600 dark:text-emerald-400' : disabled ? 'text-slate-400 dark:text-slate-600' : colors.icon,
+                      )}>
+                        {typeLabel}
+                      </p>
+                    </span>
+                    <span className="flex-shrink-0 text-[9px] font-bold text-slate-400 dark:text-slate-500">
+                      {activity.estimatedMinutes}m
+                    </span>
+                  </div>
+
+                  {/* Activity title */}
+                  <p className={cn(
+                    'text-sm font-black leading-snug',
+                    done ? 'text-slate-600 dark:text-slate-300' : disabled ? 'text-slate-400 dark:text-slate-600' : 'text-slate-900 dark:text-white',
+                  )}>
+                    {activity.title}
+                  </p>
+
+                  {/* Footer badge */}
+                  {done ? (
+                    <span className="flex items-center gap-1 text-[10px] font-black text-emerald-600 dark:text-emerald-400">
+                      <CheckCircle2 size={10} strokeWidth={3} />
+                      {t('chapterDetail.done')}
+                    </span>
+                  ) : activity.required ? (
+                    <span className="self-start rounded-md bg-amber-100 px-1.5 py-0.5 text-[9px] font-black text-amber-700 dark:bg-amber-900/30 dark:text-amber-300">
+                      {t('learnPath.required')}
+                    </span>
+                  ) : (
+                    <span className="text-[9px] font-medium text-slate-300 dark:text-slate-700">
+                      {t('learnPath.optional')}
+                    </span>
+                  )}
+                </button>
+              );
+            })}
           </div>
         ) : (
           <div className="rounded-3xl border border-dashed border-slate-200 bg-white p-6 text-center dark:border-slate-800 dark:bg-slate-900">
@@ -568,42 +715,20 @@ export function ChapterDetailPage({
         )}
       </section>
 
-      <section className="rounded-[1.75rem] border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
-          {t('chapterDetail.completionChecklist')}
-        </p>
-        <div className="mt-4 space-y-2">
-          {chapter.completionRules.requiredActivityIds.map((activityId) => {
-            const activity = chapter.activities.find((entry) => entry.id === activityId);
-            const done = completedActivityIds.has(activityId);
-            return (
-              <div key={activityId} className="flex items-center gap-2 text-sm font-bold">
-                <CheckCircle2 size={16} className={done ? 'text-emerald-500' : 'text-slate-300 dark:text-slate-700'} />
-                <span className={done ? 'text-slate-800 dark:text-slate-100' : 'text-slate-500 dark:text-slate-500'}>
-                  {activity?.title ?? t('chapterDetail.requiredActivity')}
-                </span>
-              </div>
-            );
+      {/* Completion rule footer strip */}
+      <div className="rounded-2xl border border-dashed border-slate-200 px-4 py-3 text-center dark:border-slate-700">
+        <p className="text-[11px] font-medium text-slate-400 dark:text-slate-500">
+          {t('chapterDetail.completionRule', {
+            score: chapter.completionRules.minQuizScore,
+            count: chapter.completionRules.minFlashcardsReviewed,
           })}
-          <div className="flex items-center gap-2 text-sm font-bold">
-            <HelpCircle size={16} className={progress.quizBestScore >= chapter.completionRules.minQuizScore ? 'text-emerald-500' : 'text-slate-300 dark:text-slate-700'} />
-            <span className="text-slate-500 dark:text-slate-500">
-              {t('chapterDetail.quizScore', { score: progress.quizBestScore, min: chapter.completionRules.minQuizScore })}
-            </span>
-          </div>
-          <div className="flex items-center gap-2 text-sm font-bold">
-            <Layers3 size={16} className={progress.flashcardsReviewed >= chapter.completionRules.minFlashcardsReviewed ? 'text-emerald-500' : 'text-slate-300 dark:text-slate-700'} />
-            <span className="text-slate-500 dark:text-slate-500">
-              {t('chapterDetail.flashcardsReviewed', { count: progress.flashcardsReviewed, min: chapter.completionRules.minFlashcardsReviewed })}
-            </span>
-          </div>
-        </div>
-      </section>
+        </p>
+      </div>
 
       {activePanel && (
         <section
           ref={panelRef}
-          className="scroll-mt-20 rounded-[1.75rem] border border-indigo-100 bg-indigo-50 p-5 shadow-sm dark:border-indigo-900/40 dark:bg-indigo-950/20"
+          className="scroll-mt-20 rounded-3xl border border-indigo-100 bg-indigo-50 p-5 shadow-sm dark:border-indigo-900/40 dark:bg-indigo-950/20"
         >
           {activePanel === 'grammar' && (
             <div className="space-y-3">
