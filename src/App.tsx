@@ -23,6 +23,7 @@ import { StarredVocab } from './components/StarredVocab';
 import { Phrasebook } from './components/phrasebook/Phrasebook';
 import { AIProviderProvider } from './hooks/useAIProvider';
 import { TipHistoryPage } from './components/tips/TipHistoryPage';
+import { GamesHub } from './components/games/GamesHub';
 import { DailyTipBubble } from './components/tips/DailyTipBubble';
 // import { BillingProvider } from './hooks/useBilling';
 // import { PricingPage } from './components/billing/PricingPage';
@@ -334,6 +335,8 @@ function MainLayout() {
         return <GrammarQuizPage setView={setView} onBack={() => goBack()} />;
       case 'daily-tips':
         return <TipHistoryPage onBack={() => goBack()} />;
+      case 'games':
+        return <GamesHub setView={setView} />;
       // case 'billing':
       //   return <PricingPage onBack={() => goBack()} />;
       default:
@@ -348,8 +351,8 @@ function MainLayout() {
       <main
         className={cn(
           'max-w-4xl mx-auto px-4 pt-[calc(env(safe-area-inset-top)+1rem)] sm:px-6',
-          // Bottom padding must clear the nav bar (4rem h-16) + safe area + extra breathing room
-          showNav ? 'pb-[calc(4rem+env(safe-area-inset-bottom)+1.5rem)]' : 'pb-0',
+          // Bottom padding must clear the nav bar (3.5rem h-14) + safe area + extra breathing room
+          showNav ? 'pb-[calc(3.5rem+env(safe-area-inset-bottom)+1.5rem)]' : 'pb-0',
         )}
       >
         <AnimatePresence mode="wait">

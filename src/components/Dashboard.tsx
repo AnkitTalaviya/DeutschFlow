@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   ArrowRight, BookOpen, Brain, ChevronRight,
-  Flame, GraduationCap, Mic2, Sparkles, Star, Trophy, MessageSquare,
+  Flame, Gamepad2, GraduationCap, Mic2, Sparkles, Star, Trophy, MessageSquare,
 } from 'lucide-react';
 import { motion } from 'motion/react';
 
@@ -377,6 +377,34 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
           <ChevronRight size={16} className="shrink-0 text-slate-300 dark:text-slate-600" />
         </button>
       </motion.section>
+
+      {/* ── Games Banner ─────────────────────────────────────────────── */}
+      <motion.button
+        initial={{ opacity: 0, y: 6 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.18 }}
+        onClick={() => setView('games')}
+        className="w-full flex items-center justify-between gap-4 rounded-[2rem] overflow-hidden bg-gradient-to-r from-[#0E2547] to-[#1a3a6b] px-5 py-4 text-left shadow-lg shadow-[#0E2547]/20 transition-all hover:-translate-y-0.5 hover:shadow-xl"
+      >
+        <div className="flex items-center gap-4">
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/15 text-white">
+            <Gamepad2 size={22} />
+          </div>
+          <div>
+            <p className="text-[10px] font-black uppercase tracking-[0.22em] text-white/60">
+              {t('games.playNow')}
+            </p>
+            <p className="mt-0.5 font-black text-white">{t('games.title')}</p>
+            <p className="text-xs font-medium text-white/60">{t('games.dashboardDesc')}</p>
+          </div>
+        </div>
+        <div className="flex items-center gap-1 shrink-0">
+          <span className="rounded-xl bg-[#C9A24E] px-2 py-0.5 text-[8px] font-black uppercase tracking-wider text-[#0E2547]">
+            {t('games.new')}
+          </span>
+          <ArrowRight size={18} className="text-white/60" />
+        </div>
+      </motion.button>
 
       {/* ── Weekly Activity ──────────────────────────────────────────── */}
       <motion.div

@@ -1,4 +1,4 @@
-import { LayoutDashboard, Brain, GraduationCap, Book, User } from 'lucide-react';
+import { LayoutDashboard, Brain, GraduationCap, Book, User, Gamepad2 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { AppView } from '../types';
 import { cn } from '../lib/utils';
@@ -16,6 +16,7 @@ export function Navigation({ currentView, setView }: NavigationProps) {
     { view: 'learn', icon: GraduationCap, label: t('nav.learn') },
     { view: 'srs', icon: Brain, label: t('nav.study') },
     { view: 'dictionary', icon: Book, label: t('nav.dict') },
+    { view: 'games', icon: Gamepad2, label: t('nav.games') },
     { view: 'profile', icon: User, label: t('nav.profile') },
   ];
 
@@ -23,6 +24,7 @@ export function Navigation({ currentView, setView }: NavigationProps) {
     if (view === 'dictionary' && currentView === 'phrasebook') return true;
     if (view === 'profile' && currentView === 'qr-scanner') return true;
     if (view === 'learn' && (currentView === 'grammar-topic' || currentView === 'grammar-quiz')) return true;
+    if (view === 'games' && currentView === 'games') return true;
     return currentView === view;
   };
 
@@ -31,7 +33,7 @@ export function Navigation({ currentView, setView }: NavigationProps) {
       className="fixed bottom-0 left-0 right-0 z-[70] bg-white/98 dark:bg-slate-900/98 backdrop-blur-2xl border-t border-slate-200/80 shadow-[0_-18px_50px_-34px_rgba(15,23,42,0.55)] dark:border-slate-800 dark:shadow-none transition-colors duration-300"
       style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
     >
-      <div className="max-w-4xl mx-auto flex justify-around items-center h-16 px-2 sm:px-4">
+      <div className="max-w-4xl mx-auto flex justify-around items-center h-14 px-1 sm:px-2">
         {navItems.map(({ view, icon: Icon, label }) => (
           <button
             key={view}
@@ -49,9 +51,9 @@ export function Navigation({ currentView, setView }: NavigationProps) {
                 isActive(view) ? 'bg-[#0E2547]/8 dark:bg-[#C9A24E]/10' : 'bg-transparent',
               )}
             >
-              <Icon size={20} strokeWidth={isActive(view) ? 2.5 : 2} />
+              <Icon size={18} strokeWidth={isActive(view) ? 2.5 : 2} />
             </div>
-            <span className="text-[9px] font-bold uppercase tracking-tight leading-none">
+            <span className="text-[8px] font-bold uppercase tracking-tight leading-none">
               {label}
             </span>
           </button>
