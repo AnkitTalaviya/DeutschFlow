@@ -48,8 +48,8 @@ export async function sendGameChallenge({
     documentId: challengeId,
     data: {
       challengerId: challenger.uid,
-      challengerName: challenger.displayName,
-      challengerPhotoURL: challenger.photoURL,
+      challengerName: challenger.displayName.slice(0, 127),
+      challengerPhotoURL: challenger.photoURL.slice(0, 511),
       challengeeId,
       gameType,
       difficulty,
@@ -64,6 +64,10 @@ export async function sendGameChallenge({
       Permission.update(Role.user(challengeeId)),
       Permission.delete(Role.user(challenger.uid)),
     ],
+  }).catch((err: unknown) => {
+    const msg = err instanceof Error ? err.message : JSON.stringify(err);
+    console.error('[sendGameChallenge] createDocument failed:', msg, err);
+    throw err;
   });
 
   // Send challenge notification to challengee

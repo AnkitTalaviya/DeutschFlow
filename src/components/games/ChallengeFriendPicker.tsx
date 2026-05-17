@@ -38,8 +38,10 @@ export function ChallengeFriendPicker({ score, gameType, seed, difficulty }: Cha
         challengerScore: score,
       });
       setSent((s) => new Set(s).add(challengeeId));
-    } catch {
-      setError(t('games.challengeSendFailed'));
+    } catch (err: unknown) {
+      const detail = err instanceof Error ? err.message : JSON.stringify(err);
+      console.error('[ChallengeFriendPicker] challenge failed:', detail);
+      setError(`${t('games.challengeSendFailed')} (${detail})`);
     } finally {
       setSending((prev) => { const n = new Set(prev); n.delete(challengeeId); return n; });
     }
