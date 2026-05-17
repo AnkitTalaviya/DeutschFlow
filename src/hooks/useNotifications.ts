@@ -50,14 +50,21 @@ export function useNotifications() {
             if (raw.userId !== user.uid) return;
 
             if (events.some((e) => e.includes('.create'))) {
+              const rawType = raw.type as string;
+              const type: SocialNotification['type'] =
+                rawType === 'mutual_follow' ? 'mutual_follow' :
+                rawType === 'game_challenge' ? 'game_challenge' :
+                rawType === 'game_challenge_result' ? 'game_challenge_result' :
+                'follow';
               const newNotif: SocialNotification = {
                 id: docId,
-                type: raw.type === 'mutual_follow' ? 'mutual_follow' : 'follow',
+                type,
                 actorUid: (raw.actorUid as string) ?? '',
                 actorDisplayName: (raw.actorDisplayName as string) ?? 'A learner',
                 actorPhotoURL: (raw.actorPhotoURL as string) ?? '',
                 message: (raw.message as string) ?? '',
                 read: Boolean(raw.read),
+                meta: typeof raw.meta === 'string' ? raw.meta : undefined,
                 createdAt: raw.createdAt,
               };
               setNotifications((prev) => [newNotif, ...prev].slice(0, 40));

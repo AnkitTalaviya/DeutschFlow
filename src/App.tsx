@@ -25,7 +25,9 @@ import { AIProviderProvider } from './hooks/useAIProvider';
 import { TipHistoryPage } from './components/tips/TipHistoryPage';
 import { GamesHub } from './components/games/GamesHub';
 import { PendingChallengeModal } from './components/games/PendingChallengeModal';
+import { GameToast } from './components/games/GameToast';
 import { useGameChallenges } from './hooks/useGameChallenges';
+import { useGameToast } from './hooks/useGameToast';
 import { DailyTipBubble } from './components/tips/DailyTipBubble';
 // import { BillingProvider } from './hooks/useBilling';
 // import { PricingPage } from './components/billing/PricingPage';
@@ -136,6 +138,7 @@ function MainLayout() {
 
   const ls = useLearningSession();
   const { challenges, dismissChallenge } = useGameChallenges();
+  const { toast: gameToast, dismissToast: dismissGameToast } = useGameToast();
 
   // Wrap setView to maintain an in-app navigation history stack and track screen switches.
   const setView = useCallback((nextView: AppView) => {
@@ -376,6 +379,7 @@ function MainLayout() {
       {!isOnboarding && <DailyTipBubble setView={setView} />}
       {!isOnboarding && <AIProviderSetup />}
       <XpToast award={ls.latestAward} />
+      <GameToast toast={gameToast} onDismiss={dismissGameToast} />
       <StreakBadge streak={profile?.streak ?? 0} />
       <AnimatePresence>
         {challenges.length > 0 && view !== 'games' && (
