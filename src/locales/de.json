@@ -215,6 +215,8 @@
       "starred": "Favoriten",
       "learnAgain": "Nochmal lernen"
     },
+    "generatingChapterCards": "Lernkarten werden mit KI erstellt…",
+    "generatingChapterCardsDesc": "Keine statischen Karten für dieses Kapitel gefunden – sie werden jetzt erstellt.",
     "deckUnavailable": "Stapel nicht verfügbar",
     "deckEmpty": "Dein Lernkarten-Stapel ist leer",
     "deckEmptyDesc": "Erstelle deine erste Karte manuell oder generiere ein thematisches Paket.",

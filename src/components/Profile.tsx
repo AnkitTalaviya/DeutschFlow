@@ -43,6 +43,7 @@ import {
 } from '../lib/preferences';
 import { cn } from '../lib/utils';
 import { AIProviderStatusCard } from './AIProviderStatusCard';
+import { CreditStatusCard } from './billing/CreditStatusCard';
 import { useDailyTip } from '../hooks/useDailyTip';
 import { InviteFriendCard } from './social/InviteFriendCard';
 import { ProfileQRCode } from './social/ProfileQRCode';
@@ -640,6 +641,8 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
         </section>
 
         <AIProviderStatusCard />
+
+        <CreditStatusCard onBuyCredits={() => setView?.('credits')} />
 
         {/* ── Account ── */}
         <section className="space-y-3">

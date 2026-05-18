@@ -976,9 +976,14 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
       <header className="space-y-3">
         <div className="flex items-center justify-between">
           <h1 className="text-3xl font-black leading-none tracking-tight text-slate-900 dark:text-white">{t('dictionary.title')}</h1>
-          <div className="flex items-center gap-1.5 rounded-full bg-slate-900 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-white shadow-sm dark:bg-indigo-600">
-            <Star size={10} fill="currentColor" /> {t('dictionary.starredBadge', { count: starredWords.size })}
-          </div>
+          {setView && (
+            <button
+              onClick={() => setView('starred')}
+              className="flex items-center gap-1.5 rounded-full bg-slate-900 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-white shadow-sm transition-colors hover:bg-slate-700 dark:bg-indigo-600 dark:hover:bg-indigo-700"
+            >
+              <Star size={10} fill="currentColor" /> {t('dictionary.starredBadge', { count: starredWords.size })}
+            </button>
+          )}
         </div>
 
         <div className="flex gap-2">

@@ -7,7 +7,7 @@ import { useAuth } from '../hooks/useAuth';
 import { SRSItem, AppView } from '../types';
 import { cn } from '../lib/utils';
 
-export function StarredVocab({ setView }: { setView: (view: AppView) => void }) {
+export function StarredVocab({ setView, onBack }: { setView: (view: AppView) => void; onBack?: () => void }) {
   const { t } = useTranslation();
   const { user } = useAuth();
   const [items, setItems] = useState<SRSItem[]>([]);
@@ -63,7 +63,7 @@ export function StarredVocab({ setView }: { setView: (view: AppView) => void }) 
       <header className="flex items-center justify-between">
         <div className="flex items-center gap-4">
           <button 
-            onClick={() => setView('dashboard')}
+            onClick={() => (onBack ? onBack() : setView('dictionary'))}
             className="w-10 h-10 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-400 hover:text-indigo-600 transition-all shadow-sm"
           >
             <ArrowLeft size={18} />

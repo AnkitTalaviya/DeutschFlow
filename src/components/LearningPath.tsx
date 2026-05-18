@@ -93,7 +93,7 @@ function TopicCard({
   );
 }
 
-export function LearningPath({ setView }: { setView: (view: AppView) => void }) {
+export function LearningPath({ setView, onBack }: { setView: (view: AppView) => void; onBack?: () => void }) {
   const { t } = useTranslation();
   const { profile } = useAuth();
   const { recordMap } = useGrammarProgress();
@@ -153,7 +153,7 @@ export function LearningPath({ setView }: { setView: (view: AppView) => void }) 
             </h1>
           </div>
           <button
-            onClick={() => setView('learn')}
+            onClick={() => (onBack ? onBack() : setView('learn'))}
             className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
             aria-label="Back to course"
           >

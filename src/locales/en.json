@@ -215,6 +215,8 @@
       "starred": "Starred",
       "learnAgain": "Learn Again"
     },
+    "generatingChapterCards": "Generating flashcards with AI…",
+    "generatingChapterCardsDesc": "No static cards found for this chapter — creating them now.",
     "deckUnavailable": "Deck unavailable",
     "deckEmpty": "Your flashcard deck is empty",
     "deckEmptyDesc": "Create your first card manually, or generate a themed pack below.",

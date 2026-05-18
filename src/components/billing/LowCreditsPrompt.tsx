@@ -42,7 +42,7 @@ export function LowCreditsPrompt({ feature, className, onBuyCredits }: LowCredit
           </p>
           <p className="text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">
             {isOut
-              ? 'Buy a credit pack to use AI features. New accounts get 50 free starter credits.'
+              ? 'Buy a credit pack to unlock AI features.'
               : `You have ${formatCredits(balance)} credits left. Top up to keep your AI features going.`}
           </p>
         </div>

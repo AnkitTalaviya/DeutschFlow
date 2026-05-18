@@ -57,7 +57,7 @@ export function CreditStatusCard({ onBuyCredits }: CreditStatusCardProps) {
                 ? 'Buy a credit pack to unlock all AI features.'
                 : isLow
                   ? 'Running low — top up to keep the AI features going.'
-                  : 'Use credits for AI stories, grammar help, feedback, and more.'}
+                  : 'Credits are consumed per AI action. How long they last depends on how you use the app.'}
             </p>
           </div>
         </div>

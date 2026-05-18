@@ -116,6 +116,7 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
   const [extraQuestions, setExtraQuestions] = useState<GrammarQuizQuestionDefinition[]>([]);
   const [aiLoading, setAILoading] = useState(false);
   const [aiError, setAIError] = useState<string | null>(null);
+  const [pendingAdvance, setPendingAdvance] = useState(false);
 
   const allQuestions = useMemo(
     () => [...shuffledStatic, ...extraQuestions],
@@ -143,7 +144,6 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
   });
 
   const staticCount = shuffledStatic.length;
-  const isLastStaticQuestion = staticCount > 0 && currentIndex === staticCount - 1;
   const isAIQuestion = currentIndex >= staticCount;
 
   const [showQuitConfirm, setShowQuitConfirm] = useState(false);
@@ -153,6 +153,15 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
   const [learningQuizIntent] = useState(() => readLearningQuizIntent(topicId));
 
   useBodyScrollLock(showQuitConfirm);
+
+  // Auto-advance to the newly generated AI question once state has settled.
+  // Guard: if the user already navigated to result while AI was loading, discard the advance.
+  useEffect(() => {
+    if (!pendingAdvance) return;
+    setPendingAdvance(false);
+    if (phase !== 'feedback') return;
+    nextQuestion();
+  }, [pendingAdvance, nextQuestion, phase]);
 
   useEffect(() => { setOrderedTokens([]); }, [currentIndex]);
 
@@ -256,19 +265,23 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
       const aiQ = await generateQuizQuestion({
         topic: topic.title,
         level: topic.level,
-        existingPrompts: topic.quiz.map((q) => q.prompt),
+        existingPrompts: [
+          ...topic.quiz.map((q) => q.prompt),
+          ...extraQuestions.map((q) => q.prompt),
+        ],
       });
       // Clamp correctIndex defensively
       const idx = Math.max(0, Math.min(aiQ.correctIndex, aiQ.options.length - 1));
       const newQuestion: GrammarQuizQuestionDefinition = {
-        id: `${topic.id}-ai-bonus`,
+        id: `${topic.id}-ai-${extraQuestions.length + 1}`,
         type: 'multiple_choice',
         prompt: aiQ.question,
         options: aiQ.options,
         correctAnswer: aiQ.options[idx] ?? aiQ.options[0],
         explanation: aiQ.explanation,
       };
-      setExtraQuestions([shuffleQuestionOptions(newQuestion)]);
+      setExtraQuestions((prev) => [...prev, shuffleQuestionOptions(newQuestion)]);
+      setPendingAdvance(true);
     } catch (err) {
       setAIError(formatProviderError(err));
     } finally {
@@ -769,8 +782,8 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
               )}
             </div>
 
-            {/* Load more with AI — shown on last static question after checking the answer */}
-            {isLastStaticQuestion && phase === 'feedback' && extraQuestions.length === 0 && (
+            {/* Load more with AI — shown on last question (static or AI) after checking the answer */}
+            {currentIndex === totalQuestions - 1 && phase === 'feedback' && (
               <div className="space-y-2">
                 {grammarFeature.enabled ? (
                   <button

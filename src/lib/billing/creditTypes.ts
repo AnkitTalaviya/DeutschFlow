@@ -54,7 +54,7 @@ export const CREDIT_PACKS: CreditPack[] = [
     priceCents: 99,
     persona: 'Just for Fun',
     monthlyEquivalent:
-      'Perfect for casual learners — good for ~6 AI stories, 20 grammar explanations, or a mix of features across the month.',
+      'Casual learners who open the app a few times a week. Depending on what you use, this covers around ~6 AI stories or ~20 grammar explanations — actual usage may vary.',
   },
   {
     id: 'explorer_500',
@@ -64,7 +64,7 @@ export const CREDIT_PACKS: CreditPack[] = [
     popular: true,
     persona: 'Part-Time Learner',
     monthlyEquivalent:
-      'Ideal if you study a few times per week — covers ~30 stories, 100 grammar explanations, and daily writing feedback for a full month.',
+      'Learners who study a few times a week. Could cover a full month of mixed AI use — stories, writing feedback, and grammar — but actual spend depends entirely on which features you use.',
   },
   {
     id: 'dedicated_1500',
@@ -73,7 +73,7 @@ export const CREDIT_PACKS: CreditPack[] = [
     priceCents: 999,
     persona: 'Dedicated Learner',
     monthlyEquivalent:
-      'For daily learners — unlimited daily AI practice, stories, pronunciation, and feedback without worrying about running out.',
+      'Daily learners who use AI heavily. Enough for consistent daily practice across all features — though heavier AI story use drains faster than vocabulary lookups.',
   },
   {
     id: 'power_4000',
@@ -82,7 +82,7 @@ export const CREDIT_PACKS: CreditPack[] = [
     priceCents: 1999,
     persona: 'Language Obsessed',
     monthlyEquivalent:
-      'Maximum value — 3+ months of the most intensive daily use imaginable. Stock up and never think about credits.',
+      'Maximum value for intensive learners. Stock up and stop thinking about credits — at this level even the heaviest daily use lasts months.',
   },
 ];
 
@@ -92,10 +92,10 @@ export function formatCredits(n: number): string {
 
 export function formatPrice(cents: number): string {
   if (cents === 0) return 'Free';
-  return `$${(cents / 100).toFixed(2).replace('.00', '')}`;
+  return `€${(cents / 100).toFixed(2).replace('.00', '')}`;
 }
 
 export function pricePerCredit(pack: CreditPack): string {
   const cpp = pack.priceCents / pack.credits;
-  return `$${cpp.toFixed(3).replace(/\.?0+$/, '')} / credit`;
+  return `€${cpp.toFixed(3).replace(/\.?0+$/, '')} / credit`;
 }

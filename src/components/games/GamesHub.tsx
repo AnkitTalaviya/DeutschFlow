@@ -25,6 +25,7 @@ import type { AppView } from '../../types';
 
 interface GamesHubProps {
   setView: (view: AppView) => void;
+  onBack?: () => void;
 }
 
 type Screen = 'hub' | 'playing' | 'result';
@@ -74,7 +75,7 @@ const GAME_META: Record<GameType, {
 const GAME_TYPES: GameType[] = ['word-duel', 'spelling-bee', 'word-scramble'];
 const DIFFICULTIES: GameDifficulty[] = ['easy', 'medium', 'hard'];
 
-export function GamesHub({ setView }: GamesHubProps) {
+export function GamesHub({ setView, onBack }: GamesHubProps) {
   const { t } = useTranslation();
   const { profile, user } = useAuth();
   const { items } = useSRSDeck();
@@ -352,7 +353,7 @@ export function GamesHub({ setView }: GamesHubProps) {
     <div className="flex flex-col gap-4 max-w-lg mx-auto pb-6">
       {/* Header */}
       <div className="flex items-center justify-between pt-1">
-        <button onClick={() => setView('dashboard')} className="flex items-center gap-1.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 text-sm font-bold transition-colors">
+        <button onClick={() => (onBack ? onBack() : setView('dashboard'))} className="flex items-center gap-1.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 text-sm font-bold transition-colors">
           <ArrowLeft size={16} />
           {t('common.back')}
         </button>

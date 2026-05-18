@@ -62,30 +62,30 @@ export function CreditsPage({ onBack }: CreditsPageProps) {
           AI Credits
         </h1>
         <p className="text-sm font-medium text-slate-500 dark:text-slate-400">
-          Buy once, use anytime. No subscriptions, no expiry.
+          Buy once, use anytime. No subscriptions, no expiry. Prices in EUR.
         </p>
       </header>
 
       {/* Current balance */}
       <div className="rounded-[1.5rem] border border-indigo-100 bg-gradient-to-br from-indigo-50 to-violet-50 p-5 dark:border-indigo-900/30 dark:from-indigo-950/20 dark:to-violet-950/20">
-        <div className="flex items-center justify-between">
-          <div>
+        <div className="flex items-start justify-between gap-3">
+          <div className="min-w-0">
             <p className="text-[10px] font-black uppercase tracking-widest text-indigo-500 dark:text-indigo-400">
               Your Balance
             </p>
             {loading ? (
               <div className="mt-1 h-9 w-32 animate-pulse rounded-xl bg-indigo-100 dark:bg-indigo-900/40" />
             ) : (
-              <p className="mt-1 text-4xl font-black text-slate-900 dark:text-white">
+              <p className="mt-1 flex flex-wrap items-baseline gap-x-2 text-4xl font-black text-slate-900 dark:text-white">
                 {formatCredits(balance)}
-                <span className="ml-2 text-base font-bold text-slate-400">credits</span>
+                <span className="text-base font-bold text-slate-400">credits</span>
               </p>
             )}
           </div>
           <button
             type="button"
             onClick={() => void refresh()}
-            className="rounded-2xl p-2 text-slate-400 transition-colors hover:bg-indigo-100 hover:text-indigo-600 dark:hover:bg-indigo-900/40"
+            className="shrink-0 rounded-2xl p-2 text-slate-400 transition-colors hover:bg-indigo-100 hover:text-indigo-600 dark:hover:bg-indigo-900/40"
           >
             <RefreshCw size={16} />
           </button>
@@ -100,17 +100,20 @@ export function CreditsPage({ onBack }: CreditsPageProps) {
 
       {/* Credit costs reference */}
       <div className="rounded-[1.5rem] border border-slate-100 bg-slate-50 p-5 dark:border-slate-800 dark:bg-slate-900">
-        <p className="mb-3 text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
+        <p className="mb-1 text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
           Credits per Feature
+        </p>
+        <p className="mb-3 text-[11px] font-medium text-slate-400 dark:text-slate-500">
+          Each action costs a fixed number of credits — how fast your balance goes depends on what and how much you use.
         </p>
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
           {featureExamples.map(({ label, cost }) => (
             <div
               key={label}
-              className="flex items-center justify-between rounded-xl border border-slate-200 bg-white px-3 py-2 dark:border-slate-700 dark:bg-slate-800"
+              className="flex min-w-0 items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 dark:border-slate-700 dark:bg-slate-800"
             >
-              <span className="text-[11px] font-bold text-slate-600 dark:text-slate-300">{label}</span>
-              <span className="flex items-center gap-0.5 text-[11px] font-black text-indigo-600 dark:text-indigo-400">
+              <span className="min-w-0 flex-1 truncate text-[11px] font-bold text-slate-600 dark:text-slate-300">{label}</span>
+              <span className="flex shrink-0 items-center gap-0.5 text-[11px] font-black text-indigo-600 dark:text-indigo-400">
                 <Zap size={9} fill="currentColor" />
                 {cost}
               </span>
@@ -124,7 +127,7 @@ export function CreditsPage({ onBack }: CreditsPageProps) {
         <p className="mb-4 px-1 text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
           Choose a Pack
         </p>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-3 sm:grid-cols-2">
           {CREDIT_PACKS.map((pack) => (
             <CreditPackCard
               key={pack.id}
@@ -138,12 +141,12 @@ export function CreditsPage({ onBack }: CreditsPageProps) {
       {/* Footer notes */}
       <div className="space-y-2 rounded-[1.5rem] border border-slate-100 bg-slate-50 p-5 text-center dark:border-slate-800 dark:bg-slate-900">
         <p className="text-[11px] font-medium leading-relaxed text-slate-400 dark:text-slate-500">
-          Credits never expire. Payments secured by Stripe (cards, Revolut Pay) and Razorpay (UPI).
-          New accounts receive 50 free starter credits.
+          Credits never expire. How long they last depends entirely on which features you use and how
+          often — story generation costs more than a dictionary lookup.
         </p>
         <p className="text-[11px] font-medium leading-relaxed text-slate-400 dark:text-slate-500">
-          Already have a Gemini API key? Connect it in Settings → AI Provider to use AI features
-          without spending credits.
+          All prices in EUR. Payments secured by Stripe (cards, Revolut Pay) and Razorpay (UPI).
+          Already have a Gemini API key? Connect it in Settings → AI Provider to bypass credits entirely.
         </p>
       </div>
     </div>

@@ -48,7 +48,7 @@ async function handleStripe(req, res, userId, userEmail, pack, packId, returnUrl
       {
         quantity: 1,
         price_data: {
-          currency: 'usd',
+          currency: 'eur',
           unit_amount: pack.priceCents,
           product_data: {
             name: pack.name,
@@ -77,7 +77,7 @@ async function handleStripe(req, res, userId, userEmail, pack, packId, returnUrl
       packId,
       credits: pack.credits,
       amountCents: pack.priceCents,
-      currency: 'USD',
+      currency: 'EUR',
       stripeSessionId: session.id,
       status: 'pending',
       createdAt: new Date().toISOString(),
@@ -95,9 +95,9 @@ async function handleRazorpay(req, res, userId, pack, packId) {
   const auth    = Buffer.from(`${keyId}:${keySecret}`).toString('base64');
   const receipt = `df_${userId.slice(0, 8)}_${Date.now()}`;
 
-  // Convert USD cents to INR paise (approximate; replace with real FX if needed)
-  // Razorpay strongly prefers INR; 1 USD ≈ 84 INR as of 2025
-  const amountInr = Math.round(pack.priceCents * 0.84); // cents × 0.84 = paise (INR)
+  // Convert EUR cents to INR paise (approximate; replace with real FX if needed)
+  // Razorpay strongly prefers INR; 1 EUR ≈ 90 INR as of 2025
+  const amountInr = Math.round(pack.priceCents * 0.90); // cents × 0.90 = paise (INR)
 
   const rzpRes = await fetch('https://api.razorpay.com/v1/orders', {
     method: 'POST',

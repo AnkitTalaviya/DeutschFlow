@@ -2,9 +2,11 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import confetti from 'canvas-confetti';
 import { motion } from 'motion/react';
-import { Brain, CheckCircle2, Filter, PlusCircle, RefreshCw, Sparkles, Star } from 'lucide-react';
+import { Brain, CheckCircle2, Filter, Loader2, PlusCircle, RefreshCw, Sparkles, Star } from 'lucide-react';
 
 import { GERMAN_LEVELS } from '../constants';
+import { useAIClient } from '../hooks/useAIClient';
+import { useAIProvider } from '../hooks/useAIProvider';
 import { useAuth } from '../hooks/useAuth';
 import { useFlashcardSession } from '../hooks/useFlashcardSession';
 import { useLearningSession } from '../hooks/useLearningSession';
@@ -23,6 +25,7 @@ import { isFlashcardEditable } from '../lib/srs/defaults';
 import { recordFlashcardStudyCompletion } from '../lib/progress/studyProgress';
 import { flashcardRepository } from '../lib/content/flashcardRepository';
 import { learningPathRepository } from '../lib/content/learningPathRepository';
+import { mapAIFlashcardToDraft } from '../lib/ai/flashcards';
 import { convertContentFlashcardToSRSItem } from '../lib/flashcards/contentDeck';
 import { FRIEND_WORDS_INTENT_KEY, LEARN_DECK_INTENT_KEY, type FriendWordsIntent, type LearnDeckIntent } from '../lib/learn/activityIntents';
 import { recordLearningActivityProgress } from '../lib/learn/progressService';
@@ -82,6 +85,11 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   const { t } = useTranslation();
   const { user, profile } = useAuth();
   const { items, loading, error, upsertCard, bulkAddCards, updateCard, toggleStar, reviewCard } = useSRSDeck();
+  // Keep a ref so the deck-intent effect always reads the latest items without
+  // re-running (and cancelling mid-flight) every time the realtime subscription
+  // delivers a new card after bulkAddCards writes to Appwrite.
+  const itemsRef = useRef(items);
+  useEffect(() => { itemsRef.current = items; }, [items]);
   const { speak, error: speechError, mobileTip } = useSpeechSynthesis();
   const ls = useLearningSession();
   const [filters, setFilters] = useState<DeckFiltersState>(DEFAULT_DECK_FILTERS);
@@ -90,6 +98,10 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   const [sessionError, setSessionError] = useState<string | null>(null);
   const [createModalOpen, setCreateModalOpen] = useState(false);
   const [editingCard, setEditingCard] = useState<SRSItem | null>(null);
+  const { generateFlashcardsByTheme } = useAIClient();
+  const { getFeatureAvailability } = useAIProvider();
+  const aiFlashcardsEnabled = getFeatureAvailability('themed_flashcards').enabled;
+  const [aiGenerating, setAiGenerating] = useState(false);
   const completionKeyRef = useRef('');
   const learningDeckIntentRef = useRef<LearnDeckIntent | null>(null);
   // Accumulate session XP — ref for async finalizeSession, state for the completion screen
@@ -259,7 +271,8 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     const level = intent.level ?? profile?.level ?? 'A1';
     const themes = Array.isArray(intent.themes) ? intent.themes.filter(Boolean) : [];
     const title = intent.chapterTitle ? `${intent.chapterTitle} Flashcards` : 'Learning Path Flashcards';
-    const existingDeck = sortDeckForStudy(items)
+    const currentItems = itemsRef.current;
+    const existingDeck = sortDeckForStudy(currentItems)
       .filter((item) => item.level === level && themes.includes(item.theme ?? ''))
       .slice(0, 20);
 
@@ -269,7 +282,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
       themes.map((theme) => flashcardRepository.getFlashcards({ level, theme })),
     )
       .then(async (packs) => {
-        const existingWords = new Set(items.map((item) => item.word.toLowerCase()));
+        const existingWords = new Set(currentItems.map((item) => item.word.toLowerCase()));
         let contentCards = packs
           .flat()
           .filter((card) => !existingWords.has(card.word.toLowerCase()))
@@ -288,7 +301,37 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
         }
 
         if (contentCards.length === 0) {
-          throw new Error('No content flashcards are available for this chapter yet.');
+          // No static cards at all — generate with AI if available
+          if (!aiFlashcardsEnabled) {
+            throw new Error('No flashcards are available for this chapter yet.');
+          }
+
+          if (cancelled) return { items: [] as typeof existingDeck, existingOnly: true };
+          setAiGenerating(true);
+
+          const aiDrafts: FlashcardDraft[] = [];
+          const themesToGenerate = themes.length > 0 ? themes : [`${level} German Vocabulary`];
+          for (const theme of themesToGenerate) {
+            try {
+              const result = await generateFlashcardsByTheme({ level, theme, count: 10 });
+              aiDrafts.push(...result.map((e) => mapAIFlashcardToDraft(e, { level, theme, source: 'ai' })));
+            } catch (aiErr) {
+              console.warn(`AI flashcard generation failed for theme "${theme}":`, aiErr);
+            }
+          }
+
+          if (cancelled) { setAiGenerating(false); return { items: [] as typeof existingDeck, existingOnly: true }; }
+          setAiGenerating(false);
+
+          const aiDeduped = aiDrafts
+            .filter((d) => !existingWords.has(d.word.toLowerCase()))
+            .slice(0, 20);
+
+          if (aiDeduped.length === 0) {
+            throw new Error('Could not generate flashcards for this chapter. Please try again.');
+          }
+
+          return bulkAddCards(aiDeduped).then((result) => ({ items: result.items, existingOnly: false }));
         }
 
         const drafts = contentCards.map((card) => convertContentFlashcardToSRSItem(card) as FlashcardDraft);
@@ -318,7 +361,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     return () => {
       cancelled = true;
     };
-  }, [bulkAddCards, createModalOpen, editingCard, items, loading, profile?.level, session, session.currentItem]);
+  }, [aiFlashcardsEnabled, bulkAddCards, createModalOpen, editingCard, generateFlashcardsByTheme, loading, profile?.level, session, session.currentItem]);
 
   // Handle "learn friend's words" intent set by UserProfileModal
   useEffect(() => {
@@ -760,8 +803,23 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
         )}
       </motion.section>
 
+      {/* ── AI generating chapter flashcards ──────────────────────── */}
+      {aiGenerating && (
+        <div className="flex flex-col items-center justify-center gap-3 rounded-2xl border border-violet-200 bg-violet-50 px-4 py-8 dark:border-violet-900/40 dark:bg-violet-950/20">
+          <Loader2 size={28} className="animate-spin text-violet-600 dark:text-violet-400" />
+          <div className="text-center">
+            <p className="text-[10px] font-black uppercase tracking-[0.2em] text-violet-600 dark:text-violet-400">
+              {t('srs.generatingChapterCards')}
+            </p>
+            <p className="mt-1 text-xs font-medium text-violet-500 dark:text-violet-500">
+              {t('srs.generatingChapterCardsDesc')}
+            </p>
+          </div>
+        </div>
+      )}
+
       {/* ── Error ──────────────────────────────────────────────────── */}
-      {sessionError && (
+      {!aiGenerating && sessionError && (
         <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
           {sessionError}
         </div>

@@ -322,7 +322,7 @@ function MainLayout() {
       case 'phrasebook':
         return <Phrasebook setView={setView} onBack={() => { goBack(); }} />;
       case 'starred':
-        return <StarredVocab setView={setView} />;
+        return <StarredVocab setView={setView} onBack={() => goBack()} />;
       case 'story':
         return <AIStoryGenerator />;
       case 'quiz':
@@ -339,7 +339,7 @@ function MainLayout() {
             <PronunciationPractice />
             <div className="flex justify-center pb-2">
               <button
-                onClick={() => setView('dashboard')}
+                onClick={() => goBack()}
                 className="flex items-center space-x-2 text-slate-400 dark:text-slate-600 font-black uppercase tracking-widest text-[10px] hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
               >
                 <ArrowLeft size={14} />
@@ -356,7 +356,7 @@ function MainLayout() {
           />
         );
       case 'grammar-browser':
-        return <LearningPath setView={setView} />;
+        return <LearningPath setView={setView} onBack={() => goBack()} />;
       case 'grammar-topic':
         return <GrammarTopicPage setView={setView} onBack={() => goBack()} />;
       case 'grammar-quiz':
@@ -364,7 +364,7 @@ function MainLayout() {
       case 'daily-tips':
         return <TipHistoryPage onBack={() => goBack()} />;
       case 'games':
-        return <GamesHub setView={setView} />;
+        return <GamesHub setView={setView} onBack={() => goBack()} />;
       case 'credits':
         return <CreditsPage onBack={() => goBack()} />;
       default:
