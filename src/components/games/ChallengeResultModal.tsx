@@ -1,12 +1,15 @@
+import { useState } from 'react';
 import { motion } from 'motion/react';
 import { Gamepad2, Pencil, Shuffle, Swords, Trophy, X } from 'lucide-react';
 import { cn } from '../../lib/utils';
+import { sendGameReaction } from '../../lib/games/challengeService';
 
 export interface ChallengeResultData {
   gameType: string;
   challengerScore: number;
   challengeeScore: number;
   challengeeName: string;
+  challengeeId: string;
   challengerWon: boolean;
   tied: boolean;
 }
@@ -25,10 +28,15 @@ const GAME_LABELS: Record<string, string> = {
 export function ChallengeResultModal({
   result,
   onClose,
+  currentUser,
 }: {
   result: ChallengeResultData;
   onClose: () => void;
+  currentUser?: { uid: string; displayName: string; photoURL: string };
 }) {
+  const [reactionSent, setReactionSent] = useState(false);
+  const [sending, setSending] = useState(false);
+
   const Icon = GAME_ICONS[result.gameType] ?? Gamepad2;
   const gameLabel = GAME_LABELS[result.gameType] ?? result.gameType;
 
@@ -51,6 +59,31 @@ export function ChallengeResultModal({
     : result.tied
     ? 'text-slate-500 dark:text-slate-400'
     : 'text-rose-500 dark:text-rose-400';
+
+  const reactionType = result.tied ? 'highfive' : result.challengerWon ? 'boo' : 'congrats';
+  const reactionLabel = result.tied
+    ? 'Send a High Five! 🤝'
+    : result.challengerWon
+    ? 'Send a Boo! 👎'
+    : 'Send Congratulations! 🎉';
+  const reactionBg = result.challengerWon
+    ? 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700'
+    : result.tied
+    ? 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700'
+    : 'bg-amber-50 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-900/50';
+
+  const handleReaction = async () => {
+    if (!currentUser || !result.challengeeId || reactionSent || sending) return;
+    setSending(true);
+    try {
+      await sendGameReaction({ from: currentUser, toUid: result.challengeeId, type: reactionType });
+      setReactionSent(true);
+    } catch {
+      // best-effort
+    } finally {
+      setSending(false);
+    }
+  };
 
   return (
     <div className="fixed inset-0 z-[100] flex items-end justify-center bg-slate-950/60 p-4 backdrop-blur-sm sm:items-center">
@@ -83,7 +116,7 @@ export function ChallengeResultModal({
         </div>
 
         {/* Score comparison */}
-        <div className="p-5 space-y-4">
+        <div className="p-5 space-y-3">
           <div className="rounded-2xl bg-slate-50 dark:bg-slate-800 p-4">
             <div className="flex items-center justify-between gap-4">
               <div className="flex-1 text-left">
@@ -119,6 +152,23 @@ export function ChallengeResultModal({
             </p>
           </div>
 
+          {/* Reaction button */}
+          {currentUser && result.challengeeId && (
+            <button
+              type="button"
+              onClick={() => void handleReaction()}
+              disabled={reactionSent || sending}
+              className={cn(
+                'w-full rounded-2xl py-3.5 text-sm font-black transition-all active:scale-[0.98]',
+                reactionSent || sending
+                  ? 'bg-slate-100 dark:bg-slate-800 text-slate-400 cursor-default'
+                  : reactionBg,
+              )}
+            >
+              {reactionSent ? 'Sent! ✓' : sending ? 'Sending…' : reactionLabel}
+            </button>
+          )}
+
           <button
             type="button"
             onClick={onClose}
@@ -135,6 +185,7 @@ export function ChallengeResultModal({
 export function parseChallengeResultFromMeta(
   meta: string | undefined,
   actorDisplayName: string,
+  actorUid = '',
 ): ChallengeResultData | null {
   if (!meta) return null;
   try {
@@ -152,6 +203,7 @@ export function parseChallengeResultFromMeta(
       challengerScore,
       challengeeScore,
       challengeeName: actorDisplayName,
+      challengeeId: actorUid,
       challengerWon: !tied && m.won === false,
       tied,
     };

@@ -79,6 +79,38 @@ export async function sendGameChallenge({
   }).catch(() => { /* notification is best-effort */ });
 }
 
+export async function sendGameReaction({
+  from,
+  toUid,
+  type,
+}: {
+  from: Pick<SocialUserSummary, 'uid' | 'displayName' | 'photoURL'>;
+  toUid: string;
+  type: 'boo' | 'congrats' | 'highfive';
+}): Promise<void> {
+  const messages: Record<string, string> = {
+    boo: `${from.displayName} says: Better luck next time! 😛👎`,
+    congrats: `${from.displayName} says: Well played! Congrats on the win 🎉🏆`,
+    highfive: `${from.displayName} says: Great match! That draw was intense 🤝`,
+  };
+
+  await databases.createDocument({
+    databaseId: DATABASE_ID,
+    collectionId: COLLECTIONS.notifications,
+    documentId: ID.unique(),
+    data: {
+      userId: toUid,
+      type: 'game_reaction',
+      actorUid: from.uid,
+      actorDisplayName: from.displayName,
+      actorPhotoURL: from.photoURL,
+      message: messages[type],
+      read: false,
+      createdAt: new Date().toISOString(),
+    },
+  });
+}
+
 export async function fetchPendingChallenges(uid: string): Promise<GameChallengeDoc[]> {
   const result = await databases.listDocuments({
     databaseId: DATABASE_ID,

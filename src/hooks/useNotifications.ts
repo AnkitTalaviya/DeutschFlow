@@ -55,6 +55,7 @@ export function useNotifications() {
                 rawType === 'mutual_follow' ? 'mutual_follow' :
                 rawType === 'game_challenge' ? 'game_challenge' :
                 rawType === 'game_challenge_result' ? 'game_challenge_result' :
+                rawType === 'game_reaction' ? 'game_reaction' :
                 'follow';
               const newNotif: SocialNotification = {
                 id: docId,

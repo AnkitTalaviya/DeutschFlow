@@ -145,12 +145,12 @@ function MainLayout() {
   const [resultModal, setResultModal] = useState<ChallengeResultData | null>(null);
 
   const handleGameToastTap = useCallback((t: GameToastData) => {
-    const data = parseChallengeResultFromMeta(t.meta, t.actorDisplayName ?? '');
+    const data = parseChallengeResultFromMeta(t.meta, t.actorDisplayName ?? '', t.actorUid ?? '');
     if (data) setResultModal(data);
   }, []);
 
-  const handleGameResult = useCallback((meta: string | undefined, actorDisplayName: string) => {
-    const data = parseChallengeResultFromMeta(meta, actorDisplayName);
+  const handleGameResult = useCallback((meta: string | undefined, actorDisplayName: string, actorUid: string) => {
+    const data = parseChallengeResultFromMeta(meta, actorDisplayName, actorUid);
     if (data) setResultModal(data);
   }, []);
 
@@ -406,7 +406,11 @@ function MainLayout() {
       </AnimatePresence>
       <AnimatePresence>
         {resultModal && (
-          <ChallengeResultModal result={resultModal} onClose={() => setResultModal(null)} />
+          <ChallengeResultModal
+            result={resultModal}
+            onClose={() => setResultModal(null)}
+            currentUser={user && profile ? { uid: user.uid, displayName: profile.displayName, photoURL: profile.photoURL ?? '' } : undefined}
+          />
         )}
       </AnimatePresence>
     </div>

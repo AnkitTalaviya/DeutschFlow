@@ -15,7 +15,7 @@ export function NotificationsPanel({
   onClose: () => void;
   onOpenProfile: (uid: string) => void;
   onOpenGames?: () => void;
-  onGameResult?: (meta: string | undefined, actorDisplayName: string) => void;
+  onGameResult?: (meta: string | undefined, actorDisplayName: string, actorUid: string) => void;
 }) {
   useBodyScrollLock(true);
   const { t } = useTranslation();
@@ -64,6 +64,7 @@ export function NotificationsPanel({
           ) : (
             unreadNotifications.map((notification) => {
               const isGameNotif = notification.type === 'game_challenge' || notification.type === 'game_challenge_result';
+              const isGameReaction = notification.type === 'game_reaction';
               return (
                 <button
                   key={notification.id}
@@ -71,7 +72,7 @@ export function NotificationsPanel({
                   onClick={() => {
                     void markRead(notification.id);
                     if (notification.type === 'game_challenge_result' && onGameResult) {
-                      onGameResult(notification.meta, notification.actorDisplayName);
+                      onGameResult(notification.meta, notification.actorDisplayName, notification.actorUid);
                     } else if (isGameNotif) {
                       onOpenGames?.();
                     } else {
@@ -79,6 +80,7 @@ export function NotificationsPanel({
                     }
                     onClose();
                   }}
+                  title={isGameReaction ? notification.message : undefined}
                   className="flex w-full items-center gap-3 rounded-2xl bg-white p-3 text-left shadow-sm dark:bg-slate-900"
                 >
                   {isGameNotif ? (
@@ -99,6 +101,8 @@ export function NotificationsPanel({
                     <p className="mt-1 text-[10px] font-black uppercase tracking-widest text-slate-400">
                       {notification.type === 'mutual_follow'
                         ? t('social.mutualFollow')
+                        : isGameReaction
+                        ? 'Game Reaction'
                         : isGameNotif
                         ? t('nav.games')
                         : t('social.newFollower')}

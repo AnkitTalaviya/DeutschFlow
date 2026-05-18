@@ -13,6 +13,7 @@ export interface GameToastData {
   won?: boolean;
   tied?: boolean;
   meta?: string;
+  actorUid?: string;
   actorDisplayName?: string;
 }
 
@@ -62,6 +63,7 @@ export function useGameToast() {
                 won,
                 tied,
                 meta: typeof raw.meta === 'string' ? raw.meta : undefined,
+                actorUid: typeof raw.actorUid === 'string' ? raw.actorUid : undefined,
                 actorDisplayName: typeof raw.actorDisplayName === 'string' ? raw.actorDisplayName : undefined,
               },
             ]);

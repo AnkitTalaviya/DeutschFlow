@@ -32,7 +32,7 @@ export type FollowButtonLabel = 'Follow' | 'Follow Back' | 'Following' | 'Friend
 
 export type SocialListType = 'followers' | 'following';
 
-export type SocialNotificationType = 'follow' | 'mutual_follow' | 'game_challenge' | 'game_challenge_result';
+export type SocialNotificationType = 'follow' | 'mutual_follow' | 'game_challenge' | 'game_challenge_result' | 'game_reaction';
 
 export interface SocialNotification {
   id: string;

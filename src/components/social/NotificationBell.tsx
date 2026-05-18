@@ -13,7 +13,7 @@ export function NotificationBell({
 }: {
   onOpenProfile: (uid: string) => void;
   onOpenGames?: () => void;
-  onGameResult?: (meta: string | undefined, actorDisplayName: string) => void;
+  onGameResult?: (meta: string | undefined, actorDisplayName: string, actorUid: string) => void;
 }) {
   const { t } = useTranslation();
   const [open, setOpen] = useState(false);

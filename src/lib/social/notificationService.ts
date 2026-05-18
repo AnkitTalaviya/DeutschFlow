@@ -6,6 +6,7 @@ function mapNotificationType(raw: unknown): SocialNotification['type'] {
   if (raw === 'mutual_follow') return 'mutual_follow';
   if (raw === 'game_challenge') return 'game_challenge';
   if (raw === 'game_challenge_result') return 'game_challenge_result';
+  if (raw === 'game_reaction') return 'game_reaction';
   return 'follow';
 }
 
