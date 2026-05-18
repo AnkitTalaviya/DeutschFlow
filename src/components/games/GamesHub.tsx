@@ -13,7 +13,7 @@ import {
   GAME_CHALLENGE_ACCEPT_KEY,
 } from '../../lib/games/gameTypes';
 import { buildGamePool, GAME_WORD_POOL } from '../../lib/games/wordPool';
-import { completeChallenge } from '../../lib/games/challengeService';
+import { completeChallenge, sendGameReaction } from '../../lib/games/challengeService';
 import type { GameWord } from '../../lib/games/gameTypes';
 import { WordDuel } from './WordDuel';
 import { SpellingBee } from './SpellingBee';
@@ -83,6 +83,8 @@ export function GamesHub({ setView }: GamesHubProps) {
   const [session, setSession] = useState<GameSession | null>(null);
   const [lastScore, setLastScore] = useState(0);
   const [savingChallenge, setSavingChallenge] = useState(false);
+  const [reactionSent, setReactionSent] = useState(false);
+  const [sendingReaction, setSendingReaction] = useState(false);
   const [selectedDifficulty, setSelectedDifficulty] = useState<Record<GameType, GameDifficulty>>({
     'word-duel': 'medium',
     'spelling-bee': 'medium',
@@ -151,7 +153,10 @@ export function GamesHub({ setView }: GamesHubProps) {
             photoURL: profile.photoURL ?? '',
           },
         });
-      } catch { /* best-effort */ }
+      } catch (err) {
+        console.error('[GamesHub] completeChallenge failed:', err);
+      }
+      setReactionSent(false);
       setSavingChallenge(false);
     }
 
@@ -218,7 +223,7 @@ export function GamesHub({ setView }: GamesHubProps) {
           )}
         </motion.div>
 
-        {/* Challenge a friend section — shown for both computer and new challenge games */}
+        {/* Challenge a friend section — shown only for solo games */}
         {!accepted && (
           <div className="rounded-3xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 p-5 space-y-4">
             <div className="flex items-center gap-2">
@@ -235,6 +240,41 @@ export function GamesHub({ setView }: GamesHubProps) {
               difficulty={session.difficulty}
             />
           </div>
+        )}
+
+        {/* Reaction button — shown when finishing a friend's challenge */}
+        {accepted && user && profile && (
+          <button
+            type="button"
+            disabled={reactionSent || sendingReaction}
+            onClick={async () => {
+              setSendingReaction(true);
+              try {
+                await sendGameReaction({
+                  from: { uid: user.uid, displayName: profile.displayName ?? user.uid, photoURL: profile.photoURL ?? '' },
+                  toUid: accepted.challengerId,
+                  type: won ? 'boo' : tied ? 'highfive' : 'congrats',
+                });
+                setReactionSent(true);
+              } catch (err) {
+                console.error('[GamesHub] sendGameReaction failed:', err);
+              } finally {
+                setSendingReaction(false);
+              }
+            }}
+            className={cn(
+              'w-full rounded-3xl py-4 font-black text-base transition-all active:scale-95',
+              reactionSent || sendingReaction
+                ? 'bg-slate-100 dark:bg-slate-800 text-slate-400 cursor-default'
+                : won
+                ? 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700'
+                : tied
+                ? 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700'
+                : 'bg-amber-50 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 hover:bg-amber-100',
+            )}
+          >
+            {reactionSent ? 'Sent! ✓' : sendingReaction ? 'Sending…' : won ? 'Send a Boo! 👎' : tied ? 'Send a High Five! 🤝' : 'Send Congratulations! 🎉'}
+          </button>
         )}
 
         <button
