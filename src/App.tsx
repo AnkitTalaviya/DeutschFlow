@@ -26,8 +26,11 @@ import { TipHistoryPage } from './components/tips/TipHistoryPage';
 import { GamesHub } from './components/games/GamesHub';
 import { PendingChallengeModal } from './components/games/PendingChallengeModal';
 import { GameToast } from './components/games/GameToast';
+import { ChallengeResultModal, parseChallengeResultFromMeta } from './components/games/ChallengeResultModal';
+import type { ChallengeResultData } from './components/games/ChallengeResultModal';
 import { useGameChallenges } from './hooks/useGameChallenges';
 import { useGameToast } from './hooks/useGameToast';
+import type { GameToastData } from './hooks/useGameToast';
 import { DailyTipBubble } from './components/tips/DailyTipBubble';
 // import { BillingProvider } from './hooks/useBilling';
 // import { PricingPage } from './components/billing/PricingPage';
@@ -139,6 +142,17 @@ function MainLayout() {
   const ls = useLearningSession();
   const { challenges, dismissChallenge } = useGameChallenges();
   const { toast: gameToast, dismissToast: dismissGameToast } = useGameToast();
+  const [resultModal, setResultModal] = useState<ChallengeResultData | null>(null);
+
+  const handleGameToastTap = useCallback((t: GameToastData) => {
+    const data = parseChallengeResultFromMeta(t.meta, t.actorDisplayName ?? '');
+    if (data) setResultModal(data);
+  }, []);
+
+  const handleGameResult = useCallback((meta: string | undefined, actorDisplayName: string) => {
+    const data = parseChallengeResultFromMeta(meta, actorDisplayName);
+    if (data) setResultModal(data);
+  }, []);
 
   // Wrap setView to maintain an in-app navigation history stack and track screen switches.
   const setView = useCallback((nextView: AppView) => {
@@ -374,12 +388,12 @@ function MainLayout() {
         </AnimatePresence>
       </main>
 
-      {view === 'profile' && <NotificationBell onOpenProfile={openSocialProfile} onOpenGames={() => setView('games')} />}
+      {view === 'profile' && <NotificationBell onOpenProfile={openSocialProfile} onOpenGames={() => setView('games')} onGameResult={handleGameResult} />}
       {showNav && <Navigation currentView={view} setView={setView} />}
       {!isOnboarding && <DailyTipBubble setView={setView} />}
       {!isOnboarding && <AIProviderSetup />}
       <XpToast award={ls.latestAward} />
-      <GameToast toast={gameToast} onDismiss={dismissGameToast} />
+      <GameToast toast={gameToast} onDismiss={dismissGameToast} onTap={handleGameToastTap} />
       <StreakBadge streak={profile?.streak ?? 0} />
       <AnimatePresence>
         {challenges.length > 0 && view !== 'games' && (
@@ -388,6 +402,11 @@ function MainLayout() {
             onAccept={() => setView('games')}
             onDismiss={dismissChallenge}
           />
+        )}
+      </AnimatePresence>
+      <AnimatePresence>
+        {resultModal && (
+          <ChallengeResultModal result={resultModal} onClose={() => setResultModal(null)} />
         )}
       </AnimatePresence>
     </div>

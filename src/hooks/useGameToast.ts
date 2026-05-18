@@ -12,6 +12,8 @@ export interface GameToastData {
   /** true = challenger won (challengee lost), false = challenger lost */
   won?: boolean;
   tied?: boolean;
+  meta?: string;
+  actorDisplayName?: string;
 }
 
 export function useGameToast() {
@@ -59,6 +61,8 @@ export function useGameToast() {
                 message: typeof raw.message === 'string' ? raw.message : '',
                 won,
                 tied,
+                meta: typeof raw.meta === 'string' ? raw.meta : undefined,
+                actorDisplayName: typeof raw.actorDisplayName === 'string' ? raw.actorDisplayName : undefined,
               },
             ]);
           },

@@ -10,10 +10,12 @@ export function NotificationsPanel({
   onClose,
   onOpenProfile,
   onOpenGames,
+  onGameResult,
 }: {
   onClose: () => void;
   onOpenProfile: (uid: string) => void;
   onOpenGames?: () => void;
+  onGameResult?: (meta: string | undefined, actorDisplayName: string) => void;
 }) {
   useBodyScrollLock(true);
   const { t } = useTranslation();
@@ -68,7 +70,9 @@ export function NotificationsPanel({
                   type="button"
                   onClick={() => {
                     void markRead(notification.id);
-                    if (isGameNotif) {
+                    if (notification.type === 'game_challenge_result' && onGameResult) {
+                      onGameResult(notification.meta, notification.actorDisplayName);
+                    } else if (isGameNotif) {
                       onOpenGames?.();
                     } else {
                       onOpenProfile(notification.actorUid);

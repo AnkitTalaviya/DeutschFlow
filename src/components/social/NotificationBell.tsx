@@ -6,7 +6,15 @@ import { AnimatePresence } from 'motion/react';
 import { useNotifications } from '../../hooks/useNotifications';
 import { NotificationsPanel } from './NotificationsPanel';
 
-export function NotificationBell({ onOpenProfile, onOpenGames }: { onOpenProfile: (uid: string) => void; onOpenGames?: () => void }) {
+export function NotificationBell({
+  onOpenProfile,
+  onOpenGames,
+  onGameResult,
+}: {
+  onOpenProfile: (uid: string) => void;
+  onOpenGames?: () => void;
+  onGameResult?: (meta: string | undefined, actorDisplayName: string) => void;
+}) {
   const { t } = useTranslation();
   const [open, setOpen] = useState(false);
   const { unreadCount } = useNotifications();
@@ -33,6 +41,7 @@ export function NotificationBell({ onOpenProfile, onOpenGames }: { onOpenProfile
             onClose={() => setOpen(false)}
             onOpenProfile={onOpenProfile}
             onOpenGames={onOpenGames}
+            onGameResult={onGameResult}
           />
         )}
       </AnimatePresence>
