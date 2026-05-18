@@ -32,8 +32,8 @@ import { useGameChallenges } from './hooks/useGameChallenges';
 import { useGameToast } from './hooks/useGameToast';
 import type { GameToastData } from './hooks/useGameToast';
 import { DailyTipBubble } from './components/tips/DailyTipBubble';
-// import { BillingProvider } from './hooks/useBilling';
-// import { PricingPage } from './components/billing/PricingPage';
+import { CreditsProvider } from './hooks/useCredits';
+import { CreditsPage } from './components/billing/CreditsPage';
 import { AIProviderSetup } from './components/AIProviderSetup';
 import { XpToast } from './components/xp/XpToast';
 import { StreakBadge } from './components/xp/StreakBadge';
@@ -365,8 +365,8 @@ function MainLayout() {
         return <TipHistoryPage onBack={() => goBack()} />;
       case 'games':
         return <GamesHub setView={setView} />;
-      // case 'billing':
-      //   return <PricingPage onBack={() => goBack()} />;
+      case 'credits':
+        return <CreditsPage onBack={() => goBack()} />;
       default:
         return <Dashboard setView={setView} />;
     }
@@ -443,9 +443,11 @@ export default function App() {
     <VersionProvider>
       <SystemStatusBarBackdrop />
       <AuthProvider>
-        <AIProviderProvider>
-          <MainLayout />
-        </AIProviderProvider>
+        <CreditsProvider>
+          <AIProviderProvider>
+            <MainLayout />
+          </AIProviderProvider>
+        </CreditsProvider>
       </AuthProvider>
       <OpenInPWABanner />
       {/* VersionGate renders above all app content — force-update is z-9999 */}

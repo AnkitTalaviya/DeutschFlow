@@ -1,18 +1,37 @@
+/**
+ * aiProxyGenerate — routes Gemini requests through the server using DeutschFlow's API key.
+ * Deducts credits from the user's balance per feature call.
+ *
+ * Body: { prompt, systemInstruction?, model?, json?, responseSchema?, feature? }
+ * feature values map to CREDIT_COSTS (see below). Defaults to 'default' (5 credits).
+ */
+
 import { Client, Databases, ID, Query } from 'node-appwrite';
 
 const DATABASE_ID = 'deutschflow';
-const GEMINI_BASE = 'https://generativelanguage.googleapis.com/v1beta/models';
-const DEFAULT_MODEL = 'gemini-2.0-flash';
-const REQUEST_LIMIT = 500;
+const GEMINI_BASE  = 'https://generativelanguage.googleapis.com/v1beta/models';
+const DEFAULT_MODEL = 'gemini-2.5-flash';
 
-// Security constraints — prevent abuse and runaway token spend
-const MAX_PROMPT_CHARS = 8_000;
-const MAX_SYSTEM_INSTRUCTION_CHARS = 2_000;
 const ALLOWED_MODELS = new Set([
   'gemini-2.0-flash',
   'gemini-2.0-flash-lite',
   'gemini-2.5-flash',
 ]);
+
+const MAX_PROMPT_CHARS = 8_000;
+const MAX_SYSTEM_INSTRUCTION_CHARS = 2_000;
+
+/** Must stay in sync with src/lib/billing/creditTypes.ts CREDIT_COSTS. */
+const CREDIT_COSTS = {
+  storyGeneration:      15,
+  grammarExplanation:    5,
+  writingFeedback:       8,
+  pronunciationFeedback: 5,
+  flashcardGeneration:  10,
+  dictionaryLookup:      3,
+  vocabularyGeneration: 10,
+  default:               5,
+};
 
 function adminDb(req) {
   return new Databases(
@@ -23,57 +42,56 @@ function adminDb(req) {
   );
 }
 
-async function checkAndIncrementUsage(db, userId) {
-  const now = new Date();
-  const periodStart = new Date(now.getFullYear(), now.getMonth(), 1).toISOString();
-  const periodEnd = new Date(now.getFullYear(), now.getMonth() + 1, 1).toISOString();
+async function checkAndDeductCredits(db, userId, feature) {
+  const cost = CREDIT_COSTS[feature] ?? CREDIT_COSTS.default;
 
-  const subs = await db.listDocuments({
+  const res = await db.listDocuments({
     databaseId: DATABASE_ID,
-    collectionId: 'subscriptions',
+    collectionId: 'credits',
     queries: [Query.equal('userId', userId), Query.limit(1)],
   });
-  const sub = subs.documents[0];
-  if (!sub || !['active', 'trialing'].includes(sub.status)) {
-    const err = new Error('No active Pro subscription.');
-    err.status = 403;
-    throw err;
-  }
 
-  const usageRes = await db.listDocuments({
-    databaseId: DATABASE_ID,
-    collectionId: 'ai_usage',
-    queries: [
-      Query.equal('userId', userId),
-      Query.greaterThanEqual('periodStart', periodStart),
-      Query.limit(1),
-    ],
-  });
-  const usage = usageRes.documents[0];
-  const count = usage?.requestCount ?? 0;
+  const now = new Date().toISOString();
 
-  if (count >= REQUEST_LIMIT) {
-    const err = new Error('Monthly AI request limit reached.');
-    err.status = 429;
-    throw err;
-  }
-
-  const updatedAt = now.toISOString();
-  if (usage) {
-    await db.updateDocument({
-      databaseId: DATABASE_ID,
-      collectionId: 'ai_usage',
-      documentId: usage.$id,
-      data: { requestCount: count + 1, updatedAt },
-    });
-  } else {
+  if (res.documents.length === 0) {
+    // No credit doc — grant FREE_STARTER_CREDITS on first use
+    const FREE_STARTER = 50;
+    if (FREE_STARTER < cost) {
+      const err = new Error('You have no AI credits. Buy a credit pack to continue.');
+      err.status = 402;
+      throw err;
+    }
     await db.createDocument({
       databaseId: DATABASE_ID,
-      collectionId: 'ai_usage',
+      collectionId: 'credits',
       documentId: ID.unique(),
-      data: { userId, periodStart, periodEnd, requestCount: 1, updatedAt },
+      data: {
+        userId,
+        balance: FREE_STARTER - cost,
+        totalPurchased: 0,
+        updatedAt: now,
+      },
     });
+    return;
   }
+
+  const doc     = res.documents[0];
+  const balance = doc.balance ?? 0;
+
+  if (balance < cost) {
+    const err = new Error(
+      `Insufficient credits. This feature costs ${cost} credits but you have ${balance}. Buy more credits to continue.`,
+    );
+    err.status = 402;
+    throw err;
+  }
+
+  await db.updateDocument({
+    databaseId: DATABASE_ID,
+    collectionId: 'credits',
+    documentId: doc.$id,
+    data: { balance: balance - cost, updatedAt: now },
+  });
 }
 
 async function callGemini({ model, prompt, systemInstruction, json, responseSchema }) {
@@ -105,9 +123,15 @@ export default async ({ req, res, error }) => {
     const userId = req.headers['x-appwrite-user-id'] ?? '';
     if (!userId) return res.json({ error: 'Authentication required.' }, 401);
 
-    const { prompt, systemInstruction, model, json = false, responseSchema } = req.bodyJson ?? {};
+    const {
+      prompt,
+      systemInstruction,
+      model,
+      json = false,
+      responseSchema,
+      feature = 'default',
+    } = req.bodyJson ?? {};
 
-    // Input validation — reject before hitting Gemini or counting usage
     if (!prompt || typeof prompt !== 'string') {
       return res.json({ error: 'prompt is required.' }, 400);
     }
@@ -122,7 +146,8 @@ export default async ({ req, res, error }) => {
     }
 
     const db = adminDb(req);
-    await checkAndIncrementUsage(db, userId);
+    await checkAndDeductCredits(db, userId, feature);
+
     const text = await callGemini({ model, prompt, systemInstruction, json, responseSchema });
     return res.json({ text });
   } catch (err) {

@@ -160,6 +160,7 @@ export type AppView =
   | 'srs'
   | 'profile'
   | 'billing'
+  | 'credits'
   | 'qr-scanner'
   | 'story'
   | 'quiz'

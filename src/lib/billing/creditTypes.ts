@@ -1,0 +1,101 @@
+export interface CreditPack {
+  id: string;
+  name: string;
+  credits: number;
+  priceCents: number;
+  popular?: boolean;
+  persona: string;
+  monthlyEquivalent: string;
+}
+
+export interface CreditBalance {
+  id: string;
+  userId: string;
+  balance: number;
+  totalPurchased: number;
+  updatedAt: string;
+}
+
+export interface CreditTransaction {
+  id: string;
+  userId: string;
+  packId: string;
+  credits: number;
+  amountCents: number;
+  currency: string;
+  stripeSessionId?: string;
+  razorpayOrderId?: string;
+  status: 'pending' | 'completed' | 'failed';
+  createdAt: string;
+}
+
+/** Credits deducted per AI feature call (enforced server-side in aiProxyGenerate). */
+export const CREDIT_COSTS = {
+  storyGeneration: 15,
+  grammarExplanation: 5,
+  writingFeedback: 8,
+  pronunciationFeedback: 5,
+  flashcardGeneration: 10,
+  dictionaryLookup: 3,
+  vocabularyGeneration: 10,
+  default: 5,
+} as const;
+
+export type CreditFeature = keyof typeof CREDIT_COSTS;
+
+/** Free credits granted on first-ever AI proxy use (if user has zero balance). */
+export const FREE_STARTER_CREDITS = 50;
+
+export const CREDIT_PACKS: CreditPack[] = [
+  {
+    id: 'starter_100',
+    name: 'Starter',
+    credits: 100,
+    priceCents: 99,
+    persona: 'Just for Fun',
+    monthlyEquivalent:
+      'Perfect for casual learners — good for ~6 AI stories, 20 grammar explanations, or a mix of features across the month.',
+  },
+  {
+    id: 'explorer_500',
+    name: 'Explorer',
+    credits: 500,
+    priceCents: 399,
+    popular: true,
+    persona: 'Part-Time Learner',
+    monthlyEquivalent:
+      'Ideal if you study a few times per week — covers ~30 stories, 100 grammar explanations, and daily writing feedback for a full month.',
+  },
+  {
+    id: 'dedicated_1500',
+    name: 'Dedicated',
+    credits: 1500,
+    priceCents: 999,
+    persona: 'Dedicated Learner',
+    monthlyEquivalent:
+      'For daily learners — unlimited daily AI practice, stories, pronunciation, and feedback without worrying about running out.',
+  },
+  {
+    id: 'power_4000',
+    name: 'Power',
+    credits: 4000,
+    priceCents: 1999,
+    persona: 'Language Obsessed',
+    monthlyEquivalent:
+      'Maximum value — 3+ months of the most intensive daily use imaginable. Stock up and never think about credits.',
+  },
+];
+
+export function formatCredits(n: number): string {
+  return n.toLocaleString();
+}
+
+export function formatPrice(cents: number): string {
+  if (cents === 0) return 'Free';
+  return `$${(cents / 100).toFixed(2).replace('.00', '')}`;
+}
+
+export function pricePerCredit(pack: CreditPack): string {
+  const cpp = pack.priceCents / pack.credits;
+  return `$${cpp.toFixed(3).replace(/\.?0+$/, '')} / credit`;
+}

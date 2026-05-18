@@ -35,7 +35,7 @@ export class ProxyAIClient implements AIClient {
   async validateCredential(): Promise<AIConnectionCheckResult> {
     return {
       state: 'success',
-      message: 'Connected via DeutschFlow Pro subscription.',
+      message: 'Connected via DeutschFlow AI credits.',
       isBlocking: false,
     };
   }

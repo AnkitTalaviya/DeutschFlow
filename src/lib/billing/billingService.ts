@@ -2,12 +2,8 @@ import { ExecutionMethod, functions } from '../appwrite';
 import type { AIGenerateJsonInput, AIGenerateTextInput, JSONSchema } from '../ai/types';
 import { extractJsonFromText } from '../ai/geminiClient';
 
-// Appwrite Function IDs — set these env vars once you deploy the backend functions.
-// Leave them empty (default) and the app will show a "not configured" message instead
-// of making a failing Appwrite call.
 export const FUNCTION_IDS = {
-  createCheckoutSession: import.meta.env.VITE_APPWRITE_CHECKOUT_FN_ID?.trim() || '',
-  createPortalSession: import.meta.env.VITE_APPWRITE_PORTAL_FN_ID?.trim() || '',
+  createCreditCheckout: import.meta.env.VITE_APPWRITE_CHECKOUT_FN_ID?.trim() || '',
   aiProxyGenerate: import.meta.env.VITE_APPWRITE_AI_PROXY_FN_ID?.trim() || '',
 } as const;
 
@@ -16,7 +12,7 @@ async function callFunction<T>(
   body: Record<string, unknown>,
 ): Promise<T> {
   if (!functionId) {
-    throw new Error('Billing is not configured on this server yet. Check back soon!');
+    throw new Error('Payment is not configured on this server yet. Check back soon!');
   }
 
   const execution = await functions.createExecution(
@@ -32,7 +28,7 @@ async function callFunction<T>(
   const raw = execution.responseBody;
 
   if (status >= 400 || execution.status === 'failed') {
-    let message = `Backend function '${functionId}' returned ${status}`;
+    let message = `Backend error (${status})`;
     try {
       const parsed = JSON.parse(raw) as { error?: string; message?: string };
       message = parsed.error ?? parsed.message ?? message;
@@ -43,35 +39,36 @@ async function callFunction<T>(
   return JSON.parse(raw) as T;
 }
 
-// ─── Billing actions ──────────────────────────────────────────────────────────
+// ─── Credit checkout ───────────────────────────────────────────────────────────
 
-export async function createCheckoutSession(
-  planId: string,
+export async function createCreditCheckout(
+  packId: string,
+  provider: 'stripe' | 'razorpay',
   returnUrl: string,
-): Promise<{ url: string }> {
-  return callFunction(FUNCTION_IDS.createCheckoutSession, { planId, returnUrl });
-}
-
-export async function createPortalSession(
-  returnUrl: string,
-): Promise<{ url: string }> {
-  return callFunction(FUNCTION_IDS.createPortalSession, { returnUrl });
+): Promise<{ provider: 'stripe'; url: string } | { provider: 'razorpay'; orderId: string; amount: number; currency: string; key: string; name: string }> {
+  return callFunction(FUNCTION_IDS.createCreditCheckout, { packId, provider, returnUrl });
 }
 
 // ─── AI proxy ─────────────────────────────────────────────────────────────────
 
 export async function aiProxyGenerateText(
-  input: AIGenerateTextInput,
+  input: AIGenerateTextInput & { feature?: string },
 ): Promise<string> {
   const result = await callFunction<{ text: string }>(
     FUNCTION_IDS.aiProxyGenerate,
-    { prompt: input.prompt, systemInstruction: input.systemInstruction, model: input.model, json: false },
+    {
+      prompt: input.prompt,
+      systemInstruction: input.systemInstruction,
+      model: input.model,
+      json: false,
+      feature: input.feature ?? 'default',
+    },
   );
   return result.text;
 }
 
 export async function aiProxyGenerateJSON<T>(
-  input: AIGenerateJsonInput,
+  input: AIGenerateJsonInput & { feature?: string },
 ): Promise<T> {
   const result = await callFunction<{ text: string }>(
     FUNCTION_IDS.aiProxyGenerate,
@@ -81,6 +78,7 @@ export async function aiProxyGenerateJSON<T>(
       model: input.model,
       json: true,
       responseSchema: input.responseSchema as JSONSchema | undefined,
+      feature: input.feature ?? 'default',
     },
   );
   return extractJsonFromText<T>(result.text);

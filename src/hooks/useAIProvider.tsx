@@ -11,7 +11,7 @@ import {
 import { COLLECTIONS, DATABASE_ID, databases } from '../lib/appwrite';
 
 import { useAuth } from './useAuth';
-import { useBilling } from './useBilling';
+import { useCredits } from './useCredits';
 import { createProxyAIClient } from '../lib/billing/proxyAIClient';
 import { createAIClient } from '../lib/ai/clientFactory';
 import { getProviderErrorMessage } from '../lib/ai/errors';
@@ -200,7 +200,7 @@ function buildProfileMetadataFromConfig({
 
 export function AIProviderProvider({ children }: { children: ReactNode }) {
   const { user, profile } = useAuth();
-  const { isPro } = useBilling();
+  const { hasCredits } = useCredits();
   const [storedConfig, setStoredConfig] = useState<StoredAIProviderConfig | null>(null);
   const [storageLoading, setStorageLoading] = useState(true);
   const [connectionStatus, setConnectionStatus] = useState<AIConnectionStatus>('loading');
@@ -308,7 +308,7 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
     }
   }, [persistConfig, storedConfig]);
 
-  const proxyClient = useMemo(() => (isPro ? createProxyAIClient() : null), [isPro]);
+  const proxyClient = useMemo(() => (hasCredits ? createProxyAIClient() : null), [hasCredits]);
 
   const safeClient = byoClient ?? proxyClient;
 
@@ -742,7 +742,7 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
       return {
         feature,
         enabled: false,
-        reason: 'Add a Gemini API key or upgrade to Pro to use AI features.',
+        reason: 'Add a Gemini API key or buy AI credits to use AI features.',
         ctaLabel: 'Add Gemini key',
         setupMode: 'manual',
         blockedBy: 'no_provider',

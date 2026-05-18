@@ -29,6 +29,8 @@ export const COLLECTIONS = {
   achievements: 'achievements',
   subscriptions: 'subscriptions',
   aiUsage: 'ai_usage',
+  credits: 'credits',
+  transactions: 'transactions',
   /** Remote version config — document ID: mobile_version_config */
   appConfig: 'app_config',
   dailyTips: 'daily_tips',
