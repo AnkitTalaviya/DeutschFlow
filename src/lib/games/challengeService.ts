@@ -136,6 +136,14 @@ export async function completeChallenge({
   challenge: GameChallengeDoc;
   challengee: Pick<SocialUserSummary, 'uid' | 'displayName' | 'photoURL'>;
 }): Promise<void> {
+  console.log('[completeChallenge] start', {
+    challengeId,
+    challengeeScore,
+    challengerId: challenge.challengerId,
+    challengerScore: challenge.challengerScore,
+    challengeeUid: challengee.uid,
+  });
+
   const GAME_LABELS: Record<string, string> = {
     'word-duel': 'Word Duel',
     'spelling-bee': 'Spelling Bee',
@@ -145,12 +153,18 @@ export async function completeChallenge({
   const won = challengeeScore > challenge.challengerScore;
   const tied = challengeeScore === challenge.challengerScore;
 
-  await databases.updateDocument({
-    databaseId: DATABASE_ID,
-    collectionId: COLLECTIONS.gameChallenges,
-    documentId: challengeId,
-    data: { challengeeScore, status: 'completed' },
-  });
+  try {
+    await databases.updateDocument({
+      databaseId: DATABASE_ID,
+      collectionId: COLLECTIONS.gameChallenges,
+      documentId: challengeId,
+      data: { challengeeScore, status: 'completed' },
+    });
+    console.log('[completeChallenge] challenge doc updated');
+  } catch (err) {
+    console.error('[completeChallenge] updateDocument failed:', err);
+    throw err;
+  }
 
   const resultMeta = JSON.stringify({
     challengeId,
@@ -167,20 +181,27 @@ export async function completeChallenge({
     ? `${challengee.displayName} tied your ${gameLabel} score! (${challengeeScore}) 🤝`
     : `${challengee.displayName} couldn't beat your ${gameLabel} score! (${challengeeScore} vs ${challenge.challengerScore}) 😏`;
 
-  await databases.createDocument({
-    databaseId: DATABASE_ID,
-    collectionId: COLLECTIONS.notifications,
-    documentId: ID.unique(),
-    data: {
-      userId: challenge.challengerId,
-      type: 'game_challenge_result',
-      actorUid: challengee.uid,
-      actorDisplayName: challengee.displayName,
-      actorPhotoURL: challengee.photoURL,
-      message: challengerMessage,
-      meta: resultMeta,
-      read: false,
-      createdAt: new Date().toISOString(),
-    },
-  }).catch(() => { /* best-effort */ });
+  console.log('[completeChallenge] sending notification to challengerId:', challenge.challengerId);
+
+  try {
+    await databases.createDocument({
+      databaseId: DATABASE_ID,
+      collectionId: COLLECTIONS.notifications,
+      documentId: ID.unique(),
+      data: {
+        userId: challenge.challengerId,
+        type: 'game_challenge_result',
+        actorUid: challengee.uid,
+        actorDisplayName: challengee.displayName,
+        actorPhotoURL: challengee.photoURL,
+        message: challengerMessage,
+        meta: resultMeta,
+        read: false,
+        createdAt: new Date().toISOString(),
+      },
+    });
+    console.log('[completeChallenge] notification sent OK');
+  } catch (err) {
+    console.error('[completeChallenge] notification createDocument failed:', err);
+  }
 }

@@ -129,6 +129,7 @@ export function GamesHub({ setView }: GamesHubProps) {
 
     // If this was an accepted challenge, persist the result
     if (session.acceptedChallenge && user && profile) {
+      console.log('[GamesHub] completing challenge, intent:', session.acceptedChallenge);
       setSavingChallenge(true);
       try {
         await completeChallenge({
