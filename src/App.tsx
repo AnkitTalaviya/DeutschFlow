@@ -149,6 +149,14 @@ function MainLayout() {
     if (data) setResultModal(data);
   }, []);
 
+  // Auto-open result modal the moment a game_challenge_result notification arrives
+  useEffect(() => {
+    if (gameToast?.type === 'game_challenge_result' && !resultModal) {
+      handleGameToastTap(gameToast);
+    }
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [gameToast?.id]);
+
   const handleGameResult = useCallback((meta: string | undefined, actorDisplayName: string, actorUid: string) => {
     const data = parseChallengeResultFromMeta(meta, actorDisplayName, actorUid);
     if (data) setResultModal(data);

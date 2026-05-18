@@ -1,4 +1,4 @@
-import { useState, useCallback, useEffect } from 'react';
+import { useState, useCallback, useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'motion/react';
 import { ArrowLeft, Gamepad2, Loader2, Pencil, Shuffle, Swords, Trophy, Users } from 'lucide-react';
@@ -85,6 +85,7 @@ export function GamesHub({ setView }: GamesHubProps) {
   const [savingChallenge, setSavingChallenge] = useState(false);
   const [reactionSent, setReactionSent] = useState(false);
   const [sendingReaction, setSendingReaction] = useState(false);
+  const challengeCompletedRef = useRef(false);
   const [selectedDifficulty, setSelectedDifficulty] = useState<Record<GameType, GameDifficulty>>({
     'word-duel': 'medium',
     'spelling-bee': 'medium',
@@ -103,6 +104,8 @@ export function GamesHub({ setView }: GamesHubProps) {
 
     const meta = GAME_META[intent.gameType];
     const words = buildGamePool(items, meta.wordCount, intent.seed);
+    challengeCompletedRef.current = false;
+    setReactionSent(false);
     setSession({
       gameType: intent.gameType,
       mode: 'challenge',
@@ -119,6 +122,8 @@ export function GamesHub({ setView }: GamesHubProps) {
     const meta = GAME_META[gameType];
     const words = buildGamePool(items, meta.wordCount, seed);
     const difficulty = selectedDifficulty[gameType];
+    challengeCompletedRef.current = false;
+    setReactionSent(false);
     setSession({ gameType, mode, difficulty, words, seed });
     setScreen('playing');
   }, [items, selectedDifficulty]);
@@ -127,8 +132,9 @@ export function GamesHub({ setView }: GamesHubProps) {
     if (!session) return;
     setLastScore(score);
 
-    // If this was an accepted challenge, persist the result
-    if (session.acceptedChallenge && user && profile) {
+    // If this was an accepted challenge, persist the result (guard against double-call)
+    if (session.acceptedChallenge && user && profile && !challengeCompletedRef.current) {
+      challengeCompletedRef.current = true;
       console.log('[GamesHub] completing challenge, intent:', session.acceptedChallenge);
       setSavingChallenge(true);
       try {
