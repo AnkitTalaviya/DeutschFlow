@@ -1,10 +1,12 @@
 import { useState, useCallback, useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
-import { motion, AnimatePresence } from 'motion/react';
-import { ArrowLeft, Gamepad2, Loader2, Pencil, Shuffle, Swords, Trophy, Users } from 'lucide-react';
+import { motion } from 'motion/react';
+import { ArrowLeft, Loader2, Users } from 'lucide-react';
 import { cn } from '../../lib/utils';
 import { useAuth } from '../../hooks/useAuth';
 import { useSRSDeck } from '../../hooks/useSRSDeck';
+import { useLearningSession } from '../../hooks/useLearningSession';
+import { recordActivity } from '../../lib/progress/activityRewards';
 import {
   type GameType,
   type GameDifficulty,
@@ -37,36 +39,34 @@ interface GameSession {
   acceptedChallenge?: AcceptedChallengeIntent;
 }
 
+const DIFFICULTY_EMOJI: Record<GameDifficulty, string> = {
+  easy: '🟢',
+  medium: '🟡',
+  hard: '🔴',
+};
+
 const GAME_META: Record<GameType, {
-  icon: React.ComponentType<{ size: number; className?: string }>;
   labelKey: string;
-  descKey: string;
-  accentClass: string;
-  gradientClass: string;
+  emoji: string;
+  bgClass: string;
   wordCount: number;
 }> = {
   'word-duel': {
-    icon: Swords,
     labelKey: 'games.wordDuel',
-    descKey: 'games.wordDuelDesc',
-    accentClass: 'text-indigo-400',
-    gradientClass: 'from-indigo-600/20 to-indigo-900/20',
+    emoji: '⚔️',
+    bgClass: 'from-indigo-500 to-indigo-800',
     wordCount: 10,
   },
   'spelling-bee': {
-    icon: Pencil,
     labelKey: 'games.spellingBee',
-    descKey: 'games.spellingBeeDesc',
-    accentClass: 'text-amber-400',
-    gradientClass: 'from-amber-600/20 to-amber-900/20',
+    emoji: '🐝',
+    bgClass: 'from-amber-400 to-amber-700',
     wordCount: 8,
   },
   'word-scramble': {
-    icon: Shuffle,
     labelKey: 'games.wordScramble',
-    descKey: 'games.wordScrambleDesc',
-    accentClass: 'text-emerald-400',
-    gradientClass: 'from-emerald-600/20 to-emerald-900/20',
+    emoji: '🔀',
+    bgClass: 'from-emerald-500 to-emerald-800',
     wordCount: 8,
   },
 };
@@ -78,6 +78,7 @@ export function GamesHub({ setView }: GamesHubProps) {
   const { t } = useTranslation();
   const { profile, user } = useAuth();
   const { items } = useSRSDeck();
+  const ls = useLearningSession();
 
   const [screen, setScreen] = useState<Screen>('hub');
   const [session, setSession] = useState<GameSession | null>(null);
@@ -132,6 +133,21 @@ export function GamesHub({ setView }: GamesHubProps) {
     if (!session) return;
     setLastScore(score);
 
+    // Award XP — kept low since games are supplementary
+    const xpEvent =
+      score >= 300 ? 'game_great_score' :
+      score >= 150 ? 'game_good_score' :
+      'game_completed';
+    const award = ls.trackEvent(xpEvent);
+    if (award && user) {
+      void recordActivity({
+        uid: user.uid,
+        activityType: 'game',
+        theme: `game:${session.gameType}`,
+        xpEarned: award.finalXp,
+      });
+    }
+
     // If this was an accepted challenge, persist the result (guard against double-call)
     if (session.acceptedChallenge && user && profile && !challengeCompletedRef.current) {
       challengeCompletedRef.current = true;
@@ -173,72 +189,66 @@ export function GamesHub({ setView }: GamesHubProps) {
   // ── Result screen ──────────────────────────────────────────────────────────
   if (screen === 'result' && session) {
     const meta = GAME_META[session.gameType];
-    const Icon = meta.icon;
     const accepted = session.acceptedChallenge;
     const opponentScore = accepted?.challengerScore;
     const won = opponentScore !== undefined && lastScore > opponentScore;
     const tied = opponentScore !== undefined && lastScore === opponentScore;
 
     return (
-      <div className="flex flex-col gap-5 max-w-lg mx-auto pb-6">
-        <div className="flex items-center justify-between">
-          <button onClick={() => setScreen('hub')} className="flex items-center gap-1.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 text-sm font-bold transition-colors">
-            <ArrowLeft size={16} />
-            {t('games.backToGames')}
-          </button>
-        </div>
+      <div className="flex flex-col gap-4 max-w-lg mx-auto pb-6">
+        <button onClick={() => setScreen('hub')} className="flex items-center gap-1.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 text-sm font-bold transition-colors self-start pt-1">
+          <ArrowLeft size={16} />
+          {t('games.backToGames')}
+        </button>
 
         {/* Score card */}
         <motion.div
           initial={{ opacity: 0, scale: 0.92 }}
           animate={{ opacity: 1, scale: 1 }}
-          className="rounded-3xl bg-gradient-to-br from-[#0E2547] to-[#1a3a6b] p-8 text-center shadow-xl shadow-[#0E2547]/30"
+          className="rounded-3xl bg-gradient-to-br from-[#0E2547] to-[#1a3a6b] p-7 text-center shadow-xl shadow-[#0E2547]/30"
         >
-          <Trophy size={40} className="mx-auto text-[#C9A24E] mb-4" />
-          <p className="text-xs font-black uppercase tracking-[0.3em] text-white/50 mb-1">{t('games.gameOver')}</p>
-          <p className="text-5xl font-black text-white mb-1">{lastScore}</p>
-          <p className="text-sm font-bold text-white/60">{t('games.points')}</p>
+          <div className="text-4xl mb-2">{meta.emoji}</div>
+          <p className="text-5xl font-black text-white">{lastScore}</p>
+          <p className="text-xs font-bold text-white/50 mt-1 uppercase tracking-widest">{t('games.points')}</p>
 
-          {/* Challenge comparison — only when playing someone's challenge */}
+          {/* VS result — challenge games only */}
           {accepted && opponentScore !== undefined && (
-            <div className="mt-6 rounded-2xl bg-white/10 p-4">
-              <div className="flex items-center justify-between gap-4">
-                <div className="flex-1 text-left">
-                  <p className="text-xs text-white/50 font-bold">{t('games.you')}</p>
-                  <p className="text-3xl font-black text-white">{lastScore}</p>
-                </div>
-                <p className="text-white/30 font-black text-lg">VS</p>
-                <div className="flex-1 text-right">
-                  <p className="text-xs text-white/50 font-bold truncate">{accepted.challengerName}</p>
-                  <p className="text-3xl font-black text-white">{opponentScore}</p>
-                </div>
+            <div className="mt-5 rounded-2xl bg-white/10 px-4 py-3 flex items-center justify-between gap-4">
+              <div className="flex-1 text-left">
+                <p className="text-[10px] text-white/40 font-black uppercase">{t('games.you')}</p>
+                <p className="text-2xl font-black text-white">{lastScore}</p>
               </div>
-              <p className={cn(
-                'mt-3 font-black text-sm',
-                won ? 'text-emerald-300' : tied ? 'text-amber-300' : 'text-rose-300',
+              <span className={cn(
+                'text-sm font-black px-3 py-1 rounded-full',
+                won ? 'bg-emerald-400/20 text-emerald-300' : tied ? 'bg-amber-400/20 text-amber-300' : 'bg-rose-400/20 text-rose-300',
               )}>
-                {won ? t('games.youWon') : tied ? t('games.draw') : t('games.youLost')}
-              </p>
+                {won ? '🏆 Won' : tied ? '🤝 Draw' : '😅 Lost'}
+              </span>
+              <div className="flex-1 text-right">
+                <p className="text-[10px] text-white/40 font-black uppercase truncate">{accepted.challengerName}</p>
+                <p className="text-2xl font-black text-white">{opponentScore}</p>
+              </div>
             </div>
           )}
 
           {savingChallenge && (
-            <div className="mt-3 flex items-center justify-center gap-2 text-white/50 text-xs">
+            <div className="mt-3 flex items-center justify-center gap-2 text-white/40 text-xs">
               <Loader2 size={12} className="animate-spin" />
               {t('games.savingResult')}
             </div>
           )}
         </motion.div>
 
-        {/* Challenge a friend section — shown only for solo games */}
+        {/* Auto challenge prompt — solo games only */}
         {!accepted && (
-          <div className="rounded-3xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 p-5 space-y-4">
-            <div className="flex items-center gap-2">
-              <Users size={18} className="text-[#0E2547] dark:text-[#C9A24E]" />
-              <p className="font-black text-slate-800 dark:text-white">{t('games.challengeAFriend')}</p>
-            </div>
-            <p className="text-sm text-slate-500 dark:text-slate-400">
-              {t('games.challengeAFriendDesc', { score: lastScore, game: t(meta.labelKey) })}
+          <motion.div
+            initial={{ opacity: 0, y: 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.15 }}
+            className="rounded-3xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 p-4 space-y-3"
+          >
+            <p className="font-black text-slate-800 dark:text-white text-center">
+              🎯 Dare a friend to beat {lastScore}?
             </p>
             <ChallengeFriendPicker
               score={lastScore}
@@ -246,10 +256,10 @@ export function GamesHub({ setView }: GamesHubProps) {
               seed={session.seed}
               difficulty={session.difficulty}
             />
-          </div>
+          </motion.div>
         )}
 
-        {/* Reaction button — shown when finishing a friend's challenge */}
+        {/* Reaction button — challenge games only */}
         {accepted && user && profile && (
           <button
             type="button"
@@ -270,23 +280,19 @@ export function GamesHub({ setView }: GamesHubProps) {
               }
             }}
             className={cn(
-              'w-full rounded-3xl py-4 font-black text-base transition-all active:scale-95',
+              'w-full rounded-2xl py-3.5 font-black text-sm transition-all active:scale-95',
               reactionSent || sendingReaction
                 ? 'bg-slate-100 dark:bg-slate-800 text-slate-400 cursor-default'
-                : won
-                ? 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700'
-                : tied
-                ? 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700'
-                : 'bg-amber-50 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 hover:bg-amber-100',
+                : 'bg-[#0E2547] text-white hover:bg-[#1a3a6b]',
             )}
           >
-            {reactionSent ? 'Sent! ✓' : sendingReaction ? 'Sending…' : won ? 'Send a Boo! 👎' : tied ? 'Send a High Five! 🤝' : 'Send Congratulations! 🎉'}
+            {reactionSent ? '✓ Sent!' : sendingReaction ? 'Sending…' : won ? 'Send a Boo 👎' : tied ? 'High Five 🤝' : 'Send Congrats 🎉'}
           </button>
         )}
 
         <button
           onClick={() => startGame(session.gameType, 'computer')}
-          className="w-full rounded-3xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 py-4 font-black text-base transition-all active:scale-95 hover:bg-slate-200 dark:hover:bg-slate-700"
+          className="w-full rounded-2xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 py-3.5 font-black text-sm transition-all active:scale-95 hover:bg-slate-200 dark:hover:bg-slate-700"
         >
           {t('games.playAgain')}
         </button>
@@ -343,109 +349,67 @@ export function GamesHub({ setView }: GamesHubProps) {
 
   // ── Hub screen ─────────────────────────────────────────────────────────────
   return (
-    <div className="flex flex-col gap-5 max-w-lg mx-auto pb-6">
+    <div className="flex flex-col gap-4 max-w-lg mx-auto pb-6">
       {/* Header */}
-      <div className="flex items-center justify-between">
+      <div className="flex items-center justify-between pt-1">
         <button onClick={() => setView('dashboard')} className="flex items-center gap-1.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 text-sm font-bold transition-colors">
           <ArrowLeft size={16} />
           {t('common.back')}
         </button>
         <div className="flex items-center gap-2">
-          <Gamepad2 size={20} className="text-[#0E2547] dark:text-[#C9A24E]" />
+          <span className="text-xl">🎮</span>
           <span className="font-black text-slate-900 dark:text-white">{t('games.title')}</span>
         </div>
         <div className="w-16" />
       </div>
 
-      <p className="text-sm text-slate-400 dark:text-slate-500 font-medium text-center -mt-2">
-        {t('games.subtitle')}
-      </p>
-
-      {/* Game cards */}
-      <div className="space-y-4">
-        {GAME_TYPES.map((gameType) => {
+      {/* 2-column square grid */}
+      <div className="grid grid-cols-2 gap-3">
+        {GAME_TYPES.map((gameType, idx) => {
           const meta = GAME_META[gameType];
-          const Icon = meta.icon;
           const diff = selectedDifficulty[gameType];
 
           return (
             <motion.div
               key={gameType}
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              className="rounded-3xl bg-[#0E2547] overflow-hidden shadow-lg shadow-[#0E2547]/20"
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ delay: idx * 0.06 }}
+              className={cn(
+                'relative aspect-square rounded-3xl bg-gradient-to-br shadow-lg overflow-hidden flex flex-col',
+                meta.bgClass,
+              )}
             >
-              <div className={cn('p-5 bg-gradient-to-br', meta.gradientClass)}>
-                <div className="flex items-start gap-3 mb-4">
-                  <div className={cn('rounded-2xl bg-white/10 p-3 flex-shrink-0', meta.accentClass)}>
-                    <Icon size={22} />
-                  </div>
-                  <div>
-                    <p className="font-black text-white text-lg leading-tight">{t(meta.labelKey)}</p>
-                    <p className="text-sm text-white/60 font-medium">{t(meta.descKey)}</p>
-                  </div>
-                </div>
+              {/* Tap zone — plays game */}
+              <button
+                onClick={() => startGame(gameType, 'computer')}
+                className="flex flex-1 flex-col items-center justify-center gap-2 active:brightness-90 transition-all"
+              >
+                <span className="text-5xl leading-none drop-shadow">{meta.emoji}</span>
+                <span className="text-sm font-black text-white text-center px-3 leading-tight">
+                  {t(meta.labelKey)}
+                </span>
+              </button>
 
-                {/* Difficulty selector */}
-                <div className="flex gap-1.5 mb-4">
-                  {DIFFICULTIES.map((d) => (
-                    <button
-                      key={d}
-                      onClick={() => setSelectedDifficulty((prev) => ({ ...prev, [gameType]: d }))}
-                      className={cn(
-                        'flex-1 rounded-xl py-1.5 text-xs font-black uppercase tracking-wide transition-all',
-                        diff === d
-                          ? 'bg-white text-[#0E2547]'
-                          : 'bg-white/10 text-white/60 hover:bg-white/20',
-                      )}
-                    >
-                      {t(`games.difficulty.${d}`)}
-                    </button>
-                  ))}
-                </div>
-
-                {/* Action buttons */}
-                <div className="flex gap-2">
+              {/* Difficulty row — bottom strip */}
+              <div className="flex justify-center gap-2 pb-3">
+                {DIFFICULTIES.map((d) => (
                   <button
-                    onClick={() => startGame(gameType, 'computer')}
-                    className="flex-1 flex items-center justify-center gap-2 rounded-2xl bg-white text-[#0E2547] py-3 font-black text-sm transition-all active:scale-95 hover:bg-slate-100"
+                    key={d}
+                    onClick={() => setSelectedDifficulty((prev) => ({ ...prev, [gameType]: d }))}
+                    className={cn(
+                      'text-base leading-none transition-all',
+                      diff === d ? 'scale-125 opacity-100' : 'scale-90 opacity-40',
+                    )}
                   >
-                    <Gamepad2 size={15} />
-                    {t('games.vsComputer')}
+                    {DIFFICULTY_EMOJI[d]}
                   </button>
-                  <button
-                    onClick={() => startGame(gameType, 'challenge')}
-                    className="flex-1 flex items-center justify-center gap-2 rounded-2xl bg-white/15 hover:bg-white/25 text-white py-3 font-black text-sm transition-all active:scale-95 border border-white/20"
-                  >
-                    <Users size={15} />
-                    {t('games.challengeFriend')}
-                  </button>
-                </div>
+                ))}
               </div>
             </motion.div>
           );
         })}
       </div>
-
-      {/* How challenges work */}
-      <AnimatePresence>
-        <motion.div
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.2 }}
-          className="rounded-3xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-5"
-        >
-          <div className="flex items-center gap-2 mb-2">
-            <Users size={16} className="text-[#0E2547] dark:text-[#C9A24E]" />
-            <p className="font-black text-sm text-slate-800 dark:text-white">{t('games.howChallengesWork')}</p>
-          </div>
-          <ol className="space-y-1.5 text-sm text-slate-500 dark:text-slate-400">
-            <li className="flex gap-2"><span className="font-black text-[#0E2547] dark:text-[#C9A24E]">1.</span>{t('games.howStep1')}</li>
-            <li className="flex gap-2"><span className="font-black text-[#0E2547] dark:text-[#C9A24E]">2.</span>{t('games.howStep2')}</li>
-            <li className="flex gap-2"><span className="font-black text-[#0E2547] dark:text-[#C9A24E]">3.</span>{t('games.howStep3')}</li>
-          </ol>
-        </motion.div>
-      </AnimatePresence>
     </div>
   );
 }

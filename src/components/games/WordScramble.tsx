@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback, useRef } from 'react';
+import { useState, useEffect, useCallback, useRef, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'motion/react';
 import { ArrowLeft, Monitor, User } from 'lucide-react';
@@ -54,9 +54,10 @@ interface LetterTile {
 export function WordScramble({ words, mode, difficulty, opponentName, opponentScore, onComplete, onBack }: WordScrambleProps) {
   const { t } = useTranslation();
 
-  const questions = words
-    .filter((w) => w.de.length >= 4)
-    .slice(0, WORD_COUNT);
+  const questions = useMemo(
+    () => words.filter((w) => w.de.length >= 4).slice(0, WORD_COUNT),
+    [words],
+  );
 
   const [qIndex, setQIndex] = useState(0);
   const [playerScore, setPlayerScore] = useState(0);
@@ -67,6 +68,7 @@ export function WordScramble({ words, mode, difficulty, opponentName, opponentSc
   const [answered, setAnswered] = useState(false);
   const [feedback, setFeedback] = useState<'correct' | 'wrong' | null>(null);
   const [finished, setFinished] = useState(false);
+  const [hintVisible, setHintVisible] = useState(false);
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const cpuTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -87,6 +89,7 @@ export function WordScramble({ words, mode, difficulty, opponentName, opponentSc
     setTimeLeft(TIME_PER_WORD);
     setAnswered(false);
     setFeedback(null);
+    setHintVisible(false);
   }, [qIndex, buildTiles, questions.length]);
 
   const advance = useCallback(() => {
@@ -227,12 +230,42 @@ export function WordScramble({ words, mode, difficulty, opponentName, opponentSc
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -20 }}
-          className="rounded-3xl bg-gradient-to-br from-emerald-500 to-emerald-700 p-6 text-center shadow-lg"
+          className="rounded-3xl bg-gradient-to-br from-emerald-500 to-emerald-700 p-5 shadow-lg"
         >
-          <p className="text-xs font-black uppercase tracking-[0.3em] text-emerald-100/70 mb-2">
-            {t('games.unscrambleWord')}
-          </p>
-          <p className="text-3xl font-black text-white">{currentWord.en}</p>
+          <div className="flex items-start justify-between gap-3">
+            <div className="flex-1 min-w-0">
+              <p className="text-xs font-black uppercase tracking-[0.3em] text-emerald-100/70 mb-2">
+                {t('games.unscrambleWord')}
+              </p>
+              <p className="text-2xl font-black text-white leading-tight">
+                {hintVisible ? currentWord.en : '???'}
+              </p>
+              {hintVisible && (
+                <motion.p
+                  initial={{ opacity: 0, y: 4 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  className="text-sm text-emerald-100/70 mt-1 font-medium"
+                >
+                  {currentWord.de.length} letters
+                </motion.p>
+              )}
+            </div>
+            {/* Hint button */}
+            {!answered && (
+              <button
+                onClick={() => setHintVisible(true)}
+                disabled={hintVisible}
+                className={cn(
+                  'flex-shrink-0 rounded-2xl px-3 py-2 text-sm font-black transition-all',
+                  hintVisible
+                    ? 'bg-white/10 text-white/40 cursor-default'
+                    : 'bg-white/20 text-white hover:bg-white/30 active:scale-95',
+                )}
+              >
+                {hintVisible ? '💡 Shown' : '💡 Hint'}
+              </button>
+            )}
+          </div>
         </motion.div>
       </AnimatePresence>
 

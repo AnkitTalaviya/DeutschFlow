@@ -9,7 +9,8 @@ export type ActivityType =
   | 'story'
   | 'pronunciation'
   | 'vocab'
-  | 'focus_time';
+  | 'focus_time'
+  | 'game';
 
 // ── XP table ───────────────────────────────────────────────────────────────
 

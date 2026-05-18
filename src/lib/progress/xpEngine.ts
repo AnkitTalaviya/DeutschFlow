@@ -36,6 +36,11 @@ export const XP_EVENTS = {
 
   // Focus time (passive, time-based — awarded every 5 active minutes)
   focus_time_bonus:      10,
+
+  // Games (intentionally low — fun, not a farming source)
+  game_completed:  5,   // finished any game
+  game_good_score: 10,  // score ≥ 150
+  game_great_score:15,  // score ≥ 300
 } as const;
 
 export type XpEventType = keyof typeof XP_EVENTS;
@@ -59,6 +64,9 @@ export const XP_EVENT_LABELS: Record<XpEventType, string> = {
   writing_submitted:       'Writing Practice',
   phrasebook_interaction:  'Phrasebook',
   focus_time_bonus:        'Focused Learning',
+  game_completed:          'Game Played',
+  game_good_score:         'Good Game!',
+  game_great_score:        'Great Game!',
 };
 
 // ── Daily XP caps ─────────────────────────────────────────────────────────────
