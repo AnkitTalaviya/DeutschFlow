@@ -6,6 +6,7 @@ export type GameMode = 'computer' | 'challenge';
 
 export interface AcceptedChallengeIntent {
   challengeId: string;
+  challengerId: string;
   gameType: GameType;
   seed: number;
   difficulty: GameDifficulty;

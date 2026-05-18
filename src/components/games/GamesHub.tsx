@@ -134,7 +134,7 @@ export function GamesHub({ setView }: GamesHubProps) {
           challengeeScore: score,
           challenge: {
             id: session.acceptedChallenge.challengeId,
-            challengerId: '',
+            challengerId: session.acceptedChallenge.challengerId,
             challengerName: session.acceptedChallenge.challengerName,
             challengerPhotoURL: '',
             challengeeId: user.uid,

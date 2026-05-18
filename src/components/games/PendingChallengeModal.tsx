@@ -37,6 +37,7 @@ export function PendingChallengeModal({ challenges, onAccept, onDismiss }: Pendi
   const handleAccept = () => {
     const intent: AcceptedChallengeIntent = {
       challengeId: challenge.id,
+      challengerId: challenge.challengerId,
       gameType: challenge.gameType as GameType,
       seed: challenge.seed,
       difficulty: challenge.difficulty as GameDifficulty,

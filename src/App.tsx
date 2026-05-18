@@ -388,7 +388,7 @@ function MainLayout() {
         </AnimatePresence>
       </main>
 
-      {view === 'profile' && <NotificationBell onOpenProfile={openSocialProfile} onOpenGames={() => setView('games')} onGameResult={handleGameResult} />}
+      <NotificationBell onOpenProfile={openSocialProfile} onOpenGames={() => setView('games')} onGameResult={handleGameResult} />
       {showNav && <Navigation currentView={view} setView={setView} />}
       {!isOnboarding && <DailyTipBubble setView={setView} />}
       {!isOnboarding && <AIProviderSetup />}
