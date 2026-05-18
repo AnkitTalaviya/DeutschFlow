@@ -14,15 +14,16 @@ import type { SocialNotification } from '../lib/social/socialTypes';
 export function useNotifications() {
   const { user } = useAuth();
   const [notifications, setNotifications] = useState<SocialNotification[]>([]);
-  const [unreadCount, setUnreadCount] = useState(0);
   const [loading, setLoading] = useState(Boolean(user));
   const [error, setError] = useState<string | null>(null);
   const subRef = useRef<RealtimeSubscription | null>(null);
 
+  // Derive unreadCount directly from notifications state — never drifts out of sync
+  const unreadCount = notifications.filter((n) => !n.read).length;
+
   useEffect(() => {
     if (!user) {
       setNotifications([]);
-      setUnreadCount(0);
       setLoading(false);
       return;
     }
@@ -35,7 +36,6 @@ export function useNotifications() {
         const initial = await fetchNotifications(user.uid);
         if (cancelled) return;
         setNotifications(initial);
-        setUnreadCount(initial.filter((n) => !n.read).length);
         setLoading(false);
         setError(null);
 
@@ -68,26 +68,15 @@ export function useNotifications() {
                 meta: typeof raw.meta === 'string' ? raw.meta : undefined,
                 createdAt: raw.createdAt,
               };
-              setNotifications((prev) => [newNotif, ...prev].slice(0, 40));
-              if (!newNotif.read) setUnreadCount((prev) => prev + 1);
+              setNotifications((prev) =>
+                prev.some((n) => n.id === docId) ? prev : [newNotif, ...prev].slice(0, 40),
+              );
             } else if (events.some((e) => e.includes('.update'))) {
               setNotifications((prev) =>
-                prev.map((n) =>
-                  n.id === docId ? { ...n, read: Boolean(raw.read) } : n,
-                ),
+                prev.map((n) => (n.id === docId ? { ...n, read: Boolean(raw.read) } : n)),
               );
-              setUnreadCount((prev) => {
-                const wasUnread = notifications.find((n) => n.id === docId && !n.read);
-                const isNowRead = Boolean(raw.read);
-                if (wasUnread && isNowRead) return Math.max(0, prev - 1);
-                return prev;
-              });
             } else if (events.some((e) => e.includes('.delete'))) {
-              setNotifications((prev) => {
-                const removed = prev.find((n) => n.id === docId);
-                if (removed && !removed.read) setUnreadCount((c) => Math.max(0, c - 1));
-                return prev.filter((n) => n.id !== docId);
-              });
+              setNotifications((prev) => prev.filter((n) => n.id !== docId));
             }
           },
           [Query.equal('userId', user.uid)],
@@ -122,15 +111,16 @@ export function useNotifications() {
     setNotifications((prev) =>
       prev.map((n) => (n.id === notificationId ? { ...n, read: true } : n)),
     );
-    setUnreadCount((prev) => Math.max(0, prev - 1));
     await markNotificationRead(user.uid, notificationId);
   };
 
   const markAllRead = async () => {
     if (!user) return;
-    setNotifications((prev) => prev.map((n) => ({ ...n, read: true })));
-    setUnreadCount(0);
-    await markAllNotificationsRead(user.uid, notifications);
+    // Capture current list before state update for the Appwrite call
+    setNotifications((prev) => {
+      void markAllNotificationsRead(user.uid, prev);
+      return prev.map((n) => ({ ...n, read: true }));
+    });
   };
 
   return { notifications, unreadCount, loading, error, markRead, markAllRead };
