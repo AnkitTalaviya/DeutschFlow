@@ -1,4 +1,5 @@
 import { COLLECTIONS, DATABASE_ID, databases, ID, Permission, Query, Role } from '../appwrite';
+import { submitGameScoreOnBackend, type SubmitGameScoreResult } from '../billing/billingService';
 import type { GameChallengeDoc, SocialUserSummary } from '../social/socialTypes';
 import type { GameDifficulty, GameType } from './gameTypes';
 
@@ -127,6 +128,12 @@ export async function fetchPendingChallenges(uid: string): Promise<GameChallenge
   return result.documents.map((d) => mapDoc(d as unknown as Record<string, unknown>));
 }
 
+/**
+ * Complete a friend challenge via the backend.
+ *
+ * The submitGameScore function validates the score, updates the challenge doc,
+ * sends the challenger notification, and awards XP — all server-side.
+ */
 export async function completeChallenge({
   challengeId,
   challengeeScore,
@@ -137,74 +144,12 @@ export async function completeChallenge({
   challengeeScore: number;
   challenge: GameChallengeDoc;
   challengee: Pick<SocialUserSummary, 'uid' | 'displayName' | 'photoURL'>;
-}): Promise<void> {
-  console.log('[completeChallenge] start', {
+}): Promise<SubmitGameScoreResult> {
+  return submitGameScoreOnBackend({
+    gameType:    challenge.gameType as 'word-duel' | 'spelling-bee' | 'word-scramble',
+    difficulty:  challenge.difficulty as 'easy' | 'medium' | 'hard',
+    seed:        challenge.seed,
+    score:       challengeeScore,
     challengeId,
-    challengeeScore,
-    challengerId: challenge.challengerId,
-    challengerScore: challenge.challengerScore,
-    challengeeUid: challengee.uid,
   });
-
-  const GAME_LABELS: Record<string, string> = {
-    'word-duel': 'Word Duel',
-    'spelling-bee': 'Spelling Bee',
-    'word-scramble': 'Word Scramble',
-  };
-  const gameLabel = GAME_LABELS[challenge.gameType] ?? challenge.gameType;
-  const won = challengeeScore > challenge.challengerScore;
-  const tied = challengeeScore === challenge.challengerScore;
-
-  try {
-    await databases.updateDocument({
-      databaseId: DATABASE_ID,
-      collectionId: COLLECTIONS.gameChallenges,
-      documentId: challengeId,
-      data: { challengeeScore, status: 'completed' },
-    });
-    console.log('[completeChallenge] challenge doc updated');
-  } catch (err) {
-    console.error('[completeChallenge] updateDocument failed:', err);
-    throw err;
-  }
-
-  const resultMeta = JSON.stringify({
-    challengeId,
-    gameType: challenge.gameType,
-    challengerScore: challenge.challengerScore,
-    challengeeScore,
-    won,
-  });
-
-  // Notify challenger of the result
-  const challengerMessage = won
-    ? `${challengee.displayName} beat your ${gameLabel} score! (${challengeeScore} vs ${challenge.challengerScore}) 🏆`
-    : tied
-    ? `${challengee.displayName} tied your ${gameLabel} score! (${challengeeScore}) 🤝`
-    : `${challengee.displayName} couldn't beat your ${gameLabel} score! (${challengeeScore} vs ${challenge.challengerScore}) 😏`;
-
-  console.log('[completeChallenge] sending notification to challengerId:', challenge.challengerId);
-
-  try {
-    await databases.createDocument({
-      databaseId: DATABASE_ID,
-      collectionId: COLLECTIONS.notifications,
-      documentId: ID.unique(),
-      data: {
-        userId: challenge.challengerId,
-        type: 'game_challenge_result',
-        actorUid: challengee.uid,
-        actorDisplayName: challengee.displayName,
-        actorPhotoURL: challengee.photoURL,
-        message: challengerMessage,
-        meta: resultMeta,
-        read: false,
-        createdAt: new Date().toISOString(),
-      },
-      permissions: [Permission.read(Role.users()), Permission.update(Role.users())],
-    });
-    console.log('[completeChallenge] notification sent OK');
-  } catch (err) {
-    console.error('[completeChallenge] notification createDocument failed:', err);
-  }
 }

@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AppwriteException, type RealtimeSubscription } from 'appwrite';
+// applySM2Review and applyRating are now handled server-side in reviewSRSCard function
 
 import { useAuth } from './useAuth';
 import { COLLECTIONS, DATABASE_ID, databases, ID, Permission, Query, realtime, Role } from '../lib/appwrite';
@@ -18,8 +19,7 @@ import {
   normalizeSRSItem,
   normalizeWhitespace,
 } from '../lib/srs/defaults';
-import { applyRating } from '../lib/srs/scheduler';
-import { applySM2Review } from '../lib/srs/sm2';
+import { reviewSRSCardOnBackend } from '../lib/billing/billingService';
 import type { FlashcardDraft, SRSItem, SRSRating } from '../types';
 
 // Legacy alias so callers importing SRSReviewRating from useSRSDeck still compile
@@ -420,34 +420,18 @@ export function useSRSDeck() {
         throw new Error('You need to be signed in to review flashcards.');
       }
 
-      const result =
-        rating === 'know' || rating === 'learn_again'
-          ? applySM2Review(item, rating)
-          : applyRating(item, rating);
+      // Map legacy 2-button ratings to the 4-button SM2 scale for the backend.
+      const normalizedRating: SRSRating =
+        rating === 'know'         ? 'good'
+        : rating === 'learn_again' ? 'again'
+        : rating;
 
-      if (result.status === 'mastered') {
-        // Word is strong enough — no need to keep it in the database
-        await databases.deleteDocument({
-          databaseId: DATABASE_ID,
-          collectionId: COLLECTIONS.srsItems,
-          documentId: item.id,
-        });
-      } else {
-        await writeWithLegacyFallback(
-          {
-            ...result,
-            updatedAt: new Date().toISOString(),
-          },
-          (data) =>
-            databases.updateDocument({
-              databaseId: DATABASE_ID,
-              collectionId: COLLECTIONS.srsItems,
-              documentId: item.id,
-              data,
-            }),
-        );
-      }
+      // The backend runs SM2, validates ownership, writes the result, and
+      // deletes mastered cards — no client-side scheduling can be forged.
+      const result = await reviewSRSCardOnBackend(item.id, normalizedRating);
 
+      // Realtime subscription in this hook will apply the server's update to
+      // local state automatically; return the result so callers can animate.
       return result;
     },
     [user],
