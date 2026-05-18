@@ -1,4 +1,4 @@
-import { COLLECTIONS, DATABASE_ID, databases, ID, Query } from '../appwrite';
+import { COLLECTIONS, DATABASE_ID, databases, ID, Permission, Query, Role } from '../appwrite';
 import type { GameChallengeDoc, SocialUserSummary } from '../social/socialTypes';
 import type { GameDifficulty, GameType } from './gameTypes';
 
@@ -76,6 +76,7 @@ export async function sendGameChallenge({
       read: false,
       createdAt: new Date().toISOString(),
     },
+    permissions: [Permission.read(Role.users()), Permission.update(Role.users())],
   }).catch(() => { /* notification is best-effort */ });
 }
 
@@ -108,6 +109,7 @@ export async function sendGameReaction({
       read: false,
       createdAt: new Date().toISOString(),
     },
+    permissions: [Permission.read(Role.users()), Permission.update(Role.users())],
   });
 }
 
@@ -199,6 +201,7 @@ export async function completeChallenge({
         read: false,
         createdAt: new Date().toISOString(),
       },
+      permissions: [Permission.read(Role.users()), Permission.update(Role.users())],
     });
     console.log('[completeChallenge] notification sent OK');
   } catch (err) {
