@@ -104,10 +104,10 @@ app.use('/delete-account', deleteAccountRouter);
 // ── Health check ───────────────────────────────────────────────────────────────
 app.get('/health', (_req, res) => res.json({ ok: true, env: process.env.NODE_ENV }));
 
-// SPA fallback — serve frontend if built locally, otherwise redirect to Vercel
+// SPA fallback — non-API routes return index.html so React Router handles them
 app.get('*', (_req, res) => {
   res.sendFile(path.join(FRONTEND, 'index.html'), (err) => {
-    if (err) res.redirect(process.env.FRONTEND_URL ?? 'https://deutschflow-ai.vercel.app');
+    if (err) res.status(404).send('Not found');
   });
 });
 
