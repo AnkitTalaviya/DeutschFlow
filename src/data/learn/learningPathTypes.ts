@@ -85,6 +85,8 @@ export interface LearningChapter {
   listeningPrompt: {
     title: string;
     task: string;
+    script?: string;
+    translation?: string;
   };
   writingPrompt: {
     title: string;

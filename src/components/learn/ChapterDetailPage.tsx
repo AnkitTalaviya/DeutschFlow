@@ -350,12 +350,16 @@ export function ChapterDetailPage({
   };
 
   const playListeningPractice = async () => {
+    const script = chapter.listeningPrompt.script;
+    if (script) {
+      await speak(script, { lang: 'de-DE', rate: listeningRate });
+      return;
+    }
     const reading = staticReading ?? await loadStaticStory();
     const listeningText = [
       reading?.content ?? chapter.listeningPrompt.title,
       ...(reading ? [] : listeningLines),
     ].join('. ');
-
     await speak(listeningText, { lang: 'de-DE', rate: listeningRate });
   };
 
@@ -825,7 +829,21 @@ export function ChapterDetailPage({
                     ))}
                   </div>
                 </div>
-                {storyLoading ? (
+                {chapter.listeningPrompt.script ? (
+                  <div className="mt-4 rounded-2xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-700 dark:bg-slate-950">
+                    <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">
+                      {t('chapterDetail.listeningText')}
+                    </p>
+                    <p className="mt-2 text-sm font-black leading-6 text-slate-800 dark:text-slate-100">
+                      {chapter.listeningPrompt.script}
+                    </p>
+                    {chapter.listeningPrompt.translation && (
+                      <p className="mt-3 text-xs font-semibold leading-5 text-slate-500 dark:text-slate-400">
+                        {chapter.listeningPrompt.translation}
+                      </p>
+                    )}
+                  </div>
+                ) : storyLoading ? (
                   <p className="mt-4 text-sm font-black text-slate-400">{t('chapterDetail.loadingListening')}</p>
                 ) : staticReading ? (
                   <div className="mt-4 rounded-2xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-700 dark:bg-slate-950">

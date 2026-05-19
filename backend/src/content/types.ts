@@ -115,7 +115,7 @@ export interface LearningChapter {
   vocabThemes: string[];
   pronunciationFocus: string[];
   storyPrompt: { title: string; topic: string; level: string; fallbackStaticReadingId?: string };
-  listeningPrompt: { title: string; task: string };
+  listeningPrompt: { title: string; task: string; script?: string; translation?: string };
   writingPrompt: { title: string; prompt: string; minWords: number };
   activities: LearningActivity[];
   completionRules: {

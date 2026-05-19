@@ -141,6 +141,10 @@ export function buildChapterPronunciationItems(chapter: LearningChapter): Pronun
 }
 
 export function buildChapterListeningLines(chapter: LearningChapter): string[] {
+  const script = chapter.listeningPrompt.script;
+  if (script) {
+    return script.match(/[^.!?]+[.!?]+/g)?.map((s) => s.trim()).filter(Boolean) ?? [script];
+  }
   return uniqueItems(
     [
       { word: chapter.listeningPrompt.task, pronunciation: '', translation: '' },
