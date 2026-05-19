@@ -36,7 +36,10 @@ export const auth = betterAuth({
     cookieCache: { enabled: true, maxAge: 60 * 5 },
   },
 
-  trustedOrigins: (process.env.CORS_ORIGINS ?? '').split(',').map((s) => s.trim()).filter(Boolean),
+  trustedOrigins: [
+    process.env.BASE_URL,
+    ...(process.env.CORS_ORIGINS ?? '').split(',').map((s) => s.trim()),
+  ].filter(Boolean) as string[],
 });
 
 export type Session = typeof auth.$Infer.Session;
