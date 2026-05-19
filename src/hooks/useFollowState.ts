@@ -12,7 +12,7 @@ const EMPTY_STATE: FollowState = {
 };
 
 export function useFollowState(targetUid?: string) {
-  const { user, profile } = useAuth();
+  const { user } = useAuth();
   const [followingDocExists, setFollowingDocExists] = useState(false);
   const [followerDocExists, setFollowerDocExists] = useState(false);
   const [relationshipLoading, setRelationshipLoading] = useState(Boolean(targetUid));
@@ -43,20 +43,18 @@ export function useFollowState(targetUid?: string) {
         if (!cancelled) setRelationshipLoading(false);
       });
 
-    return () => {
-      cancelled = true;
-    };
+    return () => { cancelled = true; };
   }, [targetUid, user]);
 
   const state = useMemo<FollowState>(() => {
     if (!user || !targetUid) return EMPTY_STATE;
 
-    const isSelf = user.uid === targetUid;
-    const isFollowing = !isSelf && (followingDocExists || (profile?.following ?? []).includes(targetUid));
-    const followsMe = !isSelf && (followerDocExists || (profile?.followers ?? []).includes(targetUid));
+    const isSelf       = user.uid === targetUid;
+    const isFollowing  = !isSelf && followingDocExists;
+    const followsMe    = !isSelf && followerDocExists;
 
     return { isSelf, isFollowing, followsMe, isMutual: isFollowing && followsMe };
-  }, [followerDocExists, followingDocExists, profile?.followers, profile?.following, targetUid, user]);
+  }, [followerDocExists, followingDocExists, targetUid, user]);
 
   const follow = async () => {
     if (!user || !targetUid || state.isSelf) return;
@@ -90,7 +88,7 @@ export function useFollowState(targetUid?: string) {
 
   return {
     ...state,
-    loading: relationshipLoading || (!profile && Boolean(user)),
+    loading: relationshipLoading,
     pending,
     error,
     follow,

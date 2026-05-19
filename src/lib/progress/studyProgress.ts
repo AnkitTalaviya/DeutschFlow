@@ -1,5 +1,5 @@
-import { databases, COLLECTIONS, DATABASE_ID } from '../appwrite';
-import { recordSessionOnBackend } from '../billing/billingService';
+import { sessionsApi } from '../api/index.js';
+import { userApi } from '../api/index.js';
 import {
   getActiveStreakFromSessions,
   getLatestStudyDateFromSessions,
@@ -7,21 +7,14 @@ import {
   type StudySessionSummary,
 } from './metrics';
 
-function getNumber(value: unknown) {
-  return typeof value === 'number' && Number.isFinite(value) ? value : 0;
-}
-
 /**
  * Record a flashcard study session completion.
  *
- * All XP capping, streak logic, and study-session document creation are now
- * handled by the recordSession backend function.  The frontend passes the raw
- * xpEarned (which includes attention-score multipliers computed locally); the
- * server caps it at the remaining daily allowance and updates the user document
- * atomically — eliminating the localStorage-based daily-cap exploit.
+ * All XP capping, streak logic, and study-session creation are handled
+ * server-side — the frontend passes raw xpEarned and the server caps it.
  */
 export async function recordFlashcardStudyCompletion({
-  uid,
+  uid: _uid,
   sessionTitle,
   totalWords,
   forgotCount,
@@ -39,7 +32,7 @@ export async function recordFlashcardStudyCompletion({
 }): Promise<{ xpAwarded: number; newStreak: number }> {
   if (xpEarned <= 0) return { xpAwarded: 0, newStreak: 0 };
 
-  const result = await recordSessionOnBackend({
+  const result = await sessionsApi.record({
     sessionType:  'flashcard',
     theme:        sessionTitle,
     xpEarned,
@@ -53,7 +46,7 @@ export async function recordFlashcardStudyCompletion({
 }
 
 export async function repairUserProgressFromSessions({
-  uid,
+  uid: _uid,
   currentXp,
   currentStreak,
   currentLastStudyDate,
@@ -78,11 +71,6 @@ export async function repairUserProgressFromSessions({
 
   if (Object.keys(patch).length === 0) return false;
 
-  await databases.updateDocument({
-    databaseId:   DATABASE_ID,
-    collectionId: COLLECTIONS.users,
-    documentId:   uid,
-    data:         patch,
-  });
+  await userApi.updateMe(patch as Parameters<typeof userApi.updateMe>[0]);
   return true;
 }

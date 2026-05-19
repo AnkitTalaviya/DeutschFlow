@@ -1,0 +1,172 @@
+import { Router } from 'express';
+import { and, desc, eq } from 'drizzle-orm';
+import { db } from '../db/client.js';
+import { notification, profile, user, userFollowing } from '../db/schema.js';
+import { requireAuth } from '../middleware/auth.js';
+
+const router = Router();
+
+// ── GET /api/social/notifications ────────────────────────────────────────────
+
+router.get('/notifications', requireAuth, async (req, res) => {
+  try {
+    const rows = await db.select()
+      .from(notification)
+      .where(eq(notification.userId, req.userId))
+      .orderBy(desc(notification.createdAt))
+      .limit(50);
+    res.json(rows);
+  } catch (err) {
+    console.error('[GET /social/notifications]', err);
+    res.status(500).json({ error: 'Failed to load notifications.' });
+  }
+});
+
+// ── PATCH /api/social/notifications/read-all ─────────────────────────────────
+
+router.patch('/notifications/read-all', requireAuth, async (req, res) => {
+  try {
+    await db.update(notification)
+      .set({ read: true })
+      .where(and(eq(notification.userId, req.userId), eq(notification.read, false)));
+    res.json({ ok: true });
+  } catch (err) {
+    console.error('[PATCH /social/notifications/read-all]', err);
+    res.status(500).json({ error: 'Failed to mark notifications read.' });
+  }
+});
+
+// ── PATCH /api/social/notifications/:id/read ─────────────────────────────────
+
+router.patch('/notifications/:id/read', requireAuth, async (req, res) => {
+  try {
+    await db.update(notification)
+      .set({ read: true })
+      .where(and(eq(notification.id, Number(req.params.id)), eq(notification.userId, req.userId)));
+    res.json({ ok: true });
+  } catch (err) {
+    console.error('[PATCH /social/notifications/:id/read]', err);
+    res.status(500).json({ error: 'Failed to mark notification read.' });
+  }
+});
+
+// ── GET /api/social/follows/:targetId — check follow relationship ─────────────
+
+router.get('/follows/:targetId', requireAuth, async (req, res) => {
+  try {
+    const { targetId } = req.params as { targetId: string };
+    const [iFollow] = await db.select({ id: userFollowing.followerId })
+      .from(userFollowing)
+      .where(and(eq(userFollowing.followerId, req.userId), eq(userFollowing.followingId, targetId)))
+      .limit(1);
+    const [followsMe] = await db.select({ id: userFollowing.followerId })
+      .from(userFollowing)
+      .where(and(eq(userFollowing.followerId, targetId), eq(userFollowing.followingId, req.userId)))
+      .limit(1);
+    res.json({ following: Boolean(iFollow), followsMe: Boolean(followsMe) });
+  } catch (err) {
+    console.error('[GET /social/follows/:targetId]', err);
+    res.status(500).json({ error: 'Failed to check follow state.' });
+  }
+});
+
+// ── GET /api/social/following — people I follow ───────────────────────────────
+
+router.get('/following', requireAuth, async (req, res) => {
+  try {
+    const rows = await db
+      .select({
+        uid:         userFollowing.followingId,
+        displayName: profile.displayName,
+        photoURL:    profile.photoURL,
+        level:       profile.level,
+        username:    profile.username,
+        xp:          profile.xp,
+        streak:      profile.streak,
+        followedAt:  userFollowing.createdAt,
+      })
+      .from(userFollowing)
+      .leftJoin(profile, eq(profile.id, userFollowing.followingId))
+      .where(eq(userFollowing.followerId, req.userId));
+    res.json(rows);
+  } catch (err) {
+    console.error('[GET /social/following]', err);
+    res.status(500).json({ error: 'Failed to load following list.' });
+  }
+});
+
+// ── GET /api/social/followers ─────────────────────────────────────────────────
+
+router.get('/followers', requireAuth, async (req, res) => {
+  try {
+    const rows = await db
+      .select({
+        uid:         userFollowing.followerId,
+        displayName: profile.displayName,
+        photoURL:    profile.photoURL,
+        level:       profile.level,
+        username:    profile.username,
+        xp:          profile.xp,
+        streak:      profile.streak,
+        followedAt:  userFollowing.createdAt,
+      })
+      .from(userFollowing)
+      .leftJoin(profile, eq(profile.id, userFollowing.followerId))
+      .where(eq(userFollowing.followingId, req.userId));
+    res.json(rows);
+  } catch (err) {
+    console.error('[GET /social/followers]', err);
+    res.status(500).json({ error: 'Failed to load followers.' });
+  }
+});
+
+// ── POST /api/social/follow/:targetId ────────────────────────────────────────
+
+router.post('/follow/:targetId', requireAuth, async (req, res) => {
+  try {
+    const { targetId } = req.params as { targetId: string };
+
+    if (targetId === req.userId) {
+      res.status(400).json({ error: 'You cannot follow yourself.' });
+      return;
+    }
+
+    await db.insert(userFollowing)
+      .values({ followerId: req.userId, followingId: targetId })
+      .onConflictDoNothing();
+
+    // Get follower profile for notification
+    const [follower] = await db.select({ displayName: profile.displayName, photoURL: profile.photoURL })
+      .from(profile).where(eq(profile.id, req.userId)).limit(1);
+
+    await db.insert(notification).values({
+      userId:           targetId,
+      type:             'follow',
+      actorId:          req.userId,
+      actorDisplayName: follower?.displayName ?? '',
+      actorPhotoURL:    follower?.photoURL ?? '',
+      message:          `${follower?.displayName ?? 'Someone'} started following you!`,
+    }).catch(() => { /* best-effort */ });
+
+    res.json({ following: true });
+  } catch (err) {
+    console.error('[POST /social/follow]', err);
+    res.status(500).json({ error: 'Failed to follow user.' });
+  }
+});
+
+// ── DELETE /api/social/follow/:targetId ──────────────────────────────────────
+
+router.delete('/follow/:targetId', requireAuth, async (req, res) => {
+  try {
+    const { targetId } = req.params as { targetId: string };
+    await db.delete(userFollowing)
+      .where(and(eq(userFollowing.followerId, req.userId), eq(userFollowing.followingId, targetId)));
+    res.json({ following: false });
+  } catch (err) {
+    console.error('[DELETE /social/follow]', err);
+    res.status(500).json({ error: 'Failed to unfollow user.' });
+  }
+});
+
+export default router;

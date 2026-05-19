@@ -1,10 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { RealtimeSubscription } from 'appwrite';
 
 import { useAuth } from './useAuth';
 import { useGrammarProgress } from './useGrammarProgress';
-import { COLLECTIONS, DATABASE_ID, databases, Query, realtime } from '../lib/appwrite';
-import { collectionChannel } from '../lib/appwrite/ids';
+import { sessionsApi } from '../lib/api/index';
 import { getAchievements, type AchievementDefinition } from '../lib/content/achievementsApi';
 import {
   buildWeakWords,
@@ -16,7 +14,6 @@ import {
   getTodayReviewCount,
   type StudySessionSummary,
 } from '../lib/progress/metrics';
-import { repairUserProgressFromSessions } from '../lib/progress/studyProgress';
 import type { SRSItem } from '../types';
 
 export function useProgress(srsItems: SRSItem[]) {
@@ -25,108 +22,49 @@ export function useProgress(srsItems: SRSItem[]) {
   const [studySessions, setStudySessions] = useState<StudySessionSummary[]>([]);
   const [achievements, setAchievements] = useState<AchievementDefinition[]>([]);
   const [sessionsLoading, setSessionsLoading] = useState(true);
-  const subRef = useRef<RealtimeSubscription | null>(null);
+  const pollRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
   useEffect(() => {
     if (!user) {
       setStudySessions([]);
       setSessionsLoading(false);
+      if (pollRef.current) { clearInterval(pollRef.current); pollRef.current = null; }
       return;
     }
 
     setSessionsLoading(true);
     let cancelled = false;
 
-    const setup = async () => {
-      try {
-        const result = await databases.listDocuments({
-          databaseId: DATABASE_ID,
-          collectionId: COLLECTIONS.studySessions,
-          queries: [Query.equal('userId', user.uid), Query.limit(100)],
-        });
+    void sessionsApi.list(100).then((rows) => {
+      if (cancelled) return;
+      setStudySessions(rows as unknown as StudySessionSummary[]);
+      setSessionsLoading(false);
+    }).catch(() => {
+      if (!cancelled) setSessionsLoading(false);
+    });
 
-        if (cancelled) return;
-        setStudySessions(result.documents.map((d) => d as unknown as StudySessionSummary));
-        setSessionsLoading(false);
-
-        const sub = await realtime.subscribe(
-          collectionChannel(COLLECTIONS.studySessions),
-          (response) => {
-            const events = response.events;
-            const raw = response.payload as Record<string, unknown>;
-            const docId = raw.$id as string;
-
-            if (events.some((e) => e.includes('.create'))) {
-              setStudySessions((prev) => [...prev, raw as StudySessionSummary]);
-            } else if (events.some((e) => e.includes('.update'))) {
-              setStudySessions((prev) =>
-                prev.map((s) => ((s as any).$id === docId ? (raw as StudySessionSummary) : s)),
-              );
-            } else if (events.some((e) => e.includes('.delete'))) {
-              setStudySessions((prev) => prev.filter((s) => (s as any).$id !== docId));
-            }
-          },
-        );
-
-        if (cancelled) {
-          void sub.unsubscribe();
-        } else {
-          subRef.current = sub;
-        }
-      } catch {
-        if (!cancelled) {
-          setStudySessions([]);
-          setSessionsLoading(false);
-        }
-      }
-    };
-
-    void setup();
+    pollRef.current = setInterval(() => {
+      void sessionsApi.list(100).then((rows) => {
+        setStudySessions(rows as unknown as StudySessionSummary[]);
+      }).catch(() => {});
+    }, 60_000);
 
     return () => {
       cancelled = true;
-      void subRef.current?.unsubscribe();
-      subRef.current = null;
+      if (pollRef.current) { clearInterval(pollRef.current); pollRef.current = null; }
     };
   }, [user]);
 
   useEffect(() => {
     let cancelled = false;
-
     void getAchievements()
-      .then((records) => {
-        if (!cancelled) {
-          setAchievements(records);
-        }
-      })
-      .catch((error) => {
-        console.error('Loading achievements failed:', error);
-        if (!cancelled) {
-          setAchievements([]);
-        }
-      });
-
-    return () => {
-      cancelled = true;
-    };
+      .then((records) => { if (!cancelled) setAchievements(records); })
+      .catch(() => { if (!cancelled) setAchievements([]); });
+    return () => { cancelled = true; };
   }, []);
 
-  useEffect(() => {
-    if (!user || !profile || sessionsLoading || studySessions.length === 0) return;
-
-    void repairUserProgressFromSessions({
-      uid: user.uid,
-      currentXp: profile.xp ?? 0,
-      currentStreak: profile.streak ?? 0,
-      currentLastStudyDate: profile.lastStudyDate,
-      sessions: studySessions,
-    }).catch((err) => {
-      console.error('Repairing user progress failed:', err);
-    });
-  }, [profile, sessionsLoading, studySessions, user]);
-
-  const weeklyActivity = useMemo(() => buildWeeklyReviewData(studySessions), [studySessions]);
-  const todayReviewCount = useMemo(() => getTodayReviewCount(studySessions), [studySessions]);
+  const weeklyActivity      = useMemo(() => buildWeeklyReviewData(studySessions), [studySessions]);
+  const todayReviewCount    = useMemo(() => getTodayReviewCount(studySessions), [studySessions]);
   const grammarCompletionsToday = useMemo(() => getGrammarCompletionsToday(grammarProgress), [grammarProgress]);
   const estimatedMinutesToday = useMemo(
     () => getEstimatedLearningMinutes({ todayReviewCount, grammarCompletionsToday }),
@@ -135,22 +73,20 @@ export function useProgress(srsItems: SRSItem[]) {
 
   const weakWords = useMemo(() => buildWeakWords(srsItems), [srsItems]);
   const weakGrammar = useMemo(
-    () =>
-      getDifficultGrammarRecords(grammarProgress)
-        .map((record) => ({
-          id: record.id,
-          completed: Boolean(record.completed),
-          difficult: Boolean(record.difficult),
-          lastScore: record.lastScore ?? null,
-          updatedAt: record.updatedAt ?? null,
-          completedAt: record.completedAt ?? null,
-          quizBestScore: record.quizBestScore ?? null,
-          quizAttemptsCount: record.quizAttemptsCount ?? 0,
-          lastQuizScore: record.lastQuizScore ?? null,
-          lastQuizAt: record.lastQuizAt ?? null,
-          completedQuiz: Boolean(record.completedQuiz),
-          topic: null,
-        })),
+    () => getDifficultGrammarRecords(grammarProgress).map((record) => ({
+      id:                 record.id,
+      completed:          Boolean(record.completed),
+      difficult:          Boolean(record.difficult),
+      lastScore:          record.lastScore ?? null,
+      updatedAt:          record.updatedAt ?? null,
+      completedAt:        record.completedAt ?? null,
+      quizBestScore:      record.quizBestScore ?? null,
+      quizAttemptsCount:  record.quizAttemptsCount ?? 0,
+      lastQuizScore:      record.lastQuizScore ?? null,
+      lastQuizAt:         record.lastQuizAt ?? null,
+      completedQuiz:      Boolean(record.completedQuiz),
+      topic: null,
+    })),
     [grammarProgress],
   );
 

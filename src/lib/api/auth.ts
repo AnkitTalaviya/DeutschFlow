@@ -1,0 +1,34 @@
+/**
+ * Auth service — wraps better-auth client calls.
+ *
+ * Replaces Appwrite account.* calls throughout the frontend.
+ */
+import { createAuthClient } from 'better-auth/react';
+
+const BASE = (import.meta.env.VITE_BACKEND_URL ?? 'http://localhost:4000').replace(/\/$/, '');
+
+export const authClient = createAuthClient({ baseURL: BASE });
+
+// ── Typed convenience wrappers ─────────────────────────────────────────────────
+
+export async function signUp(email: string, password: string, name: string) {
+  return authClient.signUp.email({ email, password, name, callbackURL: '/' });
+}
+
+export async function signIn(email: string, password: string) {
+  return authClient.signIn.email({ email, password, callbackURL: '/' });
+}
+
+export async function signInWithGoogle() {
+  return authClient.signIn.social({ provider: 'google', callbackURL: '/' });
+}
+
+export async function signOut() {
+  return authClient.signOut();
+}
+
+export async function getSession() {
+  return authClient.getSession();
+}
+
+export const useSession = authClient.useSession;

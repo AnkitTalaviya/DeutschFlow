@@ -1,13 +1,12 @@
 import { useState } from 'react';
-import { Zap, Star, Loader2, CreditCard, Smartphone } from 'lucide-react';
+import { Zap, Star, Loader2, CreditCard } from 'lucide-react';
 import { createCreditCheckout } from '../../lib/billing/billingService';
 import { formatCredits, formatPrice, pricePerCredit, type CreditPack } from '../../lib/billing/creditTypes';
-import { useCredits } from '../../hooks/useCredits';
 import { cn } from '../../lib/utils';
 
 interface CreditPackCardProps {
   pack: CreditPack;
-  onRazorpayPending: (
+  onRazorpayPending?: (
     orderId: string,
     amount: number,
     currency: string,
@@ -16,26 +15,19 @@ interface CreditPackCardProps {
   ) => void;
 }
 
-export function CreditPackCard({ pack, onRazorpayPending }: CreditPackCardProps) {
-  const { refresh } = useCredits();
-  const [loading, setLoading] = useState<'stripe' | 'razorpay' | null>(null);
+export function CreditPackCard({ pack }: CreditPackCardProps) {
+  const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  const buy = async (provider: 'stripe' | 'razorpay') => {
-    setLoading(provider);
+  const buy = async () => {
+    setLoading(true);
     setError(null);
     try {
-      const returnUrl = window.location.href;
-      const result = await createCreditCheckout(pack.id, provider, returnUrl);
-      if (result.provider === 'stripe') {
-        window.location.href = result.url;
-      } else {
-        onRazorpayPending(result.orderId, result.amount, result.currency, result.key, result.name);
-        setLoading(null);
-      }
+      const result = await createCreditCheckout(pack.id, 'stripe', window.location.href);
+      window.location.href = result.url;
     } catch (e) {
       setError(e instanceof Error ? e.message : 'Payment failed. Please try again.');
-      setLoading(null);
+      setLoading(false);
     }
   };
 
@@ -50,7 +42,6 @@ export function CreditPackCard({ pack, onRazorpayPending }: CreditPackCardProps)
           : 'border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900',
       )}
     >
-      {/* Best Value badge */}
       {isPopular && (
         <div className="absolute right-3 top-3">
           <span className="flex items-center gap-1 rounded-full bg-amber-400 px-2.5 py-0.5 text-[9px] font-black uppercase tracking-wide text-amber-900">
@@ -60,7 +51,6 @@ export function CreditPackCard({ pack, onRazorpayPending }: CreditPackCardProps)
         </div>
       )}
 
-      {/* Top row: persona + name */}
       <div className="mb-3 min-w-0 pr-16">
         <p className={cn(
           'truncate text-[9px] font-black uppercase tracking-wider',
@@ -76,7 +66,6 @@ export function CreditPackCard({ pack, onRazorpayPending }: CreditPackCardProps)
         </h3>
       </div>
 
-      {/* Price row */}
       <div className="flex items-baseline gap-2">
         <span className={cn(
           'text-3xl font-black',
@@ -99,7 +88,6 @@ export function CreditPackCard({ pack, onRazorpayPending }: CreditPackCardProps)
         {pricePerCredit(pack)}
       </p>
 
-      {/* Description */}
       <p className={cn(
         'mt-3 flex-1 line-clamp-3 text-[11px] font-medium leading-relaxed',
         isPopular ? 'text-indigo-100' : 'text-slate-500 dark:text-slate-400',
@@ -107,12 +95,11 @@ export function CreditPackCard({ pack, onRazorpayPending }: CreditPackCardProps)
         {pack.monthlyEquivalent}
       </p>
 
-      {/* Buy buttons */}
-      <div className="mt-4 space-y-2">
+      <div className="mt-4">
         <button
           type="button"
-          onClick={() => void buy('stripe')}
-          disabled={loading !== null}
+          onClick={() => void buy()}
+          disabled={loading}
           className={cn(
             'flex w-full items-center justify-center gap-1.5 rounded-xl px-3 py-2.5 text-[11px] font-black tracking-wide transition-colors disabled:opacity-60',
             isPopular
@@ -120,39 +107,18 @@ export function CreditPackCard({ pack, onRazorpayPending }: CreditPackCardProps)
               : 'bg-indigo-600 text-white hover:bg-indigo-700',
           )}
         >
-          {loading === 'stripe' ? (
+          {loading ? (
             <Loader2 size={12} className="animate-spin" />
           ) : (
             <>
               <CreditCard size={12} />
-              Card · Revolut
-            </>
-          )}
-        </button>
-
-        <button
-          type="button"
-          onClick={() => void buy('razorpay')}
-          disabled={loading !== null}
-          className={cn(
-            'flex w-full items-center justify-center gap-1.5 rounded-xl border px-3 py-2.5 text-[11px] font-black tracking-wide transition-colors disabled:opacity-60',
-            isPopular
-              ? 'border-indigo-400 bg-indigo-700 text-indigo-200 hover:bg-indigo-800'
-              : 'border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700',
-          )}
-        >
-          {loading === 'razorpay' ? (
-            <Loader2 size={12} className="animate-spin" />
-          ) : (
-            <>
-              <Smartphone size={12} />
-              UPI
+              Buy with Card
             </>
           )}
         </button>
 
         {error && (
-          <p className="line-clamp-2 text-center text-[10px] font-bold text-rose-400">{error}</p>
+          <p className="mt-2 line-clamp-2 text-center text-[10px] font-bold text-rose-400">{error}</p>
         )}
       </div>
     </div>

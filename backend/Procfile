@@ -1,0 +1,2 @@
+web: node dist/index.js
+release: node dist/db/migrate.js

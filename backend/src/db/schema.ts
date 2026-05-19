@@ -1,0 +1,353 @@
+import {
+  boolean,
+  index,
+  integer,
+  json,
+  pgEnum,
+  pgTable,
+  real,
+  serial,
+  text,
+  timestamp,
+  uniqueIndex,
+  varchar,
+} from 'drizzle-orm/pg-core';
+
+// ── better-auth required tables ───────────────────────────────────────────────
+
+export const user = pgTable('user', {
+  id:            text('id').primaryKey(),
+  name:          text('name').notNull(),
+  email:         text('email').notNull().unique(),
+  emailVerified: boolean('email_verified').notNull().default(false),
+  image:         text('image'),
+  createdAt:     timestamp('created_at').notNull().defaultNow(),
+  updatedAt:     timestamp('updated_at').notNull().defaultNow(),
+});
+
+export const session = pgTable('session', {
+  id:             text('id').primaryKey(),
+  expiresAt:      timestamp('expires_at').notNull(),
+  token:          text('token').notNull().unique(),
+  createdAt:      timestamp('created_at').notNull().defaultNow(),
+  updatedAt:      timestamp('updated_at').notNull().defaultNow(),
+  ipAddress:      text('ip_address'),
+  userAgent:      text('user_agent'),
+  userId:         text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+});
+
+export const account = pgTable('account', {
+  id:                   text('id').primaryKey(),
+  accountId:            text('account_id').notNull(),
+  providerId:           text('provider_id').notNull(),
+  userId:               text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  accessToken:          text('access_token'),
+  refreshToken:         text('refresh_token'),
+  idToken:              text('id_token'),
+  accessTokenExpiresAt: timestamp('access_token_expires_at'),
+  refreshTokenExpiresAt:timestamp('refresh_token_expires_at'),
+  scope:                text('scope'),
+  password:             text('password'),
+  createdAt:            timestamp('created_at').notNull().defaultNow(),
+  updatedAt:            timestamp('updated_at').notNull().defaultNow(),
+});
+
+export const verification = pgTable('verification', {
+  id:         text('id').primaryKey(),
+  identifier: text('identifier').notNull(),
+  value:      text('value').notNull(),
+  expiresAt:  timestamp('expires_at').notNull(),
+  createdAt:  timestamp('created_at').defaultNow(),
+  updatedAt:  timestamp('updated_at').defaultNow(),
+});
+
+// ── User profile (app-specific data, 1:1 with user) ──────────────────────────
+
+export const cefrLevelEnum = pgEnum('cefr_level', ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+export const themeEnum     = pgEnum('theme', ['system', 'light', 'dark']);
+export const langEnum      = pgEnum('ui_lang', ['en', 'de']);
+
+export const profile = pgTable('profile', {
+  id:            text('id').primaryKey().references(() => user.id, { onDelete: 'cascade' }),
+  displayName:   text('display_name'),
+  username:      varchar('username', { length: 32 }).unique(),
+  photoURL:      text('photo_url'),
+  level:         cefrLevelEnum('level').notNull().default('A1'),
+  xp:            integer('xp').notNull().default(0),
+  streak:        integer('streak').notNull().default(0),
+  lastStudyDate: text('last_study_date'),            // YYYY-MM-DD
+  lastActive:    timestamp('last_active'),
+  dailyXpDate:   text('daily_xp_date'),              // YYYY-MM-DD (server-side cap)
+  dailyXpEarned: integer('daily_xp_earned').notNull().default(0),
+  dailyGoal:     integer('daily_goal').notNull().default(20),
+  todayWords:    json('today_words').$type<Array<{ word: string; translation: string }>>().default([]),
+  theme:         themeEnum('theme').notNull().default('system'),
+  uiLang:        langEnum('ui_lang').notNull().default('en'),
+  createdAt:     timestamp('created_at').notNull().defaultNow(),
+  updatedAt:     timestamp('updated_at').notNull().defaultNow(),
+}, (t) => [
+  index('profile_username_idx').on(t.username),
+]);
+
+// ── SRS (Spaced Repetition) ───────────────────────────────────────────────────
+
+export const srsStatusEnum = pgEnum('srs_status', [
+  'new', 'learning', 'review', 'mastered', 'learn_again', 'leech', 'suspended',
+]);
+
+export const srsItem = pgTable('srs_item', {
+  id:              text('id').primaryKey(),   // uuid
+  userId:          text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  word:            text('word').notNull(),
+  normalizedWord:  text('normalized_word'),
+  translation:     text('translation').notNull().default(''),
+  article:         varchar('article', { length: 4 }),
+  gender:          text('gender'),
+  partOfSpeech:    text('part_of_speech'),
+  pronunciation:   text('pronunciation'),
+  example:         text('example'),
+  examples:        json('examples').$type<Array<{ de: string; en: string }>>().default([]),
+  level:           text('level').default('A1'),
+  theme:           text('theme').default(''),
+  tags:            json('tags').$type<string[]>().default([]),
+  notes:           text('notes').default(''),
+  isStarred:       boolean('is_starred').notNull().default(false),
+  source:          text('source').default('manual'),  // 'manual' | 'ai' | 'system'
+  staticId:        text('static_id').default(''),
+  // SM-2 scheduling
+  status:          srsStatusEnum('status').notNull().default('new'),
+  interval:        integer('interval').notNull().default(1),          // days
+  easeFactor:      real('ease_factor').notNull().default(2.5),
+  nextReview:      timestamp('next_review').notNull().defaultNow(),
+  repetitionCount: integer('repetition_count').notNull().default(0),
+  correctCount:    integer('correct_count').notNull().default(0),
+  mistakeCount:    integer('mistake_count').notNull().default(0),
+  lapseCount:      integer('lapse_count').notNull().default(0),
+  stability:       real('stability').notNull().default(0),
+  difficulty:      real('difficulty').notNull().default(5.0),
+  leech:           boolean('leech').notNull().default(false),
+  lastReviewedAt:  timestamp('last_reviewed_at'),
+  lastSeenAt:      timestamp('last_seen_at'),
+  reviewHistory:   json('review_history').$type<Array<{
+    reviewedAt: string; rating: string; quality: number;
+    intervalAfter: number; stabilityAfter: number;
+  }>>().default([]),
+  createdAt:       timestamp('created_at').notNull().defaultNow(),
+  updatedAt:       timestamp('updated_at').notNull().defaultNow(),
+}, (t) => [
+  index('srs_user_idx').on(t.userId),
+  index('srs_next_review_idx').on(t.userId, t.nextReview),
+  index('srs_word_user_idx').on(t.userId, t.normalizedWord),
+]);
+
+// ── Study sessions ────────────────────────────────────────────────────────────
+
+export const sessionTypeEnum = pgEnum('session_type', [
+  'flashcard', 'grammar_quiz', 'grammar_read', 'story', 'game', 'pronunciation', 'vocab',
+]);
+
+export const studySession = pgTable('study_session', {
+  id:            serial('id').primaryKey(),
+  userId:        text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  sessionType:   sessionTypeEnum('session_type').notNull().default('flashcard'),
+  theme:         text('theme').notNull().default(''),
+  xpEarned:      integer('xp_earned').notNull().default(0),
+  totalWords:    integer('total_words').notNull().default(0),
+  forgotCount:   integer('forgot_count').notNull().default(0),
+  masteredCount: integer('mastered_count').notNull().default(0),
+  date:          text('date').notNull(),    // YYYY-MM-DD (UTC)
+  createdAt:     timestamp('created_at').notNull().defaultNow(),
+}, (t) => [
+  index('study_session_user_idx').on(t.userId),
+  index('study_session_date_idx').on(t.userId, t.date),
+]);
+
+// ── Grammar progress ──────────────────────────────────────────────────────────
+
+export const grammarProgress = pgTable('grammar_progress', {
+  id:                serial('id').primaryKey(),
+  userId:            text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  topicId:           text('topic_id').notNull(),
+  completed:         boolean('completed').notNull().default(false),
+  completionPercent: integer('completion_percent').notNull().default(0),
+  quizBestScore:     integer('quiz_best_score').notNull().default(0),
+  quizAttempts:      integer('quiz_attempts').notNull().default(0),
+  lastAttemptAt:     timestamp('last_attempt_at'),
+  createdAt:         timestamp('created_at').notNull().defaultNow(),
+  updatedAt:         timestamp('updated_at').notNull().defaultNow(),
+}, (t) => [
+  uniqueIndex('grammar_progress_user_topic_idx').on(t.userId, t.topicId),
+]);
+
+export const grammarQuizAttempt = pgTable('grammar_quiz_attempt', {
+  id:              serial('id').primaryKey(),
+  userId:          text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  topicId:         text('topic_id').notNull(),
+  score:           integer('score').notNull(),   // 0-100
+  correctCount:    integer('correct_count').notNull(),
+  totalQuestions:  integer('total_questions').notNull(),
+  durationSeconds: integer('duration_seconds').notNull().default(0),
+  answers:         json('answers').default([]),
+  createdAt:       timestamp('created_at').notNull().defaultNow(),
+}, (t) => [
+  index('quiz_attempt_user_idx').on(t.userId),
+  index('quiz_attempt_topic_idx').on(t.userId, t.topicId),
+]);
+
+// ── Learning chapter progress ─────────────────────────────────────────────────
+
+export const chapterProgress = pgTable('chapter_progress', {
+  id:                serial('id').primaryKey(),
+  userId:            text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  chapterId:         text('chapter_id').notNull(),
+  status:            text('status').notNull().default('not_started'), // 'not_started' | 'in_progress' | 'completed'
+  completionPercent: integer('completion_percent').notNull().default(0),
+  quizBestScore:     integer('quiz_best_score').notNull().default(0),
+  updatedAt:         timestamp('updated_at').notNull().defaultNow(),
+}, (t) => [
+  uniqueIndex('chapter_progress_user_chapter_idx').on(t.userId, t.chapterId),
+]);
+
+// ── Credits & billing ─────────────────────────────────────────────────────────
+
+export const credits = pgTable('credits', {
+  id:             serial('id').primaryKey(),
+  userId:         text('user_id').notNull().unique().references(() => user.id, { onDelete: 'cascade' }),
+  balance:        integer('balance').notNull().default(0),
+  totalPurchased: integer('total_purchased').notNull().default(0),
+  updatedAt:      timestamp('updated_at').notNull().defaultNow(),
+});
+
+export const transactionStatusEnum = pgEnum('transaction_status', ['pending', 'completed', 'failed']);
+
+export const transaction = pgTable('transaction', {
+  id:              serial('id').primaryKey(),
+  userId:          text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  packId:          text('pack_id').notNull(),
+  creditAmount:    integer('credit_amount').notNull(),
+  amountCents:     integer('amount_cents').notNull(),
+  currency:        varchar('currency', { length: 3 }).notNull().default('EUR'),
+  provider:        text('provider').notNull().default('stripe'),
+  stripeSessionId: text('stripe_session_id'),
+  status:          transactionStatusEnum('status').notNull().default('pending'),
+  createdAt:       timestamp('created_at').notNull().defaultNow(),
+  completedAt:     timestamp('completed_at'),
+}, (t) => [
+  index('transaction_user_idx').on(t.userId),
+  index('transaction_stripe_idx').on(t.stripeSessionId),
+]);
+
+export const subscriptionStatusEnum = pgEnum('subscription_status', [
+  'active', 'canceled', 'past_due', 'trialing', 'inactive',
+]);
+
+export const subscription = pgTable('subscription', {
+  id:                   serial('id').primaryKey(),
+  userId:               text('user_id').notNull().unique().references(() => user.id, { onDelete: 'cascade' }),
+  planId:               text('plan_id').notNull().default('free'),
+  status:               subscriptionStatusEnum('status').notNull().default('inactive'),
+  stripeCustomerId:     text('stripe_customer_id'),
+  stripeSubscriptionId: text('stripe_subscription_id'),
+  currentPeriodStart:   timestamp('current_period_start'),
+  currentPeriodEnd:     timestamp('current_period_end'),
+  cancelAtPeriodEnd:    boolean('cancel_at_period_end').notNull().default(false),
+  trialEnd:             timestamp('trial_end'),
+  createdAt:            timestamp('created_at').notNull().defaultNow(),
+  updatedAt:            timestamp('updated_at').notNull().defaultNow(),
+});
+
+// ── Social ────────────────────────────────────────────────────────────────────
+
+export const userFollowing = pgTable('user_following', {
+  id:          serial('id').primaryKey(),
+  followerId:  text('follower_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  followingId: text('following_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  createdAt:   timestamp('created_at').notNull().defaultNow(),
+}, (t) => [
+  uniqueIndex('following_unique_idx').on(t.followerId, t.followingId),
+  index('following_follower_idx').on(t.followerId),
+  index('following_following_idx').on(t.followingId),
+]);
+
+export const notificationTypeEnum = pgEnum('notification_type', [
+  'follow', 'game_challenge', 'game_challenge_result', 'game_reaction', 'system',
+]);
+
+export const notification = pgTable('notification', {
+  id:               serial('id').primaryKey(),
+  userId:           text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  type:             notificationTypeEnum('type').notNull(),
+  actorId:          text('actor_id').references(() => user.id, { onDelete: 'set null' }),
+  actorDisplayName: text('actor_display_name'),
+  actorPhotoURL:    text('actor_photo_url'),
+  message:          text('message').notNull(),
+  meta:             json('meta'),
+  read:             boolean('read').notNull().default(false),
+  createdAt:        timestamp('created_at').notNull().defaultNow(),
+}, (t) => [
+  index('notification_user_idx').on(t.userId),
+  index('notification_unread_idx').on(t.userId, t.read),
+]);
+
+// ── Game challenges ───────────────────────────────────────────────────────────
+
+export const challengeStatusEnum = pgEnum('challenge_status', ['pending', 'completed', 'expired']);
+
+export const gameChallenge = pgTable('game_challenge', {
+  id:               serial('id').primaryKey(),
+  challengerId:     text('challenger_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  challengeeId:     text('challengee_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  gameType:         text('game_type').notNull(),
+  difficulty:       text('difficulty').notNull().default('medium'),
+  seed:             integer('seed').notNull(),
+  challengerScore:  integer('challenger_score').notNull(),
+  challengeeScore:  integer('challengee_score'),
+  status:           challengeStatusEnum('status').notNull().default('pending'),
+  createdAt:        timestamp('created_at').notNull().defaultNow(),
+  completedAt:      timestamp('completed_at'),
+}, (t) => [
+  index('challenge_challengee_idx').on(t.challengeeId, t.status),
+  index('challenge_challenger_idx').on(t.challengerId),
+]);
+
+// ── Content (saved stories, phrasebook, etc.) ─────────────────────────────────
+
+export const savedStory = pgTable('saved_story', {
+  id:        serial('id').primaryKey(),
+  userId:    text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  storyId:   text('story_id').notNull(),
+  savedAt:   timestamp('saved_at').notNull().defaultNow(),
+}, (t) => [
+  uniqueIndex('saved_story_unique_idx').on(t.userId, t.storyId),
+]);
+
+export const phrasebookStar = pgTable('phrasebook_star', {
+  id:         serial('id').primaryKey(),
+  userId:     text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  phraseId:   text('phrase_id').notNull(),
+  starredAt:  timestamp('starred_at').notNull().defaultNow(),
+}, (t) => [
+  uniqueIndex('phrasebook_star_unique_idx').on(t.userId, t.phraseId),
+]);
+
+// ── App config (version control, announcements) ───────────────────────────────
+
+export const appConfig = pgTable('app_config', {
+  key:       text('key').primaryKey(),
+  value:     json('value').notNull(),
+  updatedAt: timestamp('updated_at').notNull().defaultNow(),
+});
+
+// ── Audit log (server-side XP/action trail) ───────────────────────────────────
+
+export const auditLog = pgTable('audit_log', {
+  id:         serial('id').primaryKey(),
+  userId:     text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  action:     text('action').notNull(),  // 'xp_award' | 'srs_review' | 'quiz_submit' | 'game_score'
+  xpAwarded:  integer('xp_awarded').notNull().default(0),
+  meta:       json('meta'),
+  createdAt:  timestamp('created_at').notNull().defaultNow(),
+}, (t) => [
+  index('audit_log_user_idx').on(t.userId),
+  index('audit_log_action_idx').on(t.action),
+]);
