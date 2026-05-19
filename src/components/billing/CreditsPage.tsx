@@ -3,6 +3,8 @@ import { ArrowLeft, Zap, RefreshCw } from 'lucide-react';
 import { CREDIT_PACKS, CREDIT_COSTS, formatCredits } from '../../lib/billing/creditTypes';
 import { CreditPackCard } from './CreditPackCard';
 import { useCredits } from '../../hooks/useCredits';
+import { StripePricingTable } from './StripePricingTable';
+import { useAuth } from '../../hooks/useAuth';
 
 interface CreditsPageProps {
   onBack?: () => void;
@@ -10,6 +12,7 @@ interface CreditsPageProps {
 
 export function CreditsPage({ onBack }: CreditsPageProps) {
   const { balance, loading, refresh, openRazorpay } = useCredits();
+  const { user } = useAuth();
   const [razorpaySuccess, setRazorpaySuccess] = useState(false);
 
   const handleRazorpayPending = useCallback(
@@ -122,10 +125,21 @@ export function CreditsPage({ onBack }: CreditsPageProps) {
         </div>
       </div>
 
+      {/* Stripe subscription plans */}
+      <div>
+        <p className="mb-4 px-1 text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
+          Subscription Plans
+        </p>
+        <StripePricingTable
+          customerEmail={user?.email ?? undefined}
+          clientReferenceId={user?.id ?? undefined}
+        />
+      </div>
+
       {/* Pack cards */}
       <div>
         <p className="mb-4 px-1 text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
-          Choose a Pack
+          One-Time Credit Packs
         </p>
         <div className="grid gap-3 sm:grid-cols-2">
           {CREDIT_PACKS.map((pack) => (
