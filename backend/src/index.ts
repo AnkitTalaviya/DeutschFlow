@@ -23,6 +23,10 @@ import deleteAccountRouter from './routes/deleteAccount.js';
 const app  = express();
 const PORT = Number(process.env.PORT ?? 4000);
 
+// ── Serve React frontend FIRST — before all middleware so assets bypass CORS/rate-limit
+const FRONTEND = path.join(process.cwd(), 'dist');
+app.use(express.static(FRONTEND));
+
 // ── CORS ──────────────────────────────────────────────────────────────────────
 const allowedOrigins = (process.env.CORS_ORIGINS ?? 'http://localhost:3000')
   .split(',')
@@ -96,15 +100,11 @@ app.use('/delete-account', deleteAccountRouter);
 // ── Health check ───────────────────────────────────────────────────────────────
 app.get('/health', (_req, res) => res.json({ ok: true, env: process.env.NODE_ENV }));
 
-// ── Serve React frontend (production) ──────────────────────────────────────────
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const FRONTEND = path.resolve(__dirname, '../../dist');
-
-app.use(express.static(FRONTEND));
-
-// SPA fallback — all non-API routes return index.html
+// SPA fallback — non-API routes return index.html so React Router handles them
 app.get('*', (_req, res) => {
-  res.sendFile(path.join(FRONTEND, 'index.html'));
+  res.sendFile(path.join(FRONTEND, 'index.html'), (err) => {
+    if (err) res.status(404).send('Not found');
+  });
 });
 
 // ── Error handler ─────────────────────────────────────────────────────────────
