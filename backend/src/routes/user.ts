@@ -14,8 +14,12 @@ router.get('/me', requireAuth, async (req, res) => {
     const [p] = await db.select().from(profile).where(eq(profile.id, req.userId)).limit(1);
 
     if (!p) {
-      // First time — create profile
-      const [created] = await db.insert(profile).values({ id: req.userId }).returning();
+      // First time — seed profile from Google session data
+      const [created] = await db.insert(profile).values({
+        id:          req.userId,
+        displayName: req.user.name || null,
+        photoURL:    req.user.image || null,
+      }).returning();
       res.json(created);
       return;
     }
