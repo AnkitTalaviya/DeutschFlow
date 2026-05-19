@@ -132,7 +132,7 @@ export function CreditsPage({ onBack }: CreditsPageProps) {
         </p>
         <StripePricingTable
           customerEmail={user?.email ?? undefined}
-          clientReferenceId={user?.id ?? undefined}
+          clientReferenceId={user?.uid ?? undefined}
         />
       </div>
 

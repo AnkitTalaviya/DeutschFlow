@@ -1,15 +1,5 @@
 /// <reference types="vite/client" />
 
-declare namespace JSX {
-  interface IntrinsicElements {
-    'stripe-pricing-table': React.DetailedHTMLProps<React.HTMLAttributes<HTMLElement>, HTMLElement> & {
-      'pricing-table-id': string;
-      'publishable-key': string;
-      'customer-email'?: string;
-      'client-reference-id'?: string;
-    };
-  }
-}
 
 interface ImportMetaEnv {
   readonly VITE_APPWRITE_ENDPOINT?: string;

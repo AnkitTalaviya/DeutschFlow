@@ -168,7 +168,8 @@ export type AppView =
   | 'starred'
   | 'phrasebook'
   | 'daily-tips'
-  | 'games';
+  | 'games'
+  | 'payment-result';
 
 export const TIP_CATEGORIES = [
   'grammar',

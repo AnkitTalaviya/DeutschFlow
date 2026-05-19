@@ -34,6 +34,7 @@ import type { GameToastData } from './hooks/useGameToast';
 import { DailyTipBubble } from './components/tips/DailyTipBubble';
 import { CreditsProvider } from './hooks/useCredits';
 import { CreditsPage } from './components/billing/CreditsPage';
+import { PaymentResultPage } from './components/billing/PaymentResultPage';
 import { AIProviderSetup } from './components/AIProviderSetup';
 import { XpToast } from './components/xp/XpToast';
 import { StreakBadge } from './components/xp/StreakBadge';
@@ -142,6 +143,18 @@ function MainLayout() {
   const { challenges, dismissChallenge } = useGameChallenges();
   const { toast: gameToast, dismissToast: dismissGameToast } = useGameToast();
   const [resultModal, setResultModal] = useState<ChallengeResultData | null>(null);
+  const [paymentResult, setPaymentResult] = useState<'success' | 'cancelled' | null>(null);
+
+  // Detect Stripe redirect query params (?payment=success / ?payment=cancelled)
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const payment = params.get('payment');
+    if (payment === 'success' || payment === 'cancelled') {
+      setPaymentResult(payment);
+      setViewRaw('payment-result');
+      window.history.replaceState({}, '', window.location.pathname);
+    }
+  }, []);
 
   const handleGameToastTap = useCallback((t: GameToastData) => {
     const data = parseChallengeResultFromMeta(t.meta, t.actorDisplayName ?? '', t.actorUid ?? '');
@@ -353,6 +366,14 @@ function MainLayout() {
         return <GamesHub setView={setView} onBack={() => goBack()} />;
       case 'credits':
         return <CreditsPage onBack={() => goBack()} />;
+      case 'payment-result':
+        return (
+          <PaymentResultPage
+            result={paymentResult ?? 'cancelled'}
+            onViewCredits={() => setView('credits')}
+            onTryAgain={() => setView('credits')}
+          />
+        );
       default:
         return <Dashboard setView={setView} />;
     }

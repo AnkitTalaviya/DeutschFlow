@@ -24,6 +24,10 @@ export function CreditPackCard({ pack }: CreditPackCardProps) {
     setError(null);
     try {
       const result = await createCreditCheckout(pack.id, 'stripe', window.location.href);
+      sessionStorage.setItem(
+        'pending_purchase',
+        JSON.stringify({ name: pack.name, credits: pack.credits, priceCents: pack.priceCents }),
+      );
       window.location.href = result.url;
     } catch (e) {
       setError(e instanceof Error ? e.message : 'Payment failed. Please try again.');
