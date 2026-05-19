@@ -24,7 +24,6 @@ export interface CreditTransaction {
   amountCents: number;
   currency: string;
   stripeSessionId?: string;
-  razorpayOrderId?: string;
   status: 'pending' | 'completed' | 'failed';
   createdAt: string;
 }

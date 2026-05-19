@@ -23,7 +23,7 @@ import { validateUsername, normalizeUsername, changeUsernameOnce, suggestUsernam
 import { validateGeminiApiKeyFormat } from '../../lib/ai/validation';
 import { resolveProviderModel } from '../../lib/ai/providers';
 import { CEFR_LEVELS, CEFR_LEVEL_DETAILS } from '../../data/cefrLevels';
-import { COLLECTIONS, DATABASE_ID, databases } from '../../lib/appwrite';
+import { userApi } from '../../lib/api/index';
 import { FollowButton } from '../social/FollowButton';
 import { AvatarPicker, buildAvatarOptions } from '../settings/AvatarPicker';
 import { cn } from '../../lib/utils';
@@ -166,15 +166,7 @@ function AvatarStep({ onNext }: { onNext: () => void }) {
 
   const saveAvatar = async (photoURL: string) => {
     if (!user) return;
-    await databases.updateDocument({
-      databaseId: DATABASE_ID,
-      collectionId: COLLECTIONS.users,
-      documentId: user.uid,
-      data: {
-        photoURL,
-        updatedAt: new Date().toISOString(),
-      },
-    });
+    await userApi.updateMe({ photoURL } as Parameters<typeof userApi.updateMe>[0]);
     setSelectedAvatar(photoURL);
   };
 
@@ -278,12 +270,7 @@ function LevelStep({ onNext }: { onNext: () => void }) {
     if (!user) return;
     setSaving(true);
     try {
-      await databases.updateDocument({
-        databaseId: DATABASE_ID,
-        collectionId: COLLECTIONS.users,
-        documentId: user.uid,
-        data: { level: selected },
-      });
+      await userApi.updateMe({ level: selected } as Parameters<typeof userApi.updateMe>[0]);
       onNext();
     } finally {
       setSaving(false);

@@ -1,7 +1,5 @@
-import { AppwriteException } from 'appwrite';
-
-import { COLLECTIONS, DATABASE_ID, databases, ID, Permission, Query, Role } from '../appwrite';
-import { parseJsonArray, stringifyJson } from '../appwrite/json';
+import { contentApi } from '../api/index';
+import { parseJsonArray } from '../appwrite/json';
 import type {
   ChapterProgressStatus,
   LearningChapter,
@@ -13,31 +11,6 @@ const LOCAL_PREFIX = 'deutschflow:learning-progress:';
 
 function nowIso() {
   return new Date().toISOString();
-}
-
-function getErrorDetails(error: unknown) {
-  const code = error instanceof AppwriteException
-    ? error.code
-    : typeof (error as { code?: unknown })?.code === 'number'
-      ? (error as { code: number }).code
-      : undefined;
-  const message = error instanceof AppwriteException
-    ? error.message
-    : typeof (error as { message?: unknown })?.message === 'string'
-      ? (error as { message: string }).message
-      : '';
-
-  return { code, message };
-}
-
-function isProgressStorageUnavailable(error: unknown) {
-  const { code, message } = getErrorDetails(error);
-  return (
-    code === 400 && /Unknown attribute/i.test(message)
-    || code === 401
-    || code === 404
-    || /collection/i.test(message)
-  );
 }
 
 function localKey(uid: string) {
@@ -136,25 +109,6 @@ function mergeProgressRecords(records: LearningChapterProgress[]) {
   return [...merged.values()];
 }
 
-function toAppwrite(progress: LearningChapterProgress) {
-  return {
-    userId: progress.userId,
-    level: progress.level,
-    chapterId: progress.chapterId,
-    completedActivityIds: stringifyJson(progress.completedActivityIds),
-    quizBestScore: progress.quizBestScore,
-    flashcardsReviewed: progress.flashcardsReviewed,
-    storyCompleted: progress.storyCompleted,
-    pronunciationCompleted: progress.pronunciationCompleted,
-    writingCompleted: progress.writingCompleted,
-    completionPercent: progress.completionPercent,
-    status: progress.status,
-    startedAt: progress.startedAt ?? '',
-    completedAt: progress.completedAt ?? '',
-    lastAccessedAt: progress.lastAccessedAt ?? '',
-    createdAt: progress.createdAt,
-  };
-}
 
 export function createEmptyChapterProgress(
   userId: string,
@@ -223,19 +177,15 @@ export function finalizeChapterProgress(
 
 export async function listLearningChapterProgress(userId: string): Promise<LearningChapterProgress[]> {
   try {
-    const result = await databases.listDocuments({
-      databaseId: DATABASE_ID,
-      collectionId: COLLECTIONS.learningChapterProgress,
-      queries: [Query.equal('userId', userId), Query.limit(100)],
-    });
-
-    const remoteRecords = result.documents.map((doc) => normalizeProgress(doc as unknown as Record<string, unknown>));
+    const rows = await contentApi.chapterProgress() as Array<{
+      chapterId: string; status?: string; completionPercent?: number; quizBestScore?: number;
+    }>;
+    const remoteRecords = rows.map((r) =>
+      normalizeProgress({ userId, chapterId: r.chapterId, status: r.status, completionPercent: r.completionPercent, quizBestScore: r.quizBestScore }),
+    );
     return mergeProgressRecords([...remoteRecords, ...readLocalProgress(userId)]);
-  } catch (error) {
-    if (isProgressStorageUnavailable(error)) {
-      return readLocalProgress(userId);
-    }
-    throw error;
+  } catch {
+    return readLocalProgress(userId);
   }
 }
 
@@ -244,43 +194,17 @@ export async function upsertLearningChapterProgress(
   progress: LearningChapterProgress,
 ): Promise<LearningChapterProgress> {
   const next = finalizeChapterProgress(chapter, progress);
+  writeLocalProgressRecord(next);
 
-  try {
-    if (next.id) {
-      const updated = await databases.updateDocument({
-        databaseId: DATABASE_ID,
-        collectionId: COLLECTIONS.learningChapterProgress,
-        documentId: next.id,
-        data: toAppwrite(next),
-      });
-      const normalized = normalizeProgress(updated as unknown as Record<string, unknown>);
-      writeLocalProgressRecord(normalized);
-      return normalized;
-    }
+  // Sync high-level fields to backend (best-effort)
+  contentApi.updateChapter({
+    chapterId:         next.chapterId,
+    status:            next.status,
+    completionPercent: next.completionPercent,
+    quizBestScore:     next.quizBestScore,
+  }).catch(() => { /* offline / not critical */ });
 
-    const created = await databases.createDocument({
-      databaseId: DATABASE_ID,
-      collectionId: COLLECTIONS.learningChapterProgress,
-      documentId: ID.unique(),
-      data: toAppwrite(next),
-      permissions: [
-        Permission.read(Role.user(next.userId)),
-        Permission.update(Role.user(next.userId)),
-        Permission.delete(Role.user(next.userId)),
-      ],
-    });
-    const normalized = normalizeProgress(created as unknown as Record<string, unknown>);
-    writeLocalProgressRecord(normalized);
-    return normalized;
-  } catch (error) {
-    if (!isProgressStorageUnavailable(error)) {
-      throw error;
-    }
-
-    const localRecord = { ...next, id: next.id ?? `${next.userId}_${next.chapterId}` };
-    writeLocalProgressRecord(localRecord);
-    return localRecord;
-  }
+  return next;
 }
 
 export async function recordLearningActivityProgress({

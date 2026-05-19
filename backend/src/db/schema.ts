@@ -338,6 +338,28 @@ export const appConfig = pgTable('app_config', {
   updatedAt: timestamp('updated_at').notNull().defaultNow(),
 });
 
+// ── Daily tips (AI-generated or manually added) ───────────────────────────────
+
+export const dailyTip = pgTable('daily_tip', {
+  id:          serial('id').primaryKey(),
+  userId:      text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  date:        text('date').notNull(),          // YYYY-MM-DD
+  level:       cefrLevelEnum('level').notNull().default('A1'),
+  category:    text('category').notNull(),
+  title:       text('title').notNull(),
+  tip:         text('tip').notNull(),
+  examples:    json('examples').$type<Array<{ german: string; english: string }>>().default([]),
+  memoryTrick: text('memory_trick'),
+  proTip:      text('pro_tip'),
+  helpful:     boolean('helpful'),              // null = not rated
+  saved:       boolean('saved').notNull().default(false),
+  createdAt:   timestamp('created_at').notNull().defaultNow(),
+}, (t) => [
+  index('daily_tip_user_idx').on(t.userId),
+  index('daily_tip_date_idx').on(t.userId, t.date),
+  index('daily_tip_saved_idx').on(t.userId, t.saved),
+]);
+
 // ── Audit log (server-side XP/action trail) ───────────────────────────────────
 
 export const auditLog = pgTable('audit_log', {

@@ -8,7 +8,6 @@ import {
   useState,
   type ReactNode,
 } from 'react';
-import { COLLECTIONS, DATABASE_ID, databases } from '../lib/appwrite';
 
 import { useAuth } from './useAuth';
 import { useCredits } from './useCredits';
@@ -207,23 +206,8 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
   const [setupState, setSetupState] = useState<AISetupState>('hidden');
   const autoPromptedRef = useRef(false);
 
-  const updateProfileMetadata = useCallback(
-    async (fields: Partial<AIProviderProfileMetadata>) => {
-      if (!user) {
-        return;
-      }
-
-      try {
-        await databases.updateDocument({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.users, documentId: user.uid, data: fields });
-      } catch (error) {
-        console.error('Error updating Gemini metadata:', error);
-      }
-    },
-    [user],
-  );
-
   const persistConfig = useCallback(
-    async (nextConfig: StoredAIProviderConfig | null, skippedAISetup = false) => {
+    async (nextConfig: StoredAIProviderConfig | null, _skippedAISetup = false) => {
       if (!user) {
         setStoredConfig(nextConfig);
         setConnectionStatus('disconnected');
@@ -241,16 +225,14 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
             profile,
           }),
         );
-        await updateProfileMetadata(buildProfileMetadataFromConfig({ config: normalized, skippedAISetup }));
         return;
       }
 
       await clearStoredAIProviderConfig(user.uid);
       setStoredConfig(null);
       setConnectionStatus('disconnected');
-      await updateProfileMetadata(buildProfileMetadataFromConfig({ config: null, skippedAISetup }));
     },
-    [profile, updateProfileMetadata, user],
+    [profile, user],
   );
 
   useEffect(() => {

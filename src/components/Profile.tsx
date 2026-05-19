@@ -17,7 +17,7 @@ import {
   User,
   Volume2,
 } from 'lucide-react';
-import { COLLECTIONS, DATABASE_ID, databases, Query } from '../lib/appwrite';
+import { userApi } from '../lib/api/index';
 
 import { DAILY_GOAL_OPTIONS, CEFR_LEVELS } from '../data/cefrLevels';
 import { useAuth } from '../hooks/useAuth';
@@ -230,13 +230,9 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
 
   useEffect(() => {
     setLoadingLeague(true);
-    databases.listDocuments({
-      databaseId: DATABASE_ID,
-      collectionId: COLLECTIONS.users,
-      queries: [Query.orderDesc('xp'), Query.limit(10)],
-    })
-      .then((result) => {
-        setLeagueUsers(result.documents.map((d) => mapProfileDoc(d.$id, d as unknown as Partial<UserProfile>)));
+    userApi.leaderboard()
+      .then((results) => {
+        setLeagueUsers(results.slice(0, 10).map((u) => mapProfileDoc(u.id, u as unknown as Partial<UserProfile>)));
       })
       .catch((err) => console.error('League load failed:', err))
       .finally(() => setLoadingLeague(false));
@@ -245,7 +241,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
   const updateProfile = async (fields: Record<string, unknown>) => {
     if (!profile) return;
     try {
-      await databases.updateDocument({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.users, documentId: profile.id, data: fields });
+      await userApi.updateMe(fields as Parameters<typeof userApi.updateMe>[0]);
     } catch (error) {
       console.error('Error updating profile:', error);
     }

@@ -1,5 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
-import type { RealtimeSubscription } from 'appwrite';
+import { useEffect, useState } from 'react';
 import { BookOpen, GraduationCap, X } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { motion } from 'motion/react';
@@ -7,10 +6,7 @@ import { motion } from 'motion/react';
 import { useAuth } from '../../hooks/useAuth';
 import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { useFollowState } from '../../hooks/useFollowState';
-import { COLLECTIONS, DATABASE_ID, databases, realtime } from '../../lib/appwrite';
-import { documentChannel } from '../../lib/appwrite/ids';
-import { Query } from 'appwrite';
-import { parseJsonArray } from '../../lib/appwrite/json';
+import { userApi } from '../../lib/api/index';
 import { profileToSocialSummary } from '../../lib/social/followService';
 import { canViewDailyWords } from '../../lib/social/privacy';
 import { FRIEND_WORDS_INTENT_KEY, type FriendWordsIntent } from '../../lib/learn/activityIntents';
@@ -37,67 +33,29 @@ export function UserProfileModal({
   const [profile, setProfile] = useState<SocialUserSummary | null>(null);
   const [loading, setLoading] = useState(true);
   const [activeList, setActiveList] = useState<SocialListType | null>(null);
-  const subRef = useRef<RealtimeSubscription | null>(null);
 
   useEffect(() => {
     setLoading(true);
     let cancelled = false;
 
-    const setup = async () => {
-      try {
-        const [doc, followersRes, followingRes] = await Promise.all([
-          databases.getDocument({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.users, documentId: uid }),
-          databases.listDocuments({
-            databaseId: DATABASE_ID,
-            collectionId: COLLECTIONS.userFollowers,
-            queries: [Query.equal('userId', uid), Query.limit(1)],
-          }),
-          databases.listDocuments({
-            databaseId: DATABASE_ID,
-            collectionId: COLLECTIONS.userFollowing,
-            queries: [Query.equal('userId', uid), Query.limit(1)],
-          }),
-        ]);
-        if (!cancelled) {
-          const raw = doc as unknown as Record<string, unknown>;
-          const summary = profileToSocialSummary({ id: doc.$id, ...raw, todayWords: parseJsonArray(raw.todayWords), completedGrammarTopics: parseJsonArray(raw.completedGrammarTopics) } as unknown as UserProfile);
-          // Override counts with live values from relationship collections — profile doc can be stale
-          summary.followersCount = followersRes.total;
-          summary.followingCount = followingRes.total;
-          setProfile(summary);
-          setLoading(false);
-        }
-
-        const sub = await realtime.subscribe(documentChannel(COLLECTIONS.users, uid), async (response) => {
-          if (response.events.some((e) => e.includes('.update') || e.includes('.create'))) {
-            const raw = response.payload as unknown as Record<string, unknown>;
-            const summary = profileToSocialSummary({ id: uid, ...raw, todayWords: parseJsonArray(raw.todayWords), completedGrammarTopics: parseJsonArray(raw.completedGrammarTopics) } as unknown as UserProfile);
-            // Re-fetch live counts on every profile update
-            const [fwrs, fwng] = await Promise.all([
-              databases.listDocuments({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.userFollowers, queries: [Query.equal('userId', uid), Query.limit(1)] }),
-              databases.listDocuments({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.userFollowing, queries: [Query.equal('userId', uid), Query.limit(1)] }),
-            ]).catch(() => [null, null]);
-            if (fwrs) summary.followersCount = fwrs.total;
-            if (fwng) summary.followingCount = fwng.total;
-            setProfile(summary);
-          } else if (response.events.some((e) => e.includes('.delete'))) {
-            setProfile(null);
-          }
-        });
-
-        if (cancelled) void sub.unsubscribe();
-        else subRef.current = sub;
-      } catch {
+    userApi.getById(uid)
+      .then((data) => {
+        if (cancelled) return;
+        const summary = profileToSocialSummary({
+          ...data,
+          todayWords: data.todayWords ?? [],
+          completedGrammarTopics: data.completedGrammarTopics ?? [],
+        } as unknown as UserProfile);
+        summary.followersCount = data.followersCount;
+        summary.followingCount = data.followingCount;
+        setProfile(summary);
+        setLoading(false);
+      })
+      .catch(() => {
         if (!cancelled) { setProfile(null); setLoading(false); }
-      }
-    };
+      });
 
-    void setup();
-    return () => {
-      cancelled = true;
-      void subRef.current?.unsubscribe();
-      subRef.current = null;
-    };
+    return () => { cancelled = true; };
   }, [uid]);
 
   const isSelf = followState.isSelf || user?.uid === uid;

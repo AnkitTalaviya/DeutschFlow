@@ -1,20 +1,33 @@
-import { Query } from '../appwrite';
-import { COLLECTIONS } from '../appwrite/ids';
 import type { CEFRLevel } from '../../types';
 import type { LearningChapter } from '../../data/learn/learningPathTypes';
 import type { ILearningPathRepository, LearningPathQuery } from './contentTypes';
 import { staleWhileRevalidate } from './contentCache';
-import { listLearningActivities, listPublished, normalizeLearningChapter } from './appwriteContent';
+import { learningContentApi } from '../api/index';
+import { LEARNING_CHAPTERS_BY_LEVEL } from '../../data/learn/index';
+
+const STATIC_CHAPTERS = LEARNING_CHAPTERS_BY_LEVEL as Record<string, LearningChapter[]>;
+
+function mergeChapters(
+  staticChapters: LearningChapter[],
+  backendChapters: LearningChapter[],
+): LearningChapter[] {
+  const byId = new Map<string, LearningChapter>(staticChapters.map((c) => [c.id, c]));
+  for (const chapter of backendChapters) {
+    byId.set(chapter.id, chapter);
+  }
+  return [...byId.values()].sort((a, b) => a.order - b.order);
+}
 
 class LearningPathRepository implements ILearningPathRepository {
   async getChaptersForLevel(level: CEFRLevel): Promise<LearningChapter[]> {
     return staleWhileRevalidate(`learning-chapters:${level}`, async () => {
-      const docs = await listPublished(COLLECTIONS.learningChapters, [
-        Query.equal('level', level),
-        Query.orderAsc('order'),
-      ]);
-
-      return docs.map(normalizeLearningChapter);
+      const staticChapters = STATIC_CHAPTERS[level] ?? [];
+      try {
+        const backendChapters = await learningContentApi.learn(level);
+        return mergeChapters(staticChapters, backendChapters as unknown as LearningChapter[]);
+      } catch {
+        return staticChapters;
+      }
     });
   }
 
@@ -26,18 +39,17 @@ class LearningPathRepository implements ILearningPathRepository {
   async getChapters(query: LearningPathQuery = {}): Promise<LearningChapter[]> {
     if (query.chapterId) {
       return staleWhileRevalidate(`learning-chapter:${query.chapterId}`, async () => {
-        const docs = await listPublished(COLLECTIONS.learningChapters, [
-          Query.equal('chapterId', query.chapterId!),
-          Query.limit(1),
-        ]);
-
-        const chapter = docs[0] ? normalizeLearningChapter(docs[0]) : null;
-        if (!chapter) {
-          return [];
+        // Try backend first
+        try {
+          const chapter = await learningContentApi.learnChapter(query.chapterId!);
+          return [chapter as unknown as LearningChapter];
+        } catch { /* fall through */ }
+        // Search static data
+        for (const chapters of Object.values(STATIC_CHAPTERS)) {
+          const found = chapters.find((c) => c.id === query.chapterId);
+          if (found) return [found];
         }
-
-        const activities = await listLearningActivities(chapter.id);
-        return [{ ...chapter, activities }];
+        return [];
       });
     }
 

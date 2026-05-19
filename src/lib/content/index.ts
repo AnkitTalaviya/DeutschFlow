@@ -2,7 +2,6 @@ export { grammarRepository } from './grammarRepository';
 export { learningPathRepository } from './learningPathRepository';
 export { flashcardRepository } from './flashcardRepository';
 export { storyRepository } from './storyRepository';
-export { executeContentAction } from './contentClient';
 export { getPhrasebookItems } from './phrasebookApi';
 export { getPronunciationPack } from './pronunciationApi';
 export { searchLearningContent } from './searchApi';

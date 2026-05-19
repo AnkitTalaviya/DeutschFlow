@@ -3,14 +3,12 @@ import { motion, AnimatePresence } from 'motion/react';
 import { useTranslation } from 'react-i18next';
 import { Search as SearchIcon, Volume2, Loader2, Sparkles, Star, ChevronLeft, ChevronRight, MessageSquareText } from 'lucide-react';
 import type { AppView } from '../types';
-import { COLLECTIONS, DATABASE_ID, databases, ID, Permission, Query, Role } from '../lib/appwrite';
-import { parseJsonArray, stringifyJson } from '../lib/appwrite/json';
+import { srsApi } from '../lib/api/index';
 import confetti from 'canvas-confetti';
 
-import { getDailyVocabularyCacheKey, getDailyVocabularyDocId, getLegacyDailyVocabularyCacheKey } from '../lib/date';
+import { getDailyVocabularyCacheKey, getLegacyDailyVocabularyCacheKey } from '../lib/date';
 import { buildGermanDictionaryQueryCandidates } from '../lib/dictionaryQueries';
 import { useAuth } from '../hooks/useAuth';
-import { SRS_INITIAL_EASE, SRS_INITIAL_INTERVAL } from '../constants';
 import { cn } from '../lib/utils';
 import { useAIProvider } from '../hooks/useAIProvider';
 import { useAIClient } from '../hooks/useAIClient';
@@ -322,12 +320,8 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
     if (!user) return;
 
     const fetchStarred = async () => {
-      const starredResult = await databases.listDocuments({
-        databaseId: DATABASE_ID,
-        collectionId: COLLECTIONS.srsItems,
-        queries: [Query.equal('userId', user.uid), Query.equal('isStarred', true), Query.limit(500)],
-      });
-      const starred = new Set(starredResult.documents.map((d) => d.word as string));
+      const cards = await srsApi.all();
+      const starred = new Set(cards.filter((c) => c.isStarred).map((c) => c.word));
       setStarredWords(starred);
     };
 
@@ -522,8 +516,6 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
 
       const requestScope = `${user.uid}:${profile.level}`;
       const isFirstLoadForScope = dailyScopeLoadedRef.current !== requestScope;
-      const dailyDocId = getDailyVocabularyDocId(profile.level);
-      const dailyDocKey = `${user.uid}_${dailyDocId}`.slice(0, 36);
       const dailyCacheKey = getDailyVocabularyCacheKey(profile.level);
       const legacyCacheKey = getLegacyDailyVocabularyCacheKey(profile.level);
 
@@ -547,35 +539,6 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
             persistDailyWords(profile.level, parsedWords);
             void topUpDailyVocabularyBuffer({
               existingWords: parsedWords,
-              requestScope,
-              targetCount: INITIAL_DAILY_BATCH_SIZE,
-            });
-            return;
-          }
-        }
-
-        let storedPayloadRaw: unknown = null;
-        try {
-          const dailyDoc = await databases.getDocument({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.dailyVocab, documentId: dailyDocKey });
-          storedPayloadRaw = (dailyDoc as unknown as Record<string, unknown>).words;
-        } catch { /* 404 = no doc yet */ }
-        if (dailyScopeRef.current !== requestScope) {
-          return;
-        }
-
-        if (storedPayloadRaw !== null) {
-          const storedPayload = storedPayloadRaw as unknown;
-          const storedWords = sanitizeDailyVocabularyEntries(parseJsonArray<AIDailyVocabularyEntry>(storedPayload));
-          if (storedWords.length > 0 || !client) {
-            dailyWordsRef.current = storedWords;
-            setDailyWords(storedWords);
-            if (isFirstLoadForScope) {
-              setDailyWordIndex(0);
-              dailyScopeLoadedRef.current = requestScope;
-            }
-            persistDailyWords(profile.level, storedWords);
-            void topUpDailyVocabularyBuffer({
-              existingWords: storedWords,
               requestScope,
               targetCount: INITIAL_DAILY_BATCH_SIZE,
             });
@@ -609,33 +572,6 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
         setDailyWordIndex(0);
         dailyScopeLoadedRef.current = requestScope;
         persistDailyWords(profile.level, initialWords);
-
-        // Keep Firestore limited to the initial batch for the day and store overflow locally.
-        try {
-          await databases.createDocument({
-            databaseId: DATABASE_ID,
-            collectionId: COLLECTIONS.dailyVocab,
-            documentId: dailyDocKey,
-            data: {
-              userId: user.uid,
-              date: dailyDocId,
-              level: profile.level,
-              words: stringifyJson(initialWords),
-              generatedAt: new Date().toISOString(),
-            },
-            permissions: [Permission.read(Role.user(user.uid)), Permission.update(Role.user(user.uid))],
-          }).catch(() => {
-            // If doc already exists (race condition), try update instead
-            return databases.updateDocument({
-              databaseId: DATABASE_ID,
-              collectionId: COLLECTIONS.dailyVocab,
-              documentId: dailyDocKey,
-              data: { words: stringifyJson(initialWords), generatedAt: new Date().toISOString() },
-            });
-          });
-        } catch (persistError) {
-          console.warn('Could not persist the initial daily vocabulary batch:', persistError);
-        }
       } catch (loadError) {
         console.error('Daily vocab error:', loadError);
         setDailyError(formatProviderError(loadError));
@@ -821,66 +757,26 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
     setAdding(true);
 
     try {
-      const existingDocs = await databases.listDocuments({
-        databaseId: DATABASE_ID,
-        collectionId: COLLECTIONS.srsItems,
-        queries: [Query.equal('userId', user.uid), Query.equal('word', result.word)],
-      });
+      const allCards = await srsApi.all();
+      const existing = allCards.find((c) => c.word === result.word);
 
       if (isStarred) {
-        await Promise.all(
-          existingDocs.documents.map((entry) =>
-            databases.updateDocument({
-              databaseId: DATABASE_ID,
-              collectionId: COLLECTIONS.srsItems,
-              documentId: entry.$id,
-              data: { isStarred: false },
-            }),
-          ),
-        );
-
+        if (existing) await srsApi.star(existing.id, false);
         const nextStarred = new Set(starredWords);
         nextStarred.delete(result.word);
         setStarredWords(nextStarred);
       } else {
-        if (existingDocs.documents.length === 0) {
-          await databases.createDocument({
-            databaseId: DATABASE_ID,
-            collectionId: COLLECTIONS.srsItems,
-            documentId: ID.unique(),
-            data: {
-              userId: user.uid,
-              word: result.word,
-              translation: result.translation,
-              example: result.example,
-              pronunciation: result.pronunciation,
-              nextReview: new Date().toISOString(),
-              interval: SRS_INITIAL_INTERVAL,
-              easeFactor: SRS_INITIAL_EASE,
-              repetitionCount: 0,
-              isStarred: true,
-              createdAt: new Date().toISOString(),
-            },
-            permissions: [Permission.read(Role.user(user.uid)), Permission.write(Role.user(user.uid))],
-          });
+        if (existing) {
+          await srsApi.star(existing.id, true);
         } else {
-          await Promise.all(
-            existingDocs.documents.map((entry) =>
-              databases.updateDocument({
-                databaseId: DATABASE_ID,
-                collectionId: COLLECTIONS.srsItems,
-                documentId: entry.$id,
-                data: {
-                  translation: result.translation,
-                  example: result.example,
-                  pronunciation: result.pronunciation,
-                  isStarred: true,
-                },
-              }),
-            ),
-          );
+          await srsApi.create({
+            word: result.word,
+            translation: result.translation,
+            example: result.example,
+            pronunciation: result.pronunciation,
+            isStarred: true,
+          });
         }
-
         const nextStarred = new Set(starredWords);
         nextStarred.add(result.word);
         setStarredWords(nextStarred);

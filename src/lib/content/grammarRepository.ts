@@ -1,87 +1,59 @@
-import { Query } from '../appwrite';
-import { COLLECTIONS } from '../appwrite/ids';
 import type { CEFRLevel } from '../../types';
+import type { GrammarTopic } from '../../types/grammar';
 import type { GrammarTopicDefinition } from '../../data/grammarTopics';
 import type { IGrammarRepository, GrammarQuery } from './contentTypes';
+import { GRAMMAR_TOPICS_BY_LEVEL, adaptBackendGrammarTopic } from '../../data/grammarTopics';
 import { staleWhileRevalidate } from './contentCache';
-import {
-  getPublishedById,
-  listAll,
-  listGrammarQuizQuestions,
-  listPublished,
-  normalizeGrammarTopic,
-} from './appwriteContent';
+import { learningContentApi } from '../api/index';
 
-const loadedLevels = new Set<CEFRLevel>();
-
-// One-time session bust: clear any stale empty grammar-topic cache entries so
-// seeded content becomes visible without a manual localStorage wipe.
-(function bustEmptyGrammarCache() {
-  if (typeof window === 'undefined') return;
-  const CACHE_PREFIX = 'deutschflow:content-cache:grammar-topics:';
-  for (const level of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) {
-    const key = CACHE_PREFIX + level;
-    try {
-      const raw = window.localStorage.getItem(key);
-      if (raw) {
-        const record = JSON.parse(raw) as { value: unknown };
-        if (Array.isArray(record.value) && record.value.length === 0) {
-          window.localStorage.removeItem(key);
-        }
-      }
-    } catch { /* ignore */ }
+function mergeTopics(
+  staticTopics: GrammarTopicDefinition[],
+  backendTopics: GrammarTopicDefinition[],
+): GrammarTopicDefinition[] {
+  const byId = new Map<string, GrammarTopicDefinition>(staticTopics.map((t) => [t.id, t]));
+  for (const topic of backendTopics) {
+    byId.set(topic.id, topic);
   }
-})();
+  return [...byId.values()];
+}
 
 class GrammarRepository implements IGrammarRepository {
+  private loadedLevels = new Set<CEFRLevel>();
+
   isLevelLoaded(level: CEFRLevel): boolean {
-    return loadedLevels.has(level);
+    return this.loadedLevels.has(level);
   }
 
   async getTopicsForLevel(level: CEFRLevel): Promise<GrammarTopicDefinition[]> {
     const topics = await staleWhileRevalidate(`grammar-topics:${level}`, async () => {
-      let docs = await listPublished(COLLECTIONS.grammarTopics, [
-        Query.equal('level', level),
-        Query.orderAsc('order'),
-      ]);
-
-      // Fallback: if isPublished filter returned nothing, try without it.
-      // This catches cases where the isPublished attribute/index isn't set up,
-      // or where documents were seeded without isPublished = true.
-      if (docs.length === 0) {
-        console.warn(`[grammarRepository] isPublished filter returned 0 docs for ${level} — retrying without filter`);
-        const fallbackDocs = await listAll(COLLECTIONS.grammarTopics, [
-          Query.equal('level', level),
-          Query.orderAsc('order'),
-        ]);
-        if (fallbackDocs.length > 0) {
-          console.warn(`[grammarRepository] Fallback found ${fallbackDocs.length} docs for ${level} (isPublished filter is the problem)`);
-        } else {
-          console.warn(`[grammarRepository] No docs found for ${level} even without filter — collection may be empty or inaccessible`);
-        }
-        docs = fallbackDocs;
+      const staticTopics = GRAMMAR_TOPICS_BY_LEVEL[level] ?? [];
+      try {
+        const backendRaw = await learningContentApi.grammar(level);
+        const backendTopics = (backendRaw as GrammarTopic[]).map(adaptBackendGrammarTopic);
+        return mergeTopics(staticTopics, backendTopics);
+      } catch {
+        return staticTopics;
       }
-
-      return docs.map((doc) => normalizeGrammarTopic(doc));
     });
-    loadedLevels.add(level);
+    this.loadedLevels.add(level);
     return topics;
   }
 
   async getTopicById(id: string): Promise<GrammarTopicDefinition | null> {
     return staleWhileRevalidate(`grammar-topic:${id}`, async () => {
-      const direct = await getPublishedById(COLLECTIONS.grammarTopics, id);
-      const doc = direct ?? (await listPublished(COLLECTIONS.grammarTopics, [
-        Query.equal('topicId', id),
-        Query.limit(1),
-      ]))[0];
-
-      if (!doc) {
+      // Search all levels' cached lists first
+      for (const level of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as CEFRLevel[]) {
+        const staticTopics = GRAMMAR_TOPICS_BY_LEVEL[level] ?? [];
+        const found = staticTopics.find((t) => t.id === id);
+        if (found) return found;
+      }
+      // Try backend directly
+      try {
+        const raw = await learningContentApi.grammarTopic(id);
+        return adaptBackendGrammarTopic(raw as unknown as GrammarTopic);
+      } catch {
         return null;
       }
-
-      const questions = await listGrammarQuizQuestions(id);
-      return normalizeGrammarTopic(doc, questions);
     });
   }
 

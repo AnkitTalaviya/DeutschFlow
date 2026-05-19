@@ -20,8 +20,7 @@ import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { useGrammarProgress } from '../../hooks/useGrammarProgress';
 import { useGrammarTopic } from '../../hooks/useGrammarTopics';
 import { useGrammarQuiz } from '../../hooks/useGrammarQuiz';
-import { COLLECTIONS, DATABASE_ID, databases } from '../../lib/appwrite';
-import { stringifyJson, parseJsonArray } from '../../lib/appwrite/json';
+import { parseJsonArray } from '../../lib/appwrite/json';
 import { learningPathRepository } from '../../lib/content/learningPathRepository';
 import { saveQuizAttempt, updateTopicQuizProgress } from '../../lib/grammar/quizProgressService';
 import { claimDailyReward, quizXp, recordActivity } from '../../lib/progress/activityRewards';
@@ -206,17 +205,6 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
           progress?.quizBestScore ?? null,
           progress?.quizAttemptsCount ?? 0,
         );
-        // Denormalize passed topics onto the public user profile for social display
-        if (result.score >= 80) {
-          const existing = profile?.completedGrammarTopics ?? parseJsonArray<string>(null);
-          const next = [topic.title, ...existing.filter((t) => t !== topic.title)].slice(0, 20);
-          void databases.updateDocument({
-            databaseId: DATABASE_ID,
-            collectionId: COLLECTIONS.users,
-            documentId: user.uid,
-            data: { completedGrammarTopics: stringifyJson(next) },
-          });
-        }
         // Award XP for quiz attempt — once per quiz per day, tiered by score
         if (claimDailyReward(`grammar_quiz:${topic.id}`)) {
           void recordActivity({

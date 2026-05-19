@@ -21,7 +21,6 @@ import {
   RotateCcw,
   Star,
 } from 'lucide-react';
-import { COLLECTIONS, DATABASE_ID, databases, ID, Permission, Query, Role } from '../lib/appwrite';
 import { parseJsonArray, stringifyJson } from '../lib/appwrite/json';
 import { useAuth } from '../hooks/useAuth';
 import { cn } from '../lib/utils';
@@ -183,65 +182,29 @@ export function AIStoryGenerator() {
     }
   }, []);
 
+  const localStoriesKey = user ? `df:ai-stories:${user.uid}` : null;
+
   useEffect(() => {
-    const fetchStories = async () => {
-      if (!user) return;
+    if (!localStoriesKey) return;
+    try {
+      const raw = localStorage.getItem(localStoriesKey);
+      if (raw) setSavedStories(JSON.parse(raw) as typeof savedStories);
+    } catch { /* ignore */ }
+  }, [localStoriesKey]);
 
-      try {
-        const result = await databases.listDocuments({
-          databaseId: DATABASE_ID,
-          collectionId: COLLECTIONS.savedStories,
-          queries: [Query.equal('userId', user.uid), Query.orderDesc('createdAt'), Query.limit(50)],
-        });
-        const fetched = result.documents.map((d) => normalizeStoredStory(d as unknown as Record<string, unknown>));
-        setSavedStories(fetched);
-      } catch (err) {
-        console.error('Error fetching saved stories:', err);
-      }
-    };
-
-    void fetchStories();
-  }, [user]);
-
-  const toggleSaveStory = async () => {
-    if (!story || !user) return;
+  const toggleSaveStory = () => {
+    if (!story || !user || !localStoriesKey) return;
     const isSaved = savedStories.some((saved) => saved.title === story.title);
 
-    try {
-      if (isSaved) {
-        setSavedStories((prev) => prev.filter((saved) => saved.title !== story.title));
-        const toDelete = await databases.listDocuments({
-          databaseId: DATABASE_ID,
-          collectionId: COLLECTIONS.savedStories,
-          queries: [Query.equal('userId', user.uid), Query.equal('title', story.title), Query.limit(10)],
-        });
-        await Promise.all(
-          toDelete.documents.map((d) =>
-            databases.deleteDocument({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.savedStories, documentId: d.$id }),
-          ),
-        );
-      } else {
-        const newStory = {
-          ...story,
-          createdAt: new Date().toISOString(),
-          level: profile?.level || 'A1',
-        };
-        setSavedStories((prev) => [newStory, ...prev]);
-        await databases.createDocument({
-          databaseId: DATABASE_ID,
-          collectionId: COLLECTIONS.savedStories,
-          documentId: ID.unique(),
-          data: {
-            ...newStory,
-            userId: user.uid,
-            vocabulary: stringifyJson(newStory.vocabulary),
-            grammar: stringifyJson(newStory.grammar),
-          },
-          permissions: [Permission.read(Role.user(user.uid)), Permission.delete(Role.user(user.uid))],
-        });
-      }
-    } catch (err) {
-      console.error('Error toggling story save:', err);
+    if (isSaved) {
+      const next = savedStories.filter((saved) => saved.title !== story.title);
+      setSavedStories(next);
+      localStorage.setItem(localStoriesKey, JSON.stringify(next));
+    } else {
+      const newStory = { ...story, createdAt: new Date().toISOString(), level: profile?.level || 'A1' };
+      const next = [newStory, ...savedStories];
+      setSavedStories(next);
+      localStorage.setItem(localStoriesKey, JSON.stringify(next.slice(0, 50)));
     }
   };
 

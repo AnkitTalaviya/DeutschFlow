@@ -61,7 +61,7 @@ function buildUserProfile(
     usernameLower:       apiProfile.username?.toLowerCase() ?? undefined,
     searchableName:      apiProfile.displayName?.toLowerCase() ?? undefined,
     usernameLocked:      false,
-    onboardingCompleted: false,
+    onboardingCompleted: localStorage.getItem(`df:onboarding:${apiProfile.id}`) === 'done',
     displayName:         apiProfile.displayName ?? appUser.displayName ?? 'New Learner',
     photoURL:            apiProfile.photoURL ?? appUser.photoURL ?? '',
     level:               apiProfile.level ?? 'A1',

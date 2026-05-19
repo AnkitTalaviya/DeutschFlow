@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { COLLECTIONS, DATABASE_ID, databases, Query } from '../lib/appwrite';
+import { userApi } from '../lib/api/index';
 import { ArrowLeft, Flame, Search, Trophy, Users, UserSearch } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import { useTranslation } from 'react-i18next';
@@ -80,9 +80,9 @@ export function Social({
 
   useEffect(() => {
     setLoadingLeague(true);
-    databases.listDocuments({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.users, queries: [Query.orderDesc('xp'), Query.limit(10)] })
-      .then((result) => {
-        setTopUsers(result.documents.map((d) => mapProfileDoc(d.$id, d as unknown as Partial<UserProfile>)));
+    userApi.leaderboard()
+      .then((results) => {
+        setTopUsers(results.slice(0, 10).map((u) => mapProfileDoc(u.id, u as unknown as Partial<UserProfile>)));
       })
       .catch((leagueError) => {
         console.error('Loading league failed:', leagueError);

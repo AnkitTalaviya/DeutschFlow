@@ -39,7 +39,6 @@ import { XpToast } from './components/xp/XpToast';
 import { StreakBadge } from './components/xp/StreakBadge';
 import { useLearningSession } from './hooks/useLearningSession';
 import { modalRegistry } from './lib/navigation/modalRegistry';
-import { COLLECTIONS, DATABASE_ID, databases } from './lib/appwrite';
 import { AppView } from './types';
 import { cn } from './lib/utils';
 import { applyThemePreference, getStoredThemePreference } from './lib/preferences';
@@ -257,21 +256,8 @@ function MainLayout() {
 
   const completeOnboarding = useCallback(async () => {
     if (profile) {
-      try {
-        await databases.updateDocument({
-          databaseId: DATABASE_ID,
-          collectionId: COLLECTIONS.users,
-          documentId: profile.id,
-          data: {
-            onboardingCompleted: true,
-            updatedAt: new Date().toISOString(),
-          },
-        });
-      } catch (error) {
-        console.error('Could not mark onboarding complete:', error);
-      }
+      localStorage.setItem(`df:onboarding:${profile.id}`, 'done');
     }
-
     setIsOnboarding(false);
   }, [profile]);
 

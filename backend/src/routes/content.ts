@@ -4,6 +4,11 @@ import { z } from 'zod';
 import { db } from '../db/client.js';
 import { appConfig, chapterProgress, phrasebookStar, savedStory } from '../db/schema.js';
 import { requireAuth } from '../middleware/auth.js';
+import { ALL_GRAMMAR_TOPICS, getGrammarTopicsByLevel, getGrammarTopicById } from '../content/grammar/index.js';
+import { ALL_FLASHCARDS, getFlashcardsByLevel, getFlashcardsByTheme, getFlashcardThemes } from '../content/flashcards/index.js';
+import { PHRASEBOOK_SCENARIOS } from '../content/phrasebook/index.js';
+import { ALL_CHAPTERS, getChaptersByLevel, getChapterById } from '../content/learn/index.js';
+import { ACHIEVEMENTS } from '../content/achievements/index.js';
 
 const router = Router();
 
@@ -146,6 +151,101 @@ router.delete('/phrasebook-stars/:phraseId', requireAuth, async (req, res) => {
   } catch (err) {
     res.status(500).json({ error: 'Failed to unstar phrase.' });
   }
+});
+
+// ── Static content endpoints ──────────────────────────────────────────────────
+
+// GET /api/content/grammar?level=A1
+router.get('/grammar', (_req, res) => {
+  const level = _req.query.level as string | undefined;
+  if (level) {
+    const valid = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+    if (!valid.includes(level)) {
+      res.status(400).json({ error: 'Invalid level.' });
+      return;
+    }
+    res.json(getGrammarTopicsByLevel(level as 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2'));
+  } else {
+    res.json(ALL_GRAMMAR_TOPICS);
+  }
+});
+
+// GET /api/content/grammar/:id
+router.get('/grammar/:id', (req, res) => {
+  const topic = getGrammarTopicById(req.params.id);
+  if (!topic) {
+    res.status(404).json({ error: 'Grammar topic not found.' });
+    return;
+  }
+  res.json(topic);
+});
+
+// GET /api/content/flashcards?level=A1&theme=Greetings
+router.get('/flashcards', (_req, res) => {
+  const level = _req.query.level as string | undefined;
+  const theme = _req.query.theme as string | undefined;
+  const valid = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+
+  if (level && !valid.includes(level)) {
+    res.status(400).json({ error: 'Invalid level.' });
+    return;
+  }
+
+  let cards = level
+    ? getFlashcardsByLevel(level as 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2')
+    : ALL_FLASHCARDS;
+
+  if (theme) {
+    cards = getFlashcardsByTheme(theme, level as 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2' | undefined);
+  }
+
+  res.json(cards);
+});
+
+// GET /api/content/flashcard-themes?level=A1
+router.get('/flashcard-themes', (_req, res) => {
+  const level = _req.query.level as string | undefined;
+  const valid = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+  if (level && !valid.includes(level)) {
+    res.status(400).json({ error: 'Invalid level.' });
+    return;
+  }
+  res.json(getFlashcardThemes(level as 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2' | undefined));
+});
+
+// GET /api/content/phrasebook
+router.get('/phrasebook', (_req, res) => {
+  res.json(PHRASEBOOK_SCENARIOS);
+});
+
+// GET /api/content/learn?level=A1
+router.get('/learn', (_req, res) => {
+  const level = _req.query.level as string | undefined;
+  if (level) {
+    const valid = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+    if (!valid.includes(level)) {
+      res.status(400).json({ error: 'Invalid level.' });
+      return;
+    }
+    res.json(getChaptersByLevel(level as 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2'));
+  } else {
+    res.json(ALL_CHAPTERS);
+  }
+});
+
+// GET /api/content/learn/:id
+router.get('/learn/:id', (req, res) => {
+  const chapter = getChapterById(req.params.id);
+  if (!chapter) {
+    res.status(404).json({ error: 'Chapter not found.' });
+    return;
+  }
+  res.json(chapter);
+});
+
+// GET /api/content/achievements
+router.get('/achievements', (_req, res) => {
+  res.json(ACHIEVEMENTS);
 });
 
 export default router;

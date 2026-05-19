@@ -40,7 +40,7 @@ function createTopic(topic: GrammarTopicDefinition) {
   return topic;
 }
 
-function createTopicFromGrammarPack(topic: GrammarTopic): GrammarTopicDefinition {
+export function adaptBackendGrammarTopic(topic: GrammarTopic): GrammarTopicDefinition {
   const multipleChoiceQuestions: GrammarQuizQuestionDefinition[] = (topic.practice.multipleChoice ?? [])
     .slice(0, 2)
     .map((question, index) => ({
@@ -2014,8 +2014,8 @@ export const GRAMMAR_TOPICS_BY_LEVEL: Record<CEFRLevel, GrammarTopicDefinition[]
       ],
     }),
   ],
-  A2: a2Grammar.map(createTopicFromGrammarPack),
-  B1: b1Grammar.map(createTopicFromGrammarPack),
+  A2: a2Grammar.map(adaptBackendGrammarTopic),
+  B1: b1Grammar.map(adaptBackendGrammarTopic),
   B2: [],
   C1: [],
   C2: [],
@@ -2051,7 +2051,7 @@ export async function loadGrammarTopicsForLevel(level: CEFRLevel) {
   }
 
   lazyGrammarTopicPromises[level] ??= loader().then((topics) => {
-    const convertedTopics = topics.map(createTopicFromGrammarPack);
+    const convertedTopics = topics.map(adaptBackendGrammarTopic);
     GRAMMAR_TOPICS_BY_LEVEL[level] = convertedTopics;
     refreshGrammarTopicFlat();
     return convertedTopics;

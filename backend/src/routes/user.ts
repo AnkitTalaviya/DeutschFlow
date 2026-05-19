@@ -1,8 +1,8 @@
 import { Router } from 'express';
-import { eq } from 'drizzle-orm';
+import { count, eq } from 'drizzle-orm';
 import { z } from 'zod';
 import { db } from '../db/client.js';
-import { profile, srsItem, studySession, credits } from '../db/schema.js';
+import { profile, srsItem, studySession, credits, user, userFollowing, grammarProgress } from '../db/schema.js';
 import { requireAuth } from '../middleware/auth.js';
 
 const router = Router();
@@ -141,6 +141,56 @@ router.get('/search', requireAuth, async (req, res) => {
   } catch (err) {
     console.error('[GET /user/search]', err);
     res.status(500).json({ error: 'Failed to search users.' });
+  }
+});
+
+// ── GET /api/user/:id — public profile for any user ──────────────────────────
+
+router.get('/:id', requireAuth, async (req, res) => {
+  try {
+    const { id } = req.params as { id: string };
+    const [p, followersRow, followingRow, grammarRows] = await Promise.all([
+      db.select({
+        id:          profile.id,
+        displayName: profile.displayName,
+        username:    profile.username,
+        photoURL:    profile.photoURL,
+        level:       profile.level,
+        xp:          profile.xp,
+        streak:      profile.streak,
+        todayWords:  profile.todayWords,
+        lastActive:  profile.lastActive,
+      }).from(profile).where(eq(profile.id, id)).limit(1),
+      db.select({ n: count() }).from(userFollowing).where(eq(userFollowing.followingId, id)),
+      db.select({ n: count() }).from(userFollowing).where(eq(userFollowing.followerId, id)),
+      db.select({ topicId: grammarProgress.topicId })
+        .from(grammarProgress)
+        .where(eq(grammarProgress.userId, id)),
+    ]);
+
+    if (!p[0]) { res.status(404).json({ error: 'User not found.' }); return; }
+
+    res.json({
+      ...p[0],
+      followersCount:          followersRow[0]?.n ?? 0,
+      followingCount:          followingRow[0]?.n ?? 0,
+      completedGrammarTopics:  grammarRows.map((r) => r.topicId),
+    });
+  } catch (err) {
+    console.error('[GET /user/:id]', err);
+    res.status(500).json({ error: 'Failed to load user profile.' });
+  }
+});
+
+// ── DELETE /api/user/me — delete account + all data (cascades) ────────────────
+
+router.delete('/me', requireAuth, async (req, res) => {
+  try {
+    await db.delete(user).where(eq(user.id, req.userId));
+    res.json({ deleted: true });
+  } catch (err) {
+    console.error('[DELETE /user/me]', err);
+    res.status(500).json({ error: 'Failed to delete account.' });
   }
 });
 

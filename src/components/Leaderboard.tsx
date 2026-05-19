@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { COLLECTIONS, DATABASE_ID, databases, Query } from '../lib/appwrite';
+import { userApi } from '../lib/api/index';
 import { UserProfile } from '../types';
 import { Trophy, Medal, Users, Flame } from 'lucide-react';
 import { cn } from '../lib/utils';
@@ -16,12 +16,7 @@ export function Leaderboard() {
 
   useEffect(() => {
     const fetchLeaderboard = async () => {
-      const result = await databases.listDocuments({
-        databaseId: DATABASE_ID,
-        collectionId: COLLECTIONS.users,
-        queries: [Query.orderDesc('xp'), Query.limit(10)],
-      });
-      const fetched = result.documents.map((d) => ({ id: d.$id, ...d } as unknown as UserProfile));
+      const fetched = (await userApi.leaderboard()).slice(0, 10) as unknown as UserProfile[];
       setTopUsers(fetched);
       setLoading(false);
     };

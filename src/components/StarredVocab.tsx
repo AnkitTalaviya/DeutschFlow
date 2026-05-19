@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'motion/react';
 import { Star, ArrowLeft, Volume2, Search, Brain, Loader2, Sparkles } from 'lucide-react';
-import { COLLECTIONS, DATABASE_ID, databases, Query } from '../lib/appwrite';
+import { srsApi } from '../lib/api/index';
 import { useAuth } from '../hooks/useAuth';
 import { SRSItem, AppView } from '../types';
 import { cn } from '../lib/utils';
@@ -18,13 +18,10 @@ export function StarredVocab({ setView, onBack }: { setView: (view: AppView) => 
     const fetchStarred = async () => {
       if (!user) return;
       try {
-        const result = await databases.listDocuments({
-          databaseId: DATABASE_ID,
-          collectionId: COLLECTIONS.srsItems,
-          queries: [Query.equal('userId', user.uid), Query.equal('isStarred', true), Query.limit(500)],
-        });
-        const fetched = result.documents
-          .map((d) => ({ id: d.$id, ...d } as unknown as SRSItem))
+        const all = await srsApi.all();
+        const fetched = all
+          .filter((c) => c.isStarred)
+          .map((c) => c as unknown as SRSItem)
           .sort((a, b) => a.word.localeCompare(b.word, 'de', { sensitivity: 'base' }));
         setItems(fetched);
       } catch (err) {
@@ -40,7 +37,7 @@ export function StarredVocab({ setView, onBack }: { setView: (view: AppView) => 
   const toggleStar = async (itemId: string, currentStarred: boolean) => {
     if (!user) return;
     try {
-      await databases.updateDocument({ databaseId: DATABASE_ID, collectionId: COLLECTIONS.srsItems, documentId: itemId, data: { isStarred: !currentStarred } });
+      await srsApi.star(itemId, !currentStarred);
       setItems(prev => prev.filter(i => i.id !== itemId));
     } catch (err) {
       console.error("Error toggling star:", err);

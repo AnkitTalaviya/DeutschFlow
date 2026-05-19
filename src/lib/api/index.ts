@@ -151,9 +151,18 @@ export interface GameChallenge {
 
 // ── User ──────────────────────────────────────────────────────────────────────
 
+export interface PublicUserProfile extends UserProfile {
+  followersCount: number;
+  followingCount: number;
+  completedGrammarTopics: string[];
+  todayWords: Array<{ word: string; translation: string }>;
+}
+
 export const userApi = {
   me:          () => api.get<UserProfile>('/api/user/me'),
   updateMe:    (data: Partial<UserProfile>) => api.patch<UserProfile>('/api/user/me', data),
+  deleteMe:    () => api.delete<{ deleted: boolean }>('/api/user/me'),
+  getById:     (id: string) => api.get<PublicUserProfile>(`/api/user/${encodeURIComponent(id)}`),
   stats:       () => api.get<UserStats>('/api/user/stats'),
   leaderboard: () => api.get<UserProfile[]>('/api/user/leaderboard'),
   search:      (q: string) => api.get<UserProfile[]>(`/api/user/search?q=${encodeURIComponent(q)}`),
@@ -242,7 +251,7 @@ export const socialApi = {
   unfollow:        (targetId: string) => api.delete<{ following: boolean }>(`/api/social/follow/${targetId}`),
 };
 
-// ── Content ───────────────────────────────────────────────────────────────────
+// ── Content (user data) ────────────────────────────────────────────────────────
 
 export const contentApi = {
   versionConfig:      () => api.get<unknown>('/api/content/version-config'),
@@ -254,4 +263,143 @@ export const contentApi = {
   phrasebookStars:    () => api.get<unknown[]>('/api/content/phrasebook-stars'),
   starPhrase:         (phraseId: string) => api.post<unknown>(`/api/content/phrasebook-stars/${phraseId}`),
   unstarPhrase:       (phraseId: string) => api.delete<unknown>(`/api/content/phrasebook-stars/${phraseId}`),
+};
+
+// ── Learning Content (static, served from backend TypeScript files) ────────────
+
+export type CEFRLevel = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
+
+export interface BackendGrammarTopic {
+  id: string;
+  level: CEFRLevel;
+  category: string;
+  title: string;
+  shortDescription: string;
+  whyItMatters: string;
+  difficulty: 'easy' | 'medium' | 'hard';
+  estimatedMinutes: number;
+  prerequisites?: string[];
+  lesson: Record<string, unknown>;
+  practice: Record<string, unknown>;
+  reviewCards?: { front: string; back: string }[];
+  relatedTopics?: string[];
+  tags?: string[];
+}
+
+export interface BackendFlashcard {
+  id: string;
+  level: CEFRLevel;
+  theme: string;
+  word: string;
+  translation: string;
+  article?: string;
+  gender?: string;
+  plural?: string;
+  partOfSpeech: string;
+  pronunciation?: string;
+  examples: { de: string; en: string }[];
+  tags: string[];
+  source: 'static';
+}
+
+export interface BackendPhrasebookPhrase {
+  id: string;
+  german: string;
+  english: string;
+  level: CEFRLevel;
+  pronunciation?: string;
+  tags?: string[];
+}
+
+export interface BackendPhrasebookScenario {
+  id: string;
+  label: string;
+  description: string;
+  phrases: BackendPhrasebookPhrase[];
+}
+
+export interface BackendLearningChapter {
+  id: string;
+  level: CEFRLevel;
+  order: number;
+  title: string;
+  subtitle: string;
+  realLifeGoal: string;
+  estimatedMinutes: number;
+  difficulty: 'easy' | 'medium' | 'hard';
+  outcomes: string[];
+  grammarTopicIds: string[];
+  vocabThemes: string[];
+  activities: unknown[];
+  completionRules: Record<string, unknown>;
+}
+
+export interface BackendAchievement {
+  id: string;
+  name: string;
+  description: string;
+  milestone: string;
+  icon?: string;
+  xpReward?: number;
+}
+
+export const learningContentApi = {
+  grammar:         (level?: CEFRLevel) =>
+    api.get<BackendGrammarTopic[]>(`/api/content/grammar${level ? `?level=${level}` : ''}`),
+  grammarTopic:    (id: string) =>
+    api.get<BackendGrammarTopic>(`/api/content/grammar/${encodeURIComponent(id)}`),
+  flashcards:      (level?: CEFRLevel, theme?: string) => {
+    const params = new URLSearchParams();
+    if (level) params.set('level', level);
+    if (theme) params.set('theme', theme);
+    const qs = params.toString();
+    return api.get<BackendFlashcard[]>(`/api/content/flashcards${qs ? `?${qs}` : ''}`);
+  },
+  flashcardThemes: (level?: CEFRLevel) =>
+    api.get<string[]>(`/api/content/flashcard-themes${level ? `?level=${level}` : ''}`),
+  phrasebook:      () =>
+    api.get<BackendPhrasebookScenario[]>('/api/content/phrasebook'),
+  learn:           (level?: CEFRLevel) =>
+    api.get<BackendLearningChapter[]>(`/api/content/learn${level ? `?level=${level}` : ''}`),
+  learnChapter:    (id: string) =>
+    api.get<BackendLearningChapter>(`/api/content/learn/${encodeURIComponent(id)}`),
+  achievements:    () =>
+    api.get<BackendAchievement[]>('/api/content/achievements'),
+};
+
+// ── Daily Tips ────────────────────────────────────────────────────────────────
+
+export interface BackendDailyTip {
+  id: number;
+  userId: string;
+  date: string;
+  level: CEFRLevel;
+  category: string;
+  title: string;
+  tip: string;
+  examples: Array<{ german: string; english: string }>;
+  memoryTrick: string | null;
+  proTip: string | null;
+  helpful: boolean | null;
+  saved: boolean;
+  createdAt: string;
+}
+
+export const tipsApi = {
+  today:   () => api.get<BackendDailyTip | null>('/api/tips/today'),
+  history: (savedOnly?: boolean) =>
+    api.get<BackendDailyTip[]>(`/api/tips/history${savedOnly ? '?saved=true' : ''}`),
+  create:  (data: {
+    date: string;
+    level: CEFRLevel;
+    category: string;
+    title: string;
+    tip: string;
+    examples?: Array<{ german: string; english: string }>;
+    memoryTrick?: string;
+    proTip?: string;
+  }) => api.post<BackendDailyTip>('/api/tips', data),
+  update:  (id: number, data: { helpful?: boolean | null; saved?: boolean }) =>
+    api.patch<BackendDailyTip>(`/api/tips/${id}`, data),
+  delete:  (id: number) => api.delete<{ deleted: boolean }>(`/api/tips/${id}`),
 };
