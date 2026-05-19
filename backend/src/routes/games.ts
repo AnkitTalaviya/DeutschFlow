@@ -14,7 +14,7 @@ const GAME_LABELS: Record<string, string> = {
   'spelling-bee': 'Spelling Bee',
   'word-scramble':'Word Scramble',
 };
-const MAX_SCORE_PER_WORD = 50;
+const MAX_SCORE_PER_WORD = 300;  // games award 100-125 base + time bonus per word
 const MAX_WORD_COUNT     = 50;
 
 // ── GET /api/games/challenges/pending — incoming challenges ───────────────────
