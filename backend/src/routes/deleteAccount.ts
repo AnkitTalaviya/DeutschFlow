@@ -11,7 +11,9 @@ router.get('/', (_req, res) => {
 export default router;
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Self-contained HTML page (no external CSS/JS dependencies)
+// Self-contained HTML — uses the same Google OAuth that the mobile app uses.
+// Flow: "Sign in with Google" → better-auth callback sets session cookie
+//       → page reloads, detects session → shows delete confirmation button.
 // ─────────────────────────────────────────────────────────────────────────────
 
 const PAGE_HTML = `<!DOCTYPE html>
@@ -40,7 +42,7 @@ const PAGE_HTML = `<!DOCTYPE html>
       border-radius: 16px;
       padding: 40px 36px;
       width: 100%;
-      max-width: 440px;
+      max-width: 420px;
     }
 
     .logo {
@@ -61,59 +63,45 @@ const PAGE_HTML = `<!DOCTYPE html>
       font-size: 20px;
     }
 
-    .logo-name {
-      font-size: 20px;
-      font-weight: 700;
-      color: #f8fafc;
-    }
+    .logo-name { font-size: 20px; font-weight: 700; color: #f8fafc; }
 
-    h1 {
-      font-size: 22px;
-      font-weight: 700;
-      color: #f8fafc;
-      margin-bottom: 8px;
-    }
+    h1 { font-size: 22px; font-weight: 700; color: #f8fafc; margin-bottom: 8px; }
 
     .subtitle {
       font-size: 14px;
       color: #94a3b8;
-      margin-bottom: 28px;
-      line-height: 1.5;
+      margin-bottom: 24px;
+      line-height: 1.55;
     }
 
-    .data-list {
+    .data-box {
       background: #0f172a;
       border: 1px solid #334155;
       border-radius: 10px;
-      padding: 16px;
-      margin-bottom: 28px;
+      padding: 14px 16px;
+      margin-bottom: 24px;
     }
 
-    .data-list p {
-      font-size: 12px;
-      font-weight: 600;
+    .data-box p {
+      font-size: 11px;
+      font-weight: 700;
       color: #64748b;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.07em;
       margin-bottom: 10px;
     }
 
-    .data-list ul {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
+    .data-box ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
 
-    .data-list li {
+    .data-box li {
       font-size: 13px;
       color: #cbd5e1;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 9px;
     }
 
-    .data-list li::before {
+    .data-box li::before {
       content: '';
       width: 6px;
       height: 6px;
@@ -122,269 +110,290 @@ const PAGE_HTML = `<!DOCTYPE html>
       flex-shrink: 0;
     }
 
-    label {
-      display: block;
-      font-size: 13px;
-      font-weight: 600;
-      color: #94a3b8;
-      margin-bottom: 6px;
-    }
-
-    input {
-      width: 100%;
-      background: #0f172a;
-      border: 1px solid #334155;
-      border-radius: 8px;
-      color: #f1f5f9;
-      font-size: 15px;
-      padding: 11px 14px;
-      margin-bottom: 14px;
-      outline: none;
-      transition: border-color 0.15s;
-    }
-
-    input:focus { border-color: #6366f1; }
-    input::placeholder { color: #475569; }
-
     .btn {
       width: 100%;
       border: none;
-      border-radius: 8px;
+      border-radius: 10px;
       font-size: 15px;
       font-weight: 600;
-      padding: 13px;
+      padding: 13px 16px;
       cursor: pointer;
       transition: opacity 0.15s, transform 0.1s;
-    }
-
-    .btn:active { transform: scale(0.98); }
-    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
-
-    .btn-primary {
-      background: #6366f1;
-      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
       margin-bottom: 10px;
     }
 
-    .btn-primary:hover:not(:disabled) { opacity: 0.88; }
+    .btn:active { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+
+    .btn-google {
+      background: #fff;
+      color: #1e293b;
+    }
+
+    .btn-google:hover:not(:disabled) { background: #f1f5f9; }
 
     .btn-danger {
       background: #ef4444;
       color: #fff;
+      margin-top: 4px;
     }
 
-    .btn-danger:hover:not(:disabled) { opacity: 0.88; }
+    .btn-danger:hover:not(:disabled) { background: #dc2626; }
 
     .btn-ghost {
       background: transparent;
-      color: #94a3b8;
+      color: #64748b;
       border: 1px solid #334155;
+      font-size: 14px;
     }
 
-    .btn-ghost:hover { background: #1e293b; }
+    .btn-ghost:hover { color: #94a3b8; border-color: #475569; }
 
-    .message {
+    .user-pill {
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 10px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .user-pill img {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #334155;
+    }
+
+    .user-info { flex: 1; min-width: 0; }
+    .user-name { font-size: 14px; font-weight: 600; color: #f1f5f9; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .user-email { font-size: 12px; color: #64748b; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    .warn-box {
+      background: #431407;
+      border: 1px solid #7c2d12;
       border-radius: 8px;
       padding: 12px 14px;
       font-size: 13px;
-      margin-bottom: 16px;
-      display: none;
-    }
-
-    .message.error   { background: #450a0a; border: 1px solid #7f1d1d; color: #fca5a5; }
-    .message.success { background: #052e16; border: 1px solid #14532d; color: #86efac; }
-    .message.visible { display: block; }
-
-    .step { display: none; }
-    .step.active { display: block; }
-
-    #step-confirm h2 {
-      font-size: 18px;
-      font-weight: 700;
-      color: #f8fafc;
-      margin-bottom: 8px;
-    }
-
-    #step-confirm p {
-      font-size: 14px;
-      color: #94a3b8;
-      margin-bottom: 24px;
+      color: #fdba74;
+      margin-bottom: 20px;
       line-height: 1.5;
     }
 
-    .divider {
-      height: 1px;
-      background: #334155;
-      margin: 20px 0;
+    .message {
+      border-radius: 8px;
+      padding: 11px 14px;
+      font-size: 13px;
+      margin-bottom: 14px;
+      display: none;
+      line-height: 1.4;
     }
+
+    .message.error   { background: #450a0a; border: 1px solid #7f1d1d; color: #fca5a5; display: block; }
+    .message.success { background: #052e16; border: 1px solid #14532d; color: #86efac; display: block; }
+
+    .step { display: none; }
+    .step.active { display: block; }
 
     .footer {
       text-align: center;
       font-size: 12px;
       color: #475569;
-      margin-top: 24px;
+      margin-top: 22px;
     }
+
+    .footer a { color: #6366f1; text-decoration: none; }
 
     .spinner {
-      display: inline-block;
-      width: 14px;
-      height: 14px;
-      border: 2px solid rgba(255,255,255,0.3);
-      border-top-color: #fff;
+      width: 16px; height: 16px;
+      border: 2px solid rgba(0,0,0,0.15);
+      border-top-color: #1e293b;
       border-radius: 50%;
       animation: spin 0.6s linear infinite;
-      margin-right: 6px;
-      vertical-align: middle;
+      flex-shrink: 0;
     }
 
+    .btn-danger .spinner { border-color: rgba(255,255,255,0.3); border-top-color: #fff; }
+
     @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* Google icon SVG */
+    .g-icon { width: 20px; height: 20px; flex-shrink: 0; }
   </style>
 </head>
 <body>
-  <div class="card">
-    <div class="logo">
-      <div class="logo-icon">🇩🇪</div>
-      <span class="logo-name">DeutschFlow</span>
-    </div>
-
-    <!-- Step 1: Sign in -->
-    <div id="step-login" class="step active">
-      <h1>Delete Your Account</h1>
-      <p class="subtitle">Sign in to confirm your identity before permanently deleting your account and all associated data.</p>
-
-      <div class="data-list">
-        <p>What gets deleted</p>
-        <ul>
-          <li>Profile, display name, and settings</li>
-          <li>All SRS flashcards and review history</li>
-          <li>XP, streak, and grammar progress</li>
-          <li>Daily tips and saved phrases</li>
-          <li>Study sessions and billing records</li>
-        </ul>
-      </div>
-
-      <div id="msg-login" class="message error"></div>
-
-      <label for="email">Email address</label>
-      <input id="email" type="email" placeholder="you@example.com" autocomplete="email" />
-
-      <label for="password">Password</label>
-      <input id="password" type="password" placeholder="Your password" autocomplete="current-password" />
-
-      <button class="btn btn-primary" id="btn-login" onclick="signIn()">Continue</button>
-    </div>
-
-    <!-- Step 2: Confirm deletion -->
-    <div id="step-confirm" class="step">
-      <h2>⚠️ Permanently delete account?</h2>
-      <p>This action <strong>cannot be undone</strong>. All your learning progress, flashcards, streaks, and personal data will be erased immediately.</p>
-
-      <div id="msg-confirm" class="message error"></div>
-
-      <button class="btn btn-danger" id="btn-delete" onclick="deleteAccount()">Yes, delete my account</button>
-      <div class="divider"></div>
-      <button class="btn btn-ghost" onclick="goBack()">Cancel — keep my account</button>
-    </div>
-
-    <!-- Step 3: Done -->
-    <div id="step-done" class="step">
-      <div style="text-align:center; padding: 16px 0;">
-        <div style="font-size:48px; margin-bottom:16px;">✓</div>
-        <h1 style="margin-bottom:8px;">Account deleted</h1>
-        <p class="subtitle" style="margin-bottom:0">Your account and all associated data have been permanently removed.</p>
-      </div>
-    </div>
-
-    <p class="footer">DeutschFlow · <a href="mailto:support@deutschflow.app" style="color:#6366f1; text-decoration:none;">support@deutschflow.app</a></p>
+<div class="card">
+  <div class="logo">
+    <div class="logo-icon">🇩🇪</div>
+    <span class="logo-name">DeutschFlow</span>
   </div>
 
-  <script>
-    const API = '';  // same origin
+  <!-- Step 1: Not signed in — show Google button -->
+  <div id="step-login" class="step active">
+    <h1>Delete Your Account</h1>
+    <p class="subtitle">Sign in with the same Google account you use in the app to permanently delete your account and all data.</p>
 
-    function show(stepId) {
-      document.querySelectorAll('.step').forEach(s => s.classList.remove('active'));
-      document.getElementById(stepId).classList.add('active');
-    }
+    <div class="data-box">
+      <p>What gets permanently deleted</p>
+      <ul>
+        <li>Profile, display name &amp; settings</li>
+        <li>All SRS flashcards &amp; review history</li>
+        <li>XP, streak &amp; grammar progress</li>
+        <li>Daily tips &amp; saved phrases</li>
+        <li>Study sessions &amp; purchase records</li>
+      </ul>
+    </div>
 
-    function showMsg(id, text, type) {
-      const el = document.getElementById(id);
-      el.textContent = text;
-      el.className = 'message ' + type + ' visible';
-    }
+    <div id="msg-login" class="message"></div>
 
-    function clearMsg(id) {
-      const el = document.getElementById(id);
-      el.className = 'message';
-    }
+    <button class="btn btn-google" id="btn-google" onclick="signInWithGoogle()">
+      <svg class="g-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+        <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+        <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
+        <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+      </svg>
+      Continue with Google
+    </button>
+  </div>
 
-    function setLoading(btnId, loading, label) {
-      const btn = document.getElementById(btnId);
-      btn.disabled = loading;
-      btn.innerHTML = loading ? '<span class="spinner"></span>' + label : label;
-    }
+  <!-- Step 2: Signed in — show user info + confirm delete -->
+  <div id="step-confirm" class="step">
+    <h1>Delete Your Account</h1>
+    <p class="subtitle">You are signed in as:</p>
 
-    function goBack() { show('step-login'); }
+    <div class="user-pill" id="user-pill">
+      <img id="user-photo" src="" alt="" onerror="this.style.display='none'" />
+      <div class="user-info">
+        <div class="user-name" id="user-name">—</div>
+        <div class="user-email" id="user-email">—</div>
+      </div>
+    </div>
 
-    async function signIn() {
-      clearMsg('msg-login');
-      const email    = document.getElementById('email').value.trim();
-      const password = document.getElementById('password').value;
+    <div class="warn-box">
+      ⚠️ This action is <strong>permanent and cannot be undone.</strong> All your learning progress, flashcards, and data will be erased immediately.
+    </div>
 
-      if (!email || !password) {
-        showMsg('msg-login', 'Please enter your email and password.', 'error');
-        return;
-      }
+    <div id="msg-confirm" class="message"></div>
 
-      setLoading('btn-login', true, 'Signing in…');
-      try {
-        const res = await fetch(API + '/api/auth/sign-in/email', {
-          method:      'POST',
-          credentials: 'include',
-          headers:     { 'Content-Type': 'application/json' },
-          body:        JSON.stringify({ email, password }),
-        });
+    <button class="btn btn-danger" id="btn-delete" onclick="deleteAccount()">
+      Delete my account permanently
+    </button>
+    <button class="btn btn-ghost" onclick="cancelDelete()">Cancel — keep my account</button>
+  </div>
 
-        if (!res.ok) {
-          const body = await res.json().catch(() => ({}));
-          throw new Error(body.message || body.error || 'Invalid email or password.');
-        }
+  <!-- Step 3: Done -->
+  <div id="step-done" class="step">
+    <div style="text-align:center;padding:16px 0 8px">
+      <div style="font-size:52px;margin-bottom:16px">✓</div>
+      <h1 style="margin-bottom:10px">Account deleted</h1>
+      <p class="subtitle" style="margin-bottom:0">Your account and all associated data have been permanently removed from DeutschFlow.</p>
+    </div>
+  </div>
 
+  <p class="footer">DeutschFlow · <a href="mailto:support@deutschflow.app">support@deutschflow.app</a></p>
+</div>
+
+<script>
+  const API = '';
+
+  function show(id) {
+    document.querySelectorAll('.step').forEach(s => s.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+  }
+
+  function showMsg(id, text, type) {
+    const el = document.getElementById(id);
+    el.textContent = text;
+    el.className = 'message ' + type;
+  }
+
+  function setLoading(btnId, loading, html) {
+    const btn = document.getElementById(btnId);
+    btn.disabled = loading;
+    btn.innerHTML = loading
+      ? '<span class="spinner"></span>' + html
+      : html;
+  }
+
+  // ── Check if already signed in ──────────────────────────────────────────────
+  async function checkSession() {
+    try {
+      const res = await fetch(API + '/api/auth/get-session', { credentials: 'include' });
+      if (!res.ok) return;
+      const data = await res.json();
+      if (data?.user) {
+        populateUser(data.user);
         show('step-confirm');
-      } catch (err) {
-        showMsg('msg-login', err.message || 'Sign-in failed. Please try again.', 'error');
-      } finally {
-        setLoading('btn-login', false, 'Continue');
       }
+    } catch { /* not signed in */ }
+  }
+
+  function populateUser(u) {
+    document.getElementById('user-name').textContent  = u.name  || 'Unknown';
+    document.getElementById('user-email').textContent = u.email || '';
+    if (u.image) document.getElementById('user-photo').src = u.image;
+  }
+
+  // ── Google OAuth via better-auth ─────────────────────────────────────────────
+  async function signInWithGoogle() {
+    setLoading('btn-google', true, 'Continue with Google');
+    try {
+      const res = await fetch(API + '/api/auth/sign-in/social', {
+        method:      'POST',
+        credentials: 'include',
+        headers:     { 'Content-Type': 'application/json' },
+        body:        JSON.stringify({
+          provider:    'google',
+          callbackURL: window.location.href,
+        }),
+      });
+
+      const data = await res.json();
+      if (data?.url) {
+        window.location.href = data.url;   // redirect to Google consent screen
+      } else {
+        throw new Error(data?.message || 'Failed to start sign-in.');
+      }
+    } catch (err) {
+      showMsg('msg-login', err.message || 'Sign-in failed. Please try again.', 'error');
+      setLoading('btn-google', false,
+        '<svg class="g-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>Continue with Google');
     }
+  }
 
-    async function deleteAccount() {
-      clearMsg('msg-confirm');
-      setLoading('btn-delete', true, 'Deleting…');
-      try {
-        const res = await fetch(API + '/api/user/me', {
-          method:      'DELETE',
-          credentials: 'include',
-        });
-
-        if (!res.ok) {
-          const body = await res.json().catch(() => ({}));
-          throw new Error(body.error || 'Deletion failed. Please try again.');
-        }
-
-        show('step-done');
-      } catch (err) {
-        showMsg('msg-confirm', err.message || 'Deletion failed. Please try again.', 'error');
-      } finally {
-        setLoading('btn-delete', false, 'Yes, delete my account');
+  // ── Delete account ───────────────────────────────────────────────────────────
+  async function deleteAccount() {
+    setLoading('btn-delete', true, 'Deleting…');
+    try {
+      const res = await fetch(API + '/api/user/me', {
+        method:      'DELETE',
+        credentials: 'include',
+      });
+      if (!res.ok) {
+        const body = await res.json().catch(() => ({}));
+        throw new Error(body.error || 'Deletion failed. Please try again.');
       }
+      show('step-done');
+    } catch (err) {
+      showMsg('msg-confirm', err.message, 'error');
+      setLoading('btn-delete', false, 'Delete my account permanently');
     }
+  }
 
-    // Allow Enter key in inputs
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' && document.getElementById('step-login').classList.contains('active')) {
-        signIn();
-      }
-    });
-  </script>
+  function cancelDelete() {
+    show('step-login');
+  }
+
+  // Check session on load (handles redirect back from Google)
+  checkSession();
+</script>
 </body>
 </html>`;
