@@ -15,7 +15,8 @@ import grammarRouter from './routes/grammar.js';
 import gamesRouter   from './routes/games.js';
 import socialRouter  from './routes/social.js';
 import contentRouter from './routes/content.js';
-import tipsRouter    from './routes/tips.js';
+import tipsRouter          from './routes/tips.js';
+import deleteAccountRouter from './routes/deleteAccount.js';
 
 const app  = express();
 const PORT = Number(process.env.PORT ?? 4000);
@@ -88,6 +89,7 @@ app.use('/api/games',    gamesRouter);
 app.use('/api/social',   socialRouter);
 app.use('/api/content',  contentRouter);
 app.use('/api/tips',     tipsRouter);
+app.use('/delete-account', deleteAccountRouter);
 
 // ── Health check ───────────────────────────────────────────────────────────────
 app.get('/health', (_req, res) => res.json({ ok: true, env: process.env.NODE_ENV }));
