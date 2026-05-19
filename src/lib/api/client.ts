@@ -7,7 +7,8 @@
  *  - Reads the backend URL from VITE_BACKEND_URL
  */
 
-const BASE = (import.meta.env.VITE_BACKEND_URL ?? 'http://localhost:4000').replace(/\/$/, '');
+// Empty string = same origin (production). Localhost = local dev via VITE_BACKEND_URL.
+const BASE = (import.meta.env.VITE_BACKEND_URL ?? '').replace(/\/$/, '');
 
 export class ApiError extends Error {
   constructor(

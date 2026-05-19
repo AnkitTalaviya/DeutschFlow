@@ -1,6 +1,8 @@
 import 'dotenv/config';
 import express, { type Request, type Response } from 'express';
 import cors from 'cors';
+import { fileURLToPath } from 'url';
+import path from 'path';
 import rateLimit from 'express-rate-limit';
 import { toNodeHandler } from 'better-auth/node';
 import { auth } from './auth.js';
@@ -94,8 +96,16 @@ app.use('/delete-account', deleteAccountRouter);
 // ── Health check ───────────────────────────────────────────────────────────────
 app.get('/health', (_req, res) => res.json({ ok: true, env: process.env.NODE_ENV }));
 
-// ── 404 ───────────────────────────────────────────────────────────────────────
-app.use((_req, res: Response) => res.status(404).json({ error: 'Not found.' }));
+// ── Serve React frontend (production) ──────────────────────────────────────────
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const FRONTEND = path.resolve(__dirname, '../../dist');
+
+app.use(express.static(FRONTEND));
+
+// SPA fallback — all non-API routes return index.html
+app.get('*', (_req, res) => {
+  res.sendFile(path.join(FRONTEND, 'index.html'));
+});
 
 // ── Error handler ─────────────────────────────────────────────────────────────
 app.use((err: Error, _req: Request, res: Response, _next: unknown) => {
