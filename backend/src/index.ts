@@ -28,10 +28,14 @@ const FRONTEND = path.join(process.cwd(), 'dist');
 app.use(express.static(FRONTEND));
 
 // ── CORS ──────────────────────────────────────────────────────────────────────
-const allowedOrigins = (process.env.CORS_ORIGINS ?? 'http://localhost:3000')
-  .split(',')
-  .map((s) => s.trim())
-  .filter(Boolean);
+// Always allow the app's own origin (BASE_URL) so same-origin browser requests
+// aren't rejected by the CORS middleware when they include an Origin header.
+const allowedOrigins = [
+  process.env.BASE_URL,
+  ...(process.env.CORS_ORIGINS ?? 'http://localhost:3000').split(','),
+]
+  .map((s) => s?.trim())
+  .filter(Boolean) as string[];
 
 app.use(cors({
   origin:      (origin, cb) => {
