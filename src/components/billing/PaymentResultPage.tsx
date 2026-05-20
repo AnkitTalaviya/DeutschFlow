@@ -1,6 +1,7 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { CheckCircle2, XCircle, Zap, ArrowLeft, RefreshCw } from 'lucide-react';
 import { useCredits } from '../../hooks/useCredits';
+import { billingApi } from '../../lib/api/index';
 import { formatCredits, formatPrice } from '../../lib/billing/creditTypes';
 
 interface PendingPurchase {
@@ -15,24 +16,10 @@ interface PaymentResultPageProps {
   onTryAgain: () => void;
 }
 
-const MAX_POLL_RETRIES = 10;
-const POLL_INTERVAL_MS = 2000;
-
 export function PaymentResultPage({ result, onViewCredits, onTryAgain }: PaymentResultPageProps) {
   const { balance, loading, refresh } = useCredits();
   const [purchase, setPurchase] = useState<PendingPurchase | null>(null);
-  const [polling, setPolling] = useState(false);
-  const pollRef = useRef<ReturnType<typeof setInterval> | null>(null);
-  const retriesRef = useRef(0);
-
-  // Stop polling once balance is confirmed
-  useEffect(() => {
-    if (balance > 0 && pollRef.current) {
-      clearInterval(pollRef.current);
-      pollRef.current = null;
-      setPolling(false);
-    }
-  }, [balance]);
+  const [verifying, setVerifying] = useState(false);
 
   useEffect(() => {
     const raw = sessionStorage.getItem('pending_purchase');
@@ -42,28 +29,21 @@ export function PaymentResultPage({ result, onViewCredits, onTryAgain }: Payment
     if (result !== 'success') return;
 
     sessionStorage.removeItem('pending_purchase');
-    retriesRef.current = 0;
-    setPolling(true);
-    void refresh();
 
-    // Poll every 2s for up to 20s — Stripe webhook is async and may arrive after redirect
-    pollRef.current = setInterval(() => {
-      retriesRef.current += 1;
-      if (retriesRef.current >= MAX_POLL_RETRIES) {
-        clearInterval(pollRef.current!);
-        pollRef.current = null;
-        setPolling(false);
-        return;
-      }
+    // Read the session_id Stripe embeds in the success URL
+    const params = new URLSearchParams(window.location.search);
+    const sessionId = params.get('session_id');
+
+    if (sessionId) {
+      setVerifying(true);
+      billingApi.verifyCheckout(sessionId)
+        .then(() => refresh())
+        .catch(() => refresh())  // always refresh even on verify error
+        .finally(() => setVerifying(false));
+    } else {
+      // Fallback: no session_id (old links / direct nav) — just refresh
       void refresh();
-    }, POLL_INTERVAL_MS);
-
-    return () => {
-      if (pollRef.current) {
-        clearInterval(pollRef.current);
-        pollRef.current = null;
-      }
-    };
+    }
   }, [result, refresh]);
 
   const isSuccess = result === 'success';
@@ -125,7 +105,7 @@ export function PaymentResultPage({ result, onViewCredits, onTryAgain }: Payment
               <p className="text-[10px] font-black uppercase tracking-widest text-indigo-500 dark:text-indigo-400">
                 New Balance
               </p>
-              {loading || (polling && balance === 0) ? (
+              {loading || verifying ? (
                 <div className="mt-1 flex items-center gap-2">
                   <div className="h-8 w-28 animate-pulse rounded-lg bg-indigo-100 dark:bg-indigo-900/40" />
                   <span className="text-[10px] font-bold text-indigo-400 dark:text-indigo-500">Confirming…</span>

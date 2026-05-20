@@ -151,7 +151,7 @@ router.post('/checkout', requireAuth, async (req, res) => {
         quantity: 1,
       }],
       metadata:    { userId: req.userId, packId: pack.id, credits: String(pack.credits) },
-      success_url: `${parsed.data.returnUrl}?payment=success`,
+      success_url: `${parsed.data.returnUrl}?payment=success&session_id={CHECKOUT_SESSION_ID}`,
       cancel_url:  `${parsed.data.returnUrl}?payment=cancelled`,
     });
 
@@ -170,6 +170,79 @@ router.post('/checkout', requireAuth, async (req, res) => {
   } catch (err) {
     console.error('[POST /billing/checkout]', err);
     res.status(500).json({ error: 'Failed to create checkout session.' });
+  }
+});
+
+// ── POST /api/billing/verify-checkout — confirm payment without webhook ──────
+// Called by the frontend after Stripe redirects back with session_id.
+// Idempotent: safe to call multiple times for the same session.
+
+const VerifySchema = z.object({ sessionId: z.string() });
+
+router.post('/verify-checkout', requireAuth, async (req, res) => {
+  try {
+    const parsed = VerifySchema.safeParse(req.body);
+    if (!parsed.success) {
+      res.status(400).json({ error: 'sessionId is required.' });
+      return;
+    }
+    const { sessionId } = parsed.data;
+
+    // Check if we already processed this session
+    const [existingTxn] = await db.select().from(transaction)
+      .where(eq(transaction.stripeSessionId, sessionId)).limit(1);
+
+    if (existingTxn?.status === 'completed') {
+      const [creditRow] = await db.select().from(credits)
+        .where(eq(credits.userId, req.userId)).limit(1);
+      res.json({ credited: false, balance: creditRow?.balance ?? 0 });
+      return;
+    }
+
+    // Retrieve and verify the session from Stripe
+    const sess = await stripe.checkout.sessions.retrieve(sessionId);
+
+    if (sess.payment_status !== 'paid' || sess.mode !== 'payment') {
+      res.status(400).json({ error: 'Payment not completed.' });
+      return;
+    }
+
+    const { userId, credits: creditStr } = sess.metadata ?? {};
+    const creditAmount = Number(creditStr);
+
+    if (!userId || userId !== req.userId || !creditAmount) {
+      res.status(403).json({ error: 'Session mismatch or invalid credits.' });
+      return;
+    }
+
+    // Credit the account (upsert)
+    const [existingCredits] = await db.select().from(credits)
+      .where(eq(credits.userId, req.userId)).limit(1);
+    const now = new Date();
+    let newBalance: number;
+
+    if (existingCredits) {
+      newBalance = existingCredits.balance + creditAmount;
+      await db.update(credits)
+        .set({ balance: newBalance, totalPurchased: existingCredits.totalPurchased + creditAmount, updatedAt: now })
+        .where(eq(credits.userId, req.userId));
+    } else {
+      newBalance = creditAmount;
+      await db.insert(credits).values({ userId: req.userId, balance: creditAmount, totalPurchased: creditAmount, updatedAt: now });
+    }
+
+    // Mark transaction as completed
+    if (existingTxn) {
+      await db.update(transaction)
+        .set({ status: 'completed', completedAt: now })
+        .where(eq(transaction.stripeSessionId, sessionId));
+    }
+
+    console.log(`[verify-checkout] credited ${creditAmount} to user ${req.userId} session=${sessionId}`);
+    res.json({ credited: true, balance: newBalance });
+  } catch (err) {
+    console.error('[POST /billing/verify-checkout]', err);
+    res.status(500).json({ error: 'Failed to verify payment.' });
   }
 });
 

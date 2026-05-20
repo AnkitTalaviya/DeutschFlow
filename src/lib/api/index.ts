@@ -215,10 +215,12 @@ export const aiApi = {
 // ── Billing ───────────────────────────────────────────────────────────────────
 
 export const billingApi = {
-  packs:    () => api.get<unknown[]>('/api/billing/packs'),
-  credits:  () => api.get<{ balance: number; totalPurchased: number }>('/api/billing/credits'),
-  checkout: (packId: string, returnUrl: string) =>
+  packs:          () => api.get<unknown[]>('/api/billing/packs'),
+  credits:        () => api.get<{ balance: number; totalPurchased: number }>('/api/billing/credits'),
+  checkout:       (packId: string, returnUrl: string) =>
     api.post<{ url: string }>('/api/billing/checkout', { packId, returnUrl }),
+  verifyCheckout: (sessionId: string) =>
+    api.post<{ credited: boolean; balance: number }>('/api/billing/verify-checkout', { sessionId }),
 };
 
 // ── Grammar ───────────────────────────────────────────────────────────────────
