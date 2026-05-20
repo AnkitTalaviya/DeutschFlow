@@ -20,7 +20,6 @@ Never wrap JSON in markdown code fences.`;
 export const aiSchemas = {
   wordEnrichment: {
     type: 'object',
-    additionalProperties: false,
     properties: {
       translation: { type: 'string' },
       pronunciation: { type: 'string' },
@@ -30,7 +29,6 @@ export const aiSchemas = {
   } satisfies JSONSchema,
   storyResult: {
     type: 'object',
-    additionalProperties: false,
     properties: {
       title: { type: 'string' },
       content: { type: 'string' },
@@ -39,7 +37,6 @@ export const aiSchemas = {
         type: 'array',
         items: {
           type: 'object',
-          additionalProperties: false,
           properties: {
             word: { type: 'string' },
             translation: { type: 'string' },
@@ -53,7 +50,6 @@ export const aiSchemas = {
         type: 'array',
         items: {
           type: 'object',
-          additionalProperties: false,
           properties: {
             point: { type: 'string' },
             explanation: { type: 'string' },
@@ -67,7 +63,6 @@ export const aiSchemas = {
   } satisfies JSONSchema,
   grammarExplanation: {
     type: 'object',
-    additionalProperties: false,
     properties: {
       topic: { type: 'string' },
       explanation: { type: 'string' },
@@ -79,7 +74,6 @@ export const aiSchemas = {
         type: 'array',
         items: {
           type: 'object',
-          additionalProperties: false,
           properties: {
             german: { type: 'string' },
             english: { type: 'string' },
@@ -98,7 +92,6 @@ export const aiSchemas = {
     type: 'array',
     items: {
       type: 'object',
-      additionalProperties: false,
       properties: {
         word: { type: 'string' },
         translation: { type: 'string' },
@@ -117,7 +110,6 @@ export const aiSchemas = {
   } satisfies JSONSchema,
   dictionaryLookup: {
     type: 'object',
-    additionalProperties: false,
     properties: {
       word: { type: 'string' },
       translation: { type: 'string' },
@@ -136,7 +128,6 @@ export const aiSchemas = {
         type: 'array',
         items: {
           type: 'object',
-          additionalProperties: false,
           properties: {
             german: { type: 'string' },
             english: { type: 'string' },
@@ -149,7 +140,6 @@ export const aiSchemas = {
   } satisfies JSONSchema,
   flashcardEnrichment: {
     type: 'object',
-    additionalProperties: false,
     properties: {
       word: { type: 'string' },
       translation: { type: 'string' },
@@ -165,11 +155,8 @@ export const aiSchemas = {
       },
       examples: {
         type: 'array',
-        minItems: 1,
-        maxItems: 2,
         items: {
           type: 'object',
-          additionalProperties: false,
           properties: {
             de: { type: 'string' },
             en: { type: 'string' },
@@ -184,7 +171,6 @@ export const aiSchemas = {
     type: 'array',
     items: {
       type: 'object',
-      additionalProperties: false,
       properties: {
         word: { type: 'string' },
         translation: { type: 'string' },
@@ -194,11 +180,8 @@ export const aiSchemas = {
         partOfSpeech: { type: 'string' },
         examples: {
           type: 'array',
-          minItems: 1,
-          maxItems: 2,
           items: {
             type: 'object',
-            additionalProperties: false,
             properties: {
               de: { type: 'string' },
               en: { type: 'string' },
@@ -216,7 +199,6 @@ export const aiSchemas = {
   } satisfies JSONSchema,
   grammarQuizQuestion: {
     type: 'object',
-    additionalProperties: false,
     properties: {
       question: { type: 'string' },
       options: { type: 'array', items: { type: 'string' } },
