@@ -1,10 +1,11 @@
 import { useState, useCallback } from 'react';
-import { ArrowLeft, Zap, RefreshCw } from 'lucide-react';
+import { ArrowLeft, Zap, RefreshCw, Key, X } from 'lucide-react';
 import { CREDIT_PACKS, CREDIT_COSTS, formatCredits } from '../../lib/billing/creditTypes';
 import { CreditPackCard } from './CreditPackCard';
 import { useCredits } from '../../hooks/useCredits';
 import { StripePricingTable } from './StripePricingTable';
 import { useAuth } from '../../hooks/useAuth';
+import { useAIProvider } from '../../hooks/useAIProvider';
 
 interface CreditsPageProps {
   onBack?: () => void;
@@ -13,7 +14,11 @@ interface CreditsPageProps {
 export function CreditsPage({ onBack }: CreditsPageProps) {
   const { balance, loading, refresh, openRazorpay } = useCredits();
   const { user } = useAuth();
+  const { profileMetadata, openSetup } = useAIProvider();
   const [razorpaySuccess, setRazorpaySuccess] = useState(false);
+  const [geminiBannerDismissed, setGeminiBannerDismissed] = useState(false);
+
+  const showGeminiBanner = !geminiBannerDismissed && !profileMetadata.hasGeminiConfigured;
 
   const handleRazorpayPending = useCallback(
     (orderId: string, amount: number, currency: string, key: string, packName: string) => {
@@ -124,6 +129,44 @@ export function CreditsPage({ onBack }: CreditsPageProps) {
           ))}
         </div>
       </div>
+
+      {/* Gemini key suggestion banner */}
+      {showGeminiBanner && (
+        <div className="relative rounded-[1.5rem] border border-emerald-200 bg-gradient-to-br from-emerald-50 to-teal-50 p-5 dark:border-emerald-800/40 dark:from-emerald-950/30 dark:to-teal-950/30">
+          <button
+            type="button"
+            onClick={() => setGeminiBannerDismissed(true)}
+            className="absolute right-4 top-4 rounded-full p-1 text-slate-400 transition-colors hover:bg-emerald-100 hover:text-slate-600 dark:hover:bg-emerald-900/40"
+            aria-label="Dismiss"
+          >
+            <X size={14} />
+          </button>
+          <div className="flex gap-3">
+            <div className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-2xl bg-emerald-500 text-white shadow">
+              <Key size={16} />
+            </div>
+            <div className="min-w-0 pr-6">
+              <p className="text-sm font-black text-slate-900 dark:text-white">
+                Use all AI features for free
+              </p>
+              <p className="mt-1 text-[11px] font-medium leading-relaxed text-slate-600 dark:text-slate-300">
+                Add your own Google Gemini API key and unlock every AI feature without spending any credits. It takes less than 2 minutes and Gemini has a generous free tier.
+              </p>
+              <button
+                type="button"
+                onClick={() => openSetup('manual')}
+                className="mt-3 inline-flex items-center gap-1.5 rounded-xl bg-emerald-500 px-4 py-2 text-[11px] font-black text-white shadow transition-colors hover:bg-emerald-600"
+              >
+                <Key size={11} />
+                Add Gemini API Key — It's Free
+              </button>
+              <p className="mt-2 text-[10px] font-medium text-slate-400 dark:text-slate-500">
+                Not sure how? Buy credits below to use AI features instantly instead.
+              </p>
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Stripe subscription plans */}
       <div>

@@ -344,15 +344,24 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
       return;
     }
 
+    // Only auto-prompt once ever per user — subsequent app opens stay quiet
+    const seenKey = `ai_setup_seen_${user.uid}`;
+    if (localStorage.getItem(seenKey)) {
+      autoPromptedRef.current = true;
+      return;
+    }
+
     if (profileHasGeminiMetadata(profile)) {
       setSetupState('reconnect');
       autoPromptedRef.current = true;
+      localStorage.setItem(seenKey, '1');
       return;
     }
 
     if (!profile.skippedAISetup) {
       setSetupState('required');
       autoPromptedRef.current = true;
+      localStorage.setItem(seenKey, '1');
     }
   }, [profile, storageLoading, storedConfig, user]);
 

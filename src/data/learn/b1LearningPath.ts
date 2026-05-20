@@ -227,7 +227,7 @@ export const B1_LEARNING_CHAPTERS: LearningChapter[] = [
       'b1-a2-adjectives-prepositions-bridge',
       'b1-connector-effects',
     ],
-    vocabThemes: ['Daily Conversation', 'Opinions'],
+    vocabThemes: ['b1-chapter-01-bridge-real-conversations'],
     pronunciationFocus: ['compound sentence rhythm', 'verb-end intonation', 'connector stress'],
     storyPrompt: {
       title: 'Ein neues Kapitel',
@@ -295,7 +295,7 @@ export const B1_LEARNING_CHAPTERS: LearningChapter[] = [
       'b1-als-vs-wenn',
       'b1-nachdem-bevor-waehrend-seitdem',
     ],
-    vocabThemes: ['Hobbies', 'Travel & Train Station'],
+    vocabThemes: ['b1-chapter-02-past-experiences'],
     pronunciationFocus: ['war/hatte stress', 'narrative pacing', '-te ending in Präteritum'],
     storyPrompt: {
       title: 'Ein schwieriger Tag in Deutschland',
@@ -361,7 +361,7 @@ export const B1_LEARNING_CHAPTERS: LearningChapter[] = [
       'b1-zu-infinitive-expanded',
       'b1-experiences-plans-problems',
     ],
-    vocabThemes: ['Work', 'University'],
+    vocabThemes: ['b1-chapter-03-plans-goals-future'],
     pronunciationFocus: ['werden pronunciation', 'purpose clause intonation', 'infinitive stress'],
     storyPrompt: {
       title: 'Meine Pläne für das nächste Jahr',
@@ -427,7 +427,7 @@ export const B1_LEARNING_CHAPTERS: LearningChapter[] = [
       'b1-einerseits-text-flow',
       'b1-everyday-opinions-agreement',
     ],
-    vocabThemes: ['Opinions', 'Daily Conversation'],
+    vocabThemes: ['b1-chapter-04-opinions-reasons'],
     pronunciationFocus: ['opinion phrase stress', 'denn vs weil intonation', 'contrast emphasis'],
     storyPrompt: {
       title: 'Homeoffice — Fluch oder Segen?',
@@ -493,7 +493,7 @@ export const B1_LEARNING_CHAPTERS: LearningChapter[] = [
       'b1-verbs-with-prepositions-depth',
       'b1-formal-emails-complaints',
     ],
-    vocabThemes: ['Work', 'IT & Software Basics'],
+    vocabThemes: ['b1-chapter-05-work-professional'],
     pronunciationFocus: ['formal address stress', 'polite request intonation', 'Sie vs sie pronunciation context'],
     storyPrompt: {
       title: 'Der erste Tag im Praktikum',
@@ -559,7 +559,7 @@ export const B1_LEARNING_CHAPTERS: LearningChapter[] = [
       'b1-reported-speech-dass',
       'b1-reported-questions',
     ],
-    vocabThemes: ['University', 'Work'],
+    vocabThemes: ['b1-chapter-06-university-study'],
     pronunciationFocus: ['indirect question intonation', 'ob pronunciation', 'university term stress'],
     storyPrompt: {
       title: 'Prüfungszeit',
@@ -625,7 +625,7 @@ export const B1_LEARNING_CHAPTERS: LearningChapter[] = [
       'b1-passive-present-praeteritum',
       'b1-da-wo-compounds',
     ],
-    vocabThemes: ['Housing / Apartment', 'German Bureaucracy'],
+    vocabThemes: ['b1-chapter-07-housing-contracts'],
     pronunciationFocus: ['relative clause pause', 'passive construction rhythm', 'complaint tone'],
     storyPrompt: {
       title: 'Ärger mit dem Vermieter',
@@ -691,7 +691,7 @@ export const B1_LEARNING_CHAPTERS: LearningChapter[] = [
       'b1-appointments-symptoms-bureaucracy',
       'b1-scheinen-anfangen-aufhoeren-versuchen',
     ],
-    vocabThemes: ['Body & Health', 'Doctor Appointment'],
+    vocabThemes: ['b1-chapter-08-health-insurance'],
     pronunciationFocus: ['symptom description pace', 'empfehlen/verschreiben stress', 'wh-question at appointment'],
     storyPrompt: {
       title: 'Beim Hausarzt',
@@ -757,7 +757,7 @@ export const B1_LEARNING_CHAPTERS: LearningChapter[] = [
       'b1-passive-present-praeteritum',
       'b1-connectors-consequence-contrast',
     ],
-    vocabThemes: ['Travel & Train Station', 'City & Directions'],
+    vocabThemes: ['b1-chapter-09-travel-complaints'],
     pronunciationFocus: ['complaint intonation', 'polite vs frustrated tone', 'delay announcement style'],
     storyPrompt: {
       title: 'Zugverspätung und Ärger',
@@ -823,7 +823,7 @@ export const B1_LEARNING_CHAPTERS: LearningChapter[] = [
       'b1-relative-pronouns-overview',
       'b1-pronoun-reference-clarity',
     ],
-    vocabThemes: ['City & Directions', 'Housing / Apartment'],
+    vocabThemes: ['b1-chapter-10-relative-clauses'],
     pronunciationFocus: ['relative clause pause pattern', 'den/dem/denen distinction', 'whose-clause flow'],
     storyPrompt: {
       title: 'Die Wohnung, die ich gefunden habe',
@@ -889,7 +889,7 @@ export const B1_LEARNING_CHAPTERS: LearningChapter[] = [
       'b1-wishes-advice-unreal',
       'b1-wuerde-infinitive-fixed-forms',
     ],
-    vocabThemes: ['Daily Conversation', 'Work'],
+    vocabThemes: ['b1-chapter-11-konjunktiv-ii'],
     pronunciationFocus: ['Konjunktiv II softening', 'wenn-clause pausing', 'advice tone'],
     storyPrompt: {
       title: 'Was würdest du tun?',
@@ -955,7 +955,7 @@ export const B1_LEARNING_CHAPTERS: LearningChapter[] = [
       'b1-passive-with-modals',
       'b1-man-vs-passive',
     ],
-    vocabThemes: ['German Bureaucracy', 'Ausländerbehörde / Visa'],
+    vocabThemes: ['b1-chapter-12-passive-voice'],
     pronunciationFocus: ['worden vs geworden', 'passive announcement tone', 'müssen + werden rhythm'],
     storyPrompt: {
       title: 'Wie wird ein Antrag bearbeitet?',
@@ -1021,7 +1021,7 @@ export const B1_LEARNING_CHAPTERS: LearningChapter[] = [
       'b1-konjunktiv-ii-polite',
       'b1-reported-speech-dass',
     ],
-    vocabThemes: ['Work', 'German Bureaucracy'],
+    vocabThemes: ['b1-chapter-13-formal-emails'],
     pronunciationFocus: ['reading emails aloud', 'formal phrase rhythm', 'greeting pronunciation'],
     storyPrompt: {
       title: 'Eine formelle E-Mail schreiben',
@@ -1087,7 +1087,7 @@ export const B1_LEARNING_CHAPTERS: LearningChapter[] = [
       'b1-paired-connectors',
       'b1-einerseits-text-flow',
     ],
-    vocabThemes: ['Opinions', 'Daily Conversation'],
+    vocabThemes: ['b1-chapter-14-discussion-skills'],
     pronunciationFocus: ['agreement vs disagreement intonation', 'raised emphasis for contrast', 'debate pacing'],
     storyPrompt: {
       title: 'Sollte man soziale Medien begrenzen?',
@@ -1153,7 +1153,7 @@ export const B1_LEARNING_CHAPTERS: LearningChapter[] = [
       'b1-passive-with-modals',
       'b1-reported-speech-dass',
     ],
-    vocabThemes: ['IT & Software Basics', 'Opinions'],
+    vocabThemes: ['b1-chapter-15-media-technology'],
     pronunciationFocus: ['tech vocabulary stress', 'dass-clause rhythm', 'passive technology descriptions'],
     storyPrompt: {
       title: 'Deutsch lernen mit Apps',
@@ -1221,7 +1221,7 @@ export const B1_LEARNING_CHAPTERS: LearningChapter[] = [
       'b1-connectors-consequence-contrast',
       'b1-indirect-questions-review',
     ],
-    vocabThemes: ['Daily Conversation', 'Work', 'University', 'German Bureaucracy'],
+    vocabThemes: ['b1-chapter-01-bridge-real-conversations', 'b1-chapter-05-work-professional', 'b1-chapter-06-university-study', 'b1-chapter-07-housing-contracts', 'b1-chapter-12-passive-voice'],
     pronunciationFocus: ['connected speech fluency', 'formal vs informal register', 'B1 sentence complexity'],
     storyPrompt: {
       title: 'Bereit für B2',

@@ -3,6 +3,7 @@ import type { StaticFlashcard } from '../../types/flashcards';
 import type { FlashcardQuery, IFlashcardRepository } from './contentTypes';
 import { staleWhileRevalidate } from './contentCache';
 import { learningContentApi, type BackendFlashcard } from '../api/index';
+import { getStaticFlashcards, getStaticThemesForLevel } from '../../data/flashcards/staticDecks';
 
 function toStaticFlashcard(card: BackendFlashcard): StaticFlashcard {
   return {
@@ -24,6 +25,10 @@ function toStaticFlashcard(card: BackendFlashcard): StaticFlashcard {
 
 class FlashcardRepository implements IFlashcardRepository {
   async getThemesForLevel(level: CEFRLevel): Promise<string[]> {
+    // Local data is authoritative; no need to hit the API
+    const local = getStaticThemesForLevel(level);
+    if (local.length > 0) return local;
+
     return staleWhileRevalidate(`flashcard-themes:${level}`, async () => {
       try {
         return await learningContentApi.flashcardThemes(level);
@@ -47,7 +52,19 @@ class FlashcardRepository implements IFlashcardRepository {
       return cards.filter((card): card is StaticFlashcard => Boolean(card));
     }
 
-    const cacheKey = `flashcards:${query.level ?? 'all'}:${query.theme ?? 'all'}`;
+    // Serve from bundled JSON data first
+    const local = getStaticFlashcards(query.level ?? '', query.theme);
+    if (local.length > 0) return local;
+
+    // If no level specified, return all local cards across levels
+    if (!query.level) {
+      return ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].flatMap((lvl) =>
+        getStaticFlashcards(lvl),
+      );
+    }
+
+    // Fall back to API (B2, C1, C2 which have no bundled data yet)
+    const cacheKey = `flashcards:${query.level}:${query.theme ?? 'all'}`;
     return staleWhileRevalidate(cacheKey, async () => {
       try {
         const raw = await learningContentApi.flashcards(
