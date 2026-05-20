@@ -16,6 +16,7 @@ import {
   Trophy,
   User,
   Volume2,
+  Zap,
 } from 'lucide-react';
 import { userApi } from '../lib/api/index';
 
@@ -44,6 +45,8 @@ import {
 import { cn } from '../lib/utils';
 import { AIProviderStatusCard } from './AIProviderStatusCard';
 import { CreditStatusCard } from './billing/CreditStatusCard';
+import { useCredits } from '../hooks/useCredits';
+import { formatCredits } from '../lib/billing/creditTypes';
 import { useDailyTip } from '../hooks/useDailyTip';
 import { InviteFriendCard } from './social/InviteFriendCard';
 import { ProfileQRCode } from './social/ProfileQRCode';
@@ -177,6 +180,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
   const [countRefreshKey, setCountRefreshKey] = useState(0);
   const realCounts = useRelationshipCounts(profile?.id, countRefreshKey);
   const { query, setQuery, results, loading: searchLoading, error: searchError, recentSearches } = useUserSearch(user?.uid);
+  const { balance: creditBalance, loading: creditsLoading } = useCredits();
 
   useEffect(() => {
     const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
@@ -331,6 +335,14 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                 <span className="rounded-full bg-amber-400/20 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-amber-300">
                   {t('profile.dayStreak', { count: profile.streak ?? 0 })}
                 </span>
+                <button
+                  type="button"
+                  onClick={() => setView?.('credits')}
+                  className="flex items-center gap-1 rounded-full bg-indigo-500/20 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-indigo-300 transition-colors hover:bg-indigo-500/30"
+                >
+                  <Zap size={10} fill="currentColor" />
+                  {creditsLoading ? '…' : formatCredits(creditBalance)}
+                </button>
               </div>
               <div className="mt-4 grid max-w-sm grid-cols-2 gap-2">
                 <button

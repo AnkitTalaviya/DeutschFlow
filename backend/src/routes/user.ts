@@ -7,24 +7,31 @@ import { requireAuth } from '../middleware/auth.js';
 
 const router = Router();
 
-// ── GET /api/user/me — full profile + stats ───────────────────────────────────
+// ── GET /api/user/me — full profile + credit balance ─────────────────────────
 
 router.get('/me', requireAuth, async (req, res) => {
   try {
-    const [p] = await db.select().from(profile).where(eq(profile.id, req.userId)).limit(1);
+    const [p, creditRow] = await Promise.all([
+      db.select().from(profile).where(eq(profile.id, req.userId)).limit(1),
+      db.select({ balance: credits.balance, totalPurchased: credits.totalPurchased })
+        .from(credits).where(eq(credits.userId, req.userId)).limit(1),
+    ]);
 
-    if (!p) {
+    const creditBalance  = creditRow[0]?.balance        ?? 0;
+    const totalPurchased = creditRow[0]?.totalPurchased  ?? 0;
+
+    if (!p[0]) {
       // First time — seed profile from Google session data
       const [created] = await db.insert(profile).values({
         id:          req.userId,
         displayName: req.user.name || null,
         photoURL:    req.user.image || null,
       }).returning();
-      res.json(created);
+      res.json({ ...created, creditBalance, totalPurchased });
       return;
     }
 
-    res.json(p);
+    res.json({ ...p[0], creditBalance, totalPurchased });
   } catch (err) {
     console.error('[GET /user/me]', err);
     res.status(500).json({ error: 'Failed to load profile.' });
