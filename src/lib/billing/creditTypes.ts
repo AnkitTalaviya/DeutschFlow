@@ -50,7 +50,7 @@ export const CREDIT_PACKS: CreditPack[] = [
     id: 'starter_100',
     name: 'Starter',
     credits: 100,
-    priceCents: 99,
+    priceCents: 149,
     persona: 'Just for Fun',
     monthlyEquivalent:
       'Casual learners who open the app a few times a week. Depending on what you use, this covers around ~6 AI stories or ~20 grammar explanations — actual usage may vary.',

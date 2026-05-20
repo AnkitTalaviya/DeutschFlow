@@ -168,17 +168,6 @@ export function CreditsPage({ onBack }: CreditsPageProps) {
         </div>
       )}
 
-      {/* Stripe subscription plans */}
-      <div>
-        <p className="mb-4 px-1 text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
-          Subscription Plans
-        </p>
-        <StripePricingTable
-          customerEmail={user?.email ?? undefined}
-          clientReferenceId={user?.uid ?? undefined}
-        />
-      </div>
-
       {/* Pack cards */}
       <div>
         <p className="mb-4 px-1 text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">

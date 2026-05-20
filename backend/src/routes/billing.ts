@@ -12,7 +12,7 @@ const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, { apiVersion: '2025-02
 
 // ── Credit packs (single source of truth) ────────────────────────────────────
 const CREDIT_PACKS = [
-  { id: 'starter_100',    credits: 100,  amountCents:   99, currency: 'EUR', name: 'Starter'   },
+  { id: 'starter_100',    credits: 100,  amountCents:  149, currency: 'EUR', name: 'Starter'   },
   { id: 'explorer_500',   credits: 500,  amountCents:  399, currency: 'EUR', name: 'Explorer'  },
   { id: 'dedicated_1500', credits: 1500, amountCents:  999, currency: 'EUR', name: 'Dedicated' },
   { id: 'power_4000',     credits: 4000, amountCents: 1999, currency: 'EUR', name: 'Power'     },
