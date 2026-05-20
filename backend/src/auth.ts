@@ -40,6 +40,16 @@ export const auth = betterAuth({
     process.env.BASE_URL,
     ...(process.env.CORS_ORIGINS ?? '').split(',').map((s) => s.trim()),
   ].filter(Boolean) as string[],
+
+  advanced: {
+    // SameSite=None; Secure so that cookies are sent on cross-origin requests
+    // (e.g. localhost:3000 dev frontend → Heroku backend, or Vercel → Heroku).
+    // The CORS trustedOrigins list still enforces origin-level CSRF protection.
+    defaultCookieAttributes: {
+      sameSite: 'none' as const,
+      secure: true,
+    },
+  },
 });
 
 export type Session = typeof auth.$Infer.Session;
