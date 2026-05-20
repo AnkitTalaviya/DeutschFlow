@@ -20,6 +20,7 @@ import {
   clearStoredAIProviderConfig,
   createGeminiKeyEntry,
   getAIStorageMediumLabel,
+  isNativePlatform,
   loadStoredAIProviderConfig,
   normalizeGeminiConfig,
   saveStoredAIProviderConfig,
@@ -197,6 +198,28 @@ function buildProfileMetadataFromConfig({
   };
 }
 
+// Use Capacitor Preferences on native (same as Gemini key storage) so the flag
+// survives app restarts on Android; fall back to localStorage on web.
+async function isSetupSeen(userId: string): Promise<boolean> {
+  const key = `ai_setup_seen_${userId}`;
+  if (isNativePlatform()) {
+    const { Preferences } = await import('@capacitor/preferences');
+    const { value } = await Preferences.get({ key });
+    return value === '1';
+  }
+  return window.localStorage.getItem(key) === '1';
+}
+
+async function markSetupSeen(userId: string): Promise<void> {
+  const key = `ai_setup_seen_${userId}`;
+  if (isNativePlatform()) {
+    const { Preferences } = await import('@capacitor/preferences');
+    await Preferences.set({ key, value: '1' });
+  } else {
+    window.localStorage.setItem(key, '1');
+  }
+}
+
 export function AIProviderProvider({ children }: { children: ReactNode }) {
   const { user, profile } = useAuth();
   const { hasCredits } = useCredits();
@@ -341,28 +364,34 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
     }
 
     if (storedConfig && storedConfig.keys.length > 0) {
-      return;
-    }
-
-    // Only auto-prompt once ever per user — subsequent app opens stay quiet
-    const seenKey = `ai_setup_seen_${user.uid}`;
-    if (localStorage.getItem(seenKey)) {
       autoPromptedRef.current = true;
       return;
     }
 
-    if (profileHasGeminiMetadata(profile)) {
-      setSetupState('reconnect');
+    let cancelled = false;
+
+    async function maybePrompt() {
+      const seen = await isSetupSeen(user!.uid);
+      if (cancelled || seen) {
+        autoPromptedRef.current = true;
+        return;
+      }
+
+      // Persist before showing so next app open is quiet even if user force-quits
+      await markSetupSeen(user!.uid);
+      if (cancelled) return;
+
+      if (profileHasGeminiMetadata(profile)) {
+        setSetupState('reconnect');
+      } else {
+        setSetupState('required');
+      }
       autoPromptedRef.current = true;
-      localStorage.setItem(seenKey, '1');
-      return;
     }
 
-    if (!profile.skippedAISetup) {
-      setSetupState('required');
-      autoPromptedRef.current = true;
-      localStorage.setItem(seenKey, '1');
-    }
+    void maybePrompt();
+
+    return () => { cancelled = true; };
   }, [profile, storageLoading, storedConfig, user]);
 
   const openSetup = useCallback((mode: AISetupFlowMode = 'manual') => {
