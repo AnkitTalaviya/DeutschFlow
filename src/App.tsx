@@ -144,6 +144,7 @@ function MainLayout() {
   const { toast: gameToast, dismissToast: dismissGameToast } = useGameToast();
   const [resultModal, setResultModal] = useState<ChallengeResultData | null>(null);
   const [paymentResult, setPaymentResult] = useState<'success' | 'cancelled' | null>(null);
+  const [stripeSessionId, setStripeSessionId] = useState<string | null>(null);
 
   // Detect Stripe redirect query params (?payment=success / ?payment=cancelled)
   useEffect(() => {
@@ -151,7 +152,9 @@ function MainLayout() {
     const payment = params.get('payment');
     if (payment === 'success' || payment === 'cancelled') {
       setPaymentResult(payment);
+      setStripeSessionId(params.get('session_id'));
       setViewRaw('payment-result');
+      // Strip query params from URL but preserve session_id in state
       window.history.replaceState({}, '', window.location.pathname);
     }
   }, []);
@@ -370,6 +373,7 @@ function MainLayout() {
         return (
           <PaymentResultPage
             result={paymentResult ?? 'cancelled'}
+            sessionId={stripeSessionId}
             onViewCredits={() => setView('credits')}
             onTryAgain={() => setView('credits')}
           />

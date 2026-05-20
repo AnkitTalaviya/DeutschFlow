@@ -12,11 +12,12 @@ interface PendingPurchase {
 
 interface PaymentResultPageProps {
   result: 'success' | 'cancelled';
+  sessionId: string | null;
   onViewCredits: () => void;
   onTryAgain: () => void;
 }
 
-export function PaymentResultPage({ result, onViewCredits, onTryAgain }: PaymentResultPageProps) {
+export function PaymentResultPage({ result, sessionId, onViewCredits, onTryAgain }: PaymentResultPageProps) {
   const { balance, loading, refresh } = useCredits();
   const [purchase, setPurchase] = useState<PendingPurchase | null>(null);
   const [verifying, setVerifying] = useState(false);
@@ -30,21 +31,16 @@ export function PaymentResultPage({ result, onViewCredits, onTryAgain }: Payment
 
     sessionStorage.removeItem('pending_purchase');
 
-    // Read the session_id Stripe embeds in the success URL
-    const params = new URLSearchParams(window.location.search);
-    const sessionId = params.get('session_id');
-
     if (sessionId) {
       setVerifying(true);
       billingApi.verifyCheckout(sessionId)
         .then(() => refresh())
-        .catch(() => refresh())  // always refresh even on verify error
+        .catch(() => refresh())
         .finally(() => setVerifying(false));
     } else {
-      // Fallback: no session_id (old links / direct nav) — just refresh
       void refresh();
     }
-  }, [result, refresh]);
+  }, [result, sessionId, refresh]);
 
   const isSuccess = result === 'success';
 
