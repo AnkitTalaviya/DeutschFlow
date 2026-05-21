@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { and, eq } from 'drizzle-orm';
+import { eq } from 'drizzle-orm';
 import { z } from 'zod';
 import { db } from '../db/client.js';
 import { credits } from '../db/schema.js';
@@ -49,20 +49,27 @@ router.post('/generate', requireAuth, async (req, res) => {
 
     const cost = CREDIT_COSTS[feature] ?? CREDIT_COSTS.default;
 
-    // ── Credit check & deduction (atomic) ──────────────────────────────────
+    // ── Credit balance check (read-only — deduction happens after Gemini succeeds) ──
     const [creditDoc] = await db.select()
       .from(credits)
       .where(eq(credits.userId, req.userId))
       .limit(1);
 
-    const now = new Date();
+    const effectiveBalance = creditDoc?.balance ?? FREE_STARTER;
 
+    if (effectiveBalance < cost) {
+      res.status(402).json({
+        error: `Insufficient credits. This feature costs ${cost} credits but you have ${effectiveBalance}.`,
+      });
+      return;
+    }
+
+    // ── Call Gemini first — only charge if it succeeds ─────────────────────
+    const text = await callGemini({ prompt, systemInstruction, model, json: wantJson, responseSchema });
+
+    // ── Deduct credits atomically after successful Gemini response ──────────
+    const now = new Date();
     if (!creditDoc) {
-      // Grant starter credits on first use
-      if (FREE_STARTER < cost) {
-        res.status(402).json({ error: 'Insufficient credits. Buy a credit pack to continue.' });
-        return;
-      }
       await db.insert(credits).values({
         userId:         req.userId,
         balance:        FREE_STARTER - cost,
@@ -70,19 +77,10 @@ router.post('/generate', requireAuth, async (req, res) => {
         updatedAt:      now,
       });
     } else {
-      if (creditDoc.balance < cost) {
-        res.status(402).json({
-          error: `Insufficient credits. This feature costs ${cost} credits but you have ${creditDoc.balance}.`,
-        });
-        return;
-      }
       await db.update(credits)
         .set({ balance: creditDoc.balance - cost, updatedAt: now })
         .where(eq(credits.id, creditDoc.id));
     }
-
-    // ── Call Gemini ────────────────────────────────────────────────────────
-    const text = await callGemini({ prompt, systemInstruction, model, json: wantJson, responseSchema });
 
     res.json({ text });
   } catch (err) {
