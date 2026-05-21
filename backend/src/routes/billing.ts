@@ -140,8 +140,9 @@ router.post('/checkout', requireAuth, async (req, res) => {
     }
 
     const session = await stripe.checkout.sessions.create({
-      mode:          'payment',
-      currency:      pack.currency.toLowerCase(),
+      mode:           'payment',
+      currency:       pack.currency.toLowerCase(),
+      customer_email: req.user.email,
       line_items: [{
         price_data: {
           currency:     pack.currency.toLowerCase(),
@@ -188,18 +189,8 @@ router.post('/verify-checkout', requireAuth, async (req, res) => {
     }
     const { sessionId } = parsed.data;
 
-    // Check if we already processed this session
-    const [existingTxn] = await db.select().from(transaction)
-      .where(eq(transaction.stripeSessionId, sessionId)).limit(1);
-
-    if (existingTxn?.status === 'completed') {
-      const [creditRow] = await db.select().from(credits)
-        .where(eq(credits.userId, req.userId)).limit(1);
-      res.json({ credited: false, balance: creditRow?.balance ?? 0 });
-      return;
-    }
-
-    // Retrieve and verify the session from Stripe
+    // Retrieve and verify from Stripe first (outside the DB transaction to avoid
+    // holding a row-lock during a network round-trip).
     const sess = await stripe.checkout.sessions.retrieve(sessionId);
 
     if (sess.payment_status !== 'paid' || sess.mode !== 'payment') {
@@ -215,31 +206,50 @@ router.post('/verify-checkout', requireAuth, async (req, res) => {
       return;
     }
 
-    // Credit the account (upsert)
-    const [existingCredits] = await db.select().from(credits)
-      .where(eq(credits.userId, req.userId)).limit(1);
-    const now = new Date();
-    let newBalance: number;
+    // Atomic credit: SELECT FOR UPDATE prevents the webhook handler from crediting
+    // the same session concurrently (both webhook and verify-checkout can race).
+    let credited = false;
+    let newBalance = 0;
 
-    if (existingCredits) {
-      newBalance = existingCredits.balance + creditAmount;
-      await db.update(credits)
-        .set({ balance: newBalance, totalPurchased: existingCredits.totalPurchased + creditAmount, updatedAt: now })
-        .where(eq(credits.userId, req.userId));
-    } else {
-      newBalance = creditAmount;
-      await db.insert(credits).values({ userId: req.userId, balance: creditAmount, totalPurchased: creditAmount, updatedAt: now });
-    }
+    await db.transaction(async (tx) => {
+      const [txnRow] = await tx.select({ status: transaction.status })
+        .from(transaction)
+        .where(eq(transaction.stripeSessionId, sessionId))
+        .for('update')
+        .limit(1);
 
-    // Mark transaction as completed
-    if (existingTxn) {
-      await db.update(transaction)
+      if (txnRow?.status === 'completed') {
+        const [creditRow] = await tx.select({ balance: credits.balance })
+          .from(credits)
+          .where(eq(credits.userId, req.userId))
+          .limit(1);
+        newBalance = creditRow?.balance ?? 0;
+        return;
+      }
+
+      const now = new Date();
+      const [existingCredits] = await tx.select().from(credits)
+        .where(eq(credits.userId, req.userId)).limit(1);
+
+      if (existingCredits) {
+        newBalance = existingCredits.balance + creditAmount;
+        await tx.update(credits)
+          .set({ balance: newBalance, totalPurchased: existingCredits.totalPurchased + creditAmount, updatedAt: now })
+          .where(eq(credits.userId, req.userId));
+      } else {
+        newBalance = creditAmount;
+        await tx.insert(credits).values({ userId: req.userId, balance: creditAmount, totalPurchased: creditAmount, updatedAt: now });
+      }
+
+      await tx.update(transaction)
         .set({ status: 'completed', completedAt: now })
         .where(eq(transaction.stripeSessionId, sessionId));
-    }
 
-    console.log(`[verify-checkout] credited ${creditAmount} to user ${req.userId} session=${sessionId}`);
-    res.json({ credited: true, balance: newBalance });
+      credited = true;
+    });
+
+    console.log(`[verify-checkout] ${credited ? 'credited' : 'already-credited'} ${creditAmount} to user ${req.userId} session=${sessionId}`);
+    res.json({ credited, balance: newBalance });
   } catch (err) {
     console.error('[POST /billing/verify-checkout]', err);
     res.status(500).json({ error: 'Failed to verify payment.' });
@@ -275,19 +285,34 @@ router.post('/webhook', async (req: Request & { rawBody?: Buffer }, res) => {
           const creditAmount = Number(creditStr);
           if (!userId || !creditAmount) break;
 
-          const [existing] = await db.select().from(credits).where(eq(credits.userId, userId)).limit(1);
-          const now = new Date();
-          if (existing) {
-            await db.update(credits)
-              .set({ balance: existing.balance + creditAmount, totalPurchased: existing.totalPurchased + creditAmount, updatedAt: now })
-              .where(eq(credits.userId, userId));
-          } else {
-            await db.insert(credits).values({ userId, balance: creditAmount, totalPurchased: creditAmount, updatedAt: now });
-          }
-          await db.update(transaction)
-            .set({ status: 'completed', completedAt: now })
-            .where(eq(transaction.stripeSessionId, sess.id));
-          console.log(`[webhook] credited ${creditAmount} to user ${userId}`);
+          // SELECT FOR UPDATE prevents double-crediting when both the webhook and
+          // verify-checkout fire for the same session (idempotent, race-safe).
+          await db.transaction(async (tx) => {
+            const [existingTxn] = await tx.select({ status: transaction.status })
+              .from(transaction)
+              .where(eq(transaction.stripeSessionId, sess.id))
+              .for('update')
+              .limit(1);
+
+            if (existingTxn?.status === 'completed') {
+              console.log(`[webhook] session ${sess.id} already completed, skipping`);
+              return;
+            }
+
+            const now = new Date();
+            const [existing] = await tx.select().from(credits).where(eq(credits.userId, userId)).limit(1);
+            if (existing) {
+              await tx.update(credits)
+                .set({ balance: existing.balance + creditAmount, totalPurchased: existing.totalPurchased + creditAmount, updatedAt: now })
+                .where(eq(credits.userId, userId));
+            } else {
+              await tx.insert(credits).values({ userId, balance: creditAmount, totalPurchased: creditAmount, updatedAt: now });
+            }
+            await tx.update(transaction)
+              .set({ status: 'completed', completedAt: now })
+              .where(eq(transaction.stripeSessionId, sess.id));
+            console.log(`[webhook] credited ${creditAmount} to user ${userId}`);
+          });
 
         } else if (sess.mode === 'subscription') {
           // Pricing-table subscription checkout — userId comes from client_reference_id

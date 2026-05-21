@@ -15,6 +15,8 @@ import {
 import type { GrammarQuizQuestionDefinition } from '../../data/grammarTopics';
 import { useAIClient } from '../../hooks/useAIClient';
 import { useAIProvider } from '../../hooks/useAIProvider';
+import { useFeatureToggle } from '../../hooks/useAIFeatureToggles';
+import { FeatureOffBanner } from '../billing/FeatureOffBanner';
 import { useAuth } from '../../hooks/useAuth';
 import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { useGrammarProgress } from '../../hooks/useGrammarProgress';
@@ -102,6 +104,7 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
   const { recordMap } = useGrammarProgress();
   const { getFeatureAvailability, formatProviderError } = useAIProvider();
   const { generateQuizQuestion } = useAIClient();
+  const grammarToggled = useFeatureToggle('grammarExplanation');
   const progress = topic ? recordMap.get(topic.id) : undefined;
   const grammarFeature = getFeatureAvailability('grammar_explanations');
 
@@ -115,6 +118,7 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
   const [extraQuestions, setExtraQuestions] = useState<GrammarQuizQuestionDefinition[]>([]);
   const [aiLoading, setAILoading] = useState(false);
   const [aiError, setAIError] = useState<string | null>(null);
+  const [grammarBlocked, setGrammarBlocked] = useState(false);
   const [pendingAdvance, setPendingAdvance] = useState(false);
 
   const allQuestions = useMemo(
@@ -247,6 +251,11 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
 
   const handleLoadMoreWithAI = async () => {
     if (!topic) return;
+    if (!grammarToggled) {
+      setGrammarBlocked(true);
+      return;
+    }
+    setGrammarBlocked(false);
     setAILoading(true);
     setAIError(null);
     try {
@@ -373,6 +382,11 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
             <p className="mt-4 text-xs font-medium text-slate-500 dark:text-slate-400">
               {t('grammarQuiz.noAIContent')}
             </p>
+          )}
+          {grammarBlocked && (
+            <div className="mt-4">
+              <FeatureOffBanner feature="grammarExplanation" onEnabled={() => setGrammarBlocked(false)} />
+            </div>
           )}
           {aiError && (
             <p className="mt-4 text-xs font-medium text-rose-600 dark:text-rose-400">
@@ -787,6 +801,9 @@ export function GrammarQuizPage({ setView, onBack }: GrammarQuizPageProps) {
                     {aiLoading ? t('grammarQuiz.generating') : t('grammarQuiz.loadMoreAI')}
                   </button>
                 ) : null}
+                {grammarBlocked && (
+                  <FeatureOffBanner feature="grammarExplanation" onEnabled={() => setGrammarBlocked(false)} />
+                )}
                 {aiError && (
                   <p className="text-center text-xs font-medium text-rose-600 dark:text-rose-400">
                     {aiError}

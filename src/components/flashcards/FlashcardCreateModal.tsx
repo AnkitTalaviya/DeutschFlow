@@ -5,6 +5,8 @@ import { Bot, Loader2, Search, Sparkles, Star, Wand2, X } from 'lucide-react';
 import { GERMAN_LEVELS } from '../../constants';
 import { useAIClient } from '../../hooks/useAIClient';
 import { useAIProvider } from '../../hooks/useAIProvider';
+import { useFeatureToggle } from '../../hooks/useAIFeatureToggles';
+import { FeatureOffBanner } from '../billing/FeatureOffBanner';
 import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { cn } from '../../lib/utils';
 import { mapAIFlashcardToDraft, mapLookupResultToDraft } from '../../lib/ai/flashcards';
@@ -52,9 +54,11 @@ export function FlashcardCreateModal({
   const [autofilling, setAutofilling] = useState(false);
   const [feedback, setFeedback] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [flashcardBlocked, setFlashcardBlocked] = useState(false);
 
   const { t } = useTranslation();
   const autofillFeature = getFeatureAvailability('flashcard_enrichment');
+  const flashcardToggled = useFeatureToggle('flashcardEnrichment');
   useBodyScrollLock(open);
 
   useEffect(() => {
@@ -128,6 +132,12 @@ export function FlashcardCreateModal({
     if (!word) {
       return;
     }
+
+    if (!flashcardToggled) {
+      setFlashcardBlocked(true);
+      return;
+    }
+    setFlashcardBlocked(false);
 
     setAutofilling(true);
     setFeedback(null);
@@ -452,6 +462,10 @@ export function FlashcardCreateModal({
             <div className="rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-700 dark:border-emerald-900/40 dark:bg-emerald-950/30 dark:text-emerald-300">
               {feedback}
             </div>
+          )}
+
+          {flashcardBlocked && (
+            <FeatureOffBanner feature="flashcardEnrichment" onEnabled={() => setFlashcardBlocked(false)} />
           )}
 
           {error && (

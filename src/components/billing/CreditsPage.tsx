@@ -1,11 +1,56 @@
 import { useState, useCallback } from 'react';
-import { ArrowLeft, Zap, RefreshCw, Key, X } from 'lucide-react';
+import { ArrowLeft, Zap, RefreshCw, Key, X, Settings2, Sparkles, RefreshCcwDot } from 'lucide-react';
 import { CREDIT_PACKS, CREDIT_COSTS, formatCredits } from '../../lib/billing/creditTypes';
 import { CreditPackCard } from './CreditPackCard';
 import { useCredits } from '../../hooks/useCredits';
 import { StripePricingTable } from './StripePricingTable';
 import { useAuth } from '../../hooks/useAuth';
 import { useAIProvider } from '../../hooks/useAIProvider';
+import { useAIFeatureToggles } from '../../hooks/useAIFeatureToggles';
+
+interface FeatureRowProps {
+  label: string;
+  description: string;
+  creditCost: string;
+  enabled: boolean;
+  onToggle: () => void;
+}
+
+function FeatureRow({ label, description, creditCost, enabled, onToggle }: FeatureRowProps) {
+  return (
+    <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3 dark:border-slate-700 dark:bg-slate-800">
+      <div className="min-w-0 flex-1">
+        <p className="text-[12px] font-bold text-slate-700 dark:text-slate-200">{label}</p>
+        <p className="mt-0.5 text-[10px] font-medium leading-relaxed text-slate-400 dark:text-slate-500">
+          {description}
+        </p>
+      </div>
+      <div className="flex shrink-0 flex-col items-end gap-2">
+        <span className="flex items-center gap-0.5 text-[10px] font-black text-indigo-500 dark:text-indigo-400">
+          <Zap size={8} fill="currentColor" />
+          {creditCost}
+        </span>
+        {/* Standard Tailwind toggle: border-2 border-transparent acts as inner padding
+            so the thumb starts flush and translate-x-5 moves it exactly thumb-width */}
+        <button
+          type="button"
+          role="switch"
+          aria-checked={enabled}
+          onClick={onToggle}
+          className={`inline-flex h-6 w-11 flex-shrink-0 cursor-pointer items-center rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 ${
+            enabled ? 'bg-indigo-600' : 'bg-slate-200 dark:bg-slate-700'
+          }`}
+        >
+          <span
+            className={`pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow-md ring-0 transition duration-200 ease-in-out ${
+              enabled ? 'translate-x-5' : 'translate-x-0'
+            }`}
+          />
+        </button>
+      </div>
+    </div>
+  );
+}
 
 interface CreditsPageProps {
   onBack?: () => void;
@@ -15,6 +60,7 @@ export function CreditsPage({ onBack }: CreditsPageProps) {
   const { balance, loading, refresh, openRazorpay } = useCredits();
   const { user } = useAuth();
   const { profileMetadata, openSetup } = useAIProvider();
+  const { entries, setToggle } = useAIFeatureToggles();
   const [razorpaySuccess, setRazorpaySuccess] = useState(false);
   const [geminiBannerDismissed, setGeminiBannerDismissed] = useState(false);
 
@@ -126,6 +172,55 @@ export function CreditsPage({ onBack }: CreditsPageProps) {
                 {cost}
               </span>
             </div>
+          ))}
+        </div>
+      </div>
+
+      {/* AI Feature Settings */}
+      <div className="rounded-[1.5rem] border border-slate-100 bg-slate-50 p-5 dark:border-slate-800 dark:bg-slate-900">
+        <div className="mb-4 flex items-center gap-2">
+          <Settings2 size={14} className="text-indigo-500 dark:text-indigo-400" />
+          <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
+            Credit Usage Settings
+          </p>
+        </div>
+        <p className="mb-4 text-[11px] font-medium leading-relaxed text-slate-400 dark:text-slate-500">
+          Choose which AI features are allowed to spend your credits. Automatic features (marked below) run in the background — turn them off to stop silent credit use.
+        </p>
+
+        {/* Automatic features */}
+        <p className="mb-2 flex items-center gap-1 text-[9px] font-black uppercase tracking-widest text-amber-500 dark:text-amber-400">
+          <RefreshCcwDot size={10} />
+          Automatic — run in background
+        </p>
+        <div className="mb-4 space-y-2">
+          {entries.filter((e) => e.automatic).map(({ feature, label, description, creditCost, enabled }) => (
+            <FeatureRow
+              key={feature}
+              label={label}
+              description={description}
+              creditCost={creditCost}
+              enabled={enabled}
+              onToggle={() => setToggle(feature, !enabled)}
+            />
+          ))}
+        </div>
+
+        {/* Manual features */}
+        <p className="mb-2 flex items-center gap-1 text-[9px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
+          <Sparkles size={10} />
+          Manual — you trigger these
+        </p>
+        <div className="space-y-2">
+          {entries.filter((e) => !e.automatic).map(({ feature, label, description, creditCost, enabled }) => (
+            <FeatureRow
+              key={feature}
+              label={label}
+              description={description}
+              creditCost={creditCost}
+              enabled={enabled}
+              onToggle={() => setToggle(feature, !enabled)}
+            />
           ))}
         </div>
       </div>

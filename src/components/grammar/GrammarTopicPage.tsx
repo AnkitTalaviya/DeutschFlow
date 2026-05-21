@@ -1,9 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { ArrowLeft, Loader2, Sparkles, Star, Type } from 'lucide-react';
+import { ArrowLeft, Loader2, RefreshCw, Sparkles, Star, Type } from 'lucide-react';
 
 import { useAIClient } from '../../hooks/useAIClient';
 import { useAIProvider } from '../../hooks/useAIProvider';
+import { useFeatureToggle } from '../../hooks/useAIFeatureToggles';
+import { FeatureOffBanner } from '../billing/FeatureOffBanner';
 import { useAuth } from '../../hooks/useAuth';
 import { useGrammarProgress } from '../../hooks/useGrammarProgress';
 import { useGrammarTopic } from '../../hooks/useGrammarTopics';
@@ -14,6 +16,7 @@ import {
   useReadingPreferences,
 } from '../../hooks/useReadingPreferences';
 import type { AIGrammarExplanation } from '../../lib/ai/types';
+import { readContentCache, writeContentCache } from '../../lib/content/contentCache';
 import { learningPathRepository } from '../../lib/content/learningPathRepository';
 import { LEARN_RETURN_CHAPTER_KEY } from '../../lib/learn/activityIntents';
 import { recordLearningActivityProgress } from '../../lib/learn/progressService';
@@ -54,8 +57,23 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
 
   const [showControls, setShowControls] = useState(false);
   const [aiExplanation, setAIExplanation] = useState<AIGrammarExplanation | null>(null);
+  const [aiFromCache, setAIFromCache] = useState(false);
   const [aiLoading, setAILoading] = useState(false);
   const [aiError, setAIError] = useState<string | null>(null);
+  const [grammarBlocked, setGrammarBlocked] = useState(false);
+
+  // Auto-load cached explanation when topic becomes available — no API call needed.
+  useEffect(() => {
+    if (!topic) return;
+    const key = `grammar-explain:${topic.id}:${topic.level}`;
+    const cached = readContentCache<AIGrammarExplanation>(key, 30 * 24 * 60 * 60 * 1000);
+    if (cached) {
+      setAIExplanation(cached);
+      setAIFromCache(true);
+    }
+  // Only run when the topic changes, not on every render.
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [topic?.id]);
 
   // Signal interactions when user opens the AI explanation or controls
   useEffect(() => {
@@ -64,6 +82,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
   }, [showControls, aiExplanation]);
 
   const grammarFeature = getFeatureAvailability('grammar_explanations');
+  const grammarToggled = useFeatureToggle('grammarExplanation');
 
   if (topicLoading) {
     return (
@@ -136,16 +155,36 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
     }
   };
 
-  const requestAI = async () => {
+  const requestAI = async (forceRefresh = false) => {
+    if (!grammarToggled) {
+      setGrammarBlocked(true);
+      return;
+    }
+    setGrammarBlocked(false);
     if (!grammarFeature.enabled) {
       openSetup(grammarFeature.setupMode);
       return;
     }
+
+    const cacheKey = `grammar-explain:${topic.id}:${topic.level}`;
+
+    // Serve from cache unless the user explicitly requested a refresh.
+    if (!forceRefresh) {
+      const cached = readContentCache<AIGrammarExplanation>(cacheKey, 30 * 24 * 60 * 60 * 1000);
+      if (cached) {
+        setAIExplanation(cached);
+        setAIFromCache(true);
+        return;
+      }
+    }
+
     setAILoading(true);
     setAIError(null);
+    setAIFromCache(false);
     try {
       const res = await explainGrammar({ topic: topic.title, level: topic.level });
       setAIExplanation(res);
+      writeContentCache(cacheKey, res);
     } catch (err) {
       setAIError(formatProviderError(err));
     } finally {
@@ -352,18 +391,36 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
 
         {grammarFeature.enabled ? (
           <>
-            <button
-              onClick={() => void requestAI()}
-              disabled={aiLoading}
-              className="mt-4 inline-flex items-center gap-2 rounded-full bg-indigo-600 px-4 py-2 text-[10px] font-black uppercase tracking-[0.22em] text-white disabled:bg-slate-300 dark:disabled:bg-slate-700"
-            >
-              {aiLoading ? (
-                <Loader2 size={14} className="animate-spin" />
-              ) : (
-                <Sparkles size={14} />
+            <div className="mt-4 flex flex-wrap items-center gap-2">
+              <button
+                onClick={() => void requestAI()}
+                disabled={aiLoading}
+                className="inline-flex items-center gap-2 rounded-full bg-indigo-600 px-4 py-2 text-[10px] font-black uppercase tracking-[0.22em] text-white disabled:bg-slate-300 dark:disabled:bg-slate-700"
+              >
+                {aiLoading ? (
+                  <Loader2 size={14} className="animate-spin" />
+                ) : (
+                  <Sparkles size={14} />
+                )}
+                {aiLoading ? t('common.loading') : t('grammarTopic.askAI')}
+              </button>
+
+              {aiFromCache && !aiLoading && (
+                <button
+                  onClick={() => void requestAI(true)}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-2 text-[10px] font-black uppercase tracking-[0.22em] text-slate-500 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400 dark:hover:bg-slate-800"
+                >
+                  <RefreshCw size={12} />
+                  Refresh
+                </button>
               )}
-              {aiLoading ? t('common.loading') : t('grammarTopic.askAI')}
-            </button>
+            </div>
+
+            {grammarBlocked && (
+              <div className="mt-3">
+                <FeatureOffBanner feature="grammarExplanation" onEnabled={() => setGrammarBlocked(false)} />
+              </div>
+            )}
 
             {aiError && (
               <p className="mt-3 text-sm font-medium text-rose-600 dark:text-rose-400">
@@ -373,6 +430,11 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
 
             {aiExplanation && (
               <div className="mt-4 space-y-3 rounded-[1.4rem] bg-slate-50 p-4 dark:bg-slate-900">
+                {aiFromCache && (
+                  <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                    Cached · no credits used
+                  </p>
+                )}
                 <p className={cn('wrap-anywhere font-medium text-slate-700 dark:text-slate-300', textClass)}>
                   {aiExplanation.explanation}
                 </p>

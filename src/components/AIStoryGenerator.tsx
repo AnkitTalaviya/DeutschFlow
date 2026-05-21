@@ -28,6 +28,8 @@ import { useAIProvider } from '../hooks/useAIProvider';
 import { useAIClient } from '../hooks/useAIClient';
 import { useSRSDeck } from '../hooks/useSRSDeck';
 import { AIProviderGate } from './AIProviderGate';
+import { useFeatureToggle } from '../hooks/useAIFeatureToggles';
+import { FeatureOffBanner } from './billing/FeatureOffBanner';
 import { buildDisplayWord } from '../lib/srs/defaults';
 import { LEARN_STORY_INTENT_KEY } from '../lib/learn/activityIntents';
 import { claimDailyReward, recordActivity } from '../lib/progress/activityRewards';
@@ -146,6 +148,7 @@ export function AIStoryGenerator() {
   const [activeFocusWords, setActiveFocusWords] = useState<AIStoryFocusWord[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [storyBlocked, setStoryBlocked] = useState(false);
   const [fontSize, setFontSize] = useState<StoryTextSize>('text-xl');
   const [textAlign, setTextAlign] = useState<StoryTextAlign>('left');
   const [selection, setSelection] = useState<{ text: string; x: number; y: number } | null>(null);
@@ -155,6 +158,7 @@ export function AIStoryGenerator() {
   const [autoGenerateFromIntent, setAutoGenerateFromIntent] = useState(false);
   const storyFeature = getFeatureAvailability('story_generation');
   const storyWordFeature = getFeatureAvailability('story_word_enrichment');
+  const storyToggled = useFeatureToggle('storyGeneration');
   const reviewCards = useMemo(() => buildReviewCards(srsItems), [srsItems]);
 
   useEffect(() => {
@@ -289,6 +293,12 @@ export function AIStoryGenerator() {
 
   const generateStory = async () => {
     if (!profile || !user) return;
+
+    if (!storyToggled) {
+      setStoryBlocked(true);
+      return;
+    }
+    setStoryBlocked(false);
 
     if (!storyFeature.enabled) {
       openSetup(storyFeature.setupMode);
@@ -770,6 +780,10 @@ export function AIStoryGenerator() {
           </motion.div>
         )}
       </AnimatePresence>
+
+      {storyBlocked && (
+        <FeatureOffBanner feature="storyGeneration" onEnabled={() => setStoryBlocked(false)} />
+      )}
 
       {error && (
         <div className="rounded-2xl border border-rose-100 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-900/20 dark:text-rose-200">

@@ -4,8 +4,7 @@ import { useAIProvider } from './useAIProvider';
 import { generateTip, pickTipCategory } from '../lib/tips/tipGenerator';
 import { tipsApi, type BackendDailyTip } from '../lib/api/index';
 import type { DailyTip, TipCategory } from '../types';
-
-const TIPS_ENABLED_KEY = 'df:tip:enabled';
+import { getFeatureToggle, setFeatureToggle, canAutoFetch, incrementDailyCallCount } from '../lib/ai/aiFeatureToggles';
 
 function todayDate(): string {
   return new Date().toISOString().slice(0, 10);
@@ -47,18 +46,20 @@ export function useDailyTip(): UseDailyTipReturn {
   const [tip, setTip] = useState<DailyTip | null>(null);
   const [state, setState] = useState<TipState>('loading');
   const [tipsEnabled, setTipsEnabledState] = useState<boolean>(
-    () => localStorage.getItem(TIPS_ENABLED_KEY) !== 'false',
+    () => getFeatureToggle('dailyTip'),
   );
   const generatingRef = useRef(false);
 
   const setTipsEnabled = useCallback((v: boolean) => {
-    localStorage.setItem(TIPS_ENABLED_KEY, v ? 'true' : 'false');
+    setFeatureToggle('dailyTip', v);
     setTipsEnabledState(v);
   }, []);
 
   const generate = useCallback(async () => {
     if (!user || !profile || !client || generatingRef.current) return;
+    if (!canAutoFetch('dailyTip')) return;
     generatingRef.current = true;
+    incrementDailyCallCount('dailyTip'); // claim the daily slot before the API call
     setState('generating');
     try {
       const category = pickTipCategory(user.uid);

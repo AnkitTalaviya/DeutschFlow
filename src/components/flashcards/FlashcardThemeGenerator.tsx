@@ -5,6 +5,8 @@ import { ChevronDown, Database, Loader2, Sparkles, WandSparkles, ArrowLeft } fro
 import { GERMAN_LEVELS } from '../../constants';
 import { useAIClient } from '../../hooks/useAIClient';
 import { useAIProvider } from '../../hooks/useAIProvider';
+import { useFeatureToggle } from '../../hooks/useAIFeatureToggles';
+import { FeatureOffBanner } from '../billing/FeatureOffBanner';
 import { FLASHCARD_CARD_COUNTS, FLASHCARD_THEME_OPTIONS, mapAIFlashcardToDraft } from '../../lib/ai/flashcards';
 import { flashcardRepository } from '../../lib/content/flashcardRepository';
 import { convertContentFlashcardToSRSItem } from '../../lib/flashcards/contentDeck';
@@ -28,6 +30,7 @@ export function FlashcardThemeGenerator({
   const { getFeatureAvailability, openSetup } = useAIProvider();
 
   const feature = getFeatureAvailability('themed_flashcards');
+  const flashcardToggled = useFeatureToggle('flashcardEnrichment');
 
   const [source, setSource] = useState<'static' | 'ai'>(feature.enabled ? 'ai' : 'static');
   const [level, setLevel] = useState<CEFRLevel>(defaultLevel);
@@ -37,6 +40,7 @@ export function FlashcardThemeGenerator({
   const [loading, setLoading] = useState(false);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [flashcardBlocked, setFlashcardBlocked] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
 
   const [previewCards, setPreviewCards] = useState<FlashcardDraft[] | null>(null);
@@ -72,6 +76,11 @@ export function FlashcardThemeGenerator({
   );
 
   const handleGenerate = async (selectedSource: 'static' | 'ai') => {
+    if (selectedSource === 'ai' && !flashcardToggled) {
+      setFlashcardBlocked(true);
+      return;
+    }
+    setFlashcardBlocked(false);
     if (selectedSource === 'ai' && !feature.enabled) {
       openSetup(feature.setupMode);
       return;
@@ -317,6 +326,10 @@ export function FlashcardThemeGenerator({
           <div className="rounded-2xl border border-indigo-200 bg-indigo-50 px-4 py-3 text-sm font-medium text-indigo-700 dark:border-indigo-900/40 dark:bg-indigo-950/30 dark:text-indigo-300">
             {message}
           </div>
+        )}
+
+        {flashcardBlocked && (
+          <FeatureOffBanner feature="flashcardEnrichment" onEnabled={() => setFlashcardBlocked(false)} />
         )}
 
         {error && (

@@ -17,6 +17,10 @@ import { isPonsSearchConfigured, searchPons } from '../lib/pons';
 import { languageService } from '../services/language';
 import type { WordLookupResult } from '../services/language';
 import type { AIDailyVocabularyEntry, AIDictionaryEntry, AIDictionaryExample } from '../lib/ai/types';
+import { canAutoFetch, incrementDailyCallCount } from '../lib/ai/aiFeatureToggles';
+import { useFeatureToggle } from '../hooks/useAIFeatureToggles';
+import { FeatureOffBanner } from './billing/FeatureOffBanner';
+import { readContentCache, writeContentCache } from '../lib/content/contentCache';
 
 const PONS_API_KEY = import.meta.env.VITE_PONS_API_KEY as string | undefined;
 
@@ -303,6 +307,8 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
   const lastAutoPrefetchSignatureRef = useRef<string | null>(null);
   const dailyFeature = getFeatureAvailability('daily_vocabulary');
   const suggestionsFeature = getFeatureAvailability('word_suggestions');
+  const vocabToggled = useFeatureToggle('dailyVocab');
+  const dictLookupToggled = useFeatureToggle('dictionaryLookup');
   const [wordDetail, setWordDetail] = useState<WordLookupResult | null>(null);
   const [translatedFrom, setTranslatedFrom] = useState<string | null>(null);
 
@@ -415,7 +421,14 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
       count?: number;
       source?: 'background' | 'manual';
     } = {}) => {
+    // Background fetches respect the user toggle and daily call cap; manual always proceeds.
     if (!client || !dailyFeature.enabled || !profile?.level) {
+      return 0;
+    }
+    if (source === 'background' && !canAutoFetch('dailyVocab')) {
+      return 0;
+    }
+    if (!vocabToggled) {
       return 0;
     }
 
@@ -436,6 +449,9 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
         if (!requestScope || requestScope !== dailyScopeRef.current) {
           return 0;
         }
+
+        // Track daily API usage so we cap automatic re-fetches.
+        incrementDailyCallCount('dailyVocab');
 
         const nextWords = [...existingWords, ...nextBatch];
         dailyWordsRef.current = nextWords;
@@ -480,6 +496,10 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
       if (!client || !dailyFeature.enabled || !profile?.level || existingWords.length >= targetCount) {
         return existingWords;
       }
+      // Top-up is always a background operation — respect the daily cap.
+      if (!canAutoFetch('dailyVocab') || !vocabToggled) {
+        return existingWords;
+      }
 
       try {
         const nextBatch = await loadFreshDailyVocabularyBatch({
@@ -490,6 +510,8 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
         if (dailyScopeRef.current !== requestScope || nextBatch.length === 0) {
           return existingWords;
         }
+
+        incrementDailyCallCount('dailyVocab');
 
         const nextWords = [...existingWords, ...nextBatch];
         dailyWordsRef.current = nextWords;
@@ -546,7 +568,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
           }
         }
 
-        if (!client || !dailyFeature.enabled) {
+        if (!client || !dailyFeature.enabled || !vocabToggled) {
           dailyWordsRef.current = [];
           setDailyWords([]);
           setDailyWordIndex(0);
@@ -567,6 +589,9 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
           return;
         }
 
+        // Count this as one auto-fetch for today's cap.
+        incrementDailyCallCount('dailyVocab');
+
         dailyWordsRef.current = initialWords;
         setDailyWords(initialWords);
         setDailyWordIndex(0);
@@ -584,6 +609,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
   }, [
     client,
     dailyFeature.enabled,
+    vocabToggled,
     formatProviderError,
     loadFreshDailyVocabularyBatch,
     persistDailyWords,
@@ -591,6 +617,16 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
     topUpDailyVocabularyBuffer,
     user,
   ]);
+
+  // Clear words immediately when the user turns off Daily Vocabulary in settings.
+  useEffect(() => {
+    if (!vocabToggled) {
+      dailyWordsRef.current = [];
+      setDailyWords([]);
+      setDailyWordIndex(0);
+      setDailyError(null);
+    }
+  }, [vocabToggled]);
 
   const currentDailyWord = dailyWords[dailyWordIndex] ?? null;
 
@@ -686,13 +722,20 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
 
       // 3. PONS missed — try free dictionary in parallel with AI enrichment
 
-      // 4. Try AI enrichment — if it fails for any reason, fall back to whatever we have
-      if (client) {
+      // 4. Try AI enrichment — check cache first, then call API
+      if (client && dictLookupToggled) {
+        const dictCacheKey = `dict-ai:${searchTerm.toLowerCase()}`;
+        const cachedAI = readContentCache<AIDictionaryEntry>(dictCacheKey, 7 * 24 * 60 * 60 * 1000);
+        if (cachedAI) {
+          setResult(mergeDictionaryResult({ publicResult, aiResult: cachedAI }));
+          return;
+        }
         try {
           const aiResult = await lookupDictionaryFallback({
             searchTerm,
             publicResult,
           });
+          writeContentCache(dictCacheKey, aiResult);
           setResult(mergeDictionaryResult({ publicResult, aiResult }));
           return;
         } catch {
@@ -1101,7 +1144,11 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
           <div className="h-px flex-1 bg-slate-100 dark:bg-slate-800" />
         </div>
 
-        {dailyError && (
+        {!vocabToggled && (
+          <FeatureOffBanner feature="dailyVocab" />
+        )}
+
+        {vocabToggled && dailyError && (
           <p className="px-1 text-[10px] font-bold uppercase tracking-widest text-rose-500">{dailyError}</p>
         )}
 
