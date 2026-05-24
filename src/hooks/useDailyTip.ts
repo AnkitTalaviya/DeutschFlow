@@ -4,7 +4,7 @@ import { useAIProvider } from './useAIProvider';
 import { generateTip, pickTipCategory } from '../lib/tips/tipGenerator';
 import { tipsApi, type BackendDailyTip } from '../lib/api/index';
 import type { DailyTip, TipCategory } from '../types';
-import { getFeatureToggle, setFeatureToggle, canAutoFetch, incrementDailyCallCount } from '../lib/ai/aiFeatureToggles';
+import { getFeatureToggle, setFeatureToggle, canAutoFetch, incrementDailyCallCount, resetDailyCallCount } from '../lib/ai/aiFeatureToggles';
 
 function todayDate(): string {
   return new Date().toISOString().slice(0, 10);
@@ -104,9 +104,10 @@ export function useDailyTip(): UseDailyTipReturn {
           setTip(backendToFrontend(row));
           setState('ready');
         } else if (client) {
+          // No tip exists today — any stored daily count is stale (from a prior failed attempt).
+          // Reset so canAutoFetch passes and generation can proceed.
+          resetDailyCallCount('dailyTip');
           await generate();
-          // generate() can return early (daily cap reached, generatingRef lock) without
-          // changing state — fall back to 'no-ai' so the spinner doesn't hang indefinitely.
           setState((prev) => (prev === 'loading' ? 'no-ai' : prev));
         } else {
           setState('no-ai');

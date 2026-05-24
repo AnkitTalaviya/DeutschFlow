@@ -119,6 +119,10 @@ export function isDailyCapReached(feature: AIToggleFeature): boolean {
   return getDailyCallCount(feature) >= meta.dailyCap;
 }
 
+export function resetDailyCallCount(feature: AIToggleFeature): void {
+  localStorage.removeItem(`${DAILY_CALLS_PREFIX}${todayKey()}:${feature}`);
+}
+
 /** Combined check: feature enabled AND daily cap not reached. */
 export function canAutoFetch(feature: AIToggleFeature): boolean {
   return getFeatureToggle(feature) && !isDailyCapReached(feature);
