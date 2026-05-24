@@ -9,6 +9,8 @@ import { auth } from './auth.js';
 import { logger } from './lib/logger.js';
 import { correlationId } from './middleware/correlation.js';
 import { requestLogger } from './middleware/request-logger.js';
+import { getRedis } from './lib/redis.js';
+import { RedisRateLimitStore } from './lib/redis-rate-limit-store.js';
 
 // ── Routes ────────────────────────────────────────────────────────────────────
 import userRouter          from './routes/user.js';
@@ -103,6 +105,7 @@ const globalLimiter = rateLimit({
   max:             2000,             // ~133/min — covers multi-device polling without false positives
   standardHeaders: true,
   legacyHeaders:   false,
+  store:           new RedisRateLimitStore('rl:global:'),
   message:         { error: 'Too many requests, please try again later.' },
 });
 app.use(globalLimiter);
@@ -113,6 +116,7 @@ const aiLimiter = rateLimit({
   max:             10,
   standardHeaders: true,
   legacyHeaders:   false,
+  store:           new RedisRateLimitStore('rl:ai:'),
   message:         { error: 'AI rate limit exceeded. Please wait a moment.' },
 });
 app.use('/api/ai/generate', aiLimiter);
@@ -123,6 +127,7 @@ const authLimiter = rateLimit({
   max:             20,
   standardHeaders: true,
   legacyHeaders:   false,
+  store:           new RedisRateLimitStore('rl:auth:'),
   message:         { error: 'Too many auth attempts. Please try again later.' },
 });
 app.use('/api/auth/sign-in', authLimiter);
@@ -134,6 +139,7 @@ const socialWriteLimiter = rateLimit({
   max:             30,
   standardHeaders: true,
   legacyHeaders:   false,
+  store:           new RedisRateLimitStore('rl:social:'),
   message:         { error: 'Too many social actions. Please slow down.' },
 });
 app.use('/api/social/follow', socialWriteLimiter);
@@ -144,6 +150,7 @@ const challengeLimiter = rateLimit({
   max:             20,
   standardHeaders: true,
   legacyHeaders:   false,
+  store:           new RedisRateLimitStore('rl:games:'),
   message:         { error: 'Too many game requests. Please slow down.' },
 });
 app.use('/api/games/challenge', challengeLimiter);
@@ -155,6 +162,7 @@ const sessionRecordLimiter = rateLimit({
   max:             60,
   standardHeaders: true,
   legacyHeaders:   false,
+  store:           new RedisRateLimitStore('rl:sessions:'),
   message:         { error: 'Session record rate limit reached. Try again later.' },
 });
 app.use('/api/sessions/record', sessionRecordLimiter);
@@ -165,6 +173,7 @@ const srsBulkLimiter = rateLimit({
   max:             10,
   standardHeaders: true,
   legacyHeaders:   false,
+  store:           new RedisRateLimitStore('rl:srs:'),
   message:         { error: 'SRS bulk import rate limit reached.' },
 });
 app.use('/api/srs/bulk', srsBulkLimiter);
@@ -175,6 +184,7 @@ const quizAttemptLimiter = rateLimit({
   max:             10,
   standardHeaders: true,
   legacyHeaders:   false,
+  store:           new RedisRateLimitStore('rl:quiz:'),
   message:         { error: 'Quiz attempt rate limit reached. Please slow down.' },
 });
 app.use('/api/grammar/quiz/attempt', quizAttemptLimiter);
@@ -230,6 +240,14 @@ app.use((err: Error, req: Request, res: Response, _next: NextFunction) => {
 // ── Startup ────────────────────────────────────────────────────────────────────
 // Fail fast if required secrets are missing — catch config errors before first request.
 validateEncryptionSecret();
+
+// Eagerly initialise Redis connection so the first request isn't slow.
+const _redis = getRedis();
+if (_redis) {
+  logger.info('redis:initialised', { url: (process.env.REDIS_URL ?? '').replace(/:\/\/.*@/, '://***@') });
+} else {
+  logger.warn('redis:not-configured — rate limiting and caching will use in-memory fallbacks');
+}
 
 app.listen(PORT, () => {
   logger.info('server started', {

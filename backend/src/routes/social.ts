@@ -4,6 +4,7 @@ import { db } from '../db/client.js';
 import { notification, profile, user, userFollowing, userStreak } from '../db/schema.js';
 import { requireAuth } from '../middleware/auth.js';
 import { effectiveStreak } from '../lib/streak.js';
+import { enqueueNotification } from '../lib/queue.js';
 
 const router = Router();
 
@@ -163,14 +164,28 @@ router.post('/follow/:targetId', requireAuth, async (req, res) => {
 
     const displayName = (follower?.displayName ?? 'Someone').slice(0, 50);
 
-    await db.insert(notification).values({
-      userId:           targetId,
+    // Enqueue notification — non-blocking, worker delivers asynchronously.
+    // Falls back to direct insert if Redis/queue is unavailable.
+    const queued = await enqueueNotification({
+      targetUserId:     targetId,
       type:             'follow',
       actorId:          req.userId,
       actorDisplayName: displayName,
       actorPhotoURL:    follower?.photoURL ?? '',
       message:          `${displayName} started following you!`,
-    }).catch(() => { /* best-effort */ });
+    });
+
+    if (!queued) {
+      // Queue unavailable — deliver inline as fallback
+      await db.insert(notification).values({
+        userId:           targetId,
+        type:             'follow',
+        actorId:          req.userId,
+        actorDisplayName: displayName,
+        actorPhotoURL:    follower?.photoURL ?? '',
+        message:          `${displayName} started following you!`,
+      }).catch(() => { /* best-effort */ });
+    }
 
     res.json({ following: true });
   } catch (err) {

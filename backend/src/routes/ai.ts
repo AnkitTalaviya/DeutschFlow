@@ -46,7 +46,7 @@ router.post('/generate', requireAuth, async (req, res) => {
       req.headers['x-idempotency-key'] as string | undefined,
     );
     if (idempotencyKey) {
-      const cached = getCachedResponse(req.userId, idempotencyKey);
+      const cached = await getCachedResponse(req.userId, idempotencyKey);
       if (cached) {
         res.setHeader('X-Idempotent-Replayed', 'true');
         res.json(cached);
@@ -73,7 +73,7 @@ router.post('/generate', requireAuth, async (req, res) => {
     };
 
     if (idempotencyKey) {
-      setCachedResponse(req.userId, idempotencyKey, responseBody as Record<string, unknown>);
+      await setCachedResponse(req.userId, idempotencyKey, responseBody as Record<string, unknown>);
     }
 
     res.json(responseBody);

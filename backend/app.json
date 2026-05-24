@@ -1,0 +1,83 @@
+{
+  "name": "DeutschFlow AI",
+  "description": "AI-powered German language learning platform",
+  "keywords": ["node", "express", "postgres", "redis", "bullmq"],
+  "repository": "https://github.com/your-org/deutschflow-ai",
+  "logo": "",
+  "success_url": "/health",
+
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "standard-1x"
+    },
+    "worker": {
+      "quantity": 1,
+      "size": "standard-1x"
+    }
+  },
+
+  "addons": [
+    {
+      "plan": "heroku-postgresql:essential-0",
+      "as": "DATABASE"
+    },
+    {
+      "plan": "heroku-redis:mini",
+      "as": "REDIS"
+    }
+  ],
+
+  "env": {
+    "NODE_ENV": {
+      "description": "Node environment",
+      "value": "production"
+    },
+    "GEMINI_PLATFORM_KEY": {
+      "description": "Google Gemini API key for platform-funded AI calls",
+      "required": true
+    },
+    "ENCRYPTION_SECRET": {
+      "description": "64-hex-char secret for AES-256-GCM encryption of user API keys",
+      "required": true,
+      "generator": "secret"
+    },
+    "BETTER_AUTH_SECRET": {
+      "description": "Secret for better-auth session signing",
+      "required": true,
+      "generator": "secret"
+    },
+    "GOOGLE_CLIENT_ID": {
+      "description": "Google OAuth client ID",
+      "required": true
+    },
+    "GOOGLE_CLIENT_SECRET": {
+      "description": "Google OAuth client secret",
+      "required": true
+    },
+    "STRIPE_SECRET_KEY": {
+      "description": "Stripe secret key for billing",
+      "required": false
+    },
+    "STRIPE_WEBHOOK_SECRET": {
+      "description": "Stripe webhook signing secret",
+      "required": false
+    },
+    "BASE_URL": {
+      "description": "Public HTTPS URL of this app (e.g. https://your-app.herokuapp.com)",
+      "required": true
+    },
+    "DB_POOL_MAX": {
+      "description": "Maximum Postgres connection pool size per dyno",
+      "value": "20"
+    }
+  },
+
+  "scripts": {
+    "postdeploy": "node dist/db/migrate.js"
+  },
+
+  "buildpacks": [
+    { "url": "heroku/nodejs" }
+  ]
+}

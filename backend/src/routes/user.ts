@@ -6,6 +6,7 @@ import { auditLog, profile, session, srsItem, studySession, credits, user, userF
 import { requireAuth, requireAdmin } from '../middleware/auth.js';
 import { logger } from '../lib/logger.js';
 import { effectiveStreak, isStreakStale } from '../lib/streak.js';
+import { cacheGet, cacheSet, cacheDel, CacheKeys, CacheTTL } from '../lib/cache.js';
 
 const router = Router();
 
@@ -86,6 +87,9 @@ router.patch('/me', requireAuth, async (req, res) => {
       .where(eq(profile.id, req.userId))
       .returning();
 
+    // Invalidate cached public profile so followers see updated data promptly
+    void cacheDel(CacheKeys.publicProfile(req.userId), CacheKeys.leaderboard());
+
     res.json(updated);
   } catch (err: unknown) {
     // Postgres unique violation on username
@@ -148,6 +152,14 @@ router.get('/stats', requireAuth, async (req, res) => {
 
 router.get('/leaderboard', requireAuth, async (req, res) => {
   try {
+    const cacheKey = CacheKeys.leaderboard();
+    const cached   = await cacheGet<unknown[]>(cacheKey);
+    if (cached) {
+      res.setHeader('X-Cache', 'HIT');
+      res.json(cached);
+      return;
+    }
+
     const rows = await db.select({
       id:            profile.id,
       displayName:   profile.displayName,
@@ -160,13 +172,18 @@ router.get('/leaderboard', requireAuth, async (req, res) => {
     })
       .from(profile)
       .leftJoin(userStreak, eq(userStreak.userId, profile.id))
-      .orderBy(profile.xp)
+      .orderBy(desc(profile.xp))
       .limit(50);
 
-    res.json(rows.reverse().map(({ lastStudyDate, streak, ...r }) => ({
+    const result = rows.map(({ lastStudyDate, streak, ...r }) => ({
       ...r,
       streak: effectiveStreak(streak ?? 0, lastStudyDate),
-    })));
+    }));
+
+    await cacheSet(cacheKey, result, CacheTTL.leaderboard);
+
+    res.setHeader('X-Cache', 'MISS');
+    res.json(result);
   } catch (err) {
     console.error('[GET /user/leaderboard]', err);
     res.status(500).json({ error: 'Failed to load leaderboard.' });
@@ -284,6 +301,15 @@ router.get('/admin/audit-log', requireAuth, requireAdmin, async (req, res) => {
 router.get('/:id', requireAuth, async (req, res) => {
   try {
     const { id } = req.params as { id: string };
+
+    const cacheKey = CacheKeys.publicProfile(id);
+    const cached   = await cacheGet<unknown>(cacheKey);
+    if (cached) {
+      res.setHeader('X-Cache', 'HIT');
+      res.json(cached);
+      return;
+    }
+
     const [p, followersRow, followingRow, grammarRows, streakRow] = await Promise.all([
       db.select({
         id:          profile.id,
@@ -305,15 +331,20 @@ router.get('/:id', requireAuth, async (req, res) => {
 
     if (!p[0]) { res.status(404).json({ error: 'User not found.' }); return; }
 
-    const sr = streakRow[0];
-    res.json({
+    const sr     = streakRow[0];
+    const result = {
       ...p[0],
       streak:                  effectiveStreak(sr?.currentStreak ?? 0, sr?.lastStudyDate ?? null),
       longestStreak:           sr?.longestStreak ?? 0,
       followersCount:          followersRow[0]?.n ?? 0,
       followingCount:          followingRow[0]?.n ?? 0,
       completedGrammarTopics:  grammarRows.map((r) => r.topicId),
-    });
+    };
+
+    await cacheSet(cacheKey, result, CacheTTL.publicProfile);
+
+    res.setHeader('X-Cache', 'MISS');
+    res.json(result);
   } catch (err) {
     console.error('[GET /user/:id]', err);
     res.status(500).json({ error: 'Failed to load user profile.' });

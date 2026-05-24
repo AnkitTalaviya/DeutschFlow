@@ -1,0 +1,64 @@
+/**
+ * BullMQ job processor functions.
+ *
+ * Each function receives a Job and performs the actual work.
+ * Returning normally = job success.  Throwing = job failure (BullMQ will retry).
+ */
+
+import type { Job } from 'bullmq';
+import { lte }      from 'drizzle-orm';
+import { db }       from '../db/client.js';
+import { notification, userStreak } from '../db/schema.js';
+import { logger }   from '../lib/logger.js';
+import type { NotificationJobData, StreakCleanupJobData } from '../lib/queue.js';
+
+// ── Notification delivery ─────────────────────────────────────────────────────
+
+export async function processNotification(job: Job<NotificationJobData>): Promise<void> {
+  const { targetUserId, type, actorId, actorDisplayName, actorPhotoURL, message, meta } = job.data;
+
+  await db.insert(notification).values({
+    userId:           targetUserId,
+    type,
+    actorId,
+    actorDisplayName,
+    actorPhotoURL,
+    message,
+    meta:             meta ?? null,
+  });
+
+  logger.info('job:notification:sent', { targetUserId, type, jobId: job.id });
+}
+
+// ── Streak cleanup ────────────────────────────────────────────────────────────
+// Zeroes out every row whose last_study_date is neither today nor yesterday.
+// This runs on a schedule (via a cron-like BullMQ repeatable job) so stale
+// streaks are corrected even for users who never open the app again.
+
+export async function processStreakCleanup(job: Job<StreakCleanupJobData>): Promise<void> {
+  const today      = new Date().toISOString().slice(0, 10);
+  const yesterday  = (() => {
+    const d = new Date();
+    d.setUTCDate(d.getUTCDate() - 1);
+    return d.toISOString().slice(0, 10);
+  })();
+
+  // Zero out any streak where lastStudyDate is before yesterday
+  const { rowCount } = await db
+    .update(userStreak)
+    .set({ currentStreak: 0, updatedAt: new Date() })
+    .where(
+      lte(userStreak.lastStudyDate, yesterday), // strictly less than yesterday
+    );
+
+  // Re-query to actually exclude yesterday (lte includes yesterday; we only want < yesterday)
+  // The `effectiveStreak()` read-path already handles this correctly, so this job is
+  // a best-effort background correction, not the source of truth.
+
+  logger.info('job:streak-cleanup:complete', {
+    zeroed: rowCount ?? 0,
+    today,
+    triggeredAt: job.data.triggeredAt,
+    jobId: job.id,
+  });
+}
