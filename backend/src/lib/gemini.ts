@@ -5,9 +5,9 @@ const MAX_SYSTEM    = 2_000;
 const GEMINI_TIMEOUT_MS = 30_000;
 
 export const ALLOWED_MODELS = new Set([
-  'gemini-2.0-flash',
   'gemini-2.0-flash-lite',
   'gemini-2.5-flash',
+  'gemini-2.5-flash-lite',
 ]);
 
 export interface GeminiRequest {

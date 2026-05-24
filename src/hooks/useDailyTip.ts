@@ -62,7 +62,7 @@ export function useDailyTip(): UseDailyTipReturn {
     setState('generating');
     try {
       const category = pickTipCategory(user.uid);
-      const data = await generateTip(client, profile.level, category, selectedModel ?? 'gemini-2.0-flash');
+      const data = await generateTip(client, profile.level, category, selectedModel ?? 'gemini-2.5-flash');
       const row = await tipsApi.create({
         date: todayDate(),
         level: profile.level,
