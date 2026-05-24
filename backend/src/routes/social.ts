@@ -3,6 +3,7 @@ import { and, desc, eq } from 'drizzle-orm';
 import { db } from '../db/client.js';
 import { notification, profile, user, userFollowing } from '../db/schema.js';
 import { requireAuth } from '../middleware/auth.js';
+import { effectiveStreak } from '../lib/streak.js';
 
 const router = Router();
 
@@ -76,19 +77,23 @@ router.get('/following', requireAuth, async (req, res) => {
   try {
     const rows = await db
       .select({
-        uid:         userFollowing.followingId,
-        displayName: profile.displayName,
-        photoURL:    profile.photoURL,
-        level:       profile.level,
-        username:    profile.username,
-        xp:          profile.xp,
-        streak:      profile.streak,
-        followedAt:  userFollowing.createdAt,
+        uid:           userFollowing.followingId,
+        displayName:   profile.displayName,
+        photoURL:      profile.photoURL,
+        level:         profile.level,
+        username:      profile.username,
+        xp:            profile.xp,
+        streak:        profile.streak,
+        lastStudyDate: profile.lastStudyDate,
+        followedAt:    userFollowing.createdAt,
       })
       .from(userFollowing)
       .leftJoin(profile, eq(profile.id, userFollowing.followingId))
       .where(eq(userFollowing.followerId, req.userId));
-    res.json(rows);
+    res.json(rows.map(({ lastStudyDate, streak, ...r }) => ({
+      ...r,
+      streak: effectiveStreak(streak ?? 0, lastStudyDate),
+    })));
   } catch (err) {
     console.error('[GET /social/following]', err);
     res.status(500).json({ error: 'Failed to load following list.' });
@@ -101,19 +106,23 @@ router.get('/followers', requireAuth, async (req, res) => {
   try {
     const rows = await db
       .select({
-        uid:         userFollowing.followerId,
-        displayName: profile.displayName,
-        photoURL:    profile.photoURL,
-        level:       profile.level,
-        username:    profile.username,
-        xp:          profile.xp,
-        streak:      profile.streak,
-        followedAt:  userFollowing.createdAt,
+        uid:           userFollowing.followerId,
+        displayName:   profile.displayName,
+        photoURL:      profile.photoURL,
+        level:         profile.level,
+        username:      profile.username,
+        xp:            profile.xp,
+        streak:        profile.streak,
+        lastStudyDate: profile.lastStudyDate,
+        followedAt:    userFollowing.createdAt,
       })
       .from(userFollowing)
       .leftJoin(profile, eq(profile.id, userFollowing.followerId))
       .where(eq(userFollowing.followingId, req.userId));
-    res.json(rows);
+    res.json(rows.map(({ lastStudyDate, streak, ...r }) => ({
+      ...r,
+      streak: effectiveStreak(streak ?? 0, lastStudyDate),
+    })));
   } catch (err) {
     console.error('[GET /social/followers]', err);
     res.status(500).json({ error: 'Failed to load followers.' });

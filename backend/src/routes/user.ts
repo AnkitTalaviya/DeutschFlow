@@ -5,6 +5,7 @@ import { db } from '../db/client.js';
 import { auditLog, profile, session, srsItem, studySession, credits, user, userFollowing, grammarProgress } from '../db/schema.js';
 import { requireAuth, requireAdmin } from '../middleware/auth.js';
 import { logger } from '../lib/logger.js';
+import { effectiveStreak } from '../lib/streak.js';
 
 const router = Router();
 
@@ -32,7 +33,7 @@ router.get('/me', requireAuth, async (req, res) => {
       return;
     }
 
-    res.json({ ...p[0], creditBalance, totalPurchased });
+    res.json({ ...p[0], streak: effectiveStreak(p[0].streak, p[0].lastStudyDate), creditBalance, totalPurchased });
   } catch (err) {
     console.error('[GET /user/me]', err);
     res.status(500).json({ error: 'Failed to load profile.' });
@@ -93,10 +94,11 @@ router.get('/stats', requireAuth, async (req, res) => {
     const today = new Date().toISOString().slice(0, 10);
     const todayXp = p[0]?.dailyXpDate === today ? (p[0]?.dailyXpEarned ?? 0) : 0;
 
+    const lastStudyDate = p[0]?.lastStudyDate ?? null;
     res.json({
       xp:             p[0]?.xp ?? 0,
-      streak:         p[0]?.streak ?? 0,
-      lastStudyDate:  p[0]?.lastStudyDate ?? null,
+      streak:         effectiveStreak(p[0]?.streak ?? 0, lastStudyDate),
+      lastStudyDate,
       todayXp,
       creditBalance:  creditDoc[0]?.balance ?? 0,
       totalPurchased: creditDoc[0]?.totalPurchased ?? 0,
@@ -241,14 +243,15 @@ router.get('/:id', requireAuth, async (req, res) => {
     const { id } = req.params as { id: string };
     const [p, followersRow, followingRow, grammarRows] = await Promise.all([
       db.select({
-        id:          profile.id,
-        displayName: profile.displayName,
-        username:    profile.username,
-        photoURL:    profile.photoURL,
-        level:       profile.level,
-        xp:          profile.xp,
-        streak:      profile.streak,
-        lastActive:  profile.lastActive,
+        id:            profile.id,
+        displayName:   profile.displayName,
+        username:      profile.username,
+        photoURL:      profile.photoURL,
+        level:         profile.level,
+        xp:            profile.xp,
+        streak:        profile.streak,
+        lastStudyDate: profile.lastStudyDate,
+        lastActive:    profile.lastActive,
       }).from(profile).where(eq(profile.id, id)).limit(1),
       db.select({ n: count() }).from(userFollowing).where(eq(userFollowing.followingId, id)),
       db.select({ n: count() }).from(userFollowing).where(eq(userFollowing.followerId, id)),
@@ -259,8 +262,10 @@ router.get('/:id', requireAuth, async (req, res) => {
 
     if (!p[0]) { res.status(404).json({ error: 'User not found.' }); return; }
 
+    const { lastStudyDate: _lsd, ...publicProfile } = p[0];
     res.json({
-      ...p[0],
+      ...publicProfile,
+      streak:                  effectiveStreak(p[0].streak, p[0].lastStudyDate),
       followersCount:          followersRow[0]?.n ?? 0,
       followingCount:          followingRow[0]?.n ?? 0,
       completedGrammarTopics:  grammarRows.map((r) => r.topicId),
