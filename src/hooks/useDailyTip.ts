@@ -59,7 +59,6 @@ export function useDailyTip(): UseDailyTipReturn {
     if (!user || !profile || !client || generatingRef.current) return;
     if (!canAutoFetch('dailyTip')) return;
     generatingRef.current = true;
-    incrementDailyCallCount('dailyTip'); // claim the daily slot before the API call
     setState('generating');
     try {
       const category = pickTipCategory(user.uid);
@@ -74,6 +73,8 @@ export function useDailyTip(): UseDailyTipReturn {
         memoryTrick: data.memoryTrick,
         proTip: data.proTip,
       });
+      // Count only after a successful save — a failed attempt should not burn the daily slot
+      incrementDailyCallCount('dailyTip');
       setTip(backendToFrontend(row));
       setState('ready');
     } catch {
@@ -104,6 +105,9 @@ export function useDailyTip(): UseDailyTipReturn {
           setState('ready');
         } else if (client) {
           await generate();
+          // generate() can return early (daily cap reached, generatingRef lock) without
+          // changing state — fall back to 'no-ai' so the spinner doesn't hang indefinitely.
+          setState((prev) => (prev === 'loading' ? 'no-ai' : prev));
         } else {
           setState('no-ai');
         }

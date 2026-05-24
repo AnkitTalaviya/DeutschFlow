@@ -313,7 +313,10 @@ export function AIProviderProvider({ children }: { children: ReactNode }) {
     }
   }, [persistConfig, storedConfig]);
 
-  const proxyClient = useMemo(() => (hasCredits ? createProxyAIClient() : null), [hasCredits]);
+  // Always create the proxy client when the user is logged in — don't gate on balance.
+  // New users have 0 balance but get FREE_STARTER credits on first backend call.
+  // Actual credit enforcement happens server-side; a 402 response shows the "buy credits" prompt.
+  const proxyClient = useMemo(() => (user ? createProxyAIClient() : null), [user]);
 
   const safeClient = byoClient ?? proxyClient;
 
