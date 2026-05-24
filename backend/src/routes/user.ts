@@ -1,9 +1,10 @@
 import { Router } from 'express';
-import { count, eq } from 'drizzle-orm';
+import { and, count, desc, eq, ilike, ne, or } from 'drizzle-orm';
 import { z } from 'zod';
 import { db } from '../db/client.js';
-import { profile, srsItem, studySession, credits, user, userFollowing, grammarProgress } from '../db/schema.js';
-import { requireAuth } from '../middleware/auth.js';
+import { auditLog, profile, session, srsItem, studySession, credits, user, userFollowing, grammarProgress } from '../db/schema.js';
+import { requireAuth, requireAdmin } from '../middleware/auth.js';
+import { logger } from '../lib/logger.js';
 
 const router = Router();
 
@@ -131,9 +132,10 @@ router.get('/leaderboard', requireAuth, async (req, res) => {
 
 router.get('/search', requireAuth, async (req, res) => {
   try {
-    const q = String(req.query.q ?? '').trim().toLowerCase();
+    const q = String(req.query.q ?? '').trim();
     if (q.length < 2) { res.json([]); return; }
 
+    const pattern = `%${q}%`;
     const rows = await db.select({
       id:          profile.id,
       displayName: profile.displayName,
@@ -141,17 +143,94 @@ router.get('/search', requireAuth, async (req, res) => {
       photoURL:    profile.photoURL,
       level:       profile.level,
       xp:          profile.xp,
-    }).from(profile).limit(20);
+    })
+      .from(profile)
+      .where(or(
+        ilike(profile.username,    pattern),
+        ilike(profile.displayName, pattern),
+      ))
+      .limit(20);
 
-    // Simple in-memory filter (replace with pg_trgm for large scale)
-    const matched = rows.filter((r) =>
-      r.username?.includes(q) || r.displayName?.toLowerCase().includes(q),
-    );
-
-    res.json(matched);
+    res.json(rows);
   } catch (err) {
     console.error('[GET /user/search]', err);
     res.status(500).json({ error: 'Failed to search users.' });
+  }
+});
+
+// ── GET /api/user/sessions — list all active sessions for the current user ────
+
+router.get('/sessions', requireAuth, async (req, res) => {
+  try {
+    const rows = await db
+      .select({
+        id:        session.id,
+        createdAt: session.createdAt,
+        expiresAt: session.expiresAt,
+        ipAddress: session.ipAddress,
+        userAgent: session.userAgent,
+        token:     session.token,
+      })
+      .from(session)
+      .where(eq(session.userId, req.userId))
+      .orderBy(desc(session.createdAt));
+
+    res.json(
+      rows.map((s) => ({
+        id:         s.id,
+        createdAt:  s.createdAt,
+        expiresAt:  s.expiresAt,
+        ipAddress:  s.ipAddress,
+        // Truncate UA to avoid leaking full browser fingerprint string
+        userAgent:  s.userAgent ? s.userAgent.slice(0, 120) : null,
+        isCurrent:  s.token === req.sessionToken,
+      })),
+    );
+  } catch (err) {
+    logger.error('user:sessions:list failed', { userId: req.userId, cid: req.correlationId }, err);
+    res.status(500).json({ error: 'Failed to list sessions.' });
+  }
+});
+
+// ── DELETE /api/user/sessions/others — revoke all sessions except current ─────
+// "Sign out everywhere else" — invalidates all other active sessions immediately.
+// The caller's current session is kept so they stay logged in.
+
+router.delete('/sessions/others', requireAuth, async (req, res) => {
+  try {
+    const { rowCount } = await db
+      .delete(session)
+      .where(
+        and(
+          eq(session.userId,  req.userId),
+          ne(session.token,   req.sessionToken),
+        ),
+      );
+
+    logger.info('user:sessions:revoked-others', {
+      userId: req.userId, revokedCount: rowCount ?? 0, cid: req.correlationId,
+    });
+    res.json({ revokedCount: rowCount ?? 0 });
+  } catch (err) {
+    logger.error('user:sessions:revoke-others failed', { userId: req.userId, cid: req.correlationId }, err);
+    res.status(500).json({ error: 'Failed to revoke sessions.' });
+  }
+});
+
+// ── GET /api/user/admin/audit-log — admin-only audit trail ───────────────────
+
+router.get('/admin/audit-log', requireAuth, requireAdmin, async (req, res) => {
+  try {
+    const limit  = Math.min(Number(req.query.limit  ?? 100), 500);
+    const offset = Math.max(Number(req.query.offset ?? 0),   0);
+    const rows = await db.select().from(auditLog)
+      .orderBy(desc(auditLog.createdAt))
+      .limit(limit)
+      .offset(offset);
+    res.json(rows);
+  } catch (err) {
+    console.error('[GET /user/admin/audit-log]', err);
+    res.status(500).json({ error: 'Failed to load audit log.' });
   }
 });
 
@@ -169,7 +248,6 @@ router.get('/:id', requireAuth, async (req, res) => {
         level:       profile.level,
         xp:          profile.xp,
         streak:      profile.streak,
-        todayWords:  profile.todayWords,
         lastActive:  profile.lastActive,
       }).from(profile).where(eq(profile.id, id)).limit(1),
       db.select({ n: count() }).from(userFollowing).where(eq(userFollowing.followingId, id)),

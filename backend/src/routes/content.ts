@@ -153,10 +153,13 @@ router.delete('/phrasebook-stars/:phraseId', requireAuth, async (req, res) => {
   }
 });
 
-// ── Static content endpoints ──────────────────────────────────────────────────
+// ── Static content endpoints — authenticated ──────────────────────────────────
+// Course content (grammar, flashcards, phrasebook, chapters) is proprietary.
+// Requiring auth prevents scrapers from bulk-downloading the entire corpus.
+// /version-config stays public — it is needed before auth to show force-update prompts.
 
 // GET /api/content/grammar?level=A1
-router.get('/grammar', (_req, res) => {
+router.get('/grammar', requireAuth, (_req, res) => {
   const level = _req.query.level as string | undefined;
   if (level) {
     const valid = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -171,8 +174,8 @@ router.get('/grammar', (_req, res) => {
 });
 
 // GET /api/content/grammar/:id
-router.get('/grammar/:id', (req, res) => {
-  const topic = getGrammarTopicById(req.params.id);
+router.get('/grammar/:id', requireAuth, (req, res) => {
+  const topic = getGrammarTopicById(req.params['id'] as string);
   if (!topic) {
     res.status(404).json({ error: 'Grammar topic not found.' });
     return;
@@ -181,7 +184,7 @@ router.get('/grammar/:id', (req, res) => {
 });
 
 // GET /api/content/flashcards?level=A1&theme=Greetings
-router.get('/flashcards', (_req, res) => {
+router.get('/flashcards', requireAuth, (_req, res) => {
   const level = _req.query.level as string | undefined;
   const theme = _req.query.theme as string | undefined;
   const valid = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -203,7 +206,7 @@ router.get('/flashcards', (_req, res) => {
 });
 
 // GET /api/content/flashcard-themes?level=A1
-router.get('/flashcard-themes', (_req, res) => {
+router.get('/flashcard-themes', requireAuth, (_req, res) => {
   const level = _req.query.level as string | undefined;
   const valid = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   if (level && !valid.includes(level)) {
@@ -214,12 +217,12 @@ router.get('/flashcard-themes', (_req, res) => {
 });
 
 // GET /api/content/phrasebook
-router.get('/phrasebook', (_req, res) => {
+router.get('/phrasebook', requireAuth, (_req, res) => {
   res.json(PHRASEBOOK_SCENARIOS);
 });
 
 // GET /api/content/learn?level=A1
-router.get('/learn', (_req, res) => {
+router.get('/learn', requireAuth, (_req, res) => {
   const level = _req.query.level as string | undefined;
   if (level) {
     const valid = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -234,8 +237,8 @@ router.get('/learn', (_req, res) => {
 });
 
 // GET /api/content/learn/:id
-router.get('/learn/:id', (req, res) => {
-  const chapter = getChapterById(req.params.id);
+router.get('/learn/:id', requireAuth, (req, res) => {
+  const chapter = getChapterById(req.params['id'] as string);
   if (!chapter) {
     res.status(404).json({ error: 'Chapter not found.' });
     return;
@@ -244,7 +247,7 @@ router.get('/learn/:id', (req, res) => {
 });
 
 // GET /api/content/achievements
-router.get('/achievements', (_req, res) => {
+router.get('/achievements', requireAuth, (_req, res) => {
   res.json(ACHIEVEMENTS);
 });
 

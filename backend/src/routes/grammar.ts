@@ -4,6 +4,9 @@ import { z } from 'zod';
 import { db } from '../db/client.js';
 import { grammarProgress, grammarQuizAttempt } from '../db/schema.js';
 import { requireAuth } from '../middleware/auth.js';
+import { getGrammarTopicById } from '../content/grammar/index.js';
+import { logger } from '../lib/logger.js';
+import { logSecurityEvent } from '../lib/security-events.js';
 
 const router = Router();
 
@@ -74,13 +77,16 @@ router.post('/progress', requireAuth, async (req, res) => {
 
 // ── POST /api/grammar/quiz/attempt — record a quiz attempt + award XP ────────
 
+const MIN_QUIZ_QUESTIONS = 3;
+const MAX_QUIZ_QUESTIONS = 50;
+
 const AttemptSchema = z.object({
   topicId:         z.string().min(1),
   score:           z.number().int().min(0).max(100),
   correctCount:    z.number().int().min(0),
-  totalQuestions:  z.number().int().min(1),
+  totalQuestions:  z.number().int().min(MIN_QUIZ_QUESTIONS).max(MAX_QUIZ_QUESTIONS),
   durationSeconds: z.number().int().min(0).optional().default(0),
-  answers:         z.array(z.unknown()).optional().default([]),
+  answers:         z.array(z.string().max(500)).max(MAX_QUIZ_QUESTIONS).optional().default([]),
 });
 
 router.post('/quiz/attempt', requireAuth, async (req, res) => {
@@ -93,10 +99,45 @@ router.post('/quiz/attempt', requireAuth, async (req, res) => {
 
     const { topicId, score, correctCount, totalQuestions, durationSeconds, answers } = parsed.data;
 
+    // Validate topicId exists in the actual content (prevents fake topic IDs)
+    const topic = getGrammarTopicById(topicId);
+    if (!topic) {
+      res.status(400).json({ error: 'Invalid topicId.' });
+      return;
+    }
+
     // Validate score is consistent with correct/total (basic sanity check)
     const expectedScore = Math.round((correctCount / totalQuestions) * 100);
     if (Math.abs(score - expectedScore) > 5) {
+      logSecurityEvent({
+        type:    'score_manipulation',
+        userId:  req.userId,
+        ip:      req.ip,
+        cid:     req.correlationId,
+        details: { topicId, score, expectedScore, correctCount, totalQuestions },
+      });
       res.status(400).json({ error: 'Score is inconsistent with correctCount/totalQuestions.' });
+      return;
+    }
+
+    // Validate correctCount does not exceed totalQuestions
+    if (correctCount > totalQuestions) {
+      res.status(400).json({ error: 'correctCount cannot exceed totalQuestions.' });
+      return;
+    }
+
+    // Require at least 1 second per question — bots submit quizzes in milliseconds.
+    // A real user answering 10 questions in under 10 seconds is impossible.
+    const minDuration = totalQuestions;  // 1 second per question minimum
+    if (durationSeconds > 0 && durationSeconds < minDuration) {
+      logSecurityEvent({
+        type:    'quiz_speed_anomaly',
+        userId:  req.userId,
+        ip:      req.ip,
+        cid:     req.correlationId,
+        details: { topicId, totalQuestions, durationSeconds, minDuration },
+      });
+      res.status(400).json({ error: 'Quiz was completed too quickly.' });
       return;
     }
 
@@ -133,8 +174,11 @@ router.post('/quiz/attempt', requireAuth, async (req, res) => {
     }
 
     res.json({ score, newBest });
+    logger.info('grammar:quiz:attempt', {
+      userId: req.userId, topicId, score, durationSeconds, cid: req.correlationId,
+    });
   } catch (err) {
-    console.error('[POST /grammar/quiz/attempt]', err);
+    logger.error('grammar:quiz:attempt failed', { userId: req.userId, cid: req.correlationId }, err);
     res.status(500).json({ error: 'Failed to record quiz attempt.' });
   }
 });

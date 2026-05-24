@@ -1,7 +1,8 @@
-const BASE_URL    = 'https://generativelanguage.googleapis.com/v1beta/models';
+const BASE_URL      = 'https://generativelanguage.googleapis.com/v1beta/models';
 const DEFAULT_MODEL = 'gemini-2.5-flash';
-const MAX_PROMPT   = 8_000;
-const MAX_SYSTEM   = 2_000;
+const MAX_PROMPT    = 8_000;
+const MAX_SYSTEM    = 2_000;
+const GEMINI_TIMEOUT_MS = 30_000;
 
 export const ALLOWED_MODELS = new Set([
   'gemini-2.0-flash',
@@ -15,6 +16,7 @@ export interface GeminiRequest {
   model?:            string;
   json?:             boolean;
   responseSchema?:   unknown;
+  apiKey?:           string;   // overrides GEMINI_API_KEY env var (used by gateway for BYOK)
 }
 
 export class GeminiError extends Error {
@@ -22,8 +24,8 @@ export class GeminiError extends Error {
 }
 
 export async function callGemini(req: GeminiRequest): Promise<string> {
-  const apiKey = process.env.GEMINI_API_KEY;
-  if (!apiKey) throw new GeminiError('GEMINI_API_KEY not configured.', 500);
+  const apiKey = req.apiKey ?? process.env.GEMINI_API_KEY;
+  if (!apiKey) throw new GeminiError('No Gemini API key configured.', 500);
 
   const model = req.model && ALLOWED_MODELS.has(req.model) ? req.model : DEFAULT_MODEL;
 
@@ -34,7 +36,10 @@ export async function callGemini(req: GeminiRequest): Promise<string> {
     throw new GeminiError(`System instruction exceeds ${MAX_SYSTEM} character limit.`, 400);
   }
 
-  const url  = `${BASE_URL}/${model}:generateContent?key=${apiKey}`;
+  // API key is sent in a request header, NOT in the URL query string.
+  // Putting the key in the URL causes it to appear in server access logs,
+  // Heroku log drains, and browser history if the request is ever proxied.
+  const url  = `${BASE_URL}/${model}:generateContent`;
   const body = {
     contents: [{ role: 'user', parts: [{ text: req.prompt }] }],
     ...(req.systemInstruction
@@ -45,11 +50,18 @@ export async function callGemini(req: GeminiRequest): Promise<string> {
       : {},
   };
 
-  const res  = await fetch(url, {
+  const controller = new AbortController();
+  const timeout    = setTimeout(() => controller.abort(), GEMINI_TIMEOUT_MS);
+
+  const res = await fetch(url, {
     method:  'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body:    JSON.stringify(body),
-  });
+    headers: {
+      'Content-Type':    'application/json',
+      'x-goog-api-key':  apiKey,
+    },
+    body:   JSON.stringify(body),
+    signal: controller.signal,
+  }).finally(() => clearTimeout(timeout));
 
   if (!res.ok) {
     throw new GeminiError(`Gemini ${res.status}: ${await res.text()}`, res.status >= 500 ? 502 : 400);

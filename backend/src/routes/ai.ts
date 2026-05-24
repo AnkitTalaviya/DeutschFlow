@@ -1,27 +1,21 @@
 import { Router } from 'express';
-import { eq } from 'drizzle-orm';
 import { z } from 'zod';
-import { db } from '../db/client.js';
-import { credits } from '../db/schema.js';
 import { requireAuth } from '../middleware/auth.js';
-import { callGemini, ALLOWED_MODELS, GeminiError } from '../lib/gemini.js';
+import { ALLOWED_MODELS, GeminiError } from '../lib/gemini.js';
+import { executeAIRequest, CREDIT_COSTS, InsufficientCreditsError } from '../lib/ai-gateway.js';
+import { logger } from '../lib/logger.js';
+import {
+  getCachedResponse,
+  setCachedResponse,
+  parseIdempotencyKey,
+} from '../middleware/idempotency.js';
 
 const router = Router();
 
-// ── Credit costs (single source of truth on the server) ──────────────────────
-const CREDIT_COSTS: Record<string, number> = {
-  storyGeneration:      15,
-  grammarExplanation:    5,
-  writingFeedback:       8,
-  pronunciationFeedback: 5,
-  flashcardGeneration:  10,
-  dictionaryLookup:      3,
-  vocabularyGeneration: 10,
-  default:               5,
-};
-const FREE_STARTER = 50;
-
-// ── POST /api/ai/generate — Gemini proxy with credit deduction ────────────────
+// ── POST /api/ai/generate — AI proxy with automatic provider routing ──────────
+// Provider selection order (handled by ai-gateway):
+//   1. User's own Gemini key (free)
+//   2. Platform key (deducts credits)
 
 const GenerateSchema = z.object({
   prompt:            z.string().min(1).max(8000),
@@ -47,56 +41,61 @@ router.post('/generate', requireAuth, async (req, res) => {
       return;
     }
 
-    const cost = CREDIT_COSTS[feature] ?? CREDIT_COSTS.default;
+    // ── Idempotency: return cached response for retried requests ────────────
+    const idempotencyKey = parseIdempotencyKey(
+      req.headers['x-idempotency-key'] as string | undefined,
+    );
+    if (idempotencyKey) {
+      const cached = getCachedResponse(req.userId, idempotencyKey);
+      if (cached) {
+        res.setHeader('X-Idempotent-Replayed', 'true');
+        res.json(cached);
+        return;
+      }
+    }
 
-    // ── Credit balance check (read-only — deduction happens after Gemini succeeds) ──
-    const [creditDoc] = await db.select()
-      .from(credits)
-      .where(eq(credits.userId, req.userId))
-      .limit(1);
+    // ── Route through gateway (user key → platform key) ─────────────────────
+    const result = await executeAIRequest({
+      userId:            req.userId,
+      prompt,
+      systemInstruction,
+      model,
+      json:              wantJson,
+      responseSchema,
+      feature,
+      ip:                req.ip,
+      cid:               req.correlationId,
+    });
 
-    const effectiveBalance = creditDoc?.balance ?? FREE_STARTER;
+    const responseBody = {
+      text:     result.text,
+      provider: result.provider,
+    };
 
-    if (effectiveBalance < cost) {
+    if (idempotencyKey) {
+      setCachedResponse(req.userId, idempotencyKey, responseBody as Record<string, unknown>);
+    }
+
+    res.json(responseBody);
+  } catch (err) {
+    if (err instanceof InsufficientCreditsError) {
       res.status(402).json({
-        error: `Insufficient credits. This feature costs ${cost} credits but you have ${effectiveBalance}.`,
+        error: `Insufficient credits. This feature costs ${err.cost} credits but you have ${err.balance}. Add your own Gemini API key for free usage, or purchase more credits.`,
       });
       return;
     }
-
-    // ── Call Gemini first — only charge if it succeeds ─────────────────────
-    const text = await callGemini({ prompt, systemInstruction, model, json: wantJson, responseSchema });
-
-    // ── Deduct credits atomically after successful Gemini response ──────────
-    const now = new Date();
-    if (!creditDoc) {
-      await db.insert(credits).values({
-        userId:         req.userId,
-        balance:        FREE_STARTER - cost,
-        totalPurchased: 0,
-        updatedAt:      now,
-      });
-    } else {
-      await db.update(credits)
-        .set({ balance: creditDoc.balance - cost, updatedAt: now })
-        .where(eq(credits.id, creditDoc.id));
-    }
-
-    res.json({ text });
-  } catch (err) {
     if (err instanceof GeminiError) {
       res.status(err.status).json({ error: err.message });
       return;
     }
-    console.error('[POST /ai/generate]', err);
+    logger.error('ai:generate failed', { userId: req.userId, cid: req.correlationId }, err);
     res.status(500).json({ error: 'AI request failed.' });
   }
 });
 
 // ── GET /api/ai/credit-costs — expose costs to frontend ──────────────────────
-// Frontend reads this so UI reflects actual server costs (no more out-of-sync).
 
-router.get('/credit-costs', requireAuth, async (_req, res) => {
+router.get('/credit-costs', requireAuth, (_req, res) => {
   res.json(CREDIT_COSTS);
 });
 

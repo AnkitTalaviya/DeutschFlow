@@ -1,45 +1,81 @@
 import 'dotenv/config';
-import express, { type Request, type Response } from 'express';
+import express, { type Request, type Response, type NextFunction } from 'express';
 import cors from 'cors';
-import { fileURLToPath } from 'url';
+import helmet from 'helmet';
 import path from 'path';
 import rateLimit from 'express-rate-limit';
 import { toNodeHandler } from 'better-auth/node';
 import { auth } from './auth.js';
+import { logger } from './lib/logger.js';
+import { correlationId } from './middleware/correlation.js';
+import { requestLogger } from './middleware/request-logger.js';
 
 // ── Routes ────────────────────────────────────────────────────────────────────
-import userRouter    from './routes/user.js';
-import srsRouter     from './routes/srs.js';
-import sessionsRouter from './routes/sessions.js';
-import aiRouter      from './routes/ai.js';
-import billingRouter from './routes/billing.js';
-import grammarRouter from './routes/grammar.js';
-import gamesRouter   from './routes/games.js';
-import socialRouter  from './routes/social.js';
-import contentRouter from './routes/content.js';
+import userRouter          from './routes/user.js';
+import srsRouter           from './routes/srs.js';
+import sessionsRouter      from './routes/sessions.js';
+import aiRouter            from './routes/ai.js';
+import billingRouter       from './routes/billing.js';
+import grammarRouter       from './routes/grammar.js';
+import gamesRouter         from './routes/games.js';
+import socialRouter        from './routes/social.js';
+import contentRouter       from './routes/content.js';
 import tipsRouter          from './routes/tips.js';
 import deleteAccountRouter from './routes/deleteAccount.js';
+import apiKeysRouter       from './routes/api-keys.js';
+import { validateEncryptionSecret } from './lib/crypto.js';
 
 const app  = express();
 const PORT = Number(process.env.PORT ?? 4000);
 
-// ── Serve React frontend FIRST — before all middleware so assets bypass CORS/rate-limit
+// ── Trust proxy (Heroku / reverse proxy) ──────────────────────────────────────
+// Required so req.ip reflects the real client IP from X-Forwarded-For.
+// '1' means trust exactly one hop (the Heroku router). Adjust for your infra.
+app.set('trust proxy', 1);
+
+// ── Serve React frontend FIRST — before middleware so assets skip API overhead
 const FRONTEND = path.join(process.cwd(), 'dist');
 app.use(express.static(FRONTEND));
 
+// ── Correlation ID — attaches X-Request-ID to every request ──────────────────
+app.use(correlationId);
+
+// ── HTTP access log ───────────────────────────────────────────────────────────
+app.use(requestLogger);
+
+// ── Security headers (Helmet) ─────────────────────────────────────────────────
+app.use(helmet({
+  contentSecurityPolicy: {
+    directives: {
+      defaultSrc:              ["'self'"],
+      scriptSrc:               ["'self'", "'unsafe-inline'"],
+      styleSrc:                ["'self'", "'unsafe-inline'"],
+      imgSrc:                  ["'self'", 'data:', 'https:'],
+      connectSrc:              ["'self'", 'https://generativelanguage.googleapis.com'],
+      fontSrc:                 ["'self'"],
+      objectSrc:               ["'none'"],
+      upgradeInsecureRequests: [],
+    },
+  },
+  crossOriginEmbedderPolicy: false,
+  // HSTS: 1 year, include subdomains, allow preload
+  hsts: {
+    maxAge:            31_536_000,
+    includeSubDomains: true,
+    preload:           true,
+  },
+}));
+
 // ── CORS ──────────────────────────────────────────────────────────────────────
-// Always allow the app's own origin (BASE_URL) so same-origin browser requests
-// aren't rejected by the CORS middleware when they include an Origin header.
 const allowedOrigins = [
   process.env.BASE_URL,
-  ...(process.env.CORS_ORIGINS ?? 'http://localhost:3000').split(','),
+  ...(process.env.CORS_ORIGINS ?? '').split(','),
 ]
   .map((s) => s?.trim())
   .filter(Boolean) as string[];
 
 app.use(cors({
   origin:      (origin, cb) => {
-    // Allow requests with no origin (mobile/Capacitor apps, Postman)
     if (!origin || allowedOrigins.includes(origin)) return cb(null, true);
     cb(new Error(`CORS: origin ${origin} not allowed.`));
   },
@@ -47,78 +83,159 @@ app.use(cors({
 }));
 
 // ── Stripe webhook must use raw body BEFORE express.json() ───────────────────
-app.use('/api/billing/webhook', express.raw({ type: 'application/json' }), (req: Request & { rawBody?: Buffer }, _res, next) => {
-  if (Buffer.isBuffer(req.body)) req.rawBody = req.body;
-  next();
-});
+app.use(
+  '/api/billing/webhook',
+  express.raw({ type: 'application/json' }),
+  (req: Request & { rawBody?: Buffer }, _res, next) => {
+    if (Buffer.isBuffer(req.body)) req.rawBody = req.body;
+    next();
+  },
+);
 
 // ── Body parsing ───────────────────────────────────────────────────────────────
-app.use(express.json({ limit: '512kb' }));
-app.use(express.urlencoded({ extended: true }));
+app.use(express.json({ limit: '256kb' }));  // reduced from 512kb — APIs don't need large payloads
+app.use(express.urlencoded({ extended: true, limit: '64kb' }));
 
-// ── Global rate limiting ───────────────────────────────────────────────────────
+// ── Rate limiting ──────────────────────────────────────────────────────────────
+
 const globalLimiter = rateLimit({
-  windowMs:          15 * 60 * 1000,   // 15 minutes
-  max:               500,
-  standardHeaders:   true,
-  legacyHeaders:     false,
-  message:           { error: 'Too many requests, please try again later.' },
+  windowMs:        15 * 60 * 1000,   // 15 minutes
+  max:             500,
+  standardHeaders: true,
+  legacyHeaders:   false,
+  message:         { error: 'Too many requests, please try again later.' },
 });
 app.use(globalLimiter);
 
-// Tighter limit for AI generation
+// AI generation — tighter limit, billed endpoint
 const aiLimiter = rateLimit({
-  windowMs: 60 * 1000,   // 1 minute
-  max:      10,
-  message:  { error: 'AI rate limit exceeded. Please wait a moment.' },
+  windowMs:        60 * 1000,   // 1 minute
+  max:             10,
+  standardHeaders: true,
+  legacyHeaders:   false,
+  message:         { error: 'AI rate limit exceeded. Please wait a moment.' },
 });
 app.use('/api/ai/generate', aiLimiter);
 
-// Auth limiter
+// Auth endpoints — brute-force protection
 const authLimiter = rateLimit({
-  windowMs: 15 * 60 * 1000,
-  max:      20,
-  message:  { error: 'Too many auth attempts. Please try again later.' },
+  windowMs:        15 * 60 * 1000,
+  max:             20,
+  standardHeaders: true,
+  legacyHeaders:   false,
+  message:         { error: 'Too many auth attempts. Please try again later.' },
 });
 app.use('/api/auth/sign-in', authLimiter);
 app.use('/api/auth/sign-up', authLimiter);
 
+// Social writes — prevents follow/notification spam
+const socialWriteLimiter = rateLimit({
+  windowMs:        60 * 1000,
+  max:             30,
+  standardHeaders: true,
+  legacyHeaders:   false,
+  message:         { error: 'Too many social actions. Please slow down.' },
+});
+app.use('/api/social/follow', socialWriteLimiter);
+
+// Game actions — prevents challenge / score spam
+const challengeLimiter = rateLimit({
+  windowMs:        60 * 1000,
+  max:             20,
+  standardHeaders: true,
+  legacyHeaders:   false,
+  message:         { error: 'Too many game requests. Please slow down.' },
+});
+app.use('/api/games/challenge', challengeLimiter);
+app.use('/api/games/score',     challengeLimiter);
+
+// Session recording — allows generous real usage, limits bots
+const sessionRecordLimiter = rateLimit({
+  windowMs:        60 * 60 * 1000,   // 1 hour
+  max:             60,
+  standardHeaders: true,
+  legacyHeaders:   false,
+  message:         { error: 'Session record rate limit reached. Try again later.' },
+});
+app.use('/api/sessions/record', sessionRecordLimiter);
+
+// SRS bulk import — prevents DB bloat
+const srsBulkLimiter = rateLimit({
+  windowMs:        60 * 1000,
+  max:             10,
+  standardHeaders: true,
+  legacyHeaders:   false,
+  message:         { error: 'SRS bulk import rate limit reached.' },
+});
+app.use('/api/srs/bulk', srsBulkLimiter);
+
+// Grammar quiz attempts — prevents automated farming
+const quizAttemptLimiter = rateLimit({
+  windowMs:        60 * 1000,
+  max:             10,
+  standardHeaders: true,
+  legacyHeaders:   false,
+  message:         { error: 'Quiz attempt rate limit reached. Please slow down.' },
+});
+app.use('/api/grammar/quiz/attempt', quizAttemptLimiter);
+
 // ── better-auth handler ────────────────────────────────────────────────────────
-// Handles: /api/auth/sign-up, /api/auth/sign-in, /api/auth/sign-out,
-//          /api/auth/session, /api/auth/callback/*, etc.
 app.all('/api/auth/*', toNodeHandler(auth));
 
 // ── App routes ─────────────────────────────────────────────────────────────────
-app.use('/api/user',     userRouter);
-app.use('/api/srs',      srsRouter);
-app.use('/api/sessions', sessionsRouter);
-app.use('/api/ai',       aiRouter);
-app.use('/api/billing',  billingRouter);
-app.use('/api/grammar',  grammarRouter);
-app.use('/api/games',    gamesRouter);
-app.use('/api/social',   socialRouter);
-app.use('/api/content',  contentRouter);
-app.use('/api/tips',     tipsRouter);
+app.use('/api/user',           userRouter);
+app.use('/api/user/api-keys',  apiKeysRouter);
+app.use('/api/srs',        srsRouter);
+app.use('/api/sessions',   sessionsRouter);
+app.use('/api/ai',         aiRouter);
+app.use('/api/billing',    billingRouter);
+app.use('/api/grammar',    grammarRouter);
+app.use('/api/games',      gamesRouter);
+app.use('/api/social',     socialRouter);
+app.use('/api/content',    contentRouter);
+app.use('/api/tips',       tipsRouter);
 app.use('/delete-account', deleteAccountRouter);
 
 // ── Health check ───────────────────────────────────────────────────────────────
-app.get('/health', (_req, res) => res.json({ ok: true, env: process.env.NODE_ENV }));
+app.get('/health', (_req, res) => res.json({ ok: true }));
 
-// SPA fallback — non-API routes return index.html so React Router handles them
+// ── SPA fallback ───────────────────────────────────────────────────────────────
 app.get('*', (_req, res) => {
   res.sendFile(path.join(FRONTEND, 'index.html'), (err) => {
     if (err) res.status(404).send('Not found');
   });
 });
 
-// ── Error handler ─────────────────────────────────────────────────────────────
-app.use((err: Error, _req: Request, res: Response, _next: unknown) => {
-  console.error('[unhandled]', err);
-  res.status(500).json({ error: 'Internal server error.' });
+// ── Centralised error handler ──────────────────────────────────────────────────
+// Catches any err passed to next(err) or thrown inside async route handlers.
+// In production: structured log + generic client message (no stack leakage).
+// In development: full error details.
+const IS_PROD = process.env.NODE_ENV === 'production';
+
+app.use((err: Error, req: Request, res: Response, _next: NextFunction) => {
+  const cid = (req as Request & { correlationId?: string }).correlationId;
+  logger.error('unhandled error', { cid, path: req.path, method: req.method }, err);
+
+  if (res.headersSent) return;
+
+  res.status(500).json({
+    error: IS_PROD
+      ? 'Internal server error.'
+      : `${err.name}: ${err.message}`,
+    ...(IS_PROD ? {} : { stack: err.stack }),
+    ...(cid ? { requestId: cid } : {}),
+  });
 });
 
+// ── Startup ────────────────────────────────────────────────────────────────────
+// Fail fast if required secrets are missing — catch config errors before first request.
+validateEncryptionSecret();
+
 app.listen(PORT, () => {
-  console.log(`DeutschFlow backend running on port ${PORT} [${process.env.NODE_ENV ?? 'development'}]`);
+  logger.info('server started', {
+    port: PORT,
+    env:  process.env.NODE_ENV ?? 'development',
+  });
 });
 
 export default app;

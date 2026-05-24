@@ -208,8 +208,28 @@ export const aiApi = {
     json?: boolean;
     responseSchema?: unknown;
     feature?: string;
-  }) => api.post<{ text: string }>('/api/ai/generate', payload),
+  }) => api.post<{ text: string; provider?: string }>('/api/ai/generate', payload),
   creditCosts: () => api.get<Record<string, number>>('/api/ai/credit-costs'),
+};
+
+// ── API Keys (user-owned Gemini key management) ───────────────────────────────
+
+export interface ApiKeyStatus {
+  hasKey:     boolean;
+  provider?:  string;
+  keyPreview: string | null;
+  isActive?:  boolean;
+  lastUsedAt: string | null;
+  createdAt?: string;
+}
+
+export const apiKeysApi = {
+  status:   () => api.get<ApiKeyStatus>('/api/user/api-keys'),
+  save:     (key: string) =>
+    api.put<{ ok: boolean; keyPreview: string }>('/api/user/api-keys', { key }),
+  validate: (key: string) =>
+    api.post<{ valid: boolean; reason?: string }>('/api/user/api-keys/validate', { key }),
+  remove:   () => api.delete<{ ok: boolean }>('/api/user/api-keys'),
 };
 
 // ── Billing ───────────────────────────────────────────────────────────────────

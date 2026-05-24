@@ -15,6 +15,13 @@
       "when": 1779187438990,
       "tag": "0001_dear_guardsmen",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1779617792219,
+      "tag": "0002_amazing_black_bolt",
+      "breakpoints": true
     }
   ]
 }

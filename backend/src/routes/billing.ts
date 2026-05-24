@@ -118,11 +118,37 @@ router.get('/subscription', requireAuth, async (req, res) => {
   }
 });
 
+// ── Allowed origins for returnUrl (open-redirect prevention) ─────────────────
+
+function getAllowedOrigins(): string[] {
+  return [
+    process.env.BASE_URL,
+    ...(process.env.CORS_ORIGINS ?? '').split(','),
+  ]
+    .map((s) => s?.trim())
+    .filter(Boolean) as string[];
+}
+
+function isAllowedReturnUrl(url: string): boolean {
+  try {
+    const requestedOrigin = new URL(url).origin;
+    return getAllowedOrigins().some((allowed) => {
+      try { return new URL(allowed).origin === requestedOrigin; }
+      catch { return false; }
+    });
+  } catch {
+    return false;
+  }
+}
+
 // ── POST /api/billing/checkout — create Stripe checkout session ───────────────
 
 const CheckoutSchema = z.object({
   packId:    z.string(),
   returnUrl: z.string().url(),
+}).refine((d) => isAllowedReturnUrl(d.returnUrl), {
+  message: 'returnUrl must be from an allowed origin.',
+  path:    ['returnUrl'],
 });
 
 router.post('/checkout', requireAuth, async (req, res) => {

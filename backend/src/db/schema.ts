@@ -360,6 +360,42 @@ export const dailyTip = pgTable('daily_tip', {
   index('daily_tip_saved_idx').on(t.userId, t.saved),
 ]);
 
+// ── User API keys (encrypted storage for BYOK) ───────────────────────────────
+// Stores the user's own Gemini API key, AES-256-GCM encrypted at rest.
+// The platform key never appears here — it lives in GEMINI_PLATFORM_KEY env var only.
+
+export const userApiKey = pgTable('user_api_key', {
+  id:           serial('id').primaryKey(),
+  userId:       text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  provider:     text('provider').notNull().default('gemini'),
+  encryptedKey: text('encrypted_key').notNull(),    // iv:authTag:ciphertext (hex)
+  keyPreview:   text('key_preview').notNull(),       // "AIzaSyD***a64" — safe to display
+  isActive:     boolean('is_active').notNull().default(true),
+  lastUsedAt:   timestamp('last_used_at'),
+  createdAt:    timestamp('created_at').notNull().defaultNow(),
+  updatedAt:    timestamp('updated_at').notNull().defaultNow(),
+}, (t) => [
+  uniqueIndex('user_api_key_user_provider_idx').on(t.userId, t.provider),
+]);
+
+// ── AI usage log (per-call audit trail) ──────────────────────────────────────
+
+export const aiUsageLog = pgTable('ai_usage_log', {
+  id:              serial('id').primaryKey(),
+  userId:          text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  provider:        text('provider').notNull(),   // 'user_key' | 'platform_key'
+  feature:         text('feature').notNull(),
+  model:           text('model').notNull(),
+  creditsDeducted: integer('credits_deducted').notNull().default(0),
+  success:         boolean('success').notNull(),
+  errorCode:       text('error_code'),
+  durationMs:      integer('duration_ms').notNull().default(0),
+  createdAt:       timestamp('created_at').notNull().defaultNow(),
+}, (t) => [
+  index('ai_usage_user_idx').on(t.userId),
+  index('ai_usage_created_idx').on(t.userId, t.createdAt),
+]);
+
 // ── Audit log (server-side XP/action trail) ───────────────────────────────────
 
 export const auditLog = pgTable('audit_log', {

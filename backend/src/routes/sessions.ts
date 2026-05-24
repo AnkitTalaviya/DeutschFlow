@@ -5,6 +5,8 @@ import { db } from '../db/client.js';
 import { profile, studySession, subscription, auditLog } from '../db/schema.js';
 import { requireAuth } from '../middleware/auth.js';
 import { DAILY_XP_CAP_FREE, DAILY_XP_CAP_PREMIUM, MAX_XP_PER_SESSION } from '../lib/xp.js';
+import { logger } from '../lib/logger.js';
+import { logSecurityEvent } from '../lib/security-events.js';
 
 const router = Router();
 
@@ -24,14 +26,28 @@ async function isPremium(userId: string): Promise<boolean> {
 
 // ── POST /api/sessions/record — unified XP + streak + session write ───────────
 
+// Minimum real-world session durations per type (seconds).
+// These are deliberately conservative — a genuine user completing 3 flashcards
+// takes at least 10 s. Bot submissions happen in < 1 s.
+const MIN_SESSION_DURATION: Record<string, number> = {
+  flashcard:    10,
+  grammar_quiz: 15,
+  grammar_read: 20,
+  story:        20,
+  game:         15,
+  pronunciation: 10,
+  vocab:        10,
+};
+
 const RecordSchema = z.object({
-  sessionType:  z.enum(['flashcard', 'grammar_quiz', 'grammar_read', 'story', 'game', 'pronunciation', 'vocab']),
-  theme:        z.string().max(255).default(''),
-  xpEarned:     z.number().int().min(0),
-  totalWords:   z.number().int().min(0).default(0),
-  forgotCount:  z.number().int().min(0).default(0),
-  masteredCount:z.number().int().min(0).default(0),
-  sessionWords: z.array(z.object({ word: z.string(), translation: z.string() })).optional(),
+  sessionType:     z.enum(['flashcard', 'grammar_quiz', 'grammar_read', 'story', 'game', 'pronunciation', 'vocab']),
+  theme:           z.string().max(255).default(''),
+  xpEarned:        z.number().int().min(0),
+  totalWords:      z.number().int().min(0).default(0),
+  forgotCount:     z.number().int().min(0).default(0),
+  masteredCount:   z.number().int().min(0).default(0),
+  durationSeconds: z.number().int().min(0).max(7200).default(0),
+  sessionWords:    z.array(z.object({ word: z.string().max(200), translation: z.string().max(500) })).max(50).optional(),
 });
 
 router.post('/record', requireAuth, async (req, res) => {
@@ -42,10 +58,37 @@ router.post('/record', requireAuth, async (req, res) => {
       return;
     }
 
-    const { sessionType, theme, xpEarned: requestedXp, totalWords, forgotCount, masteredCount, sessionWords } = parsed.data;
+    const { sessionType, theme, xpEarned: requestedXp, totalWords, forgotCount, masteredCount, durationSeconds, sessionWords } = parsed.data;
     if (requestedXp <= 0) {
       res.json({ xpAwarded: 0, newStreak: 0, dailyXpTotal: 0, dailyCap: DAILY_XP_CAP_FREE });
       return;
+    }
+
+    // Reject suspiciously fast sessions — bots send duration=0 with large XP claims.
+    const minDuration = MIN_SESSION_DURATION[sessionType] ?? 10;
+    if (durationSeconds > 0 && durationSeconds < minDuration) {
+      logSecurityEvent({
+        type:    'xp_anomaly',
+        userId:  req.userId,
+        ip:      req.ip,
+        cid:     req.correlationId,
+        details: { sessionType, durationSeconds, minDuration, requestedXp },
+      });
+      res.status(400).json({ error: 'Session duration is too short.' });
+      return;
+    }
+
+    // Flag (but don't reject) sessions claiming more XP than humanly possible for the duration.
+    // 20 XP/second is an extreme upper bound; genuine users never approach this.
+    const xpPerSecond = durationSeconds > 0 ? requestedXp / durationSeconds : 0;
+    if (xpPerSecond > 20) {
+      logSecurityEvent({
+        type:    'xp_anomaly',
+        userId:  req.userId,
+        ip:      req.ip,
+        cid:     req.correlationId,
+        details: { sessionType, durationSeconds, requestedXp, xpPerSecond: xpPerSecond.toFixed(2) },
+      });
     }
 
     const today     = todayUTC();
@@ -118,9 +161,13 @@ router.post('/record', requireAuth, async (req, res) => {
         userId:    req.userId,
         action:    'xp_award',
         xpAwarded: xpToAward,
-        meta:      { sessionType, theme, requestedXp, dailyCapHit: xpToAward < requestedXp },
+        meta:      { sessionType, theme, requestedXp, durationSeconds, dailyCapHit: xpToAward < requestedXp },
       }),
     ]);
+
+    logger.info('session:record', {
+      userId: req.userId, sessionType, xpAwarded: xpToAward, durationSeconds, cid: req.correlationId,
+    });
 
     res.json({
       xpAwarded:    xpToAward,
@@ -129,7 +176,7 @@ router.post('/record', requireAuth, async (req, res) => {
       dailyCap:     cap,
     });
   } catch (err) {
-    console.error('[POST /sessions/record]', err);
+    logger.error('sessions:record failed', { userId: req.userId, cid: req.correlationId }, err);
     res.status(500).json({ error: 'Failed to record session.' });
   }
 });
@@ -146,7 +193,7 @@ router.get('/', requireAuth, async (req, res) => {
       .limit(limit);
     res.json(rows);
   } catch (err) {
-    console.error('[GET /sessions]', err);
+    logger.error('sessions:list failed', { cid: req.correlationId }, err);
     res.status(500).json({ error: 'Failed to load sessions.' });
   }
 });
@@ -162,7 +209,7 @@ router.get('/today', requireAuth, async (req, res) => {
     const totalXp = rows.reduce((sum, r) => sum + r.xpEarned, 0);
     res.json({ sessions: rows, totalXp, date: today });
   } catch (err) {
-    console.error('[GET /sessions/today]', err);
+    logger.error('sessions:today failed', { cid: req.correlationId }, err);
     res.status(500).json({ error: 'Failed to load today sessions.' });
   }
 });

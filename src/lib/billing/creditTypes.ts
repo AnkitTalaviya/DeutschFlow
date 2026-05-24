@@ -95,6 +95,6 @@ export function formatPrice(cents: number): string {
 }
 
 export function pricePerCredit(pack: CreditPack): string {
-  const cpp = pack.priceCents / pack.credits;
-  return `€${cpp.toFixed(3).replace(/\.?0+$/, '')} / credit`;
+  const cpp = pack.priceCents / pack.credits;  // euros per 100 credits
+  return `€${cpp.toFixed(2)} / 100 credits`;
 }

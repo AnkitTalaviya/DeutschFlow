@@ -131,21 +131,34 @@ router.post('/follow/:targetId', requireAuth, async (req, res) => {
       return;
     }
 
+    // Check if already following before inserting (so we only notify on new follows)
+    const [existing] = await db.select({ id: userFollowing.id })
+      .from(userFollowing)
+      .where(and(eq(userFollowing.followerId, req.userId), eq(userFollowing.followingId, targetId)))
+      .limit(1);
+
+    if (existing) {
+      res.json({ following: true });
+      return;
+    }
+
     await db.insert(userFollowing)
       .values({ followerId: req.userId, followingId: targetId })
       .onConflictDoNothing();
 
-    // Get follower profile for notification
+    // Get follower profile for notification (only sent when actually new)
     const [follower] = await db.select({ displayName: profile.displayName, photoURL: profile.photoURL })
       .from(profile).where(eq(profile.id, req.userId)).limit(1);
+
+    const displayName = (follower?.displayName ?? 'Someone').slice(0, 50);
 
     await db.insert(notification).values({
       userId:           targetId,
       type:             'follow',
       actorId:          req.userId,
-      actorDisplayName: follower?.displayName ?? '',
+      actorDisplayName: displayName,
       actorPhotoURL:    follower?.photoURL ?? '',
-      message:          `${follower?.displayName ?? 'Someone'} started following you!`,
+      message:          `${displayName} started following you!`,
     }).catch(() => { /* best-effort */ });
 
     res.json({ following: true });

@@ -1,0 +1,214 @@
+/**
+ * AI provider gateway — handles user-key-first routing with platform-key fallback.
+ *
+ * Flow:
+ *   1. User has active key  → call Gemini with their key (free, no credit deduction)
+ *      on failure            → fall through to step 2
+ *   2. Platform key          → atomically deduct credits, call Gemini
+ *      on Gemini failure     → refund credits, rethrow
+ *
+ * The platform key is read from GEMINI_PLATFORM_KEY env var only — never from DB or client.
+ */
+
+import { eq, sql } from 'drizzle-orm';
+import { db } from '../db/client.js';
+import { credits, userApiKey, aiUsageLog } from '../db/schema.js';
+import { callGemini, GeminiError } from './gemini.js';
+import { decrypt } from './crypto.js';
+import { logger } from './logger.js';
+import { logSecurityEvent } from './security-events.js';
+
+const FREE_STARTER = 50;
+
+export const CREDIT_COSTS: Record<string, number> = {
+  storyGeneration:      15,
+  grammarExplanation:    5,
+  writingFeedback:       8,
+  pronunciationFeedback: 5,
+  flashcardGeneration:  10,
+  dictionaryLookup:      3,
+  vocabularyGeneration: 10,
+  default:               5,
+};
+
+export class InsufficientCreditsError extends Error {
+  constructor(public readonly balance: number, public readonly cost: number) {
+    super(`Insufficient credits. Need ${cost}, have ${balance}.`);
+    this.name = 'InsufficientCreditsError';
+  }
+}
+
+export interface GatewayOptions {
+  userId:            string;
+  prompt:            string;
+  systemInstruction?: string;
+  model?:            string;
+  json?:             boolean;
+  responseSchema?:   unknown;
+  feature:           string;
+  ip?:               string;
+  cid?:              string;
+}
+
+export interface GatewayResult {
+  text:             string;
+  provider:         'user_key' | 'platform_key';
+  creditsDeducted:  number;
+}
+
+export async function executeAIRequest(opts: GatewayOptions): Promise<GatewayResult> {
+  const { userId, feature, ip, cid } = opts;
+  const cost     = CREDIT_COSTS[feature] ?? CREDIT_COSTS.default;
+  const startMs  = Date.now();
+
+  // ── 1. Try user's own API key (no credit cost) ──────────────────────────────
+  const keyRow = await db.select()
+    .from(userApiKey)
+    .where(eq(userApiKey.userId, userId))
+    .limit(1)
+    .then((rows) => rows[0] ?? null);
+
+  if (keyRow?.isActive && keyRow.encryptedKey) {
+    let decryptedKey: string | null = null;
+    try {
+      decryptedKey = decrypt(keyRow.encryptedKey);
+    } catch {
+      logger.warn('ai-gateway:decrypt-failed', { userId, cid });
+    }
+
+    if (decryptedKey) {
+      const keyStartMs = Date.now();
+      try {
+        const text = await callGemini({ ...opts, apiKey: decryptedKey });
+
+        // Non-blocking lastUsedAt update
+        db.update(userApiKey)
+          .set({ lastUsedAt: new Date() })
+          .where(eq(userApiKey.id, keyRow.id))
+          .catch(() => {});
+
+        db.insert(aiUsageLog).values({
+          userId,
+          provider:        'user_key',
+          feature,
+          model:           opts.model ?? 'default',
+          creditsDeducted: 0,
+          success:         true,
+          durationMs:      Date.now() - keyStartMs,
+        }).catch(() => {});
+
+        logger.info('ai-gateway:user-key-success', { userId, feature, cid });
+        return { text, provider: 'user_key', creditsDeducted: 0 };
+      } catch (err) {
+        // Key failed (invalid, quota exceeded, 4xx) — fall through to platform key
+        logger.warn('ai-gateway:user-key-failed', {
+          userId, feature, cid,
+          status: err instanceof GeminiError ? err.status : 'unknown',
+        });
+        db.insert(aiUsageLog).values({
+          userId,
+          provider:        'user_key',
+          feature,
+          model:           opts.model ?? 'default',
+          creditsDeducted: 0,
+          success:         false,
+          errorCode:       err instanceof GeminiError ? String(err.status) : 'error',
+          durationMs:      Date.now() - keyStartMs,
+        }).catch(() => {});
+      }
+    }
+  }
+
+  // ── 2. Platform key — requires credits ──────────────────────────────────────
+  const platformKey = process.env.GEMINI_PLATFORM_KEY;
+  if (!platformKey) {
+    throw new GeminiError('No AI provider available. Add your own Gemini API key to continue.', 503);
+  }
+
+  // Atomically verify + deduct credits before calling Gemini (prevents TOCTOU)
+  let creditRowId: number | null = null;
+  const now = new Date();
+
+  try {
+    await db.transaction(async (tx) => {
+      const [row] = await tx.select()
+        .from(credits)
+        .where(eq(credits.userId, userId))
+        .for('update')
+        .limit(1);
+
+      const balance = row?.balance ?? FREE_STARTER;
+
+      if (balance < cost) {
+        logSecurityEvent({
+          type:    'credit_insufficient',
+          userId,
+          ip,
+          cid,
+          details: { feature, cost, balance },
+        });
+        throw new InsufficientCreditsError(balance, cost);
+      }
+
+      if (row) {
+        creditRowId = row.id;
+        await tx.update(credits)
+          .set({ balance: balance - cost, updatedAt: now })
+          .where(eq(credits.id, row.id));
+      } else {
+        const [inserted] = await tx.insert(credits).values({
+          userId,
+          balance:        FREE_STARTER - cost,
+          totalPurchased: 0,
+          updatedAt:      now,
+        }).returning({ id: credits.id });
+        creditRowId = inserted?.id ?? null;
+      }
+    });
+  } catch (err) {
+    if (err instanceof InsufficientCreditsError) throw err;
+    throw err;
+  }
+
+  // ── 3. Call Gemini with platform key (credits already deducted) ──────────────
+  const platformStartMs = Date.now();
+  try {
+    const text = await callGemini({ ...opts, apiKey: platformKey });
+
+    db.insert(aiUsageLog).values({
+      userId,
+      provider:        'platform_key',
+      feature,
+      model:           opts.model ?? 'default',
+      creditsDeducted: cost,
+      success:         true,
+      durationMs:      Date.now() - platformStartMs,
+    }).catch(() => {});
+
+    logger.info('ai-gateway:platform-key-success', { userId, feature, cost, cid });
+    return { text, provider: 'platform_key', creditsDeducted: cost };
+  } catch (err) {
+    // Refund credits — user should not be charged for our infrastructure errors
+    if (creditRowId !== null) {
+      await db.update(credits)
+        .set({ balance: sql`${credits.balance} + ${cost}`, updatedAt: new Date() })
+        .where(eq(credits.id, creditRowId))
+        .catch((refundErr) => {
+          logger.error('ai-gateway:refund-failed', { userId, cost, creditRowId }, refundErr);
+        });
+    }
+
+    db.insert(aiUsageLog).values({
+      userId,
+      provider:        'platform_key',
+      feature,
+      model:           opts.model ?? 'default',
+      creditsDeducted: 0,
+      success:         false,
+      errorCode:       err instanceof GeminiError ? String(err.status) : 'error',
+      durationMs:      Date.now() - platformStartMs,
+    }).catch(() => {});
+
+    throw err;
+  }
+}

@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { and, desc, eq } from 'drizzle-orm';
+import { and, count, desc, eq } from 'drizzle-orm';
 import { z } from 'zod';
 import { db } from '../db/client.js';
 import { gameChallenge, notification, profile } from '../db/schema.js';
@@ -14,8 +14,9 @@ const GAME_LABELS: Record<string, string> = {
   'spelling-bee': 'Spelling Bee',
   'word-scramble':'Word Scramble',
 };
-const MAX_SCORE_PER_WORD = 300;  // games award 100-125 base + time bonus per word
-const MAX_WORD_COUNT     = 50;
+const MAX_SCORE_PER_WORD  = 300;  // games award 100-125 base + time bonus per word
+const MAX_WORD_COUNT      = 50;
+const MAX_PENDING_CHALLENGES = 3;
 
 // ── GET /api/games/challenges/pending — incoming challenges ───────────────────
 
@@ -77,6 +78,19 @@ router.post('/challenge', requireAuth, async (req, res) => {
     // Plausibility check
     if (challengerScore > wordCount * MAX_SCORE_PER_WORD) {
       res.status(400).json({ error: `Score ${challengerScore} exceeds plausible maximum for ${wordCount} words.` });
+      return;
+    }
+
+    // Cap pending challenges between this pair
+    const [{ pendingCount }] = await db.select({ pendingCount: count() })
+      .from(gameChallenge)
+      .where(and(
+        eq(gameChallenge.challengerId, req.userId),
+        eq(gameChallenge.challengeeId, challengeeId),
+        eq(gameChallenge.status, 'pending'),
+      ));
+    if (pendingCount >= MAX_PENDING_CHALLENGES) {
+      res.status(429).json({ error: `You already have ${MAX_PENDING_CHALLENGES} pending challenges against this player.` });
       return;
     }
 

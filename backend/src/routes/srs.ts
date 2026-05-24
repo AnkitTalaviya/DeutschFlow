@@ -9,11 +9,19 @@ import { applyRating, type SRSRating } from '../lib/sm2.js';
 
 const router = Router();
 
-// ── GET /api/srs — fetch all user's cards ────────────────────────────────────
+// ── GET /api/srs — fetch user's cards (paginated) ────────────────────────────
+// Default: 200 cards. Max: 500. Use ?limit=N&offset=M for pagination.
+// Without pagination, a user with 5000 cards would send a 5 MB response
+// on every app open — paginating also improves mobile cold-start time.
 
 router.get('/', requireAuth, async (req, res) => {
   try {
-    const items = await db.select().from(srsItem).where(eq(srsItem.userId, req.userId));
+    const limit  = Math.min(Number(req.query.limit  ?? 200), 500);
+    const offset = Math.max(Number(req.query.offset ?? 0),   0);
+    const items = await db.select().from(srsItem)
+      .where(eq(srsItem.userId, req.userId))
+      .limit(limit)
+      .offset(offset);
     res.json(items);
   } catch (err) {
     console.error('[GET /srs]', err);
@@ -98,11 +106,13 @@ router.post('/', requireAuth, async (req, res) => {
 
 // ── POST /api/srs/bulk — create multiple cards ────────────────────────────────
 
+const MAX_BULK_CARDS = 200;
+
 router.post('/bulk', requireAuth, async (req, res) => {
   try {
-    const cards = z.array(CreateSchema).safeParse(req.body);
+    const cards = z.array(CreateSchema).max(MAX_BULK_CARDS, `Bulk import limited to ${MAX_BULK_CARDS} cards per request.`).safeParse(req.body);
     if (!cards.success) {
-      res.status(400).json({ error: 'Invalid card data.' });
+      res.status(400).json({ error: cards.error.flatten().fieldErrors });
       return;
     }
 
@@ -284,7 +294,7 @@ router.post('/:id/review', requireAuth, async (req, res) => {
         nextReview:      result.nextReview,
         lastReviewedAt:  result.lastReviewedAt,
         lastSeenAt:      result.lastSeenAt,
-        reviewHistory:   result.reviewHistory,
+        reviewHistory:   (result.reviewHistory ?? []).slice(-100),
         updatedAt:       new Date(),
       })
       .where(eq(srsItem.id, id))
