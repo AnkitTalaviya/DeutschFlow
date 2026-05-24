@@ -12,10 +12,21 @@ const pool = new pg.Pool({
 
 const db = drizzle(pool);
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
+// Works whether running compiled dist/db/migrate.js or source src/db/migrate.ts
+const __filename = fileURLToPath(import.meta.url);
+const __dirname  = path.dirname(__filename);
+
+// Compiled: dist/db/ → ../../drizzle = drizzle/
+// Source:   src/db/  → ../../drizzle = drizzle/
 const migrationsFolder = path.resolve(__dirname, '../../drizzle');
 
-console.log('Running migrations…');
-await migrate(db, { migrationsFolder });
-console.log('Migrations complete.');
-await pool.end();
+console.log('Running migrations from:', migrationsFolder);
+try {
+  await migrate(db, { migrationsFolder });
+  console.log('Migrations complete.');
+} catch (err) {
+  console.error('Migration failed:', err);
+  process.exit(1);
+} finally {
+  await pool.end();
+}
