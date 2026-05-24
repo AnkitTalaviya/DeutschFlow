@@ -2,7 +2,7 @@ import { Router } from 'express';
 import { and, desc, eq, gte, sql } from 'drizzle-orm';
 import { z } from 'zod';
 import { db } from '../db/client.js';
-import { profile, studySession, subscription, auditLog } from '../db/schema.js';
+import { profile, studySession, subscription, auditLog, userStreak } from '../db/schema.js';
 import { requireAuth } from '../middleware/auth.js';
 import { DAILY_XP_CAP_FREE, DAILY_XP_CAP_PREMIUM, MAX_XP_PER_SESSION } from '../lib/xp.js';
 import { logger } from '../lib/logger.js';
@@ -144,9 +144,29 @@ router.post('/record', requireAuth, async (req, res) => {
       profilePatch.todayWords = merged as Array<{ word: string; translation: string }>;
     }
 
-    // Parallel: update profile + create session + audit log
+    // Parallel: update profile + create session + audit log + upsert streak
     await Promise.all([
       db.update(profile).set(profilePatch).where(eq(profile.id, req.userId)),
+      db.insert(userStreak)
+        .values({
+          userId:          req.userId,
+          currentStreak:   nextStreak,
+          longestStreak:   nextStreak,
+          lastStudyDate:   today,
+          streakStartDate: today,
+          updatedAt:       new Date(),
+        })
+        .onConflictDoUpdate({
+          target: userStreak.userId,
+          set: {
+            currentStreak:   nextStreak,
+            longestStreak:   sql`GREATEST(user_streak.longest_streak, ${nextStreak})`,
+            lastStudyDate:   today,
+            // Only move start date forward when streak resets to 1
+            streakStartDate: sql`CASE WHEN ${nextStreak} = 1 THEN ${today} ELSE COALESCE(user_streak.streak_start_date, ${today}) END`,
+            updatedAt:       new Date(),
+          },
+        }),
       db.insert(studySession).values({
         userId:        req.userId,
         sessionType,

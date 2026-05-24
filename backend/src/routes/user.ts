@@ -2,10 +2,10 @@ import { Router } from 'express';
 import { and, count, desc, eq, ilike, ne, or } from 'drizzle-orm';
 import { z } from 'zod';
 import { db } from '../db/client.js';
-import { auditLog, profile, session, srsItem, studySession, credits, user, userFollowing, grammarProgress } from '../db/schema.js';
+import { auditLog, profile, session, srsItem, studySession, credits, user, userFollowing, grammarProgress, userStreak } from '../db/schema.js';
 import { requireAuth, requireAdmin } from '../middleware/auth.js';
 import { logger } from '../lib/logger.js';
-import { effectiveStreak } from '../lib/streak.js';
+import { effectiveStreak, isStreakStale } from '../lib/streak.js';
 
 const router = Router();
 
@@ -13,10 +13,16 @@ const router = Router();
 
 router.get('/me', requireAuth, async (req, res) => {
   try {
-    const [p, creditRow] = await Promise.all([
+    const [p, creditRow, streakRow] = await Promise.all([
       db.select().from(profile).where(eq(profile.id, req.userId)).limit(1),
       db.select({ balance: credits.balance, totalPurchased: credits.totalPurchased })
         .from(credits).where(eq(credits.userId, req.userId)).limit(1),
+      db.select({
+        currentStreak:   userStreak.currentStreak,
+        longestStreak:   userStreak.longestStreak,
+        lastStudyDate:   userStreak.lastStudyDate,
+        streakStartDate: userStreak.streakStartDate,
+      }).from(userStreak).where(eq(userStreak.userId, req.userId)).limit(1),
     ]);
 
     const creditBalance  = creditRow[0]?.balance        ?? 0;
@@ -33,7 +39,21 @@ router.get('/me', requireAuth, async (req, res) => {
       return;
     }
 
-    res.json({ ...p[0], streak: effectiveStreak(p[0].streak, p[0].lastStudyDate), creditBalance, totalPurchased });
+    const sr = streakRow[0];
+    const streak = effectiveStreak(sr?.currentStreak ?? p[0].streak, sr?.lastStudyDate ?? p[0].lastStudyDate);
+    // Auto-correct stale streak in DB (non-blocking)
+    if (sr && streak === 0 && sr.currentStreak > 0) {
+      void db.update(userStreak).set({ currentStreak: 0, updatedAt: new Date() }).where(eq(userStreak.userId, req.userId));
+    }
+
+    res.json({
+      ...p[0],
+      streak,
+      longestStreak:   sr?.longestStreak ?? p[0].streak,
+      streakStartDate: sr?.streakStartDate ?? null,
+      creditBalance,
+      totalPurchased,
+    });
   } catch (err) {
     console.error('[GET /user/me]', err);
     res.status(500).json({ error: 'Failed to load profile.' });
@@ -83,25 +103,40 @@ router.patch('/me', requireAuth, async (req, res) => {
 
 router.get('/stats', requireAuth, async (req, res) => {
   try {
-    const [p, creditDoc] = await Promise.all([
-      db.select({ xp: profile.xp, streak: profile.streak, lastStudyDate: profile.lastStudyDate,
+    const [p, creditDoc, streakRow] = await Promise.all([
+      db.select({ xp: profile.xp, lastStudyDate: profile.lastStudyDate,
                   dailyXpDate: profile.dailyXpDate, dailyXpEarned: profile.dailyXpEarned })
         .from(profile).where(eq(profile.id, req.userId)).limit(1),
       db.select({ balance: credits.balance, totalPurchased: credits.totalPurchased })
         .from(credits).where(eq(credits.userId, req.userId)).limit(1),
+      db.select({
+        currentStreak:   userStreak.currentStreak,
+        longestStreak:   userStreak.longestStreak,
+        lastStudyDate:   userStreak.lastStudyDate,
+        streakStartDate: userStreak.streakStartDate,
+      }).from(userStreak).where(eq(userStreak.userId, req.userId)).limit(1),
     ]);
 
     const today = new Date().toISOString().slice(0, 10);
     const todayXp = p[0]?.dailyXpDate === today ? (p[0]?.dailyXpEarned ?? 0) : 0;
 
-    const lastStudyDate = p[0]?.lastStudyDate ?? null;
+    const sr = streakRow[0];
+    const lastStudyDate = sr?.lastStudyDate ?? p[0]?.lastStudyDate ?? null;
+    const streak = effectiveStreak(sr?.currentStreak ?? 0, lastStudyDate);
+    // Auto-correct stale streak in DB (non-blocking)
+    if (sr && streak === 0 && sr.currentStreak > 0) {
+      void db.update(userStreak).set({ currentStreak: 0, updatedAt: new Date() }).where(eq(userStreak.userId, req.userId));
+    }
+
     res.json({
-      xp:             p[0]?.xp ?? 0,
-      streak:         effectiveStreak(p[0]?.streak ?? 0, lastStudyDate),
+      xp:              p[0]?.xp ?? 0,
+      streak,
+      longestStreak:   sr?.longestStreak ?? 0,
+      streakStartDate: sr?.streakStartDate ?? null,
       lastStudyDate,
       todayXp,
-      creditBalance:  creditDoc[0]?.balance ?? 0,
-      totalPurchased: creditDoc[0]?.totalPurchased ?? 0,
+      creditBalance:   creditDoc[0]?.balance ?? 0,
+      totalPurchased:  creditDoc[0]?.totalPurchased ?? 0,
     });
   } catch (err) {
     console.error('[GET /user/stats]', err);
@@ -114,16 +149,24 @@ router.get('/stats', requireAuth, async (req, res) => {
 router.get('/leaderboard', requireAuth, async (req, res) => {
   try {
     const rows = await db.select({
-      id:          profile.id,
-      displayName: profile.displayName,
-      username:    profile.username,
-      photoURL:    profile.photoURL,
-      xp:          profile.xp,
-      streak:      profile.streak,
-      level:       profile.level,
-    }).from(profile).orderBy(profile.xp).limit(50);
+      id:            profile.id,
+      displayName:   profile.displayName,
+      username:      profile.username,
+      photoURL:      profile.photoURL,
+      xp:            profile.xp,
+      streak:        userStreak.currentStreak,
+      lastStudyDate: userStreak.lastStudyDate,
+      level:         profile.level,
+    })
+      .from(profile)
+      .leftJoin(userStreak, eq(userStreak.userId, profile.id))
+      .orderBy(profile.xp)
+      .limit(50);
 
-    res.json(rows.reverse()); // highest first
+    res.json(rows.reverse().map(({ lastStudyDate, streak, ...r }) => ({
+      ...r,
+      streak: effectiveStreak(streak ?? 0, lastStudyDate),
+    })));
   } catch (err) {
     console.error('[GET /user/leaderboard]', err);
     res.status(500).json({ error: 'Failed to load leaderboard.' });
@@ -241,31 +284,32 @@ router.get('/admin/audit-log', requireAuth, requireAdmin, async (req, res) => {
 router.get('/:id', requireAuth, async (req, res) => {
   try {
     const { id } = req.params as { id: string };
-    const [p, followersRow, followingRow, grammarRows] = await Promise.all([
+    const [p, followersRow, followingRow, grammarRows, streakRow] = await Promise.all([
       db.select({
-        id:            profile.id,
-        displayName:   profile.displayName,
-        username:      profile.username,
-        photoURL:      profile.photoURL,
-        level:         profile.level,
-        xp:            profile.xp,
-        streak:        profile.streak,
-        lastStudyDate: profile.lastStudyDate,
-        lastActive:    profile.lastActive,
+        id:          profile.id,
+        displayName: profile.displayName,
+        username:    profile.username,
+        photoURL:    profile.photoURL,
+        level:       profile.level,
+        xp:          profile.xp,
+        lastActive:  profile.lastActive,
       }).from(profile).where(eq(profile.id, id)).limit(1),
       db.select({ n: count() }).from(userFollowing).where(eq(userFollowing.followingId, id)),
       db.select({ n: count() }).from(userFollowing).where(eq(userFollowing.followerId, id)),
       db.select({ topicId: grammarProgress.topicId })
         .from(grammarProgress)
         .where(eq(grammarProgress.userId, id)),
+      db.select({ currentStreak: userStreak.currentStreak, longestStreak: userStreak.longestStreak, lastStudyDate: userStreak.lastStudyDate })
+        .from(userStreak).where(eq(userStreak.userId, id)).limit(1),
     ]);
 
     if (!p[0]) { res.status(404).json({ error: 'User not found.' }); return; }
 
-    const { lastStudyDate: _lsd, ...publicProfile } = p[0];
+    const sr = streakRow[0];
     res.json({
-      ...publicProfile,
-      streak:                  effectiveStreak(p[0].streak, p[0].lastStudyDate),
+      ...p[0],
+      streak:                  effectiveStreak(sr?.currentStreak ?? 0, sr?.lastStudyDate ?? null),
+      longestStreak:           sr?.longestStreak ?? 0,
       followersCount:          followersRow[0]?.n ?? 0,
       followingCount:          followingRow[0]?.n ?? 0,
       completedGrammarTopics:  grammarRows.map((r) => r.topicId),

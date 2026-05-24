@@ -396,6 +396,17 @@ export const aiUsageLog = pgTable('ai_usage_log', {
   index('ai_usage_created_idx').on(t.userId, t.createdAt),
 ]);
 
+// ── User streak (authoritative streak tracking, 1:1 with user) ───────────────
+
+export const userStreak = pgTable('user_streak', {
+  userId:          text('user_id').primaryKey().references(() => user.id, { onDelete: 'cascade' }),
+  currentStreak:   integer('current_streak').notNull().default(0),
+  longestStreak:   integer('longest_streak').notNull().default(0),
+  lastStudyDate:   text('last_study_date'),    // YYYY-MM-DD UTC
+  streakStartDate: text('streak_start_date'),  // YYYY-MM-DD UTC — first day of current streak
+  updatedAt:       timestamp('updated_at').notNull().defaultNow(),
+});
+
 // ── Audit log (server-side XP/action trail) ───────────────────────────────────
 
 export const auditLog = pgTable('audit_log', {

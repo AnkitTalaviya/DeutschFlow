@@ -1,7 +1,7 @@
 import { Router } from 'express';
 import { and, desc, eq } from 'drizzle-orm';
 import { db } from '../db/client.js';
-import { notification, profile, user, userFollowing } from '../db/schema.js';
+import { notification, profile, user, userFollowing, userStreak } from '../db/schema.js';
 import { requireAuth } from '../middleware/auth.js';
 import { effectiveStreak } from '../lib/streak.js';
 
@@ -83,12 +83,13 @@ router.get('/following', requireAuth, async (req, res) => {
         level:         profile.level,
         username:      profile.username,
         xp:            profile.xp,
-        streak:        profile.streak,
-        lastStudyDate: profile.lastStudyDate,
+        streak:        userStreak.currentStreak,
+        lastStudyDate: userStreak.lastStudyDate,
         followedAt:    userFollowing.createdAt,
       })
       .from(userFollowing)
       .leftJoin(profile, eq(profile.id, userFollowing.followingId))
+      .leftJoin(userStreak, eq(userStreak.userId, userFollowing.followingId))
       .where(eq(userFollowing.followerId, req.userId));
     res.json(rows.map(({ lastStudyDate, streak, ...r }) => ({
       ...r,
@@ -112,12 +113,13 @@ router.get('/followers', requireAuth, async (req, res) => {
         level:         profile.level,
         username:      profile.username,
         xp:            profile.xp,
-        streak:        profile.streak,
-        lastStudyDate: profile.lastStudyDate,
+        streak:        userStreak.currentStreak,
+        lastStudyDate: userStreak.lastStudyDate,
         followedAt:    userFollowing.createdAt,
       })
       .from(userFollowing)
       .leftJoin(profile, eq(profile.id, userFollowing.followerId))
+      .leftJoin(userStreak, eq(userStreak.userId, userFollowing.followerId))
       .where(eq(userFollowing.followingId, req.userId));
     res.json(rows.map(({ lastStudyDate, streak, ...r }) => ({
       ...r,
