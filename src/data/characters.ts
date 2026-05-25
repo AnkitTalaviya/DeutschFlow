@@ -51,15 +51,16 @@ export const CHARACTERS: CharacterDisplay[] = [
 ];
 
 export interface ScenarioDisplay {
-  id:            string;
-  characterId:   string;
-  title:         string;
-  titleDe:       string;
-  description:   string;
-  durationMin:   number;
-  level:         string;
-  targetPhrases: string[];
-  available:     boolean;
+  id:                  string;
+  characterId:         string;
+  title:               string;
+  titleDe:             string;
+  description:         string;
+  durationMin:         number;
+  level:               string;
+  targetPhrases:       string[];
+  available:           boolean;
+  generatedScenarioId?: string; // set for AI-generated custom scenarios
 }
 
 export const SCENARIOS: ScenarioDisplay[] = [

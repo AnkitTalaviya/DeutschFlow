@@ -30,6 +30,7 @@ export const CREDIT_COSTS: Record<string, number> = {
   vocabularyGeneration: 10,
   conversationStart:    15,  // flat charge per conversation session
   conversation_turn:     0,  // turns are pre-paid at session start
+  scenarioGeneration:    0,  // free — folded into the /start fee; regenerate UX is cost-free
   default:               5,
 };
 
@@ -56,6 +57,79 @@ export interface GatewayResult {
   text:             string;
   provider:         'user_key' | 'platform_key';
   creditsDeducted:  number;
+}
+
+/**
+ * Deduct credits for a feature without making a Gemini API call.
+ * Use this when the credit charge is for a session/resource (e.g. conversation start),
+ * not for a specific AI generation request. BYOK users pay 0; platform-key users
+ * are charged atomically the same way as executeAIRequest.
+ */
+export async function deductCreditsOnly(opts: {
+  userId:  string;
+  feature: string;
+  ip?:     string;
+  cid?:    string;
+}): Promise<{ creditsDeducted: number; provider: 'user_key' | 'platform_key' }> {
+  const { userId, feature, ip, cid } = opts;
+  const cost = CREDIT_COSTS[feature] ?? CREDIT_COSTS.default;
+
+  // BYOK check — no credits needed if user has an active key
+  const keyRow = await db.select({ id: userApiKey.id, isActive: userApiKey.isActive, encryptedKey: userApiKey.encryptedKey })
+    .from(userApiKey)
+    .where(eq(userApiKey.userId, userId))
+    .limit(1)
+    .then(rows => rows[0] ?? null);
+
+  if (keyRow?.isActive && keyRow.encryptedKey) {
+    // Validate the key is decryptable (same check as executeAIRequest)
+    try { decrypt(keyRow.encryptedKey); } catch {
+      logger.warn('ai-gateway:deduct-only:decrypt-failed', { userId, cid });
+    }
+    // Key exists and is active — treat as BYOK, no charge
+    logger.info('ai-gateway:deduct-only:byok', { userId, feature, cid });
+    return { creditsDeducted: 0, provider: 'user_key' };
+  }
+
+  // Platform key path — deduct credits atomically, no Gemini call
+  const platformKey = process.env.GEMINI_PLATFORM_KEY;
+  if (!platformKey) {
+    throw new GeminiError('No AI provider available. Add your own Gemini API key to continue.', 503);
+  }
+
+  if (cost === 0) return { creditsDeducted: 0, provider: 'platform_key' };
+
+  const now = new Date();
+  await db.transaction(async (tx) => {
+    const [row] = await tx.select()
+      .from(credits)
+      .where(eq(credits.userId, userId))
+      .for('update')
+      .limit(1);
+
+    const balance = row?.balance ?? 50; // FREE_STARTER
+
+    if (balance < cost) {
+      logSecurityEvent({ type: 'credit_insufficient', userId, ip, cid, details: { feature, cost, balance } });
+      throw new InsufficientCreditsError(balance, cost);
+    }
+
+    if (row) {
+      await tx.update(credits)
+        .set({ balance: balance - cost, updatedAt: now })
+        .where(eq(credits.id, row.id));
+    } else {
+      await tx.insert(credits).values({ userId, balance: 50 - cost, totalPurchased: 0, updatedAt: now });
+    }
+  });
+
+  db.insert(aiUsageLog).values({
+    userId, provider: 'platform_key', feature, model: 'none',
+    creditsDeducted: cost, success: true, durationMs: 0,
+  }).catch(() => {});
+
+  logger.info('ai-gateway:deduct-only:platform', { userId, feature, cost, cid });
+  return { creditsDeducted: cost, provider: 'platform_key' };
 }
 
 export async function executeAIRequest(opts: GatewayOptions): Promise<GatewayResult> {

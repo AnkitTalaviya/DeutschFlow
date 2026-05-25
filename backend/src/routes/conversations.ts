@@ -5,13 +5,14 @@ import { db }        from '../db/client.js';
 import {
   conversationSession,
   conversationTurn,
+  generatedScenario,
   studySession,
   credits,
 } from '../db/schema.js';
 import type { CorrectionNote } from '../db/schema.js';
 import { requireAuth }         from '../middleware/auth.js';
 import { executeAIRequest, deductCreditsOnly, InsufficientCreditsError, CREDIT_COSTS } from '../lib/ai-gateway.js';
-import { buildSystemInstruction, CHARACTERS, SCENARIOS } from '../data/characters.js';
+import { buildSystemInstruction, CHARACTERS } from '../data/characters.js';
 import { enqueueConversationReview }                     from '../lib/queue.js';
 import { logger }                                        from '../lib/logger.js';
 import { GeminiError }                                   from '../lib/gemini.js';
@@ -24,12 +25,122 @@ const CONVO_XP    = 20;
 
 function todayUTC() { return new Date().toISOString().slice(0, 10); }
 
+// ── POST /api/conversations/generate-scenario ─────────────────────────────────
+// Generate a custom scenario from a user-described situation.
+// Cost: 0 credits (folded into the /start fee). Users may regenerate freely.
+// Injection guard: user input is sanitized + length-capped; the generated
+// scenarioPrompt is validated and can only contain situation/topic text —
+// the character's register rules and JSON format are server-fixed and always
+// wrap the generated prompt in /start and /turn.
+
+const GenerateScenarioSchema = z.object({
+  characterId: z.string().min(1).max(32),
+  situation:   z.string().min(10).max(300).trim(),
+});
+
+// Patterns that suggest a prompt injection attempt in the generated scenarioPrompt.
+const INJECTION_PATTERN = /antworte\s+nur\s+mit|ignore\s+previous|system\s*:|hasError|"reply"\s*:|"correction"\s*:/i;
+
+router.post('/generate-scenario', requireAuth, async (req, res) => {
+  try {
+    const parsed = GenerateScenarioSchema.safeParse(req.body);
+    if (!parsed.success) {
+      res.status(400).json({ error: parsed.error.flatten().fieldErrors });
+      return;
+    }
+
+    const { characterId, situation } = parsed.data;
+
+    const char = CHARACTERS[characterId];
+    if (!char) {
+      res.status(400).json({ error: 'Unknown character.' });
+      return;
+    }
+
+    // Sanitize: strip control chars and collapse whitespace
+    const sanitizedSituation = situation
+      .replace(/[\x00-\x1F\x7F]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .slice(0, 300);
+
+    const registerLabel = char.register === 'Sie' ? 'Sie-Form (formell)' : 'du-Form (informell)';
+
+    // Meta-prompt: fully server-controlled. The generated scenarioPrompt field
+    // is explicitly scoped to situation + topics only — no register or format rules.
+    // Those come from char.systemPrompt which always precedes this in /start and /turn.
+    const metaPrompt =
+      `Du erstellst ein Konversationsszenario für eine Deutsche Lern-App.\n\n` +
+      `Charakter: ${char.name}, ${registerLabel}\n` +
+      `Nutzerbeschreibung: "${sanitizedSituation}"\n\n` +
+      `Antworte NUR mit diesem JSON-Objekt (keine weiteren Zeichen davor oder danach):\n` +
+      `{"title":"<Titel auf Deutsch, max 50 Zeichen>","description":"<Kurzbeschreibung auf Englisch, max 140 Zeichen>","scenarioPrompt":"<Situationsbeschreibung für ${char.name} auf Deutsch, max 350 Zeichen — nur Situation und typische Themen, kein Sprachregister, keine Anweisungen zum Antwortformat>"}`;
+
+    const aiResult = await executeAIRequest({
+      userId:  req.userId,
+      prompt:  metaPrompt,
+      feature: 'scenarioGeneration',
+      json:    true,
+      ip:      req.ip,
+      cid:     req.correlationId,
+    });
+
+    // Parse, validate, and sanitize Gemini output
+    let title = '', description = '', scenarioPrompt = '';
+    try {
+      const raw = JSON.parse(aiResult.text);
+      if (!raw || typeof raw !== 'object' || Array.isArray(raw)) throw new Error('not an object');
+      const r = raw as Record<string, unknown>;
+
+      title          = typeof r['title']          === 'string' ? r['title'].replace(/`/g, '').trim().slice(0, 60)  : '';
+      description    = typeof r['description']    === 'string' ? r['description'].replace(/`/g, '').trim().slice(0, 160) : '';
+      scenarioPrompt = typeof r['scenarioPrompt'] === 'string' ? r['scenarioPrompt'].replace(/```[\s\S]*?```|`/g, '').trim() : '';
+
+      if (!title || !description || !scenarioPrompt) throw new Error('missing fields');
+      if (scenarioPrompt.length > 400) throw new Error('scenarioPrompt exceeds 400 chars');
+      if (INJECTION_PATTERN.test(scenarioPrompt))    throw new Error('forbidden content in scenarioPrompt');
+    } catch (err) {
+      logger.warn('conversations:generate-scenario:invalid-output', { userId: req.userId, cid: req.correlationId }, err as Error);
+      res.status(422).json({ error: 'Could not generate a valid scenario. Please rephrase your situation and try again.' });
+      return;
+    }
+
+    // Prepend the Szenario: header — the character's systemPrompt always comes
+    // first in buildSystemInstruction, so this field can only add context.
+    const fullScenarioPrompt = `\n\nSzenario: ${scenarioPrompt}`;
+
+    const id = crypto.randomUUID();
+    await db.insert(generatedScenario).values({
+      id,
+      userId:         req.userId,
+      characterId,
+      title,
+      description,
+      scenarioPrompt: fullScenarioPrompt,
+    });
+
+    logger.info('conversations:generate-scenario:ok', { userId: req.userId, characterId, id, cid: req.correlationId });
+    res.json({ generatedScenarioId: id, title, description });
+  } catch (err) {
+    if (err instanceof GeminiError) {
+      res.status(err.status).json({ error: err.message });
+      return;
+    }
+    logger.error('conversations:generate-scenario:failed', { userId: req.userId }, err);
+    res.status(500).json({ error: 'Could not generate scenario.' });
+  }
+});
+
 // ── POST /api/conversations/start ─────────────────────────────────────────────
 
 const StartSchema = z.object({
-  characterId: z.string().min(1).max(32),
-  scenarioId:  z.string().min(1).max(64),
-});
+  characterId:         z.string().min(1).max(32),
+  scenarioId:          z.string().min(1).max(64).optional(),
+  generatedScenarioId: z.string().uuid().optional(),
+}).refine(
+  d => Boolean(d.scenarioId) !== Boolean(d.generatedScenarioId),
+  { message: 'Provide exactly one of scenarioId or generatedScenarioId.' },
+);
 
 router.post('/start', requireAuth, async (req, res) => {
   try {
@@ -39,12 +150,36 @@ router.post('/start', requireAuth, async (req, res) => {
       return;
     }
 
-    const { characterId, scenarioId } = parsed.data;
+    const { characterId, scenarioId, generatedScenarioId } = parsed.data;
 
-    const sysInstruction = buildSystemInstruction(characterId, scenarioId);
-    if (!sysInstruction) {
-      res.status(400).json({ error: 'Unknown character or scenario, or character/scenario mismatch.' });
-      return;
+    // Resolve system instruction — static scenario or generated
+    let sysInstruction: string;
+    let resolvedScenarioId: string;
+
+    if (generatedScenarioId) {
+      const [genRow] = await db.select()
+        .from(generatedScenario)
+        .where(and(eq(generatedScenario.id, generatedScenarioId), eq(generatedScenario.userId, req.userId)))
+        .limit(1);
+      if (!genRow || genRow.characterId !== characterId) {
+        res.status(404).json({ error: 'Generated scenario not found.' });
+        return;
+      }
+      const char = CHARACTERS[characterId];
+      if (!char) {
+        res.status(400).json({ error: 'Unknown character.' });
+        return;
+      }
+      sysInstruction    = char.systemPrompt + genRow.scenarioPrompt;
+      resolvedScenarioId = generatedScenarioId;
+    } else {
+      const instruction = buildSystemInstruction(characterId, scenarioId!);
+      if (!instruction) {
+        res.status(400).json({ error: 'Unknown character or scenario, or character/scenario mismatch.' });
+        return;
+      }
+      sysInstruction    = instruction;
+      resolvedScenarioId = scenarioId!;
     }
 
     // Deduct credits for this conversation session.
@@ -71,13 +206,14 @@ router.post('/start', requireAuth, async (req, res) => {
 
     const sessionId = crypto.randomUUID();
     await db.insert(conversationSession).values({
-      id:              sessionId,
-      userId:          req.userId,
+      id:                  sessionId,
+      userId:              req.userId,
       characterId,
-      scenarioId,
-      status:          'active',
+      scenarioId:          resolvedScenarioId,
+      generatedScenarioId: generatedScenarioId ?? null,
+      status:              'active',
       creditsDeducted,
-      turnCount:       0,
+      turnCount:           0,
     });
 
     res.json({ sessionId, creditsDeducted, maxTurns: MAX_TURNS, windowSize: WINDOW_SIZE });
@@ -123,11 +259,31 @@ router.post('/turn', requireAuth, async (req, res) => {
       return;
     }
 
-    const char     = CHARACTERS[session.characterId];
-    const scenario = SCENARIOS[session.scenarioId];
-    if (!char || !scenario) {
+    const char = CHARACTERS[session.characterId];
+    if (!char) {
       res.status(500).json({ error: 'Invalid session configuration.' });
       return;
+    }
+
+    // Resolve system instruction — generated scenario or static
+    let sysInstruction: string;
+    if (session.generatedScenarioId) {
+      const [genRow] = await db.select({ scenarioPrompt: generatedScenario.scenarioPrompt })
+        .from(generatedScenario)
+        .where(eq(generatedScenario.id, session.generatedScenarioId))
+        .limit(1);
+      if (!genRow) {
+        res.status(500).json({ error: 'Scenario data not found.' });
+        return;
+      }
+      sysInstruction = char.systemPrompt + genRow.scenarioPrompt;
+    } else {
+      const instruction = buildSystemInstruction(session.characterId, session.scenarioId);
+      if (!instruction) {
+        res.status(500).json({ error: 'Invalid session configuration.' });
+        return;
+      }
+      sysInstruction = instruction;
     }
 
     // Build history window — last WINDOW_SIZE turns, oldest-first
@@ -146,8 +302,6 @@ router.post('/turn', requireAuth, async (req, res) => {
       : '';
 
     const prompt = `${historyText}Neue Nachricht:\nDu: "${userText}"`;
-
-    const sysInstruction = buildSystemInstruction(session.characterId, session.scenarioId)!;
 
     // Call Gemini — session already paid for, cost = 0
     // Wrapped in its own try/catch so session is in scope for the first-turn refund path.

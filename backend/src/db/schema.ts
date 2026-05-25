@@ -418,16 +418,31 @@ export type CorrectionNote = {
   conceptTag: string;
 } | null;
 
+// Generated (custom) scenarios — durable store so review worker + history
+// can always resolve what the user was practising, even after Redis TTL.
+export const generatedScenario = pgTable('generated_scenario', {
+  id:             text('id').primaryKey(),
+  userId:         text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  characterId:    text('character_id').notNull(),
+  title:          text('title').notNull(),
+  description:    text('description').notNull(),
+  scenarioPrompt: text('scenario_prompt').notNull(),
+  createdAt:      timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+}, (t) => [
+  index('gen_scenario_user_idx').on(t.userId),
+]);
+
 export const conversationSession = pgTable('conversation_session', {
-  id:              text('id').primaryKey(),   // UUID
-  userId:          text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
-  characterId:     text('character_id').notNull(),  // 'lena' | 'max' | 'sophie'
-  scenarioId:      text('scenario_id').notNull(),
-  status:          text('status').notNull().default('active'), // 'active' | 'completed' | 'abandoned'
-  creditsDeducted: integer('credits_deducted').notNull().default(0),
-  turnCount:       integer('turn_count').notNull().default(0),
-  startedAt:       timestamp('started_at').notNull().defaultNow(),
-  endedAt:         timestamp('ended_at'),
+  id:                  text('id').primaryKey(),   // UUID
+  userId:              text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  characterId:         text('character_id').notNull(),  // 'lena' | 'max' | 'sophie'
+  scenarioId:          text('scenario_id').notNull(),
+  generatedScenarioId: text('generated_scenario_id').references(() => generatedScenario.id),
+  status:              text('status').notNull().default('active'), // 'active' | 'completed'
+  creditsDeducted:     integer('credits_deducted').notNull().default(0),
+  turnCount:           integer('turn_count').notNull().default(0),
+  startedAt:           timestamp('started_at').notNull().defaultNow(),
+  endedAt:             timestamp('ended_at'),
 }, (t) => [
   index('conv_session_user_idx').on(t.userId),
   index('conv_session_status_idx').on(t.userId, t.status),

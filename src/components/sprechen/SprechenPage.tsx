@@ -2,6 +2,7 @@ import { useState, useCallback } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { CharacterSelectScreen }  from './CharacterSelectScreen';
 import { ScenarioSelectScreen }   from './ScenarioSelectScreen';
+import { CustomScenarioSheet }    from './CustomScenarioSheet';
 import { BriefingScreen }         from './BriefingScreen';
 import { VoiceScreen }            from './VoiceScreen';
 import { TranscriptScreen }       from './TranscriptScreen';
@@ -26,8 +27,9 @@ export function SprechenPage() {
   const [character,    setCharacter]    = useState<CharacterDisplay | null>(null);
   const [scenario,     setScenario]     = useState<ScenarioDisplay  | null>(null);
   const [sessionId,    setSessionId]    = useState<string | null>(null);
-  const [starting,     setStarting]     = useState(false);
-  const [startError,   setStartError]   = useState<string | null>(null);
+  const [starting,       setStarting]       = useState(false);
+  const [startError,     setStartError]     = useState<string | null>(null);
+  const [showCustomSheet, setShowCustomSheet] = useState(false);
 
   const { balance: creditBalance } = useCredits();
   const conv = useConversation(sessionId);
@@ -53,7 +55,11 @@ export function SprechenPage() {
     setStarting(true);
     setStartError(null);
     try {
-      const res = await conversationApi.start(character.id, scenario.id);
+      const res = await conversationApi.start(
+        character.id,
+        scenario.generatedScenarioId ? undefined : scenario.id,
+        scenario.generatedScenarioId,
+      );
       setSessionId(res.sessionId);
       setSprechenView('voice');
     } catch (err) {
@@ -85,6 +91,7 @@ export function SprechenPage() {
     setSessionId(null);
     setCharacter(null);
     setScenario(null);
+    setShowCustomSheet(false);
     setSprechenView('character-select');
   }, []);
 
@@ -116,6 +123,7 @@ export function SprechenPage() {
             key="scenario-select"
             character={character}
             onSelect={handleSelectScenario}
+            onCustom={() => setShowCustomSheet(true)}
             onBack={() => setSprechenView('character-select')}
           />
         ) : null;
@@ -184,6 +192,19 @@ export function SprechenPage() {
         >
           {renderContent()}
         </motion.div>
+      </AnimatePresence>
+
+      <AnimatePresence>
+        {showCustomSheet && character && (
+          <CustomScenarioSheet
+            character={character}
+            onGenerated={(sc) => {
+              setShowCustomSheet(false);
+              handleSelectScenario(sc);
+            }}
+            onClose={() => setShowCustomSheet(false)}
+          />
+        )}
       </AnimatePresence>
     </div>
   );

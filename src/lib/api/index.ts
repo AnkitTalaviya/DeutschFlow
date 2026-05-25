@@ -431,9 +431,21 @@ export interface ConversationTurnRow {
   createdAt:      string;
 }
 
+export interface GenerateScenarioResult {
+  generatedScenarioId: string;
+  title:               string;
+  description:         string;
+}
+
 export const conversationApi = {
-  start: (characterId: string, scenarioId: string) =>
-    api.post<ConversationStartResult>('/api/conversations/start', { characterId, scenarioId }),
+  generate: (characterId: string, situation: string) =>
+    api.post<GenerateScenarioResult>('/api/conversations/generate-scenario', { characterId, situation }),
+
+  start: (characterId: string, scenarioId?: string, generatedScenarioId?: string) =>
+    api.post<ConversationStartResult>('/api/conversations/start', {
+      characterId,
+      ...(generatedScenarioId ? { generatedScenarioId } : { scenarioId }),
+    }),
 
   turn: (sessionId: string, userText: string) =>
     api.post<ConversationTurnResult>('/api/conversations/turn', { sessionId, userText }),

@@ -1,4 +1,4 @@
-import { ArrowLeft, Clock, Lock } from 'lucide-react';
+import { ArrowLeft, Clock, Lock, Sparkles } from 'lucide-react';
 import { motion } from 'motion/react';
 import { colors, fonts, radius } from '../../lib/theme/tokens';
 import { Eyebrow, Display, Body } from '../ui/Text';
@@ -6,12 +6,13 @@ import { getScenariosForCharacter } from '../../data/characters';
 import type { CharacterDisplay, ScenarioDisplay } from '../../data/characters';
 
 interface Props {
-  character: CharacterDisplay;
-  onSelect:  (scenario: ScenarioDisplay) => void;
-  onBack:    () => void;
+  character:   CharacterDisplay;
+  onSelect:    (scenario: ScenarioDisplay) => void;
+  onCustom:    () => void;
+  onBack:      () => void;
 }
 
-export function ScenarioSelectScreen({ character, onSelect, onBack }: Props) {
+export function ScenarioSelectScreen({ character, onSelect, onCustom, onBack }: Props) {
   const scenarios = getScenariosForCharacter(character.id);
 
   return (
@@ -112,6 +113,40 @@ export function ScenarioSelectScreen({ character, onSelect, onBack }: Props) {
           </motion.button>
         ))}
       </div>
+
+      {/* Custom scenario card */}
+      <motion.button
+        initial={{ opacity: 0, y: 16 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: scenarios.length * 0.08 + 0.04, duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
+        onClick={onCustom}
+        style={{
+          width: '100%', textAlign: 'left',
+          background: `${colors.semantic.ai}08`,
+          border: `1px solid ${colors.semantic.ai}30`,
+          borderRadius: radius.lg,
+          padding: '16px 20px',
+          cursor: 'pointer',
+          display: 'flex', alignItems: 'center', gap: 14,
+          transition: 'border-color 150ms ease',
+        }}
+      >
+        <div style={{
+          width: 36, height: 36, borderRadius: radius.full, flexShrink: 0,
+          background: `${colors.semantic.ai}18`,
+          display: 'flex', alignItems: 'center', justifyContent: 'center',
+        }}>
+          <Sparkles size={16} style={{ color: colors.semantic.ai }} />
+        </div>
+        <div>
+          <div style={{ fontFamily: fonts.display, fontSize: 15, fontWeight: 600, color: colors.text.primary, marginBottom: 2 }}>
+            Create your own scenario
+          </div>
+          <div style={{ fontFamily: fonts.body, fontSize: 12, color: colors.text.tertiary }}>
+            Describe a real situation — AI builds it for you
+          </div>
+        </div>
+      </motion.button>
     </div>
   );
 }
