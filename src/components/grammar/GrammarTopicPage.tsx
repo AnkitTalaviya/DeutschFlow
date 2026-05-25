@@ -24,6 +24,8 @@ import { claimDailyReward, recordActivity } from '../../lib/progress/activityRew
 import { cn } from '../../lib/utils';
 import type { AppView } from '../../types';
 import { AIRestrictedNotice } from '../AIRestrictedNotice';
+import { GenderChip, CEFRBadge } from '../ui/Badge';
+import { colors, fonts, radius } from '../../lib/theme/tokens';
 import { QuizHistorySummary } from './QuizHistorySummary';
 import { ReadingControls } from './ReadingControls';
 
@@ -41,6 +43,107 @@ function estimateReadingTime(words: string): number {
 
 // Minimum seconds on page before grammar reading XP is awarded
 const MIN_READ_SECONDS = 30;
+
+/** Extract the first definite article from a German example sentence for GenderChip. */
+function extractArticle(german: string): 'der' | 'die' | 'das' | null {
+  const match = /\b(der|die|das)\b/i.exec(german);
+  if (!match) return null;
+  return match[1].toLowerCase() as 'der' | 'die' | 'das';
+}
+
+/** True for topics where the article declension reference table adds value. */
+function isCaseTopic(topicId: string): boolean {
+  return /article|nominativ|akkusativ|dativ|genitiv|accusativ|nominative|accusative|dative|genitive/i.test(topicId);
+}
+
+// ── Static definite-article declension table ───────────────────────────────
+const DEF_TABLE_ROWS: { label: string; article: 'der' | 'die' | 'das'; cells: string[] }[] = [
+  { label: 'Mask.', article: 'der', cells: ['der', 'den', 'dem', 'des'] },
+  { label: 'Fem.',  article: 'die', cells: ['die', 'die', 'der', 'der'] },
+  { label: 'Neut.', article: 'das', cells: ['das', 'das', 'dem', 'des'] },
+  { label: 'Pl.',   article: 'die', cells: ['die', 'die', 'den', 'der'] },
+];
+const CASE_HEADERS = ['', 'Nom.', 'Akk.', 'Dat.', 'Gen.'];
+
+const genderCell: Record<'der' | 'die' | 'das', { text: string; bg: string }> = {
+  der: { text: colors.gender.der, bg: 'rgba(123,140,255,0.08)' },
+  die: { text: colors.gender.die, bg: 'rgba(255,122,138,0.08)' },
+  das: { text: colors.gender.das, bg: 'rgba(107,226,181,0.08)' },
+};
+
+function ArticleDeclensionTable() {
+  return (
+    <section style={{ marginBottom: 0 }}>
+      <p style={{
+        fontFamily: fonts.mono, fontSize: 9, fontWeight: 700,
+        letterSpacing: '0.12em', textTransform: 'uppercase',
+        color: colors.text.quaternary, margin: '0 0 10px',
+      }}>
+        Artikel-Deklination (bestimmt)
+      </p>
+      <div style={{
+        borderRadius: radius['2xl'], overflow: 'hidden',
+        border: `1px solid ${colors.line.default}`,
+      }}>
+        <table style={{ width: '100%', borderCollapse: 'collapse' }}>
+          <thead>
+            <tr style={{ background: colors.surface.s3 }}>
+              {CASE_HEADERS.map((h) => (
+                <th key={h} style={{
+                  padding: '8px 12px', textAlign: h === '' ? 'left' : 'center',
+                  fontFamily: fonts.mono, fontSize: 10, fontWeight: 700,
+                  letterSpacing: '0.08em', textTransform: 'uppercase',
+                  color: colors.text.tertiary, borderBottom: `1px solid ${colors.line.default}`,
+                }}>
+                  {h}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {DEF_TABLE_ROWS.map((row, ri) => {
+              const gc = genderCell[row.article];
+              return (
+                <tr
+                  key={row.label}
+                  style={{ background: ri % 2 === 0 ? colors.surface.s1 : colors.surface.s2 }}
+                >
+                  {/* Row label */}
+                  <td style={{
+                    padding: '9px 12px',
+                    fontFamily: fonts.mono, fontSize: 11, fontWeight: 700,
+                    color: colors.text.tertiary,
+                    borderBottom: ri < DEF_TABLE_ROWS.length - 1 ? `1px solid ${colors.line.soft}` : undefined,
+                    whiteSpace: 'nowrap',
+                  }}>
+                    <span style={{
+                      display: 'inline-flex', alignItems: 'center', gap: 6,
+                    }}>
+                      {row.label}
+                      <GenderChip article={row.article} showLabel={false} size="sm" />
+                    </span>
+                  </td>
+                  {/* Case cells */}
+                  {row.cells.map((cell, ci) => (
+                    <td key={ci} style={{
+                      padding: '9px 12px', textAlign: 'center',
+                      fontFamily: fonts.mono, fontSize: 13, fontWeight: 700,
+                      color: gc.text, background: gc.bg,
+                      borderBottom: ri < DEF_TABLE_ROWS.length - 1 ? `1px solid ${colors.line.soft}` : undefined,
+                      borderLeft: `1px solid ${colors.line.soft}`,
+                    }}>
+                      {cell}
+                    </td>
+                  ))}
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  );
+}
 
 export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
   const { t } = useTranslation();
@@ -86,9 +189,18 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
 
   if (topicLoading) {
     return (
-      <div className="flex min-h-[50dvh] items-center justify-center p-6 text-center">
-        <div className="inline-flex items-center gap-3 rounded-2xl bg-slate-100 px-5 py-4 font-bold text-slate-600 dark:bg-slate-900 dark:text-slate-300">
-          <Loader2 size={18} className="animate-spin" />
+      <div style={{
+        minHeight: '50dvh', display: 'flex', alignItems: 'center',
+        justifyContent: 'center', padding: 24, textAlign: 'center',
+      }}>
+        <div style={{
+          display: 'inline-flex', alignItems: 'center', gap: 12,
+          borderRadius: radius['2xl'], background: colors.surface.s2,
+          padding: '14px 20px',
+          fontFamily: fonts.body, fontSize: 14, fontWeight: 600,
+          color: colors.text.secondary,
+        }}>
+          <Loader2 size={18} className="animate-spin" color={colors.brand.coral} />
           {t('grammarTopic.loading')}
         </div>
       </div>
@@ -97,10 +209,22 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
 
   if (!topic) {
     return (
-      <div className="flex min-h-[50dvh] items-center justify-center p-6 text-center">
+      <div style={{
+        minHeight: '50dvh', display: 'flex', alignItems: 'center',
+        justifyContent: 'center', padding: 24, textAlign: 'center',
+      }}>
         <div>
-          <p className="font-bold text-slate-500 dark:text-slate-400">{t('common.comingSoon')}</p>
-          <button onClick={onBack} className="mt-4 font-bold text-indigo-600 dark:text-indigo-400">
+          <p style={{ fontFamily: fonts.body, fontSize: 14, fontWeight: 600, color: colors.text.tertiary }}>
+            {t('common.comingSoon')}
+          </p>
+          <button
+            onClick={onBack}
+            style={{
+              marginTop: 16, background: 'none', border: 'none', cursor: 'pointer',
+              fontFamily: fonts.body, fontSize: 14, fontWeight: 700,
+              color: colors.brand.coral,
+            }}
+          >
             {t('common.back')}
           </button>
         </div>
@@ -193,53 +317,77 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
   };
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
-      {/* ── Header ─────────────────────────────────────────────────────────── */}
-      <header className="flex items-center gap-3">
+    <div style={{ maxWidth: 720, margin: '0 auto', display: 'flex', flexDirection: 'column', gap: 20 }}>
+
+      {/* ── Header ──────────────────────────────────────────────────────────── */}
+      <header style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
         <button
           onClick={onBack}
-          className="shrink-0 rounded-2xl bg-slate-100 p-3 text-slate-500 dark:bg-slate-800 dark:text-slate-400"
+          style={{
+            flexShrink: 0, width: 40, height: 40,
+            display: 'flex', alignItems: 'center', justifyContent: 'center',
+            borderRadius: radius.lg, background: colors.surface.s2,
+            border: `1px solid ${colors.line.default}`,
+            color: colors.text.secondary, cursor: 'pointer',
+          }}
           aria-label="Back"
         >
           <ArrowLeft size={18} />
         </button>
 
-        <div className="flex min-w-0 flex-1 flex-wrap items-center gap-2">
-          <span className="rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
-            {topic.level}
-          </span>
+        {/* Level + progress badges */}
+        <div style={{ display: 'flex', minWidth: 0, flex: 1, flexWrap: 'wrap', alignItems: 'center', gap: 6 }}>
+          <CEFRBadge level={topic.level} />
           {progress?.completed && (
-            <span className="rounded-full bg-emerald-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-emerald-600 dark:bg-emerald-950/40 dark:text-emerald-300">
+            <span style={{
+              fontFamily: fonts.mono, fontSize: 10, fontWeight: 700,
+              letterSpacing: '0.12em', textTransform: 'uppercase',
+              padding: '3px 10px', borderRadius: radius.full,
+              background: 'rgba(107,226,181,0.15)', color: colors.semantic.success,
+            }}>
               {t('grammarTopic.done')}
             </span>
           )}
           {progress?.completedQuiz && (
-            <span className="rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+            <span style={{
+              fontFamily: fonts.mono, fontSize: 10, fontWeight: 700,
+              letterSpacing: '0.12em', textTransform: 'uppercase',
+              padding: '3px 10px', borderRadius: radius.full,
+              background: 'rgba(123,140,255,0.15)', color: colors.semantic.ai,
+            }}>
               {t('grammarTopic.quizPassed')}
             </span>
           )}
           {progress?.difficult && (
-            <span className="rounded-full bg-amber-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-amber-600 dark:bg-amber-950/40 dark:text-amber-300">
+            <span style={{
+              fontFamily: fonts.mono, fontSize: 10, fontWeight: 700,
+              letterSpacing: '0.12em', textTransform: 'uppercase',
+              padding: '3px 10px', borderRadius: radius.full,
+              background: 'rgba(255,178,62,0.15)', color: colors.semantic.attention,
+            }}>
               {t('grammarTopic.difficult')}
             </span>
           )}
         </div>
 
+        {/* Reading controls toggle */}
         <button
           onClick={() => setShowControls((v) => !v)}
-          className={cn(
-            'shrink-0 rounded-2xl p-3 transition-colors',
-            showControls
-              ? 'bg-indigo-50 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300'
-              : 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400',
-          )}
+          style={{
+            flexShrink: 0, width: 40, height: 40,
+            display: 'flex', alignItems: 'center', justifyContent: 'center',
+            borderRadius: radius.lg, cursor: 'pointer',
+            background: showControls ? 'rgba(123,140,255,0.15)' : colors.surface.s2,
+            border: `1px solid ${showControls ? 'rgba(123,140,255,0.3)' : colors.line.default}`,
+            color: showControls ? colors.semantic.ai : colors.text.secondary,
+          }}
           aria-label="Reading settings"
         >
           <Type size={18} />
         </button>
       </header>
 
-      {/* ── Reading controls panel ─────────────────────────────────────────── */}
+      {/* ── Reading controls panel (child component — untouched) ────────────── */}
       {showControls && (
         <ReadingControls
           prefs={prefs}
@@ -248,88 +396,135 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
         />
       )}
 
-      {/* ── Title + meta ───────────────────────────────────────────────────── */}
-      <div className="space-y-2">
-        <h1 className="wrap-anywhere text-3xl font-black tracking-tight text-slate-950 dark:text-white">
+      {/* ── Title + meta ─────────────────────────────────────────────────────── */}
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+        <h1
+          className="wrap-anywhere"
+          style={{ fontFamily: fonts.display, fontSize: 28, fontWeight: 800, letterSpacing: '-0.03em', color: colors.text.primary, margin: 0, lineHeight: 1.15 }}
+        >
           {topic.title}
         </h1>
-        <p className={cn('wrap-anywhere font-medium text-slate-500 dark:text-slate-400', textClass)}>
+        <p
+          className={cn('wrap-anywhere font-medium', textClass)}
+          style={{ color: colors.text.secondary, margin: 0 }}
+        >
           {topic.summary}
         </p>
-        <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+        <p style={{ fontFamily: fonts.mono, fontSize: 10, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: colors.text.quaternary, margin: 0 }}>
           {t('grammarTopic.readingQuiz', { min: readingMinutes, count: topic.quiz.length })}
         </p>
       </div>
 
-      {/* ── Explanation card ───────────────────────────────────────────────── */}
-      <section className="space-y-4 rounded-[1.6rem] bg-slate-50 p-5 dark:bg-slate-900">
+      {/* ── Declension reference table (case/article topics only) ────────────── */}
+      {isCaseTopic(topic.id) && <ArticleDeclensionTable />}
+
+      {/* ── Explanation card ─────────────────────────────────────────────────── */}
+      <section style={{
+        borderRadius: radius['3xl'], background: colors.surface.s1,
+        border: `1px solid ${colors.line.default}`, padding: 20,
+        display: 'flex', flexDirection: 'column', gap: 16,
+      }}>
         {topic.explanation.split('\n\n').filter(Boolean).map((para, i) => (
           <p
             key={i}
-            className={cn('wrap-anywhere font-medium text-slate-700 dark:text-slate-300', textClass)}
+            className={cn('wrap-anywhere font-medium', textClass)}
+            style={{ color: colors.text.secondary, margin: 0 }}
           >
             {para}
           </p>
         ))}
 
-        <div className="space-y-3 border-t border-slate-200 pt-4 dark:border-slate-800">
+        <div style={{ borderTop: `1px solid ${colors.line.default}`, paddingTop: 16, display: 'flex', flexDirection: 'column', gap: 12 }}>
           <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+            <p style={{ fontFamily: fonts.mono, fontSize: 9, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: colors.text.quaternary, margin: '0 0 4px' }}>
               {t('grammarTopic.whyItMatters')}
             </p>
-            <p className={cn('mt-1 wrap-anywhere font-medium text-slate-600 dark:text-slate-400', textClass)}>
+            <p
+              className={cn('wrap-anywhere font-medium', textClass)}
+              style={{ color: colors.text.secondary, margin: 0 }}
+            >
               {topic.whyItMatters}
             </p>
           </div>
           <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:text-indigo-300">
+            <p style={{ fontFamily: fonts.mono, fontSize: 9, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: colors.brand.coral, margin: '0 0 4px' }}>
               {t('grammarTopic.quickTip')}
             </p>
-            <p className={cn('mt-1 wrap-anywhere font-medium text-slate-600 dark:text-slate-400', textClass)}>
+            <p
+              className={cn('wrap-anywhere font-medium', textClass)}
+              style={{ color: colors.text.secondary, margin: 0 }}
+            >
               {topic.quickTip}
             </p>
           </div>
         </div>
       </section>
 
-      {/* ── Examples ───────────────────────────────────────────────────────── */}
+      {/* ── Examples ─────────────────────────────────────────────────────────── */}
       {prefs.showExamples && topic.examples.length > 0 && (
-        <section className="space-y-3">
-          <h2 className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+        <section style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+          <h2 style={{ fontFamily: fonts.mono, fontSize: 9, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: colors.text.quaternary, margin: 0 }}>
             {t('grammarTopic.examples')}
           </h2>
-          {topic.examples.map((ex) => (
-            <div
-              key={ex.german}
-              className="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900"
-            >
-              <p className={cn('wrap-anywhere font-bold text-slate-950 dark:text-white', textClass)}>
-                {ex.german}
-              </p>
-              {prefs.showTranslations && (
-                <p className={cn('mt-1 wrap-anywhere font-medium text-slate-500 dark:text-slate-400', textClass)}>
-                  {ex.english}
-                </p>
-              )}
-            </div>
-          ))}
+          {topic.examples.map((ex) => {
+            const article = extractArticle(ex.german);
+            return (
+              <div
+                key={ex.german}
+                style={{
+                  borderRadius: radius['2xl'],
+                  border: `1px solid ${colors.line.default}`,
+                  background: colors.surface.s1,
+                  padding: 16,
+                }}
+              >
+                {/* German sentence with GenderChip */}
+                <div style={{ display: 'flex', alignItems: 'flex-start', gap: 8 }}>
+                  {article && (
+                    <span style={{ flexShrink: 0, marginTop: 2 }}>
+                      <GenderChip article={article} size="sm" />
+                    </span>
+                  )}
+                  <p
+                    className={cn('wrap-anywhere font-bold', textClass)}
+                    style={{ color: colors.text.primary, margin: 0 }}
+                  >
+                    {ex.german}
+                  </p>
+                </div>
+                {/* Translation */}
+                {prefs.showTranslations && (
+                  <p
+                    className={cn('mt-2 wrap-anywhere font-medium', textClass)}
+                    style={{ color: colors.text.tertiary, margin: '8px 0 0' }}
+                  >
+                    {ex.english}
+                  </p>
+                )}
+              </div>
+            );
+          })}
         </section>
       )}
 
-      {/* ── Common mistakes ────────────────────────────────────────────────── */}
+      {/* ── Common mistakes ───────────────────────────────────────────────────── */}
       {topic.commonMistakes.length > 0 && (
-        <section className="space-y-3">
-          <h2 className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+        <section style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+          <h2 style={{ fontFamily: fonts.mono, fontSize: 9, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: colors.text.quaternary, margin: 0 }}>
             {t('grammarTopic.commonMistakes')}
           </h2>
-          <ul className="space-y-2">
+          <ul style={{ display: 'flex', flexDirection: 'column', gap: 8, margin: 0, padding: 0, listStyle: 'none' }}>
             {topic.commonMistakes.map((mistake) => (
               <li
                 key={mistake}
-                className={cn(
-                  'wrap-anywhere rounded-2xl bg-rose-50 px-4 py-3 font-medium text-rose-700 dark:bg-rose-950/20 dark:text-rose-300',
-                  textClass,
-                )}
+                className={cn('wrap-anywhere font-medium', textClass)}
+                style={{
+                  borderRadius: radius['2xl'],
+                  background: 'rgba(255,122,138,0.08)',
+                  border: '1px solid rgba(255,122,138,0.18)',
+                  padding: '10px 16px',
+                  color: colors.semantic.error,
+                }}
               >
                 {mistake}
               </li>
@@ -338,33 +533,43 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
         </section>
       )}
 
-      {/* ── Mark complete / difficult ──────────────────────────────────────── */}
-      <section className="flex flex-wrap gap-2">
+      {/* ── Mark complete / difficult ─────────────────────────────────────────── */}
+      <section style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
         <button
           onClick={() => void saveProgress(topic.id, { difficult: !progress?.difficult })}
-          className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-[10px] font-black uppercase tracking-[0.16em] text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300"
+          style={{
+            display: 'inline-flex', alignItems: 'center', gap: 8,
+            borderRadius: radius.full, padding: '8px 16px',
+            fontFamily: fonts.mono, fontSize: 10, fontWeight: 700,
+            letterSpacing: '0.1em', textTransform: 'uppercase',
+            background: 'none', cursor: 'pointer',
+            border: `1px solid ${colors.line.default}`,
+            color: colors.text.secondary,
+          }}
         >
           <Star
             size={12}
-            fill={progress?.difficult ? 'currentColor' : 'none'}
-            className="text-amber-500"
+            fill={progress?.difficult ? colors.semantic.attention : 'none'}
+            color={colors.semantic.attention}
           />
           {progress?.difficult ? t('grammarTopic.markedDifficult') : t('grammarTopic.markDifficult')}
         </button>
         <button
           onClick={() => void handleMarkComplete()}
-          className={cn(
-            'rounded-full px-4 py-2 text-[10px] font-black uppercase tracking-[0.16em]',
-            progress?.completed
-              ? 'bg-emerald-600 text-white'
-              : 'bg-slate-950 text-white dark:bg-indigo-500',
-          )}
+          style={{
+            borderRadius: radius.full, padding: '8px 16px',
+            fontFamily: fonts.mono, fontSize: 10, fontWeight: 700,
+            letterSpacing: '0.1em', textTransform: 'uppercase', border: 'none',
+            cursor: 'pointer',
+            background: progress?.completed ? colors.semantic.success : colors.brand.coral,
+            color: 'white',
+          }}
         >
           {progress?.completed ? t('grammarTopic.completedCheck') : t('grammarTopic.markComplete')}
         </button>
       </section>
 
-      {/* ── Quiz card ──────────────────────────────────────────────────────── */}
+      {/* ── Quiz card (child component — untouched) ───────────────────────────── */}
       {topic.quiz.length > 0 && (
         <QuizHistorySummary
           progress={progress}
@@ -373,42 +578,64 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
         />
       )}
 
-      {/* ── AI deep dive ───────────────────────────────────────────────────── */}
-      <section className="rounded-[1.8rem] border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-950">
-        <div className="flex items-start justify-between gap-3">
+      {/* ── AI deep dive ──────────────────────────────────────────────────────── */}
+      <section style={{
+        borderRadius: radius['3xl'], border: `1px solid ${colors.line.default}`,
+        background: colors.surface.s1, padding: 20,
+      }}>
+        <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: 12 }}>
           <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+            <p style={{ fontFamily: fonts.mono, fontSize: 9, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: colors.text.quaternary, margin: '0 0 4px' }}>
               {t('grammarTopic.aiDeepDive')}
             </p>
-            <h3 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">
+            <h3 style={{ fontFamily: fonts.display, fontSize: 18, fontWeight: 700, letterSpacing: '-0.02em', color: colors.text.primary, margin: 0 }}>
               {t('grammarTopic.deeperExplanation')}
             </h3>
           </div>
-          <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+          <div style={{
+            flexShrink: 0, width: 44, height: 44,
+            display: 'flex', alignItems: 'center', justifyContent: 'center',
+            borderRadius: radius.lg, background: 'rgba(123,140,255,0.12)',
+            color: colors.semantic.ai,
+          }}>
             <Sparkles size={18} />
           </div>
         </div>
 
         {grammarFeature.enabled ? (
           <>
-            <div className="mt-4 flex flex-wrap items-center gap-2">
+            <div style={{ marginTop: 16, display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8 }}>
               <button
                 onClick={() => void requestAI()}
                 disabled={aiLoading}
-                className="inline-flex items-center gap-2 rounded-full bg-indigo-600 px-4 py-2 text-[10px] font-black uppercase tracking-[0.22em] text-white disabled:bg-slate-300 dark:disabled:bg-slate-700"
+                style={{
+                  display: 'inline-flex', alignItems: 'center', gap: 8,
+                  borderRadius: radius.full, padding: '8px 16px',
+                  fontFamily: fonts.mono, fontSize: 10, fontWeight: 700,
+                  letterSpacing: '0.1em', textTransform: 'uppercase', border: 'none',
+                  background: aiLoading ? colors.surface.s3 : colors.semantic.ai,
+                  color: aiLoading ? colors.text.quaternary : 'white',
+                  cursor: aiLoading ? 'not-allowed' : 'pointer',
+                }}
               >
-                {aiLoading ? (
-                  <Loader2 size={14} className="animate-spin" />
-                ) : (
-                  <Sparkles size={14} />
-                )}
+                {aiLoading
+                  ? <Loader2 size={14} className="animate-spin" />
+                  : <Sparkles size={14} />}
                 {aiLoading ? t('common.loading') : t('grammarTopic.askAI')}
               </button>
 
               {aiFromCache && !aiLoading && (
                 <button
                   onClick={() => void requestAI(true)}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-2 text-[10px] font-black uppercase tracking-[0.22em] text-slate-500 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400 dark:hover:bg-slate-800"
+                  style={{
+                    display: 'inline-flex', alignItems: 'center', gap: 6,
+                    borderRadius: radius.full, padding: '8px 12px',
+                    fontFamily: fonts.mono, fontSize: 10, fontWeight: 700,
+                    letterSpacing: '0.1em', textTransform: 'uppercase',
+                    background: 'none', cursor: 'pointer',
+                    border: `1px solid ${colors.line.default}`,
+                    color: colors.text.tertiary,
+                  }}
                 >
                   <RefreshCw size={12} />
                   Refresh
@@ -417,35 +644,44 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
             </div>
 
             {grammarBlocked && (
-              <div className="mt-3">
+              <div style={{ marginTop: 12 }}>
                 <FeatureOffBanner feature="grammarExplanation" onEnabled={() => setGrammarBlocked(false)} />
               </div>
             )}
 
             {aiError && (
-              <p className="mt-3 text-sm font-medium text-rose-600 dark:text-rose-400">
+              <p style={{ marginTop: 12, fontFamily: fonts.body, fontSize: 14, fontWeight: 500, color: colors.semantic.error }}>
                 {aiError}
               </p>
             )}
 
             {aiExplanation && (
-              <div className="mt-4 space-y-3 rounded-[1.4rem] bg-slate-50 p-4 dark:bg-slate-900">
+              <div style={{
+                marginTop: 16, borderRadius: radius['2xl'],
+                background: colors.surface.s2,
+                border: `1px solid ${colors.line.soft}`,
+                padding: 16, display: 'flex', flexDirection: 'column', gap: 12,
+              }}>
                 {aiFromCache && (
-                  <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                  <p style={{ fontFamily: fonts.mono, fontSize: 10, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: colors.text.quaternary, margin: 0 }}>
                     Cached · no credits used
                   </p>
                 )}
-                <p className={cn('wrap-anywhere font-medium text-slate-700 dark:text-slate-300', textClass)}>
+                <p
+                  className={cn('wrap-anywhere font-medium', textClass)}
+                  style={{ color: colors.text.secondary, margin: 0 }}
+                >
                   {aiExplanation.explanation}
                 </p>
                 {aiExplanation.rules.length > 0 && (
-                  <ul className="space-y-2">
+                  <ul style={{ margin: 0, padding: 0, listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 6 }}>
                     {aiExplanation.rules.slice(0, 3).map((rule) => (
                       <li
                         key={rule}
-                        className={cn('wrap-anywhere font-medium text-slate-600 dark:text-slate-400', textClass)}
+                        className={cn('wrap-anywhere font-medium', textClass)}
+                        style={{ color: colors.text.tertiary }}
                       >
-                        – {rule}
+                        — {rule}
                       </li>
                     ))}
                   </ul>
