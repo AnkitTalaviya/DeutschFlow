@@ -143,7 +143,7 @@ export const srsItem = pgTable('srs_item', {
 // ── Study sessions ────────────────────────────────────────────────────────────
 
 export const sessionTypeEnum = pgEnum('session_type', [
-  'flashcard', 'grammar_quiz', 'grammar_read', 'story', 'game', 'pronunciation', 'vocab',
+  'flashcard', 'grammar_quiz', 'grammar_read', 'story', 'game', 'pronunciation', 'vocab', 'conversation',
 ]);
 
 export const studySession = pgTable('study_session', {
@@ -406,6 +406,43 @@ export const userStreak = pgTable('user_streak', {
   streakStartDate: text('streak_start_date'),  // YYYY-MM-DD UTC — first day of current streak
   updatedAt:       timestamp('updated_at').notNull().defaultNow(),
 });
+
+// ── Voice conversations (Phase 4 Sprechen) ───────────────────────────────────
+
+export type CorrectionNote = {
+  hasError: boolean;
+  original: string;
+  corrected: string;
+  type: 'grammar' | 'vocabulary' | 'register';
+  targetLemma: string;
+  conceptTag: string;
+} | null;
+
+export const conversationSession = pgTable('conversation_session', {
+  id:              text('id').primaryKey(),   // UUID
+  userId:          text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  characterId:     text('character_id').notNull(),  // 'lena' | 'max' | 'sophie'
+  scenarioId:      text('scenario_id').notNull(),
+  status:          text('status').notNull().default('active'), // 'active' | 'completed' | 'abandoned'
+  creditsDeducted: integer('credits_deducted').notNull().default(0),
+  turnCount:       integer('turn_count').notNull().default(0),
+  startedAt:       timestamp('started_at').notNull().defaultNow(),
+  endedAt:         timestamp('ended_at'),
+}, (t) => [
+  index('conv_session_user_idx').on(t.userId),
+  index('conv_session_status_idx').on(t.userId, t.status),
+]);
+
+export const conversationTurn = pgTable('conversation_turn', {
+  id:             text('id').primaryKey(),    // UUID
+  sessionId:      text('session_id').notNull().references(() => conversationSession.id, { onDelete: 'cascade' }),
+  role:           text('role').notNull(),     // 'user' | 'character'
+  text:           text('text').notNull(),
+  correctionNote: json('correction_note').$type<CorrectionNote>().default(null),
+  createdAt:      timestamp('created_at').notNull().defaultNow(),
+}, (t) => [
+  index('conv_turn_session_idx').on(t.sessionId, t.createdAt),
+]);
 
 // ── Audit log (server-side XP/action trail) ───────────────────────────────────
 

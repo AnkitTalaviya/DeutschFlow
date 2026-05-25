@@ -26,6 +26,12 @@ export interface StreakCleanupJobData {
   triggeredAt: string; // ISO string
 }
 
+export interface ConversationReviewJobData {
+  sessionId: string;
+  userId:    string;
+  scenarioId: string;
+}
+
 // ── Queue factory ─────────────────────────────────────────────────────────────
 
 function makeQueue<T>(name: string): Queue<T> | null {
@@ -46,6 +52,7 @@ function makeQueue<T>(name: string): Queue<T> | null {
 // Queues are created once at module load (lazy – only when Redis is up).
 let _notificationQueue: Queue<NotificationJobData> | null = null;
 let _streakCleanupQueue: Queue<StreakCleanupJobData> | null = null;
+let _conversationReviewQueue: Queue<ConversationReviewJobData> | null = null;
 
 export function getNotificationQueue(): Queue<NotificationJobData> | null {
   if (!_notificationQueue) _notificationQueue = makeQueue<NotificationJobData>('notifications');
@@ -55,6 +62,13 @@ export function getNotificationQueue(): Queue<NotificationJobData> | null {
 export function getStreakCleanupQueue(): Queue<StreakCleanupJobData> | null {
   if (!_streakCleanupQueue) _streakCleanupQueue = makeQueue<StreakCleanupJobData>('streak-cleanup');
   return _streakCleanupQueue;
+}
+
+export function getConversationReviewQueue(): Queue<ConversationReviewJobData> | null {
+  if (!_conversationReviewQueue) {
+    _conversationReviewQueue = makeQueue<ConversationReviewJobData>('conversation-review');
+  }
+  return _conversationReviewQueue;
 }
 
 // ── Enqueue helpers ───────────────────────────────────────────────────────────
@@ -69,6 +83,19 @@ export async function enqueueNotification(data: NotificationJobData): Promise<bo
     return true;
   } catch (err) {
     logger.warn('queue:notification-enqueue-failed', { targetUserId: data.targetUserId }, err as Error);
+    return false;
+  }
+}
+
+export async function enqueueConversationReview(data: ConversationReviewJobData): Promise<boolean> {
+  const q = getConversationReviewQueue();
+  if (!q) return false;
+
+  try {
+    await q.add('review', data);
+    return true;
+  } catch (err) {
+    logger.warn('queue:conversation-review-enqueue-failed', { sessionId: data.sessionId }, err as Error);
     return false;
   }
 }

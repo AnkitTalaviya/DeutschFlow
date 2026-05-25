@@ -28,6 +28,8 @@ export const CREDIT_COSTS: Record<string, number> = {
   flashcardGeneration:  10,
   dictionaryLookup:      3,
   vocabularyGeneration: 10,
+  conversationStart:    15,  // flat charge per conversation session
+  conversation_turn:     0,  // turns are pre-paid at session start
   default:               5,
 };
 

@@ -6,11 +6,12 @@
  */
 
 import type { Job } from 'bullmq';
-import { lte }      from 'drizzle-orm';
-import { db }       from '../db/client.js';
-import { notification, userStreak } from '../db/schema.js';
-import { logger }   from '../lib/logger.js';
-import type { NotificationJobData, StreakCleanupJobData } from '../lib/queue.js';
+import { and, eq, lte } from 'drizzle-orm';
+import { db }           from '../db/client.js';
+import { notification, userStreak, conversationTurn, srsItem } from '../db/schema.js';
+import { logger }       from '../lib/logger.js';
+import type { NotificationJobData, StreakCleanupJobData, ConversationReviewJobData } from '../lib/queue.js';
+import type { CorrectionNote } from '../db/schema.js';
 
 // ── Notification delivery ─────────────────────────────────────────────────────
 
@@ -28,6 +29,68 @@ export async function processNotification(job: Job<NotificationJobData>): Promis
   });
 
   logger.info('job:notification:sent', { targetUserId, type, jobId: job.id });
+}
+
+// ── Conversation review — extract mistakes → srsItem upserts ─────────────────
+// Vocabulary corrections → new/updated srsItem.
+// Grammar/register corrections → already stored in conversation_turn for transcript display;
+// grammarProgress integration deferred to Phase 4 Slice 2.
+
+export async function processConversationReview(job: Job<ConversationReviewJobData>): Promise<void> {
+  const { sessionId, userId, scenarioId } = job.data;
+
+  const turns = await db.select()
+    .from(conversationTurn)
+    .where(and(eq(conversationTurn.sessionId, sessionId), eq(conversationTurn.role, 'character')));
+
+  let vocabCreated = 0;
+  let vocabUpdated = 0;
+
+  for (const turn of turns) {
+    const note = turn.correctionNote as CorrectionNote;
+    if (!note?.hasError || note.type !== 'vocabulary' || !note.targetLemma) continue;
+
+    const normalizedWord = note.targetLemma.toLowerCase().trim();
+    if (!normalizedWord) continue;
+
+    const [existing] = await db.select({ id: srsItem.id, mistakeCount: srsItem.mistakeCount })
+      .from(srsItem)
+      .where(and(eq(srsItem.userId, userId), eq(srsItem.normalizedWord, normalizedWord)))
+      .limit(1);
+
+    if (existing) {
+      await db.update(srsItem)
+        .set({ mistakeCount: (existing.mistakeCount ?? 0) + 1, updatedAt: new Date() })
+        .where(eq(srsItem.id, existing.id));
+      vocabUpdated++;
+    } else {
+      await db.insert(srsItem).values({
+        id:             crypto.randomUUID(),
+        userId,
+        word:           note.targetLemma,
+        normalizedWord,
+        translation:    '',
+        source:         'conversation',
+        tags:           [scenarioId, note.conceptTag].filter(Boolean),
+        notes:          `Mistake: "${note.original}" → "${note.corrected}"`,
+        status:         'new',
+        interval:       1,
+        easeFactor:     2.5,
+        repetitionCount: 0,
+        correctCount:   0,
+        mistakeCount:   1,
+        lapseCount:     0,
+        stability:      0,
+        difficulty:     5.0,
+        nextReview:     new Date(),
+      });
+      vocabCreated++;
+    }
+  }
+
+  logger.info('job:conversation-review:complete', {
+    sessionId, userId, vocabCreated, vocabUpdated, jobId: job.id,
+  });
 }
 
 // ── Streak cleanup ────────────────────────────────────────────────────────────

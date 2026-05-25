@@ -30,17 +30,18 @@ async function isPremium(userId: string): Promise<boolean> {
 // These are deliberately conservative — a genuine user completing 3 flashcards
 // takes at least 10 s. Bot submissions happen in < 1 s.
 const MIN_SESSION_DURATION: Record<string, number> = {
-  flashcard:    10,
-  grammar_quiz: 15,
-  grammar_read: 20,
-  story:        20,
-  game:         15,
+  flashcard:     10,
+  grammar_quiz:  15,
+  grammar_read:  20,
+  story:         20,
+  game:          15,
   pronunciation: 10,
-  vocab:        10,
+  vocab:         10,
+  conversation:  30,
 };
 
 const RecordSchema = z.object({
-  sessionType:     z.enum(['flashcard', 'grammar_quiz', 'grammar_read', 'story', 'game', 'pronunciation', 'vocab']),
+  sessionType:     z.enum(['flashcard', 'grammar_quiz', 'grammar_read', 'story', 'game', 'pronunciation', 'vocab', 'conversation']),
   theme:           z.string().max(255).default(''),
   xpEarned:        z.number().int().min(0),
   totalWords:      z.number().int().min(0).default(0),

@@ -389,6 +389,62 @@ export const learningContentApi = {
     api.get<BackendAchievement[]>('/api/content/achievements'),
 };
 
+// ── Conversations (Phase 4 Sprechen) ──────────────────────────────────────────
+
+export interface ConversationStartResult {
+  sessionId:       string;
+  creditsDeducted: number;
+  maxTurns:        number;
+  windowSize:      number;
+}
+
+export interface CorrectionNote {
+  hasError:    boolean;
+  original:    string;
+  corrected:   string;
+  type:        'grammar' | 'vocabulary' | 'register';
+  targetLemma: string;
+  conceptTag:  string;
+}
+
+export interface ConversationTurnResult {
+  reply:      string;
+  correction: CorrectionNote;
+  turnCount:  number;
+  maxTurns:   number;
+}
+
+export interface ConversationEndResult {
+  xpAwarded:         number;
+  sessionId:         string;
+  mistakeCount:      number;
+  vocabSavedToReview: number;
+  alreadyEnded?:     boolean;
+}
+
+export interface ConversationTurnRow {
+  id:             string;
+  sessionId:      string;
+  role:           'user' | 'character';
+  text:           string;
+  correctionNote: CorrectionNote | null;
+  createdAt:      string;
+}
+
+export const conversationApi = {
+  start: (characterId: string, scenarioId: string) =>
+    api.post<ConversationStartResult>('/api/conversations/start', { characterId, scenarioId }),
+
+  turn: (sessionId: string, userText: string) =>
+    api.post<ConversationTurnResult>('/api/conversations/turn', { sessionId, userText }),
+
+  end: (sessionId: string, durationSeconds: number) =>
+    api.post<ConversationEndResult>('/api/conversations/end', { sessionId, durationSeconds }),
+
+  turns: (sessionId: string) =>
+    api.get<{ turns: ConversationTurnRow[] }>(`/api/conversations/${encodeURIComponent(sessionId)}/turns`),
+};
+
 // ── Daily Tips ────────────────────────────────────────────────────────────────
 
 export interface BackendDailyTip {

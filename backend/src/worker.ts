@@ -11,8 +11,8 @@ import 'dotenv/config';
 import { Worker } from 'bullmq';
 import { getQueueRedis }          from './lib/redis.js';
 import { logger }                 from './lib/logger.js';
-import { processNotification, processStreakCleanup } from './jobs/processors.js';
-import { getStreakCleanupQueue }  from './lib/queue.js';
+import { processNotification, processStreakCleanup, processConversationReview } from './jobs/processors.js';
+import { getStreakCleanupQueue, getConversationReviewQueue } from './lib/queue.js';
 
 const conn = getQueueRedis();
 
@@ -48,6 +48,26 @@ streakWorker.on('completed', (job) =>
 streakWorker.on('failed', (job, err) =>
   logger.error('worker:streak-cleanup:failed', { jobId: job?.id }, err),
 );
+
+// ── Conversation review worker ────────────────────────────────────────────────
+
+const convReviewConn = getQueueRedis();
+if (convReviewConn) {
+  const conversationReviewWorker = new Worker('conversation-review', processConversationReview, {
+    connection: convReviewConn,
+    concurrency: 5,
+  });
+
+  conversationReviewWorker.on('completed', (job) =>
+    logger.info('worker:conversation-review:done', { jobId: job.id }),
+  );
+  conversationReviewWorker.on('failed', (job, err) =>
+    logger.error('worker:conversation-review:failed', { jobId: job?.id }, err),
+  );
+}
+
+// Ensure queue singleton is initialised (no-op if Redis is down)
+getConversationReviewQueue();
 
 // ── Schedule daily streak cleanup (runs once per day at ~00:05 UTC) ───────────
 

@@ -24,7 +24,8 @@ import socialRouter        from './routes/social.js';
 import contentRouter       from './routes/content.js';
 import tipsRouter          from './routes/tips.js';
 import deleteAccountRouter from './routes/deleteAccount.js';
-import apiKeysRouter       from './routes/api-keys.js';
+import apiKeysRouter          from './routes/api-keys.js';
+import conversationsRouter     from './routes/conversations.js';
 import { validateEncryptionSecret } from './lib/crypto.js';
 
 const app  = express();
@@ -202,9 +203,10 @@ app.use('/api/billing',    billingRouter);
 app.use('/api/grammar',    grammarRouter);
 app.use('/api/games',      gamesRouter);
 app.use('/api/social',     socialRouter);
-app.use('/api/content',    contentRouter);
-app.use('/api/tips',       tipsRouter);
-app.use('/delete-account', deleteAccountRouter);
+app.use('/api/content',       contentRouter);
+app.use('/api/tips',          tipsRouter);
+app.use('/api/conversations', conversationsRouter);
+app.use('/delete-account',    deleteAccountRouter);
 
 // ── Health check ───────────────────────────────────────────────────────────────
 app.get('/health', (_req, res) => res.json({ ok: true }));

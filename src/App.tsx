@@ -18,7 +18,7 @@ import { QRScannerPage } from './components/social/QRScannerPage';
 import { LearningPath } from './components/LearningPath';
 import { LearnPathPage } from './components/learn/LearnPathPage';
 import { LernenTab } from './components/learn/LernenTab';
-import { SprechenPlaceholder } from './components/sprechen/SprechenPlaceholder';
+import { SprechenPage } from './components/sprechen/SprechenPage';
 import { GrammarTopicPage } from './components/grammar/GrammarTopicPage';
 import { GrammarQuizPage } from './components/grammar/GrammarQuizPage';
 import { StarredVocab } from './components/StarredVocab';
@@ -353,7 +353,7 @@ function MainLayout() {
           </div>
         );
       case 'sprechen':
-        return <SprechenPlaceholder />;
+        return <SprechenPage />;
       case 'learn':
         return (
           <LernenTab
