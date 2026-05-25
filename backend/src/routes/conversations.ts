@@ -10,7 +10,7 @@ import {
 } from '../db/schema.js';
 import type { CorrectionNote } from '../db/schema.js';
 import { requireAuth }         from '../middleware/auth.js';
-import { executeAIRequest, InsufficientCreditsError, CREDIT_COSTS } from '../lib/ai-gateway.js';
+import { executeAIRequest, deductCreditsOnly, InsufficientCreditsError, CREDIT_COSTS } from '../lib/ai-gateway.js';
 import { buildSystemInstruction, CHARACTERS, SCENARIOS } from '../data/characters.js';
 import { enqueueConversationReview }                     from '../lib/queue.js';
 import { logger }                                        from '../lib/logger.js';
@@ -48,12 +48,11 @@ router.post('/start', requireAuth, async (req, res) => {
     }
 
     // Deduct credits for this conversation session.
-    // Uses the standard gateway so BYOK users pay 0, platform-key users pay 15.
+    // BYOK users pay 0; platform-key users pay 15 — no Gemini call needed.
     let creditsDeducted = 0;
     try {
-      const result = await executeAIRequest({
+      const result = await deductCreditsOnly({
         userId:  req.userId,
-        prompt:  '_credit_check_only_',   // minimal prompt — only used for credit deduction
         feature: 'conversationStart',
         ip:      req.ip,
         cid:     req.correlationId,
@@ -161,40 +160,41 @@ router.post('/turn', requireAuth, async (req, res) => {
       cid:               req.correlationId,
     });
 
-    // Parse and validate Gemini JSON response
+    // Parse and validate Gemini JSON response — hardened against any schema deviation
     let reply = '';
     let correction: CorrectionNote = null;
 
     try {
-      const parsed = JSON.parse(aiResult.text) as {
-        reply?: string;
-        correction?: {
-          hasError?: boolean;
-          original?: string;
-          corrected?: string;
-          type?: string;
-          targetLemma?: string;
-          conceptTag?: string;
-        };
-      };
-      reply = (parsed.reply ?? '').trim();
+      const raw = JSON.parse(aiResult.text);
+      if (raw === null || typeof raw !== 'object' || Array.isArray(raw)) {
+        throw new Error('response is not a plain object');
+      }
+      const parsed = raw as Record<string, unknown>;
 
-      const c = parsed.correction;
-      if (c && c.hasError === true && c.original && c.corrected) {
+      reply = typeof parsed['reply'] === 'string' ? parsed['reply'].trim() : '';
+
+      const c = parsed['correction'];
+      if (
+        c !== null && typeof c === 'object' && !Array.isArray(c) &&
+        (c as Record<string, unknown>)['hasError'] === true &&
+        typeof (c as Record<string, unknown>)['original'] === 'string' &&
+        typeof (c as Record<string, unknown>)['corrected'] === 'string'
+      ) {
+        const cv = c as Record<string, unknown>;
         correction = {
           hasError:    true,
-          original:    c.original,
-          corrected:   c.corrected,
-          type:        (c.type === 'vocabulary' || c.type === 'register') ? c.type : 'grammar',
-          targetLemma: c.targetLemma ?? '',
-          conceptTag:  c.conceptTag  ?? '',
+          original:    cv['original'] as string,
+          corrected:   cv['corrected'] as string,
+          type:        (cv['type'] === 'vocabulary' || cv['type'] === 'register') ? cv['type'] : 'grammar',
+          targetLemma: typeof cv['targetLemma'] === 'string' ? cv['targetLemma'] : '',
+          conceptTag:  typeof cv['conceptTag']  === 'string' ? cv['conceptTag']  : '',
         };
       } else {
         correction = { hasError: false, original: '', corrected: '', type: 'grammar', targetLemma: '', conceptTag: '' };
       }
     } catch {
-      // Gemini didn't return valid JSON — use raw text as reply, no correction
-      reply = aiResult.text.replace(/```json|```/g, '').trim().slice(0, 500);
+      // Gemini didn't return valid JSON or schema was wrong — use raw text as reply
+      reply = aiResult.text.replace(/```json\n?|```/g, '').trim().slice(0, 500);
       correction = { hasError: false, original: '', corrected: '', type: 'grammar', targetLemma: '', conceptTag: '' };
     }
 
