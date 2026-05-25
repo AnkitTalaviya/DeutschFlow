@@ -1,14 +1,14 @@
 import { useEffect, useMemo, useState } from 'react';
+import type { CSSProperties } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   ArrowRight, BookOpen, Brain, ChevronRight,
-  Flame, Gamepad2, GraduationCap, Mic2, Sparkles, Star, Trophy, MessageSquare,
+  Gamepad2, GraduationCap, Mic2, Sparkles, Star, MessageSquare,
 } from 'lucide-react';
 import { motion } from 'motion/react';
 
 import { Capacitor } from '@capacitor/core';
 import { getDailyVocabularyCacheKey, getLegacyDailyVocabularyCacheKey } from '../lib/date';
-import { cn } from '../lib/utils';
 import { useAIProvider } from '../hooks/useAIProvider';
 import { VocabWidget } from '../plugins/VocabWidget';
 import { useAuth } from '../hooks/useAuth';
@@ -21,6 +21,8 @@ import type { AppView } from '../types';
 import { StreakCalendarModal } from './dashboard/StreakCalendarModal';
 import { WeeklyLearningChart } from './dashboard/WeeklyLearningChart';
 import { WeakAreasCard } from './dashboard/WeakAreasCard';
+import { colors, fonts, radius } from '../lib/theme/tokens';
+import { CEFRBadge, StreakPill } from './ui/Badge';
 import logo from '../assets/icon-mark.svg?url';
 
 function queueCreateFlashcardIntent() {
@@ -28,6 +30,56 @@ function queueCreateFlashcardIntent() {
     window.sessionStorage.setItem('deutschflow:srs:intent', 'create');
   }
 }
+
+// df-token icon palette for the feature grid / today cards
+const ic = {
+  learn:         { bg: `${colors.semantic.success}22`,   fg: colors.semantic.success },
+  dictionary:    { bg: `${colors.semantic.attention}22`, fg: colors.semantic.attention },
+  phrasebook:    { bg: `${colors.semantic.ai}22`,        fg: colors.semantic.ai },
+  storyOn:       { bg: `${colors.brand.coral}22`,        fg: colors.brand.coral },
+  storyOff:      { bg: colors.surface.s3,                fg: colors.text.tertiary },
+  pronunciation: { bg: `${colors.semantic.error}22`,     fg: colors.semantic.error },
+  starred:       { bg: `${colors.semantic.attention}22`, fg: colors.semantic.attention },
+  brain:         { bg: `${colors.semantic.ai}22`,        fg: colors.semantic.ai },
+  brainDue:      { bg: `${colors.semantic.error}22`,     fg: colors.semantic.error },
+};
+
+// Shared reusable CSSProperties objects — typed to avoid literal-widening issues
+const row: CSSProperties = {
+  display: 'flex',
+  alignItems: 'center',
+};
+
+const cardBase: CSSProperties = {
+  background: colors.surface.s1,
+  border: `1px solid ${colors.line.soft}`,
+  borderRadius: radius['2xl'],
+  padding: '14px 18px',
+  display: 'flex',
+  alignItems: 'center',
+  justifyContent: 'space-between',
+  gap: 14,
+  textAlign: 'left',
+  cursor: 'pointer',
+  width: '100%',
+};
+
+const eyebrow: CSSProperties = {
+  fontFamily: fonts.body,
+  fontSize: 10,
+  fontWeight: 700,
+  letterSpacing: '0.2em',
+  textTransform: 'uppercase',
+  color: colors.text.tertiary,
+  marginBottom: 2,
+};
+
+const bodyLg: CSSProperties = {
+  fontFamily: fonts.body,
+  fontSize: 15,
+  fontWeight: 700,
+  color: colors.text.primary,
+};
 
 export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
   const { t } = useTranslation();
@@ -68,14 +120,12 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
       const words = Array.isArray(parsed) ? parsed : [];
       setDailyWords(words);
       setDailyWordIndex(0);
-      // Push to Android widget (no-op on web/iOS)
       if (Capacitor.isNativePlatform() && words.length > 0) {
         VocabWidget.setWords({ wordsJson: JSON.stringify(words) }).catch(() => undefined);
       }
     } catch { setDailyWords([]); setDailyWordIndex(0); }
   }, [profile?.level]);
 
-  // Award vocab XP after browsing ≥3 different daily words (once per day)
   useEffect(() => {
     if (!user || dailyWords.length === 0 || vocabBrowseCount < Math.min(3, dailyWords.length)) return;
     if (claimDailyReward('vocab')) {
@@ -88,7 +138,6 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
     }
   }, [vocabBrowseCount, dailyWords.length, user]);
 
-  // Sync words starred from the widget into the SRS starred list
   useEffect(() => {
     if (!Capacitor.isNativePlatform()) return;
     VocabWidget.getStarredWords()
@@ -113,173 +162,267 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
   const firstName = profile.displayName.split(' ')[0] || 'Learner';
   const goalProgress = Math.min(100, Math.round((progress.estimatedMinutesToday / Math.max(dailyPlan.goalMinutes, 1)) * 100));
 
+  const featureGrid = [
+    {
+      label: t('dashboard.learnPath'),
+      sub: t('dashboard.grammarLessons'),
+      Icon: GraduationCap,
+      palette: ic.learn,
+      view: 'learn' as AppView,
+      badge: undefined as string | undefined,
+    },
+    {
+      label: t('dashboard.dictionary'),
+      sub: t('dashboard.searchSave'),
+      Icon: BookOpen,
+      palette: ic.dictionary,
+      view: 'dictionary' as AppView,
+      badge: undefined as string | undefined,
+    },
+    {
+      label: t('dashboard.phrasebook'),
+      sub: t('dashboard.realScenarios'),
+      Icon: MessageSquare,
+      palette: ic.phrasebook,
+      view: 'phrasebook' as AppView,
+      badge: undefined as string | undefined,
+    },
+    {
+      label: t('dashboard.aiStories'),
+      sub: storyFeature.enabled ? t('dashboard.generateNow') : t('common.needsAIKey'),
+      Icon: Sparkles,
+      palette: storyFeature.enabled ? ic.storyOn : ic.storyOff,
+      view: (storyFeature.enabled ? 'story' : 'profile') as AppView,
+      badge: storyFeature.enabled ? t('common.ai') : undefined,
+    },
+    {
+      label: t('dashboard.pronunciation'),
+      sub: t('dashboard.speakCompare'),
+      Icon: Mic2,
+      palette: ic.pronunciation,
+      view: 'quiz' as AppView,
+      badge: undefined as string | undefined,
+    },
+    {
+      label: t('dashboard.starred'),
+      sub: t('dashboard.savedWords'),
+      Icon: Star,
+      palette: ic.starred,
+      view: 'starred' as AppView,
+      badge: undefined as string | undefined,
+    },
+  ];
+
   return (
-    <div className="mx-auto max-w-lg space-y-5 px-1 pt-2 pb-28">
+    <div
+      className="mx-auto max-w-lg px-1 pt-2 pb-28"
+      style={{ display: 'flex', flexDirection: 'column', gap: 12 }}
+    >
 
       {/* ── Hero ─────────────────────────────────────────────────────── */}
       <motion.section
         initial={{ opacity: 0, y: -8 }}
         animate={{ opacity: 1, y: 0 }}
-        className="rounded-[2rem] overflow-hidden bg-gradient-to-br from-[#0E2547] to-[#0b1d39] p-5 text-white shadow-lg shadow-[#0E2547]/30"
+        style={{
+          background: `linear-gradient(145deg, ${colors.surface.s2} 0%, ${colors.surface.s1} 100%)`,
+          border: `1px solid ${colors.line.default}`,
+          borderRadius: radius.sheet,
+          padding: '20px',
+          overflow: 'hidden',
+          position: 'relative',
+        }}
       >
-        {/* Top row: brand + level */}
-        <div className="flex items-center justify-between mb-4">
-          <div className="flex items-center gap-2">
-            <img src={logo} alt="" className="w-6 h-6 object-contain opacity-90 brightness-0 invert" />
-            <span className="text-[10px] font-black uppercase tracking-[0.22em] text-white/70">DeutschFlow AI</span>
+        {/* Ambient coral glow */}
+        <div style={{
+          position: 'absolute', right: -24, top: -24,
+          width: 150, height: 150, borderRadius: '50%',
+          background: colors.brand.coralGlow,
+          filter: 'blur(52px)',
+          pointerEvents: 'none',
+        }} />
+
+        {/* Top row: wordmark + level badge */}
+        <div style={{ ...row, justifyContent: 'space-between', marginBottom: 16 }}>
+          <div style={{ ...row, gap: 7 }}>
+            <img
+              src={logo} alt=""
+              style={{ width: 18, height: 18, opacity: 0.55, filter: 'invert(1)' }}
+            />
+            <span style={{
+              fontFamily: fonts.body, fontSize: 9, fontWeight: 700,
+              letterSpacing: '0.22em', textTransform: 'uppercase',
+              color: colors.text.tertiary,
+            }}>
+              DeutschFlow AI
+            </span>
           </div>
-          <span className="rounded-xl bg-white/15 px-3 py-1 text-sm font-black">{profile.level}</span>
+          <CEFRBadge level={profile.level} />
         </div>
 
-        {/* Greeting */}
-        <h1 className="text-2xl font-black tracking-tight">{t('dashboard.greeting', { name: firstName })} 👋</h1>
+        {/* Greeting — Fraunces display */}
+        <h1 style={{
+          fontFamily: fonts.display,
+          fontSize: 26, fontWeight: 600,
+          color: colors.text.primary,
+          lineHeight: 1.25,
+          marginBottom: 14,
+          position: 'relative',
+        }}>
+          {t('dashboard.greeting', { name: firstName })} 👋
+        </h1>
 
-        {/* Stats row */}
-        <div className="mt-3 flex items-center gap-4 text-sm font-bold text-white/80">
+        {/* Stats row: streak pill · XP · due-cards link */}
+        <div style={{ ...row, gap: 10, flexWrap: 'wrap', marginBottom: 16, position: 'relative' }}>
           <button
             type="button"
             onClick={() => setStreakCalendarOpen(true)}
-            className="flex items-center gap-1.5 transition-opacity active:opacity-70"
+            style={{ background: 'none', border: 'none', padding: 0, cursor: 'pointer', display: 'flex' }}
           >
-            <Flame size={14} className="text-amber-300" />
-            {t('dashboard.streakDays', { count: profile.streak ?? 0 })}
+            <StreakPill streak={profile.streak ?? 0} />
           </button>
-          <span className="text-white/30">·</span>
-          <span className="flex items-center gap-1.5">
-            <Trophy size={14} className="text-yellow-300" />
-            {(profile.xp ?? 0).toLocaleString()} XP
+
+          <span style={{ color: colors.text.quaternary }}>·</span>
+
+          <span style={{
+            fontFamily: fonts.body, fontSize: 13, fontWeight: 600,
+            color: colors.text.mid, ...row, gap: 4,
+          }}>
+            🏆 {(profile.xp ?? 0).toLocaleString()} XP
           </span>
+
           {dueCount > 0 && (
             <>
-              <span className="text-white/30">·</span>
+              <span style={{ color: colors.text.quaternary }}>·</span>
               <button
                 type="button"
                 onClick={() => setView('srs')}
-                className="flex items-center gap-1.5 text-rose-300 underline-offset-2 hover:underline active:opacity-70 transition-opacity"
+                style={{
+                  background: 'none', border: 'none', padding: 0, cursor: 'pointer',
+                  fontFamily: fonts.body, fontSize: 13, fontWeight: 600,
+                  color: colors.semantic.error, ...row, gap: 4,
+                  textDecoration: 'underline', textUnderlineOffset: 2,
+                }}
               >
-                <Brain size={14} />
+                <Brain size={12} />
                 {t('dashboard.dueNow', { count: dueCount })}
               </button>
             </>
           )}
         </div>
 
-        {/* Progress bar */}
-        <div className="mt-4 space-y-1.5">
-          <div className="flex items-center justify-between text-[10px] font-black uppercase tracking-wider text-white/60">
-            <span>{t('dashboard.todayGoal')}</span>
-            <span>{progress.estimatedMinutesToday}/{dailyPlan.goalMinutes}m · {goalProgress}%</span>
+        {/* Daily goal progress bar */}
+        <div style={{ position: 'relative' }}>
+          <div style={{ ...row, justifyContent: 'space-between', marginBottom: 6 }}>
+            <span style={{ fontFamily: fonts.body, fontSize: 10, fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', color: colors.text.tertiary }}>
+              {t('dashboard.todayGoal')}
+            </span>
+            <span style={{ fontFamily: fonts.mono, fontSize: 10, color: colors.text.tertiary }}>
+              {progress.estimatedMinutesToday}/{dailyPlan.goalMinutes}m · {goalProgress}%
+            </span>
           </div>
-          <div className="h-1.5 overflow-hidden rounded-full bg-white/20">
-            <div
-              className="h-full rounded-full bg-white/80 transition-all duration-700"
-              style={{ width: `${goalProgress}%` }}
-            />
+          <div style={{ height: 4, borderRadius: radius.full, background: colors.surface.s4, overflow: 'hidden' }}>
+            <div style={{
+              width: `${goalProgress}%`, height: '100%',
+              borderRadius: radius.full,
+              background: colors.brand.coral,
+              transition: 'width 700ms cubic-bezier(0.16,1,0.3,1)',
+            }} />
           </div>
         </div>
       </motion.section>
 
-      {/* ── Primary CTA ──────────────────────────────────────────────── */}
+      {/* ── Primary CTA — due-cards / all-clear ──────────────────────── */}
       <motion.button
         initial={{ opacity: 0, y: 6 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.05 }}
         onClick={() => setView('srs')}
-        className="w-full flex items-center justify-between gap-4 rounded-[2rem] border border-slate-200 bg-white px-5 py-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
+        style={{
+          width: '100%',
+          display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 14,
+          background: dueCount > 0
+            ? `linear-gradient(135deg, ${colors.surface.s2} 0%, ${colors.surface.s1} 100%)`
+            : colors.surface.s1,
+          border: `1px solid ${dueCount > 0 ? `${colors.semantic.error}50` : colors.line.soft}`,
+          borderRadius: radius.sheet,
+          padding: '16px 20px',
+          textAlign: 'left',
+          cursor: 'pointer',
+        }}
       >
-        <div className="flex items-center gap-4">
-          <div className={cn(
-            'flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl',
-            dueCount > 0
-              ? 'bg-[#0E2547] text-white'
-              : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300',
-          )}>
+        <div style={{ ...row, gap: 14 }}>
+          <div style={{
+            width: 48, height: 48, borderRadius: radius.lg, flexShrink: 0,
+            display: 'flex', alignItems: 'center', justifyContent: 'center',
+            background: dueCount > 0 ? ic.brainDue.bg : ic.brain.bg,
+            color: dueCount > 0 ? ic.brainDue.fg : ic.brain.fg,
+          }}>
             <Brain size={20} />
           </div>
           <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+            <p style={eyebrow}>
               {dueCount > 0 ? t('dashboard.continueStudying') : t('dashboard.flashcards')}
             </p>
-            <p className="mt-0.5 font-black text-slate-950 dark:text-white">
+            <p style={bodyLg}>
               {dueCount > 0 ? t('dashboard.cardsDue', { count: dueCount }) : t('dashboard.queueClear')}
             </p>
           </div>
         </div>
-        <ArrowRight size={18} className="shrink-0 text-slate-300 dark:text-slate-600" />
+        <ArrowRight size={18} style={{ color: colors.text.tertiary, flexShrink: 0 }} />
       </motion.button>
 
-      {/* ── Feature Grid ─────────────────────────────────────────────── */}
+      {/* ── Feature Grid — 3×2 ───────────────────────────────────────── */}
       <motion.section
         initial={{ opacity: 0, y: 6 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.1 }}
-        className="space-y-2"
       >
-        <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+        <p style={{
+          fontFamily: fonts.body, fontSize: 10, fontWeight: 700,
+          letterSpacing: '0.22em', textTransform: 'uppercase',
+          color: colors.text.tertiary, paddingLeft: 4, marginBottom: 10,
+        }}>
           {t('dashboard.allFeatures')}
         </p>
-        <div className="grid grid-cols-3 gap-2.5">
-          {[
-            {
-              label: t('dashboard.learnPath'),
-              sub: t('dashboard.grammarLessons'),
-              icon: GraduationCap,
-              color: 'text-emerald-600 bg-emerald-50 dark:text-emerald-300 dark:bg-emerald-950/40',
-              view: 'learn' as AppView,
-            },
-            {
-              label: t('dashboard.dictionary'),
-              sub: t('dashboard.searchSave'),
-              icon: BookOpen,
-              color: 'text-amber-600 bg-amber-50 dark:text-amber-300 dark:bg-amber-950/40',
-              view: 'dictionary' as AppView,
-            },
-            {
-              label: t('dashboard.phrasebook'),
-              sub: t('dashboard.realScenarios'),
-              icon: MessageSquare,
-              color: 'text-sky-600 bg-sky-50 dark:text-sky-300 dark:bg-sky-950/40',
-              view: 'phrasebook' as AppView,
-            },
-            {
-              label: t('dashboard.aiStories'),
-              sub: storyFeature.enabled ? t('dashboard.generateNow') : t('common.needsAIKey'),
-              icon: Sparkles,
-              color: storyFeature.enabled
-                ? 'text-[#0E2547] bg-[#0E2547]/8 dark:text-[#C9A24E] dark:bg-[#C9A24E]/10'
-                : 'text-slate-400 bg-slate-100 dark:text-slate-500 dark:bg-slate-800',
-              view: (storyFeature.enabled ? 'story' : 'profile') as AppView,
-              badge: storyFeature.enabled ? t('common.ai') : undefined,
-            },
-            {
-              label: t('dashboard.pronunciation'),
-              sub: t('dashboard.speakCompare'),
-              icon: Mic2,
-              color: 'text-rose-600 bg-rose-50 dark:text-rose-300 dark:bg-rose-950/40',
-              view: 'quiz' as AppView,
-            },
-            {
-              label: t('dashboard.starred'),
-              sub: t('dashboard.savedWords'),
-              icon: Star,
-              color: 'text-yellow-600 bg-yellow-50 dark:text-yellow-300 dark:bg-yellow-950/40',
-              view: 'starred' as AppView,
-            },
-          ].map(({ label, sub, icon: Icon, color, view, badge }) => (
+
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 10 }}>
+          {featureGrid.map(({ label, sub, Icon, palette, view, badge }) => (
             <button
               key={label}
               onClick={() => setView(view)}
-              className="relative flex flex-col items-center gap-2 rounded-[1.8rem] border border-slate-200 bg-white py-4 px-2 text-center shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#C9A24E]/30 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-[#C9A24E]/20"
+              style={{
+                background: colors.surface.s1,
+                border: `1px solid ${colors.line.soft}`,
+                borderRadius: radius.xl,
+                padding: '14px 8px',
+                display: 'flex', flexDirection: 'column', alignItems: 'center',
+                gap: 8, textAlign: 'center', cursor: 'pointer',
+                width: '100%', position: 'relative',
+              }}
             >
-              <div className={cn('rounded-2xl p-3', color)}>
+              <div style={{
+                width: 44, height: 44, borderRadius: radius.lg, flexShrink: 0,
+                display: 'flex', alignItems: 'center', justifyContent: 'center',
+                background: palette.bg, color: palette.fg,
+              }}>
                 <Icon size={18} />
               </div>
               <div>
-                <p className="text-xs font-black text-slate-900 dark:text-white leading-tight">{label}</p>
-                <p className="text-[10px] font-medium text-slate-400 dark:text-slate-500 mt-0.5 leading-tight">{sub}</p>
+                <p style={{ fontFamily: fonts.body, fontSize: 12, fontWeight: 700, color: colors.text.primary, lineHeight: 1.3 }}>
+                  {label}
+                </p>
+                <p style={{ fontFamily: fonts.body, fontSize: 10, fontWeight: 500, color: colors.text.tertiary, marginTop: 2, lineHeight: 1.3 }}>
+                  {sub}
+                </p>
               </div>
               {badge && (
-                <span className="absolute right-2 top-2 rounded-full bg-[#C9A24E] px-1.5 py-0.5 text-[8px] font-black uppercase tracking-wider text-[#0E2547]">
+                <span style={{
+                  position: 'absolute', right: 7, top: 7,
+                  background: colors.brand.coral, color: 'white',
+                  borderRadius: radius.full, padding: '2px 7px',
+                  fontFamily: fonts.body, fontSize: 8, fontWeight: 700,
+                  letterSpacing: '0.1em', textTransform: 'uppercase',
+                }}>
                   {badge}
                 </span>
               )}
@@ -293,34 +436,35 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         initial={{ opacity: 0, y: 6 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.15 }}
-        className="space-y-2"
+        style={{ display: 'flex', flexDirection: 'column', gap: 8 }}
       >
-        <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+        <p style={{
+          fontFamily: fonts.body, fontSize: 10, fontWeight: 700,
+          letterSpacing: '0.22em', textTransform: 'uppercase',
+          color: colors.text.tertiary, paddingLeft: 4,
+        }}>
           {t('dashboard.today')}
         </p>
 
-        {/* Word of the day */}
-        <button
-          onClick={() => setView('dictionary')}
-          className="w-full flex items-center justify-between gap-4 rounded-[2rem] border border-slate-200 bg-white px-5 py-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-amber-200 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
-        >
-          <div className="flex items-center gap-3 min-w-0">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-amber-50 text-amber-600 dark:bg-amber-950/40 dark:text-amber-300">
+        {/* Word of the day → dictionary */}
+        <button onClick={() => setView('dictionary')} style={cardBase}>
+          <div style={{ ...row, gap: 12, minWidth: 0 }}>
+            <div style={{ width: 40, height: 40, borderRadius: radius.lg, background: ic.dictionary.bg, color: ic.dictionary.fg, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
               <BookOpen size={16} />
             </div>
-            <div className="min-w-0">
-              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">{t('dashboard.wordOfDay')}</p>
+            <div style={{ minWidth: 0 }}>
+              <p style={eyebrow}>{t('dashboard.wordOfDay')}</p>
               {dailyWord ? (
                 <>
-                  <p className="font-black text-slate-950 dark:text-white truncate">{dailyWord.word}</p>
-                  <p className="text-xs font-medium text-slate-500 dark:text-slate-400 truncate">{dailyWord.translation}</p>
+                  <p style={{ ...bodyLg, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{dailyWord.word}</p>
+                  <p style={{ fontFamily: fonts.body, fontSize: 12, color: colors.text.secondary, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{dailyWord.translation}</p>
                 </>
               ) : (
-                <p className="font-black text-slate-400 dark:text-slate-500">{t('dashboard.openDictionary')}</p>
+                <p style={{ ...bodyLg, color: colors.text.tertiary }}>{t('dashboard.openDictionary')}</p>
               )}
             </div>
           </div>
-          <div className="flex items-center gap-2 shrink-0">
+          <div style={{ ...row, gap: 8, flexShrink: 0 }}>
             {dailyWords.length > 1 && (
               <button
                 type="button"
@@ -329,52 +473,54 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
                   setDailyWordIndex((i) => (i + 1) % dailyWords.length);
                   setVocabBrowseCount((c) => c + 1);
                 }}
-                className="rounded-xl border border-slate-200 px-2.5 py-1.5 text-[10px] font-black uppercase tracking-wider text-slate-500 dark:border-slate-700 dark:text-slate-400"
+                style={{
+                  background: colors.surface.s3, border: `1px solid ${colors.line.soft}`,
+                  borderRadius: radius.sm, padding: '4px 10px',
+                  fontFamily: fonts.body, fontSize: 10, fontWeight: 700,
+                  letterSpacing: '0.1em', textTransform: 'uppercase',
+                  color: colors.text.secondary, cursor: 'pointer',
+                }}
               >
                 {t('common.next')}
               </button>
             )}
-            <ChevronRight size={16} className="text-slate-300 dark:text-slate-600" />
+            <ChevronRight size={16} style={{ color: colors.text.tertiary }} />
           </div>
         </button>
 
-        {/* Grammar bite */}
-        <button
-          onClick={() => setView('learn')}
-          className="w-full flex items-center justify-between gap-4 rounded-[2rem] border border-slate-200 bg-white px-5 py-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-emerald-200 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
-        >
-          <div className="flex items-center gap-3 min-w-0">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-600 dark:bg-emerald-950/40 dark:text-emerald-300">
+        {/* Grammar bite → learn */}
+        <button onClick={() => setView('learn')} style={cardBase}>
+          <div style={{ ...row, gap: 12, minWidth: 0 }}>
+            <div style={{ width: 40, height: 40, borderRadius: radius.lg, background: ic.learn.bg, color: ic.learn.fg, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
               <GraduationCap size={16} />
             </div>
-            <div className="min-w-0">
-              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">{t('dashboard.grammarBite')}</p>
-              <p className="font-black text-slate-950 dark:text-white truncate">
+            <div style={{ minWidth: 0 }}>
+              <p style={eyebrow}>{t('dashboard.grammarBite')}</p>
+              <p style={{ ...bodyLg, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                 {grammarBite?.title ?? t('dashboard.openLearningPath')}
               </p>
               {grammarBite?.summary && (
-                <p className="text-xs font-medium text-slate-500 dark:text-slate-400 truncate">{grammarBite.summary}</p>
+                <p style={{ fontFamily: fonts.body, fontSize: 12, color: colors.text.secondary, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                  {grammarBite.summary}
+                </p>
               )}
             </div>
           </div>
-          <ChevronRight size={16} className="shrink-0 text-slate-300 dark:text-slate-600" />
+          <ChevronRight size={16} style={{ color: colors.text.tertiary, flexShrink: 0 }} />
         </button>
 
-        {/* Create flashcard quick action */}
-        <button
-          onClick={() => { queueCreateFlashcardIntent(); setView('srs'); }}
-          className="w-full flex items-center justify-between gap-4 rounded-[2rem] border border-slate-200 bg-white px-5 py-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#C9A24E]/30 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
-        >
-          <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-[#0E2547]/8 text-[#0E2547] dark:bg-[#C9A24E]/10 dark:text-[#C9A24E]">
+        {/* Create flashcard quick action → srs */}
+        <button onClick={() => { queueCreateFlashcardIntent(); setView('srs'); }} style={cardBase}>
+          <div style={{ ...row, gap: 12 }}>
+            <div style={{ width: 40, height: 40, borderRadius: radius.lg, background: ic.brain.bg, color: ic.brain.fg, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
               <Brain size={16} />
             </div>
             <div>
-              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">{t('dashboard.quickAdd')}</p>
-              <p className="font-black text-slate-950 dark:text-white">{t('dashboard.createFlashcard')}</p>
+              <p style={eyebrow}>{t('dashboard.quickAdd')}</p>
+              <p style={bodyLg}>{t('dashboard.createFlashcard')}</p>
             </div>
           </div>
-          <ChevronRight size={16} className="shrink-0 text-slate-300 dark:text-slate-600" />
+          <ChevronRight size={16} style={{ color: colors.text.tertiary, flexShrink: 0 }} />
         </button>
       </motion.section>
 
@@ -384,25 +530,40 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.18 }}
         onClick={() => setView('games')}
-        className="w-full flex items-center justify-between gap-4 rounded-[2rem] overflow-hidden bg-gradient-to-r from-[#0E2547] to-[#1a3a6b] px-5 py-4 text-left shadow-lg shadow-[#0E2547]/20 transition-all hover:-translate-y-0.5 hover:shadow-xl"
+        style={{
+          width: '100%',
+          display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 14,
+          background: `linear-gradient(135deg, ${colors.brand.coral} 0%, ${colors.brand.coralDim} 100%)`,
+          borderRadius: radius.sheet, padding: '16px 20px',
+          border: 'none', cursor: 'pointer', textAlign: 'left',
+          boxShadow: `0 8px 32px ${colors.brand.coralGlow}`,
+        }}
       >
-        <div className="flex items-center gap-4">
-          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/15 text-white">
+        <div style={{ ...row, gap: 14 }}>
+          <div style={{ width: 48, height: 48, borderRadius: radius.lg, background: 'rgba(255,255,255,0.2)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
             <Gamepad2 size={22} />
           </div>
           <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.22em] text-white/60">
+            <p style={{ fontFamily: fonts.body, fontSize: 10, fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.7)', marginBottom: 2 }}>
               {t('games.playNow')}
             </p>
-            <p className="mt-0.5 font-black text-white">{t('games.title')}</p>
-            <p className="text-xs font-medium text-white/60">{t('games.dashboardDesc')}</p>
+            <p style={{ fontFamily: fonts.body, fontSize: 15, fontWeight: 700, color: 'white' }}>
+              {t('games.title')}
+            </p>
+            <p style={{ fontFamily: fonts.body, fontSize: 12, color: 'rgba(255,255,255,0.7)', marginTop: 2 }}>
+              {t('games.dashboardDesc')}
+            </p>
           </div>
         </div>
-        <div className="flex items-center gap-1 shrink-0">
-          <span className="rounded-xl bg-[#C9A24E] px-2 py-0.5 text-[8px] font-black uppercase tracking-wider text-[#0E2547]">
+        <div style={{ ...row, gap: 6, flexShrink: 0 }}>
+          <span style={{
+            background: 'rgba(255,255,255,0.25)', borderRadius: radius.full, padding: '3px 10px',
+            fontFamily: fonts.body, fontSize: 9, fontWeight: 700,
+            letterSpacing: '0.12em', textTransform: 'uppercase', color: 'white',
+          }}>
             {t('games.new')}
           </span>
-          <ArrowRight size={18} className="text-white/60" />
+          <ArrowRight size={18} style={{ color: 'rgba(255,255,255,0.75)' }} />
         </div>
       </motion.button>
 
