@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type ComponentType, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type ComponentType, type ElementType, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   ArrowLeft,
@@ -35,14 +35,13 @@ import {
 } from '../../lib/learn/activityIntents';
 import { buildChapterListeningLines, buildChapterPronunciationItems } from '../../lib/learn/activityPayloads';
 import { safeResolveChapter } from '../../lib/learn/contentValidation';
-import { cn } from '../../lib/utils';
 import { useAIClient } from '../../hooks/useAIClient';
 import { useAIProvider } from '../../hooks/useAIProvider';
 import { useSpeechSynthesis } from '../../hooks/useSpeechSynthesis';
 import type { AppView } from '../../types';
 import { GRAMMAR_TOPIC_ID_KEY } from '../grammar/GrammarTopicPage';
-// ActivityCard replaced by inline compact tiles
-import { ProgressBar } from './ProgressBar';
+import { colors, fonts, radius } from '../../lib/theme/tokens';
+import { ProgressBar } from '../ui/ProgressBar';
 
 type ActivePanel = 'grammar' | 'quiz' | 'story' | 'listening' | 'writing' | 'speaking' | null;
 
@@ -75,6 +74,31 @@ interface ChapterDetailPageProps {
   onCompleteActivity: (chapter: LearningChapter, activityId: string, patch?: Partial<LearningChapterProgress>) => Promise<unknown>;
   onTouchChapter: (chapter: LearningChapter) => Promise<unknown>;
 }
+
+const ACTIVITY_ICONS: Record<string, ElementType> = {
+  grammar: BookOpen,
+  flashcards: Layers3,
+  pronunciation: Volume2,
+  story: BookOpen,
+  quiz: HelpCircle,
+  listening: Headphones,
+  writing: PenLine,
+  speaking: Mic,
+};
+
+const ACTIVITY_PALETTE: Record<string, { icon: string; bg: string }> = {
+  grammar:       { icon: colors.semantic.ai,        bg: 'rgba(123,140,255,0.12)' },
+  flashcards:    { icon: colors.brand.coral,         bg: colors.brand.coralGlow },
+  pronunciation: { icon: colors.semantic.attention,  bg: 'rgba(255,178,62,0.12)' },
+  story:         { icon: colors.semantic.attention,  bg: 'rgba(255,178,62,0.10)' },
+  quiz:          { icon: colors.semantic.error,      bg: 'rgba(255,122,138,0.12)' },
+  listening:     { icon: colors.semantic.success,    bg: 'rgba(107,226,181,0.12)' },
+  writing:       { icon: colors.semantic.successDim, bg: 'rgba(107,226,181,0.10)' },
+  speaking:      { icon: colors.brand.coral,         bg: colors.brand.coralGlow },
+};
+
+const col: CSSProperties = { display: 'flex', flexDirection: 'column' };
+const row: CSSProperties = { display: 'flex', alignItems: 'center' };
 
 export function ChapterDetailPage({
   chapter,
@@ -112,17 +136,6 @@ export function ChapterDetailPage({
   const completedActivityIds = new Set(progress.completedActivityIds);
   const [openOutcomes, setOpenOutcomes] = useState(false);
 
-  const ACTIVITY_ICONS = {
-    grammar: BookOpen,
-    flashcards: Layers3,
-    pronunciation: Volume2,
-    story: BookOpen,
-    quiz: HelpCircle,
-    listening: Headphones,
-    writing: PenLine,
-    speaking: Mic,
-  } as const;
-
   const ACTIVITY_TYPE_LABELS: Record<string, string> = {
     grammar: t('chapterDetail.typeGrammar'),
     flashcards: t('chapterDetail.typeFlashcards'),
@@ -132,17 +145,6 @@ export function ChapterDetailPage({
     listening: t('chapterDetail.typeListening'),
     writing: t('chapterDetail.typeWriting'),
     speaking: t('chapterDetail.typeSpeaking'),
-  };
-
-  const ACTIVITY_COLORS: Record<string, { icon: string; bg: string; border: string }> = {
-    grammar:       { icon: 'text-indigo-600 dark:text-indigo-300',  bg: 'bg-indigo-50 dark:bg-indigo-950/50',   border: 'border-indigo-100 dark:border-indigo-900/50' },
-    flashcards:    { icon: 'text-violet-600 dark:text-violet-300',  bg: 'bg-violet-50 dark:bg-violet-950/50',   border: 'border-violet-100 dark:border-violet-900/50' },
-    pronunciation: { icon: 'text-sky-600 dark:text-sky-300',        bg: 'bg-sky-50 dark:bg-sky-950/50',         border: 'border-sky-100 dark:border-sky-900/50' },
-    story:         { icon: 'text-amber-600 dark:text-amber-300',    bg: 'bg-amber-50 dark:bg-amber-950/50',     border: 'border-amber-100 dark:border-amber-900/50' },
-    quiz:          { icon: 'text-rose-600 dark:text-rose-300',      bg: 'bg-rose-50 dark:bg-rose-950/50',       border: 'border-rose-100 dark:border-rose-900/50' },
-    listening:     { icon: 'text-teal-600 dark:text-teal-300',      bg: 'bg-teal-50 dark:bg-teal-950/50',       border: 'border-teal-100 dark:border-teal-900/50' },
-    writing:       { icon: 'text-emerald-600 dark:text-emerald-300', bg: 'bg-emerald-50 dark:bg-emerald-950/50', border: 'border-emerald-100 dark:border-emerald-900/50' },
-    speaking:      { icon: 'text-orange-600 dark:text-orange-300',  bg: 'bg-orange-50 dark:bg-orange-950/50',   border: 'border-orange-100 dark:border-orange-900/50' },
   };
 
   const doneCount = completedActivityIds.size;
@@ -508,108 +510,175 @@ export function ChapterDetailPage({
     }
   };
 
-  return (
-    <div className="mx-auto max-w-3xl space-y-4 pb-8">
+  const wordCount = writingText.trim().split(/\s+/).filter(Boolean).length;
 
-      {/* Sticky header */}
-      <header className="sticky top-0 z-10 -mx-4 bg-slate-50/95 px-4 py-3 backdrop-blur dark:bg-slate-950/95 sm:-mx-6 sm:px-6">
-        <div className="flex items-center gap-3">
+  return (
+    <div style={{ maxWidth: 720, margin: '0 auto', paddingBottom: 32 }}>
+
+      {/* ── Sticky header ─────────────────────────────────────────────────────── */}
+      <header style={{
+        position: 'sticky', top: 0, zIndex: 10,
+        background: `${colors.background.base}F2`,
+        backdropFilter: 'blur(16px)',
+        WebkitBackdropFilter: 'blur(16px)',
+        borderBottom: `1px solid ${colors.line.default}`,
+        padding: '12px 16px',
+        margin: '0 -16px 16px',
+      }}>
+        <div style={{ ...row, gap: 12 }}>
           <button
             type="button"
             onClick={onBack}
             aria-label="Back to course"
-            className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-2xl bg-white text-slate-600 shadow-sm transition-colors hover:text-slate-900 dark:bg-slate-900 dark:text-slate-300 dark:hover:text-white"
+            style={{
+              flexShrink: 0, width: 36, height: 36,
+              display: 'flex', alignItems: 'center', justifyContent: 'center',
+              borderRadius: radius.lg,
+              background: colors.surface.s2,
+              border: `1px solid ${colors.line.default}`,
+              color: colors.text.secondary, cursor: 'pointer',
+            }}
           >
             <ArrowLeft size={16} />
           </button>
-          <div className="min-w-0 flex-1">
-            <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
+          <div style={{ minWidth: 0, flex: 1 }}>
+            <p style={{
+              fontFamily: fonts.mono, fontSize: 10, fontWeight: 700,
+              letterSpacing: '0.1em', textTransform: 'uppercase',
+              color: colors.text.quaternary, margin: 0,
+            }}>
               {chapter.level} · {t('learnPath.chapter', { order: chapter.order })}
             </p>
-            <h1 className="truncate text-base font-black tracking-tight text-slate-900 dark:text-white">
+            <h1 style={{
+              fontFamily: fonts.display, fontSize: 16, fontWeight: 700,
+              letterSpacing: '-0.02em', color: colors.text.primary,
+              margin: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
+            }}>
               {chapter.title}
             </h1>
           </div>
-          <span className="flex-shrink-0 rounded-2xl bg-indigo-50 px-2.5 py-1 text-sm font-black text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-400">
+          <span style={{
+            flexShrink: 0, fontFamily: fonts.mono, fontSize: 11, fontWeight: 700,
+            padding: '4px 10px', borderRadius: radius.full,
+            background: colors.brand.coralGlow, color: colors.brand.coral,
+          }}>
             {progress.completionPercent}%
           </span>
         </div>
       </header>
 
-      {/* Chapter hero card */}
-      <section className="overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        {/* Top accent strip */}
-        <div className="h-1.5 w-full bg-gradient-to-r from-indigo-400 via-violet-400 to-indigo-500" />
-        <div className="p-5">
-          <div className="flex items-start justify-between gap-3">
-            <div className="min-w-0 flex-1">
-              <p className="text-[10px] font-black uppercase tracking-widest text-indigo-500 dark:text-indigo-400">
+      {/* ── Hero card ─────────────────────────────────────────────────────────── */}
+      <section style={{
+        overflow: 'hidden', borderRadius: radius['3xl'],
+        border: `1px solid ${colors.line.default}`,
+        background: colors.surface.s1, marginBottom: 12,
+      }}>
+        <div style={{ height: 2, background: `linear-gradient(90deg, ${colors.brand.coral}, ${colors.semantic.ai})` }} />
+        <div style={{ padding: 20 }}>
+          <div style={{ ...row, alignItems: 'flex-start', justifyContent: 'space-between', gap: 12 }}>
+            <div style={{ minWidth: 0, flex: 1 }}>
+              <p style={{
+                fontFamily: fonts.mono, fontSize: 9, fontWeight: 700,
+                letterSpacing: '0.12em', textTransform: 'uppercase',
+                color: colors.brand.coral, margin: 0,
+              }}>
                 {t('chapterDetail.realLifeGoal')}
               </p>
-              <h2 className="mt-1 text-lg font-black tracking-tight text-slate-900 dark:text-white">
+              <h2 style={{
+                fontFamily: fonts.display, fontSize: 18, fontWeight: 700,
+                letterSpacing: '-0.02em', color: colors.text.primary,
+                margin: '4px 0', lineHeight: 1.2,
+              }}>
                 {chapter.subtitle}
               </h2>
-              <p className="mt-1.5 text-sm font-medium leading-5 text-slate-500 dark:text-slate-400">
+              <p style={{
+                fontFamily: fonts.body, fontSize: 13, fontWeight: 400,
+                lineHeight: 1.5, color: colors.text.secondary, margin: 0,
+              }}>
                 {chapter.realLifeGoal}
               </p>
             </div>
-            <div className="flex flex-shrink-0 flex-col items-end gap-1.5">
-              <span className="rounded-full bg-slate-100 px-2.5 py-1 text-[10px] font-black text-slate-500 dark:bg-slate-800 dark:text-slate-400">
+            <div style={{ ...col, flexShrink: 0, alignItems: 'flex-end', gap: 6 }}>
+              <span style={{
+                fontFamily: fonts.mono, fontSize: 10, fontWeight: 700,
+                padding: '3px 10px', borderRadius: radius.full,
+                background: colors.surface.s3, color: colors.text.tertiary,
+              }}>
                 {chapter.estimatedMinutes} min
               </span>
               {locked && (
-                <span className="rounded-full bg-amber-100 px-2.5 py-1 text-[10px] font-black text-amber-700 dark:bg-amber-900/30 dark:text-amber-300">
+                <span style={{
+                  fontFamily: fonts.mono, fontSize: 10, fontWeight: 700,
+                  padding: '3px 10px', borderRadius: radius.full,
+                  background: 'rgba(255,178,62,0.15)', color: colors.semantic.attention,
+                }}>
                   {t('chapterDetail.locked')}
                 </span>
               )}
             </div>
           </div>
-
-          {/* Progress */}
-          <div className="mt-4">
-            <div className="mb-1.5 flex items-center justify-between gap-2">
-              <span className="text-[10px] font-bold text-slate-400 dark:text-slate-500">
+          <div style={{ marginTop: 16 }}>
+            <div style={{ ...row, justifyContent: 'space-between', marginBottom: 6 }}>
+              <span style={{ fontFamily: fonts.mono, fontSize: 10, fontWeight: 600, color: colors.text.tertiary }}>
                 {doneCount === 0
                   ? t('chapterDetail.notStarted')
                   : doneCount === totalCount
                   ? t('chapterDetail.allDone')
                   : t('chapterDetail.activitiesDone', { done: doneCount, total: totalCount })}
               </span>
-              <span className="text-[10px] font-black text-slate-400 dark:text-slate-500">
+              <span style={{ fontFamily: fonts.mono, fontSize: 10, fontWeight: 700, color: colors.text.tertiary }}>
                 {doneCount}/{totalCount}
               </span>
             </div>
-            <ProgressBar value={progress.completionPercent} className="h-2" />
+            <ProgressBar value={progress.completionPercent / 100} size="sm" />
           </div>
         </div>
       </section>
 
-      {/* Collapsible outcomes */}
+      {/* ── Collapsible outcomes ───────────────────────────────────────────────── */}
       {chapter.outcomes.length > 0 && (
-        <section className="overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
+        <section style={{
+          overflow: 'hidden', borderRadius: radius['3xl'],
+          border: `1px solid ${colors.line.default}`,
+          background: colors.surface.s1, marginBottom: 12,
+        }}>
           <button
             type="button"
             onClick={() => setOpenOutcomes((v) => !v)}
-            className="flex w-full items-center justify-between gap-3 px-5 py-4 text-left transition-colors hover:bg-slate-50 dark:hover:bg-slate-800/50"
+            style={{
+              display: 'flex', width: '100%', alignItems: 'center',
+              justifyContent: 'space-between', gap: 12,
+              padding: '14px 20px', background: 'none', border: 'none',
+              cursor: 'pointer', textAlign: 'left',
+            }}
           >
-            <span className="flex items-center gap-2.5">
-              <CheckCircle2 size={15} className="flex-shrink-0 text-emerald-500" />
-              <span className="text-sm font-black text-slate-900 dark:text-white">
+            <span style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+              <CheckCircle2 size={15} color={colors.semantic.success} />
+              <span style={{ fontFamily: fonts.body, fontSize: 14, fontWeight: 700, color: colors.text.primary }}>
                 {t('chapterDetail.youWillLearn')}
               </span>
             </span>
-            <span className="flex items-center gap-1 text-[10px] font-medium text-slate-400 dark:text-slate-500">
+            <span style={{ display: 'flex', alignItems: 'center', gap: 4, fontFamily: fonts.mono, fontSize: 10, fontWeight: 600, color: colors.text.tertiary }}>
               {openOutcomes ? <ChevronUp size={13} /> : <ChevronDown size={13} />}
               {openOutcomes ? t('common.hide') : t('common.show')}
             </span>
           </button>
           {openOutcomes && (
-            <div className="border-t border-slate-50 px-5 pb-5 pt-4 dark:border-slate-800">
-              <ul className="grid gap-2 sm:grid-cols-2">
+            <div style={{ borderTop: `1px solid ${colors.line.soft}`, padding: '16px 20px 20px' }}>
+              <ul style={{
+                display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(190px, 1fr))',
+                gap: 8, margin: 0, padding: 0, listStyle: 'none',
+              }}>
                 {chapter.outcomes.map((outcome) => (
-                  <li key={outcome} className="flex items-start gap-2.5">
-                    <span className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-emerald-400" />
-                    <span className="text-xs font-medium leading-5 text-slate-600 dark:text-slate-300">
+                  <li key={outcome} style={{ display: 'flex', alignItems: 'flex-start', gap: 10 }}>
+                    <span style={{
+                      marginTop: 7, width: 5, height: 5, flexShrink: 0,
+                      borderRadius: '50%', background: colors.semantic.success,
+                    }} />
+                    <span style={{
+                      fontFamily: fonts.body, fontSize: 12, fontWeight: 400,
+                      lineHeight: 1.6, color: colors.text.secondary,
+                    }}>
                       {outcome}
                     </span>
                   </li>
@@ -620,24 +689,29 @@ export function ChapterDetailPage({
         </section>
       )}
 
-      {/* Activity tiles */}
-      <section>
-        <div className="mb-3 flex items-center justify-between">
-          <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
+      {/* ── Activity tiles ─────────────────────────────────────────────────────── */}
+      <section style={{ marginBottom: 12 }}>
+        <div style={{ ...row, justifyContent: 'space-between', marginBottom: 10 }}>
+          <p style={{
+            fontFamily: fonts.mono, fontSize: 9, fontWeight: 700,
+            letterSpacing: '0.12em', textTransform: 'uppercase',
+            color: colors.text.quaternary, margin: 0,
+          }}>
             {t('chapterDetail.activities')}
           </p>
           {doneCount > 0 && (
-            <p className="text-[10px] font-bold text-emerald-600 dark:text-emerald-400">
+            <p style={{ fontFamily: fonts.mono, fontSize: 10, fontWeight: 700, color: colors.semantic.success, margin: 0 }}>
               {doneCount}/{totalCount} {t('chapterDetail.done')}
             </p>
           )}
         </div>
+
         {resolvedChapter.activities.length > 0 ? (
-          <div className="grid grid-cols-2 gap-3">
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
             {resolvedChapter.activities.map((activity) => {
-              const Icon = (ACTIVITY_ICONS as Record<string, React.ElementType>)[activity.type] ?? MessageCircle;
+              const Icon = ACTIVITY_ICONS[activity.type] ?? MessageCircle;
               const typeLabel = ACTIVITY_TYPE_LABELS[activity.type] ?? activity.type;
-              const colors = ACTIVITY_COLORS[activity.type] ?? ACTIVITY_COLORS.grammar;
+              const palette = ACTIVITY_PALETTE[activity.type] ?? ACTIVITY_PALETTE.grammar;
               const done = completedActivityIds.has(activity.id);
               const isActivityLocked = locked || activity.status === 'locked';
               const disabled = isActivityLocked || !activity.available;
@@ -647,62 +721,73 @@ export function ChapterDetailPage({
                   type="button"
                   disabled={disabled}
                   onClick={() => void handleActivity(activity.id)}
-                  className={cn(
-                    'flex flex-col gap-3 rounded-2xl border p-4 text-left transition-all active:scale-95',
-                    done
-                      ? 'border-emerald-200 bg-emerald-50/60 dark:border-emerald-900/50 dark:bg-emerald-950/20'
+                  style={{
+                    ...col, gap: 12, borderRadius: radius['2xl'], padding: 16, textAlign: 'left',
+                    border: `1px solid ${done ? 'rgba(107,226,181,0.25)' : colors.line.soft}`,
+                    background: done
+                      ? 'rgba(107,226,181,0.06)'
                       : disabled
-                      ? 'cursor-not-allowed border-slate-100 bg-slate-50 opacity-55 dark:border-slate-800 dark:bg-slate-900/40'
-                      : cn('border-slate-100 bg-white shadow-sm hover:shadow-md dark:border-slate-800 dark:bg-slate-900', `hover:${colors.border}`),
-                  )}
+                      ? colors.surface.s2
+                      : colors.surface.s1,
+                    opacity: disabled && !done ? 0.55 : 1,
+                    cursor: disabled ? 'not-allowed' : 'pointer',
+                    transition: 'transform 150ms ease',
+                  }}
+                  onMouseDown={(e) => { if (!disabled) (e.currentTarget as HTMLButtonElement).style.transform = 'scale(0.97)'; }}
+                  onMouseUp={(e) => { (e.currentTarget as HTMLButtonElement).style.transform = 'scale(1)'; }}
+                  onMouseLeave={(e) => { (e.currentTarget as HTMLButtonElement).style.transform = 'scale(1)'; }}
                 >
-                  {/* Icon row: colored icon + type label + time */}
-                  <div className="flex items-center gap-2">
-                    <span
-                      className={cn(
-                        'flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-xl',
-                        done
-                          ? 'bg-emerald-100 text-emerald-600 dark:bg-emerald-900/40 dark:text-emerald-300'
-                          : disabled
-                          ? 'bg-slate-100 text-slate-400 dark:bg-slate-800 dark:text-slate-500'
-                          : cn(colors.bg, colors.icon),
-                      )}
-                    >
+                  {/* Icon row */}
+                  <div style={{ ...row, gap: 8 }}>
+                    <span style={{
+                      flexShrink: 0, width: 36, height: 36,
+                      display: 'flex', alignItems: 'center', justifyContent: 'center',
+                      borderRadius: radius.lg,
+                      background: done ? 'rgba(107,226,181,0.15)' : disabled ? colors.surface.s3 : palette.bg,
+                      color: done ? colors.semantic.success : disabled ? colors.text.quaternary : palette.icon,
+                    }}>
                       {isActivityLocked ? <Lock size={14} /> : done ? <CheckCircle2 size={14} /> : <Icon size={14} />}
                     </span>
-                    <span className="min-w-0 flex-1">
-                      <p className={cn(
-                        'truncate text-[10px] font-black uppercase tracking-widest',
-                        done ? 'text-emerald-600 dark:text-emerald-400' : disabled ? 'text-slate-400 dark:text-slate-600' : colors.icon,
-                      )}>
+                    <span style={{ minWidth: 0, flex: 1 }}>
+                      <p style={{
+                        fontFamily: fonts.mono, fontSize: 9, fontWeight: 700,
+                        letterSpacing: '0.1em', textTransform: 'uppercase',
+                        color: done ? colors.semantic.success : disabled ? colors.text.quaternary : palette.icon,
+                        margin: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
+                      }}>
                         {typeLabel}
                       </p>
                     </span>
-                    <span className="flex-shrink-0 text-[9px] font-bold text-slate-400 dark:text-slate-500">
+                    <span style={{ flexShrink: 0, fontFamily: fonts.mono, fontSize: 9, fontWeight: 600, color: colors.text.quaternary }}>
                       {activity.estimatedMinutes}m
                     </span>
                   </div>
 
                   {/* Activity title */}
-                  <p className={cn(
-                    'text-sm font-black leading-snug',
-                    done ? 'text-slate-600 dark:text-slate-300' : disabled ? 'text-slate-400 dark:text-slate-600' : 'text-slate-900 dark:text-white',
-                  )}>
+                  <p style={{
+                    fontFamily: fonts.body, fontSize: 14, fontWeight: 600, lineHeight: 1.3,
+                    color: done ? colors.text.secondary : disabled ? colors.text.quaternary : colors.text.primary,
+                    margin: 0,
+                  }}>
                     {activity.title}
                   </p>
 
                   {/* Footer badge */}
                   {done ? (
-                    <span className="flex items-center gap-1 text-[10px] font-black text-emerald-600 dark:text-emerald-400">
+                    <span style={{ display: 'flex', alignItems: 'center', gap: 4, fontFamily: fonts.mono, fontSize: 10, fontWeight: 700, color: colors.semantic.success }}>
                       <CheckCircle2 size={10} strokeWidth={3} />
                       {t('chapterDetail.done')}
                     </span>
                   ) : activity.required ? (
-                    <span className="self-start rounded-md bg-amber-100 px-1.5 py-0.5 text-[9px] font-black text-amber-700 dark:bg-amber-900/30 dark:text-amber-300">
+                    <span style={{
+                      alignSelf: 'flex-start', fontFamily: fonts.mono, fontSize: 9, fontWeight: 700,
+                      padding: '2px 7px', borderRadius: radius.sm,
+                      background: 'rgba(255,178,62,0.15)', color: colors.semantic.attention,
+                    }}>
                       {t('learnPath.required')}
                     </span>
                   ) : (
-                    <span className="text-[9px] font-medium text-slate-300 dark:text-slate-700">
+                    <span style={{ fontFamily: fonts.mono, fontSize: 9, fontWeight: 500, color: colors.text.quaternary }}>
                       {t('learnPath.optional')}
                     </span>
                   )}
@@ -711,17 +796,23 @@ export function ChapterDetailPage({
             })}
           </div>
         ) : (
-          <div className="rounded-3xl border border-dashed border-slate-200 bg-white p-6 text-center dark:border-slate-800 dark:bg-slate-900">
-            <p className="text-sm font-bold text-slate-500 dark:text-slate-400">
+          <div style={{
+            borderRadius: radius['3xl'], border: `1px dashed ${colors.line.default}`,
+            background: colors.surface.s1, padding: 24, textAlign: 'center',
+          }}>
+            <p style={{ fontFamily: fonts.body, fontSize: 14, fontWeight: 500, color: colors.text.tertiary, margin: 0 }}>
               {t('chapterDetail.comingSoon')}
             </p>
           </div>
         )}
       </section>
 
-      {/* Completion rule footer strip */}
-      <div className="rounded-2xl border border-dashed border-slate-200 px-4 py-3 text-center dark:border-slate-700">
-        <p className="text-[11px] font-medium text-slate-400 dark:text-slate-500">
+      {/* ── Completion rule strip ─────────────────────────────────────────────── */}
+      <div style={{
+        borderRadius: radius['2xl'], border: `1px dashed ${colors.line.default}`,
+        padding: '10px 16px', textAlign: 'center', marginBottom: 12,
+      }}>
+        <p style={{ fontFamily: fonts.body, fontSize: 11, fontWeight: 400, color: colors.text.tertiary, margin: 0 }}>
           {t('chapterDetail.completionRule', {
             score: chapter.completionRules.minQuizScore,
             count: chapter.completionRules.minFlashcardsReviewed,
@@ -729,27 +820,42 @@ export function ChapterDetailPage({
         </p>
       </div>
 
+      {/* ── Active panel ──────────────────────────────────────────────────────── */}
       {activePanel && (
         <section
           ref={panelRef}
-          className="scroll-mt-20 rounded-3xl border border-indigo-100 bg-indigo-50 p-5 shadow-sm dark:border-indigo-900/40 dark:bg-indigo-950/20"
+          style={{
+            scrollMarginTop: 80, borderRadius: radius.sheet,
+            border: `1px solid ${colors.line.default}`,
+            background: colors.surface.s1, padding: 20,
+          }}
         >
+
           {activePanel === 'grammar' && (
-            <div className="space-y-3">
-              <PanelTitle icon={BookOpen} title={t('chapterDetail.grammarLessons')} />
+            <div style={{ ...col, gap: 12 }}>
+              <PanelTitle icon={BookOpen} title={t('chapterDetail.grammarLessons')} iconColor={colors.semantic.ai} />
               {grammarLoading ? (
                 <PracticeBox>{t('chapterDetail.loadingGrammar')}</PracticeBox>
               ) : grammarTopics.length > 0 ? (
-                <div className="space-y-2">
+                <div style={{ ...col, gap: 8 }}>
                   {grammarTopics.map((topic) => (
                     <button
                       key={topic.id}
                       type="button"
                       onClick={() => openGrammarTopic(topic.id)}
-                      className="flex w-full items-center justify-between gap-3 rounded-2xl bg-white px-4 py-3 text-left text-sm font-black text-slate-800 shadow-sm transition-colors hover:text-indigo-600 dark:bg-slate-900 dark:text-slate-100 dark:hover:text-indigo-300"
+                      style={{
+                        display: 'flex', width: '100%', alignItems: 'center',
+                        justifyContent: 'space-between', gap: 12,
+                        borderRadius: radius['2xl'],
+                        background: colors.surface.s2,
+                        border: `1px solid ${colors.line.default}`,
+                        padding: '12px 16px', textAlign: 'left',
+                        fontFamily: fonts.body, fontSize: 14, fontWeight: 600,
+                        color: colors.text.primary, cursor: 'pointer',
+                      }}
                     >
                       {topic.title}
-                      <BookOpen size={15} className="text-slate-400" />
+                      <BookOpen size={15} color={colors.text.tertiary} />
                     </button>
                   ))}
                 </div>
@@ -760,23 +866,28 @@ export function ChapterDetailPage({
           )}
 
           {activePanel === 'quiz' && (
-            <div className="space-y-3">
-              <PanelTitle icon={HelpCircle} title={t('chapterDetail.grammarQuizTitle')} />
+            <div style={{ ...col, gap: 12 }}>
+              <PanelTitle icon={HelpCircle} title={t('chapterDetail.grammarQuizTitle')} iconColor={colors.semantic.error} />
               <FallbackMessage message={t('chapterDetail.noGrammarForQuiz')} />
             </div>
           )}
 
           {activePanel === 'story' && (
-            <div className="space-y-3">
-              <PanelTitle icon={Sparkles} title={staticReading?.title ?? chapter.storyPrompt.title} />
+            <div style={{ ...col, gap: 12 }}>
+              <PanelTitle icon={Sparkles} title={staticReading?.title ?? chapter.storyPrompt.title} iconColor={colors.semantic.attention} />
               {storyLoading ? (
                 <PracticeBox>{t('chapterDetail.loadingStory')}</PracticeBox>
               ) : staticReading ? (
-                <div className="rounded-2xl bg-white p-4 shadow-sm dark:bg-slate-900">
-                  <p className="text-base font-semibold leading-7 text-slate-800 dark:text-slate-100">
+                <div style={{
+                  borderRadius: radius['2xl'],
+                  background: colors.surface.s2,
+                  border: `1px solid ${colors.line.soft}`,
+                  padding: 16,
+                }}>
+                  <p style={{ fontFamily: fonts.body, fontSize: 15, fontWeight: 500, lineHeight: 1.7, color: colors.text.primary, margin: 0 }}>
                     {staticReading.content}
                   </p>
-                  <p className="mt-4 text-sm font-medium leading-6 text-slate-500 dark:text-slate-400">
+                  <p style={{ fontFamily: fonts.body, fontSize: 13, fontWeight: 400, lineHeight: 1.6, color: colors.text.secondary, margin: '12px 0 0' }}>
                     {staticReading.translation}
                   </p>
                 </div>
@@ -787,15 +898,23 @@ export function ChapterDetailPage({
           )}
 
           {activePanel === 'listening' && (
-            <div className="space-y-3">
-              <PanelTitle icon={Headphones} title={chapter.listeningPrompt.title} />
+            <div style={{ ...col, gap: 12 }}>
+              <PanelTitle icon={Headphones} title={chapter.listeningPrompt.title} iconColor={colors.semantic.success} />
               <PracticeBox>
-                <p>{chapter.listeningPrompt.task}</p>
-                <div className="mt-3 flex flex-wrap items-center gap-2">
+                <p style={{ margin: 0 }}>{chapter.listeningPrompt.task}</p>
+                {/* Playback controls */}
+                <div style={{ marginTop: 12, display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8 }}>
                   <button
                     type="button"
                     onClick={() => void playListeningPractice()}
-                    className="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-4 py-2.5 text-[10px] font-black uppercase tracking-widest text-white transition-colors hover:bg-indigo-700"
+                    style={{
+                      display: 'inline-flex', alignItems: 'center', gap: 8,
+                      borderRadius: radius['2xl'], background: colors.brand.coral,
+                      border: 'none', padding: '9px 16px',
+                      fontFamily: fonts.mono, fontSize: 10, fontWeight: 700,
+                      letterSpacing: '0.08em', textTransform: 'uppercase',
+                      color: 'white', cursor: 'pointer',
+                    }}
                   >
                     <Volume2 size={14} />
                     {t('chapterDetail.listen')}
@@ -803,66 +922,98 @@ export function ChapterDetailPage({
                   <button
                     type="button"
                     onClick={() => void stop()}
-                    className="inline-flex items-center gap-2 rounded-2xl bg-slate-200 px-4 py-2.5 text-[10px] font-black uppercase tracking-widest text-slate-700 transition-colors hover:bg-slate-300 dark:bg-slate-700 dark:text-slate-200 dark:hover:bg-slate-600"
+                    style={{
+                      display: 'inline-flex', alignItems: 'center', gap: 8,
+                      borderRadius: radius['2xl'], background: colors.surface.s3,
+                      border: `1px solid ${colors.line.default}`, padding: '9px 16px',
+                      fontFamily: fonts.mono, fontSize: 10, fontWeight: 700,
+                      letterSpacing: '0.08em', textTransform: 'uppercase',
+                      color: colors.text.secondary, cursor: 'pointer',
+                    }}
                   >
                     <Square size={12} />
                     {t('chapterDetail.stop')}
                   </button>
                 </div>
-                <div className="mt-2 flex items-center gap-2">
-                  <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">{t('chapterDetail.speed')}</span>
-                  <div className="flex gap-1">
+                {/* Speed selector */}
+                <div style={{ marginTop: 8, display: 'flex', alignItems: 'center', gap: 8 }}>
+                  <span style={{
+                    fontFamily: fonts.mono, fontSize: 9, fontWeight: 700,
+                    letterSpacing: '0.1em', textTransform: 'uppercase',
+                    color: colors.text.quaternary,
+                  }}>
+                    {t('chapterDetail.speed')}
+                  </span>
+                  <div style={{ display: 'flex', gap: 4 }}>
                     {([0.5, 0.75, 1.0, 1.25, 1.5] as const).map((rate) => (
                       <button
                         key={rate}
                         type="button"
                         onClick={() => setListeningRate(rate)}
-                        className={cn(
-                          'rounded-lg px-2 py-1 text-[10px] font-black transition-colors',
-                          listeningRate === rate
-                            ? 'bg-indigo-600 text-white'
-                            : 'bg-slate-100 text-slate-500 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700',
-                        )}
+                        style={{
+                          borderRadius: radius.sm, padding: '3px 8px',
+                          fontFamily: fonts.mono, fontSize: 10, fontWeight: 700,
+                          border: 'none', cursor: 'pointer',
+                          background: listeningRate === rate ? colors.brand.coral : colors.surface.s3,
+                          color: listeningRate === rate ? 'white' : colors.text.tertiary,
+                          transition: 'background 150ms ease',
+                        }}
                       >
                         {rate === 1.0 ? '1×' : `${rate}×`}
                       </button>
                     ))}
                   </div>
                 </div>
+                {/* Script or reading content */}
                 {chapter.listeningPrompt.script ? (
-                  <div className="mt-4 rounded-2xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-700 dark:bg-slate-950">
-                    <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">
+                  <div style={{
+                    marginTop: 16, borderRadius: radius['2xl'],
+                    border: `1px solid ${colors.line.soft}`,
+                    background: colors.surface.s2, padding: 16,
+                  }}>
+                    <p style={{ fontFamily: fonts.mono, fontSize: 9, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: colors.text.quaternary, margin: 0 }}>
                       {t('chapterDetail.listeningText')}
                     </p>
-                    <p className="mt-2 text-sm font-black leading-6 text-slate-800 dark:text-slate-100">
+                    <p style={{ fontFamily: fonts.body, fontSize: 14, fontWeight: 600, lineHeight: 1.6, color: colors.text.primary, margin: '8px 0 0' }}>
                       {chapter.listeningPrompt.script}
                     </p>
                     {chapter.listeningPrompt.translation && (
-                      <p className="mt-3 text-xs font-semibold leading-5 text-slate-500 dark:text-slate-400">
+                      <p style={{ fontFamily: fonts.body, fontSize: 12, fontWeight: 400, lineHeight: 1.5, color: colors.text.secondary, margin: '10px 0 0' }}>
                         {chapter.listeningPrompt.translation}
                       </p>
                     )}
                   </div>
                 ) : storyLoading ? (
-                  <p className="mt-4 text-sm font-black text-slate-400">{t('chapterDetail.loadingListening')}</p>
+                  <p style={{ marginTop: 16, fontFamily: fonts.body, fontSize: 14, fontWeight: 500, color: colors.text.tertiary }}>
+                    {t('chapterDetail.loadingListening')}
+                  </p>
                 ) : staticReading ? (
-                  <div className="mt-4 rounded-2xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-700 dark:bg-slate-950">
-                    <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">
+                  <div style={{
+                    marginTop: 16, borderRadius: radius['2xl'],
+                    border: `1px solid ${colors.line.soft}`,
+                    background: colors.surface.s2, padding: 16,
+                  }}>
+                    <p style={{ fontFamily: fonts.mono, fontSize: 9, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: colors.text.quaternary, margin: 0 }}>
                       {t('chapterDetail.listeningText')}
                     </p>
-                    <p className="mt-2 text-sm font-black leading-6 text-slate-800 dark:text-slate-100">
+                    <p style={{ fontFamily: fonts.body, fontSize: 14, fontWeight: 600, lineHeight: 1.6, color: colors.text.primary, margin: '8px 0 0' }}>
                       {staticReading.content}
                     </p>
-                    <p className="mt-3 text-xs font-semibold leading-5 text-slate-500 dark:text-slate-400">
+                    <p style={{ fontFamily: fonts.body, fontSize: 12, fontWeight: 400, lineHeight: 1.5, color: colors.text.secondary, margin: '10px 0 0' }}>
                       {staticReading.translation}
                     </p>
                   </div>
                 ) : (
-                  <div className="mt-4 space-y-2">
+                  <div style={{ marginTop: 16, ...col, gap: 8 }}>
                     {listeningLines.map((line) => (
                       <div
                         key={line}
-                        className="rounded-xl border border-slate-100 bg-slate-50 px-3 py-2 text-slate-800 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+                        style={{
+                          borderRadius: radius.xl, border: `1px solid ${colors.line.soft}`,
+                          background: colors.surface.s2, padding: '8px 12px',
+                          fontFamily: fonts.body, fontSize: 14, fontWeight: 400,
+                          color: colors.text.primary,
+                        }}
                       >
                         {line}
                       </div>
@@ -870,7 +1021,12 @@ export function ChapterDetailPage({
                   </div>
                 )}
                 {(speechError || mobileTip) && (
-                  <p className="mt-3 rounded-2xl bg-slate-50 px-4 py-3 text-xs font-medium text-slate-500 dark:bg-slate-950 dark:text-slate-400">
+                  <p style={{
+                    marginTop: 12, borderRadius: radius['2xl'],
+                    background: colors.surface.s2, padding: '10px 16px',
+                    fontFamily: fonts.body, fontSize: 12, fontWeight: 400,
+                    color: colors.text.tertiary,
+                  }}>
                     {speechError ?? mobileTip}
                   </p>
                 )}
@@ -879,40 +1035,67 @@ export function ChapterDetailPage({
           )}
 
           {activePanel === 'writing' && (
-            <div className="space-y-3">
-              <PanelTitle icon={PenLine} title={chapter.writingPrompt.title} />
+            <div style={{ ...col, gap: 12 }}>
+              <PanelTitle icon={PenLine} title={chapter.writingPrompt.title} iconColor={colors.semantic.success} />
               <PracticeBox>
-                <p>{chapter.writingPrompt.prompt}</p>
+                <p style={{ margin: 0 }}>{chapter.writingPrompt.prompt}</p>
                 <textarea
                   value={writingText}
                   onChange={(event) => setWritingText(event.target.value)}
                   rows={5}
-                  className="mt-4 w-full resize-none rounded-2xl border border-slate-200 bg-white p-3 text-sm font-medium text-slate-800 outline-none transition-colors focus:border-indigo-400 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+                  style={{
+                    marginTop: 16, width: '100%', boxSizing: 'border-box',
+                    resize: 'none', borderRadius: radius['2xl'],
+                    border: `1px solid ${colors.line.default}`,
+                    background: colors.surface.s2, padding: 12,
+                    fontFamily: fonts.body, fontSize: 14, fontWeight: 400,
+                    color: colors.text.primary, outline: 'none',
+                  }}
                   placeholder={t('chapterDetail.minWords', { count: chapter.writingPrompt.minWords })}
                 />
-                <button
-                  type="button"
-                  onClick={() => void saveWriting()}
-                  className={cn(
-                    'mt-3 rounded-2xl px-4 py-2.5 text-xs font-black uppercase tracking-widest transition-colors',
-                    writingText.trim().split(/\s+/).filter(Boolean).length >= chapter.writingPrompt.minWords
-                      ? 'bg-slate-900 text-white hover:bg-slate-800 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200'
-                      : 'cursor-not-allowed bg-slate-100 text-slate-400 dark:bg-slate-800 dark:text-slate-600',
-                  )}
-                >
-                  {t('chapterDetail.saveWriting')}
-                </button>
-                <button
-                  type="button"
-                  onClick={() => void checkWritingWithAI()}
-                  disabled={writingChecking || !writingText.trim()}
-                  className="ml-2 inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-4 py-2.5 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-800"
-                >
-                  {writingChecking ? <Loader2 size={14} className="animate-spin" /> : <Sparkles size={14} />}
-                  {t('chapterDetail.checkWithAI')}
-                </button>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 10 }}>
+                  <button
+                    type="button"
+                    onClick={() => void saveWriting()}
+                    style={{
+                      borderRadius: radius['2xl'], padding: '9px 16px',
+                      fontFamily: fonts.mono, fontSize: 11, fontWeight: 700,
+                      letterSpacing: '0.08em', textTransform: 'uppercase',
+                      border: 'none', cursor: wordCount >= chapter.writingPrompt.minWords ? 'pointer' : 'not-allowed',
+                      background: wordCount >= chapter.writingPrompt.minWords ? colors.surface.s4 : colors.surface.s3,
+                      color: wordCount >= chapter.writingPrompt.minWords ? colors.text.primary : colors.text.quaternary,
+                    }}
+                  >
+                    {t('chapterDetail.saveWriting')}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => void checkWritingWithAI()}
+                    disabled={writingChecking || !writingText.trim()}
+                    style={{
+                      display: 'inline-flex', alignItems: 'center', gap: 8,
+                      borderRadius: radius['2xl'], padding: '9px 16px',
+                      fontFamily: fonts.mono, fontSize: 11, fontWeight: 700,
+                      letterSpacing: '0.08em', textTransform: 'uppercase', border: 'none',
+                      background: writingChecking || !writingText.trim() ? colors.surface.s3 : colors.semantic.ai,
+                      color: writingChecking || !writingText.trim() ? colors.text.quaternary : 'white',
+                      cursor: writingChecking || !writingText.trim() ? 'not-allowed' : 'pointer',
+                    }}
+                  >
+                    {writingChecking
+                      ? <Loader2 size={14} className="animate-spin" />
+                      : <Sparkles size={14} />}
+                    {t('chapterDetail.checkWithAI')}
+                  </button>
+                </div>
                 {writingFeedback && (
-                  <div className="mt-4 whitespace-pre-wrap rounded-2xl border border-indigo-100 bg-indigo-50 p-4 text-sm font-semibold leading-6 text-slate-700 dark:border-indigo-900/40 dark:bg-indigo-950/20 dark:text-slate-200">
+                  <div style={{
+                    marginTop: 16, whiteSpace: 'pre-wrap', borderRadius: radius['2xl'],
+                    border: 'rgba(123,140,255,0.25) 1px solid',
+                    background: 'rgba(123,140,255,0.06)', padding: 16,
+                    fontFamily: fonts.body, fontSize: 14, fontWeight: 400,
+                    lineHeight: 1.6, color: colors.text.secondary,
+                  }}>
                     {writingFeedback}
                   </div>
                 )}
@@ -921,21 +1104,27 @@ export function ChapterDetailPage({
           )}
 
           {activePanel === 'speaking' && (
-            <div className="space-y-3">
-              <PanelTitle icon={Mic} title={t('chapterDetail.speakingRoleplay')} />
+            <div style={{ ...col, gap: 12 }}>
+              <PanelTitle icon={Mic} title={t('chapterDetail.speakingRoleplay')} iconColor={colors.brand.coral} />
               <PracticeBox>
-                <p>
-                  {t('chapterDetail.speakFor60s', { goal: chapter.realLifeGoal })}
-                </p>
-                <p className="mt-3">
+                <p style={{ margin: 0 }}>{t('chapterDetail.speakFor60s', { goal: chapter.realLifeGoal })}</p>
+                <p style={{ margin: '12px 0 0', color: colors.text.tertiary }}>
                   {t('chapterDetail.includeVocab', { themes: chapter.vocabThemes.join(', ') || chapter.level })}
                 </p>
-                <div className="mt-4 flex flex-wrap gap-2">
+                <div style={{ marginTop: 16, display: 'flex', flexWrap: 'wrap', gap: 8 }}>
                   <button
                     type="button"
                     onClick={() => void startSpeakingRecording()}
                     disabled={speakingListening}
-                    className="inline-flex items-center gap-2 rounded-2xl bg-slate-900 px-4 py-2.5 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-slate-800 disabled:cursor-not-allowed disabled:bg-slate-300 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200 dark:disabled:bg-slate-800 dark:disabled:text-slate-500"
+                    style={{
+                      display: 'inline-flex', alignItems: 'center', gap: 8,
+                      borderRadius: radius['2xl'], padding: '9px 16px',
+                      fontFamily: fonts.mono, fontSize: 11, fontWeight: 700,
+                      letterSpacing: '0.08em', textTransform: 'uppercase', border: 'none',
+                      background: speakingListening ? colors.surface.s3 : colors.brand.coral,
+                      color: speakingListening ? colors.text.quaternary : 'white',
+                      cursor: speakingListening ? 'not-allowed' : 'pointer',
+                    }}
                   >
                     {speakingListening ? <MicOff size={14} /> : <Mic size={14} />}
                     {speakingListening ? t('chapterDetail.listening') : t('chapterDetail.record')}
@@ -944,27 +1133,55 @@ export function ChapterDetailPage({
                     type="button"
                     onClick={() => void checkSpeakingWithAI()}
                     disabled={speakingChecking || !speakingTranscript.trim()}
-                    className="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-4 py-2.5 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-800"
+                    style={{
+                      display: 'inline-flex', alignItems: 'center', gap: 8,
+                      borderRadius: radius['2xl'], padding: '9px 16px',
+                      fontFamily: fonts.mono, fontSize: 11, fontWeight: 700,
+                      letterSpacing: '0.08em', textTransform: 'uppercase', border: 'none',
+                      background: speakingChecking || !speakingTranscript.trim() ? colors.surface.s3 : colors.semantic.ai,
+                      color: speakingChecking || !speakingTranscript.trim() ? colors.text.quaternary : 'white',
+                      cursor: speakingChecking || !speakingTranscript.trim() ? 'not-allowed' : 'pointer',
+                    }}
                   >
-                    {speakingChecking ? <Loader2 size={14} className="animate-spin" /> : <Sparkles size={14} />}
+                    {speakingChecking
+                      ? <Loader2 size={14} className="animate-spin" />
+                      : <Sparkles size={14} />}
                     {t('chapterDetail.checkWithAI')}
                   </button>
                 </div>
                 {speakingTranscript && (
-                  <div className="mt-4 rounded-2xl bg-slate-50 p-4 dark:bg-slate-950">
-                    <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">{t('chapterDetail.transcript')}</p>
-                    <p className="mt-2 text-sm font-black text-slate-800 dark:text-slate-100">
+                  <div style={{
+                    marginTop: 16, borderRadius: radius['2xl'],
+                    background: colors.surface.s2,
+                    border: `1px solid ${colors.line.soft}`,
+                    padding: 16,
+                  }}>
+                    <p style={{ fontFamily: fonts.mono, fontSize: 9, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: colors.text.quaternary, margin: 0 }}>
+                      {t('chapterDetail.transcript')}
+                    </p>
+                    <p style={{ fontFamily: fonts.body, fontSize: 14, fontWeight: 600, color: colors.text.primary, margin: '8px 0 0' }}>
                       {speakingTranscript}
                     </p>
                   </div>
                 )}
                 {speakingError && (
-                  <p className="mt-3 rounded-2xl bg-rose-50 px-4 py-3 text-xs font-medium text-rose-600 dark:bg-rose-950/30 dark:text-rose-300">
+                  <p style={{
+                    marginTop: 12, borderRadius: radius['2xl'],
+                    background: 'rgba(255,122,138,0.08)', padding: '10px 16px',
+                    fontFamily: fonts.body, fontSize: 12, fontWeight: 400,
+                    color: colors.semantic.error,
+                  }}>
                     {speakingError}
                   </p>
                 )}
                 {speakingFeedback && (
-                  <div className="mt-4 whitespace-pre-wrap rounded-2xl border border-indigo-100 bg-indigo-50 p-4 text-sm font-semibold leading-6 text-slate-700 dark:border-indigo-900/40 dark:bg-indigo-950/20 dark:text-slate-200">
+                  <div style={{
+                    marginTop: 16, whiteSpace: 'pre-wrap', borderRadius: radius['2xl'],
+                    border: 'rgba(123,140,255,0.25) 1px solid',
+                    background: 'rgba(123,140,255,0.06)', padding: 16,
+                    fontFamily: fonts.body, fontSize: 14, fontWeight: 400,
+                    lineHeight: 1.6, color: colors.text.secondary,
+                  }}>
                     {speakingFeedback}
                   </div>
                 )}
@@ -977,29 +1194,49 @@ export function ChapterDetailPage({
   );
 }
 
-function PanelTitle({ icon: Icon, title }: { icon: ComponentType<{ size?: number; className?: string }>; title: string }) {
+function PanelTitle({
+  icon: Icon,
+  title,
+  iconColor,
+}: {
+  icon: ComponentType<{ size?: number }>;
+  title: string;
+  iconColor: string;
+}) {
   return (
-    <div className="flex items-center gap-2">
-      <span className="flex h-9 w-9 items-center justify-center rounded-2xl bg-white text-indigo-600 dark:bg-slate-900 dark:text-indigo-300">
+    <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+      <span style={{
+        flexShrink: 0, width: 36, height: 36,
+        display: 'flex', alignItems: 'center', justifyContent: 'center',
+        borderRadius: radius.lg, background: colors.surface.s2, color: iconColor,
+      }}>
         <Icon size={16} />
       </span>
-      <h3 className="text-base font-black text-slate-900 dark:text-white">{title}</h3>
+      <h3 style={{
+        fontFamily: fonts.display, fontSize: 16, fontWeight: 700,
+        letterSpacing: '-0.01em', color: colors.text.primary, margin: 0,
+      }}>
+        {title}
+      </h3>
     </div>
   );
 }
 
 function PracticeBox({ children }: { children: ReactNode }) {
   return (
-    <div className="rounded-2xl bg-white p-4 text-sm font-semibold leading-6 text-slate-700 shadow-sm dark:bg-slate-900 dark:text-slate-200">
+    <div style={{
+      borderRadius: radius['2xl'],
+      background: colors.surface.s2,
+      border: `1px solid ${colors.line.soft}`,
+      padding: 16,
+      fontFamily: fonts.body, fontSize: 14, fontWeight: 400,
+      lineHeight: 1.6, color: colors.text.secondary,
+    }}>
       {children}
     </div>
   );
 }
 
 function FallbackMessage({ message = 'Practice activity coming soon.' }: { message?: string }) {
-  return (
-    <PracticeBox>
-      {message}
-    </PracticeBox>
-  );
+  return <PracticeBox>{message}</PracticeBox>;
 }
