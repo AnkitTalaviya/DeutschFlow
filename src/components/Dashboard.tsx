@@ -278,7 +278,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
             onClick={() => setStreakCalendarOpen(true)}
             style={{ background: 'none', border: 'none', padding: 0, cursor: 'pointer', display: 'flex' }}
           >
-            <StreakPill streak={profile.streak ?? 0} />
+            <StreakPill count={profile.streak ?? 0} />
           </button>
 
           <span style={{ color: colors.text.quaternary }}>·</span>

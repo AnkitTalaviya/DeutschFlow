@@ -1,13 +1,13 @@
 import { useEffect, useState } from 'react';
+import type { CSSProperties } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   AlertCircle,
   ArrowRight,
   BookOpen,
   CheckCircle2,
-  Flame,
-  Loader2,
   Lock,
+  Loader2,
   Play,
   Trophy,
 } from 'lucide-react';
@@ -19,16 +19,19 @@ import { useLearningPath } from '../../hooks/useLearningPath';
 import { learningPathRepository } from '../../lib/content/learningPathRepository';
 import { LEARN_RETURN_CHAPTER_KEY } from '../../lib/learn/activityIntents';
 import { modalRegistry } from '../../lib/navigation/modalRegistry';
-import { cn } from '../../lib/utils';
+import { colors, fonts, radius } from '../../lib/theme/tokens';
 import type { AppView } from '../../types';
+import { ProgressBar } from '../ui/ProgressBar';
+import { StreakPill } from '../ui/Badge';
 import { ChapterDetailPage } from './ChapterDetailPage';
 import { LevelSelector } from './LevelSelector';
-import { ProgressBar } from './ProgressBar';
 
 interface LearnPathPageProps {
   setView: (view: AppView) => void;
   onShowGrammarBrowser: () => void;
 }
+
+const row: CSSProperties = { display: 'flex', alignItems: 'center' };
 
 export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPageProps) {
   const { t } = useTranslation();
@@ -74,8 +77,16 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
 
   if (selectedChapter && loading) {
     return (
-      <div className="mx-auto flex min-h-[50dvh] max-w-3xl items-center justify-center pb-8">
-        <div className="inline-flex items-center gap-3 rounded-3xl border border-slate-100 bg-white px-5 py-4 text-sm font-black text-slate-500 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
+      <div style={{ display: 'flex', minHeight: '50dvh', alignItems: 'center', justifyContent: 'center', paddingBottom: 32 }}>
+        <div style={{
+          ...row, gap: 12,
+          borderRadius: radius.xl,
+          border: `1px solid ${colors.line.soft}`,
+          background: colors.surface.s1,
+          padding: '14px 20px',
+          fontFamily: fonts.body, fontSize: 13, fontWeight: 700,
+          color: colors.text.secondary,
+        }}>
           <Loader2 size={18} className="animate-spin" />
           {t('learnPath.loadingProgress')}
         </div>
@@ -102,29 +113,34 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
   const continuePct = recommendedProgress?.completionPercent ?? 0;
 
   return (
-    <div className="mx-auto max-w-3xl space-y-5 pb-8">
+    <div
+      className="mx-auto max-w-3xl pb-8"
+      style={{ display: 'flex', flexDirection: 'column', gap: 12 }}
+    >
 
       {/* ── Greeting header ── */}
-      <header className="flex items-center justify-between gap-3 pt-2">
+      <header style={{ ...row, justifyContent: 'space-between', gap: 12, paddingTop: 8 }}>
         <div>
-          <p className="text-sm font-medium text-slate-400 dark:text-slate-500">
+          <p style={{ fontFamily: fonts.body, fontSize: 13, fontWeight: 500, color: colors.text.tertiary }}>
             {name ? t('learnPath.greetingName', { name }) : t('learnPath.greeting')}
           </p>
-          <h1 className="text-2xl font-black tracking-tight text-slate-900 dark:text-white">
+          <h1 style={{ fontFamily: fonts.display, fontSize: 22, fontWeight: 600, color: colors.text.primary, marginTop: 2 }}>
             {t('learnPath.pickUpWhereLeft')}
           </h1>
         </div>
-        <div className="flex flex-shrink-0 items-center gap-2">
-          {streak > 0 && (
-            <div className="inline-flex items-center gap-1.5 rounded-2xl border border-orange-200 bg-orange-50 px-3 py-2 text-xs font-black dark:border-orange-900/40 dark:bg-orange-950/20">
-              <Flame size={13} className="text-orange-500" />
-              <span className="text-orange-700 dark:text-orange-300">{streak}</span>
-            </div>
-          )}
+        <div style={{ ...row, gap: 8, flexShrink: 0 }}>
+          {streak > 0 && <StreakPill count={streak} />}
           <button
             type="button"
             onClick={onShowGrammarBrowser}
-            className="inline-flex items-center gap-1.5 rounded-2xl border border-slate-200 bg-white px-3 py-2 text-[10px] font-black uppercase tracking-widest text-slate-500 transition-colors hover:text-slate-900 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400 dark:hover:text-white"
+            style={{
+              ...row, gap: 6,
+              borderRadius: radius.xl, border: `1px solid ${colors.line.soft}`,
+              background: colors.surface.s1, padding: '7px 12px',
+              fontFamily: fonts.body, fontSize: 10, fontWeight: 700,
+              letterSpacing: '0.16em', textTransform: 'uppercase',
+              color: colors.text.secondary, cursor: 'pointer',
+            }}
           >
             <BookOpen size={13} />
             {t('learnPath.library')}
@@ -132,82 +148,110 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
         </div>
       </header>
 
-      {/* ── Hero continue card ── */}
+      {/* ── Hero continue / level-complete card ── */}
       {recommendedChapter ? (
-        <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-500 via-indigo-600 to-violet-600 p-6 shadow-lg shadow-indigo-200/50 dark:shadow-indigo-900/30">
-          {/* Decorative circles */}
-          <div className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-white/10" />
-          <div className="pointer-events-none absolute -bottom-10 -left-6 h-32 w-32 rounded-full bg-violet-400/20" />
-          <div className="pointer-events-none absolute bottom-6 right-16 h-14 w-14 rounded-full bg-white/5" />
+        <section style={{
+          background: `linear-gradient(145deg, ${colors.surface.s2} 0%, ${colors.surface.s1} 100%)`,
+          border: `1px solid ${colors.brand.coral}38`,
+          borderRadius: radius.sheet,
+          padding: 24, overflow: 'hidden', position: 'relative',
+        }}>
+          {/* Ambient coral glow */}
+          <div style={{ position: 'absolute', right: -24, top: -24, width: 140, height: 140, borderRadius: '50%', background: colors.brand.coralGlow, filter: 'blur(52px)', pointerEvents: 'none' }} />
 
-          <div className="relative">
-            {/* Chapter label + time */}
-            <div className="mb-3 flex items-center justify-between gap-3">
-              <span className="inline-flex items-center gap-1.5 rounded-xl bg-white/20 px-2.5 py-1 text-[10px] font-black uppercase tracking-widest text-white/90 backdrop-blur-sm">
-                {continuePct > 0
-                  ? t('learnPath.continueChapter', { n: recommendedChapter.order })
-                  : t('learnPath.startChapter', { n: recommendedChapter.order })}
-              </span>
-              <span className="flex-shrink-0 text-[11px] font-medium text-white/60">
-                ~{recommendedChapter.estimatedMinutes} min
+          {/* Chapter label + time */}
+          <div style={{ ...row, justifyContent: 'space-between', marginBottom: 14, position: 'relative' }}>
+            <span style={{
+              background: `${colors.brand.coral}22`, borderRadius: radius.lg,
+              padding: '4px 12px',
+              fontFamily: fonts.body, fontSize: 10, fontWeight: 700,
+              letterSpacing: '0.18em', textTransform: 'uppercase',
+              color: colors.brand.coral,
+            }}>
+              {continuePct > 0
+                ? t('learnPath.continueChapter', { n: recommendedChapter.order })
+                : t('learnPath.startChapter', { n: recommendedChapter.order })}
+            </span>
+            <span style={{ fontFamily: fonts.body, fontSize: 11, color: colors.text.tertiary, flexShrink: 0 }}>
+              ~{recommendedChapter.estimatedMinutes} min
+            </span>
+          </div>
+
+          {/* Title + subtitle */}
+          <h2 style={{ fontFamily: fonts.display, fontSize: 22, fontWeight: 600, color: colors.text.primary, lineHeight: 1.3, position: 'relative' }}>
+            {recommendedChapter.title}
+          </h2>
+          {recommendedChapter.subtitle && (
+            <p style={{ fontFamily: fonts.body, fontSize: 13, fontWeight: 500, color: colors.text.secondary, marginTop: 4, position: 'relative' }}>
+              {recommendedChapter.subtitle}
+            </p>
+          )}
+
+          {/* Goal — 2-line clamp */}
+          <p
+            className="line-clamp-2"
+            style={{ fontFamily: fonts.body, fontSize: 13, color: colors.text.tertiary, marginTop: 10, lineHeight: 1.55, position: 'relative' }}
+          >
+            {recommendedChapter.realLifeGoal}
+          </p>
+
+          {/* Progress */}
+          {continuePct > 0 && (
+            <div style={{ ...row, gap: 12, marginTop: 18, position: 'relative' }}>
+              <div style={{ flex: 1 }}>
+                <ProgressBar
+                  value={continuePct / 100}
+                  color={colors.brand.coral}
+                  trackColor={`${colors.brand.coral}22`}
+                  size="sm"
+                />
+              </div>
+              <span style={{ fontFamily: fonts.body, fontSize: 12, fontWeight: 700, color: colors.brand.coral, flexShrink: 0 }}>
+                {continuePct}%
               </span>
             </div>
+          )}
 
-            {/* Title */}
-            <h2 className="text-2xl font-black leading-tight tracking-tight text-white">
-              {recommendedChapter.title}
-            </h2>
-            {recommendedChapter.subtitle && (
-              <p className="mt-0.5 text-sm font-semibold text-white/70">
-                {recommendedChapter.subtitle}
-              </p>
-            )}
-
-            {/* Goal */}
-            <p className="mt-2.5 line-clamp-2 text-sm font-medium leading-5 text-white/65">
-              {recommendedChapter.realLifeGoal}
-            </p>
-
-            {/* Progress bar */}
-            {continuePct > 0 && (
-              <div className="mt-4 flex items-center gap-3">
-                <ProgressBar
-                  value={continuePct}
-                  className="h-1.5 flex-1 bg-white/20"
-                  barClassName="bg-white"
-                />
-                <span className="flex-shrink-0 text-xs font-black text-white/90">{continuePct}%</span>
-              </div>
-            )}
-
-            {/* CTA button */}
-            <button
-              type="button"
-              onClick={() => openChapter(recommendedChapter)}
-              className="mt-5 flex w-full items-center justify-center gap-2 rounded-2xl bg-white py-3.5 text-sm font-black text-indigo-700 shadow-md transition-all hover:bg-white/90 active:scale-[0.98]"
-            >
-              <Play size={14} fill="currentColor" />
-              {continuePct > 0 ? t('learnPath.continueLearning') : t('learnPath.startLearning')}
-            </button>
-          </div>
+          {/* CTA */}
+          <button
+            type="button"
+            onClick={() => openChapter(recommendedChapter)}
+            style={{
+              marginTop: 20, width: '100%', position: 'relative',
+              ...row, justifyContent: 'center', gap: 8,
+              background: colors.brand.coral, borderRadius: radius.lg,
+              padding: '13px 0', border: 'none', cursor: 'pointer',
+              fontFamily: fonts.body, fontSize: 14, fontWeight: 700, color: 'white',
+              boxShadow: `0 4px 20px ${colors.brand.coralGlow}`,
+            }}
+          >
+            <Play size={14} fill="currentColor" />
+            {continuePct > 0 ? t('learnPath.continueLearning') : t('learnPath.startLearning')}
+          </button>
         </section>
       ) : (
-        /* Level-complete card */
-        <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-emerald-500 to-teal-600 p-6 shadow-lg shadow-emerald-200/50 dark:shadow-emerald-900/30">
-          <div className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-white/10" />
-          <div className="pointer-events-none absolute -bottom-8 -left-6 h-28 w-28 rounded-full bg-teal-400/20" />
-          <div className="relative">
-            <span className="inline-flex items-center gap-1.5 rounded-xl bg-white/20 px-2.5 py-1 text-[10px] font-black uppercase tracking-widest text-white/90">
+        /* Level-complete card — mint/success */
+        <section style={{
+          background: `linear-gradient(145deg, ${colors.surface.s2} 0%, ${colors.surface.s1} 100%)`,
+          border: `1px solid ${colors.semantic.success}35`,
+          borderRadius: radius.sheet,
+          padding: 24, overflow: 'hidden', position: 'relative',
+        }}>
+          <div style={{ position: 'absolute', right: -20, top: -20, width: 130, height: 130, borderRadius: '50%', background: `${colors.semantic.success}15`, filter: 'blur(44px)', pointerEvents: 'none' }} />
+          <div style={{ position: 'relative' }}>
+            <span style={{ ...row, gap: 6, display: 'inline-flex', background: `${colors.semantic.success}20`, borderRadius: radius.lg, padding: '4px 12px', fontFamily: fonts.body, fontSize: 10, fontWeight: 700, letterSpacing: '0.18em', textTransform: 'uppercase', color: colors.semantic.success }}>
               <Trophy size={11} />
               {t('learnPath.levelComplete')}
             </span>
-            <h2 className="mt-2 text-2xl font-black tracking-tight text-white">
+            <h2 style={{ fontFamily: fonts.display, fontSize: 22, fontWeight: 600, color: colors.text.primary, marginTop: 10 }}>
               {CEFR_LEVEL_DETAILS[selectedLevel]?.label}
             </h2>
-            <p className="mt-1.5 text-sm font-medium text-white/75">{t('learnPath.levelClear')}</p>
-            <div className="mt-3 flex items-center gap-2 text-white/80">
+            <p style={{ fontFamily: fonts.body, fontSize: 13, color: colors.text.secondary, marginTop: 6 }}>
+              {t('learnPath.levelClear')}
+            </p>
+            <div style={{ ...row, gap: 8, marginTop: 12, color: colors.semantic.success }}>
               <CheckCircle2 size={15} />
-              <span className="text-sm font-black">
+              <span style={{ fontFamily: fonts.body, fontSize: 13, fontWeight: 700, color: colors.semantic.success }}>
                 {levelSummary.completed} {t('learnPath.chaptersCompleted')}
               </span>
             </div>
@@ -215,33 +259,29 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
         </section>
       )}
 
-      {/* ── Level selector + progress stats ── */}
-      <section className="overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <div className="p-4 pb-3">
-          <div className="mb-3">
-            <h4 className="text-sm font-black text-slate-700 dark:text-slate-200">
-              {t('learnPath.yourLevel')}
-            </h4>
-          </div>
+      {/* ── Level selector + progress strip ── */}
+      <section style={{ background: colors.surface.s1, border: `1px solid ${colors.line.soft}`, borderRadius: radius.sheet, overflow: 'hidden' }}>
+        <div style={{ padding: '16px 16px 12px' }}>
+          <p style={{ fontFamily: fonts.body, fontSize: 10, fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase', color: colors.text.tertiary, marginBottom: 12 }}>
+            {t('learnPath.yourLevel')}
+          </p>
           <LevelSelector selectedLevel={selectedLevel} onSelect={setSelectedLevel} />
         </div>
 
         {/* Level progress strip */}
-        <div className="flex items-center gap-4 border-t border-slate-50 px-5 py-3.5 dark:border-slate-800">
-          <div className="text-center">
-            <p className="text-xl font-black text-slate-900 dark:text-white">{levelSummary.pct}%</p>
-            <p className="text-[9px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
+        <div style={{ ...row, gap: 16, borderTop: `1px solid ${colors.line.soft}`, padding: '14px 20px' }}>
+          <div style={{ textAlign: 'center' }}>
+            <p style={{ fontFamily: fonts.mono, fontSize: 20, fontWeight: 600, color: colors.text.primary }}>{levelSummary.pct}%</p>
+            <p style={{ fontFamily: fonts.body, fontSize: 9, fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase', color: colors.text.tertiary }}>
               {t('learnPath.done')}
             </p>
           </div>
-          <ProgressBar
-            value={levelSummary.pct}
-            className="h-2 flex-1"
-            barClassName="bg-indigo-500"
-          />
-          <div className="text-center">
-            <p className="text-xl font-black text-slate-900 dark:text-white">{levelSummary.completed}</p>
-            <p className="text-[9px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
+          <div style={{ flex: 1 }}>
+            <ProgressBar value={levelSummary.pct / 100} color={colors.semantic.ai} size="sm" />
+          </div>
+          <div style={{ textAlign: 'center' }}>
+            <p style={{ fontFamily: fonts.mono, fontSize: 20, fontWeight: 600, color: colors.text.primary }}>{levelSummary.completed}</p>
+            <p style={{ fontFamily: fonts.body, fontSize: 9, fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase', color: colors.text.tertiary }}>
               {t('learnPath.ofChapters', { total: levelSummary.total })}
             </p>
           </div>
@@ -250,22 +290,22 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
 
       {/* ── Chapter list ── */}
       <div>
-        <h4 className="mb-3 text-sm font-black text-slate-700 dark:text-slate-200">
+        <p style={{ fontFamily: fonts.body, fontSize: 11, fontWeight: 700, letterSpacing: '0.18em', textTransform: 'uppercase', color: colors.text.tertiary, paddingLeft: 4, marginBottom: 10 }}>
           {t('learnPath.allChapters', { level: selectedLevel })}
-        </h4>
+        </p>
 
         {loading ? (
-          <div className="flex items-center justify-center rounded-3xl border border-slate-100 bg-white py-12 text-slate-400 dark:border-slate-800 dark:bg-slate-900">
-            <Loader2 size={24} className="animate-spin" />
+          <div style={{ ...row, justifyContent: 'center', background: colors.surface.s1, border: `1px solid ${colors.line.soft}`, borderRadius: radius.sheet, padding: '48px 0', color: colors.text.tertiary }}>
+            <Loader2 size={22} className="animate-spin" />
           </div>
         ) : chaptersForLevel.length === 0 ? (
-          <div className="rounded-3xl border border-dashed border-slate-200 bg-white p-6 text-center dark:border-slate-800 dark:bg-slate-900">
-            <p className="text-sm font-bold text-slate-500 dark:text-slate-400">
+          <div style={{ background: colors.surface.s1, border: `1px dashed ${colors.line.default}`, borderRadius: radius.sheet, padding: 24, textAlign: 'center' }}>
+            <p style={{ fontFamily: fonts.body, fontSize: 13, fontWeight: 600, color: colors.text.tertiary }}>
               {t('learnPath.noChaptersYet')}
             </p>
           </div>
         ) : (
-          <div className="overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <div style={{ background: colors.surface.s1, border: `1px solid ${colors.line.soft}`, borderRadius: radius.sheet, overflow: 'hidden' }}>
             {chaptersForLevel.map((chapter, i) => {
               const progress = progressMap.get(chapter.id);
               if (!progress) return null;
@@ -274,36 +314,46 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
               const isActive = progress.status === 'in_progress';
               const isRecommended = recommendedChapter?.id === chapter.id;
 
+              // Status circle colors
+              const circleStyle: CSSProperties = isDone
+                ? { background: colors.semantic.success, color: 'white' }
+                : isActive
+                ? { background: colors.brand.coral, color: 'white' }
+                : isLocked
+                ? { background: colors.surface.s3, border: `1px solid ${colors.line.default}`, color: colors.text.quaternary }
+                : { background: colors.surface.s1, border: `1px solid ${colors.line.default}`, color: colors.text.secondary };
+
+              // Row background tint
+              const rowBg = isDone
+                ? `${colors.semantic.success}08`
+                : isActive
+                ? `${colors.brand.coral}08`
+                : 'transparent';
+
               return (
                 <button
                   key={chapter.id}
                   type="button"
                   disabled={isLocked}
                   onClick={() => openChapter(chapter)}
-                  className={cn(
-                    'group flex w-full items-center gap-3.5 px-4 text-left transition-colors',
-                    i > 0 && 'border-t border-slate-50 dark:border-slate-800/60',
-                    isLocked
-                      ? 'cursor-not-allowed py-3.5 opacity-45'
-                      : 'py-3.5 hover:bg-slate-50 dark:hover:bg-slate-800/40',
-                    isDone && 'bg-emerald-50/40 hover:bg-emerald-50/60 dark:bg-emerald-950/10 dark:hover:bg-emerald-950/20',
-                    isActive && 'bg-indigo-50/60 hover:bg-indigo-50/80 dark:bg-indigo-950/20 dark:hover:bg-indigo-950/30',
-                  )}
+                  style={{
+                    display: 'flex', alignItems: 'center', gap: 14,
+                    width: '100%', padding: '14px 16px', textAlign: 'left',
+                    background: rowBg,
+                    borderTop: i > 0 ? `1px solid ${colors.line.soft}` : 'none',
+                    border: 'none',
+                    cursor: isLocked ? 'not-allowed' : 'pointer',
+                    opacity: isLocked ? 0.45 : 1,
+                  }}
                 >
                   {/* Status circle */}
-                  <span
-                    className={cn(
-                      'flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full text-[11px] font-black transition-transform',
-                      !isLocked && 'group-hover:scale-105',
-                      isDone
-                        ? 'bg-emerald-500 text-white shadow-sm shadow-emerald-200 dark:shadow-emerald-900/30'
-                        : isActive
-                        ? 'bg-indigo-500 text-white shadow-sm shadow-indigo-200 dark:shadow-indigo-900/30'
-                        : isLocked
-                        ? 'border-2 border-slate-200 bg-slate-100 text-slate-400 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-500'
-                        : 'border-2 border-slate-200 bg-white text-slate-600 shadow-sm dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400',
-                    )}
-                  >
+                  <span style={{
+                    ...row, justifyContent: 'center',
+                    width: 32, height: 32, flexShrink: 0,
+                    borderRadius: '50%',
+                    fontFamily: fonts.mono, fontSize: 11, fontWeight: 700,
+                    ...circleStyle,
+                  }}>
                     {isDone ? (
                       <CheckCircle2 size={14} strokeWidth={2.5} />
                     ) : isLocked ? (
@@ -314,56 +364,64 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
                   </span>
 
                   {/* Title + goal */}
-                  <div className="min-w-0 flex-1">
-                    <div className="flex items-center gap-2">
-                      <p
-                        className={cn(
-                          'truncate text-sm font-black',
-                          isLocked
-                            ? 'text-slate-400 dark:text-slate-600'
-                            : isDone
-                            ? 'text-slate-600 dark:text-slate-300'
-                            : 'text-slate-900 dark:text-white',
-                        )}
-                      >
+                  <div style={{ flex: 1, minWidth: 0 }}>
+                    <div style={{ ...row, gap: 8 }}>
+                      <p style={{
+                        fontFamily: fonts.body, fontSize: 14, fontWeight: 700,
+                        color: isLocked ? colors.text.quaternary : isDone ? colors.text.secondary : colors.text.primary,
+                        overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
+                      }}>
                         {chapter.title}
                       </p>
                       {isRecommended && !isLocked && (
-                        <span className="flex-shrink-0 rounded-full bg-indigo-100 px-2 py-0.5 text-[9px] font-black text-indigo-600 dark:bg-indigo-900/40 dark:text-indigo-300">
+                        <span style={{
+                          flexShrink: 0, borderRadius: radius.full, padding: '2px 8px',
+                          background: `${colors.brand.coral}22`,
+                          fontFamily: fonts.body, fontSize: 9, fontWeight: 700,
+                          letterSpacing: '0.1em', textTransform: 'uppercase',
+                          color: colors.brand.coral,
+                        }}>
                           {t('learnPath.next')}
                         </span>
                       )}
                     </div>
-                    <p className="mt-0.5 truncate text-[11px] font-medium text-slate-400 dark:text-slate-500">
+                    <p style={{
+                      fontFamily: fonts.body, fontSize: 11, color: colors.text.tertiary, marginTop: 2,
+                      overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
+                    }}>
                       {chapter.realLifeGoal}
                     </p>
-                    {/* Inline progress bar for in-progress chapters */}
                     {isActive && (
-                      <ProgressBar
-                        value={progress.completionPercent}
-                        className="mt-1.5 h-1 bg-indigo-100 dark:bg-indigo-950/50"
-                        barClassName="bg-indigo-500"
-                      />
+                      <div style={{ marginTop: 6 }}>
+                        <ProgressBar
+                          value={progress.completionPercent / 100}
+                          color={colors.brand.coral}
+                          trackColor={`${colors.brand.coral}18`}
+                          size="xs"
+                        />
+                      </div>
                     )}
                   </div>
 
                   {/* Right indicator */}
-                  <div className="flex flex-shrink-0 items-center gap-2">
+                  <div style={{ ...row, gap: 8, flexShrink: 0 }}>
                     {isDone && (
-                      <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-black text-emerald-600 dark:bg-emerald-900/30 dark:text-emerald-400">
+                      <span style={{
+                        borderRadius: radius.full, padding: '2px 8px',
+                        background: `${colors.semantic.success}20`,
+                        fontFamily: fonts.body, fontSize: 10, fontWeight: 700,
+                        color: colors.semantic.success,
+                      }}>
                         {t('chapterDetail.done')}
                       </span>
                     )}
                     {isActive && (
-                      <span className="text-[11px] font-black text-indigo-600 dark:text-indigo-400">
+                      <span style={{ fontFamily: fonts.mono, fontSize: 11, fontWeight: 600, color: colors.brand.coral }}>
                         {progress.completionPercent}%
                       </span>
                     )}
                     {!isLocked && (
-                      <ArrowRight
-                        size={14}
-                        className="text-slate-300 transition-transform group-hover:translate-x-0.5 dark:text-slate-600"
-                      />
+                      <ArrowRight size={14} style={{ color: colors.text.tertiary }} />
                     )}
                   </div>
                 </button>
@@ -373,20 +431,29 @@ export function LearnPathPage({ setView, onShowGrammarBrowser }: LearnPathPagePr
         )}
       </div>
 
-      {/* ── Weak topics card ── */}
+      {/* ── Weak topics ── */}
       {weakTopics.length > 0 && (
-        <section className="rounded-3xl border border-amber-100 bg-amber-50/60 p-4 dark:border-amber-900/30 dark:bg-amber-950/10">
-          <div className="mb-3 flex items-center gap-2">
-            <AlertCircle size={15} className="flex-shrink-0 text-amber-500" />
-            <p className="text-xs font-black uppercase tracking-widest text-amber-700 dark:text-amber-400">
+        <section style={{
+          background: `${colors.semantic.attention}0A`,
+          border: `1px solid ${colors.semantic.attention}30`,
+          borderRadius: radius.xl, padding: 16,
+        }}>
+          <div style={{ ...row, gap: 8, marginBottom: 12 }}>
+            <AlertCircle size={15} style={{ color: colors.semantic.attention, flexShrink: 0 }} />
+            <p style={{ fontFamily: fonts.body, fontSize: 10, fontWeight: 700, letterSpacing: '0.18em', textTransform: 'uppercase', color: colors.semantic.attention }}>
               {t('learnPath.needsReview')}
             </p>
           </div>
-          <div className="flex flex-wrap gap-2">
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
             {weakTopics.map((wt) => (
               <span
                 key={wt.id}
-                className="rounded-xl border border-amber-200 bg-white px-3 py-1.5 text-xs font-bold text-amber-700 dark:border-amber-900/40 dark:bg-slate-900 dark:text-amber-400"
+                style={{
+                  borderRadius: radius.lg, border: `1px solid ${colors.semantic.attention}30`,
+                  background: colors.surface.s2, padding: '5px 12px',
+                  fontFamily: fonts.body, fontSize: 12, fontWeight: 600,
+                  color: colors.semantic.attention,
+                }}
               >
                 {wt.title}
               </span>

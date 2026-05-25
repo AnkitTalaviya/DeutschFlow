@@ -1,5 +1,5 @@
 import { CEFR_LEVELS } from '../../data/cefrLevels';
-import { cn } from '../../lib/utils';
+import { colors, fonts, radius } from '../../lib/theme/tokens';
 import type { CEFRLevel } from '../../types';
 
 interface LevelSelectorProps {
@@ -9,25 +9,35 @@ interface LevelSelectorProps {
 
 export function LevelSelector({ selectedLevel, onSelect }: LevelSelectorProps) {
   return (
-    <div className="flex gap-2 overflow-x-auto pb-1 scrollbar-hide" role="tablist" aria-label="CEFR levels">
-      {CEFR_LEVELS.map((level) => (
-        <button
-          key={level}
-          type="button"
-          role="tab"
-          aria-selected={selectedLevel === level}
-          onClick={() => onSelect(level)}
-          className={cn(
-            'min-w-14 flex-shrink-0 rounded-2xl px-4 py-2 text-xs font-black transition-colors',
-            selectedLevel === level
-              ? 'bg-slate-900 text-white shadow-sm dark:bg-white dark:text-slate-950'
-              : 'bg-white text-slate-500 hover:text-slate-900 dark:bg-slate-900 dark:text-slate-400 dark:hover:text-white',
-          )}
-        >
-          {level}
-        </button>
-      ))}
+    <div
+      style={{ display: 'flex', gap: 8, overflowX: 'auto', paddingBottom: 4 }}
+      role="tablist"
+      aria-label="CEFR levels"
+    >
+      {CEFR_LEVELS.map((level) => {
+        const active = selectedLevel === level;
+        return (
+          <button
+            key={level}
+            type="button"
+            role="tab"
+            aria-selected={active}
+            onClick={() => onSelect(level)}
+            style={{
+              minWidth: 52, flexShrink: 0,
+              borderRadius: radius.xl, padding: '7px 14px',
+              fontFamily: fonts.mono, fontSize: 12, fontWeight: 600,
+              background: active ? colors.brand.coral : colors.surface.s3,
+              color: active ? 'white' : colors.text.secondary,
+              border: `1px solid ${active ? 'transparent' : colors.line.soft}`,
+              cursor: 'pointer',
+              transition: 'background 200ms ease, color 200ms ease',
+            }}
+          >
+            {level}
+          </button>
+        );
+      })}
     </div>
   );
 }
-
