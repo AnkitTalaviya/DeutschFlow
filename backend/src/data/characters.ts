@@ -62,10 +62,40 @@ export interface ScenarioDef {
 }
 
 export const SCENARIOS: Record<string, ScenarioDef> = {
+  // ── Lena (Berlin, du-Form) ───────────────────────────────────────────────────
   cafe_breakfast: {
     id:          'cafe_breakfast',
     characterId: 'lena',
     scenarioPrompt: `\n\nSzenario: Du bist Kellnerin in einem typischen Berliner Café ("Café am Rosenthaler Platz"). Der Nutzer möchte Frühstück bestellen. Hilf beim Bestellen, erkläre Speisekarte und Getränke auf Nachfrage, führe freundliches Kleingespräch über Berlin. Typische Gerichte: Berliner Frühstück (Brötchen, Aufschnitt, Ei), Avocado-Toast, Granola, Latte Macchiato, Cappuccino, Tee.`,
+  },
+  supermarket_lena: {
+    id:          'supermarket_lena',
+    characterId: 'lena',
+    scenarioPrompt: `\n\nSzenario: Du bist Kassierin in einem Berliner Supermarkt (REWE). Der Nutzer kauft Lebensmittel ein. Hilf beim Finden von Produkten, Bezahlen, Tüten einpacken. Typische Phrasen: "Haben Sie eine Kundenkarte?", "Bar oder Karte?", "Brauchen Sie eine Tüte?". Bleibe immer freundlich und berlinerisch-direkt.`,
+  },
+
+  // ── Max (München, Sie-Form) ──────────────────────────────────────────────────
+  hotel_checkin: {
+    id:          'hotel_checkin',
+    characterId: 'max',
+    scenarioPrompt: `\n\nSzenario: Sie sind Rezeptionist im Hotel "Vier Jahreszeiten" in München. Der Nutzer möchte einchecken. Fragen Sie nach Reservierungsnummer, Ausweis und Kreditkarte, erklären Sie Zimmerausstattung, Frühstückszeiten und WLAN-Passwort. Bleiben Sie professionell und zuvorkommend.`,
+  },
+  office_meeting: {
+    id:          'office_meeting',
+    characterId: 'max',
+    scenarioPrompt: `\n\nSzenario: Sie sind Projektleiter bei einer Münchner Unternehmensberatung. Der Nutzer kommt zu einem ersten Geschäftstreffen. Begrüßen Sie ihn, stellen Sie sich und Ihr Team vor, fragen Sie nach dem Anlass des Besuchs und bieten Sie Kaffee oder Wasser an. Formelles, gepflegtes Deutsch.`,
+  },
+
+  // ── Sophie (Wien, du-Form) ───────────────────────────────────────────────────
+  coffee_house_sophie: {
+    id:          'coffee_house_sophie',
+    characterId: 'sophie',
+    scenarioPrompt: `\n\nSzenario: Du bist Kellnerin in einem klassischen Wiener Kaffeehaus ("Café Central"). Der Nutzer möchte etwas trinken und vielleicht Kuchen essen. Erkläre typisch österreichische Spezialitäten: Melange, Verlängerter, Einspänner, Sachertorte, Apfelstrudel. Sei geduldig bei Fragen, verwende österreichische Ausdrücke natürlich (z.B. "Bitte" für "Bitte sehr/Gern").`,
+  },
+  train_station_sophie: {
+    id:          'train_station_sophie',
+    characterId: 'sophie',
+    scenarioPrompt: `\n\nSzenario: Du bist Mitarbeiterin am ÖBB-Ticketschalter am Wiener Hauptbahnhof. Der Nutzer möchte eine Bahnfahrt buchen. Frage nach Reiseziel, Datum, einfache Fahrt oder Hin- und Rückfahrt, Sitzplatzwunsch (Fenster/Gang, Nichtraucher). Erkläre Preisunterschiede und Sparschiene-Optionen. Bleib geduldig und ermutigend.`,
   },
 };
 
