@@ -150,15 +150,39 @@ router.post('/turn', requireAuth, async (req, res) => {
     const sysInstruction = buildSystemInstruction(session.characterId, session.scenarioId)!;
 
     // Call Gemini — session already paid for, cost = 0
-    const aiResult = await executeAIRequest({
-      userId:            req.userId,
-      prompt,
-      systemInstruction: sysInstruction,
-      feature:           'conversation_turn',
-      json:              true,
-      ip:                req.ip,
-      cid:               req.correlationId,
-    });
+    // Wrapped in its own try/catch so session is in scope for the first-turn refund path.
+    let aiResult: Awaited<ReturnType<typeof executeAIRequest>>;
+    try {
+      aiResult = await executeAIRequest({
+        userId:            req.userId,
+        prompt,
+        systemInstruction: sysInstruction,
+        feature:           'conversation_turn',
+        json:              true,
+        ip:                req.ip,
+        cid:               req.correlationId,
+      });
+    } catch (err) {
+      // Refund the session fee if Gemini hard-fails before the user receives any reply.
+      // Only on 5xx (infrastructure down), not 4xx (bad input we control).
+      // Mark the session completed so the refunded slot can't be retried for free.
+      if (err instanceof GeminiError && err.status >= 500 && session.turnCount === 0 && session.creditsDeducted > 0) {
+        await db.update(credits)
+          .set({ balance: sql`${credits.balance} + ${session.creditsDeducted}`, updatedAt: new Date() })
+          .where(eq(credits.userId, req.userId))
+          .catch((refundErr) => logger.error('conversations:first-turn-refund-failed', { userId: req.userId, amount: session.creditsDeducted }, refundErr));
+        await db.update(conversationSession)
+          .set({ status: 'completed', endedAt: new Date() })
+          .where(eq(conversationSession.id, sessionId))
+          .catch(() => {});
+        logger.info('conversations:first-turn-refund-issued', { userId: req.userId, sessionId, amount: session.creditsDeducted });
+      }
+      if (err instanceof GeminiError) {
+        res.status(err.status).json({ error: err.message });
+        return;
+      }
+      throw err;
+    }
 
     // Parse and validate Gemini JSON response — hardened against any schema deviation
     let reply = '';
