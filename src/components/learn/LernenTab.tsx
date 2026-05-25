@@ -1,0 +1,81 @@
+import { AppView } from '../../types';
+import { colors, fonts, radius, motion } from '../../lib/theme/tokens';
+import { LearnPathPage } from './LearnPathPage';
+
+interface LernenTabProps {
+  setView: (view: AppView) => void;
+  onShowGrammarBrowser: () => void;
+}
+
+export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
+  return (
+    <div>
+      {/* Persistent dictionary search bar */}
+      <button
+        onClick={() => setView('dictionary')}
+        aria-label="Search dictionary"
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          gap: 10,
+          width: '100%',
+          padding: '10px 14px',
+          marginBottom: 10,
+          background: colors.surface.s1,
+          border: `1px solid ${colors.line.soft}`,
+          borderRadius: radius.xl,
+          cursor: 'text',
+          textAlign: 'left',
+        }}
+      >
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke={colors.text.tertiary} strokeWidth={2} strokeLinecap="round">
+          <circle cx="11" cy="11" r="8" />
+          <path d="M21 21l-4.35-4.35" />
+        </svg>
+        <span style={{ fontFamily: fonts.body, fontSize: 14, color: colors.text.tertiary, fontWeight: 400 }}>
+          Search dictionary…
+        </span>
+      </button>
+
+      {/* SRS review entry — Study/SRS folds into Lernen per nav decision */}
+      <button
+        onClick={() => setView('srs')}
+        aria-label="Start SRS review"
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          width: '100%',
+          padding: '12px 16px',
+          marginBottom: 20,
+          background: `linear-gradient(135deg, ${colors.surface.s2} 0%, ${colors.surface.s1} 100%)`,
+          border: `1px solid ${colors.line.default}`,
+          borderRadius: radius.xl,
+          cursor: 'pointer',
+          textAlign: 'left',
+          transition: `opacity ${motion.duration.micro} ${motion.easing.standard}`,
+        }}
+      >
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke={colors.semantic.ai} strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
+            <path d="M12 2a3 3 0 013 3v5a3 3 0 01-6 0V5a3 3 0 013-3z" />
+            <path d="M9 21H7a2 2 0 01-2-2v-1a5 5 0 015-5h4a5 5 0 015 5v1a2 2 0 01-2 2h-2" />
+          </svg>
+          <div>
+            <div style={{ fontFamily: fonts.body, fontSize: 13, fontWeight: 600, color: colors.text.primary }}>
+              Vokabeln üben
+            </div>
+            <div style={{ fontFamily: fonts.body, fontSize: 11, color: colors.text.tertiary, marginTop: 1 }}>
+              Spaced repetition review
+            </div>
+          </div>
+        </div>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={colors.text.tertiary} strokeWidth={2} strokeLinecap="round">
+          <path d="M9 18l6-6-6-6" />
+        </svg>
+      </button>
+
+      <LearnPathPage setView={setView} onShowGrammarBrowser={onShowGrammarBrowser} />
+    </div>
+  );
+}

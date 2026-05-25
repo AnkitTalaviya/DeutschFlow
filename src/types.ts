@@ -158,6 +158,7 @@ export type AppView =
   | 'grammar-topic'
   | 'grammar-quiz'
   | 'srs'
+  | 'sprechen'
   | 'profile'
   | 'billing'
   | 'credits'

@@ -17,6 +17,8 @@ import { Profile } from './components/Profile';
 import { QRScannerPage } from './components/social/QRScannerPage';
 import { LearningPath } from './components/LearningPath';
 import { LearnPathPage } from './components/learn/LearnPathPage';
+import { LernenTab } from './components/learn/LernenTab';
+import { SprechenPlaceholder } from './components/sprechen/SprechenPlaceholder';
 import { GrammarTopicPage } from './components/grammar/GrammarTopicPage';
 import { GrammarQuizPage } from './components/grammar/GrammarQuizPage';
 import { StarredVocab } from './components/StarredVocab';
@@ -350,9 +352,11 @@ function MainLayout() {
             </div>
           </div>
         );
+      case 'sprechen':
+        return <SprechenPlaceholder />;
       case 'learn':
         return (
-          <LearnPathPage
+          <LernenTab
             setView={setView}
             onShowGrammarBrowser={() => setView('grammar-browser')}
           />

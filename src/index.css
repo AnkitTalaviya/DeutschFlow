@@ -9,10 +9,54 @@
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
   --font-serif: "Cormorant Garamond", Georgia, serif;
 
+  /* ── DeutschFlow design-system fonts (Phase 1) ── */
+  --font-display: "Fraunces", "Times New Roman", serif;
+  --font-body: "General Sans", -apple-system, system-ui, sans-serif;
+
   /* ── Brand colors ─────────────────────────────────────────────── */
   --color-brand-navy: #0E2547;
   --color-brand-gold: #C9A24E;
   --color-brand-cream: #FAF6EC;
+
+  /* ── DeutschFlow color tokens (Phase 1) — df- prefix, no conflicts ── */
+  /* Background */
+  --color-df-bg:      #0B0B0F;
+  --color-df-bg-warm: #0E0D0C;
+  /* Surfaces */
+  --color-df-s1: #15151B;
+  --color-df-s2: #1C1C24;
+  --color-df-s3: #26262F;
+  --color-df-s4: #33333E;
+  /* Lines */
+  --color-df-line:      #2A2A33;
+  --color-df-line-soft: #1F1F27;
+  /* Text */
+  --color-df-tx:  #F4F4F7;
+  --color-df-tx2: #C8C8D0;
+  --color-df-tx3: #9999A3;
+  --color-df-tx4: #5C5C68;
+  --color-df-tx5: #3A3A44;
+  /* Brand — coral */
+  --color-df-coral:     #FF6B47;
+  --color-df-coral-dim: #C95237;
+  /* Semantic */
+  --color-df-mint:    #6BE2B5;
+  --color-df-mint-dim:#3FA47C;
+  --color-df-amber:   #FFB23E;
+  --color-df-indigo:  #7B8CFF;
+  --color-df-rose:    #FF7A8A;
+  /* German gender (critical — use everywhere a noun appears) */
+  --color-df-der: #7B8CFF;
+  --color-df-die: #FF7A8A;
+  --color-df-das: #6BE2B5;
+  /* Light theme */
+  --color-df-light-bg: #FBF8F3;
+  --color-df-light-s1: #FFFFFF;
+  --color-df-light-s2: #F2EDE4;
+  --color-df-light-line: #E6DFD3;
+  --color-df-light-tx:  #1A1814;
+  --color-df-light-tx2: #6B665C;
+  --color-df-light-tx3: #9A9488;
 
   /* ── Remap indigo scale → brand navy (default accent) ─────────── */
   --color-indigo-50:  #f0f3f9;
