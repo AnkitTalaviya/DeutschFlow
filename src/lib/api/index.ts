@@ -20,6 +20,8 @@ export interface UserProfile {
   dailyGoal: number;
   theme: 'system' | 'light' | 'dark';
   uiLang: 'en' | 'de';
+  showOnLeaderboard: boolean;
+  onboardingCompleted: boolean;
   createdAt: string;
   updatedAt: string;
 }

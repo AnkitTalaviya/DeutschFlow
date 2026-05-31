@@ -6,6 +6,8 @@ import { srsApi } from '../lib/api/index';
 import { useAuth } from '../hooks/useAuth';
 import { SRSItem, AppView } from '../types';
 import { cn } from '../lib/utils';
+import { GenderChip } from './ui';
+import { resolveArticle } from '../lib/srs/defaults';
 
 export function StarredVocab({ setView, onBack }: { setView: (view: AppView) => void; onBack?: () => void }) {
   const { t } = useTranslation();
@@ -127,7 +129,8 @@ export function StarredVocab({ setView, onBack }: { setView: (view: AppView) => 
                 className="bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 p-5 rounded-3xl shadow-sm group hover:border-indigo-200 dark:hover:border-slate-700 transition-all flex items-center justify-between gap-4"
               >
                 <div className="space-y-1 flex-1">
-                  <div className="flex items-center gap-3">
+                  <div className="flex items-center gap-2 flex-wrap">
+                    {(() => { const a = resolveArticle(item); return a ? <GenderChip article={a} size="sm" /> : null; })()}
                     <h4 className="text-xl font-black text-slate-900 dark:text-white italic tracking-tight">{item.word}</h4>
                     {item.pronunciation && (
                       <span className="text-[9px] font-bold text-slate-400 uppercase tracking-widest italic">{item.pronunciation}</span>

@@ -23,28 +23,28 @@ export function NotificationsPanel({
   const unreadNotifications = notifications.filter((notification) => !notification.read);
 
   return (
-    <div className="fixed inset-0 z-[95] flex items-start justify-center bg-slate-950/45 p-3 pt-[calc(env(safe-area-inset-top)+4rem)] backdrop-blur-sm sm:items-center sm:pt-3">
+    <div className="fixed inset-0 z-[95] flex items-start justify-center bg-black/50 p-3 pt-[calc(env(safe-area-inset-top)+4rem)] backdrop-blur-sm sm:items-center sm:pt-3">
       <motion.section
         initial={{ y: -24, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         exit={{ y: -24, opacity: 0 }}
-        className="max-h-[82dvh] w-full max-w-md overflow-hidden rounded-[2rem] border border-slate-100 bg-slate-50 shadow-2xl dark:border-slate-800 dark:bg-slate-950"
+        className="max-h-[82dvh] w-full max-w-md overflow-hidden rounded-[2rem] border border-df-line-soft bg-df-s1 shadow-2xl"
       >
-        <header className="flex items-center justify-between border-b border-slate-100 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+        <header className="flex items-center justify-between border-b border-df-line-soft bg-df-s2 p-4">
           <div>
             <p className="text-[10px] font-black uppercase tracking-[0.22em] text-indigo-500">{t('social.notifications')}</p>
-            <h2 className="text-lg font-black text-slate-900 dark:text-white">{t('social.socialActivity')}</h2>
+            <h2 className="text-lg font-black text-df-tx">{t('social.socialActivity')}</h2>
           </div>
           <div className="flex items-center gap-2">
             <button
               type="button"
               onClick={() => void markAllRead()}
-              className="rounded-2xl bg-slate-100 p-2.5 text-slate-500 dark:bg-slate-800 dark:text-slate-300"
+              className="rounded-2xl bg-df-s3 p-2.5 text-df-tx3"
               aria-label={t('social.markAllRead')}
             >
               <CheckCheck size={17} />
             </button>
-            <button type="button" onClick={onClose} className="rounded-2xl bg-slate-100 p-2.5 text-slate-500 dark:bg-slate-800 dark:text-slate-300">
+            <button type="button" onClick={onClose} className="rounded-2xl bg-df-s3 p-2.5 text-df-tx3">
               <X size={17} />
             </button>
           </div>
@@ -54,7 +54,7 @@ export function NotificationsPanel({
           {loading ? (
             <div className="space-y-2">
               {[0, 1, 2].map((index) => (
-                <div key={index} className="h-20 animate-pulse rounded-2xl bg-white dark:bg-slate-900" />
+                <div key={index} className="h-20 animate-pulse rounded-2xl bg-df-s2" />
               ))}
             </div>
           ) : error ? (
@@ -81,7 +81,7 @@ export function NotificationsPanel({
                     onClose();
                   }}
                   title={isGameReaction ? notification.message : undefined}
-                  className="flex w-full items-center gap-3 rounded-2xl bg-white p-3 text-left shadow-sm dark:bg-slate-900"
+                  className="flex w-full items-center gap-3 rounded-2xl bg-df-s2 p-3 text-left shadow-sm"
                 >
                   {isGameNotif ? (
                     <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-[#0E2547]">
@@ -97,8 +97,8 @@ export function NotificationsPanel({
                     />
                   )}
                   <div className="min-w-0 flex-1">
-                    <p className="wrap-anywhere text-sm font-bold text-slate-800 dark:text-slate-100">{notification.message}</p>
-                    <p className="mt-1 text-[10px] font-black uppercase tracking-widest text-slate-400">
+                    <p className="wrap-anywhere text-sm font-bold text-df-tx2">{notification.message}</p>
+                    <p className="mt-1 text-[10px] font-black uppercase tracking-widest text-df-tx4">
                       {notification.type === 'mutual_follow'
                         ? t('social.mutualFollow')
                         : isGameReaction
@@ -121,9 +121,9 @@ export function NotificationsPanel({
 
 function EmptyNotifications({ message }: { message: string }) {
   return (
-    <div className="rounded-[1.5rem] border border-dashed border-slate-200 bg-white p-8 text-center dark:border-slate-800 dark:bg-slate-900">
-      <Bell size={34} className="mx-auto text-slate-300 dark:text-slate-700" />
-      <p className="mt-3 text-sm font-bold text-slate-500 dark:text-slate-400">{message}</p>
+    <div className="rounded-[1.5rem] border border-dashed border-df-line-soft bg-df-s2 p-8 text-center">
+      <Bell size={34} className="mx-auto text-df-tx4" />
+      <p className="mt-3 text-sm font-bold text-df-tx3">{message}</p>
     </div>
   );
 }

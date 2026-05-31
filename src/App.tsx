@@ -48,8 +48,10 @@ import { applyThemePreference, getStoredThemePreference } from './lib/preference
 import { parseInviteTarget } from './lib/social/inviteService';
 import { findUserByInviteTarget } from './lib/social/userSearchService';
 import { OnboardingFlow } from './components/onboarding/OnboardingFlow';
+import { userApi } from './lib/api/index';
 import { SplashScreen } from './components/SplashScreen';
-import { LogIn, ArrowLeft } from 'lucide-react';
+import { LogIn, ArrowLeft, WifiOff } from 'lucide-react';
+import { useOfflineStatus } from './hooks/useOfflineStatus';
 import logo from './assets/icon-mark.svg?url';
 import { motion, AnimatePresence } from 'motion/react';
 import { InstallAppButton } from './components/InstallAppButton';
@@ -83,7 +85,7 @@ function Landing() {
   };
 
   return (
-    <div className="min-h-dvh bg-white dark:bg-slate-950 flex flex-col items-center justify-center p-6 sm:p-8 space-y-12 text-center w-full max-w-lg mx-auto overflow-hidden transition-colors duration-300">
+    <div className="min-h-dvh bg-df-bg flex flex-col items-center justify-center p-6 sm:p-8 space-y-12 text-center w-full max-w-lg mx-auto overflow-hidden transition-colors duration-300">
       <div className="space-y-6">
         <motion.div
           initial={{ scale: 0.5, opacity: 0 }}
@@ -93,10 +95,10 @@ function Landing() {
           <img src={logo} alt="DeutschFlow AI" className="w-full h-full object-contain dark:brightness-0 dark:invert" />
         </motion.div>
         <div className="space-y-2">
-          <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">
+          <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-df-tx leading-tight">
             DeutschFlow <span className="text-[#C9A24E]">AI</span>
           </h1>
-          <p className="text-lg sm:text-xl font-medium text-slate-400 dark:text-slate-500">
+          <p className="text-lg sm:text-xl font-medium text-df-tx3">
             Advanced German learning, simplified.
           </p>
         </div>
@@ -111,22 +113,22 @@ function Landing() {
         <button
           onClick={handleSignIn}
           disabled={loading}
-          className="w-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 hover:bg-black dark:hover:bg-slate-100 disabled:bg-slate-200 dark:disabled:bg-slate-800 p-5 rounded-3xl font-black text-lg flex items-center justify-center space-x-3 transition-all active:scale-95 shadow-xl shadow-slate-200 dark:shadow-none"
+          className="w-full bg-df-tx text-df-bg hover:opacity-90 disabled:bg-df-s3 disabled:text-df-tx4 p-5 rounded-3xl font-black text-lg flex items-center justify-center space-x-3 transition-all active:scale-95 shadow-xl"
         >
           <LogIn size={24} />
           <span>{loading ? 'Entering...' : 'Get Started'}</span>
         </button>
-        {(error || authError) && <p className="text-red-500 text-sm font-medium text-center">{error || authError}</p>}
+        {(error || authError) && <p className="text-[#FF7A8A] text-sm font-medium text-center">{error || authError}</p>}
         <InstallAppButton variant="landing" />
-        <p className="text-xs font-bold text-slate-300 dark:text-slate-700 uppercase tracking-[0.2em]">
+        <p className="text-xs font-bold text-df-tx4 uppercase tracking-[0.2em]">
           Sign in with Google to sync progress
         </p>
       </motion.div>
 
       <div className="absolute bottom-12 left-0 right-0 flex justify-center space-x-12 opacity-30 grayscale pointer-events-none">
-        <span className="text-2xl font-black italic">A1</span>
-        <span className="text-2xl font-black italic">B2</span>
-        <span className="text-2xl font-black italic">C1</span>
+        <span className="text-2xl font-black italic text-df-tx">A1</span>
+        <span className="text-2xl font-black italic text-df-tx">B2</span>
+        <span className="text-2xl font-black italic text-df-tx">C1</span>
       </div>
     </div>
   );
@@ -142,6 +144,7 @@ function MainLayout() {
   const viewRef = useRef<AppView>('dashboard');
 
   const ls = useLearningSession();
+  const { isOffline } = useOfflineStatus();
   const { challenges, dismissChallenge } = useGameChallenges();
   const { toast: gameToast, dismissToast: dismissGameToast } = useGameToast();
   const [resultModal, setResultModal] = useState<ChallengeResultData | null>(null);
@@ -275,6 +278,9 @@ function MainLayout() {
   const completeOnboarding = useCallback(async () => {
     if (profile) {
       localStorage.setItem(`df:onboarding:${profile.id}`, 'done');
+      await userApi.updateMe({ onboardingCompleted: true } as Parameters<typeof userApi.updateMe>[0]).catch((err) => {
+        console.warn('onboarding DB write failed:', err);
+      });
     }
     setIsOnboarding(false);
   }, [profile]);
@@ -391,6 +397,23 @@ function MainLayout() {
 
   return (
     <div className="bg-slate-50 dark:bg-slate-950 min-h-dvh overflow-x-hidden relative text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
+      <AnimatePresence>
+        {isOffline && (
+          <motion.div
+            key="offline-banner"
+            initial={{ y: -48, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            exit={{ y: -48, opacity: 0 }}
+            transition={{ duration: 0.2 }}
+            className="fixed inset-x-0 top-0 z-[210] flex items-center justify-center gap-2 bg-[#FFB23E] px-4 py-2 text-[11px] font-black uppercase tracking-widest text-slate-950"
+            style={{ paddingTop: 'calc(env(safe-area-inset-top) + 0.5rem)' }}
+            aria-live="polite"
+          >
+            <WifiOff size={12} />
+            No internet — some features are unavailable
+          </motion.div>
+        )}
+      </AnimatePresence>
       <main
         className={cn(
           'max-w-4xl mx-auto px-4 pt-[calc(env(safe-area-inset-top)+1rem)] sm:px-6',

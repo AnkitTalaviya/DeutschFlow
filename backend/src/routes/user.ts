@@ -64,13 +64,15 @@ router.get('/me', requireAuth, async (req, res) => {
 // ── PATCH /api/user/me — update profile settings ─────────────────────────────
 
 const UpdateSchema = z.object({
-  displayName: z.string().min(1).max(50).optional(),
-  username:    z.string().min(2).max(32).regex(/^[a-z0-9_]+$/).optional(),
-  photoURL:    z.string().url().optional(),
-  level:       z.enum(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']).optional(),
-  dailyGoal:   z.number().int().min(5).max(100).optional(),
-  theme:       z.enum(['system', 'light', 'dark']).optional(),
-  uiLang:      z.enum(['en', 'de']).optional(),
+  displayName:       z.string().min(1).max(50).optional(),
+  username:          z.string().min(2).max(32).regex(/^[a-z0-9_]+$/).optional(),
+  photoURL:          z.string().url().optional(),
+  level:             z.enum(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']).optional(),
+  dailyGoal:         z.number().int().min(5).max(100).optional(),
+  theme:             z.enum(['system', 'light', 'dark']).optional(),
+  uiLang:            z.enum(['en', 'de']).optional(),
+  showOnLeaderboard:  z.boolean().optional(),
+  onboardingCompleted: z.boolean().optional(),
 });
 
 router.patch('/me', requireAuth, async (req, res) => {
@@ -172,6 +174,7 @@ router.get('/leaderboard', requireAuth, async (req, res) => {
     })
       .from(profile)
       .leftJoin(userStreak, eq(userStreak.userId, profile.id))
+      .where(eq(profile.showOnLeaderboard, true))
       .orderBy(desc(profile.xp))
       .limit(50);
 

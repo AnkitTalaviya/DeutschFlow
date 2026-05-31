@@ -120,6 +120,21 @@ export function stripArticleFromWord(word: string) {
   return normalizeWhitespace(word).replace(/^(der|die|das)\s+/i, '');
 }
 
+/**
+ * Resolve a display article for a vocab item, applying the three-tier rule:
+ *   1. card.article (der/die/das)  — authoritative, set when card was created
+ *   2. inferArticleFromWord(word)   — regex fallback for "die Bäckerei" style words
+ *   3. null                         — no article (conversation cards, verbs, etc.)
+ */
+export function resolveArticle(
+  item: { article?: FlashcardArticle | null; word: string },
+): 'der' | 'die' | 'das' | null {
+  const a = normalizeArticle(item.article);
+  if (a) return a;
+  const fallback = inferArticleFromWord(item.word);
+  return fallback || null;
+}
+
 export function buildDisplayWord(word: string, article?: string | null) {
   const cleanWord = normalizeWhitespace(word);
   const cleanArticle = normalizeArticle(article);

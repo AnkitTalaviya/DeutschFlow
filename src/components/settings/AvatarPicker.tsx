@@ -412,7 +412,7 @@ function VisualOptionPicker({
 }) {
   return (
     <div className="space-y-2">
-      <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">{label}</p>
+      <p className="text-[10px] font-black uppercase tracking-[0.2em] text-df-tx4">{label}</p>
       <div className="grid grid-cols-4 gap-2 sm:grid-cols-6">
         {options.map((option) => (
           <button
@@ -423,10 +423,10 @@ function VisualOptionPicker({
             aria-pressed={value === option.value}
             title={option.label}
             className={cn(
-              'relative aspect-square overflow-hidden rounded-2xl border-2 bg-slate-50 transition-all hover:-translate-y-0.5 dark:bg-slate-950',
+              'relative aspect-square overflow-hidden rounded-2xl border-2 bg-df-s2 transition-all hover:-translate-y-0.5',
               value === option.value
-                ? 'border-indigo-600 shadow-lg shadow-indigo-200 dark:shadow-indigo-900/40'
-                : 'border-slate-200 hover:border-slate-400 dark:border-slate-700 dark:hover:border-slate-500',
+                ? 'border-indigo-600 shadow-lg shadow-indigo-600/25'
+                : 'border-df-line hover:border-df-tx3',
             )}
           >
             <img
@@ -461,7 +461,7 @@ function ColorPicker({
 }) {
   return (
     <div className="space-y-2">
-      <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">{label}</p>
+      <p className="text-[10px] font-black uppercase tracking-[0.2em] text-df-tx4">{label}</p>
       <div className="flex flex-wrap gap-2">
         {options.map((option) => (
           <button
@@ -472,8 +472,8 @@ function ColorPicker({
             className={cn(
               'h-8 w-8 rounded-xl border-2 shadow-sm transition-transform hover:scale-105',
               value === option.value
-                ? 'border-indigo-600 ring-2 ring-indigo-200 dark:ring-indigo-900/50'
-                : 'border-white dark:border-slate-700',
+                ? 'border-indigo-600 ring-2 ring-indigo-600/30'
+                : 'border-df-s1',
             )}
             style={{ backgroundColor: `#${option.value}` }}
           />
@@ -563,15 +563,15 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
           animate={{ scale: 1, opacity: 1, y: 0 }}
           exit={{ scale: 0.95, opacity: 0, y: 10 }}
           transition={{ duration: 0.18 }}
-          className="flex h-[min(72dvh,42rem)] w-full max-w-3xl flex-col gap-3 overflow-hidden rounded-[2rem] border border-slate-200 bg-white p-4 shadow-2xl dark:border-slate-800 dark:bg-slate-900 sm:h-[min(88dvh,760px)] sm:p-5"
+          className="flex h-[min(72dvh,42rem)] w-full max-w-3xl flex-col gap-3 overflow-hidden rounded-[2rem] border border-df-line-soft bg-df-s1 p-4 shadow-2xl sm:h-[min(88dvh,760px)] sm:p-5"
         >
           <div className="flex shrink-0 items-center justify-between gap-3">
-            <h2 className="text-base font-black text-slate-900 dark:text-white">{t('avatar.chooseAvatar')}</h2>
+            <h2 className="text-base font-black text-df-tx">{t('avatar.chooseAvatar')}</h2>
             {!saving && (
               <button
                 type="button"
                 onClick={onClose}
-                className="rounded-xl p-2 text-slate-400 transition-colors hover:bg-slate-100 hover:text-slate-600 dark:hover:bg-slate-800"
+                className="rounded-xl p-2 text-df-tx4 transition-colors hover:bg-df-s2 hover:text-df-tx2"
                 aria-label={t('avatar.closeAvatarPicker')}
               >
                 <X size={18} />
@@ -579,7 +579,7 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
             )}
           </div>
 
-          <div className="grid shrink-0 grid-cols-2 gap-1 rounded-2xl bg-slate-100 p-1 dark:bg-slate-950">
+          <div className="grid shrink-0 grid-cols-2 gap-1 rounded-2xl bg-df-s2 p-1">
             <button
               type="button"
               onClick={() => setMode('presets')}
@@ -587,8 +587,8 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
               className={cn(
                 'flex min-h-11 items-center justify-center gap-2 rounded-xl px-3 text-[10px] font-black uppercase tracking-widest transition-colors disabled:opacity-60',
                 mode === 'presets'
-                  ? 'bg-white text-indigo-600 shadow-sm dark:bg-slate-800 dark:text-indigo-300'
-                  : 'text-slate-500 hover:bg-white/70 dark:text-slate-400 dark:hover:bg-slate-800/70',
+                  ? 'bg-df-s1 text-indigo-500 shadow-sm'
+                  : 'text-df-tx3 hover:bg-df-s1/70',
               )}
             >
               <Palette size={14} />
@@ -601,8 +601,8 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
               className={cn(
                 'flex min-h-11 items-center justify-center gap-2 rounded-xl px-3 text-[10px] font-black uppercase tracking-widest transition-colors disabled:opacity-60',
                 mode === 'studio'
-                  ? 'bg-white text-indigo-600 shadow-sm dark:bg-slate-800 dark:text-indigo-300'
-                  : 'text-slate-500 hover:bg-white/70 dark:text-slate-400 dark:hover:bg-slate-800/70',
+                  ? 'bg-df-s1 text-indigo-500 shadow-sm'
+                  : 'text-df-tx3 hover:bg-df-s1/70',
               )}
             >
               <SlidersHorizontal size={14} />
@@ -613,7 +613,7 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
           <div className="min-h-0 flex-1 overflow-hidden">
             {mode === 'presets' ? (
               <div className="flex h-full min-h-0 flex-col gap-3">
-                <div className="grid shrink-0 grid-cols-4 gap-1 rounded-2xl bg-slate-100 p-1 dark:bg-slate-950">
+                <div className="grid shrink-0 grid-cols-4 gap-1 rounded-2xl bg-df-s2 p-1">
                   {avatarSections.map((section) => (
                     <button
                       key={section.id}
@@ -623,8 +623,8 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
                       className={cn(
                         'min-h-10 rounded-xl px-2 text-[10px] font-black uppercase tracking-widest transition-colors disabled:opacity-60',
                         activeSection === section.id
-                          ? 'bg-white text-indigo-600 shadow-sm dark:bg-slate-800 dark:text-indigo-300'
-                          : 'text-slate-500 hover:bg-white/70 dark:text-slate-400 dark:hover:bg-slate-800/70',
+                          ? 'bg-df-s1 text-indigo-500 shadow-sm'
+                          : 'text-df-tx3 hover:bg-df-s1/70',
                       )}
                     >
                       {t(`avatar.section_${section.id}`)}
@@ -643,14 +643,14 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
                       className={cn(
                         'relative aspect-square overflow-hidden rounded-2xl border-2 transition-all',
                         selected === url
-                          ? 'border-indigo-600 shadow-lg shadow-indigo-200 dark:shadow-indigo-900/40'
-                          : 'border-slate-200 hover:border-slate-400 dark:border-slate-700 dark:hover:border-slate-500',
+                          ? 'border-indigo-600 shadow-lg shadow-indigo-600/25'
+                          : 'border-df-line hover:border-df-tx3',
                       )}
                     >
                       <img src={url} alt="" className="h-full w-full object-cover" />
                       {selected === url && (
                         <span className="absolute inset-0 flex items-center justify-center bg-indigo-600/20">
-                          <Check size={16} className="text-indigo-600 drop-shadow-sm dark:text-indigo-300" />
+                          <Check size={16} className="text-indigo-600 drop-shadow-sm" />
                         </span>
                       )}
                     </button>
@@ -660,13 +660,13 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
             ) : (
               <div className="grid h-full min-h-0 gap-4 overflow-y-auto pr-1 lg:grid-cols-[0.78fr_1.22fr]">
                 <div className="mx-auto w-full max-w-[13rem] space-y-3 sm:max-w-[15rem] lg:sticky lg:top-0 lg:max-w-none lg:self-start">
-                  <div className="overflow-hidden rounded-[1.75rem] border border-slate-200 bg-slate-50 dark:border-slate-800 dark:bg-slate-950">
+                  <div className="overflow-hidden rounded-[1.75rem] border border-df-line-soft bg-df-s2">
                     <img src={studioUrl} alt="Avatar preview" className="aspect-square w-full object-cover" />
                   </div>
                   <button
                     type="button"
                     onClick={shuffleStudio}
-                    className="flex min-h-11 w-full items-center justify-center gap-2 rounded-2xl bg-slate-950 px-4 text-[10px] font-black uppercase tracking-widest text-white transition-colors hover:bg-slate-800 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200"
+                    className="flex min-h-11 w-full items-center justify-center gap-2 rounded-2xl bg-df-tx px-4 text-[10px] font-black uppercase tracking-widest text-df-bg transition-colors hover:opacity-90"
                   >
                     <Shuffle size={14} />
                     {t('avatar.shuffle')}
@@ -684,7 +684,7 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
                           'min-h-11 rounded-2xl border px-2 text-[10px] font-black uppercase tracking-widest transition-colors',
                           studioConfig.presentation === option.id
                             ? 'border-indigo-600 bg-indigo-600 text-white'
-                            : 'border-slate-200 bg-slate-50 text-slate-500 hover:border-slate-300 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-300',
+                            : 'border-df-line bg-df-s2 text-df-tx3 hover:border-df-tx4',
                         )}
                       >
                         {t(`avatar.presentation_${option.id}`)}
@@ -748,12 +748,12 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
             )}
           </div>
 
-          <div className="grid shrink-0 grid-cols-2 gap-3 border-t border-slate-100 pt-3 dark:border-slate-800">
+          <div className="grid shrink-0 grid-cols-2 gap-3 border-t border-df-line-soft pt-3">
             <button
               type="button"
               onClick={onClose}
               disabled={saving}
-              className="flex-1 rounded-2xl border border-slate-200 bg-slate-50 py-3 text-sm font-black text-slate-600 transition-colors hover:bg-slate-100 disabled:opacity-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300"
+              className="flex-1 rounded-2xl border border-df-line bg-df-s2 py-3 text-sm font-black text-df-tx2 transition-colors hover:bg-df-s3 disabled:opacity-50"
             >
               {t('common.cancel')}
             </button>

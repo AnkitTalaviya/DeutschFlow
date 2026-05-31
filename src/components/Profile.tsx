@@ -178,6 +178,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
   const [leagueUsers, setLeagueUsers] = useState<SocialUserSummary[]>([]);
   const [loadingLeague, setLoadingLeague] = useState(true);
   const [countRefreshKey, setCountRefreshKey] = useState(0);
+  const [showOnLeaderboard, setShowOnLeaderboard] = useState(profile?.showOnLeaderboard !== false);
   const realCounts = useRelationshipCounts(profile?.id, countRefreshKey);
   const { query, setQuery, results, loading: searchLoading, error: searchError, recentSearches } = useUserSearch(user?.uid);
   const { balance: creditBalance, loading: creditsLoading } = useCredits();
@@ -249,6 +250,12 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
     } catch (error) {
       console.error('Error updating profile:', error);
     }
+  };
+
+  const toggleLeaderboard = async () => {
+    const next = !showOnLeaderboard;
+    setShowOnLeaderboard(next);
+    await updateProfile({ showOnLeaderboard: next });
   };
 
   if (!profile || !user) return null;
@@ -411,6 +418,18 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
             </div>
           </div>
           <LeagueList currentUid={user.uid} users={leagueUsers} loading={loadingLeague} onOpenProfile={setOpenProfileUid} />
+          {!showOnLeaderboard && (
+            <div className="flex items-center justify-between rounded-2xl border border-dashed border-slate-200 bg-slate-50/80 px-4 py-3 dark:border-slate-800 dark:bg-slate-900/50">
+              <p className="text-xs font-bold text-slate-500 dark:text-slate-400">{t('profile.leaderboardHiddenNote')}</p>
+              <button
+                type="button"
+                onClick={() => void toggleLeaderboard()}
+                className="text-[10px] font-black uppercase tracking-widest text-[#0E2547] transition-colors hover:text-[#0E2547]/70 dark:text-[#C9A24E]"
+              >
+                {t('profile.leaderboardRejoin')}
+              </button>
+            </div>
+          )}
         </section>
 
         {/* ── Connect ── */}
@@ -555,6 +574,30 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                   className={cn(
                     'pointer-events-none inline-block h-6 w-6 transform rounded-full bg-white shadow-lg ring-0 transition duration-200',
                     tipsEnabled ? 'translate-x-5' : 'translate-x-0',
+                  )}
+                />
+              </button>
+            </SettingBlock>
+
+            <SettingBlock
+              icon={<Trophy size={18} />}
+              title={t('profile.leaderboardVisibility')}
+              description={t('profile.leaderboardVisibilityDesc')}
+            >
+              <button
+                type="button"
+                role="switch"
+                aria-checked={showOnLeaderboard}
+                onClick={() => void toggleLeaderboard()}
+                className={cn(
+                  'relative inline-flex h-7 w-12 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200',
+                  showOnLeaderboard ? 'bg-[#0E2547]' : 'bg-slate-200 dark:bg-slate-700',
+                )}
+              >
+                <span
+                  className={cn(
+                    'pointer-events-none inline-block h-6 w-6 transform rounded-full bg-white shadow-lg ring-0 transition duration-200',
+                    showOnLeaderboard ? 'translate-x-5' : 'translate-x-0',
                   )}
                 />
               </button>

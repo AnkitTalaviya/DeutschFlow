@@ -50,6 +50,20 @@
       "when": 1748822400000,
       "tag": "0006_generated_scenario",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1779840000000,
+      "tag": "0007_show_on_leaderboard",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1779926400000,
+      "tag": "0008_onboarding_completed",
+      "breakpoints": true
     }
   ]
 }

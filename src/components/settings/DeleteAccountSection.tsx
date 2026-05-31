@@ -14,10 +14,10 @@ export function DeleteAccountSection() {
       <button
         type="button"
         onClick={() => setShowConfirm(true)}
-        className="flex w-full items-center justify-between rounded-3xl border border-rose-200 bg-white p-4 text-rose-600 shadow-sm transition-colors hover:bg-rose-50 dark:border-rose-900/30 dark:bg-slate-900 dark:hover:bg-rose-950/20"
+        className="flex w-full items-center justify-between rounded-3xl border border-[#FF7A8A]/30 bg-df-s1 p-4 text-rose-600 shadow-sm transition-colors hover:bg-[#FF7A8A]/8"
       >
         <div className="flex items-center gap-3">
-          <div className="rounded-2xl bg-rose-50 p-3 dark:bg-rose-950/40">
+          <div className="rounded-2xl bg-[#FF7A8A]/10 p-3">
             <Trash2 size={18} />
           </div>
           <div className="text-left">

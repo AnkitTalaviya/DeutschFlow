@@ -81,10 +81,12 @@ export const profile = pgTable('profile', {
   dailyXpEarned: integer('daily_xp_earned').notNull().default(0),
   dailyGoal:     integer('daily_goal').notNull().default(20),
   todayWords:    json('today_words').$type<Array<{ word: string; translation: string }>>().default([]),
-  theme:         themeEnum('theme').notNull().default('system'),
-  uiLang:        langEnum('ui_lang').notNull().default('en'),
-  createdAt:     timestamp('created_at').notNull().defaultNow(),
-  updatedAt:     timestamp('updated_at').notNull().defaultNow(),
+  theme:              themeEnum('theme').notNull().default('system'),
+  uiLang:             langEnum('ui_lang').notNull().default('en'),
+  showOnLeaderboard:  boolean('show_on_leaderboard').notNull().default(true),
+  onboardingCompleted: boolean('onboarding_completed').notNull().default(false),
+  createdAt:          timestamp('created_at').notNull().defaultNow(),
+  updatedAt:          timestamp('updated_at').notNull().defaultNow(),
 }, (t) => [
   index('profile_username_idx').on(t.username),
 ]);

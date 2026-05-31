@@ -97,15 +97,17 @@
   --color-brand-cream: #FAF6EC;
 
   /* ── DeutschFlow color tokens (Phase 1) — df- prefix, no conflicts ── */
+  /* Default = dark. Overridden per theme below via [data-mode="*"] rules. */
   /* Background */
-  --color-df-bg:      #0B0B0F;
-  --color-df-bg-warm: #0E0D0C;
+  --color-df-bg:       #0B0B0F;
+  --color-df-bg-warm:  #0E0D0C;
+  --color-df-bg-glass: rgba(11, 11, 15, 0.92);   /* frosted-glass overlays */
   /* Surfaces */
   --color-df-s1: #15151B;
   --color-df-s2: #1C1C24;
   --color-df-s3: #26262F;
   --color-df-s4: #33333E;
-  /* Lines */
+  /* Lines / borders */
   --color-df-line:      #2A2A33;
   --color-df-line-soft: #1F1F27;
   /* Text */
@@ -114,27 +116,19 @@
   --color-df-tx3: #9999A3;
   --color-df-tx4: #5C5C68;
   --color-df-tx5: #3A3A44;
-  /* Brand — coral */
+  /* Brand — coral (mode-agnostic) */
   --color-df-coral:     #FF6B47;
   --color-df-coral-dim: #C95237;
-  /* Semantic */
+  /* Semantic (mode-agnostic) */
   --color-df-mint:    #6BE2B5;
   --color-df-mint-dim:#3FA47C;
   --color-df-amber:   #FFB23E;
   --color-df-indigo:  #7B8CFF;
   --color-df-rose:    #FF7A8A;
-  /* German gender (critical — use everywhere a noun appears) */
+  /* German gender (mode-agnostic) */
   --color-df-der: #7B8CFF;
   --color-df-die: #FF7A8A;
   --color-df-das: #6BE2B5;
-  /* Light theme */
-  --color-df-light-bg: #FBF8F3;
-  --color-df-light-s1: #FFFFFF;
-  --color-df-light-s2: #F2EDE4;
-  --color-df-light-line: #E6DFD3;
-  --color-df-light-tx:  #1A1814;
-  --color-df-light-tx2: #6B665C;
-  --color-df-light-tx3: #9A9488;
 
   /* ── Remap indigo scale → brand navy (default accent) ─────────── */
   --color-indigo-50:  #f0f3f9;
@@ -150,8 +144,42 @@
   --color-indigo-950: #030810;
 }
 
+/* ── Light mode: clean white ─────────────────────────────────── */
+[data-mode="light"] {
+  --color-df-bg:       #FBF8F3;
+  --color-df-bg-warm:  #FBF8F3;
+  --color-df-bg-glass: rgba(251, 248, 243, 0.92);
+  --color-df-s1:       #FFFFFF;
+  --color-df-s2:       #F2EDE4;
+  --color-df-s3:       #E8E2D8;
+  --color-df-s4:       #DDD4C2;
+  --color-df-line:      #E6DFD3;
+  --color-df-line-soft: #EDE8E0;
+  --color-df-tx:  #1A1814;
+  --color-df-tx2: #3D3830;
+  --color-df-tx3: #6B665C;
+  --color-df-tx4: #9A9488;
+  --color-df-tx5: #B8B0A6;
+  color-scheme: light;
+}
+
 /* ── Paper mode: warm cream — easiest on eyes for long reading ── */
 [data-mode="paper"] {
+  --color-df-bg:       #FAF7F2;
+  --color-df-bg-warm:  #F5F0E8;
+  --color-df-bg-glass: rgba(250, 247, 242, 0.92);
+  --color-df-s1:       #FFFFFF;
+  --color-df-s2:       #F5F0E8;
+  --color-df-s3:       #ECE6D8;
+  --color-df-s4:       #DDD4C2;
+  --color-df-line:      #E6DFD3;
+  --color-df-line-soft: #EDE8E0;
+  --color-df-tx:  #1A1814;
+  --color-df-tx2: #3D3830;
+  --color-df-tx3: #6B665C;
+  --color-df-tx4: #9A9488;
+  --color-df-tx5: #B8B0A6;
+  /* Existing slate remaps kept for pre-Phase-1 screens */
   --color-white:     #FAF7F2;
   --color-slate-50:  #F5F0E8;
   --color-slate-100: #ECE6D8;
@@ -160,8 +188,18 @@
   color-scheme: light;
 }
 
-/* ── Obsidian mode: near-true black, softer on eyes than slate-950 */
+/* ── Obsidian mode: near-true black ───────────────────────────── */
 [data-mode="obsidian"] {
+  --color-df-bg:       #06080F;
+  --color-df-bg-warm:  #080A14;
+  --color-df-bg-glass: rgba(6, 8, 15, 0.92);
+  --color-df-s1: #0F0F17;
+  --color-df-s2: #141420;
+  --color-df-s3: #1A1A28;
+  --color-df-s4: #202030;
+  --color-df-line:      #1E1E2A;
+  --color-df-line-soft: #16161E;
+  /* Existing slate remaps kept for pre-Phase-1 screens */
   --color-slate-950: #06080F;
   --color-slate-900: #0B0E1A;
   --color-slate-800: #121828;

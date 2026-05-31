@@ -124,8 +124,10 @@ export function ChapterDetailPage({
   const [speakingError, setSpeakingError] = useState<string | null>(null);
   const [grammarTopics, setGrammarTopics] = useState<GrammarTopicDefinition[]>([]);
   const [grammarLoading, setGrammarLoading] = useState(false);
+  const [grammarError, setGrammarError] = useState<string | null>(null);
   const [staticReading, setStaticReading] = useState<StaticReading | null>(null);
   const [storyLoading, setStoryLoading] = useState(false);
+  const [storyError, setStoryError] = useState<string | null>(null);
   const panelRef = useRef<HTMLElement | null>(null);
   const resolvedChapter = useMemo(() => safeResolveChapter(chapter), [chapter]);
   const pronunciationItems = useMemo(() => buildChapterPronunciationItems(chapter), [chapter]);
@@ -194,12 +196,14 @@ export function ChapterDetailPage({
     }
 
     setGrammarLoading(true);
+    setGrammarError(null);
     try {
       const topics = await grammarRepository.getTopics({ ids: chapter.grammarTopicIds });
       setGrammarTopics(topics);
       return topics;
     } catch (error) {
       console.error('Chapter grammar load failed:', error);
+      setGrammarError(t('common.loadError'));
       setGrammarTopics([]);
       return [];
     } finally {
@@ -249,6 +253,7 @@ export function ChapterDetailPage({
     }
 
     setStoryLoading(true);
+    setStoryError(null);
     try {
       const reading = chapter.storyPrompt.fallbackStaticReadingId
         ? await storyRepository.getReadingById(chapter.storyPrompt.fallbackStaticReadingId)
@@ -257,6 +262,7 @@ export function ChapterDetailPage({
       return reading;
     } catch (error) {
       console.error('Chapter story load failed:', error);
+      setStoryError(t('common.loadError'));
       setStaticReading(null);
       return null;
     } finally {
@@ -518,7 +524,7 @@ export function ChapterDetailPage({
       {/* ── Sticky header ─────────────────────────────────────────────────────── */}
       <header style={{
         position: 'sticky', top: 0, zIndex: 10,
-        background: `${colors.background.base}F2`,
+        background: colors.background.glass,
         backdropFilter: 'blur(16px)',
         WebkitBackdropFilter: 'blur(16px)',
         borderBottom: `1px solid ${colors.line.default}`,
@@ -836,6 +842,8 @@ export function ChapterDetailPage({
               <PanelTitle icon={BookOpen} title={t('chapterDetail.grammarLessons')} iconColor={colors.semantic.ai} />
               {grammarLoading ? (
                 <PracticeBox>{t('chapterDetail.loadingGrammar')}</PracticeBox>
+              ) : grammarError ? (
+                <FallbackMessage message={grammarError} />
               ) : grammarTopics.length > 0 ? (
                 <div style={{ ...col, gap: 8 }}>
                   {grammarTopics.map((topic) => (
@@ -877,6 +885,8 @@ export function ChapterDetailPage({
               <PanelTitle icon={Sparkles} title={staticReading?.title ?? chapter.storyPrompt.title} iconColor={colors.semantic.attention} />
               {storyLoading ? (
                 <PracticeBox>{t('chapterDetail.loadingStory')}</PracticeBox>
+              ) : storyError ? (
+                <FallbackMessage message={storyError} />
               ) : staticReading ? (
                 <div style={{
                   borderRadius: radius['2xl'],

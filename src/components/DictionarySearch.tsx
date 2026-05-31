@@ -997,11 +997,11 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
       </form>
 
       {error && (
-        <p className="text-center text-[10px] font-bold uppercase tracking-widest text-rose-500">{error}</p>
+        <p className="text-center text-[10px] font-bold uppercase tracking-widest text-[#FF7A8A]">{error}</p>
       )}
 
       {translatedFrom && result && (
-        <p className="text-center text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+        <p className="text-center text-[10px] font-bold uppercase tracking-widest text-df-tx4">
           {t('dictionary.translatedFrom', { word: translatedFrom })}
         </p>
       )}
@@ -1149,14 +1149,14 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
         )}
 
         {vocabToggled && dailyError && (
-          <p className="px-1 text-[10px] font-bold uppercase tracking-widest text-rose-500">{dailyError}</p>
+          <div className="rounded-2xl bg-[#FF7A8A]/10 px-4 py-3 text-sm font-bold text-[#FF7A8A]">{dailyError}</div>
         )}
 
         <div className="grid grid-cols-1 gap-3">
           {dailyLoading ? (
-            <div className="flex flex-col items-center justify-center space-y-2 rounded-3xl border border-dashed border-slate-200 p-12 dark:border-slate-800">
-              <Loader2 className="animate-spin text-slate-200 dark:text-slate-700" size={32} />
-              <p className="text-[10px] font-bold uppercase tracking-widest text-slate-300 dark:text-slate-600">
+            <div className="flex flex-col items-center justify-center space-y-2 rounded-3xl border border-dashed border-df-line-soft p-12">
+              <Loader2 className="animate-spin text-df-tx4" size={32} />
+              <p className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">
                 {t('dictionary.buildingQueue')}
               </p>
             </div>

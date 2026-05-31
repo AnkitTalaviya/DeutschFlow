@@ -94,6 +94,7 @@ export interface UserProfile extends AIProviderProfileMetadata {
   followers: string[];
   todayWords: { word: string; translation: string }[];
   completedGrammarTopics?: string[];
+  showOnLeaderboard?: boolean;
 }
 
 export interface SRSItem {

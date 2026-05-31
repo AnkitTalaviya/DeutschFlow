@@ -7,27 +7,31 @@
 // ── Colors ──────────────────────────────────────────────────────────────────
 
 export const colors = {
+  // Mode-varying tokens — resolve via CSS variable so all 4 themes work.
+  // Overrides in index.css: [data-mode="light"], [data-mode="paper"], [data-mode="obsidian"].
   background: {
-    base: '#0B0B0F',
-    warm: '#0E0D0C',
+    base:  'var(--color-df-bg)',
+    warm:  'var(--color-df-bg-warm)',
+    glass: 'var(--color-df-bg-glass)',  // frosted-glass overlays (94% opacity, per-theme)
   },
   surface: {
-    s1: '#15151B',
-    s2: '#1C1C24',
-    s3: '#26262F',
-    s4: '#33333E',
+    s1: 'var(--color-df-s1)',
+    s2: 'var(--color-df-s2)',
+    s3: 'var(--color-df-s3)',
+    s4: 'var(--color-df-s4)',
   },
   line: {
-    default: '#2A2A33',
-    soft: '#1F1F27',
+    default: 'var(--color-df-line)',
+    soft:    'var(--color-df-line-soft)',
   },
   text: {
-    primary:    '#F4F4F7',
-    mid:        '#C8C8D0',
-    secondary:  '#9999A3',
-    tertiary:   '#5C5C68',
-    quaternary: '#3A3A44',
+    primary:    'var(--color-df-tx)',
+    mid:        'var(--color-df-tx2)',
+    secondary:  'var(--color-df-tx3)',
+    tertiary:   'var(--color-df-tx4)',
+    quaternary: 'var(--color-df-tx5)',
   },
+  // Brand and semantic — mode-agnostic, used in alpha-concatenation; keep as hex.
   brand: {
     coral:     '#FF6B47',
     coralDim:  '#C95237',
@@ -45,15 +49,6 @@ export const colors = {
     der: '#7B8CFF',
     die: '#FF7A8A',
     das: '#6BE2B5',
-  },
-  light: {
-    background: '#FBF8F3',
-    surface1:   '#FFFFFF',
-    surface2:   '#F2EDE4',
-    line:       '#E6DFD3',
-    text:       '#1A1814',
-    textMid:    '#6B665C',
-    textSub:    '#9A9488',
   },
 } as const;
 

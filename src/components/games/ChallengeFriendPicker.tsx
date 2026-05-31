@@ -49,17 +49,17 @@ export function ChallengeFriendPicker({ score, gameType, seed, difficulty }: Cha
   if (loading) {
     return (
       <div className="flex justify-center py-6">
-        <Loader2 size={22} className="animate-spin text-slate-400" />
+        <Loader2 size={22} className="animate-spin text-df-tx4" />
       </div>
     );
   }
 
   if (users.length === 0) {
     return (
-      <div className="rounded-2xl border border-dashed border-slate-200 dark:border-slate-700 p-6 text-center">
-        <UserX size={28} className="mx-auto mb-2 text-slate-300 dark:text-slate-600" />
-        <p className="text-sm font-bold text-slate-500 dark:text-slate-400">{t('games.noFriendsToChallenge')}</p>
-        <p className="mt-1 text-xs text-slate-400 dark:text-slate-500">{t('games.followToChallenge')}</p>
+      <div className="rounded-2xl border border-dashed border-df-line-soft p-6 text-center">
+        <UserX size={28} className="mx-auto mb-2 text-df-tx4" />
+        <p className="text-sm font-bold text-df-tx3">{t('games.noFriendsToChallenge')}</p>
+        <p className="mt-1 text-xs text-df-tx4">{t('games.followToChallenge')}</p>
       </div>
     );
   }
@@ -73,13 +73,13 @@ export function ChallengeFriendPicker({ score, gameType, seed, difficulty }: Cha
         return (
           <div
             key={friend.uid}
-            className="flex items-center gap-3 rounded-2xl bg-slate-50 dark:bg-slate-800/60 px-4 py-3"
+            className="flex items-center gap-3 rounded-2xl bg-df-s2 px-4 py-3"
           >
             <UserAvatar user={friend} size="sm" />
             <div className="min-w-0 flex-1">
-              <p className="truncate text-sm font-black text-slate-800 dark:text-white">{friend.displayName}</p>
+              <p className="truncate text-sm font-black text-df-tx">{friend.displayName}</p>
               {friend.username && (
-                <p className="text-xs text-slate-400">@{friend.username}</p>
+                <p className="text-xs text-df-tx4">@{friend.username}</p>
               )}
             </div>
             <button
@@ -89,7 +89,7 @@ export function ChallengeFriendPicker({ score, gameType, seed, difficulty }: Cha
               className={cn(
                 'flex items-center gap-1.5 rounded-xl px-3 py-2 text-xs font-black transition-all active:scale-95',
                 isSent
-                  ? 'bg-emerald-50 text-emerald-600 dark:bg-emerald-950/30 dark:text-emerald-400'
+                  ? 'bg-[#6BE2B5]/10 text-[#6BE2B5]'
                   : 'bg-[#0E2547] text-white hover:bg-[#1a3a6b]',
               )}
             >

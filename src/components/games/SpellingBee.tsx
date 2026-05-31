@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'motion/react';
-import { ArrowLeft, Heart, Monitor, User } from 'lucide-react';
+import { ArrowLeft, Monitor, User } from 'lucide-react';
 import { cn } from '../../lib/utils';
 import type { GameWord, GameMode, GameDifficulty } from '../../lib/games/gameTypes';
 
@@ -17,7 +17,6 @@ interface SpellingBeeProps {
 
 const WORD_COUNT = 8;
 const TIME_PER_WORD = 20;
-const MAX_HEARTS = 3;
 
 function getComputerDelay(difficulty: GameDifficulty): number {
   switch (difficulty) {
@@ -47,7 +46,6 @@ export function SpellingBee({ words, mode, difficulty, opponentName, opponentSco
   const [qIndex, setQIndex] = useState(0);
   const [playerScore, setPlayerScore] = useState(0);
   const [cpuScore, setCpuScore] = useState(0);
-  const [hearts, setHearts] = useState(MAX_HEARTS);
   const [timeLeft, setTimeLeft] = useState(TIME_PER_WORD);
   const [input, setInput] = useState('');
   const [answered, setAnswered] = useState(false);
@@ -94,15 +92,7 @@ export function SpellingBee({ words, mode, difficulty, opponentName, opponentSco
           clearInterval(timerRef.current!);
           setAnswered(true);
           setFeedback('wrong');
-          setHearts((h) => {
-            const next = h - 1;
-            if (next <= 0) {
-              setTimeout(() => setFinished(true), 1500);
-            } else {
-              setTimeout(advance, 1500);
-            }
-            return next;
-          });
+          setTimeout(advance, 1500);
           return 0;
         }
         return t - 1;
@@ -141,15 +131,7 @@ export function SpellingBee({ words, mode, difficulty, opponentName, opponentSco
       setTimeout(advance, 1000);
     } else {
       setFeedback('wrong');
-      setHearts((h) => {
-        const next = h - 1;
-        if (next <= 0) {
-          setTimeout(() => setFinished(true), 1800);
-        } else {
-          setTimeout(advance, 1800);
-        }
-        return next;
-      });
+      setTimeout(advance, 1800);
     }
   }, [answered, currentWord, input, timeLeft, advance]);
 
@@ -173,17 +155,6 @@ export function SpellingBee({ words, mode, difficulty, opponentName, opponentSco
           {t('games.spellingBee')}
         </span>
         <span className="text-xs font-bold text-slate-400">{qIndex + 1}/{questions.length}</span>
-      </div>
-
-      {/* Hearts */}
-      <div className="flex items-center justify-center gap-2">
-        {Array.from({ length: MAX_HEARTS }).map((_, i) => (
-          <Heart
-            key={i}
-            size={22}
-            className={i < hearts ? 'text-rose-500 fill-rose-500' : 'text-slate-300 dark:text-slate-600'}
-          />
-        ))}
       </div>
 
       {/* Score row */}

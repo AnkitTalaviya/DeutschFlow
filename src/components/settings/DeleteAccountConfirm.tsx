@@ -35,19 +35,19 @@ export function DeleteAccountConfirm({ loading, error, onConfirm, onCancel }: Pr
           animate={{ scale: 1, opacity: 1, y: 0 }}
           exit={{ scale: 0.95, opacity: 0, y: 10 }}
           transition={{ duration: 0.18 }}
-          className="w-full max-w-md rounded-[2rem] border border-rose-200 bg-white shadow-2xl dark:border-rose-900/40 dark:bg-slate-900"
+          className="w-full max-w-md rounded-[2rem] border border-[#FF7A8A]/30 bg-df-s1 shadow-2xl"
         >
           <div className="flex items-center justify-between p-6 pb-4">
             <div className="flex items-center gap-3">
-              <div className="rounded-2xl bg-rose-50 p-3 text-rose-600 dark:bg-rose-950/40 dark:text-rose-400">
+              <div className="rounded-2xl bg-[#FF7A8A]/10 p-3 text-rose-600">
                 <AlertTriangle size={20} />
               </div>
-              <h2 className="text-lg font-black text-slate-900 dark:text-white">{t('settings.deleteAccount')}</h2>
+              <h2 className="text-lg font-black text-df-tx">{t('settings.deleteAccount')}</h2>
             </div>
             {!loading && (
               <button
                 onClick={onCancel}
-                className="rounded-xl p-2 text-slate-400 transition-colors hover:bg-slate-100 hover:text-slate-600 dark:hover:bg-slate-800"
+                className="rounded-xl p-2 text-df-tx4 transition-colors hover:bg-df-s2 hover:text-df-tx2"
               >
                 <X size={18} />
               </button>
@@ -55,9 +55,9 @@ export function DeleteAccountConfirm({ loading, error, onConfirm, onCancel }: Pr
           </div>
 
           <div className="space-y-4 px-6 pb-6">
-            <div className="rounded-2xl bg-rose-50 p-4 text-sm text-rose-800 dark:bg-rose-950/30 dark:text-rose-300">
+            <div className="rounded-2xl bg-[#FF7A8A]/10 p-4 text-sm text-rose-700 dark:text-[#FF7A8A]">
               <p className="font-black">{t('settings.deletePermanent')}</p>
-              <ul className="mt-2 space-y-1 font-medium text-rose-700 dark:text-rose-400">
+              <ul className="mt-2 space-y-1 font-medium text-rose-700 dark:text-[#FF7A8A]">
                 <li>• {t('settings.deleteDataFlashcards')}</li>
                 <li>• {t('settings.deleteDataGrammar')}</li>
                 <li>• {t('settings.deleteDataStories')}</li>
@@ -67,7 +67,7 @@ export function DeleteAccountConfirm({ loading, error, onConfirm, onCancel }: Pr
             </div>
 
             <div className="space-y-2">
-              <label className="text-xs font-black uppercase tracking-[0.18em] text-slate-500 dark:text-slate-400">
+              <label className="text-xs font-black uppercase tracking-[0.18em] text-df-tx3">
                 {t('settings.deleteTypeWord')} <span className="text-rose-600">{CONFIRM_WORD}</span> {t('settings.deleteToConfirm')}
               </label>
               <input
@@ -77,12 +77,12 @@ export function DeleteAccountConfirm({ loading, error, onConfirm, onCancel }: Pr
                 placeholder={CONFIRM_WORD}
                 autoComplete="off"
                 spellCheck={false}
-                className="h-12 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 text-sm font-bold text-slate-950 outline-none focus:border-rose-500 disabled:opacity-50 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                className="h-12 w-full rounded-2xl border border-df-line bg-df-s2 px-4 text-sm font-bold text-df-tx outline-none focus:border-rose-500 disabled:opacity-50"
               />
             </div>
 
             {error && (
-              <p className="rounded-xl bg-rose-50 px-4 py-3 text-sm font-bold text-rose-600 dark:bg-rose-950/30 dark:text-rose-400">
+              <p className="rounded-xl bg-[#FF7A8A]/10 px-4 py-3 text-sm font-bold text-rose-600 dark:text-[#FF7A8A]">
                 {error}
               </p>
             )}
@@ -91,7 +91,7 @@ export function DeleteAccountConfirm({ loading, error, onConfirm, onCancel }: Pr
               <button
                 onClick={onCancel}
                 disabled={loading}
-                className="flex-1 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-black text-slate-600 transition-colors hover:bg-slate-100 disabled:opacity-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300"
+                className="flex-1 rounded-2xl border border-df-line bg-df-s2 px-4 py-3 text-sm font-black text-df-tx2 transition-colors hover:bg-df-s3 disabled:opacity-50"
               >
                 {t('common.cancel')}
               </button>
@@ -102,7 +102,7 @@ export function DeleteAccountConfirm({ loading, error, onConfirm, onCancel }: Pr
                   'flex-1 rounded-2xl px-4 py-3 text-sm font-black text-white transition-all',
                   confirmed && !loading
                     ? 'bg-rose-600 hover:bg-rose-700 active:scale-95'
-                    : 'cursor-not-allowed bg-slate-200 text-slate-400 dark:bg-slate-800 dark:text-slate-600',
+                    : 'cursor-not-allowed bg-df-s3 text-df-tx4',
                 )}
               >
                 {loading ? (

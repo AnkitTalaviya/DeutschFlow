@@ -156,7 +156,20 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  if (!profile) return null;
+  if (!profile) {
+    return (
+      <div className="mx-auto max-w-lg px-1 pt-2 pb-28 flex flex-col gap-3">
+        <div className="h-44 animate-pulse rounded-[1.75rem] bg-df-s2" />
+        <div className="h-20 animate-pulse rounded-[1.75rem] bg-df-s2" />
+        <div className="grid grid-cols-3 gap-3">
+          {[0, 1, 2, 3, 4, 5].map((i) => (
+            <div key={i} className="h-24 animate-pulse rounded-xl bg-df-s2" />
+          ))}
+        </div>
+        <div className="h-32 animate-pulse rounded-[1.75rem] bg-df-s2" />
+      </div>
+    );
+  }
 
   const dailyWord = dailyWords[dailyWordIndex] ?? null;
   const firstName = profile.displayName.split(' ')[0] || 'Learner';

@@ -3,7 +3,8 @@ import { useTranslation } from 'react-i18next';
 import { Edit3, Star, Volume2 } from 'lucide-react';
 import { motion, useMotionValue, useTransform } from 'motion/react';
 
-import { buildDisplayWord } from '../../lib/srs/defaults';
+import { buildDisplayWord, resolveArticle } from '../../lib/srs/defaults';
+import { GenderChip } from '../ui';
 import { cn } from '../../lib/utils';
 import type { SRSItem, SRSRating } from '../../types';
 
@@ -59,6 +60,7 @@ export function FlashcardCard({
 
   const examples = (item.examples ?? []).slice(0, 2);
   const displayWord = buildDisplayWord(item.word, item.article);
+  const genderArticle = resolveArticle(item);
 
   const handleCardClick = () => {
     if (suppressTapRef.current) return;
@@ -157,11 +159,7 @@ export function FlashcardCard({
 
             {/* ── Row 2: word (grows to fill space) ── */}
             <div className="relative flex min-h-0 flex-1 flex-col items-center justify-center gap-2.5 px-5 py-3 text-center">
-              {item.article && (
-                <span className="rounded-full bg-slate-900 px-4 py-1.5 text-xs font-black uppercase tracking-[0.16em] text-white dark:bg-white dark:text-slate-900">
-                  {item.article}
-                </span>
-              )}
+              {genderArticle && <GenderChip article={genderArticle} size="md" />}
               <h2
                 className={cn(
                   'wrap-anywhere max-w-full font-black leading-[0.96] tracking-tight text-slate-950 dark:text-white',
@@ -170,11 +168,6 @@ export function FlashcardCard({
               >
                 {displayWord}
               </h2>
-              {item.gender && !item.article && (
-                <span className="rounded-full border border-slate-200 bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-500 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-400">
-                  {item.gender}
-                </span>
-              )}
               {item.pronunciation && (
                 <p className="text-sm font-medium text-slate-400 dark:text-slate-500">
                   /{item.pronunciation}/
