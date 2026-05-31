@@ -129,7 +129,7 @@ function LeagueList({
             'flex w-full items-center gap-3 px-4 py-3 text-left transition-colors',
             index < users.length - 1 && 'border-b border-slate-50 dark:border-slate-800/60',
             entry.uid === currentUid
-              ? 'bg-[#0E2547] text-white'
+              ? 'bg-[#FF6B47] text-white'
               : 'hover:bg-slate-50 dark:hover:bg-slate-800',
           )}
         >
@@ -143,12 +143,12 @@ function LeagueList({
             <p className={cn('truncate text-sm font-black', entry.uid === currentUid ? 'text-white' : 'text-slate-900 dark:text-white')}>
               {entry.displayName}
             </p>
-            <p className={cn('text-[10px] font-black uppercase tracking-widest', entry.uid === currentUid ? 'text-[#C9A24E]' : 'text-[#0E2547] dark:text-[#C9A24E]')}>
+            <p className={cn('text-[10px] font-black uppercase tracking-widest', entry.uid === currentUid ? 'text-[#C9A24E]' : 'text-[#FF6B47]')}>
               {entry.level}
             </p>
           </div>
           <div className="text-right">
-            <p className={cn('text-base font-black leading-none', entry.uid === currentUid ? 'text-white' : 'text-[#0E2547] dark:text-[#C9A24E]')}>
+            <p className={cn('text-base font-black leading-none', entry.uid === currentUid ? 'text-white' : 'text-[#FF6B47]')}>
               {(entry.xp ?? 0).toLocaleString()}
             </p>
             <p className={cn('inline-flex items-center gap-0.5 text-[10px] font-bold', entry.uid === currentUid ? 'text-orange-200' : 'text-orange-500')}>
@@ -424,7 +424,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
               <button
                 type="button"
                 onClick={() => void toggleLeaderboard()}
-                className="text-[10px] font-black uppercase tracking-widest text-[#0E2547] transition-colors hover:text-[#0E2547]/70 dark:text-[#C9A24E]"
+                className="text-[10px] font-black uppercase tracking-widest text-[#FF6B47] transition-colors hover:text-[#FF6B47]/70"
               >
                 {t('profile.leaderboardRejoin')}
               </button>
@@ -447,13 +447,13 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                     value={usernameDraft}
                     onChange={(e) => setUsernameDraft(e.target.value)}
                     placeholder={usernamePlaceholder}
-                    className="h-12 min-w-0 flex-1 rounded-2xl border border-slate-200 bg-slate-50 px-4 text-sm font-bold text-slate-950 outline-none focus:border-[#0E2547] dark:border-slate-800 dark:bg-slate-950 dark:text-white"
+                    className="h-12 min-w-0 flex-1 rounded-2xl border border-slate-200 bg-slate-50 px-4 text-sm font-bold text-slate-950 outline-none focus:border-[#FF6B47] dark:border-slate-800 dark:bg-slate-950 dark:text-white"
                   />
                   <button
                     type="button"
                     onClick={() => void updateUsername()}
                     disabled={!usernameDraft.trim()}
-                    className="rounded-2xl bg-[#0E2547] px-4 text-[10px] font-black uppercase tracking-widest text-white disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-800"
+                    className="rounded-2xl bg-[#FF6B47] px-4 text-[10px] font-black uppercase tracking-widest text-white disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-800"
                   >
                     {t('common.save')}
                   </button>
@@ -463,7 +463,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                     {t('profile.usernamePreview', { username: cleanUsernameDraft || 'username' })}
                   </p>
                 )}
-                {usernameMessage && <p className="text-xs font-bold text-[#0E2547] dark:text-[#C9A24E]">{usernameMessage}</p>}
+                {usernameMessage && <p className="text-xs font-bold text-[#FF6B47]">{usernameMessage}</p>}
               </SettingBlock>
             </div>
 
@@ -499,7 +499,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                     className={cn(
                       'rounded-2xl border px-3 py-3 text-sm font-black transition-colors',
                       profile.level === level
-                        ? 'border-[#0E2547] bg-[#0E2547] text-white'
+                        ? 'border-[#FF6B47] bg-[#FF6B47] text-white'
                         : 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300',
                     )}
                   >
@@ -522,7 +522,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                     className={cn(
                       'rounded-2xl border px-3 py-3 text-sm font-black transition-colors',
                       (profile.dailyGoalMinutes ?? 10) === minutes
-                        ? 'border-slate-950 bg-slate-950 text-white dark:border-[#0E2547] dark:bg-[#0E2547]'
+                        ? 'border-[#FF6B47] bg-[#FF6B47] text-white'
                         : 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300',
                     )}
                   >
@@ -545,7 +545,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                   step="0.05"
                   value={audioRate}
                   onChange={(e) => setAudioRate(Number(e.target.value))}
-                  className="w-full accent-[#0E2547]"
+                  className="w-full accent-[#FF6B47]"
                 />
                 <div className="flex items-center justify-between text-xs font-bold uppercase tracking-[0.18em] text-slate-400 dark:text-slate-500">
                   <span>{t('profile.slower')}</span>
@@ -567,7 +567,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                 onClick={() => setTipsEnabled(!tipsEnabled)}
                 className={cn(
                   'relative inline-flex h-7 w-12 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200',
-                  tipsEnabled ? 'bg-[#0E2547]' : 'bg-slate-200 dark:bg-slate-700',
+                  tipsEnabled ? 'bg-[#FF6B47]' : 'bg-slate-200 dark:bg-slate-700',
                 )}
               >
                 <span
@@ -591,7 +591,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                 onClick={() => void toggleLeaderboard()}
                 className={cn(
                   'relative inline-flex h-7 w-12 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200',
-                  showOnLeaderboard ? 'bg-[#0E2547]' : 'bg-slate-200 dark:bg-slate-700',
+                  showOnLeaderboard ? 'bg-[#FF6B47]' : 'bg-slate-200 dark:bg-slate-700',
                 )}
               >
                 <span
@@ -626,12 +626,12 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                       'w-full aspect-video rounded-xl border-2 transition-all',
                       preview,
                       themePreference === id
-                        ? 'border-[#0E2547] ring-2 ring-[#0E2547]/30 scale-105'
+                        ? 'border-[#FF6B47] ring-2 ring-[#FF6B47]/30 scale-105'
                         : 'opacity-70 group-hover:opacity-100',
                     )} />
                     <span className={cn(
                       'text-[10px] font-black uppercase tracking-wider transition-colors',
-                      themePreference === id ? 'text-[#0E2547] dark:text-[#C9A24E]' : 'text-slate-400 dark:text-slate-500',
+                      themePreference === id ? 'text-[#FF6B47]' : 'text-slate-400 dark:text-slate-500',
                     )}>
                       {label}
                     </span>
@@ -679,7 +679,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                     className={cn(
                       'rounded-2xl border px-3 py-3 text-sm font-black transition-colors',
                       appLanguage === lang
-                        ? 'border-[#0E2547] bg-[#0E2547] text-white'
+                        ? 'border-[#FF6B47] bg-[#FF6B47] text-white'
                         : 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300',
                     )}
                   >
