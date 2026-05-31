@@ -126,3 +126,9 @@ Migration: Navy `#0E2547` / Gold `#C9A24E` → coral token system. **Exception: 
 
 - `deutschflow-tokens.json` — canonical design tokens (load to generate theme)
 - `deutschflow-design.jsx` / `-v2.jsx` / `-v3.jsx` — 78-screen visual gallery (visual target only; NOT architecture — this repo is React+Tailwind+Capacitor, not React Native)
+
+---
+
+## Known follow-ups (non-blocking — tracked here so they are not lost)
+
+- **Social list privacy enforcement (backend):** `GET /api/social/:userId/followers` and `GET /api/social/:userId/following` are auth-gated but do not enforce `canViewFollowersList` / `canViewFollowingList` server-side. The frontend enforces this before rendering. Add server-side enforcement when implementing privacy settings (Phase 7 follow-up).

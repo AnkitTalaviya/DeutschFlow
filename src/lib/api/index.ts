@@ -271,6 +271,8 @@ export const socialApi = {
   followCheck:     (targetId: string) => api.get<FollowCheck>(`/api/social/follows/${targetId}`),
   following:       () => api.get<SocialUserSummary[]>('/api/social/following'),
   followers:       () => api.get<SocialUserSummary[]>('/api/social/followers'),
+  userFollowing:   (userId: string) => api.get<SocialUserSummary[]>(`/api/social/${encodeURIComponent(userId)}/following`),
+  userFollowers:   (userId: string) => api.get<SocialUserSummary[]>(`/api/social/${encodeURIComponent(userId)}/followers`),
   follow:          (targetId: string) => api.post<{ following: boolean }>(`/api/social/follow/${targetId}`),
   unfollow:        (targetId: string) => api.delete<{ following: boolean }>(`/api/social/follow/${targetId}`),
 };

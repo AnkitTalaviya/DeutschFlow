@@ -132,6 +132,74 @@ router.get('/followers', requireAuth, async (req, res) => {
   }
 });
 
+// ── GET /api/social/:userId/following — target user's following list ─────────
+
+router.get('/:userId/following', requireAuth, async (req, res) => {
+  const { userId } = req.params as { userId: string };
+  try {
+    const [exists] = await db.select({ id: profile.id }).from(profile).where(eq(profile.id, userId)).limit(1);
+    if (!exists) { res.status(404).json({ error: 'User not found.' }); return; }
+
+    const rows = await db
+      .select({
+        uid:           userFollowing.followingId,
+        displayName:   profile.displayName,
+        photoURL:      profile.photoURL,
+        level:         profile.level,
+        username:      profile.username,
+        xp:            profile.xp,
+        streak:        userStreak.currentStreak,
+        lastStudyDate: userStreak.lastStudyDate,
+        followedAt:    userFollowing.createdAt,
+      })
+      .from(userFollowing)
+      .leftJoin(profile, eq(profile.id, userFollowing.followingId))
+      .leftJoin(userStreak, eq(userStreak.userId, userFollowing.followingId))
+      .where(eq(userFollowing.followerId, userId));
+    res.json(rows.map(({ lastStudyDate, streak, ...r }) => ({
+      ...r,
+      streak: effectiveStreak(streak ?? 0, lastStudyDate),
+    })));
+  } catch (err) {
+    console.error('[GET /social/:userId/following]', err);
+    res.status(500).json({ error: 'Failed to load following list.' });
+  }
+});
+
+// ── GET /api/social/:userId/followers — target user's followers list ──────────
+
+router.get('/:userId/followers', requireAuth, async (req, res) => {
+  const { userId } = req.params as { userId: string };
+  try {
+    const [exists] = await db.select({ id: profile.id }).from(profile).where(eq(profile.id, userId)).limit(1);
+    if (!exists) { res.status(404).json({ error: 'User not found.' }); return; }
+
+    const rows = await db
+      .select({
+        uid:           userFollowing.followerId,
+        displayName:   profile.displayName,
+        photoURL:      profile.photoURL,
+        level:         profile.level,
+        username:      profile.username,
+        xp:            profile.xp,
+        streak:        userStreak.currentStreak,
+        lastStudyDate: userStreak.lastStudyDate,
+        followedAt:    userFollowing.createdAt,
+      })
+      .from(userFollowing)
+      .leftJoin(profile, eq(profile.id, userFollowing.followerId))
+      .leftJoin(userStreak, eq(userStreak.userId, userFollowing.followerId))
+      .where(eq(userFollowing.followingId, userId));
+    res.json(rows.map(({ lastStudyDate, streak, ...r }) => ({
+      ...r,
+      streak: effectiveStreak(streak ?? 0, lastStudyDate),
+    })));
+  } catch (err) {
+    console.error('[GET /social/:userId/followers]', err);
+    res.status(500).json({ error: 'Failed to load followers.' });
+  }
+});
+
 // ── POST /api/social/follow/:targetId ────────────────────────────────────────
 
 router.post('/follow/:targetId', requireAuth, async (req, res) => {

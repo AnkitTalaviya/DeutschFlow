@@ -45,10 +45,10 @@ export async function getFollowRelationshipState(_currentUid: string, targetUid:
   }
 }
 
-export async function getRelationshipList(_ownerUid: string, type: 'followers' | 'following'): Promise<SocialUserSummary[]> {
+export async function getRelationshipList(ownerUid: string, type: 'followers' | 'following'): Promise<SocialUserSummary[]> {
   const rows = type === 'following'
-    ? await socialApi.following()
-    : await socialApi.followers();
+    ? await socialApi.userFollowing(ownerUid)
+    : await socialApi.userFollowers(ownerUid);
 
   return rows.map((r) => ({
     uid:           r.uid,
