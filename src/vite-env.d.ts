@@ -1,20 +1,13 @@
 /// <reference types="vite/client" />
 
-
 interface ImportMetaEnv {
-  readonly VITE_APPWRITE_ENDPOINT?: string;
-  readonly VITE_APPWRITE_PROJECT_ID?: string;
-  readonly VITE_WEB_APP_URL?: string;
-  readonly VITE_PUBLIC_APP_URL?: string;
-  readonly VITE_MOBILE_OAUTH_CALLBACK_URL?: string;
-  readonly VITE_MOBILE_OAUTH_REDIRECT_URL?: string;
+  // Backend URL for local dev (empty = same origin in production)
+  readonly VITE_BACKEND_URL?: string;
+  // Dictionary APIs
   readonly VITE_PONS_API_KEY?: string;
   readonly VITE_PONS_PROXY_URL?: string;
-  // Free language data layer
+  // Free language data services
   readonly VITE_OPENTHESAURUS_BASE_URL?: string;
-  readonly VITE_KAIKKI_BASE_URL?: string;
-  readonly VITE_KAIKKI_DATA_URL?: string;
-  readonly VITE_GERMAN_VERBS_API_BASE_URL?: string;
   readonly VITE_TATOEBA_BASE_URL?: string;
 }
 
