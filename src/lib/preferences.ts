@@ -5,10 +5,10 @@ export type ThemePreference = ThemeMode;
 
 export type ThemeAccent = 'indigo' | 'violet' | 'emerald' | 'amber';
 
-const THEME_MODE_KEY    = 'deutschflow:theme-mode';
-const THEME_ACCENT_KEY  = 'deutschflow:theme-accent';
-const LEGACY_THEME_KEY  = 'deutschflow:theme-preference';
-const AUDIO_RATE_KEY    = 'deutschflow:audio-rate';
+const THEME_MODE_KEY    = 'sprako:theme-mode';
+const THEME_ACCENT_KEY  = 'sprako:theme-accent';
+const LEGACY_THEME_KEY  = 'sprako:theme-preference';
+const AUDIO_RATE_KEY    = 'sprako:audio-rate';
 
 // ── Mode ──────────────────────────────────────────────────────
 
@@ -83,7 +83,7 @@ export function setStoredAudioRate(value: number) {
 
 export type AppLanguage = 'en' | 'de';
 
-const LANGUAGE_KEY = 'deutschflow:language';
+const LANGUAGE_KEY = 'sprako:language';
 
 export function getStoredLanguage(): AppLanguage {
   if (typeof window === 'undefined') return 'en';

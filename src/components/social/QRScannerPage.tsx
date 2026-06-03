@@ -70,7 +70,7 @@ export function QRScannerPage({
   const openScannedValue = async (value: string) => {
     const target = parseInviteTarget(value);
     if (!target) {
-      setStatus(t('social.notADeutschflowQR'));
+      setStatus(t('social.notASprakoQR'));
       return;
     }
 

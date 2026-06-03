@@ -95,8 +95,8 @@ async function fetchRemoteConfig(): Promise<VersionConfig | null> {
       webMinimumVersion: String(webMinimumVersion ?? '0.0.0'),
       forceUpdateEnabled: Boolean(forceUpdateEnabled ?? false),
       updateTitle: String(updateTitle ?? 'Update Required'),
-      updateMessage: String(updateMessage ?? 'Please update DeutschFlow AI to continue.'),
-      playStoreUrl: String(playStoreUrl ?? 'https://play.google.com/store/apps/details?id=com.deutschflow.ai'),
+      updateMessage: String(updateMessage ?? 'Please update Sprako AI to continue.'),
+      playStoreUrl: String(playStoreUrl ?? 'https://play.google.com/store/apps/details?id=com.sprako.ai'),
       webUpdateMessage: String(webUpdateMessage ?? 'A new version is available.'),
       updatedAt: String(updatedAt ?? new Date().toISOString()),
     };

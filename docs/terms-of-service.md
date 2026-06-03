@@ -1,4 +1,4 @@
-# Terms of Service — DeutschFlow AI
+# Terms of Service — Sprako AI
 
 **Last updated:** June 3, 2026  
 **Effective date:** June 3, 2026  
@@ -9,7 +9,7 @@
 
 ## 1. Agreement to Terms
 
-By downloading, installing, or using DeutschFlow AI ("the App", "we", "our"), you
+By downloading, installing, or using Sprako AI ("the App", "we", "our"), you
 agree to be bound by these Terms of Service ("Terms"). If you do not agree to all
 of these Terms, you may not use the App.
 
@@ -20,7 +20,7 @@ provide their own AI API keys.
 
 ## 2. Description of Service
 
-DeutschFlow AI is a German language learning application that provides:
+Sprako AI is a German language learning application that provides:
 - AI-powered vocabulary learning with spaced repetition (SRS)
 - Grammar lessons and quizzes (A1–C2 CEFR levels)
 - AI story generation for reading practice
@@ -160,7 +160,7 @@ By participating in social features:
 
 ## 9. Intellectual Property
 
-DeutschFlow AI, its design, features, branding, and original content are the
+Sprako AI, its design, features, branding, and original content are the
 intellectual property of Ankit Talaviya and are protected by applicable IP law.
 You may not:
 - Copy, reproduce, or redistribute any part of the App

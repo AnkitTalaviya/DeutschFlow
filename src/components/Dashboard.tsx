@@ -27,7 +27,7 @@ import logo from '../assets/icon-mark.svg?url';
 
 function queueCreateFlashcardIntent() {
   if (typeof window !== 'undefined') {
-    window.sessionStorage.setItem('deutschflow:srs:intent', 'create');
+    window.sessionStorage.setItem('sprako:srs:intent', 'create');
   }
 }
 
@@ -145,11 +145,11 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         const words: Array<{ word: string; translation: string }> = JSON.parse(starredJson);
         if (!words.length) return;
         const existing = new Set<string>(
-          JSON.parse(window.localStorage.getItem('deutschflow:starred') ?? '[]'),
+          JSON.parse(window.localStorage.getItem('sprako:starred') ?? '[]'),
         );
         let changed = false;
         words.forEach(({ word }) => { if (!existing.has(word)) { existing.add(word); changed = true; } });
-        if (changed) window.localStorage.setItem('deutschflow:starred', JSON.stringify([...existing]));
+        if (changed) window.localStorage.setItem('sprako:starred', JSON.stringify([...existing]));
       })
       .catch(() => undefined);
   // Run once on mount
@@ -266,7 +266,7 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
               letterSpacing: '0.22em', textTransform: 'uppercase',
               color: colors.text.tertiary,
             }}>
-              DeutschFlow AI
+              Sprako AI
             </span>
           </div>
           <CEFRBadge level={profile.level} />

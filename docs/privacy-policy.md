@@ -1,19 +1,19 @@
-# Privacy Policy — DeutschFlow AI
+# Privacy Policy — Sprako AI
 
 **Last updated:** June 3, 2026  
 **Effective date:** June 3, 2026  
 **Developer:** Ankit Talaviya  
 **Contact:** ankittalaviya110@gmail.com  
-**App:** DeutschFlow AI (Android, Web)
+**App:** Sprako AI (Android, Web)
 
 ---
 
 ## 1. Who We Are
 
-DeutschFlow AI ("we", "our", "the App") is a German language learning application
+Sprako AI ("we", "our", "the App") is a German language learning application
 developed by **Ankit Talaviya**, an individual developer based in India.
 
-By using DeutschFlow AI, you agree to this Privacy Policy. If you do not agree,
+By using Sprako AI, you agree to this Privacy Policy. If you do not agree,
 please stop using the App and delete your account.
 
 ---
@@ -111,7 +111,7 @@ time by signing out or deleting your account.
 
 ### Bring-Your-Own-Key (Free tier)
 If you provide your own Google AI Studio API key, your prompts are sent directly
-from your device to the Google Gemini API. DeutschFlow AI does not see, log, or
+from your device to the Google Gemini API. Sprako AI does not see, log, or
 store these prompts. Your key is encrypted and stored only on your device — it is
 never transmitted to our servers.
 
@@ -127,14 +127,14 @@ Google's use of data submitted to the Gemini API is governed by
 
 ## 6. Microphone Usage
 
-DeutschFlow AI uses the microphone **only** for the Pronunciation Practice feature.
+Sprako AI uses the microphone **only** for the Pronunciation Practice feature.
 Audio is processed in real time by your device's speech recognition system. We do **not**:
 - Record or store audio files
 - Transmit audio to our servers
 - Process audio for any purpose other than converting speech to text in real time
 
 Microphone access can be revoked at any time in Android Settings → Apps →
-DeutschFlow AI → Permissions.
+Sprako AI → Permissions.
 
 ---
 
@@ -152,7 +152,7 @@ Camera access can be revoked at any time in Android Settings.
 ## 8. Social Features
 
 Social features are **entirely optional**. If you use them:
-- Your username is visible to other DeutschFlow AI users who search for you
+- Your username is visible to other Sprako AI users who search for you
 - Users you follow can see your daily learning activity
 - You can unfollow anyone at any time
 - You can delete all social data by deleting your account
@@ -250,7 +250,7 @@ unsatisfied, you may escalate to the Data Protection Board of India once constit
 
 ## 14. Children's Privacy
 
-DeutschFlow AI is intended for users **13 years and older**. Users aged 13–17
+Sprako AI is intended for users **13 years and older**. Users aged 13–17
 must have the consent of a parent or legal guardian before creating an account.
 By creating an account, users under 18 confirm they have obtained parental or
 guardian consent.

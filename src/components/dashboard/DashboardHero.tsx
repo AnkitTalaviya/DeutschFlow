@@ -31,7 +31,7 @@ export function DashboardHero({
       <div className="flex items-start justify-between gap-4">
         <div className="space-y-3">
           <div className="inline-flex items-center gap-2 rounded-full border border-[#C9A24E]/30 bg-white/80 px-3 py-1 text-[10px] font-black uppercase tracking-[0.24em] text-[#0E2547] shadow-sm dark:border-[#C9A24E]/20 dark:bg-slate-900/70 dark:text-[#C9A24E]">
-            <img src={logo} alt="DeutschFlow AI" className="w-4 h-4 object-contain dark:brightness-0 dark:invert" />
+            <img src={logo} alt="Sprako AI" className="w-4 h-4 object-contain dark:brightness-0 dark:invert" />
             {t('dashboard.dailyLearningHQ')}
           </div>
           <div>

@@ -580,7 +580,7 @@ export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
             <ChevronLeft size={20} />
           </button>
         ) : (
-          <img src={logo} alt="DeutschFlow AI" className="h-8 w-8 object-contain dark:brightness-0 dark:invert" />
+          <img src={logo} alt="Sprako AI" className="h-8 w-8 object-contain dark:brightness-0 dark:invert" />
         )}
 
         {/* Step dots */}

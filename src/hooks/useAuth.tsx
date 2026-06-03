@@ -64,7 +64,7 @@ function buildUserProfile(
     usernameLower:       apiProfile.username?.toLowerCase() ?? undefined,
     searchableName:      apiProfile.displayName?.toLowerCase() ?? undefined,
     usernameLocked:      Boolean(apiProfile.username),
-    onboardingCompleted: Boolean(apiProfile.onboardingCompleted) || localStorage.getItem(`df:onboarding:${apiProfile.id}`) === 'done',
+    onboardingCompleted: Boolean(apiProfile.onboardingCompleted) || localStorage.getItem(`sprako:onboarding:${apiProfile.id}`) === 'done',
     showOnLeaderboard:   apiProfile.showOnLeaderboard !== false,
     displayName:         apiProfile.displayName ?? appUser.displayName ?? 'New Learner',
     photoURL:            apiProfile.photoURL ?? appUser.photoURL ?? '',

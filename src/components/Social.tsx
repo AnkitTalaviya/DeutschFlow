@@ -60,9 +60,9 @@ export function Social({
     }
 
     const openStoredProfile = () => {
-      const uid = window.sessionStorage.getItem('deutschflow:social:profileUid');
+      const uid = window.sessionStorage.getItem('sprako:social:profileUid');
       if (uid) {
-        window.sessionStorage.removeItem('deutschflow:social:profileUid');
+        window.sessionStorage.removeItem('sprako:social:profileUid');
         setOpenProfileUid(uid);
       }
     };
@@ -74,8 +74,8 @@ export function Social({
     };
 
     openStoredProfile();
-    window.addEventListener('deutschflow:open-social-profile', openFromEvent);
-    return () => window.removeEventListener('deutschflow:open-social-profile', openFromEvent);
+    window.addEventListener('sprako:open-social-profile', openFromEvent);
+    return () => window.removeEventListener('sprako:open-social-profile', openFromEvent);
   }, []);
 
   useEffect(() => {

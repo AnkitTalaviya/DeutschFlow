@@ -7,7 +7,7 @@ export function profileToSocialSummary(profile: UserProfile): SocialUserSummary 
   const following = profile.following ?? [];
   return {
     uid:               profile.id,
-    displayName:       profile.displayName || 'DeutschFlow Learner',
+    displayName:       profile.displayName || 'Sprako Learner',
     username:          profile.username,
     usernameLower:     profile.usernameLower,
     inviteLink:        profile.inviteLink,
@@ -52,7 +52,7 @@ export async function getRelationshipList(ownerUid: string, type: 'followers' | 
 
   return rows.map((r) => ({
     uid:           r.uid,
-    displayName:   r.displayName ?? 'DeutschFlow Learner',
+    displayName:   r.displayName ?? 'Sprako Learner',
     username:      r.username ?? undefined,
     photoURL:      r.photoURL ?? '',
     level:         (r.level as SocialUserSummary['level']) ?? 'A1',

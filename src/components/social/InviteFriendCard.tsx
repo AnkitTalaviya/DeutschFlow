@@ -20,7 +20,7 @@ export function InviteFriendCard({ profile }: { profile: SocialUserSummary }) {
   const shareInvite = async () => {
     if (navigator.share) {
       await navigator.share({
-        title: 'Add me on DeutschFlow AI',
+        title: 'Add me on Sprako AI',
         text: shareText,
         url: inviteLink,
       });

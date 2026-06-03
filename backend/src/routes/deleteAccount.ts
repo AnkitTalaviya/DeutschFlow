@@ -21,7 +21,7 @@ const PAGE_HTML = `<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Delete Account — DeutschFlow</title>
+  <title>Delete Account — Sprako</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -232,7 +232,7 @@ const PAGE_HTML = `<!DOCTYPE html>
 <div class="card">
   <div class="logo">
     <div class="logo-icon">🇩🇪</div>
-    <span class="logo-name">DeutschFlow</span>
+    <span class="logo-name">Sprako</span>
   </div>
 
   <!-- Step 1: Not signed in — show Google button -->
@@ -294,11 +294,11 @@ const PAGE_HTML = `<!DOCTYPE html>
     <div style="text-align:center;padding:16px 0 8px">
       <div style="font-size:52px;margin-bottom:16px">✓</div>
       <h1 style="margin-bottom:10px">Account deleted</h1>
-      <p class="subtitle" style="margin-bottom:0">Your account and all associated data have been permanently removed from DeutschFlow.</p>
+      <p class="subtitle" style="margin-bottom:0">Your account and all associated data have been permanently removed from Sprako.</p>
     </div>
   </div>
 
-  <p class="footer">DeutschFlow · <a href="mailto:support@deutschflow.app">support@deutschflow.app</a></p>
+  <p class="footer">Sprako · <a href="mailto:support@sprako.app">support@sprako.app</a></p>
 </div>
 
 <script>

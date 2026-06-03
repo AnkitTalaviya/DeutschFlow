@@ -1,4 +1,4 @@
-const CACHE = 'deutschflow-v2';
+const CACHE = 'sprako-v2';
 
 // Cache only versioned static assets (they have content hashes in filenames)
 const ASSET_RE = /\/assets\/.+\.(js|css|png|jpg|woff2?)$/;

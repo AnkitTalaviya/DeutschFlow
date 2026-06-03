@@ -96,7 +96,7 @@ export function CreditsProvider({ children }: { children: ReactNode }) {
           amount,
           currency,
           order_id: orderId,
-          name: 'DeutschFlow',
+          name: 'Sprako',
           description: packName + ' — AI Credits',
           image: '/icon-192.png',
           theme: { color: '#4f46e5' },

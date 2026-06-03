@@ -87,7 +87,7 @@
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
   --font-serif: "Cormorant Garamond", Georgia, serif;
 
-  /* ── DeutschFlow design-system fonts (Phase 1) ── */
+  /* ── Sprako design-system fonts (Phase 1) ── */
   --font-display: "Fraunces", "Times New Roman", serif;
   --font-body: "General Sans", -apple-system, system-ui, sans-serif;
 
@@ -96,7 +96,7 @@
   --color-brand-gold: #C9A24E;
   --color-brand-cream: #FAF6EC;
 
-  /* ── DeutschFlow color tokens (Phase 1) — df- prefix, no conflicts ── */
+  /* ── Sprako color tokens (Phase 1) — df- prefix, no conflicts ── */
   /* Default = dark. Overridden per theme below via [data-mode="*"] rules. */
   /* Background */
   --color-df-bg:       #0B0B0F;

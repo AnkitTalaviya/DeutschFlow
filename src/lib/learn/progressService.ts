@@ -7,7 +7,7 @@ import type {
 } from '../../data/learn';
 import type { CEFRLevel } from '../../types';
 
-const LOCAL_PREFIX = 'deutschflow:learning-progress:';
+const LOCAL_PREFIX = 'sprako:learning-progress:';
 
 function nowIso() {
   return new Date().toISOString();

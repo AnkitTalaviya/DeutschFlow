@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// DeutschFlow — Backend Content Types
+// Sprako — Backend Content Types
 //
 // All learning content lives in this content/ directory as plain TypeScript.
 // To add a new grammar topic, flashcard, or phrasebook phrase, edit the

@@ -1,8 +1,8 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'com.deutschflow.ai',
-  appName: 'DeutschFlow AI',
+  appId: 'com.sprako.ai',
+  appName: 'Sprako AI',
   webDir: 'dist',
   server: {
     androidScheme: 'http',

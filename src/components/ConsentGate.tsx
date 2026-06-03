@@ -40,7 +40,7 @@ export function ConsentGate({ onAccept }: ConsentGateProps) {
     <div className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-slate-950 px-5">
       {/* Logo */}
       <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-[1.4rem] bg-[#FF6B47] shadow-[0_4px_32px_rgba(255,107,71,0.5)]">
-        <span className="text-2xl font-black text-white">D</span>
+        <span className="text-2xl font-black text-white" style={{ fontFamily: "'Fraunces', Georgia, serif" }}>S</span>
       </div>
 
       {/* Heading */}
@@ -48,7 +48,7 @@ export function ConsentGate({ onAccept }: ConsentGateProps) {
         Before you continue
       </h1>
       <p className="mt-2 max-w-xs text-center text-sm font-medium text-slate-400">
-        Please review and accept our policies to use DeutschFlow AI.
+        Please review and accept our policies to use Sprako AI.
       </p>
 
       {/* Consent rows */}
@@ -97,7 +97,7 @@ export function ConsentGate({ onAccept }: ConsentGateProps) {
 
       {/* Fine print */}
       <p className="mt-4 max-w-xs text-center text-[11px] font-medium leading-relaxed text-slate-600">
-        You must accept both policies to use DeutschFlow AI. You can review them again
+        You must accept both policies to use Sprako AI. You can review them again
         anytime from Du → Legal.
       </p>
     </div>

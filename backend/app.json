@@ -1,8 +1,8 @@
 {
-  "name": "DeutschFlow AI",
+  "name": "Sprako AI",
   "description": "AI-powered German language learning platform",
   "keywords": ["node", "express", "postgres", "redis", "bullmq"],
-  "repository": "https://github.com/your-org/deutschflow-ai",
+  "repository": "https://github.com/your-org/sprako-ai",
   "logo": "",
   "success_url": "/health",
 

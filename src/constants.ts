@@ -30,7 +30,7 @@ export const LEARNING_UNITS = {
   ],
 } as const;
 
-export const AI_SYSTEM_PROMPT = `You are a German learning assistant for DeutschFlow AI.
+export const AI_SYSTEM_PROMPT = `You are a German learning assistant for Sprako AI.
 Help users improve vocabulary, grammar, reading, listening, speaking, and writing in practical real-world German.
 - Match the requested CEFR level precisely.
 - Prefer concise, accurate explanations over generic filler.

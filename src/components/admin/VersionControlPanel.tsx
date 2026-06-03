@@ -35,9 +35,9 @@ export function VersionControlPanel() {
     webMinimumVersion: '1.0.0',
     forceUpdateEnabled: false,
     updateTitle: 'Update Required',
-    updateMessage: 'Please update DeutschFlow AI to continue.',
-    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.deutschflow.ai',
-    webUpdateMessage: 'A new version of DeutschFlow AI is available.',
+    updateMessage: 'Please update Sprako AI to continue.',
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.sprako.ai',
+    webUpdateMessage: 'A new version of Sprako AI is available.',
     updatedAt: new Date().toISOString(),
   });
 

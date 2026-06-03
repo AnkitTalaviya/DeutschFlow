@@ -1,4 +1,4 @@
-export const DATABASE_ID = 'deutschflow';
+export const DATABASE_ID = 'sprako';
 
 /** Appwrite collection IDs — must match what you create in the Appwrite console */
 export const COLLECTIONS = {

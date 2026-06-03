@@ -430,7 +430,7 @@ Return valid JSON only.`;
 }
 
 export function createSchemaName(base: string) {
-  return `deutschflow_${base}`;
+  return `sprako_${base}`;
 }
 
 export function buildGrammarQuizQuestionPrompt({

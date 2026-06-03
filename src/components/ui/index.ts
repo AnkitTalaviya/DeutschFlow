@@ -1,4 +1,4 @@
-// DeutschFlow UI primitive components — Phase 1
+// Sprako UI primitive components — Phase 1
 // Import from here, not from individual files.
 
 export { Display, Title, Body, Label, Caption, Eyebrow, Mono } from './Text';

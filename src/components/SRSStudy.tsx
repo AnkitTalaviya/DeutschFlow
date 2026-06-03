@@ -58,7 +58,7 @@ function buildSessionTitle(filters: DeckFiltersState) {
 
 type QuickPracticePreset = 'due' | 'new' | 'starred' | 'learn_again';
 
-const QUICK_PRACTICE_STORAGE_PREFIX = 'deutschflow:srs:quick-practice';
+const QUICK_PRACTICE_STORAGE_PREFIX = 'sprako:srs:quick-practice';
 
 function getQuickPracticeStorageKey(userId: string) {
   return `${QUICK_PRACTICE_STORAGE_PREFIX}:${userId}`;
@@ -241,9 +241,9 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
       return;
     }
 
-    const nextIntent = window.sessionStorage.getItem('deutschflow:srs:intent');
+    const nextIntent = window.sessionStorage.getItem('sprako:srs:intent');
     if (nextIntent === 'create') {
-      window.sessionStorage.removeItem('deutschflow:srs:intent');
+      window.sessionStorage.removeItem('sprako:srs:intent');
       setCreateModalOpen(true);
     }
   }, [createModalOpen, editingCard, session.currentItem]);
@@ -905,7 +905,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
           type="button"
           onClick={() => {
             if (typeof window !== 'undefined') {
-              window.sessionStorage.setItem('deutschflow:story:intent', 'review');
+              window.sessionStorage.setItem('sprako:story:intent', 'review');
             }
             setView('story');
           }}

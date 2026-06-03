@@ -7,7 +7,7 @@ import { TIP_CATEGORY_META } from '../../types';
 import type { AppView } from '../../types';
 import { cn } from '../../lib/utils';
 
-const APP_LINK = 'https://deutschflow-ai.vercel.app/';
+const APP_LINK = 'https://sprako-ai.vercel.app/';
 
 type TFunction = (key: string, opts?: Record<string, unknown>) => string;
 

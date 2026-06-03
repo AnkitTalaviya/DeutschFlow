@@ -12,7 +12,7 @@ import { claimDailyReward, PRONUNCIATION_BATCH, recordActivity } from '../lib/pr
 import { getPronunciationWords, type PronunciationDifficulty, type PronunciationItem } from '../data/pronunciationWords';
 import type { CEFRLevel } from '../types';
 
-const LEARN_PRONUNCIATION_INTENT_KEY = 'deutschflow:pronunciation:learnFocus';
+const LEARN_PRONUNCIATION_INTENT_KEY = 'sprako:pronunciation:learnFocus';
 
 interface LearnPronunciationIntent {
   chapterId?: string;

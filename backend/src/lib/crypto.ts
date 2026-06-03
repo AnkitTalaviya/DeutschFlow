@@ -19,7 +19,7 @@ const IV_LEN     = 16;   // 128-bit IV (GCM standard)
 const SCRYPT_N   = 16384;
 const SCRYPT_R   = 8;
 const SCRYPT_P   = 1;
-const SALT       = 'deutschflow:v1:key-encryption';  // domain-specific, non-secret
+const SALT       = 'sprako:v1:key-encryption';  // domain-specific, non-secret
 
 let _cachedKey: Buffer | null = null;
 

@@ -4,7 +4,7 @@ interface CacheRecord<T> {
   cachedAt: number;
 }
 
-const CACHE_PREFIX = 'deutschflow:content-cache:';
+const CACHE_PREFIX = 'sprako:content-cache:';
 const DEFAULT_MAX_AGE_MS = 1000 * 60 * 60 * 24 * 7;
 
 function keyFor(key: string) {

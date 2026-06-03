@@ -20,18 +20,18 @@ export function PrivacyPolicyPage({ onBack }: PrivacyPolicyPageProps) {
     >
       <LegalSection title="1. Who We Are">
         <p>
-          DeutschFlow AI ("we", "our", "the App") is a German language learning application
+          Sprako AI ("we", "our", "the App") is a German language learning application
           developed by <strong className="text-df-tx">Ankit Talaviya</strong>, an individual
           developer based in India.
         </p>
         <LegalTable rows={[
-          ['App', 'DeutschFlow AI (Android, Web)'],
+          ['App', 'Sprako AI (Android, Web)'],
           ['Developer', 'Ankit Talaviya'],
           ['Email', 'ankittalaviya110@gmail.com'],
           ['Response time', 'Within 30 days'],
         ]} />
         <p>
-          By using DeutschFlow AI you agree to this Privacy Policy. If you do not agree,
+          By using Sprako AI you agree to this Privacy Policy. If you do not agree,
           please stop using the App and delete your account.
         </p>
       </LegalSection>
@@ -149,7 +149,7 @@ export function PrivacyPolicyPage({ onBack }: PrivacyPolicyPageProps) {
         <LegalSubSection title="Bring-Your-Own-Key (BYOK)">
           <p>
             If you provide your own Google AI Studio API key, your prompts are sent directly from
-            your device to Google's Gemini API. DeutschFlow AI does not see, log, or store these
+            your device to Google's Gemini API. Sprako AI does not see, log, or store these
             prompts. Your key is encrypted and stored only on your device — it is never transmitted
             to our servers.
           </p>
@@ -268,7 +268,7 @@ export function PrivacyPolicyPage({ onBack }: PrivacyPolicyPageProps) {
 
       <LegalSection title="12. Children's Privacy">
         <p>
-          DeutschFlow AI is intended for users aged <strong className="text-df-tx">13 and above</strong>.
+          Sprako AI is intended for users aged <strong className="text-df-tx">13 and above</strong>.
           Users aged 13–17 must have the consent of a parent or guardian before creating an account.
           By creating an account, users under 18 confirm they have obtained parental or guardian consent.
         </p>

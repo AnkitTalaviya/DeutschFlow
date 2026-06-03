@@ -14,7 +14,7 @@ function apiProfileToSocialSummary(p: {
 }): SocialUserSummary {
   return {
     uid:         p.id,
-    displayName: p.displayName ?? 'DeutschFlow Learner',
+    displayName: p.displayName ?? 'Sprako Learner',
     username:    p.username ?? undefined,
     photoURL:    p.photoURL ?? '',
     level:       (p.level as SocialUserSummary['level']) ?? 'A1',

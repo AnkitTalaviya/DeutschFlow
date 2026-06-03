@@ -3,8 +3,8 @@ import { Capacitor } from '@capacitor/core';
 import { getDefaultProviderModel, resolveProviderModel } from './capabilities';
 import type { GeminiApiKeyEntry, GeminiKeyStatus, StoredAIProviderConfig, StoredGeminiApiKeyEntry } from './types';
 
-const STORAGE_KEY_PREFIX = 'deutschflow.ai.gemini';
-const LEGACY_STORAGE_KEY_PREFIX = 'deutschflow.ai.provider';
+const STORAGE_KEY_PREFIX = 'sprako.ai.gemini';
+const LEGACY_STORAGE_KEY_PREFIX = 'sprako.ai.provider';
 
 function getStorageKey(userId: string) {
   return `${STORAGE_KEY_PREFIX}.${userId}`;

@@ -1,5 +1,5 @@
 /**
- * DeutschFlow new 4-tab navigation bar.
+ * Sprako new 4-tab navigation bar.
  * Standalone — does NOT replace Navigation.tsx yet (Phase 2 will wire it).
  * Renders: Heute · Lernen · Sprechen · Du
  */

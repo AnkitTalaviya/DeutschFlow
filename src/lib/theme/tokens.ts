@@ -1,5 +1,5 @@
 /**
- * DeutschFlow design tokens — generated from df_design/deutschflow-tokens.json v1.0.0
+ * Sprako design tokens — generated from df_design/sprako-tokens.json v1.0.0
  * Single source of truth for all Phase 1+ UI primitives.
  * Import this module; do NOT hardcode hex values in components.
  */

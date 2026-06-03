@@ -6,74 +6,58 @@ interface SplashScreenProps {
   onComplete: () => void;
 }
 
-const SPLASH_DURATION = 5800;
-const SKIP_DELAY = 2000;
+const SPLASH_DURATION = 4800;
+const SKIP_DELAY = 1800;
 
 const css = `
-  @keyframes dfs-draw {
-    from { stroke-dashoffset: var(--dfs-len, 4000); }
-    to   { stroke-dashoffset: 0; }
-  }
-  @keyframes dfs-fade-out { from { opacity: 1; } to { opacity: 0; } }
-  @keyframes dfs-fade-in  { from { opacity: 0; } to { opacity: 1; } }
-  @keyframes dfs-rise {
-    from { opacity: 0; transform: translateY(14px); }
+  @keyframes sk-fade-in  { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes sk-rise {
+    from { opacity: 0; transform: translateY(16px); }
     to   { opacity: 1; transform: translateY(0); }
   }
-  @keyframes dfs-open-left  { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-  @keyframes dfs-open-right { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-  @keyframes dfs-flutter {
-    0%   { opacity: 0; transform: translate(-30px, 6px) rotate(-8deg); }
-    60%  { opacity: 1; transform: translate(2px, -2px) rotate(2deg); }
+  @keyframes sk-scale-in {
+    from { opacity: 0; transform: scale(0.82); }
+    to   { opacity: 1; transform: scale(1); }
+  }
+  @keyframes sk-line-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes sk-pulse-glow {
+    0%   { filter: drop-shadow(0 0 12px rgba(255,107,71,0.55)); }
+    50%  { filter: drop-shadow(0 0 32px rgba(255,107,71,0.85)); }
+    100% { filter: drop-shadow(0 0 12px rgba(255,107,71,0.55)); }
+  }
+  @keyframes sk-flutter {
+    0%   { opacity: 0; transform: translate(-20px, 4px) rotate(-6deg); }
+    60%  { opacity: 1; transform: translate(1px, -1px) rotate(1deg); }
     100% { opacity: 1; transform: translate(0, 0) rotate(0); }
   }
-  @keyframes dfs-line-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-  @keyframes dfs-glint {
-    0%   { transform: translateX(-120%) skewX(-22deg); opacity: 0; }
-    20%  { opacity: 0.55; }
-    100% { transform: translateX(220%) skewX(-22deg); opacity: 0; }
-  }
+  @keyframes sk-open-left  { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes sk-open-right { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 
-  .dfs-outline {
-    fill: none; stroke: #0E2547; stroke-width: 1.5;
-    --dfs-len: 1900;
-    stroke-dasharray: var(--dfs-len);
-    stroke-dashoffset: var(--dfs-len);
+  .sk-s-mark {
+    opacity: 0;
     animation:
-      dfs-draw 1.4s 0.15s cubic-bezier(.65,.05,.35,1) forwards,
-      dfs-fade-out 0.5s 1.5s ease-out forwards;
+      sk-scale-in   0.7s 0.2s  cubic-bezier(.2,.8,.3,1.2) forwards,
+      sk-pulse-glow 2.4s 1.0s  ease-in-out infinite;
   }
-  .dfs-fill, .dfs-serifs { opacity: 0; animation: dfs-fade-in 0.7s 1.05s ease-out forwards; }
+  .sk-flag { opacity: 0; transform-box: fill-box; transform-origin: 0 50%;
+    animation: sk-flutter 0.6s cubic-bezier(.2,.7,.3,1.2) forwards; }
+  .sk-flag.b1 { animation-delay: 0.95s; }
+  .sk-flag.b2 { animation-delay: 1.08s; }
+  .sk-flag.b3 { animation-delay: 1.21s; }
 
-  .dfs-flag { opacity: 0; transform-box: fill-box; transform-origin: 0 50%;
-    animation: dfs-flutter 0.7s cubic-bezier(.2,.7,.3,1.2) forwards; }
-  .dfs-flag.b1 { animation-delay: 1.65s; }
-  .dfs-flag.b2 { animation-delay: 1.78s; }
-  .dfs-flag.b3 { animation-delay: 1.91s; }
+  .sk-book-l { transform-box: fill-box; transform: scaleX(0); transform-origin: 100% 50%;
+    animation: sk-open-left  0.8s 1.55s cubic-bezier(.3,.8,.3,1) forwards; }
+  .sk-book-r { transform-box: fill-box; transform: scaleX(0); transform-origin: 0% 50%;
+    animation: sk-open-right 0.8s 1.70s cubic-bezier(.3,.8,.3,1) forwards; }
 
-  .dfs-gate {
-    opacity: 0; transform-box: fill-box; transform-origin: 50% 100%;
-    animation: dfs-rise 0.8s 2.05s cubic-bezier(.2,.7,.3,1) forwards;
-  }
-  .dfs-page-l { transform-box: fill-box; transform: scaleX(0); transform-origin: 100% 50%;
-    animation: dfs-open-left  0.9s 2.7s  cubic-bezier(.3,.8,.3,1) forwards; }
-  .dfs-page-r { transform-box: fill-box; transform: scaleX(0); transform-origin: 0% 50%;
-    animation: dfs-open-right 0.9s 2.85s cubic-bezier(.3,.8,.3,1) forwards; }
-
-  .dfs-word    { opacity: 0; animation: dfs-rise     0.8s 3.7s  cubic-bezier(.2,.7,.3,1) forwards; }
-  .dfs-rule-l  { transform-box: fill-box; transform: scaleX(0); transform-origin: 100% 50%;
-    animation: dfs-line-grow 0.5s 4.4s ease-out forwards; }
-  .dfs-rule-r  { transform-box: fill-box; transform: scaleX(0); transform-origin: 0% 50%;
-    animation: dfs-line-grow 0.5s 4.4s ease-out forwards; }
-  .dfs-ai-txt  { opacity: 0; animation: dfs-fade-in  0.5s 4.6s  ease-out forwards; }
-  .dfs-tag     { opacity: 0; animation: dfs-rise     0.7s 4.95s ease-out forwards; }
-  .dfs-ver     { opacity: 0; animation: dfs-fade-in  0.6s 5.5s  ease-out forwards; }
-
-  .dfs-glint {
-    fill: rgba(255,224,160,0.7);
-    animation: dfs-glint 1.6s 2.0s ease-out forwards;
-    transform-origin: left center;
-  }
+  .sk-word   { opacity: 0; animation: sk-rise     0.7s 2.5s  cubic-bezier(.2,.7,.3,1) forwards; }
+  .sk-rule-l { transform-box: fill-box; transform: scaleX(0); transform-origin: 100% 50%;
+    animation: sk-line-grow 0.45s 3.1s ease-out forwards; }
+  .sk-rule-r { transform-box: fill-box; transform: scaleX(0); transform-origin: 0% 50%;
+    animation: sk-line-grow 0.45s 3.1s ease-out forwards; }
+  .sk-ai-txt { opacity: 0; animation: sk-fade-in  0.45s 3.3s ease-out forwards; }
+  .sk-tag    { opacity: 0; animation: sk-rise     0.6s  3.6s cubic-bezier(.2,.7,.3,1) forwards; }
+  .sk-ver    { opacity: 0; animation: sk-fade-in  0.5s  4.2s ease-out forwards; }
 `;
 
 export function SplashScreen({ onComplete }: SplashScreenProps) {
@@ -95,7 +79,7 @@ export function SplashScreen({ onComplete }: SplashScreenProps) {
           exit={{ opacity: 0 }}
           transition={{ duration: 0.65, ease: 'easeInOut' }}
           className="fixed inset-0 z-[9999] flex flex-col items-center justify-center overflow-hidden select-none"
-          style={{ background: 'radial-gradient(ellipse at top, #FAF6EC 0%, #F2E9D2 100%)' }}
+          style={{ background: 'radial-gradient(ellipse at 40% 35%, #1a1020 0%, #0B0B0F 65%)' }}
           onClick={canSkip ? () => setVisible(false) : undefined}
         >
           {/* eslint-disable-next-line react/no-danger */}
@@ -105,151 +89,100 @@ export function SplashScreen({ onComplete }: SplashScreenProps) {
             className="w-[min(86vw,84vh)] h-auto block"
             viewBox="0 0 720 880"
             xmlns="http://www.w3.org/2000/svg"
-            aria-label="DeutschFlow AI"
+            aria-label="Sprako AI"
           >
-            {/* ── D letterform + flag ── */}
-            <g transform="translate(220 60)">
-              {/* D outline — draws on, then fades as fill arrives */}
-              <path
-                className="dfs-outline"
-                d="M 28 16 L 28 304 L 36 304 L 36 296 L 150 296
-                   C 232 296, 268 232, 268 160
-                   C 268 88, 232 24, 150 24
-                   L 36 24 L 36 16 Z
-                   M 70 64 L 150 64
-                   C 206 64, 228 112, 228 160
-                   C 228 208, 206 256, 150 256
-                   L 70 256 Z"
-              />
-              {/* D filled with gold glint */}
-              <g className="dfs-fill">
-                <path
-                  fill="#0E2547" fillRule="evenodd"
-                  d="M 28 16 L 28 304 L 36 304 L 36 296 L 150 296
-                     C 232 296, 268 232, 268 160
-                     C 268 88, 232 24, 150 24
-                     L 36 24 L 36 16 Z
-                     M 70 64 L 150 64
-                     C 206 64, 228 112, 228 160
-                     C 228 208, 206 256, 150 256
-                     L 70 256 Z"
-                />
-                <defs>
-                  <clipPath id="dfsClip">
-                    <path fillRule="evenodd" d="M 28 16 L 28 304 L 36 304 L 36 296 L 150 296
-                       C 232 296, 268 232, 268 160
-                       C 268 88, 232 24, 150 24
-                       L 36 24 L 36 16 Z
-                       M 70 64 L 150 64
-                       C 206 64, 228 112, 228 160
-                       C 228 208, 206 256, 150 256
-                       L 70 256 Z" />
-                  </clipPath>
-                </defs>
-                <g clipPath="url(#dfsClip)">
-                  <rect className="dfs-glint" x="0" y="0" width="80" height="320" />
-                </g>
-              </g>
-              {/* Serifs */}
-              <g className="dfs-serifs" fill="#0E2547">
-                <path d="M 14 16 L 78 16 L 78 30 L 60 30 C 50 30, 42 24, 36 16 Z" />
-                <path d="M 14 304 L 78 304 L 78 290 L 60 290 C 50 290, 42 296, 36 304 Z" />
-              </g>
-              {/* Brandenburg gate inside D counter */}
-              <g transform="translate(78 116)">
-                <g className="dfs-gate" fill="#0E2547">
-                  <rect x="6"   y="118" width="168" height="10" />
-                  <rect x="2"   y="128" width="176" height="6"  />
-                  <rect x="18"  y="36"  width="16"  height="82" />
-                  <rect x="50"  y="36"  width="16"  height="82" />
-                  <rect x="82"  y="36"  width="16"  height="82" />
-                  <rect x="114" y="36"  width="16"  height="82" />
-                  <rect x="146" y="36"  width="16"  height="82" />
-                  <rect x="6"   y="26"  width="168" height="10" />
-                  <rect x="22"  y="10"  width="136" height="16" />
-                  <rect x="70"  y="2"   width="40"  height="6"  />
-                  <rect x="62"  y="-8"  width="3"   height="10" />
-                  <rect x="70"  y="-10" width="3"   height="12" />
-                  <rect x="78"  y="-10" width="3"   height="12" />
-                  <rect x="86"  y="-10" width="3"   height="12" />
-                  <rect x="100" y="-12" width="4"   height="14" />
-                </g>
-              </g>
-              {/* German flag stripes */}
-              <g transform="translate(42 70)">
-                <path className="dfs-flag b1" fill="#0A0A0A" d="M 0 0 C 20 -6, 60 -6, 90 0 L 90 10 C 60 4, 20 4, 0 10 Z" />
-                <path className="dfs-flag b2" fill="#D8232A" d="M 4 14 C 24 8, 64 8, 94 14 L 94 24 C 64 18, 24 18, 4 24 Z" />
-                <path className="dfs-flag b3" fill="#C9A24E" d="M 8 28 C 28 22, 68 22, 98 28 L 98 38 C 68 32, 28 32, 8 38 Z" />
-              </g>
+            {/* ── S lettermark ── */}
+            <g transform="translate(360 210)" className="sk-s-mark">
+              {/* Glow layer */}
+              <text
+                x="0" y="0"
+                textAnchor="middle"
+                dominantBaseline="central"
+                fontFamily="'Fraunces', 'Georgia', serif"
+                fontWeight="900"
+                fontSize="260"
+                fill="none"
+                stroke="#FF6B47"
+                strokeWidth="8"
+                opacity="0.2"
+              >S</text>
+              {/* Main S */}
+              <text
+                x="0" y="0"
+                textAnchor="middle"
+                dominantBaseline="central"
+                fontFamily="'Fraunces', 'Georgia', serif"
+                fontWeight="900"
+                fontSize="260"
+                fill="#FF6B47"
+              >S</text>
+            </g>
+
+            {/* ── German flag stripes ── */}
+            <g transform="translate(528 126)">
+              <path className="sk-flag b1" fill="#1a1a1a" d="M 0 0 C 16 -5, 50 -5, 72 0 L 72 8 C 50 3, 16 3, 0 8 Z" />
+              <path className="sk-flag b2" fill="#D8232A" d="M 3 11 C 19 6, 53 6, 75 11 L 75 19 C 53 14, 19 14, 3 19 Z" />
+              <path className="sk-flag b3" fill="#C9A24E" d="M 6 22 C 22 17, 56 17, 78 22 L 78 30 C 56 25, 22 25, 6 30 Z" />
             </g>
 
             {/* ── Open book ── */}
-            <g transform="translate(180 320)">
-              <path fill="#0E2547" opacity="0.35" d="M 178 14 L 182 14 L 182 96 L 178 96 Z" />
-              <g className="dfs-page-l">
-                <path fill="#0E2547"           d="M 8 30 C 60 22, 120 18, 178 20 L 180 96 C 130 92, 70 96, 20 106 Z" />
-                <path fill="#0E2547" opacity="0.85" d="M 22 22 C 70 16, 130 12, 178 14 L 178 22 C 130 20, 70 24, 22 30 Z" />
-                <path fill="#0E2547" opacity="0.7"  d="M 40 14 C 90 10, 140 8, 178 10 L 178 16 C 140 14, 90 16, 40 20 Z" />
+            <g transform="translate(180 355)">
+              <path fill="#FF6B47" opacity="0.15" d="M 178 14 L 182 14 L 182 80 L 178 80 Z" />
+              <g className="sk-book-l">
+                <path fill="#FF6B47" opacity="0.45" d="M 10 26 C 60 18, 118 14, 178 16 L 178 80 C 128 76, 68 80, 22 90 Z" />
+                <path fill="#FF6B47" opacity="0.28" d="M 24 18 C 72 12, 128 8, 178 10 L 178 17 C 128 15, 72 19, 24 25 Z" />
               </g>
-              <g className="dfs-page-r">
-                <path fill="#C9A24E"           d="M 352 30 C 300 22, 240 18, 182 20 L 180 96 C 230 92, 290 96, 340 106 Z" />
-                <path fill="#C9A24E" opacity="0.85" d="M 338 22 C 290 16, 230 12, 182 14 L 182 22 C 230 20, 290 24, 338 30 Z" />
-                <path fill="#C9A24E" opacity="0.7"  d="M 320 14 C 270 10, 220 8, 182 10 L 182 16 C 220 14, 270 16, 320 20 Z" />
+              <g className="sk-book-r">
+                <path fill="#FF6B47" opacity="0.28" d="M 350 26 C 300 18, 242 14, 182 16 L 182 80 C 232 76, 292 80, 338 90 Z" />
+                <path fill="#FF6B47" opacity="0.18" d="M 336 18 C 288 12, 232 8, 182 10 L 182 17 C 232 15, 288 19, 336 25 Z" />
               </g>
             </g>
 
             {/* ── Wordmark ── */}
-            <g transform="translate(360 530)">
-              <g className="dfs-word">
-                <text
-                  x="0" y="0" textAnchor="middle"
-                  fontFamily="'Cormorant Garamond', Georgia, serif"
-                  fontWeight="600" fontSize="104" letterSpacing="-1"
-                >
-                  <tspan fill="#0E2547">Deutsch</tspan>
-                  <tspan fill="#C9A24E" fontStyle="italic" fontWeight="500" dx="2">Flow</tspan>
-                </text>
-              </g>
+            <g transform="translate(360 510)" className="sk-word">
+              <text
+                x="0" y="0" textAnchor="middle"
+                fontFamily="'Fraunces', Georgia, serif"
+                fontWeight="700" fontSize="88" letterSpacing="-1"
+                fill="#F4F4F7"
+              >Sprako</text>
             </g>
 
             {/* ── AI badge ── */}
-            <g transform="translate(360 590)">
-              <line className="dfs-rule-l" x1="-90" y1="0" x2="-30" y2="0" stroke="#C9A24E" strokeWidth="2" />
-              <line className="dfs-rule-r" x1="30"  y1="0" x2="90"  y2="0" stroke="#C9A24E" strokeWidth="2" />
+            <g transform="translate(360 568)">
+              <line className="sk-rule-l" x1="-72" y1="0" x2="-22" y2="0" stroke="#FF6B47" strokeWidth="1.5" />
+              <line className="sk-rule-r" x1="22"  y1="0" x2="72"  y2="0" stroke="#FF6B47" strokeWidth="1.5" />
               <text
-                className="dfs-ai-txt"
-                x="0" y="8" textAnchor="middle"
+                className="sk-ai-txt"
+                x="0" y="7" textAnchor="middle"
                 fontFamily="'Inter', sans-serif"
-                fontWeight="600" fontSize="28"
-                fill="#C9A24E" letterSpacing="8"
+                fontWeight="700" fontSize="22"
+                fill="#FF6B47" letterSpacing="7"
               >AI</text>
             </g>
 
             {/* ── Tagline ── */}
-            <g transform="translate(360 650)">
-              <g className="dfs-tag">
-                <text
-                  x="0" y="0" textAnchor="middle"
-                  fontFamily="'Inter', sans-serif"
-                  fontWeight="500" fontSize="22"
-                  fill="#0E2547" letterSpacing="6"
-                >LERNEN · VERSTEHEN · ANWENDEN</text>
-              </g>
+            <g transform="translate(360 628)" className="sk-tag">
+              <text
+                x="0" y="0" textAnchor="middle"
+                fontFamily="'Inter', sans-serif"
+                fontWeight="500" fontSize="17"
+                fill="#5C5C68" letterSpacing="5"
+              >LERNEN · VERSTEHEN · ANWENDEN</text>
             </g>
 
             {/* ── Version ── */}
-            <g transform="translate(360 820)">
+            <g transform="translate(360 820)" className="sk-ver">
               <text
-                className="dfs-ver"
                 x="0" y="0" textAnchor="middle"
                 fontFamily="'Inter', sans-serif"
-                fontWeight="500" fontSize="11"
-                fill="#0E2547" letterSpacing="5" opacity="0.4"
-              >DEUTSCHFLOW AI</text>
+                fontWeight="500" fontSize="10"
+                fill="#5C5C68" letterSpacing="5"
+              >SPRAKO AI</text>
             </g>
           </svg>
 
-          {/* Tap to skip hint */}
+          {/* Tap to skip */}
           <AnimatePresence>
             {canSkip && (
               <motion.p
@@ -258,7 +191,7 @@ export function SplashScreen({ onComplete }: SplashScreenProps) {
                 exit={{ opacity: 0 }}
                 transition={{ duration: 0.4 }}
                 className="absolute bottom-10 text-[11px] font-semibold uppercase tracking-[0.32em]"
-                style={{ color: 'rgba(14,37,71,0.35)' }}
+                style={{ color: 'rgba(92,92,104,0.7)' }}
               >
                 {t('splash.tapToContinue')}
               </motion.p>

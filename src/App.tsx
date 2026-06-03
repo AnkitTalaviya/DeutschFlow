@@ -96,11 +96,11 @@ function Landing() {
           animate={{ scale: 1, opacity: 1 }}
           className="w-20 h-20 sm:w-24 sm:h-24 mx-auto"
         >
-          <img src={logo} alt="DeutschFlow AI" className="w-full h-full object-contain dark:brightness-0 dark:invert" />
+          <img src={logo} alt="Sprako AI" className="w-full h-full object-contain dark:brightness-0 dark:invert" />
         </motion.div>
         <div className="space-y-2">
           <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-df-tx leading-tight">
-            DeutschFlow <span className="text-[#C9A24E]">AI</span>
+            Sprako <span className="text-[#C9A24E]">AI</span>
           </h1>
           <p className="text-lg sm:text-xl font-medium text-df-tx3">
             Advanced German learning, simplified.
@@ -221,8 +221,8 @@ function MainLayout() {
 
   const openSocialProfile = useCallback((uid: string) => {
     if (typeof window !== 'undefined') {
-      window.sessionStorage.setItem('deutschflow:social:profileUid', uid);
-      window.dispatchEvent(new CustomEvent('deutschflow:open-social-profile', { detail: uid }));
+      window.sessionStorage.setItem('sprako:social:profileUid', uid);
+      window.dispatchEvent(new CustomEvent('sprako:open-social-profile', { detail: uid }));
     }
     setView('profile');
   }, [setView]);
@@ -281,7 +281,7 @@ function MainLayout() {
 
   const completeOnboarding = useCallback(async () => {
     if (profile) {
-      localStorage.setItem(`df:onboarding:${profile.id}`, 'done');
+      localStorage.setItem(`sprako:onboarding:${profile.id}`, 'done');
       await userApi.updateMe({ onboardingCompleted: true } as Parameters<typeof userApi.updateMe>[0]).catch((err) => {
         console.warn('onboarding DB write failed:', err);
       });
@@ -479,10 +479,10 @@ function MainLayout() {
 
 function useSplash() {
   const [show, setShow] = useState(() => {
-    try { return !sessionStorage.getItem('df:splashed'); } catch { return false; }
+    try { return !sessionStorage.getItem('sprako:splashed'); } catch { return false; }
   });
   const complete = useCallback(() => {
-    try { sessionStorage.setItem('df:splashed', '1'); } catch { /* noop */ }
+    try { sessionStorage.setItem('sprako:splashed', '1'); } catch { /* noop */ }
     setShow(false);
   }, []);
   return { show, complete };

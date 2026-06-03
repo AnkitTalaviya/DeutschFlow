@@ -173,7 +173,7 @@ router.post('/checkout', requireAuth, async (req, res) => {
         price_data: {
           currency:     pack.currency.toLowerCase(),
           unit_amount:  pack.amountCents,
-          product_data: { name: `DeutschFlow — ${pack.name} (${pack.credits} credits)` },
+          product_data: { name: `Sprako — ${pack.name} (${pack.credits} credits)` },
         },
         quantity: 1,
       }],

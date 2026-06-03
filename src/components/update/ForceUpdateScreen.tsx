@@ -34,7 +34,7 @@ export function ForceUpdateScreen() {
   const handleUpdate = async () => {
     const url =
       config?.playStoreUrl ??
-      'https://play.google.com/store/apps/details?id=com.deutschflow.ai';
+      'https://play.google.com/store/apps/details?id=com.sprako.ai';
 
     if (Capacitor.isNativePlatform()) {
       await Browser.open({ url });
@@ -73,7 +73,7 @@ export function ForceUpdateScreen() {
         >
           <img
             src={logo}
-            alt="DeutschFlow AI"
+            alt="Sprako AI"
             className="w-20 h-20 object-contain drop-shadow-2xl brightness-0 invert"
           />
         </motion.div>

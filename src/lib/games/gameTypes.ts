@@ -1,4 +1,4 @@
-export const GAME_CHALLENGE_ACCEPT_KEY = 'deutschflow:game:acceptedChallenge';
+export const GAME_CHALLENGE_ACCEPT_KEY = 'sprako:game:acceptedChallenge';
 
 export type GameType = 'word-duel' | 'spelling-bee' | 'word-scramble';
 export type GameDifficulty = 'easy' | 'medium' | 'hard';

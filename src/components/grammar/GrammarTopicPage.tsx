@@ -29,7 +29,7 @@ import { colors, fonts, radius } from '../../lib/theme/tokens';
 import { QuizHistorySummary } from './QuizHistorySummary';
 import { ReadingControls } from './ReadingControls';
 
-export const GRAMMAR_TOPIC_ID_KEY = 'deutschflow:grammar:topicId';
+export const GRAMMAR_TOPIC_ID_KEY = 'sprako:grammar:topicId';
 
 interface GrammarTopicPageProps {
   setView: (view: AppView) => void;

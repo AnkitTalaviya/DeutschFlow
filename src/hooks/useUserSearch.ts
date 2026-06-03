@@ -11,7 +11,7 @@ export function useUserSearch(currentUid?: string) {
   const [recentSearches, setRecentSearches] = useState<string[]>(() => {
     if (typeof window === 'undefined') return [];
     try {
-      return JSON.parse(window.localStorage.getItem('deutschflow:social:recent-searches') ?? '[]');
+      return JSON.parse(window.localStorage.getItem('sprako:social:recent-searches') ?? '[]');
     } catch {
       return [];
     }
@@ -37,7 +37,7 @@ export function useUserSearch(currentUid?: string) {
           setResults(nextResults);
           setRecentSearches((prev) => {
             const next = [term, ...prev.filter((entry) => entry !== term)].slice(0, 5);
-            window.localStorage.setItem('deutschflow:social:recent-searches', JSON.stringify(next));
+            window.localStorage.setItem('sprako:social:recent-searches', JSON.stringify(next));
             return next;
           });
         })

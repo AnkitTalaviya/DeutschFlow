@@ -88,7 +88,7 @@ export function ApiAccessChoice({ onAddKey, onViewPricing, className }: ApiAcces
               hasCredits ? 'text-indigo-700 dark:text-indigo-300' : 'text-slate-900 dark:text-white',
             )}
           >
-            {t('billing.deutschflowPro')}
+            {t('billing.sprakoPro')}
             {hasCredits && <span className="ml-2 text-indigo-500">{t('billing.byoKeyActive')}</span>}
           </p>
           <p className="mt-0.5 text-[10px] font-medium leading-relaxed text-slate-400 dark:text-slate-500">

@@ -9,7 +9,7 @@ import { TIP_CATEGORY_META } from '../../types';
 import type { DailyTip } from '../../types';
 import { cn } from '../../lib/utils';
 
-const APP_LINK = 'https://deutschflow-ai.vercel.app/';
+const APP_LINK = 'https://sprako-ai.vercel.app/';
 
 function buildShareText(tip: DailyTip): string {
   const meta = TIP_CATEGORY_META[tip.category];
@@ -23,7 +23,7 @@ function buildShareText(tip: DailyTip): string {
     exLines ? `\nExamples:\n${exLines}` : '',
     tip.memoryTrick ? `\n💡 ${tip.memoryTrick}` : '',
     '',
-    `Learn German with DeutschFlow AI\n${APP_LINK}`,
+    `Learn German with Sprako AI\n${APP_LINK}`,
   ].join('\n').trim();
 }
 

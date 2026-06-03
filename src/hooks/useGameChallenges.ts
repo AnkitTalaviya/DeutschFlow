@@ -4,7 +4,7 @@ import { useAuth } from './useAuth';
 import { fetchPendingChallenges } from '../lib/games/challengeService';
 import type { GameChallengeDoc } from '../lib/social/socialTypes';
 
-const DISMISSED_KEY = 'deutschflow:game:dismissedChallenges';
+const DISMISSED_KEY = 'sprako:game:dismissedChallenges';
 
 function getDismissed(): Set<string> {
   try {

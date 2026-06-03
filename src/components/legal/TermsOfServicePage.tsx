@@ -20,7 +20,7 @@ export function TermsOfServicePage({ onBack }: TermsOfServicePageProps) {
     >
       <LegalSection title="1. Agreement to Terms">
         <p>
-          By downloading, installing, or using DeutschFlow AI ("the App", "we", "our") you
+          By downloading, installing, or using Sprako AI ("the App", "we", "our") you
           agree to be bound by these Terms of Service ("Terms"). If you do not agree, you
           may not use the App.
         </p>
@@ -31,7 +31,7 @@ export function TermsOfServicePage({ onBack }: TermsOfServicePageProps) {
       </LegalSection>
 
       <LegalSection title="2. Description of Service">
-        <p>DeutschFlow AI is a German language learning application that provides:</p>
+        <p>Sprako AI is a German language learning application that provides:</p>
         <LegalBullets items={[
           'AI-powered vocabulary learning with spaced repetition (SRS)',
           'Grammar lessons and quizzes (A1–C2)',
@@ -203,7 +203,7 @@ export function TermsOfServicePage({ onBack }: TermsOfServicePageProps) {
 
       <LegalSection title="9. Intellectual Property">
         <p>
-          DeutschFlow AI, its design, features, branding, and original content are the
+          Sprako AI, its design, features, branding, and original content are the
           intellectual property of Ankit Talaviya and are protected by copyright and applicable
           IP law. You may not:
         </p>

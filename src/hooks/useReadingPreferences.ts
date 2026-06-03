@@ -7,7 +7,7 @@ export interface ReadingPreferences {
   showTranslations: boolean;
 }
 
-const STORAGE_KEY = 'deutschflow:reading-prefs';
+const STORAGE_KEY = 'sprako:reading-prefs';
 
 const DEFAULTS: ReadingPreferences = {
   textSize: 'medium',

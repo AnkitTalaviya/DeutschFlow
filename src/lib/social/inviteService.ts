@@ -1,6 +1,6 @@
 import type { SocialUserSummary } from './socialTypes';
 
-const DEFAULT_PUBLIC_APP_URL = 'https://deutschflow.app';
+const DEFAULT_PUBLIC_APP_URL = 'https://sprako.app';
 
 function trimTrailingSlash(url: string) {
   return url.replace(/\/+$/, '');
@@ -54,7 +54,7 @@ export function parseInviteTarget(value: string) {
 
 export function buildShareText(profile: Pick<SocialUserSummary, 'displayName' | 'username' | 'inviteLink'>) {
   const handle = profile.username ? `@${profile.username}` : profile.displayName;
-  return `Add me on DeutschFlow AI: ${handle} ${profile.inviteLink ?? buildInviteLink(profile.username)}`;
+  return `Add me on Sprako AI: ${handle} ${profile.inviteLink ?? buildInviteLink(profile.username)}`;
 }
 
 export function buildWhatsAppShareUrl(profile: Pick<SocialUserSummary, 'displayName' | 'username' | 'inviteLink'>) {
