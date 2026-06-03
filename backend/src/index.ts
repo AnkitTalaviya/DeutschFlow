@@ -27,6 +27,7 @@ import deleteAccountRouter from './routes/deleteAccount.js';
 import apiKeysRouter          from './routes/api-keys.js';
 import conversationsRouter     from './routes/conversations.js';
 import { validateEncryptionSecret } from './lib/crypto.js';
+import { requireTosAccepted } from './middleware/requireTosAccepted.js';
 
 const app  = express();
 const PORT = Number(process.env.PORT ?? 4000);
@@ -192,6 +193,17 @@ app.use('/api/grammar/quiz/attempt', quizAttemptLimiter);
 
 // ── better-auth handler ────────────────────────────────────────────────────────
 app.all('/api/auth/*', toNodeHandler(auth));
+
+// ── ToS enforcement — blocks users who haven't accepted the current policy ─────
+// Applied only to routes that process personal data or consume credits.
+// Exempt: /api/user (/me + /accept-tos must work before consent),
+//         /api/billing (payment must never be blocked), /api/auth,
+//         /api/content, /api/tips, /delete-account
+app.use(
+  ['/api/srs', '/api/sessions', '/api/ai', '/api/grammar',
+   '/api/games', '/api/social', '/api/conversations', '/api/user/api-keys'],
+  requireTosAccepted,
+);
 
 // ── App routes ─────────────────────────────────────────────────────────────────
 app.use('/api/user',           userRouter);

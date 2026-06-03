@@ -40,8 +40,19 @@ async function request<T>(
 
   if (!res.ok) {
     let message = `API error ${res.status}`;
-    try { const data = await res.json() as { error?: string }; message = data.error ?? message; } catch { /* keep */ }
-    throw new ApiError(message, res.status);
+    let errorBody: { error?: string; code?: string } | undefined;
+    try {
+      errorBody = await res.json() as { error?: string; code?: string };
+      message = errorBody?.error ?? message;
+    } catch { /* keep */ }
+
+    // Policy updated since user last accepted — reload so the consent gate re-renders
+    if (res.status === 403 && errorBody?.code === 'TOS_REQUIRED') {
+      window.location.reload();
+      return undefined as T;
+    }
+
+    throw new ApiError(message, res.status, errorBody);
   }
 
   if (res.status === 204) return undefined as T;

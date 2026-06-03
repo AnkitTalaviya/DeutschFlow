@@ -45,3 +45,15 @@ puppeteer-final2.mjs
 screenshot-srs.mjs
 screenshots-srs/
 .vercel
+
+# Data backups — contain real user data, never commit
+backend/*.tsv
+backend/*.csv
+backend/live_*.mjs
+backend/fsrs_migrate.mjs
+
+# Design assets
+df_design/
+
+# Security audit reports
+security/
