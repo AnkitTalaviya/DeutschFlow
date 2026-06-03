@@ -30,7 +30,6 @@ import { cn } from '../lib/utils';
 const GOOGLE_AI_STUDIO_API_KEYS_URL = 'https://aistudio.google.com/app/apikey';
 const GEMINI_API_KEY_DOCS_URL = 'https://ai.google.dev/gemini-api/docs/api-key';
 const GEMINI_API_KEY_SHORT_URL = 'https://www.youtube.com/watch?v=Wl_LL-jAf3k';
-const GOOGLE_API_KEY_PATTERN = /^AIza[0-9A-Za-z_-]{35}$/;
 
 function getStatusTone(status: string) {
   switch (status) {
@@ -177,11 +176,6 @@ export function AIProviderSetup() {
 
       if (!pastedText) {
         setFeedback({ tone: 'warning', text: t('aiSetup.clipboardEmpty') });
-        return;
-      }
-
-      if (!GOOGLE_API_KEY_PATTERN.test(pastedText)) {
-        setFeedback({ tone: 'warning', text: t('aiSetup.clipboardNoKey') });
         return;
       }
 
@@ -534,7 +528,7 @@ export function AIProviderSetup() {
                             setApiKey(event.target.value);
                             setFeedback(null);
                           }}
-                          placeholder="AIza..."
+                          placeholder="Paste your Gemini API key"
                           className="min-w-0 flex-1 bg-transparent px-3 py-4 text-sm font-bold text-slate-900 outline-none placeholder:text-slate-300 dark:text-white dark:placeholder:text-slate-600"
                         />
                         <button

@@ -1,6 +1,6 @@
 import { Router, type Request } from 'express';
 import Stripe from 'stripe';
-import { eq } from 'drizzle-orm';
+import { and, asc, eq, isNull } from 'drizzle-orm';
 import { z } from 'zod';
 import { db } from '../db/client.js';
 import { credits, transaction, subscription } from '../db/schema.js';
@@ -267,8 +267,12 @@ router.post('/verify-checkout', requireAuth, async (req, res) => {
         await tx.insert(credits).values({ userId: req.userId, balance: creditAmount, totalPurchased: creditAmount, updatedAt: now });
       }
 
+      const paymentIntentId = typeof sess.payment_intent === 'string'
+        ? sess.payment_intent
+        : (sess.payment_intent?.id ?? null);
+
       await tx.update(transaction)
-        .set({ status: 'completed', completedAt: now })
+        .set({ status: 'completed', completedAt: now, stripePaymentIntentId: paymentIntentId })
         .where(eq(transaction.stripeSessionId, sessionId));
 
       credited = true;
@@ -334,8 +338,12 @@ router.post('/webhook', async (req: Request & { rawBody?: Buffer }, res) => {
             } else {
               await tx.insert(credits).values({ userId, balance: creditAmount, totalPurchased: creditAmount, updatedAt: now });
             }
+            const webhookPaymentIntentId = typeof sess.payment_intent === 'string'
+              ? sess.payment_intent
+              : (sess.payment_intent as Stripe.PaymentIntent | null)?.id ?? null;
+
             await tx.update(transaction)
-              .set({ status: 'completed', completedAt: now })
+              .set({ status: 'completed', completedAt: now, stripePaymentIntentId: webhookPaymentIntentId })
               .where(eq(transaction.stripeSessionId, sess.id));
             console.log(`[webhook] credited ${creditAmount} to user ${userId}`);
           });
@@ -413,6 +421,246 @@ router.post('/webhook', async (req: Request & { rawBody?: Buffer }, res) => {
   }
 
   res.json({ received: true });
+});
+
+// ── Refund config ─────────────────────────────────────────────────────────────
+
+const REFUND_WINDOW_MS   = 7 * 24 * 60 * 60 * 1000;   // 7 days
+const REFUND_ABS_MAX     = 20;                          // hard cap: credits consumed
+const REFUND_PCT_MAX     = 0.10;                        // 10% of pack size
+
+function refundThreshold(creditAmount: number): number {
+  return Math.min(REFUND_ABS_MAX, Math.floor(REFUND_PCT_MAX * creditAmount));
+}
+
+type RefundIneligibleReason =
+  | 'no_purchases'
+  | 'already_refunded'
+  | 'multiple_purchases'
+  | 'expired'
+  | 'too_many_credits_used'
+  | 'manual_only';
+
+interface RefundStatus {
+  eligible: boolean;
+  reason: RefundIneligibleReason | null;
+  firstPurchase: {
+    id: number;
+    packId: string;
+    creditAmount: number;
+    amountCents: number;
+    currency: string;
+    completedAt: string;
+    expiresAt: string;
+    consumed: number;
+    threshold: number;
+    alreadyRefunded: boolean;
+  } | null;
+}
+
+async function getRefundStatus(userId: string): Promise<RefundStatus> {
+  const [creditRow, txns] = await Promise.all([
+    db.select({ balance: credits.balance, totalPurchased: credits.totalPurchased })
+      .from(credits).where(eq(credits.userId, userId)).limit(1),
+    db.select({
+      id:                    transaction.id,
+      packId:                transaction.packId,
+      creditAmount:          transaction.creditAmount,
+      amountCents:           transaction.amountCents,
+      currency:              transaction.currency,
+      completedAt:           transaction.completedAt,
+      stripePaymentIntentId: transaction.stripePaymentIntentId,
+      refundedAt:            transaction.refundedAt,
+    }).from(transaction)
+      .where(eq(transaction.userId, userId))
+      .orderBy(asc(transaction.completedAt)),
+  ]);
+
+  const completed = txns.filter((t) => t.completedAt !== null);
+
+  if (completed.length === 0) {
+    return { eligible: false, reason: 'no_purchases', firstPurchase: null };
+  }
+
+  // Check if any transaction was already refunded
+  const alreadyRefunded = completed.some((t) => t.refundedAt !== null);
+  if (alreadyRefunded) {
+    return { eligible: false, reason: 'already_refunded', firstPurchase: null };
+  }
+
+  // Only allow refund when user has made exactly one purchase
+  if (completed.length > 1) {
+    return { eligible: false, reason: 'multiple_purchases', firstPurchase: null };
+  }
+
+  const first = completed[0];
+  const now = Date.now();
+  const completedMs = first.completedAt!.getTime();
+  const expiresAt = new Date(completedMs + REFUND_WINDOW_MS).toISOString();
+  const balance = creditRow[0]?.balance ?? 0;
+  const totalPurchased = creditRow[0]?.totalPurchased ?? 0;
+  const consumed = Math.max(0, totalPurchased - balance);
+  const threshold = refundThreshold(first.creditAmount);
+
+  const purchaseInfo = {
+    id:           first.id,
+    packId:       first.packId,
+    creditAmount: first.creditAmount,
+    amountCents:  first.amountCents,
+    currency:     first.currency,
+    completedAt:  first.completedAt!.toISOString(),
+    expiresAt,
+    consumed,
+    threshold,
+    alreadyRefunded: false,
+  };
+
+  if (now > completedMs + REFUND_WINDOW_MS) {
+    return { eligible: false, reason: 'expired', firstPurchase: purchaseInfo };
+  }
+
+  if (consumed > threshold) {
+    return { eligible: false, reason: 'too_many_credits_used', firstPurchase: purchaseInfo };
+  }
+
+  if (!first.stripePaymentIntentId) {
+    return { eligible: false, reason: 'manual_only', firstPurchase: purchaseInfo };
+  }
+
+  return { eligible: true, reason: null, firstPurchase: purchaseInfo };
+}
+
+// ── GET /api/billing/refund-status ────────────────────────────────────────────
+
+router.get('/refund-status', requireAuth, async (req, res) => {
+  try {
+    res.json(await getRefundStatus(req.userId));
+  } catch (err) {
+    console.error('[GET /billing/refund-status]', err);
+    res.status(500).json({ error: 'Failed to check refund status.' });
+  }
+});
+
+// ── POST /api/billing/refund ──────────────────────────────────────────────────
+
+router.post('/refund', requireAuth, async (req, res) => {
+  try {
+    // 1. Eligibility check (read-only, no locks yet)
+    const status = await getRefundStatus(req.userId);
+    if (!status.eligible || !status.firstPurchase) {
+      res.status(422).json({ error: 'Not eligible for a refund.', reason: status.reason });
+      return;
+    }
+
+    const { id: txnId, creditAmount, amountCents, currency } = status.firstPurchase;
+
+    // 2. Re-fetch stripePaymentIntentId from DB (getRefundStatus doesn't include it
+    //    in the returned object to avoid leaking it to the frontend).
+    const [txnRow] = await db.select({ stripePaymentIntentId: transaction.stripePaymentIntentId })
+      .from(transaction).where(eq(transaction.id, txnId)).limit(1);
+    const paymentIntentId = txnRow?.stripePaymentIntentId;
+
+    if (!paymentIntentId) {
+      res.status(422).json({ error: 'Cannot process automatically. Contact support.', reason: 'manual_only' });
+      return;
+    }
+
+    // 3. Issue Stripe refund (outside DB transaction — network call)
+    let stripeRefund: Stripe.Refund;
+    try {
+      stripeRefund = await stripe.refunds.create({
+        payment_intent: paymentIntentId,
+        reason:         'requested_by_customer',
+      });
+    } catch (stripeErr) {
+      const msg = stripeErr instanceof Stripe.errors.StripeError
+        ? stripeErr.message
+        : 'Payment provider error. Please try again or contact support.';
+      console.error('[POST /billing/refund] Stripe error:', stripeErr);
+      res.status(422).json({ error: msg, reason: 'stripe_error' });
+      return;
+    }
+
+    // 4. Atomic DB update: mark refunded + deduct credits.
+    //    All post-Stripe checks run inside a SELECT FOR UPDATE so no concurrent
+    //    request can race through.
+    const threshold = refundThreshold(creditAmount);
+    const now = new Date();
+
+    // Return-value pattern avoids throwing inside the transaction so Drizzle
+    // can distinguish our intentional guard failures from real DB errors.
+    type TxResult =
+      | { ok: true;  consumed: number }
+      | { ok: false; reason: 'already_refunded' | 'threshold_exceeded' };
+
+    const txResult: TxResult = await db.transaction(async (tx) => {
+      // Lock the transaction row — prevents a concurrent request that slipped
+      // through the read-only eligibility check from also issuing a refund.
+      const [txnLocked] = await tx
+        .select({ refundedAt: transaction.refundedAt })
+        .from(transaction)
+        .where(eq(transaction.id, txnId))
+        .for('update')
+        .limit(1);
+
+      if (!txnLocked || txnLocked.refundedAt !== null) {
+        return { ok: false, reason: 'already_refunded' } satisfies TxResult;
+      }
+
+      // Re-check consumption with a live read (user may have consumed credits
+      // in the ~300 ms while Stripe was processing).
+      const [creditRowLive] = await tx
+        .select({ balance: credits.balance, totalPurchased: credits.totalPurchased })
+        .from(credits)
+        .where(eq(credits.userId, req.userId))
+        .limit(1);
+
+      const liveConsumed = Math.max(0, (creditRowLive?.totalPurchased ?? 0) - (creditRowLive?.balance ?? 0));
+      if (liveConsumed > threshold) {
+        return { ok: false, reason: 'threshold_exceeded' } satisfies TxResult;
+      }
+
+      // Mark as refunded — double-guarded with isNull in case of a race
+      await tx.update(transaction)
+        .set({ refundedAt: now, refundStripeId: stripeRefund.id, creditsConsumedAtRefund: liveConsumed })
+        .where(and(eq(transaction.id, txnId), isNull(transaction.refundedAt)));
+
+      // Deduct purchased credits; free/bonus credits remain untouched
+      if (creditRowLive) {
+        await tx.update(credits)
+          .set({
+            balance:        Math.max(0, creditRowLive.balance        - creditAmount),
+            totalPurchased: Math.max(0, creditRowLive.totalPurchased - creditAmount),
+            updatedAt:      now,
+          })
+          .where(eq(credits.userId, req.userId));
+      }
+
+      return { ok: true, consumed: liveConsumed } satisfies TxResult;
+    });
+
+    if (!txResult.ok) {
+      const failReason = (txResult as { ok: false; reason: string }).reason;
+      if (failReason === 'already_refunded') {
+        console.error(`[billing/refund] RACE: Stripe refund ${stripeRefund.id} issued but txn ${txnId} already marked. Needs manual reconciliation.`);
+        res.status(422).json({ error: `Duplicate request detected. If you were charged, contact support with ID: ${stripeRefund.id}`, reason: 'already_refunded' });
+      } else {
+        res.status(422).json({ error: 'Credits were consumed after the refund window opened. Refund denied.', reason: 'too_many_credits_used' });
+      }
+      return;
+    }
+
+    console.log(`[billing/refund] user=${req.userId} refund=${stripeRefund.id} amount=${amountCents} ${currency} credits=${creditAmount}`);
+    res.json({
+      ok:            true,
+      refundStripeId: stripeRefund.id,
+      amountCents,
+      currency,
+    });
+  } catch (err) {
+    console.error('[POST /billing/refund]', err);
+    res.status(500).json({ error: 'Refund failed. Please contact support.' });
+  }
 });
 
 export default router;

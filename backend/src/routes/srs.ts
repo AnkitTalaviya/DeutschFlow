@@ -5,7 +5,8 @@ import { v4 as uuid } from 'uuid';
 import { db } from '../db/client.js';
 import { srsItem } from '../db/schema.js';
 import { requireAuth } from '../middleware/auth.js';
-import { applyRating, type SRSRating } from '../lib/sm2.js';
+import { type SRSRating } from '../lib/sm2.js';
+import { initCard, scheduleReview, FsrsRating, type FsrsScheduleResult } from '../lib/fsrs.js';
 
 const router = Router();
 
@@ -233,7 +234,16 @@ router.post('/:id/star', requireAuth, async (req, res) => {
   }
 });
 
-// ── POST /api/srs/:id/review — SM-2 review ───────────────────────────────────
+// ── POST /api/srs/:id/review — FSRS v4.5 review ──────────────────────────────
+
+const FSRS_RATING_MAP: Record<SRSRating, typeof FsrsRating[keyof typeof FsrsRating]> = {
+  again: FsrsRating.Again,
+  hard:  FsrsRating.Hard,
+  good:  FsrsRating.Good,
+  easy:  FsrsRating.Easy,
+};
+const QUALITY_MAP: Record<SRSRating, number> = { again: 1, hard: 2, good: 4, easy: 5 };
+const LEECH_THRESHOLD = 5;
 
 const RatingSchema = z.object({
   rating: z.enum(['again', 'hard', 'good', 'easy']),
@@ -256,51 +266,102 @@ router.post('/:id/review', requireAuth, async (req, res) => {
       return;
     }
 
-    const result = applyRating(
-      {
-        status:          card.status,
-        interval:        card.interval,
-        easeFactor:      card.easeFactor,
-        repetitionCount: card.repetitionCount,
-        correctCount:    card.correctCount,
-        mistakeCount:    card.mistakeCount,
-        lapseCount:      card.lapseCount,
-        stability:       card.stability,
-        difficulty:      card.difficulty,
-        leech:           card.leech,
-        reviewHistory:   (card.reviewHistory as never[]) ?? [],
-      },
-      parsed.data.rating as SRSRating,
-    );
+    const rating  = parsed.data.rating as SRSRating;
+    const fsrsRating = FSRS_RATING_MAP[rating];
+    const now = new Date();
 
-    if (result.mastered) {
+    // Route: new cards (S=0 sentinel) → initCard; all others → scheduleReview
+    let fsrsResult: FsrsScheduleResult;
+    if (card.status === 'new') {
+      fsrsResult = initCard(fsrsRating);
+    } else {
+      // Guard: non-new cards that weren't migrated yet may still have stability=0
+      const s = card.stability > 0 ? card.stability : Math.max(1, card.interval);
+      const d = card.difficulty > 0 ? card.difficulty : 5.0;
+      const elapsedDays = card.lastReviewedAt
+        ? Math.max(0, (now.getTime() - (card.lastReviewedAt as Date).getTime()) / 86_400_000)
+        : card.interval;
+      fsrsResult = scheduleReview({ stability: s, difficulty: d }, fsrsRating, elapsedDays);
+    }
+
+    const isAgain = rating === 'again';
+    const nextIntervalDays = fsrsResult.intervalDays;
+
+    // Status transitions (FSRS computes S/D/interval; status logic is independent)
+    let nextStatus: typeof card.status;
+    if (card.status === 'new' || card.status === 'learning') {
+      nextStatus = isAgain ? 'learning' : (nextIntervalDays >= 365 ? 'mastered' : 'review');
+    } else if (isAgain) {
+      nextStatus = 'learn_again';
+    } else {
+      nextStatus = nextIntervalDays >= 365 ? 'mastered' : 'review';
+    }
+
+    const nextLapses = isAgain ? card.lapseCount + 1 : card.lapseCount;
+    const nextLeech  = nextLapses >= LEECH_THRESHOLD;
+    if (nextLeech) nextStatus = 'leech';
+
+    const isCorrect = !isAgain;
+    const quality   = QUALITY_MAP[rating];
+    const nextReps  = isAgain ? 0 : card.repetitionCount + 1;
+    const nextReview = new Date(now.getTime() + nextIntervalDays * 86_400_000);
+
+    const historyEntry = {
+      reviewedAt:     now.toISOString(),
+      rating,
+      quality,
+      intervalAfter:  nextIntervalDays,
+      stabilityAfter: fsrsResult.stability,
+    };
+    const reviewHistory = [...((card.reviewHistory as never[]) ?? []), historyEntry].slice(-100);
+
+    if (nextStatus === 'mastered') {
       await db.delete(srsItem).where(eq(srsItem.id, id));
-      res.json({ ...result, deleted: true });
+      res.json({
+        status:         nextStatus,
+        stability:      fsrsResult.stability,
+        difficulty:     fsrsResult.difficulty,
+        retrievability: fsrsResult.retrievability,
+        interval:       nextIntervalDays,
+        nextReview,
+        quality,
+        mastered:       true,
+        deleted:        true,
+      });
       return;
     }
 
     const [updated] = await db.update(srsItem)
       .set({
-        status:          result.status,
-        interval:        result.interval,
-        easeFactor:      result.easeFactor,
-        repetitionCount: result.repetitionCount,
-        correctCount:    result.correctCount,
-        mistakeCount:    result.mistakeCount,
-        lapseCount:      result.lapseCount,
-        stability:       result.stability,
-        difficulty:      result.difficulty,
-        leech:           result.leech,
-        nextReview:      result.nextReview,
-        lastReviewedAt:  result.lastReviewedAt,
-        lastSeenAt:      result.lastSeenAt,
-        reviewHistory:   (result.reviewHistory ?? []).slice(-100),
-        updatedAt:       new Date(),
+        status:          nextStatus,
+        interval:        nextIntervalDays,
+        stability:       fsrsResult.stability,
+        difficulty:      fsrsResult.difficulty,
+        repetitionCount: nextReps,
+        correctCount:    (card.correctCount ?? 0) + (isCorrect ? 1 : 0),
+        mistakeCount:    (card.mistakeCount  ?? 0) + (isCorrect ? 0 : 1),
+        lapseCount:      nextLapses,
+        leech:           nextLeech,
+        nextReview,
+        lastReviewedAt:  now,
+        lastSeenAt:      now,
+        reviewHistory,
+        updatedAt:       now,
       })
       .where(eq(srsItem.id, id))
       .returning();
 
-    res.json({ ...result, card: updated });
+    res.json({
+      status:         nextStatus,
+      stability:      fsrsResult.stability,
+      difficulty:     fsrsResult.difficulty,
+      retrievability: fsrsResult.retrievability,
+      interval:       nextIntervalDays,
+      nextReview,
+      quality,
+      mastered:       false,
+      card:           updated,
+    });
   } catch (err) {
     console.error('[POST /srs/:id/review]', err);
     res.status(500).json({ error: 'Review failed.' });

@@ -9,7 +9,7 @@ interface CreditBalanceProps {
 }
 
 export function CreditBalance({ className, onClick }: CreditBalanceProps) {
-  const { balance, loading, hasCredits } = useCredits();
+  const { balance, loading } = useCredits();
 
   if (loading) return null;
 
@@ -21,17 +21,17 @@ export function CreditBalance({ className, onClick }: CreditBalanceProps) {
       type="button"
       onClick={onClick}
       className={cn(
-        'flex items-center gap-1.5 rounded-2xl border px-3 py-1.5 text-[11px] font-black uppercase tracking-widest transition-colors',
+        'flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-[11px] font-bold tracking-wide transition-all active:scale-95',
         isOut
-          ? 'border-rose-200 bg-rose-50 text-rose-600 hover:bg-rose-100 dark:border-rose-900/40 dark:bg-rose-950/20 dark:text-rose-400'
+          ? 'border-[rgba(255,122,138,0.3)] bg-[rgba(255,122,138,0.1)] text-[#FF7A8A] hover:bg-[rgba(255,122,138,0.15)]'
           : isLow
-            ? 'border-amber-200 bg-amber-50 text-amber-600 hover:bg-amber-100 dark:border-amber-900/40 dark:bg-amber-950/20 dark:text-amber-400'
-            : 'border-indigo-200 bg-indigo-50 text-indigo-600 hover:bg-indigo-100 dark:border-indigo-900/40 dark:bg-indigo-950/20 dark:text-indigo-400',
+            ? 'border-[rgba(255,178,62,0.3)] bg-[rgba(255,178,62,0.1)] text-[#FFB23E] hover:bg-[rgba(255,178,62,0.15)]'
+            : 'border-[rgba(255,107,71,0.25)] bg-[rgba(255,107,71,0.1)] text-[#FF6B47] hover:bg-[rgba(255,107,71,0.15)]',
         className,
       )}
     >
-      <Zap size={11} fill="currentColor" />
-      {isOut ? 'No credits' : `${formatCredits(balance)} credits`}
+      <Zap size={10} fill="currentColor" className="shrink-0" />
+      <span>{isOut ? 'Get credits' : `${formatCredits(balance)} credits`}</span>
     </button>
   );
 }

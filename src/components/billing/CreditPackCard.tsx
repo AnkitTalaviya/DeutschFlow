@@ -1,18 +1,11 @@
 import { useState } from 'react';
-import { Zap, Star, Loader2, CreditCard } from 'lucide-react';
+import { Zap, Loader2, CreditCard, Star } from 'lucide-react';
 import { createCreditCheckout } from '../../lib/billing/billingService';
 import { formatCredits, formatPrice, pricePerCredit, type CreditPack } from '../../lib/billing/creditTypes';
 import { cn } from '../../lib/utils';
 
 interface CreditPackCardProps {
   pack: CreditPack;
-  onRazorpayPending?: (
-    orderId: string,
-    amount: number,
-    currency: string,
-    key: string,
-    packName: string,
-  ) => void;
 }
 
 export function CreditPackCard({ pack }: CreditPackCardProps) {
@@ -40,89 +33,87 @@ export function CreditPackCard({ pack }: CreditPackCardProps) {
   return (
     <div
       className={cn(
-        'relative flex flex-col overflow-hidden rounded-2xl border p-4 shadow-sm transition-all',
+        'relative flex flex-col overflow-hidden rounded-[1.25rem] border p-5 transition-all',
         isPopular
-          ? 'border-indigo-500 bg-indigo-600 text-white'
-          : 'border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900',
+          ? 'border-[rgba(255,107,71,0.4)] bg-[rgba(255,107,71,0.08)]'
+          : 'border-df-line-soft bg-df-s1 hover:border-df-line',
       )}
     >
       {isPopular && (
-        <div className="absolute right-3 top-3">
-          <span className="flex items-center gap-1 rounded-full bg-amber-400 px-2.5 py-0.5 text-[9px] font-black uppercase tracking-wide text-amber-900">
-            <Star size={8} fill="currentColor" />
+        <div className="absolute right-4 top-4">
+          <span className="flex items-center gap-1 rounded-full bg-[#FF6B47] px-2.5 py-0.5 text-[9px] font-black uppercase tracking-wide text-white">
+            <Star size={7} fill="currentColor" />
             Best Value
           </span>
         </div>
       )}
 
-      <div className="mb-3 min-w-0 pr-16">
+      {/* Persona label + pack name */}
+      <div className="mb-4 min-w-0 pr-20">
         <p className={cn(
-          'truncate text-[9px] font-black uppercase tracking-wider',
-          isPopular ? 'text-indigo-200' : 'text-indigo-500 dark:text-indigo-400',
+          'mb-0.5 text-[9px] font-bold uppercase tracking-widest',
+          isPopular ? 'text-[#FF6B47]' : 'text-df-tx4',
         )}>
           {pack.persona}
         </p>
-        <h3 className={cn(
-          'text-lg font-black leading-tight',
-          isPopular ? 'text-white' : 'text-slate-900 dark:text-white',
-        )}>
+        <h3 className="text-xl font-black tracking-tight text-df-tx">
           {pack.name}
         </h3>
       </div>
 
+      {/* Price + credit count */}
       <div className="flex items-baseline gap-2">
-        <span className={cn(
-          'text-3xl font-black',
-          isPopular ? 'text-white' : 'text-slate-900 dark:text-white',
-        )}>
+        <span className="text-3xl font-black text-df-tx">
           {formatPrice(pack.priceCents)}
         </span>
         <span className={cn(
           'flex items-center gap-0.5 text-sm font-bold',
-          isPopular ? 'text-indigo-200' : 'text-slate-400',
+          isPopular ? 'text-[#FF6B47]' : 'text-df-tx3',
         )}>
-          <Zap size={12} fill="currentColor" />
+          <Zap size={11} fill="currentColor" />
           {formatCredits(pack.credits)}
         </span>
       </div>
+
       <p className={cn(
         'mt-0.5 text-[10px] font-medium',
-        isPopular ? 'text-indigo-300' : 'text-slate-400 dark:text-slate-500',
+        isPopular ? 'text-[#FF6B47]' : 'text-df-tx4',
       )}>
         {pricePerCredit(pack)}
       </p>
 
-      <p className={cn(
-        'mt-3 flex-1 line-clamp-3 text-[11px] font-medium leading-relaxed',
-        isPopular ? 'text-indigo-100' : 'text-slate-500 dark:text-slate-400',
-      )}>
+      {/* Description */}
+      <p className="mt-3 flex-1 text-[11px] font-medium leading-relaxed text-df-tx3 line-clamp-3">
         {pack.monthlyEquivalent}
       </p>
 
-      <div className="mt-4">
+      {/* CTA */}
+      <div className="mt-5">
         <button
           type="button"
           onClick={() => void buy()}
           disabled={loading}
           className={cn(
-            'flex w-full items-center justify-center gap-1.5 rounded-xl px-3 py-2.5 text-[11px] font-black tracking-wide transition-colors disabled:opacity-60',
+            'flex w-full items-center justify-center gap-2 rounded-xl py-3 text-[12px] font-black tracking-wide transition-all active:scale-[0.98] disabled:opacity-50',
             isPopular
-              ? 'bg-white text-indigo-600 hover:bg-indigo-50'
-              : 'bg-indigo-600 text-white hover:bg-indigo-700',
+              ? 'bg-[#FF6B47] text-white hover:bg-[#C95237] shadow-[0_4px_20px_rgba(255,107,71,0.35)]'
+              : 'border border-[rgba(255,107,71,0.3)] bg-[rgba(255,107,71,0.08)] text-[#FF6B47] hover:bg-[rgba(255,107,71,0.14)]',
           )}
         >
           {loading ? (
-            <Loader2 size={12} className="animate-spin" />
+            <Loader2 size={13} className="animate-spin" />
           ) : (
             <>
-              <CreditCard size={12} />
+              <CreditCard size={13} />
               Buy with Card
             </>
           )}
         </button>
 
         {error && (
-          <p className="mt-2 line-clamp-2 text-center text-[10px] font-bold text-rose-400">{error}</p>
+          <p className="mt-2 text-center text-[10px] font-bold text-[#FF7A8A] line-clamp-2">
+            {error}
+          </p>
         )}
       </div>
     </div>

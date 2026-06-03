@@ -11,6 +11,7 @@ import {
 import { authClient, signInWithGoogle as apiSignInWithGoogle, signOut as apiSignOut } from '../lib/api/auth';
 import { userApi } from '../lib/api/index';
 import { DEFAULT_AI_PROFILE_METADATA } from '../lib/ai/types';
+import { CURRENT_TOS_VERSION } from '../lib/tos';
 import type { UserProfile } from '../types';
 
 // ── AppUser — drop-in for Firebase's User with uid ────────────────────────
@@ -29,6 +30,7 @@ interface AuthContextType {
   clearAuthError: () => void;
   signInWithGoogle: () => Promise<void>;
   signOut: () => Promise<void>;
+  acceptTos: () => Promise<void>;
 }
 
 const AuthContext = createContext<AuthContextType>({
@@ -39,6 +41,7 @@ const AuthContext = createContext<AuthContextType>({
   clearAuthError:   () => {},
   signInWithGoogle: async () => {},
   signOut:          async () => {},
+  acceptTos:        async () => {},
 });
 
 function mapSessionUser(u: { id: string; email: string; name: string; image?: string | null }): AppUser {
@@ -79,6 +82,8 @@ function buildUserProfile(
     todayWords:          [],
     completedGrammarTopics: [],
     createdAt:           apiProfile.createdAt,
+    tosAcceptedAt:       apiProfile.tosAcceptedAt ?? null,
+    tosVersion:          apiProfile.tosVersion ?? null,
     ...DEFAULT_AI_PROFILE_METADATA,
   };
 }
@@ -149,8 +154,17 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     window.location.reload();
   }, []);
 
+  const acceptTos = useCallback(async () => {
+    await userApi.acceptTos(CURRENT_TOS_VERSION);
+    // Optimistically update local profile so the gate disappears instantly
+    setProfile((prev) => prev
+      ? { ...prev, tosAcceptedAt: new Date().toISOString(), tosVersion: CURRENT_TOS_VERSION }
+      : prev
+    );
+  }, []);
+
   return (
-    <AuthContext.Provider value={{ user, profile, loading, authError, clearAuthError, signInWithGoogle, signOut }}>
+    <AuthContext.Provider value={{ user, profile, loading, authError, clearAuthError, signInWithGoogle, signOut, acceptTos }}>
       {children}
     </AuthContext.Provider>
   );

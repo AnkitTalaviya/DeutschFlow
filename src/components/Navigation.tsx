@@ -35,12 +35,14 @@ const VIEW_TO_TAB: Record<AppView, DFTab> = {
   // Sprechen — voice conversations (Phase 4; placeholder for now)
   sprechen:        'sprechen',
 
-  // Du — profile, billing, settings
-  profile:         'du',
-  'qr-scanner':    'du',
-  credits:         'du',
-  billing:         'du',
-  'payment-result':'du',
+  // Du — profile, billing, settings, legal
+  profile:          'du',
+  'qr-scanner':     'du',
+  credits:          'du',
+  billing:          'du',
+  'payment-result': 'du',
+  'privacy-policy': 'du',
+  'terms-of-service': 'du',
 };
 
 /** Tapping a tab navigates to its root view. */

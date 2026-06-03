@@ -95,6 +95,8 @@ export interface UserProfile extends AIProviderProfileMetadata {
   todayWords: { word: string; translation: string }[];
   completedGrammarTopics?: string[];
   showOnLeaderboard?: boolean;
+  tosAcceptedAt?: string | null;
+  tosVersion?: string | null;
 }
 
 export interface SRSItem {
@@ -171,7 +173,9 @@ export type AppView =
   | 'phrasebook'
   | 'daily-tips'
   | 'games'
-  | 'payment-result';
+  | 'payment-result'
+  | 'privacy-policy'
+  | 'terms-of-service';
 
 export const TIP_CATEGORIES = [
   'grammar',

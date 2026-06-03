@@ -85,6 +85,8 @@ export const profile = pgTable('profile', {
   uiLang:             langEnum('ui_lang').notNull().default('en'),
   showOnLeaderboard:  boolean('show_on_leaderboard').notNull().default(true),
   onboardingCompleted: boolean('onboarding_completed').notNull().default(false),
+  tosAcceptedAt:      timestamp('tos_accepted_at'),
+  tosVersion:         text('tos_version'),
   createdAt:          timestamp('created_at').notNull().defaultNow(),
   updatedAt:          timestamp('updated_at').notNull().defaultNow(),
 }, (t) => [
@@ -223,17 +225,22 @@ export const credits = pgTable('credits', {
 export const transactionStatusEnum = pgEnum('transaction_status', ['pending', 'completed', 'failed']);
 
 export const transaction = pgTable('transaction', {
-  id:              serial('id').primaryKey(),
-  userId:          text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
-  packId:          text('pack_id').notNull(),
-  creditAmount:    integer('credit_amount').notNull(),
-  amountCents:     integer('amount_cents').notNull(),
-  currency:        varchar('currency', { length: 3 }).notNull().default('EUR'),
-  provider:        text('provider').notNull().default('stripe'),
-  stripeSessionId: text('stripe_session_id'),
-  status:          transactionStatusEnum('status').notNull().default('pending'),
-  createdAt:       timestamp('created_at').notNull().defaultNow(),
-  completedAt:     timestamp('completed_at'),
+  id:                     serial('id').primaryKey(),
+  userId:                 text('user_id').notNull().references(() => user.id, { onDelete: 'cascade' }),
+  packId:                 text('pack_id').notNull(),
+  creditAmount:           integer('credit_amount').notNull(),
+  amountCents:            integer('amount_cents').notNull(),
+  currency:               varchar('currency', { length: 3 }).notNull().default('EUR'),
+  provider:               text('provider').notNull().default('stripe'),
+  stripeSessionId:        text('stripe_session_id'),
+  stripePaymentIntentId:  text('stripe_payment_intent_id'),
+  status:                 transactionStatusEnum('status').notNull().default('pending'),
+  createdAt:              timestamp('created_at').notNull().defaultNow(),
+  completedAt:            timestamp('completed_at'),
+  // Refund tracking
+  refundedAt:             timestamp('refunded_at'),
+  refundStripeId:         text('refund_stripe_id'),
+  creditsConsumedAtRefund: integer('credits_consumed_at_refund'),
 }, (t) => [
   index('transaction_user_idx').on(t.userId),
   index('transaction_stripe_idx').on(t.stripeSessionId),

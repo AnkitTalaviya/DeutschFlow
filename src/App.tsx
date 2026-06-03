@@ -38,6 +38,10 @@ import { CreditsProvider } from './hooks/useCredits';
 import { CreditsPage } from './components/billing/CreditsPage';
 import { PaymentResultPage } from './components/billing/PaymentResultPage';
 import { AIProviderSetup } from './components/AIProviderSetup';
+import { PrivacyPolicyPage } from './components/legal/PrivacyPolicyPage';
+import { TermsOfServicePage } from './components/legal/TermsOfServicePage';
+import { ConsentGate } from './components/ConsentGate';
+import { CURRENT_TOS_VERSION } from './lib/tos';
 import { XpToast } from './components/xp/XpToast';
 import { StreakBadge } from './components/xp/StreakBadge';
 import { useLearningSession } from './hooks/useLearningSession';
@@ -136,7 +140,7 @@ function Landing() {
 
 function MainLayout() {
   const [view, setViewRaw] = useState<AppView>('dashboard');
-  const { user, loading, profile } = useAuth();
+  const { user, loading, profile, acceptTos } = useAuth();
   const [isOnboarding, setIsOnboarding] = useState(false);
   // Navigation history stack used by web and Android back navigation.
   const historyRef = useRef<AppView[]>([]);
@@ -313,6 +317,12 @@ function MainLayout() {
 
   if (!user) return <Landing />;
 
+  // Show consent gate if user has never accepted, or accepted an older policy version.
+  // profile may be null briefly while loading — keep showing nothing (spinner already passed).
+  if (profile && profile.tosVersion !== CURRENT_TOS_VERSION) {
+    return <ConsentGate onAccept={acceptTos} />;
+  }
+
   if (isOnboarding) {
     return <OnboardingFlow onComplete={() => void completeOnboarding()} />;
   }
@@ -388,6 +398,10 @@ function MainLayout() {
             onTryAgain={() => setView('credits')}
           />
         );
+      case 'privacy-policy':
+        return <PrivacyPolicyPage onBack={() => goBack()} />;
+      case 'terms-of-service':
+        return <TermsOfServicePage onBack={() => goBack()} />;
       default:
         return <Dashboard setView={setView} />;
     }

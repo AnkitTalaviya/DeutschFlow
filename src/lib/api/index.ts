@@ -22,6 +22,8 @@ export interface UserProfile {
   uiLang: 'en' | 'de';
   showOnLeaderboard: boolean;
   onboardingCompleted: boolean;
+  tosAcceptedAt: string | null;
+  tosVersion: string | null;
   createdAt: string;
   updatedAt: string;
 }
@@ -168,6 +170,7 @@ export const userApi = {
   stats:       () => api.get<UserStats>('/api/user/stats'),
   leaderboard: () => api.get<UserProfile[]>('/api/user/leaderboard'),
   search:      (q: string) => api.get<UserProfile[]>(`/api/user/search?q=${encodeURIComponent(q)}`),
+  acceptTos:   (version: string) => api.post<{ ok: boolean; tosAcceptedAt: string; tosVersion: string }>('/api/user/accept-tos', { version }),
 };
 
 // ── SRS ───────────────────────────────────────────────────────────────────────
@@ -236,6 +239,33 @@ export const apiKeysApi = {
 
 // ── Billing ───────────────────────────────────────────────────────────────────
 
+export interface RefundFirstPurchase {
+  id: number;
+  packId: string;
+  creditAmount: number;
+  amountCents: number;
+  currency: string;
+  completedAt: string;
+  expiresAt: string;
+  consumed: number;
+  threshold: number;
+  alreadyRefunded: boolean;
+}
+
+export type RefundIneligibleReason =
+  | 'no_purchases'
+  | 'already_refunded'
+  | 'multiple_purchases'
+  | 'expired'
+  | 'too_many_credits_used'
+  | 'manual_only';
+
+export interface RefundStatusResponse {
+  eligible: boolean;
+  reason: RefundIneligibleReason | null;
+  firstPurchase: RefundFirstPurchase | null;
+}
+
 export const billingApi = {
   packs:          () => api.get<unknown[]>('/api/billing/packs'),
   credits:        () => api.get<{ balance: number; totalPurchased: number }>('/api/billing/credits'),
@@ -243,6 +273,8 @@ export const billingApi = {
     api.post<{ url: string }>('/api/billing/checkout', { packId, returnUrl }),
   verifyCheckout: (sessionId: string) =>
     api.post<{ credited: boolean; balance: number }>('/api/billing/verify-checkout', { sessionId }),
+  refundStatus:   () => api.get<RefundStatusResponse>('/api/billing/refund-status'),
+  requestRefund:  () => api.post<{ ok: boolean; refundStripeId: string; amountCents: number; currency: string }>('/api/billing/refund', {}),
 };
 
 // ── Grammar ───────────────────────────────────────────────────────────────────

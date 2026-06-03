@@ -4,6 +4,8 @@ import i18n from '../lib/i18n';
 import {
   AtSign,
   Check,
+  ChevronRight,
+  FileText,
   Flame,
   Globe,
   GraduationCap,
@@ -12,6 +14,7 @@ import {
   MoonStar,
   QrCode,
   Settings2,
+  Shield,
   SunMedium,
   Trophy,
   User,
@@ -694,6 +697,43 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
         <AIProviderStatusCard />
 
         <CreditStatusCard onBuyCredits={() => setView?.('credits')} />
+
+        {/* ── Legal ── */}
+        <section className="space-y-3">
+          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('profile.legal')}</p>
+          <div className="flex flex-col gap-2">
+            <button
+              onClick={() => setView?.('privacy-policy')}
+              className="flex w-full items-center justify-between rounded-3xl border border-slate-200 bg-white p-4 shadow-sm transition-colors hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:hover:bg-slate-800/60"
+            >
+              <div className="flex items-center gap-3">
+                <div className="rounded-2xl bg-indigo-50 p-3 dark:bg-indigo-950/40">
+                  <Shield size={18} className="text-indigo-500 dark:text-indigo-400" />
+                </div>
+                <div className="text-left">
+                  <p className="text-sm font-black text-slate-800 dark:text-slate-100">{t('profile.privacyPolicy')}</p>
+                  <p className="text-xs font-medium text-slate-400 dark:text-slate-500">{t('profile.privacyPolicyDesc')}</p>
+                </div>
+              </div>
+              <ChevronRight size={16} className="text-slate-400 dark:text-slate-600" />
+            </button>
+            <button
+              onClick={() => setView?.('terms-of-service')}
+              className="flex w-full items-center justify-between rounded-3xl border border-slate-200 bg-white p-4 shadow-sm transition-colors hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:hover:bg-slate-800/60"
+            >
+              <div className="flex items-center gap-3">
+                <div className="rounded-2xl bg-slate-100 p-3 dark:bg-slate-800">
+                  <FileText size={18} className="text-slate-500 dark:text-slate-400" />
+                </div>
+                <div className="text-left">
+                  <p className="text-sm font-black text-slate-800 dark:text-slate-100">{t('profile.termsOfService')}</p>
+                  <p className="text-xs font-medium text-slate-400 dark:text-slate-500">{t('profile.termsOfServiceDesc')}</p>
+                </div>
+              </div>
+              <ChevronRight size={16} className="text-slate-400 dark:text-slate-600" />
+            </button>
+          </div>
+        </section>
 
         {/* ── Account ── */}
         <section className="space-y-3">

@@ -389,6 +389,11 @@
       "en": "English",
       "de": "Deutsch"
     },
+    "legal": "Rechtliches",
+    "privacyPolicy": "Datenschutzerklärung",
+    "privacyPolicyDesc": "Wie wir deine Daten erheben und verwenden",
+    "termsOfService": "Nutzungsbedingungen",
+    "termsOfServiceDesc": "Regeln und Rechte für die Nutzung von DeutschFlow AI",
     "account": "Konto",
     "signOut": "Abmelden",
     "noEntriesYet": "Noch keine Einträge.",

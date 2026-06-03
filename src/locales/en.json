@@ -389,6 +389,11 @@
       "en": "English",
       "de": "Deutsch"
     },
+    "legal": "Legal",
+    "privacyPolicy": "Privacy Policy",
+    "privacyPolicyDesc": "How we collect and use your data",
+    "termsOfService": "Terms of Service",
+    "termsOfServiceDesc": "Rules and rights for using DeutschFlow AI",
     "account": "Account",
     "signOut": "Sign out",
     "noEntriesYet": "No entries yet.",

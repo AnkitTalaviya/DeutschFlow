@@ -105,6 +105,28 @@ router.patch('/me', requireAuth, async (req, res) => {
   }
 });
 
+// ── POST /api/user/accept-tos — record ToS + Privacy Policy acceptance ────────
+
+router.post('/accept-tos', requireAuth, async (req, res) => {
+  try {
+    const version = req.body?.version;
+    if (typeof version !== 'string' || !version) {
+      res.status(400).json({ error: 'version is required.' });
+      return;
+    }
+
+    const [updated] = await db.update(profile)
+      .set({ tosAcceptedAt: new Date(), tosVersion: version, updatedAt: new Date() })
+      .where(eq(profile.id, req.userId))
+      .returning({ tosAcceptedAt: profile.tosAcceptedAt, tosVersion: profile.tosVersion });
+
+    res.json({ ok: true, tosAcceptedAt: updated.tosAcceptedAt, tosVersion: updated.tosVersion });
+  } catch (err) {
+    console.error('[POST /user/accept-tos]', err);
+    res.status(500).json({ error: 'Failed to record acceptance.' });
+  }
+});
+
 // ── GET /api/user/stats — XP, streak, SRS summary, credits ───────────────────
 
 router.get('/stats', requireAuth, async (req, res) => {
@@ -304,50 +326,69 @@ router.get('/admin/audit-log', requireAuth, requireAdmin, async (req, res) => {
 router.get('/:id', requireAuth, async (req, res) => {
   try {
     const { id } = req.params as { id: string };
+    const isSelf = req.userId === id;
 
+    // ── Public profile (cached, same for all callers) ─────────────────────
     const cacheKey = CacheKeys.publicProfile(id);
-    const cached   = await cacheGet<unknown>(cacheKey);
-    if (cached) {
-      res.setHeader('X-Cache', 'HIT');
-      res.json(cached);
-      return;
+    let publicProfile = await cacheGet<Record<string, unknown>>(cacheKey);
+    let cacheHit = true;
+
+    if (!publicProfile) {
+      cacheHit = false;
+      const [p, followersRow, followingRow, streakRow] = await Promise.all([
+        db.select({
+          id:          profile.id,
+          displayName: profile.displayName,
+          username:    profile.username,
+          photoURL:    profile.photoURL,
+          level:       profile.level,
+          xp:          profile.xp,
+          lastActive:  profile.lastActive,
+        }).from(profile).where(eq(profile.id, id)).limit(1),
+        db.select({ n: count() }).from(userFollowing).where(eq(userFollowing.followingId, id)),
+        db.select({ n: count() }).from(userFollowing).where(eq(userFollowing.followerId, id)),
+        db.select({ currentStreak: userStreak.currentStreak, longestStreak: userStreak.longestStreak, lastStudyDate: userStreak.lastStudyDate })
+          .from(userStreak).where(eq(userStreak.userId, id)).limit(1),
+      ]);
+
+      if (!p[0]) { res.status(404).json({ error: 'User not found.' }); return; }
+
+      const sr = streakRow[0];
+      publicProfile = {
+        ...p[0],
+        streak:        effectiveStreak(sr?.currentStreak ?? 0, sr?.lastStudyDate ?? null),
+        longestStreak: sr?.longestStreak ?? 0,
+        followersCount: followersRow[0]?.n ?? 0,
+        followingCount: followingRow[0]?.n ?? 0,
+      };
+
+      await cacheSet(cacheKey, publicProfile, CacheTTL.publicProfile);
     }
 
-    const [p, followersRow, followingRow, grammarRows, streakRow] = await Promise.all([
-      db.select({
-        id:          profile.id,
-        displayName: profile.displayName,
-        username:    profile.username,
-        photoURL:    profile.photoURL,
-        level:       profile.level,
-        xp:          profile.xp,
-        lastActive:  profile.lastActive,
-      }).from(profile).where(eq(profile.id, id)).limit(1),
-      db.select({ n: count() }).from(userFollowing).where(eq(userFollowing.followingId, id)),
-      db.select({ n: count() }).from(userFollowing).where(eq(userFollowing.followerId, id)),
-      db.select({ topicId: grammarProgress.topicId })
-        .from(grammarProgress)
-        .where(eq(grammarProgress.userId, id)),
-      db.select({ currentStreak: userStreak.currentStreak, longestStreak: userStreak.longestStreak, lastStudyDate: userStreak.lastStudyDate })
-        .from(userStreak).where(eq(userStreak.userId, id)).limit(1),
-    ]);
+    res.setHeader('X-Cache', cacheHit ? 'HIT' : 'MISS');
 
-    if (!p[0]) { res.status(404).json({ error: 'User not found.' }); return; }
+    // ── Grammar progress — only visible to the user themselves or their followers ──
+    // Gated per-caller: never stored in the shared cache.
+    let completedGrammarTopics: string[] = [];
 
-    const sr     = streakRow[0];
-    const result = {
-      ...p[0],
-      streak:                  effectiveStreak(sr?.currentStreak ?? 0, sr?.lastStudyDate ?? null),
-      longestStreak:           sr?.longestStreak ?? 0,
-      followersCount:          followersRow[0]?.n ?? 0,
-      followingCount:          followingRow[0]?.n ?? 0,
-      completedGrammarTopics:  grammarRows.map((r) => r.topicId),
-    };
+    if (isSelf) {
+      const grammarRows = await db.select({ topicId: grammarProgress.topicId })
+        .from(grammarProgress).where(eq(grammarProgress.userId, id));
+      completedGrammarTopics = grammarRows.map((r) => r.topicId);
+    } else {
+      const [followRow] = await db.select({ followerId: userFollowing.followerId })
+        .from(userFollowing)
+        .where(and(eq(userFollowing.followerId, req.userId), eq(userFollowing.followingId, id)))
+        .limit(1);
 
-    await cacheSet(cacheKey, result, CacheTTL.publicProfile);
+      if (followRow) {
+        const grammarRows = await db.select({ topicId: grammarProgress.topicId })
+          .from(grammarProgress).where(eq(grammarProgress.userId, id));
+        completedGrammarTopics = grammarRows.map((r) => r.topicId);
+      }
+    }
 
-    res.setHeader('X-Cache', 'MISS');
-    res.json(result);
+    res.json({ ...publicProfile, completedGrammarTopics });
   } catch (err) {
     console.error('[GET /user/:id]', err);
     res.status(500).json({ error: 'Failed to load user profile.' });
