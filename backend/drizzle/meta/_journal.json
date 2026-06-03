@@ -64,6 +64,13 @@
       "when": 1779926400000,
       "tag": "0008_onboarding_completed",
       "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1780480602731,
+      "tag": "0009_thin_taskmaster",
+      "breakpoints": true
     }
   ]
 }
