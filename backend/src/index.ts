@@ -104,11 +104,15 @@ app.use(express.urlencoded({ extended: true, limit: '64kb' }));
 
 const globalLimiter = rateLimit({
   windowMs:        15 * 60 * 1000,   // 15 minutes
-  max:             2000,             // ~133/min — covers multi-device polling without false positives
+  max:             5000,             // ~333/min — better-auth polls get-session every ~650ms
+                                     // (~1380 calls/15min per user); 5000 covers 2-3 active users
   standardHeaders: true,
   legacyHeaders:   false,
   store:           new RedisRateLimitStore('rl:global:'),
   message:         { error: 'Too many requests, please try again later.' },
+  // get-session is called by better-auth every ~650ms internally; exclude it from
+  // the global budget so normal polling doesn't eat into the app API allowance.
+  skip: (req) => req.path === '/api/auth/get-session',
 });
 app.use(globalLimiter);
 
@@ -124,9 +128,11 @@ const aiLimiter = rateLimit({
 app.use('/api/ai/generate', aiLimiter);
 
 // Auth endpoints — brute-force protection
+// 100/15min = ~6/min; enough for normal OAuth retries and multi-device logins
+// while still blocking automated credential stuffing.
 const authLimiter = rateLimit({
   windowMs:        15 * 60 * 1000,
-  max:             20,
+  max:             100,
   standardHeaders: true,
   legacyHeaders:   false,
   store:           new RedisRateLimitStore('rl:auth:'),
