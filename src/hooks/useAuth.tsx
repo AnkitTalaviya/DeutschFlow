@@ -125,7 +125,27 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     try {
       const appUser = mapSessionUser(su as Parameters<typeof mapSessionUser>[0]);
       const apiProfile = await userApi.me();
-      setProfile(buildUserProfile(apiProfile, appUser));
+      setProfile((prev) => {
+        const next = buildUserProfile(apiProfile, appUser);
+        // Return the same reference when UI-relevant fields are unchanged so that
+        // context consumers (e.g. SuggestedFriends) don't re-render needlessly.
+        if (
+          prev &&
+          prev.xp                  === next.xp &&
+          prev.streak              === next.streak &&
+          prev.level               === next.level &&
+          prev.displayName         === next.displayName &&
+          prev.photoURL            === next.photoURL &&
+          prev.tosAcceptedAt       === next.tosAcceptedAt &&
+          prev.onboardingCompleted === next.onboardingCompleted &&
+          prev.showOnLeaderboard   === next.showOnLeaderboard &&
+          prev.dailyGoalMinutes    === next.dailyGoalMinutes &&
+          prev.username            === next.username
+        ) {
+          return prev;
+        }
+        return next;
+      });
     } catch {
       // Profile may not exist yet for brand-new users; server auto-creates on GET /me
     }
@@ -180,8 +200,13 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     );
   }, []);
 
+  const contextValue = useMemo(
+    () => ({ user, profile, loading, authError, clearAuthError, signInWithGoogle, signOut, acceptTos }),
+    [user, profile, loading, authError, clearAuthError, signInWithGoogle, signOut, acceptTos],
+  );
+
   return (
-    <AuthContext.Provider value={{ user, profile, loading, authError, clearAuthError, signInWithGoogle, signOut, acceptTos }}>
+    <AuthContext.Provider value={contextValue}>
       {children}
     </AuthContext.Provider>
   );

@@ -19,8 +19,10 @@ export function useFollowState(targetUid?: string) {
   const [pending, setPending] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
+  const currentUid = user?.uid ?? null;
+
   useEffect(() => {
-    if (!user || !targetUid || user.uid === targetUid) {
+    if (!currentUid || !targetUid || currentUid === targetUid) {
       setFollowingDocExists(false);
       setFollowerDocExists(false);
       setRelationshipLoading(false);
@@ -30,7 +32,7 @@ export function useFollowState(targetUid?: string) {
     let cancelled = false;
     setRelationshipLoading(true);
 
-    getFollowRelationshipState(user.uid, targetUid)
+    getFollowRelationshipState(currentUid, targetUid)
       .then((result) => {
         if (cancelled) return;
         setFollowingDocExists(result.isFollowing);
@@ -44,24 +46,24 @@ export function useFollowState(targetUid?: string) {
       });
 
     return () => { cancelled = true; };
-  }, [targetUid, user]);
+  }, [currentUid, targetUid]); // strings only — stable across profile polls
 
   const state = useMemo<FollowState>(() => {
-    if (!user || !targetUid) return EMPTY_STATE;
+    if (!currentUid || !targetUid) return EMPTY_STATE;
 
-    const isSelf       = user.uid === targetUid;
+    const isSelf       = currentUid === targetUid;
     const isFollowing  = !isSelf && followingDocExists;
     const followsMe    = !isSelf && followerDocExists;
 
     return { isSelf, isFollowing, followsMe, isMutual: isFollowing && followsMe };
-  }, [followerDocExists, followingDocExists, targetUid, user]);
+  }, [currentUid, followerDocExists, followingDocExists, targetUid]);
 
   const follow = async () => {
-    if (!user || !targetUid || state.isSelf) return;
+    if (!currentUid || !targetUid || state.isSelf) return;
     setPending(true);
     setError(null);
     try {
-      await followUser(user.uid, targetUid);
+      await followUser(currentUid, targetUid);
       setFollowingDocExists(true);
     } catch (err) {
       console.error('Follow failed:', err);
@@ -72,11 +74,11 @@ export function useFollowState(targetUid?: string) {
   };
 
   const unfollow = async () => {
-    if (!user || !targetUid || state.isSelf) return;
+    if (!currentUid || !targetUid || state.isSelf) return;
     setPending(true);
     setError(null);
     try {
-      await unfollowUser(user.uid, targetUid);
+      await unfollowUser(currentUid, targetUid);
       setFollowingDocExists(false);
     } catch (err) {
       console.error('Unfollow failed:', err);

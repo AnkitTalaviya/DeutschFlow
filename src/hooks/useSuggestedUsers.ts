@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 import { getSuggestedUsers } from '../lib/social/userSearchService';
 import type { SocialUserSummary } from '../lib/social/socialTypes';
@@ -9,8 +9,15 @@ export function useSuggestedUsers(profile?: UserProfile | null) {
   const [loading, setLoading] = useState(Boolean(profile));
   const [error, setError] = useState<string | null>(null);
 
+  // Use stable primitives as deps so the fetch only re-runs when the user
+  // or their level actually changes — not on every profile object recreation.
+  const profileId    = profile?.id    ?? null;
+  const profileLevel = profile?.level ?? null;
+  const profileRef   = useRef(profile);
+  profileRef.current = profile; // always points to latest without being a dep
+
   useEffect(() => {
-    if (!profile) {
+    if (!profileId) {
       setUsers([]);
       setLoading(false);
       return;
@@ -20,7 +27,7 @@ export function useSuggestedUsers(profile?: UserProfile | null) {
     setLoading(true);
     setError(null);
 
-    getSuggestedUsers(profile)
+    getSuggestedUsers(profileRef.current!)
       .then((result) => {
         if (!cancelled) setUsers(result);
       })
@@ -36,7 +43,8 @@ export function useSuggestedUsers(profile?: UserProfile | null) {
     return () => {
       cancelled = true;
     };
-  }, [profile]);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [profileId, profileLevel]);
 
   return { users, loading, error };
 }
