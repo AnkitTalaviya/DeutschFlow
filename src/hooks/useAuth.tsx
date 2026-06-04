@@ -97,7 +97,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   // Stable primitive — changes only when the signed-in user actually switches
   const sessionUserId = session.data?.user?.id ?? null;
-  const loading = session.isPending;
+  // Only show "loading" when we have no cached session data yet.
+  // better-auth polls get-session every ~650ms; if isPending is true but
+  // session.data is already populated, we're just revalidating in the background —
+  // returning true here would unmount the entire app on every poll tick.
+  const loading = session.isPending && !session.data;
 
   // Memoized so consumers get a stable object reference between renders;
   // only recreated when the user ID changes (not on every authClient render tick)
