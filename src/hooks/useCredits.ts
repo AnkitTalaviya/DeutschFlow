@@ -58,20 +58,21 @@ function loadRazorpayScript(): Promise<boolean> {
 
 export function CreditsProvider({ children }: { children: ReactNode }) {
   const { user } = useAuth();
+  const userId = user?.uid ?? null;
   const [loading, setLoading] = useState(true);
   const [creditBalance, setCreditBalance] = useState<CreditBalance | null>(null);
 
   const load = useCallback(async () => {
-    if (!user) {
+    if (!userId) {
       setCreditBalance(null);
       setLoading(false);
       return;
     }
     setLoading(true);
-    const bal = await fetchCreditBalance(user.uid);
+    const bal = await fetchCreditBalance(userId);
     setCreditBalance(bal);
     setLoading(false);
-  }, [user]);
+  }, [userId]);
 
   useEffect(() => { void load(); }, [load]);
 

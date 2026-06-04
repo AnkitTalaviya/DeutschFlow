@@ -3,6 +3,7 @@ import {
   useCallback,
   useContext,
   useEffect,
+  useMemo,
   useRef,
   useState,
   type ReactNode,
@@ -94,28 +95,44 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [authError, setAuthError] = useState<string | null>(null);
   const profilePollRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
-  const sessionUser = session.data?.user ?? null;
+  // Stable primitive — changes only when the signed-in user actually switches
+  const sessionUserId = session.data?.user?.id ?? null;
   const loading = session.isPending;
-  const user: AppUser | null = sessionUser ? mapSessionUser(sessionUser as Parameters<typeof mapSessionUser>[0]) : null;
+
+  // Memoized so consumers get a stable object reference between renders;
+  // only recreated when the user ID changes (not on every authClient render tick)
+  const user = useMemo<AppUser | null>(
+    () => {
+      const su = session.data?.user;
+      return su ? mapSessionUser(su as Parameters<typeof mapSessionUser>[0]) : null;
+    },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [sessionUserId],
+  );
+
+  // Always-current ref so loadProfile never closes over a stale session object
+  const sessionRef = useRef(session);
+  sessionRef.current = session;
 
   const clearAuthError = useCallback(() => setAuthError(null), []);
 
   const loadProfile = useCallback(async () => {
-    if (!sessionUser) {
+    const su = sessionRef.current.data?.user ?? null;
+    if (!su) {
       setProfile(null);
       return;
     }
     try {
-      const appUser = mapSessionUser(sessionUser as Parameters<typeof mapSessionUser>[0]);
+      const appUser = mapSessionUser(su as Parameters<typeof mapSessionUser>[0]);
       const apiProfile = await userApi.me();
       setProfile(buildUserProfile(apiProfile, appUser));
     } catch {
       // Profile may not exist yet for brand-new users; server auto-creates on GET /me
     }
-  }, [sessionUser]);
+  }, []); // No object deps — reads latest session via ref
 
   useEffect(() => {
-    if (!sessionUser) {
+    if (!sessionUserId) {
       setProfile(null);
       if (profilePollRef.current) {
         clearInterval(profilePollRef.current);
@@ -135,7 +152,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         profilePollRef.current = null;
       }
     };
-  }, [sessionUser, loadProfile]);
+  }, [sessionUserId, loadProfile]); // stable string — never loops
 
   const signInWithGoogle = useCallback(async () => {
     setAuthError(null);
