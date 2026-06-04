@@ -155,9 +155,9 @@ export async function checkVersion(forceRefresh = false): Promise<VersionCheckRe
     };
   }
 
-  const isWeb = platform === 'web';
-  const latestVersion = isWeb ? config.webLatestVersion : config.androidLatestVersion;
-  const minimumVersion = isWeb ? config.webMinimumVersion : config.androidMinimumVersion;
+  // platform is 'android' | 'ios' here — web returned early above
+  const latestVersion = config.androidLatestVersion;
+  const minimumVersion = config.androidMinimumVersion;
 
   // Validate stored version strings — malformed config should not block the app
   const isValidSemver = (v: string) => /^\d+\.\d+(\.\d+)?$/.test(v.trim());

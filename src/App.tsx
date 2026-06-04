@@ -137,15 +137,17 @@ function Landing() {
   );
 }
 
-function MainLayout() {
+// ── AuthenticatedApp ──────────────────────────────────────────────────────────
+// Mounted ONLY after: session resolved, profile loaded, ToS accepted, onboarding done.
+// All hooks that call protected APIs live here — they will never fire before auth is
+// fully confirmed, eliminating the 403-from-ToS-middleware loop.
+function AuthenticatedApp() {
+  const { user, profile } = useAuth();
   const [view, setViewRaw] = useState<AppView>('dashboard');
-  const { user, loading, profile, acceptTos } = useAuth();
-  const [isOnboarding, setIsOnboarding] = useState(false);
-  // Navigation history stack used by web and Android back navigation.
   const historyRef = useRef<AppView[]>([]);
-  // Ref keeps back-button handler in sync with latest view without re-registering the listener
   const viewRef = useRef<AppView>('dashboard');
 
+  // ── Auth-requiring hooks — safe here since ToS is already accepted ──────────
   const ls = useLearningSession();
   const { isOffline } = useOfflineStatus();
   const { challenges, dismissChallenge } = useGameChallenges();
@@ -162,7 +164,6 @@ function MainLayout() {
       setPaymentResult(payment);
       setStripeSessionId(params.get('session_id'));
       setViewRaw('payment-result');
-      // Strip query params from URL but preserve session_id in state
       window.history.replaceState({}, '', window.location.pathname);
     }
   }, []);
@@ -185,13 +186,9 @@ function MainLayout() {
     if (data) setResultModal(data);
   }, []);
 
-  // Wrap setView to maintain an in-app navigation history stack and track screen switches.
   const setView = useCallback((nextView: AppView) => {
     setViewRaw(prev => {
-      if (prev === nextView) {
-        return prev;
-      }
-
+      if (prev === nextView) return prev;
       historyRef.current = [...historyRef.current, prev].slice(-30);
       viewRef.current = nextView;
       ls.signalScreenSwitch();
@@ -201,7 +198,6 @@ function MainLayout() {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // Pop the history stack and return to the previous view. Returns false if already at root.
   const goBack = useCallback((): boolean => {
     if (historyRef.current.length > 0) {
       const prev = historyRef.current[historyRef.current.length - 1];
@@ -229,7 +225,6 @@ function MainLayout() {
   useEffect(() => {
     const target = parseInviteTarget(window.location.href);
     if (!target) return;
-
     let cancelled = false;
     findUserByInviteTarget(target)
       .then((foundUser) => {
@@ -238,42 +233,142 @@ function MainLayout() {
           window.history.replaceState({}, '', window.location.origin);
         }
       })
-      .catch((error) => {
-        console.error('Invite link lookup failed:', error);
-      });
-
-    return () => {
-      cancelled = true;
-    };
+      .catch((error) => { console.error('Invite link lookup failed:', error); });
+    return () => { cancelled = true; };
   }, [openSocialProfile]);
 
-  // Android back button priority: close modal, navigate back, go to dashboard, exit app.
+  // Android back button: close modal → navigate back → go to dashboard → exit app
   useEffect(() => {
     if (!Capacitor.isNativePlatform()) return;
-
     let handle: { remove: () => void } | null = null;
-
     CapacitorApp.addListener('backButton', () => {
-      // ForceUpdateScreen registers its own listener that also fires;
-      // this guard prevents exitApp() from firing while force-update is shown.
       if (isForceUpdateBlocking) return;
       if (modalRegistry.tryCloseTop()) return;
       if (goBack()) return;
-      if (viewRef.current !== 'dashboard') {
-        replaceView('dashboard');
-        return;
-      }
+      if (viewRef.current !== 'dashboard') { replaceView('dashboard'); return; }
       CapacitorApp.exitApp();
-    }).then(h => {
-      handle = h;
-    });
-
-    return () => {
-      handle?.remove();
-    };
+    }).then(h => { handle = h; });
+    return () => { handle?.remove(); };
   }, [goBack, replaceView]);
 
-  // Show setup until the full first-time flow is completed.
+  const renderView = () => {
+    switch (view) {
+      case 'dashboard':   return <Dashboard setView={setView} />;
+      case 'srs':         return <SRSStudy setView={setView} />;
+      case 'profile':     return <Profile setView={setView} />;
+      case 'qr-scanner':  return <QRScannerPage onBack={() => goBack()} onOpenProfile={openSocialProfile} />;
+      case 'dictionary':  return <DictionarySearch setView={setView} />;
+      case 'phrasebook':  return <Phrasebook setView={setView} onBack={() => { goBack(); }} />;
+      case 'starred':     return <StarredVocab setView={setView} onBack={() => goBack()} />;
+      case 'story':       return <AIStoryGenerator />;
+      case 'sprechen':    return <SprechenPage />;
+      case 'learn':       return <LernenTab setView={setView} onShowGrammarBrowser={() => setView('grammar-browser')} />;
+      case 'grammar-browser': return <LearningPath setView={setView} onBack={() => goBack()} />;
+      case 'grammar-topic':   return <GrammarTopicPage setView={setView} onBack={() => goBack()} />;
+      case 'grammar-quiz':    return <GrammarQuizPage setView={setView} onBack={() => goBack()} />;
+      case 'daily-tips':  return <TipHistoryPage onBack={() => goBack()} />;
+      case 'games':       return <GamesHub setView={setView} onBack={() => goBack()} />;
+      case 'credits':     return <CreditsPage onBack={() => goBack()} />;
+      case 'payment-result':
+        return (
+          <PaymentResultPage
+            result={paymentResult ?? 'cancelled'}
+            sessionId={stripeSessionId}
+            onViewCredits={() => setView('credits')}
+            onTryAgain={() => setView('credits')}
+          />
+        );
+      case 'quiz':
+        return (
+          <div className="max-w-lg mx-auto space-y-4 pt-2 px-1">
+            <header className="text-center space-y-1.5">
+              <h1 className="text-3xl font-black text-slate-800 dark:text-white tracking-tighter italic">Speak Native</h1>
+              <p className="text-slate-400 dark:text-slate-500 font-medium text-sm">Perfect your German accent with AI analysis.</p>
+            </header>
+            <PronunciationPractice />
+            <div className="flex justify-center pb-2">
+              <button onClick={() => goBack()} className="flex items-center space-x-2 text-slate-400 dark:text-slate-600 font-black uppercase tracking-widest text-[10px] hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
+                <ArrowLeft size={14} /><span>EXIT SESSION</span>
+              </button>
+            </div>
+          </div>
+        );
+      case 'privacy-policy':    return <PrivacyPolicyPage onBack={() => goBack()} />;
+      case 'terms-of-service':  return <TermsOfServicePage onBack={() => goBack()} />;
+      default: return <Dashboard setView={setView} />;
+    }
+  };
+
+  return (
+    <div className="bg-slate-50 dark:bg-slate-950 min-h-dvh overflow-x-hidden relative text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
+      <AnimatePresence>
+        {isOffline && (
+          <motion.div
+            key="offline-banner"
+            initial={{ y: -48, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: -48, opacity: 0 }}
+            transition={{ duration: 0.2 }}
+            className="fixed inset-x-0 top-0 z-[210] flex items-center justify-center gap-2 bg-[#FFB23E] px-4 py-2 text-[11px] font-black uppercase tracking-widest text-slate-950"
+            style={{ paddingTop: 'calc(env(safe-area-inset-top) + 0.5rem)' }}
+            aria-live="polite"
+          >
+            <WifiOff size={12} />
+            No internet — some features are unavailable
+          </motion.div>
+        )}
+      </AnimatePresence>
+      <main className={cn(
+        'max-w-4xl mx-auto px-4 pt-[calc(env(safe-area-inset-top)+1rem)] sm:px-6',
+        'pb-[calc(3.5rem+env(safe-area-inset-bottom)+1.5rem)]',
+      )}>
+        <AnimatePresence mode="wait">
+          <motion.div key={view} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.2 }}>
+            {renderView()}
+          </motion.div>
+        </AnimatePresence>
+      </main>
+
+      <NotificationBell onOpenProfile={openSocialProfile} onOpenGames={() => setView('games')} onGameResult={handleGameResult} />
+      <Navigation currentView={view} setView={setView} />
+      <DailyTipBubble setView={setView} />
+      <AIProviderSetup />
+      <XpToast award={ls.latestAward} />
+      <GameToast toast={gameToast} onDismiss={dismissGameToast} onTap={handleGameToastTap} />
+      <StreakBadge streak={profile?.streak ?? 0} />
+      <AnimatePresence>
+        {challenges.length > 0 && view !== 'games' && (
+          <PendingChallengeModal challenges={challenges} onAccept={() => setView('games')} onDismiss={dismissChallenge} />
+        )}
+      </AnimatePresence>
+      <AnimatePresence>
+        {resultModal && (
+          <ChallengeResultModal
+            result={resultModal}
+            onClose={() => setResultModal(null)}
+            currentUser={user && profile ? { uid: user.uid, displayName: profile.displayName, photoURL: profile.photoURL ?? '' } : undefined}
+          />
+        )}
+      </AnimatePresence>
+    </div>
+  );
+}
+
+// ── MainLayout — auth gate only ───────────────────────────────────────────────
+// Keeps NO hooks that call protected APIs. Renders the correct pre-auth screen
+// or delegates to AuthenticatedApp once every gate is passed.
+function MainLayout() {
+  const { user, loading, profile, acceptTos } = useAuth();
+  const [isOnboarding, setIsOnboarding] = useState(false);
+
+  // Theme initialisation — safe here, no API calls
+  useEffect(() => {
+    const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
+    const applyTheme = () => applyThemePreference(getStoredThemePreference(), mediaQuery);
+    applyTheme();
+    const listener = () => { if (getStoredThemePreference() === 'system') applyTheme(); };
+    mediaQuery.addEventListener('change', listener);
+    return () => mediaQuery.removeEventListener('change', listener);
+  }, []);
+
   useEffect(() => {
     setIsOnboarding(Boolean(profile && !profile.onboardingCompleted));
   }, [profile?.id, profile?.onboardingCompleted]);
@@ -288,24 +383,7 @@ function MainLayout() {
     setIsOnboarding(false);
   }, [profile]);
 
-  // Theme initialisation + system preference listener
-  useEffect(() => {
-    const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
-
-    const applyTheme = () => {
-      applyThemePreference(getStoredThemePreference(), mediaQuery);
-    };
-
-    applyTheme();
-
-    const listener = () => {
-      if (getStoredThemePreference() === 'system') applyTheme();
-    };
-
-    mediaQuery.addEventListener('change', listener);
-    return () => mediaQuery.removeEventListener('change', listener);
-  }, []);
-
+  // ── Gate 1: session + profile loading ────────────────────────────────────
   if (loading) {
     return (
       <div className="min-h-dvh bg-white dark:bg-slate-950 flex flex-col items-center justify-center transition-colors duration-300">
@@ -314,166 +392,22 @@ function MainLayout() {
     );
   }
 
+  // ── Gate 2: must be signed in ─────────────────────────────────────────────
   if (!user) return <Landing />;
 
-  // Show consent gate if user has never accepted, or accepted an older policy version.
-  // profile may be null briefly while loading — keep showing nothing (spinner already passed).
-  if (profile && profile.tosVersion !== CURRENT_TOS_VERSION) {
+  // ── Gate 3: must accept current ToS ──────────────────────────────────────
+  // profile is guaranteed non-null here because loading includes profileLoading
+  if (!profile || profile.tosVersion !== CURRENT_TOS_VERSION) {
     return <ConsentGate onAccept={acceptTos} />;
   }
 
+  // ── Gate 4: onboarding ────────────────────────────────────────────────────
   if (isOnboarding) {
     return <OnboardingFlow onComplete={() => void completeOnboarding()} />;
   }
 
-  const renderView = () => {
-    switch (view) {
-      case 'dashboard':
-        return <Dashboard setView={setView} />;
-      case 'srs':
-        return <SRSStudy setView={setView} />;
-      case 'profile':
-        return <Profile setView={setView} />;
-      case 'qr-scanner':
-        return <QRScannerPage onBack={() => goBack()} onOpenProfile={openSocialProfile} />;
-      case 'dictionary':
-        return <DictionarySearch setView={setView} />;
-      case 'phrasebook':
-        return <Phrasebook setView={setView} onBack={() => { goBack(); }} />;
-      case 'starred':
-        return <StarredVocab setView={setView} onBack={() => goBack()} />;
-      case 'story':
-        return <AIStoryGenerator />;
-      case 'quiz':
-        return (
-          <div className="max-w-lg mx-auto space-y-4 pt-2 px-1">
-            <header className="text-center space-y-1.5">
-              <h1 className="text-3xl font-black text-slate-800 dark:text-white tracking-tighter italic">
-                Speak Native
-              </h1>
-              <p className="text-slate-400 dark:text-slate-500 font-medium text-sm">
-                Perfect your German accent with AI analysis.
-              </p>
-            </header>
-            <PronunciationPractice />
-            <div className="flex justify-center pb-2">
-              <button
-                onClick={() => goBack()}
-                className="flex items-center space-x-2 text-slate-400 dark:text-slate-600 font-black uppercase tracking-widest text-[10px] hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
-              >
-                <ArrowLeft size={14} />
-                <span>EXIT SESSION</span>
-              </button>
-            </div>
-          </div>
-        );
-      case 'sprechen':
-        return <SprechenPage />;
-      case 'learn':
-        return (
-          <LernenTab
-            setView={setView}
-            onShowGrammarBrowser={() => setView('grammar-browser')}
-          />
-        );
-      case 'grammar-browser':
-        return <LearningPath setView={setView} onBack={() => goBack()} />;
-      case 'grammar-topic':
-        return <GrammarTopicPage setView={setView} onBack={() => goBack()} />;
-      case 'grammar-quiz':
-        return <GrammarQuizPage setView={setView} onBack={() => goBack()} />;
-      case 'daily-tips':
-        return <TipHistoryPage onBack={() => goBack()} />;
-      case 'games':
-        return <GamesHub setView={setView} onBack={() => goBack()} />;
-      case 'credits':
-        return <CreditsPage onBack={() => goBack()} />;
-      case 'payment-result':
-        return (
-          <PaymentResultPage
-            result={paymentResult ?? 'cancelled'}
-            sessionId={stripeSessionId}
-            onViewCredits={() => setView('credits')}
-            onTryAgain={() => setView('credits')}
-          />
-        );
-      case 'privacy-policy':
-        return <PrivacyPolicyPage onBack={() => goBack()} />;
-      case 'terms-of-service':
-        return <TermsOfServicePage onBack={() => goBack()} />;
-      default:
-        return <Dashboard setView={setView} />;
-    }
-  };
-
-  const showNav = true;
-
-  return (
-    <div className="bg-slate-50 dark:bg-slate-950 min-h-dvh overflow-x-hidden relative text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
-      <AnimatePresence>
-        {isOffline && (
-          <motion.div
-            key="offline-banner"
-            initial={{ y: -48, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            exit={{ y: -48, opacity: 0 }}
-            transition={{ duration: 0.2 }}
-            className="fixed inset-x-0 top-0 z-[210] flex items-center justify-center gap-2 bg-[#FFB23E] px-4 py-2 text-[11px] font-black uppercase tracking-widest text-slate-950"
-            style={{ paddingTop: 'calc(env(safe-area-inset-top) + 0.5rem)' }}
-            aria-live="polite"
-          >
-            <WifiOff size={12} />
-            No internet — some features are unavailable
-          </motion.div>
-        )}
-      </AnimatePresence>
-      <main
-        className={cn(
-          'max-w-4xl mx-auto px-4 pt-[calc(env(safe-area-inset-top)+1rem)] sm:px-6',
-          // Bottom padding must clear the nav bar (3.5rem h-14) + safe area + extra breathing room
-          showNav ? 'pb-[calc(3.5rem+env(safe-area-inset-bottom)+1.5rem)]' : 'pb-0',
-        )}
-      >
-        <AnimatePresence mode="wait">
-          <motion.div
-            key={view}
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -10 }}
-            transition={{ duration: 0.2 }}
-          >
-            {renderView()}
-          </motion.div>
-        </AnimatePresence>
-      </main>
-
-      <NotificationBell onOpenProfile={openSocialProfile} onOpenGames={() => setView('games')} onGameResult={handleGameResult} />
-      {showNav && <Navigation currentView={view} setView={setView} />}
-      {!isOnboarding && <DailyTipBubble setView={setView} />}
-      {!isOnboarding && <AIProviderSetup />}
-      <XpToast award={ls.latestAward} />
-      <GameToast toast={gameToast} onDismiss={dismissGameToast} onTap={handleGameToastTap} />
-      <StreakBadge streak={profile?.streak ?? 0} />
-      <AnimatePresence>
-        {challenges.length > 0 && view !== 'games' && (
-          <PendingChallengeModal
-            challenges={challenges}
-            onAccept={() => setView('games')}
-            onDismiss={dismissChallenge}
-          />
-        )}
-      </AnimatePresence>
-      <AnimatePresence>
-        {resultModal && (
-          <ChallengeResultModal
-            result={resultModal}
-            onClose={() => setResultModal(null)}
-            currentUser={user && profile ? { uid: user.uid, displayName: profile.displayName, photoURL: profile.photoURL ?? '' } : undefined}
-          />
-        )}
-      </AnimatePresence>
-    </div>
-  );
+  // All gates passed — mount the authenticated shell (and its API-calling hooks)
+  return <AuthenticatedApp />;
 }
 
 export default function App() {
