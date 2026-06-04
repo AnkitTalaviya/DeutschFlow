@@ -122,6 +122,12 @@ export async function checkVersion(forceRefresh = false): Promise<VersionCheckRe
     Promise.resolve(getPlatformId()),
   ]);
 
+  // Web builds are always current (served from Heroku); skip Appwrite entirely
+  // to avoid a CORS error on every page load.
+  if (platform === 'web') {
+    return { status: 'ok', currentVersion, latestVersion: currentVersion, minimumVersion: currentVersion, config: null };
+  }
+
   // Resolve config: cache → Appwrite → stale cache → null
   let config: VersionConfig | null = null;
   const cached = readCache();

@@ -92,16 +92,17 @@ function buildUserProfile(
 export function AuthProvider({ children }: { children: ReactNode }) {
   const session = authClient.useSession();
   const [profile, setProfile] = useState<UserProfile | null>(null);
+  const [profileLoading, setProfileLoading] = useState(true);
   const [authError, setAuthError] = useState<string | null>(null);
   const profilePollRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
   // Stable primitive — changes only when the signed-in user actually switches
   const sessionUserId = session.data?.user?.id ?? null;
-  // Only show "loading" when we have no cached session data yet.
-  // better-auth polls get-session every ~650ms; if isPending is true but
-  // session.data is already populated, we're just revalidating in the background —
-  // returning true here would unmount the entire app on every poll tick.
-  const loading = session.isPending && !session.data;
+  // Only show "loading" when we have no cached session data yet OR the initial
+  // profile fetch hasn't completed. This prevents hooks from firing before ToS
+  // is checked — without it, hooks would call APIs and get 403 TOS_REQUIRED
+  // when the user needs to accept an updated policy.
+  const loading = (session.isPending && !session.data) || profileLoading;
 
   // Memoized so consumers get a stable object reference between renders;
   // only recreated when the user ID changes (not on every authClient render tick)
@@ -158,6 +159,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (!sessionUserId) {
       setProfile(null);
+      setProfileLoading(false); // signed out — nothing to load
       if (profilePollRef.current) {
         clearInterval(profilePollRef.current);
         profilePollRef.current = null;
@@ -165,12 +167,20 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       return;
     }
 
-    void loadProfile();
+    let cancelled = false;
+    setProfileLoading(true);
+
+    // Initial load: clear profileLoading once the first fetch settles (success or error).
+    // The 60s background poll does NOT set profileLoading so the app stays mounted.
+    void loadProfile().finally(() => {
+      if (!cancelled) setProfileLoading(false);
+    });
 
     // Poll profile every 60 seconds to pick up XP/streak changes from backend
     profilePollRef.current = setInterval(() => { void loadProfile(); }, 60_000);
 
     return () => {
+      cancelled = true;
       if (profilePollRef.current) {
         clearInterval(profilePollRef.current);
         profilePollRef.current = null;
