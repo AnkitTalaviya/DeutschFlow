@@ -174,6 +174,7 @@ export interface AIGenerateTextInput {
   model?: string;
   prompt: string;
   systemInstruction?: string;
+  feature?: string;
 }
 
 export interface AIGenerateJsonInput extends AIGenerateTextInput {

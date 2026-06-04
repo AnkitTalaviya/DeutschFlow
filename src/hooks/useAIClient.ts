@@ -59,6 +59,7 @@ export function useAIClient() {
         systemInstruction: buildStorySystemInstruction(level),
         responseSchema: aiSchemas.wordEnrichment,
         schemaName: aiSchemaNames.wordEnrichment,
+        feature: 'dictionaryLookup',
       });
     },
     [requireClient],
@@ -85,6 +86,7 @@ export function useAIClient() {
         systemInstruction: buildStorySystemInstruction(level),
         responseSchema: aiSchemas.storyResult,
         schemaName: aiSchemaNames.storyResult,
+        feature: 'storyGeneration',
       });
     },
     [requireClient],
@@ -99,6 +101,7 @@ export function useAIClient() {
         systemInstruction: buildStorySystemInstruction(level),
         responseSchema: aiSchemas.grammarExplanation,
         schemaName: aiSchemaNames.grammarExplanation,
+        feature: 'grammarExplanation',
       });
     },
     [requireClient],
@@ -121,6 +124,7 @@ export function useAIClient() {
         systemInstruction: buildStorySystemInstruction(level),
         responseSchema: aiSchemas.dailyVocabulary,
         schemaName: aiSchemaNames.dailyVocabulary,
+        feature: 'vocabularyGeneration',
       });
     },
     [requireClient],
@@ -141,6 +145,7 @@ export function useAIClient() {
         systemInstruction: buildStorySystemInstruction('A2'),
         responseSchema: aiSchemas.dictionaryLookup,
         schemaName: aiSchemaNames.dictionaryLookup,
+        feature: 'dictionaryLookup',
       });
     },
     [requireClient],
@@ -155,6 +160,7 @@ export function useAIClient() {
         systemInstruction: buildStorySystemInstruction('A1'),
         responseSchema: aiSchemas.wordSuggestions,
         schemaName: aiSchemaNames.wordSuggestions,
+        feature: 'dictionaryLookup',
       });
     },
     [requireClient],
@@ -177,6 +183,7 @@ export function useAIClient() {
         systemInstruction: buildStorySystemInstruction(level),
         responseSchema: aiSchemas.themedVocabulary,
         schemaName: aiSchemaNames.themedVocabulary,
+        feature: 'vocabularyGeneration',
       });
     },
     [requireClient],
@@ -197,6 +204,7 @@ export function useAIClient() {
         systemInstruction: buildStorySystemInstruction(level),
         responseSchema: aiSchemas.flashcardEnrichment,
         schemaName: aiSchemaNames.flashcardEnrichment,
+        feature: 'flashcardGeneration',
       });
     },
     [requireClient],
@@ -218,6 +226,7 @@ export function useAIClient() {
         systemInstruction: buildStorySystemInstruction(level),
         responseSchema: aiSchemas.grammarQuizQuestion,
         schemaName: aiSchemaNames.grammarQuizQuestion,
+        feature: 'grammarExplanation',
       });
     },
     [requireClient],
