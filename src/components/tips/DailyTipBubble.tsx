@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Bookmark, BookmarkCheck, Lightbulb, RefreshCw, Share2, ThumbsDown, ThumbsUp, X, Zap, History } from 'lucide-react';
+import { Bookmark, BookmarkCheck, Lightbulb, RefreshCw, Share2, ThumbsDown, ThumbsUp, X, Zap, History, Volume2 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { useDailyTip } from '../../hooks/useDailyTip';
+import { useSpeechSynthesis } from '../../hooks/useSpeechSynthesis';
 import { TIP_CATEGORY_META } from '../../types';
 import type { AppView } from '../../types';
 import { cn } from '../../lib/utils';
@@ -38,6 +39,7 @@ function TipModal({
 }) {
   const { t } = useTranslation();
   const { tip, state, markHelpful, toggleSaved, regenerate } = useDailyTip();
+  const { speak } = useSpeechSynthesis();
 
   // Lock body scroll while modal is mounted
   useEffect(() => {
@@ -68,6 +70,7 @@ function TipModal({
   };
 
   const meta = tip ? TIP_CATEGORY_META[tip.category] : null;
+  const isAudioCategory = tip?.category === 'pronunciation' || tip?.category === 'speaking' || tip?.category === 'listening';
 
   return (
     <motion.div
@@ -153,9 +156,20 @@ function TipModal({
 
             {/* Body */}
             <div className="px-5 space-y-4 max-h-[55vh] overflow-y-auto pb-2">
-              <h3 className="text-xl font-black tracking-tight text-slate-950 dark:text-white leading-snug">
-                {tip.title}
-              </h3>
+              <div className="flex items-start gap-2">
+                <h3 className="text-xl font-black tracking-tight text-slate-950 dark:text-white leading-snug flex-1">
+                  {tip.title}
+                </h3>
+                {isAudioCategory && (
+                  <button
+                    onClick={() => speak(tip.title)}
+                    className="shrink-0 mt-0.5 rounded-xl p-1.5 text-slate-400 hover:text-rose-500 dark:text-slate-500 dark:hover:text-rose-400 transition-colors"
+                    title="Hear pronunciation"
+                  >
+                    <Volume2 size={16} />
+                  </button>
+                )}
+              </div>
 
               <p className="text-sm font-medium leading-relaxed text-slate-600 dark:text-slate-300">
                 {tip.tip}
@@ -165,7 +179,16 @@ function TipModal({
                 <div className="space-y-2">
                   {tip.examples.map((ex, i) => (
                     <div key={i} className="rounded-2xl bg-slate-50 px-4 py-3 dark:bg-slate-800">
-                      <p className="font-black text-slate-900 dark:text-white text-sm">{ex.german}</p>
+                      <div className="flex items-center justify-between gap-2">
+                        <p className="font-black text-slate-900 dark:text-white text-sm">{ex.german}</p>
+                        <button
+                          onClick={() => speak(ex.german)}
+                          className="shrink-0 rounded-xl p-1.5 text-slate-400 hover:text-indigo-600 dark:text-slate-500 dark:hover:text-indigo-300 transition-colors"
+                          title="Hear pronunciation"
+                        >
+                          <Volume2 size={14} />
+                        </button>
+                      </div>
                       <p className="text-xs font-medium text-slate-500 dark:text-slate-400 mt-0.5">{ex.english}</p>
                       {ex.note && (
                         <p className="text-[11px] font-bold text-indigo-500 dark:text-indigo-300 mt-1">{ex.note}</p>
