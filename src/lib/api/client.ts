@@ -1,14 +1,12 @@
-/**
- * Backend API client — replaces direct Appwrite SDK calls.
- *
- * All requests go through this client which:
- *  - Attaches credentials (cookies) automatically
- *  - Throws ApiError on non-2xx responses
- *  - Reads the backend URL from VITE_BACKEND_URL
- */
+import { Capacitor } from '@capacitor/core';
 
-// Empty string = same origin (production). Localhost = local dev via VITE_BACKEND_URL.
-const BASE = (import.meta.env.VITE_BACKEND_URL ?? '').replace(/\/$/, '');
+// Native Capacitor apps can't use same-origin requests — they have no server.
+// Always point native builds to the production backend directly.
+// Web builds use VITE_BACKEND_URL (empty = same-origin on Heroku).
+const PROD_BACKEND = 'https://sprako.app';
+const BASE = Capacitor.isNativePlatform()
+  ? PROD_BACKEND
+  : (import.meta.env.VITE_BACKEND_URL ?? '').replace(/\/$/, '');
 
 export class ApiError extends Error {
   constructor(

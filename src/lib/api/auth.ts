@@ -3,9 +3,13 @@
  *
  * Replaces Appwrite account.* calls throughout the frontend.
  */
+import { Capacitor } from '@capacitor/core';
 import { createAuthClient } from 'better-auth/react';
 
-const BASE = (import.meta.env.VITE_BACKEND_URL ?? '').replace(/\/$/, '');
+const PROD_BACKEND = 'https://sprako.app';
+const BASE = Capacitor.isNativePlatform()
+  ? PROD_BACKEND
+  : (import.meta.env.VITE_BACKEND_URL ?? '').replace(/\/$/, '');
 
 export const authClient = createAuthClient({ baseURL: BASE });
 
