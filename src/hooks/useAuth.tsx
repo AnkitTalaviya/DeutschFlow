@@ -32,6 +32,7 @@ interface AuthContextType {
   signInWithGoogle: () => Promise<void>;
   signOut: () => Promise<void>;
   acceptTos: () => Promise<void>;
+  refreshProfile: () => Promise<void>;
 }
 
 const AuthContext = createContext<AuthContextType>({
@@ -43,6 +44,7 @@ const AuthContext = createContext<AuthContextType>({
   signInWithGoogle: async () => {},
   signOut:          async () => {},
   acceptTos:        async () => {},
+  refreshProfile:   async () => {},
 });
 
 function mapSessionUser(u: { id: string; email: string; name: string; image?: string | null }): AppUser {
@@ -215,8 +217,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const contextValue = useMemo(
-    () => ({ user, profile, loading, authError, clearAuthError, signInWithGoogle, signOut, acceptTos }),
-    [user, profile, loading, authError, clearAuthError, signInWithGoogle, signOut, acceptTos],
+    () => ({ user, profile, loading, authError, clearAuthError, signInWithGoogle, signOut, acceptTos, refreshProfile: loadProfile }),
+    [user, profile, loading, authError, clearAuthError, signInWithGoogle, signOut, acceptTos, loadProfile],
   );
 
   return (

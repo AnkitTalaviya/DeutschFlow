@@ -167,7 +167,7 @@ function LeagueList({
 
 export function Profile({ setView }: { setView?: (view: AppView) => void } = {}) {
   const { t } = useTranslation();
-  const { user, profile, signOut } = useAuth();
+  const { user, profile, signOut, refreshProfile } = useAuth();
   const [themePreference, setThemePreference] = useState<ThemePreference>(getStoredThemePreference());
   const [themeAccent, setThemeAccent] = useState<ThemeAccent>(getStoredThemeAccent());
   const [audioRate, setAudioRate] = useState(getStoredAudioRate());
@@ -182,6 +182,8 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
   const [loadingLeague, setLoadingLeague] = useState(true);
   const [countRefreshKey, setCountRefreshKey] = useState(0);
   const [showOnLeaderboard, setShowOnLeaderboard] = useState(profile?.showOnLeaderboard !== false);
+  const [selectedLevel, setSelectedLevel] = useState(profile?.level ?? 'A1');
+  const [selectedGoal, setSelectedGoal] = useState<number>(profile?.dailyGoalMinutes ?? 10);
   const realCounts = useRelationshipCounts(profile?.id, countRefreshKey);
   const { query, setQuery, results, loading: searchLoading, error: searchError, recentSearches } = useUserSearch(user?.uid);
   const { balance: creditBalance, loading: creditsLoading } = useCredits();
@@ -252,6 +254,30 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
       await userApi.updateMe(fields as Parameters<typeof userApi.updateMe>[0]);
     } catch (error) {
       console.error('Error updating profile:', error);
+    }
+  };
+
+  const handleLevelChange = async (level: typeof selectedLevel) => {
+    setSelectedLevel(level);
+    try {
+      await userApi.updateMe({ level });
+      await refreshProfile();
+      // Reload so tips, learning path, and all level-dependent content refresh
+      setTimeout(() => window.location.reload(), 400);
+    } catch (error) {
+      console.error('Error updating level:', error);
+      setSelectedLevel(profile?.level ?? 'A1');
+    }
+  };
+
+  const handleGoalChange = async (minutes: number) => {
+    setSelectedGoal(minutes);
+    try {
+      await userApi.updateMe({ dailyGoalMinutes: minutes } as Parameters<typeof userApi.updateMe>[0]);
+      await refreshProfile();
+    } catch (error) {
+      console.error('Error updating daily goal:', error);
+      setSelectedGoal(profile?.dailyGoalMinutes ?? 10);
     }
   };
 
@@ -498,10 +524,10 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                 {CEFR_LEVELS.map((level) => (
                   <button
                     key={level}
-                    onClick={() => void updateProfile({ level })}
+                    onClick={() => void handleLevelChange(level)}
                     className={cn(
                       'rounded-2xl border px-3 py-3 text-sm font-black transition-colors',
-                      profile.level === level
+                      selectedLevel === level
                         ? 'border-[#FF6B47] bg-[#FF6B47] text-white'
                         : 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300',
                     )}
@@ -521,10 +547,10 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                 {DAILY_GOAL_OPTIONS.map((minutes) => (
                   <button
                     key={minutes}
-                    onClick={() => void updateProfile({ dailyGoalMinutes: minutes })}
+                    onClick={() => void handleGoalChange(minutes)}
                     className={cn(
                       'rounded-2xl border px-3 py-3 text-sm font-black transition-colors',
-                      (profile.dailyGoalMinutes ?? 10) === minutes
+                      selectedGoal === minutes
                         ? 'border-[#FF6B47] bg-[#FF6B47] text-white'
                         : 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300',
                     )}
