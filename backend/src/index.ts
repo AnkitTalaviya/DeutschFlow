@@ -26,6 +26,7 @@ import tipsRouter          from './routes/tips.js';
 import deleteAccountRouter from './routes/deleteAccount.js';
 import apiKeysRouter          from './routes/api-keys.js';
 import conversationsRouter     from './routes/conversations.js';
+import mobileAuthRouter        from './routes/mobileAuth.js';
 import { validateEncryptionSecret } from './lib/crypto.js';
 import { requireTosAccepted } from './middleware/requireTosAccepted.js';
 
@@ -199,6 +200,9 @@ app.use('/api/grammar/quiz/attempt', quizAttemptLimiter);
 
 // ── better-auth handler ────────────────────────────────────────────────────────
 app.all('/api/auth/*', toNodeHandler(auth));
+
+// ── Mobile OAuth bridge (must be after better-auth so its session cookie exists)
+app.use('/api/auth', mobileAuthRouter);
 
 // ── ToS enforcement — blocks users who haven't accepted the current policy ─────
 // Applied only to routes that process personal data or consume credits.

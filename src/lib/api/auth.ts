@@ -1,19 +1,15 @@
-/**
- * Auth service — wraps better-auth client calls.
- *
- * Replaces Appwrite account.* calls throughout the frontend.
- */
 import { Capacitor } from '@capacitor/core';
+import { Browser } from '@capacitor/browser';
 import { createAuthClient } from 'better-auth/react';
 
-const PROD_BACKEND = 'https://sprako.app';
+export const PROD_BACKEND = 'https://sprako.app';
+
+// Native Capacitor apps must hit the backend directly (no same-origin).
 const BASE = Capacitor.isNativePlatform()
   ? PROD_BACKEND
   : (import.meta.env.VITE_BACKEND_URL ?? '').replace(/\/$/, '');
 
 export const authClient = createAuthClient({ baseURL: BASE });
-
-// ── Typed convenience wrappers ─────────────────────────────────────────────────
 
 const appOrigin = typeof window !== 'undefined' ? window.location.origin : '';
 
@@ -26,6 +22,25 @@ export async function signIn(email: string, password: string) {
 }
 
 export async function signInWithGoogle() {
+  if (Capacitor.isNativePlatform()) {
+    // On Android, Google blocks OAuth inside WebViews.
+    // Instead: fetch the OAuth redirect URL from the backend WITHOUT navigating
+    // the WebView, then open it in a Chrome Custom Tab via @capacitor/browser.
+    // The callbackURL points to our mobile/callback route which creates a
+    // bridge token and redirects to the sprako:// scheme to re-open the app.
+    const mobileCallback = `${PROD_BACKEND}/api/auth/mobile/callback`;
+    const resp = await fetch(`${PROD_BACKEND}/api/auth/sign-in/social`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ provider: 'google', callbackURL: mobileCallback }),
+      credentials: 'include',
+    });
+    const body = await resp.json() as { url?: string };
+    if (body.url) {
+      await Browser.open({ url: body.url });
+    }
+    return;
+  }
   return authClient.signIn.social({ provider: 'google', callbackURL: `${appOrigin}/` });
 }
 

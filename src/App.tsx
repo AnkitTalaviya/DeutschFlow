@@ -2,6 +2,8 @@ import { useState, useEffect, useCallback, useRef } from 'react';
 import './lib/i18n'; // initialise i18next before anything renders
 import { Capacitor } from '@capacitor/core';
 import { App as CapacitorApp } from '@capacitor/app';
+import { Browser } from '@capacitor/browser';
+import { PROD_BACKEND } from './lib/api/auth';
 import { AuthProvider, useAuth } from './hooks/useAuth';
 import { VersionProvider } from './context/VersionContext';
 import { VersionGate } from './components/update/VersionGate';
@@ -250,6 +252,29 @@ function AuthenticatedApp() {
     }).then(h => { handle = h; });
     return () => { handle?.remove(); };
   }, [goBack, replaceView]);
+
+  // OAuth deep-link: sprako://auth?t=BRIDGE_TOKEN
+  // After Google OAuth in Chrome Custom Tab, the backend redirects to this scheme.
+  // We redeem the bridge token to get the session cookie into the WebView.
+  useEffect(() => {
+    if (!Capacitor.isNativePlatform()) return;
+    let handle: { remove: () => void } | null = null;
+    CapacitorApp.addListener('appUrlOpen', async ({ url }) => {
+      if (!url.startsWith('sprako://auth')) return;
+      try {
+        const params = new URL(url).searchParams;
+        const bridgeToken = params.get('t');
+        if (bridgeToken) {
+          await fetch(`${PROD_BACKEND}/api/auth/mobile/redeem?t=${encodeURIComponent(bridgeToken)}`, {
+            credentials: 'include',
+          });
+        }
+      } catch { /* silent — reload will show login if it failed */ }
+      await Browser.close().catch(() => undefined);
+      window.location.reload();
+    }).then(h => { handle = h; });
+    return () => { handle?.remove(); };
+  }, []);
 
   const renderView = () => {
     switch (view) {
