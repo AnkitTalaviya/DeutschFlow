@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'com.sprako.ai',
-  appName: 'Sprako AI',
+  appName: 'Sprako',
   webDir: 'dist',
   server: {
     androidScheme: 'http',
@@ -17,10 +17,6 @@ const config: CapacitorConfig = {
   plugins: {
     SplashScreen: {
       launchShowDuration: 0,
-    },
-    FirebaseAuthentication: {
-      skipNativeAuth: false,
-      providers: ['google.com'],
     },
     Camera: {
       permissions: ['camera'],

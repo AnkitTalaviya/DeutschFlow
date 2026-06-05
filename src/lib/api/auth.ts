@@ -37,7 +37,9 @@ export async function signInWithGoogle() {
     });
     const body = await resp.json() as { url?: string };
     if (body.url) {
-      await Browser.open({ url: body.url });
+      // toolbarColor matches the app's dark background so the Custom Tab
+      // blends with the app rather than looking like a standalone browser.
+      await Browser.open({ url: body.url, toolbarColor: '#0B0B0F' });
     }
     return;
   }
