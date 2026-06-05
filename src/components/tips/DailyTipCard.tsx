@@ -1,8 +1,9 @@
 import { useState } from 'react';
-import { Bookmark, BookmarkCheck, RefreshCw, Share2, ThumbsDown, ThumbsUp, History, Sparkles, Lightbulb, Zap } from 'lucide-react';
+import { Bookmark, BookmarkCheck, RefreshCw, Share2, ThumbsDown, ThumbsUp, History, Sparkles, Lightbulb, Zap, Volume2 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { useTranslation } from 'react-i18next';
 import { useDailyTip } from '../../hooks/useDailyTip';
+import { useSpeechSynthesis } from '../../hooks/useSpeechSynthesis';
 import { TIP_CATEGORY_META } from '../../types';
 import type { AppView } from '../../types';
 import { cn } from '../../lib/utils';
@@ -58,6 +59,7 @@ function Skeleton() {
 export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
   const { t } = useTranslation();
   const { tip, state, markHelpful, toggleSaved, regenerate } = useDailyTip();
+  const { speak } = useSpeechSynthesis();
   const [sharing, setSharing] = useState(false);
   const [rateState, setRateState] = useState<'helpful' | 'not-helpful' | null>(
     tip?.helpful == null ? null : tip.helpful ? 'helpful' : 'not-helpful',
@@ -85,6 +87,8 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
   if (!tip || state === 'error') return null;
 
   const meta = TIP_CATEGORY_META[tip.category];
+
+  const isAudioCategory = tip.category === 'pronunciation' || tip.category === 'speaking' || tip.category === 'listening';
 
   const handleShare = async () => {
     const text = buildShareText(tip, t as TFunction);
@@ -141,9 +145,20 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
 
         {/* Tip body */}
         <div className="px-5 space-y-4">
-          <h3 className="text-xl font-black tracking-tight text-slate-950 dark:text-white leading-snug">
-            {tip.title}
-          </h3>
+          <div className="flex items-start gap-2">
+            <h3 className="text-xl font-black tracking-tight text-slate-950 dark:text-white leading-snug flex-1">
+              {tip.title}
+            </h3>
+            {isAudioCategory && (
+              <button
+                onClick={() => speak(tip.title)}
+                className="shrink-0 mt-0.5 rounded-xl p-1.5 text-slate-400 hover:text-rose-500 dark:text-slate-500 dark:hover:text-rose-400 transition-colors"
+                title="Hear pronunciation"
+              >
+                <Volume2 size={16} />
+              </button>
+            )}
+          </div>
 
           <p className="text-sm font-medium leading-relaxed text-slate-600 dark:text-slate-300">
             {tip.tip}
@@ -154,7 +169,16 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
             <div className="space-y-2">
               {tip.examples.map((ex, i) => (
                 <div key={i} className="rounded-2xl bg-slate-50 px-4 py-3 dark:bg-slate-800">
-                  <p className="font-black text-slate-900 dark:text-white text-sm">{ex.german}</p>
+                  <div className="flex items-center justify-between gap-2">
+                    <p className="font-black text-slate-900 dark:text-white text-sm">{ex.german}</p>
+                    <button
+                      onClick={() => speak(ex.german)}
+                      className="shrink-0 rounded-xl p-1.5 text-slate-400 hover:text-indigo-600 dark:text-slate-500 dark:hover:text-indigo-300 transition-colors"
+                      title="Hear pronunciation"
+                    >
+                      <Volume2 size={14} />
+                    </button>
+                  </div>
                   <p className="text-xs font-medium text-slate-500 dark:text-slate-400 mt-0.5">{ex.english}</p>
                   {ex.note && (
                     <p className="text-[11px] font-bold text-indigo-500 dark:text-indigo-300 mt-1">{ex.note}</p>

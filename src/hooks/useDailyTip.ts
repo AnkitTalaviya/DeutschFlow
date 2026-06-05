@@ -101,8 +101,21 @@ export function useDailyTip(): UseDailyTipReturn {
         if (cancelled) return;
 
         if (row) {
-          setTip(backendToFrontend(row));
-          setState('ready');
+          if (row.level !== profile.level) {
+            // Level changed since this tip was generated — discard and regenerate
+            await tipsApi.delete(row.id).catch(() => undefined);
+            if (cancelled) return;
+            if (client) {
+              resetDailyCallCount('dailyTip');
+              await generate();
+              setState((prev) => (prev === 'loading' ? 'no-ai' : prev));
+            } else {
+              setState('no-ai');
+            }
+          } else {
+            setTip(backendToFrontend(row));
+            setState('ready');
+          }
         } else if (client) {
           // No tip exists today — any stored daily count is stale (from a prior failed attempt).
           // Reset so canAutoFetch passes and generation can proceed.
