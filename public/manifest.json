@@ -1,11 +1,16 @@
 {
-  "name": "Sprako AI",
+  "id": "/",
+  "name": "Sprako — Learn German with AI",
   "short_name": "Sprako",
-  "description": "AI-powered German language learning",
+  "description": "Learn German faster with AI tutors you can talk to, spaced-repetition flashcards, A1–C2 grammar, pronunciation practice, and AI-generated stories.",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["education", "productivity"],
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#FAF6EC",
-  "theme_color": "#0E2547",
+  "background_color": "#0B0B0F",
+  "theme_color": "#0B0B0F",
   "orientation": "portrait",
   "icons": [
     {

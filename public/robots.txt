@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Keep auth/payment callback noise out of the index
+Disallow: /*?payment=
+Disallow: /*?session_id=
+
+Sitemap: https://sprako.app/sitemap.xml
