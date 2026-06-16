@@ -48,6 +48,7 @@ import { XpToast } from './components/xp/XpToast';
 import { StreakBadge } from './components/xp/StreakBadge';
 import { useLearningSession } from './hooks/useLearningSession';
 import { modalRegistry } from './lib/navigation/modalRegistry';
+import { pathForView, resolveViewFromPath } from './lib/navigation/routes';
 import { AppView } from './types';
 import { cn } from './lib/utils';
 import { applyThemePreference, getStoredThemePreference } from './lib/preferences';
@@ -149,6 +150,21 @@ function AuthenticatedApp() {
   const historyRef = useRef<AppView[]>([]);
   const viewRef = useRef<AppView>('dashboard');
 
+  // URL ↔ view sync runs on the web build only. Native (Capacitor) keeps its
+  // existing in-app stack + hardware back button untouched.
+  const urlSync = !Capacitor.isNativePlatform();
+  const pushUrl = useCallback((next: AppView) => {
+    if (!urlSync) return;
+    const path = pathForView(next);
+    if (window.location.pathname !== path) {
+      window.history.pushState({ view: next }, '', path);
+    }
+  }, [urlSync]);
+  const replaceUrl = useCallback((next: AppView) => {
+    if (!urlSync) return;
+    window.history.replaceState({ view: next }, '', pathForView(next));
+  }, [urlSync]);
+
   // ── Auth-requiring hooks — safe here since ToS is already accepted ──────────
   const ls = useLearningSession();
   const { isOffline } = useOfflineStatus();
@@ -170,6 +186,34 @@ function AuthenticatedApp() {
     }
   }, []);
 
+  // Web: restore the view from the URL on a cold load (deep link / refresh) and
+  // normalise the address bar to the canonical path for whatever we render.
+  useEffect(() => {
+    if (!urlSync) return;
+    if (new URLSearchParams(window.location.search).get('payment')) return; // payment effect owns this load
+    const initial = resolveViewFromPath(window.location.pathname);
+    window.history.replaceState({ view: initial }, '', pathForView(initial));
+    if (initial !== 'dashboard') {
+      viewRef.current = initial;
+      setViewRaw(initial);
+    }
+  }, [urlSync]);
+
+  // Web: keep the browser back/forward buttons in sync with the view.
+  useEffect(() => {
+    if (!urlSync) return;
+    const onPopState = () => {
+      const next = resolveViewFromPath(window.location.pathname);
+      if (window.location.pathname !== pathForView(next)) {
+        window.history.replaceState({ view: next }, '', pathForView(next));
+      }
+      viewRef.current = next;
+      setViewRaw(next);
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, [urlSync]);
+
   const handleGameToastTap = useCallback((t: GameToastData) => {
     const data = parseChallengeResultFromMeta(t.meta, t.actorDisplayName ?? '', t.actorUid ?? '');
     if (data) setResultModal(data);
@@ -189,16 +233,16 @@ function AuthenticatedApp() {
   }, []);
 
   const setView = useCallback((nextView: AppView) => {
-    setViewRaw(prev => {
-      if (prev === nextView) return prev;
-      historyRef.current = [...historyRef.current, prev].slice(-30);
-      viewRef.current = nextView;
-      ls.signalScreenSwitch();
-      return nextView;
-    });
+    const prev = viewRef.current;
+    if (prev === nextView) return;
+    historyRef.current = [...historyRef.current, prev].slice(-30);
+    viewRef.current = nextView;
+    ls.signalScreenSwitch();
+    setViewRaw(nextView);
+    pushUrl(nextView);
   // ls is a stable singleton — no need to include in deps
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [pushUrl]);
 
   const goBack = useCallback((): boolean => {
     if (historyRef.current.length > 0) {
@@ -206,15 +250,17 @@ function AuthenticatedApp() {
       historyRef.current = historyRef.current.slice(0, -1);
       viewRef.current = prev;
       setViewRaw(prev);
+      replaceUrl(prev);
       return true;
     }
     return false;
-  }, []);
+  }, [replaceUrl]);
 
   const replaceView = useCallback((nextView: AppView) => {
     viewRef.current = nextView;
     setViewRaw(nextView);
-  }, []);
+    replaceUrl(nextView);
+  }, [replaceUrl]);
 
   const openSocialProfile = useCallback((uid: string) => {
     if (typeof window !== 'undefined') {
