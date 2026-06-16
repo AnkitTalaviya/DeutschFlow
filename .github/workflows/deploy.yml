@@ -13,15 +13,18 @@ jobs:
         with:
           fetch-depth: 0
 
-      # GitHub removed the Heroku CLI from the ubuntu-latest runner image, so the
-      # deploy action (which shells out to `heroku`) fails with "heroku: not found".
-      # Install it ourselves before the action runs.
-      - name: Install Heroku CLI
-        run: curl https://cli-assets.heroku.com/install.sh | sh
-
+      # Deploy by pushing straight to the Heroku git remote, authenticating with
+      # the API key in the URL. No Heroku CLI needed (GitHub dropped it from the
+      # runner image) and no interactive `heroku create` prompt. Heroku builds on
+      # push to its master branch (runs heroku-postbuild, then the release-phase
+      # migration). --force because the Heroku remote is a deploy target, not a
+      # shared source of truth, so its history may diverge from ours.
       - name: Deploy to Heroku
-        uses: akhileshns/heroku-deploy@v3.13.15
-        with:
-          heroku_api_key: ${{ secrets.HEROKU_API_KEY }}
-          heroku_app_name: sprako-ai
-          heroku_email: ankittalaviya110@gmail.com
+        env:
+          HEROKU_API_KEY: ${{ secrets.HEROKU_API_KEY }}
+        run: |
+          if [ -z "$HEROKU_API_KEY" ]; then
+            echo "::error::HEROKU_API_KEY secret is empty or missing. Set it in repo Settings → Secrets and variables → Actions."
+            exit 1
+          fi
+          git push --force "https://heroku:${HEROKU_API_KEY}@git.heroku.com/sprako-ai.git" HEAD:refs/heads/master
