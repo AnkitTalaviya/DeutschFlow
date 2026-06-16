@@ -104,6 +104,55 @@ export async function setCachedResponse(
   });
 }
 
+// ── Concurrency claim ───────────────────────────────────────────────────────
+// getCachedResponse only protects *sequential* retries (the first call finishes
+// and caches before the retry arrives). Two requests with the same key arriving
+// concurrently both miss the cache and both execute → double charge. A claim
+// lock closes that window: the first caller acquires it, the rest get rejected
+// and should retry (by which point the response is cached and replays).
+
+const PENDING_TTL_S = 120;                          // max time one AI request may hold a claim
+const pendingLocks  = new Map<string, number>();    // lockKey -> expiresAt (in-memory fallback)
+
+function lockKey(userId: string, key: string): string {
+  return `idempotency-lock:${userId}:${key}`;
+}
+
+/**
+ * Atomically claim an idempotency key before processing. Returns true if the
+ * caller acquired the claim, false if another request already holds it.
+ * Always call getCachedResponse() first — a completed request stores its
+ * response and later retries replay it instead of needing the claim.
+ */
+export async function claimIdempotencyKey(userId: string, idempotencyKey: string): Promise<boolean> {
+  const redis = getRedis();
+  if (redis) {
+    try {
+      const ok = await redis.set(lockKey(userId, idempotencyKey), '1', 'EX', PENDING_TTL_S, 'NX');
+      return ok === 'OK';
+    } catch (err) {
+      logger.warn('idempotency:redis-claim-error', { userId }, err as Error);
+      // Fall through to in-memory
+    }
+  }
+  const k   = lockKey(userId, idempotencyKey);
+  const now = Date.now();
+  const existing = pendingLocks.get(k);
+  if (existing && existing > now) return false;
+  pendingLocks.set(k, now + PENDING_TTL_S * 1_000);
+  return true;
+}
+
+/** Release a claim so a failed request can be retried with the same key. */
+export async function releaseIdempotencyKey(userId: string, idempotencyKey: string): Promise<void> {
+  const redis = getRedis();
+  if (redis) {
+    try { await redis.del(lockKey(userId, idempotencyKey)); return; }
+    catch (err) { logger.warn('idempotency:redis-release-error', { userId }, err as Error); }
+  }
+  pendingLocks.delete(lockKey(userId, idempotencyKey));
+}
+
 export function parseIdempotencyKey(raw: string | undefined): string | null {
   if (!raw || typeof raw !== 'string') return null;
   if (raw.length < 8 || raw.length > 128) return null;

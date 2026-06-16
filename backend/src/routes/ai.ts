@@ -7,6 +7,8 @@ import { logger } from '../lib/logger.js';
 import {
   getCachedResponse,
   setCachedResponse,
+  claimIdempotencyKey,
+  releaseIdempotencyKey,
   parseIdempotencyKey,
 } from '../middleware/idempotency.js';
 
@@ -52,20 +54,38 @@ router.post('/generate', requireAuth, async (req, res) => {
         res.json(cached);
         return;
       }
+      // Claim the key so a concurrent request with the same key can't also
+      // execute (and double-deduct credits). Losers should retry — by then the
+      // winner's response is cached and replays.
+      const claimed = await claimIdempotencyKey(req.userId, idempotencyKey);
+      if (!claimed) {
+        res.status(409).json({
+          error: 'A request with this idempotency key is already being processed. Please retry shortly.',
+        });
+        return;
+      }
     }
 
     // ── Route through gateway (user key → platform key) ─────────────────────
-    const result = await executeAIRequest({
-      userId:            req.userId,
-      prompt,
-      systemInstruction,
-      model,
-      json:              wantJson,
-      responseSchema,
-      feature,
-      ip:                req.ip,
-      cid:               req.correlationId,
-    });
+    let result;
+    try {
+      result = await executeAIRequest({
+        userId:            req.userId,
+        prompt,
+        systemInstruction,
+        model,
+        json:              wantJson,
+        responseSchema,
+        feature,
+        ip:                req.ip,
+        cid:               req.correlationId,
+      });
+    } catch (err) {
+      // Release the claim so the client can retry this key after a transient
+      // failure (credits were already refunded inside the gateway on Gemini errors).
+      if (idempotencyKey) await releaseIdempotencyKey(req.userId, idempotencyKey);
+      throw err;
+    }
 
     const responseBody = {
       text:     result.text,

@@ -18,7 +18,7 @@ import { decrypt } from './crypto.js';
 import { logger } from './logger.js';
 import { logSecurityEvent } from './security-events.js';
 
-const FREE_STARTER = 50;
+export const FREE_STARTER = 50;
 
 export const CREDIT_COSTS: Record<string, number> = {
   storyGeneration:      15,
@@ -107,7 +107,7 @@ export async function deductCreditsOnly(opts: {
       .for('update')
       .limit(1);
 
-    const balance = row?.balance ?? 50; // FREE_STARTER
+    const balance = row?.balance ?? FREE_STARTER;
 
     if (balance < cost) {
       logSecurityEvent({ type: 'credit_insufficient', userId, ip, cid, details: { feature, cost, balance } });
@@ -119,7 +119,7 @@ export async function deductCreditsOnly(opts: {
         .set({ balance: balance - cost, updatedAt: now })
         .where(eq(credits.id, row.id));
     } else {
-      await tx.insert(credits).values({ userId, balance: 50 - cost, totalPurchased: 0, updatedAt: now });
+      await tx.insert(credits).values({ userId, balance: FREE_STARTER - cost, totalPurchased: 0, updatedAt: now });
     }
   });
 

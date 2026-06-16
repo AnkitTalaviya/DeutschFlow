@@ -5,6 +5,7 @@ import { z } from 'zod';
 import { db } from '../db/client.js';
 import { credits, transaction, subscription } from '../db/schema.js';
 import { requireAuth } from '../middleware/auth.js';
+import { FREE_STARTER } from '../lib/ai-gateway.js';
 
 const router = Router();
 
@@ -86,7 +87,10 @@ router.get('/packs', requireAuth, (_req, res) => {
 router.get('/credits', requireAuth, async (req, res) => {
   try {
     const [doc] = await db.select().from(credits).where(eq(credits.userId, req.userId)).limit(1);
-    res.json({ balance: doc?.balance ?? 0, totalPurchased: doc?.totalPurchased ?? 0 });
+    // Users with no credits row have not spent yet — the AI gateway grants them
+    // FREE_STARTER implicit credits on first use, so surface that here rather than 0
+    // (otherwise the UI shows 0 while the user can actually make platform AI calls).
+    res.json({ balance: doc?.balance ?? FREE_STARTER, totalPurchased: doc?.totalPurchased ?? 0 });
   } catch (err) {
     console.error('[GET /billing/credits]', err);
     res.status(500).json({ error: 'Failed to load credit balance.' });
@@ -417,7 +421,13 @@ router.post('/webhook', async (req: Request & { rawBody?: Buffer }, res) => {
         break;
     }
   } catch (err) {
+    // Return 500 so Stripe retries. Every handler above is idempotent (SELECT FOR
+    // UPDATE on transaction/subscription state), so a retry is safe and prevents
+    // permanently losing a credit grant or subscription update on a transient DB
+    // error. Returning 200 here would tell Stripe "handled" and it would never retry.
     console.error(`[webhook] handler error for ${event.type}:`, err);
+    res.status(500).json({ error: 'Webhook handler failed; Stripe will retry.' });
+    return;
   }
 
   res.json({ received: true });
