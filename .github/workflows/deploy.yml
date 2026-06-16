@@ -13,6 +13,12 @@ jobs:
         with:
           fetch-depth: 0
 
+      # GitHub removed the Heroku CLI from the ubuntu-latest runner image, so the
+      # deploy action (which shells out to `heroku`) fails with "heroku: not found".
+      # Install it ourselves before the action runs.
+      - name: Install Heroku CLI
+        run: curl https://cli-assets.heroku.com/install.sh | sh
+
       - name: Deploy to Heroku
         uses: akhileshns/heroku-deploy@v3.13.15
         with:
