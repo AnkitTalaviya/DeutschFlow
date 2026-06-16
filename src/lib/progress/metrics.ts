@@ -34,11 +34,17 @@ export interface GrammarProgressSummary {
  * Build 7 data points for a given week.
  * weekOffset=0 → current week (today is the last day)
  * weekOffset=1 → previous week, weekOffset=2 → two weeks ago, …
+ * referenceDate defaults to today; injectable so the window is testable
+ * (matches getTodayReviewCount / getActiveStreakFromSessions below).
  */
-export function buildWeeklyReviewData(sessions: StudySessionSummary[], weekOffset = 0) {
+export function buildWeeklyReviewData(
+  sessions: StudySessionSummary[],
+  weekOffset = 0,
+  referenceDate = new Date(),
+) {
   const shift = weekOffset * -7;
   return Array.from({ length: 7 }, (_, index) => {
-    const dateKey = getShiftedLocalISODate(index - 6 + shift);
+    const dateKey = getShiftedLocalISODate(index - 6 + shift, referenceDate);
     const matchingSessions = sessions.filter((session) => sessionLocalDate(session) === dateKey);
     const reviewed = matchingSessions.reduce((sum, session) => sum + (session.totalWords ?? 0), 0);
     const retained = matchingSessions.reduce((sum, session) => sum + (session.masteredCount ?? 0), 0);

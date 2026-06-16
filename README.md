@@ -1,346 +1,276 @@
-# DeutschFlow AI
+# Sprako AI
 
-DeutschFlow AI is a mobile-first German learning app with spaced repetition, structured grammar, stories, dictionary tools, phrasebook practice, and social learning.
+AI-powered German learning app. Spaced repetition, grammar (A1–C2), voice conversations, stories, dictionary, social learning, and Gemini AI — all in one mobile-first app.
 
-The app is Gemini-only for AI features. Static learning still works without any AI key.
+**Live:** [sprako.app](https://sprako.app) · **Android:** Capacitor · **iOS:** Capacitor
 
-## Product Screenshots
+---
 
-Screenshots use demo learning data so recruiters can quickly scan the product experience without needing a private account.
+## Features
 
-| Dashboard | Flashcards | Grammar Path |
-|---|---|---|
-| <img src="docs/screenshots/dashboard.png" alt="DeutschFlow AI dashboard with streaks, XP, weekly progress chart, and learning actions" width="230" /> | <img src="docs/screenshots/flashcards.png" alt="DeutschFlow AI flashcard review screen with examples and spaced repetition actions" width="230" /> | <img src="docs/screenshots/grammar.png" alt="DeutschFlow AI grammar learning path with CEFR levels and grammar lesson popup" width="230" /> |
-
-| Story Reader | Gemini API Keys |
+| Feature | Description |
 |---|---|
-| <img src="docs/screenshots/story-reader.png" alt="DeutschFlow AI story reader with German text, translation, text size controls, and vocabulary extraction" width="230" /> | <img src="docs/screenshots/ai-provider.png" alt="DeutschFlow AI Google Gemini API key settings with local key storage and fallback controls" width="230" /> |
+| **SRS Flashcards** | Spaced repetition (FSRS v4.5) with AI autofill, article/gender detection, review history |
+| **Grammar Path** | A1–C2 lessons, quizzes, and optional Gemini deep-dives |
+| **Voice Conversations** | AI characters (Lena, Max, Sophie) with real-time speech recognition and correction |
+| **AI Story Generator** | Gemini-generated German stories — save words directly to flashcards |
+| **Dictionary** | Definitions, synonyms, antonyms, conjugations via PONS + OpenThesaurus |
+| **Phrasebook** | Scenario-based phrases with audio playback |
+| **Pronunciation Practice** | Word-level pass/fail using device speech recognition |
+| **Games** | SpellingBee, WordDuel, WordScramble — single and multiplayer |
+| **Social** | Follow learners, see their grammar and daily progress, compete on leaderboard |
+| **AI Credits** | Credit packs (Stripe) with automated refund system and abuse prevention |
+| **Bring Your Own Key** | Add a Gemini API key — stored encrypted on-device, never sent to servers |
 
-## Core Features
+---
 
-| Feature | What it does |
+## Tech Stack
+
+### Frontend
+| Layer | Technology |
 |---|---|
-| Flashcards | Review vocabulary on a spaced-repetition schedule. |
-| Stories | Generate German stories with Gemini and save useful words to flashcards. |
-| Grammar Path | Learn A1-C2 grammar with lessons, examples, quizzes, and optional Gemini explanations. |
-| Phrasebook | Practice real phrases by scenario, with audio playback and starring. |
-| Dictionary | Look up definitions, synonyms, antonyms, examples, and conjugations from free sources. |
-| Dashboard | Track streaks, XP, weak areas, study history, and daily focus. |
-| Social | Follow learners, see followers/following, receive notifications, and compare progress. |
+| Framework | React 19 + Vite 6 |
+| Mobile | Capacitor 8 (Android / iOS) |
+| Language | TypeScript 5.8 strict |
+| Styling | Tailwind CSS 4 + `cn()` |
+| Animation | Framer Motion / motion |
+| Icons | lucide-react |
+| i18n | i18next (English + German) |
+| State | React Context — `AuthProvider`, `CreditsProvider`, `AIProviderProvider` |
+| Navigation | Custom stack in `App.tsx` — `setView()` / `goBack()` |
 
-## Gemini-Only AI
+### Backend
+| Layer | Technology |
+|---|---|
+| Runtime | Node.js 24 + Express 4 (TypeScript) |
+| Hosting | Heroku (web + worker dynos) |
+| Database | PostgreSQL + Drizzle ORM |
+| Auth | better-auth (Google OAuth 2.0) |
+| Jobs | BullMQ + Redis (daily tips, async tasks) |
+| Payments | Stripe (one-time credit packs) |
+| AI | Google Gemini (`@google/genai`) — BYOK + server proxy |
+| Dictionary | PONS API + OpenThesaurus + Kaikki |
+| Security | Helmet, rate limiting, AES-256-GCM key encryption, XP anomaly detection |
 
-DeutschFlow AI uses Google Gemini / Google GenAI only.
+---
 
-AI features require a Gemini API key:
-
-- Story generation
-- Grammar deep dives
-- Daily vocabulary generation
-- Dictionary enrichment when public data is incomplete
-- Flashcard autofill
-- Themed flashcard generation
-- Word suggestions
-
-If no Gemini key is configured, the app still works in free/static mode:
-
-- Static flashcards work
-- Static grammar works
-- Phrasebook works
-- Dictionary public sources work
-- Manual flashcards work
-- Social learning works
-
-AI-gated screens show: `Add a Gemini API key to use AI features.`
-
-## Multiple Gemini API Keys
-
-The app supports multiple legitimate Gemini API keys on the same device.
-
-In Profile -> Google Gemini API Keys, users can:
-
-- Add a Gemini API key
-- Save a key with a label such as `Main key` or `Backup key 1`
-- Rename a saved key label
-- See a masked key preview
-- Validate one key
-- Validate all keys
-- Remove a key
-- Pick a default key
-- Enable or disable automatic fallback
-- Choose the selected Gemini model
-
-Supported key states:
-
-- Untested
-- Valid
-- Invalid
-- Rate limited
-- Quota limited
-- Failed
-
-Responsible usage note:
-
-> Use API keys that belong to you or that you are authorized to use. Respect Google AI Studio terms, quotas, and rate limits. Automatic fallback is designed for legitimate backup keys, not for bypassing usage policies.
-
-## Gemini Key Fallback Logic
-
-When an AI request is made:
-
-1. DeutschFlow tries the last successful Gemini key first.
-2. If there is no last successful key, it tries the default key.
-3. It skips invalid keys.
-4. It temporarily skips keys marked rate limited or quota limited until their cooldown expires.
-5. If a request succeeds, that key becomes the last successful key.
-6. If Gemini reports rate limit, quota exhaustion, or invalid credentials, the key status is updated locally.
-7. If automatic fallback is enabled, the next available key is tried.
-8. Attempts stop after the number of available saved keys.
-9. If no key can serve the request, the app shows: `All saved Gemini API keys are currently unavailable or rate limited.`
-
-There is no endless retry loop.
-
-## Storage And Security
-
-Raw Gemini API keys are never stored in Firestore.
-
-Raw keys are stored only on the current device:
-
-- Web: browser local storage
-- Android/iOS: Capacitor Preferences
-
-This is convenient local persistence, not a secure backend vault. A production-grade deployment should use a backend proxy or secure server-side key handling if users should not expose keys to client storage.
-
-Firestore stores only non-sensitive metadata:
-
-- `hasGeminiConfigured`
-- `numberOfKeys`
-- `defaultProvider: "gemini"`
-- `selectedAIModel`
-- `fallbackEnabled`
-- `skippedAISetup`
-- validation state and validation message
-
-## Social Data Model
-
-The social system supports existing array fields while also writing scalable relationship documents:
-
-- `/users/{uid}` stores public profile fields plus `followersCount`, `followingCount`, and non-sensitive app metadata.
-- `/users/{uid}/followers/{followerUid}` stores follower profile snapshots.
-- `/users/{uid}/following/{targetUid}` stores following profile snapshots.
-- `/users/{uid}/notifications/{notificationId}` stores follow and mutual-follow notifications.
-
-Follow/unfollow uses a Firestore transaction to update both users, relationship documents, array compatibility fields, counts, and notifications together.
-
-Security rules note: for an MVP, client-side transactions are acceptable. A production system should prefer Cloud Functions for trusted relationship writes and rules that prevent private profile fields from being exposed.
-
-## Getting Started For Users
-
-1. Open the app.
-2. Sign in with Google.
-3. Pick your German level.
-4. Start with flashcards, grammar, phrasebook, or dictionary.
-5. Add a Gemini API key from Profile when you want AI features.
-
-## Getting Started For Developers
+## Local Development
 
 ### Prerequisites
 
-- Node.js 18+
-- Firebase project with Firestore and Google Sign-In
-- Optional Gemini API key from Google AI Studio for AI feature testing
+- Node.js 20+
+- PostgreSQL (local instance or remote)
+- Redis (local instance or skip — rate limiting degrades gracefully)
 
-### Installation
+### Setup
 
 ```bash
-git clone https://github.com/yourname/deutschflow-ai.git
+git clone https://github.com/AnkitTalaviya/DeutschFlow.git
 cd deutschflow-ai
+
+# Frontend
+cp .env.example .env        # fill in VITE_BACKEND_URL=http://localhost:4000
 npm install
-npm run dev
+npm run dev                  # → http://localhost:3000
+
+# Backend (separate terminal)
+cd backend
+cp .env.example .env        # fill in DATABASE_URL, BETTER_AUTH_SECRET, GOOGLE_CLIENT_ID, etc.
+npm install
+npm run dev                  # → http://localhost:4000
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+### Environment Variables
 
-### Firebase Setup
+**Frontend `.env`** — see `.env.example`
 
-Create `firebase-applet-config.json`:
+| Variable | Purpose |
+|---|---|
+| `VITE_BACKEND_URL` | Backend URL for local dev (`http://localhost:4000`) — empty in production |
+| `VITE_PONS_API_KEY` | PONS dictionary API key |
+| `VITE_OPENTHESAURUS_BASE_URL` | OpenThesaurus base URL |
+| `VITE_TATOEBA_BASE_URL` | Tatoeba base URL |
 
-```json
-{
-  "projectId": "YOUR_PROJECT_ID",
-  "appId": "YOUR_APP_ID",
-  "apiKey": "YOUR_FIREBASE_API_KEY",
-  "authDomain": "YOUR_PROJECT.firebaseapp.com",
-  "firestoreDatabaseId": "(default)",
-  "storageBucket": "YOUR_PROJECT.firebasestorage.app",
-  "messagingSenderId": "YOUR_SENDER_ID"
-}
+**Backend `backend/.env`** — see `backend/.env.example`
+
+| Variable | Purpose |
+|---|---|
+| `DATABASE_URL` | PostgreSQL connection string |
+| `BETTER_AUTH_SECRET` | Session signing secret (32+ chars) |
+| `BASE_URL` | Backend URL (`http://localhost:4000` locally, `https://sprako.app` in prod) |
+| `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | Google OAuth credentials |
+| `GEMINI_API_KEY` | Gemini fallback key |
+| `GEMINI_PLATFORM_KEY` | Platform key for credit-metered AI proxy |
+| `ENCRYPTION_SECRET` | AES-256-GCM key for encrypting user API keys |
+| `STRIPE_SECRET_KEY` | Stripe secret key |
+| `STRIPE_WEBHOOK_SECRET` | Stripe webhook signing secret |
+| `REDIS_URL` | Redis connection string |
+| `CORS_ORIGINS` | Comma-separated allowed origins |
+| `ADMIN_EMAILS` | Comma-separated admin email addresses |
+
+### Database
+
+```bash
+cd backend
+npm run db:generate    # generate a new Drizzle migration from schema changes
+npm run db:migrate     # apply pending migrations
+npm run db:studio      # open Drizzle Studio (browser DB browser)
 ```
 
-Then enable Google Sign-In in Firebase Authentication and create a Firestore database.
-
-Do not put Gemini API keys in `.env`, Firebase config, source code, or git. Gemini keys are configured at runtime inside the app.
+---
 
 ## Android Build
 
-Prerequisites:
+```bash
+npm run android:sync      # build frontend + sync to Android (production)
+npm run android:open      # sync + open in Android Studio
+npm run android:apk       # build debug APK
+npm run android:run       # build, install, and launch on connected device
+```
 
-- Android Studio
-- Android SDK / JDK 17+
-- Physical device with USB debugging enabled, or an emulator
+Debug APK output: `android/app/build/outputs/apk/debug/app-debug.apk`
 
-Build and sync:
+For a signed release AAB (Google Play):
 
 ```bash
-npm run android:sync
-npm run android:open
-npm run android:run
+npm run android:aab:prod
 ```
 
-Debug APK:
-
-```text
-android/app/build/outputs/apk/debug/app-debug.apk
-```
-
-## iOS Build On Mac
-
-Prerequisites:
-
-- macOS with Xcode installed
-- Xcode command line tools selected
-- CocoaPods installed
-- A connected iPhone/iPad that trusts the Mac
-- Apple Developer signing configured in Xcode
-
-Run directly on a connected iPhone/iPad:
+## iOS Build (macOS only)
 
 ```bash
-npm run ios:run
+npm run ios:sync      # build frontend + sync to iOS
+npm run ios:open      # sync + open in Xcode
+npm run ios:run       # build and launch on connected iPhone/iPad
+npm run ios:list      # list available run targets
 ```
 
-Useful iOS commands:
+First time: open in Xcode, select your Apple Team under Signing & Capabilities, then run.
 
-```bash
-npm run ios:list
-npm run ios:open
-npm run ios:sync
-```
-
-First-time signing setup usually needs Xcode once:
-
-1. Run `npm run ios:open`.
-2. Select `App` in Xcode.
-3. Open `Signing & Capabilities`.
-4. Select your Apple Team.
-5. Connect and trust your iPhone.
-6. Run `npm run ios:run`.
+---
 
 ## Project Structure
 
-```text
-deutschflow-ai/
-├── android/
-├── src/
+```
+sprako-ai/
+├── src/                        # Frontend (React + Vite)
 │   ├── components/
-│   │   ├── AIProviderSetup.tsx
-│   │   ├── AIProviderStatusCard.tsx
-│   │   ├── flashcards/
-│   │   ├── grammar/
-│   │   ├── phrasebook/
-│   │   └── social/
+│   │   ├── legal/              # PrivacyPolicyPage, TermsOfServicePage
+│   │   ├── billing/            # CreditsPage, CreditPackCard, RefundSection
+│   │   ├── sprechen/           # Voice conversation UI
+│   │   ├── games/              # SpellingBee, WordDuel, WordScramble
+│   │   ├── social/             # Follow, QR scanner, notifications
+│   │   ├── grammar/            # Grammar browser + quiz
+│   │   ├── onboarding/         # OnboardingFlow
+│   │   ├── ConsentGate.tsx     # ToS / Privacy Policy acceptance gate
+│   │   ├── Dashboard.tsx
+│   │   ├── Profile.tsx
+│   │   └── SRSStudy.tsx
 │   ├── hooks/
-│   │   ├── useAIProvider.tsx
-│   │   ├── useAuth.tsx
-│   │   └── useSRSDeck.ts
+│   │   ├── useAuth.tsx         # AuthProvider, AppUser, acceptTos
+│   │   ├── useCredits.ts
+│   │   └── useAIProvider.tsx
 │   ├── lib/
-│   │   ├── ai/
-│   │   │   ├── geminiClient.ts
-│   │   │   ├── geminiErrors.ts
-│   │   │   ├── geminiKeyManager.ts
-│   │   │   ├── geminiStorage.ts
-│   │   │   ├── geminiValidation.ts
-│   │   │   ├── prompts.ts
-│   │   │   └── types.ts
-│   │   ├── firebase.ts
-│   │   └── social/
-│   ├── data/
-│   ├── App.tsx
-│   └── main.tsx
-├── firestore.rules
+│   │   ├── ai/                 # Gemini client, key manager, validation
+│   │   ├── billing/            # Credit types, pack definitions
+│   │   ├── srs/                # FSRS scheduler
+│   │   ├── social/             # Follow service, invite service
+│   │   └── tos.ts              # CURRENT_TOS_VERSION
+│   ├── locales/                # en.json, de.json
+│   ├── App.tsx                 # Navigation stack, auth/consent/onboarding gates
+│   └── types.ts
+│
+├── backend/                    # Express API (Node.js + TypeScript)
+│   ├── src/
+│   │   ├── routes/
+│   │   │   ├── user.ts         # Profile, ToS acceptance, social lookup
+│   │   │   ├── srs.ts          # Flashcard CRUD + review
+│   │   │   ├── billing.ts      # Stripe checkout, webhook, refunds
+│   │   │   ├── ai.ts           # Gemini proxy (credit-metered)
+│   │   │   ├── social.ts       # Follow, unfollow, notifications
+│   │   │   ├── grammar.ts      # Grammar progress + quiz attempts
+│   │   │   └── conversations.ts
+│   │   ├── middleware/
+│   │   │   ├── auth.ts         # requireAuth (better-auth session)
+│   │   │   └── requireTosAccepted.ts
+│   │   ├── db/
+│   │   │   ├── schema.ts       # Drizzle schema (27 tables)
+│   │   │   └── migrate.ts      # Migration runner (Heroku release command)
+│   │   ├── lib/
+│   │   │   ├── crypto.ts       # AES-256-GCM key encryption
+│   │   │   └── tos.ts          # CURRENT_TOS_VERSION (sync with frontend)
+│   │   └── auth.ts             # better-auth config
+│   ├── drizzle/                # Generated migration SQL files
+│   └── migrations/             # Manual migration helpers
+│
+├── android/                    # Capacitor Android project
 ├── capacitor.config.ts
 ├── vite.config.ts
 └── package.json
 ```
 
-## Tech Stack
+---
 
-- React 19
-- TypeScript
-- Vite
-- Tailwind CSS
-- Firebase Auth
-- Firebase Firestore
-- Google Gemini / Google GenAI
-- Capacitor 8
+## Deployment
+
+The app deploys to Heroku as a single dyno serving both the compiled React frontend (`dist/`) and the Express API.
+
+```bash
+git push heroku main
+```
+
+The Heroku release command (`node backend/dist/db/migrate.js`) runs Drizzle migrations automatically on every deploy.
+
+**Heroku config vars** (set via `heroku config:set --app sprako-ai`):
+
+```
+BASE_URL=https://sprako.app
+CORS_ORIGINS=https://sprako.app,https://www.sprako.app,capacitor://localhost,...
+DATABASE_URL=<auto-set by Heroku Postgres addon>
+REDIS_URL=<auto-set by Heroku Redis addon>
+```
+
+---
 
 ## Scripts
 
+### Frontend
+
 | Command | Purpose |
 |---|---|
-| `npm run dev` | Start dev server on port 3000 |
-| `npm run build` | Production build |
-| `npm run lint` | TypeScript check |
-| `npm test` | Run tests in watch mode |
-| `npm run test:run` | Run tests once |
-| `npm run android:sync` | Build web and sync Android |
-| `npm run android:run` | Build, install, and launch on Android |
-| `npm run android:apk` | Build debug APK |
-| `npm run ios:sync` | Build web and sync iOS on macOS |
-| `npm run ios:list` | List available iOS run targets |
-| `npm run ios:open` | Build/sync and open the iOS project in Xcode |
-| `npm run ios:run` | Build, install, and launch on connected iPhone/iPad |
+| `npm run dev` | Dev server on port 3000 |
+| `npm run build` | Production build → `dist/` |
+| `npm run lint` | TypeScript check (`tsc --noEmit`) |
+| `npm run android:sync` | Build + sync Capacitor Android |
+| `npm run android:open` | Sync + open Android Studio |
+| `npm run android:run` | Build, install, run on device |
+| `npm run android:apk` | Debug APK |
+| `npm run android:aab:prod` | Signed release AAB for Play Store |
+| `npm run ios:sync` | Build + sync Capacitor iOS |
+| `npm run ios:open` | Sync + open Xcode |
+| `npm run ios:run` | Build and run on iPhone/iPad |
 
-## Manual Testing Checklist
+### Backend
 
-AI setup:
+| Command | Purpose |
+|---|---|
+| `npm run dev` | Backend dev server (tsx watch) |
+| `npm run build` | Compile TypeScript → `dist/` |
+| `npm run db:generate` | Generate Drizzle migration from schema diff |
+| `npm run db:migrate` | Apply pending migrations |
+| `npm run db:studio` | Open Drizzle Studio |
 
-- App works with no Gemini key.
-- AI features show the Gemini key CTA.
-- Add a valid Gemini key.
-- Rename the key label.
-- Validate one key.
-- Validate all keys.
-- Set a default key.
-- Add a second legitimate key.
-- Toggle automatic fallback.
-- Remove a key.
-- Confirm raw keys do not appear in Firestore user documents.
+---
 
-Fallback:
+## Legal
 
-- Mark one key invalid and confirm it is skipped.
-- Trigger or simulate a rate-limited key and confirm the next valid key is tried.
-- Confirm the final unavailable message appears when no keys can serve the request.
+- [Privacy Policy](docs/privacy-policy.md) — GDPR, India DPDP Act 2023, Google Play compliant
+- [Terms of Service](docs/terms-of-service.md) — India Consumer Protection Act 2019, EU Consumer Rights Directive
 
-Core app:
+Both are also accessible in-app: **Du tab → Legal**.
 
-- Static flashcards work.
-- Manual flashcards work.
-- Static grammar lessons work.
-- Phrasebook works.
-- Dictionary public sources work.
-- Story generation works after adding Gemini.
+---
 
-Social:
+## License
 
-- Follow another user.
-- Open followers/following.
-- Confirm notifications appear in Profile.
-- Confirm mutual friends can see learned-today words.
-
-## Known Limitations
-
-- Client-side key storage is not a secure vault.
-- A backend proxy would be stronger for production key handling.
-- Firestore social writes are MVP-friendly; Cloud Functions are better for strict production integrity.
-- Gemini model availability may vary by Google account, region, and quota.
+Private — all rights reserved. © 2026 Ankit Talaviya.
