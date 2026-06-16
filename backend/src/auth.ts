@@ -3,6 +3,14 @@ import { drizzleAdapter } from 'better-auth/adapters/drizzle';
 import { db } from './db/client.js';
 import * as schema from './db/schema.js';
 
+// Cookie security follows the deployment protocol. Production (https BASE_URL)
+// keeps SameSite=None; Secure so cookies cross from the Vercel/native frontend to
+// the Heroku backend. Local dev over http://localhost can't store Secure cookies,
+// so OAuth would break — there we fall back to SameSite=Lax; Secure=false
+// (localhost:3000 → localhost:4000 is same-site, so Lax cookies are still sent).
+const baseUrl = process.env.BASE_URL!;
+const isSecureDeployment = baseUrl.startsWith('https://');
+
 export const auth = betterAuth({
   database: drizzleAdapter(db, {
     provider: 'pg',
@@ -15,7 +23,7 @@ export const auth = betterAuth({
   }),
 
   secret:  process.env.BETTER_AUTH_SECRET!,
-  baseURL: process.env.BASE_URL!,
+  baseURL: baseUrl,
 
   emailAndPassword: {
     enabled:          true,
@@ -42,13 +50,13 @@ export const auth = betterAuth({
   ].filter(Boolean) as string[],
 
   advanced: {
-    // SameSite=None; Secure so that cookies are sent on cross-origin requests
-    // (e.g. localhost:3000 dev frontend → Heroku backend, or Vercel → Heroku).
-    // The CORS trustedOrigins list still enforces origin-level CSRF protection.
-    defaultCookieAttributes: {
-      sameSite: 'none' as const,
-      secure: true,
-    },
+    // Production (https): SameSite=None; Secure so cookies cross from the
+    // Vercel/native frontend to the Heroku backend. The CORS trustedOrigins
+    // list still enforces origin-level CSRF protection.
+    // Local dev (http://localhost): Lax + non-Secure so cookies persist.
+    defaultCookieAttributes: isSecureDeployment
+      ? { sameSite: 'none' as const, secure: true }
+      : { sameSite: 'lax' as const, secure: false },
   },
 });
 

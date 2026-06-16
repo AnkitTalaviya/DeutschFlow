@@ -5,9 +5,21 @@ import pg from 'pg';
 import { fileURLToPath } from 'url';
 import path from 'path';
 
+// SSL follows the host (see db/client.ts): local Postgres = plain TCP, managed
+// providers (Heroku, Neon, Supabase) = SSL — so migrations run against a cloud
+// DATABASE_URL in dev too.
+const connectionString = process.env.DATABASE_URL!;
+const host = (() => {
+  try { return new URL(connectionString).hostname; } catch { return ''; }
+})();
+const isLocalDb = host === 'localhost' || host === '127.0.0.1' || host === '::1';
+const useSsl = process.env.DATABASE_SSL
+  ? process.env.DATABASE_SSL !== 'false'
+  : !isLocalDb;
+
 const pool = new pg.Pool({
-  connectionString: process.env.DATABASE_URL!,
-  ssl: process.env.NODE_ENV === 'production' ? { rejectUnauthorized: false } : false,
+  connectionString,
+  ssl: useSsl ? { rejectUnauthorized: false } : false,
 });
 
 const db = drizzle(pool);
