@@ -26,7 +26,7 @@ android {
     namespace = "com.deutschflow.ai"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.deutschflow.ai"
+        applicationId "com.sprako.ai"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
