@@ -1,9 +1,13 @@
 import { Router } from 'express';
 import { randomUUID } from 'crypto';
+import { and, eq, gt, lt } from 'drizzle-orm';
 import { auth } from '../auth.js';
-import { getRedis } from '../lib/redis.js';
+import { db } from '../db/client.js';
+import { mobileBridgeToken } from '../db/schema.js';
 
 const router = Router();
+
+const BRIDGE_TTL_MS = 120_000; // 2 minutes
 
 const APP_SCHEME = 'sprako://auth';
 // better-auth session cookie name (matches defaultCookieAttributes in auth.ts)
@@ -12,16 +16,10 @@ const SESSION_COOKIE_RE = /better-auth\.session_token=([^;]+)/;
 // ── GET /api/auth/mobile/callback ─────────────────────────────────────────────
 // The system browser lands here after Google OAuth completes.
 // better-auth has already set the session cookie on this request.
-// We store a short-lived bridge token in Redis and redirect to the app scheme
+// We store a short-lived bridge token in Postgres and redirect to the app scheme
 // so Android re-opens the native app with the token in the URL.
 router.get('/mobile/callback', async (req, res) => {
   try {
-    const redis = getRedis();
-    if (!redis) {
-      res.redirect(`${APP_SCHEME}?error=unavailable`);
-      return;
-    }
-
     // Verify a valid session was created by better-auth during OAuth
     const session = await auth.api.getSession({
       headers: req.headers as unknown as Headers,
@@ -42,9 +40,13 @@ router.get('/mobile/callback', async (req, res) => {
       return;
     }
 
-    // Create a one-time bridge token (2-minute TTL)
+    // Create a one-time bridge token (2-minute TTL), stored in Postgres.
     const bridgeToken = randomUUID();
-    await redis.setex(`mobile_bridge:${bridgeToken}`, 120, sessionToken);
+    await db.insert(mobileBridgeToken).values({
+      token:        bridgeToken,
+      sessionToken,
+      expiresAt:    new Date(Date.now() + BRIDGE_TTL_MS),
+    });
 
     // Redirect to custom scheme — Android opens the app with this URL
     res.redirect(`${APP_SCHEME}?t=${bridgeToken}`);
@@ -66,17 +68,20 @@ router.get('/mobile/redeem', async (req, res) => {
       return;
     }
 
-    const redis = getRedis();
-    if (!redis) {
-      res.status(503).json({ error: 'Service unavailable' });
-      return;
-    }
+    // Atomically consume the token: delete it and return the row only if it
+    // still exists and hasn't expired. DELETE ... RETURNING guarantees a token
+    // can only be redeemed once even under concurrent requests.
+    const now = new Date();
+    const [row] = await db
+      .delete(mobileBridgeToken)
+      .where(and(eq(mobileBridgeToken.token, bridgeToken), gt(mobileBridgeToken.expiresAt, now)))
+      .returning({ sessionToken: mobileBridgeToken.sessionToken });
 
-    // Atomically get-and-delete so the token can only be used once
-    const sessionToken = await redis.get(`mobile_bridge:${bridgeToken}`);
-    if (sessionToken) {
-      await redis.del(`mobile_bridge:${bridgeToken}`);
-    } else {
+    // Best-effort cleanup of any expired rows (opportunistic, non-blocking).
+    db.delete(mobileBridgeToken).where(lt(mobileBridgeToken.expiresAt, now)).catch(() => { /* noop */ });
+
+    const sessionToken = row?.sessionToken;
+    if (!sessionToken) {
       res.status(401).json({ error: 'Invalid or expired token' });
       return;
     }

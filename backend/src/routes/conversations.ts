@@ -14,8 +14,11 @@ import { requireAuth }         from '../middleware/auth.js';
 import { executeAIRequest, deductCreditsOnly, InsufficientCreditsError, CREDIT_COSTS } from '../lib/ai-gateway.js';
 import { buildSystemInstruction, CHARACTERS } from '../data/characters.js';
 import { enqueueConversationReview }                     from '../lib/queue.js';
+import type { ConversationReviewJobData }                from '../lib/queue.js';
+import { processConversationReview }                     from '../jobs/processors.js';
 import { logger }                                        from '../lib/logger.js';
 import { GeminiError }                                   from '../lib/gemini.js';
+import type { Job }                                      from 'bullmq';
 
 const router = Router();
 
@@ -465,8 +468,18 @@ router.post('/end', requireAuth, async (req, res) => {
       }
     }
 
-    // Enqueue BullMQ job for srsItem extraction (best-effort)
-    await enqueueConversationReview({ sessionId, userId: req.userId, scenarioId: session.scenarioId });
+    // Enqueue BullMQ job for srsItem extraction (best-effort). When the queue is
+    // unavailable (no Redis/worker) run the same processor inline so conversation
+    // mistakes still feed into srsItem/grammarProgress.
+    const reviewData: ConversationReviewJobData = { sessionId, userId: req.userId, scenarioId: session.scenarioId };
+    const queued = await enqueueConversationReview(reviewData);
+    if (!queued) {
+      try {
+        await processConversationReview({ id: 'inline', data: reviewData } as Job<ConversationReviewJobData>);
+      } catch (err) {
+        logger.warn('conversations:inline-review-failed', { sessionId }, err as Error);
+      }
+    }
 
     // Count vocabulary mistakes for the response (for display in transcript screen)
     const allTurns = await db.select({ correctionNote: conversationTurn.correctionNote })

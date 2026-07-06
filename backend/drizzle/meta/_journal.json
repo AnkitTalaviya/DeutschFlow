@@ -71,6 +71,13 @@
       "when": 1780480602731,
       "tag": "0009_thin_taskmaster",
       "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1783365736712,
+      "tag": "0010_mobile_bridge_token",
+      "breakpoints": true
     }
   ]
 }
