@@ -1,0 +1,1248 @@
+{
+  "topicId": "german-words-i",
+  "topicTitle": "German Words: I",
+  "theme": "German Words: I",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with I — the DTZ word list plus common everyday I-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-i-001",
+      "german": "ICE",
+      "english": "ICE (Inter-City Express train)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "ICEs",
+      "phonetics": "EE-tseh-eh",
+      "examples": [
+        {
+          "german": "Ich fahre lieber mit dem ICE; der ist schneller als die anderen Züge.",
+          "english": "I prefer travelling by ICE; it's faster than the other trains."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-002",
+      "german": "ideal",
+      "english": "ideal",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "i-deh-AHL",
+      "examples": [
+        {
+          "german": "Eine Wohnung mit Garten wäre für uns ideal.",
+          "english": "A flat with a garden would be ideal for us."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-i-003",
+      "german": "Idee",
+      "english": "idea",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ideen",
+      "phonetics": "i-DAY",
+      "examples": [
+        {
+          "german": "Du willst ein Picknick machen? Ich finde die Idee toll.",
+          "english": "You want to have a picnic? I think that's a great idea."
+        },
+        {
+          "german": "Was soll ich meiner Mutter zum Geburtstag schenken? Hast du eine gute Idee?",
+          "english": "What should I give my mother for her birthday? Do you have a good idea?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-004",
+      "german": "illegal",
+      "english": "illegal",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "I-le-gahl",
+      "examples": [
+        {
+          "german": "Ohne Steuerkarte zu arbeiten ist illegal. Wenn es herauskommt, musst du Strafe zahlen.",
+          "english": "Working without a tax card is illegal. If it comes out, you'll have to pay a fine."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-i-005",
+      "german": "immer",
+      "english": "always",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "I-mer",
+      "examples": [
+        {
+          "german": "Frau Bast kommt immer zu spät.",
+          "english": "Mrs Bast is always late."
+        },
+        {
+          "german": "Mein Kollege liegt immer noch im Krankenhaus.",
+          "english": "My colleague is still in hospital."
+        },
+        {
+          "german": "Die Schmerzen werden immer schlimmer.",
+          "english": "The pain is getting worse and worse."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-i-006",
+      "german": "Import",
+      "english": "import",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Importe",
+      "phonetics": "IM-port",
+      "examples": [
+        {
+          "german": "Im dritten Stock ist die Firma Schmidt & Co, Import und Export.",
+          "english": "On the third floor is the company Schmidt & Co, import and export."
+        },
+        {
+          "german": "Der Import von Zigaretten ist nur bis zu einer bestimmten Menge erlaubt.",
+          "english": "The import of cigarettes is only allowed up to a certain amount."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-007",
+      "german": "in",
+      "english": "in; into",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "in",
+      "examples": [
+        {
+          "german": "Ich wohne in Frankfurt.",
+          "english": "I live in Frankfurt."
+        },
+        {
+          "german": "Meine Wohnung ist im dritten Stock.",
+          "english": "My flat is on the third floor."
+        },
+        {
+          "german": "Wollen wir heute ins Einkaufszentrum gehen?",
+          "english": "Shall we go to the shopping centre today?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-i-008",
+      "german": "impfen",
+      "english": "to vaccinate",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "impft",
+        "preterite": "impfte",
+        "perfect": "hat geimpft"
+      },
+      "phonetics": "IMP-fen",
+      "examples": [
+        {
+          "german": "Sie sollten sich gegen Grippe impfen lassen.",
+          "english": "You should get vaccinated against the flu."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-i-009",
+      "german": "Industrie",
+      "english": "industry",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Industrien",
+      "phonetics": "in-doos-TREE",
+      "examples": [
+        {
+          "german": "In dieser Gegend gibt es viel Industrie.",
+          "english": "There is a lot of industry in this area."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-010",
+      "german": "Industriegebiet",
+      "english": "industrial estate, industrial area",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Industriegebiete",
+      "phonetics": "in-doos-TREE-ge-beet",
+      "examples": [
+        {
+          "german": "Die Autowerkstatt ist im Industriegebiet Ost.",
+          "english": "The car workshop is in the Ost industrial estate."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-011",
+      "german": "Infektion",
+      "english": "infection",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Infektionen",
+      "phonetics": "in-fek-TSYOHN",
+      "examples": [
+        {
+          "german": "Sie haben eine Infektion. Sie müssen Tabletten nehmen.",
+          "english": "You have an infection. You have to take tablets."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-012",
+      "german": "Information",
+      "english": "information",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Informationen",
+      "phonetics": "in-for-ma-TSYOHN",
+      "examples": [
+        {
+          "german": "Bitte lesen Sie diese Informationen genau.",
+          "english": "Please read this information carefully."
+        },
+        {
+          "german": "Wenn Sie Fragen haben, gehen Sie zur Information.",
+          "english": "If you have questions, go to the information desk."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-013",
+      "german": "Ingenieur",
+      "english": "engineer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ingenieure",
+      "phonetics": "in-zhe-NYÖR",
+      "examples": [
+        {
+          "german": "Hans will Bauingenieur werden.",
+          "english": "Hans wants to become a civil engineer."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-014",
+      "german": "Inhalt",
+      "english": "content(s)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Inhalte",
+      "phonetics": "IN-halt",
+      "examples": [
+        {
+          "german": "Geben Sie den Inhalt der Packung in einen Liter kochendes Wasser.",
+          "english": "Put the contents of the packet into a litre of boiling water."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-015",
+      "german": "inklusive",
+      "english": "including, inclusive of",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "in-kloo-ZEE-ve",
+      "examples": [
+        {
+          "german": "Der Zimmerpreis ist inklusive Frühstück.",
+          "english": "The room price is inclusive of breakfast."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-i-016",
+      "german": "innen",
+      "english": "inside, on the inside",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "I-nen",
+      "examples": [
+        {
+          "german": "Der Lichtschalter ist innen links.",
+          "english": "The light switch is on the inside, on the left."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-i-017",
+      "german": "Innenstadt",
+      "english": "city centre, downtown",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Innenstädte",
+      "phonetics": "I-nen-shtat",
+      "examples": [
+        {
+          "german": "Direkt in der Innenstadt kriegst du keinen Parkplatz.",
+          "english": "Right in the city centre you won't get a parking space."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-018",
+      "german": "inner-",
+      "english": "inner, internal",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "I-ner",
+      "examples": [
+        {
+          "german": "Wir müssen Sie untersuchen. Es kann sein, dass Sie innere Verletzungen haben.",
+          "english": "We have to examine you. It's possible you have internal injuries."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-i-019",
+      "german": "innerhalb",
+      "english": "within, inside (of)",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "I-ner-halp",
+      "examples": [
+        {
+          "german": "Diese Fahrkarte gilt nur innerhalb der Stadt.",
+          "english": "This ticket is only valid within the city."
+        },
+        {
+          "german": "Nach dem Umzug müssen Sie sich innerhalb von 14 Tagen ummelden.",
+          "english": "After moving, you have to re-register within 14 days."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-i-020",
+      "german": "Insel",
+      "english": "island",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Inseln",
+      "phonetics": "IN-zel",
+      "examples": [
+        {
+          "german": "Ich würde dieses Mal gern auf einer Insel Ferien machen.",
+          "english": "This time I'd like to spend my holiday on an island."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-021",
+      "german": "insgesamt",
+      "english": "in total, altogether",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ins-ge-ZAMT",
+      "examples": [
+        {
+          "german": "Insgesamt haben sich 20 Teilnehmer für die Prüfung angemeldet.",
+          "english": "In total, 20 participants have registered for the exam."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-i-022",
+      "german": "installieren",
+      "english": "to install",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "installiert",
+        "preterite": "installierte",
+        "perfect": "hat installiert"
+      },
+      "phonetics": "in-sta-LEE-ren",
+      "examples": [
+        {
+          "german": "Können Sie mir helfen, meinen Computer zu installieren?",
+          "english": "Can you help me install my computer?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-i-023",
+      "german": "Institut",
+      "english": "institute",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Institute",
+      "phonetics": "in-sti-TOOT",
+      "examples": [
+        {
+          "german": "Ich besuche einen Sprachkurs in einem kleinen Spracheninstitut.",
+          "english": "I'm attending a language course at a small language institute."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-024",
+      "german": "Instrument",
+      "english": "instrument",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Instrumente",
+      "phonetics": "in-stroo-MENT",
+      "examples": [
+        {
+          "german": "Ich spiele Klavier. Spielen Sie auch ein Musikinstrument?",
+          "english": "I play the piano. Do you play a musical instrument too?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-025",
+      "german": "integrieren",
+      "english": "to integrate",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "integriert",
+        "preterite": "integrierte",
+        "perfect": "hat integriert"
+      },
+      "phonetics": "in-te-GREE-ren",
+      "examples": [
+        {
+          "german": "Alis Kinder leben schon lange hier und sind total integriert.",
+          "english": "Ali's children have lived here for a long time and are fully integrated."
+        },
+        {
+          "german": "Zuwanderer sollen besser integriert werden.",
+          "english": "Immigrants should be integrated better."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-i-026",
+      "german": "Integration",
+      "english": "integration",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "in-te-gra-TSYOHN",
+      "examples": [
+        {
+          "german": "Gute Deutschkenntnisse sollen bei der Integration helfen.",
+          "english": "Good German skills are meant to help with integration."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-027",
+      "german": "Integrationskurs",
+      "english": "integration course",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Integrationskurse",
+      "phonetics": "in-te-gra-TSYOHNS-koors",
+      "examples": [
+        {
+          "german": "Die Volkshochschule bietet im Herbst wieder Integrationskurse an.",
+          "english": "The adult education centre is offering integration courses again in autumn."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-028",
+      "german": "intelligent",
+      "english": "intelligent",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "in-te-li-GENT",
+      "examples": [
+        {
+          "german": "Unsere Tochter ist sehr intelligent. Sie kann sehr gut rechnen.",
+          "english": "Our daughter is very intelligent. She's very good at maths."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-i-029",
+      "german": "Intelligenz",
+      "english": "intelligence",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "in-te-li-GENTS",
+      "examples": [
+        {
+          "german": "Meine Kinder haben in der Schule einen Intelligenztest gemacht.",
+          "english": "My children took an intelligence test at school."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-030",
+      "german": "intensiv",
+      "english": "intensive; intense",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "in-ten-ZEEF",
+      "examples": [
+        {
+          "german": "Ich möchte intensiv Deutsch lernen.",
+          "english": "I'd like to learn German intensively."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-i-031",
+      "german": "Intensivkurs",
+      "english": "intensive course",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Intensivkurse",
+      "phonetics": "in-ten-ZEEF-koors",
+      "examples": [
+        {
+          "german": "Der Intensivkurs findet täglich von 9 bis 12 Uhr statt.",
+          "english": "The intensive course takes place daily from 9 to 12."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-032",
+      "german": "sich interessieren",
+      "english": "to be interested (in)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "interessiert sich",
+        "preterite": "interessierte sich",
+        "perfect": "hat sich interessiert"
+      },
+      "phonetics": "zikh in-te-re-SEE-ren",
+      "examples": [
+        {
+          "german": "Mein Bruder interessiert sich sehr für Fußball.",
+          "english": "My brother is very interested in football."
+        },
+        {
+          "german": "Ich interessiere mich für die Wohnung in der Jägerstraße.",
+          "english": "I'm interested in the flat on Jägerstraße."
+        },
+        {
+          "german": "Sind Sie noch an der Wohnung interessiert?",
+          "english": "Are you still interested in the flat?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-i-033",
+      "german": "interessant",
+      "english": "interesting",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "in-te-re-SANT",
+      "examples": [
+        {
+          "german": "Ich habe einen interessanten Bericht gelesen.",
+          "english": "I read an interesting report."
+        },
+        {
+          "german": "Den Bericht über Brasilien finde ich sehr interessant.",
+          "english": "I find the report on Brazil very interesting."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-i-034",
+      "german": "Interesse",
+      "english": "interest",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Interessen",
+      "phonetics": "in-te-RE-se",
+      "examples": [
+        {
+          "german": "Ich habe viele Interessen, Sport, Lesen, Handarbeit, Tanzen.",
+          "english": "I have many interests: sport, reading, handicrafts, dancing."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-035",
+      "german": "interkulturell",
+      "english": "intercultural",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "in-ter-kool-too-REL",
+      "examples": [
+        {
+          "german": "Wir haben in der Sprachschule ein interkulturelles Fest gefeiert.",
+          "english": "We celebrated an intercultural festival at the language school."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-i-036",
+      "german": "international",
+      "english": "international",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "in-ter-na-tsyo-NAHL",
+      "examples": [
+        {
+          "german": "Die Teilnehmenden in unserem Kurs sind ganz international: Silvana kommt aus Italien, Conchi aus Spanien, Yin aus China …",
+          "english": "The participants in our course are quite international: Silvana is from Italy, Conchi from Spain, Yin from China …"
+        },
+        {
+          "german": "Der Professor war international bekannt.",
+          "english": "The professor was internationally known."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-i-037",
+      "german": "Internet",
+      "english": "internet",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "IN-ter-net",
+      "examples": [
+        {
+          "german": "Im Internet findest du auch viele Übungen zum Selbstlernen.",
+          "english": "On the internet you'll also find many exercises for self-study."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-038",
+      "german": "Internetanschluss",
+      "english": "internet connection",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Internetanschlüsse",
+      "phonetics": "IN-ter-net-an-shloos",
+      "examples": [
+        {
+          "german": "Wir haben seit einer Woche einen Internetanschluss.",
+          "english": "We've had an internet connection for a week."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-039",
+      "german": "Internetcafé",
+      "english": "internet café",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Internetcafés",
+      "phonetics": "IN-ter-net-ka-fay",
+      "examples": [
+        {
+          "german": "Wenn du selbst kein Internet hast, geh doch einfach ins Internetcafé.",
+          "english": "If you don't have internet yourself, just go to the internet café."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-040",
+      "german": "Interview",
+      "english": "interview",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Interviews",
+      "phonetics": "IN-ter-vyoo",
+      "examples": [
+        {
+          "german": "Ich habe im Fernsehen ein interessantes Interview mit zwei Schauspielern gesehen.",
+          "english": "I saw an interesting interview with two actors on TV."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-041",
+      "german": "inzwischen",
+      "english": "meanwhile, in the meantime",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "in-TSVI-shen",
+      "examples": [
+        {
+          "german": "Herr Müller kommt gleich zurück. Sie können inzwischen in seinem Büro warten.",
+          "english": "Mr Müller will be right back. In the meantime you can wait in his office."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-i-042",
+      "german": "irgend-",
+      "english": "some-, any- (prefix)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "IR-gent",
+      "examples": [
+        {
+          "german": "z. B. irgendwo, irgendwie, irgendetwas",
+          "english": "e.g. somewhere, somehow, something"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i"
+      ]
+    },
+    {
+      "id": "de-i-043",
+      "german": "irgendein",
+      "english": "some, any (one)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ir-gent-AIN",
+      "examples": [
+        {
+          "german": "Was für einen Saft möchten Sie? – Ganz egal, irgendeinen.",
+          "english": "What kind of juice would you like? – It doesn't matter, any one."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i"
+      ]
+    },
+    {
+      "id": "de-i-044",
+      "german": "irgendwann",
+      "english": "sometime, at some point",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ir-gent-VAN",
+      "examples": [
+        {
+          "german": "Ich habe Sie irgendwann schon mal gesehen.",
+          "english": "I've seen you somewhere before."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-i-045",
+      "german": "sich irren",
+      "english": "to be mistaken, to be wrong",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "irrt sich",
+        "preterite": "irrte sich",
+        "perfect": "hat sich geirrt"
+      },
+      "phonetics": "zikh I-ren",
+      "examples": [
+        {
+          "german": "Du irrst dich. Das Auto war nicht grün, sondern rot.",
+          "english": "You're mistaken. The car wasn't green, it was red."
+        },
+        {
+          "german": "Ich habe mich in der Hausnummer geirrt.",
+          "english": "I got the house number wrong."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-i-046",
+      "german": "isolieren",
+      "english": "to insulate; to isolate",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "isoliert",
+        "preterite": "isolierte",
+        "perfect": "hat isoliert"
+      },
+      "phonetics": "i-zo-LEE-ren",
+      "examples": [
+        {
+          "german": "Wenn Sie Ihre Wohnung gut isolieren, können Sie Energie sparen.",
+          "english": "If you insulate your flat well, you can save energy."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-i",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-i-047",
+      "german": "Imbiss",
+      "english": "snack bar; snack",
+      "phonetics": "IM-bis",
+      "examples": [
+        {
+          "german": "Wir essen schnell etwas am Imbiss.",
+          "english": "We’ll grab something quick at the snack bar."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Imbisse",
+      "tags": [
+        "common",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-048",
+      "german": "Insekt",
+      "english": "insect",
+      "phonetics": "in-ZEKT",
+      "examples": [
+        {
+          "german": "Im Sommer gibt es viele Insekten.",
+          "english": "In summer there are many insects."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Insekten",
+      "tags": [
+        "common",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-049",
+      "german": "Irrtum",
+      "english": "error, mistake",
+      "phonetics": "IR-toom",
+      "examples": [
+        {
+          "german": "Das war ein Irrtum, tut mir leid.",
+          "english": "That was a mistake, I’m sorry."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Irrtümer",
+      "tags": [
+        "common",
+        "letter-i",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-i-050",
+      "german": "irgendwo",
+      "english": "somewhere",
+      "phonetics": "IR-gent-voh",
+      "examples": [
+        {
+          "german": "Ich habe meinen Schlüssel irgendwo verloren.",
+          "english": "I lost my key somewhere."
+        }
+      ],
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-i",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-i-051",
+      "german": "irgendwie",
+      "english": "somehow",
+      "phonetics": "IR-gent-vee",
+      "examples": [
+        {
+          "german": "Wir schaffen das schon irgendwie.",
+          "english": "We’ll manage it somehow."
+        }
+      ],
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-i",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-i-052",
+      "german": "immerhin",
+      "english": "after all, at least",
+      "phonetics": "I-mer-hin",
+      "examples": [
+        {
+          "german": "Es hat geregnet, aber immerhin war es warm.",
+          "english": "It rained, but at least it was warm."
+        }
+      ],
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-i",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-i-053",
+      "german": "irgendetwas",
+      "english": "something (or other)",
+      "phonetics": "IR-gent-et-vas",
+      "examples": [
+        {
+          "german": "Möchtest du irgendetwas trinken?",
+          "english": "Would you like something to drink?"
+        }
+      ],
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-i"
+      ]
+    },
+    {
+      "id": "de-i-054",
+      "german": "irgendjemand",
+      "english": "someone (or other)",
+      "phonetics": "IR-gent-yay-mant",
+      "examples": [
+        {
+          "german": "Irgendjemand hat an der Tür geklingelt.",
+          "english": "Someone rang the doorbell."
+        }
+      ],
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-i"
+      ]
+    },
+    {
+      "id": "de-i-055",
+      "german": "ich",
+      "english": "I",
+      "phonetics": "ikh",
+      "examples": [
+        {
+          "german": "Ich komme aus Indien.",
+          "english": "I come from India."
+        }
+      ],
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-i"
+      ]
+    },
+    {
+      "id": "de-i-056",
+      "german": "informieren",
+      "english": "to inform",
+      "phonetics": "in-for-MEE-ren",
+      "examples": [
+        {
+          "german": "Wir informieren Sie, sobald der Kurs beginnt.",
+          "english": "We’ll inform you as soon as the course starts."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "informiert",
+        "preterite": "informierte",
+        "perfect": "hat informiert"
+      },
+      "tags": [
+        "common",
+        "letter-i",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-i-057",
+      "german": "investieren",
+      "english": "to invest",
+      "phonetics": "in-ves-TEE-ren",
+      "examples": [
+        {
+          "german": "Die Firma investiert viel Geld in neue Computer.",
+          "english": "The company invests a lot of money in new computers."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "investiert",
+        "preterite": "investierte",
+        "perfect": "hat investiert"
+      },
+      "tags": [
+        "common",
+        "letter-i",
+        "verb"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent I-words added beyond the official DTZ list (irgendwo, informieren, investieren, Imbiss, …)."
+  ]
+}
