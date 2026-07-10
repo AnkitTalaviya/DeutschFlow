@@ -1,0 +1,3623 @@
+{
+  "topicId": "german-words-f",
+  "topicTitle": "German Words: F",
+  "theme": "German Words: F",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with F — the DTZ word list plus common everyday F-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-f-001",
+      "german": "Fabrik",
+      "english": "factory",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Fabriken",
+      "phonetics": "fa-BREEK",
+      "examples": [
+        {
+          "german": "Mein Sohn arbeitet in einer Autofabrik.",
+          "english": "My son works in a car factory."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-002",
+      "german": "Fach",
+      "english": "compartment; subject",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Fächer",
+      "phonetics": "fakh",
+      "examples": [
+        {
+          "german": "Die Handtücher sind im obersten Fach links.",
+          "english": "The towels are in the top compartment on the left."
+        },
+        {
+          "german": "Welches Fach magst du in der Schule am liebsten?",
+          "english": "Which subject do you like best at school?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-003",
+      "german": "Fachmann",
+      "english": "expert, specialist",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Fachleute",
+      "phonetics": "FAKH-man",
+      "examples": [
+        {
+          "german": "Mein Bruder ist Computerfachmann.",
+          "english": "My brother is a computer expert."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-004",
+      "german": "Fachleute",
+      "english": "experts, specialists",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Fachleute",
+      "phonetics": "FAKH-loy-te",
+      "examples": [
+        {
+          "german": "Die Firmen suchen Fachleute für Maschinenbau.",
+          "english": "Companies are looking for experts in mechanical engineering."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-005",
+      "german": "Fähre",
+      "english": "ferry",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Fähren",
+      "phonetics": "FEH-re",
+      "examples": [
+        {
+          "german": "Wir nehmen die Fähre über den Bodensee.",
+          "english": "We take the ferry across Lake Constance."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-006",
+      "german": "fahren",
+      "english": "to drive, to go, to travel",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fährt",
+        "preterite": "fuhr",
+        "perfect": "ist/hat gefahren"
+      },
+      "phonetics": "FAH-ren",
+      "examples": [
+        {
+          "german": "Wir sind mit dem Zug gefahren.",
+          "english": "We went by train."
+        },
+        {
+          "german": "Fahr nicht so schnell.",
+          "english": "Don't drive so fast."
+        },
+        {
+          "german": "Der Chef fährt einen Mercedes.",
+          "english": "The boss drives a Mercedes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-007",
+      "german": "Fahrbahn",
+      "english": "roadway, lane",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Fahrbahnen",
+      "phonetics": "FAR-bahn",
+      "examples": [
+        {
+          "german": "Fahren Sie bitte vorsichtig. Es sind Kühe auf der Fahrbahn.",
+          "english": "Please drive carefully. There are cows on the road."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-008",
+      "german": "Fahrer",
+      "english": "driver",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Fahrer",
+      "phonetics": "FAH-rer",
+      "examples": [
+        {
+          "german": "Der Fahrer des Wagens war nicht verletzt.",
+          "english": "The driver of the car wasn't injured."
+        },
+        {
+          "german": "Leonid ist von Beruf Busfahrer.",
+          "english": "Leonid is a bus driver by profession."
+        },
+        {
+          "german": "Bitte nicht mit dem Fahrer sprechen!",
+          "english": "Please don't talk to the driver!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-009",
+      "german": "Fahrkarte",
+      "english": "ticket",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Fahrkarten",
+      "phonetics": "FAR-kar-te",
+      "examples": [
+        {
+          "german": "Fahrkarten bekommt man am Automaten.",
+          "english": "You can get tickets from the machine."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-010",
+      "german": "Fahrplan",
+      "english": "timetable",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Fahrpläne",
+      "phonetics": "FAR-plahn",
+      "examples": [
+        {
+          "german": "Der Fahrplan hat sich geändert.",
+          "english": "The timetable has changed."
+        },
+        {
+          "german": "Haben Sie schon den neuen Sommerfahrplan?",
+          "english": "Do you have the new summer timetable yet?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-011",
+      "german": "Fahrrad",
+      "english": "bicycle",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Fahrräder",
+      "phonetics": "FAR-raht",
+      "examples": [
+        {
+          "german": "Ich fahre jeden Morgen mit dem Fahrrad zur Arbeit.",
+          "english": "I cycle to work every morning."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-012",
+      "german": "Fahrschule",
+      "english": "driving school",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Fahrschulen",
+      "phonetics": "FAR-shoo-le",
+      "examples": [
+        {
+          "german": "Wenn du den Führerschein machen willst, musst du in eine Fahrschule gehen.",
+          "english": "If you want to get your driving licence, you have to go to a driving school."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-013",
+      "german": "Fahrzeug",
+      "english": "vehicle",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Fahrzeuge",
+      "phonetics": "FAR-tsoyk",
+      "examples": [
+        {
+          "german": "Wem gehört das Fahrzeug?",
+          "english": "Whose vehicle is this?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-014",
+      "german": "fair",
+      "english": "fair",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fehr",
+      "examples": [
+        {
+          "german": "Ich finde, unsere Mannschaft hat sehr fair gespielt.",
+          "english": "I think our team played very fairly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-015",
+      "german": "fallen",
+      "english": "to fall",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fällt",
+        "preterite": "fiel",
+        "perfect": "ist gefallen"
+      },
+      "phonetics": "FA-len",
+      "examples": [
+        {
+          "german": "Das Glas ist auf den Boden gefallen.",
+          "english": "The glass fell on the floor."
+        },
+        {
+          "german": "In den Bergen ist schon Schnee gefallen.",
+          "english": "Snow has already fallen in the mountains."
+        },
+        {
+          "german": "Die Temperatur ist ganz plötzlich unter null gefallen.",
+          "english": "The temperature suddenly dropped below zero."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-016",
+      "german": "Fall",
+      "english": "case; fall",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Fälle",
+      "phonetics": "fal",
+      "examples": [
+        {
+          "german": "Was würden Sie in diesem Fall tun?",
+          "english": "What would you do in this case?"
+        },
+        {
+          "german": "Rufen Sie auf jeden Fall vorher noch einmal an.",
+          "english": "Be sure to call again beforehand in any case."
+        },
+        {
+          "german": "Für den Fall, dass meine Mutter aus dem Krankenhaus kommt, bleibe ich zu Hause.",
+          "english": "In case my mother comes out of hospital, I'll stay home."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-017",
+      "german": "fällig",
+      "english": "due",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "FE-likh",
+      "examples": [
+        {
+          "german": "Die Rechnung ist Ende des Monats fällig.",
+          "english": "The invoice is due at the end of the month."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-018",
+      "german": "falls",
+      "english": "if, in case",
+      "partOfSpeech": "conjunction",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fals",
+      "examples": [
+        {
+          "german": "Falls es regnet, machen wir kein Picknick.",
+          "english": "If it rains, we won't have a picnic."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f"
+      ]
+    },
+    {
+      "id": "de-f-019",
+      "german": "Familie",
+      "english": "family",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Familien",
+      "phonetics": "fa-MEE-li-e",
+      "examples": [
+        {
+          "german": "Ich habe eine große Familie.",
+          "english": "I have a big family."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-020",
+      "german": "Familienstand",
+      "english": "marital status",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "fa-MEE-li-en-shtant",
+      "examples": [
+        {
+          "german": "Bei „Familienstand“ musst du „ledig“ ankreuzen.",
+          "english": "Under 'marital status' you have to tick 'single'."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-021",
+      "german": "Fan",
+      "english": "fan",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Fans",
+      "phonetics": "fen",
+      "examples": [
+        {
+          "german": "Ich bin kein Fan von lauter Musik.",
+          "english": "I'm not a fan of loud music."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-022",
+      "german": "fangen",
+      "english": "to catch",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fängt",
+        "preterite": "fing",
+        "perfect": "hat gefangen"
+      },
+      "phonetics": "FANG-en",
+      "examples": [
+        {
+          "german": "Das Kind hat den Ball gefangen.",
+          "english": "The child caught the ball."
+        },
+        {
+          "german": "Unsere Katze hat eine Maus gefangen.",
+          "english": "Our cat caught a mouse."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-023",
+      "german": "Fantasie",
+      "english": "imagination, fantasy",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Fantasien",
+      "phonetics": "fan-ta-ZEE",
+      "examples": [
+        {
+          "german": "Mein Sohn malt sehr gut. Er hat viel Fantasie.",
+          "english": "My son draws very well. He has a lot of imagination."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-024",
+      "german": "Farbe",
+      "english": "colour; paint",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Farben",
+      "phonetics": "FAR-be",
+      "examples": [
+        {
+          "german": "Welche Farbe magst du am liebsten?",
+          "english": "Which colour do you like best?"
+        },
+        {
+          "german": "Diese Farbe trocknet schnell.",
+          "english": "This paint dries quickly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-025",
+      "german": "farbig",
+      "english": "coloured",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "FAR-bikh",
+      "examples": [
+        {
+          "german": "Ich brauche kein weißes, sondern farbiges Papier.",
+          "english": "I don't need white paper, but coloured."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-026",
+      "german": "fast",
+      "english": "almost, nearly",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fast",
+      "examples": [
+        {
+          "german": "Der Zucker ist fast alle.",
+          "english": "The sugar is almost gone."
+        },
+        {
+          "german": "Ich habe fast alles verstanden.",
+          "english": "I understood almost everything."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-f-027",
+      "german": "faul",
+      "english": "lazy; rotten",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fowl",
+      "examples": [
+        {
+          "german": "Mein Sohn war am Anfang in der Schule sehr faul. Heute lernt er sehr fleißig.",
+          "english": "My son was very lazy at school at first. Today he studies hard."
+        },
+        {
+          "german": "Den Apfel kannst du nicht mehr essen. Der ist faul.",
+          "english": "You can't eat that apple anymore. It's rotten."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-028",
+      "german": "faxen",
+      "english": "to fax",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "faxt",
+        "preterite": "faxte",
+        "perfect": "hat gefaxt"
+      },
+      "phonetics": "FAK-sen",
+      "examples": [
+        {
+          "german": "Sie können mir den Brief auch faxen.",
+          "english": "You can also fax me the letter."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-029",
+      "german": "Fax",
+      "english": "fax",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Faxe",
+      "phonetics": "faks",
+      "examples": [
+        {
+          "german": "Schicken Sie uns einfach ein Fax!",
+          "english": "Just send us a fax!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-030",
+      "german": "fehlen",
+      "english": "to be missing, to be absent",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fehlt",
+        "preterite": "fehlte",
+        "perfect": "hat gefehlt"
+      },
+      "phonetics": "FAY-len",
+      "examples": [
+        {
+          "german": "Auf dem Brief fehlt der Absender.",
+          "english": "The sender is missing on the letter."
+        },
+        {
+          "german": "Hast du Kleingeld? Mir fehlt ein Euro.",
+          "english": "Do you have change? I'm one euro short."
+        },
+        {
+          "german": "In der Kasse fehlen 20 Euro.",
+          "english": "There's 20 euros missing from the till."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-031",
+      "german": "Fehler",
+      "english": "mistake, error",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Fehler",
+      "phonetics": "FAY-ler",
+      "examples": [
+        {
+          "german": "Ich glaube, da haben Sie einen Fehler gemacht.",
+          "english": "I think you've made a mistake there."
+        },
+        {
+          "german": "In der Werkstatt haben sie den Fehler sofort gefunden.",
+          "english": "In the workshop they found the fault immediately."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-032",
+      "german": "feiern",
+      "english": "to celebrate",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "feiert",
+        "preterite": "feierte",
+        "perfect": "hat gefeiert"
+      },
+      "phonetics": "FAI-ern",
+      "examples": [
+        {
+          "german": "Wir haben gestern Karls Geburtstag gefeiert.",
+          "english": "Yesterday we celebrated Karl's birthday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-033",
+      "german": "Feier",
+      "english": "celebration, party",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Feiern",
+      "phonetics": "FAI-er",
+      "examples": [
+        {
+          "german": "Es war eine schöne Feier.",
+          "english": "It was a lovely celebration."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-034",
+      "german": "Feierabend",
+      "english": "end of the working day",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Feierabende",
+      "phonetics": "FAI-er-ah-bent",
+      "examples": [
+        {
+          "german": "Einen schönen Feierabend.",
+          "english": "Have a nice evening (after work)."
+        },
+        {
+          "german": "Wann haben Sie Feierabend?",
+          "english": "When do you finish work?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-035",
+      "german": "Feiertag",
+      "english": "public holiday",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Feiertage",
+      "phonetics": "FAI-er-tahk",
+      "examples": [
+        {
+          "german": "Am Montag ist Feiertag.",
+          "english": "Monday is a public holiday."
+        },
+        {
+          "german": "Schöne Feiertage.",
+          "english": "Happy holidays."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-036",
+      "german": "Fenster",
+      "english": "window",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Fenster",
+      "phonetics": "FENS-ter",
+      "examples": [
+        {
+          "german": "Darf ich einen Moment das Fenster aufmachen?",
+          "english": "May I open the window for a moment?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-037",
+      "german": "Ferien",
+      "english": "holidays, vacation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ferien",
+      "phonetics": "FAY-ri-en",
+      "examples": [
+        {
+          "german": "Wir machen im Sommer drei Wochen Ferien.",
+          "english": "We're taking three weeks' holiday in the summer."
+        },
+        {
+          "german": "Endlich ist die Schule aus! Jetzt sind sechs Wochen Ferien.",
+          "english": "School's finally out! Now there are six weeks of holidays."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-038",
+      "german": "Fernbedienung",
+      "english": "remote control",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Fernbedienungen",
+      "phonetics": "FERN-be-dee-noong",
+      "examples": [
+        {
+          "german": "Hast du die Fernbedienung gesehen?",
+          "english": "Have you seen the remote control?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-039",
+      "german": "Fernsehen",
+      "english": "television (medium)",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "FERN-zay-en",
+      "examples": [
+        {
+          "german": "Was gibt es heute Abend im Fernsehen?",
+          "english": "What's on TV tonight?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-040",
+      "german": "Fernseher",
+      "english": "television set",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Fernseher",
+      "phonetics": "FERN-zay-er",
+      "examples": [
+        {
+          "german": "Der Fernseher ist schon wieder kaputt.",
+          "english": "The TV is broken again."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-041",
+      "german": "fertig",
+      "english": "ready, finished",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "FER-tikh",
+      "examples": [
+        {
+          "german": "Das Essen ist gleich fertig.",
+          "english": "Dinner is almost ready."
+        },
+        {
+          "german": "Wenn ich mit der Arbeit fertig bin, gehe ich nach Hause.",
+          "english": "When I've finished work, I'll go home."
+        },
+        {
+          "german": "Bist du fertig?",
+          "english": "Are you ready?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-042",
+      "german": "fest",
+      "english": "firm, solid; fixed; tightly",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fest",
+      "examples": [
+        {
+          "german": "Mein Kollege glaubt fest daran, dass er die neue Stelle bekommt.",
+          "english": "My colleague firmly believes he'll get the new job."
+        },
+        {
+          "german": "Als wir nach Hause kamen, haben die Kinder schon fest geschlafen.",
+          "english": "When we got home, the children were already fast asleep."
+        },
+        {
+          "german": "Für die nächste Familienfeier gibt es noch keinen festen Termin.",
+          "english": "There's no fixed date yet for the next family celebration."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-043",
+      "german": "Fest",
+      "english": "festival, celebration",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Feste",
+      "phonetics": "fest",
+      "examples": [
+        {
+          "german": "Wenn ich 18 werde, feiern wir ein großes Fest.",
+          "english": "When I turn 18, we'll have a big party."
+        },
+        {
+          "german": "Frohes Fest!",
+          "english": "Happy holidays!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-044",
+      "german": "Festplatte",
+      "english": "hard drive",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Festplatten",
+      "phonetics": "FEST-pla-te",
+      "examples": [
+        {
+          "german": "Mein Computer hat eine große Festplatte.",
+          "english": "My computer has a large hard drive."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-045",
+      "german": "festhalten",
+      "english": "to hold on to",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hält fest",
+        "preterite": "hielt fest",
+        "perfect": "hat festgehalten"
+      },
+      "phonetics": "FEST-hal-ten",
+      "examples": [
+        {
+          "german": "Halt dich gut fest.",
+          "english": "Hold on tight."
+        },
+        {
+          "german": "Halt die Flasche gut fest.",
+          "english": "Hold the bottle tight."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-f-046",
+      "german": "festlegen",
+      "english": "to fix, to determine",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "legt fest",
+        "preterite": "legte fest",
+        "perfect": "hat festgelegt"
+      },
+      "phonetics": "FEST-lay-gen",
+      "examples": [
+        {
+          "german": "Ich weiß noch nicht, ob ich das mache. Ich möchte mich noch nicht festlegen.",
+          "english": "I don't know yet whether I'll do it. I don't want to commit yet."
+        },
+        {
+          "german": "Habt ihr den Hochzeitstermin schon festgelegt?",
+          "english": "Have you already set the wedding date?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-f-047",
+      "german": "festnehmen",
+      "english": "to arrest",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nimmt fest",
+        "preterite": "nahm fest",
+        "perfect": "hat festgenommen"
+      },
+      "phonetics": "FEST-nay-men",
+      "examples": [
+        {
+          "german": "Die Polizei hat einen Mann festgenommen.",
+          "english": "The police arrested a man."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-f-048",
+      "german": "Festnetz",
+      "english": "landline",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "FEST-nets",
+      "examples": [
+        {
+          "german": "Hast du einen Festnetzanschluss?",
+          "english": "Do you have a landline connection?"
+        },
+        {
+          "german": "Für Anrufe ins Festnetz gibt es einen günstigen Tarif.",
+          "english": "There's a cheap rate for calls to landlines."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-049",
+      "german": "festsetzen",
+      "english": "to set, to fix (a date)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "setzt fest",
+        "preterite": "setzte fest",
+        "perfect": "hat festgesetzt"
+      },
+      "phonetics": "FEST-zet-sen",
+      "examples": [
+        {
+          "german": "Die Ausländerbehörde hat diesen Termin festgesetzt.",
+          "english": "The foreigners' office set this appointment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-f-050",
+      "german": "feststellen",
+      "english": "to determine, to find out",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stellt fest",
+        "preterite": "stellte fest",
+        "perfect": "hat festgestellt"
+      },
+      "phonetics": "FEST-shte-len",
+      "examples": [
+        {
+          "german": "Wir konnten den Absender des Briefes nicht feststellen.",
+          "english": "We couldn't determine the sender of the letter."
+        },
+        {
+          "german": "Der Arzt hat mich untersucht, konnte aber nichts feststellen.",
+          "english": "The doctor examined me but couldn't find anything."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-f-051",
+      "german": "fett",
+      "english": "fatty, greasy; bold",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fet",
+      "examples": [
+        {
+          "german": "Die Wurst ist mir zu fett.",
+          "english": "The sausage is too fatty for me."
+        },
+        {
+          "german": "Das ist aber ein fetter Kater!",
+          "english": "That's a fat tomcat!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-052",
+      "german": "Fett",
+      "english": "fat",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "fet",
+      "examples": [
+        {
+          "german": "Man soll nicht so viel Fett essen.",
+          "english": "You shouldn't eat so much fat."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-053",
+      "german": "feucht",
+      "english": "damp, moist",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "foykht",
+      "examples": [
+        {
+          "german": "Die Wäsche ist noch feucht.",
+          "english": "The laundry is still damp."
+        },
+        {
+          "german": "Es ist heute feucht draußen.",
+          "english": "It's humid outside today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-054",
+      "german": "Feuer",
+      "english": "fire; a light",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "FOY-er",
+      "examples": [
+        {
+          "german": "Der Schaden durch das Feuer war sehr groß.",
+          "english": "The damage from the fire was very great."
+        },
+        {
+          "german": "Haben Sie Feuer?",
+          "english": "Do you have a light?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-055",
+      "german": "Feuerzeug",
+      "english": "lighter",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Feuerzeuge",
+      "phonetics": "FOY-er-tsoyk",
+      "examples": [
+        {
+          "german": "Ist das Feuerzeug neu?",
+          "english": "Is the lighter new?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-056",
+      "german": "Feuerwehr",
+      "english": "fire brigade",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Feuerwehren",
+      "phonetics": "FOY-er-vayr",
+      "examples": [
+        {
+          "german": "Schnell! Rufen Sie die Feuerwehr! Die Nummer ist: 112.",
+          "english": "Quick! Call the fire brigade! The number is 112."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-057",
+      "german": "Figur",
+      "english": "figure",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Figuren",
+      "phonetics": "fi-GOOR",
+      "examples": [
+        {
+          "german": "Lars hat eine gute Figur.",
+          "english": "Lars has a good figure."
+        },
+        {
+          "german": "Bei diesem Spiel hat jeder Spieler vier Figuren.",
+          "english": "In this game each player has four pieces."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-058",
+      "german": "Film",
+      "english": "film, movie",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Filme",
+      "phonetics": "film",
+      "examples": [
+        {
+          "german": "Bis wann können Sie den Film entwickeln?",
+          "english": "By when can you develop the film?"
+        },
+        {
+          "german": "Den Film musst du dir unbedingt ansehen.",
+          "english": "You absolutely have to watch this film."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-059",
+      "german": "finanzieren",
+      "english": "to finance",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "finanziert",
+        "preterite": "finanzierte",
+        "perfect": "hat finanziert"
+      },
+      "phonetics": "fi-nan-TSEE-ren",
+      "examples": [
+        {
+          "german": "Ich weiß nicht, wie ich das Auto finanzieren soll.",
+          "english": "I don't know how I'm supposed to finance the car."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-060",
+      "german": "finanziell",
+      "english": "financial(ly)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fi-nan-TSYEL",
+      "examples": [
+        {
+          "german": "Finanziell geht es meinem Neffen jetzt besser.",
+          "english": "Financially my nephew is doing better now."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-061",
+      "german": "finden",
+      "english": "to find; to think",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "findet",
+        "preterite": "fand",
+        "perfect": "hat gefunden"
+      },
+      "phonetics": "FIN-den",
+      "examples": [
+        {
+          "german": "Mein Onkel hat eine gute Arbeit gefunden.",
+          "english": "My uncle found a good job."
+        },
+        {
+          "german": "Ich kann meinen Schlüssel nicht finden.",
+          "english": "I can't find my key."
+        },
+        {
+          "german": "Luigi finde ich sehr nett.",
+          "english": "I find Luigi very nice."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-062",
+      "german": "Finger",
+      "english": "finger",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Finger",
+      "phonetics": "FING-er",
+      "examples": [
+        {
+          "german": "Alessandro hat sich in den Finger geschnitten.",
+          "english": "Alessandro cut his finger."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-063",
+      "german": "Firma",
+      "english": "company, firm",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Firmen",
+      "phonetics": "FIR-ma",
+      "examples": [
+        {
+          "german": "Seit wann arbeiten Sie bei dieser Firma?",
+          "english": "How long have you been working at this company?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-064",
+      "german": "Fisch",
+      "english": "fish",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Fische",
+      "phonetics": "fish",
+      "examples": [
+        {
+          "german": "In diesem See gibt es kaum noch Fische.",
+          "english": "There are hardly any fish left in this lake."
+        },
+        {
+          "german": "Fisch esse ich lieber als Fleisch.",
+          "english": "I prefer fish to meat."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-065",
+      "german": "fit",
+      "english": "fit",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fit",
+      "examples": [
+        {
+          "german": "Ich halte mich durch Sport fit.",
+          "english": "I keep fit through sport."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-066",
+      "german": "Fitness",
+      "english": "fitness",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "FIT-nes",
+      "examples": [
+        {
+          "german": "Ich tue viel für meine Fitness.",
+          "english": "I do a lot for my fitness."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-067",
+      "german": "flach",
+      "english": "flat, shallow",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "flakh",
+      "examples": [
+        {
+          "german": "Für die Arbeit brauche ich flache Schuhe.",
+          "english": "For work I need flat shoes."
+        },
+        {
+          "german": "An dieser Stelle ist der See sehr flach.",
+          "english": "At this spot the lake is very shallow."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-068",
+      "german": "Fläche",
+      "english": "area, surface",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Flächen",
+      "phonetics": "FLE-khe",
+      "examples": [
+        {
+          "german": "Unsere Wohnung hat eine Wohnfläche von 100 m2.",
+          "english": "Our flat has a living area of 100 m²."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-069",
+      "german": "Flasche",
+      "english": "bottle",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Flaschen",
+      "phonetics": "FLA-she",
+      "examples": [
+        {
+          "german": "Wo kann man die leeren Flaschen zurückgeben?",
+          "english": "Where can I return the empty bottles?"
+        },
+        {
+          "german": "Eine Flasche Bier bitte.",
+          "english": "A bottle of beer, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-070",
+      "german": "Fleck",
+      "english": "stain, spot",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Flecken",
+      "phonetics": "flek",
+      "examples": [
+        {
+          "german": "Du hast einen Fleck auf der Bluse.",
+          "english": "You have a stain on your blouse."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-071",
+      "german": "Fleisch",
+      "english": "meat",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "flaish",
+      "examples": [
+        {
+          "german": "Fleisch mag ich nicht.",
+          "english": "I don't like meat."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-072",
+      "german": "fleißig",
+      "english": "hard-working, diligent",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "FLAI-sikh",
+      "examples": [
+        {
+          "german": "Pamela ist wirklich fleißig. Sie macht immer ihre Hausaufgaben.",
+          "english": "Pamela is really hard-working. She always does her homework."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-073",
+      "german": "flexibel",
+      "english": "flexible",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fle-KSEE-bel",
+      "examples": [
+        {
+          "german": "Meine Arbeitszeit ist flexibel.",
+          "english": "My working hours are flexible."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-074",
+      "german": "fliegen",
+      "english": "to fly",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fliegt",
+        "preterite": "flog",
+        "perfect": "ist geflogen"
+      },
+      "phonetics": "FLEE-gen",
+      "examples": [
+        {
+          "german": "Der Vogel ist auf einen Baum geflogen.",
+          "english": "The bird flew onto a tree."
+        },
+        {
+          "german": "Diese Maschine fliegt direkt nach New York.",
+          "english": "This plane flies directly to New York."
+        },
+        {
+          "german": "Ich bin nach Berlin geflogen.",
+          "english": "I flew to Berlin."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-075",
+      "german": "fliehen",
+      "english": "to flee",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "flieht",
+        "preterite": "floh",
+        "perfect": "ist geflohen"
+      },
+      "phonetics": "FLEE-en",
+      "examples": [
+        {
+          "german": "Der Einbrecher ist sofort geflohen.",
+          "english": "The burglar fled immediately."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-076",
+      "german": "Flucht",
+      "english": "escape, flight",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "flukht",
+      "examples": [
+        {
+          "german": "Der Einbrecher war schon auf der Flucht.",
+          "english": "The burglar was already on the run."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-077",
+      "german": "fließen",
+      "english": "to flow",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fließt",
+        "preterite": "floss",
+        "perfect": "ist geflossen"
+      },
+      "phonetics": "FLEE-sen",
+      "examples": [
+        {
+          "german": "Dieser Fluss fließt in die Nordsee.",
+          "english": "This river flows into the North Sea."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-078",
+      "german": "Flug",
+      "english": "flight",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Flüge",
+      "phonetics": "flook",
+      "examples": [
+        {
+          "german": "Ich habe den Flug für Sie gebucht.",
+          "english": "I've booked the flight for you."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-079",
+      "german": "Flughafen",
+      "english": "airport",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Flughäfen",
+      "phonetics": "FLOOK-hah-fen",
+      "examples": [
+        {
+          "german": "Der Flughafen liegt 30 km außerhalb.",
+          "english": "The airport is 30 km outside the city."
+        },
+        {
+          "german": "Kannst du mich zum Flughafen bringen?",
+          "english": "Can you take me to the airport?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-080",
+      "german": "Flugzeug",
+      "english": "aeroplane, plane",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Flugzeuge",
+      "phonetics": "FLOOK-tsoyk",
+      "examples": [
+        {
+          "german": "Das Flugzeug ist gerade gelandet.",
+          "english": "The plane has just landed."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-081",
+      "german": "Flur",
+      "english": "hallway, corridor",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Flure",
+      "phonetics": "floor",
+      "examples": [
+        {
+          "german": "Warten Sie bitte auf dem Flur.",
+          "english": "Please wait in the hallway."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-082",
+      "german": "Fluss",
+      "english": "river",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Flüsse",
+      "phonetics": "floos",
+      "examples": [
+        {
+          "german": "Wie heißt dieser Fluss?",
+          "english": "What's this river called?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-083",
+      "german": "Flüssigkeit",
+      "english": "liquid, fluid",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Flüssigkeiten",
+      "phonetics": "FLÜ-sikh-kait",
+      "examples": [
+        {
+          "german": "Dieses Medikament muss man mit viel Flüssigkeit einnehmen.",
+          "english": "You have to take this medicine with a lot of liquid."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-084",
+      "german": "folgen",
+      "english": "to follow",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "folgt",
+        "preterite": "folgte",
+        "perfect": "ist gefolgt"
+      },
+      "phonetics": "FOL-gen",
+      "examples": [
+        {
+          "german": "Es folgen die Nachrichten.",
+          "english": "The news follows."
+        },
+        {
+          "german": "Folgen Sie der Reiseleiterin.",
+          "english": "Follow the tour guide."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-085",
+      "german": "Folge",
+      "english": "consequence; episode",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Folgen",
+      "phonetics": "FOL-ge",
+      "examples": [
+        {
+          "german": "Wenn Sie weiter so spät kommen, hat das Folgen.",
+          "english": "If you keep coming this late, it will have consequences."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-086",
+      "german": "folgend",
+      "english": "following",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "FOL-gent",
+      "examples": [
+        {
+          "german": "Mehr Informationen auf den folgenden Seiten.",
+          "english": "More information on the following pages."
+        },
+        {
+          "german": "Sie müssen folgende Schulbücher kaufen.",
+          "english": "You have to buy the following school books."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-087",
+      "german": "fordern",
+      "english": "to demand",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fordert",
+        "preterite": "forderte",
+        "perfect": "hat gefordert"
+      },
+      "phonetics": "FOR-dern",
+      "examples": [
+        {
+          "german": "Alles wird teurer. Wir fordern deshalb von unserer Firma mehr Lohn.",
+          "english": "Everything's getting more expensive. That's why we're demanding higher pay from our company."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-088",
+      "german": "Forderung",
+      "english": "demand",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Forderungen",
+      "phonetics": "FOR-de-roong",
+      "examples": [
+        {
+          "german": "Die Forderung ist 10 % mehr Lohn.",
+          "english": "The demand is 10% more pay."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-089",
+      "german": "fördern",
+      "english": "to promote, to support",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fördert",
+        "preterite": "förderte",
+        "perfect": "hat gefördert"
+      },
+      "phonetics": "FÖR-dern",
+      "examples": [
+        {
+          "german": "Das BAMF fördert diesen Kurs.",
+          "english": "The BAMF funds this course."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-090",
+      "german": "Förderung",
+      "english": "support, funding",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Förderungen",
+      "phonetics": "FÖR-de-roong",
+      "examples": [
+        {
+          "german": "Für das Projekt bekommen wir eine Förderung von der Stadt.",
+          "english": "We're getting funding from the city for the project."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-091",
+      "german": "Form",
+      "english": "shape, form",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Formen",
+      "phonetics": "form",
+      "examples": [
+        {
+          "german": "Diese Schuhe haben eine schöne Form.",
+          "english": "These shoes have a nice shape."
+        },
+        {
+          "german": "Ich möchte für den Geburtstag einen Kuchen backen. Kannst du mir eine Backform leihen?",
+          "english": "I want to bake a cake for the birthday. Can you lend me a baking tin?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-092",
+      "german": "Formular",
+      "english": "form",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Formulare",
+      "phonetics": "for-mu-LAR",
+      "examples": [
+        {
+          "german": "Füllen Sie bitte dieses Formular aus.",
+          "english": "Please fill in this form."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-093",
+      "german": "Fortbildung",
+      "english": "further training",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Fortbildungen",
+      "phonetics": "FORT-bil-doong",
+      "examples": [
+        {
+          "german": "Ich möchte nächstes Jahr in meinem Beruf eine Fortbildung machen.",
+          "english": "Next year I'd like to do some further training in my profession."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-094",
+      "german": "Fortschritt",
+      "english": "progress",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Fortschritte",
+      "phonetics": "FORT-shrit",
+      "examples": [
+        {
+          "german": "Ihre Kinder haben im Deutschen große Fortschritte gemacht.",
+          "english": "Your children have made great progress in German."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-095",
+      "german": "fortsetzen",
+      "english": "to continue",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "setzt fort",
+        "preterite": "setzte fort",
+        "perfect": "hat fortgesetzt"
+      },
+      "phonetics": "FORT-zet-sen",
+      "examples": [
+        {
+          "german": "Wir setzen die Behandlung am nächsten Donnerstag um 11 Uhr fort.",
+          "english": "We'll continue the treatment next Thursday at 11 a.m."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-f-096",
+      "german": "Fortsetzung",
+      "english": "continuation, sequel",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Fortsetzungen",
+      "phonetics": "FORT-zet-soong",
+      "examples": [
+        {
+          "german": "Fortsetzung folgt.",
+          "english": "To be continued."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-097",
+      "german": "fotografieren",
+      "english": "to photograph",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fotografiert",
+        "preterite": "fotografierte",
+        "perfect": "hat fotografiert"
+      },
+      "phonetics": "fo-to-gra-FEE-ren",
+      "examples": [
+        {
+          "german": "Ich fotografiere gern.",
+          "english": "I like taking photos."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-098",
+      "german": "Foto",
+      "english": "photo",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Fotos",
+      "phonetics": "FOH-to",
+      "examples": [
+        {
+          "german": "Können Sie dieses Foto vergrößern?",
+          "english": "Can you enlarge this photo?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-099",
+      "german": "Fotoapparat",
+      "english": "camera",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Fotoapparate",
+      "phonetics": "FOH-to-a-pa-raht",
+      "examples": [
+        {
+          "german": "Ich möchte mir einen Fotoapparat kaufen.",
+          "english": "I'd like to buy a camera."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-100",
+      "german": "Fotografie",
+      "english": "photography; photograph",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Fotografien",
+      "phonetics": "fo-to-gra-FEE",
+      "examples": [
+        {
+          "german": "Ich interessiere mich für Fotografie.",
+          "english": "I'm interested in photography."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-101",
+      "german": "Frage",
+      "english": "question",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Fragen",
+      "phonetics": "FRAH-ge",
+      "examples": [
+        {
+          "german": "Ich habe Ihre Frage leider nicht verstanden.",
+          "english": "I'm afraid I didn't understand your question."
+        },
+        {
+          "german": "Das kommt gar nicht infrage!",
+          "english": "That's completely out of the question!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-102",
+      "german": "Frau",
+      "english": "woman; wife; Mrs",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Frauen",
+      "phonetics": "frow",
+      "examples": [
+        {
+          "german": "In meinem Deutschkurs sind mehr Frauen als Männer.",
+          "english": "There are more women than men in my German course."
+        },
+        {
+          "german": "Ist Ihre Frau berufstätig?",
+          "english": "Is your wife employed?"
+        },
+        {
+          "german": "Guten Tag, Frau Müller!",
+          "english": "Good day, Mrs Müller!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-103",
+      "german": "frech",
+      "english": "cheeky, impudent",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "frekh",
+      "examples": [
+        {
+          "german": "Du darfst in der Schule nicht so frech sein.",
+          "english": "You mustn't be so cheeky at school."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-104",
+      "german": "frei",
+      "english": "free; vacant",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "frai",
+      "examples": [
+        {
+          "german": "Ist dieser Platz noch frei?",
+          "english": "Is this seat still free?"
+        },
+        {
+          "german": "Morgen haben wir frei.",
+          "english": "We're off tomorrow."
+        },
+        {
+          "german": "Eintritt frei.",
+          "english": "Admission free."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-105",
+      "german": "Freiheit",
+      "english": "freedom",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "FRAI-hait",
+      "examples": [
+        {
+          "german": "Wir alle wünschen uns ein Leben in Freiheit.",
+          "english": "We all wish for a life in freedom."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-106",
+      "german": "Freizeit",
+      "english": "free time, leisure",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "FRAI-tsait",
+      "examples": [
+        {
+          "german": "In meiner Freizeit höre ich gern Musik.",
+          "english": "In my free time I like listening to music."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-107",
+      "german": "freiwillig",
+      "english": "voluntary, voluntarily",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "FRAI-vi-likh",
+      "examples": [
+        {
+          "german": "Manchmal bleibe ich freiwillig länger im Büro.",
+          "english": "Sometimes I voluntarily stay longer at the office."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-108",
+      "german": "fremd",
+      "english": "foreign, strange",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fremt",
+      "examples": [
+        {
+          "german": "Ich reise gern in fremde Länder.",
+          "english": "I like travelling to foreign countries."
+        },
+        {
+          "german": "Ich bin fremd hier.",
+          "english": "I'm a stranger here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-109",
+      "german": "Fremdsprache",
+      "english": "foreign language",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Fremdsprachen",
+      "phonetics": "FREMT-shprah-khe",
+      "examples": [
+        {
+          "german": "Wie viele Fremdsprachen kannst du?",
+          "english": "How many foreign languages do you know?"
+        },
+        {
+          "german": "Für diese Stelle braucht man gute Fremdsprachenkenntnisse.",
+          "english": "For this job you need good foreign-language skills."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-110",
+      "german": "fressen",
+      "english": "to eat (of animals)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "frisst",
+        "preterite": "fraß",
+        "perfect": "hat gefressen"
+      },
+      "phonetics": "FRE-sen",
+      "examples": [
+        {
+          "german": "Hat der Hund schon etwas zu fressen bekommen?",
+          "english": "Has the dog been given something to eat yet?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-111",
+      "german": "sich freuen",
+      "english": "to be pleased, to look forward",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "freut sich",
+        "preterite": "freute sich",
+        "perfect": "hat sich gefreut"
+      },
+      "phonetics": "zikh FROY-en",
+      "examples": [
+        {
+          "german": "Es freut mich, dass alles so gut geklappt hat.",
+          "english": "I'm glad that everything worked out so well."
+        },
+        {
+          "german": "Ich habe mich über Ihr Geschenk sehr gefreut.",
+          "english": "I was very pleased about your present."
+        },
+        {
+          "german": "Ich freue mich schon auf meinen nächsten Urlaub.",
+          "english": "I'm already looking forward to my next holiday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-f-112",
+      "german": "Freude",
+      "english": "joy, pleasure",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "FROY-de",
+      "examples": [
+        {
+          "german": "Diese Arbeit macht mir viel Freude.",
+          "english": "This work gives me a lot of pleasure."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-113",
+      "german": "Freund",
+      "english": "friend; boyfriend",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Freunde",
+      "phonetics": "froynt",
+      "examples": [
+        {
+          "german": "Ich sehe meine Freunde nur am Wochenende.",
+          "english": "I only see my friends at the weekend."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-114",
+      "german": "freundlich",
+      "english": "friendly, kind",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "FROYNT-likh",
+      "examples": [
+        {
+          "german": "Er hat uns sehr freundlich begrüßt.",
+          "english": "He greeted us very kindly."
+        },
+        {
+          "german": "Der Mann ist sehr freundlich zu mir.",
+          "english": "The man is very friendly to me."
+        },
+        {
+          "german": "Mit freundlichen Grüßen",
+          "english": "Kind regards"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-115",
+      "german": "Freundschaft",
+      "english": "friendship",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Freundschaften",
+      "phonetics": "FROYNT-shaft",
+      "examples": [
+        {
+          "german": "Deine Freundschaft ist mir sehr wichtig.",
+          "english": "Your friendship is very important to me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-116",
+      "german": "frieren",
+      "english": "to be cold, to freeze",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "friert",
+        "preterite": "fror",
+        "perfect": "hat gefroren"
+      },
+      "phonetics": "FREE-ren",
+      "examples": [
+        {
+          "german": "Wenn Sie frieren, mache ich das Fenster wieder zu.",
+          "english": "If you're cold, I'll close the window again."
+        },
+        {
+          "german": "Heute Nacht hat es gefroren.",
+          "english": "It froze last night."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-117",
+      "german": "frisch",
+      "english": "fresh",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "frish",
+      "examples": [
+        {
+          "german": "Das Brot ist noch ganz frisch.",
+          "english": "The bread is still quite fresh."
+        },
+        {
+          "german": "Die Handtücher sind frisch gewaschen.",
+          "english": "The towels are freshly washed."
+        },
+        {
+          "german": "Ich muss mal an die frische Luft.",
+          "english": "I need some fresh air."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-118",
+      "german": "Frist",
+      "english": "deadline, time limit",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Fristen",
+      "phonetics": "frist",
+      "examples": [
+        {
+          "german": "Die Frist ist abgelaufen.",
+          "english": "The deadline has passed."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-119",
+      "german": "befristet",
+      "english": "fixed-term, limited (in time)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-FRIS-tet",
+      "examples": [
+        {
+          "german": "Ihre Aufenthaltserlaubnis ist befristet.",
+          "english": "Your residence permit is temporary."
+        },
+        {
+          "german": "Die Arbeitserlaubnis ist unbefristet.",
+          "english": "The work permit is unlimited."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-120",
+      "german": "froh",
+      "english": "glad, happy",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "froh",
+      "examples": [
+        {
+          "german": "Ich bin froh, dass alles so gut geklappt hat.",
+          "english": "I'm glad that everything worked out so well."
+        },
+        {
+          "german": "Frohes Fest!",
+          "english": "Happy holidays!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-121",
+      "german": "Frucht",
+      "english": "fruit",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Früchte",
+      "phonetics": "frukht",
+      "examples": [
+        {
+          "german": "Welche Früchte kann man essen?",
+          "english": "Which fruits can you eat?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-122",
+      "german": "früh",
+      "english": "early",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "frü",
+      "examples": [
+        {
+          "german": "Hier ist schon am frühen Morgen starker Verkehr.",
+          "english": "There's already heavy traffic here early in the morning."
+        },
+        {
+          "german": "Mein Vater arbeitet von früh bis spät.",
+          "english": "My father works from early till late."
+        },
+        {
+          "german": "Ich bin heute sehr früh aufgestanden.",
+          "english": "I got up very early today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-123",
+      "german": "früher",
+      "english": "earlier; formerly",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "FRÜ-er",
+      "examples": [
+        {
+          "german": "Früher habe ich in Berlin gewohnt.",
+          "english": "I used to live in Berlin."
+        },
+        {
+          "german": "Wir nehmen den früheren Zug.",
+          "english": "We'll take the earlier train."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-f-124",
+      "german": "frühstücken",
+      "english": "to have breakfast",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "frühstückt",
+        "preterite": "frühstückte",
+        "perfect": "hat gefrühstückt"
+      },
+      "phonetics": "FRÜ-shtü-ken",
+      "examples": [
+        {
+          "german": "Haben Sie schon gefrühstückt?",
+          "english": "Have you had breakfast yet?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-125",
+      "german": "Frühstück",
+      "english": "breakfast",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "FRÜ-shtük",
+      "examples": [
+        {
+          "german": "Wir sitzen gerade beim Frühstück.",
+          "english": "We're just having breakfast."
+        },
+        {
+          "german": "Sollen wir Ihnen das Frühstück aufs Zimmer bringen?",
+          "english": "Shall we bring your breakfast to your room?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-126",
+      "german": "fühlen",
+      "english": "to feel",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fühlt",
+        "preterite": "fühlte",
+        "perfect": "hat gefühlt"
+      },
+      "phonetics": "FÜ-len",
+      "examples": [
+        {
+          "german": "Wie fühlen Sie sich?",
+          "english": "How do you feel?"
+        },
+        {
+          "german": "Fühl mal, ob das Wasser nicht zu heiß ist.",
+          "english": "Feel whether the water isn't too hot."
+        },
+        {
+          "german": "Ich fühle mich wohl hier.",
+          "english": "I feel comfortable here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-127",
+      "german": "führen",
+      "english": "to lead, to run; to guide",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "führt",
+        "preterite": "führte",
+        "perfect": "hat geführt"
+      },
+      "phonetics": "FÜ-ren",
+      "examples": [
+        {
+          "german": "Der Meister führt uns durch den Betrieb.",
+          "english": "The foreman shows us around the factory."
+        },
+        {
+          "german": "Frau Meyer führt den Betrieb schon seit zehn Jahren.",
+          "english": "Mrs Meyer has run the business for ten years."
+        },
+        {
+          "german": "Die Straße führt direkt zum Bahnhof.",
+          "english": "The road leads straight to the station."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-128",
+      "german": "Führerschein",
+      "english": "driving licence",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Führerscheine",
+      "phonetics": "FÜ-rer-shain",
+      "examples": [
+        {
+          "german": "Mein Bruder hat erst vor einem halben Jahr den Führerschein gemacht.",
+          "english": "My brother only got his driving licence six months ago."
+        },
+        {
+          "german": "Meine Frau hat keinen Führerschein.",
+          "english": "My wife doesn't have a driving licence."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-129",
+      "german": "Führung",
+      "english": "guided tour; lead",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Führungen",
+      "phonetics": "FÜ-roong",
+      "examples": [
+        {
+          "german": "Die nächste Führung beginnt um 15 Uhr.",
+          "english": "The next guided tour starts at 3 p.m."
+        },
+        {
+          "german": "Bayern München liegt in Führung.",
+          "english": "Bayern Munich is in the lead."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-130",
+      "german": "Fundbüro",
+      "english": "lost-property office",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Fundbüros",
+      "phonetics": "FOONT-bü-roh",
+      "examples": [
+        {
+          "german": "Sie haben Ihren Schirm verloren. Da fragen Sie am besten im Fundbüro.",
+          "english": "You've lost your umbrella. Best to ask at the lost-property office."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-131",
+      "german": "funktionieren",
+      "english": "to work, to function",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "funktioniert",
+        "preterite": "funktionierte",
+        "perfect": "hat funktioniert"
+      },
+      "phonetics": "foonk-tsyo-NEE-ren",
+      "examples": [
+        {
+          "german": "Können Sie mir bitte mal zeigen, wie der Automat funktioniert?",
+          "english": "Can you please show me how the machine works?"
+        },
+        {
+          "german": "Unsere Ehe funktioniert nicht mehr.",
+          "english": "Our marriage isn't working anymore."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-132",
+      "german": "für",
+      "english": "for",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "für",
+      "examples": [
+        {
+          "german": "Ist Post für mich da?",
+          "english": "Is there any post for me?"
+        },
+        {
+          "german": "Ich habe die Schlüssel für meine Wohnung verloren.",
+          "english": "I've lost the keys to my flat."
+        },
+        {
+          "german": "Gibt es hier einen Sportverein für Jugendliche?",
+          "english": "Is there a sports club for young people here?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-f-133",
+      "german": "furchtbar",
+      "english": "terrible, terribly",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "FOORKHT-bar",
+      "examples": [
+        {
+          "german": "Ich hatte mein Geld vergessen. Das war mir furchtbar unangenehm.",
+          "english": "I'd forgotten my money. That was terribly embarrassing for me."
+        },
+        {
+          "german": "Dennis hat furchtbare Schmerzen.",
+          "english": "Dennis is in terrible pain."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-134",
+      "german": "Fuß",
+      "english": "foot",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Füße",
+      "phonetics": "foos",
+      "examples": [
+        {
+          "german": "Thomas hat sich den linken Fuß gebrochen.",
+          "english": "Thomas broke his left foot."
+        },
+        {
+          "german": "Sind Sie zu Fuß gekommen?",
+          "english": "Did you come on foot?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-135",
+      "german": "Fußball",
+      "english": "football, soccer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Fußbälle",
+      "phonetics": "FOOS-bal",
+      "examples": [
+        {
+          "german": "Hans wünscht sich zu Weihnachten einen neuen Fußball.",
+          "english": "Hans wants a new football for Christmas."
+        },
+        {
+          "german": "Spielt ihr gerne Fußball?",
+          "english": "Do you like playing football?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-136",
+      "german": "Fußgänger",
+      "english": "pedestrian",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Fußgänger",
+      "phonetics": "FOOS-geng-er",
+      "examples": [
+        {
+          "german": "Dieser Weg ist nur für Fußgänger.",
+          "english": "This path is for pedestrians only."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-137",
+      "german": "Februar",
+      "english": "February",
+      "phonetics": "FAY-broo-ar",
+      "examples": [
+        {
+          "german": "Mein Geburtstag ist im Februar.",
+          "english": "My birthday is in February."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-138",
+      "german": "Freitag",
+      "english": "Friday",
+      "phonetics": "FRAI-tahk",
+      "examples": [
+        {
+          "german": "Am Freitag gehe ich früher nach Hause.",
+          "english": "On Friday I go home earlier."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Freitage",
+      "tags": [
+        "common",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-139",
+      "german": "Frühling",
+      "english": "spring (season)",
+      "phonetics": "FRÜ-ling",
+      "examples": [
+        {
+          "german": "Im Frühling blühen die Blumen.",
+          "english": "In spring the flowers bloom."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Frühlinge",
+      "tags": [
+        "common",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-140",
+      "german": "Frankreich",
+      "english": "France",
+      "phonetics": "FRANK-raikh",
+      "examples": [
+        {
+          "german": "Paris liegt in Frankreich.",
+          "english": "Paris is in France."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-141",
+      "german": "Französisch",
+      "english": "French (language)",
+      "phonetics": "fran-TSÖ-zish",
+      "examples": [
+        {
+          "german": "Sie spricht fließend Französisch.",
+          "english": "She speaks fluent French."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-142",
+      "german": "Fahrt",
+      "english": "trip, journey, ride",
+      "phonetics": "fart",
+      "examples": [
+        {
+          "german": "Die Fahrt nach Berlin dauert vier Stunden.",
+          "english": "The trip to Berlin takes four hours."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Fahrten",
+      "tags": [
+        "common",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-143",
+      "german": "Feld",
+      "english": "field",
+      "phonetics": "felt",
+      "examples": [
+        {
+          "german": "Auf dem Feld wächst Getreide.",
+          "english": "Grain grows in the field."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Felder",
+      "tags": [
+        "common",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-144",
+      "german": "Feind",
+      "english": "enemy",
+      "phonetics": "faint",
+      "examples": [
+        {
+          "german": "Er hat keine Feinde.",
+          "english": "He has no enemies."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Feinde",
+      "tags": [
+        "common",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-145",
+      "german": "Frost",
+      "english": "frost",
+      "phonetics": "frost",
+      "examples": [
+        {
+          "german": "Heute Nacht gibt es Frost.",
+          "english": "Tonight there will be frost."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-146",
+      "german": "Fahne",
+      "english": "flag",
+      "phonetics": "FAH-ne",
+      "examples": [
+        {
+          "german": "Vor dem Rathaus weht eine Fahne.",
+          "english": "A flag is flying in front of the town hall."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Fahnen",
+      "tags": [
+        "common",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-147",
+      "german": "Frieden",
+      "english": "peace",
+      "phonetics": "FREE-den",
+      "examples": [
+        {
+          "german": "Alle Menschen wünschen sich Frieden.",
+          "english": "All people wish for peace."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-148",
+      "german": "Freundin",
+      "english": "friend (female); girlfriend",
+      "phonetics": "FROYN-din",
+      "examples": [
+        {
+          "german": "Meine Freundin kommt aus Polen.",
+          "english": "My friend comes from Poland."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Freundinnen",
+      "tags": [
+        "common",
+        "letter-f",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-f-149",
+      "german": "fürchten",
+      "english": "to fear, to be afraid of",
+      "phonetics": "FÜRKH-ten",
+      "examples": [
+        {
+          "german": "Ich fürchte, wir kommen zu spät.",
+          "english": "I’m afraid we’ll be too late."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fürchtet",
+        "preterite": "fürchtete",
+        "perfect": "hat gefürchtet"
+      },
+      "tags": [
+        "common",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-150",
+      "german": "fassen",
+      "english": "to grasp, to take hold of",
+      "phonetics": "FA-sen",
+      "examples": [
+        {
+          "german": "Fass bitte nicht an die heiße Herdplatte!",
+          "english": "Please don’t touch the hot hotplate!"
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fasst",
+        "preterite": "fasste",
+        "perfect": "hat gefasst"
+      },
+      "tags": [
+        "common",
+        "letter-f",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-f-151",
+      "german": "falsch",
+      "english": "wrong, false",
+      "phonetics": "falsh",
+      "examples": [
+        {
+          "german": "Diese Antwort ist leider falsch.",
+          "english": "This answer is unfortunately wrong."
+        },
+        {
+          "german": "Du hast die falsche Nummer gewählt.",
+          "english": "You dialled the wrong number."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-152",
+      "german": "fünf",
+      "english": "five",
+      "phonetics": "fünf",
+      "examples": [
+        {
+          "german": "Ich habe fünf Euro dabei.",
+          "english": "I have five euros on me."
+        }
+      ],
+      "partOfSpeech": "number",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-f",
+        "number"
+      ]
+    },
+    {
+      "id": "de-f-153",
+      "german": "fünfzig",
+      "english": "fifty",
+      "phonetics": "FÜNF-tsikh",
+      "examples": [
+        {
+          "german": "Meine Mutter wird fünfzig.",
+          "english": "My mother is turning fifty."
+        }
+      ],
+      "partOfSpeech": "number",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-f",
+        "number"
+      ]
+    },
+    {
+      "id": "de-f-154",
+      "german": "fröhlich",
+      "english": "cheerful, happy",
+      "phonetics": "FRÖ-likh",
+      "examples": [
+        {
+          "german": "Die Kinder sind fröhlich und lachen viel.",
+          "english": "The children are cheerful and laugh a lot."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-155",
+      "german": "fein",
+      "english": "fine, delicate",
+      "phonetics": "fain",
+      "examples": [
+        {
+          "german": "Der Stoff fühlt sich sehr fein an.",
+          "english": "The fabric feels very fine."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-f",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-f-156",
+      "german": "fließend",
+      "english": "fluent(ly)",
+      "phonetics": "FLEE-sent",
+      "examples": [
+        {
+          "german": "Er spricht fließend Deutsch.",
+          "english": "He speaks fluent German."
+        }
+      ],
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-f",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-f-157",
+      "german": "fantastisch",
+      "english": "fantastic",
+      "phonetics": "fan-TAS-tish",
+      "examples": [
+        {
+          "german": "Das Konzert war fantastisch!",
+          "english": "The concert was fantastic!"
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-f",
+        "adjective"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent F-words added beyond the official DTZ list (Februar, Freitag, falsch, fünf, …)."
+  ]
+}
