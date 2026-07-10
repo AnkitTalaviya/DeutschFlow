@@ -1,0 +1,4461 @@
+{
+  "topicId": "german-words-e",
+  "topicTitle": "German Words: E",
+  "theme": "German Words: E",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with E — the DTZ word list plus common everyday E-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-e-001",
+      "german": "eben",
+      "english": "flat; just now; simply",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AY-ben",
+      "examples": [
+        {
+          "german": "Ich bin eben erst angekommen.",
+          "english": "I've only just arrived."
+        },
+        {
+          "german": "Ich gebe auf. Ich habe eben kein Glück!",
+          "english": "I give up. I just have no luck!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-e-002",
+      "german": "ebenfalls",
+      "english": "likewise, too",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AY-ben-fals",
+      "examples": [
+        {
+          "german": "Ich wünsche Ihnen ein schönes Wochenende. – Danke, ebenfalls.",
+          "english": "I wish you a nice weekend. – Thanks, you too."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-e-003",
+      "german": "ebenso",
+      "english": "just as, equally",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AY-ben-zo",
+      "examples": [
+        {
+          "german": "Schöne Feiertage. – Danke, ebenso.",
+          "english": "Happy holidays. – Thanks, you too."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-e-004",
+      "german": "echt",
+      "english": "genuine, real; really",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ekht",
+      "examples": [
+        {
+          "german": "Ich träume von einem echten Perserteppich.",
+          "english": "I dream of a real Persian carpet."
+        },
+        {
+          "german": "Der Film war echt gut.",
+          "english": "The film was really good."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-005",
+      "german": "ec-Karte",
+      "english": "debit card (EC card)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "ec-Karten",
+      "phonetics": "AY-tsay-kar-te",
+      "examples": [
+        {
+          "german": "Bezahlen Sie bar? Sie können auch mit der ec-Karte zahlen.",
+          "english": "Are you paying cash? You can also pay by debit card."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-006",
+      "german": "Ecke",
+      "english": "corner",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ecken",
+      "phonetics": "E-ke",
+      "examples": [
+        {
+          "german": "Das Regal stellen wir hier in die Ecke.",
+          "english": "We'll put the shelf here in the corner."
+        },
+        {
+          "german": "Das bekommen Sie in der Drogerie an der Ecke.",
+          "english": "You can get that at the drugstore on the corner."
+        },
+        {
+          "german": "Wo ist die Apotheke? Gleich um die Ecke.",
+          "english": "Where's the pharmacy? Just around the corner."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-007",
+      "german": "egal",
+      "english": "all the same, no matter",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "e-GAHL",
+      "examples": [
+        {
+          "german": "Es ist mir ganz egal, was die Leute denken.",
+          "english": "I don't care at all what people think."
+        },
+        {
+          "german": "Egal, wie das Wetter ist, ich gehe schwimmen.",
+          "english": "No matter what the weather is, I'm going swimming."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-008",
+      "german": "Ehe",
+      "english": "marriage",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ehen",
+      "phonetics": "AY-e",
+      "examples": [
+        {
+          "german": "Sie hat zwei Kinder aus erster Ehe.",
+          "english": "She has two children from her first marriage."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-009",
+      "german": "Ehefrau",
+      "english": "wife",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ehefrauen",
+      "phonetics": "AY-e-frow",
+      "examples": [
+        {
+          "german": "Wie heißt Ihre Ehefrau mit Vornamen?",
+          "english": "What's your wife's first name?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-010",
+      "german": "Ehemann",
+      "english": "husband",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ehemänner",
+      "phonetics": "AY-e-man",
+      "examples": [
+        {
+          "german": "Mein Ehemann kocht sehr gern.",
+          "english": "My husband loves cooking."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-011",
+      "german": "Ehegatte",
+      "english": "spouse (male)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ehegatten",
+      "phonetics": "AY-e-ga-te",
+      "examples": [
+        {
+          "german": "Für Ehegatten gibt es eine Ermäßigung.",
+          "english": "Spouses get a discount."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-012",
+      "german": "Ehegattin",
+      "english": "spouse (female)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ehegattinnen",
+      "phonetics": "AY-e-ga-tin",
+      "examples": [
+        {
+          "german": "Auch die Ehegattin ist mitversichert.",
+          "english": "The spouse is also covered by the insurance."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-013",
+      "german": "Ehepaar",
+      "english": "married couple",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Ehepaare",
+      "phonetics": "AY-e-par",
+      "examples": [
+        {
+          "german": "Das Ehepaar unter uns hat zwei Kinder.",
+          "english": "The married couple below us has two children."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-014",
+      "german": "eher",
+      "english": "rather; sooner",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AY-er",
+      "examples": [
+        {
+          "german": "Ich stehe meist eher auf als mein Mann.",
+          "english": "I usually get up earlier than my husband."
+        },
+        {
+          "german": "Michael sieht gerne Serien, ich mag eher Krimis.",
+          "english": "Michael likes watching series; I prefer crime shows."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-e-015",
+      "german": "Ehre",
+      "english": "honour",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "AY-re",
+      "examples": [
+        {
+          "german": "Es ist eine große Ehre für mich, Sie hier zu begrüßen.",
+          "english": "It's a great honour for me to welcome you here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-016",
+      "german": "Ei",
+      "english": "egg",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Eier",
+      "phonetics": "ai",
+      "examples": [
+        {
+          "german": "Möchtest du zum Frühstück ein Ei?",
+          "english": "Would you like an egg for breakfast?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-017",
+      "german": "eigen-",
+      "english": "own",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AI-gen",
+      "examples": [
+        {
+          "german": "Fast jedes Kind hat ein eigenes Zimmer.",
+          "english": "Almost every child has their own room."
+        },
+        {
+          "german": "Manche Leute haben keine eigene Meinung.",
+          "english": "Some people have no opinion of their own."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-018",
+      "german": "eigentlich",
+      "english": "actually, in fact",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AI-gent-likh",
+      "examples": [
+        {
+          "german": "Wir wollten eigentlich Freunde besuchen, aber dann sind wir doch zu Hause geblieben.",
+          "english": "We actually wanted to visit friends, but then we stayed home after all."
+        },
+        {
+          "german": "Die Sängerin nennt sich Arabella. Aber eigentlich heißt sie Uschi Müller.",
+          "english": "The singer calls herself Arabella, but her real name is Uschi Müller."
+        },
+        {
+          "german": "Was willst du eigentlich von mir?",
+          "english": "What do you actually want from me?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-e-019",
+      "german": "sich eignen",
+      "english": "to be suitable",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "eignet",
+        "preterite": "eignete",
+        "perfect": "hat geeignet"
+      },
+      "phonetics": "zikh AIG-nen",
+      "examples": [
+        {
+          "german": "Dieses Hotel eignet sich besonders für Familien mit Kindern.",
+          "english": "This hotel is especially suitable for families with children."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-e-020",
+      "german": "Eile",
+      "english": "hurry, haste",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "AI-le",
+      "examples": [
+        {
+          "german": "Ich bin sehr in Eile",
+          "english": "I'm in a great hurry."
+        },
+        {
+          "german": "Das hat keine Eile.",
+          "english": "There's no rush."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-021",
+      "german": "eilig",
+      "english": "urgent; in a hurry",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AI-likh",
+      "examples": [
+        {
+          "german": "Hast du es eilig?",
+          "english": "Are you in a hurry?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-022",
+      "german": "ein-",
+      "english": "a, an; one",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ain",
+      "examples": [
+        {
+          "german": "Ich nehme ein Bier. Willst du auch eins?",
+          "english": "I'll have a beer. Do you want one too?"
+        },
+        {
+          "german": "Ist hier einer, der Spanisch kann?",
+          "english": "Is there anyone here who speaks Spanish?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e"
+      ]
+    },
+    {
+      "id": "de-e-023",
+      "german": "Einbahnstraße",
+      "english": "one-way street",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Einbahnstraßen",
+      "phonetics": "AIN-bahn-shtrah-se",
+      "examples": [
+        {
+          "german": "Die Goethestraße ist jetzt eine Einbahnstraße.",
+          "english": "Goethestraße is now a one-way street."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-024",
+      "german": "einbrechen",
+      "english": "to break in (burgle)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bricht ein",
+        "preterite": "brach ein",
+        "perfect": "ist eingebrochen"
+      },
+      "phonetics": "AIN-bre-khen",
+      "examples": [
+        {
+          "german": "Jemand ist in unsere Wohnung eingebrochen.",
+          "english": "Someone broke into our flat."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-e-025",
+      "german": "Einbrecher",
+      "english": "burglar",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Einbrecher",
+      "phonetics": "AIN-bre-kher",
+      "examples": [
+        {
+          "german": "Die Einbrecher haben nichts gestohlen.",
+          "english": "The burglars didn't steal anything."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-026",
+      "german": "Einbruch",
+      "english": "burglary, break-in",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Einbrüche",
+      "phonetics": "AIN-brookh",
+      "examples": [
+        {
+          "german": "In der Urlaubszeit gibt es viele Wohnungseinbrüche.",
+          "english": "During the holiday season there are many break-ins."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-027",
+      "german": "eindeutig",
+      "english": "clear, unambiguous",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AIN-doy-tikh",
+      "examples": [
+        {
+          "german": "Das Ergebnis ist eindeutig. Du hast gewonnen.",
+          "english": "The result is clear. You've won."
+        },
+        {
+          "german": "Du kannst eindeutig besser kochen als ich.",
+          "english": "You can definitely cook better than me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-028",
+      "german": "Eindruck",
+      "english": "impression",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Eindrücke",
+      "phonetics": "AIN-drook",
+      "examples": [
+        {
+          "german": "Ich finde die Leute auf der Straße ziemlich unfreundlich. Wie ist dein Eindruck?",
+          "english": "I find the people on the street rather unfriendly. What's your impression?"
+        },
+        {
+          "german": "Ich glaube, ich habe bei dem Vorstellungsgespräch einen guten Eindruck gemacht.",
+          "english": "I think I made a good impression at the job interview."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-029",
+      "german": "einerseits",
+      "english": "on the one hand",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AI-ner-zaits",
+      "examples": [
+        {
+          "german": "Ich finde dieses Gesetz einerseits richtig, andererseits wird dadurch alles teurer.",
+          "english": "On the one hand I think this law is right, on the other hand it makes everything more expensive."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-e-030",
+      "german": "einfach",
+      "english": "simple, easy; simply; one-way",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AIN-fakh",
+      "examples": [
+        {
+          "german": "Hin und zurück? – Nein, bitte nur einfach.",
+          "english": "Return? – No, one-way please."
+        },
+        {
+          "german": "Ich verstehe das nicht. Kannst du das bitte einfacher sagen?",
+          "english": "I don't understand that. Can you say it more simply?"
+        },
+        {
+          "german": "Wir haben am Wochenende einen Ausflug gemacht. Es war einfach toll.",
+          "english": "We went on a trip at the weekend. It was simply great."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-031",
+      "german": "Einfahrt",
+      "english": "entrance, driveway",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Einfahrten",
+      "phonetics": "AIN-fart",
+      "examples": [
+        {
+          "german": "Da parkt wieder jemand vor unserer Einfahrt.",
+          "english": "Someone's parked in front of our driveway again."
+        },
+        {
+          "german": "Können Sie nicht lesen: Einfahrt freihalten!",
+          "english": "Can't you read: keep the entrance clear!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-032",
+      "german": "einfallen",
+      "english": "to come to mind, to occur",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fällt ein",
+        "preterite": "fiel ein",
+        "perfect": "ist eingefallen"
+      },
+      "phonetics": "AIN-fa-len",
+      "examples": [
+        {
+          "german": "Mir ist wieder eingefallen, wie das Buch heißt.",
+          "english": "I've remembered what the book is called."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-e-033",
+      "german": "Einfall",
+      "english": "idea",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Einfälle",
+      "phonetics": "AIN-fal",
+      "examples": [
+        {
+          "german": "Frag einfach meine Freundin. Sie hat immer gute Einfälle.",
+          "english": "Just ask my friend. She always has good ideas."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-034",
+      "german": "Einfluss",
+      "english": "influence",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Einflüsse",
+      "phonetics": "AIN-floos",
+      "examples": [
+        {
+          "german": "Mein Nachbar hat sehr viel Einfluss im Sportverein.",
+          "english": "My neighbour has a lot of influence in the sports club."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-035",
+      "german": "Einführung",
+      "english": "introduction",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Einführungen",
+      "phonetics": "AIN-fü-roong",
+      "examples": [
+        {
+          "german": "Bevor der Kurs anfängt, gibt es eine kurze Einführung.",
+          "english": "Before the course starts, there's a short introduction."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-036",
+      "german": "Eingang",
+      "english": "entrance",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Eingänge",
+      "phonetics": "AIN-gang",
+      "examples": [
+        {
+          "german": "Das Gebäude hat zwei Eingänge.",
+          "english": "The building has two entrances."
+        },
+        {
+          "german": "Der Eingang ist um die Ecke.",
+          "english": "The entrance is around the corner."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-037",
+      "german": "sich einigen",
+      "english": "to agree, to come to terms",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "einigt",
+        "preterite": "einigte",
+        "perfect": "hat geeinigt"
+      },
+      "phonetics": "zikh AI-ni-gen",
+      "examples": [
+        {
+          "german": "Jeder hat einen anderen Vorschlag. Wir können uns leider nicht einigen.",
+          "english": "Everyone has a different suggestion. Unfortunately we can't agree."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-e-038",
+      "german": "einkaufen",
+      "english": "to shop, to buy",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kauft ein",
+        "preterite": "kaufte ein",
+        "perfect": "hat eingekauft"
+      },
+      "phonetics": "AIN-kow-fen",
+      "examples": [
+        {
+          "german": "Wir gehen einmal pro Woche einkaufen.",
+          "english": "We go shopping once a week."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-e-039",
+      "german": "Einkauf",
+      "english": "purchase, shopping",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Einkäufe",
+      "phonetics": "AIN-kowf",
+      "examples": [
+        {
+          "german": "Achten Sie beim Einkauf auf Sonderangebote.",
+          "english": "Watch out for special offers when you shop."
+        },
+        {
+          "german": "Was meinst du? Wir legen unsere Einkäufe ins Auto und gehen einen Kaffee trinken.",
+          "english": "How about we put our shopping in the car and go for a coffee?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-040",
+      "german": "Einkommen",
+      "english": "income",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Einkommen",
+      "phonetics": "AIN-ko-men",
+      "examples": [
+        {
+          "german": "Bei einem höheren Einkommen muss man mehr Steuern zahlen.",
+          "english": "With a higher income you have to pay more tax."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-041",
+      "german": "einladen",
+      "english": "to invite",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lädt ein",
+        "preterite": "lud ein",
+        "perfect": "hat eingeladen"
+      },
+      "phonetics": "AIN-lah-den",
+      "examples": [
+        {
+          "german": "Darf ich Sie zum Essen einladen?",
+          "english": "May I invite you to dinner?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-e-042",
+      "german": "Einladung",
+      "english": "invitation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Einladungen",
+      "phonetics": "AIN-lah-doong",
+      "examples": [
+        {
+          "german": "Danke für die Einladung.",
+          "english": "Thanks for the invitation."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-043",
+      "german": "einmal",
+      "english": "once; one day",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AIN-mahl",
+      "examples": [
+        {
+          "german": "Ich habe diese Oper leider nur einmal gesehen.",
+          "english": "Unfortunately I've only seen this opera once."
+        },
+        {
+          "german": "Bitte rufen Sie morgen noch einmal an.",
+          "english": "Please call again tomorrow."
+        },
+        {
+          "german": "Auf einmal ging das Licht aus.",
+          "english": "Suddenly the light went out."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-e-044",
+      "german": "einnehmen",
+      "english": "to take (medicine); to take in",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nimmt ein",
+        "preterite": "nahm ein",
+        "perfect": "hat eingenommen"
+      },
+      "phonetics": "AIN-nay-men",
+      "examples": [
+        {
+          "german": "Wie muss ich die Tropfen einnehmen?",
+          "english": "How do I have to take the drops?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-e-045",
+      "german": "Einnahme",
+      "english": "income, takings",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Einnahmen",
+      "phonetics": "AIN-nah-me",
+      "examples": [
+        {
+          "german": "Unser Geschäft läuft gut. Unsere Einnahmen waren in diesem Monat höher als im letzten.",
+          "english": "Our business is doing well. Our takings were higher this month than last."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-046",
+      "german": "einpacken",
+      "english": "to pack, to wrap up",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "packt ein",
+        "preterite": "packte ein",
+        "perfect": "hat eingepackt"
+      },
+      "phonetics": "AIN-pa-ken",
+      "examples": [
+        {
+          "german": "Hast du Handtücher eingepackt?",
+          "english": "Have you packed towels?"
+        },
+        {
+          "german": "Soll ich Ihnen das als Geschenk einpacken?",
+          "english": "Shall I wrap it up as a gift for you?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-e-047",
+      "german": "einrichten",
+      "english": "to furnish; to set up",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "richtet ein",
+        "preterite": "richtete ein",
+        "perfect": "hat eingerichtet"
+      },
+      "phonetics": "AIN-rikh-ten",
+      "examples": [
+        {
+          "german": "Ich habe meine Wohnung selbst eingerichtet.",
+          "english": "I furnished my flat myself."
+        },
+        {
+          "german": "Wenn Sie Fragen haben, rufen Sie uns an. Wir haben eine extra Telefonnummer eingerichtet.",
+          "english": "If you have questions, call us. We've set up a separate phone number."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-e-048",
+      "german": "Einrichtung",
+      "english": "furnishings; facility",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Einrichtungen",
+      "phonetics": "AIN-rikh-toong",
+      "examples": [
+        {
+          "german": "Deine Wohnung ist sehr gemütlich, die Einrichtung gefällt mir sehr gut.",
+          "english": "Your flat is very cosy; I really like the furnishings."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-049",
+      "german": "einsam",
+      "english": "lonely",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AIN-zahm",
+      "examples": [
+        {
+          "german": "Ohne meine Familie fühle ich mich ein bisschen einsam.",
+          "english": "Without my family I feel a bit lonely."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-050",
+      "german": "einschalten",
+      "english": "to switch on",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schaltet ein",
+        "preterite": "schaltete ein",
+        "perfect": "hat eingeschaltet"
+      },
+      "phonetics": "AIN-shal-ten",
+      "examples": [
+        {
+          "german": "Können Sie bitte die Heizung einschalten?",
+          "english": "Can you please switch on the heating?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-e-051",
+      "german": "Einschreiben",
+      "english": "registered letter",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Einschreiben",
+      "phonetics": "AIN-shrai-ben",
+      "examples": [
+        {
+          "german": "Ich habe den Brief als Einschreiben geschickt.",
+          "english": "I sent the letter by registered post."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-052",
+      "german": "einsetzen",
+      "english": "to use, to deploy; to stand up for",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "setzt ein",
+        "preterite": "setzte ein",
+        "perfect": "hat eingesetzt"
+      },
+      "phonetics": "AIN-zet-sen",
+      "examples": [
+        {
+          "german": "Firmen setzen immer mehr Computer ein.",
+          "english": "Companies use more and more computers."
+        },
+        {
+          "german": "Peter hat sich dafür eingesetzt, dass ich den Job bekomme.",
+          "english": "Peter stood up for me getting the job."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-e-053",
+      "german": "einsteigen",
+      "english": "to get in/on (board)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "steigt ein",
+        "preterite": "stieg ein",
+        "perfect": "ist eingestiegen"
+      },
+      "phonetics": "AIN-shtai-gen",
+      "examples": [
+        {
+          "german": "Ab 20 Uhr vorne beim Fahrer einsteigen.",
+          "english": "From 8 p.m. board at the front by the driver."
+        },
+        {
+          "german": "Steig ein. Wir wollen losfahren.",
+          "english": "Get in. We want to set off."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-e-054",
+      "german": "einstellen",
+      "english": "to hire; to adjust",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stellt ein",
+        "preterite": "stellte ein",
+        "perfect": "hat eingestellt"
+      },
+      "phonetics": "AIN-shte-len",
+      "examples": [
+        {
+          "german": "Die Zeitarbeitsfirma stellt oft neue Leute ein.",
+          "english": "The temp agency often hires new people."
+        },
+        {
+          "german": "Das Gerät ist nicht richtig eingestellt.",
+          "english": "The device isn't set correctly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-e-055",
+      "german": "eintragen",
+      "english": "to enter, to register",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "trägt ein",
+        "preterite": "trug ein",
+        "perfect": "hat eingetragen"
+      },
+      "phonetics": "AIN-trah-gen",
+      "examples": [
+        {
+          "german": "Tragen Sie sich bitte in die Liste ein.",
+          "english": "Please enter your name on the list."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-e-056",
+      "german": "eintreten",
+      "english": "to enter; to join",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tritt ein",
+        "preterite": "trat ein",
+        "perfect": "ist eingetreten"
+      },
+      "phonetics": "AIN-tray-ten",
+      "examples": [
+        {
+          "german": "Letztes Jahr bin ich in einen Sportverein eingetreten.",
+          "english": "Last year I joined a sports club."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-e-057",
+      "german": "Eintritt",
+      "english": "admission, entry",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Eintritte",
+      "phonetics": "AIN-trit",
+      "examples": [
+        {
+          "german": "Kinder über 10 Jahre zahlen den vollen Eintritt.",
+          "english": "Children over 10 pay full admission."
+        },
+        {
+          "german": "Der Eintritt ist frei.",
+          "english": "Admission is free."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-058",
+      "german": "einverstanden",
+      "english": "in agreement, agreed",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AIN-fer-shtan-den",
+      "examples": [
+        {
+          "german": "Als Termin schlage ich den 3. Mai vor. – Gut, einverstanden!",
+          "english": "I suggest 3 May as the date. – Good, agreed!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-059",
+      "german": "Einwohner",
+      "english": "inhabitant, resident",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Einwohner",
+      "phonetics": "AIN-voh-ner",
+      "examples": [
+        {
+          "german": "Berlin hat über drei Millionen Einwohner.",
+          "english": "Berlin has over three million inhabitants."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-060",
+      "german": "einzahlen",
+      "english": "to pay in, to deposit",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zahlt ein",
+        "preterite": "zahlte ein",
+        "perfect": "hat eingezahlt"
+      },
+      "phonetics": "AIN-tsah-len",
+      "examples": [
+        {
+          "german": "Ich habe gestern Geld auf mein Bankkonto eingezahlt.",
+          "english": "Yesterday I paid money into my bank account."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-e-061",
+      "german": "einzeln",
+      "english": "single, individual",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AIN-tseln",
+      "examples": [
+        {
+          "german": "Dieses Mineralwasser gibt es nur im Kasten, nicht einzeln.",
+          "english": "This mineral water is only sold by the crate, not individually."
+        },
+        {
+          "german": "Die Schüler mussten einzeln zum Direktor kommen.",
+          "english": "The pupils had to go to the principal one by one."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-062",
+      "german": "Einzel-",
+      "english": "single- (prefix)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AIN-tsel",
+      "examples": [
+        {
+          "german": "z. B. Einzelkind, Einzelzimmer",
+          "english": "e.g. only child, single room"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e"
+      ]
+    },
+    {
+      "id": "de-e-063",
+      "german": "Einzelheit",
+      "english": "detail",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Einzelheiten",
+      "phonetics": "AIN-tsel-hait",
+      "examples": [
+        {
+          "german": "Du musst mir das in allen Einzelheiten erzählen.",
+          "english": "You have to tell me every detail."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-064",
+      "german": "einzig-",
+      "english": "only, sole",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AIN-tsikh",
+      "examples": [
+        {
+          "german": "Wir waren die einzigen Gäste.",
+          "english": "We were the only guests."
+        },
+        {
+          "german": "Das war das einzige Mal, dass ich ihn gesehen habe.",
+          "english": "That was the only time I saw him."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-065",
+      "german": "einziehen",
+      "english": "to move in",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zieht ein",
+        "preterite": "zog ein",
+        "perfect": "ist eingezogen"
+      },
+      "phonetics": "AIN-tsee-en",
+      "examples": [
+        {
+          "german": "Die Wohnung ist fertig. Wir können nächste Woche einziehen.",
+          "english": "The flat is ready. We can move in next week."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-e-066",
+      "german": "Eis",
+      "english": "ice; ice cream",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "ais",
+      "examples": [
+        {
+          "german": "Zum Nachtisch gibt es Schokoladeneis.",
+          "english": "For dessert there's chocolate ice cream."
+        },
+        {
+          "german": "Bitte eine Cola ohne Eis.",
+          "english": "A cola without ice, please."
+        },
+        {
+          "german": "Im Winter gibt es Eis und Schnee.",
+          "english": "In winter there's ice and snow."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-067",
+      "german": "Eisen",
+      "english": "iron",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "AI-zen",
+      "examples": [
+        {
+          "german": "Sie müssen Eisentabletten nehmen.",
+          "english": "You have to take iron tablets."
+        },
+        {
+          "german": "Altes Eisen kann wieder verwendet werden.",
+          "english": "Old iron can be reused."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-068",
+      "german": "Eisenbahn",
+      "english": "railway",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Eisenbahnen",
+      "phonetics": "AI-zen-bahn",
+      "examples": [
+        {
+          "german": "Die Kinder wünschen sich eine elektrische Eisenbahn.",
+          "english": "The children want an electric train set."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-069",
+      "german": "elegant",
+      "english": "elegant",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "e-le-GANT",
+      "examples": [
+        {
+          "german": "Ich finde dein Kleid sehr elegant.",
+          "english": "I think your dress is very elegant."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-070",
+      "german": "elektrisch",
+      "english": "electric",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "e-LEK-trish",
+      "examples": [
+        {
+          "german": "Wir kochen nicht mit Gas, sondern elektrisch.",
+          "english": "We don't cook with gas but electrically."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-071",
+      "german": "elektronisch",
+      "english": "electronic",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "e-lek-TROH-nish",
+      "examples": [
+        {
+          "german": "Wir schicken nichts mehr per Post. Alles geht elektronisch.",
+          "english": "We no longer send anything by post. Everything goes electronically."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-072",
+      "german": "Eltern",
+      "english": "parents",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Eltern",
+      "phonetics": "EL-tern",
+      "examples": [
+        {
+          "german": "Ich wohne noch bei meinen Eltern.",
+          "english": "I still live with my parents."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-073",
+      "german": "Elternabend",
+      "english": "parents’ evening",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Elternabende",
+      "phonetics": "EL-tern-ah-bent",
+      "examples": [
+        {
+          "german": "Am Donnerstag ist in der Schule meiner Tochter Elternabend.",
+          "english": "On Thursday there's a parents' evening at my daughter's school."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-074",
+      "german": "Elternbeirat",
+      "english": "parents’ council",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Elternbeiräte",
+      "phonetics": "EL-tern-bai-raht",
+      "examples": [
+        {
+          "german": "Ich bin Mitglied im Elternbeirat. Wenn es Probleme mit der Schule gibt, sprechen wir mit dem Direktor.",
+          "english": "I'm a member of the parents' council. If there are problems with the school, we talk to the principal."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-075",
+      "german": "E-Mail",
+      "english": "email",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "E-Mails",
+      "phonetics": "EE-mehl",
+      "examples": [
+        {
+          "german": "Ich schicke dir morgen eine E-Mail.",
+          "english": "I'll send you an email tomorrow."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-076",
+      "german": "empfangen",
+      "english": "to receive; to welcome",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "empfängt",
+        "preterite": "empfing",
+        "perfect": "hat empfangen"
+      },
+      "phonetics": "emp-FANG-en",
+      "examples": [
+        {
+          "german": "Wir können mit Satellitenantenne über 30 Programme empfangen.",
+          "english": "With a satellite dish we can receive over 30 channels."
+        },
+        {
+          "german": "Meine Schwiegereltern haben mich ganz herzlich empfangen.",
+          "english": "My parents-in-law welcomed me very warmly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-077",
+      "german": "Empfang",
+      "english": "reception; receipt",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Empfänge",
+      "phonetics": "emp-FANG",
+      "examples": [
+        {
+          "german": "Bitte den Empfang bestätigen!",
+          "english": "Please confirm receipt!"
+        },
+        {
+          "german": "Ich bin mit dem Fernseher nicht zufrieden. Der Empfang ist sehr schlecht.",
+          "english": "I'm not happy with the TV. The reception is very poor."
+        },
+        {
+          "german": "Zur Firmeneröffnung bitten wir zu einem kleinen Empfang.",
+          "english": "For the company opening we invite you to a small reception."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-078",
+      "german": "empfehlen",
+      "english": "to recommend",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "empfiehlt",
+        "preterite": "empfahl",
+        "perfect": "hat empfohlen"
+      },
+      "phonetics": "emp-FAY-len",
+      "examples": [
+        {
+          "german": "Was können Sie mir denn empfehlen?",
+          "english": "What can you recommend to me then?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-079",
+      "german": "Empfehlung",
+      "english": "recommendation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Empfehlungen",
+      "phonetics": "emp-FAY-loong",
+      "examples": [
+        {
+          "german": "Ich rufe auf Empfehlung von Herrn Weber an.",
+          "english": "I'm calling on Mr Weber's recommendation."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-080",
+      "german": "enden",
+      "english": "to end",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "endet",
+        "preterite": "endete",
+        "perfect": "hat geendet"
+      },
+      "phonetics": "EN-den",
+      "examples": [
+        {
+          "german": "Der Straße endet hier.",
+          "english": "The road ends here."
+        },
+        {
+          "german": "Das Arbeitsverhältnis endet im Mai.",
+          "english": "The employment ends in May."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-081",
+      "german": "Ende",
+      "english": "end",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "EN-de",
+      "examples": [
+        {
+          "german": "Ich wohne am Ende der Straße.",
+          "english": "I live at the end of the street."
+        },
+        {
+          "german": "Die nächste Prüfung findet Ende August statt.",
+          "english": "The next exam takes place at the end of August."
+        },
+        {
+          "german": "Rinaldo ist Ende Fünfzig.",
+          "english": "Rinaldo is in his late fifties."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-082",
+      "german": "endgültig",
+      "english": "final, definitive",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ENT-gül-tikh",
+      "examples": [
+        {
+          "german": "Damit ist das Problem endgültig gelöst.",
+          "english": "This finally solves the problem."
+        },
+        {
+          "german": "Der endgültige Termin steht noch nicht fest.",
+          "english": "The final date isn't fixed yet."
+        },
+        {
+          "german": "Das Ergebnis ist noch nicht endgültig.",
+          "english": "The result isn't final yet."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-083",
+      "german": "endlich",
+      "english": "finally, at last",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ENT-likh",
+      "examples": [
+        {
+          "german": "Endlich haben wir eine schöne Wohnung gefunden.",
+          "english": "We've finally found a nice flat."
+        },
+        {
+          "german": "Haben Sie sich nun endlich entschieden?",
+          "english": "Have you finally decided now?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-e-084",
+      "german": "Energie",
+      "english": "energy",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Energien",
+      "phonetics": "e-ner-GEE",
+      "examples": [
+        {
+          "german": "Wir müssen Energie sparen.",
+          "english": "We have to save energy."
+        },
+        {
+          "german": "Abends habe ich keine Energie mehr, Sport zu machen.",
+          "english": "In the evenings I have no energy left to exercise."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-085",
+      "german": "eng",
+      "english": "narrow, tight; close",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "eng",
+      "examples": [
+        {
+          "german": "Die Jacke ist mir zu eng.",
+          "english": "The jacket is too tight for me."
+        },
+        {
+          "german": "Wir arbeiten mit dieser Firma eng zusammen.",
+          "english": "We work closely with this company."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-086",
+      "german": "Enkel",
+      "english": "grandchild, grandson",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Enkel",
+      "phonetics": "EN-kel",
+      "examples": [
+        {
+          "german": "Alle meine Enkel gehen schon zur Schule.",
+          "english": "All my grandchildren already go to school."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-087",
+      "german": "entdecken",
+      "english": "to discover",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "entdeckt",
+        "preterite": "entdeckte",
+        "perfect": "hat entdeckt"
+      },
+      "phonetics": "ent-DE-ken",
+      "examples": [
+        {
+          "german": "Ich habe in deinem Brief noch ein paar Fehler entdeckt.",
+          "english": "I discovered a few more mistakes in your letter."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-088",
+      "german": "Entfernung",
+      "english": "distance",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Entfernungen",
+      "phonetics": "ent-FER-noong",
+      "examples": [
+        {
+          "german": "Aus dieser Entfernung ist das nicht zu erkennen.",
+          "english": "From this distance you can't tell."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-089",
+      "german": "entgegenkommen",
+      "english": "to come towards; to accommodate",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kommt entgegen",
+        "preterite": "kam entgegen",
+        "perfect": "ist entgegengekommen"
+      },
+      "phonetics": "ent-GAY-gen-ko-men",
+      "examples": [
+        {
+          "german": "Auf dem Weg nach Hause ist mir mein Nachbar entgegengekommen.",
+          "english": "On the way home I met my neighbour coming the other way."
+        },
+        {
+          "german": "Können Sie mir mit dem Preis entgegenkommen?",
+          "english": "Can you meet me halfway on the price?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-e-090",
+      "german": "enthalten",
+      "english": "to contain, to include",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "enthält",
+        "preterite": "enthielt",
+        "perfect": "hat enthalten"
+      },
+      "phonetics": "ent-HAL-ten",
+      "examples": [
+        {
+          "german": "Diese Schokolade enthält nur sehr wenig Zucker.",
+          "english": "This chocolate contains very little sugar."
+        },
+        {
+          "german": "Die Mehrwertsteuer ist im Preis enthalten.",
+          "english": "VAT is included in the price."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-091",
+      "german": "entlang",
+      "english": "along",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ent-LANG",
+      "examples": [
+        {
+          "german": "Gehen Sie diese Straße entlang. Dann kommen Sie direkt zum Bahnhof.",
+          "english": "Go along this street. Then you'll come straight to the station."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-e-092",
+      "german": "entlassen",
+      "english": "to dismiss, to discharge",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "entlässt",
+        "preterite": "entließ",
+        "perfect": "hat entlassen"
+      },
+      "phonetics": "ent-LA-sen",
+      "examples": [
+        {
+          "german": "Die Operation ist gut gelaufen. Wir können Sie nächste Woche aus dem Krankenhaus entlassen.",
+          "english": "The operation went well. We can discharge you from hospital next week."
+        },
+        {
+          "german": "Die Firma hat viele Mitarbeiter entlassen.",
+          "english": "The company laid off many employees."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-093",
+      "german": "entscheiden",
+      "english": "to decide",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "entscheidet",
+        "preterite": "entschied",
+        "perfect": "hat entschieden"
+      },
+      "phonetics": "ent-SHAI-den",
+      "examples": [
+        {
+          "german": "Das kann ich nicht allein entscheiden, da muss ich erst fragen.",
+          "english": "I can't decide that alone; I have to ask first."
+        },
+        {
+          "german": "Für welchen Anzug haben Sie sich entschieden?",
+          "english": "Which suit did you decide on?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-094",
+      "german": "Entscheidung",
+      "english": "decision",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Entscheidungen",
+      "phonetics": "ent-SHAI-doong",
+      "examples": [
+        {
+          "german": "Diese wichtige Entscheidung möchte ich zuerst mit meinem Mann besprechen.",
+          "english": "I'd like to discuss this important decision with my husband first."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-095",
+      "german": "sich entschließen",
+      "english": "to decide, to make up one’s mind",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "entschließt sich",
+        "preterite": "entschloss sich",
+        "perfect": "hat sich entschlossen"
+      },
+      "phonetics": "zikh ent-SHLEE-sen",
+      "examples": [
+        {
+          "german": "Mein Nachbar hat sich nun doch entschlossen, sein Auto zu verkaufen.",
+          "english": "My neighbour has now decided after all to sell his car."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-e-096",
+      "german": "entschlossen sein",
+      "english": "to be determined",
+      "partOfSpeech": "phrase",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ent-SHLO-sen zine",
+      "examples": [
+        {
+          "german": "Ich bin fest entschlossen, diese Ausbildung fertigzumachen.",
+          "english": "I'm firmly determined to finish this training."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e"
+      ]
+    },
+    {
+      "id": "de-e-097",
+      "german": "entschuldigen",
+      "english": "to excuse, to apologise",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "entschuldigt",
+        "preterite": "entschuldigte",
+        "perfect": "hat entschuldigt"
+      },
+      "phonetics": "ent-SHUL-di-gen",
+      "examples": [
+        {
+          "german": "Entschuldigen Sie bitte, dass ich Sie störe. Aber es gibt ein Problem.",
+          "english": "Please excuse me for disturbing you. But there's a problem."
+        },
+        {
+          "german": "Herr Meier lässt sich entschuldigen, er ist stark erkältet",
+          "english": "Mr Meier sends his apologies; he has a bad cold."
+        },
+        {
+          "german": "Ich möchte meine Tochter entschuldigen. Sie ist krank und kann nicht zur Schule gehen.",
+          "english": "I'd like to excuse my daughter. She's ill and can't go to school."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-098",
+      "german": "Entschuldigung",
+      "english": "apology; excuse me",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Entschuldigungen",
+      "phonetics": "ent-SHUL-di-goong",
+      "examples": [
+        {
+          "german": "Oh, Entschuldigung! – Macht nichts. Kein Problem.",
+          "english": "Oh, sorry! – Never mind. No problem."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-099",
+      "german": "entsorgen",
+      "english": "to dispose of",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "entsorgt",
+        "preterite": "entsorgte",
+        "perfect": "hat entsorgt"
+      },
+      "phonetics": "ent-ZOR-gen",
+      "examples": [
+        {
+          "german": "Wie kann ich meine alte Kaffeemaschine entsorgen?",
+          "english": "How can I dispose of my old coffee machine?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-100",
+      "german": "entspannend",
+      "english": "relaxing",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ent-SHPA-nent",
+      "examples": [
+        {
+          "german": "Der Urlaub war sehr entspannend.",
+          "english": "The holiday was very relaxing."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-101",
+      "german": "entstehen",
+      "english": "to arise, to come into being",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "entsteht",
+        "preterite": "entstand",
+        "perfect": "ist entstanden"
+      },
+      "phonetics": "ent-SHTAY-en",
+      "examples": [
+        {
+          "german": "Hier entsteht ein neues Einkaufszentrum.",
+          "english": "A new shopping centre is being built here."
+        },
+        {
+          "german": "Andere Kosten entstehen nicht.",
+          "english": "No other costs arise."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-102",
+      "german": "enttäuschen",
+      "english": "to disappoint",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "enttäuscht",
+        "preterite": "enttäuschte",
+        "perfect": "hat enttäuscht"
+      },
+      "phonetics": "ent-TOY-shen",
+      "examples": [
+        {
+          "german": "Das Essen hat uns enttäuscht.",
+          "english": "The food disappointed us."
+        },
+        {
+          "german": "Wir waren von dem Konzert sehr enttäuscht.",
+          "english": "We were very disappointed by the concert."
+        },
+        {
+          "german": "Das Ergebnis war enttäuschend.",
+          "english": "The result was disappointing."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-103",
+      "german": "Enttäuschung",
+      "english": "disappointment",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Enttäuschungen",
+      "phonetics": "ent-TOY-shoong",
+      "examples": [
+        {
+          "german": "Das Endspiel war eine große Enttäuschung.",
+          "english": "The final was a big disappointment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-104",
+      "german": "entwickeln",
+      "english": "to develop",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "entwickelt",
+        "preterite": "entwickelte",
+        "perfect": "hat entwickelt"
+      },
+      "phonetics": "ent-VI-keln",
+      "examples": [
+        {
+          "german": "Unser Sohn entwickelt sich gut in der Schule.",
+          "english": "Our son is developing well at school."
+        },
+        {
+          "german": "Bis wann können Sie den Film entwickeln?",
+          "english": "By when can you develop the film?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-105",
+      "german": "Entwicklung",
+      "english": "development",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Entwicklungen",
+      "phonetics": "ent-VIK-loong",
+      "examples": [
+        {
+          "german": "Genug Schlaf ist wichtig für die Entwicklung Ihres Kindes.",
+          "english": "Enough sleep is important for your child's development."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-106",
+      "german": "Erde",
+      "english": "earth; soil; ground",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "ER-de",
+      "examples": [
+        {
+          "german": "Die Pflanzen brauchen neue Erde.",
+          "english": "The plants need new soil."
+        },
+        {
+          "german": "Mein Sohn hat das Glas auf die Erde fallen lassen.",
+          "english": "My son dropped the glass on the floor."
+        },
+        {
+          "german": "An der Konferenz nehmen Vertreter aus fast allen Ländern der Erde teil.",
+          "english": "Representatives from almost every country on earth take part in the conference."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-107",
+      "german": "Erdgeschoss",
+      "english": "ground floor",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Erdgeschosse",
+      "phonetics": "ERT-ge-shos",
+      "examples": [
+        {
+          "german": "Wir wohnen im Erdgeschoss.",
+          "english": "We live on the ground floor."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-108",
+      "german": "Ereignis",
+      "english": "event",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Ereignisse",
+      "phonetics": "er-AIG-nis",
+      "examples": [
+        {
+          "german": "Alle Zeitungen haben über diese Ereignisse berichtet.",
+          "english": "All the newspapers reported on these events."
+        },
+        {
+          "german": "Das Konzert war ein großes Ereignis.",
+          "english": "The concert was a big event."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-109",
+      "german": "erfahren",
+      "english": "to find out, to learn",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erfährt",
+        "preterite": "erfuhr",
+        "perfect": "hat erfahren"
+      },
+      "phonetics": "er-FAH-ren",
+      "examples": [
+        {
+          "german": "Wann erfahren wir das Ergebnis der Prüfung?",
+          "english": "When do we find out the exam result?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-110",
+      "german": "Erfahrung",
+      "english": "experience",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Erfahrungen",
+      "phonetics": "er-FAH-roong",
+      "examples": [
+        {
+          "german": "Ich habe zehn Jahre Erfahrung in diesem Beruf.",
+          "english": "I have ten years' experience in this profession."
+        },
+        {
+          "german": "Mit diesem Gerät haben wir gute Erfahrungen gemacht.",
+          "english": "We've had good experiences with this device."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-111",
+      "german": "erfinden",
+      "english": "to invent",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erfindet",
+        "preterite": "erfand",
+        "perfect": "hat erfunden"
+      },
+      "phonetics": "er-FIN-den",
+      "examples": [
+        {
+          "german": "Der Ingenieur Rudolf Diesel hat den Dieselmotor erfunden.",
+          "english": "The engineer Rudolf Diesel invented the diesel engine."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-112",
+      "german": "Erfindung",
+      "english": "invention",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Erfindungen",
+      "phonetics": "er-FIN-doong",
+      "examples": [
+        {
+          "german": "Die Erfindung des Dieselmotors war ein großer Erfolg.",
+          "english": "The invention of the diesel engine was a great success."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-113",
+      "german": "Erfolg",
+      "english": "success",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Erfolge",
+      "phonetics": "er-FOLK",
+      "examples": [
+        {
+          "german": "Der Film war ein großer Erfolg.",
+          "english": "The film was a big success."
+        },
+        {
+          "german": "Ich wünsche Ihnen viel Erfolg bei der Prüfung.",
+          "english": "I wish you every success in the exam."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-114",
+      "german": "erfolgreich",
+      "english": "successful",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "er-FOLK-raikh",
+      "examples": [
+        {
+          "german": "Mein Großvater war ein erfolgreicher Geschäftsmann.",
+          "english": "My grandfather was a successful businessman."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-115",
+      "german": "erfordern",
+      "english": "to require, to demand",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erfordert",
+        "preterite": "erforderte",
+        "perfect": "hat erfordert"
+      },
+      "phonetics": "er-FOR-dern",
+      "examples": [
+        {
+          "german": "Dieser Job erfordert viel Kraft.",
+          "english": "This job requires a lot of strength."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-116",
+      "german": "erforderlich",
+      "english": "required, necessary",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "er-FOR-der-likh",
+      "examples": [
+        {
+          "german": "Bringen Sie bitte alle erforderlichen Unterlagen mit.",
+          "english": "Please bring all the required documents."
+        },
+        {
+          "german": "Persönliches Erscheinen ist erforderlich.",
+          "english": "Personal attendance is required."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-117",
+      "german": "erfüllen",
+      "english": "to fulfil",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erfüllt",
+        "preterite": "erfüllte",
+        "perfect": "hat erfüllt"
+      },
+      "phonetics": "er-FÜ-len",
+      "examples": [
+        {
+          "german": "Sie müssen den Vertrag in allen Punkten erfüllen.",
+          "english": "You have to fulfil the contract in every point."
+        },
+        {
+          "german": "Wir erfüllen Ihnen jeden Wunsch.",
+          "english": "We'll grant you every wish."
+        },
+        {
+          "german": "Man kann sich nicht alle Wünsche erfüllen.",
+          "english": "You can't have all your wishes fulfilled."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-118",
+      "german": "ergänzen",
+      "english": "to complete, to add",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ergänzt",
+        "preterite": "ergänzte",
+        "perfect": "hat ergänzt"
+      },
+      "phonetics": "er-GEN-tsen",
+      "examples": [
+        {
+          "german": "Ergänzen Sie bitte die fehlenden Angaben.",
+          "english": "Please fill in the missing details."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-119",
+      "german": "Ergebnis",
+      "english": "result",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Ergebnisse",
+      "phonetics": "er-GAYP-nis",
+      "examples": [
+        {
+          "german": "Ein so gutes Ergebnis hat uns alle überrascht.",
+          "english": "Such a good result surprised us all."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-120",
+      "german": "erhalten",
+      "english": "to receive; to preserve",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erhält",
+        "preterite": "erhielt",
+        "perfect": "hat erhalten"
+      },
+      "phonetics": "er-HAL-ten",
+      "examples": [
+        {
+          "german": "Ihr Schreiben vom 3. Januar haben wir erhalten.",
+          "english": "We received your letter of 3 January."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-121",
+      "german": "erhöhen",
+      "english": "to raise, to increase",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erhöht",
+        "preterite": "erhöhte",
+        "perfect": "hat erhöht"
+      },
+      "phonetics": "er-HÖ-en",
+      "examples": [
+        {
+          "german": "Die Regierung wird sicher bald wieder die Steuern erhöhen.",
+          "english": "The government will surely raise taxes again soon."
+        },
+        {
+          "german": "Die Zahl der Opfer hat sich auf 122 erhöht.",
+          "english": "The number of victims has risen to 122."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-122",
+      "german": "sich erholen",
+      "english": "to recover, to rest",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erholt sich",
+        "preterite": "erholte sich",
+        "perfect": "hat sich erholt"
+      },
+      "phonetics": "zikh er-HOH-len",
+      "examples": [
+        {
+          "german": "Meine Schwester hat sich nach der Geburt sehr schnell wieder erholt.",
+          "english": "My sister recovered very quickly after giving birth."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-e-123",
+      "german": "Erholung",
+      "english": "recovery, rest",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "er-HOH-loong",
+      "examples": [
+        {
+          "german": "Ich habe zu viel gearbeitet. Jetzt brauche ich etwas Erholung.",
+          "english": "I've worked too much. Now I need some rest."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-124",
+      "german": "erinnern",
+      "english": "to remind; (sich) to remember",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erinnert",
+        "preterite": "erinnerte",
+        "perfect": "hat erinnert"
+      },
+      "phonetics": "er-IN-ern",
+      "examples": [
+        {
+          "german": "Bitte, erinnern Sie mich noch einmal an den Termin",
+          "english": "Please remind me again about the appointment."
+        },
+        {
+          "german": "Ich erinnere mich noch genau an Francescos Vater.",
+          "english": "I still remember Francesco's father exactly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-125",
+      "german": "Erinnerung",
+      "english": "memory",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Erinnerungen",
+      "phonetics": "er-IN-e-roong",
+      "examples": [
+        {
+          "german": "An diese Zeit habe ich viele schöne Erinnerungen.",
+          "english": "I have many nice memories of that time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-126",
+      "german": "sich erkälten",
+      "english": "to catch a cold",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erkältet sich",
+        "preterite": "erkältete sich",
+        "perfect": "hat sich erkältet"
+      },
+      "phonetics": "zikh er-KEL-ten",
+      "examples": [
+        {
+          "german": "Der Junge hat sich beim Baden erkältet.",
+          "english": "The boy caught a cold while swimming."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-e-127",
+      "german": "erkältet sein",
+      "english": "to have a cold",
+      "partOfSpeech": "phrase",
+      "gender": "",
+      "plural": "",
+      "phonetics": "er-KEL-tet zine",
+      "examples": [
+        {
+          "german": "Ich bin stark erkältet.",
+          "english": "I have a bad cold."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e"
+      ]
+    },
+    {
+      "id": "de-e-128",
+      "german": "erkennen",
+      "english": "to recognise",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erkennt",
+        "preterite": "erkannte",
+        "perfect": "hat erkannt"
+      },
+      "phonetics": "er-KE-nen",
+      "examples": [
+        {
+          "german": "Ich habe Roberto gleich an seiner Stimme erkannt.",
+          "english": "I recognised Roberto immediately by his voice."
+        },
+        {
+          "german": "Auf dem Foto kann man kaum etwas erkennen.",
+          "english": "You can hardly make anything out in the photo."
+        },
+        {
+          "german": "Ich habe erkannt, dass es ein Fehler war, den Kurs nicht fertigzumachen.",
+          "english": "I realised it was a mistake not to finish the course."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-129",
+      "german": "erklären",
+      "english": "to explain",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erklärt",
+        "preterite": "erklärte",
+        "perfect": "hat erklärt"
+      },
+      "phonetics": "er-KLEH-ren",
+      "examples": [
+        {
+          "german": "Kannst du mir erklären, wie man diesen Apparat bedient?",
+          "english": "Can you explain to me how to operate this machine?"
+        },
+        {
+          "german": "Ich kann mir nicht erklären, wie der Brief verschwinden konnte.",
+          "english": "I can't explain how the letter could disappear."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-130",
+      "german": "Erklärung",
+      "english": "explanation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Erklärungen",
+      "phonetics": "er-KLEH-roong",
+      "examples": [
+        {
+          "german": "Die Steuererklärung müssen Sie bis Ende Mai abgeben.",
+          "english": "You have to submit the tax return by the end of May."
+        },
+        {
+          "german": "Die Erklärung der Lehrerin ist besser als die Erklärung im Buch.",
+          "english": "The teacher's explanation is better than the one in the book."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-131",
+      "german": "sich erkundigen",
+      "english": "to enquire, to ask",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erkundigt",
+        "preterite": "erkundigte",
+        "perfect": "hat erkundigt"
+      },
+      "phonetics": "zikh er-KOON-di-gen",
+      "examples": [
+        {
+          "german": "Hast du dich schon nach einem Zug erkundigt?",
+          "english": "Have you already asked about a train?"
+        },
+        {
+          "german": "Ich möchte mich erkundigen, wie es Ihnen geht.",
+          "english": "I'd like to ask how you're doing."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-e-132",
+      "german": "erlauben",
+      "english": "to allow, to permit",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erlaubt",
+        "preterite": "erlaubte",
+        "perfect": "hat erlaubt"
+      },
+      "phonetics": "er-LOW-ben",
+      "examples": [
+        {
+          "german": "Ich erlaube meinen Kindern nicht, so lange fernzusehen. 2 Parken ist hier nicht erlaubt.",
+          "english": "I don't allow my children to watch TV that long."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-133",
+      "german": "Erlaubnis",
+      "english": "permission",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "er-LOWP-nis",
+      "examples": [
+        {
+          "german": "Sie hätten ihn vorher um Erlaubnis bitten müssen.",
+          "english": "You should have asked him for permission first."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-134",
+      "german": "erleben",
+      "english": "to experience",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erlebt",
+        "preterite": "erlebte",
+        "perfect": "hat erlebt"
+      },
+      "phonetics": "er-LAY-ben",
+      "examples": [
+        {
+          "german": "In unserem Urlaub haben wir viel Schönes erlebt.",
+          "english": "We experienced many nice things on our holiday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-135",
+      "german": "Erlebnis",
+      "english": "experience",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Erlebnisse",
+      "phonetics": "er-LAYP-nis",
+      "examples": [
+        {
+          "german": "Die Reise war ein tolles Erlebnis.",
+          "english": "The trip was a great experience."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-136",
+      "german": "erledigen",
+      "english": "to deal with, to get done",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erledigt",
+        "preterite": "erledigte",
+        "perfect": "hat erledigt"
+      },
+      "phonetics": "er-LAY-di-gen",
+      "examples": [
+        {
+          "german": "Diese zwei Pakete müssen zur Post. Könntest du das für mich erledigen?",
+          "english": "These two parcels have to go to the post office. Could you do that for me?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-137",
+      "german": "erleichtern",
+      "english": "to make easier; to relieve",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erleichtert",
+        "preterite": "erleichterte",
+        "perfect": "hat erleichtert"
+      },
+      "phonetics": "er-LAIKH-tern",
+      "examples": [
+        {
+          "german": "Ich bin erleichtert, dass alles so gut geklappt hat.",
+          "english": "I'm relieved that everything worked out so well."
+        },
+        {
+          "german": "Das Internet erleichtert mir die Arbeit sehr.",
+          "english": "The internet makes my work much easier."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-138",
+      "german": "Ermäßigung",
+      "english": "reduction, discount",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ermäßigungen",
+      "phonetics": "er-MEH-si-goong",
+      "examples": [
+        {
+          "german": "Es gibt eine Ermäßigung für Kinder und Senioren.",
+          "english": "There's a discount for children and seniors."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-139",
+      "german": "Ernährung",
+      "english": "nutrition, diet",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "er-NEH-roong",
+      "examples": [
+        {
+          "german": "Ich finde eine gesunde Ernährung wichtig.",
+          "english": "I think a healthy diet is important."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-140",
+      "german": "ernst",
+      "english": "serious",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ernst",
+      "examples": [
+        {
+          "german": "Das ist ein ernstes Problem.",
+          "english": "That's a serious problem."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-141",
+      "german": "eröffnen",
+      "english": "to open (a business/account)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "eröffnet",
+        "preterite": "eröffnete",
+        "perfect": "hat eröffnet"
+      },
+      "phonetics": "er-ÖF-nen",
+      "examples": [
+        {
+          "german": "Mein Nachbar hat letzten Monat ein Geschäft eröffnet.",
+          "english": "My neighbour opened a shop last month."
+        },
+        {
+          "german": "Ich möchte ein Konto eröffnen.",
+          "english": "I'd like to open an account."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-142",
+      "german": "Eröffnung",
+      "english": "opening",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Eröffnungen",
+      "phonetics": "er-ÖF-noong",
+      "examples": [
+        {
+          "german": "Die Eröffnung war am 1. Juni.",
+          "english": "The opening was on 1 June."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-143",
+      "german": "erreichen",
+      "english": "to reach",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erreicht",
+        "preterite": "erreichte",
+        "perfect": "hat erreicht"
+      },
+      "phonetics": "er-RAI-khen",
+      "examples": [
+        {
+          "german": "Wenn wir uns beeilen, erreichen wir noch den 8-Uhr-Zug.",
+          "english": "If we hurry, we'll still catch the 8 o'clock train."
+        },
+        {
+          "german": "Bis 17 Uhr können Sie mich im Büro erreichen.",
+          "english": "You can reach me at the office until 5 p.m."
+        },
+        {
+          "german": "Auf diese Art erreichen Sie bei mir gar nichts.",
+          "english": "You won't get anywhere with me this way."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-144",
+      "german": "Ersatz",
+      "english": "replacement, substitute",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "er-ZATS",
+      "examples": [
+        {
+          "german": "Sie bekommen von unserer Firma einen Ersatz für das kaputte Gerät.",
+          "english": "Our company will give you a replacement for the broken device."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-145",
+      "german": "Ersatzteil",
+      "english": "spare part",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Ersatzteile",
+      "phonetics": "er-ZATS-tail",
+      "examples": [
+        {
+          "german": "Haben Sie für dieses Gerät Ersatzteile?",
+          "english": "Do you have spare parts for this device?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-146",
+      "german": "erschöpft",
+      "english": "exhausted",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "er-SHÖPFT",
+      "examples": [
+        {
+          "german": "Nach der Nachtschicht bin ich immer sehr erschöpft.",
+          "english": "After the night shift I'm always very exhausted."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-147",
+      "german": "erschrecken",
+      "english": "to be startled, to get a fright",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erschrickt",
+        "preterite": "erschrak",
+        "perfect": "ist erschrocken"
+      },
+      "phonetics": "er-SHRE-ken",
+      "examples": [
+        {
+          "german": "Ich bin furchtbar erschrocken, als das Telefon klingelte.",
+          "english": "I got a terrible fright when the phone rang."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-148",
+      "german": "jemanden erschrecken",
+      "english": "to frighten, to scare (someone)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erschreckt",
+        "preterite": "erschreckte",
+        "perfect": "hat erschreckt"
+      },
+      "phonetics": "YAY-man-den er-SHRE-ken",
+      "examples": [
+        {
+          "german": "Entschuldigung, ich wollte dich nicht erschrecken.",
+          "english": "Sorry, I didn't mean to scare you."
+        },
+        {
+          "german": "Hast du mich aber erschreckt!",
+          "english": "You really startled me!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-149",
+      "german": "ersetzen",
+      "english": "to replace",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ersetzt",
+        "preterite": "ersetzte",
+        "perfect": "hat ersetzt"
+      },
+      "phonetics": "er-ZET-sen",
+      "examples": [
+        {
+          "german": "Wir ersetzen Ihnen die Kosten.",
+          "english": "We'll reimburse you for the costs."
+        },
+        {
+          "german": "Peter ist krank. Jemand muss ihn ersetzen.",
+          "english": "Peter is ill. Someone has to replace him."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-150",
+      "german": "erst",
+      "english": "only, not until; first",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "erst",
+      "examples": [
+        {
+          "german": "Sofia ist erst 20 Jahre alt.",
+          "english": "Sofia is only 20 years old."
+        },
+        {
+          "german": "Ich habe das erst gestern erfahren.",
+          "english": "I only found out yesterday."
+        },
+        {
+          "german": "Sprich erst mit dem Arzt.",
+          "english": "First talk to the doctor."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-e-151",
+      "german": "erst-",
+      "english": "first",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "erst",
+      "examples": [
+        {
+          "german": "Ich war zum ersten Mal allein im Urlaub.",
+          "english": "I was on holiday alone for the first time."
+        },
+        {
+          "german": "Ich wohne im ersten Stock.",
+          "english": "I live on the first floor."
+        },
+        {
+          "german": "An erster Stelle kommt die Schule.",
+          "english": "School comes first."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-152",
+      "german": "erstellen",
+      "english": "to create, to draw up",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erstellt",
+        "preterite": "erstellte",
+        "perfect": "hat erstellt"
+      },
+      "phonetics": "er-SHTE-len",
+      "examples": [
+        {
+          "german": "Erstellen Sie bitte eine Liste mit allen Informationen, die Sie brauchen.",
+          "english": "Please draw up a list with all the information you need."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-153",
+      "german": "Erwachsene",
+      "english": "adult",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Erwachsenen",
+      "phonetics": "er-VAK-se-ne",
+      "examples": [
+        {
+          "german": "Erwachsene zahlen 5 Euro, für Kinder ist der Eintritt frei.",
+          "english": "Adults pay 5 euros; for children admission is free."
+        },
+        {
+          "german": "Dieser Film ist nur für Erwachsene.",
+          "english": "This film is for adults only."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-154",
+      "german": "erwarten",
+      "english": "to expect",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erwartet",
+        "preterite": "erwartete",
+        "perfect": "hat erwartet"
+      },
+      "phonetics": "er-VAR-ten",
+      "examples": [
+        {
+          "german": "Ich erwarte einen Anruf aus Berlin.",
+          "english": "I'm expecting a call from Berlin."
+        },
+        {
+          "german": "Frau Müller erwartet ein Kind.",
+          "english": "Mrs Müller is expecting a baby."
+        },
+        {
+          "german": "Wir hatten nichts anderes erwartet.",
+          "english": "We hadn't expected anything else."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-155",
+      "german": "erziehen",
+      "english": "to bring up, to educate",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erzieht",
+        "preterite": "erzog",
+        "perfect": "hat erzogen"
+      },
+      "phonetics": "er-TSEE-en",
+      "examples": [
+        {
+          "german": "Kinder zu erziehen ist nicht leicht.",
+          "english": "Bringing up children isn't easy."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-156",
+      "german": "Erziehung",
+      "english": "upbringing, education",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "er-TSEE-oong",
+      "examples": [
+        {
+          "german": "Heute kümmern sich auch viele Väter um die Erziehung der Kinder.",
+          "english": "Today many fathers also take care of raising the children."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-157",
+      "german": "es",
+      "english": "it",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "es",
+      "examples": [
+        {
+          "german": "Mein Auto muss in die Werkstatt. Es ist kaputt.",
+          "english": "My car has to go to the garage. It's broken."
+        },
+        {
+          "german": "Wissen Sie nicht, wo Herr Müller ist? – Nein, ich weiß es nicht.",
+          "english": "Do you know where Mr Müller is? – No, I don't know."
+        },
+        {
+          "german": "Es wurde schon ein Antrag auf Wohngeld gestellt.",
+          "english": "How are you? – I'm fine."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e"
+      ]
+    },
+    {
+      "id": "de-e-158",
+      "german": "essen",
+      "english": "to eat",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "isst",
+        "preterite": "aß",
+        "perfect": "hat gegessen"
+      },
+      "phonetics": "E-sen",
+      "examples": [
+        {
+          "german": "Haben Sie schon zu Mittag gegessen?",
+          "english": "Have you already had lunch?"
+        },
+        {
+          "german": "Ich esse gern Bananen.",
+          "english": "I like eating bananas."
+        },
+        {
+          "german": "Was gibt es heute zu essen?",
+          "english": "What's there to eat today?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-159",
+      "german": "Essen",
+      "english": "food; meal",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Essen",
+      "phonetics": "E-sen",
+      "examples": [
+        {
+          "german": "Darf ich Sie zum Essen einladen?",
+          "english": "May I invite you to dinner?"
+        },
+        {
+          "german": "Das Essen ist kalt geworden.",
+          "english": "The food has gone cold."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-160",
+      "german": "Essig",
+      "english": "vinegar",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "E-sikh",
+      "examples": [
+        {
+          "german": "Am Salat fehlt noch etwas Essig.",
+          "english": "The salad still needs a bit of vinegar."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-161",
+      "german": "etwa",
+      "english": "about, roughly; perhaps",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ET-vah",
+      "examples": [
+        {
+          "german": "Von hier sind es etwa zwanzig Kilometer.",
+          "english": "It's about twenty kilometres from here."
+        },
+        {
+          "german": "Von zu Hause brauche ich etwa 10 Minuten bis zur Arbeit.",
+          "english": "From home it takes me about 10 minutes to work."
+        },
+        {
+          "german": "Du bist doch nicht etwa krank?",
+          "english": "You're not ill, are you?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-e-162",
+      "german": "etwas",
+      "english": "something; a little",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ET-vas",
+      "examples": [
+        {
+          "german": "Ich muss dir etwas erzählen.",
+          "english": "I have to tell you something."
+        },
+        {
+          "german": "Ich habe nur Tee. Etwas anderes kann ich Ihnen leider nicht anbieten.",
+          "english": "I only have tea. I can't offer you anything else, I'm afraid."
+        },
+        {
+          "german": "Haben Sie etwas zum Schreiben?",
+          "english": "Do you have something to write with?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e"
+      ]
+    },
+    {
+      "id": "de-e-163",
+      "german": "eventuell",
+      "english": "possibly, perhaps",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "e-ven-tu-EL",
+      "examples": [
+        {
+          "german": "Ich komme eventuell etwas später.",
+          "english": "I might come a bit later."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-e-164",
+      "german": "ewig",
+      "english": "eternal, forever",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AY-vikh",
+      "examples": [
+        {
+          "german": "Ich warte schon ewig auf mein neues Auto!",
+          "english": "I've been waiting forever for my new car!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-165",
+      "german": "Experte",
+      "english": "expert",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Experten",
+      "phonetics": "eks-PER-te",
+      "examples": [
+        {
+          "german": "Ich verstehe ein bisschen was von Computern. Aber ich bin kein Experte.",
+          "english": "I know a bit about computers, but I'm not an expert."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-166",
+      "german": "Export",
+      "english": "export",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Exporte",
+      "phonetics": "eks-PORT",
+      "examples": [
+        {
+          "german": "Hier ist die Firma Schulz, Import und Export.",
+          "english": "This is the company Schulz, import and export."
+        },
+        {
+          "german": "Sonja arbeitet in der Exportabteilung.",
+          "english": "Sonja works in the export department."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-167",
+      "german": "extra",
+      "english": "extra; on purpose",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "EKS-trah",
+      "examples": [
+        {
+          "german": "Die Getränke kosten extra.",
+          "english": "The drinks cost extra."
+        },
+        {
+          "german": "Warum sind Sie nicht gekommen? Ich habe extra auf Sie gewartet.",
+          "english": "Why didn't you come? I waited specially for you."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-e-168",
+      "german": "extrem",
+      "english": "extreme(ly)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "eks-TRAYM",
+      "examples": [
+        {
+          "german": "Die Prüfung war extrem schwer.",
+          "english": "The exam was extremely hard."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-169",
+      "german": "Euro",
+      "english": "euro",
+      "phonetics": "OY-roh",
+      "examples": [
+        {
+          "german": "Das Buch kostet zwölf Euro.",
+          "english": "The book costs twelve euros."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Euro",
+      "tags": [
+        "common",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-170",
+      "german": "Europa",
+      "english": "Europe",
+      "phonetics": "oy-ROH-pah",
+      "examples": [
+        {
+          "german": "Ich möchte gern durch ganz Europa reisen.",
+          "english": "I’d love to travel all through Europe."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-171",
+      "german": "Englisch",
+      "english": "English (language)",
+      "phonetics": "ENG-lish",
+      "examples": [
+        {
+          "german": "Sprechen Sie Englisch?",
+          "english": "Do you speak English?"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-172",
+      "german": "Erdbeere",
+      "english": "strawberry",
+      "phonetics": "ERT-bay-re",
+      "examples": [
+        {
+          "german": "Im Sommer esse ich gern frische Erdbeeren.",
+          "english": "In summer I like eating fresh strawberries."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Erdbeeren",
+      "tags": [
+        "common",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-173",
+      "german": "Ente",
+      "english": "duck",
+      "phonetics": "EN-te",
+      "examples": [
+        {
+          "german": "Am See schwimmen viele Enten.",
+          "english": "Many ducks are swimming on the lake."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Enten",
+      "tags": [
+        "common",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-174",
+      "german": "Eimer",
+      "english": "bucket",
+      "phonetics": "AI-mer",
+      "examples": [
+        {
+          "german": "Der Eimer ist voll Wasser.",
+          "english": "The bucket is full of water."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Eimer",
+      "tags": [
+        "common",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-175",
+      "german": "Ellbogen",
+      "english": "elbow",
+      "phonetics": "EL-boh-gen",
+      "examples": [
+        {
+          "german": "Ich habe mir am Ellbogen wehgetan.",
+          "english": "I hurt my elbow."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ellbogen",
+      "tags": [
+        "common",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-176",
+      "german": "Enkelin",
+      "english": "granddaughter",
+      "phonetics": "EN-ke-lin",
+      "examples": [
+        {
+          "german": "Meine Enkelin geht seit einem Jahr zur Schule.",
+          "english": "My granddaughter has been at school for a year."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Enkelinnen",
+      "tags": [
+        "common",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-177",
+      "german": "erzählen",
+      "english": "to tell, to narrate",
+      "phonetics": "er-TSEH-len",
+      "examples": [
+        {
+          "german": "Erzähl mir bitte, was passiert ist.",
+          "english": "Please tell me what happened."
+        },
+        {
+          "german": "Meine Oma erzählt gern Geschichten.",
+          "english": "My grandma likes telling stories."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erzählt",
+        "preterite": "erzählte",
+        "perfect": "hat erzählt"
+      },
+      "tags": [
+        "common",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-178",
+      "german": "erscheinen",
+      "english": "to appear",
+      "phonetics": "er-SHAI-nen",
+      "examples": [
+        {
+          "german": "Sein neues Buch erscheint im Herbst.",
+          "english": "His new book comes out in the autumn."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erscheint",
+        "preterite": "erschien",
+        "perfect": "ist erschienen"
+      },
+      "tags": [
+        "common",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-179",
+      "german": "entfernen",
+      "english": "to remove",
+      "phonetics": "ent-FER-nen",
+      "examples": [
+        {
+          "german": "Bitte entfernen Sie den alten Aufkleber.",
+          "english": "Please remove the old sticker."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "entfernt",
+        "preterite": "entfernte",
+        "perfect": "hat entfernt"
+      },
+      "tags": [
+        "common",
+        "letter-e",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-e-180",
+      "german": "ehrlich",
+      "english": "honest",
+      "phonetics": "EHR-likh",
+      "examples": [
+        {
+          "german": "Sei bitte ehrlich zu mir.",
+          "english": "Please be honest with me."
+        },
+        {
+          "german": "Ehrlich gesagt, das gefällt mir nicht.",
+          "english": "Honestly, I don’t like that."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-181",
+      "german": "eifersüchtig",
+      "english": "jealous",
+      "phonetics": "AI-fer-zükh-tikh",
+      "examples": [
+        {
+          "german": "Er wird schnell eifersüchtig.",
+          "english": "He gets jealous easily."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-182",
+      "german": "europäisch",
+      "english": "European",
+      "phonetics": "oy-ro-PEH-ish",
+      "examples": [
+        {
+          "german": "Deutschland ist ein europäisches Land.",
+          "english": "Germany is a European country."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-183",
+      "german": "erwachsen",
+      "english": "grown-up, adult",
+      "phonetics": "er-VAK-sen",
+      "examples": [
+        {
+          "german": "Meine Kinder sind schon erwachsen.",
+          "english": "My children are already grown up."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-e",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-e-184",
+      "german": "elf",
+      "english": "eleven",
+      "phonetics": "elf",
+      "examples": [
+        {
+          "german": "Der Zug fährt um elf Uhr.",
+          "english": "The train leaves at eleven o’clock."
+        }
+      ],
+      "partOfSpeech": "number",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-e",
+        "number"
+      ]
+    },
+    {
+      "id": "de-e-185",
+      "german": "eins",
+      "english": "one",
+      "phonetics": "ains",
+      "examples": [
+        {
+          "german": "Ich hätte gern eins von diesen Brötchen.",
+          "english": "I’d like one of these rolls."
+        }
+      ],
+      "partOfSpeech": "number",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-e",
+        "number"
+      ]
+    },
+    {
+      "id": "de-e-186",
+      "german": "einige",
+      "english": "some, a few",
+      "phonetics": "AI-ni-ge",
+      "examples": [
+        {
+          "german": "Ich brauche noch einige Minuten.",
+          "english": "I still need a few minutes."
+        }
+      ],
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-e"
+      ]
+    },
+    {
+      "id": "de-e-187",
+      "german": "einverstanden sein",
+      "english": "to agree, to be OK with",
+      "phonetics": "AIN-fer-shtan-den zine",
+      "examples": [
+        {
+          "german": "Bist du mit dem Plan einverstanden?",
+          "english": "Do you agree with the plan?"
+        }
+      ],
+      "partOfSpeech": "phrase",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-e"
+      ]
+    },
+    {
+      "id": "de-e-188",
+      "german": "erkältet",
+      "english": "having a cold, poorly",
+      "phonetics": "er-KEL-tet",
+      "examples": [
+        {
+          "german": "Ich bleibe zu Hause, ich bin erkältet.",
+          "english": "I’m staying home, I have a cold."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-e",
+        "adjective"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent E-words added beyond the official DTZ list (Euro, Europa, Englisch, erzählen, …)."
+  ]
+}

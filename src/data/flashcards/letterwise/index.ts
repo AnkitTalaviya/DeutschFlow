@@ -20,10 +20,12 @@ import letterA from './a.json';
 import letterB from './b.json';
 import letterC from './c.json';
 import letterD from './d.json';
+import letterE from './e.json';
 
 export const LETTERWISE_DECKS: TopicwiseDeck[] = [
   letterA as unknown as TopicwiseDeck,
   letterB as unknown as TopicwiseDeck,
   letterC as unknown as TopicwiseDeck,
   letterD as unknown as TopicwiseDeck,
+  letterE as unknown as TopicwiseDeck,
 ];
