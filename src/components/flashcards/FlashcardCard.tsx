@@ -1,4 +1,4 @@
-import { useRef } from 'react';
+import { useLayoutEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Edit3, Star, Volume2 } from 'lucide-react';
 import { motion, useMotionValue, useTransform } from 'motion/react';
@@ -22,11 +22,56 @@ interface FlashcardCardProps {
   onSpeakExample: (text: string) => void;
 }
 
-function getWordSizeClass(value: string) {
-  const len = value.trim().length;
-  if (len >= 28) return 'text-[clamp(1.4rem,5.5vw,2.1rem)]';
-  if (len >= 18) return 'text-[clamp(1.75rem,6.5vw,2.6rem)]';
-  return 'text-[clamp(2.1rem,8vw,3.2rem)]';
+// Shrink the headword until it fits its container width. A single long compound
+// (e.g. "Energieeffizienz") lands on ONE line instead of breaking mid-word;
+// genuine multi-word phrases still wrap at spaces (overflow-wrap stays 'normal')
+// and only shrink if a single token is wider than the card.
+function useFitText(text: string, min = 16, max = 52, maxLines = 3) {
+  const containerRef = useRef<HTMLDivElement>(null);
+  const textRef = useRef<HTMLHeadingElement>(null);
+  const [fontSize, setFontSize] = useState(max);
+  const lastWidth = useRef(-1);
+
+  useLayoutEffect(() => {
+    const container = containerRef.current;
+    const el = textRef.current;
+    if (!container || !el) return;
+
+    const fit = () => {
+      const available = container.clientWidth;
+      if (!available) return;
+      let size = max;
+      el.style.fontSize = `${size}px`;
+      el.style.overflowWrap = 'normal';
+      // Shrink while a token overflows the width OR the text exceeds maxLines
+      // (line-height is 1.02, so ~size*1.05 per line gives a little headroom).
+      const tooBig = () =>
+        el.scrollWidth > available || el.scrollHeight > maxLines * size * 1.05;
+      while (size > min && tooBig()) {
+        size -= 1;
+        el.style.fontSize = `${size}px`;
+      }
+      // Pathological word longer than the card even at min: let it wrap rather
+      // than bleed off-screen.
+      el.style.overflowWrap = el.scrollWidth > available ? 'anywhere' : 'normal';
+      setFontSize(size);
+    };
+
+    fit();
+    lastWidth.current = container.clientWidth;
+
+    // Observe the container (not the text) so our own font changes don't loop.
+    const ro = new ResizeObserver((entries) => {
+      const width = entries[0]?.contentRect.width ?? 0;
+      if (Math.abs(width - lastWidth.current) < 1) return;
+      lastWidth.current = width;
+      fit();
+    });
+    ro.observe(container);
+    return () => ro.disconnect();
+  }, [text, min, max, maxLines]);
+
+  return { containerRef, textRef, fontSize };
 }
 
 function getTranslationSizeClass(value: string) {
@@ -61,6 +106,7 @@ export function FlashcardCard({
   const examples = (item.examples ?? []).slice(0, 2);
   const displayWord = buildDisplayWord(item.word, item.article);
   const genderArticle = resolveArticle(item);
+  const { containerRef: wordContainerRef, textRef: wordRef, fontSize: wordFontSize } = useFitText(displayWord);
 
   const handleCardClick = () => {
     if (suppressTapRef.current) return;
@@ -160,14 +206,15 @@ export function FlashcardCard({
             {/* ── Row 2: word (grows to fill space) ── */}
             <div className="relative flex min-h-0 flex-1 flex-col items-center justify-center gap-2.5 px-5 py-3 text-center">
               {genderArticle && <GenderChip article={genderArticle} size="md" />}
-              <h2
-                className={cn(
-                  'wrap-anywhere max-w-full font-black leading-[0.96] tracking-tight text-slate-950 dark:text-white',
-                  getWordSizeClass(displayWord),
-                )}
-              >
-                {displayWord}
-              </h2>
+              <div ref={wordContainerRef} className="w-full">
+                <h2
+                  ref={wordRef}
+                  style={{ fontSize: `${wordFontSize}px` }}
+                  className="max-w-full text-center font-black leading-[1.02] tracking-tight text-slate-950 dark:text-white"
+                >
+                  {displayWord}
+                </h2>
+              </div>
               {item.pronunciation && (
                 <p className="text-sm font-medium text-slate-400 dark:text-slate-500">
                   /{item.pronunciation}/
