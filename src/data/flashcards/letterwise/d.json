@@ -1,0 +1,2198 @@
+{
+  "topicId": "german-words-d",
+  "topicTitle": "German Words: D",
+  "theme": "German Words: D",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with D — the DTZ word list plus common everyday D-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-d-001",
+      "german": "da",
+      "english": "there; since",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "dah",
+      "examples": [
+        {
+          "german": "Da drüben ist ein Getränkeautomat.",
+          "english": "There's a drinks machine over there."
+        },
+        {
+          "german": "Was Sie da sagen, ist richtig.",
+          "english": "What you're saying there is right."
+        },
+        {
+          "german": "Ich wollte gerade einparken. Da kam ein Wagen rückwärts aus der Einfahrt.",
+          "english": "I was just about to park. At that moment a car came backwards out of the driveway."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-002",
+      "german": "da sein",
+      "english": "to be there, to be present",
+      "partOfSpeech": "phrase",
+      "gender": "",
+      "plural": "",
+      "phonetics": "dah zine",
+      "examples": [
+        {
+          "german": "Ist Herr Klein schon da?",
+          "english": "Is Mr Klein there yet?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d"
+      ]
+    },
+    {
+      "id": "de-d-003",
+      "german": "dabei sein",
+      "english": "to be there, to take part",
+      "partOfSpeech": "phrase",
+      "gender": "",
+      "plural": "",
+      "phonetics": "da-BAI zine",
+      "examples": [
+        {
+          "german": "Schön, dass du da bist. Ist deine Tochter auch dabei?",
+          "english": "Nice that you're here. Is your daughter here too?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d"
+      ]
+    },
+    {
+      "id": "de-d-004",
+      "german": "Dach",
+      "english": "roof",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Dächer",
+      "phonetics": "dakh",
+      "examples": [
+        {
+          "german": "Wir müssen das Dach reparieren lassen.",
+          "english": "We have to have the roof repaired."
+        },
+        {
+          "german": "Wir wohnen direkt unter dem Dach.",
+          "english": "We live right under the roof."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-005",
+      "german": "dafür",
+      "english": "for it; in favour",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "da-FÜR",
+      "examples": [
+        {
+          "german": "Mein Bruder interessiert sich für Politik. Ich interessiere mich nicht dafür.",
+          "english": "My brother is interested in politics. I'm not interested in it."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-006",
+      "german": "dafür sein",
+      "english": "to be in favour",
+      "partOfSpeech": "phrase",
+      "gender": "",
+      "plural": "",
+      "phonetics": "da-FÜR zine",
+      "examples": [
+        {
+          "german": "Ich bin dafür, dass wir möglichst früh losfahren.",
+          "english": "I'm in favour of us leaving as early as possible."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d"
+      ]
+    },
+    {
+      "id": "de-d-007",
+      "german": "dagegen sein",
+      "english": "to be against",
+      "partOfSpeech": "phrase",
+      "gender": "",
+      "plural": "",
+      "phonetics": "da-GAY-gen zine",
+      "examples": [
+        {
+          "german": "Ich bin dagegen, dass meine Kinder rauchen.",
+          "english": "I'm against my children smoking."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d"
+      ]
+    },
+    {
+      "id": "de-d-008",
+      "german": "daher",
+      "english": "therefore, that’s why",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "da-HER",
+      "examples": [
+        {
+          "german": "Sie haben die Rechnung noch nicht bezahlt. Daher haben wir Ihnen eine Mahnung geschickt.",
+          "english": "You haven't paid the invoice yet. That's why we've sent you a reminder."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-009",
+      "german": "dahin",
+      "english": "(to) there",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "da-HIN",
+      "examples": [
+        {
+          "german": "Stell die Blumen bitte dahin.",
+          "english": "Please put the flowers there."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-010",
+      "german": "damals",
+      "english": "back then, at that time",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "DAH-mals",
+      "examples": [
+        {
+          "german": "Mit 15 wollte ich gerne Klavier spielen lernen. Aber damals hatte ich kein Geld dafür.",
+          "english": "At 15 I wanted to learn to play the piano. But back then I had no money for it."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-011",
+      "german": "Dame",
+      "english": "lady",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Damen",
+      "phonetics": "DAH-me",
+      "examples": [
+        {
+          "german": "Frau Weber ist eine nette alte Dame.",
+          "english": "Ms Weber is a nice old lady."
+        },
+        {
+          "german": "Meine Damen und Herren!",
+          "english": "Ladies and gentlemen!"
+        },
+        {
+          "german": "Sehr geehrte Damen und Herren.",
+          "english": "Dear Sir or Madam."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-012",
+      "german": "damit",
+      "english": "so that; with it",
+      "partOfSpeech": "conjunction",
+      "gender": "",
+      "plural": "",
+      "phonetics": "da-MIT",
+      "examples": [
+        {
+          "german": "Mach schnell, damit wir nicht zu spät kommen.",
+          "english": "Hurry up so that we're not too late."
+        },
+        {
+          "german": "Was macht man mit diesem Ding? Damit kann man Dosen aufmachen.",
+          "english": "What do you do with this thing? You can open cans with it."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d"
+      ]
+    },
+    {
+      "id": "de-d-013",
+      "german": "danach",
+      "english": "afterwards, then",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "da-NAKH",
+      "examples": [
+        {
+          "german": "Zuerst gehen wir einkaufen, danach grillen wir auf unserem Balkon.",
+          "english": "First we go shopping, then afterwards we barbecue on our balcony."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-014",
+      "german": "danken",
+      "english": "to thank",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "dankt",
+        "preterite": "dankte",
+        "perfect": "hat gedankt"
+      },
+      "phonetics": "DAN-ken",
+      "examples": [
+        {
+          "german": "Ich danke dir für die Einladung.",
+          "english": "Thank you for the invitation."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-d-015",
+      "german": "Dank",
+      "english": "thanks, gratitude",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "dank",
+      "examples": [
+        {
+          "german": "Vielen Dank für Ihre Mühe.",
+          "english": "Thank you very much for your effort."
+        },
+        {
+          "german": "Hier ist Ihr Kaffee. – Vielen Dank!",
+          "english": "Here's your coffee. – Thanks a lot!"
+        },
+        {
+          "german": "Herzlichen Dank!",
+          "english": "Many thanks!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-016",
+      "german": "danke",
+      "english": "thank you",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "DAN-ke",
+      "examples": [
+        {
+          "german": "Soll ich Ihnen helfen? – Nein, danke, nicht nötig.",
+          "english": "Shall I help you? – No, thanks, no need."
+        },
+        {
+          "german": "Guten Appetit! – Danke gleichfalls.",
+          "english": "Enjoy your meal! – Thanks, you too."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d"
+      ]
+    },
+    {
+      "id": "de-d-017",
+      "german": "dankbar",
+      "english": "grateful",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "DANK-bar",
+      "examples": [
+        {
+          "german": "Ich bin Ihnen sehr dankbar für Ihre Hilfe.",
+          "english": "I'm very grateful to you for your help."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-d-018",
+      "german": "dann",
+      "english": "then",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "dan",
+      "examples": [
+        {
+          "german": "Ich muss noch schnell zur Post, dann komme ich.",
+          "english": "I just have to pop to the post office, then I'll come."
+        },
+        {
+          "german": "Wir waren pünktlich am Bahnhof. Aber dann hatte der Zug Verspätung.",
+          "english": "We were on time at the station. But then the train was delayed."
+        },
+        {
+          "german": "Ich habe im Moment sehr viel zu tun. – Dann will ich nicht länger stören.",
+          "english": "If it doesn't rain, then we'll come."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-019",
+      "german": "dass",
+      "english": "that",
+      "partOfSpeech": "conjunction",
+      "gender": "",
+      "plural": "",
+      "phonetics": "das",
+      "examples": [
+        {
+          "german": "Rico hat mir gesagt, dass er auch zur Party kommt.",
+          "english": "Rico told me that he's coming to the party too."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d"
+      ]
+    },
+    {
+      "id": "de-d-020",
+      "german": "Datei",
+      "english": "file",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Dateien",
+      "phonetics": "da-TAI",
+      "examples": [
+        {
+          "german": "Wo hast du die Datei gespeichert?",
+          "english": "Where did you save the file?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-021",
+      "german": "Datum",
+      "english": "date",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Daten",
+      "phonetics": "DAH-toom",
+      "examples": [
+        {
+          "german": "Welches Datum haben wir heute?",
+          "english": "What's the date today?"
+        },
+        {
+          "german": "Bitte Datum und Unterschrift nicht vergessen.",
+          "english": "Please don't forget the date and signature."
+        },
+        {
+          "german": "Wie ist Ihr Geburtsdatum?",
+          "english": "What's your date of birth?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-022",
+      "german": "dauern",
+      "english": "to last, to take (time)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "dauert",
+        "preterite": "dauerte",
+        "perfect": "hat gedauert"
+      },
+      "phonetics": "DOW-ern",
+      "examples": [
+        {
+          "german": "Wie lange dauert die Pause? – Eine halbe Stunde.",
+          "english": "How long is the break? – Half an hour."
+        },
+        {
+          "german": "Wie lange hat der Kurs gedauert? – Zwei Monate.",
+          "english": "How long did the course last? – Two months."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-d-023",
+      "german": "Decke",
+      "english": "ceiling; blanket",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Decken",
+      "phonetics": "DE-ke",
+      "examples": [
+        {
+          "german": "Im Wohnzimmer haben wir keine Lampe an der Decke.",
+          "english": "In the living room we have no lamp on the ceiling."
+        },
+        {
+          "german": "Kann ich noch eine Decke bekommen? Mir ist kalt.",
+          "english": "Can I have another blanket? I'm cold."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-024",
+      "german": "Demokratie",
+      "english": "democracy",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Demokratien",
+      "phonetics": "de-mo-kra-TEE",
+      "examples": [
+        {
+          "german": "Wir leben in einer Demokratie.",
+          "english": "We live in a democracy."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-025",
+      "german": "demokratisch",
+      "english": "democratic",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "de-mo-KRAH-tish",
+      "examples": [
+        {
+          "german": "Der Betriebsrat wird demokratisch gewählt.",
+          "english": "The works council is elected democratically."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-d-026",
+      "german": "denken",
+      "english": "to think",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "denkt",
+        "preterite": "dachte",
+        "perfect": "hat gedacht"
+      },
+      "phonetics": "DEN-ken",
+      "examples": [
+        {
+          "german": "Was denkst du gerade?",
+          "english": "What are you thinking about right now?"
+        },
+        {
+          "german": "Ich denke, dass du recht hast.",
+          "english": "I think you're right."
+        },
+        {
+          "german": "Wir diskutieren gerade über das Rauchen. Wie denken Sie darüber?",
+          "english": "Please remember to turn off the heating."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-d-027",
+      "german": "derselbe",
+      "english": "the same",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "der-ZEL-be",
+      "examples": [
+        {
+          "german": "Mein Freund und ich gehen in dieselbe Schule.",
+          "english": "My friend and I go to the same school."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d"
+      ]
+    },
+    {
+      "id": "de-d-028",
+      "german": "deshalb",
+      "english": "therefore, that’s why",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "DES-halp",
+      "examples": [
+        {
+          "german": "Ich war krank. Deshalb war ich nicht im Büro.",
+          "english": "I was ill. That's why I wasn't in the office."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-029",
+      "german": "je … desto",
+      "english": "the … the …",
+      "partOfSpeech": "phrase",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ye DES-to",
+      "examples": [
+        {
+          "german": "Je schneller wir arbeiten, desto früher sind wir zu Hause.",
+          "english": "The faster we work, the sooner we'll be home."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d"
+      ]
+    },
+    {
+      "id": "de-d-030",
+      "german": "deswegen",
+      "english": "therefore, for that reason",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "DES-vay-gen",
+      "examples": [
+        {
+          "german": "Ich habe falsch geparkt. Deswegen habe ich einen Strafzettel bekommen.",
+          "english": "I parked wrongly. That's why I got a parking ticket."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-031",
+      "german": "deutlich",
+      "english": "clear, distinct",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "DOYT-likh",
+      "examples": [
+        {
+          "german": "Schreiben Sie bitte deutlich!",
+          "english": "Please write clearly!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-d-032",
+      "german": "Diät",
+      "english": "diet",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Diäten",
+      "phonetics": "di-EHT",
+      "examples": [
+        {
+          "german": "Ich möchte abnehmen. Deshalb mache ich eine Diät.",
+          "english": "I want to lose weight, so I'm on a diet."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-033",
+      "german": "dicht",
+      "english": "dense; airtight, sealed",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "dikht",
+      "examples": [
+        {
+          "german": "Unsere Fenster sind nicht dicht. Es zieht immer.",
+          "english": "Our windows aren't airtight. There's always a draught."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-d-034",
+      "german": "dick",
+      "english": "thick; fat",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "dik",
+      "examples": [
+        {
+          "german": "Ich bin zu dick. Ich muss weniger essen.",
+          "english": "I'm too fat. I have to eat less."
+        },
+        {
+          "german": "Die Wände sind hier sehr dick.",
+          "english": "The walls here are very thick."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-d-035",
+      "german": "Dieb",
+      "english": "thief",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Diebe",
+      "phonetics": "deep",
+      "examples": [
+        {
+          "german": "Ein Dieb hat mir auf dem Markt den Geldbeutel gestohlen.",
+          "english": "A thief stole my wallet at the market."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-036",
+      "german": "Dienst",
+      "english": "duty, service",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Dienste",
+      "phonetics": "deenst",
+      "examples": [
+        {
+          "german": "Als Krankenschwester habe ich oft Frühdienst.",
+          "english": "As a nurse I often have the early shift."
+        },
+        {
+          "german": "Morgen habe ich Dienst. Deshalb kann ich nicht kommen.",
+          "english": "I'm on duty tomorrow, so I can't come."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-037",
+      "german": "dies-",
+      "english": "this, these",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "dees",
+      "examples": [
+        {
+          "german": "Wohin fährst du dieses Jahr in Urlaub?",
+          "english": "Where are you going on holiday this year?"
+        },
+        {
+          "german": "Welche Hose nehmen Sie? – Diese hier.",
+          "english": "Which trousers will you take? – These ones."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d"
+      ]
+    },
+    {
+      "id": "de-d-038",
+      "german": "Diesel",
+      "english": "diesel",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "DEE-zel",
+      "examples": [
+        {
+          "german": "Diesel ist jetzt fast so teuer wie Benzin.",
+          "english": "Diesel is now almost as expensive as petrol."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-039",
+      "german": "diesmal",
+      "english": "this time",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "DEES-mahl",
+      "examples": [
+        {
+          "german": "Die letzten Spiele haben wir verloren. Diesmal haben wir zum Glück gewonnen.",
+          "english": "We lost the last games. Luckily we won this time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-040",
+      "german": "digital",
+      "english": "digital",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "di-gi-TAHL",
+      "examples": [
+        {
+          "german": "Ich habe eine Digitaluhr gekauft. Die geht genauer als die anderen.",
+          "english": "I bought a digital watch. It keeps better time than the others."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-d-041",
+      "german": "Ding",
+      "english": "thing",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Dinge",
+      "phonetics": "ding",
+      "examples": [
+        {
+          "german": "Gib mir bitte mal das Ding da drüben.",
+          "english": "Please give me that thing over there."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-042",
+      "german": "direkt",
+      "english": "direct(ly)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "di-REKT",
+      "examples": [
+        {
+          "german": "Wir liefern Ihnen die Waren direkt ins Haus.",
+          "english": "We deliver the goods directly to your home."
+        },
+        {
+          "german": "Das Dorf liegt direkt an der Autobahn.",
+          "english": "The village is right by the motorway."
+        },
+        {
+          "german": "Gibt es keinen direkten Zug nach Hamburg?",
+          "english": "Isn't there a direct train to Hamburg?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-d-043",
+      "german": "Direktor",
+      "english": "director, principal",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Direktoren",
+      "phonetics": "di-REK-tor",
+      "examples": [
+        {
+          "german": "Ich möchte gern mit dem Direktor sprechen.",
+          "english": "I'd like to speak to the director."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-044",
+      "german": "Diskothek",
+      "english": "discotheque, club",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Diskotheken",
+      "phonetics": "dis-ko-TAYK",
+      "examples": [
+        {
+          "german": "Am Wochenende gehen wir gern in die Diskothek.",
+          "english": "At the weekend we like going to the disco."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-045",
+      "german": "Disko",
+      "english": "disco",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Diskos",
+      "phonetics": "DIS-ko",
+      "examples": [
+        {
+          "german": "Wir gehen heute Abend in die Disko.",
+          "english": "We're going to the disco tonight."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-046",
+      "german": "diskutieren",
+      "english": "to discuss",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "diskutiert",
+        "preterite": "diskutierte",
+        "perfect": "hat diskutiert"
+      },
+      "phonetics": "dis-ku-TEE-ren",
+      "examples": [
+        {
+          "german": "Wir haben lange mit den Kollegen diskutiert.",
+          "english": "We discussed with our colleagues for a long time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-d-047",
+      "german": "Diskussion",
+      "english": "discussion",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Diskussionen",
+      "phonetics": "dis-ku-SYOHN",
+      "examples": [
+        {
+          "german": "Es gab eine lange Diskussion, ob wir Überstunden machen sollen oder nicht.",
+          "english": "There was a long discussion about whether we should work overtime or not."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-048",
+      "german": "Doktor",
+      "english": "doctor",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Doktoren",
+      "phonetics": "DOK-tor",
+      "examples": [
+        {
+          "german": "Ist Herr Dr. Müller da?",
+          "english": "Is Dr Müller here?"
+        },
+        {
+          "german": "Sie können schon Platz nehmen, der Doktor kommt gleich.",
+          "english": "You can take a seat, the doctor is coming right away."
+        },
+        {
+          "german": "Meine Tochter ist krank. Wir gehen zum Doktor.",
+          "english": "My daughter is ill. We're going to the doctor."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-049",
+      "german": "doppelt",
+      "english": "double, twice",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "DO-pelt",
+      "examples": [
+        {
+          "german": "Das Buch habe ich doppelt.",
+          "english": "I have this book twice (a duplicate)."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-d-050",
+      "german": "Doppel-",
+      "english": "double- (prefix)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "DO-pel",
+      "examples": [
+        {
+          "german": "Wir hätten gern ein Doppelbett.",
+          "english": "We'd like a double bed."
+        },
+        {
+          "german": "Wollen Sie ein Doppelzimmer oder ein Einzelzimmer?",
+          "english": "Would you like a double room or a single room?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d"
+      ]
+    },
+    {
+      "id": "de-d-051",
+      "german": "Dorf",
+      "english": "village",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Dörfer",
+      "phonetics": "dorf",
+      "examples": [
+        {
+          "german": "Unser Dorf liegt direkt an der Autobahn.",
+          "english": "Our village is right by the motorway."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-052",
+      "german": "dort",
+      "english": "there",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "dort",
+      "examples": [
+        {
+          "german": "Dort drüben ist der Bahnhof.",
+          "english": "The station is over there."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-053",
+      "german": "dorthin",
+      "english": "(to) there",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "DORT-hin",
+      "examples": [
+        {
+          "german": "Deine Tasche kannst du dorthin stellen.",
+          "english": "You can put your bag over there."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-054",
+      "german": "Dose",
+      "english": "can, tin",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Dosen",
+      "phonetics": "DOH-ze",
+      "examples": [
+        {
+          "german": "Ich habe noch eine Dose Bohnen.",
+          "english": "I still have a can of beans."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-055",
+      "german": "draußen",
+      "english": "outside",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "DROW-sen",
+      "examples": [
+        {
+          "german": "Es ist kalt draußen.",
+          "english": "It's cold outside."
+        },
+        {
+          "german": "Wir müssen draußen warten.",
+          "english": "We have to wait outside."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-056",
+      "german": "drehen",
+      "english": "to turn; to film",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "dreht",
+        "preterite": "drehte",
+        "perfect": "hat gedreht"
+      },
+      "phonetics": "DRAY-en",
+      "examples": [
+        {
+          "german": "Zum Öffnen der Dose müssen Sie den Deckel drehen.",
+          "english": "To open the can you have to turn the lid."
+        },
+        {
+          "german": "Bei Familie Huber dreht sich jetzt alles um das Baby.",
+          "english": "At the Hubers' everything now revolves around the baby."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-d-057",
+      "german": "dringend",
+      "english": "urgent(ly)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "DRIN-gent",
+      "examples": [
+        {
+          "german": "Ich muss dich dringend sprechen.",
+          "english": "I urgently need to speak to you."
+        },
+        {
+          "german": "Ich erwarte einen dringenden Anruf.",
+          "english": "I'm expecting an urgent call."
+        },
+        {
+          "german": "Bitte kommen Sie schnell. Es ist dringend.",
+          "english": "Please come quickly. It's urgent."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-d-058",
+      "german": "drin",
+      "english": "inside, in it",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "drin",
+      "examples": [
+        {
+          "german": "Wo wollt ihr sitzen? Draußen oder drinnen?",
+          "english": "Where do you want to sit? Outside or inside?"
+        },
+        {
+          "german": "Bei der Hitze ist es drinnen viel angenehmer.",
+          "english": "In this heat it's much nicer inside."
+        },
+        {
+          "german": "In der Packung ist nichts mehr drin.",
+          "english": "There's nothing left in the packet."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-059",
+      "german": "Drogerie",
+      "english": "drugstore, chemist’s",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Drogerien",
+      "phonetics": "dro-ge-REE",
+      "examples": [
+        {
+          "german": "Waschmittel bekommst du in der Drogerie.",
+          "english": "You can get detergent at the drugstore."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-060",
+      "german": "drüben",
+      "english": "over there",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "DRÜ-ben",
+      "examples": [
+        {
+          "german": "Dort drüben ist die Haltestelle.",
+          "english": "The stop is over there."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-061",
+      "german": "drucken",
+      "english": "to print",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "druckt",
+        "preterite": "druckte",
+        "perfect": "hat gedruckt"
+      },
+      "phonetics": "DROO-ken",
+      "examples": [
+        {
+          "german": "Warum hast du den Brief noch nicht ausgedruckt?",
+          "english": "Why haven't you printed the letter yet?"
+        },
+        {
+          "german": "Bei welcher Firma haben Sie diese Prospekte drucken lassen?",
+          "english": "Which company did you have these brochures printed at?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-d-062",
+      "german": "Drucker",
+      "english": "printer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Drucker",
+      "phonetics": "DROO-ker",
+      "examples": [
+        {
+          "german": "Ich brauche einen neuen Drucker für meinen Computer.",
+          "english": "I need a new printer for my computer."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-063",
+      "german": "drücken",
+      "english": "to press, to push",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "drückt",
+        "preterite": "drückte",
+        "perfect": "hat gedrückt"
+      },
+      "phonetics": "DRÜ-ken",
+      "examples": [
+        {
+          "german": "Sie brauchen nur auf den Knopf zu drücken.",
+          "english": "You just have to press the button."
+        },
+        {
+          "german": "Die neuen Schuhe drücken.",
+          "english": "The new shoes pinch."
+        },
+        {
+          "german": "Wenn du hier drückst, geht die Tür auf.",
+          "english": "If you press here, the door opens."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-d-064",
+      "german": "dumm",
+      "english": "stupid, silly",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "doom",
+      "examples": [
+        {
+          "german": "Entschuldigung, das war dumm von mir.",
+          "english": "Sorry, that was silly of me."
+        },
+        {
+          "german": "Mir ist etwas Dummes passiert.",
+          "english": "Something silly happened to me."
+        },
+        {
+          "german": "Ich fand den Film wirklich sehr dumm.",
+          "english": "I found the film really very stupid."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-d-065",
+      "german": "dunkel",
+      "english": "dark",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "DOON-kel",
+      "examples": [
+        {
+          "german": "Um sechs Uhr ist es schon dunkel.",
+          "english": "At six o'clock it's already dark."
+        },
+        {
+          "german": "Warum machst du kein Licht an? Hier ist es so dunkel.",
+          "english": "Why don't you turn on a light? It's so dark here."
+        },
+        {
+          "german": "Meine Schwester hat dunkle Haare.",
+          "english": "My sister has dark hair."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-d-066",
+      "german": "dünn",
+      "english": "thin",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "dün",
+      "examples": [
+        {
+          "german": "Mein Sohn ist sehr dünn. Er isst zu wenig.",
+          "english": "My son is very thin. He eats too little."
+        },
+        {
+          "german": "Warum ziehst du nur so einen dünnen Mantel an? Es ist kalt draußen.",
+          "english": "Why are you wearing such a thin coat? It's cold outside."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-d-067",
+      "german": "durch",
+      "english": "through",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "doorkh",
+      "examples": [
+        {
+          "german": "Wir sind mit dem Fahrrad durch den Wald gefahren.",
+          "english": "We cycled through the forest."
+        },
+        {
+          "german": "Wenn Sie zum Bahnhof gehen, kommen Sie durch die Goethestraße.",
+          "english": "If you walk to the station, you'll come through Goethestraße."
+        },
+        {
+          "german": "Wir haben den ganzen Mai durch geheizt.",
+          "english": "We heated all through May."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-d-068",
+      "german": "durcheinander",
+      "english": "mixed up, in a muddle",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "doorkh-ai-NAN-der",
+      "examples": [
+        {
+          "german": "Alle meine Sachen sind durcheinander. Ich finde nichts mehr.",
+          "english": "All my things are in a muddle. I can't find anything anymore."
+        },
+        {
+          "german": "Bitte redet nicht alle durcheinander. Sonst verstehe ich nichts.",
+          "english": "Please don't all talk at once, otherwise I can't understand anything."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-d-069",
+      "german": "Durchsage",
+      "english": "announcement",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Durchsagen",
+      "phonetics": "DOORKH-zah-ge",
+      "examples": [
+        {
+          "german": "Achtung, Achtung, eine wichtige Durchsage!",
+          "english": "Attention, attention, an important announcement!"
+        },
+        {
+          "german": "Ich habe die Durchsage nicht verstanden.",
+          "english": "I didn't understand the announcement."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-070",
+      "german": "durchschnittlich",
+      "english": "average, on average",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "DOORKH-shnit-likh",
+      "examples": [
+        {
+          "german": "Die Preise sind im letzten Jahr um durchschnittlich 6 % gestiegen.",
+          "english": "Prices rose by an average of 6% last year."
+        },
+        {
+          "german": "In Deutsch ist Ihr Sohn sehr gut, aber in Mathematik sind seine Leistungen nur durchschnittlich.",
+          "english": "In German your son is very good, but in maths his performance is only average."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-d-071",
+      "german": "dürfen",
+      "english": "to be allowed to, may",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "darf",
+        "preterite": "durfte",
+        "perfect": "hat gedurft"
+      },
+      "phonetics": "DÜR-fen",
+      "examples": [
+        {
+          "german": "Dürfen wir heute länger fernsehen?",
+          "english": "May we watch TV longer today?"
+        },
+        {
+          "german": "Sie dürfen hier nicht parken.",
+          "english": "You're not allowed to park here."
+        },
+        {
+          "german": "Was darf ich Ihnen anbieten?",
+          "english": "What may I offer you?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-d-072",
+      "german": "Durst",
+      "english": "thirst",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "doorst",
+      "examples": [
+        {
+          "german": "Ich hole Ihnen etwas zu trinken. Sie haben sicher Durst.",
+          "english": "I'll get you something to drink. You must be thirsty."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-073",
+      "german": "duschen",
+      "english": "to shower",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "duscht",
+        "preterite": "duschte",
+        "perfect": "hat geduscht"
+      },
+      "phonetics": "DOO-shen",
+      "examples": [
+        {
+          "german": "Wenn Sie (sich) duschen wollen, das Badezimmer ist dort hinten links.",
+          "english": "If you want to shower, the bathroom is back there on the left."
+        },
+        {
+          "german": "Ich bade nicht so gern, ich dusche lieber.",
+          "english": "I don't really like baths, I prefer to shower."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-d-074",
+      "german": "Dusche",
+      "english": "shower",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Duschen",
+      "phonetics": "DOO-she",
+      "examples": [
+        {
+          "german": "Ich gehe morgens unter die Dusche.",
+          "english": "I get in the shower in the mornings."
+        },
+        {
+          "german": "Wir haben leider nur noch ein Zimmer mit Dusche.",
+          "english": "Unfortunately we only have a room with a shower left."
+        },
+        {
+          "german": "Unsere Wohnung hat nur eine Dusche.",
+          "english": "Our flat only has a shower."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-075",
+      "german": "Deutschland",
+      "english": "Germany",
+      "phonetics": "DOYTSH-lant",
+      "examples": [
+        {
+          "german": "Ich lebe seit fünf Jahren in Deutschland.",
+          "english": "I have been living in Germany for five years."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-076",
+      "german": "deutsch",
+      "english": "German",
+      "phonetics": "doytsh",
+      "examples": [
+        {
+          "german": "Sprechen Sie Deutsch?",
+          "english": "Do you speak German?"
+        },
+        {
+          "german": "Das ist eine deutsche Firma.",
+          "english": "That is a German company."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-d",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-d-077",
+      "german": "Dezember",
+      "english": "December",
+      "phonetics": "de-TSEM-ber",
+      "examples": [
+        {
+          "german": "Im Dezember feiern wir Weihnachten.",
+          "english": "In December we celebrate Christmas."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-078",
+      "german": "Dienstag",
+      "english": "Tuesday",
+      "phonetics": "DEENS-tahk",
+      "examples": [
+        {
+          "german": "Am Dienstag habe ich einen Termin beim Arzt.",
+          "english": "On Tuesday I have a doctor’s appointment."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Dienstage",
+      "tags": [
+        "common",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-079",
+      "german": "Donnerstag",
+      "english": "Thursday",
+      "phonetics": "DO-ners-tahk",
+      "examples": [
+        {
+          "german": "Der Kurs findet jeden Donnerstag statt.",
+          "english": "The course takes place every Thursday."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Donnerstage",
+      "tags": [
+        "common",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-080",
+      "german": "drei",
+      "english": "three",
+      "phonetics": "drai",
+      "examples": [
+        {
+          "german": "Ich habe drei Kinder.",
+          "english": "I have three children."
+        }
+      ],
+      "partOfSpeech": "number",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-d",
+        "number"
+      ]
+    },
+    {
+      "id": "de-d-081",
+      "german": "dreißig",
+      "english": "thirty",
+      "phonetics": "DRAI-sikh",
+      "examples": [
+        {
+          "german": "Mein Bruder ist dreißig Jahre alt.",
+          "english": "My brother is thirty years old."
+        }
+      ],
+      "partOfSpeech": "number",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-d",
+        "number"
+      ]
+    },
+    {
+      "id": "de-d-082",
+      "german": "dritte",
+      "english": "third",
+      "phonetics": "DRI-te",
+      "examples": [
+        {
+          "german": "Wir wohnen im dritten Stock.",
+          "english": "We live on the third floor."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-d",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-d-083",
+      "german": "Daumen",
+      "english": "thumb",
+      "phonetics": "DOW-men",
+      "examples": [
+        {
+          "german": "Ich drücke dir die Daumen!",
+          "english": "I’ll keep my fingers crossed for you!"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Daumen",
+      "tags": [
+        "common",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-084",
+      "german": "Durchschnitt",
+      "english": "average",
+      "phonetics": "DOORKH-shnit",
+      "examples": [
+        {
+          "german": "Im Durchschnitt schlafe ich sieben Stunden.",
+          "english": "On average I sleep seven hours."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Durchschnitte",
+      "tags": [
+        "common",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-085",
+      "german": "Druck",
+      "english": "pressure; printing",
+      "phonetics": "drook",
+      "examples": [
+        {
+          "german": "Ich stehe zurzeit sehr unter Druck.",
+          "english": "I’m under a lot of pressure at the moment."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-086",
+      "german": "Deckel",
+      "english": "lid",
+      "phonetics": "DE-kel",
+      "examples": [
+        {
+          "german": "Der Deckel passt nicht auf den Topf.",
+          "english": "The lid doesn’t fit the pot."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Deckel",
+      "tags": [
+        "common",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-087",
+      "german": "Draht",
+      "english": "wire",
+      "phonetics": "draht",
+      "examples": [
+        {
+          "german": "Der Draht ist zu kurz.",
+          "english": "The wire is too short."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Drähte",
+      "tags": [
+        "common",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-088",
+      "german": "Durchfall",
+      "english": "diarrhoea",
+      "phonetics": "DOORKH-fal",
+      "examples": [
+        {
+          "german": "Mein Kind hat Durchfall.",
+          "english": "My child has diarrhoea."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-089",
+      "german": "Dozent",
+      "english": "lecturer",
+      "phonetics": "do-TSENT",
+      "examples": [
+        {
+          "german": "Der Dozent erklärt die Grammatik sehr gut.",
+          "english": "The lecturer explains the grammar very well."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Dozenten",
+      "tags": [
+        "common",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-090",
+      "german": "Dichter",
+      "english": "poet",
+      "phonetics": "DIKH-ter",
+      "examples": [
+        {
+          "german": "Goethe war ein berühmter deutscher Dichter.",
+          "english": "Goethe was a famous German poet."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Dichter",
+      "tags": [
+        "common",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-091",
+      "german": "Dreieck",
+      "english": "triangle",
+      "phonetics": "DRAI-ek",
+      "examples": [
+        {
+          "german": "Ein Dreieck hat drei Ecken.",
+          "english": "A triangle has three corners."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Dreiecke",
+      "tags": [
+        "common",
+        "letter-d",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-d-092",
+      "german": "denn",
+      "english": "because; then",
+      "phonetics": "den",
+      "examples": [
+        {
+          "german": "Ich bleibe zu Hause, denn ich bin krank.",
+          "english": "I’m staying home because I’m ill."
+        }
+      ],
+      "partOfSpeech": "conjunction",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-d"
+      ]
+    },
+    {
+      "id": "de-d-093",
+      "german": "dazu",
+      "english": "in addition; to that",
+      "phonetics": "da-TSOO",
+      "examples": [
+        {
+          "german": "Ich nehme einen Salat und dazu ein Wasser.",
+          "english": "I’ll have a salad and a water with it."
+        }
+      ],
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-094",
+      "german": "davon",
+      "english": "of it; from it",
+      "phonetics": "da-FON",
+      "examples": [
+        {
+          "german": "Ich habe zwei Kuchen gebacken. Nimm dir davon!",
+          "english": "I baked two cakes. Have some!"
+        }
+      ],
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-095",
+      "german": "dauernd",
+      "english": "constant(ly), all the time",
+      "phonetics": "DOW-ernt",
+      "examples": [
+        {
+          "german": "Mein Nachbar stört mich dauernd.",
+          "english": "My neighbour disturbs me all the time."
+        }
+      ],
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-096",
+      "german": "dienen",
+      "english": "to serve",
+      "phonetics": "DEE-nen",
+      "examples": [
+        {
+          "german": "Wozu dient dieses Gerät?",
+          "english": "What is this device used for?"
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "dient",
+        "preterite": "diente",
+        "perfect": "hat gedient"
+      },
+      "tags": [
+        "common",
+        "letter-d",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-d-097",
+      "german": "drohen",
+      "english": "to threaten",
+      "phonetics": "DROH-en",
+      "examples": [
+        {
+          "german": "Er hat mir mit der Polizei gedroht.",
+          "english": "He threatened me with the police."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "droht",
+        "preterite": "drohte",
+        "perfect": "hat gedroht"
+      },
+      "tags": [
+        "common",
+        "letter-d",
+        "verb"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent D-words added beyond the official DTZ list (days, numbers, deutsch/Deutschland, etc.)."
+  ]
+}
