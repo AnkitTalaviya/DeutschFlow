@@ -68,7 +68,7 @@ export function FlashcardThemePicker({ open, value, onSelect, onClose }: Flashca
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
-          className="fixed inset-0 z-50 flex items-end justify-center bg-black/50 backdrop-blur-sm sm:items-center sm:p-4"
+          className="fixed inset-0 z-[80] flex items-end justify-center bg-black/50 backdrop-blur-sm sm:items-center sm:p-4"
           onClick={onClose}
         >
           <motion.div
@@ -118,7 +118,7 @@ export function FlashcardThemePicker({ open, value, onSelect, onClose }: Flashca
             </div>
 
             {/* Body */}
-            <div className="min-h-0 flex-1 space-y-5 overflow-y-auto overscroll-contain px-5 py-4">
+            <div className="min-h-0 flex-1 space-y-5 overflow-y-auto overscroll-contain px-5 pt-4 pb-[calc(1.5rem+env(safe-area-inset-bottom))]">
               {THEME_CATEGORIES.map((cat) => {
                 const items = byCategory.get(cat.id);
                 if (!items || items.length === 0) return null;
