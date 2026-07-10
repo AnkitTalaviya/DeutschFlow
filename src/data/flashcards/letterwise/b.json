@@ -1,0 +1,4694 @@
+{
+  "topicId": "german-words-b",
+  "topicTitle": "German Words: B",
+  "theme": "German Words: B",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with B from the DTZ word list (Deutsch-Test für Zuwanderer), with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-b-001",
+      "german": "Baby",
+      "english": "baby",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Babys",
+      "phonetics": "BEH-bi",
+      "examples": [
+        {
+          "german": "Meine Freundin hat ein Baby bekommen.",
+          "english": "My girlfriend has had a baby."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-002",
+      "german": "Babysitter",
+      "english": "babysitter",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Babysitter",
+      "phonetics": "BEH-bi-si-ter",
+      "examples": [
+        {
+          "german": "Wir wollen am Samstagabend zu Freunden gehen. Deshalb brauche ich einen Babysitter für unsere kleine Tochter.",
+          "english": "We want to visit friends on Saturday evening, so I need a babysitter for our little daughter."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-003",
+      "german": "backen",
+      "english": "to bake",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bäckt / backt",
+        "preterite": "backte",
+        "perfect": "hat gebacken"
+      },
+      "phonetics": "BA-ken",
+      "examples": [
+        {
+          "german": "Wenn du kommst, backe ich einen Kuchen.",
+          "english": "If you come, I'll bake a cake."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-004",
+      "german": "Bäckerei",
+      "english": "bakery",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Bäckereien",
+      "phonetics": "be-ke-RAI",
+      "examples": [
+        {
+          "german": "Wir kaufen unser Brot immer in der Bäckerei am Markt.",
+          "english": "We always buy our bread at the bakery by the market."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-005",
+      "german": "baden",
+      "english": "to bathe, to have a bath",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "badet",
+        "preterite": "badete",
+        "perfect": "hat gebadet"
+      },
+      "phonetics": "BAH-den",
+      "examples": [
+        {
+          "german": "Wenn du baden möchtest: Das Badezimmer ist dort hinten links.",
+          "english": "If you'd like a bath: the bathroom is back there on the left."
+        },
+        {
+          "german": "Hier ist Baden verboten!",
+          "english": "Swimming is forbidden here!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-006",
+      "german": "Bad",
+      "english": "bathroom; bath",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Bäder",
+      "phonetics": "baht",
+      "examples": [
+        {
+          "german": "Nach einem warmen Bad fühlt man sich gleich viel besser.",
+          "english": "After a warm bath you feel much better right away."
+        },
+        {
+          "german": "Ich möchte ein Zimmer mit Bad.",
+          "english": "I'd like a room with a bathroom."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-007",
+      "german": "Badewanne",
+      "english": "bathtub",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Badewannen",
+      "phonetics": "BAH-de-va-ne",
+      "examples": [
+        {
+          "german": "Jetzt gehe ich erst einmal in die Badewanne.",
+          "english": "Now I'm going to get in the bathtub."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-008",
+      "german": "Bahn",
+      "english": "train, railway",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Bahnen",
+      "phonetics": "bahn",
+      "examples": [
+        {
+          "german": "Ich komme mit der Bahn.",
+          "english": "I'm coming by train."
+        },
+        {
+          "german": "Mein Mann arbeitet bei der Bahn.",
+          "english": "My husband works for the railway."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-009",
+      "german": "S-Bahn",
+      "english": "suburban train (S-Bahn)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "S-Bahnen",
+      "phonetics": "ES-bahn",
+      "examples": [
+        {
+          "german": "Die S-Bahn ist schneller als die Straßenbahn.",
+          "english": "The S-Bahn is faster than the tram."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-010",
+      "german": "Straßenbahn",
+      "english": "tram",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Straßenbahnen",
+      "phonetics": "SHTRAH-sen-bahn",
+      "examples": [
+        {
+          "german": "Nehmen Sie die Straßenbahn Nr. 16.",
+          "english": "Take tram number 16."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-011",
+      "german": "U-Bahn",
+      "english": "underground, subway",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "U-Bahnen",
+      "phonetics": "OO-bahn",
+      "examples": [
+        {
+          "german": "Die letzte U-Bahn geht um 23.15 Uhr.",
+          "english": "The last underground train leaves at 11:15 p.m."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-012",
+      "german": "Bahnhof",
+      "english": "train station",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bahnhöfe",
+      "phonetics": "BAHN-hohf",
+      "examples": [
+        {
+          "german": "Ich bringe Sie zum Bahnhof.",
+          "english": "I'll take you to the station."
+        },
+        {
+          "german": "Wo ist der Bahnhof?",
+          "english": "Where is the station?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-013",
+      "german": "Bahnsteig",
+      "english": "platform",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bahnsteige",
+      "phonetics": "BAHN-shtaik",
+      "examples": [
+        {
+          "german": "Der Zug fährt heute nicht von Bahnsteig 5, sondern von Bahnsteig 7 ab.",
+          "english": "Today the train departs from platform 7, not platform 5."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-014",
+      "german": "bald",
+      "english": "soon",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "balt",
+      "examples": [
+        {
+          "german": "Besuchen Sie uns doch bald mal.",
+          "english": "Do come and visit us soon."
+        },
+        {
+          "german": "Geben Sie mir bitte so bald wie möglich Bescheid.",
+          "english": "Please let me know as soon as possible."
+        },
+        {
+          "german": "Auf Wiedersehen, bis bald!",
+          "english": "Goodbye, see you soon!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-b-015",
+      "german": "Balkon",
+      "english": "balcony",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Balkone",
+      "phonetics": "bal-KOHN",
+      "examples": [
+        {
+          "german": "Die Wohnung hat auch einen kleinen Balkon.",
+          "english": "The flat also has a small balcony."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-016",
+      "german": "Ball",
+      "english": "ball",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bälle",
+      "phonetics": "bal",
+      "examples": [
+        {
+          "german": "Ich spiele gern mit meinen Kindern Ball.",
+          "english": "I like playing ball with my children."
+        },
+        {
+          "german": "Mein Sohn spielt am liebsten mit dem roten Ball.",
+          "english": "My son likes playing with the red ball best."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-017",
+      "german": "Banane",
+      "english": "banana",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Bananen",
+      "phonetics": "ba-NAH-ne",
+      "examples": [
+        {
+          "german": "Ein Kilo Bananen, bitte.",
+          "english": "A kilo of bananas, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-018",
+      "german": "Bank",
+      "english": "bank; bench",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Banken / Bänke",
+      "phonetics": "bank",
+      "examples": [
+        {
+          "german": "Kommt, wir setzen uns auf die Bank da vorne.",
+          "english": "Come on, let's sit on the bench over there."
+        },
+        {
+          "german": "Bei welcher Bank haben Sie Ihr Konto?",
+          "english": "Which bank do you have your account with?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-019",
+      "german": "Bankleitzahl",
+      "english": "bank sort code",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Bankleitzahlen",
+      "phonetics": "BANK-lait-tsahl",
+      "examples": [
+        {
+          "german": "Bitte geben Sie Ihre Bankleitzahl an.",
+          "english": "Please provide your bank sort code."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-020",
+      "german": "bar",
+      "english": "cash, in cash",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "bar",
+      "examples": [
+        {
+          "german": "Zahlen Sie bar?",
+          "english": "Are you paying cash?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-b-021",
+      "german": "Bargeld",
+      "english": "cash",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "BAR-gelt",
+      "examples": [
+        {
+          "german": "Ich habe kein Bargeld mehr.",
+          "english": "I have no cash left."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-022",
+      "german": "Bart",
+      "english": "beard",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bärte",
+      "phonetics": "bart",
+      "examples": [
+        {
+          "german": "John trägt jetzt einen Bart.",
+          "english": "John now has a beard."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-023",
+      "german": "bauen",
+      "english": "to build",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "baut",
+        "preterite": "baute",
+        "perfect": "hat gebaut"
+      },
+      "phonetics": "BOW-en",
+      "examples": [
+        {
+          "german": "Mein Nachbar hat ein Haus gebaut.",
+          "english": "My neighbour has built a house."
+        },
+        {
+          "german": "Mein Vater hat mir ein Regal gebaut.",
+          "english": "My father built me a shelf."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-024",
+      "german": "Bau",
+      "english": "building, construction",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bauten",
+      "phonetics": "bow",
+      "examples": [
+        {
+          "german": "Ich wohne in einer Neubauwohnung.",
+          "english": "I live in a new-build flat."
+        },
+        {
+          "german": "Unser Haus ist ein Altbau.",
+          "english": "Our house is an old building."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-025",
+      "german": "Baustelle",
+      "english": "construction site",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Baustellen",
+      "phonetics": "BOW-shte-le",
+      "examples": [
+        {
+          "german": "Wir müssen die Baustelle umfahren.",
+          "english": "We have to drive around the construction site."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-026",
+      "german": "Bauer",
+      "english": "farmer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bauern",
+      "phonetics": "BOW-er",
+      "examples": [
+        {
+          "german": "Wir kaufen unser Gemüse beim Bauern.",
+          "english": "We buy our vegetables from the farmer."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-027",
+      "german": "Baum",
+      "english": "tree",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bäume",
+      "phonetics": "bowm",
+      "examples": [
+        {
+          "german": "Wir haben zwei Bäume im Garten.",
+          "english": "We have two trees in the garden."
+        },
+        {
+          "german": "Vorsicht, fahr nicht an den Baum.",
+          "english": "Careful, don't drive into the tree."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-028",
+      "german": "beachten",
+      "english": "to observe, to pay attention to",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beachtet",
+        "preterite": "beachtete",
+        "perfect": "hat beachtet"
+      },
+      "phonetics": "be-AKH-ten",
+      "examples": [
+        {
+          "german": "Bitte beachten Sie die Ansagen am Bahnsteig.",
+          "english": "Please pay attention to the announcements on the platform."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-029",
+      "german": "Beamte",
+      "english": "civil servant, official",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Beamten",
+      "phonetics": "be-AM-te",
+      "examples": [
+        {
+          "german": "Mein Mann ist Beamter.",
+          "english": "My husband is a civil servant."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-030",
+      "german": "beantragen",
+      "english": "to apply for",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beantragt",
+        "preterite": "beantragte",
+        "perfect": "hat beantragt"
+      },
+      "phonetics": "be-AN-trah-gen",
+      "examples": [
+        {
+          "german": "Hast du schon einen neuen Pass beantragt?",
+          "english": "Have you already applied for a new passport?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-031",
+      "german": "beantworten",
+      "english": "to answer",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beantwortet",
+        "preterite": "beantwortete",
+        "perfect": "hat beantwortet"
+      },
+      "phonetics": "be-ANT-vor-ten",
+      "examples": [
+        {
+          "german": "Sie haben meine Frage leider nicht beantwortet.",
+          "english": "Unfortunately you didn't answer my question."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-032",
+      "german": "sich bedanken",
+      "english": "to say thank you",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bedankt",
+        "preterite": "bedankte",
+        "perfect": "hat bedankt"
+      },
+      "phonetics": "zikh be-DAN-ken",
+      "examples": [
+        {
+          "german": "Ich möchte mich noch einmal sehr herzlich für Ihre Hilfe bedanken.",
+          "english": "I'd like to thank you once again very warmly for your help."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-b-033",
+      "german": "bedeuten",
+      "english": "to mean",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bedeutet",
+        "preterite": "bedeutete",
+        "perfect": "hat bedeutet"
+      },
+      "phonetics": "be-DOY-ten",
+      "examples": [
+        {
+          "german": "Was bedeutet dieses Wort?",
+          "english": "What does this word mean?"
+        },
+        {
+          "german": "Ich bin krank. Das bedeutet, dass ich heute nicht arbeiten kann.",
+          "english": "I'm ill. That means I can't work today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-034",
+      "german": "bedienen",
+      "english": "to serve, to operate",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bedient",
+        "preterite": "bediente",
+        "perfect": "hat bedient"
+      },
+      "phonetics": "be-DEE-nen",
+      "examples": [
+        {
+          "german": "Werden Sie schon bedient?",
+          "english": "Are you being served?"
+        },
+        {
+          "german": "Die Kaffeemaschine ist ganz leicht zu bedienen.",
+          "english": "The coffee machine is very easy to operate."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-035",
+      "german": "Bedienungsanleitung",
+      "english": "instruction manual",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Bedienungsanleitungen",
+      "phonetics": "be-DEE-noongs-an-lai-toong",
+      "examples": [
+        {
+          "german": "Die Bedienungsanleitung verstehe ich nicht.",
+          "english": "I don't understand the instruction manual."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-036",
+      "german": "Bedingung",
+      "english": "condition",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Bedingungen",
+      "phonetics": "be-DIN-goong",
+      "examples": [
+        {
+          "german": "Wenn Sie unsere Bedingungen akzeptieren, können wir einen Vertrag machen.",
+          "english": "If you accept our conditions, we can make a contract."
+        },
+        {
+          "german": "Wir haben in unserem Betrieb sehr gute Arbeitsbedingungen.",
+          "english": "We have very good working conditions in our company."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-037",
+      "german": "sich beeilen",
+      "english": "to hurry",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beeilt sich",
+        "preterite": "beeilte sich",
+        "perfect": "hat sich beeilt"
+      },
+      "phonetics": "zikh be-AI-len",
+      "examples": [
+        {
+          "german": "Wir müssen uns beeilen. Sonst verpassen wir den Zug.",
+          "english": "We have to hurry, otherwise we'll miss the train."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-b-038",
+      "german": "beenden",
+      "english": "to finish, to end",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beendet",
+        "preterite": "beendete",
+        "perfect": "hat beendet"
+      },
+      "phonetics": "be-EN-den",
+      "examples": [
+        {
+          "german": "Du musst deine Ausbildung auf jeden Fall beenden.",
+          "english": "You should definitely finish your training."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-039",
+      "german": "sich befinden",
+      "english": "to be located",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "befindet sich",
+        "preterite": "befand sich",
+        "perfect": "hat sich befunden"
+      },
+      "phonetics": "zikh be-FIN-den",
+      "examples": [
+        {
+          "german": "Das Bord-Bistro befindet sich in der Mitte des Zuges.",
+          "english": "The on-board bistro is located in the middle of the train."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-b-040",
+      "german": "befreit",
+      "english": "exempt, freed",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-FRAIT",
+      "examples": [
+        {
+          "german": "Schüler und Studenten sind von den Rundfunk-Gebühren befreit.",
+          "english": "Pupils and students are exempt from the broadcasting fees."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-041",
+      "german": "befriedigend",
+      "english": "satisfactory",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-FREE-di-gent",
+      "examples": [
+        {
+          "german": "Das Ergebnis ist befriedigend.",
+          "english": "The result is satisfactory."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-042",
+      "german": "begegnen",
+      "english": "to meet, to encounter",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "begegnet",
+        "preterite": "begegnete",
+        "perfect": "ist begegnet"
+      },
+      "phonetics": "be-GAYG-nen",
+      "examples": [
+        {
+          "german": "Sind wir uns nicht schon mal irgendwann begegnet?",
+          "english": "Haven't we met somewhere before?"
+        },
+        {
+          "german": "Ich bin ihm nie wieder begegnet.",
+          "english": "I never met him again."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-043",
+      "german": "begeistert",
+      "english": "enthusiastic, thrilled",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-GAIS-tert",
+      "examples": [
+        {
+          "german": "Es war ein tolles Konzert. Ich bin begeistert.",
+          "english": "It was a great concert. I'm thrilled."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-044",
+      "german": "beginnen",
+      "english": "to begin",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beginnt",
+        "preterite": "begann",
+        "perfect": "hat begonnen"
+      },
+      "phonetics": "be-GI-nen",
+      "examples": [
+        {
+          "german": "In zwei Wochen beginnen die Sommerferien.",
+          "english": "The summer holidays begin in two weeks."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-045",
+      "german": "begleiten",
+      "english": "to accompany",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "begleitet",
+        "preterite": "begleitete",
+        "perfect": "hat begleitet"
+      },
+      "phonetics": "be-GLAI-ten",
+      "examples": [
+        {
+          "german": "Ich begleite dich ein Stück.",
+          "english": "I'll walk with you part of the way."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-046",
+      "german": "begrenzt",
+      "english": "limited",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-GRENTST",
+      "examples": [
+        {
+          "german": "Die Teilnehmerzahl ist auf zwölf begrenzt.",
+          "english": "The number of participants is limited to twelve."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-047",
+      "german": "begründen",
+      "english": "to justify",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "begründet",
+        "preterite": "begründete",
+        "perfect": "hat begründet"
+      },
+      "phonetics": "be-GRÜN-den",
+      "examples": [
+        {
+          "german": "Bitte begründen Sie Ihren Antrag.",
+          "english": "Please give reasons for your application."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-048",
+      "german": "Begründung",
+      "english": "justification, reason",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Begründungen",
+      "phonetics": "be-GRÜN-doong",
+      "examples": [
+        {
+          "german": "Der Hausbesitzer hat mir ohne Begründung gekündigt.",
+          "english": "The landlord gave me notice without any reason."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-049",
+      "german": "begrüßen",
+      "english": "to greet, to welcome",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "begrüßt",
+        "preterite": "begrüßte",
+        "perfect": "hat begrüßt"
+      },
+      "phonetics": "be-GRÜ-sen",
+      "examples": [
+        {
+          "german": "Ich glaube, ich habe Sie noch gar nicht begrüßt.",
+          "english": "I don't think I've greeted you yet."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-050",
+      "german": "behalten",
+      "english": "to keep",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "behält",
+        "preterite": "behielt",
+        "perfect": "hat behalten"
+      },
+      "phonetics": "be-HAL-ten",
+      "examples": [
+        {
+          "german": "Darf ich den Prospekt behalten?",
+          "english": "May I keep the brochure?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-051",
+      "german": "behandeln",
+      "english": "to treat",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "behandelt",
+        "preterite": "behandelte",
+        "perfect": "hat behandelt"
+      },
+      "phonetics": "be-HAN-deln",
+      "examples": [
+        {
+          "german": "Welcher Arzt hat Sie bis jetzt behandelt?",
+          "english": "Which doctor has treated you so far?"
+        },
+        {
+          "german": "So lasse ich mich von Ihnen nicht länger behandeln.",
+          "english": "I won't let you treat me like this any longer."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-052",
+      "german": "behindern",
+      "english": "to obstruct, to hinder",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "behindert",
+        "preterite": "behinderte",
+        "perfect": "hat behindert"
+      },
+      "phonetics": "be-HIN-dern",
+      "examples": [
+        {
+          "german": "Bitte parken Sie so, dass Sie niemanden behindern.",
+          "english": "Please park so that you don't obstruct anyone."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-053",
+      "german": "Behörde",
+      "english": "authority, public office",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Behörden",
+      "phonetics": "be-HÖR-de",
+      "examples": [
+        {
+          "german": "Sie erhalten ein Schreiben von der Ausländerbehörde.",
+          "english": "You will receive a letter from the foreigners' office."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-054",
+      "german": "bei",
+      "english": "at, near, with",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "bai",
+      "examples": [
+        {
+          "german": "Potsdam liegt bei Berlin.",
+          "english": "Potsdam is near Berlin."
+        },
+        {
+          "german": "Ich wohne bei meinen Eltern.",
+          "english": "I live with my parents."
+        },
+        {
+          "german": "Bei uns ist das anders als bei euch. Wir essen kein Fleisch.",
+          "english": "At our place it's different from yours: we don't eat meat."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-b-055",
+      "german": "beid-",
+      "english": "both",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "baid",
+      "examples": [
+        {
+          "german": "Beide waren mit meinem Vorschlag einverstanden.",
+          "english": "Both agreed with my suggestion."
+        },
+        {
+          "german": "Beide Eltern sind berufstätig.",
+          "english": "Both parents are employed."
+        },
+        {
+          "german": "Welche Bluse nehmen Sie? – Ich nehme beide.",
+          "english": "Which blouse will you take? – I'll take both."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b"
+      ]
+    },
+    {
+      "id": "de-b-056",
+      "german": "Bein",
+      "english": "leg",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Beine",
+      "phonetics": "bain",
+      "examples": [
+        {
+          "german": "Andreas hat sich das Bein gebrochen.",
+          "english": "Andreas has broken his leg."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-057",
+      "german": "beinahe",
+      "english": "almost, nearly",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "BAI-nah-e",
+      "examples": [
+        {
+          "german": "Ich habe heute beinahe den Bus verpasst.",
+          "english": "I almost missed the bus today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-b-058",
+      "german": "Beispiel",
+      "english": "example",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Beispiele",
+      "phonetics": "BAI-shpeel",
+      "examples": [
+        {
+          "german": "Können Sie mir ein Beispiel sagen?",
+          "english": "Can you give me an example?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-059",
+      "german": "zum Beispiel",
+      "english": "for example",
+      "partOfSpeech": "phrase",
+      "gender": "",
+      "plural": "",
+      "phonetics": "tsoom BAI-shpeel",
+      "examples": [
+        {
+          "german": "Mein Freund hat viele Hobbys wie zum Beispiel Kochen, Tanzen, Fußballspielen.",
+          "english": "My friend has many hobbies, such as cooking, dancing, and playing football."
+        },
+        {
+          "german": "Ich muss oft Überstunden machen, zum Beispiel am Wochenende.",
+          "english": "I often have to work overtime, for example at the weekend."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b"
+      ]
+    },
+    {
+      "id": "de-b-060",
+      "german": "Beitrag",
+      "english": "contribution, fee",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Beiträge",
+      "phonetics": "BAI-trahk",
+      "examples": [
+        {
+          "german": "Die Krankenkasse hat die Beiträge erhöht.",
+          "english": "The health insurer has raised the contributions."
+        },
+        {
+          "german": "Ich zahle den Mitgliedsbeitrag für den Sportverein alle drei Monate.",
+          "english": "I pay the membership fee for the sports club every three months."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-061",
+      "german": "Bekannte",
+      "english": "acquaintance",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bekannten",
+      "phonetics": "be-KAN-te",
+      "examples": [
+        {
+          "german": "In Hannover wohnen Bekannte von mir.",
+          "english": "Acquaintances of mine live in Hanover."
+        },
+        {
+          "german": "Ein Bekannter von mir heißt Klaus.",
+          "english": "An acquaintance of mine is called Klaus."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-062",
+      "german": "bekannt geben",
+      "english": "to announce",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gibt bekannt",
+        "preterite": "gab bekannt",
+        "perfect": "hat bekannt gegeben"
+      },
+      "phonetics": "be-KANT gay-ben",
+      "examples": [
+        {
+          "german": "Den Prüfungsort geben wir Ihnen noch rechtzeitig bekannt.",
+          "english": "We'll announce the exam location to you in good time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-b-063",
+      "german": "bekommen",
+      "english": "to get, to receive",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bekommt",
+        "preterite": "bekam",
+        "perfect": "hat bekommen"
+      },
+      "phonetics": "be-KO-men",
+      "examples": [
+        {
+          "german": "Haben Sie meinen Brief bekommen?",
+          "english": "Did you get my letter?"
+        },
+        {
+          "german": "Ich bekomme jeden Tag eine Spritze.",
+          "english": "I get an injection every day."
+        },
+        {
+          "german": "Was bekommen Sie? – 5 kg Kartoffeln.",
+          "english": "What can I get you? – 5 kg of potatoes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-064",
+      "german": "Beleg",
+      "english": "receipt, voucher",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Belege",
+      "phonetics": "be-LAYK",
+      "examples": [
+        {
+          "german": "Brauchen Sie einen Beleg?",
+          "english": "Do you need a receipt?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-065",
+      "german": "beleidigen",
+      "english": "to insult, to offend",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beleidigt",
+        "preterite": "beleidigte",
+        "perfect": "hat beleidigt"
+      },
+      "phonetics": "be-LAI-di-gen",
+      "examples": [
+        {
+          "german": "Ich wollte Sie nicht beleidigen.",
+          "english": "I didn't mean to insult you."
+        },
+        {
+          "german": "Sei doch nicht immer gleich beleidigt.",
+          "english": "Don't always take offence so quickly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-066",
+      "german": "beliebt",
+      "english": "popular",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-LEEPT",
+      "examples": [
+        {
+          "german": "Dieses Spiel ist bei Jugendlichen sehr beliebt.",
+          "english": "This game is very popular with young people."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-067",
+      "german": "bemerken",
+      "english": "to notice, to remark",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bemerkt",
+        "preterite": "bemerkte",
+        "perfect": "hat bemerkt"
+      },
+      "phonetics": "be-MER-ken",
+      "examples": [
+        {
+          "german": "Ich habe von dem Einbruch gar nichts bemerkt.",
+          "english": "I didn't notice anything of the break-in."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-068",
+      "german": "benötigen",
+      "english": "to need, to require",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "benötigt",
+        "preterite": "benötigte",
+        "perfect": "hat benötigt"
+      },
+      "phonetics": "be-NÖ-ti-gen",
+      "examples": [
+        {
+          "german": "Sagen Sie Bescheid, wenn Sie noch etwas benötigen.",
+          "english": "Let me know if you need anything else."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-069",
+      "german": "benutzen",
+      "english": "to use",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "benutzt",
+        "preterite": "benutzte",
+        "perfect": "hat benutzt"
+      },
+      "phonetics": "be-NUT-sen",
+      "examples": [
+        {
+          "german": "Benutzen Sie bitte die öffentlichen Verkehrsmittel.",
+          "english": "Please use public transport."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-070",
+      "german": "Benzin",
+      "english": "petrol, gasoline",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "ben-TSEEN",
+      "examples": [
+        {
+          "german": "Das Benzin soll wieder teurer werden.",
+          "english": "Petrol is supposed to get more expensive again."
+        },
+        {
+          "german": "Dieses Auto fährt mit Benzin.",
+          "english": "This car runs on petrol."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-071",
+      "german": "beobachten",
+      "english": "to observe, to watch",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beobachtet",
+        "preterite": "beobachtete",
+        "perfect": "hat beobachtet"
+      },
+      "phonetics": "be-OH-bakh-ten",
+      "examples": [
+        {
+          "german": "Wer hat den Unfall beobachtet?",
+          "english": "Who witnessed the accident?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-072",
+      "german": "bequem",
+      "english": "comfortable",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-KVAYM",
+      "examples": [
+        {
+          "german": "Meine Kinder ziehen am liebsten bequeme Sachen an.",
+          "english": "My children prefer to wear comfortable clothes."
+        },
+        {
+          "german": "Im Supermarkt einkaufen ist sehr bequem.",
+          "english": "Shopping at the supermarket is very convenient."
+        },
+        {
+          "german": "Diesen Sessel finde ich sehr bequem.",
+          "english": "I find this armchair very comfortable."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-073",
+      "german": "beraten",
+      "english": "to advise",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "berät",
+        "preterite": "beriet",
+        "perfect": "hat beraten"
+      },
+      "phonetics": "be-RAH-ten",
+      "examples": [
+        {
+          "german": "Sie sollten sich von einem Fachmann beraten lassen.",
+          "english": "You should get advice from an expert."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-074",
+      "german": "Beratung",
+      "english": "consultation, advice",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Beratungen",
+      "phonetics": "be-RAH-toong",
+      "examples": [
+        {
+          "german": "Kommen Sie einfach am Mittwoch in die Beratung.",
+          "english": "Just come to the consultation on Wednesday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-075",
+      "german": "berechnen",
+      "english": "to calculate, to charge",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "berechnet",
+        "preterite": "berechnete",
+        "perfect": "hat berechnet"
+      },
+      "phonetics": "be-REKH-nen",
+      "examples": [
+        {
+          "german": "Den Transport müssen wir Ihnen extra berechnen.",
+          "english": "We'll have to charge you extra for the transport."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-076",
+      "german": "berechtigt",
+      "english": "entitled, authorised",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-REKH-tikht",
+      "examples": [
+        {
+          "german": "Sie sind berechtigt, Wohngeld zu beantragen.",
+          "english": "You are entitled to apply for housing benefit."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-077",
+      "german": "Bereich",
+      "english": "area, field",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bereiche",
+      "phonetics": "be-RAIKH",
+      "examples": [
+        {
+          "german": "In welchem Bereich möchten Sie arbeiten?",
+          "english": "Which area would you like to work in?"
+        },
+        {
+          "german": "Umfahren Sie den Baustellenbereich.",
+          "english": "Drive around the construction area."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-078",
+      "german": "bereit",
+      "english": "ready, willing",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-RAIT",
+      "examples": [
+        {
+          "german": "Ich bin nicht bereit, noch mehr Überstunden zu machen.",
+          "english": "I'm not willing to work even more overtime."
+        },
+        {
+          "german": "Das Paket liegt auf der Post für Sie bereit.",
+          "english": "The parcel is ready for you at the post office."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-079",
+      "german": "Berg",
+      "english": "mountain",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Berge",
+      "phonetics": "berk",
+      "examples": [
+        {
+          "german": "Die Zugspitze ist der höchste Berg in Deutschland.",
+          "english": "The Zugspitze is the highest mountain in Germany."
+        },
+        {
+          "german": "Wir fahren jeden Sonntag in die Berge.",
+          "english": "Every Sunday we drive to the mountains."
+        },
+        {
+          "german": "Auf dem Berg haben wir ein Picknick gemacht.",
+          "english": "We had a picnic on the mountain."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-080",
+      "german": "berichten",
+      "english": "to report",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "berichtet",
+        "preterite": "berichtete",
+        "perfect": "hat berichtet"
+      },
+      "phonetics": "be-RIKH-ten",
+      "examples": [
+        {
+          "german": "Alle Zeitungen haben über den Unfall berichtet.",
+          "english": "All the newspapers reported on the accident."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-081",
+      "german": "Bericht",
+      "english": "report",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Berichte",
+      "phonetics": "be-RIKHT",
+      "examples": [
+        {
+          "german": "Ich habe gestern einen interessanten Bericht gelesen.",
+          "english": "I read an interesting report yesterday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-082",
+      "german": "Beruf",
+      "english": "occupation, profession",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Berufe",
+      "phonetics": "be-ROOF",
+      "examples": [
+        {
+          "german": "Was sind Sie von Beruf?",
+          "english": "What is your profession?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-083",
+      "german": "beruflich",
+      "english": "professional(ly)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-ROOF-likh",
+      "examples": [
+        {
+          "german": "Was machen Sie beruflich?",
+          "english": "What do you do for a living?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-084",
+      "german": "berufstätig",
+      "english": "employed, working",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-ROOFS-teh-tikh",
+      "examples": [
+        {
+          "german": "Sind Sie berufstätig?",
+          "english": "Are you employed?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-085",
+      "german": "beruhigen",
+      "english": "to calm (down)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beruhigt",
+        "preterite": "beruhigte",
+        "perfect": "hat beruhigt"
+      },
+      "phonetics": "be-ROO-i-gen",
+      "examples": [
+        {
+          "german": "Beruhigen Sie sich bitte. Es ist alles in Ordnung.",
+          "english": "Please calm down. Everything is fine."
+        },
+        {
+          "german": "Ich kann Sie beruhigen. Ihrem Sohn ist nichts passiert.",
+          "english": "I can reassure you. Nothing has happened to your son."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-086",
+      "german": "berühmt",
+      "english": "famous",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-RÜMT",
+      "examples": [
+        {
+          "german": "Michael Schumacher war ein berühmter Rennfahrer.",
+          "english": "Michael Schumacher was a famous racing driver."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-087",
+      "german": "beschädigen",
+      "english": "to damage",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beschädigt",
+        "preterite": "beschädigte",
+        "perfect": "hat beschädigt"
+      },
+      "phonetics": "be-SHEH-di-gen",
+      "examples": [
+        {
+          "german": "Bitte machen Sie eine Liste darüber, was die Einbrecher beschädigt haben.",
+          "english": "Please make a list of what the burglars damaged."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-088",
+      "german": "beschäftigen",
+      "english": "to employ; to occupy",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beschäftigt",
+        "preterite": "beschäftigte",
+        "perfect": "hat beschäftigt"
+      },
+      "phonetics": "be-SHEF-ti-gen",
+      "examples": [
+        {
+          "german": "Womit haben Sie sich bei Ihrer Arbeit beschäftigt?",
+          "english": "What did you do in your job?"
+        },
+        {
+          "german": "Seit wann sind Sie bei dieser Firma beschäftigt?",
+          "english": "How long have you been employed at this company?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-089",
+      "german": "Beschäftigung",
+      "english": "employment, occupation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Beschäftigungen",
+      "phonetics": "be-SHEF-ti-goong",
+      "examples": [
+        {
+          "german": "Ich suche eine Halbtagsbeschäftigung, weil ich ein kleines Kind habe.",
+          "english": "I'm looking for a part-time job because I have a small child."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-090",
+      "german": "Bescheid",
+      "english": "notification, decision (letter)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bescheide",
+      "phonetics": "be-SHAIT",
+      "examples": [
+        {
+          "german": "Den endgültigen Bescheid erhalten Sie in etwa vier Wochen.",
+          "english": "You will receive the final decision in about four weeks."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-091",
+      "german": "Bescheid sagen",
+      "english": "to let (someone) know",
+      "partOfSpeech": "phrase",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-SHAIT zah-gen",
+      "examples": [
+        {
+          "german": "Ich erkundige mich nach den Terminen und sage Ihnen dann Bescheid.",
+          "english": "I'll ask about the dates and then let you know."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b"
+      ]
+    },
+    {
+      "id": "de-b-092",
+      "german": "Bescheid geben",
+      "english": "to let (someone) know",
+      "partOfSpeech": "phrase",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-SHAIT gay-ben",
+      "examples": [
+        {
+          "german": "Kannst du mir bis morgen Bescheid geben?",
+          "english": "Can you let me know by tomorrow?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b"
+      ]
+    },
+    {
+      "id": "de-b-093",
+      "german": "Bescheinigung",
+      "english": "certificate, confirmation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Bescheinigungen",
+      "phonetics": "be-SHAI-ni-goong",
+      "examples": [
+        {
+          "german": "Für den Kurs bekommen Sie eine Teilnahmebescheinigung.",
+          "english": "You'll get a certificate of attendance for the course."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-094",
+      "german": "beschließen",
+      "english": "to decide, to resolve",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beschließt",
+        "preterite": "beschloss",
+        "perfect": "hat beschlossen"
+      },
+      "phonetics": "be-SHLEE-sen",
+      "examples": [
+        {
+          "german": "Wir haben beschlossen, uns ein kleineres Auto zu kaufen.",
+          "english": "We've decided to buy a smaller car."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-095",
+      "german": "beschränken",
+      "english": "to limit, to restrict",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beschränkt",
+        "preterite": "beschränkte",
+        "perfect": "hat beschränkt"
+      },
+      "phonetics": "be-SHRENK-en",
+      "examples": [
+        {
+          "german": "Bitte beschränken Sie Ihren Wasserverbrauch auf das Nötigste.",
+          "english": "Please limit your water use to the bare minimum."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-096",
+      "german": "beschreiben",
+      "english": "to describe",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beschreibt",
+        "preterite": "beschrieb",
+        "perfect": "hat beschrieben"
+      },
+      "phonetics": "be-SHRAI-ben",
+      "examples": [
+        {
+          "german": "Kannst du mir den Weg zum Flughafen beschreiben?",
+          "english": "Can you describe the way to the airport for me?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-097",
+      "german": "Beschreibung",
+      "english": "description",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Beschreibungen",
+      "phonetics": "be-SHRAI-boong",
+      "examples": [
+        {
+          "german": "Eine Beschreibung des Geräts liegt bei.",
+          "english": "A description of the device is enclosed."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-098",
+      "german": "sich beschweren",
+      "english": "to complain",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beschwert sich",
+        "preterite": "beschwerte sich",
+        "perfect": "hat sich beschwert"
+      },
+      "phonetics": "zikh be-SHVEH-ren",
+      "examples": [
+        {
+          "german": "Wo können wir uns beschweren?",
+          "english": "Where can we complain?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-b-099",
+      "german": "besetzen",
+      "english": "to occupy; to fill (a position)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "besetzt",
+        "preterite": "besetzte",
+        "perfect": "hat besetzt"
+      },
+      "phonetics": "be-ZET-sen",
+      "examples": [
+        {
+          "german": "Dieser Platz ist besetzt.",
+          "english": "This seat is taken."
+        },
+        {
+          "german": "Ich habe drei Plätze besetzt.",
+          "english": "I've saved three seats."
+        },
+        {
+          "german": "Ich habe jetzt schon dreimal dort angerufen. Es ist immer besetzt.",
+          "english": "I've called there three times now. It's always busy."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-100",
+      "german": "besitzen",
+      "english": "to own, to possess",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "besitzt",
+        "preterite": "besaß",
+        "perfect": "hat besessen"
+      },
+      "phonetics": "be-ZIT-sen",
+      "examples": [
+        {
+          "german": "Besitzt Ihre Frau ein eigenes Auto?",
+          "english": "Does your wife own her own car?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-101",
+      "german": "besonder-",
+      "english": "special, particular",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-ZON-der",
+      "examples": [
+        {
+          "german": "Meine Eltern wollten uns mit dieser Reise eine ganz besondere Freude machen.",
+          "english": "My parents wanted to give us a very special treat with this trip."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-102",
+      "german": "besonders",
+      "english": "especially, particularly",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-ZON-ders",
+      "examples": [
+        {
+          "german": "Ich habe heute ein besonders günstiges Angebot gesehen.",
+          "english": "I saw a particularly good offer today."
+        },
+        {
+          "german": "Durch den Sturm gab es besonders in Süddeutschland schwere Schäden.",
+          "english": "The storm caused severe damage, especially in southern Germany."
+        },
+        {
+          "german": "Wie geht’s ? – Nicht besonders.",
+          "english": "How are you? – Not particularly good."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-b-103",
+      "german": "besorgen",
+      "english": "to get, to obtain",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "besorgt",
+        "preterite": "besorgte",
+        "perfect": "hat besorgt"
+      },
+      "phonetics": "be-ZOR-gen",
+      "examples": [
+        {
+          "german": "Soll ich die Eintrittskarten besorgen?",
+          "english": "Shall I get the tickets?"
+        },
+        {
+          "german": "Ich besorge uns schnell einen Kaffee.",
+          "english": "I'll quickly get us a coffee."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-104",
+      "german": "besprechen",
+      "english": "to discuss",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bespricht",
+        "preterite": "besprach",
+        "perfect": "hat besprochen"
+      },
+      "phonetics": "be-SHPRE-khen",
+      "examples": [
+        {
+          "german": "Wir müssen noch genau besprechen, wann wir losfahren und was wir mitnehmen.",
+          "english": "We still have to discuss exactly when we'll set off and what we'll take."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-105",
+      "german": "Besprechung",
+      "english": "meeting",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Besprechungen",
+      "phonetics": "be-SHPRE-khoong",
+      "examples": [
+        {
+          "german": "Tut mir leid, Herr Schmidt ist noch in einer Besprechung.",
+          "english": "I'm sorry, Mr Schmidt is still in a meeting."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-106",
+      "german": "Besserung",
+      "english": "recovery, improvement",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "BE-se-roong",
+      "examples": [
+        {
+          "german": "Gute Besserung!",
+          "english": "Get well soon!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-107",
+      "german": "bestätigen",
+      "english": "to confirm",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bestätigt",
+        "preterite": "bestätigte",
+        "perfect": "hat bestätigt"
+      },
+      "phonetics": "be-SHTEH-ti-gen",
+      "examples": [
+        {
+          "german": "Lassen Sie sich den Termin schriftlich bestätigen.",
+          "english": "Have the appointment confirmed in writing."
+        },
+        {
+          "german": "Ich kann bestätigen, dass mein Sohn den ganzen Vormittag zu Hause war.",
+          "english": "I can confirm that my son was at home all morning."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-108",
+      "german": "Bestätigung",
+      "english": "confirmation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Bestätigungen",
+      "phonetics": "be-SHTEH-ti-goong",
+      "examples": [
+        {
+          "german": "Ich brauche eine schriftliche Bestätigung für das Amt.",
+          "english": "I need a written confirmation for the office."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-109",
+      "german": "bestellen",
+      "english": "to order",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bestellt",
+        "preterite": "bestellte",
+        "perfect": "hat bestellt"
+      },
+      "phonetics": "be-SHTE-len",
+      "examples": [
+        {
+          "german": "Wir haben Pizza bestellt.",
+          "english": "We ordered pizza."
+        },
+        {
+          "german": "Ich bin für 16 Uhr bestellt.",
+          "english": "I have an appointment for 4 p.m."
+        },
+        {
+          "german": "Ich soll Ihnen Grüße von Frau Meier bestellen.",
+          "english": "I'm to give you regards from Ms Meier."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-110",
+      "german": "bestimmt",
+      "english": "certain(ly), particular",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-SHTIMT",
+      "examples": [
+        {
+          "german": "Das hat Nancy bestimmt nicht so gemeint.",
+          "english": "Nancy certainly didn't mean it that way."
+        },
+        {
+          "german": "Möchtest du ein bestimmtes Brot?",
+          "english": "Would you like a particular kind of bread?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-111",
+      "german": "bestrafen",
+      "english": "to punish",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bestraft",
+        "preterite": "bestrafte",
+        "perfect": "hat bestraft"
+      },
+      "phonetics": "be-SHTRAH-fen",
+      "examples": [
+        {
+          "german": "Zu schnelles Fahren wird streng bestraft.",
+          "english": "Driving too fast is punished severely."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-112",
+      "german": "besuchen",
+      "english": "to visit; to attend",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "besucht",
+        "preterite": "besuchte",
+        "perfect": "hat besucht"
+      },
+      "phonetics": "be-ZOO-khen",
+      "examples": [
+        {
+          "german": "Besuchen Sie uns doch mal.",
+          "english": "Do come and visit us sometime."
+        },
+        {
+          "german": "Sie müssen noch einen Kurs besuchen.",
+          "english": "You still have to attend a course."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-113",
+      "german": "Besuch",
+      "english": "visit",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Besuche",
+      "phonetics": "be-ZOOKH",
+      "examples": [
+        {
+          "german": "Wir bekommen Besuch.",
+          "english": "We're having visitors."
+        },
+        {
+          "german": "Ich mache einen Besuch im Krankenhaus.",
+          "english": "I'm paying a visit to the hospital."
+        },
+        {
+          "german": "Ich bin hier nur zu Besuch.",
+          "english": "I'm only here on a visit."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-114",
+      "german": "sich beteiligen",
+      "english": "to take part, to participate",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beteiligt sich",
+        "preterite": "beteiligte sich",
+        "perfect": "hat sich beteiligt"
+      },
+      "phonetics": "zikh be-TAI-li-gen",
+      "examples": [
+        {
+          "german": "Wir wollen unserer Lehrerin ein Geschenk kaufen. Wer möchte sich beteiligen?",
+          "english": "We want to buy our teacher a present. Who would like to take part?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-b-115",
+      "german": "Betrag",
+      "english": "amount, sum",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Beträge",
+      "phonetics": "be-TRAHK",
+      "examples": [
+        {
+          "german": "Bitte überweisen Sie den Betrag auf unser Konto.",
+          "english": "Please transfer the amount to our account."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-116",
+      "german": "betreuen",
+      "english": "to look after, to care for",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "betreut",
+        "preterite": "betreute",
+        "perfect": "hat betreut"
+      },
+      "phonetics": "be-TROY-en",
+      "examples": [
+        {
+          "german": "Wer betreut bei Ihnen die Kinder?",
+          "english": "Who looks after the children at your place?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-117",
+      "german": "Betreuung",
+      "english": "care, supervision",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "be-TROY-oong",
+      "examples": [
+        {
+          "german": "Für Mütter bieten wir Kurse mit Kinderbetreuung an.",
+          "english": "For mothers we offer courses with childcare."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-118",
+      "german": "Betriebsrat",
+      "english": "works council",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Betriebsräte",
+      "phonetics": "be-TREEPS-raht",
+      "examples": [
+        {
+          "german": "Gibt es in Ihrer Firma einen Betriebsrat?",
+          "english": "Is there a works council at your company?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-119",
+      "german": "betrügen",
+      "english": "to cheat, to deceive",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "betrügt",
+        "preterite": "betrog",
+        "perfect": "hat betrogen"
+      },
+      "phonetics": "be-TRÜ-gen",
+      "examples": [
+        {
+          "german": "Frau Keller glaubt, dass ihr Mann sie betrügt.",
+          "english": "Ms Keller thinks that her husband is cheating on her."
+        },
+        {
+          "german": "Die Rechnung stimmt nicht. Der Kellner hat mich betrogen.",
+          "english": "The bill isn't right. The waiter cheated me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-120",
+      "german": "Bett",
+      "english": "bed",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Betten",
+      "phonetics": "bet",
+      "examples": [
+        {
+          "german": "Wir wollten uns neue Betten kaufen.",
+          "english": "We wanted to buy new beds."
+        },
+        {
+          "german": "Solange Sie Fieber haben, müssen Sie im Bett bleiben.",
+          "english": "As long as you have a fever, you have to stay in bed."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-121",
+      "german": "betrunken",
+      "english": "drunk",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-TROON-ken",
+      "examples": [
+        {
+          "german": "Wenn Sie betrunken Auto fahren, verlieren Sie Ihren Führerschein.",
+          "english": "If you drive drunk, you'll lose your driving licence."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-122",
+      "german": "Bevölkerung",
+      "english": "population",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Bevölkerungen",
+      "phonetics": "be-FÖL-ke-roong",
+      "examples": [
+        {
+          "german": "Die Polizei bittet die Bevölkerung um Mithilfe.",
+          "english": "The police are asking the public for help."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-123",
+      "german": "bevor",
+      "english": "before",
+      "partOfSpeech": "conjunction",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-FOR",
+      "examples": [
+        {
+          "german": "Lesen Sie sich alles genau durch, bevor Sie unterschreiben.",
+          "english": "Read everything carefully before you sign."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b"
+      ]
+    },
+    {
+      "id": "de-b-124",
+      "german": "bewegen",
+      "english": "to move",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bewegt",
+        "preterite": "bewegte",
+        "perfect": "hat bewegt"
+      },
+      "phonetics": "be-VAY-gen",
+      "examples": [
+        {
+          "german": "Ich kann mich vor Schmerzen kaum noch bewegen.",
+          "english": "I can hardly move because of the pain."
+        },
+        {
+          "german": "Ich kann meinen Finger nicht mehr bewegen.",
+          "english": "I can't move my finger anymore."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-125",
+      "german": "Bewegung",
+      "english": "movement, exercise",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Bewegungen",
+      "phonetics": "be-VAY-goong",
+      "examples": [
+        {
+          "german": "Sie brauchen mehr Bewegung. Sie müssen regelmäßig spazieren gehen.",
+          "english": "You need more exercise. You have to go for regular walks."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-126",
+      "german": "beweisen",
+      "english": "to prove",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beweist",
+        "preterite": "bewies",
+        "perfect": "hat bewiesen"
+      },
+      "phonetics": "be-VAI-zen",
+      "examples": [
+        {
+          "german": "Wir können beweisen, dass Sie bei Rot über die Ampel gefahren sind.",
+          "english": "We can prove that you went through the red light."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-127",
+      "german": "Beweis",
+      "english": "proof, evidence",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Beweise",
+      "phonetics": "be-VAIS",
+      "examples": [
+        {
+          "german": "Haben Sie dafür Beweise?",
+          "english": "Do you have any proof of that?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-128",
+      "german": "sich bewerben",
+      "english": "to apply (for a job)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bewirbt sich",
+        "preterite": "bewarb sich",
+        "perfect": "hat sich beworben"
+      },
+      "phonetics": "zikh be-VER-ben",
+      "examples": [
+        {
+          "german": "Ich habe mich um diese Stelle beworben.",
+          "english": "I've applied for this position."
+        },
+        {
+          "german": "Peter will sich bei Siemens bewerben.",
+          "english": "Peter wants to apply to Siemens."
+        },
+        {
+          "german": "Ich habe mich als Kellner beworben.",
+          "english": "I applied as a waiter."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-b-129",
+      "german": "Bewerbung",
+      "english": "application",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Bewerbungen",
+      "phonetics": "be-VER-boong",
+      "examples": [
+        {
+          "german": "Wohin soll ich meine Bewerbung schicken?",
+          "english": "Where should I send my application?"
+        },
+        {
+          "german": "Hilfst du mir bei meiner Bewerbung?",
+          "english": "Will you help me with my application?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-130",
+      "german": "Bewohner",
+      "english": "resident, inhabitant",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bewohner",
+      "phonetics": "be-VOH-ner",
+      "examples": [
+        {
+          "german": "Ich kenne die anderen Hausbewohner nicht.",
+          "english": "I don't know the other residents of the building."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-131",
+      "german": "bezahlen",
+      "english": "to pay",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bezahlt",
+        "preterite": "bezahlte",
+        "perfect": "hat bezahlt"
+      },
+      "phonetics": "be-TSAH-len",
+      "examples": [
+        {
+          "german": "Hast du die Rechnung schon bezahlt?",
+          "english": "Have you already paid the bill?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-132",
+      "german": "Beziehung",
+      "english": "relationship, relation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Beziehungen",
+      "phonetics": "be-TSEE-oong",
+      "examples": [
+        {
+          "german": "Wir haben gute Beziehungen zu unseren Nachbarn.",
+          "english": "We have a good relationship with our neighbours."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-133",
+      "german": "Bibliothek",
+      "english": "library",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Bibliotheken",
+      "phonetics": "bib-lee-oh-TAYK",
+      "examples": [
+        {
+          "german": "Sie finden das Buch in der Bibliothek.",
+          "english": "You'll find the book in the library."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-134",
+      "german": "Bier",
+      "english": "beer",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "beer",
+      "examples": [
+        {
+          "german": "Ein Bier, bitte!",
+          "english": "A beer, please!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-135",
+      "german": "Biergarten",
+      "english": "beer garden",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Biergärten",
+      "phonetics": "BEER-gar-ten",
+      "examples": [
+        {
+          "german": "Im Sommer gehen wir sonntags gerne in einen Biergarten.",
+          "english": "In summer we like going to a beer garden on Sundays."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-136",
+      "german": "bieten",
+      "english": "to offer",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bietet",
+        "preterite": "bot",
+        "perfect": "hat geboten"
+      },
+      "phonetics": "BEE-ten",
+      "examples": [
+        {
+          "german": "Er hat mir für den alten Wagen noch 800 Euro geboten.",
+          "english": "He offered me 800 euros for the old car."
+        },
+        {
+          "german": "Die Firma bietet ihren Mitarbeitern die Möglichkeit, Sprachkurse zu besuchen.",
+          "english": "The company offers its employees the chance to attend language courses."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-137",
+      "german": "Bildschirm",
+      "english": "screen",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bildschirme",
+      "phonetics": "BILT-shirm",
+      "examples": [
+        {
+          "german": "Ich brauche einen größeren Bildschirm für meinen Computer.",
+          "english": "I need a bigger screen for my computer."
+        },
+        {
+          "german": "Wir haben einen Fernsehapparat mit einem sehr großen Bildschirm.",
+          "english": "We have a TV with a very large screen."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-138",
+      "german": "billig",
+      "english": "cheap",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "BI-likh",
+      "examples": [
+        {
+          "german": "Dieses Buch ist nicht ganz billig.",
+          "english": "This book isn't exactly cheap."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-139",
+      "german": "bio(logisch)",
+      "english": "organic; biological",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "BEE-oh (bee-oh-LOH-gish)",
+      "examples": [
+        {
+          "german": "Biologische Lebensmittel gibt es jetzt auch im Supermarkt.",
+          "english": "Organic food is now available in the supermarket too."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-140",
+      "german": "Birne",
+      "english": "pear; light bulb",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Birnen",
+      "phonetics": "BIR-ne",
+      "examples": [
+        {
+          "german": "Magst du Birnen?",
+          "english": "Do you like pears?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-141",
+      "german": "bis",
+      "english": "until, to",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "bis",
+      "examples": [
+        {
+          "german": "Die Linie 8 fährt nur bis zum Hauptbahnhof.",
+          "english": "Line 8 only goes as far as the main station."
+        },
+        {
+          "german": "Bis wann können Sie bleiben?",
+          "english": "Until when can you stay?"
+        },
+        {
+          "german": "Tschüs. Bis gleich!",
+          "english": "Bye. See you shortly!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-b-142",
+      "german": "ein bisschen",
+      "english": "a little, a bit",
+      "partOfSpeech": "phrase",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ain BIS-khen",
+      "examples": [
+        {
+          "german": "Wenn Sie ein bisschen warten, können wir zusammen gehen.",
+          "english": "If you wait a little, we can go together."
+        },
+        {
+          "german": "Möchten Sie noch ein bisschen Reis?",
+          "english": "Would you like a bit more rice?"
+        },
+        {
+          "german": "Können Sie bitte ein bisschen lauter sprechen?",
+          "english": "Can you please speak a little louder?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b"
+      ]
+    },
+    {
+      "id": "de-b-143",
+      "german": "bitten",
+      "english": "to ask (for), to request",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bittet",
+        "preterite": "bat",
+        "perfect": "hat gebeten"
+      },
+      "phonetics": "BI-ten",
+      "examples": [
+        {
+          "german": "Darf ich Sie bitten, kurz zuzuhören?",
+          "english": "May I ask you to listen for a moment?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-144",
+      "german": "Bitte",
+      "english": "request",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Bitten",
+      "phonetics": "BI-te",
+      "examples": [
+        {
+          "german": "Ich habe eine Bitte. Kann ich mal Ihr Handy benutzen?",
+          "english": "I have a request. Can I use your phone?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-145",
+      "german": "bitte",
+      "english": "please; you’re welcome",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "BI-te",
+      "examples": [
+        {
+          "german": "Eine Tasse Kaffee bitte!",
+          "english": "A cup of coffee, please!"
+        },
+        {
+          "german": "Bitte schön!",
+          "english": "Here you are!"
+        },
+        {
+          "german": "Wie bitte? Was haben Sie gesagt?",
+          "english": "Pardon? What did you say?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b"
+      ]
+    },
+    {
+      "id": "de-b-146",
+      "german": "bitter",
+      "english": "bitter",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "BI-ter",
+      "examples": [
+        {
+          "german": "Hast du Zucker? Der Tee ist sehr bitter.",
+          "english": "Do you have any sugar? The tea is very bitter."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-147",
+      "german": "blass",
+      "english": "pale",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "blas",
+      "examples": [
+        {
+          "german": "Du siehst ganz blass aus. Bist du krank?",
+          "english": "You look quite pale. Are you ill?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-148",
+      "german": "Blatt",
+      "english": "leaf; sheet (of paper)",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Blätter",
+      "phonetics": "blat",
+      "examples": [
+        {
+          "german": "Die Bäume bekommen schon gelbe Blätter.",
+          "english": "The trees are already getting yellow leaves."
+        },
+        {
+          "german": "Haben Sie ein Blatt Papier für mich?",
+          "english": "Do you have a sheet of paper for me?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-149",
+      "german": "blau",
+      "english": "blue",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "blow",
+      "examples": [
+        {
+          "german": "Als wir abfuhren, war blauer Himmel.",
+          "english": "When we set off, the sky was blue."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-150",
+      "german": "bleiben",
+      "english": "to stay, to remain",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bleibt",
+        "preterite": "blieb",
+        "perfect": "ist geblieben"
+      },
+      "phonetics": "BLAI-ben",
+      "examples": [
+        {
+          "german": "Ich bleibe heute zu Hause.",
+          "english": "I'm staying home today."
+        },
+        {
+          "german": "Im Juni und Juli bleibt unser Geschäft geschlossen.",
+          "english": "In June and July our shop stays closed."
+        },
+        {
+          "german": "Bleiben Sie bitte am Apparat.",
+          "english": "Please stay on the line."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-151",
+      "german": "Bleistift",
+      "english": "pencil",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bleistifte",
+      "phonetics": "BLAI-shtift",
+      "examples": [
+        {
+          "german": "Hast du einen Bleistift für mich?",
+          "english": "Do you have a pencil for me?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-152",
+      "german": "Blick",
+      "english": "view; glance",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Blicke",
+      "phonetics": "blik",
+      "examples": [
+        {
+          "german": "Von hier hat man einen tollen Blick über die Stadt.",
+          "english": "From here you have a great view over the city."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-153",
+      "german": "blond",
+      "english": "blond",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "blont",
+      "examples": [
+        {
+          "german": "Mein Sohn ist blond.",
+          "english": "My son is blond."
+        },
+        {
+          "german": "Nina hat lange blonde Haare.",
+          "english": "Nina has long blonde hair."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-154",
+      "german": "bloß",
+      "english": "just, only; mere",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "blohs",
+      "examples": [
+        {
+          "german": "Ich möchte nichts kaufen. Ich möchte mich bloß umsehen.",
+          "english": "I don't want to buy anything. I just want to look around."
+        },
+        {
+          "german": "Komm bloß nicht zu spät. Wir müssen pünktlich am Bahnhof sein.",
+          "english": "Just don't be late. We have to be at the station on time."
+        },
+        {
+          "german": "Ach, wenn ich bloß mehr verdienen würde!",
+          "english": "Oh, if only I earned more!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-b-155",
+      "german": "blühen",
+      "english": "to bloom, to blossom",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "blüht",
+        "preterite": "blühte",
+        "perfect": "hat geblüht"
+      },
+      "phonetics": "BLÜ-en",
+      "examples": [
+        {
+          "german": "Die Bäume blühen schon. Es ist Frühling.",
+          "english": "The trees are already blooming. It's spring."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-156",
+      "german": "Blume",
+      "english": "flower",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Blumen",
+      "phonetics": "BLOO-me",
+      "examples": [
+        {
+          "german": "Wir haben meiner Mutter zum Geburtstag Blumen geschenkt.",
+          "english": "We gave my mother flowers for her birthday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-157",
+      "german": "Bluse",
+      "english": "blouse",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Blusen",
+      "phonetics": "BLOO-ze",
+      "examples": [
+        {
+          "german": "Ich hätte gerne eine weiße Bluse.",
+          "english": "I'd like a white blouse."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-158",
+      "german": "bluten",
+      "english": "to bleed",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "blutet",
+        "preterite": "blutete",
+        "perfect": "hat geblutet"
+      },
+      "phonetics": "BLOO-ten",
+      "examples": [
+        {
+          "german": "Ich habe mich verletzt. Es blutet.",
+          "english": "I've hurt myself. It's bleeding."
+        },
+        {
+          "german": "Du blutest ja! Hast du dich geschnitten?",
+          "english": "You're bleeding! Did you cut yourself?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-159",
+      "german": "Blut",
+      "english": "blood",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "bloot",
+      "examples": [
+        {
+          "german": "Der Verletzte hat viel Blut verloren.",
+          "english": "The injured person lost a lot of blood."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-160",
+      "german": "Boden",
+      "english": "floor; ground, soil",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Böden",
+      "phonetics": "BOH-den",
+      "examples": [
+        {
+          "german": "Die Bücher lagen alle auf dem Boden.",
+          "english": "The books were all lying on the floor."
+        },
+        {
+          "german": "Auf diesem Boden wächst Gemüse besonders gut.",
+          "english": "Vegetables grow especially well on this soil."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-161",
+      "german": "Bogen",
+      "english": "sheet; arc, bend",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bögen",
+      "phonetics": "BOH-gen",
+      "examples": [
+        {
+          "german": "Ich hätte gern drei Bögen Geschenkpapier.",
+          "english": "I'd like three sheets of wrapping paper."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-162",
+      "german": "Bohne",
+      "english": "bean",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Bohnen",
+      "phonetics": "BOH-ne",
+      "examples": [
+        {
+          "german": "Ich esse gern Bohnen.",
+          "english": "I like eating beans."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-163",
+      "german": "Bonbon",
+      "english": "sweet, candy",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Bonbons",
+      "phonetics": "bon-BON",
+      "examples": [
+        {
+          "german": "Unser Sohn isst sehr gerne Bonbons.",
+          "english": "Our son loves eating sweets."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-164",
+      "german": "Boot",
+      "english": "boat",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Boote",
+      "phonetics": "boht",
+      "examples": [
+        {
+          "german": "An diesem See kann man Boote mieten.",
+          "english": "You can rent boats on this lake."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-165",
+      "german": "Botschaft",
+      "english": "embassy; message",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Botschaften",
+      "phonetics": "BOHT-shaft",
+      "examples": [
+        {
+          "german": "Das Visum habe ich von der Botschaft bekommen.",
+          "english": "I got the visa from the embassy."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-166",
+      "german": "böse",
+      "english": "angry; evil, bad",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "BÖ-ze",
+      "examples": [
+        {
+          "german": "Ich habe das Buch leider vergessen. Hoffentlich bist du mir nicht böse.",
+          "english": "I've forgotten the book. I hope you're not angry with me."
+        },
+        {
+          "german": "Mach nicht so ein böses Gesicht!",
+          "english": "Don't make such an angry face!"
+        },
+        {
+          "german": "Ich bin böse auf dich, du hast schon wieder deine Hausaufgaben nicht gemacht.",
+          "english": "I'm cross with you – you haven't done your homework again."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-167",
+      "german": "braten",
+      "english": "to fry, to roast",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "brät",
+        "preterite": "briet",
+        "perfect": "hat gebraten"
+      },
+      "phonetics": "BRAH-ten",
+      "examples": [
+        {
+          "german": "Das Fleisch muss zehn Minuten braten.",
+          "english": "The meat has to fry for ten minutes."
+        },
+        {
+          "german": "Heute gibt’s gebratenen Fisch.",
+          "english": "Today there's fried fish."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-168",
+      "german": "Braten",
+      "english": "roast (meat)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Braten",
+      "phonetics": "BRAH-ten",
+      "examples": [
+        {
+          "german": "Nehmen Sie noch etwas Soße zum Braten?",
+          "english": "Would you like some more gravy with the roast?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-169",
+      "german": "brauchen",
+      "english": "to need",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "braucht",
+        "preterite": "brauchte",
+        "perfect": "hat gebraucht"
+      },
+      "phonetics": "BROW-khen",
+      "examples": [
+        {
+          "german": "Ich brauche ein Auto.",
+          "english": "I need a car."
+        },
+        {
+          "german": "Brauchst du die Zeitung noch?",
+          "english": "Do you still need the newspaper?"
+        },
+        {
+          "german": "Meine Großmutter ist krank. Sie braucht viel Ruhe. 4 Ich habe für die Renovierung eine Woche gebraucht.",
+          "english": "My grandmother is ill. She needs a lot of rest."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-170",
+      "german": "braun",
+      "english": "brown; tanned",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "brown",
+      "examples": [
+        {
+          "german": "Meine Frau hat braune Augen.",
+          "english": "My wife has brown eyes."
+        },
+        {
+          "german": "Sind Sie im Urlaub aber braun geworden!",
+          "english": "You've got really tanned on holiday!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-171",
+      "german": "breit",
+      "english": "wide, broad",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "brait",
+      "examples": [
+        {
+          "german": "Der Teppich ist zwei Meter lang und einen Meter breit.",
+          "english": "The carpet is two metres long and one metre wide."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-172",
+      "german": "Breite",
+      "english": "width",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Breiten",
+      "phonetics": "BRAI-te",
+      "examples": [
+        {
+          "german": "Welche Maße hat der Tisch? – Länge: 1 m, Breite: 80 cm, Höhe: 1,20 m.",
+          "english": "What are the dimensions of the table? – Length: 1 m, width: 80 cm, height: 1.20 m."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-173",
+      "german": "bremsen",
+      "english": "to brake",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bremst",
+        "preterite": "bremste",
+        "perfect": "hat gebremst"
+      },
+      "phonetics": "BREM-zen",
+      "examples": [
+        {
+          "german": "Der Mann ist ganz plötzlich über die Straße gegangen. Ich musste stark bremsen.",
+          "english": "The man crossed the road very suddenly. I had to brake hard."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-174",
+      "german": "Bremse",
+      "english": "brake",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Bremsen",
+      "phonetics": "BREM-ze",
+      "examples": [
+        {
+          "german": "Du musst unbedingt die Bremsen kontrollieren lassen.",
+          "english": "You really must have the brakes checked."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-175",
+      "german": "brennen",
+      "english": "to burn",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "brennt",
+        "preterite": "brannte",
+        "perfect": "hat gebrannt"
+      },
+      "phonetics": "BRE-nen",
+      "examples": [
+        {
+          "german": "In diesem Haus hat es letztes Jahr gebrannt.",
+          "english": "There was a fire in this house last year."
+        },
+        {
+          "german": "Die Kerze brennt noch. Mach sie bitte aus!",
+          "english": "The candle is still burning. Please put it out!"
+        },
+        {
+          "german": "In deinem Zimmer hat die ganze Nacht das Licht gebrannt.",
+          "english": "The light was on in your room all night."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-176",
+      "german": "Brief",
+      "english": "letter",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Briefe",
+      "phonetics": "breef",
+      "examples": [
+        {
+          "german": "Ich schreibe nicht gern Briefe.",
+          "english": "I don't like writing letters."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-177",
+      "german": "Briefkasten",
+      "english": "letterbox, mailbox",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Briefkästen",
+      "phonetics": "BREEF-kas-ten",
+      "examples": [
+        {
+          "german": "Ist hier in der Nähe ein Briefkasten?",
+          "english": "Is there a letterbox nearby?"
+        },
+        {
+          "german": "Hol bitte mal die Zeitung aus dem Briefkasten.",
+          "english": "Please get the newspaper from the letterbox."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-178",
+      "german": "Briefmarke",
+      "english": "postage stamp",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Briefmarken",
+      "phonetics": "BREEF-mar-ke",
+      "examples": [
+        {
+          "german": "Briefmarken bekommen Sie am Schalter 7.",
+          "english": "You can get stamps at counter 7."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-179",
+      "german": "Briefträger",
+      "english": "postman, mail carrier",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Briefträger",
+      "phonetics": "BREEF-treh-ger",
+      "examples": [
+        {
+          "german": "War der Briefträger schon da?",
+          "english": "Has the postman been already?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-180",
+      "german": "Briefumschlag",
+      "english": "envelope",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Briefumschläge",
+      "phonetics": "BREEF-oom-shlahk",
+      "examples": [
+        {
+          "german": "Ich hätte gern 50 Briefumschläge.",
+          "english": "I'd like 50 envelopes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-181",
+      "german": "Brille",
+      "english": "glasses, spectacles",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Brillen",
+      "phonetics": "BRI-le",
+      "examples": [
+        {
+          "german": "Ich brauche eine neue Brille.",
+          "english": "I need new glasses."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-182",
+      "german": "bringen",
+      "english": "to bring, to take",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bringt",
+        "preterite": "brachte",
+        "perfect": "hat gebracht"
+      },
+      "phonetics": "BRIN-gen",
+      "examples": [
+        {
+          "german": "Bringen Sie mir bitte ein Glas Tee!",
+          "english": "Please bring me a glass of tea!"
+        },
+        {
+          "german": "Ich bringe dich nach Hause.",
+          "english": "I'll take you home."
+        },
+        {
+          "german": "Die Abendzeitung hat einen Bericht über den Unfall gebracht.",
+          "english": "The evening paper ran a report on the accident."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-183",
+      "german": "Broschüre",
+      "english": "brochure, leaflet",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Broschüren",
+      "phonetics": "bro-SHÜ-re",
+      "examples": [
+        {
+          "german": "In der Broschüre finden Sie die neuesten Informationen.",
+          "english": "You'll find the latest information in the brochure."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-184",
+      "german": "Brot",
+      "english": "bread",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Brote",
+      "phonetics": "broht",
+      "examples": [
+        {
+          "german": "Brot kaufe ich immer beim Bäcker, nicht im Supermarkt.",
+          "english": "I always buy bread from the baker, not at the supermarket."
+        },
+        {
+          "german": "Was möchtest du aufs Brot haben?",
+          "english": "What would you like on your bread?"
+        },
+        {
+          "german": "Nimm noch ein paar belegte Brote für die Fahrt mit.",
+          "english": "Take a few sandwiches for the journey."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-185",
+      "german": "Brötchen",
+      "english": "bread roll",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Brötchen",
+      "phonetics": "BRÖT-khen",
+      "examples": [
+        {
+          "german": "Ich hole nur schnell ein paar Brötchen zum Frühstück.",
+          "english": "I'll just quickly get a few rolls for breakfast."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-186",
+      "german": "Brücke",
+      "english": "bridge",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Brücken",
+      "phonetics": "BRÜ-ke",
+      "examples": [
+        {
+          "german": "Fahren Sie über die nächste Brücke und dann rechts.",
+          "english": "Drive over the next bridge and then turn right."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-187",
+      "german": "Bruder",
+      "english": "brother",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Brüder",
+      "phonetics": "BROO-der",
+      "examples": [
+        {
+          "german": "Mein jüngster Bruder geht noch zur Schule.",
+          "english": "My youngest brother still goes to school."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-188",
+      "german": "Brust",
+      "english": "chest; breast",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "broost",
+      "examples": [
+        {
+          "german": "Ich habe Schmerzen in der Brust.",
+          "english": "I have pains in my chest."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-189",
+      "german": "Buch",
+      "english": "book",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Bücher",
+      "phonetics": "bookh",
+      "examples": [
+        {
+          "german": "Haben Sie ein Buch über die Geschichte von Berlin?",
+          "english": "Do you have a book about the history of Berlin?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-190",
+      "german": "Buchhandlung",
+      "english": "bookshop",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Buchhandlungen",
+      "phonetics": "BOOKH-hand-loong",
+      "examples": [
+        {
+          "german": "In der Buchhandlung in der Stadt haben sie das Buch sicher.",
+          "english": "The bookshop in town is sure to have the book."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-191",
+      "german": "Bücherei",
+      "english": "library",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Büchereien",
+      "phonetics": "bü-khe-RAI",
+      "examples": [
+        {
+          "german": "Die Stadtbücherei hat bereits geschlossen.",
+          "english": "The city library has already closed."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-192",
+      "german": "buchstabieren",
+      "english": "to spell",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "buchstabiert",
+        "preterite": "buchstabierte",
+        "perfect": "hat buchstabiert"
+      },
+      "phonetics": "bookh-shta-BEE-ren",
+      "examples": [
+        {
+          "german": "Würden Sie Ihren Namen bitte buchstabieren?",
+          "english": "Would you please spell your name?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-b-193",
+      "german": "Buchstabe",
+      "english": "letter (of the alphabet)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Buchstaben",
+      "phonetics": "BOOKH-shtah-be",
+      "examples": [
+        {
+          "german": "Gibt es diesen Buchstaben auch in deiner Muttersprache?",
+          "english": "Is this letter in your native language too?"
+        },
+        {
+          "german": "Mein Name ist Kardaz. – Buchstabe K ist in Zimmer 3.",
+          "english": "My name is Kardaz. – Letter K is in room 3."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-194",
+      "german": "bunt",
+      "english": "colourful",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "boont",
+      "examples": [
+        {
+          "german": "Das bunte Kleid gefällt mir gut.",
+          "english": "I really like the colourful dress."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-b-195",
+      "german": "Bürger",
+      "english": "citizen",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bürger",
+      "phonetics": "BÜR-ger",
+      "examples": [
+        {
+          "german": "Wenn Sie deutscher Staatsbürger sind, dürfen Sie wählen.",
+          "english": "If you're a German citizen, you're allowed to vote."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-196",
+      "german": "Bürgerbüro",
+      "english": "citizens’ office",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Bürgerbüros",
+      "phonetics": "BÜR-ger-bü-roh",
+      "examples": [
+        {
+          "german": "Wenn Sie Fragen zur Wahl haben, können Sie ins Bürgerbüro gehen.",
+          "english": "If you have questions about the election, you can go to the citizens' office."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-197",
+      "german": "Bürgersteig",
+      "english": "pavement, sidewalk",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bürgersteige",
+      "phonetics": "BÜR-ger-shtaik",
+      "examples": [
+        {
+          "german": "Hier ist Parken auf dem Bürgersteig erlaubt.",
+          "english": "Parking on the pavement is allowed here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-198",
+      "german": "Büro",
+      "english": "office",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Büros",
+      "phonetics": "bü-ROH",
+      "examples": [
+        {
+          "german": "Unser Büro bleibt samstags geschlossen.",
+          "english": "Our office stays closed on Saturdays."
+        },
+        {
+          "german": "Ich möchte in einem Büro arbeiten.",
+          "english": "I'd like to work in an office."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-199",
+      "german": "Bürste",
+      "english": "brush",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Bürsten",
+      "phonetics": "BÜR-ste",
+      "examples": [
+        {
+          "german": "Hast du eine Bürste? Meine Schuhe sind so schmutzig.",
+          "english": "Do you have a brush? My shoes are so dirty."
+        },
+        {
+          "german": "Ich brauche eine Bürste für meine Haare.",
+          "english": "I need a brush for my hair."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-200",
+      "german": "Zahnbürste",
+      "english": "toothbrush",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Zahnbürsten",
+      "phonetics": "TSAHN-bür-ste",
+      "examples": [
+        {
+          "german": "Ich brauche eine neue Zahnbürste.",
+          "english": "I need a new toothbrush."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-201",
+      "german": "Bus",
+      "english": "bus",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Busse",
+      "phonetics": "boos",
+      "examples": [
+        {
+          "german": "Wann kommt der nächste Bus?",
+          "english": "When does the next bus come?"
+        },
+        {
+          "german": "Ich fahre meistens mit dem Bus.",
+          "english": "I usually go by bus."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the DTZ conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Example sentences are from the official DTZ Wortliste, with English translations."
+  ]
+}
