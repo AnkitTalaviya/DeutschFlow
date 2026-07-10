@@ -13,7 +13,9 @@ import { getStaticFlashcardsForTheme } from '../../data/flashcards/staticDecks';
 import { convertContentFlashcardToSRSItem } from '../../lib/flashcards/contentDeck';
 import { buildDuplicateKey, buildNormalizedWord } from '../../lib/srs/defaults';
 import type { CEFRLevel, FlashcardDraft, SRSItem } from '../../types';
+import { FLASHCARD_THEMES } from '../../data/themes';
 import { FlashcardPreviewList } from './FlashcardPreviewList';
+import { FlashcardThemePicker } from './FlashcardThemePicker';
 
 interface FlashcardThemeGeneratorProps {
   defaultLevel: CEFRLevel;
@@ -45,6 +47,7 @@ export function FlashcardThemeGenerator({
   // 'ALL' = the complete theme (every card), instead of a fixed 5/10/15/20.
   const [count, setCount] = useState<CountChoice>(10);
 
+  const [pickerOpen, setPickerOpen] = useState(false);
   const [loading, setLoading] = useState(false);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -254,25 +257,32 @@ export function FlashcardThemeGenerator({
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2">
-          <label className="space-y-2 sm:col-span-2">
+          <div className="space-y-2 sm:col-span-2">
             <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
               {t('srs.filterTheme')}
             </span>
-            <div className="relative">
-              <select
-                value={theme}
-                onChange={(event) => setTheme(event.target.value as (typeof FLASHCARD_THEME_OPTIONS)[number])}
-                className="w-full appearance-none rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 pr-10 text-sm font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
-              >
-                {FLASHCARD_THEME_OPTIONS.map((entry) => (
-                  <option key={entry} value={entry}>
-                    {entry}
-                  </option>
-                ))}
-              </select>
-              <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400" />
-            </div>
-          </label>
+            <button
+              type="button"
+              onClick={() => setPickerOpen(true)}
+              className="flex w-full items-center justify-between gap-2 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-left text-sm font-semibold text-slate-900 transition-colors hover:border-indigo-300 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white dark:hover:border-indigo-500/50"
+            >
+              <span className="flex min-w-0 items-center gap-2">
+                <span className="truncate">{theme}</span>
+                {FLASHCARD_THEMES.find((th) => th.label === theme)?.curated && (
+                  <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-emerald-50 px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wide text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300">
+                    <Database size={9} /> {t('srs.themePicker.deck')}
+                  </span>
+                )}
+              </span>
+              <ChevronDown size={16} className="shrink-0 text-slate-400" />
+            </button>
+          </div>
+          <FlashcardThemePicker
+            open={pickerOpen}
+            value={theme}
+            onSelect={setTheme}
+            onClose={() => setPickerOpen(false)}
+          />
 
           <label className="space-y-2">
             <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('srs.filterLevel')}</span>

@@ -228,6 +228,13 @@
       "done": "{{count}} Karten auf „Neu“ zurückgesetzt.",
       "failed": "Karten konnten nicht zurückgesetzt werden. Bitte versuche es erneut."
     },
+    "themePicker": {
+      "title": "Thema auswählen",
+      "search": "Themen suchen…",
+      "close": "Schließen",
+      "deck": "Deck",
+      "noResults": "Keine Themen für „{{query}}“ gefunden."
+    },
     "generatingChapterCards": "Lernkarten werden mit KI erstellt…",
     "generatingChapterCardsDesc": "Keine statischen Karten für dieses Kapitel gefunden – sie werden jetzt erstellt.",
     "deckUnavailable": "Stapel nicht verfügbar",

@@ -228,6 +228,13 @@
       "done": "{{count}} cards reset to New.",
       "failed": "Couldn't reset cards. Please try again."
     },
+    "themePicker": {
+      "title": "Choose a theme",
+      "search": "Search themes…",
+      "close": "Close",
+      "deck": "Deck",
+      "noResults": "No themes match “{{query}}”."
+    },
     "generatingChapterCards": "Generating flashcards with AI…",
     "generatingChapterCardsDesc": "No static cards found for this chapter — creating them now.",
     "deckUnavailable": "Deck unavailable",
