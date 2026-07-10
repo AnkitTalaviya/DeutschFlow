@@ -213,10 +213,19 @@ export function useSRSDeck() {
         updatedAt: now,
       }));
 
-      const result = await srsApi.bulk(payloads as Partial<SRSCard>[]);
-      const createdItems = result.items.map(srsCardToItem);
+      // Chunk to stay under the backend's per-request cap (MAX_BULK_CARDS=200),
+      // so whole-letter decks (200+ cards) save without a 400.
+      const CHUNK_SIZE = 100;
+      const createdItems: SRSItem[] = [];
+      let createdCount = 0;
+      for (let i = 0; i < payloads.length; i += CHUNK_SIZE) {
+        const batch = payloads.slice(i, i + CHUNK_SIZE);
+        const result = await srsApi.bulk(batch as Partial<SRSCard>[]);
+        createdItems.push(...result.items.map(srsCardToItem));
+        createdCount += result.created;
+      }
       setItems((prev) => sortItems([...prev, ...createdItems]));
-      return { items: createdItems, created: result.created, updated: 0 };
+      return { items: createdItems, created: createdCount, updated: 0 };
     },
     [duplicateMap, profile?.level],
   );

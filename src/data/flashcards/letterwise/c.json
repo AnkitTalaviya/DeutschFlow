@@ -1,0 +1,280 @@
+{
+  "topicId": "german-words-c",
+  "topicTitle": "German Words: C",
+  "theme": "German Words: C",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with C from the DTZ word list (Deutsch-Test für Zuwanderer) — mostly loanwords — with pronunciation, plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-c-001",
+      "german": "Café",
+      "english": "café",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Cafés",
+      "phonetics": "ka-FAY",
+      "examples": [
+        {
+          "german": "Hier in der Nähe ist ein Café. Lass uns einen Kaffee trinken.",
+          "english": "There's a café nearby. Let's have a coffee."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-c",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-c-002",
+      "german": "Camping",
+      "english": "camping",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "KEM-ping",
+      "examples": [
+        {
+          "german": "Wir machen gern Camping-Urlaub, weil das nicht so teuer ist.",
+          "english": "We like going on camping holidays because it's not so expensive."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-c",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-c-003",
+      "german": "CD",
+      "english": "CD",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "CDs",
+      "phonetics": "tsay-DAY",
+      "examples": [
+        {
+          "german": "Ich habe mir eine neue CD gekauft. Wie findest du die Musik?",
+          "english": "I bought a new CD. What do you think of the music?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-c",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-c-004",
+      "german": "CD-ROM",
+      "english": "CD-ROM",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "CD-ROMs",
+      "phonetics": "tsay-day-ROM",
+      "examples": [
+        {
+          "german": "Mein Computer hat ein CD-ROM-Laufwerk.",
+          "english": "My computer has a CD-ROM drive."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-c",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-c-005",
+      "german": "Chance",
+      "english": "chance, opportunity",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Chancen",
+      "phonetics": "SHAHN-se",
+      "examples": [
+        {
+          "german": "Mein Mann hat gute Chancen, die Stelle zu bekommen.",
+          "english": "My husband has a good chance of getting the job."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-c",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-c-006",
+      "german": "chatten",
+      "english": "to chat (online)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "chattet",
+        "preterite": "chattete",
+        "perfect": "hat gechattet"
+      },
+      "phonetics": "TSHE-ten",
+      "examples": [
+        {
+          "german": "Meine Kinder chatten gern im Internet mit ihren Freunden.",
+          "english": "My children like chatting with their friends on the internet."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-c",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-c-007",
+      "german": "Chef",
+      "english": "boss",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Chefs",
+      "phonetics": "shef",
+      "examples": [
+        {
+          "german": "Das kann ich nicht allein entscheiden, da muss ich erst den Chef fragen.",
+          "english": "I can't decide that on my own; I have to ask the boss first."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-c",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-c-008",
+      "german": "Chemie",
+      "english": "chemistry",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "khe-MEE",
+      "examples": [
+        {
+          "german": "Mein Sohn ist gut in Chemie.",
+          "english": "My son is good at chemistry."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-c",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-c-009",
+      "german": "circa",
+      "english": "approximately, about",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "TSIR-ka",
+      "examples": [
+        {
+          "german": "Von Mainz nach Frankfurt sind es circa 50 Kilometer.",
+          "english": "It's about 50 kilometres from Mainz to Frankfurt."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-c",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-c-010",
+      "german": "Club",
+      "english": "club",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Clubs",
+      "phonetics": "kloop",
+      "examples": [
+        {
+          "german": "Willst du Mitglied in unserem Club werden?",
+          "english": "Do you want to become a member of our club?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-c",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-c-011",
+      "german": "Cousin",
+      "english": "cousin (male)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Cousins",
+      "phonetics": "koo-ZENG",
+      "examples": [
+        {
+          "german": "Mein Cousin wohnt in Hamburg.",
+          "english": "My cousin lives in Hamburg."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-c",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-c-012",
+      "german": "Cousine",
+      "english": "cousin (female)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Cousinen",
+      "phonetics": "koo-ZEE-ne",
+      "examples": [
+        {
+          "german": "Meine Cousine wohnt jetzt in Brasilien.",
+          "english": "My cousin now lives in Brazil."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-c",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-c-013",
+      "german": "Computer",
+      "english": "computer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Computer",
+      "phonetics": "kom-PYOO-ter",
+      "examples": [
+        {
+          "german": "Beschäftigst du dich viel mit dem Computer?",
+          "english": "Do you spend a lot of time on the computer?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-c",
+        "noun"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "The letter C is rare in German; most C-words are loanwords (Café, Computer, Chance).",
+    "Example sentences are from the official DTZ Wortliste, with English translations."
+  ]
+}

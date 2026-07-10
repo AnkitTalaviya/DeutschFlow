@@ -18,8 +18,10 @@ import type { TopicwiseDeck } from '../topicwise';
 
 import letterA from './a.json';
 import letterB from './b.json';
+import letterC from './c.json';
 
 export const LETTERWISE_DECKS: TopicwiseDeck[] = [
   letterA as unknown as TopicwiseDeck,
   letterB as unknown as TopicwiseDeck,
+  letterC as unknown as TopicwiseDeck,
 ];

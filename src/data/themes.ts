@@ -80,6 +80,7 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   // ── A–Z word lists (DTZ Wortliste) ──
   { id: 'german-words-a', label: 'German Words: A', description: 'All A-words from the DTZ list, with verb tenses & plurals (A2–B1).', category: 'letters', curated: true },
   { id: 'german-words-b', label: 'German Words: B', description: 'All B-words from the DTZ list, with verb tenses & plurals (A2–B1).', category: 'letters', curated: true },
+  { id: 'german-words-c', label: 'German Words: C', description: 'All C-words from the DTZ list (mostly loanwords), with plurals (A2–B1).', category: 'letters', curated: true },
 ];
 
 export const FLASHCARD_THEME_LABELS = FLASHCARD_THEMES.map((theme) => theme.label);
