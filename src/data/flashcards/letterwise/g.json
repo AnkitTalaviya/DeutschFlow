@@ -1,0 +1,3390 @@
+{
+  "topicId": "german-words-g",
+  "topicTitle": "German Words: G",
+  "theme": "German Words: G",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with G — the DTZ word list plus common everyday G-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-g-001",
+      "german": "Gabel",
+      "english": "fork",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Gabeln",
+      "phonetics": "GAH-bel",
+      "examples": [
+        {
+          "german": "Wir brauchen bitte noch eine Gabel.",
+          "english": "We need another fork, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-002",
+      "german": "Gang",
+      "english": "corridor; gear; course (of a meal)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Gänge",
+      "phonetics": "gang",
+      "examples": [
+        {
+          "german": "Bitte warten Sie draußen im Gang.",
+          "english": "Please wait outside in the corridor."
+        },
+        {
+          "german": "Schalten Sie bitte jetzt in den dritten Gang.",
+          "english": "Now please shift into third gear."
+        },
+        {
+          "german": "Was möchten Sie als ersten Gang? Suppe oder Salat?",
+          "english": "What would you like as a first course? Soup or salad?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-003",
+      "german": "ganz",
+      "english": "whole, entire; quite",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "gants",
+      "examples": [
+        {
+          "german": "Ich habe den ganzen Tag noch nichts gegessen.",
+          "english": "I haven't eaten anything all day."
+        },
+        {
+          "german": "Den Zahnarzttermin habe ich ganz vergessen.",
+          "english": "I completely forgot the dentist's appointment."
+        },
+        {
+          "german": "Ich finde Janis ganz nett.",
+          "english": "I find Janis quite nice."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-g-004",
+      "german": "gar",
+      "english": "cooked, done; (with nicht) at all",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "gar",
+      "examples": [
+        {
+          "german": "Die Kartoffeln sind noch nicht gar.",
+          "english": "The potatoes aren't done yet."
+        },
+        {
+          "german": "Du räumst nie dein Zimmer auf. – Das ist gar nicht wahr.",
+          "english": "You never tidy your room. – That's not true at all."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-g-005",
+      "german": "Garage",
+      "english": "garage",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Garagen",
+      "phonetics": "ga-RAH-zhe",
+      "examples": [
+        {
+          "german": "Hier ist eine Garage zu vermieten.",
+          "english": "There's a garage to rent here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-006",
+      "german": "garantieren",
+      "english": "to guarantee",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "garantiert",
+        "preterite": "garantierte",
+        "perfect": "hat garantiert"
+      },
+      "phonetics": "ga-ran-TEE-ren",
+      "examples": [
+        {
+          "german": "Ich kann Ihnen nicht garantieren, dass das Gerät nächste Woche fertig ist.",
+          "english": "I can't guarantee that the device will be ready next week."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-007",
+      "german": "Garantie",
+      "english": "guarantee, warranty",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Garantien",
+      "phonetics": "ga-ran-TEE",
+      "examples": [
+        {
+          "german": "Auf die Waschmaschine haben Sie ein Jahr Garantie.",
+          "english": "You have a one-year warranty on the washing machine."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-008",
+      "german": "Garderobe",
+      "english": "cloakroom; wardrobe",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Garderoben",
+      "phonetics": "gar-de-ROH-be",
+      "examples": [
+        {
+          "german": "Die Mäntel bitte an der Garderobe abgeben.",
+          "english": "Please leave your coats at the cloakroom."
+        },
+        {
+          "german": "Bitte, achten Sie auf Ihre Garderobe.",
+          "english": "Please watch your belongings."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-009",
+      "german": "Garten",
+      "english": "garden",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Gärten",
+      "phonetics": "GAR-ten",
+      "examples": [
+        {
+          "german": "Wir haben einen schönen großen Garten.",
+          "english": "We have a nice big garden."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-010",
+      "german": "Gast",
+      "english": "guest",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Gäste",
+      "phonetics": "gast",
+      "examples": [
+        {
+          "german": "Wir haben heute Abend Gäste.",
+          "english": "We have guests this evening."
+        },
+        {
+          "german": "Der Gast hat sich über das Essen beschwert.",
+          "english": "The guest complained about the food."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-011",
+      "german": "Gaststätte",
+      "english": "restaurant, pub",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Gaststätten",
+      "phonetics": "GAST-shte-te",
+      "examples": [
+        {
+          "german": "Ich arbeite seit einem Monat in einer Gaststätte.",
+          "english": "I've been working in a restaurant for a month."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-012",
+      "german": "Gebäude",
+      "english": "building",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gebäude",
+      "phonetics": "ge-BOY-de",
+      "examples": [
+        {
+          "german": "In diesem Gebäude sind nur Büros.",
+          "english": "There are only offices in this building."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-013",
+      "german": "geben",
+      "english": "to give; (es gibt) there is",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gibt",
+        "preterite": "gab",
+        "perfect": "hat gegeben"
+      },
+      "phonetics": "GAY-ben",
+      "examples": [
+        {
+          "german": "Geben Sie mir bitte eine Quittung!",
+          "english": "Please give me a receipt!"
+        },
+        {
+          "german": "Können Sie mir etwas zum Schreiben geben?",
+          "english": "Can you give me something to write with?"
+        },
+        {
+          "german": "Der Arzt hat mir eine Spritze gegeben.",
+          "english": "The doctor gave me an injection."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-014",
+      "german": "Gebäck",
+      "english": "pastries, biscuits",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "ge-BEK",
+      "examples": [
+        {
+          "german": "Das Gebäck ist ganz frisch.",
+          "english": "The pastries are quite fresh."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-015",
+      "german": "geboren",
+      "english": "born",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-BOH-ren",
+      "examples": [
+        {
+          "german": "Wann und wo sind Sie geboren?",
+          "english": "When and where were you born?"
+        },
+        {
+          "german": "Sind Sie Silvia Schulz, geborene Angeloni?",
+          "english": "Are you Silvia Schulz, née Angeloni?"
+        },
+        {
+          "german": "Emil wurde um 03.47 Uhr geboren.",
+          "english": "Emil was born at 3:47."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g"
+      ]
+    },
+    {
+      "id": "de-g-016",
+      "german": "gebrauchen",
+      "english": "to use",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gebraucht",
+        "preterite": "gebrauchte",
+        "perfect": "hat gebraucht"
+      },
+      "phonetics": "ge-BROW-khen",
+      "examples": [
+        {
+          "german": "Wir können diese Möbel gut gebrauchen.",
+          "english": "We can really use this furniture."
+        },
+        {
+          "german": "Ich habe den Wagen gebraucht gekauft.",
+          "english": "I bought the car second-hand."
+        },
+        {
+          "german": "Ich suche eine gebrauchte Waschmaschine.",
+          "english": "I'm looking for a used washing machine."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-017",
+      "german": "Gebrauchsanweisung",
+      "english": "instructions for use",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Gebrauchsanweisungen",
+      "phonetics": "ge-BROWKHS-an-vai-zoong",
+      "examples": [
+        {
+          "german": "Lesen Sie bitte zuerst die Gebrauchsanweisung.",
+          "english": "Please read the instructions first."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-018",
+      "german": "Gebühr",
+      "english": "fee, charge",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Gebühren",
+      "phonetics": "ge-BÜR",
+      "examples": [
+        {
+          "german": "Die Gebühr liegt jährlich bei 60 Euro.",
+          "english": "The fee is 60 euros a year."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-019",
+      "german": "Geburt",
+      "english": "birth",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Geburten",
+      "phonetics": "ge-BOORT",
+      "examples": [
+        {
+          "german": "Sie müssen die Geburt Ihres Kindes beim Standesamt melden.",
+          "english": "You have to register your child's birth at the registry office."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-020",
+      "german": "Geburtstag",
+      "english": "birthday",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Geburtstage",
+      "phonetics": "ge-BOORTS-tahk",
+      "examples": [
+        {
+          "german": "Herzlichen Glückwunsch zum Geburtstag!",
+          "english": "Happy birthday!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-021",
+      "german": "Geduld",
+      "english": "patience",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "ge-DOOLT",
+      "examples": [
+        {
+          "german": "Bitte haben Sie etwas Geduld.",
+          "english": "Please be a little patient."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-022",
+      "german": "geehrt",
+      "english": "honoured (as in “Sehr geehrte…”)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-AYRT",
+      "examples": [
+        {
+          "german": "Sehr geehrte Damen und Herren, …",
+          "english": "Dear Sir or Madam, …"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-023",
+      "german": "geeignet sein",
+      "english": "to be suitable",
+      "partOfSpeech": "phrase",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-AIG-net zine",
+      "examples": [
+        {
+          "german": "Dieses Spiel ist nicht für sehr kleine Kinder geeignet.",
+          "english": "This game isn't suitable for very small children."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g"
+      ]
+    },
+    {
+      "id": "de-g-024",
+      "german": "Gefahr",
+      "english": "danger",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Gefahren",
+      "phonetics": "ge-FAR",
+      "examples": [
+        {
+          "german": "Betreten auf eigene Gefahr.",
+          "english": "Enter at your own risk."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-025",
+      "german": "Lebensgefahr",
+      "english": "mortal danger",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "LAY-bens-ge-far",
+      "examples": [
+        {
+          "german": "Achtung, Lebensgefahr!",
+          "english": "Danger, mortal danger!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-026",
+      "german": "gefährlich",
+      "english": "dangerous",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-FEHR-likh",
+      "examples": [
+        {
+          "german": "Achtung, hier ist eine gefährliche Kurve!",
+          "english": "Careful, there's a dangerous bend here!"
+        },
+        {
+          "german": "Du darfst nicht bei Rot über die Straße gehen. Das ist gefährlich.",
+          "english": "You mustn't cross the street on red. That's dangerous."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-027",
+      "german": "gefallen",
+      "english": "to please, to like",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gefällt",
+        "preterite": "gefiel",
+        "perfect": "hat gefallen"
+      },
+      "phonetics": "ge-FA-len",
+      "examples": [
+        {
+          "german": "Wie gefällt es Ihnen hier?",
+          "english": "How do you like it here?"
+        },
+        {
+          "german": "Der Pullover gefällt mir gut.",
+          "english": "I like the pullover."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-028",
+      "german": "gefallen lassen",
+      "english": "to put up with",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lässt gefallen",
+        "preterite": "ließ gefallen",
+        "perfect": "hat gefallen lassen"
+      },
+      "phonetics": "ge-FA-len la-sen",
+      "examples": [
+        {
+          "german": "Das würde ich mir nicht gefallen lassen.",
+          "english": "I wouldn't put up with that."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-029",
+      "german": "Gefühl",
+      "english": "feeling",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gefühle",
+      "phonetics": "ge-FÜL",
+      "examples": [
+        {
+          "german": "Ich glaube, ich schaffe die Prüfung. Ich habe ein gutes Gefühl.",
+          "english": "I think I'll pass the exam. I have a good feeling."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-030",
+      "german": "gegen",
+      "english": "against; around (time); for",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "GAY-gen",
+      "examples": [
+        {
+          "german": "Ich bin gegen einen Baum gefahren.",
+          "english": "I drove into a tree."
+        },
+        {
+          "german": "Hier dürfen Sie nicht rauchen. Das ist gegen die Vorschrift.",
+          "english": "You can't smoke here. That's against the rules."
+        },
+        {
+          "german": "Haben Sie ein Mittel gegen Grippe?",
+          "english": "Do you have anything for the flu?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-g-031",
+      "german": "Gegend",
+      "english": "area, region",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Gegenden",
+      "phonetics": "GAY-gent",
+      "examples": [
+        {
+          "german": "Der Schwarzwald ist eine sehr schöne Gegend.",
+          "english": "The Black Forest is a very beautiful area."
+        },
+        {
+          "german": "Das Ordnungsamt muss hier in der Gegend sein.",
+          "english": "The public order office must be around here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-032",
+      "german": "Gegenstand",
+      "english": "object, item",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Gegenstände",
+      "phonetics": "GAY-gen-shtant",
+      "examples": [
+        {
+          "german": "Sie dürfen nur persönliche Gegenstände mitnehmen.",
+          "english": "You may only take personal items."
+        },
+        {
+          "german": "Eine Durchsage der Polizei: Auf der A 8 liegen Gegenstände auf der Fahrbahn.",
+          "english": "A police announcement: there are objects on the road on the A8."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-033",
+      "german": "gegenüber",
+      "english": "opposite; towards",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "gay-gen-Ü-ber",
+      "examples": [
+        {
+          "german": "Das Geschäft liegt direkt gegenüber der Post.",
+          "english": "The shop is directly opposite the post office."
+        },
+        {
+          "german": "Mir gegenüber war der Polizist sehr freundlich.",
+          "english": "The policeman was very friendly towards me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-g-034",
+      "german": "Gehalt",
+      "english": "salary",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gehälter",
+      "phonetics": "ge-HALT",
+      "examples": [
+        {
+          "german": "Ich bin mit meinem Gehalt zufrieden.",
+          "english": "I'm happy with my salary."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-035",
+      "german": "geheim",
+      "english": "secret",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-HAIM",
+      "examples": [
+        {
+          "german": "Das ist geheim. Du darfst es niemandem sagen.",
+          "english": "That's secret. You mustn't tell anyone."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-036",
+      "german": "Geheimnis",
+      "english": "secret",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Geheimnisse",
+      "phonetics": "ge-HAIM-nis",
+      "examples": [
+        {
+          "german": "Soll ich dir ein Geheimnis sagen? Meine Schwester heiratet nächsten Monat.",
+          "english": "Shall I tell you a secret? My sister is getting married next month."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-037",
+      "german": "gehen",
+      "english": "to go, to walk; to work",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "geht",
+        "preterite": "ging",
+        "perfect": "ist gegangen"
+      },
+      "phonetics": "GAY-en",
+      "examples": [
+        {
+          "german": "Ich gehe jeden Morgen zu Fuß zur Arbeit.",
+          "english": "I walk to work every morning."
+        },
+        {
+          "german": "Meine Tochter geht noch aufs Gymnasium.",
+          "english": "My daughter still goes to grammar school."
+        },
+        {
+          "german": "Ich muss jetzt leider gehen.",
+          "english": "Unfortunately I have to go now."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-038",
+      "german": "gehören",
+      "english": "to belong to",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gehört",
+        "preterite": "gehörte",
+        "perfect": "hat gehört"
+      },
+      "phonetics": "ge-HÖ-ren",
+      "examples": [
+        {
+          "german": "Gehört Ihnen das Haus?",
+          "english": "Does the house belong to you?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-039",
+      "german": "Geld",
+      "english": "money",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "gelt",
+      "examples": [
+        {
+          "german": "Ich habe nicht genug Geld dabei.",
+          "english": "I don't have enough money on me."
+        },
+        {
+          "german": "Ich muss Geld verdienen.",
+          "english": "I have to earn money."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-040",
+      "german": "Taschengeld",
+      "english": "pocket money",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "TA-shen-gelt",
+      "examples": [
+        {
+          "german": "Wie viel Taschengeld bekommen Ihre Kinder?",
+          "english": "How much pocket money do your children get?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-041",
+      "german": "Gelegenheit",
+      "english": "opportunity, occasion",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Gelegenheiten",
+      "phonetics": "ge-LAY-gen-hait",
+      "examples": [
+        {
+          "german": "Ich gebe dir das Geld bei Gelegenheit zurück.",
+          "english": "I'll give you back the money when I get the chance."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-042",
+      "german": "gelingen",
+      "english": "to succeed, to work out",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gelingt",
+        "preterite": "gelang",
+        "perfect": "ist gelungen"
+      },
+      "phonetics": "ge-LING-en",
+      "examples": [
+        {
+          "german": "Es ist mir gelungen, meinen Chef zu überzeugen.",
+          "english": "I managed to convince my boss."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-043",
+      "german": "gelten",
+      "english": "to be valid; to be considered",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gilt",
+        "preterite": "galt",
+        "perfect": "hat gegolten"
+      },
+      "phonetics": "GEL-ten",
+      "examples": [
+        {
+          "german": "Mein Pass gilt noch ein Jahr.",
+          "english": "My passport is valid for another year."
+        },
+        {
+          "german": "Bitte diesen Zettel gut aufheben. Er gilt als Garantie.",
+          "english": "Please keep this slip safe. It serves as a guarantee."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-044",
+      "german": "gemeinsam",
+      "english": "together; joint",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-MAIN-zahm",
+      "examples": [
+        {
+          "german": "Du musst die Wohnung renovieren? Ich helfe dir. Wir können das gemeinsam machen.",
+          "english": "You have to renovate the flat? I'll help you. We can do it together."
+        },
+        {
+          "german": "Wir haben die Garage gemeinsam mit dem Nachbarn.",
+          "english": "We share the garage with the neighbour."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-045",
+      "german": "Gemüse",
+      "english": "vegetables",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "ge-MÜ-ze",
+      "examples": [
+        {
+          "german": "Wir kaufen das Gemüse direkt beim Bauern.",
+          "english": "We buy the vegetables directly from the farmer."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-046",
+      "german": "gemütlich",
+      "english": "cosy, comfortable",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-MÜT-likh",
+      "examples": [
+        {
+          "german": "Wir haben eine sehr gemütliche Wohnung.",
+          "english": "We have a very cosy flat."
+        },
+        {
+          "german": "Es ist sehr gemütlich bei dir.",
+          "english": "It's very cosy at your place."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-047",
+      "german": "genau",
+      "english": "exact(ly)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-NOW",
+      "examples": [
+        {
+          "german": "Haben Sie die genaue Zeit?",
+          "english": "Do you have the exact time?"
+        },
+        {
+          "german": "Sind Sie sicher, dass heute Ruhetag ist? – Ja, das weiß ich genau.",
+          "english": "Are you sure it's closing day today? – Yes, I know exactly."
+        },
+        {
+          "german": "Die Uhr geht genau.",
+          "english": "The clock keeps exact time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-048",
+      "german": "genauso",
+      "english": "just as, exactly the same",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-NOW-zo",
+      "examples": [
+        {
+          "german": "Katarina sieht genauso aus wie ihre Schwester.",
+          "english": "Katarina looks exactly like her sister."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-g-049",
+      "german": "genug",
+      "english": "enough",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-NOOK",
+      "examples": [
+        {
+          "german": "Es ist noch genug Suppe da.",
+          "english": "There's still enough soup."
+        },
+        {
+          "german": "Ich habe jetzt lange genug gewartet.",
+          "english": "I've waited long enough now."
+        },
+        {
+          "german": "Ich verdiene nicht genug.",
+          "english": "I don't earn enough."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-g-050",
+      "german": "Genehmigung",
+      "english": "permit, approval",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Genehmigungen",
+      "phonetics": "ge-NAY-mi-goong",
+      "examples": [
+        {
+          "german": "Hier soll ein neuer Supermarkt hin. Die Genehmigung zum Bauen hat der Besitzer schon.",
+          "english": "A new supermarket is going here. The owner already has the building permit."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-051",
+      "german": "genügen",
+      "english": "to be enough, to suffice",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "genügt",
+        "preterite": "genügte",
+        "perfect": "hat genügt"
+      },
+      "phonetics": "ge-NÜ-gen",
+      "examples": [
+        {
+          "german": "Wie viele Zimmer brauchen Sie? – Mir genügt eine 2-Zimmer-Wohnung.",
+          "english": "How many rooms do you need? – A two-room flat is enough for me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-052",
+      "german": "Gepäck",
+      "english": "luggage, baggage",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "ge-PEK",
+      "examples": [
+        {
+          "german": "Ich habe mein Gepäck am Bahnhof gelassen.",
+          "english": "I left my luggage at the station."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-053",
+      "german": "gerade",
+      "english": "straight; just (now)",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-RAH-de",
+      "examples": [
+        {
+          "german": "Das Bild hängt nicht gerade.",
+          "english": "The picture isn't hanging straight."
+        },
+        {
+          "german": "Kannst du später noch mal anrufen? Wir sind gerade beim Essen.",
+          "english": "Can you call again later? We're just having dinner."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-g-054",
+      "german": "geradeaus",
+      "english": "straight ahead",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-rah-de-OWS",
+      "examples": [
+        {
+          "german": "Fahren Sie geradeaus bis zur nächsten Kreuzung.",
+          "english": "Go straight ahead to the next junction."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-g-055",
+      "german": "Gerät",
+      "english": "device, appliance",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Geräte",
+      "phonetics": "ge-REHT",
+      "examples": [
+        {
+          "german": "Ich kaufe meine Elektrogeräte immer gebraucht. Das ist viel billiger.",
+          "english": "I always buy my electrical appliances used. It's much cheaper."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-056",
+      "german": "gerecht",
+      "english": "fair, just",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-REKHT",
+      "examples": [
+        {
+          "german": "Andere bekommen für diese Arbeit mehr Lohn. Das finde ich nicht gerecht.",
+          "english": "Others get more pay for this work. I don't think that's fair."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-057",
+      "german": "Gerichtsverhandlung",
+      "english": "court hearing, trial",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Gerichtsverhandlungen",
+      "phonetics": "ge-RIKHTS-fer-hand-loong",
+      "examples": [
+        {
+          "german": "Morgen ist die Gerichtsverhandlung.",
+          "english": "The court hearing is tomorrow."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-058",
+      "german": "gering",
+      "english": "small, slight, low",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-RING",
+      "examples": [
+        {
+          "german": "Unsere Mannschaft hatte nur eine geringe Chance.",
+          "english": "Our team only had a slight chance."
+        },
+        {
+          "german": "Wenn Sie ein geringes Einkommen haben, zahlen Sie nur wenig Steuern.",
+          "english": "If you have a low income, you pay little tax."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-059",
+      "german": "gern",
+      "english": "gladly, with pleasure",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "gern",
+      "examples": [
+        {
+          "german": "Ich helfe Ihnen gern.",
+          "english": "I'll gladly help you."
+        },
+        {
+          "german": "Kaffee oder Tee? – Ich möchte gerne einen Tee.",
+          "english": "Coffee or tea? – I'd like a tea, please."
+        },
+        {
+          "german": "Sehr gern trinke ich Kaffee.",
+          "english": "I really like drinking coffee."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-g-060",
+      "german": "gesamt-",
+      "english": "entire, total (prefix)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-ZAMT",
+      "examples": [
+        {
+          "german": "Die gesamte Bevölkerung ist dagegen.",
+          "english": "The entire population is against it."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-061",
+      "german": "Geschäft",
+      "english": "shop; business",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Geschäfte",
+      "phonetics": "ge-SHEFT",
+      "examples": [
+        {
+          "german": "Die Geschäfte schließen um 18.30 Uhr.",
+          "english": "The shops close at 6:30 p.m."
+        },
+        {
+          "german": "Wissen Sie, wo hier ein Schuhgeschäft ist?",
+          "english": "Do you know where there's a shoe shop here?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-062",
+      "german": "Geschäftsleute",
+      "english": "business people",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Geschäftsleute",
+      "phonetics": "ge-SHEFTS-loy-te",
+      "examples": [
+        {
+          "german": "In meiner Familie sind viele Geschäftsleute.",
+          "english": "There are many business people in my family."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-063",
+      "german": "geschehen",
+      "english": "to happen",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "geschieht",
+        "preterite": "geschah",
+        "perfect": "ist geschehen"
+      },
+      "phonetics": "ge-SHAY-en",
+      "examples": [
+        {
+          "german": "Vielen Dank für Ihre Hilfe. – Gern geschehen.",
+          "english": "Thank you for your help. – You're welcome."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-064",
+      "german": "Geschenk",
+      "english": "present, gift",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Geschenke",
+      "phonetics": "ge-SHENK",
+      "examples": [
+        {
+          "german": "Vielen Dank für das Geschenk.",
+          "english": "Thank you very much for the present."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-065",
+      "german": "Geschichte",
+      "english": "history; story",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Geschichten",
+      "phonetics": "ge-SHIKH-te",
+      "examples": [
+        {
+          "german": "Ich interessiere mich nicht für Geschichte.",
+          "english": "I'm not interested in history."
+        },
+        {
+          "german": "Abends erzähle ich meinen Kindern immer eine Geschichte.",
+          "english": "In the evening I always tell my children a story."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-066",
+      "german": "Geschlecht",
+      "english": "gender, sex",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Geschlechter",
+      "phonetics": "ge-SHLEKHT",
+      "examples": [
+        {
+          "german": "Bitte kreuzen Sie an: Geschlecht: weiblich/männlich.",
+          "english": "Please tick: sex: female/male."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-067",
+      "german": "geschieden",
+      "english": "divorced",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-SHEE-den",
+      "examples": [
+        {
+          "german": "Ich bin seit drei Jahren geschieden.",
+          "english": "I've been divorced for three years."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-068",
+      "german": "Geschirr",
+      "english": "dishes, crockery",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "ge-SHIR",
+      "examples": [
+        {
+          "german": "Für die Geburtstagsfeier brauche ich Geschirr für zwölf Personen.",
+          "english": "For the birthday party I need dishes for twelve people."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-069",
+      "german": "Geschmack",
+      "english": "taste, flavour",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Geschmäcker",
+      "phonetics": "ge-SHMAK",
+      "examples": [
+        {
+          "german": "Ich möchte bitte Kaugummi mit Erdbeergeschmack.",
+          "english": "I'd like chewing gum with strawberry flavour, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-070",
+      "german": "Geschwindigkeit",
+      "english": "speed",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Geschwindigkeiten",
+      "phonetics": "ge-SHVIN-dikh-kait",
+      "examples": [
+        {
+          "german": "Das Auto fuhr mit zu hoher Geschwindigkeit.",
+          "english": "The car was going too fast."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-071",
+      "german": "Geschwindigkeitsbeschränkung",
+      "english": "speed limit",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Geschwindigkeitsbeschränkungen",
+      "phonetics": "ge-SHVIN-dikh-kaits-be-shrenk-oong",
+      "examples": [
+        {
+          "german": "Bitte beachten Sie die Geschwindigkeitsbeschränkungen.",
+          "english": "Please observe the speed limits."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-072",
+      "german": "Geschwister",
+      "english": "siblings",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Geschwister",
+      "phonetics": "ge-SHVIS-ter",
+      "examples": [
+        {
+          "german": "Wir waren zu Hause sechs Geschwister.",
+          "english": "There were six of us siblings at home."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-073",
+      "german": "Gesellschaft",
+      "english": "society; company",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Gesellschaften",
+      "phonetics": "ge-ZEL-shaft",
+      "examples": [
+        {
+          "german": "Michael will die Gesellschaft verändern.",
+          "english": "Michael wants to change society."
+        },
+        {
+          "german": "Meine Frau arbeitet bei einer Versicherungsgesellschaft.",
+          "english": "My wife works at an insurance company."
+        },
+        {
+          "german": "Ich fühle mich in Gesellschaft am wohlsten.",
+          "english": "I feel most comfortable in company."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-074",
+      "german": "Gesetz",
+      "english": "law",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gesetze",
+      "phonetics": "ge-ZETS",
+      "examples": [
+        {
+          "german": "Das Parlament hat ein neues Gesetz beschlossen.",
+          "english": "Parliament passed a new law."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-075",
+      "german": "Gesicht",
+      "english": "face",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gesichter",
+      "phonetics": "ge-ZIKHT",
+      "examples": [
+        {
+          "german": "Wasch dir bitte das Gesicht.",
+          "english": "Please wash your face."
+        },
+        {
+          "german": "Mach doch kein so trauriges Gesicht!",
+          "english": "Don't make such a sad face!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-076",
+      "german": "gespannt",
+      "english": "curious, eager",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-SHPANT",
+      "examples": [
+        {
+          "german": "Ich bin gespannt, wer bei diesem Spiel gewinnt.",
+          "english": "I'm curious who'll win this game."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-077",
+      "german": "gestern",
+      "english": "yesterday",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "GES-tern",
+      "examples": [
+        {
+          "german": "Ich bin erst gestern zurückgekommen.",
+          "english": "I only got back yesterday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-g-078",
+      "german": "gesund",
+      "english": "healthy",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-ZOONT",
+      "examples": [
+        {
+          "german": "Ich hatte Grippe. Jetzt bin ich wieder gesund.",
+          "english": "I had the flu. Now I'm healthy again."
+        },
+        {
+          "german": "Zu viel Zucker ist nicht gesund.",
+          "english": "Too much sugar isn't healthy."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-079",
+      "german": "Gesundheit",
+      "english": "health",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "ge-ZOONT-hait",
+      "examples": [
+        {
+          "german": "Sie müssen mehr auf Ihre Gesundheit achten.",
+          "english": "You have to look after your health more."
+        },
+        {
+          "german": "Gesundheit! Sind Sie erkältet?",
+          "english": "Bless you! Do you have a cold?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-080",
+      "german": "Getränk",
+      "english": "drink, beverage",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Getränke",
+      "phonetics": "ge-TRENK",
+      "examples": [
+        {
+          "german": "Besorgst du bitte die Getränke?",
+          "english": "Will you get the drinks, please?"
+        },
+        {
+          "german": "Bitte die Getränkekarte!",
+          "english": "The drinks menu, please!"
+        },
+        {
+          "german": "Mein Lieblingsgetränk ist Tomatensaft.",
+          "english": "My favourite drink is tomato juice."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-081",
+      "german": "getrennt leben",
+      "english": "to live apart, to be separated",
+      "partOfSpeech": "phrase",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-TRENT lay-ben",
+      "examples": [
+        {
+          "german": "Ich lebe getrennt von meiner Frau.",
+          "english": "I live apart from my wife."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g"
+      ]
+    },
+    {
+      "id": "de-g-082",
+      "german": "Gewerkschaft",
+      "english": "trade union",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Gewerkschaften",
+      "phonetics": "ge-VERK-shaft",
+      "examples": [
+        {
+          "german": "Bist du Mitglied in einer Gewerkschaft?",
+          "english": "Are you a member of a trade union?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-083",
+      "german": "Gewicht",
+      "english": "weight",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gewichte",
+      "phonetics": "ge-VIKHT",
+      "examples": [
+        {
+          "german": "Wie teuer ist das Päckchen? – Das hängt vom Gewicht ab.",
+          "english": "How much is the parcel? – That depends on the weight."
+        },
+        {
+          "german": "Sie dürfen Gepäck bis zu einem Gewicht von 15 kg mitnehmen.",
+          "english": "You may take luggage up to a weight of 15 kg."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-084",
+      "german": "gewinnen",
+      "english": "to win",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gewinnt",
+        "preterite": "gewann",
+        "perfect": "hat gewonnen"
+      },
+      "phonetics": "ge-VI-nen",
+      "examples": [
+        {
+          "german": "Mein Mann hat im Lotto gewonnen.",
+          "english": "My husband won the lottery."
+        },
+        {
+          "german": "Unsere Mannschaft hat gewonnen.",
+          "english": "Our team won."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-085",
+      "german": "Gewinn",
+      "english": "prize; profit",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Gewinne",
+      "phonetics": "ge-VIN",
+      "examples": [
+        {
+          "german": "Ich habe bei einem Ratespiel mitgemacht. Der Hauptgewinn ist ein Auto.",
+          "english": "I took part in a quiz. The main prize is a car."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-086",
+      "german": "Gewissen",
+      "english": "conscience",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "ge-VI-sen",
+      "examples": [
+        {
+          "german": "Ich habe deinen Geburtstag vergessen. Ich habe ein ganz schlechtes Gewissen.",
+          "english": "I forgot your birthday. I have a really bad conscience."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-087",
+      "german": "Gewitter",
+      "english": "thunderstorm",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gewitter",
+      "phonetics": "ge-VI-ter",
+      "examples": [
+        {
+          "german": "Es wird gleich ein Gewitter geben.",
+          "english": "There's going to be a thunderstorm soon."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-088",
+      "german": "sich gewöhnen",
+      "english": "to get used to",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gewöhnt sich",
+        "preterite": "gewöhnte sich",
+        "perfect": "hat sich gewöhnt"
+      },
+      "phonetics": "zikh ge-VÖ-nen",
+      "examples": [
+        {
+          "german": "Wir haben uns an das Leben hier gewöhnt.",
+          "english": "We've got used to life here."
+        },
+        {
+          "german": "Ich bin daran gewöhnt, früh aufzustehen.",
+          "english": "I'm used to getting up early."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-g-089",
+      "german": "gewöhnlich",
+      "english": "usually; ordinary",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-VÖN-likh",
+      "examples": [
+        {
+          "german": "Um die Zeit ist mein Onkel gewöhnlich zu Hause.",
+          "english": "My uncle is usually at home around this time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-g-090",
+      "german": "gewohnt",
+      "english": "accustomed, used to",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-VOHNT",
+      "examples": [
+        {
+          "german": "Ich bin gewohnt, früh ins Bett zu gehen.",
+          "english": "I'm used to going to bed early."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-091",
+      "german": "Gewürz",
+      "english": "spice",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gewürze",
+      "phonetics": "ge-VÜRTS",
+      "examples": [
+        {
+          "german": "Von den scharfen Gewürzen bekommt man Durst.",
+          "english": "Spicy spices make you thirsty."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-092",
+      "german": "gießen",
+      "english": "to pour; to water (plants)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gießt",
+        "preterite": "goss",
+        "perfect": "hat gegossen"
+      },
+      "phonetics": "GEE-sen",
+      "examples": [
+        {
+          "german": "Es hat nicht geregnet. Ich muss meine Blumen gießen.",
+          "english": "It hasn't rained. I have to water my flowers."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-093",
+      "german": "Gift",
+      "english": "poison",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gifte",
+      "phonetics": "gift",
+      "examples": [
+        {
+          "german": "Vorsicht, Gift!",
+          "english": "Careful, poison!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-094",
+      "german": "giftig",
+      "english": "poisonous, toxic",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "GIF-tikh",
+      "examples": [
+        {
+          "german": "Vorsicht, das ist giftig!",
+          "english": "Careful, that's poisonous!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-095",
+      "german": "Gitarre",
+      "english": "guitar",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Gitarren",
+      "phonetics": "gi-TA-re",
+      "examples": [
+        {
+          "german": "Ich spiele Gitarre.",
+          "english": "I play the guitar."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-096",
+      "german": "Glas",
+      "english": "glass",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gläser",
+      "phonetics": "glahs",
+      "examples": [
+        {
+          "german": "Vorsicht, die Kanne ist aus Glas!",
+          "english": "Careful, the pot is made of glass!"
+        },
+        {
+          "german": "Eine Flasche Mineralwasser und zwei Gläser bitte!",
+          "english": "A bottle of mineral water and two glasses, please!"
+        },
+        {
+          "german": "Ein Glas Bier bitte.",
+          "english": "A glass of beer, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-097",
+      "german": "glatt",
+      "english": "smooth; slippery",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "glat",
+      "examples": [
+        {
+          "german": "Fahr vorsichtig! Es ist glatt.",
+          "english": "Drive carefully! It's slippery."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-098",
+      "german": "gleich",
+      "english": "same; equal; in a moment",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "glaikh",
+      "examples": [
+        {
+          "german": "Ich komme gleich.",
+          "english": "I'm coming in a moment."
+        },
+        {
+          "german": "Wir sind gleich alt.",
+          "english": "We're the same age."
+        },
+        {
+          "german": "Es ist mir ganz gleich, was Sie von mir denken.",
+          "english": "I don't care at all what you think of me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-g-099",
+      "german": "gleichfalls",
+      "english": "likewise, the same to you",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "GLAIKH-fals",
+      "examples": [
+        {
+          "german": "Schöne Feiertage! – Danke, gleichfalls.",
+          "english": "Happy holidays! – Thanks, you too."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-g-100",
+      "german": "gleichberechtigt",
+      "english": "equal, having equal rights",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "GLAIKH-be-rekh-tikht",
+      "examples": [
+        {
+          "german": "Mann und Frau sind gleichberechtigt.",
+          "english": "Men and women have equal rights."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-101",
+      "german": "gleichzeitig",
+      "english": "at the same time, simultaneously",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "GLAIKH-tsai-tikh",
+      "examples": [
+        {
+          "german": "Ich kann nicht alles gleichzeitig machen.",
+          "english": "I can't do everything at the same time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-g-102",
+      "german": "Gleis",
+      "english": "platform, track",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gleise",
+      "phonetics": "glais",
+      "examples": [
+        {
+          "german": "Der Zug fährt heute von Gleis sieben ab.",
+          "english": "Today the train leaves from platform seven."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-103",
+      "german": "Glück",
+      "english": "luck; happiness",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "glük",
+      "examples": [
+        {
+          "german": "Du hast dich nicht verletzt? Da hast du Glück gehabt.",
+          "english": "You didn't hurt yourself? You were lucky there."
+        },
+        {
+          "german": "Viel Glück bei der Prüfung!",
+          "english": "Good luck in the exam!"
+        },
+        {
+          "german": "Es hat geregnet. Zum Glück hatte ich einen Regenschirm dabei.",
+          "english": "It rained. Luckily I had an umbrella with me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-104",
+      "german": "glücklich",
+      "english": "happy",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "GLÜK-likh",
+      "examples": [
+        {
+          "german": "Meine Schwester hat geheiratet und ist sehr glücklich.",
+          "english": "My sister got married and is very happy."
+        },
+        {
+          "german": "Ich wünsche Ihnen ein glückliches neues Jahr.",
+          "english": "I wish you a happy new year."
+        },
+        {
+          "german": "Ich bin glücklich verheiratet.",
+          "english": "I'm happily married."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-105",
+      "german": "Glückwunsch",
+      "english": "congratulations",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Glückwünsche",
+      "phonetics": "GLÜK-voonsh",
+      "examples": [
+        {
+          "german": "Herzlichen Glückwunsch zum Geburtstag!",
+          "english": "Happy birthday!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-106",
+      "german": "Gold",
+      "english": "gold",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "golt",
+      "examples": [
+        {
+          "german": "Ist der Ring aus Gold? Nein, er ist nur vergoldet.",
+          "english": "Is the ring made of gold? No, it's only gold-plated."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-107",
+      "german": "Gott",
+      "english": "god",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Götter",
+      "phonetics": "got",
+      "examples": [
+        {
+          "german": "Gott sei Dank ist dir nichts passiert.",
+          "english": "Thank God nothing happened to you."
+        },
+        {
+          "german": "Glaubst du an Gott?",
+          "english": "Do you believe in God?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-108",
+      "german": "Gras",
+      "english": "grass",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gräser",
+      "phonetics": "grahs",
+      "examples": [
+        {
+          "german": "Es ist sehr trocken. Im Garten ist das Gras schon ganz braun.",
+          "english": "It's very dry. The grass in the garden is already quite brown."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-109",
+      "german": "gratulieren",
+      "english": "to congratulate",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gratuliert",
+        "preterite": "gratulierte",
+        "perfect": "hat gratuliert"
+      },
+      "phonetics": "gra-tu-LEE-ren",
+      "examples": [
+        {
+          "german": "Ich gratuliere euch zur Geburt eurer Tochter.",
+          "english": "I congratulate you on the birth of your daughter."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-110",
+      "german": "gratis",
+      "english": "free (of charge)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "GRAH-tis",
+      "examples": [
+        {
+          "german": "Diese Reparatur kostet Sie gar nichts, wir machen das gratis für Sie.",
+          "english": "This repair won't cost you anything, we'll do it for you free of charge."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-111",
+      "german": "grau",
+      "english": "grey",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "grow",
+      "examples": [
+        {
+          "german": "Ich habe mir einen grauen Anzug gekauft.",
+          "english": "I bought a grey suit."
+        },
+        {
+          "german": "Der Himmel ist heute ganz grau.",
+          "english": "The sky is quite grey today."
+        },
+        {
+          "german": "Ich bekomme schon die ersten grauen Haare.",
+          "english": "I'm already getting my first grey hairs."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-112",
+      "german": "greifen",
+      "english": "to grab, to reach",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "greift",
+        "preterite": "griff",
+        "perfect": "hat gegriffen"
+      },
+      "phonetics": "GRAI-fen",
+      "examples": [
+        {
+          "german": "Greifen Sie doch zu!",
+          "english": "Do help yourself!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-113",
+      "german": "Grenze",
+      "english": "border; limit",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Grenzen",
+      "phonetics": "GREN-tse",
+      "examples": [
+        {
+          "german": "An der Grenze musst du deinen Ausweis zeigen.",
+          "english": "At the border you have to show your ID."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-114",
+      "german": "grillen",
+      "english": "to grill, to barbecue",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "grillt",
+        "preterite": "grillte",
+        "perfect": "hat gegrillt"
+      },
+      "phonetics": "GRI-len",
+      "examples": [
+        {
+          "german": "Heute wollen wir im Garten grillen.",
+          "english": "Today we want to have a barbecue in the garden."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-115",
+      "german": "Grippe",
+      "english": "flu",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "GRI-pe",
+      "examples": [
+        {
+          "german": "Ich habe eine Grippe und kann leider nicht kommen.",
+          "english": "I have the flu and unfortunately can't come."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-116",
+      "german": "groß",
+      "english": "big, large; tall",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "grohs",
+      "examples": [
+        {
+          "german": "Wir haben einen großen Garten.",
+          "english": "We have a big garden."
+        },
+        {
+          "german": "Wie groß sind Sie?",
+          "english": "How tall are you?"
+        },
+        {
+          "german": "Die Jacke ist mir zu groß.",
+          "english": "The jacket is too big for me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-117",
+      "german": "Groß-",
+      "english": "grand-/big- (prefix)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "grohs",
+      "examples": [
+        {
+          "german": "z. B. die Großeltern, die Großmutter, der Großvater",
+          "english": "e.g. the grandparents, the grandmother, the grandfather"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g"
+      ]
+    },
+    {
+      "id": "de-g-118",
+      "german": "Großstadt",
+      "english": "city, big city",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Großstädte",
+      "phonetics": "GROHS-shtat",
+      "examples": [
+        {
+          "german": "Ich lebe gern in einer Großstadt.",
+          "english": "I like living in a big city."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-119",
+      "german": "Größe",
+      "english": "size; height",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Größen",
+      "phonetics": "GRÖ-se",
+      "examples": [
+        {
+          "german": "Welche Größe haben Sie?",
+          "english": "What size are you?"
+        },
+        {
+          "german": "Größe: 170 cm",
+          "english": "Height: 170 cm"
+        },
+        {
+          "german": "Haben Sie das Hemd auch in Größe 40?",
+          "english": "Do you have the shirt in size 40 too?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-120",
+      "german": "grün",
+      "english": "green",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "grün",
+      "examples": [
+        {
+          "german": "Gefällt dir dieser grüne Pullover?",
+          "english": "Do you like this green pullover?"
+        },
+        {
+          "german": "Die Bäume werden schon grün.",
+          "english": "The trees are already turning green."
+        },
+        {
+          "german": "Die Äpfel sind noch ganz grün.",
+          "english": "The apples are still quite green."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-121",
+      "german": "gründen",
+      "english": "to found, to set up",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gründet",
+        "preterite": "gründete",
+        "perfect": "hat gegründet"
+      },
+      "phonetics": "GRÜN-den",
+      "examples": [
+        {
+          "german": "Mein Onkel hat eine eigene Firma gegründet.",
+          "english": "My uncle founded his own company."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-122",
+      "german": "Grund",
+      "english": "reason; ground",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Gründe",
+      "phonetics": "groont",
+      "examples": [
+        {
+          "german": "Sie haben Ihre Stelle gekündigt. Aus welchem Grund?",
+          "english": "You resigned from your job. For what reason?"
+        },
+        {
+          "german": "Sie haben keinen Grund, sich zu beschweren.",
+          "english": "You have no reason to complain."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-123",
+      "german": "gründlich",
+      "english": "thorough(ly)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "GRÜNT-likh",
+      "examples": [
+        {
+          "german": "Sie müssen die Wohnung gründlich reinigen, bevor Sie ausziehen.",
+          "english": "You have to clean the flat thoroughly before you move out."
+        },
+        {
+          "german": "Waschen Sie sich gründlich die Hände.",
+          "english": "Wash your hands thoroughly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-124",
+      "german": "Grundstück",
+      "english": "plot of land, property",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Grundstücke",
+      "phonetics": "GROONT-shtük",
+      "examples": [
+        {
+          "german": "Wir wollen ein Haus bauen und suchen ein günstiges Grundstück.",
+          "english": "We want to build a house and are looking for a cheap plot of land."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-125",
+      "german": "Gruppe",
+      "english": "group",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Gruppen",
+      "phonetics": "GROO-pe",
+      "examples": [
+        {
+          "german": "Für Gruppen gibt es eine Ermäßigung.",
+          "english": "There's a discount for groups."
+        },
+        {
+          "german": "Meine Tochter geht in der Freizeit in eine Jugendgruppe.",
+          "english": "In her free time my daughter goes to a youth group."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-126",
+      "german": "grüßen",
+      "english": "to greet, to say hello",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "grüßt",
+        "preterite": "grüßte",
+        "perfect": "hat gegrüßt"
+      },
+      "phonetics": "GRÜ-sen",
+      "examples": [
+        {
+          "german": "Ich soll Sie von Frau Meier grüßen.",
+          "english": "I'm to say hello to you from Mrs Meier."
+        },
+        {
+          "german": "Grüß deine Frau von mir.",
+          "english": "Say hi to your wife from me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-127",
+      "german": "Gruß",
+      "english": "greeting",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Grüße",
+      "phonetics": "groos",
+      "examples": [
+        {
+          "german": "Schönen Gruß an Ihren Mann. Viele Grüße an Ihre Frau. Mit freundlichen Grüßen",
+          "english": "Give my regards to your husband. Kind regards"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-128",
+      "german": "gucken",
+      "english": "to look",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "guckt",
+        "preterite": "guckte",
+        "perfect": "hat geguckt"
+      },
+      "phonetics": "GOO-ken",
+      "examples": [
+        {
+          "german": "Guck doch mal! Es schneit.",
+          "english": "Look! It's snowing."
+        },
+        {
+          "german": "Was bedeutet dieses Wort? – Guck doch im Wörterbuch nach.",
+          "english": "What does this word mean? – Just look it up in the dictionary."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-129",
+      "german": "gültig",
+      "english": "valid",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "GÜL-tikh",
+      "examples": [
+        {
+          "german": "Mein Pass ist nur noch zwei Monate gültig.",
+          "english": "My passport is only valid for two more months."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-130",
+      "german": "günstig",
+      "english": "cheap, favourable",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "GÜNS-tikh",
+      "examples": [
+        {
+          "german": "Ich suche eine günstige Ferienwohnung.",
+          "english": "I'm looking for a cheap holiday flat."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-131",
+      "german": "gut",
+      "english": "good, well",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "goot",
+      "examples": [
+        {
+          "german": "Ich kenne ein gutes Lokal.",
+          "english": "I know a good restaurant."
+        },
+        {
+          "german": "Maria kann gut tanzen.",
+          "english": "Maria can dance well."
+        },
+        {
+          "german": "Ich glaube, die Wurst ist nicht mehr gut.",
+          "english": "I think the sausage is off."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-132",
+      "german": "Gespräch",
+      "english": "conversation",
+      "phonetics": "ge-SHPREHKH",
+      "examples": [
+        {
+          "german": "Wir hatten ein langes Gespräch.",
+          "english": "We had a long conversation."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gespräche",
+      "tags": [
+        "common",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-133",
+      "german": "Gedanke",
+      "english": "thought",
+      "phonetics": "ge-DAN-ke",
+      "examples": [
+        {
+          "german": "Mir kam ein guter Gedanke.",
+          "english": "A good thought occurred to me."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Gedanken",
+      "tags": [
+        "common",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-134",
+      "german": "Gewohnheit",
+      "english": "habit",
+      "phonetics": "ge-VOHN-hait",
+      "examples": [
+        {
+          "german": "Rauchen ist eine schlechte Gewohnheit.",
+          "english": "Smoking is a bad habit."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Gewohnheiten",
+      "tags": [
+        "common",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-135",
+      "german": "Gebiet",
+      "english": "area, region; field",
+      "phonetics": "ge-BEET",
+      "examples": [
+        {
+          "german": "Auf diesem Gebiet ist sie Expertin.",
+          "english": "She is an expert in this field."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gebiete",
+      "tags": [
+        "common",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-136",
+      "german": "Grad",
+      "english": "degree",
+      "phonetics": "graht",
+      "examples": [
+        {
+          "german": "Heute sind es dreißig Grad.",
+          "english": "Today it’s thirty degrees."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Grad",
+      "tags": [
+        "common",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-137",
+      "german": "Gramm",
+      "english": "gram",
+      "phonetics": "gram",
+      "examples": [
+        {
+          "german": "Ich hätte gern 200 Gramm Käse.",
+          "english": "I’d like 200 grams of cheese."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gramm",
+      "tags": [
+        "common",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-138",
+      "german": "Gymnasium",
+      "english": "grammar school (Gymnasium)",
+      "phonetics": "güm-NAH-zi-oom",
+      "examples": [
+        {
+          "german": "Meine Tochter geht aufs Gymnasium.",
+          "english": "My daughter goes to grammar school."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gymnasien",
+      "tags": [
+        "common",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-139",
+      "german": "Gemälde",
+      "english": "painting",
+      "phonetics": "ge-MEHL-de",
+      "examples": [
+        {
+          "german": "Im Museum hängen viele alte Gemälde.",
+          "english": "Many old paintings hang in the museum."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gemälde",
+      "tags": [
+        "common",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-140",
+      "german": "Gewinner",
+      "english": "winner",
+      "phonetics": "ge-VI-ner",
+      "examples": [
+        {
+          "german": "Der Gewinner bekommt einen Pokal.",
+          "english": "The winner gets a trophy."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Gewinner",
+      "tags": [
+        "common",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-141",
+      "german": "Gefängnis",
+      "english": "prison",
+      "phonetics": "ge-FENG-nis",
+      "examples": [
+        {
+          "german": "Der Dieb muss ins Gefängnis.",
+          "english": "The thief has to go to prison."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Gefängnisse",
+      "tags": [
+        "common",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-142",
+      "german": "Gürtel",
+      "english": "belt",
+      "phonetics": "GÜR-tel",
+      "examples": [
+        {
+          "german": "Der Gürtel ist mir zu lang.",
+          "english": "The belt is too long for me."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Gürtel",
+      "tags": [
+        "common",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-143",
+      "german": "gelb",
+      "english": "yellow",
+      "phonetics": "gelp",
+      "examples": [
+        {
+          "german": "Die Banane ist gelb.",
+          "english": "The banana is yellow."
+        },
+        {
+          "german": "An der Ampel wird es gelb.",
+          "english": "The traffic light turns yellow."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-144",
+      "german": "gemein",
+      "english": "mean, nasty",
+      "phonetics": "ge-MAIN",
+      "examples": [
+        {
+          "german": "Das war wirklich gemein von dir.",
+          "english": "That was really mean of you."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-145",
+      "german": "geöffnet",
+      "english": "open",
+      "phonetics": "ge-ÖF-net",
+      "examples": [
+        {
+          "german": "Die Apotheke ist bis 20 Uhr geöffnet.",
+          "english": "The pharmacy is open until 8 p.m."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-146",
+      "german": "geschlossen",
+      "english": "closed",
+      "phonetics": "ge-SHLO-sen",
+      "examples": [
+        {
+          "german": "Am Sonntag sind die Geschäfte geschlossen.",
+          "english": "On Sundays the shops are closed."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-147",
+      "german": "großartig",
+      "english": "great, splendid",
+      "phonetics": "GROHS-ar-tikh",
+      "examples": [
+        {
+          "german": "Das ist eine großartige Idee!",
+          "english": "That’s a great idea!"
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-g",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-g-148",
+      "german": "glauben",
+      "english": "to believe, to think",
+      "phonetics": "GLOW-ben",
+      "examples": [
+        {
+          "german": "Ich glaube, du hast recht.",
+          "english": "I think you’re right."
+        },
+        {
+          "german": "Glaubst du an Gott?",
+          "english": "Do you believe in God?"
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "glaubt",
+        "preterite": "glaubte",
+        "perfect": "hat geglaubt"
+      },
+      "tags": [
+        "common",
+        "letter-g",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-g-149",
+      "german": "genießen",
+      "english": "to enjoy",
+      "phonetics": "ge-NEE-sen",
+      "examples": [
+        {
+          "german": "Ich genieße meinen Urlaub sehr.",
+          "english": "I’m really enjoying my holiday."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "genießt",
+        "preterite": "genoss",
+        "perfect": "hat genossen"
+      },
+      "tags": [
+        "common",
+        "letter-g",
+        "verb"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent G-words added beyond the official DTZ list (glauben, gelb, Gespräch, Grad, …)."
+  ]
+}
