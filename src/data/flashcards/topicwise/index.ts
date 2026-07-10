@@ -45,6 +45,7 @@ export interface TopicwiseRawCard {
   forms?: { present?: string; preterite?: string; perfect?: string };
   example1?: { german: string; english: string };
   example2?: { german: string; english: string };
+  examples?: Array<{ german: string; english: string }>;
   tags?: string[];
 }
 

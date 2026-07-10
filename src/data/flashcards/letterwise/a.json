@@ -5,7 +5,7 @@
   "level": "A2",
   "category": "core",
   "icon": "🔤",
-  "description": "Vocabulary starting with A from the DTZ word list (Deutsch-Test für Zuwanderer), with verb tenses (Präsens/Präteritum/Perfekt) and noun plurals.",
+  "description": "Vocabulary starting with A from the DTZ word list (Deutsch-Test für Zuwanderer), with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
   "flashcards": [
     {
       "id": "de-a-001",
@@ -19,10 +19,21 @@
         "letter-a",
         "preposition"
       ],
-      "example1": {
-        "german": "1. Die Fahrt kostet ab Hamburg 200 Euro. 2. Ab nächster Woche bleibt unser Geschäft samstags geschlossen. 3. Mein Bruder besucht uns ab und zu.",
-        "english": ""
-      }
+      "phonetics": "ap",
+      "examples": [
+        {
+          "german": "Die Fahrt kostet ab Hamburg 200 Euro.",
+          "english": "The trip costs 200 euros from Hamburg."
+        },
+        {
+          "german": "Ab nächster Woche bleibt unser Geschäft samstags geschlossen.",
+          "english": "From next week our shop will be closed on Saturdays."
+        },
+        {
+          "german": "Mein Bruder besucht uns ab und zu.",
+          "english": "My brother visits us now and then."
+        }
+      ]
     },
     {
       "id": "de-a-002",
@@ -42,10 +53,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "An der nächsten Kreuzung müssen Sie links abbiegen.",
-        "english": ""
-      }
+      "phonetics": "AP-bee-gen",
+      "examples": [
+        {
+          "german": "An der nächsten Kreuzung müssen Sie links abbiegen.",
+          "english": "At the next intersection you have to turn left."
+        }
+      ]
     },
     {
       "id": "de-a-003",
@@ -59,10 +73,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Hier in der Abbildung sehen Sie, wie man das Gerät einschaltet.",
-        "english": ""
-      }
+      "phonetics": "AP-bil-doong",
+      "examples": [
+        {
+          "german": "Hier in der Abbildung sehen Sie, wie man das Gerät einschaltet.",
+          "english": "Here in the illustration you can see how to switch on the device."
+        }
+      ]
     },
     {
       "id": "de-a-004",
@@ -75,10 +92,21 @@
         "dtz",
         "letter-a"
       ],
-      "example1": {
-        "german": "1. Heute kann ich nicht, aber morgen ganz bestimmt. 2. Es lag sehr viel Schnee, aber Enzo ist trotzdem mit dem Motorrad gefahren. 3. Wir haben nur eine kleine Wohnung, sind aber damit zufrieden. 4. Es war sehr schön. Jetzt muss ich aber gehen. 5. Ich würde gerne kommen, aber es geht leider nicht. 6. Darf ich dich zu einem Kaffee einladen? – Aber ja, sehr gern. 7. Du spielst aber gut Klavier.",
-        "english": ""
-      }
+      "phonetics": "AH-ber",
+      "examples": [
+        {
+          "german": "Heute kann ich nicht, aber morgen ganz bestimmt.",
+          "english": "I can't today, but tomorrow for sure."
+        },
+        {
+          "german": "Es lag sehr viel Schnee, aber Enzo ist trotzdem mit dem Motorrad gefahren.",
+          "english": "There was a lot of snow, but Enzo rode his motorbike anyway."
+        },
+        {
+          "german": "Wir haben nur eine kleine Wohnung, sind aber damit zufrieden.",
+          "english": "We only have a small flat, but we're happy with it."
+        }
+      ]
     },
     {
       "id": "de-a-005",
@@ -92,10 +120,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Werfen Sie den Bioabfall in die grüne Tonne.",
-        "english": ""
-      }
+      "phonetics": "AP-fal",
+      "examples": [
+        {
+          "german": "Werfen Sie den Bioabfall in die grüne Tonne.",
+          "english": "Put the organic waste in the green bin."
+        }
+      ]
     },
     {
       "id": "de-a-006",
@@ -115,10 +146,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Unser Zug ist pünktlich abgefahren.",
-        "english": ""
-      }
+      "phonetics": "AP-fah-ren",
+      "examples": [
+        {
+          "german": "Unser Zug ist pünktlich abgefahren.",
+          "english": "Our train departed on time."
+        }
+      ]
     },
     {
       "id": "de-a-007",
@@ -132,10 +166,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Abgase aus Industrie und Haushalten verschmutzen die Luft.",
-        "english": ""
-      }
+      "phonetics": "AP-gahs",
+      "examples": [
+        {
+          "german": "Abgase aus Industrie und Haushalten verschmutzen die Luft.",
+          "english": "Exhaust fumes from industry and households pollute the air."
+        }
+      ]
     },
     {
       "id": "de-a-008",
@@ -155,10 +192,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Ich soll dieses Päckchen bei Herrn Müller abgeben.",
-        "english": ""
-      }
+      "phonetics": "AP-gay-ben",
+      "examples": [
+        {
+          "german": "Ich soll dieses Päckchen bei Herrn Müller abgeben.",
+          "english": "I'm supposed to drop off this parcel with Mr Müller."
+        }
+      ]
     },
     {
       "id": "de-a-009",
@@ -178,10 +218,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Vielleicht bleiben wir ein paar Tage länger, das hängt vom Wetter ab.",
-        "english": ""
-      }
+      "phonetics": "AP-heng-en",
+      "examples": [
+        {
+          "german": "Vielleicht bleiben wir ein paar Tage länger, das hängt vom Wetter ab.",
+          "english": "Maybe we'll stay a few days longer, it depends on the weather."
+        }
+      ]
     },
     {
       "id": "de-a-010",
@@ -195,10 +238,13 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "Gregor ist finanziell von seinen Eltern abhängig.",
-        "english": ""
-      }
+      "phonetics": "AP-heng-ikh",
+      "examples": [
+        {
+          "german": "Gregor ist finanziell von seinen Eltern abhängig.",
+          "english": "Gregor is financially dependent on his parents."
+        }
+      ]
     },
     {
       "id": "de-a-011",
@@ -218,10 +264,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Für die Reise habe ich 500 Euro von meinem Konto abgehoben.",
-        "english": ""
-      }
+      "phonetics": "AP-hay-ben",
+      "examples": [
+        {
+          "german": "Für die Reise habe ich 500 Euro von meinem Konto abgehoben.",
+          "english": "For the trip I withdrew 500 euros from my account."
+        }
+      ]
     },
     {
       "id": "de-a-012",
@@ -241,10 +290,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Meine Freundin hat mich vom Bahnhof abgeholt.",
-        "english": ""
-      }
+      "phonetics": "AP-hoh-len",
+      "examples": [
+        {
+          "german": "Meine Freundin hat mich vom Bahnhof abgeholt.",
+          "english": "My girlfriend picked me up from the station."
+        }
+      ]
     },
     {
       "id": "de-a-013",
@@ -258,10 +310,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Meine Tochter hat gerade Abitur gemacht.",
-        "english": ""
-      }
+      "phonetics": "ah-bee-TOOR",
+      "examples": [
+        {
+          "german": "Meine Tochter hat gerade Abitur gemacht.",
+          "english": "My daughter has just taken her Abitur (school-leaving exam)."
+        }
+      ]
     },
     {
       "id": "de-a-014",
@@ -281,10 +336,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Es tut mir leid, Ihr Antrag ist abgelehnt.",
-        "english": ""
-      }
+      "phonetics": "AP-lay-nen",
+      "examples": [
+        {
+          "german": "Es tut mir leid, Ihr Antrag ist abgelehnt.",
+          "english": "I'm sorry, your application has been rejected."
+        }
+      ]
     },
     {
       "id": "de-a-015",
@@ -304,10 +362,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Wir hatten doch abgemacht, dass du die Getränke besorgst.",
-        "english": ""
-      }
+      "phonetics": "AP-makh-en",
+      "examples": [
+        {
+          "german": "Wir hatten doch abgemacht, dass du die Getränke besorgst.",
+          "english": "We had agreed that you would get the drinks."
+        }
+      ]
     },
     {
       "id": "de-a-016",
@@ -327,10 +388,17 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Morgen können wir den Verband abnehmen. 2. Ich habe zehn Kilo abgenommen.",
-        "english": ""
-      }
+      "phonetics": "AP-nay-men",
+      "examples": [
+        {
+          "german": "Morgen können wir den Verband abnehmen.",
+          "english": "Tomorrow we can take off the bandage."
+        },
+        {
+          "german": "Ich habe zehn Kilo abgenommen.",
+          "english": "I've lost ten kilos."
+        }
+      ]
     },
     {
       "id": "de-a-017",
@@ -349,10 +417,13 @@
         "letter-a",
         "verb"
       ],
-      "example1": {
-        "german": "Diese Zeitschrift würde ich gerne abonnieren.",
-        "english": ""
-      }
+      "phonetics": "ah-bo-NEE-ren",
+      "examples": [
+        {
+          "german": "Diese Zeitschrift würde ich gerne abonnieren.",
+          "english": "I'd like to subscribe to this magazine."
+        }
+      ]
     },
     {
       "id": "de-a-018",
@@ -366,10 +437,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Ich habe das Abonnement gekündigt.",
-        "english": ""
-      }
+      "phonetics": "ah-bo-nuh-MAWN",
+      "examples": [
+        {
+          "german": "Ich habe das Abonnement gekündigt.",
+          "english": "I've cancelled the subscription."
+        }
+      ]
     },
     {
       "id": "de-a-019",
@@ -383,10 +457,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Schicken Sie das Päckchen an den Absender zurück.",
-        "english": ""
-      }
+      "phonetics": "AP-zen-der",
+      "examples": [
+        {
+          "german": "Schicken Sie das Päckchen an den Absender zurück.",
+          "english": "Send the parcel back to the sender."
+        }
+      ]
     },
     {
       "id": "de-a-020",
@@ -400,10 +477,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Entschuldigen Sie bitte. Meine Tochter hat das nicht mit Absicht gemacht.",
-        "english": ""
-      }
+      "phonetics": "AP-zikht",
+      "examples": [
+        {
+          "german": "Entschuldigen Sie bitte. Meine Tochter hat das nicht mit Absicht gemacht.",
+          "english": "Please excuse us. My daughter didn't do that on purpose."
+        }
+      ]
     },
     {
       "id": "de-a-021",
@@ -417,10 +497,17 @@
         "letter-a",
         "adverb"
       ],
-      "example1": {
-        "german": "1. Was Sie da sagen, ist absolut falsch. 2. Ich habe absolutes Vertrauen zu dir.",
-        "english": ""
-      }
+      "phonetics": "ap-zo-LOOT",
+      "examples": [
+        {
+          "german": "Was Sie da sagen, ist absolut falsch.",
+          "english": "What you're saying is absolutely wrong."
+        },
+        {
+          "german": "Ich habe absolutes Vertrauen zu dir.",
+          "english": "I have absolute trust in you."
+        }
+      ]
     },
     {
       "id": "de-a-022",
@@ -440,10 +527,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Lasst uns über diesen Punkt abstimmen.",
-        "english": ""
-      }
+      "phonetics": "AP-shtim-en",
+      "examples": [
+        {
+          "german": "Lasst uns über diesen Punkt abstimmen.",
+          "english": "Let's vote on this point."
+        }
+      ]
     },
     {
       "id": "de-a-023",
@@ -457,10 +547,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Meine Freundin arbeitet in der Abteilung von Frau Kaufmann.",
-        "english": ""
-      }
+      "phonetics": "AP-tai-loong",
+      "examples": [
+        {
+          "german": "Meine Freundin arbeitet in der Abteilung von Frau Kaufmann.",
+          "english": "My friend works in Ms Kaufmann's department."
+        }
+      ]
     },
     {
       "id": "de-a-024",
@@ -480,10 +573,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Ich muss noch das Geschirr abwaschen.",
-        "english": ""
-      }
+      "phonetics": "AP-vash-en",
+      "examples": [
+        {
+          "german": "Ich muss noch das Geschirr abwaschen.",
+          "english": "I still have to wash the dishes."
+        }
+      ]
     },
     {
       "id": "de-a-025",
@@ -496,10 +592,21 @@
         "dtz",
         "letter-a"
       ],
-      "example1": {
-        "german": "1. Sie sind krank? Ach, das tut mir aber leid. 2. Ach so! Jetzt verstehe ich, was Sie meinen. 3. Ach ja, das hatte ich vergessen. Heute gehen wir ja zu deinen Freunden. 4. Ich habe Angst, ich schaffe es nicht. – Ach was! Das wird schon klappen.",
-        "english": ""
-      }
+      "phonetics": "akh",
+      "examples": [
+        {
+          "german": "Sie sind krank? Ach, das tut mir aber leid.",
+          "english": "You're ill? Oh, I'm so sorry."
+        },
+        {
+          "german": "Ach so! Jetzt verstehe ich, was Sie meinen.",
+          "english": "Oh, I see! Now I understand what you mean."
+        },
+        {
+          "german": "Ach ja, das hatte ich vergessen. Heute gehen wir ja zu deinen Freunden.",
+          "english": "Oh yes, I'd forgotten. Today we're going to your friends'."
+        }
+      ]
     },
     {
       "id": "de-a-026",
@@ -518,10 +625,17 @@
         "letter-a",
         "verb"
       ],
-      "example1": {
-        "german": "1. Achten Sie bitte darauf, dass abends immer alle Fenster geschlossen sind. 2. Hier müssen Sie auf die Vorfahrt achten.",
-        "english": ""
-      }
+      "phonetics": "AKH-ten owf",
+      "examples": [
+        {
+          "german": "Achten Sie bitte darauf, dass abends immer alle Fenster geschlossen sind.",
+          "english": "Please make sure that all the windows are closed in the evening."
+        },
+        {
+          "german": "Hier müssen Sie auf die Vorfahrt achten.",
+          "english": "Here you have to watch out for the right of way."
+        }
+      ]
     },
     {
       "id": "de-a-027",
@@ -535,10 +649,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Achtung, hier endet die Straße!",
-        "english": ""
-      }
+      "phonetics": "AKH-toong",
+      "examples": [
+        {
+          "german": "Achtung, hier endet die Straße!",
+          "english": "Attention, the road ends here!"
+        }
+      ]
     },
     {
       "id": "de-a-028",
@@ -552,10 +669,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Hast du schon meine neue Adresse?",
-        "english": ""
-      }
+      "phonetics": "ah-DRE-suh",
+      "examples": [
+        {
+          "german": "Hast du schon meine neue Adresse?",
+          "english": "Do you already have my new address?"
+        }
+      ]
     },
     {
       "id": "de-a-029",
@@ -569,10 +689,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Ich habe einen Brief von der Agentur für Arbeit bekommen.",
-        "english": ""
-      }
+      "phonetics": "ah-gen-TOOR",
+      "examples": [
+        {
+          "german": "Ich habe einen Brief von der Agentur für Arbeit bekommen.",
+          "english": "I received a letter from the employment agency."
+        }
+      ]
     },
     {
       "id": "de-a-030",
@@ -586,10 +709,17 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "1. Oleg sieht seinem Bruder sehr ähnlich. 2. Emilia ist in einer ganz ähnlichen Situation wie ich.",
-        "english": ""
-      }
+      "phonetics": "AIN-likh",
+      "examples": [
+        {
+          "german": "Oleg sieht seinem Bruder sehr ähnlich.",
+          "english": "Oleg looks very similar to his brother."
+        },
+        {
+          "german": "Emilia ist in einer ganz ähnlichen Situation wie ich.",
+          "english": "Emilia is in a very similar situation to me."
+        }
+      ]
     },
     {
       "id": "de-a-031",
@@ -602,10 +732,13 @@
         "dtz",
         "letter-a"
       ],
-      "example1": {
-        "german": "Ich gehe bald in Rente. – Aha, dann haben Sie ja viel Zeit für Ihre Hobbys.",
-        "english": ""
-      }
+      "phonetics": "ah-HAH",
+      "examples": [
+        {
+          "german": "Ich gehe bald in Rente. – Aha, dann haben Sie ja viel Zeit für Ihre Hobbys.",
+          "english": "I'm retiring soon. – Ah, then you'll have plenty of time for your hobbies."
+        }
+      ]
     },
     {
       "id": "de-a-032",
@@ -619,10 +752,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Ich hatte keine Ahnung, dass du heute Geburtstag hast.",
-        "english": ""
-      }
+      "phonetics": "AH-noong",
+      "examples": [
+        {
+          "german": "Ich hatte keine Ahnung, dass du heute Geburtstag hast.",
+          "english": "I had no idea it was your birthday today."
+        }
+      ]
     },
     {
       "id": "de-a-033",
@@ -636,10 +772,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Die Regierung plant eine Aktion gegen das Rauchen.",
-        "english": ""
-      }
+      "phonetics": "ak-TSYOHN",
+      "examples": [
+        {
+          "german": "Die Regierung plant eine Aktion gegen das Rauchen.",
+          "english": "The government is planning a campaign against smoking."
+        }
+      ]
     },
     {
       "id": "de-a-034",
@@ -653,10 +792,13 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "Ich bin sehr aktiv und mache viel Sport.",
-        "english": ""
-      }
+      "phonetics": "ak-TEEF",
+      "examples": [
+        {
+          "german": "Ich bin sehr aktiv und mache viel Sport.",
+          "english": "I'm very active and do a lot of sport."
+        }
+      ]
     },
     {
       "id": "de-a-035",
@@ -670,10 +812,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "In den Ferien bietet die Stadt für Kinder verschiedene Freizeitaktivitäten.",
-        "english": ""
-      }
+      "phonetics": "ak-tee-vee-TAIT",
+      "examples": [
+        {
+          "german": "In den Ferien bietet die Stadt für Kinder verschiedene Freizeitaktivitäten.",
+          "english": "During the holidays the city offers various leisure activities for children."
+        }
+      ]
     },
     {
       "id": "de-a-036",
@@ -687,10 +832,13 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "Umweltschutz ist ein aktuelles Thema.",
-        "english": ""
-      }
+      "phonetics": "ak-too-EL",
+      "examples": [
+        {
+          "german": "Umweltschutz ist ein aktuelles Thema.",
+          "english": "Environmental protection is a current topic."
+        }
+      ]
     },
     {
       "id": "de-a-037",
@@ -709,10 +857,13 @@
         "letter-a",
         "verb"
       ],
-      "example1": {
-        "german": "Ich kann diese Bedingungen nicht akzeptieren.",
-        "english": ""
-      }
+      "phonetics": "ak-tsep-TEE-ren",
+      "examples": [
+        {
+          "german": "Ich kann diese Bedingungen nicht akzeptieren.",
+          "english": "I can't accept these conditions."
+        }
+      ]
     },
     {
       "id": "de-a-038",
@@ -726,10 +877,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Bei Feueralarm dürfen Sie die Aufzüge nicht benutzen.",
-        "english": ""
-      }
+      "phonetics": "ah-LARM",
+      "examples": [
+        {
+          "german": "Bei Feueralarm dürfen Sie die Aufzüge nicht benutzen.",
+          "english": "In case of a fire alarm you must not use the lifts."
+        }
+      ]
     },
     {
       "id": "de-a-039",
@@ -742,10 +896,21 @@
         "dtz",
         "letter-a"
       ],
-      "example1": {
-        "german": "1. Alles Gute! 2. Sonst noch (et)was? – Nein, danke. Das ist alles. 3. Sind alle da? 4. Alle unsere Freunde kommen. 5. Hast du alles?",
-        "english": ""
-      }
+      "phonetics": "al",
+      "examples": [
+        {
+          "german": "Alles Gute!",
+          "english": "All the best!"
+        },
+        {
+          "german": "Sonst noch (et)was? – Nein, danke. Das ist alles.",
+          "english": "Anything else? – No, thanks. That's all."
+        },
+        {
+          "german": "Sind alle da?",
+          "english": "Is everyone here?"
+        }
+      ]
     },
     {
       "id": "de-a-040",
@@ -759,10 +924,21 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "1. Ich gehe nicht gern allein spazieren. 2. Soll ich Ihnen helfen? – Danke, ich schaffe es schon allein. 3. Es war sehr teuer. Allein das Essen hat schon über 50 Euro gekostet.",
-        "english": ""
-      }
+      "phonetics": "ah-LINE",
+      "examples": [
+        {
+          "german": "Ich gehe nicht gern allein spazieren.",
+          "english": "I don't like going for walks alone."
+        },
+        {
+          "german": "Soll ich Ihnen helfen? – Danke, ich schaffe es schon allein.",
+          "english": "Shall I help you? – Thanks, I can manage on my own."
+        },
+        {
+          "german": "Es war sehr teuer. Allein das Essen hat schon über 50 Euro gekostet.",
+          "english": "It was very expensive. The food alone cost over 50 euros."
+        }
+      ]
     },
     {
       "id": "de-a-041",
@@ -775,10 +951,17 @@
         "dtz",
         "letter-a"
       ],
-      "example1": {
-        "german": "1. Am allerbesten ist es, wenn du dich ins Bett legst und lange schläfst. Dann wirst du schnell wieder gesund. 2. Das ist das Allerschönste, was ich je gesehen habe.",
-        "english": ""
-      }
+      "phonetics": "AL-er",
+      "examples": [
+        {
+          "german": "Am allerbesten ist es, wenn du dich ins Bett legst und lange schläfst. Dann wirst du schnell wieder gesund.",
+          "english": "The very best thing is to go to bed and sleep a long time. Then you'll get well quickly."
+        },
+        {
+          "german": "Das ist das Allerschönste, was ich je gesehen habe.",
+          "english": "That's the most beautiful thing I've ever seen."
+        }
+      ]
     },
     {
       "id": "de-a-042",
@@ -792,10 +975,13 @@
         "letter-a",
         "adverb"
       ],
-      "example1": {
-        "german": "Sie können sich noch für den Kurs anmelden, allerdings nur noch bis morgen.",
-        "english": ""
-      }
+      "phonetics": "AL-er-dings",
+      "examples": [
+        {
+          "german": "Sie können sich noch für den Kurs anmelden, allerdings nur noch bis morgen.",
+          "english": "You can still sign up for the course, but only until tomorrow."
+        }
+      ]
     },
     {
       "id": "de-a-043",
@@ -809,10 +995,17 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "1. Im Allgemeinen bin ich mit meiner Arbeit sehr zufrieden. 2. Wir haben nur über allgemeine Probleme gesprochen.",
-        "english": ""
-      }
+      "phonetics": "al-guh-MINE",
+      "examples": [
+        {
+          "german": "Im Allgemeinen bin ich mit meiner Arbeit sehr zufrieden.",
+          "english": "In general I'm very happy with my work."
+        },
+        {
+          "german": "Wir haben nur über allgemeine Probleme gesprochen.",
+          "english": "We only talked about general problems."
+        }
+      ]
     },
     {
       "id": "de-a-044",
@@ -826,10 +1019,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Das ist mein Alltag: putzen, waschen, kochen.",
-        "english": ""
-      }
+      "phonetics": "AL-tahk",
+      "examples": [
+        {
+          "german": "Das ist mein Alltag: putzen, waschen, kochen.",
+          "english": "That's my everyday life: cleaning, washing, cooking."
+        }
+      ]
     },
     {
       "id": "de-a-045",
@@ -843,10 +1039,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Wie viele Buchstaben hat das Alphabet Ihrer Sprache?",
-        "english": ""
-      }
+      "phonetics": "al-fah-BAYT",
+      "examples": [
+        {
+          "german": "Wie viele Buchstaben hat das Alphabet Ihrer Sprache?",
+          "english": "How many letters does the alphabet of your language have?"
+        }
+      ]
     },
     {
       "id": "de-a-046",
@@ -859,10 +1058,21 @@
         "dtz",
         "letter-a"
       ],
-      "example1": {
-        "german": "1. Als mein Mann kam, war die Party schon zu Ende. 2. Sie können sich sowohl persönlich als auch per Internet anmelden. 3. Meine Schwester ist älter als ich. 4. Es ist später, als ich dachte.",
-        "english": ""
-      }
+      "phonetics": "als",
+      "examples": [
+        {
+          "german": "Als mein Mann kam, war die Party schon zu Ende.",
+          "english": "When my husband arrived, the party was already over."
+        },
+        {
+          "german": "Sie können sich sowohl persönlich als auch per Internet anmelden.",
+          "english": "You can register both in person and via the internet."
+        },
+        {
+          "german": "Meine Schwester ist älter als ich.",
+          "english": "My sister is older than me."
+        }
+      ]
     },
     {
       "id": "de-a-047",
@@ -875,10 +1085,13 @@
         "dtz",
         "letter-a"
       ],
-      "example1": {
-        "german": "Der Chef tat so, als ob wir nie darüber gesprochen hätten.",
-        "english": ""
-      }
+      "phonetics": "als op",
+      "examples": [
+        {
+          "german": "Der Chef tat so, als ob wir nie darüber gesprochen hätten.",
+          "english": "The boss acted as if we had never talked about it."
+        }
+      ]
     },
     {
       "id": "de-a-048",
@@ -892,10 +1105,21 @@
         "letter-a",
         "adverb"
       ],
-      "example1": {
-        "german": "1. Also, die Sache ist so: … 2. Irina hat Urlaub. Sie kann uns also helfen. 3. Also wirklich, jetzt reicht es.",
-        "english": ""
-      }
+      "phonetics": "AL-zo",
+      "examples": [
+        {
+          "german": "Also, die Sache ist so: …",
+          "english": "Well, the thing is:"
+        },
+        {
+          "german": "Irina hat Urlaub. Sie kann uns also helfen.",
+          "english": "Irina is on holiday. So she can help us."
+        },
+        {
+          "german": "Also wirklich, jetzt reicht es.",
+          "english": "Honestly, that's enough now."
+        }
+      ]
     },
     {
       "id": "de-a-049",
@@ -909,10 +1133,17 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "1. Wie alt sind Sie? 2. Maria ist eine alte Freundin von mir.",
-        "english": ""
-      }
+      "phonetics": "alt",
+      "examples": [
+        {
+          "german": "Wie alt sind Sie?",
+          "english": "How old are you?"
+        },
+        {
+          "german": "Maria ist eine alte Freundin von mir.",
+          "english": "Maria is an old friend of mine."
+        }
+      ]
     },
     {
       "id": "de-a-050",
@@ -926,10 +1157,21 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Wir sind etwa im gleichen Alter. 2. Im Alter bekomme ich eine ausreichende Rente. 3. Alter: 26 Jahre",
-        "english": ""
-      }
+      "phonetics": "AL-ter",
+      "examples": [
+        {
+          "german": "Wir sind etwa im gleichen Alter.",
+          "english": "We're about the same age."
+        },
+        {
+          "german": "Im Alter bekomme ich eine ausreichende Rente.",
+          "english": "In old age I'll get an adequate pension."
+        },
+        {
+          "german": "Alter: 26 Jahre",
+          "english": "Age: 26 years"
+        }
+      ]
     },
     {
       "id": "de-a-051",
@@ -943,10 +1185,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "In Deutschland leben viele alte Leute in Altenheimen.",
-        "english": ""
-      }
+      "phonetics": "AL-ten-hime",
+      "examples": [
+        {
+          "german": "In Deutschland leben viele alte Leute in Altenheimen.",
+          "english": "In Germany many old people live in retirement homes."
+        }
+      ]
     },
     {
       "id": "de-a-052",
@@ -960,10 +1205,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Die Großeltern unserer Nachbarn sind im Altersheim.",
-        "english": ""
-      }
+      "phonetics": "AL-ters-hime",
+      "examples": [
+        {
+          "german": "Die Großeltern unserer Nachbarn sind im Altersheim.",
+          "english": "Our neighbours' grandparents are in a retirement home."
+        }
+      ]
     },
     {
       "id": "de-a-053",
@@ -977,10 +1225,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Dort an der Ampel kannst du über die Straße gehen.",
-        "english": ""
-      }
+      "phonetics": "AM-pel",
+      "examples": [
+        {
+          "german": "Dort an der Ampel kannst du über die Straße gehen.",
+          "english": "There at the traffic light you can cross the street."
+        }
+      ]
     },
     {
       "id": "de-a-054",
@@ -994,10 +1245,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Die Ämter haben heute geschlossen. 2. Wissen Sie, wo das Ordnungsamt ist?",
-        "english": ""
-      }
+      "phonetics": "amt",
+      "examples": [
+        {
+          "german": "Die Ämter haben heute geschlossen.",
+          "english": "The public offices are closed today."
+        },
+        {
+          "german": "Wissen Sie, wo das Ordnungsamt ist?",
+          "english": "Do you know where the public order office is?"
+        }
+      ]
     },
     {
       "id": "de-a-055",
@@ -1017,10 +1275,13 @@
         "verb",
         "reflexive"
       ],
-      "example1": {
-        "german": "Bei dem Fest haben wir uns sehr gut amüsiert.",
-        "english": ""
-      }
+      "phonetics": "zikh ah-moo-ZEE-ren",
+      "examples": [
+        {
+          "german": "Bei dem Fest haben wir uns sehr gut amüsiert.",
+          "english": "We had a really good time at the party."
+        }
+      ]
     },
     {
       "id": "de-a-056",
@@ -1039,10 +1300,13 @@
         "letter-a",
         "verb"
       ],
-      "example1": {
-        "german": "Die Politiker analysieren die Situation auf dem Arbeitsmarkt.",
-        "english": ""
-      }
+      "phonetics": "ah-nah-loo-ZEE-ren",
+      "examples": [
+        {
+          "german": "Die Politiker analysieren die Situation auf dem Arbeitsmarkt.",
+          "english": "The politicians are analysing the situation on the labour market."
+        }
+      ]
     },
     {
       "id": "de-a-057",
@@ -1062,10 +1326,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Darf ich Ihnen etwas zu trinken anbieten?",
-        "english": ""
-      }
+      "phonetics": "AN-bee-ten",
+      "examples": [
+        {
+          "german": "Darf ich Ihnen etwas zu trinken anbieten?",
+          "english": "May I offer you something to drink?"
+        }
+      ]
     },
     {
       "id": "de-a-058",
@@ -1079,10 +1346,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Ich habe ein paar günstige Wohnungs- angebote bekommen. 2. Dieser Käse ist heute im Angebot.",
-        "english": ""
-      }
+      "phonetics": "AN-guh-boht",
+      "examples": [
+        {
+          "german": "Ich habe ein paar günstige Wohnungsangebote bekommen.",
+          "english": "I got a few affordable flat offers."
+        },
+        {
+          "german": "Dieser Käse ist heute im Angebot.",
+          "english": "This cheese is on special offer today."
+        }
+      ]
     },
     {
       "id": "de-a-059",
@@ -1095,10 +1369,21 @@
         "dtz",
         "letter-a"
       ],
-      "example1": {
-        "german": "1. Die anderen sind schon nach Hause gegangen. 2. Bitte nicht alle auf einmal! Einer nach dem anderen. 3. Ich hätte gern ein anderes Auto. 4. Das andere Kleid gefällt mir besser. 5. Natascha hat unter anderem Chinesisch und Spanisch gelernt.",
-        "english": ""
-      }
+      "phonetics": "AN-der",
+      "examples": [
+        {
+          "german": "Die anderen sind schon nach Hause gegangen.",
+          "english": "The others have already gone home."
+        },
+        {
+          "german": "Bitte nicht alle auf einmal! Einer nach dem anderen.",
+          "english": "Please not all at once! One after the other."
+        },
+        {
+          "german": "Ich hätte gern ein anderes Auto.",
+          "english": "I'd like a different car."
+        }
+      ]
     },
     {
       "id": "de-a-060",
@@ -1112,10 +1397,13 @@
         "letter-a",
         "adverb"
       ],
-      "example1": {
-        "german": "Tarek will zwar studieren. Anderer- seits möchte er aber auch gleich Geld verdienen.",
-        "english": ""
-      }
+      "phonetics": "AN-der-er-zites",
+      "examples": [
+        {
+          "german": "Tarek will zwar studieren. Andererseits möchte er aber auch gleich Geld verdienen.",
+          "english": "Tarek wants to study. On the other hand, he'd also like to earn money right away."
+        }
+      ]
     },
     {
       "id": "de-a-061",
@@ -1134,10 +1422,21 @@
         "letter-a",
         "verb"
       ],
-      "example1": {
-        "german": "1. Das Wetter hat sich geändert. 2. Ich habe meine Meinung inzwischen geändert. 3. Können Sie mir diese Hose ändern?",
-        "english": ""
-      }
+      "phonetics": "EN-dern",
+      "examples": [
+        {
+          "german": "Das Wetter hat sich geändert.",
+          "english": "The weather has changed."
+        },
+        {
+          "german": "Ich habe meine Meinung inzwischen geändert.",
+          "english": "I've changed my mind in the meantime."
+        },
+        {
+          "german": "Können Sie mir diese Hose ändern?",
+          "english": "Can you alter these trousers for me?"
+        }
+      ]
     },
     {
       "id": "de-a-062",
@@ -1151,10 +1450,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Es gibt eine Programmänderung.",
-        "english": ""
-      }
+      "phonetics": "EN-duh-roong",
+      "examples": [
+        {
+          "german": "Es gibt eine Programmänderung.",
+          "english": "There's a change to the programme."
+        }
+      ]
     },
     {
       "id": "de-a-063",
@@ -1168,10 +1470,21 @@
         "letter-a",
         "adverb"
       ],
-      "example1": {
-        "german": "1. Anders geht das leider nicht. 2. Oliver ist anders als seine Freunde. 3. Ich würde das anders machen.",
-        "english": ""
-      }
+      "phonetics": "AN-ders",
+      "examples": [
+        {
+          "german": "Anders geht das leider nicht.",
+          "english": "Unfortunately it can't be done any other way."
+        },
+        {
+          "german": "Oliver ist anders als seine Freunde.",
+          "english": "Oliver is different from his friends."
+        },
+        {
+          "german": "Ich würde das anders machen.",
+          "english": "I would do it differently."
+        }
+      ]
     },
     {
       "id": "de-a-064",
@@ -1191,10 +1504,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Meine Ausbildung wird hier nicht anerkannt.",
-        "english": ""
-      }
+      "phonetics": "AN-er-ken-en",
+      "examples": [
+        {
+          "german": "Meine Ausbildung wird hier nicht anerkannt.",
+          "english": "My qualification isn't recognised here."
+        }
+      ]
     },
     {
       "id": "de-a-065",
@@ -1214,10 +1530,21 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Wann fängst du mit der Arbeit an? 2. Wann haben Sie angefangen, Deutsch zu lernen? 3. Hier fängt die Bahnhofstraße an.",
-        "english": ""
-      }
+      "phonetics": "AN-fang-en",
+      "examples": [
+        {
+          "german": "Wann fängst du mit der Arbeit an?",
+          "english": "When do you start work?"
+        },
+        {
+          "german": "Wann haben Sie angefangen, Deutsch zu lernen?",
+          "english": "When did you start learning German?"
+        },
+        {
+          "german": "Hier fängt die Bahnhofstraße an.",
+          "english": "This is where Bahnhofstraße begins."
+        }
+      ]
     },
     {
       "id": "de-a-066",
@@ -1231,10 +1558,21 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Wie war der Film? – Ich habe nur den Anfang gesehen. 2. Am Anfang habe ich mich hier sehr fremd gefühlt. 3. Mein Chef ist Anfang Fünfzig.",
-        "english": ""
-      }
+      "phonetics": "AN-fang",
+      "examples": [
+        {
+          "german": "Wie war der Film? – Ich habe nur den Anfang gesehen.",
+          "english": "How was the film? – I only saw the beginning."
+        },
+        {
+          "german": "Am Anfang habe ich mich hier sehr fremd gefühlt.",
+          "english": "At the beginning I felt very much a stranger here."
+        },
+        {
+          "german": "Mein Chef ist Anfang Fünfzig.",
+          "english": "My boss is in his early fifties."
+        }
+      ]
     },
     {
       "id": "de-a-067",
@@ -1248,10 +1586,13 @@
         "letter-a",
         "adverb"
       ],
-      "example1": {
-        "german": "Anfangs ging alles gut.",
-        "english": ""
-      }
+      "phonetics": "AN-fangs",
+      "examples": [
+        {
+          "german": "Anfangs ging alles gut.",
+          "english": "At first everything went well."
+        }
+      ]
     },
     {
       "id": "de-a-068",
@@ -1265,10 +1606,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Wir brauchen von Ihnen folgende An- gaben: Name, Adresse, Geburtsdatum.",
-        "english": ""
-      }
+      "phonetics": "AN-gah-buh",
+      "examples": [
+        {
+          "german": "Wir brauchen von Ihnen folgende Angaben: Name, Adresse, Geburtsdatum.",
+          "english": "We need the following details from you: name, address, date of birth."
+        }
+      ]
     },
     {
       "id": "de-a-069",
@@ -1288,10 +1632,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Bitte geben Sie Ihre genaue Adresse an.",
-        "english": ""
-      }
+      "phonetics": "AN-gay-ben",
+      "examples": [
+        {
+          "german": "Bitte geben Sie Ihre genaue Adresse an.",
+          "english": "Please state your exact address."
+        }
+      ]
     },
     {
       "id": "de-a-070",
@@ -1305,10 +1652,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Wir dürfen nur Familienangehörigen Auskunft geben.",
-        "english": ""
-      }
+      "phonetics": "AN-guh-hoe-ri-guh",
+      "examples": [
+        {
+          "german": "Wir dürfen nur Familienangehörigen Auskunft geben.",
+          "english": "We may only give information to family members."
+        }
+      ]
     },
     {
       "id": "de-a-071",
@@ -1322,10 +1672,17 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "1. Wir wünschen Ihnen eine angenehme Reise. 2. Welcher Termin wäre Ihnen angenehm?",
-        "english": ""
-      }
+      "phonetics": "AN-guh-naym",
+      "examples": [
+        {
+          "german": "Wir wünschen Ihnen eine angenehme Reise.",
+          "english": "We wish you a pleasant journey."
+        },
+        {
+          "german": "Welcher Termin wäre Ihnen angenehm?",
+          "english": "Which appointment would suit you?"
+        }
+      ]
     },
     {
       "id": "de-a-072",
@@ -1339,10 +1696,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Du brauchst keine Angst zu haben. Der Hund tut dir nichts. 2. Ich habe Angst, vielleicht ist etwas passiert.",
-        "english": ""
-      }
+      "phonetics": "angst",
+      "examples": [
+        {
+          "german": "Du brauchst keine Angst zu haben. Der Hund tut dir nichts.",
+          "english": "You don't need to be afraid. The dog won't hurt you."
+        },
+        {
+          "german": "Ich habe Angst, vielleicht ist etwas passiert.",
+          "english": "I'm afraid something might have happened."
+        }
+      ]
     },
     {
       "id": "de-a-073",
@@ -1356,10 +1720,13 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "Meine Tochter ist etwas ängstlich. Sie geht nicht gern allein auf die Straße.",
-        "english": ""
-      }
+      "phonetics": "ENGST-likh",
+      "examples": [
+        {
+          "german": "Meine Tochter ist etwas ängstlich. Sie geht nicht gern allein auf die Straße.",
+          "english": "My daughter is a bit timid. She doesn't like going out on the street alone."
+        }
+      ]
     },
     {
       "id": "de-a-074",
@@ -1379,10 +1746,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Gestern hatte Julia ein rotes Kleid an.",
-        "english": ""
-      }
+      "phonetics": "AN-hah-ben",
+      "examples": [
+        {
+          "german": "Gestern hatte Julia ein rotes Kleid an.",
+          "english": "Yesterday Julia was wearing a red dress."
+        }
+      ]
     },
     {
       "id": "de-a-075",
@@ -1402,10 +1772,21 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Wann kommt der Zug in Hamburg an? 2. Es kommt darauf an, dass Sie alle Fragen im Test beantworten. 3. Welche Note brauche ich? – Das kommt darauf an, ob Sie studieren möchten oder nicht.",
-        "english": ""
-      }
+      "phonetics": "AN-kom-en",
+      "examples": [
+        {
+          "german": "Wann kommt der Zug in Hamburg an?",
+          "english": "When does the train arrive in Hamburg?"
+        },
+        {
+          "german": "Es kommt darauf an, dass Sie alle Fragen im Test beantworten.",
+          "english": "It's important that you answer all the questions in the test."
+        },
+        {
+          "german": "Welche Note brauche ich? – Das kommt darauf an, ob Sie studieren möchten oder nicht.",
+          "english": "What grade do I need? – That depends on whether you want to study or not."
+        }
+      ]
     },
     {
       "id": "de-a-076",
@@ -1419,10 +1800,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Die Abfahrt ist um 0.55 Uhr, die Ankunft um 8.07 Uhr. 2. Gleich nach der Ankunft habe ich meine Eltern angerufen.",
-        "english": ""
-      }
+      "phonetics": "AN-koonft",
+      "examples": [
+        {
+          "german": "Die Abfahrt ist um 0.55 Uhr, die Ankunft um 8.07 Uhr.",
+          "english": "Departure is at 0:55, arrival at 8:07."
+        },
+        {
+          "german": "Gleich nach der Ankunft habe ich meine Eltern angerufen.",
+          "english": "Right after arriving I called my parents."
+        }
+      ]
     },
     {
       "id": "de-a-077",
@@ -1436,10 +1824,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Meine Musikanlage ist kaputt. 2. In der Anlage finden Sie meinen Lebenslauf.",
-        "english": ""
-      }
+      "phonetics": "AN-lah-guh",
+      "examples": [
+        {
+          "german": "Meine Musikanlage ist kaputt.",
+          "english": "My stereo system is broken."
+        },
+        {
+          "german": "In der Anlage finden Sie meinen Lebenslauf.",
+          "english": "You'll find my CV in the enclosure."
+        }
+      ]
     },
     {
       "id": "de-a-078",
@@ -1459,10 +1854,17 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Für diesen Kurs müssen Sie sich unbedingt vorher anmelden. 2. Ich melde meinen Sohn im Kindergarten an.",
-        "english": ""
-      }
+      "phonetics": "AN-mel-den",
+      "examples": [
+        {
+          "german": "Für diesen Kurs müssen Sie sich unbedingt vorher anmelden.",
+          "english": "For this course you absolutely have to register beforehand."
+        },
+        {
+          "german": "Ich melde meinen Sohn im Kindergarten an.",
+          "english": "I'm enrolling my son in kindergarten."
+        }
+      ]
     },
     {
       "id": "de-a-079",
@@ -1476,10 +1878,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Wo bekomme ich die Formulare für die Anmeldung? 2. Die Anmeldung ist im Erdgeschoss, Zimmer 55.",
-        "english": ""
-      }
+      "phonetics": "AN-mel-doong",
+      "examples": [
+        {
+          "german": "Wo bekomme ich die Formulare für die Anmeldung?",
+          "english": "Where do I get the forms for registration?"
+        },
+        {
+          "german": "Die Anmeldung ist im Erdgeschoss, Zimmer 55.",
+          "english": "Registration is on the ground floor, room 55."
+        }
+      ]
     },
     {
       "id": "de-a-080",
@@ -1493,10 +1902,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Du darfst im Brief die Anrede nicht vergessen.",
-        "english": ""
-      }
+      "phonetics": "AN-ray-duh",
+      "examples": [
+        {
+          "german": "Du darfst im Brief die Anrede nicht vergessen.",
+          "english": "You mustn't forget the salutation in the letter."
+        }
+      ]
     },
     {
       "id": "de-a-081",
@@ -1516,10 +1928,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Ich rufe Sie heute Abend an.",
-        "english": ""
-      }
+      "phonetics": "AN-roo-fen",
+      "examples": [
+        {
+          "german": "Ich rufe Sie heute Abend an.",
+          "english": "I'll call you this evening."
+        }
+      ]
     },
     {
       "id": "de-a-082",
@@ -1533,10 +1948,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Ich warte auf einen Anruf aus Berlin. 2. Meine Tochter bekommt viele Anrufe auf ihrem Handy.",
-        "english": ""
-      }
+      "phonetics": "AN-roof",
+      "examples": [
+        {
+          "german": "Ich warte auf einen Anruf aus Berlin.",
+          "english": "I'm waiting for a call from Berlin."
+        },
+        {
+          "german": "Meine Tochter bekommt viele Anrufe auf ihrem Handy.",
+          "english": "My daughter gets a lot of calls on her mobile."
+        }
+      ]
     },
     {
       "id": "de-a-083",
@@ -1550,10 +1972,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Achten Sie auf die Ansage am Bahnsteig.",
-        "english": ""
-      }
+      "phonetics": "AN-zah-guh",
+      "examples": [
+        {
+          "german": "Achten Sie auf die Ansage am Bahnsteig.",
+          "english": "Pay attention to the announcement on the platform."
+        }
+      ]
     },
     {
       "id": "de-a-084",
@@ -1573,10 +1998,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Wir haben uns neue Möbel angeschafft.",
-        "english": ""
-      }
+      "phonetics": "AN-shaf-en",
+      "examples": [
+        {
+          "german": "Wir haben uns neue Möbel angeschafft.",
+          "english": "We've bought new furniture."
+        }
+      ]
     },
     {
       "id": "de-a-085",
@@ -1596,10 +2024,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Wo kann ich den Computer anschließen?",
-        "english": ""
-      }
+      "phonetics": "AN-shlee-sen",
+      "examples": [
+        {
+          "german": "Wo kann ich den Computer anschließen?",
+          "english": "Where can I connect the computer?"
+        }
+      ]
     },
     {
       "id": "de-a-086",
@@ -1613,10 +2044,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. In Mannheim haben Sie Anschluss nach Saarbrücken. 2. Ich brauche in meiner Wohnung einen Telefonanschluss.",
-        "english": ""
-      }
+      "phonetics": "AN-shloos",
+      "examples": [
+        {
+          "german": "In Mannheim haben Sie Anschluss nach Saarbrücken.",
+          "english": "In Mannheim you have a connection to Saarbrücken."
+        },
+        {
+          "german": "Ich brauche in meiner Wohnung einen Telefonanschluss.",
+          "english": "I need a telephone connection in my flat."
+        }
+      ]
     },
     {
       "id": "de-a-087",
@@ -1636,10 +2074,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Vergiss nicht, dich anzuschnallen!",
-        "english": ""
-      }
+      "phonetics": "AN-shnal-en",
+      "examples": [
+        {
+          "german": "Vergiss nicht, dich anzuschnallen!",
+          "english": "Don't forget to fasten your seatbelt!"
+        }
+      ]
     },
     {
       "id": "de-a-088",
@@ -1659,10 +2100,17 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Warum siehst du mich so erschrocken an? 2. Darf ich eure Urlaubsfotos ansehen?",
-        "english": ""
-      }
+      "phonetics": "AN-zay-en",
+      "examples": [
+        {
+          "german": "Warum siehst du mich so erschrocken an?",
+          "english": "Why are you looking at me so startled?"
+        },
+        {
+          "german": "Darf ich eure Urlaubsfotos ansehen?",
+          "english": "May I look at your holiday photos?"
+        }
+      ]
     },
     {
       "id": "de-a-089",
@@ -1682,10 +2130,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Gestern hat mich die neue Mieterin im Treppenhaus angesprochen.",
-        "english": ""
-      }
+      "phonetics": "AN-shpre-khen",
+      "examples": [
+        {
+          "german": "Gestern hat mich die neue Mieterin im Treppenhaus angesprochen.",
+          "english": "Yesterday the new tenant spoke to me in the stairwell."
+        }
+      ]
     },
     {
       "id": "de-a-090",
@@ -1699,10 +2150,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Sie wohnen im Stadtzentrum. Deshalb haben Sie keinen Anspruch auf Fahrgeld.",
-        "english": ""
-      }
+      "phonetics": "AN-shprookh",
+      "examples": [
+        {
+          "german": "Sie wohnen im Stadtzentrum. Deshalb haben Sie keinen Anspruch auf Fahrgeld.",
+          "english": "You live in the city centre. That's why you're not entitled to a travel allowance."
+        }
+      ]
     },
     {
       "id": "de-a-091",
@@ -1722,10 +2176,21 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Können Sie bitte die Heizung anstellen? 2. Mein Schwager ist bei einer Möbelfirma angestellt. 3. Da vorne ist die Kasse. Du musst dich anstellen.",
-        "english": ""
-      }
+      "phonetics": "AN-shtel-en",
+      "examples": [
+        {
+          "german": "Können Sie bitte die Heizung anstellen?",
+          "english": "Can you please turn on the heating?"
+        },
+        {
+          "german": "Mein Schwager ist bei einer Möbelfirma angestellt.",
+          "english": "My brother-in-law is employed at a furniture company."
+        },
+        {
+          "german": "Da vorne ist die Kasse. Du musst dich anstellen.",
+          "english": "The till is over there. You have to queue up."
+        }
+      ]
     },
     {
       "id": "de-a-092",
@@ -1739,10 +2204,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Björn ist Angestellter in einem Reisebüro.",
-        "english": ""
-      }
+      "phonetics": "AN-guh-shtel-tuh",
+      "examples": [
+        {
+          "german": "Björn ist Angestellter in einem Reisebüro.",
+          "english": "Björn is an employee at a travel agency."
+        }
+      ]
     },
     {
       "id": "de-a-093",
@@ -1763,10 +2231,17 @@
         "separable",
         "reflexive"
       ],
-      "example1": {
-        "german": "1. Diese Arbeit strengt mich sehr an. 2. Wenn du die Prüfung schaffen willst, musst du dich mehr anstrengen.",
-        "english": ""
-      }
+      "phonetics": "zikh AN-shtreng-en",
+      "examples": [
+        {
+          "german": "Diese Arbeit strengt mich sehr an.",
+          "english": "This work is very exhausting for me."
+        },
+        {
+          "german": "Wenn du die Prüfung schaffen willst, musst du dich mehr anstrengen.",
+          "english": "If you want to pass the exam, you have to try harder."
+        }
+      ]
     },
     {
       "id": "de-a-094",
@@ -1780,10 +2255,13 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "Ich finde diese Arbeit sehr anstrengend.",
-        "english": ""
-      }
+      "phonetics": "AN-shtreng-ent",
+      "examples": [
+        {
+          "german": "Ich finde diese Arbeit sehr anstrengend.",
+          "english": "I find this work very exhausting."
+        }
+      ]
     },
     {
       "id": "de-a-095",
@@ -1797,10 +2275,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Haben Sie schon einen Antrag auf Wohngeld gestellt? 2. Die Anträge bekommen Sie in Zimmer 47.",
-        "english": ""
-      }
+      "phonetics": "AN-trahk",
+      "examples": [
+        {
+          "german": "Haben Sie schon einen Antrag auf Wohngeld gestellt?",
+          "english": "Have you already applied for housing benefit?"
+        },
+        {
+          "german": "Die Anträge bekommen Sie in Zimmer 47.",
+          "english": "You can get the application forms in room 47."
+        }
+      ]
     },
     {
       "id": "de-a-096",
@@ -1820,10 +2305,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Diese Salbe muss man dreimal am Tag anwenden.",
-        "english": ""
-      }
+      "phonetics": "AN-ven-den",
+      "examples": [
+        {
+          "german": "Diese Salbe muss man dreimal am Tag anwenden.",
+          "english": "This ointment has to be applied three times a day."
+        }
+      ]
     },
     {
       "id": "de-a-097",
@@ -1837,10 +2325,13 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "Bei dem Treffen waren alle Mitglieder anwesend.",
-        "english": ""
-      }
+      "phonetics": "AN-vay-zent",
+      "examples": [
+        {
+          "german": "Bei dem Treffen waren alle Mitglieder anwesend.",
+          "english": "All members were present at the meeting."
+        }
+      ]
     },
     {
       "id": "de-a-098",
@@ -1859,10 +2350,13 @@
         "letter-a",
         "verb"
       ],
-      "example1": {
-        "german": "Jorge hat seit drei Wochen nicht auf meinen Brief geantwortet.",
-        "english": ""
-      }
+      "phonetics": "ANT-vor-ten",
+      "examples": [
+        {
+          "german": "Jorge hat seit drei Wochen nicht auf meinen Brief geantwortet.",
+          "english": "Jorge hasn't answered my letter for three weeks."
+        }
+      ]
     },
     {
       "id": "de-a-099",
@@ -1876,10 +2370,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Leider habe ich keine Antwort bekommen.",
-        "english": ""
-      }
+      "phonetics": "ANT-vort",
+      "examples": [
+        {
+          "german": "Leider habe ich keine Antwort bekommen.",
+          "english": "Unfortunately I didn't get an answer."
+        }
+      ]
     },
     {
       "id": "de-a-100",
@@ -1893,10 +2390,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Ich werde das nicht bezahlen. Ich möchte zuerst mit meinem Anwalt sprechen.",
-        "english": ""
-      }
+      "phonetics": "AN-valt",
+      "examples": [
+        {
+          "german": "Ich werde das nicht bezahlen. Ich möchte zuerst mit meinem Anwalt sprechen.",
+          "english": "I won't pay that. I'd like to speak to my lawyer first."
+        }
+      ]
     },
     {
       "id": "de-a-101",
@@ -1910,10 +2410,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Hier dürfen Sie nicht parken, sonst bekommen Sie eine Anzeige. 2. Ich habe alle Wohnungsanzeigen gelesen. Aber das ist alles viel zu teuer.",
-        "english": ""
-      }
+      "phonetics": "AN-tsai-guh",
+      "examples": [
+        {
+          "german": "Hier dürfen Sie nicht parken, sonst bekommen Sie eine Anzeige.",
+          "english": "You can't park here, otherwise you'll get a fine."
+        },
+        {
+          "german": "Ich habe alle Wohnungsanzeigen gelesen. Aber das ist alles viel zu teuer.",
+          "english": "I've read all the flat ads. But it's all far too expensive."
+        }
+      ]
     },
     {
       "id": "de-a-102",
@@ -1933,10 +2440,21 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Du musst dich wärmer anziehen, sonst erkältest du dich. 2. Morgen ziehe ich mir etwas Wärmeres an. 3. Zieh dich bitte an! Wir müssen gehen.",
-        "english": ""
-      }
+      "phonetics": "AN-tsee-en",
+      "examples": [
+        {
+          "german": "Du musst dich wärmer anziehen, sonst erkältest du dich.",
+          "english": "You have to dress more warmly, otherwise you'll catch a cold."
+        },
+        {
+          "german": "Morgen ziehe ich mir etwas Wärmeres an.",
+          "english": "Tomorrow I'll wear something warmer."
+        },
+        {
+          "german": "Zieh dich bitte an! Wir müssen gehen.",
+          "english": "Please get dressed! We have to go."
+        }
+      ]
     },
     {
       "id": "de-a-103",
@@ -1950,10 +2468,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Mein Mann hat sich einen neuen Anzug gekauft.",
-        "english": ""
-      }
+      "phonetics": "AN-tsook",
+      "examples": [
+        {
+          "german": "Mein Mann hat sich einen neuen Anzug gekauft.",
+          "english": "My husband has bought a new suit."
+        }
+      ]
     },
     {
       "id": "de-a-104",
@@ -1967,10 +2488,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Wir haben ein Ferienapartment gemietet.",
-        "english": ""
-      }
+      "phonetics": "ah-PART-ment",
+      "examples": [
+        {
+          "german": "Wir haben ein Ferienapartment gemietet.",
+          "english": "We've rented a holiday apartment."
+        }
+      ]
     },
     {
       "id": "de-a-105",
@@ -1984,10 +2508,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Möchtest du einen Apfel? 2. Ein Pfund Äpfel bitte.",
-        "english": ""
-      }
+      "phonetics": "AP-fel",
+      "examples": [
+        {
+          "german": "Möchtest du einen Apfel?",
+          "english": "Would you like an apple?"
+        },
+        {
+          "german": "Ein Pfund Äpfel bitte.",
+          "english": "A pound of apples, please."
+        }
+      ]
     },
     {
       "id": "de-a-106",
@@ -2001,10 +2532,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Ist hier in der Nähe eine Apotheke?",
-        "english": ""
-      }
+      "phonetics": "ah-po-TAY-kuh",
+      "examples": [
+        {
+          "german": "Ist hier in der Nähe eine Apotheke?",
+          "english": "Is there a pharmacy nearby?"
+        }
+      ]
     },
     {
       "id": "de-a-107",
@@ -2018,10 +2552,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Können Sie den Apparat bitte etwas leiser stellen? 2. Wo ist mein Fotoapparat?",
-        "english": ""
-      }
+      "phonetics": "ah-pah-RAHT",
+      "examples": [
+        {
+          "german": "Können Sie den Apparat bitte etwas leiser stellen?",
+          "english": "Could you please turn the device down a bit?"
+        },
+        {
+          "german": "Wo ist mein Fotoapparat?",
+          "english": "Where's my camera?"
+        }
+      ]
     },
     {
       "id": "de-a-108",
@@ -2035,10 +2576,21 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Ich habe heute keinen Appetit. Ich mag nichts essen. 2. Worauf hast du Appetit? Vielleicht auf einen Salat? 3. Guten Appetit!",
-        "english": ""
-      }
+      "phonetics": "ah-puh-TEET",
+      "examples": [
+        {
+          "german": "Ich habe heute keinen Appetit. Ich mag nichts essen.",
+          "english": "I have no appetite today. I don't feel like eating anything."
+        },
+        {
+          "german": "Worauf hast du Appetit? Vielleicht auf einen Salat?",
+          "english": "What do you fancy? Maybe a salad?"
+        },
+        {
+          "german": "Guten Appetit!",
+          "english": "Enjoy your meal!"
+        }
+      ]
     },
     {
       "id": "de-a-109",
@@ -2052,10 +2604,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Schmecken dir die Aprikosen?",
-        "english": ""
-      }
+      "phonetics": "ah-pree-KOH-zuh",
+      "examples": [
+        {
+          "german": "Schmecken dir die Aprikosen?",
+          "english": "Do you like the apricots?"
+        }
+      ]
     },
     {
       "id": "de-a-110",
@@ -2074,10 +2629,17 @@
         "letter-a",
         "verb"
       ],
-      "example1": {
-        "german": "1. Meine Cousine arbeitet zu viel. 2. Arzu arbeitet als Krankenschwester im Krankenhaus.",
-        "english": ""
-      }
+      "phonetics": "AR-bai-ten",
+      "examples": [
+        {
+          "german": "Meine Cousine arbeitet zu viel.",
+          "english": "My cousin works too much."
+        },
+        {
+          "german": "Arzu arbeitet als Krankenschwester im Krankenhaus.",
+          "english": "Arzu works as a nurse in the hospital."
+        }
+      ]
     },
     {
       "id": "de-a-111",
@@ -2091,10 +2653,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Wie gefällt dir deine Arbeit? 2. Nach der Ausbildung hat Mohamed eine Arbeit gefunden.",
-        "english": ""
-      }
+      "phonetics": "AR-bait",
+      "examples": [
+        {
+          "german": "Wie gefällt dir deine Arbeit?",
+          "english": "How do you like your job?"
+        },
+        {
+          "german": "Nach der Ausbildung hat Mohamed eine Arbeit gefunden.",
+          "english": "After his training Mohamed found a job."
+        }
+      ]
     },
     {
       "id": "de-a-112",
@@ -2108,10 +2677,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Björn ist Arbeiter bei Siemens.",
-        "english": ""
-      }
+      "phonetics": "AR-bai-ter",
+      "examples": [
+        {
+          "german": "Björn ist Arbeiter bei Siemens.",
+          "english": "Björn is a worker at Siemens."
+        }
+      ]
     },
     {
       "id": "de-a-113",
@@ -2125,10 +2697,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Wer ist Ihr Arbeitgeber?",
-        "english": ""
-      }
+      "phonetics": "AR-bait-gay-ber",
+      "examples": [
+        {
+          "german": "Wer ist Ihr Arbeitgeber?",
+          "english": "Who is your employer?"
+        }
+      ]
     },
     {
       "id": "de-a-114",
@@ -2142,10 +2717,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Die Arbeitnehmer wählen einen Betriebsrat.",
-        "english": ""
-      }
+      "phonetics": "AR-bait-nay-mer",
+      "examples": [
+        {
+          "german": "Die Arbeitnehmer wählen einen Betriebsrat.",
+          "english": "The employees elect a works council."
+        }
+      ]
     },
     {
       "id": "de-a-115",
@@ -2159,10 +2737,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Bitte bringen Sie Ihre Arbeitserlaubnis mit.",
-        "english": ""
-      }
+      "phonetics": "AR-baits-er-lowp-nis",
+      "examples": [
+        {
+          "german": "Bitte bringen Sie Ihre Arbeitserlaubnis mit.",
+          "english": "Please bring your work permit."
+        }
+      ]
     },
     {
       "id": "de-a-116",
@@ -2176,10 +2757,13 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "Viele Leute hier sind schon lange arbeitslos.",
-        "english": ""
-      }
+      "phonetics": "AR-baits-lohs",
+      "examples": [
+        {
+          "german": "Viele Leute hier sind schon lange arbeitslos.",
+          "english": "Many people here have been unemployed for a long time."
+        }
+      ]
     },
     {
       "id": "de-a-117",
@@ -2193,10 +2777,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Die Arbeitslosigkeit ist gesunken.",
-        "english": ""
-      }
+      "phonetics": "AR-baits-loh-zikh-kite",
+      "examples": [
+        {
+          "german": "Die Arbeitslosigkeit ist gesunken.",
+          "english": "Unemployment has fallen."
+        }
+      ]
     },
     {
       "id": "de-a-118",
@@ -2210,10 +2797,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "In der Industrie gibt es immer weniger Arbeitsplätze.",
-        "english": ""
-      }
+      "phonetics": "AR-baits-plats",
+      "examples": [
+        {
+          "german": "In der Industrie gibt es immer weniger Arbeitsplätze.",
+          "english": "In industry there are fewer and fewer jobs."
+        }
+      ]
     },
     {
       "id": "de-a-119",
@@ -2227,10 +2817,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Meine Frau hat eine neue Arbeitsstelle gefunden.",
-        "english": ""
-      }
+      "phonetics": "AR-baits-shtel-uh",
+      "examples": [
+        {
+          "german": "Meine Frau hat eine neue Arbeitsstelle gefunden.",
+          "english": "My wife has found a new job."
+        }
+      ]
     },
     {
       "id": "de-a-120",
@@ -2249,10 +2842,13 @@
         "letter-a",
         "verb"
       ],
-      "example1": {
-        "german": "Ärgern Sie sich nicht.",
-        "english": ""
-      }
+      "phonetics": "ER-gern",
+      "examples": [
+        {
+          "german": "Ärgern Sie sich nicht.",
+          "english": "Don't get annoyed."
+        }
+      ]
     },
     {
       "id": "de-a-121",
@@ -2266,10 +2862,13 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "Der Zug hat schon wieder Verspätung. Das ist wirklich ärgerlich.",
-        "english": ""
-      }
+      "phonetics": "ER-ger-likh",
+      "examples": [
+        {
+          "german": "Der Zug hat schon wieder Verspätung. Das ist wirklich ärgerlich.",
+          "english": "The train is delayed again. That's really annoying."
+        }
+      ]
     },
     {
       "id": "de-a-122",
@@ -2283,10 +2882,17 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "1. Bitte sammeln Sie Geld für arme Kinder! 2. Ich hätte gerne 200 g fettarmen Käse.",
-        "english": ""
-      }
+      "phonetics": "arm",
+      "examples": [
+        {
+          "german": "Bitte sammeln Sie Geld für arme Kinder!",
+          "english": "Please collect money for poor children!"
+        },
+        {
+          "german": "Ich hätte gerne 200 g fettarmen Käse.",
+          "english": "I'd like 200 g of low-fat cheese."
+        }
+      ]
     },
     {
       "id": "de-a-123",
@@ -2300,10 +2906,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Mein Freund hat sich den Arm gebrochen.",
-        "english": ""
-      }
+      "phonetics": "arm",
+      "examples": [
+        {
+          "german": "Mein Freund hat sich den Arm gebrochen.",
+          "english": "My friend broke his arm."
+        }
+      ]
     },
     {
       "id": "de-a-124",
@@ -2317,10 +2926,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Okra ist eine Gemüseart.",
-        "english": ""
-      }
+      "phonetics": "art",
+      "examples": [
+        {
+          "german": "Okra ist eine Gemüseart.",
+          "english": "Okra is a kind of vegetable."
+        }
+      ]
     },
     {
       "id": "de-a-125",
@@ -2334,10 +2946,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Ich habe einen interessanten Artikel gelesen. 2. Im Deutschen gibt es drei Artikel: der, die, das.",
-        "english": ""
-      }
+      "phonetics": "ar-TEE-kel",
+      "examples": [
+        {
+          "german": "Ich habe einen interessanten Artikel gelesen.",
+          "english": "I read an interesting article."
+        },
+        {
+          "german": "Im Deutschen gibt es drei Artikel: der, die, das.",
+          "english": "In German there are three articles: der, die, das."
+        }
+      ]
     },
     {
       "id": "de-a-126",
@@ -2351,10 +2970,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Ich muss heute zum Arzt. 2. Wann warst du beim Zahnarzt?",
-        "english": ""
-      }
+      "phonetics": "artst",
+      "examples": [
+        {
+          "german": "Ich muss heute zum Arzt.",
+          "english": "I have to go to the doctor today."
+        },
+        {
+          "german": "Wann warst du beim Zahnarzt?",
+          "english": "When were you at the dentist?"
+        }
+      ]
     },
     {
       "id": "de-a-127",
@@ -2368,10 +2994,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Viele Ausländer bitten in der Bundesrepublik um politisches Asyl.",
-        "english": ""
-      }
+      "phonetics": "ah-ZOOL",
+      "examples": [
+        {
+          "german": "Viele Ausländer bitten in der Bundesrepublik um politisches Asyl.",
+          "english": "Many foreigners seek political asylum in the Federal Republic."
+        }
+      ]
     },
     {
       "id": "de-a-128",
@@ -2390,10 +3019,13 @@
         "letter-a",
         "verb"
       ],
-      "example1": {
-        "german": "Er hat eine Erkältung und kann nicht durch die Nase atmen.",
-        "english": ""
-      }
+      "phonetics": "AHT-men",
+      "examples": [
+        {
+          "german": "Er hat eine Erkältung und kann nicht durch die Nase atmen.",
+          "english": "He has a cold and can't breathe through his nose."
+        }
+      ]
     },
     {
       "id": "de-a-129",
@@ -2407,10 +3039,21 @@
         "letter-a",
         "adverb"
       ],
-      "example1": {
-        "german": "1. Ich muss leider gehen. – Ich auch. 2. Ich arbeite die ganze Woche und muss auch am Wochenende arbeiten. 3. Wir fahren auf jeden Fall, auch wenn es regnet. 4. Der Zug ist gerade eben abgefahren. Warum kommst du auch so spät?",
-        "english": ""
-      }
+      "phonetics": "owkh",
+      "examples": [
+        {
+          "german": "Ich muss leider gehen. – Ich auch.",
+          "english": "I'm afraid I have to go. – Me too."
+        },
+        {
+          "german": "Ich arbeite die ganze Woche und muss auch am Wochenende arbeiten.",
+          "english": "I work all week and also have to work at the weekend."
+        },
+        {
+          "german": "Wir fahren auf jeden Fall, auch wenn es regnet.",
+          "english": "We're going in any case, even if it rains."
+        }
+      ]
     },
     {
       "id": "de-a-130",
@@ -2424,10 +3067,21 @@
         "letter-a",
         "preposition"
       ],
-      "example1": {
-        "german": "1. Deine Brille liegt auf dem Schreibtisch. 2. Die Kinder spielen unten auf der Straße. 3. Meine Eltern leben auf dem Land. 4. Gestern waren wir auf einer Party. 5. Auf unsere Anzeige in der Abendzeitung hat sich noch niemand gemeldet. 6. Wie heißt das auf Deutsch? 7. Meine Tochter kommt nächstes Jahr aufs Gymnasium.",
-        "english": ""
-      }
+      "phonetics": "owf",
+      "examples": [
+        {
+          "german": "Deine Brille liegt auf dem Schreibtisch.",
+          "english": "Your glasses are on the desk."
+        },
+        {
+          "german": "Die Kinder spielen unten auf der Straße.",
+          "english": "The children are playing down on the street."
+        },
+        {
+          "german": "Meine Eltern leben auf dem Land.",
+          "english": "My parents live in the countryside."
+        }
+      ]
     },
     {
       "id": "de-a-131",
@@ -2441,10 +3095,21 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Der Zug hat in München nur 20 Minuten Aufenthalt. 2. Haben Sie eine gültige Aufenthaltserlaubnis? 3. Wir wünschen Ihnen einen angenehmen Aufenthalt.",
-        "english": ""
-      }
+      "phonetics": "OWF-ent-halt",
+      "examples": [
+        {
+          "german": "Der Zug hat in München nur 20 Minuten Aufenthalt.",
+          "english": "The train stops in Munich for only 20 minutes."
+        },
+        {
+          "german": "Haben Sie eine gültige Aufenthaltserlaubnis?",
+          "english": "Do you have a valid residence permit?"
+        },
+        {
+          "german": "Wir wünschen Ihnen einen angenehmen Aufenthalt.",
+          "english": "We wish you a pleasant stay."
+        }
+      ]
     },
     {
       "id": "de-a-132",
@@ -2464,10 +3129,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Mir ist aufgefallen, dass Harriett ganz blass ist.",
-        "english": ""
-      }
+      "phonetics": "OWF-fal-en",
+      "examples": [
+        {
+          "german": "Mir ist aufgefallen, dass Harriett ganz blass ist.",
+          "english": "I noticed that Harriett is very pale."
+        }
+      ]
     },
     {
       "id": "de-a-133",
@@ -2481,10 +3149,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Sie erhalten eine Zahlungsaufforderung.",
-        "english": ""
-      }
+      "phonetics": "OWF-for-duh-roong",
+      "examples": [
+        {
+          "german": "Sie erhalten eine Zahlungsaufforderung.",
+          "english": "You'll receive a payment request."
+        }
+      ]
     },
     {
       "id": "de-a-134",
@@ -2504,10 +3175,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Die Kinder führen zu Weihnachten ein Theaterstück auf.",
-        "english": ""
-      }
+      "phonetics": "OWF-foo-ren",
+      "examples": [
+        {
+          "german": "Die Kinder führen zu Weihnachten ein Theaterstück auf.",
+          "english": "The children are performing a play at Christmas."
+        }
+      ]
     },
     {
       "id": "de-a-135",
@@ -2521,10 +3195,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Hast du deine Hausaufgaben für die Schule schon gemacht? 2. Das ist nicht meine Aufgabe.",
-        "english": ""
-      }
+      "phonetics": "OWF-gah-buh",
+      "examples": [
+        {
+          "german": "Hast du deine Hausaufgaben für die Schule schon gemacht?",
+          "english": "Have you already done your homework for school?"
+        },
+        {
+          "german": "Das ist nicht meine Aufgabe.",
+          "english": "That's not my job."
+        }
+      ]
     },
     {
       "id": "de-a-136",
@@ -2544,10 +3225,21 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Hier können Sie sich aufhalten, bis Sie an der Reihe sind. 2. Darf ich Ihnen die Tür aufhalten? 3. Entschuldigen Sie die Verspätung, ich wurde aufgehalten.",
-        "english": ""
-      }
+      "phonetics": "OWF-hal-ten",
+      "examples": [
+        {
+          "german": "Hier können Sie sich aufhalten, bis Sie an der Reihe sind.",
+          "english": "You can wait here until it's your turn."
+        },
+        {
+          "german": "Darf ich Ihnen die Tür aufhalten?",
+          "english": "May I hold the door open for you?"
+        },
+        {
+          "german": "Entschuldigen Sie die Verspätung, ich wurde aufgehalten.",
+          "english": "Excuse the delay, I was held up."
+        }
+      ]
     },
     {
       "id": "de-a-137",
@@ -2567,10 +3259,17 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Lassen Sie die Papiere nur auf dem Boden liegen, ich hebe sie schon auf. 2. Die Quittung müssen Sie gut aufheben.",
-        "english": ""
-      }
+      "phonetics": "OWF-hay-ben",
+      "examples": [
+        {
+          "german": "Lassen Sie die Papiere nur auf dem Boden liegen, ich hebe sie schon auf.",
+          "english": "Just leave the papers on the floor, I'll pick them up."
+        },
+        {
+          "german": "Die Quittung müssen Sie gut aufheben.",
+          "english": "You have to keep the receipt safe."
+        }
+      ]
     },
     {
       "id": "de-a-138",
@@ -2590,10 +3289,21 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Es hört nicht auf zu schneien. 2. Wann hört ihr mit der Arbeit auf? 3. Hier hört die Hauptstraße auf.",
-        "english": ""
-      }
+      "phonetics": "OWF-hoe-ren",
+      "examples": [
+        {
+          "german": "Es hört nicht auf zu schneien.",
+          "english": "It won't stop snowing."
+        },
+        {
+          "german": "Wann hört ihr mit der Arbeit auf?",
+          "english": "When do you finish work?"
+        },
+        {
+          "german": "Hier hört die Hauptstraße auf.",
+          "english": "This is where the main street ends."
+        }
+      ]
     },
     {
       "id": "de-a-139",
@@ -2613,10 +3323,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Die Tablette bitte in Wasser auflösen.",
-        "english": ""
-      }
+      "phonetics": "OWF-loe-zen",
+      "examples": [
+        {
+          "german": "Die Tablette bitte in Wasser auflösen.",
+          "english": "Please dissolve the tablet in water."
+        }
+      ]
     },
     {
       "id": "de-a-140",
@@ -2630,10 +3343,17 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "1. Die Schülerin hörte aufmerksam zu. 2. Ich mache Sie darauf aufmerksam, dass wir in einer halben Stunde schließen.",
-        "english": ""
-      }
+      "phonetics": "OWF-merk-zahm",
+      "examples": [
+        {
+          "german": "Die Schülerin hörte aufmerksam zu.",
+          "english": "The pupil listened attentively."
+        },
+        {
+          "german": "Ich mache Sie darauf aufmerksam, dass wir in einer halben Stunde schließen.",
+          "english": "I'd like to point out that we close in half an hour."
+        }
+      ]
     },
     {
       "id": "de-a-141",
@@ -2653,10 +3373,17 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Wir haben Aneta in unseren Verein aufgenommen. 2. Ich habe den Film im Urlaub aufgenommen.",
-        "english": ""
-      }
+      "phonetics": "OWF-nay-men",
+      "examples": [
+        {
+          "german": "Wir haben Aneta in unseren Verein aufgenommen.",
+          "english": "We've admitted Aneta into our club."
+        },
+        {
+          "german": "Ich habe den Film im Urlaub aufgenommen.",
+          "english": "I recorded the film on holiday."
+        }
+      ]
     },
     {
       "id": "de-a-142",
@@ -2670,10 +3397,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Bringen Sie bitte Ihre Röntgenaufnah- men zur nächsten Sprechstunde mit.",
-        "english": ""
-      }
+      "phonetics": "OWF-nah-muh",
+      "examples": [
+        {
+          "german": "Bringen Sie bitte Ihre Röntgenaufnahmen zur nächsten Sprechstunde mit.",
+          "english": "Please bring your X-rays to the next appointment."
+        }
+      ]
     },
     {
       "id": "de-a-143",
@@ -2693,10 +3423,17 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Tut mir leid. Da habe ich wohl nicht aufgepasst. 2. Ich muss zu Hause bleiben und auf die Kinder aufpassen.",
-        "english": ""
-      }
+      "phonetics": "OWF-pas-en",
+      "examples": [
+        {
+          "german": "Tut mir leid. Da habe ich wohl nicht aufgepasst.",
+          "english": "Sorry. I guess I wasn't paying attention."
+        },
+        {
+          "german": "Ich muss zu Hause bleiben und auf die Kinder aufpassen.",
+          "english": "I have to stay home and look after the children."
+        }
+      ]
     },
     {
       "id": "de-a-144",
@@ -2716,10 +3453,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Vor meinem Urlaub muss ich unbedingt noch meinen Schreibtisch aufräumen.",
-        "english": ""
-      }
+      "phonetics": "OWF-roy-men",
+      "examples": [
+        {
+          "german": "Vor meinem Urlaub muss ich unbedingt noch meinen Schreibtisch aufräumen.",
+          "english": "Before my holiday I really have to tidy up my desk."
+        }
+      ]
     },
     {
       "id": "de-a-145",
@@ -2739,10 +3479,21 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Es regt mich auf, dass ich schon wieder Überstunden machen muss. 2. Ruf gleich an, wenn du angekommen bist, sonst regt sich deine Mutter wieder auf. 3. Ganz ruhig! Bitte regen Sie sich nicht auf. 4. Die Musikgruppe zu erleben war sehr aufregend.",
-        "english": ""
-      }
+      "phonetics": "OWF-ray-gen",
+      "examples": [
+        {
+          "german": "Es regt mich auf, dass ich schon wieder Überstunden machen muss.",
+          "english": "It annoys me that I have to work overtime again."
+        },
+        {
+          "german": "Ruf gleich an, wenn du angekommen bist, sonst regt sich deine Mutter wieder auf.",
+          "english": "Call as soon as you arrive, otherwise your mother will get worked up again."
+        },
+        {
+          "german": "Ganz ruhig! Bitte regen Sie sich nicht auf.",
+          "english": "Calm down! Please don't get upset."
+        }
+      ]
     },
     {
       "id": "de-a-146",
@@ -2762,10 +3513,17 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Ich bin schon seit zwei Stunden auf. 2. Du brauchst nicht zu klingeln, die Tür ist auf.",
-        "english": ""
-      }
+      "phonetics": "owf zine",
+      "examples": [
+        {
+          "german": "Ich bin schon seit zwei Stunden auf.",
+          "english": "I've been up for two hours already."
+        },
+        {
+          "german": "Du brauchst nicht zu klingeln, die Tür ist auf.",
+          "english": "You don't need to ring, the door is open."
+        }
+      ]
     },
     {
       "id": "de-a-147",
@@ -2785,10 +3543,21 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Ich stehe jeden Morgen um sechs Uhr auf. 2. Sie brauchen nicht aufzustehen. Sie können sitzen bleiben. 3. Solange Sie Fieber haben, dürfen Sie auf keinen Fall aufstehen.",
-        "english": ""
-      }
+      "phonetics": "OWF-shtay-en",
+      "examples": [
+        {
+          "german": "Ich stehe jeden Morgen um sechs Uhr auf.",
+          "english": "I get up at six every morning."
+        },
+        {
+          "german": "Sie brauchen nicht aufzustehen. Sie können sitzen bleiben.",
+          "english": "You don't need to stand up. You can stay seated."
+        },
+        {
+          "german": "Solange Sie Fieber haben, dürfen Sie auf keinen Fall aufstehen.",
+          "english": "As long as you have a fever, you must not get up under any circumstances."
+        }
+      ]
     },
     {
       "id": "de-a-148",
@@ -2808,10 +3577,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Nächste Woche tritt in der Stadthalle eine berühmte Musikgruppe auf.",
-        "english": ""
-      }
+      "phonetics": "OWF-tray-ten",
+      "examples": [
+        {
+          "german": "Nächste Woche tritt in der Stadthalle eine berühmte Musikgruppe auf.",
+          "english": "Next week a famous band is performing at the town hall."
+        }
+      ]
     },
     {
       "id": "de-a-149",
@@ -2831,10 +3603,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Von dem Lärm bin ich aufgewacht.",
-        "english": ""
-      }
+      "phonetics": "OWF-vakh-en",
+      "examples": [
+        {
+          "german": "Von dem Lärm bin ich aufgewacht.",
+          "english": "The noise woke me up."
+        }
+      ]
     },
     {
       "id": "de-a-150",
@@ -2848,10 +3623,17 @@
         "letter-a",
         "adverb"
       ],
-      "example1": {
-        "german": "1. Sie müssen gut zu Fuß sein. Es geht immer aufwärts. 2. In letzter Zeit geht es wieder aufwärts mit der Wirtschaft.",
-        "english": ""
-      }
+      "phonetics": "OWF-verts",
+      "examples": [
+        {
+          "german": "Sie müssen gut zu Fuß sein. Es geht immer aufwärts.",
+          "english": "You have to be a good walker. It's uphill all the way."
+        },
+        {
+          "german": "In letzter Zeit geht es wieder aufwärts mit der Wirtschaft.",
+          "english": "Recently the economy has been picking up again."
+        }
+      ]
     },
     {
       "id": "de-a-151",
@@ -2865,10 +3647,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Der Aufzug ist leider wieder kaputt.",
-        "english": ""
-      }
+      "phonetics": "OWF-tsook",
+      "examples": [
+        {
+          "german": "Der Aufzug ist leider wieder kaputt.",
+          "english": "Unfortunately the lift is broken again."
+        }
+      ]
     },
     {
       "id": "de-a-152",
@@ -2882,10 +3667,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Meine beiden Kinder haben blaue Augen.",
-        "english": ""
-      }
+      "phonetics": "OW-guh",
+      "examples": [
+        {
+          "german": "Meine beiden Kinder haben blaue Augen.",
+          "english": "Both my children have blue eyes."
+        }
+      ]
     },
     {
       "id": "de-a-153",
@@ -2899,10 +3687,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Ich wollte gerade parken. In dem Augenblick ist ein Wagen aus der Ausfahrt gekommen. 2. Einen Augenblick, bitte!",
-        "english": ""
-      }
+      "phonetics": "OW-gen-blik",
+      "examples": [
+        {
+          "german": "Ich wollte gerade parken. In dem Augenblick ist ein Wagen aus der Ausfahrt gekommen.",
+          "english": "I was just about to park. At that moment a car came out of the driveway."
+        },
+        {
+          "german": "Einen Augenblick, bitte!",
+          "english": "One moment, please!"
+        }
+      ]
     },
     {
       "id": "de-a-154",
@@ -2916,10 +3711,21 @@
         "letter-a",
         "preposition"
       ],
-      "example1": {
-        "german": "1. Frau Müller geht jeden Morgen um 8 Uhr aus dem Haus. 2. Frau Özgen kommt aus der Türkei. 3. Die Möbel sind noch aus der Zeit um 1900. 4. Ich trage nur Pullover aus reiner Wolle. 5. Wir haben aus Liebe geheiratet.",
-        "english": ""
-      }
+      "phonetics": "ows",
+      "examples": [
+        {
+          "german": "Frau Müller geht jeden Morgen um 8 Uhr aus dem Haus.",
+          "english": "Mrs Müller leaves the house at 8 every morning."
+        },
+        {
+          "german": "Frau Özgen kommt aus der Türkei.",
+          "english": "Mrs Özgen is from Turkey."
+        },
+        {
+          "german": "Ich trage nur Pullover aus reiner Wolle.",
+          "english": "I only wear jumpers made of pure wool."
+        }
+      ]
     },
     {
       "id": "de-a-155",
@@ -2933,10 +3739,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Ich habe meine Ausbildung abgeschlossen. 2. Mit deiner guten Ausbildung findest du sicher eine Arbeit.",
-        "english": ""
-      }
+      "phonetics": "OWS-bil-doong",
+      "examples": [
+        {
+          "german": "Ich habe meine Ausbildung abgeschlossen.",
+          "english": "I've completed my training."
+        },
+        {
+          "german": "Mit deiner guten Ausbildung findest du sicher eine Arbeit.",
+          "english": "With your good training you'll surely find a job."
+        }
+      ]
     },
     {
       "id": "de-a-156",
@@ -2950,10 +3763,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Mein Neffe sucht nach der Schule einen Ausbildungsplatz als Kfz-Mechaniker.",
-        "english": ""
-      }
+      "phonetics": "OWS-bil-doongs-plats",
+      "examples": [
+        {
+          "german": "Mein Neffe sucht nach der Schule einen Ausbildungsplatz als Kfz-Mechaniker.",
+          "english": "After school my nephew is looking for a training position as a car mechanic."
+        }
+      ]
     },
     {
       "id": "de-a-157",
@@ -2967,10 +3783,13 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "Für diesen Beruf müssen Sie gut ausgebildet sein.",
-        "english": ""
-      }
+      "phonetics": "OWS-guh-bil-det",
+      "examples": [
+        {
+          "german": "Für diesen Beruf müssen Sie gut ausgebildet sein.",
+          "english": "For this job you have to be well trained."
+        }
+      ]
     },
     {
       "id": "de-a-158",
@@ -2990,10 +3809,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Kann ich das auf deinem Drucker ausdrucken?",
-        "english": ""
-      }
+      "phonetics": "OWS-droo-ken",
+      "examples": [
+        {
+          "german": "Kann ich das auf deinem Drucker ausdrucken?",
+          "english": "Can I print this out on your printer?"
+        }
+      ]
     },
     {
       "id": "de-a-159",
@@ -3007,10 +3829,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Diesen Ausdruck habe ich noch nie gehört. 2. Machen Sie doch bitte einen Ausdruck von der E-Mail.",
-        "english": ""
-      }
+      "phonetics": "OWS-drook",
+      "examples": [
+        {
+          "german": "Diesen Ausdruck habe ich noch nie gehört.",
+          "english": "I've never heard this expression before."
+        },
+        {
+          "german": "Machen Sie doch bitte einen Ausdruck von der E-Mail.",
+          "english": "Please make a printout of the email."
+        }
+      ]
     },
     {
       "id": "de-a-160",
@@ -3024,10 +3853,13 @@
         "letter-a",
         "adverb"
       ],
-      "example1": {
-        "german": "Wir wohnen nicht weit auseinander.",
-        "english": ""
-      }
+      "phonetics": "ows-eye-NAN-der",
+      "examples": [
+        {
+          "german": "Wir wohnen nicht weit auseinander.",
+          "english": "We don't live far apart."
+        }
+      ]
     },
     {
       "id": "de-a-161",
@@ -3041,10 +3873,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Hier ist eine Ausfahrt, da dürfen Sie nicht parken. 2. Wie weit ist es noch bis zur Ausfahrt Freiburg?",
-        "english": ""
-      }
+      "phonetics": "OWS-fart",
+      "examples": [
+        {
+          "german": "Hier ist eine Ausfahrt, da dürfen Sie nicht parken.",
+          "english": "There's a driveway here, you can't park there."
+        },
+        {
+          "german": "Wie weit ist es noch bis zur Ausfahrt Freiburg?",
+          "english": "How far is it to the Freiburg exit?"
+        }
+      ]
     },
     {
       "id": "de-a-162",
@@ -3064,10 +3903,17 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Nächste Woche fällt der Kurs aus. 2. Mir fallen die Haare aus.",
-        "english": ""
-      }
+      "phonetics": "OWS-fal-en",
+      "examples": [
+        {
+          "german": "Nächste Woche fällt der Kurs aus.",
+          "english": "Next week the course is cancelled."
+        },
+        {
+          "german": "Mir fallen die Haare aus.",
+          "english": "My hair is falling out."
+        }
+      ]
     },
     {
       "id": "de-a-163",
@@ -3081,10 +3927,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Am Wochenende machen wir mit Freunden einen Ausflug nach Heidelberg.",
-        "english": ""
-      }
+      "phonetics": "OWS-flook",
+      "examples": [
+        {
+          "german": "Am Wochenende machen wir mit Freunden einen Ausflug nach Heidelberg.",
+          "english": "At the weekend we're taking a trip to Heidelberg with friends."
+        }
+      ]
     },
     {
       "id": "de-a-164",
@@ -3104,10 +3953,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Carola gibt viel Geld für ihr Hobby aus.",
-        "english": ""
-      }
+      "phonetics": "OWS-gay-ben",
+      "examples": [
+        {
+          "german": "Carola gibt viel Geld für ihr Hobby aus.",
+          "english": "Carola spends a lot of money on her hobby."
+        }
+      ]
     },
     {
       "id": "de-a-165",
@@ -3121,10 +3973,21 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Wie hoch sind Ihre Ausgaben? 2. Wo ist die Essensausgabe? 3. Wo steht das? In welcher Ausgabe?",
-        "english": ""
-      }
+      "phonetics": "OWS-gah-buh",
+      "examples": [
+        {
+          "german": "Wie hoch sind Ihre Ausgaben?",
+          "english": "How high are your expenses?"
+        },
+        {
+          "german": "Wo ist die Essensausgabe?",
+          "english": "Where is the food counter?"
+        },
+        {
+          "german": "Wo steht das? In welcher Ausgabe?",
+          "english": "Where does it say that? In which edition?"
+        }
+      ]
     },
     {
       "id": "de-a-166",
@@ -3144,10 +4007,21 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Plötzlich ist das Licht ausgegangen. 2. Gehen wir heute Abend aus? 3. Wie ist das Spiel ausgegangen?",
-        "english": ""
-      }
+      "phonetics": "OWS-gay-en",
+      "examples": [
+        {
+          "german": "Plötzlich ist das Licht ausgegangen.",
+          "english": "Suddenly the light went out."
+        },
+        {
+          "german": "Gehen wir heute Abend aus?",
+          "english": "Shall we go out tonight?"
+        },
+        {
+          "german": "Wie ist das Spiel ausgegangen?",
+          "english": "How did the game turn out?"
+        }
+      ]
     },
     {
       "id": "de-a-167",
@@ -3161,10 +4035,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Wo ist der Ausgang bitte?",
-        "english": ""
-      }
+      "phonetics": "OWS-gang",
+      "examples": [
+        {
+          "german": "Wo ist der Ausgang bitte?",
+          "english": "Where is the exit, please?"
+        }
+      ]
     },
     {
       "id": "de-a-168",
@@ -3178,10 +4055,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Wir suchen eine freundliche Aushilfe für unser Geschäft.",
-        "english": ""
-      }
+      "phonetics": "OWS-hil-fuh",
+      "examples": [
+        {
+          "german": "Wir suchen eine freundliche Aushilfe für unser Geschäft.",
+          "english": "We're looking for a friendly temporary assistant for our shop."
+        }
+      ]
     },
     {
       "id": "de-a-169",
@@ -3195,10 +4075,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Ich hätte gern eine Auskunft. 2. Die Firma hat eine neue Nummer. Bitte, rufen Sie die Auskunft an.",
-        "english": ""
-      }
+      "phonetics": "OWS-koonft",
+      "examples": [
+        {
+          "german": "Ich hätte gern eine Auskunft.",
+          "english": "I'd like some information."
+        },
+        {
+          "german": "Die Firma hat eine neue Nummer. Bitte, rufen Sie die Auskunft an.",
+          "english": "The company has a new number. Please call directory enquiries."
+        }
+      ]
     },
     {
       "id": "de-a-170",
@@ -3212,10 +4099,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Wir fahren im Urlaub meistens ins Ausland.",
-        "english": ""
-      }
+      "phonetics": "OWS-lant",
+      "examples": [
+        {
+          "german": "Wir fahren im Urlaub meistens ins Ausland.",
+          "english": "On holiday we usually go abroad."
+        }
+      ]
     },
     {
       "id": "de-a-171",
@@ -3229,10 +4119,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Viele Ausländer lernen in der Volkshochschule Deutsch.",
-        "english": ""
-      }
+      "phonetics": "OWS-len-der",
+      "examples": [
+        {
+          "german": "Viele Ausländer lernen in der Volkshochschule Deutsch.",
+          "english": "Many foreigners learn German at the adult education centre."
+        }
+      ]
     },
     {
       "id": "de-a-172",
@@ -3246,10 +4139,13 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "In meiner Firma arbeiten mehr ausländische Kollegen als deutsche.",
-        "english": ""
-      }
+      "phonetics": "OWS-len-dish",
+      "examples": [
+        {
+          "german": "In meiner Firma arbeiten mehr ausländische Kollegen als deutsche.",
+          "english": "In my company there are more foreign colleagues than German ones."
+        }
+      ]
     },
     {
       "id": "de-a-173",
@@ -3269,10 +4165,21 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Machen Sie bitte das Licht aus! 2. Wir hatten doch ausgemacht, dass du die Getränke besorgst. 3. Haben Sie einen Termin ausgemacht? 4. Sie müssen leider warten. – Kein Problem. Das macht mir nichts aus.",
-        "english": ""
-      }
+      "phonetics": "OWS-makh-en",
+      "examples": [
+        {
+          "german": "Machen Sie bitte das Licht aus!",
+          "english": "Please turn off the light!"
+        },
+        {
+          "german": "Wir hatten doch ausgemacht, dass du die Getränke besorgst.",
+          "english": "We had arranged that you would get the drinks."
+        },
+        {
+          "german": "Haben Sie einen Termin ausgemacht?",
+          "english": "Have you arranged an appointment?"
+        }
+      ]
     },
     {
       "id": "de-a-174",
@@ -3286,10 +4193,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Normalerweise muss ich am Wochenende arbeiten. Aber heute ist eine Ausnahme. 2. Mit Ausnahme der Fahrtkosten müssen Sie alles selbst bezahlen.",
-        "english": ""
-      }
+      "phonetics": "OWS-nah-muh",
+      "examples": [
+        {
+          "german": "Normalerweise muss ich am Wochenende arbeiten. Aber heute ist eine Ausnahme.",
+          "english": "Normally I have to work at the weekend. But today is an exception."
+        },
+        {
+          "german": "Mit Ausnahme der Fahrtkosten müssen Sie alles selbst bezahlen.",
+          "english": "With the exception of the travel costs, you have to pay for everything yourself."
+        }
+      ]
     },
     {
       "id": "de-a-175",
@@ -3303,10 +4217,13 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "Dafür bekommst du leider nur die Note ausreichend.",
-        "english": ""
-      }
+      "phonetics": "OWS-rai-khent",
+      "examples": [
+        {
+          "german": "Dafür bekommst du leider nur die Note ausreichend.",
+          "english": "For that you unfortunately only get the grade 'sufficient'."
+        }
+      ]
     },
     {
       "id": "de-a-176",
@@ -3326,10 +4243,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Mein Mann ist nicht da. Soll ich ihm etwas ausrichten?",
-        "english": ""
-      }
+      "phonetics": "OWS-rikh-ten",
+      "examples": [
+        {
+          "german": "Mein Mann ist nicht da. Soll ich ihm etwas ausrichten?",
+          "english": "My husband isn't here. Shall I pass on a message to him?"
+        }
+      ]
     },
     {
       "id": "de-a-177",
@@ -3349,10 +4269,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "So viel kann ich nicht bezahlen. Das ist völlig ausgeschlossen.",
-        "english": ""
-      }
+      "phonetics": "OWS-shlee-sen",
+      "examples": [
+        {
+          "german": "So viel kann ich nicht bezahlen. Das ist völlig ausgeschlossen.",
+          "english": "I can't pay that much. That's completely out of the question."
+        }
+      ]
     },
     {
       "id": "de-a-178",
@@ -3366,10 +4289,13 @@
         "letter-a",
         "adverb"
       ],
-      "example1": {
-        "german": "Tut mir leid. Wir haben ausschließlich Nichtraucherzimmer.",
-        "english": ""
-      }
+      "phonetics": "OWS-shlees-likh",
+      "examples": [
+        {
+          "german": "Tut mir leid. Wir haben ausschließlich Nichtraucherzimmer.",
+          "english": "Sorry. We have exclusively non-smoking rooms."
+        }
+      ]
     },
     {
       "id": "de-a-179",
@@ -3389,10 +4315,17 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Sie sehen wieder besser aus. Sind Sie wieder gesund? 2. Es sieht so aus, als ob es bald regnet.",
-        "english": ""
-      }
+      "phonetics": "OWS-zay-en",
+      "examples": [
+        {
+          "german": "Sie sehen wieder besser aus. Sind Sie wieder gesund?",
+          "english": "You look better again. Are you well again?"
+        },
+        {
+          "german": "Es sieht so aus, als ob es bald regnet.",
+          "english": "It looks as if it's going to rain soon."
+        }
+      ]
     },
     {
       "id": "de-a-180",
@@ -3412,10 +4345,17 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Ich glaube, die Heizung ist aus. 2. Samstags ist die Schule schon um elf Uhr aus.",
-        "english": ""
-      }
+      "phonetics": "ows zine",
+      "examples": [
+        {
+          "german": "Ich glaube, die Heizung ist aus.",
+          "english": "I think the heating is off."
+        },
+        {
+          "german": "Samstags ist die Schule schon um elf Uhr aus.",
+          "english": "On Saturdays school finishes as early as eleven."
+        }
+      ]
     },
     {
       "id": "de-a-181",
@@ -3429,10 +4369,17 @@
         "letter-a",
         "adverb"
       ],
-      "example1": {
-        "german": "1. Wir haben das Schloss nur von außen gesehen. 2. Außen ist das Haus nicht sehr schön.",
-        "english": ""
-      }
+      "phonetics": "OW-sen",
+      "examples": [
+        {
+          "german": "Wir haben das Schloss nur von außen gesehen.",
+          "english": "We only saw the castle from the outside."
+        },
+        {
+          "german": "Außen ist das Haus nicht sehr schön.",
+          "english": "On the outside the house isn't very nice."
+        }
+      ]
     },
     {
       "id": "de-a-182",
@@ -3446,10 +4393,13 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "Das Medikament dürfen Sie nur äußerlich anwenden.",
-        "english": ""
-      }
+      "phonetics": "OY-ser-likh",
+      "examples": [
+        {
+          "german": "Das Medikament dürfen Sie nur äußerlich anwenden.",
+          "english": "You may only use the medication externally."
+        }
+      ]
     },
     {
       "id": "de-a-183",
@@ -3463,10 +4413,17 @@
         "letter-a",
         "adverb"
       ],
-      "example1": {
-        "german": "1. Möchten Sie außerdem noch etwas? 2. Der Film war langweilig, und außerdem haben die Schauspieler schlecht gespielt.",
-        "english": ""
-      }
+      "phonetics": "OW-ser-daym",
+      "examples": [
+        {
+          "german": "Möchten Sie außerdem noch etwas?",
+          "english": "Would you like anything else besides?"
+        },
+        {
+          "german": "Der Film war langweilig, und außerdem haben die Schauspieler schlecht gespielt.",
+          "english": "The film was boring, and besides, the actors acted badly."
+        }
+      ]
     },
     {
       "id": "de-a-184",
@@ -3480,10 +4437,13 @@
         "letter-a",
         "preposition"
       ],
-      "example1": {
-        "german": "Wir wohnen außerhalb von Berlin.",
-        "english": ""
-      }
+      "phonetics": "OW-ser-halp",
+      "examples": [
+        {
+          "german": "Wir wohnen außerhalb von Berlin.",
+          "english": "We live outside of Berlin."
+        }
+      ]
     },
     {
       "id": "de-a-185",
@@ -3497,10 +4457,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Von diesem Turm hat man eine tolle Aussicht. 2. Mit mehreren Fremdsprachen hat man gute Aussichten, eine Stelle zu bekommen.",
-        "english": ""
-      }
+      "phonetics": "OWS-zikht",
+      "examples": [
+        {
+          "german": "Von diesem Turm hat man eine tolle Aussicht.",
+          "english": "From this tower you have a great view."
+        },
+        {
+          "german": "Mit mehreren Fremdsprachen hat man gute Aussichten, eine Stelle zu bekommen.",
+          "english": "With several foreign languages you have good prospects of getting a job."
+        }
+      ]
     },
     {
       "id": "de-a-186",
@@ -3520,10 +4487,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Wie spricht man dieses Wort aus?",
-        "english": ""
-      }
+      "phonetics": "OWS-shpre-khen",
+      "examples": [
+        {
+          "german": "Wie spricht man dieses Wort aus?",
+          "english": "How do you pronounce this word?"
+        }
+      ]
     },
     {
       "id": "de-a-187",
@@ -3537,10 +4507,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Ali hat eine gute Aussprache.",
-        "english": ""
-      }
+      "phonetics": "OWS-shprah-khuh",
+      "examples": [
+        {
+          "german": "Ali hat eine gute Aussprache.",
+          "english": "Ali has good pronunciation."
+        }
+      ]
     },
     {
       "id": "de-a-188",
@@ -3560,10 +4533,17 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Im Schaufenster sind Winterschuhe ausgestellt. 2. Sie müssen sich einen neuen Führerschein ausstellen lassen.",
-        "english": ""
-      }
+      "phonetics": "OWS-shtel-en",
+      "examples": [
+        {
+          "german": "Im Schaufenster sind Winterschuhe ausgestellt.",
+          "english": "Winter shoes are on display in the shop window."
+        },
+        {
+          "german": "Sie müssen sich einen neuen Führerschein ausstellen lassen.",
+          "english": "You have to have a new driving licence issued."
+        }
+      ]
     },
     {
       "id": "de-a-189",
@@ -3577,10 +4557,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Wir waren mit der Lehrerin in einer Ausstellung. 2. Die Ausstellung eines neuen Passes dauert zwei Wochen.",
-        "english": ""
-      }
+      "phonetics": "OWS-shtel-oong",
+      "examples": [
+        {
+          "german": "Wir waren mit der Lehrerin in einer Ausstellung.",
+          "english": "We went to an exhibition with the teacher."
+        },
+        {
+          "german": "Die Ausstellung eines neuen Passes dauert zwei Wochen.",
+          "english": "Issuing a new passport takes two weeks."
+        }
+      ]
     },
     {
       "id": "de-a-190",
@@ -3600,10 +4587,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Such dir etwas Schönes aus! Ich lade dich ein",
-        "english": ""
-      }
+      "phonetics": "OWS-zoo-khen",
+      "examples": [
+        {
+          "german": "Such dir etwas Schönes aus! Ich lade dich ein.",
+          "english": "Pick out something nice! It's my treat."
+        }
+      ]
     },
     {
       "id": "de-a-191",
@@ -3623,10 +4613,13 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "Für die Aufgabe können Sie unter drei Themen auswählen.",
-        "english": ""
-      }
+      "phonetics": "OWS-vay-len",
+      "examples": [
+        {
+          "german": "Für die Aufgabe können Sie unter drei Themen auswählen.",
+          "english": "For the task you can choose from three topics."
+        }
+      ]
     },
     {
       "id": "de-a-192",
@@ -3640,10 +4633,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Darf ich mal Ihren Ausweis sehen?",
-        "english": ""
-      }
+      "phonetics": "OWS-vice",
+      "examples": [
+        {
+          "german": "Darf ich mal Ihren Ausweis sehen?",
+          "english": "May I see your ID card?"
+        }
+      ]
     },
     {
       "id": "de-a-193",
@@ -3663,10 +4659,21 @@
         "verb",
         "separable"
       ],
-      "example1": {
-        "german": "1. Willst du den Mantel nicht ausziehen? 2. Der Arzt möchte Sie untersuchen. Bitte ziehen Sie sich aus. 3. Müllers sind schon vor vier Wochen ausgezogen.",
-        "english": ""
-      }
+      "phonetics": "OWS-tsee-en",
+      "examples": [
+        {
+          "german": "Willst du den Mantel nicht ausziehen?",
+          "english": "Don't you want to take off your coat?"
+        },
+        {
+          "german": "Der Arzt möchte Sie untersuchen. Bitte ziehen Sie sich aus.",
+          "english": "The doctor wants to examine you. Please undress."
+        },
+        {
+          "german": "Müllers sind schon vor vier Wochen ausgezogen.",
+          "english": "The Müllers moved out four weeks ago."
+        }
+      ]
     },
     {
       "id": "de-a-194",
@@ -3680,10 +4687,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Der Meister kümmert sich um die Auszubildenden.",
-        "english": ""
-      }
+      "phonetics": "OWS-tsoo-bil-den-duh",
+      "examples": [
+        {
+          "german": "Der Meister kümmert sich um die Auszubildenden.",
+          "english": "The master craftsman looks after the trainees."
+        }
+      ]
     },
     {
       "id": "de-a-195",
@@ -3697,10 +4707,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Mario fährt mit dem Auto zur Arbeit.",
-        "english": ""
-      }
+      "phonetics": "OW-toh",
+      "examples": [
+        {
+          "german": "Mario fährt mit dem Auto zur Arbeit.",
+          "english": "Mario drives to work by car."
+        }
+      ]
     },
     {
       "id": "de-a-196",
@@ -3714,10 +4727,13 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "Das Dorf liegt direkt an der Autobahn.",
-        "english": ""
-      }
+      "phonetics": "OW-toh-bahn",
+      "examples": [
+        {
+          "german": "Das Dorf liegt direkt an der Autobahn.",
+          "english": "The village is right next to the motorway."
+        }
+      ]
     },
     {
       "id": "de-a-197",
@@ -3731,10 +4747,17 @@
         "letter-a",
         "noun"
       ],
-      "example1": {
-        "german": "1. Zigaretten bekommst du am Automaten. 2. Der Fahrkartenautomat ist auf dem Bahnsteig.",
-        "english": ""
-      }
+      "phonetics": "ow-toh-MAHT",
+      "examples": [
+        {
+          "german": "Zigaretten bekommst du am Automaten.",
+          "english": "You can get cigarettes from the vending machine."
+        },
+        {
+          "german": "Der Fahrkartenautomat ist auf dem Bahnsteig.",
+          "english": "The ticket machine is on the platform."
+        }
+      ]
     },
     {
       "id": "de-a-198",
@@ -3748,14 +4771,21 @@
         "letter-a",
         "adjective"
       ],
-      "example1": {
-        "german": "1. Die Tür schließt automatisch. 2. Ihre Lohnsteuerkarte bekommen Sie automatisch zugeschickt.",
-        "english": ""
-      }
+      "phonetics": "ow-toh-MAH-tish",
+      "examples": [
+        {
+          "german": "Die Tür schließt automatisch.",
+          "english": "The door closes automatically."
+        },
+        {
+          "german": "Ihre Lohnsteuerkarte bekommen Sie automatisch zugeschickt.",
+          "english": "Your income tax card will be sent to you automatically."
+        }
+      ]
     }
   ],
   "usageNotes": [
-    "Verbs show the DTZ conjugation: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
-    "Example sentences come from the official DTZ Wortliste."
+    "Verb cards show the DTZ conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Example sentences are from the official DTZ Wortliste, with English translations."
   ]
 }

@@ -103,7 +103,7 @@ export function FlashcardCard({
   const leftScale = useTransform(x, [-100, -40], [1.05, 0.85]);
   const rightScale = useTransform(x, [40, 100], [0.85, 1.05]);
 
-  const examples = (item.examples ?? []).slice(0, 2);
+  const examples = (item.examples ?? []).slice(0, 3);
   const displayWord = buildDisplayWord(item.word, item.article);
   const genderArticle = resolveArticle(item);
 
@@ -225,6 +225,40 @@ export function FlashcardCard({
                   /{item.pronunciation}/
                 </p>
               )}
+
+              {/* Verb tenses / noun plural — shown on the front with the word */}
+              {showFormsBlock && (
+                <div className="w-full max-w-[16rem] rounded-xl border border-slate-200 bg-slate-50/80 px-3 py-2 dark:border-slate-700 dark:bg-slate-800/60">
+                  {hasVerbForms ? (
+                    <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-0.5 text-left">
+                      {verbForms?.present && (
+                        <>
+                          <dt className="text-[8px] font-black uppercase tracking-[0.14em] text-indigo-500/80 self-center dark:text-indigo-300/80">Präsens</dt>
+                          <dd className="text-[13px] font-bold text-slate-800 dark:text-slate-100">{verbForms.present}</dd>
+                        </>
+                      )}
+                      {verbForms?.preterite && (
+                        <>
+                          <dt className="text-[8px] font-black uppercase tracking-[0.14em] text-indigo-500/80 self-center dark:text-indigo-300/80">Präteritum</dt>
+                          <dd className="text-[13px] font-bold text-slate-800 dark:text-slate-100">{verbForms.preterite}</dd>
+                        </>
+                      )}
+                      {verbForms?.perfect && (
+                        <>
+                          <dt className="text-[8px] font-black uppercase tracking-[0.14em] text-indigo-500/80 self-center dark:text-indigo-300/80">Perfekt</dt>
+                          <dd className="text-[13px] font-bold text-slate-800 dark:text-slate-100">{verbForms.perfect}</dd>
+                        </>
+                      )}
+                    </dl>
+                  ) : (
+                    <div className="flex items-baseline justify-center gap-2">
+                      <span className="text-[8px] font-black uppercase tracking-[0.14em] text-indigo-500/80 dark:text-indigo-300/80">Plural</span>
+                      <span className="text-[13px] font-bold text-slate-800 dark:text-slate-100">{pluralForm}</span>
+                    </div>
+                  )}
+                </div>
+              )}
+
               {item.theme && (
                 <span className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-[9px] font-black uppercase tracking-[0.18em] text-emerald-700 dark:border-emerald-900/50 dark:bg-emerald-950/30 dark:text-emerald-300">
                   {item.theme}
@@ -293,39 +327,6 @@ export function FlashcardCard({
                 <Star size={17} fill={item.isStarred ? 'currentColor' : 'none'} />
               </button>
             </div>
-
-            {/* ── Forms: verb tenses / noun plural ── */}
-            {showFormsBlock && (
-              <div className="mx-5 mt-4 shrink-0 rounded-2xl border border-white/15 bg-white/10 px-3.5 py-2.5 backdrop-blur-sm">
-                {hasVerbForms ? (
-                  <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1">
-                    {verbForms?.present && (
-                      <>
-                        <dt className="text-[9px] font-black uppercase tracking-[0.16em] text-indigo-200/70 self-center">Präsens</dt>
-                        <dd className="text-sm font-bold text-white">{verbForms.present}</dd>
-                      </>
-                    )}
-                    {verbForms?.preterite && (
-                      <>
-                        <dt className="text-[9px] font-black uppercase tracking-[0.16em] text-indigo-200/70 self-center">Präteritum</dt>
-                        <dd className="text-sm font-bold text-white">{verbForms.preterite}</dd>
-                      </>
-                    )}
-                    {verbForms?.perfect && (
-                      <>
-                        <dt className="text-[9px] font-black uppercase tracking-[0.16em] text-indigo-200/70 self-center">Perfekt</dt>
-                        <dd className="text-sm font-bold text-white">{verbForms.perfect}</dd>
-                      </>
-                    )}
-                  </dl>
-                ) : (
-                  <div className="flex items-baseline gap-2">
-                    <span className="text-[9px] font-black uppercase tracking-[0.16em] text-indigo-200/70">Plural</span>
-                    <span className="text-sm font-bold text-white">{pluralForm}</span>
-                  </div>
-                )}
-              </div>
-            )}
 
             {/* Divider */}
             <div className="mx-5 mt-4 shrink-0 border-t border-white/15" />

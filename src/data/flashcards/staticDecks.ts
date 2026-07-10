@@ -20,6 +20,7 @@ interface RawCard {
   forms?: { present?: string; preterite?: string; perfect?: string };
   example1?: { german: string; english: string };
   example2?: { german: string; english: string };
+  examples?: Array<{ german: string; english: string }>;
   tags?: string[];
 }
 
@@ -99,8 +100,14 @@ function toStaticFlashcard(
   chapterId: string,
 ): StaticFlashcard {
   const examples: StaticFlashcard['examples'] = [];
-  if (raw.example1?.german) examples.push({ de: raw.example1.german, en: raw.example1.english });
-  if (raw.example2?.german) examples.push({ de: raw.example2.german, en: raw.example2.english });
+  if (raw.examples?.length) {
+    for (const ex of raw.examples) {
+      if (ex?.german) examples.push({ de: ex.german, en: ex.english ?? '' });
+    }
+  } else {
+    if (raw.example1?.german) examples.push({ de: raw.example1.german, en: raw.example1.english });
+    if (raw.example2?.german) examples.push({ de: raw.example2.german, en: raw.example2.english });
+  }
 
   return {
     id:           raw.id,
