@@ -1,0 +1,2653 @@
+{
+  "topicId": "german-words-h",
+  "topicTitle": "German Words: H",
+  "theme": "German Words: H",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with H — the DTZ word list plus common everyday H-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-h-001",
+      "german": "Haar",
+      "english": "hair",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Haare",
+      "phonetics": "har",
+      "examples": [
+        {
+          "german": "Meine Freundin hat langes schwarzes Haar.",
+          "english": "My friend has long black hair."
+        },
+        {
+          "german": "Die Haare unseres Hundes liegen überall in der Wohnung.",
+          "english": "Our dog's hairs are all over the flat."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-002",
+      "german": "haben",
+      "english": "to have",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hat",
+        "preterite": "hatte",
+        "perfect": "hat gehabt"
+      },
+      "phonetics": "HAH-ben",
+      "examples": [
+        {
+          "german": "Wir haben Hunger.",
+          "english": "We're hungry."
+        },
+        {
+          "german": "Heute habe ich keine Zeit.",
+          "english": "I don't have time today."
+        },
+        {
+          "german": "Wir haben ein neues Auto.",
+          "english": "We have a new car."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-h-003",
+      "german": "Hackfleisch",
+      "english": "minced meat, ground meat",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "HAK-flaish",
+      "examples": [
+        {
+          "german": "Kauf bitte 500 g Hackfleisch.",
+          "english": "Please buy 500 g of minced meat."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-004",
+      "german": "Hafen",
+      "english": "harbour, port",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Häfen",
+      "phonetics": "HAH-fen",
+      "examples": [
+        {
+          "german": "Wenn du in Hamburg bist, musst du dir unbedingt den Hafen ansehen.",
+          "english": "When you're in Hamburg, you absolutely have to see the harbour."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-005",
+      "german": "Hähnchen",
+      "english": "(roast) chicken",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Hähnchen",
+      "phonetics": "HEHN-khen",
+      "examples": [
+        {
+          "german": "Ich hätte gern ein halbes Hähnchen mit Pommes frites, bitte.",
+          "english": "I'd like half a chicken with fries, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-006",
+      "german": "halb",
+      "english": "half",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "halp",
+      "examples": [
+        {
+          "german": "Treffen wir uns um halb neun?",
+          "english": "Shall we meet at half past eight?"
+        },
+        {
+          "german": "Bei dieser Firma habe ich ein halbes Jahr gearbeitet.",
+          "english": "I worked at this company for half a year."
+        },
+        {
+          "german": "Ich gebe Ihnen die Tomaten zum halben Preis.",
+          "english": "I'll give you the tomatoes at half price."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-h-007",
+      "german": "Halbpension",
+      "english": "half board",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "HALP-pahng-zyohn",
+      "examples": [
+        {
+          "german": "Wir möchten ein Zimmer mit Halbpension.",
+          "english": "We'd like a room with half board."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-008",
+      "german": "halbtags",
+      "english": "part-time (half day)",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "HALP-tahks",
+      "examples": [
+        {
+          "german": "Ich habe ein kleines Kind und kann nicht acht Stunden am Tag arbeiten. Deshalb möchte ich halbtags arbeiten.",
+          "english": "I have a small child and can't work eight hours a day. That's why I'd like to work part-time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-h-009",
+      "german": "Hälfte",
+      "english": "half",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Hälften",
+      "phonetics": "HELF-te",
+      "examples": [
+        {
+          "german": "Bitte teilt euch die Schokolade. Jeder bekommt die Hälfte.",
+          "english": "Please share the chocolate. Each of you gets half."
+        },
+        {
+          "german": "Die Hälfte vom Urlaub ist schon vorbei.",
+          "english": "Half the holiday is already over."
+        },
+        {
+          "german": "Was hat der Mann gesagt? Ich habe nur die Hälfte verstanden.",
+          "english": "What did the man say? I only understood half."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-010",
+      "german": "Halle",
+      "english": "hall",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Hallen",
+      "phonetics": "HA-le",
+      "examples": [
+        {
+          "german": "Die Stadt baut eine neue Sporthalle.",
+          "english": "The city is building a new sports hall."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-011",
+      "german": "hallo",
+      "english": "hello",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "HA-loh",
+      "examples": [
+        {
+          "german": "Hallo? Ist dort Schulz? – Nein, hier ist Meier.",
+          "english": "Hello? Is that the Schulz household? – No, this is Meier."
+        },
+        {
+          "german": "Hallo Inge! Wie geht’s?",
+          "english": "Hi Inge! How are you?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h"
+      ]
+    },
+    {
+      "id": "de-h-012",
+      "german": "Hals",
+      "english": "neck; throat",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Hälse",
+      "phonetics": "hals",
+      "examples": [
+        {
+          "german": "Mir tut der Hals weh.",
+          "english": "My throat hurts."
+        },
+        {
+          "german": "Ich habe seit gestern Halsschmerzen.",
+          "english": "I've had a sore throat since yesterday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-013",
+      "german": "halt",
+      "english": "stop; just (particle)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "halt",
+      "examples": [
+        {
+          "german": "Halt! Stehen bleiben!",
+          "english": "Stop! Stay where you are!"
+        },
+        {
+          "german": "Es gibt leider keine Karten mehr. – Schade. Da kann man nichts machen. Das ist halt so.",
+          "english": "Unfortunately there are no tickets left. – Shame. Nothing to be done. That's just how it is."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h"
+      ]
+    },
+    {
+      "id": "de-h-014",
+      "german": "halten",
+      "english": "to hold; to stop; to keep",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hält",
+        "preterite": "hielt",
+        "perfect": "hat gehalten"
+      },
+      "phonetics": "HAL-ten",
+      "examples": [
+        {
+          "german": "Kannst du mal kurz meine Handtasche halten?",
+          "english": "Can you hold my handbag for a moment?"
+        },
+        {
+          "german": "Entschuldigung, hält dieser Zug auch in Darmstadt?",
+          "english": "Excuse me, does this train also stop in Darmstadt?"
+        },
+        {
+          "german": "Halten Sie bitte im Keller die Fenster geschlossen.",
+          "english": "Please keep the windows closed in the cellar."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-h-015",
+      "german": "Halt",
+      "english": "stop",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "halt",
+      "examples": [
+        {
+          "german": "Nächster Halt ist am Südbahnhof. Umsteigen zur Straßenbahn.",
+          "english": "The next stop is at Südbahnhof. Change for the tram."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-016",
+      "german": "Haltestelle",
+      "english": "(bus/tram) stop",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Haltestellen",
+      "phonetics": "HAL-te-shte-le",
+      "examples": [
+        {
+          "german": "An der nächsten Haltestelle müssen wir aussteigen.",
+          "english": "We have to get off at the next stop."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-017",
+      "german": "Hammer",
+      "english": "hammer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Hämmer",
+      "phonetics": "HA-mer",
+      "examples": [
+        {
+          "german": "Ich möchte ein Bild aufhängen. Hast du einen Hammer für mich?",
+          "english": "I want to hang up a picture. Do you have a hammer for me?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-018",
+      "german": "Hand",
+      "english": "hand",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Hände",
+      "phonetics": "hant",
+      "examples": [
+        {
+          "german": "Wasch dir bitte die Hände vor dem Essen.",
+          "english": "Please wash your hands before eating."
+        },
+        {
+          "german": "Gib mir bitte deine Hand. Wir gehen jetzt über die Straße.",
+          "english": "Give me your hand. We're crossing the street now."
+        },
+        {
+          "german": "Ich kann Ihnen nicht die Hand geben. Ich spüle gerade das Geschirr.",
+          "english": "I can't shake your hand. I'm doing the dishes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-019",
+      "german": "Handtuch",
+      "english": "towel",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Handtücher",
+      "phonetics": "HANT-tookh",
+      "examples": [
+        {
+          "german": "Gibst du mir ein frisches Handtuch?",
+          "english": "Can you give me a fresh towel?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-020",
+      "german": "handeln",
+      "english": "to trade; to act; (sich um) to be about",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "handelt",
+        "preterite": "handelte",
+        "perfect": "hat gehandelt"
+      },
+      "phonetics": "HAN-deln",
+      "examples": [
+        {
+          "german": "Mein Onkel hat ein kleines Geschäft. Er handelt mit Obst und Gemüse.",
+          "english": "My uncle has a small shop. He trades in fruit and vegetables."
+        },
+        {
+          "german": "Kann ich Sie bitte mal sprechen? – Worum handelt es sich denn?",
+          "english": "Can I speak to you? – What is it about?"
+        },
+        {
+          "german": "Auf diesem Markt kannst du handeln und bekommst die Sachen billiger.",
+          "english": "At this market you can haggle and get things cheaper."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-h-021",
+      "german": "Handel",
+      "english": "trade, commerce",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "HAN-del",
+      "examples": [
+        {
+          "german": "Der Handel mit Computern ist ein gutes Geschäft.",
+          "english": "Trading in computers is good business."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-022",
+      "german": "Händler",
+      "english": "dealer, trader",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Händler",
+      "phonetics": "HEND-ler",
+      "examples": [
+        {
+          "german": "Mein Onkel ist Gemüsehändler.",
+          "english": "My uncle is a greengrocer."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-023",
+      "german": "Handwerker",
+      "english": "tradesman, craftsman",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Handwerker",
+      "phonetics": "HANT-ver-ker",
+      "examples": [
+        {
+          "german": "Morgen sind bei uns die Handwerker. Wir bekommen eine neue Badewanne.",
+          "english": "The workmen are coming tomorrow. We're getting a new bathtub."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-024",
+      "german": "Handy",
+      "english": "mobile phone",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Handys",
+      "phonetics": "HEN-di",
+      "examples": [
+        {
+          "german": "Ich habe kein Festnetztelefon, aber ein Handy.",
+          "english": "I don't have a landline, but I have a mobile."
+        },
+        {
+          "german": "Soll ich Ihnen meine Handynummer geben?",
+          "english": "Shall I give you my mobile number?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-025",
+      "german": "hängen",
+      "english": "to hang",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hängt",
+        "preterite": "hing",
+        "perfect": "hat gehängt"
+      },
+      "phonetics": "HENG-en",
+      "examples": [
+        {
+          "german": "Das Bild hängt schief.",
+          "english": "The picture is hanging crooked."
+        },
+        {
+          "german": "Hast du den Anzug wieder in den Schrank gehängt?",
+          "english": "Have you hung the suit back in the wardrobe?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-h-026",
+      "german": "hart",
+      "english": "hard, tough",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "hart",
+      "examples": [
+        {
+          "german": "Das Bett im Hotel war mir zu hart.",
+          "english": "The bed in the hotel was too hard for me."
+        },
+        {
+          "german": "Die Brötchen sind ja ganz hart.",
+          "english": "The rolls are quite hard."
+        },
+        {
+          "german": "Ich habe eine harte Woche vor mir. Ich muss jeden Tag Überstunden machen.",
+          "english": "I have a hard week ahead of me. I have to work overtime every day."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-h-027",
+      "german": "hässlich",
+      "english": "ugly",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "HES-likh",
+      "examples": [
+        {
+          "german": "Das ist aber eine hässliche Lampe!",
+          "english": "What an ugly lamp!"
+        },
+        {
+          "german": "Dieses Kleid finde ich hässlich.",
+          "english": "I think this dress is ugly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-h-028",
+      "german": "häufig",
+      "english": "frequent(ly), often",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "HOY-fikh",
+      "examples": [
+        {
+          "german": "Haben Sie häufig Kopfschmerzen? Dann sollten Sie nicht so lange am Computer sitzen.",
+          "english": "Do you often have headaches? Then you shouldn't sit at the computer so long."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-h-029",
+      "german": "Haupt-",
+      "english": "main- (prefix)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "howpt",
+      "examples": [
+        {
+          "german": "z. B. die Hauptstraße, der Hauptbahnhof",
+          "english": "e.g. the main street, the main station"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h"
+      ]
+    },
+    {
+      "id": "de-h-030",
+      "german": "Hauptstadt",
+      "english": "capital (city)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Hauptstädte",
+      "phonetics": "HOWPT-shtat",
+      "examples": [
+        {
+          "german": "Berlin ist die Hauptstadt von Deutschland.",
+          "english": "Berlin is the capital of Germany."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-031",
+      "german": "Hauptbahnhof",
+      "english": "main station",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Hauptbahnhöfe",
+      "phonetics": "HOWPT-bahn-hohf",
+      "examples": [
+        {
+          "german": "Treffen wir uns am Hauptbahnhof?",
+          "english": "Shall we meet at the main station?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-032",
+      "german": "Haus",
+      "english": "house",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Häuser",
+      "phonetics": "hows",
+      "examples": [
+        {
+          "german": "Wir haben ein Haus gemietet.",
+          "english": "We've rented a house."
+        },
+        {
+          "german": "Ich komme gerade von zu Hause.",
+          "english": "I'm just coming from home."
+        },
+        {
+          "german": "Ich muss jetzt nach Hause.",
+          "english": "I have to go home now."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-033",
+      "german": "Hausaufgabe",
+      "english": "homework",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Hausaufgaben",
+      "phonetics": "HOWS-owf-gah-be",
+      "examples": [
+        {
+          "german": "Kannst du mir bei den Hausaufgaben helfen?",
+          "english": "Can you help me with my homework?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-034",
+      "german": "Hausfrau",
+      "english": "housewife",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Hausfrauen",
+      "phonetics": "HOWS-frow",
+      "examples": [
+        {
+          "german": "Meine Frau ist Hausfrau und kümmert sich um die Kinder.",
+          "english": "My wife is a housewife and looks after the children."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-035",
+      "german": "Hausmann",
+      "english": "househusband",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Hausmänner",
+      "phonetics": "HOWS-man",
+      "examples": [
+        {
+          "german": "Mein Mann ist Hausmann und kümmert sich um die Kinder.",
+          "english": "My husband is a househusband and looks after the children."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-036",
+      "german": "Haushalt",
+      "english": "household",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Haushalte",
+      "phonetics": "HOWS-halt",
+      "examples": [
+        {
+          "german": "Ich kümmere mich um den Haushalt, d. h. ich putze, wasche, koche etc.",
+          "english": "I take care of the household, i.e. I clean, wash, cook, etc."
+        },
+        {
+          "german": "Wir rechnen die Nebenkosten pro Haushalt ab.",
+          "english": "We settle the utilities per household."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-037",
+      "german": "Hausmeister",
+      "english": "caretaker, janitor",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Hausmeister",
+      "phonetics": "HOWS-mais-ter",
+      "examples": [
+        {
+          "german": "Sie haben kein Warmwasser? Am besten, Sie rufen den Hausmeister an.",
+          "english": "You have no hot water? Best to call the caretaker."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-038",
+      "german": "Haut",
+      "english": "skin",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "howt",
+      "examples": [
+        {
+          "german": "Haben Sie eine Creme für trockene Haut?",
+          "english": "Do you have a cream for dry skin?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-039",
+      "german": "heben",
+      "english": "to lift, to raise",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hebt",
+        "preterite": "hob",
+        "perfect": "hat gehoben"
+      },
+      "phonetics": "HAY-ben",
+      "examples": [
+        {
+          "german": "Kannst du mir helfen? Das Paket kann ich nicht heben.",
+          "english": "Can you help me? I can't lift the parcel."
+        },
+        {
+          "german": "Wenn Sie für diesen Vorschlag sind, heben Sie bitte die Hand!",
+          "english": "If you're in favour of this proposal, please raise your hand!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-h-040",
+      "german": "Heft",
+      "english": "exercise book, notebook",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Hefte",
+      "phonetics": "heft",
+      "examples": [
+        {
+          "german": "Ich hätte gern ein Schreibheft.",
+          "english": "I'd like a writing pad."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-041",
+      "german": "Heim",
+      "english": "home, care home",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Heime",
+      "phonetics": "haim",
+      "examples": [
+        {
+          "german": "z. B. das Kinderheim, das Seniorenheim",
+          "english": "e.g. children's home, retirement home"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-042",
+      "german": "Heimat",
+      "english": "home, homeland",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "HAI-mat",
+      "examples": [
+        {
+          "german": "Ich lebe jetzt hier in Deutschland. Das ist meine neue Heimat.",
+          "english": "I now live here in Germany. This is my new home."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-043",
+      "german": "heimlich",
+      "english": "secret(ly)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "HAIM-likh",
+      "examples": [
+        {
+          "german": "Gestern habe ich gehört, dass mein Sohn heimlich raucht.",
+          "english": "Yesterday I heard that my son smokes secretly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-h-044",
+      "german": "Heimweh",
+      "english": "homesickness",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "HAIM-vay",
+      "examples": [
+        {
+          "german": "Ich habe oft Heimweh nach meiner Familie.",
+          "english": "I'm often homesick for my family."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-045",
+      "german": "heiraten",
+      "english": "to marry",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "heiratet",
+        "preterite": "heiratete",
+        "perfect": "hat geheiratet"
+      },
+      "phonetics": "HAI-rah-ten",
+      "examples": [
+        {
+          "german": "Meine Cousine heiratet nächsten Monat in Italien.",
+          "english": "My cousin is getting married next month in Italy."
+        },
+        {
+          "german": "Wir haben 1980 geheiratet.",
+          "english": "We got married in 1980."
+        },
+        {
+          "german": "Meine Schwester heiratet einen Japaner.",
+          "english": "My sister is marrying a Japanese man."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-h-046",
+      "german": "heiß",
+      "english": "hot",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "hais",
+      "examples": [
+        {
+          "german": "Für die Jahreszeit ist es zu heiß.",
+          "english": "It's too hot for the time of year."
+        },
+        {
+          "german": "Ich mache dir einen heißen Tee.",
+          "english": "I'll make you a hot tea."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-h-047",
+      "german": "heizen",
+      "english": "to heat",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "heizt",
+        "preterite": "heizte",
+        "perfect": "hat geheizt"
+      },
+      "phonetics": "HAI-tsen",
+      "examples": [
+        {
+          "german": "Wir heizen mit Öl.",
+          "english": "We heat with oil."
+        },
+        {
+          "german": "Ziehen Sie sich warm an. In der Halle ist nicht geheizt.",
+          "english": "Dress warmly. The hall isn't heated."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-h-048",
+      "german": "Heizung",
+      "english": "heating",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Heizungen",
+      "phonetics": "HAI-tsoong",
+      "examples": [
+        {
+          "german": "Es ist kalt. Ist die Heizung kaputt?",
+          "english": "It's cold. Is the heating broken?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-049",
+      "german": "helfen",
+      "english": "to help",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hilft",
+        "preterite": "half",
+        "perfect": "hat geholfen"
+      },
+      "phonetics": "HEL-fen",
+      "examples": [
+        {
+          "german": "Kannst du mir helfen? Ich muss nächsten Monat umziehen.",
+          "english": "Can you help me? I have to move next month."
+        },
+        {
+          "german": "Die Tabletten haben mir gut geholfen.",
+          "english": "The tablets helped me a lot."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-h-050",
+      "german": "hell",
+      "english": "bright, light",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "hel",
+      "examples": [
+        {
+          "german": "Im Sommer wird es um 5 Uhr schon hell.",
+          "english": "In summer it gets light at 5 o'clock already."
+        },
+        {
+          "german": "Mein Zimmer ist schön hell.",
+          "english": "My room is nice and bright."
+        },
+        {
+          "german": "Ich habe mir einen hellblauen Pullover gekauft.",
+          "english": "I bought a light-blue pullover."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-h-051",
+      "german": "Hemd",
+      "english": "shirt",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Hemden",
+      "phonetics": "hemt",
+      "examples": [
+        {
+          "german": "Nikos trägt heute ein weißes Hemd.",
+          "english": "Nikos is wearing a white shirt today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-052",
+      "german": "her",
+      "english": "here; ago",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "her",
+      "examples": [
+        {
+          "german": "Wir haben uns lange nicht gesehen. – Ja, das ist wirklich lange her.",
+          "english": "We haven't seen each other for a long time. – Yes, it really has been a long time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-h-053",
+      "german": "herausfinden",
+      "english": "to find out",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "findet heraus",
+        "preterite": "fand heraus",
+        "perfect": "hat herausgefunden"
+      },
+      "phonetics": "he-ROWS-fin-den",
+      "examples": [
+        {
+          "german": "Hast du schon herausgefunden, wann und wo man sich für den Kurs anmelden muss?",
+          "english": "Have you already found out when and where you have to sign up for the course?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-h-054",
+      "german": "Herd",
+      "english": "stove, cooker",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Herde",
+      "phonetics": "hert",
+      "examples": [
+        {
+          "german": "In der neuen Küche fehlt noch der Herd.",
+          "english": "The stove is still missing in the new kitchen."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-055",
+      "german": "herein",
+      "english": "in; come in!",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "he-RAIN",
+      "examples": [
+        {
+          "german": "Herein! Kommt doch rein!",
+          "english": "Come in! Do come in!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h"
+      ]
+    },
+    {
+      "id": "de-h-056",
+      "german": "Herkunft",
+      "english": "origin, background",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "HER-koonft",
+      "examples": [
+        {
+          "german": "Viele Leute fragen mich nach meiner Herkunft.",
+          "english": "Many people ask me about my background."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-057",
+      "german": "Herkunftsland",
+      "english": "country of origin",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Herkunftsländer",
+      "phonetics": "HER-koonfts-lant",
+      "examples": [
+        {
+          "german": "Tragen Sie bitte hier Ihr Herkunftsland ein.",
+          "english": "Please enter your country of origin here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-058",
+      "german": "Herr",
+      "english": "gentleman; Mr",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Herren",
+      "phonetics": "her",
+      "examples": [
+        {
+          "german": "Da ist ein Herr, der möchte Sie sprechen.",
+          "english": "There's a gentleman who'd like to speak to you."
+        },
+        {
+          "german": "Guten Tag, Herr Müller!",
+          "english": "Good day, Mr Müller!"
+        },
+        {
+          "german": "Sehr geehrte Damen und Herrn!",
+          "english": "Dear Sir or Madam!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-059",
+      "german": "herstellen",
+      "english": "to produce, to manufacture",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stellt her",
+        "preterite": "stellte her",
+        "perfect": "hat hergestellt"
+      },
+      "phonetics": "HER-shte-len",
+      "examples": [
+        {
+          "german": "In unserer Firma stellen wir Schokolade her.",
+          "english": "In our company we produce chocolate."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-h-060",
+      "german": "Hersteller",
+      "english": "manufacturer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Hersteller",
+      "phonetics": "HER-shte-ler",
+      "examples": [
+        {
+          "german": "Ihr Handy ist kaputt? Wir schicken es an den Hersteller zurück und lassen es reparieren.",
+          "english": "Your mobile is broken? We'll send it back to the manufacturer and have it repaired."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-061",
+      "german": "herunterladen",
+      "english": "to download",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lädt herunter",
+        "preterite": "lud herunter",
+        "perfect": "hat heruntergeladen"
+      },
+      "phonetics": "he-ROON-ter-lah-den",
+      "examples": [
+        {
+          "german": "Ich habe mir Musik aus dem Internet heruntergeladen.",
+          "english": "I downloaded music from the internet."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-h-062",
+      "german": "herunterfahren",
+      "english": "to shut down (a computer)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fährt herunter",
+        "preterite": "fuhr herunter",
+        "perfect": "hat heruntergefahren"
+      },
+      "phonetics": "he-ROON-ter-fah-ren",
+      "examples": [
+        {
+          "german": "Zum Schluss musst du den Computer herunterfahren.",
+          "english": "At the end you have to shut down the computer."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-h-063",
+      "german": "Herz",
+      "english": "heart",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Herzen",
+      "phonetics": "herts",
+      "examples": [
+        {
+          "german": "Ich bin ganz nervös. Mir klopft das Herz.",
+          "english": "I'm quite nervous. My heart is pounding."
+        },
+        {
+          "german": "Wir müssen Ihr Herz untersuchen.",
+          "english": "We have to examine your heart."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-064",
+      "german": "hier",
+      "english": "here",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "heer",
+      "examples": [
+        {
+          "german": "Hier wohne ich.",
+          "english": "I live here."
+        },
+        {
+          "german": "Von hier hat man eine herrliche Aussicht.",
+          "english": "From here you have a wonderful view."
+        },
+        {
+          "german": "Hier sind die Schlüssel für meine Wohnung. Kannst Du meine Blumen gießen?",
+          "english": "Here are the keys to my flat. Can you water my plants?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-h-065",
+      "german": "hierher",
+      "english": "(to) here",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "HEER-her",
+      "examples": [
+        {
+          "german": "Ich komme oft hierher. In diesem Café gibt es guten Kuchen.",
+          "english": "I often come here. This café has good cake."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-h-066",
+      "german": "Hilfe",
+      "english": "help",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "HIL-fe",
+      "examples": [
+        {
+          "german": "Vielen Dank für Ihre Hilfe.",
+          "english": "Thank you very much for your help."
+        },
+        {
+          "german": "Haben Sie einen Kurs für Erste Hilfe gemacht? Das müssen Sie, wenn Sie den Führerschein machen wollen.",
+          "english": "Have you done a first-aid course? You have to if you want to get your driving licence."
+        },
+        {
+          "german": "Hilfe! Jemand hat mir die Handtasche gestohlen. Bitte helfen Sie mir!",
+          "english": "Help! Someone has stolen my handbag. Please help me!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-067",
+      "german": "Himmel",
+      "english": "sky; heaven",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "HI-mel",
+      "examples": [
+        {
+          "german": "Wir hatten im Urlaub so tolles Wetter. Immer Sonne und blauer Himmel.",
+          "english": "We had such great weather on holiday. Always sun and blue sky."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-068",
+      "german": "hinten",
+      "english": "at the back, behind",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "HIN-ten",
+      "examples": [
+        {
+          "german": "Wo möchtest du sitzen? Hinten oder vorne?",
+          "english": "Where would you like to sit? At the back or the front?"
+        },
+        {
+          "german": "Bitte hinten aussteigen!",
+          "english": "Please get off at the back!"
+        },
+        {
+          "german": "Der Eingang ist hinten.",
+          "english": "The entrance is at the back."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-h-069",
+      "german": "hinter",
+      "english": "behind",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "HIN-ter",
+      "examples": [
+        {
+          "german": "Hinter dem Haus haben wir einen Garten.",
+          "english": "We have a garden behind the house."
+        },
+        {
+          "german": "Fahren Sie Ihren Wagen bitte hinter das Haus.",
+          "english": "Please drive your car behind the house."
+        },
+        {
+          "german": "Auf den hinteren Plätzen kann man nicht viel sehen.",
+          "english": "In the back seats you can't see very much."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-h-070",
+      "german": "hinterher",
+      "english": "afterwards",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "hin-ter-HER",
+      "examples": [
+        {
+          "german": "Vor der Prüfung habe ich so viel gelernt. Hinterher habe ich vieles wieder vergessen.",
+          "english": "Before the exam I studied so much. Afterwards I forgot a lot of it again."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-h-071",
+      "german": "hinterlassen",
+      "english": "to leave (behind)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hinterlässt",
+        "preterite": "hinterließ",
+        "perfect": "hat hinterlassen"
+      },
+      "phonetics": "hin-ter-LA-sen",
+      "examples": [
+        {
+          "german": "Möchten Sie eine Nachricht hinterlassen?",
+          "english": "Would you like to leave a message?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-h-072",
+      "german": "hinweisen",
+      "english": "to point out",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "weist hin",
+        "preterite": "wies hin",
+        "perfect": "hat hingewiesen"
+      },
+      "phonetics": "HIN-vai-zen",
+      "examples": [
+        {
+          "german": "Wir möchten Sie darauf hinweisen, dass das Rauchen am Bahnsteig nicht erlaubt ist.",
+          "english": "We'd like to point out that smoking is not permitted on the platform."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-h-073",
+      "german": "historisch",
+      "english": "historical",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "his-TOH-rish",
+      "examples": [
+        {
+          "german": "Wir waren mit unserer Klasse im Historischen Museum.",
+          "english": "We went to the History Museum with our class."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-h-074",
+      "german": "Hit",
+      "english": "hit (song)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Hits",
+      "phonetics": "hit",
+      "examples": [
+        {
+          "german": "Am Samstag kommt eine Sendung mit den Hits der Woche.",
+          "english": "On Saturday there's a show with the hits of the week."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-075",
+      "german": "Hitze",
+      "english": "heat",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "HI-tse",
+      "examples": [
+        {
+          "german": "Gestern war eine schreckliche Hitze!",
+          "english": "Yesterday there was a terrible heat!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-076",
+      "german": "Hobby",
+      "english": "hobby",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Hobbys",
+      "phonetics": "HO-bi",
+      "examples": [
+        {
+          "german": "Ich habe keine Zeit mehr für meine Hobbys.",
+          "english": "I no longer have time for my hobbies."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-077",
+      "german": "Höhe",
+      "english": "height; altitude",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Höhen",
+      "phonetics": "HÖ-e",
+      "examples": [
+        {
+          "german": "Mein Tisch hat die Maße: Länge: 1,20 m, Breite: 0,60 m, Höhe: 0,80 m.",
+          "english": "My table's dimensions: length 1.20 m, width 0.60 m, height 0.80 m."
+        },
+        {
+          "german": "Wir fliegen jetzt in 6000 m Höhe.",
+          "english": "We're now flying at an altitude of 6000 m."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-078",
+      "german": "höchstens",
+      "english": "at most, at the most",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "HÖKHS-tens",
+      "examples": [
+        {
+          "german": "Ich habe wenig Zeit. Ich kann höchstens eine Viertelstunde bleiben.",
+          "english": "I have little time. I can stay at most a quarter of an hour."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-h-079",
+      "german": "Hochzeit",
+      "english": "wedding",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Hochzeiten",
+      "phonetics": "HOKH-tsait",
+      "examples": [
+        {
+          "german": "Claudia und Peter wollen ihre Hochzeit groß feiern.",
+          "english": "Claudia and Peter want to celebrate their wedding in a big way."
+        },
+        {
+          "german": "Zu dieser Hochzeit kommen mehr als fünfzig Gäste.",
+          "english": "More than fifty guests are coming to this wedding."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-080",
+      "german": "Hof",
+      "english": "yard, courtyard",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Höfe",
+      "phonetics": "hohf",
+      "examples": [
+        {
+          "german": "Die Kinder spielen am liebsten im Hof.",
+          "english": "The children like playing in the yard best."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-081",
+      "german": "Bauernhof",
+      "english": "farm",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Bauernhöfe",
+      "phonetics": "BOW-ern-hohf",
+      "examples": [
+        {
+          "german": "Meine Großeltern hatten einen Bauernhof.",
+          "english": "My grandparents had a farm."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-082",
+      "german": "hoffen",
+      "english": "to hope",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hofft",
+        "preterite": "hoffte",
+        "perfect": "hat gehofft"
+      },
+      "phonetics": "HO-fen",
+      "examples": [
+        {
+          "german": "Ich hoffe, dass ihr zu meinem Geburtstag kommen könnt.",
+          "english": "I hope you can come to my birthday."
+        },
+        {
+          "german": "Wir alle hoffen auf besseres Wetter.",
+          "english": "We all hope for better weather."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-h-083",
+      "german": "hoffentlich",
+      "english": "hopefully",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "HO-fent-likh",
+      "examples": [
+        {
+          "german": "Hoffentlich hat unser Zug keine Verspätung.",
+          "english": "Hopefully our train won't be delayed."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-h-084",
+      "german": "Hoffnung",
+      "english": "hope",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Hoffnungen",
+      "phonetics": "HOF-noong",
+      "examples": [
+        {
+          "german": "Man darf die Hoffnung nicht verlieren.",
+          "english": "You mustn't lose hope."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-085",
+      "german": "höflich",
+      "english": "polite",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "HÖF-likh",
+      "examples": [
+        {
+          "german": "Unser Nachbar ist sehr höflich. Er sagt immer als erster „Guten Tag“.",
+          "english": "Our neighbour is very polite. He always says 'Good day' first."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-h-086",
+      "german": "holen",
+      "english": "to fetch, to get",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "holt",
+        "preterite": "holte",
+        "perfect": "hat geholt"
+      },
+      "phonetics": "HOH-len",
+      "examples": [
+        {
+          "german": "Soll ich uns was zu trinken holen?",
+          "english": "Shall I get us something to drink?"
+        },
+        {
+          "german": "Warum haben Sie nicht sofort einen Arzt geholt?",
+          "english": "Why didn't you call a doctor immediately?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-h-087",
+      "german": "Holz",
+      "english": "wood",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "holts",
+      "examples": [
+        {
+          "german": "Möchten Sie ein Regal aus Holz oder aus Metall?",
+          "english": "Would you like a shelf made of wood or metal?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-088",
+      "german": "Honig",
+      "english": "honey",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "HOH-nikh",
+      "examples": [
+        {
+          "german": "Ich esse gern Brötchen mit Honig und Butter zum Frühstück.",
+          "english": "I like eating rolls with honey and butter for breakfast."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-089",
+      "german": "hören",
+      "english": "to hear; to listen to",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hört",
+        "preterite": "hörte",
+        "perfect": "hat gehört"
+      },
+      "phonetics": "HÖ-ren",
+      "examples": [
+        {
+          "german": "Ich kann nicht mehr so gut hören.",
+          "english": "I can't hear so well anymore."
+        },
+        {
+          "german": "Ich höre jeden Tag die Nachrichten.",
+          "english": "I listen to the news every day."
+        },
+        {
+          "german": "Dieses Wort habe ich noch nie gehört.",
+          "english": "I've never heard this word before."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-h-090",
+      "german": "Hose",
+      "english": "trousers, pants",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Hosen",
+      "phonetics": "HOH-ze",
+      "examples": [
+        {
+          "german": "Können Sie die Hose etwas kürzer machen?",
+          "english": "Can you make the trousers a bit shorter?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-091",
+      "german": "Hotel",
+      "english": "hotel",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Hotels",
+      "phonetics": "ho-TEL",
+      "examples": [
+        {
+          "german": "Im Urlaub sind wir in einem Hotel am Meer.",
+          "english": "On holiday we're staying in a hotel by the sea."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-092",
+      "german": "hübsch",
+      "english": "pretty",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "hüpsh",
+      "examples": [
+        {
+          "german": "Wir haben eine hübsche Wohnung gefunden.",
+          "english": "We found a pretty flat."
+        },
+        {
+          "german": "Dietmars neue Freundin ist sehr hübsch.",
+          "english": "Dietmar's new girlfriend is very pretty."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-h-093",
+      "german": "Hühnchen",
+      "english": "chicken",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Hühnchen",
+      "phonetics": "HÜN-khen",
+      "examples": [
+        {
+          "german": "Zum Mittagessen gibt es Hühnchen mit Reis.",
+          "english": "For lunch there's chicken with rice."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-094",
+      "german": "Humor",
+      "english": "humour, sense of humour",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "hu-MOR",
+      "examples": [
+        {
+          "german": "Wir mögen Paul, weil er so viel Humor hat.",
+          "english": "We like Paul because he has such a good sense of humour."
+        },
+        {
+          "german": "Den Humor des Komikers verstehe ich nicht.",
+          "english": "I don't understand the comedian's humour."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-095",
+      "german": "Hund",
+      "english": "dog",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Hunde",
+      "phonetics": "hoont",
+      "examples": [
+        {
+          "german": "Hab keine Angst. Der Hund tut dir nichts.",
+          "english": "Don't be afraid. The dog won't hurt you."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-096",
+      "german": "hupen",
+      "english": "to honk, to hoot",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hupt",
+        "preterite": "hupte",
+        "perfect": "hat gehupt"
+      },
+      "phonetics": "HOO-pen",
+      "examples": [
+        {
+          "german": "Hier ist ein Krankenhaus. Hier darfst du nicht hupen.",
+          "english": "There's a hospital here. You mustn't honk here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-h-097",
+      "german": "husten",
+      "english": "to cough",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hustet",
+        "preterite": "hustete",
+        "perfect": "hat gehustet"
+      },
+      "phonetics": "HOOS-ten",
+      "examples": [
+        {
+          "german": "Der Junge hat die ganze Nacht gehustet.",
+          "english": "The boy coughed all night."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-h-098",
+      "german": "Husten",
+      "english": "cough",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "HOOS-ten",
+      "examples": [
+        {
+          "german": "Haben Sie ein Medikament gegen Husten?",
+          "english": "Do you have a medicine for a cough?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-099",
+      "german": "Hunger",
+      "english": "hunger",
+      "phonetics": "HOONG-er",
+      "examples": [
+        {
+          "german": "Ich habe großen Hunger.",
+          "english": "I’m very hungry."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-100",
+      "german": "Herbst",
+      "english": "autumn, fall",
+      "phonetics": "herpst",
+      "examples": [
+        {
+          "german": "Im Herbst fallen die Blätter.",
+          "english": "In autumn the leaves fall."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Herbste",
+      "tags": [
+        "common",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-101",
+      "german": "Handtasche",
+      "english": "handbag",
+      "phonetics": "HANT-ta-she",
+      "examples": [
+        {
+          "german": "Meine Handtasche ist weg!",
+          "english": "My handbag is gone!"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Handtaschen",
+      "tags": [
+        "common",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-102",
+      "german": "Handschuh",
+      "english": "glove",
+      "phonetics": "HANT-shoo",
+      "examples": [
+        {
+          "german": "Im Winter trage ich Handschuhe.",
+          "english": "In winter I wear gloves."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Handschuhe",
+      "tags": [
+        "common",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-103",
+      "german": "Hut",
+      "english": "hat",
+      "phonetics": "hoot",
+      "examples": [
+        {
+          "german": "Setz deinen Hut auf, die Sonne ist stark.",
+          "english": "Put your hat on, the sun is strong."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Hüte",
+      "tags": [
+        "common",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-104",
+      "german": "Held",
+      "english": "hero",
+      "phonetics": "helt",
+      "examples": [
+        {
+          "german": "Er ist der Held des Films.",
+          "english": "He is the hero of the film."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Helden",
+      "tags": [
+        "common",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-105",
+      "german": "Hausarzt",
+      "english": "family doctor, GP",
+      "phonetics": "HOWS-artst",
+      "examples": [
+        {
+          "german": "Ich gehe zuerst zu meinem Hausarzt.",
+          "english": "I go to my GP first."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Hausärzte",
+      "tags": [
+        "common",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-106",
+      "german": "Haustier",
+      "english": "pet",
+      "phonetics": "HOWS-teer",
+      "examples": [
+        {
+          "german": "Wir haben ein Haustier, eine Katze.",
+          "english": "We have a pet, a cat."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Haustiere",
+      "tags": [
+        "common",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-107",
+      "german": "Hügel",
+      "english": "hill",
+      "phonetics": "HÜ-gel",
+      "examples": [
+        {
+          "german": "Hinter dem Dorf liegt ein kleiner Hügel.",
+          "english": "Behind the village there is a small hill."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Hügel",
+      "tags": [
+        "common",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-108",
+      "german": "Huhn",
+      "english": "chicken, hen",
+      "phonetics": "hoon",
+      "examples": [
+        {
+          "german": "Auf dem Bauernhof gibt es viele Hühner.",
+          "english": "There are many chickens on the farm."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Hühner",
+      "tags": [
+        "common",
+        "letter-h",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-h-109",
+      "german": "heute",
+      "english": "today",
+      "phonetics": "HOY-te",
+      "examples": [
+        {
+          "german": "Was machst du heute Abend?",
+          "english": "What are you doing this evening?"
+        },
+        {
+          "german": "Heute ist Montag.",
+          "english": "Today is Monday."
+        }
+      ],
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-h",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-h-110",
+      "german": "hoch",
+      "english": "high, tall",
+      "phonetics": "hohkh",
+      "examples": [
+        {
+          "german": "Der Berg ist sehr hoch.",
+          "english": "The mountain is very high."
+        },
+        {
+          "german": "Die Miete ist zu hoch.",
+          "english": "The rent is too high."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-h",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-h-111",
+      "german": "hungrig",
+      "english": "hungry",
+      "phonetics": "HOONG-rikh",
+      "examples": [
+        {
+          "german": "Die Kinder sind hungrig.",
+          "english": "The children are hungry."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-h",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-h-112",
+      "german": "hundert",
+      "english": "hundred",
+      "phonetics": "HOON-dert",
+      "examples": [
+        {
+          "german": "Das kostet hundert Euro.",
+          "english": "That costs a hundred euros."
+        }
+      ],
+      "partOfSpeech": "number",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-h",
+        "number"
+      ]
+    },
+    {
+      "id": "de-h-113",
+      "german": "herzlich",
+      "english": "warm, cordial",
+      "phonetics": "HERTS-likh",
+      "examples": [
+        {
+          "german": "Herzlichen Glückwunsch!",
+          "english": "Warm congratulations!"
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-h",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-h-114",
+      "german": "hilfreich",
+      "english": "helpful",
+      "phonetics": "HILF-raikh",
+      "examples": [
+        {
+          "german": "Deine Tipps waren sehr hilfreich.",
+          "english": "Your tips were very helpful."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-h",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-h-115",
+      "german": "hassen",
+      "english": "to hate",
+      "phonetics": "HA-sen",
+      "examples": [
+        {
+          "german": "Ich hasse es, früh aufzustehen.",
+          "english": "I hate getting up early."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hasst",
+        "preterite": "hasste",
+        "perfect": "hat gehasst"
+      },
+      "tags": [
+        "common",
+        "letter-h",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-h-116",
+      "german": "sich hinsetzen",
+      "english": "to sit down",
+      "phonetics": "zikh HIN-zet-sen",
+      "examples": [
+        {
+          "german": "Bitte setzen Sie sich hin.",
+          "english": "Please sit down."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "setzt sich hin",
+        "preterite": "setzte sich hin",
+        "perfect": "hat sich hingesetzt"
+      },
+      "tags": [
+        "common",
+        "letter-h",
+        "verb",
+        "reflexive"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent H-words added beyond the official DTZ list (heute, hoch, Hunger, Herbst, hundert, …)."
+  ]
+}
