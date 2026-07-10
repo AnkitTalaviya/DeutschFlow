@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'motion/react';
 import {
@@ -61,7 +62,11 @@ export function FlashcardThemePicker({ open, value, onSelect, onClose }: Flashca
 
   const pick = (label: string) => { onSelect(label); onClose(); };
 
-  return (
+  if (typeof document === 'undefined') return null;
+
+  // Portal to <body> so the sheet escapes the animated (transformed) ancestor
+  // that would otherwise trap `position: fixed` and let the bottom nav overlay it.
+  return createPortal(
     <AnimatePresence>
       {open && (
         <motion.div
@@ -219,6 +224,7 @@ export function FlashcardThemePicker({ open, value, onSelect, onClose }: Flashca
           </motion.div>
         </motion.div>
       )}
-    </AnimatePresence>
+    </AnimatePresence>,
+    document.body,
   );
 }

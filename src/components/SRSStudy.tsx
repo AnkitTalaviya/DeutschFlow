@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
 import confetti from 'canvas-confetti';
 import { motion } from 'motion/react';
@@ -945,8 +946,8 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
         </motion.section>
       )}
 
-      {/* ── Reset confirmation ─────────────────────────────────────── */}
-      {resetScope && (
+      {/* ── Reset confirmation (portaled to escape the view's transform) ── */}
+      {resetScope && createPortal(
         <div
           className="fixed inset-0 z-[80] flex items-center justify-center bg-black/50 p-4 backdrop-blur-sm"
           onClick={() => { if (!resetting) setResetScope(null); }}
@@ -984,7 +985,8 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
               </button>
             </div>
           </div>
-        </div>
+        </div>,
+        document.body,
       )}
 
       {/* ── AI review story ────────────────────────────────────────── */}
