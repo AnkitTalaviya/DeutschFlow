@@ -163,6 +163,50 @@ router.post('/bulk', requireAuth, async (req, res) => {
   }
 });
 
+// ── POST /api/srs/reset — reset scheduling progress back to "new" ─────────────
+// scope 'all' resets every card; 'due' resets only cards currently due. This is
+// a user-initiated action (never automatic) — clears SM-2/FSRS progress so the
+// deck can be practised again from scratch.
+
+router.post('/reset', requireAuth, async (req, res) => {
+  try {
+    const parsed = z.object({ scope: z.enum(['all', 'due']).default('all') }).safeParse(req.body ?? {});
+    if (!parsed.success) {
+      res.status(400).json({ error: parsed.error.flatten().fieldErrors });
+      return;
+    }
+    const now = new Date();
+    const resetValues = {
+      status:          'new' as const,
+      interval:        1,
+      easeFactor:      2.5,
+      nextReview:      now,
+      repetitionCount: 0,
+      correctCount:    0,
+      mistakeCount:    0,
+      lapseCount:      0,
+      stability:       0,
+      difficulty:      5.0,
+      leech:           false,
+      lastReviewedAt:  null,
+      lastSeenAt:      null,
+      reviewHistory:   [] as never[],
+      updatedAt:       now,
+    };
+    const where = parsed.data.scope === 'due'
+      ? and(eq(srsItem.userId, req.userId), lte(srsItem.nextReview, now))
+      : eq(srsItem.userId, req.userId);
+
+    const updated = await db.update(srsItem).set(resetValues).where(where)
+      .returning({ id: srsItem.id });
+
+    res.json({ reset: updated.length, scope: parsed.data.scope });
+  } catch (err) {
+    console.error('[POST /srs/reset]', err);
+    res.status(500).json({ error: 'Failed to reset cards.' });
+  }
+});
+
 // ── PATCH /api/srs/:id — update card metadata ─────────────────────────────────
 
 const UpdateSchema = CreateSchema.partial();

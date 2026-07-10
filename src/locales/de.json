@@ -216,6 +216,18 @@
       "starred": "Favoriten",
       "learnAgain": "Nochmal lernen"
     },
+    "reset": {
+      "label": "Fortschritt zurücksetzen",
+      "due": "Fällige zurücksetzen ({{count}})",
+      "all": "Alle zurücksetzen ({{count}})",
+      "confirmTitle": "Karten auf „Neu“ zurücksetzen?",
+      "confirmAll": "Damit werden alle {{count}} Karten in deiner Sammlung auf „Neu“ zurückgesetzt und ihr Lernfortschritt gelöscht. Das kann nicht rückgängig gemacht werden.",
+      "confirmDue": "Damit werden die {{count}} aktuell fälligen Karten auf „Neu“ zurückgesetzt und ihr Lernfortschritt gelöscht. Das kann nicht rückgängig gemacht werden.",
+      "confirmButton": "Zurücksetzen",
+      "cancel": "Abbrechen",
+      "done": "{{count}} Karten auf „Neu“ zurückgesetzt.",
+      "failed": "Karten konnten nicht zurückgesetzt werden. Bitte versuche es erneut."
+    },
     "generatingChapterCards": "Lernkarten werden mit KI erstellt…",
     "generatingChapterCardsDesc": "Keine statischen Karten für dieses Kapitel gefunden – sie werden jetzt erstellt.",
     "deckUnavailable": "Stapel nicht verfügbar",
