@@ -9,6 +9,7 @@ import { useFeatureToggle } from '../../hooks/useAIFeatureToggles';
 import { FeatureOffBanner } from '../billing/FeatureOffBanner';
 import { FLASHCARD_CARD_COUNTS, FLASHCARD_THEME_OPTIONS, mapAIFlashcardToDraft } from '../../lib/ai/flashcards';
 import { flashcardRepository } from '../../lib/content/flashcardRepository';
+import { getStaticFlashcardsForTheme } from '../../data/flashcards/staticDecks';
 import { convertContentFlashcardToSRSItem } from '../../lib/flashcards/contentDeck';
 import { buildDuplicateKey, buildNormalizedWord } from '../../lib/srs/defaults';
 import type { CEFRLevel, FlashcardDraft, SRSItem } from '../../types';
@@ -19,6 +20,11 @@ interface FlashcardThemeGeneratorProps {
   existingItems: SRSItem[];
   onSaveCards: (cards: FlashcardDraft[], studyNow: boolean) => Promise<void>;
 }
+
+const ANY_LEVEL = 'ANY' as const;
+const ALL_CARDS = 'ALL' as const;
+type LevelChoice = CEFRLevel | typeof ANY_LEVEL;
+type CountChoice = (typeof FLASHCARD_CARD_COUNTS)[number] | typeof ALL_CARDS;
 
 export function FlashcardThemeGenerator({
   defaultLevel,
@@ -33,9 +39,11 @@ export function FlashcardThemeGenerator({
   const flashcardToggled = useFeatureToggle('flashcardEnrichment');
 
   const [source, setSource] = useState<'static' | 'ai'>(feature.enabled ? 'ai' : 'static');
-  const [level, setLevel] = useState<CEFRLevel>(defaultLevel);
-  const [theme, setTheme] = useState<(typeof FLASHCARD_THEME_OPTIONS)[number]>('At the Bakery');
-  const [count, setCount] = useState<(typeof FLASHCARD_CARD_COUNTS)[number]>(10);
+  // 'ANY' = random/any CEFR level (pulls the whole theme across levels).
+  const [level, setLevel] = useState<LevelChoice>(defaultLevel);
+  const [theme, setTheme] = useState<string>(FLASHCARD_THEME_OPTIONS[0] ?? 'Bakery');
+  // 'ALL' = the complete theme (every card), instead of a fixed 5/10/15/20.
+  const [count, setCount] = useState<CountChoice>(10);
 
   const [loading, setLoading] = useState(false);
   const [saving, setSaving] = useState(false);
@@ -93,30 +101,39 @@ export function FlashcardThemeGenerator({
 
     try {
       if (selectedSource === 'static') {
-        const contentCards = await flashcardRepository.getFlashcards({ level, theme });
+        // 'Any level' pulls the entire theme across all CEFR levels (static
+        // decks only); a specific level keeps the existing repo path (incl. the
+        // backend fallback for levels with no bundled data).
+        const contentCards = level === ANY_LEVEL
+          ? getStaticFlashcardsForTheme(theme)
+          : await flashcardRepository.getFlashcards({ level, theme });
         const normalizedExclude = existingWords.map((word) => buildNormalizedWord(word, ''));
         const availableCards = contentCards.filter(
           (card) => !normalizedExclude.includes(buildNormalizedWord(card.word, card.article ?? '')),
         );
-        const staticCards = [...availableCards]
-          .sort(() => Math.random() - 0.5)
-          .slice(0, count);
+        const shuffled = [...availableCards].sort(() => Math.random() - 0.5);
+        // 'All cards' keeps the complete theme; otherwise cap at the chosen count.
+        const staticCards = count === ALL_CARDS ? shuffled : shuffled.slice(0, count);
 
         if (staticCards.length === 0) {
-          setMessage(t('srs.noThemeCards', { theme, level }));
+          setMessage(t('srs.noThemeCards', { theme, level: level === ANY_LEVEL ? t('srs.anyLevel') : level }));
           return;
         }
 
         const mapped = staticCards.map((card) => convertContentFlashcardToSRSItem(card) as FlashcardDraft);
         setPreviewCards(mapped);
 
-        if (staticCards.length < count) {
+        if (count !== ALL_CARDS && staticCards.length < count) {
           setMessage(t('srs.foundCards', { found: staticCards.length, requested: count }));
         }
       } else {
-        const result = await generateFlashcardsByTheme({ level, theme, count });
+        // AI can't produce "any level / all cards" literally — resolve to a
+        // concrete level and a sensible upper bound.
+        const aiLevel: CEFRLevel = level === ANY_LEVEL ? defaultLevel : level;
+        const aiCount = count === ALL_CARDS ? 20 : count;
+        const result = await generateFlashcardsByTheme({ level: aiLevel, theme, count: aiCount });
         const mapped = result.map((entry) =>
-          mapAIFlashcardToDraft(entry, { level, theme, source: 'theme' }),
+          mapAIFlashcardToDraft(entry, { level: aiLevel, theme, source: 'theme' }),
         );
 
         const deduped = mapped.filter((entry) => {
@@ -262,9 +279,10 @@ export function FlashcardThemeGenerator({
             <div className="relative">
               <select
                 value={level}
-                onChange={(event) => setLevel(event.target.value as CEFRLevel)}
+                onChange={(event) => setLevel(event.target.value as LevelChoice)}
                 className="w-full appearance-none rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 pr-10 text-sm font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
               >
+                <option value={ANY_LEVEL}>{t('srs.anyLevel')}</option>
                 {GERMAN_LEVELS.map((entry) => (
                   <option key={entry} value={entry}>
                     {entry}
@@ -280,7 +298,10 @@ export function FlashcardThemeGenerator({
             <div className="relative">
               <select
                 value={count}
-                onChange={(event) => setCount(Number(event.target.value) as (typeof FLASHCARD_CARD_COUNTS)[number])}
+                onChange={(event) => {
+                  const value = event.target.value;
+                  setCount(value === ALL_CARDS ? ALL_CARDS : (Number(value) as (typeof FLASHCARD_CARD_COUNTS)[number]));
+                }}
                 className="w-full appearance-none rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 pr-10 text-sm font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
               >
                 {FLASHCARD_CARD_COUNTS.map((entry) => (
@@ -288,6 +309,7 @@ export function FlashcardThemeGenerator({
                     {t('srs.cardCountOption', { count: entry })}
                   </option>
                 ))}
+                <option value={ALL_CARDS}>{t('srs.allCards')}</option>
               </select>
               <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400" />
             </div>

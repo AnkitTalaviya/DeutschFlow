@@ -331,6 +331,8 @@
     "buildFreshDeck": "Build a fresh deck",
     "cardCount": "Card Count",
     "cardCountOption": "{{count}} cards",
+    "allCards": "All cards (whole theme)",
+    "anyLevel": "Any level (random)",
     "preGenerated": "Pre-Generated",
     "addGeminiKey": "Add Gemini key",
     "noThemeCards": "No new backend cards found for {{theme}} at {{level}}.",

@@ -331,6 +331,8 @@
     "buildFreshDeck": "Neues Deck erstellen",
     "cardCount": "Kartenanzahl",
     "cardCountOption": "{{count}} Karten",
+    "allCards": "Alle Karten (ganzes Thema)",
+    "anyLevel": "Beliebiges Niveau (zufällig)",
     "preGenerated": "Vorgeneriert",
     "addGeminiKey": "Gemini-Schlüssel hinzufügen",
     "noThemeCards": "Keine neuen Karten für {{theme}} auf Niveau {{level}} gefunden.",

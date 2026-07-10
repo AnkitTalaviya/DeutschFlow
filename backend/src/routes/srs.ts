@@ -62,7 +62,11 @@ const CreateSchema = z.object({
   theme:         z.string().optional(),
   tags:          z.array(z.string()).optional(),
   notes:         z.string().optional(),
-  source:        z.enum(['manual', 'ai', 'system']).optional(),
+  // Accept every source the frontend can emit (FlashcardSource) plus 'system'
+  // for backend-generated cards. The DB column is free text, so this only
+  // guards the shape — a too-narrow enum here 400s legitimate bulk imports
+  // (e.g. static "pre-generated" decks send source: 'static').
+  source:        z.enum(['manual', 'custom', 'ai', 'theme', 'dictionary', 'imported', 'static', 'system']).optional(),
   staticId:      z.string().optional(),
 });
 
