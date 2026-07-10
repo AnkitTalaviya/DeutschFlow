@@ -109,6 +109,8 @@ export const srsItem = pgTable('srs_item', {
   gender:          text('gender'),
   partOfSpeech:    text('part_of_speech'),
   pronunciation:   text('pronunciation'),
+  plural:          text('plural'),
+  forms:           json('forms').$type<{ present?: string; preterite?: string; perfect?: string }>(),
   example:         text('example'),
   examples:        json('examples').$type<Array<{ de: string; en: string }>>().default([]),
   level:           text('level').default('A1'),

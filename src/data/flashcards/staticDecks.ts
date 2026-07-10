@@ -5,6 +5,7 @@ import a1Raw from './a1_flashcards/a1Flashcards.json';
 import a2Raw from './a2_flashcards/a2Flashcards.json';
 import b1Raw from './b1_flashcards/b1Flashcards.json';
 import { TOPICWISE_DECKS } from './topicwise';
+import { LETTERWISE_DECKS } from './letterwise';
 
 // ─── JSON card shape (shared across all three files) ─────────────────────────
 
@@ -16,6 +17,7 @@ interface RawCard {
   partOfSpeech?: string;
   gender?: string;
   plural?: string;
+  forms?: { present?: string; preterite?: string; perfect?: string };
   example1?: { german: string; english: string };
   example2?: { german: string; english: string };
   tags?: string[];
@@ -109,6 +111,7 @@ function toStaticFlashcard(
     article:      mapArticle(raw.gender),
     gender:       mapGender(raw.gender),
     plural:       raw.plural || undefined,
+    forms:        raw.forms ?? null,
     partOfSpeech: mapPoS(raw.partOfSpeech),
     pronunciation: raw.phonetics || undefined,
     examples,
@@ -154,9 +157,10 @@ function buildIndex(): DeckIndex {
     add(toStaticFlashcard(raw, 'B1', b1ChapterFromId(raw.id)));
   }
 
-  // Topic-wise decks: theme = the deck's `theme` label (matches the dropdown),
-  // level = the deck's declared CEFR level. See ./topicwise/index.ts.
-  for (const deck of TOPICWISE_DECKS) {
+  // Topic-wise + letter-wise decks: theme = the deck's `theme` label (matches
+  // the dropdown), level = the deck's declared CEFR level. See the respective
+  // ./topicwise/index.ts and ./letterwise/index.ts manifests.
+  for (const deck of [...TOPICWISE_DECKS, ...LETTERWISE_DECKS]) {
     const level = deck.level.toUpperCase() as StaticFlashcard['level'];
     const theme = deck.theme || deck.topicTitle;
     for (const raw of deck.flashcards) {

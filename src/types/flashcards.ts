@@ -1,4 +1,4 @@
-import { FlashcardArticle, FlashcardGender, FlashcardPartOfSpeech, FlashcardExample } from '../types';
+import { FlashcardArticle, FlashcardGender, FlashcardPartOfSpeech, FlashcardExample, FlashcardForms } from '../types';
 
 export interface StaticFlashcard {
   id: string;
@@ -9,6 +9,7 @@ export interface StaticFlashcard {
   article?: FlashcardArticle;
   gender?: FlashcardGender;
   plural?: string;
+  forms?: FlashcardForms | null;
   partOfSpeech: FlashcardPartOfSpeech;
   pronunciation?: string;
   examples: FlashcardExample[];

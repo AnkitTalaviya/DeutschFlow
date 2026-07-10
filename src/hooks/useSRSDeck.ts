@@ -34,6 +34,8 @@ function srsCardToItem(card: SRSCard): SRSItem {
     gender:          card.gender as SRSItem['gender'],
     partOfSpeech:    card.partOfSpeech as SRSItem['partOfSpeech'],
     pronunciation:   card.pronunciation,
+    plural:          card.plural,
+    forms:           card.forms ?? null,
     example:         card.example,
     examples:        card.examples,
     level:           card.level as SRSItem['level'],

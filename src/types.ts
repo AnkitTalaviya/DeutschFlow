@@ -50,6 +50,13 @@ export interface SRSReviewHistoryEntry {
   difficultyAfter?: number;
 }
 
+/** German verb conjugation forms shown on the card (from the DTZ word list). */
+export interface FlashcardForms {
+  present?: string;    // 3rd-person singular Präsens, e.g. "biegt ab"
+  preterite?: string;  // Präteritum, e.g. "bog ab"
+  perfect?: string;    // Perfekt incl. auxiliary, e.g. "ist abgebogen"
+}
+
 export interface FlashcardDraft {
   word: string;
   translation: string;
@@ -57,6 +64,8 @@ export interface FlashcardDraft {
   gender?: FlashcardGender;
   partOfSpeech?: FlashcardPartOfSpeech;
   pronunciation?: string;
+  plural?: string;
+  forms?: FlashcardForms | null;
   example?: string;
   examples?: FlashcardExample[];
   level?: CEFRLevel;
@@ -107,6 +116,8 @@ export interface SRSItem {
   article?: FlashcardArticle;
   gender?: FlashcardGender;
   partOfSpeech?: FlashcardPartOfSpeech;
+  plural?: string;
+  forms?: FlashcardForms | null;
   example?: string;
   examples?: FlashcardExample[];
   pronunciation?: string;

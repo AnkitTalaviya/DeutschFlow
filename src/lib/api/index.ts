@@ -66,6 +66,8 @@ export interface SRSCard {
   gender?: string;
   partOfSpeech?: string;
   pronunciation?: string;
+  plural?: string;
+  forms?: { present?: string; preterite?: string; perfect?: string } | null;
   example?: string;
   examples: Array<{ de: string; en: string }>;
   level: string;
@@ -353,6 +355,7 @@ export interface BackendFlashcard {
   article?: string;
   gender?: string;
   plural?: string;
+  forms?: { present?: string; preterite?: string; perfect?: string } | null;
   partOfSpeech: string;
   pronunciation?: string;
   examples: { de: string; en: string }[];

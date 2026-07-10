@@ -15,6 +15,7 @@ function toStaticFlashcard(card: BackendFlashcard): StaticFlashcard {
     article: card.article as StaticFlashcard['article'],
     gender: card.gender as StaticFlashcard['gender'],
     plural: card.plural,
+    forms: card.forms ?? null,
     partOfSpeech: card.partOfSpeech as StaticFlashcard['partOfSpeech'],
     pronunciation: card.pronunciation,
     examples: card.examples,

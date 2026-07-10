@@ -9,6 +9,8 @@ export function convertContentFlashcardToSRSItem(card: StaticFlashcard): Partial
     translation: card.translation,
     article: card.article || '',
     gender: card.gender || '',
+    plural: card.plural || '',
+    forms: card.forms ?? null,
     partOfSpeech: card.partOfSpeech,
     examples: card.examples,
     pronunciation: card.pronunciation || '',
