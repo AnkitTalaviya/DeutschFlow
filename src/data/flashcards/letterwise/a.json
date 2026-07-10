@@ -1,0 +1,3761 @@
+{
+  "topicId": "german-words-a",
+  "topicTitle": "German Words: A",
+  "theme": "German Words: A",
+  "level": "A2",
+  "category": "core",
+  "icon": "🔤",
+  "description": "Vocabulary starting with A from the DTZ word list (Deutsch-Test für Zuwanderer), with verb tenses (Präsens/Präteritum/Perfekt) and noun plurals.",
+  "flashcards": [
+    {
+      "id": "de-a-001",
+      "german": "ab",
+      "english": "from; as of",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "preposition"
+      ],
+      "example1": {
+        "german": "1. Die Fahrt kostet ab Hamburg 200 Euro. 2. Ab nächster Woche bleibt unser Geschäft samstags geschlossen. 3. Mein Bruder besucht uns ab und zu.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-002",
+      "german": "abbiegen",
+      "english": "to turn (off)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "biegt ab",
+        "preterite": "bog ab",
+        "perfect": "ist abgebogen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "An der nächsten Kreuzung müssen Sie links abbiegen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-003",
+      "german": "Abbildung",
+      "english": "illustration, figure",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Abbildungen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Hier in der Abbildung sehen Sie, wie man das Gerät einschaltet.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-004",
+      "german": "aber",
+      "english": "but",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a"
+      ],
+      "example1": {
+        "german": "1. Heute kann ich nicht, aber morgen ganz bestimmt. 2. Es lag sehr viel Schnee, aber Enzo ist trotzdem mit dem Motorrad gefahren. 3. Wir haben nur eine kleine Wohnung, sind aber damit zufrieden. 4. Es war sehr schön. Jetzt muss ich aber gehen. 5. Ich würde gerne kommen, aber es geht leider nicht. 6. Darf ich dich zu einem Kaffee einladen? – Aber ja, sehr gern. 7. Du spielst aber gut Klavier.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-005",
+      "german": "Abfall",
+      "english": "waste, rubbish",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Abfälle",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Werfen Sie den Bioabfall in die grüne Tonne.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-006",
+      "german": "abfahren",
+      "english": "to depart, to leave",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fährt ab",
+        "preterite": "fuhr ab",
+        "perfect": "ist abgefahren"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Unser Zug ist pünktlich abgefahren.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-007",
+      "german": "Abgas",
+      "english": "exhaust gas",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Abgase",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Abgase aus Industrie und Haushalten verschmutzen die Luft.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-008",
+      "german": "abgeben",
+      "english": "to hand in, to drop off",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gibt ab",
+        "preterite": "gab ab",
+        "perfect": "hat abgegeben"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Ich soll dieses Päckchen bei Herrn Müller abgeben.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-009",
+      "german": "abhängen",
+      "english": "to depend (on)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hängt ab",
+        "preterite": "hing ab",
+        "perfect": "hat abgehangen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Vielleicht bleiben wir ein paar Tage länger, das hängt vom Wetter ab.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-010",
+      "german": "abhängig",
+      "english": "dependent",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "Gregor ist finanziell von seinen Eltern abhängig.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-011",
+      "german": "abheben",
+      "english": "to withdraw (money); to take off",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hebt ab",
+        "preterite": "hob ab",
+        "perfect": "hat abgehoben"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Für die Reise habe ich 500 Euro von meinem Konto abgehoben.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-012",
+      "german": "abholen",
+      "english": "to pick up, to collect",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "holt ab",
+        "preterite": "holte ab",
+        "perfect": "hat abgeholt"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Meine Freundin hat mich vom Bahnhof abgeholt.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-013",
+      "german": "Abitur",
+      "english": "school-leaving exam (Abitur)",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Meine Tochter hat gerade Abitur gemacht.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-014",
+      "german": "ablehnen",
+      "english": "to reject, to decline",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lehnt ab",
+        "preterite": "lehnte ab",
+        "perfect": "hat abgelehnt"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Es tut mir leid, Ihr Antrag ist abgelehnt.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-015",
+      "german": "abmachen",
+      "english": "to agree, to arrange",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "macht ab",
+        "preterite": "machte ab",
+        "perfect": "hat abgemacht"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Wir hatten doch abgemacht, dass du die Getränke besorgst.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-016",
+      "german": "abnehmen",
+      "english": "to lose weight; to take off; to decrease",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nimmt ab",
+        "preterite": "nahm ab",
+        "perfect": "hat abgenommen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Morgen können wir den Verband abnehmen. 2. Ich habe zehn Kilo abgenommen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-017",
+      "german": "abonnieren",
+      "english": "to subscribe to",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "abonniert",
+        "preterite": "abonnierte",
+        "perfect": "hat abonniert"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb"
+      ],
+      "example1": {
+        "german": "Diese Zeitschrift würde ich gerne abonnieren.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-018",
+      "german": "Abonnement",
+      "english": "subscription",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Abonnements",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Ich habe das Abonnement gekündigt.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-019",
+      "german": "Absender",
+      "english": "sender",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Absender",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Schicken Sie das Päckchen an den Absender zurück.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-020",
+      "german": "Absicht",
+      "english": "intention",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Absichten",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Entschuldigen Sie bitte. Meine Tochter hat das nicht mit Absicht gemacht.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-021",
+      "german": "absolut",
+      "english": "absolute(ly)",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adverb"
+      ],
+      "example1": {
+        "german": "1. Was Sie da sagen, ist absolut falsch. 2. Ich habe absolutes Vertrauen zu dir.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-022",
+      "german": "abstimmen",
+      "english": "to vote; to coordinate",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stimmt ab",
+        "preterite": "stimmte ab",
+        "perfect": "hat abgestimmt"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Lasst uns über diesen Punkt abstimmen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-023",
+      "german": "Abteilung",
+      "english": "department",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Abteilungen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Meine Freundin arbeitet in der Abteilung von Frau Kaufmann.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-024",
+      "german": "abwaschen",
+      "english": "to wash up, to do the dishes",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wäscht ab",
+        "preterite": "wusch ab",
+        "perfect": "hat abgewaschen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Ich muss noch das Geschirr abwaschen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-025",
+      "german": "ach",
+      "english": "oh, ah",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a"
+      ],
+      "example1": {
+        "german": "1. Sie sind krank? Ach, das tut mir aber leid. 2. Ach so! Jetzt verstehe ich, was Sie meinen. 3. Ach ja, das hatte ich vergessen. Heute gehen wir ja zu deinen Freunden. 4. Ich habe Angst, ich schaffe es nicht. – Ach was! Das wird schon klappen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-026",
+      "german": "achten auf",
+      "english": "to pay attention to",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "achtet",
+        "preterite": "achtete",
+        "perfect": "hat geachtet"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb"
+      ],
+      "example1": {
+        "german": "1. Achten Sie bitte darauf, dass abends immer alle Fenster geschlossen sind. 2. Hier müssen Sie auf die Vorfahrt achten.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-027",
+      "german": "Achtung",
+      "english": "attention; respect",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Achtung, hier endet die Straße!",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-028",
+      "german": "Adresse",
+      "english": "address",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Adressen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Hast du schon meine neue Adresse?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-029",
+      "german": "Agentur",
+      "english": "agency",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Agenturen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Ich habe einen Brief von der Agentur für Arbeit bekommen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-030",
+      "german": "ähnlich",
+      "english": "similar",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "1. Oleg sieht seinem Bruder sehr ähnlich. 2. Emilia ist in einer ganz ähnlichen Situation wie ich.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-031",
+      "german": "aha",
+      "english": "aha, I see",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a"
+      ],
+      "example1": {
+        "german": "Ich gehe bald in Rente. – Aha, dann haben Sie ja viel Zeit für Ihre Hobbys.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-032",
+      "german": "Ahnung",
+      "english": "idea, clue; hunch",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ahnungen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Ich hatte keine Ahnung, dass du heute Geburtstag hast.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-033",
+      "german": "Aktion",
+      "english": "campaign; special offer; action",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Aktionen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Die Regierung plant eine Aktion gegen das Rauchen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-034",
+      "german": "aktiv",
+      "english": "active",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "Ich bin sehr aktiv und mache viel Sport.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-035",
+      "german": "Aktivität",
+      "english": "activity",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Aktivitäten",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "In den Ferien bietet die Stadt für Kinder verschiedene Freizeitaktivitäten.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-036",
+      "german": "aktuell",
+      "english": "current, up-to-date",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "Umweltschutz ist ein aktuelles Thema.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-037",
+      "german": "akzeptieren",
+      "english": "to accept",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "akzeptiert",
+        "preterite": "akzeptierte",
+        "perfect": "hat akzeptiert"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb"
+      ],
+      "example1": {
+        "german": "Ich kann diese Bedingungen nicht akzeptieren.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-038",
+      "german": "Alarm",
+      "english": "alarm",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Alarme",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Bei Feueralarm dürfen Sie die Aufzüge nicht benutzen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-039",
+      "german": "all-",
+      "english": "all, every",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a"
+      ],
+      "example1": {
+        "german": "1. Alles Gute! 2. Sonst noch (et)was? – Nein, danke. Das ist alles. 3. Sind alle da? 4. Alle unsere Freunde kommen. 5. Hast du alles?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-040",
+      "german": "allein",
+      "english": "alone",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "1. Ich gehe nicht gern allein spazieren. 2. Soll ich Ihnen helfen? – Danke, ich schaffe es schon allein. 3. Es war sehr teuer. Allein das Essen hat schon über 50 Euro gekostet.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-041",
+      "german": "aller-",
+      "english": "of all (superlative intensifier)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a"
+      ],
+      "example1": {
+        "german": "1. Am allerbesten ist es, wenn du dich ins Bett legst und lange schläfst. Dann wirst du schnell wieder gesund. 2. Das ist das Allerschönste, was ich je gesehen habe.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-042",
+      "german": "allerdings",
+      "english": "however; admittedly",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adverb"
+      ],
+      "example1": {
+        "german": "Sie können sich noch für den Kurs anmelden, allerdings nur noch bis morgen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-043",
+      "german": "allgemein",
+      "english": "general",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "1. Im Allgemeinen bin ich mit meiner Arbeit sehr zufrieden. 2. Wir haben nur über allgemeine Probleme gesprochen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-044",
+      "german": "Alltag",
+      "english": "everyday life",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Das ist mein Alltag: putzen, waschen, kochen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-045",
+      "german": "Alphabet",
+      "english": "alphabet",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Alphabete",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Wie viele Buchstaben hat das Alphabet Ihrer Sprache?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-046",
+      "german": "als",
+      "english": "than; when; as",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a"
+      ],
+      "example1": {
+        "german": "1. Als mein Mann kam, war die Party schon zu Ende. 2. Sie können sich sowohl persönlich als auch per Internet anmelden. 3. Meine Schwester ist älter als ich. 4. Es ist später, als ich dachte.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-047",
+      "german": "als ob",
+      "english": "as if",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a"
+      ],
+      "example1": {
+        "german": "Der Chef tat so, als ob wir nie darüber gesprochen hätten.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-048",
+      "german": "also",
+      "english": "so, therefore",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adverb"
+      ],
+      "example1": {
+        "german": "1. Also, die Sache ist so: … 2. Irina hat Urlaub. Sie kann uns also helfen. 3. Also wirklich, jetzt reicht es.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-049",
+      "german": "alt",
+      "english": "old",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "1. Wie alt sind Sie? 2. Maria ist eine alte Freundin von mir.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-050",
+      "german": "Alter",
+      "english": "age",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Wir sind etwa im gleichen Alter. 2. Im Alter bekomme ich eine ausreichende Rente. 3. Alter: 26 Jahre",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-051",
+      "german": "Altenheim",
+      "english": "retirement home",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Altenheime",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "In Deutschland leben viele alte Leute in Altenheimen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-052",
+      "german": "Altersheim",
+      "english": "retirement home",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Altersheime",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Die Großeltern unserer Nachbarn sind im Altersheim.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-053",
+      "german": "Ampel",
+      "english": "traffic light",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ampeln",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Dort an der Ampel kannst du über die Straße gehen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-054",
+      "german": "Amt",
+      "english": "public office, authority",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Ämter",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Die Ämter haben heute geschlossen. 2. Wissen Sie, wo das Ordnungsamt ist?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-055",
+      "german": "sich amüsieren",
+      "english": "to have a good time, to enjoy oneself",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "amüsiert sich",
+        "preterite": "amüsierte sich",
+        "perfect": "hat sich amüsiert"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "reflexive"
+      ],
+      "example1": {
+        "german": "Bei dem Fest haben wir uns sehr gut amüsiert.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-056",
+      "german": "analysieren",
+      "english": "to analyse",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "analysiert",
+        "preterite": "analysierte",
+        "perfect": "hat analysiert"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb"
+      ],
+      "example1": {
+        "german": "Die Politiker analysieren die Situation auf dem Arbeitsmarkt.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-057",
+      "german": "anbieten",
+      "english": "to offer",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bietet an",
+        "preterite": "bot an",
+        "perfect": "hat angeboten"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Darf ich Ihnen etwas zu trinken anbieten?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-058",
+      "german": "Angebot",
+      "english": "offer; supply",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Angebote",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Ich habe ein paar günstige Wohnungs- angebote bekommen. 2. Dieser Käse ist heute im Angebot.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-059",
+      "german": "ander-",
+      "english": "other, different",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a"
+      ],
+      "example1": {
+        "german": "1. Die anderen sind schon nach Hause gegangen. 2. Bitte nicht alle auf einmal! Einer nach dem anderen. 3. Ich hätte gern ein anderes Auto. 4. Das andere Kleid gefällt mir besser. 5. Natascha hat unter anderem Chinesisch und Spanisch gelernt.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-060",
+      "german": "andererseits",
+      "english": "on the other hand",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adverb"
+      ],
+      "example1": {
+        "german": "Tarek will zwar studieren. Anderer- seits möchte er aber auch gleich Geld verdienen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-061",
+      "german": "ändern",
+      "english": "to change, to alter",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ändert",
+        "preterite": "änderte",
+        "perfect": "hat geändert"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb"
+      ],
+      "example1": {
+        "german": "1. Das Wetter hat sich geändert. 2. Ich habe meine Meinung inzwischen geändert. 3. Können Sie mir diese Hose ändern?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-062",
+      "german": "Änderung",
+      "english": "change, alteration",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Änderungen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Es gibt eine Programmänderung.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-063",
+      "german": "anders",
+      "english": "differently, otherwise",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adverb"
+      ],
+      "example1": {
+        "german": "1. Anders geht das leider nicht. 2. Oliver ist anders als seine Freunde. 3. Ich würde das anders machen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-064",
+      "german": "anerkennen",
+      "english": "to recognise, to acknowledge",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erkennt an",
+        "preterite": "erkannte an",
+        "perfect": "hat anerkannt"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Meine Ausbildung wird hier nicht anerkannt.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-065",
+      "german": "anfangen",
+      "english": "to begin, to start",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fängt an",
+        "preterite": "fing an",
+        "perfect": "hat angefangen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Wann fängst du mit der Arbeit an? 2. Wann haben Sie angefangen, Deutsch zu lernen? 3. Hier fängt die Bahnhofstraße an.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-066",
+      "german": "Anfang",
+      "english": "beginning",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Anfänge",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Wie war der Film? – Ich habe nur den Anfang gesehen. 2. Am Anfang habe ich mich hier sehr fremd gefühlt. 3. Mein Chef ist Anfang Fünfzig.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-067",
+      "german": "anfangs",
+      "english": "at first, initially",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adverb"
+      ],
+      "example1": {
+        "german": "Anfangs ging alles gut.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-068",
+      "german": "Angabe",
+      "english": "detail, statement; information",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Angaben",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Wir brauchen von Ihnen folgende An- gaben: Name, Adresse, Geburtsdatum.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-069",
+      "german": "angeben",
+      "english": "to state, to give; to show off",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gibt an",
+        "preterite": "gab an",
+        "perfect": "hat angegeben"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Bitte geben Sie Ihre genaue Adresse an.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-070",
+      "german": "Angehörige",
+      "english": "relative, family member",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Angehörigen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Wir dürfen nur Familienangehörigen Auskunft geben.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-071",
+      "german": "angenehm",
+      "english": "pleasant",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "1. Wir wünschen Ihnen eine angenehme Reise. 2. Welcher Termin wäre Ihnen angenehm?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-072",
+      "german": "Angst",
+      "english": "fear",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ängste",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Du brauchst keine Angst zu haben. Der Hund tut dir nichts. 2. Ich habe Angst, vielleicht ist etwas passiert.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-073",
+      "german": "ängstlich",
+      "english": "anxious, fearful",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "Meine Tochter ist etwas ängstlich. Sie geht nicht gern allein auf die Straße.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-074",
+      "german": "anhaben",
+      "english": "to have on, to wear",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hat an",
+        "preterite": "hatte an",
+        "perfect": "hat angehabt"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Gestern hatte Julia ein rotes Kleid an.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-075",
+      "german": "ankommen",
+      "english": "to arrive",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kommt an",
+        "preterite": "kam an",
+        "perfect": "ist angekommen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Wann kommt der Zug in Hamburg an? 2. Es kommt darauf an, dass Sie alle Fragen im Test beantworten. 3. Welche Note brauche ich? – Das kommt darauf an, ob Sie studieren möchten oder nicht.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-076",
+      "german": "Ankunft",
+      "english": "arrival",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ankünfte",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Die Abfahrt ist um 0.55 Uhr, die Ankunft um 8.07 Uhr. 2. Gleich nach der Ankunft habe ich meine Eltern angerufen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-077",
+      "german": "Anlage",
+      "english": "facility; enclosure; investment",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Anlagen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Meine Musikanlage ist kaputt. 2. In der Anlage finden Sie meinen Lebenslauf.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-078",
+      "german": "anmelden",
+      "english": "to register, to sign up",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "meldet an",
+        "preterite": "meldete an",
+        "perfect": "hat angemeldet"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Für diesen Kurs müssen Sie sich unbedingt vorher anmelden. 2. Ich melde meinen Sohn im Kindergarten an.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-079",
+      "german": "Anmeldung",
+      "english": "registration, sign-up",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Anmeldungen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Wo bekomme ich die Formulare für die Anmeldung? 2. Die Anmeldung ist im Erdgeschoss, Zimmer 55.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-080",
+      "german": "Anrede",
+      "english": "form of address, salutation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Anreden",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Du darfst im Brief die Anrede nicht vergessen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-081",
+      "german": "anrufen",
+      "english": "to call, to phone",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ruft an",
+        "preterite": "rief an",
+        "perfect": "hat angerufen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Ich rufe Sie heute Abend an.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-082",
+      "german": "Anruf",
+      "english": "phone call",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Anrufe",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Ich warte auf einen Anruf aus Berlin. 2. Meine Tochter bekommt viele Anrufe auf ihrem Handy.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-083",
+      "german": "Ansage",
+      "english": "announcement",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ansagen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Achten Sie auf die Ansage am Bahnsteig.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-084",
+      "german": "anschaffen",
+      "english": "to buy, to acquire",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schafft an",
+        "preterite": "schaffte an",
+        "perfect": "hat angeschafft"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Wir haben uns neue Möbel angeschafft.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-085",
+      "german": "anschließen",
+      "english": "to connect; to join",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schließt an",
+        "preterite": "schloss an",
+        "perfect": "hat angeschlossen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Wo kann ich den Computer anschließen?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-086",
+      "german": "Anschluss",
+      "english": "connection",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Anschlüsse",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. In Mannheim haben Sie Anschluss nach Saarbrücken. 2. Ich brauche in meiner Wohnung einen Telefonanschluss.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-087",
+      "german": "anschnallen",
+      "english": "to fasten (a seatbelt)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schnallt an",
+        "preterite": "schnallte an",
+        "perfect": "hat angeschnallt"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Vergiss nicht, dich anzuschnallen!",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-088",
+      "german": "ansehen",
+      "english": "to look at, to watch",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sieht an",
+        "preterite": "sah an",
+        "perfect": "hat angesehen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Warum siehst du mich so erschrocken an? 2. Darf ich eure Urlaubsfotos ansehen?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-089",
+      "german": "ansprechen",
+      "english": "to address, to speak to",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "spricht an",
+        "preterite": "sprach an",
+        "perfect": "hat angesprochen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Gestern hat mich die neue Mieterin im Treppenhaus angesprochen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-090",
+      "german": "Anspruch",
+      "english": "claim, entitlement",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ansprüche",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Sie wohnen im Stadtzentrum. Deshalb haben Sie keinen Anspruch auf Fahrgeld.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-091",
+      "german": "anstellen",
+      "english": "to employ, to hire; to switch on",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stellt an",
+        "preterite": "stellte an",
+        "perfect": "hat angestellt"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Können Sie bitte die Heizung anstellen? 2. Mein Schwager ist bei einer Möbelfirma angestellt. 3. Da vorne ist die Kasse. Du musst dich anstellen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-092",
+      "german": "Angestellte",
+      "english": "employee",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Angestellten",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Björn ist Angestellter in einem Reisebüro.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-093",
+      "german": "sich anstrengen",
+      "english": "to make an effort, to try hard",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "strengt sich an",
+        "preterite": "strengte sich an",
+        "perfect": "hat sich angestrengt"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable",
+        "reflexive"
+      ],
+      "example1": {
+        "german": "1. Diese Arbeit strengt mich sehr an. 2. Wenn du die Prüfung schaffen willst, musst du dich mehr anstrengen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-094",
+      "german": "anstrengend",
+      "english": "exhausting, strenuous",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "Ich finde diese Arbeit sehr anstrengend.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-095",
+      "german": "Antrag",
+      "english": "application, request",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Anträge",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Haben Sie schon einen Antrag auf Wohngeld gestellt? 2. Die Anträge bekommen Sie in Zimmer 47.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-096",
+      "german": "anwenden",
+      "english": "to apply, to use",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wendet an",
+        "preterite": "wandte an",
+        "perfect": "hat angewandt / angewendet"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Diese Salbe muss man dreimal am Tag anwenden.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-097",
+      "german": "anwesend",
+      "english": "present, in attendance",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "Bei dem Treffen waren alle Mitglieder anwesend.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-098",
+      "german": "antworten",
+      "english": "to answer, to reply",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "antwortet",
+        "preterite": "antwortete",
+        "perfect": "hat geantwortet"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb"
+      ],
+      "example1": {
+        "german": "Jorge hat seit drei Wochen nicht auf meinen Brief geantwortet.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-099",
+      "german": "Antwort",
+      "english": "answer, reply",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Antworten",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Leider habe ich keine Antwort bekommen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-100",
+      "german": "Anwalt",
+      "english": "lawyer, attorney",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Anwälte",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Ich werde das nicht bezahlen. Ich möchte zuerst mit meinem Anwalt sprechen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-101",
+      "german": "Anzeige",
+      "english": "advertisement; report (to police)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Anzeigen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Hier dürfen Sie nicht parken, sonst bekommen Sie eine Anzeige. 2. Ich habe alle Wohnungsanzeigen gelesen. Aber das ist alles viel zu teuer.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-102",
+      "german": "anziehen",
+      "english": "to put on, to get dressed",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zieht an",
+        "preterite": "zog an",
+        "perfect": "hat angezogen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Du musst dich wärmer anziehen, sonst erkältest du dich. 2. Morgen ziehe ich mir etwas Wärmeres an. 3. Zieh dich bitte an! Wir müssen gehen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-103",
+      "german": "Anzug",
+      "english": "suit",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Anzüge",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Mein Mann hat sich einen neuen Anzug gekauft.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-104",
+      "german": "Apartment",
+      "english": "apartment, flat",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Apartments",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Wir haben ein Ferienapartment gemietet.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-105",
+      "german": "Apfel",
+      "english": "apple",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Äpfel",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Möchtest du einen Apfel? 2. Ein Pfund Äpfel bitte.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-106",
+      "german": "Apotheke",
+      "english": "pharmacy",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Apotheken",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Ist hier in der Nähe eine Apotheke?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-107",
+      "german": "Apparat",
+      "english": "device, apparatus",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Apparate",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Können Sie den Apparat bitte etwas leiser stellen? 2. Wo ist mein Fotoapparat?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-108",
+      "german": "Appetit",
+      "english": "appetite",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Ich habe heute keinen Appetit. Ich mag nichts essen. 2. Worauf hast du Appetit? Vielleicht auf einen Salat? 3. Guten Appetit!",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-109",
+      "german": "Aprikose",
+      "english": "apricot",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Aprikosen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Schmecken dir die Aprikosen?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-110",
+      "german": "arbeiten",
+      "english": "to work",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "arbeitet",
+        "preterite": "arbeitete",
+        "perfect": "hat gearbeitet"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb"
+      ],
+      "example1": {
+        "german": "1. Meine Cousine arbeitet zu viel. 2. Arzu arbeitet als Krankenschwester im Krankenhaus.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-111",
+      "german": "Arbeit",
+      "english": "work, job",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Arbeiten",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Wie gefällt dir deine Arbeit? 2. Nach der Ausbildung hat Mohamed eine Arbeit gefunden.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-112",
+      "german": "Arbeiter",
+      "english": "worker, labourer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Arbeiter",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Björn ist Arbeiter bei Siemens.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-113",
+      "german": "Arbeitgeber",
+      "english": "employer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Arbeitgeber",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Wer ist Ihr Arbeitgeber?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-114",
+      "german": "Arbeitnehmer",
+      "english": "employee",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Arbeitnehmer",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Die Arbeitnehmer wählen einen Betriebsrat.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-115",
+      "german": "Arbeitserlaubnis",
+      "english": "work permit",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Arbeitserlaubnisse",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Bitte bringen Sie Ihre Arbeitserlaubnis mit.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-116",
+      "german": "arbeitslos",
+      "english": "unemployed",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "Viele Leute hier sind schon lange arbeitslos.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-117",
+      "german": "Arbeitslosigkeit",
+      "english": "unemployment",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Die Arbeitslosigkeit ist gesunken.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-118",
+      "german": "Arbeitsplatz",
+      "english": "workplace, job",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Arbeitsplätze",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "In der Industrie gibt es immer weniger Arbeitsplätze.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-119",
+      "german": "Arbeitsstelle",
+      "english": "job, position",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Arbeitsstellen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Meine Frau hat eine neue Arbeitsstelle gefunden.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-120",
+      "german": "ärgern",
+      "english": "to annoy; (sich) to get annoyed",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ärgert",
+        "preterite": "ärgerte",
+        "perfect": "hat geärgert"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb"
+      ],
+      "example1": {
+        "german": "Ärgern Sie sich nicht.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-121",
+      "german": "ärgerlich",
+      "english": "annoying; annoyed",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "Der Zug hat schon wieder Verspätung. Das ist wirklich ärgerlich.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-122",
+      "german": "arm",
+      "english": "poor",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "1. Bitte sammeln Sie Geld für arme Kinder! 2. Ich hätte gerne 200 g fettarmen Käse.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-123",
+      "german": "Arm",
+      "english": "arm",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Arme",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Mein Freund hat sich den Arm gebrochen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-124",
+      "german": "Art",
+      "english": "kind, type; manner",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Arten",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Okra ist eine Gemüseart.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-125",
+      "german": "Artikel",
+      "english": "article",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Artikel",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Ich habe einen interessanten Artikel gelesen. 2. Im Deutschen gibt es drei Artikel: der, die, das.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-126",
+      "german": "Arzt",
+      "english": "doctor, physician",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ärzte",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Ich muss heute zum Arzt. 2. Wann warst du beim Zahnarzt?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-127",
+      "german": "Asyl",
+      "english": "asylum",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Viele Ausländer bitten in der Bundesrepublik um politisches Asyl.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-128",
+      "german": "atmen",
+      "english": "to breathe",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "atmet",
+        "preterite": "atmete",
+        "perfect": "hat geatmet"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb"
+      ],
+      "example1": {
+        "german": "Er hat eine Erkältung und kann nicht durch die Nase atmen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-129",
+      "german": "auch",
+      "english": "also, too",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adverb"
+      ],
+      "example1": {
+        "german": "1. Ich muss leider gehen. – Ich auch. 2. Ich arbeite die ganze Woche und muss auch am Wochenende arbeiten. 3. Wir fahren auf jeden Fall, auch wenn es regnet. 4. Der Zug ist gerade eben abgefahren. Warum kommst du auch so spät?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-130",
+      "german": "auf",
+      "english": "on, onto; open",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "preposition"
+      ],
+      "example1": {
+        "german": "1. Deine Brille liegt auf dem Schreibtisch. 2. Die Kinder spielen unten auf der Straße. 3. Meine Eltern leben auf dem Land. 4. Gestern waren wir auf einer Party. 5. Auf unsere Anzeige in der Abendzeitung hat sich noch niemand gemeldet. 6. Wie heißt das auf Deutsch? 7. Meine Tochter kommt nächstes Jahr aufs Gymnasium.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-131",
+      "german": "Aufenthalt",
+      "english": "stay; stopover",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Aufenthalte",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Der Zug hat in München nur 20 Minuten Aufenthalt. 2. Haben Sie eine gültige Aufenthaltserlaubnis? 3. Wir wünschen Ihnen einen angenehmen Aufenthalt.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-132",
+      "german": "auffallen",
+      "english": "to stand out, to be noticeable",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fällt auf",
+        "preterite": "fiel auf",
+        "perfect": "ist aufgefallen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Mir ist aufgefallen, dass Harriett ganz blass ist.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-133",
+      "german": "Aufforderung",
+      "english": "request, demand",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Aufforderungen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Sie erhalten eine Zahlungsaufforderung.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-134",
+      "german": "aufführen",
+      "english": "to perform, to stage",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "führt auf",
+        "preterite": "führte auf",
+        "perfect": "hat aufgeführt"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Die Kinder führen zu Weihnachten ein Theaterstück auf.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-135",
+      "german": "Aufgabe",
+      "english": "task; exercise",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Aufgaben",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Hast du deine Hausaufgaben für die Schule schon gemacht? 2. Das ist nicht meine Aufgabe.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-136",
+      "german": "aufhalten",
+      "english": "to hold up, to delay; (sich) to stay",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hält auf",
+        "preterite": "hielt auf",
+        "perfect": "hat aufgehalten"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Hier können Sie sich aufhalten, bis Sie an der Reihe sind. 2. Darf ich Ihnen die Tür aufhalten? 3. Entschuldigen Sie die Verspätung, ich wurde aufgehalten.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-137",
+      "german": "aufheben",
+      "english": "to pick up; to keep; to cancel",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hebt auf",
+        "preterite": "hob auf",
+        "perfect": "hat aufgehoben"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Lassen Sie die Papiere nur auf dem Boden liegen, ich hebe sie schon auf. 2. Die Quittung müssen Sie gut aufheben.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-138",
+      "german": "aufhören",
+      "english": "to stop, to quit",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hört auf",
+        "preterite": "hörte auf",
+        "perfect": "hat aufgehört"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Es hört nicht auf zu schneien. 2. Wann hört ihr mit der Arbeit auf? 3. Hier hört die Hauptstraße auf.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-139",
+      "german": "auflösen",
+      "english": "to dissolve; to resolve",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "löst auf",
+        "preterite": "löste auf",
+        "perfect": "hat aufgelöst"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Die Tablette bitte in Wasser auflösen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-140",
+      "german": "aufmerksam",
+      "english": "attentive, alert",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "1. Die Schülerin hörte aufmerksam zu. 2. Ich mache Sie darauf aufmerksam, dass wir in einer halben Stunde schließen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-141",
+      "german": "aufnehmen",
+      "english": "to record; to take up; to admit",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nimmt auf",
+        "preterite": "nahm auf",
+        "perfect": "hat aufgenommen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Wir haben Aneta in unseren Verein aufgenommen. 2. Ich habe den Film im Urlaub aufgenommen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-142",
+      "german": "Aufnahme",
+      "english": "recording; admission; photo",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Aufnahmen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Bringen Sie bitte Ihre Röntgenaufnah- men zur nächsten Sprechstunde mit.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-143",
+      "german": "aufpassen",
+      "english": "to pay attention; to look after",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "passt auf",
+        "preterite": "passte auf",
+        "perfect": "hat aufgepasst"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Tut mir leid. Da habe ich wohl nicht aufgepasst. 2. Ich muss zu Hause bleiben und auf die Kinder aufpassen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-144",
+      "german": "aufräumen",
+      "english": "to tidy up, to clean up",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "räumt auf",
+        "preterite": "räumte auf",
+        "perfect": "hat aufgeräumt"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Vor meinem Urlaub muss ich unbedingt noch meinen Schreibtisch aufräumen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-145",
+      "german": "aufregen",
+      "english": "to upset; (sich) to get worked up",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "regt auf",
+        "preterite": "regte auf",
+        "perfect": "hat aufgeregt"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Es regt mich auf, dass ich schon wieder Überstunden machen muss. 2. Ruf gleich an, wenn du angekommen bist, sonst regt sich deine Mutter wieder auf. 3. Ganz ruhig! Bitte regen Sie sich nicht auf. 4. Die Musikgruppe zu erleben war sehr aufregend.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-146",
+      "german": "auf sein",
+      "english": "to be open",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ist auf",
+        "preterite": "war auf",
+        "perfect": "ist auf gewesen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Ich bin schon seit zwei Stunden auf. 2. Du brauchst nicht zu klingeln, die Tür ist auf.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-147",
+      "german": "aufstehen",
+      "english": "to get up, to stand up",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "steht auf",
+        "preterite": "stand auf",
+        "perfect": "ist aufgestanden"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Ich stehe jeden Morgen um sechs Uhr auf. 2. Sie brauchen nicht aufzustehen. Sie können sitzen bleiben. 3. Solange Sie Fieber haben, dürfen Sie auf keinen Fall aufstehen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-148",
+      "german": "auftreten",
+      "english": "to appear, to perform; to occur",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tritt auf",
+        "preterite": "trat auf",
+        "perfect": "ist aufgetreten"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Nächste Woche tritt in der Stadthalle eine berühmte Musikgruppe auf.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-149",
+      "german": "aufwachen",
+      "english": "to wake up",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wacht auf",
+        "preterite": "wachte auf",
+        "perfect": "ist aufgewacht"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Von dem Lärm bin ich aufgewacht.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-150",
+      "german": "aufwärts",
+      "english": "upwards",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adverb"
+      ],
+      "example1": {
+        "german": "1. Sie müssen gut zu Fuß sein. Es geht immer aufwärts. 2. In letzter Zeit geht es wieder aufwärts mit der Wirtschaft.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-151",
+      "german": "Aufzug",
+      "english": "lift, elevator",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Aufzüge",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Der Aufzug ist leider wieder kaputt.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-152",
+      "german": "Auge",
+      "english": "eye",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Augen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Meine beiden Kinder haben blaue Augen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-153",
+      "german": "Augenblick",
+      "english": "moment, instant",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Augenblicke",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Ich wollte gerade parken. In dem Augenblick ist ein Wagen aus der Ausfahrt gekommen. 2. Einen Augenblick, bitte!",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-154",
+      "german": "aus",
+      "english": "from; out of; off",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "preposition"
+      ],
+      "example1": {
+        "german": "1. Frau Müller geht jeden Morgen um 8 Uhr aus dem Haus. 2. Frau Özgen kommt aus der Türkei. 3. Die Möbel sind noch aus der Zeit um 1900. 4. Ich trage nur Pullover aus reiner Wolle. 5. Wir haben aus Liebe geheiratet.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-155",
+      "german": "Ausbildung",
+      "english": "vocational training",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ausbildungen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Ich habe meine Ausbildung abgeschlossen. 2. Mit deiner guten Ausbildung findest du sicher eine Arbeit.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-156",
+      "german": "Ausbildungsplatz",
+      "english": "training position",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ausbildungsplätze",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Mein Neffe sucht nach der Schule einen Ausbildungsplatz als Kfz-Mechaniker.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-157",
+      "german": "ausgebildet",
+      "english": "trained, qualified",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "Für diesen Beruf müssen Sie gut ausgebildet sein.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-158",
+      "german": "ausdrucken",
+      "english": "to print out",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "druckt aus",
+        "preterite": "druckte aus",
+        "perfect": "hat ausgedruckt"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Kann ich das auf deinem Drucker ausdrucken?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-159",
+      "german": "Ausdruck",
+      "english": "expression; printout",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ausdrücke",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Diesen Ausdruck habe ich noch nie gehört. 2. Machen Sie doch bitte einen Ausdruck von der E-Mail.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-160",
+      "german": "auseinander",
+      "english": "apart",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adverb"
+      ],
+      "example1": {
+        "german": "Wir wohnen nicht weit auseinander.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-161",
+      "german": "Ausfahrt",
+      "english": "exit (motorway); driveway",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ausfahrten",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Hier ist eine Ausfahrt, da dürfen Sie nicht parken. 2. Wie weit ist es noch bis zur Ausfahrt Freiburg?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-162",
+      "german": "ausfallen",
+      "english": "to be cancelled; to fail, to break down",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fällt aus",
+        "preterite": "fiel aus",
+        "perfect": "ist ausgefallen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Nächste Woche fällt der Kurs aus. 2. Mir fallen die Haare aus.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-163",
+      "german": "Ausflug",
+      "english": "excursion, trip",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ausflüge",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Am Wochenende machen wir mit Freunden einen Ausflug nach Heidelberg.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-164",
+      "german": "ausgeben",
+      "english": "to spend; to hand out",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gibt aus",
+        "preterite": "gab aus",
+        "perfect": "hat ausgegeben"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Carola gibt viel Geld für ihr Hobby aus.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-165",
+      "german": "Ausgabe",
+      "english": "edition; expense; issue",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ausgaben",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Wie hoch sind Ihre Ausgaben? 2. Wo ist die Essensausgabe? 3. Wo steht das? In welcher Ausgabe?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-166",
+      "german": "ausgehen",
+      "english": "to go out; to run out; to assume",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "geht aus",
+        "preterite": "ging aus",
+        "perfect": "ist ausgegangen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Plötzlich ist das Licht ausgegangen. 2. Gehen wir heute Abend aus? 3. Wie ist das Spiel ausgegangen?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-167",
+      "german": "Ausgang",
+      "english": "exit",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ausgänge",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Wo ist der Ausgang bitte?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-168",
+      "german": "Aushilfe",
+      "english": "temporary help, temp",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Aushilfen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Wir suchen eine freundliche Aushilfe für unser Geschäft.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-169",
+      "german": "Auskunft",
+      "english": "information; information desk",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Auskünfte",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Ich hätte gern eine Auskunft. 2. Die Firma hat eine neue Nummer. Bitte, rufen Sie die Auskunft an.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-170",
+      "german": "Ausland",
+      "english": "abroad, foreign countries",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Wir fahren im Urlaub meistens ins Ausland.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-171",
+      "german": "Ausländer",
+      "english": "foreigner",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ausländer",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Viele Ausländer lernen in der Volkshochschule Deutsch.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-172",
+      "german": "ausländisch",
+      "english": "foreign",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "In meiner Firma arbeiten mehr ausländische Kollegen als deutsche.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-173",
+      "german": "ausmachen",
+      "english": "to turn off; to arrange; to matter",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "macht aus",
+        "preterite": "machte aus",
+        "perfect": "hat ausgemacht"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Machen Sie bitte das Licht aus! 2. Wir hatten doch ausgemacht, dass du die Getränke besorgst. 3. Haben Sie einen Termin ausgemacht? 4. Sie müssen leider warten. – Kein Problem. Das macht mir nichts aus.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-174",
+      "german": "Ausnahme",
+      "english": "exception",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ausnahmen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Normalerweise muss ich am Wochenende arbeiten. Aber heute ist eine Ausnahme. 2. Mit Ausnahme der Fahrtkosten müssen Sie alles selbst bezahlen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-175",
+      "german": "ausreichend",
+      "english": "sufficient, adequate",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "Dafür bekommst du leider nur die Note ausreichend.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-176",
+      "german": "ausrichten",
+      "english": "to pass on (a message); to organise",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "richtet aus",
+        "preterite": "richtete aus",
+        "perfect": "hat ausgerichtet"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Mein Mann ist nicht da. Soll ich ihm etwas ausrichten?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-177",
+      "german": "ausschließen",
+      "english": "to exclude; to rule out",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schließt aus",
+        "preterite": "schloss aus",
+        "perfect": "hat ausgeschlossen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "So viel kann ich nicht bezahlen. Das ist völlig ausgeschlossen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-178",
+      "german": "ausschließlich",
+      "english": "exclusively, only",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adverb"
+      ],
+      "example1": {
+        "german": "Tut mir leid. Wir haben ausschließlich Nichtraucherzimmer.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-179",
+      "german": "aussehen",
+      "english": "to look, to appear",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sieht aus",
+        "preterite": "sah aus",
+        "perfect": "hat ausgesehen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Sie sehen wieder besser aus. Sind Sie wieder gesund? 2. Es sieht so aus, als ob es bald regnet.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-180",
+      "german": "aus sein",
+      "english": "to be off; to be over",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ist aus",
+        "preterite": "war aus",
+        "perfect": "ist aus gewesen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Ich glaube, die Heizung ist aus. 2. Samstags ist die Schule schon um elf Uhr aus.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-181",
+      "german": "außen",
+      "english": "outside",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adverb"
+      ],
+      "example1": {
+        "german": "1. Wir haben das Schloss nur von außen gesehen. 2. Außen ist das Haus nicht sehr schön.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-182",
+      "german": "äußerlich",
+      "english": "external, outward",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "Das Medikament dürfen Sie nur äußerlich anwenden.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-183",
+      "german": "außerdem",
+      "english": "besides, moreover",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adverb"
+      ],
+      "example1": {
+        "german": "1. Möchten Sie außerdem noch etwas? 2. Der Film war langweilig, und außerdem haben die Schauspieler schlecht gespielt.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-184",
+      "german": "außerhalb",
+      "english": "outside of",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "preposition"
+      ],
+      "example1": {
+        "german": "Wir wohnen außerhalb von Berlin.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-185",
+      "german": "Aussicht",
+      "english": "view; prospect",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Aussichten",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Von diesem Turm hat man eine tolle Aussicht. 2. Mit mehreren Fremdsprachen hat man gute Aussichten, eine Stelle zu bekommen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-186",
+      "german": "aussprechen",
+      "english": "to pronounce; to express",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "spricht aus",
+        "preterite": "sprach aus",
+        "perfect": "hat ausgesprochen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Wie spricht man dieses Wort aus?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-187",
+      "german": "Aussprache",
+      "english": "pronunciation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Aussprachen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Ali hat eine gute Aussprache.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-188",
+      "german": "ausstellen",
+      "english": "to exhibit; to issue",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stellt aus",
+        "preterite": "stellte aus",
+        "perfect": "hat ausgestellt"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Im Schaufenster sind Winterschuhe ausgestellt. 2. Sie müssen sich einen neuen Führerschein ausstellen lassen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-189",
+      "german": "Ausstellung",
+      "english": "exhibition",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ausstellungen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Wir waren mit der Lehrerin in einer Ausstellung. 2. Die Ausstellung eines neuen Passes dauert zwei Wochen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-190",
+      "german": "aussuchen",
+      "english": "to choose, to pick out",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sucht aus",
+        "preterite": "suchte aus",
+        "perfect": "hat ausgesucht"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Such dir etwas Schönes aus! Ich lade dich ein",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-191",
+      "german": "auswählen",
+      "english": "to select, to choose",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wählt aus",
+        "preterite": "wählte aus",
+        "perfect": "hat ausgewählt"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "Für die Aufgabe können Sie unter drei Themen auswählen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-192",
+      "german": "Ausweis",
+      "english": "ID card",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ausweise",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Darf ich mal Ihren Ausweis sehen?",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-193",
+      "german": "ausziehen",
+      "english": "to move out; to take off (clothes)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zieht aus",
+        "preterite": "zog aus",
+        "perfect": "hat/ist ausgezogen"
+      },
+      "tags": [
+        "dtz",
+        "letter-a",
+        "verb",
+        "separable"
+      ],
+      "example1": {
+        "german": "1. Willst du den Mantel nicht ausziehen? 2. Der Arzt möchte Sie untersuchen. Bitte ziehen Sie sich aus. 3. Müllers sind schon vor vier Wochen ausgezogen.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-194",
+      "german": "Auszubildende",
+      "english": "trainee, apprentice",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Auszubildenden",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Der Meister kümmert sich um die Auszubildenden.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-195",
+      "german": "Auto",
+      "english": "car",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Autos",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Mario fährt mit dem Auto zur Arbeit.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-196",
+      "german": "Autobahn",
+      "english": "motorway, highway",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Autobahnen",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "Das Dorf liegt direkt an der Autobahn.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-197",
+      "german": "Automat",
+      "english": "vending machine; automated machine",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Automaten",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ],
+      "example1": {
+        "german": "1. Zigaretten bekommst du am Automaten. 2. Der Fahrkartenautomat ist auf dem Bahnsteig.",
+        "english": ""
+      }
+    },
+    {
+      "id": "de-a-198",
+      "german": "automatisch",
+      "english": "automatic(ally)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "dtz",
+        "letter-a",
+        "adjective"
+      ],
+      "example1": {
+        "german": "1. Die Tür schließt automatisch. 2. Ihre Lohnsteuerkarte bekommen Sie automatisch zugeschickt.",
+        "english": ""
+      }
+    }
+  ],
+  "usageNotes": [
+    "Verbs show the DTZ conjugation: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Example sentences come from the official DTZ Wortliste."
+  ]
+}

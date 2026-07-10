@@ -48,6 +48,8 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   { id: 'infrastructure-urban-life', label: 'Infrastructure & Urban Life', description: 'Cities, housing, transport, and urban planning (B2).', category: 'life' },
   { id: 'rhetoric-argumentation', label: 'Rhetoric & Argumentation', description: 'Opinions, arguments, agreement, and structuring ideas (B2).', category: 'core' },
   { id: 'global-issues-sustainability', label: 'Global Issues & Sustainability', description: 'Climate, environment, and global challenges (B2).', category: 'specialized' },
+  // ── Letter-wise DTZ vocabulary decks (A–Z) ──
+  { id: 'german-words-a', label: 'German Words: A', description: 'All A-words from the DTZ list, with verb tenses & plurals (A2–B1).', category: 'core' },
 ];
 
 export const FLASHCARD_THEME_LABELS = FLASHCARD_THEMES.map((theme) => theme.label);

@@ -42,6 +42,7 @@ export interface TopicwiseRawCard {
   partOfSpeech?: string;
   gender?: string;
   plural?: string;
+  forms?: { present?: string; preterite?: string; perfect?: string };
   example1?: { german: string; english: string };
   example2?: { german: string; english: string };
   tags?: string[];

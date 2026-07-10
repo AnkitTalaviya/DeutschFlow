@@ -1,0 +1,23 @@
+// ─── Letter-wise flashcard decks (A–Z) ───────────────────────────────────────
+//
+// Alphabetical vocabulary decks built from the DTZ Wortliste (Deutsch-Test für
+// Zuwanderer). Each deck is one letter and carries verb conjugations
+// (Präsens/Präteritum/Perfekt) in `forms` and noun plurals in `plural`, which
+// the flashcard renders as a dedicated forms block.
+//
+// They reuse the topic-wise deck shape and loader — a deck's `theme` must match
+// a FLASHCARD_THEMES label in `src/data/themes.ts`, and `level` is its CEFR
+// level (DTZ is A2–B1; use the "Any level" option to pull the whole letter).
+//
+// TO ADD A NEW LETTER:
+//   1. Drop `<letter>.json` here (same shape as a.json).
+//   2. Import it and add it to LETTERWISE_DECKS below.
+//   3. Add a matching FLASHCARD_THEMES entry whose label equals the deck's theme.
+
+import type { TopicwiseDeck } from '../topicwise';
+
+import letterA from './a.json';
+
+export const LETTERWISE_DECKS: TopicwiseDeck[] = [
+  letterA as unknown as TopicwiseDeck,
+];
