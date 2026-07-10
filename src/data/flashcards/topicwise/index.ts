@@ -1,0 +1,84 @@
+// ─── Topic-wise flashcard decks ──────────────────────────────────────────────
+//
+// Unlike the level-based decks (a1/a2/b1), these are curated by *topic* (e.g.
+// "Academic & Higher Education"). Each deck declares its own CEFR `level` and a
+// `theme` string that MUST match a label in `src/data/themes.ts` so the deck is
+// selectable from the flashcard theme dropdown and served as "pre-generated"
+// static cards.
+//
+// TO ADD A NEW TOPIC:
+//   1. Drop a `<topic>.json` file in this folder (copy the shape of an existing one).
+//   2. Import it below and add it to the TOPICWISE_DECKS array.
+//   3. Add a matching entry to FLASHCARD_THEMES in `src/data/themes.ts`
+//      whose `label` equals this deck's `theme`.
+// That's it — staticDecks.ts picks the deck up automatically.
+
+import academicHigherEd from './academic_higherEdu.json';
+import workplaceBusiness from './02_workplace_business.json';
+import governmentPolitics from './03_government_politics.json';
+import lawJustice from './04_law_justice.json';
+import formalInformalAddress from './05_formal_informal_address.json';
+import idiomaticExpressions from './06_idiomatic_expressions.json';
+import separableVerbs from './07_separableVerbs.json';
+import emotionsPsychology from './08_emotions_psychology.json';
+import cultureArtsEntertainment from './09_culture_arts_entertainment.json';
+import socialMediaInternet from './10_socialMedia_Internet.json';
+import scienceTechnology from './11_science_technology.json';
+import economicsFinance from './12_economics_finanance.json';
+import healthMedicine from './13_health_medicine.json';
+import ethicsSociety from './14_ethics_society.json';
+import consumerCultureAdvertising from './15_consumer_culture_advertising.json';
+import professionalCommunication from './16_professional_Communication_workplace_language.json';
+import politicsInternationalRelations from './17_politics_international_relations.json';
+import infrastructureUrbanLife from './18_infrastructure_urban_life.json';
+import rhetoricArgumentation from './19_rhetoric_argumentation.json';
+import globalIssuesSustainability from './20_globalIssues_Sustainability.json';
+
+export interface TopicwiseRawCard {
+  id: string;
+  german: string;
+  english: string;
+  phonetics?: string;
+  partOfSpeech?: string;
+  gender?: string;
+  plural?: string;
+  example1?: { german: string; english: string };
+  example2?: { german: string; english: string };
+  tags?: string[];
+}
+
+export interface TopicwiseDeck {
+  topicId: string;
+  topicTitle: string;
+  /** Must match a FLASHCARD_THEMES label in src/data/themes.ts. */
+  theme: string;
+  level: 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
+  category?: 'core' | 'life' | 'work' | 'specialized';
+  icon?: string;
+  description?: string;
+  flashcards: TopicwiseRawCard[];
+  usageNotes?: string[];
+}
+
+export const TOPICWISE_DECKS: TopicwiseDeck[] = [
+  academicHigherEd as unknown as TopicwiseDeck,
+  workplaceBusiness as unknown as TopicwiseDeck,
+  governmentPolitics as unknown as TopicwiseDeck,
+  lawJustice as unknown as TopicwiseDeck,
+  formalInformalAddress as unknown as TopicwiseDeck,
+  idiomaticExpressions as unknown as TopicwiseDeck,
+  separableVerbs as unknown as TopicwiseDeck,
+  emotionsPsychology as unknown as TopicwiseDeck,
+  cultureArtsEntertainment as unknown as TopicwiseDeck,
+  socialMediaInternet as unknown as TopicwiseDeck,
+  scienceTechnology as unknown as TopicwiseDeck,
+  economicsFinance as unknown as TopicwiseDeck,
+  healthMedicine as unknown as TopicwiseDeck,
+  ethicsSociety as unknown as TopicwiseDeck,
+  consumerCultureAdvertising as unknown as TopicwiseDeck,
+  professionalCommunication as unknown as TopicwiseDeck,
+  politicsInternationalRelations as unknown as TopicwiseDeck,
+  infrastructureUrbanLife as unknown as TopicwiseDeck,
+  rhetoricArgumentation as unknown as TopicwiseDeck,
+  globalIssuesSustainability as unknown as TopicwiseDeck,
+];

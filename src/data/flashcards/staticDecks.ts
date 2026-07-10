@@ -4,6 +4,7 @@ import type { FlashcardPartOfSpeech, FlashcardArticle, FlashcardGender } from '.
 import a1Raw from './a1_flashcards/a1Flashcards.json';
 import a2Raw from './a2_flashcards/a2Flashcards.json';
 import b1Raw from './b1_flashcards/b1Flashcards.json';
+import { TOPICWISE_DECKS } from './topicwise';
 
 // ─── JSON card shape (shared across all three files) ─────────────────────────
 
@@ -153,6 +154,16 @@ function buildIndex(): DeckIndex {
     add(toStaticFlashcard(raw, 'B1', b1ChapterFromId(raw.id)));
   }
 
+  // Topic-wise decks: theme = the deck's `theme` label (matches the dropdown),
+  // level = the deck's declared CEFR level. See ./topicwise/index.ts.
+  for (const deck of TOPICWISE_DECKS) {
+    const level = deck.level.toUpperCase() as StaticFlashcard['level'];
+    const theme = deck.theme || deck.topicTitle;
+    for (const raw of deck.flashcards) {
+      add(toStaticFlashcard(raw, level, theme));
+    }
+  }
+
   return index;
 }
 
@@ -174,4 +185,21 @@ export function getStaticThemesForLevel(level: string): string[] {
   const lvl = DECK_INDEX.get(level.toUpperCase());
   if (!lvl) return [];
   return [...lvl.keys()];
+}
+
+// Every card for a theme. With `level` it scopes to that CEFR level; without it
+// (the "any / random level" case) it gathers the whole theme across all levels.
+// Unlike a level-less getStaticFlashcards() it never falls back to a catch-all —
+// an unknown theme returns [], not the entire library.
+export function getStaticFlashcardsForTheme(
+  theme: string,
+  level?: string,
+): StaticFlashcard[] {
+  if (level) return getStaticFlashcards(level, theme);
+  const out: StaticFlashcard[] = [];
+  for (const themes of DECK_INDEX.values()) {
+    const cards = themes.get(theme);
+    if (cards) out.push(...cards);
+  }
+  return out;
 }
