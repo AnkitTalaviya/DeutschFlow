@@ -1,0 +1,1010 @@
+{
+  "topicId": "german-words-o",
+  "topicTitle": "German Words: O",
+  "theme": "German Words: O",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with O — the DTZ word list plus common everyday O-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-o-001",
+      "german": "ob",
+      "english": "whether, if",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "op",
+      "examples": [
+        {
+          "german": "Ich weiß noch nicht, ob ich kommen kann.",
+          "english": "I don’t know yet whether I can come."
+        },
+        {
+          "german": "Ob dieser Bus zum Bahnhof fährt, weiß ich nicht.",
+          "english": "I don’t know whether this bus goes to the station."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o"
+      ]
+    },
+    {
+      "id": "de-o-002",
+      "german": "oben",
+      "english": "above, upstairs, at the top",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "OH-ben",
+      "examples": [
+        {
+          "german": "Wir wohnen oben im Stock.",
+          "english": "We live upstairs on the floor."
+        },
+        {
+          "german": "Die Butter liegt im Kühlschrank ganz oben.",
+          "english": "The butter is right at the top of the fridge."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-o-003",
+      "german": "ober-",
+      "english": "upper",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "OH-ber",
+      "examples": [
+        {
+          "german": "Die Wohnung im oberen Stockwerk ist vermietet.",
+          "english": "The flat on the upper floor is rented out."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-o-004",
+      "german": "Obst",
+      "english": "fruit",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "ohpst",
+      "examples": [
+        {
+          "german": "Obst kaufe ich am liebsten auf dem Markt.",
+          "english": "I prefer to buy fruit at the market."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-005",
+      "german": "obwohl",
+      "english": "although",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "op-VOHL",
+      "examples": [
+        {
+          "german": "Obwohl meine Kollegin krank ist, geht sie arbeiten.",
+          "english": "Although my colleague is ill, she goes to work."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o"
+      ]
+    },
+    {
+      "id": "de-o-006",
+      "german": "oder",
+      "english": "or",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "OH-der",
+      "examples": [
+        {
+          "german": "Möchten Sie Kaffee oder Tee?",
+          "english": "Would you like coffee or tea?"
+        },
+        {
+          "german": "Was möchtest du essen? – Ich weiß nicht, entweder eine Suppe oder einen Salat?",
+          "english": "What would you like to eat? – I don’t know, either a soup or a salad?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o"
+      ]
+    },
+    {
+      "id": "de-o-007",
+      "german": "Ofen",
+      "english": "oven, stove",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Öfen",
+      "phonetics": "OH-fen",
+      "examples": [
+        {
+          "german": "Ich habe gerade eine Pizza gemacht. Sie ist ganz frisch aus dem Ofen.",
+          "english": "I’ve just made a pizza. It’s fresh out of the oven."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-008",
+      "german": "offen",
+      "english": "open",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "O-fen",
+      "examples": [
+        {
+          "german": "Komm rein. Die Haustür ist offen.",
+          "english": "Come in. The front door is open."
+        },
+        {
+          "german": "Ich glaube, der Supermarkt ist jetzt noch offen.",
+          "english": "I think the supermarket is still open now."
+        },
+        {
+          "german": "Im Sommer schlafe ich immer bei offenem Fenster.",
+          "english": "In summer I always sleep with the window open."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-o-009",
+      "german": "offiziell",
+      "english": "official",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "o-fi-TSYEL",
+      "examples": [
+        {
+          "german": "Sie bekommen von uns eine offizielle Einladung.",
+          "english": "You’ll get an official invitation from us."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-o-010",
+      "german": "öffnen",
+      "english": "to open",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "öffnet",
+        "preterite": "öffnete",
+        "perfect": "hat geöffnet"
+      },
+      "phonetics": "ÖF-nen",
+      "examples": [
+        {
+          "german": "Wann öffnen die Geschäfte?",
+          "english": "When do the shops open?"
+        },
+        {
+          "german": "Kannst du bitte das Fenster öffnen?",
+          "english": "Can you open the window, please?"
+        },
+        {
+          "german": "Kannst Du mir helfen? Ich kann die Dose nicht öffnen.",
+          "english": "Can you help me? I can’t open the tin."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-o-011",
+      "german": "oft",
+      "english": "often",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "oft",
+      "examples": [
+        {
+          "german": "Ich treffe mich oft mit meiner Freundin.",
+          "english": "I often meet up with my friend."
+        },
+        {
+          "german": "In letzter Zeit muss ich öfter Überstunden machen.",
+          "english": "Lately I’ve had to work overtime more often."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-o-012",
+      "german": "Obergeschoss",
+      "english": "upper floor",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Obergeschosse",
+      "phonetics": "OH-ber-ge-shos",
+      "examples": [
+        {
+          "german": "Hosen finden Sie im Obergeschoss.",
+          "english": "You’ll find trousers on the upper floor."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-013",
+      "german": "ohne",
+      "english": "without",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "OH-ne",
+      "examples": [
+        {
+          "german": "Bitte eine Pizza ohne Zwiebeln.",
+          "english": "A pizza without onions, please."
+        },
+        {
+          "german": "Ohne Auto ist es schwer, zur Arbeit zu kommen.",
+          "english": "Without a car it’s hard to get to work."
+        },
+        {
+          "german": "Mein Sohn ist einfach mit dem Auto weggefahren, ohne mich zu fragen.",
+          "english": "My son just drove off in the car without asking me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-o-014",
+      "german": "Ohr",
+      "english": "ear",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Ohren",
+      "phonetics": "ohr",
+      "examples": [
+        {
+          "german": "Ich habe Ohrenschmerzen.",
+          "english": "I have earache."
+        },
+        {
+          "german": "Das Baby hat aber kleine Ohren!",
+          "english": "What small ears the baby has!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-015",
+      "german": "okay",
+      "english": "okay",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "oh-KAY",
+      "examples": [
+        {
+          "german": "Kannst du mich um 8 Uhr vom Bahnhof abholen? – Okay, mach´ ich.",
+          "english": "Can you pick me up from the station at 8? – Okay, will do."
+        },
+        {
+          "german": "Es tut mir leid, dass ich dich geweckt habe. – Das ist schon okay. Kein Problem.",
+          "english": "Sorry I woke you. – That’s okay. No problem."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o"
+      ]
+    },
+    {
+      "id": "de-o-016",
+      "german": "Öko-",
+      "english": "eco-, organic (prefix)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "Ö-ko",
+      "examples": [
+        {
+          "german": "z. B. Ökoladen, Ökostrom, ökologischer Anbau",
+          "english": "e.g. organic shop, green electricity, organic farming"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o"
+      ]
+    },
+    {
+      "id": "de-o-017",
+      "german": "Öl",
+      "english": "oil",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Öle",
+      "phonetics": "öl",
+      "examples": [
+        {
+          "german": "Es fehlt Öl am Salat.",
+          "english": "The salad needs some oil."
+        },
+        {
+          "german": "Wir heizen mit Öl.",
+          "english": "We heat with oil."
+        },
+        {
+          "german": "Können Sie bei meinem Auto bitte das Öl kontrollieren?",
+          "english": "Can you check the oil in my car, please?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-018",
+      "german": "Oma",
+      "english": "grandma",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Omas",
+      "phonetics": "OH-ma",
+      "examples": [
+        {
+          "german": "Meine Oma ist achtzig Jahre alt geworden.",
+          "english": "My grandma turned eighty."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-019",
+      "german": "Onkel",
+      "english": "uncle",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Onkel",
+      "phonetics": "ON-kel",
+      "examples": [
+        {
+          "german": "Nächste Woche fahre ich zu meinem Onkel nach Berlin.",
+          "english": "Next week I’m going to my uncle’s in Berlin."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-020",
+      "german": "online",
+      "english": "online",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ON-lain",
+      "examples": [
+        {
+          "german": "Ich kaufe jetzt viele Sachen online. Das ist oft billiger.",
+          "english": "I buy a lot of things online now. It’s often cheaper."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-o-021",
+      "german": "Opa",
+      "english": "grandpa",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Opas",
+      "phonetics": "OH-pa",
+      "examples": [
+        {
+          "german": "Mein Opa heißt Hans.",
+          "english": "My grandpa is called Hans."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-022",
+      "german": "Oper",
+      "english": "opera",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Opern",
+      "phonetics": "OH-per",
+      "examples": [
+        {
+          "german": "Ich mag Opern.",
+          "english": "I like operas."
+        },
+        {
+          "german": "Warst du schon mal in der Oper?",
+          "english": "Have you ever been to the opera?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-023",
+      "german": "operieren",
+      "english": "to operate (on)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "operiert",
+        "preterite": "operierte",
+        "perfect": "hat operiert"
+      },
+      "phonetics": "o-pe-REE-ren",
+      "examples": [
+        {
+          "german": "Wir müssen das Knie sofort operieren.",
+          "english": "We have to operate on the knee immediately."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-o-024",
+      "german": "Opfer",
+      "english": "victim; sacrifice",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Opfer",
+      "phonetics": "OP-fer",
+      "examples": [
+        {
+          "german": "Bei der Schiffskatastrophe gab es viele Opfer.",
+          "english": "There were many victims in the shipping disaster."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-025",
+      "german": "optimistisch",
+      "english": "optimistic",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "op-ti-MIS-tish",
+      "examples": [
+        {
+          "german": "Glaubst du, dass du den Job bekommst? – Ja, ich bin ganz optimistisch.",
+          "english": "Do you think you’ll get the job? – Yes, I’m quite optimistic."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-o-026",
+      "german": "Orange",
+      "english": "orange (fruit)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Orangen",
+      "phonetics": "o-RANG-zhe",
+      "examples": [
+        {
+          "german": "Ich esse gern Orangen.",
+          "english": "I like eating oranges."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-027",
+      "german": "Orchester",
+      "english": "orchestra",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Orchester",
+      "phonetics": "or-KES-ter",
+      "examples": [
+        {
+          "german": "Auf unserer Hochzeit hat ein kleines Orchester gespielt.",
+          "english": "A small orchestra played at our wedding."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-028",
+      "german": "ordentlich",
+      "english": "tidy; proper",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "OR-dent-likh",
+      "examples": [
+        {
+          "german": "Mein Bruder ist ein sehr ordentlicher Mensch.",
+          "english": "My brother is a very tidy person."
+        },
+        {
+          "german": "Auf seinem Schreibtisch sieht es immer sehr ordentlich aus.",
+          "english": "His desk always looks very neat."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-o-029",
+      "german": "ordnen",
+      "english": "to arrange, to sort",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ordnet",
+        "preterite": "ordnete",
+        "perfect": "hat geordnet"
+      },
+      "phonetics": "ORD-nen",
+      "examples": [
+        {
+          "german": "Letztes Wochenende habe ich meine Papiere geordnet.",
+          "english": "Last weekend I sorted out my papers."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-o-030",
+      "german": "Ordner",
+      "english": "folder, file",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ordner",
+      "phonetics": "ORD-ner",
+      "examples": [
+        {
+          "german": "Für meine Übungen im Deutschkurs habe ich mir einen Ordner gekauft.",
+          "english": "I bought a folder for my exercises in the German course."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-031",
+      "german": "Ordnung",
+      "english": "order, tidiness",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "ORD-noong",
+      "examples": [
+        {
+          "german": "Mach mal etwas Ordnung in deinem Zimmer!",
+          "english": "Tidy up your room a bit!"
+        },
+        {
+          "german": "Bitte beachten Sie die Hausordnung.",
+          "english": "Please observe the house rules."
+        },
+        {
+          "german": "Mit dem Motor ist etwas nicht in Ordnung.",
+          "english": "Something’s not right with the engine."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-032",
+      "german": "organisieren",
+      "english": "to organize",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "organisiert",
+        "preterite": "organisierte",
+        "perfect": "hat organisiert"
+      },
+      "phonetics": "or-ga-ni-ZEE-ren",
+      "examples": [
+        {
+          "german": "Für den nächsten Sommerurlaub habe ich schon alles organisiert.",
+          "english": "I’ve already organized everything for next summer’s holiday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-o-033",
+      "german": "Organisation",
+      "english": "organization",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Organisationen",
+      "phonetics": "or-ga-ni-za-TSYOHN",
+      "examples": [
+        {
+          "german": "Wer macht bei Ihnen die Organisation?",
+          "english": "Who does the organizing at your place?"
+        },
+        {
+          "german": "Sind Sie Mitglied in einer Organisation?",
+          "english": "Are you a member of an organization?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-034",
+      "german": "Original",
+      "english": "original",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Originale",
+      "phonetics": "o-ri-gi-NAHL",
+      "examples": [
+        {
+          "german": "Das Original ist für Sie. Wir bekommen die Kopie.",
+          "english": "The original is for you. We get the copy."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-035",
+      "german": "Ort",
+      "english": "place, town",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Orte",
+      "phonetics": "ort",
+      "examples": [
+        {
+          "german": "Vergessen Sie Ort und Datum nicht.",
+          "english": "Don’t forget the place and date."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-036",
+      "german": "Vorort",
+      "english": "suburb",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Vororte",
+      "phonetics": "FOR-ort",
+      "examples": [
+        {
+          "german": "Mein Bruder wohnt in einem Vorort von Hamburg.",
+          "english": "My brother lives in a suburb of Hamburg."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-037",
+      "german": "Wohnort",
+      "english": "place of residence",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Wohnorte",
+      "phonetics": "VOHN-ort",
+      "examples": [
+        {
+          "german": "Tragen Sie bitte auch Ihren Wohnort ein.",
+          "english": "Please also enter your place of residence."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-038",
+      "german": "örtlich",
+      "english": "local",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ÖRT-likh",
+      "examples": [
+        {
+          "german": "Die Nummer finden Sie im örtlichen Telefonbuch.",
+          "english": "You’ll find the number in the local phone book."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-o-039",
+      "german": "Osten",
+      "english": "east",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "OS-ten",
+      "examples": [
+        {
+          "german": "Das Zimmer geht nach Osten.",
+          "english": "The room faces east."
+        },
+        {
+          "german": "Die Grenze zwischen Ost und West wurde geöffnet.",
+          "english": "The border between East and West was opened."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-040",
+      "german": "östlich",
+      "english": "eastern; to the east",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ÖST-likh",
+      "examples": [
+        {
+          "german": "Der Stadtteil liegt östlich vom Zentrum.",
+          "english": "The district lies to the east of the centre."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-o",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-o-041",
+      "german": "Oktober",
+      "english": "October",
+      "phonetics": "ok-TOH-ber",
+      "examples": [
+        {
+          "german": "Im Oktober werden die Blätter bunt.",
+          "english": "In October the leaves turn colourful."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-042",
+      "german": "Ozean",
+      "english": "ocean",
+      "phonetics": "O-tse-ahn",
+      "examples": [
+        {
+          "german": "Der Atlantische Ozean ist sehr groß.",
+          "english": "The Atlantic Ocean is very big."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ozeane",
+      "tags": [
+        "common",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-043",
+      "german": "Ostern",
+      "english": "Easter",
+      "phonetics": "OHS-tern",
+      "examples": [
+        {
+          "german": "An Ostern besuchen wir meine Eltern.",
+          "english": "At Easter we visit my parents."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-044",
+      "german": "Orangensaft",
+      "english": "orange juice",
+      "phonetics": "o-RANG-zhen-zaft",
+      "examples": [
+        {
+          "german": "Zum Frühstück trinke ich Orangensaft.",
+          "english": "I drink orange juice for breakfast."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Orangensäfte",
+      "tags": [
+        "common",
+        "letter-o",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-o-045",
+      "german": "orange",
+      "english": "orange (colour)",
+      "phonetics": "o-RANG-zhe",
+      "examples": [
+        {
+          "german": "Die Wände sind orange gestrichen.",
+          "english": "The walls are painted orange."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-o",
+        "adjective"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent O-words added beyond the official DTZ list (Oktober, Ozean, Ostern, …)."
+  ]
+}
