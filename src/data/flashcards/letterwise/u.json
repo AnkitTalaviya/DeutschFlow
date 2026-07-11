@@ -1,0 +1,1922 @@
+{
+  "topicId": "german-words-u",
+  "topicTitle": "German Words: U",
+  "theme": "German Words: U",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with U — the DTZ word list plus common everyday U-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-u-001",
+      "german": "U-Bahn",
+      "english": "underground, metro",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "U-Bahnen",
+      "phonetics": "OO-bahn",
+      "examples": [
+        {
+          "german": "Ich fahre mit der U-Bahn.",
+          "english": "I travel by underground."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-002",
+      "german": "üben",
+      "english": "to practise",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "übt",
+        "preterite": "übte",
+        "perfect": "hat geübt"
+      },
+      "phonetics": "Ü-ben",
+      "examples": [
+        {
+          "german": "Ich kann noch nicht so gut Deutsch sprechen. Ich muss mehr üben.",
+          "english": "I can’t speak German that well yet. I have to practise more."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-003",
+      "german": "Übung",
+      "english": "exercise; practice",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Übungen",
+      "phonetics": "Ü-boong",
+      "examples": [
+        {
+          "german": "Diese Übung war sehr schwer.",
+          "english": "This exercise was very hard."
+        },
+        {
+          "german": "Ich fahre nicht oft Auto. Mir fehlt die Übung.",
+          "english": "I don’t drive often. I’m out of practice."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-004",
+      "german": "über",
+      "english": "over; above; about; via",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "Ü-ber",
+      "examples": [
+        {
+          "german": "Die Müllers wohnen direkt über uns.",
+          "english": "The Müllers live directly above us."
+        },
+        {
+          "german": "Pass bitte auf, wenn du über die Straße gehst.",
+          "english": "Please be careful when you cross the street."
+        },
+        {
+          "german": "Fahren Sie über Stuttgart oder über Würzburg?",
+          "english": "I’m looking for a book about German cooking."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-u-005",
+      "german": "überall",
+      "english": "everywhere",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ü-ber-AL",
+      "examples": [
+        {
+          "german": "Ich habe überall gesucht, aber meine Brille ist weg.",
+          "english": "I looked everywhere, but my glasses are gone."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-u-006",
+      "german": "überfahren",
+      "english": "to run over",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "überfährt",
+        "preterite": "überfuhr",
+        "perfect": "hat überfahren"
+      },
+      "phonetics": "ü-ber-FAH-ren",
+      "examples": [
+        {
+          "german": "Gestern hat ein Autofahrer einen Fußgänger überfahren.",
+          "english": "Yesterday a driver ran over a pedestrian."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-007",
+      "german": "überhaupt",
+      "english": "at all; generally",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ü-ber-HOWPT",
+      "examples": [
+        {
+          "german": "Die Suppe schmeckt mir überhaupt nicht.",
+          "english": "I don’t like the soup at all."
+        },
+        {
+          "german": "Ich kenne hier überhaupt niemand.",
+          "english": "I don’t know anyone here at all."
+        },
+        {
+          "german": "Tut mir leid. Ich habe überhaupt keine Zeit.",
+          "english": "You want to drive my car? Do you even have a licence?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-u-008",
+      "german": "überholen",
+      "english": "to overtake",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "überholt",
+        "preterite": "überholte",
+        "perfect": "hat überholt"
+      },
+      "phonetics": "ü-ber-HOH-len",
+      "examples": [
+        {
+          "german": "Hier dürfen LKWs nicht überholen.",
+          "english": "Lorries aren’t allowed to overtake here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-009",
+      "german": "überlegen",
+      "english": "to think (about), to consider",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "überlegt",
+        "preterite": "überlegte",
+        "perfect": "hat überlegt"
+      },
+      "phonetics": "ü-ber-LAY-gen",
+      "examples": [
+        {
+          "german": "Ich kann mich nicht entscheiden. Ich muss mir das noch überlegen.",
+          "english": "I can’t decide. I still have to think about it."
+        },
+        {
+          "german": "Ich habe mir überlegt, ein Auto zu kaufen.",
+          "english": "I’ve been thinking about buying a car."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-010",
+      "german": "übermorgen",
+      "english": "the day after tomorrow",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "Ü-ber-mor-gen",
+      "examples": [
+        {
+          "german": "Morgen kann ich nicht. Wir sehen uns übermorgen.",
+          "english": "I can’t tomorrow. We’ll see each other the day after tomorrow."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-u-011",
+      "german": "übernachten",
+      "english": "to stay overnight",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "übernachtet",
+        "preterite": "übernachtete",
+        "perfect": "hat übernachtet"
+      },
+      "phonetics": "ü-ber-NAKH-ten",
+      "examples": [
+        {
+          "german": "Wir haben auf dem Campingplatz übernachtet.",
+          "english": "We stayed overnight at the campsite."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-012",
+      "german": "Übernachtung",
+      "english": "overnight stay",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Übernachtungen",
+      "phonetics": "ü-ber-NAKH-toong",
+      "examples": [
+        {
+          "german": "In diesem Hotel kostet die Übernachtung mit Frühstück 90 Euro.",
+          "english": "In this hotel the overnight stay with breakfast costs 90 euros."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-013",
+      "german": "übernehmen",
+      "english": "to take over, to take on",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "übernimmt",
+        "preterite": "übernahm",
+        "perfect": "hat übernommen"
+      },
+      "phonetics": "ü-ber-NAY-men",
+      "examples": [
+        {
+          "german": "Wer übernimmt die Kosten?",
+          "english": "Who’s covering the costs?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-014",
+      "german": "überprüfen",
+      "english": "to check, to verify",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "überprüft",
+        "preterite": "überprüfte",
+        "perfect": "hat überprüft"
+      },
+      "phonetics": "ü-ber-PRÜ-fen",
+      "examples": [
+        {
+          "german": "Bitte überprüfen Sie Ihre Kontonummer.",
+          "english": "Please check your account number."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-015",
+      "german": "überqueren",
+      "english": "to cross",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "überquert",
+        "preterite": "überquerte",
+        "perfect": "hat überquert"
+      },
+      "phonetics": "ü-ber-KVAY-ren",
+      "examples": [
+        {
+          "german": "Bitte die Straße nur an der Ampel überqueren.",
+          "english": "Please only cross the street at the traffic lights."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-016",
+      "german": "überraschen",
+      "english": "to surprise",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "überrascht",
+        "preterite": "überraschte",
+        "perfect": "hat überrascht"
+      },
+      "phonetics": "ü-ber-RA-shen",
+      "examples": [
+        {
+          "german": "Ich bin ganz überrascht, dass die Wohnung so billig ist.",
+          "english": "I’m quite surprised that the flat is so cheap."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-017",
+      "german": "Überraschung",
+      "english": "surprise",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Überraschungen",
+      "phonetics": "ü-ber-RA-shoong",
+      "examples": [
+        {
+          "german": "Ich habe eine Überraschung für dich.",
+          "english": "I have a surprise for you."
+        },
+        {
+          "german": "Das ist ja eine Überraschung. Ich dachte, du bist im Urlaub.",
+          "english": "What a surprise! I thought you were on holiday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-018",
+      "german": "überreden",
+      "english": "to persuade, to talk into",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "überredet",
+        "preterite": "überredete",
+        "perfect": "hat überredet"
+      },
+      "phonetics": "ü-ber-RAY-den",
+      "examples": [
+        {
+          "german": "Zuerst wollte ich nicht, aber mein Bruder hat mich überredet, einen Englischkurs zu machen.",
+          "english": "At first I didn’t want to, but my brother talked me into doing an English course."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-019",
+      "german": "übersetzen",
+      "english": "to translate",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "übersetzt",
+        "preterite": "übersetzte",
+        "perfect": "hat übersetzt"
+      },
+      "phonetics": "ü-ber-ZE-tsen",
+      "examples": [
+        {
+          "german": "Können Sie mir bitte diesen Brief übersetzen?",
+          "english": "Can you translate this letter for me, please?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-020",
+      "german": "Übersetzer",
+      "english": "translator",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Übersetzer",
+      "phonetics": "Ü-ber-ze-tser",
+      "examples": [
+        {
+          "german": "Meine Tochter möchte als Übersetzerin arbeiten.",
+          "english": "My daughter wants to work as a translator."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-021",
+      "german": "Übersetzung",
+      "english": "translation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Übersetzungen",
+      "phonetics": "ü-ber-ZE-tsoong",
+      "examples": [
+        {
+          "german": "Was kostet die Übersetzung?",
+          "english": "How much does the translation cost?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-022",
+      "german": "Überstunde",
+      "english": "overtime (hour)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Überstunden",
+      "phonetics": "Ü-ber-shtoon-de",
+      "examples": [
+        {
+          "german": "Ich muss heute Überstunden machen.",
+          "english": "I have to do overtime today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-023",
+      "german": "übertragen",
+      "english": "to broadcast; to transmit",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "überträgt",
+        "preterite": "übertrug",
+        "perfect": "hat übertragen"
+      },
+      "phonetics": "ü-ber-TRAH-gen",
+      "examples": [
+        {
+          "german": "Sie übertragen das Fußballspiel morgen direkt.",
+          "english": "They’re broadcasting the football match live tomorrow."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-024",
+      "german": "übertreiben",
+      "english": "to exaggerate; to overdo",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "übertreibt",
+        "preterite": "übertrieb",
+        "perfect": "hat übertrieben"
+      },
+      "phonetics": "ü-ber-TRAI-ben",
+      "examples": [
+        {
+          "german": "Ein bisschen Sport ist gesund. Aber man sollte es nicht übertreiben.",
+          "english": "A bit of sport is healthy. But you shouldn’t overdo it."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-025",
+      "german": "überweisen",
+      "english": "to transfer (money); to refer",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "überweist",
+        "preterite": "überwies",
+        "perfect": "hat überwiesen"
+      },
+      "phonetics": "ü-ber-VAI-zen",
+      "examples": [
+        {
+          "german": "Ich überweise dir das Geld.",
+          "english": "I’ll transfer you the money."
+        },
+        {
+          "german": "Der Arzt hat mich ins Krankenhaus überwiesen.",
+          "english": "The doctor referred me to hospital."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-026",
+      "german": "Überweisung",
+      "english": "(bank) transfer; referral",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Überweisungen",
+      "phonetics": "ü-ber-VAI-zoong",
+      "examples": [
+        {
+          "german": "Sie können bar oder per Überweisung bezahlen.",
+          "english": "You can pay in cash or by bank transfer."
+        },
+        {
+          "german": "Der Hausarzt hat mir eine Überweisung fürs Krankenhaus gegeben.",
+          "english": "The GP gave me a referral to hospital."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-027",
+      "german": "überzeugen",
+      "english": "to convince",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "überzeugt",
+        "preterite": "überzeugte",
+        "perfect": "hat überzeugt"
+      },
+      "phonetics": "ü-ber-TSOY-gen",
+      "examples": [
+        {
+          "german": "Ihr Vorschlag überzeugt mich gar nicht.",
+          "english": "Your suggestion doesn’t convince me at all."
+        },
+        {
+          "german": "Ich bin fest davon überzeugt.",
+          "english": "I’m firmly convinced of it."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-028",
+      "german": "Überzeugung",
+      "english": "conviction, belief",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Überzeugungen",
+      "phonetics": "ü-ber-TSOY-goong",
+      "examples": [
+        {
+          "german": "Wie bist du zu dieser Überzeugung gekommen?",
+          "english": "How did you come to this conviction?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-029",
+      "german": "üblich",
+      "english": "usual, customary",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ÜP-likh",
+      "examples": [
+        {
+          "german": "In Deutschland ist es üblich, früh zu Abend zu essen.",
+          "english": "In Germany it’s usual to eat dinner early."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-u-030",
+      "german": "übrig",
+      "english": "left over, remaining",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "Ü-brikh",
+      "examples": [
+        {
+          "german": "Ist noch etwas zu essen übrig?",
+          "english": "Is there any food left over?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-u-031",
+      "german": "übrigens",
+      "english": "by the way",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "Ü-bri-gens",
+      "examples": [
+        {
+          "german": "Übrigens, kennst du schon die neuen Nachbarn?",
+          "english": "By the way, do you know the new neighbours yet?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-u-032",
+      "german": "Uhr",
+      "english": "clock, watch; o’clock",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Uhren",
+      "phonetics": "oor",
+      "examples": [
+        {
+          "german": "Wie viel Uhr ist es?",
+          "english": "What time is it?"
+        },
+        {
+          "german": "Es ist vier Uhr.",
+          "english": "It’s four o’clock."
+        },
+        {
+          "german": "Ich habe eine neue Uhr.",
+          "english": "I have a new watch."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-033",
+      "german": "umarmen",
+      "english": "to hug, to embrace",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "umarmt",
+        "preterite": "umarmte",
+        "perfect": "hat umarmt"
+      },
+      "phonetics": "oom-AR-men",
+      "examples": [
+        {
+          "german": "Lass dich umarmen.",
+          "english": "Let me give you a hug."
+        },
+        {
+          "german": "Zum Abschied haben wir uns umarmt.",
+          "english": "We hugged goodbye."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-034",
+      "german": "um ... zu",
+      "english": "(in order) to",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "oom ... tsoo",
+      "examples": [
+        {
+          "german": "Was muss ich tun, um Wohngeld zu bekommen?",
+          "english": "What do I have to do (in order) to get housing benefit?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u"
+      ]
+    },
+    {
+      "id": "de-u-035",
+      "german": "umdrehen",
+      "english": "to turn (around/over)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "dreht um",
+        "preterite": "drehte um",
+        "perfect": "hat umgedreht"
+      },
+      "phonetics": "OOM-dray-en",
+      "examples": [
+        {
+          "german": "Dreh dich mal um. Da hinten liegt das Buch doch.",
+          "english": "Turn around. The book is right there behind you."
+        },
+        {
+          "german": "Dreh das Blatt um; die Lösung steht auf der Rückseite.",
+          "english": "Turn the sheet over; the answer is on the back."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-u-036",
+      "german": "Umfrage",
+      "english": "survey, poll",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Umfragen",
+      "phonetics": "OOM-frah-ge",
+      "examples": [
+        {
+          "german": "Wir machen eine Umfrage zum Thema Umweltschutz.",
+          "english": "We’re doing a survey on the topic of environmental protection."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-037",
+      "german": "Umgebung",
+      "english": "surroundings, area",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Umgebungen",
+      "phonetics": "oom-GAY-boong",
+      "examples": [
+        {
+          "german": "In der Umgebung von Berlin kann man schöne Ausflüge machen.",
+          "english": "In the area around Berlin you can go on lovely trips."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-038",
+      "german": "umgekehrt",
+      "english": "the other way round; vice versa",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "OOM-ge-kayrt",
+      "examples": [
+        {
+          "german": "Nein, umgekehrt: erst der Vorname, dann der Nachname.",
+          "english": "No, the other way round: first the first name, then the surname."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-u-039",
+      "german": "Umleitung",
+      "english": "diversion, detour",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Umleitungen",
+      "phonetics": "OOM-lai-toong",
+      "examples": [
+        {
+          "german": "Sie müssen eine Umleitung fahren.",
+          "english": "You have to take a diversion."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-040",
+      "german": "umso",
+      "english": "all the … (the more)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "OOM-zoh",
+      "examples": [
+        {
+          "german": "Ich mag süßen Tee. Je süßer, umso besser.",
+          "english": "I like sweet tea. The sweeter, the better."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u"
+      ]
+    },
+    {
+      "id": "de-u-041",
+      "german": "umsonst",
+      "english": "free; in vain",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "oom-ZONST",
+      "examples": [
+        {
+          "german": "Ich musste nichts bezahlen. Die Reparatur war umsonst.",
+          "english": "I didn’t have to pay anything. The repair was free."
+        },
+        {
+          "german": "Nichts hat geholfen, es war alles umsonst.",
+          "english": "Nothing helped, it was all in vain."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-u-042",
+      "german": "umsteigen",
+      "english": "to change (trains/buses)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "steigt um",
+        "preterite": "stieg um",
+        "perfect": "ist umgestiegen"
+      },
+      "phonetics": "OOM-shtai-gen",
+      "examples": [
+        {
+          "german": "In Ulm müssen Sie umsteigen.",
+          "english": "You have to change in Ulm."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-u-043",
+      "german": "umtauschen",
+      "english": "to exchange",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tauscht um",
+        "preterite": "tauschte um",
+        "perfect": "hat umgetauscht"
+      },
+      "phonetics": "OOM-tow-shen",
+      "examples": [
+        {
+          "german": "Ich möchte diese Bluse umtauschen. Sie passt mir nicht.",
+          "english": "I’d like to exchange this blouse. It doesn’t fit me."
+        },
+        {
+          "german": "Wo kann ich Geld umtauschen?",
+          "english": "Where can I change money?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-u-044",
+      "german": "Umwelt",
+      "english": "environment",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "OOM-velt",
+      "examples": [
+        {
+          "german": "Alte Autos sind ein Problem für die Umwelt.",
+          "english": "Old cars are a problem for the environment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-045",
+      "german": "umziehen",
+      "english": "to move (house); to change (clothes)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zieht um",
+        "preterite": "zog um",
+        "perfect": "ist umgezogen"
+      },
+      "phonetics": "OOM-tsee-en",
+      "examples": [
+        {
+          "german": "Ich muss mich nur schnell umziehen.",
+          "english": "I just have to quickly get changed."
+        },
+        {
+          "german": "Die Meiers sind letzten Monat umgezogen.",
+          "english": "The Meiers moved last month."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-u-046",
+      "german": "Umzug",
+      "english": "move, relocation",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Umzüge",
+      "phonetics": "OOM-tsook",
+      "examples": [
+        {
+          "german": "Der Umzug ist nächste Woche.",
+          "english": "The move is next week."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-047",
+      "german": "unbedingt",
+      "english": "absolutely, definitely",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "OON-be-dingt",
+      "examples": [
+        {
+          "german": "Ich muss unbedingt mit dir sprechen.",
+          "english": "I absolutely have to speak to you."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-u-048",
+      "german": "unfreundlich",
+      "english": "unfriendly, unkind",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "OON-froynt-likh",
+      "examples": [
+        {
+          "german": "Die Verkäuferin war sehr unfreundlich.",
+          "english": "The shop assistant was very unfriendly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-u-049",
+      "german": "und",
+      "english": "and",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "oont",
+      "examples": [
+        {
+          "german": "Ich habe heute und morgen frei.",
+          "english": "I have today and tomorrow off."
+        },
+        {
+          "german": "Ich kaufe ein und mein Mann kocht.",
+          "english": "I do the shopping and my husband cooks."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u"
+      ]
+    },
+    {
+      "id": "de-u-050",
+      "german": "Unfall",
+      "english": "accident",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Unfälle",
+      "phonetics": "OON-fal",
+      "examples": [
+        {
+          "german": "Ich hatte letzte Woche einen Unfall.",
+          "english": "I had an accident last week."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-051",
+      "german": "ungefähr",
+      "english": "approximately, about",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "OON-ge-fayr",
+      "examples": [
+        {
+          "german": "Wie weit ist es bis zum Bahnhof? Nicht weit, ungefähr zehn Minuten zu Fuß.",
+          "english": "How far is it to the station? Not far, about ten minutes on foot."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-u-052",
+      "german": "ungewöhnlich",
+      "english": "unusual",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "OON-ge-vön-likh",
+      "examples": [
+        {
+          "german": "Haben Sie etwas Ungewöhnliches gesehen?",
+          "english": "Did you see anything unusual?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-u-053",
+      "german": "unglaublich",
+      "english": "unbelievable, incredible",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "oon-GLOWP-likh",
+      "examples": [
+        {
+          "german": "Es ist unglaublich. Schon wieder so ein Unglück.",
+          "english": "It’s unbelievable. Yet another disaster like that."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-u-054",
+      "german": "unheimlich",
+      "english": "eerie; incredibly",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "oon-HAIM-likh",
+      "examples": [
+        {
+          "german": "Die Prüfung war unheimlich schwer.",
+          "english": "The exam was incredibly hard."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-u-055",
+      "german": "unten",
+      "english": "below, downstairs, at the bottom",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "OON-ten",
+      "examples": [
+        {
+          "german": "Wir wohnen oben, meine Eltern wohnen unten.",
+          "english": "We live upstairs, my parents live downstairs."
+        },
+        {
+          "german": "Sie ist mal kurz nach unten gegangen.",
+          "english": "She just went downstairs for a moment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-u-056",
+      "german": "unter",
+      "english": "under; below; among",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "OON-ter",
+      "examples": [
+        {
+          "german": "Unter uns wohnt eine Familie mit drei Kindern.",
+          "english": "Below us lives a family with three children."
+        },
+        {
+          "german": "Die CDs sind im Regal unter dem Fernseher.",
+          "english": "The CDs are on the shelf under the TV."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-u-057",
+      "german": "unter-",
+      "english": "lower, under",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "OON-ter",
+      "examples": [
+        {
+          "german": "Mein Pass ist im unteren Regal.",
+          "english": "My passport is on the lower shelf."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-u-058",
+      "german": "unterbrechen",
+      "english": "to interrupt",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "unterbricht",
+        "preterite": "unterbrach",
+        "perfect": "hat unterbrochen"
+      },
+      "phonetics": "oon-ter-BRE-khen",
+      "examples": [
+        {
+          "german": "Wir unterbrechen die Sendung für eine wichtige Nachricht.",
+          "english": "We interrupt the programme for an important announcement."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-059",
+      "german": "sich unterhalten",
+      "english": "to talk, to converse; to enjoy oneself",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "unterhält sich",
+        "preterite": "unterhielt sich",
+        "perfect": "hat sich unterhalten"
+      },
+      "phonetics": "zikh oon-ter-HAL-ten",
+      "examples": [
+        {
+          "german": "Wir haben uns über das Fußballspiel unterhalten.",
+          "english": "We talked about the football match."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-u-060",
+      "german": "Unterhaltung",
+      "english": "conversation; entertainment",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Unterhaltungen",
+      "phonetics": "oon-ter-HAL-toong",
+      "examples": [
+        {
+          "german": "Wir wünschen Ihnen gute Unterhaltung.",
+          "english": "We wish you good entertainment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-061",
+      "german": "Unterkunft",
+      "english": "accommodation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Unterkünfte",
+      "phonetics": "OON-ter-koonft",
+      "examples": [
+        {
+          "german": "Ich komme drei Tage nach Hamburg und suche eine günstige Unterkunft.",
+          "english": "I’m coming to Hamburg for three days and I’m looking for cheap accommodation."
+        },
+        {
+          "german": "Ist dieser Preis inklusive Unterkunft und Essen?",
+          "english": "Does this price include accommodation and meals?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-062",
+      "german": "Unterlagen",
+      "english": "documents, paperwork",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "OON-ter-lah-gen",
+      "examples": [
+        {
+          "german": "Bitte bringen Sie alle Unterlagen zu dem Termin mit.",
+          "english": "Please bring all the documents to the appointment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-063",
+      "german": "unternehmen",
+      "english": "to do (an activity), to undertake",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "unternimmt",
+        "preterite": "unternahm",
+        "perfect": "hat unternommen"
+      },
+      "phonetics": "oon-ter-NAY-men",
+      "examples": [
+        {
+          "german": "Wollen wir heute Abend noch etwas unternehmen?",
+          "english": "Shall we do something this evening?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-064",
+      "german": "unterrichten",
+      "english": "to teach",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "unterrichtet",
+        "preterite": "unterrichtete",
+        "perfect": "hat unterrichtet"
+      },
+      "phonetics": "oon-ter-RIKH-ten",
+      "examples": [
+        {
+          "german": "Meine Frau unterrichtet Spanisch.",
+          "english": "My wife teaches Spanish."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-065",
+      "german": "Unterricht",
+      "english": "lessons, teaching",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "OON-ter-rikht",
+      "examples": [
+        {
+          "german": "Der Unterricht dauert von 17 bis 19 Uhr.",
+          "english": "The lessons last from 5 to 7 p.m."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-066",
+      "german": "unterscheiden",
+      "english": "to distinguish, to tell apart",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "unterscheidet",
+        "preterite": "unterschied",
+        "perfect": "hat unterschieden"
+      },
+      "phonetics": "oon-ter-SHAI-den",
+      "examples": [
+        {
+          "german": "Ihr seid euch sehr ähnlich. Auf dem . Foto kann man euch beide nicht unterscheiden.",
+          "english": "You’re very alike. In the photo you can’t tell the two of you apart."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-067",
+      "german": "Unterschied",
+      "english": "difference",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Unterschiede",
+      "phonetics": "OON-ter-sheet",
+      "examples": [
+        {
+          "german": "Können Sie mir sagen, was der Unterschied ist? Welche Fahrkarte ist günstiger?",
+          "english": "Can you tell me what the difference is? Which ticket is cheaper?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-068",
+      "german": "unterschiedlich",
+      "english": "different, varying",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "OON-ter-sheet-likh",
+      "examples": [
+        {
+          "german": "Mein Bruder und ich sind sehr unterschiedlich. Er interessiert sich für Mathematik, ich für Sprachen.",
+          "english": "My brother and I are very different. He’s interested in maths, I in languages."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-u-069",
+      "german": "unterschreiben",
+      "english": "to sign",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "unterschreibt",
+        "preterite": "unterschrieb",
+        "perfect": "hat unterschrieben"
+      },
+      "phonetics": "oon-ter-SHRAI-ben",
+      "examples": [
+        {
+          "german": "Unterschreiben Sie bitte hier unten rechts.",
+          "english": "Please sign here at the bottom right."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-070",
+      "german": "Unterschrift",
+      "english": "signature",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Unterschriften",
+      "phonetics": "OON-ter-shrift",
+      "examples": [
+        {
+          "german": "Auf dem Schreiben fehlt die Unterschrift.",
+          "english": "The signature is missing on the document."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-071",
+      "german": "unterstreichen",
+      "english": "to underline",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "unterstreicht",
+        "preterite": "unterstrich",
+        "perfect": "hat unterstrichen"
+      },
+      "phonetics": "oon-ter-SHTRAI-khen",
+      "examples": [
+        {
+          "german": "Wir sollen alle wichtigen Wörter unterstreichen.",
+          "english": "We’re supposed to underline all the important words."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-072",
+      "german": "unterstützen",
+      "english": "to support",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "unterstützt",
+        "preterite": "unterstützte",
+        "perfect": "hat unterstützt"
+      },
+      "phonetics": "oon-ter-SHTÜ-tsen",
+      "examples": [
+        {
+          "german": "Meine Eltern unterstützen mich finanziell.",
+          "english": "My parents support me financially."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-073",
+      "german": "untersuchen",
+      "english": "to examine, to investigate",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "untersucht",
+        "preterite": "untersuchte",
+        "perfect": "hat untersucht"
+      },
+      "phonetics": "oon-ter-ZOO-khen",
+      "examples": [
+        {
+          "german": "Sie sollten sich vom Arzt untersuchen lassen.",
+          "english": "You should have yourself examined by a doctor."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-u-074",
+      "german": "Untersuchung",
+      "english": "examination; investigation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Untersuchungen",
+      "phonetics": "oon-ter-ZOO-khoong",
+      "examples": [
+        {
+          "german": "Ich habe morgen eine Untersuchung im Krankenhaus.",
+          "english": "I have an examination at the hospital tomorrow."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-075",
+      "german": "unterwegs",
+      "english": "on the way, out and about",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "oon-ter-VAYKS",
+      "examples": [
+        {
+          "german": "Warte auf mich. Ich bin unterwegs und komme gleich.",
+          "english": "Wait for me. I’m on my way and coming right away."
+        },
+        {
+          "german": "Unterwegs können wir noch etwas essen.",
+          "english": "We can get something to eat on the way."
+        },
+        {
+          "german": "Stell dir vor, der Brief war zwei Wochen unterwegs.",
+          "english": "Imagine, the letter was two weeks in transit."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-u-076",
+      "german": "Urlaub",
+      "english": "holiday, leave",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "OOR-lowp",
+      "examples": [
+        {
+          "german": "Ich habe noch drei Tage Urlaub.",
+          "english": "I still have three days’ holiday."
+        },
+        {
+          "german": "Ich nehme im September Urlaub.",
+          "english": "I’m taking holiday in September."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-077",
+      "german": "Ursache",
+      "english": "cause",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ursachen",
+      "phonetics": "OOR-za-khe",
+      "examples": [
+        {
+          "german": "Vielen Dank! – Keine Ursache!",
+          "english": "Thank you very much! – You’re welcome! (lit. no cause)"
+        },
+        {
+          "german": "Kennt man schon die Unfallursache?",
+          "english": "Do they know the cause of the accident yet?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-078",
+      "german": "ursprünglich",
+      "english": "originally; original",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "OOR-shprüng-likh",
+      "examples": [
+        {
+          "german": "Ursprünglich wollte ich in einem Restaurant arbeiten. Aber dann bin ich Busfahrerin geworden.",
+          "english": "Originally I wanted to work in a restaurant. But then I became a bus driver."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-u-079",
+      "german": "Universität",
+      "english": "university",
+      "phonetics": "oo-ni-ver-zi-TAYT",
+      "examples": [
+        {
+          "german": "Meine Schwester studiert an der Universität.",
+          "english": "My sister studies at the university."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Universitäten",
+      "tags": [
+        "common",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-080",
+      "german": "Uni",
+      "english": "uni, university",
+      "phonetics": "OO-ni",
+      "examples": [
+        {
+          "german": "Ich muss heute früh zur Uni.",
+          "english": "I have to go to uni early today."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Unis",
+      "tags": [
+        "common",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-081",
+      "german": "Uhrzeit",
+      "english": "time (of day)",
+      "phonetics": "OOR-tsait",
+      "examples": [
+        {
+          "german": "Um welche Uhrzeit treffen wir uns?",
+          "english": "What time are we meeting?"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Uhrzeiten",
+      "tags": [
+        "common",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-082",
+      "german": "um",
+      "english": "at; around; at … o’clock",
+      "phonetics": "oom",
+      "examples": [
+        {
+          "german": "Der Kurs beginnt um acht Uhr.",
+          "english": "The course begins at eight o’clock."
+        }
+      ],
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-u",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-u-083",
+      "german": "unmöglich",
+      "english": "impossible",
+      "phonetics": "oon-MÖK-likh",
+      "examples": [
+        {
+          "german": "Es ist unmöglich, alles an einem Tag zu schaffen.",
+          "english": "It’s impossible to get everything done in one day."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-u",
+        "adjective"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent U-words added beyond the official DTZ list (Universität, Uni, um, unmöglich, …)."
+  ]
+}
