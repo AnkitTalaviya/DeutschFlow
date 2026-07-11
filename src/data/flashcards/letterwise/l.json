@@ -1,0 +1,2166 @@
+{
+  "topicId": "german-words-l",
+  "topicTitle": "German Words: L",
+  "theme": "German Words: L",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with L — the DTZ word list plus common everyday L-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-l-001",
+      "german": "Labor",
+      "english": "laboratory",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Labore",
+      "phonetics": "la-BOHR",
+      "examples": [
+        {
+          "german": "Wir schicken die Probe ins Labor.",
+          "english": "We’re sending the sample to the laboratory."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-002",
+      "german": "lächeln",
+      "english": "to smile",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lächelt",
+        "preterite": "lächelte",
+        "perfect": "hat gelächelt"
+      },
+      "phonetics": "LE-kheln",
+      "examples": [
+        {
+          "german": "Schauen Sie in die Kamera. Bitte lächeln!",
+          "english": "Look into the camera. Smile, please!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-l-003",
+      "german": "lachen",
+      "english": "to laugh",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lacht",
+        "preterite": "lachte",
+        "perfect": "hat gelacht"
+      },
+      "phonetics": "LA-khen",
+      "examples": [
+        {
+          "german": "Lachen ist gesund.",
+          "english": "Laughing is healthy."
+        },
+        {
+          "german": "Wir haben viel gelacht.",
+          "english": "We laughed a lot."
+        },
+        {
+          "german": "Die Kinder haben über den Clown gelacht.",
+          "english": "The children laughed at the clown."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-l-004",
+      "german": "Laden",
+      "english": "shop, store",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Läden",
+      "phonetics": "LAH-den",
+      "examples": [
+        {
+          "german": "Dieses Kleid habe ich in einem Laden im Zentrum gekauft.",
+          "english": "I bought this dress in a shop in the centre."
+        },
+        {
+          "german": "Mein Bruder hat einen kleinen Zeitungsladen.",
+          "english": "My brother has a small newspaper shop."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-005",
+      "german": "Lage",
+      "english": "position, location; situation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Lagen",
+      "phonetics": "LAH-ge",
+      "examples": [
+        {
+          "german": "Wir suchen eine Wohnung in zentraler Lage.",
+          "english": "We’re looking for a flat in a central location."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-006",
+      "german": "Lager",
+      "english": "store, warehouse; stock",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Lager",
+      "phonetics": "LAH-ger",
+      "examples": [
+        {
+          "german": "Ich weiß nicht, ob wir diesen Schuh in Ihrer Größe haben. Ich sehe mal im Lager nach.",
+          "english": "I don’t know if we have this shoe in your size. I’ll check in the stockroom."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-007",
+      "german": "Lampe",
+      "english": "lamp, light",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Lampen",
+      "phonetics": "LAM-pe",
+      "examples": [
+        {
+          "german": "Ich habe mir eine neue Lampe gekauft.",
+          "english": "I bought myself a new lamp."
+        },
+        {
+          "german": "Mach doch bitte die Lampe an. Es ist so dunkel hier.",
+          "english": "Please turn the light on. It’s so dark here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-008",
+      "german": "Land",
+      "english": "country; countryside; land",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Länder",
+      "phonetics": "lant",
+      "examples": [
+        {
+          "german": "Deutschland ist ein schönes Land.",
+          "english": "Germany is a beautiful country."
+        },
+        {
+          "german": "Möchten Sie lieber auf dem Land oder in der Stadt wohnen?",
+          "english": "Would you rather live in the country or in the city?"
+        },
+        {
+          "german": "Wir haben ein Stück Land gekauft und wollen dort bauen.",
+          "english": "We bought a piece of land and want to build there."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-009",
+      "german": "landen",
+      "english": "to land",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "landet",
+        "preterite": "landete",
+        "perfect": "ist gelandet"
+      },
+      "phonetics": "LAN-den",
+      "examples": [
+        {
+          "german": "Wir sind erst um 20 Uhr in München gelandet.",
+          "english": "We only landed in Munich at 8 p.m."
+        },
+        {
+          "german": "Wegen starken Nebels konnte die Maschine nicht in Frankfurt landen.",
+          "english": "Because of heavy fog the plane couldn’t land in Frankfurt."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-l-010",
+      "german": "Landung",
+      "english": "landing",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Landungen",
+      "phonetics": "LAN-doong",
+      "examples": [
+        {
+          "german": "Bei der Landung müssen Sie sich anschnallen.",
+          "english": "You have to fasten your seatbelt for the landing."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-011",
+      "german": "Landwirtschaft",
+      "english": "agriculture, farming",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "LANT-virt-shaft",
+      "examples": [
+        {
+          "german": "Auf dem Land arbeiten die meisten Leute in der Landwirtschaft.",
+          "english": "In the countryside most people work in agriculture."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-012",
+      "german": "lang",
+      "english": "long",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "lang",
+      "examples": [
+        {
+          "german": "Der Teppich ist 3 m lang und 2 m breit.",
+          "english": "The carpet is 3 m long and 2 m wide."
+        },
+        {
+          "german": "Meine Schwester hat mir einen langen Brief geschrieben.",
+          "english": "My sister wrote me a long letter."
+        },
+        {
+          "german": "Die Hose ist zu lang. Können Sie sie kürzer machen?",
+          "english": "The trousers are too long. Can you make them shorter?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-l-013",
+      "german": "Länge",
+      "english": "length",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Längen",
+      "phonetics": "LENG-e",
+      "examples": [
+        {
+          "german": "Mein Schreibtisch hat die Maße: Länge: 1.20 m, Breite: 0,85 m, Höhe: 0,75 m.",
+          "english": "My desk has the dimensions: length 1.20 m, width 0.85 m, height 0.75 m."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-014",
+      "german": "lange",
+      "english": "(for) a long time",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "LANG-e",
+      "examples": [
+        {
+          "german": "Wie lange dauert die Fahrt von Hamburg nach Berlin?",
+          "english": "How long does the trip from Hamburg to Berlin take?"
+        },
+        {
+          "german": "Wie lange bist du schon in Deutschland?",
+          "english": "How long have you been in Germany?"
+        },
+        {
+          "german": "Wartest du schon lange?",
+          "english": "Have you been waiting long?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-l-015",
+      "german": "langsam",
+      "english": "slow(ly)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "LANG-zahm",
+      "examples": [
+        {
+          "german": "Könnten Sie bitte etwas langsamer sprechen?",
+          "english": "Could you please speak a bit more slowly?"
+        },
+        {
+          "german": "Es wird langsam kalt. Es wird Herbst.",
+          "english": "It’s slowly getting cold. Autumn is coming."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-l-016",
+      "german": "langweilig",
+      "english": "boring",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "LANG-vai-likh",
+      "examples": [
+        {
+          "german": "Der Film war sehr langweilig.",
+          "english": "The film was very boring."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-l-017",
+      "german": "Lärm",
+      "english": "noise",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "lerm",
+      "examples": [
+        {
+          "german": "Die Flugzeuge machen einen schrecklichen Lärm.",
+          "english": "The planes make a terrible noise."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-018",
+      "german": "lassen",
+      "english": "to let, to leave; to have (sth) done",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lässt",
+        "preterite": "ließ",
+        "perfect": "hat gelassen"
+      },
+      "phonetics": "LA-sen",
+      "examples": [
+        {
+          "german": "Ich habe mein Gepäck am Bahnhof gelassen.",
+          "english": "I left my luggage at the station."
+        },
+        {
+          "german": "Am Samstag lasse ich mir die Haare schneiden.",
+          "english": "On Saturday I’m getting my hair cut."
+        },
+        {
+          "german": "Ich lasse meine Kinder abends nur eine Stunde fernsehen.",
+          "english": "I only let my children watch an hour of TV in the evening."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-l-019",
+      "german": "Laster",
+      "english": "lorry, truck",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Laster",
+      "phonetics": "LAS-ter",
+      "examples": [
+        {
+          "german": "Auf der Autobahn waren so viele Laster. Deshalb hat es so lange gedauert.",
+          "english": "There were so many lorries on the motorway. That’s why it took so long."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-020",
+      "german": "laufen",
+      "english": "to run; to walk; to be on (a film)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "läuft",
+        "preterite": "lief",
+        "perfect": "ist gelaufen"
+      },
+      "phonetics": "LOW-fen",
+      "examples": [
+        {
+          "german": "Ich bin gestern 100 m in 10,4 Sekunden gelaufen.",
+          "english": "Yesterday I ran 100 m in 10.4 seconds."
+        },
+        {
+          "german": "Bist du mit dem Auto hier? – Nein, ich bin gelaufen.",
+          "english": "Did you come by car? – No, I walked."
+        },
+        {
+          "german": "Jeden Morgen gehe ich eine halbe Stunde laufen.",
+          "english": "Every morning I go running for half an hour."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-l-021",
+      "german": "Laufwerk",
+      "english": "(disk) drive",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Laufwerke",
+      "phonetics": "LOWF-verk",
+      "examples": [
+        {
+          "german": "Für meinen Computer habe ich mir ein neues Laufwerk gekauft.",
+          "english": "I bought a new drive for my computer."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-022",
+      "german": "Laune",
+      "english": "mood",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Launen",
+      "phonetics": "LOW-ne",
+      "examples": [
+        {
+          "german": "Heute geht es mir besser, aber gestern hatte ich richtig schlechte Laune.",
+          "english": "I feel better today, but yesterday I was in a really bad mood."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-023",
+      "german": "laut",
+      "english": "loud; noisy",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "lowt",
+      "examples": [
+        {
+          "german": "Lass uns gehen. Hier ist es mir zu laut.",
+          "english": "Let’s go. It’s too loud for me here."
+        },
+        {
+          "german": "Können Sie bitte etwas lauter sprechen?",
+          "english": "Could you please speak a bit louder?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-l-024",
+      "german": "Lautsprecher",
+      "english": "loudspeaker",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Lautsprecher",
+      "phonetics": "LOWT-shpre-kher",
+      "examples": [
+        {
+          "german": "Bitte achten Sie auch auf die Lautsprecher-Ansagen am Bahnhof.",
+          "english": "Please also pay attention to the loudspeaker announcements at the station."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-025",
+      "german": "leben",
+      "english": "to live",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lebt",
+        "preterite": "lebte",
+        "perfect": "hat gelebt"
+      },
+      "phonetics": "LAY-ben",
+      "examples": [
+        {
+          "german": "Leben Ihre Großeltern noch?",
+          "english": "Are your grandparents still alive?"
+        },
+        {
+          "german": "Herr Müller hat lange im Ausland gelebt.",
+          "english": "Mr Müller lived abroad for a long time."
+        },
+        {
+          "german": "Von der Rente allein kann meine Tante nicht leben.",
+          "english": "My aunt can’t live on her pension alone."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-l-026",
+      "german": "Leben",
+      "english": "life",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "LAY-ben",
+      "examples": [
+        {
+          "german": "Ich habe mich an das Leben in Deutschland gewöhnt.",
+          "english": "I’ve got used to life in Germany."
+        },
+        {
+          "german": "Hier ist das Leben teuer.",
+          "english": "Life is expensive here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-027",
+      "german": "Lebensmittel",
+      "english": "food, groceries",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "LAY-bens-mi-tel",
+      "examples": [
+        {
+          "german": "Lebensmittel werden immer teurer.",
+          "english": "Food is getting more and more expensive."
+        },
+        {
+          "german": "Meine Lebensmittel kaufe ich im Supermarkt.",
+          "english": "I buy my groceries at the supermarket."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-028",
+      "german": "Leder",
+      "english": "leather",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "LAY-der",
+      "examples": [
+        {
+          "german": "Ist die Tasche aus Leder?",
+          "english": "Is the bag made of leather?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-029",
+      "german": "ledig",
+      "english": "single, unmarried",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "LAY-dikh",
+      "examples": [
+        {
+          "german": "Wie ist Ihr Familienstand? – Ledig.",
+          "english": "What’s your marital status? – Single."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-l-030",
+      "german": "leer",
+      "english": "empty",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "layr",
+      "examples": [
+        {
+          "german": "Das Restaurant war fast leer.",
+          "english": "The restaurant was almost empty."
+        },
+        {
+          "german": "Die Kanne ist fast leer. Ich mache uns neuen Tee.",
+          "english": "The pot is almost empty. I’ll make us some new tea."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-l-031",
+      "german": "legen",
+      "english": "to lay, to put (down)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "legt",
+        "preterite": "legte",
+        "perfect": "hat gelegt"
+      },
+      "phonetics": "LAY-gen",
+      "examples": [
+        {
+          "german": "Ich habe Ihnen die Briefe auf den Schreibtisch gelegt.",
+          "english": "I’ve put the letters on your desk for you."
+        },
+        {
+          "german": "Legen Sie die Zeitungen bitte dort ins Regal.",
+          "english": "Please put the newspapers on the shelf over there."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-l-032",
+      "german": "Lehre",
+      "english": "apprenticeship",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Lehren",
+      "phonetics": "LAY-re",
+      "examples": [
+        {
+          "german": "Mein Cousin will eine dreijährige Lehre machen.",
+          "english": "My cousin wants to do a three-year apprenticeship."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-033",
+      "german": "Lehrer",
+      "english": "teacher",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Lehrer",
+      "phonetics": "LAY-rer",
+      "examples": [
+        {
+          "german": "Meine Frau ist Lehrerin.",
+          "english": "My wife is a teacher."
+        },
+        {
+          "german": "Der Lehrer hat heute viele Hausaufgaben gegeben.",
+          "english": "The teacher gave a lot of homework today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-034",
+      "german": "Lehrling",
+      "english": "apprentice",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Lehrlinge",
+      "phonetics": "LAYR-ling",
+      "examples": [
+        {
+          "german": "Als Lehrling verdient man nicht sehr viel Geld.",
+          "english": "As an apprentice you don’t earn very much money."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-035",
+      "german": "leicht",
+      "english": "light; easy",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "laikht",
+      "examples": [
+        {
+          "german": "Der Koffer ist ganz leicht. Ich kann ihn allein tragen.",
+          "english": "The suitcase is really light. I can carry it on my own."
+        },
+        {
+          "german": "Es ist nicht leicht, Deutsch zu lernen.",
+          "english": "It’s not easy to learn German."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-l-036",
+      "german": "leidtun",
+      "english": "to be sorry",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tut leid",
+        "preterite": "tat leid",
+        "perfect": "hat leidgetan"
+      },
+      "phonetics": "LAIT-toon",
+      "examples": [
+        {
+          "german": "Die Frau tut mir leid.",
+          "english": "I feel sorry for the woman."
+        },
+        {
+          "german": "Wie komme ich zum Bahnhof? – Tut mir leid, das weiß ich nicht.",
+          "english": "How do I get to the station? – Sorry, I don’t know."
+        },
+        {
+          "german": "Es tut mir leid, dass ich Ihnen nicht helfen kann.",
+          "english": "I’m sorry that I can’t help you."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-l-037",
+      "german": "leiden",
+      "english": "to suffer",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "leidet",
+        "preterite": "litt",
+        "perfect": "hat gelitten"
+      },
+      "phonetics": "LAI-den",
+      "examples": [
+        {
+          "german": "Hans leidet an einer schweren Krankheit.",
+          "english": "Hans suffers from a serious illness."
+        },
+        {
+          "german": "Anna leidet sehr unter der Hitze.",
+          "english": "Anna suffers a lot in the heat."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-l-038",
+      "german": "leider",
+      "english": "unfortunately",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "LAI-der",
+      "examples": [
+        {
+          "german": "Da kann ich Ihnen leider nicht helfen.",
+          "english": "I’m afraid I can’t help you with that."
+        },
+        {
+          "german": "Hast du schon eine Antwort auf deinen Brief? – Leider nicht.",
+          "english": "Have you had an answer to your letter yet? – Unfortunately not."
+        },
+        {
+          "german": "Leider kann ich nicht kommen. Ich muss zum Arzt.",
+          "english": "Unfortunately I can’t come. I have to go to the doctor."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-l-039",
+      "german": "leihen",
+      "english": "to lend; to borrow",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "leiht",
+        "preterite": "lieh",
+        "perfect": "hat geliehen"
+      },
+      "phonetics": "LAI-en",
+      "examples": [
+        {
+          "german": "Ich habe mir von meinem Bruder 50 Euro geliehen.",
+          "english": "I borrowed 50 euros from my brother."
+        },
+        {
+          "german": "Kannst du mir bis morgen fünf Euro leihen?",
+          "english": "Can you lend me five euros until tomorrow?"
+        },
+        {
+          "german": "Ich kann dir mein Fahrrad leihen.",
+          "english": "I can lend you my bike."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-l-040",
+      "german": "leise",
+      "english": "quiet, soft",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "LAI-ze",
+      "examples": [
+        {
+          "german": "Seid leise. Die anderen schlafen schon.",
+          "english": "Be quiet. The others are already asleep."
+        },
+        {
+          "german": "Könntest du das Radio bitte etwas leiser stellen?",
+          "english": "Could you turn the radio down a bit, please?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-l-041",
+      "german": "Leistung",
+      "english": "performance, achievement",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Leistungen",
+      "phonetics": "LAIS-toong",
+      "examples": [
+        {
+          "german": "Die Leistungen Ihrer Tochter sind im letzten Schuljahr besser geworden.",
+          "english": "Your daughter’s performance has improved in the last school year."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-042",
+      "german": "leiten",
+      "english": "to lead, to run (a course)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "leitet",
+        "preterite": "leitete",
+        "perfect": "hat geleitet"
+      },
+      "phonetics": "LAI-ten",
+      "examples": [
+        {
+          "german": "Wer leitet den Kurs?",
+          "english": "Who is running the course?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-l-043",
+      "german": "Leiter",
+      "english": "head, director, manager",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Leiter",
+      "phonetics": "LAI-ter",
+      "examples": [
+        {
+          "german": "Wie heißt der Leiter der Schule?",
+          "english": "What’s the name of the head of the school?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-044",
+      "german": "Leitung",
+      "english": "management; (phone) line; pipe",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Leitungen",
+      "phonetics": "LAI-toong",
+      "examples": [
+        {
+          "german": "Ab Juli übernimmt Herr Meier die Leitung der Abteilung.",
+          "english": "From July Mr Meier is taking over the management of the department."
+        },
+        {
+          "german": "Tut mir leid, alle Leitungen sind besetzt.",
+          "english": "Sorry, all the lines are busy."
+        },
+        {
+          "german": "Wir müssen eine neue Leitung legen lassen.",
+          "english": "We have to have a new pipe laid."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-045",
+      "german": "Leiter",
+      "english": "ladder",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Leitern",
+      "phonetics": "LAI-ter",
+      "examples": [
+        {
+          "german": "Haben Sie eine Leiter für mich? Ich will eine Lampe anschließen.",
+          "english": "Do you have a ladder for me? I want to connect a lamp."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-046",
+      "german": "lernen",
+      "english": "to learn",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lernt",
+        "preterite": "lernte",
+        "perfect": "hat gelernt"
+      },
+      "phonetics": "LER-nen",
+      "examples": [
+        {
+          "german": "Meine Kinder haben sehr gut Deutsch gelernt.",
+          "english": "My children have learnt German very well."
+        },
+        {
+          "german": "Wie lange lernen Sie schon Deutsch?",
+          "english": "How long have you been learning German?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-l-047",
+      "german": "lesen",
+      "english": "to read",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "liest",
+        "preterite": "las",
+        "perfect": "hat gelesen"
+      },
+      "phonetics": "LAY-zen",
+      "examples": [
+        {
+          "german": "Ich habe gelesen, dass es ab heute Sonderangebote gibt.",
+          "english": "I read that there are special offers from today."
+        },
+        {
+          "german": "Deine Schrift kann ich nicht gut lesen.",
+          "english": "I can’t read your handwriting very well."
+        },
+        {
+          "german": "In der Schule lesen wir ein Buch von Goethe.",
+          "english": "At school we’re reading a book by Goethe."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-l-048",
+      "german": "letzt-",
+      "english": "last",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "letst",
+      "examples": [
+        {
+          "german": "Was hast du letzte Woche gemacht?",
+          "english": "What did you do last week?"
+        },
+        {
+          "german": "Ich wohne im letzten Haus auf der rechten Seite.",
+          "english": "I live in the last house on the right."
+        },
+        {
+          "german": "Wann haben Sie Ihre Familie das letzte Mal gesehen?",
+          "english": "When did you last see your family?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-l-049",
+      "german": "Leute",
+      "english": "people",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "LOY-te",
+      "examples": [
+        {
+          "german": "Auf der Party waren nur wenige Leute.",
+          "english": "There were only a few people at the party."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-050",
+      "german": "Licht",
+      "english": "light",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Lichter",
+      "phonetics": "likht",
+      "examples": [
+        {
+          "german": "Kannst du bitte Licht machen? Ich kann so nichts sehen.",
+          "english": "Can you turn the light on, please? I can’t see anything like this."
+        },
+        {
+          "german": "Es ist so dunkel. Wo macht man hier das Licht an?",
+          "english": "It’s so dark. Where do you turn the light on here?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-051",
+      "german": "lieben",
+      "english": "to love",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "liebt",
+        "preterite": "liebte",
+        "perfect": "hat geliebt"
+      },
+      "phonetics": "LEE-ben",
+      "examples": [
+        {
+          "german": "Ich liebe meine Familie.",
+          "english": "I love my family."
+        },
+        {
+          "german": "Meine Frau liebt ihren Beruf.",
+          "english": "My wife loves her job."
+        },
+        {
+          "german": "Wir sind schon lange verheiratet, aber wir lieben uns immer noch.",
+          "english": "We’ve been married a long time, but we still love each other."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-l-052",
+      "german": "lieb",
+      "english": "kind, dear, nice",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "leep",
+      "examples": [
+        {
+          "german": "Liebe Frau Meier!",
+          "english": "Dear Mrs Meier!"
+        },
+        {
+          "german": "Vielen Dank für deine Hilfe. Das ist sehr lieb von dir.",
+          "english": "Thank you very much for your help. That’s very kind of you."
+        },
+        {
+          "german": "Die Kinder waren heute sehr lieb.",
+          "english": "The children were very good today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-l-053",
+      "german": "Liebe",
+      "english": "love",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "LEE-be",
+      "examples": [
+        {
+          "german": "Wir haben aus Liebe geheiratet.",
+          "english": "We married for love."
+        },
+        {
+          "german": "Für mich ist das Wichtigste die Liebe zu meiner Familie und zu meinen Kindern.",
+          "english": "For me the most important thing is love for my family and my children."
+        },
+        {
+          "german": "Die Kinder haben die Geschenke mit viel Liebe gemacht.",
+          "english": "The children made the presents with a lot of love."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-054",
+      "german": "Lieblings-",
+      "english": "favourite (prefix)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "LEEP-lings",
+      "examples": [
+        {
+          "german": "z. B. Lieblingsfarbe, Lieblingsfilm, Lieblingsessen",
+          "english": "e.g. favourite colour, favourite film, favourite food"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l"
+      ]
+    },
+    {
+      "id": "de-l-055",
+      "german": "Lied",
+      "english": "song",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Lieder",
+      "phonetics": "leet",
+      "examples": [
+        {
+          "german": "Zu deinem Geburtstag singen wir dir ein Lied.",
+          "english": "We’ll sing you a song for your birthday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-056",
+      "german": "Lieferung",
+      "english": "delivery",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Lieferungen",
+      "phonetics": "LEE-fe-roong",
+      "examples": [
+        {
+          "german": "Sie bezahlen erst bei Lieferung.",
+          "english": "You only pay on delivery."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-057",
+      "german": "liegen",
+      "english": "to lie; to be situated",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "liegt",
+        "preterite": "lag",
+        "perfect": "hat gelegen / ist gelegen"
+      },
+      "phonetics": "LEE-gen",
+      "examples": [
+        {
+          "german": "Der Brief liegt schon auf Ihrem Schreibtisch.",
+          "english": "The letter is already on your desk."
+        },
+        {
+          "german": "Judith liegt noch im Bett.",
+          "english": "Judith is still in bed."
+        },
+        {
+          "german": "Er liegt schon seit drei Wochen im Krankenhaus.",
+          "english": "He’s been in hospital for three weeks now."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-l-058",
+      "german": "Lift",
+      "english": "lift, elevator",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Lifte",
+      "phonetics": "lift",
+      "examples": [
+        {
+          "german": "Im Büro ist leider der Lift kaputt.",
+          "english": "Unfortunately the lift in the office is broken."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-059",
+      "german": "Limonade",
+      "english": "lemonade, soft drink",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Limonaden",
+      "phonetics": "li-mo-NAH-de",
+      "examples": [
+        {
+          "german": "Die Limonade ist sehr süß.",
+          "english": "The lemonade is very sweet."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-060",
+      "german": "Linie",
+      "english": "line; (bus/tram) route",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Linien",
+      "phonetics": "LEE-nye",
+      "examples": [
+        {
+          "german": "Zum Hauptbahnhof können Sie mit der Linie 8 fahren.",
+          "english": "You can take the number 8 to the main station."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-061",
+      "german": "links",
+      "english": "(on/to the) left",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "links",
+      "examples": [
+        {
+          "german": "An der Kreuzung müssen Sie nach links abbiegen.",
+          "english": "At the junction you have to turn left."
+        },
+        {
+          "german": "Gehen Sie die nächste Straße links.",
+          "english": "Take the next street on the left."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-l-062",
+      "german": "link-",
+      "english": "left",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "link",
+      "examples": [
+        {
+          "german": "Er hat sich das linke Bein gebrochen.",
+          "english": "He broke his left leg."
+        },
+        {
+          "german": "Das Haus ist auf der linken Seite.",
+          "english": "The house is on the left-hand side."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-l-063",
+      "german": "Lippe",
+      "english": "lip",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Lippen",
+      "phonetics": "LI-pe",
+      "examples": [
+        {
+          "german": "Es ist sehr kalt. Meine Lippen sind ganz trocken.",
+          "english": "It’s very cold. My lips are all dry."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-064",
+      "german": "Liste",
+      "english": "list",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Listen",
+      "phonetics": "LIS-te",
+      "examples": [
+        {
+          "german": "Was brauchen wir für die Party? – Mach doch eine Einkaufsliste.",
+          "english": "What do we need for the party? – Why don’t you make a shopping list."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-065",
+      "german": "LKW",
+      "english": "lorry, truck (HGV)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "LKWs",
+      "phonetics": "EL-kah-vay",
+      "examples": [
+        {
+          "german": "Mein Mann ist LKW-Fahrer.",
+          "english": "My husband is a lorry driver."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-066",
+      "german": "loben",
+      "english": "to praise",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lobt",
+        "preterite": "lobte",
+        "perfect": "hat gelobt"
+      },
+      "phonetics": "LOH-ben",
+      "examples": [
+        {
+          "german": "Ich habe alle Hausaufgaben gemacht. Der Lehrer hat mich heute gelobt.",
+          "english": "I did all my homework. The teacher praised me today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-l-067",
+      "german": "Loch",
+      "english": "hole",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Löcher",
+      "phonetics": "lokh",
+      "examples": [
+        {
+          "german": "Ich habe ein Loch im Zahn. Ich muss zum Zahnarzt.",
+          "english": "I’ve got a hole in my tooth. I have to go to the dentist."
+        },
+        {
+          "german": "Deine Hose hat ein Loch. – Ich weiß, sie ist schon alt.",
+          "english": "Your trousers have a hole. – I know, they’re already old."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-068",
+      "german": "locker",
+      "english": "loose; relaxed",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "LO-ker",
+      "examples": [
+        {
+          "german": "Lassen Sie bitte die Arme ganz locker und atmen Sie tief ein.",
+          "english": "Please keep your arms completely relaxed and breathe in deeply."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-l-069",
+      "german": "Löffel",
+      "english": "spoon",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Löffel",
+      "phonetics": "LÖ-fel",
+      "examples": [
+        {
+          "german": "Bitte, bringen Sie mir einen Löffel.",
+          "english": "Please bring me a spoon."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-070",
+      "german": "Lohn",
+      "english": "wage, pay",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Löhne",
+      "phonetics": "lohn",
+      "examples": [
+        {
+          "german": "Wie hoch ist Ihr Lohn?",
+          "english": "How high is your wage?"
+        },
+        {
+          "german": "Die Löhne sind hier sehr niedrig.",
+          "english": "Wages are very low here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-071",
+      "german": "sich lohnen",
+      "english": "to be worth it",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lohnt sich",
+        "preterite": "lohnte sich",
+        "perfect": "hat sich gelohnt"
+      },
+      "phonetics": "zikh LOH-nen",
+      "examples": [
+        {
+          "german": "Für drei Tage zu meinen Eltern zu fahren lohnt sich nicht. Es ist zu weit.",
+          "english": "It’s not worth going to my parents’ for three days. It’s too far."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-l-072",
+      "german": "Lokal",
+      "english": "pub, restaurant",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Lokale",
+      "phonetics": "lo-KAHL",
+      "examples": [
+        {
+          "german": "Gibt es hier in der Nähe ein gemütliches Lokal?",
+          "english": "Is there a cosy pub near here?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-073",
+      "german": "los",
+      "english": "go!; up, wrong",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "lohs",
+      "examples": [
+        {
+          "german": "Los! Beeilt euch!",
+          "english": "Go! Hurry up!"
+        },
+        {
+          "german": "Gibt es ein Problem? Was ist denn los?",
+          "english": "Is there a problem? What’s the matter?"
+        },
+        {
+          "german": "Achtung – fertig – los!",
+          "english": "Ready – steady – go!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l"
+      ]
+    },
+    {
+      "id": "de-l-074",
+      "german": "losfahren",
+      "english": "to set off, to drive off",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fährt los",
+        "preterite": "fuhr los",
+        "perfect": "ist losgefahren"
+      },
+      "phonetics": "LOHS-fah-ren",
+      "examples": [
+        {
+          "german": "Wir fahren um Uhr los. Sei bitte pünktlich.",
+          "english": "We’re setting off at 8 o’clock. Please be on time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-l-075",
+      "german": "löschen",
+      "english": "to delete; to put out (a fire)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "löscht",
+        "preterite": "löschte",
+        "perfect": "hat gelöscht"
+      },
+      "phonetics": "LÖ-shen",
+      "examples": [
+        {
+          "german": "Du kannst die Datei löschen. Ich brauche sie nicht mehr.",
+          "english": "You can delete the file. I don’t need it anymore."
+        },
+        {
+          "german": "Das Feuer wurde schnell gelöscht.",
+          "english": "The fire was put out quickly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-l-076",
+      "german": "Lösung",
+      "english": "solution",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Lösungen",
+      "phonetics": "LÖ-zoong",
+      "examples": [
+        {
+          "german": "Wir fahren alle zusammen mit dem Zug. Das ist die beste Lösung.",
+          "english": "We’re all going together by train. That’s the best solution."
+        },
+        {
+          "german": "Die Aufgabe ist nicht schwer. Die Lösung ist ganz einfach.",
+          "english": "The task isn’t hard. The solution is quite simple."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-077",
+      "german": "Luft",
+      "english": "air",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "looft",
+      "examples": [
+        {
+          "german": "Oh, hier ist aber schlechte Luft.",
+          "english": "Oh, the air is really bad in here."
+        },
+        {
+          "german": "Die Seeluft tut mir gut.",
+          "english": "The sea air does me good."
+        },
+        {
+          "german": "Bitte mach das Fenster auf. Ich brauche frische Luft.",
+          "english": "Please open the window. I need some fresh air."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-078",
+      "german": "lügen",
+      "english": "to lie, to tell lies",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lügt",
+        "preterite": "log",
+        "perfect": "hat gelogen"
+      },
+      "phonetics": "LÜ-gen",
+      "examples": [
+        {
+          "german": "Du sollst nicht lügen.",
+          "english": "You shouldn’t lie."
+        },
+        {
+          "german": "Glaube nicht alles, was man dir sagt. Es ist oft gelogen.",
+          "english": "Don’t believe everything you’re told. It’s often a lie."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-l-079",
+      "german": "Lüge",
+      "english": "lie",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Lügen",
+      "phonetics": "LÜ-ge",
+      "examples": [
+        {
+          "german": "Das ist eine Lüge!",
+          "english": "That’s a lie!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-080",
+      "german": "Lust",
+      "english": "desire, inclination",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "loost",
+      "examples": [
+        {
+          "german": "Ich habe keine Lust zu grillen.",
+          "english": "I don’t feel like grilling."
+        },
+        {
+          "german": "Hast du Lust auf einen Tee?",
+          "english": "Do you fancy a tea?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-081",
+      "german": "Laptop",
+      "english": "laptop",
+      "phonetics": "LEP-top",
+      "examples": [
+        {
+          "german": "Ich arbeite meistens am Laptop.",
+          "english": "I mostly work on my laptop."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Laptops",
+      "tags": [
+        "common",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-082",
+      "german": "Liter",
+      "english": "litre",
+      "phonetics": "LEE-ter",
+      "examples": [
+        {
+          "german": "Ich kaufe zwei Liter Milch.",
+          "english": "I buy two litres of milk."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Liter",
+      "tags": [
+        "common",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-083",
+      "german": "Löwe",
+      "english": "lion",
+      "phonetics": "LÖ-ve",
+      "examples": [
+        {
+          "german": "Im Zoo haben wir einen Löwen gesehen.",
+          "english": "We saw a lion at the zoo."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Löwen",
+      "tags": [
+        "common",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-084",
+      "german": "Landschaft",
+      "english": "landscape, scenery",
+      "phonetics": "LANT-shaft",
+      "examples": [
+        {
+          "german": "Die Landschaft hier ist wunderschön.",
+          "english": "The scenery here is beautiful."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Landschaften",
+      "tags": [
+        "common",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-085",
+      "german": "Lineal",
+      "english": "ruler",
+      "phonetics": "li-ne-AHL",
+      "examples": [
+        {
+          "german": "Mit dem Lineal ziehe ich eine gerade Linie.",
+          "english": "I draw a straight line with the ruler."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Lineale",
+      "tags": [
+        "common",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-086",
+      "german": "lecker",
+      "english": "tasty, delicious",
+      "phonetics": "LE-ker",
+      "examples": [
+        {
+          "german": "Das Essen schmeckt sehr lecker.",
+          "english": "The food tastes really delicious."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-l",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-l-087",
+      "german": "lila",
+      "english": "purple",
+      "phonetics": "LEE-la",
+      "examples": [
+        {
+          "german": "Sie trägt ein lila Kleid.",
+          "english": "She’s wearing a purple dress."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-l",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-l-088",
+      "german": "lustig",
+      "english": "funny, cheerful",
+      "phonetics": "LOOS-tikh",
+      "examples": [
+        {
+          "german": "Der Abend war sehr lustig.",
+          "english": "The evening was a lot of fun."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-l",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-l-089",
+      "german": "lieber",
+      "english": "rather, preferably",
+      "phonetics": "LEE-ber",
+      "examples": [
+        {
+          "german": "Ich trinke lieber Tee als Kaffee.",
+          "english": "I’d rather drink tea than coffee."
+        }
+      ],
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-l",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-l-090",
+      "german": "laden",
+      "english": "to load; to charge",
+      "phonetics": "LAH-den",
+      "examples": [
+        {
+          "german": "Ich muss mein Handy laden.",
+          "english": "I have to charge my phone."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lädt",
+        "preterite": "lud",
+        "perfect": "hat geladen"
+      },
+      "tags": [
+        "common",
+        "letter-l",
+        "verb"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent L-words added beyond the official DTZ list (Laptop, Liter, lecker, lustig, laden, …).",
+    "der Leiter = head/manager, die Leiter = ladder — same spelling, different gender."
+  ]
+}
