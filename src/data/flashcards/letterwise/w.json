@@ -1,0 +1,2831 @@
+{
+  "topicId": "german-words-w",
+  "topicTitle": "German Words: W",
+  "theme": "German Words: W",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with W — the DTZ word list plus common everyday W-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-w-001",
+      "german": "waagerecht",
+      "english": "horizontal",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VAH-ge-rekht",
+      "examples": [
+        {
+          "german": "Ziehen Sie bitte einen waagerechten Strich.",
+          "english": "Please draw a horizontal line."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-w-002",
+      "german": "wach",
+      "english": "awake",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "vakh",
+      "examples": [
+        {
+          "german": "Bist du schon lange wach?",
+          "english": "Have you been awake long?"
+        },
+        {
+          "german": "Ich bin gerade wach geworden.",
+          "english": "I’ve just woken up."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-w-003",
+      "german": "wachsen",
+      "english": "to grow",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wächst",
+        "preterite": "wuchs",
+        "perfect": "ist gewachsen"
+      },
+      "phonetics": "VAK-sen",
+      "examples": [
+        {
+          "german": "Mein Sohn ist sehr gewachsen. Er ist jetzt schon größer als ich.",
+          "english": "My son has grown a lot. He’s already taller than me now."
+        },
+        {
+          "german": "Ich will mir die Haare wachsen lassen.",
+          "english": "In my garden tomatoes and peppers grow."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-004",
+      "german": "Wagen",
+      "english": "car; carriage (train)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Wagen",
+      "phonetics": "VAH-gen",
+      "examples": [
+        {
+          "german": "Ich habe meinen Wagen in die Werkstatt gebracht.",
+          "english": "I took my car to the garage."
+        },
+        {
+          "german": "Im mittleren Wagen ist das Zugrestaurant.",
+          "english": "The dining car is in the middle carriage."
+        },
+        {
+          "german": "Ich habe Plätze reserviert. Wir sind in Wagen 15.",
+          "english": "I reserved seats. We’re in carriage 15."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-005",
+      "german": "wählen",
+      "english": "to choose; to dial; to vote",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wählt",
+        "preterite": "wählte",
+        "perfect": "hat gewählt"
+      },
+      "phonetics": "VAY-len",
+      "examples": [
+        {
+          "german": "Sie können wählen: Als Vorspeise gibt es Suppe oder Salat.",
+          "english": "You can choose: as a starter there’s soup or salad."
+        },
+        {
+          "german": "Sie müssen erst eine Null wählen.",
+          "english": "You have to dial a zero first."
+        },
+        {
+          "german": "Ich habe diese Partei nicht gewählt.",
+          "english": "I didn’t vote for this party."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-006",
+      "german": "Wahl",
+      "english": "choice; election",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Wahlen",
+      "phonetics": "vahl",
+      "examples": [
+        {
+          "german": "Sie haben die Wahl: mit Vollpension oder Halbpension?",
+          "english": "You have the choice: full board or half board?"
+        },
+        {
+          "german": "Die nächste Wahl ist im Herbst.",
+          "english": "The next election is in autumn."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-007",
+      "german": "wahr",
+      "english": "true",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "vahr",
+      "examples": [
+        {
+          "german": "Was ich sage, ist wahr.",
+          "english": "What I’m saying is true."
+        },
+        {
+          "german": "Es ist eine wahre Geschichte.",
+          "english": "It’s a true story."
+        },
+        {
+          "german": "Es ist doch schön hier, nicht wahr?",
+          "english": "It’s lovely here, isn’t it?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-w-008",
+      "german": "Wahrheit",
+      "english": "truth",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Wahrheiten",
+      "phonetics": "VAHR-hait",
+      "examples": [
+        {
+          "german": "Sag mir bitte die Wahrheit. Hast du wieder geraucht?",
+          "english": "Please tell me the truth. Have you been smoking again?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-009",
+      "german": "während",
+      "english": "while; during",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VAY-rent",
+      "examples": [
+        {
+          "german": "Während wir arbeiten, dürfen wir nicht rauchen.",
+          "english": "While we’re working, we’re not allowed to smoke."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w"
+      ]
+    },
+    {
+      "id": "de-w-010",
+      "german": "wahrscheinlich",
+      "english": "probably, likely",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "vahr-SHAIN-likh",
+      "examples": [
+        {
+          "german": "Wahrscheinlich mache ich im Herbst noch einen Deutschkurs.",
+          "english": "I’ll probably do another German course in autumn."
+        },
+        {
+          "german": "Fährst du in den Ferien zu deinen Eltern? – Ich weiß noch nicht. Wahrscheinlich schon.",
+          "english": "Are you going to your parents’ in the holidays? – I don’t know yet. Probably."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-w-011",
+      "german": "Wald",
+      "english": "forest, wood",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Wälder",
+      "phonetics": "valt",
+      "examples": [
+        {
+          "german": "Hinter unserem Haus fängt der Wald an.",
+          "english": "The forest starts behind our house."
+        },
+        {
+          "german": "Ich gehe gern im Wald spazieren.",
+          "english": "I like walking in the woods."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-012",
+      "german": "Wand",
+      "english": "wall",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Wände",
+      "phonetics": "vant",
+      "examples": [
+        {
+          "german": "Ich stelle das Regal rechts an die Wand.",
+          "english": "I’ll put the shelf against the wall on the right."
+        },
+        {
+          "german": "Die Wände sind hier sehr dünn. Man hört alles.",
+          "english": "The walls here are very thin. You hear everything."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-013",
+      "german": "wandern",
+      "english": "to hike, to walk",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wandert",
+        "preterite": "wanderte",
+        "perfect": "ist gewandert"
+      },
+      "phonetics": "VAN-dern",
+      "examples": [
+        {
+          "german": "Wir gehen oft wandern.",
+          "english": "We often go hiking."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-014",
+      "german": "Wanderung",
+      "english": "hike, walk",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Wanderungen",
+      "phonetics": "VAN-de-roong",
+      "examples": [
+        {
+          "german": "Wir haben in den Ferien eine schöne Wanderung gemacht.",
+          "english": "We went on a lovely hike in the holidays."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-015",
+      "german": "wann",
+      "english": "when",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "van",
+      "examples": [
+        {
+          "german": "Wann kommst du?",
+          "english": "When are you coming?"
+        },
+        {
+          "german": "Wissen Sie, wann der Kurs beginnt?",
+          "english": "Do you know when the course starts?"
+        },
+        {
+          "german": "Ab wann haben Sie geöffnet?",
+          "english": "From when are you open?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-w-016",
+      "german": "Ware",
+      "english": "goods, merchandise",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Waren",
+      "phonetics": "VAH-re",
+      "examples": [
+        {
+          "german": "Wir liefern Ihnen die Ware direkt ins Haus.",
+          "english": "We’ll deliver the goods directly to your home."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-017",
+      "german": "warm",
+      "english": "warm; hot",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "varm",
+      "examples": [
+        {
+          "german": "Hier ist es sehr warm.",
+          "english": "It’s very warm here."
+        },
+        {
+          "german": "Abends essen wir oft warm.",
+          "english": "In the evening we often eat a hot meal."
+        },
+        {
+          "german": "Du musst dich warm anziehen.",
+          "english": "You have to dress warmly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-w-018",
+      "german": "Wärme",
+      "english": "warmth, heat",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "VER-me",
+      "examples": [
+        {
+          "german": "Von der trockenen Wärme bekommt man Kopfschmerzen.",
+          "english": "The dry heat gives you a headache."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-019",
+      "german": "warnen",
+      "english": "to warn",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "warnt",
+        "preterite": "warnte",
+        "perfect": "hat gewarnt"
+      },
+      "phonetics": "VAR-nen",
+      "examples": [
+        {
+          "german": "Ich warne Sie. Der Hund ist gefährlich.",
+          "english": "I’m warning you. The dog is dangerous."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-020",
+      "german": "warten",
+      "english": "to wait",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wartet",
+        "preterite": "wartete",
+        "perfect": "hat gewartet"
+      },
+      "phonetics": "VAR-ten",
+      "examples": [
+        {
+          "german": "Können Sie ein paar Minuten warten?",
+          "english": "Can you wait a few minutes?"
+        },
+        {
+          "german": "Auf wen warten Sie?",
+          "english": "Who are you waiting for?"
+        },
+        {
+          "german": "Ich warte seit einer Stunde auf dich.",
+          "english": "I’ve been waiting for you for an hour."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-021",
+      "german": "warum",
+      "english": "why",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "va-ROOM",
+      "examples": [
+        {
+          "german": "Warum besuchst du mich nicht?",
+          "english": "Why don’t you visit me?"
+        },
+        {
+          "german": "Ich mag diese Arbeit nicht. – Warum denn nicht?",
+          "english": "I don’t like this job. – Why not?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-w-022",
+      "german": "was",
+      "english": "what",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "vas",
+      "examples": [
+        {
+          "german": "Was ist das?",
+          "english": "What’s that?"
+        },
+        {
+          "german": "Was möchten Sie?",
+          "english": "What would you like?"
+        },
+        {
+          "german": "Wissen Sie, was das ist?",
+          "english": "Do you know what that is?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w"
+      ]
+    },
+    {
+      "id": "de-w-023",
+      "german": "waschen",
+      "english": "to wash",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wäscht",
+        "preterite": "wusch",
+        "perfect": "hat gewaschen"
+      },
+      "phonetics": "VA-shen",
+      "examples": [
+        {
+          "german": "Ich habe die Bluse gerade frisch gewaschen.",
+          "english": "I just washed the blouse."
+        },
+        {
+          "german": "Wo kann ich mir die Hände waschen?",
+          "english": "Where can I wash my hands?"
+        },
+        {
+          "german": "Ich muss mir die Haare waschen.",
+          "english": "I have to wash my hair."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-024",
+      "german": "Wäsche",
+      "english": "laundry, washing",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "VE-she",
+      "examples": [
+        {
+          "german": "Ich muss heute noch Wäsche waschen.",
+          "english": "I still have to do the laundry today."
+        },
+        {
+          "german": "Kannst du bitte die Wäsche aufhängen?",
+          "english": "Can you hang up the washing?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-025",
+      "german": "Waschmittel",
+      "english": "detergent",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Waschmittel",
+      "phonetics": "VASH-mi-tel",
+      "examples": [
+        {
+          "german": "Diese Bluse darfst du nicht mit jedem Waschmittel waschen.",
+          "english": "You mustn’t wash this blouse with just any detergent."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-026",
+      "german": "Wasser",
+      "english": "water",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "VA-ser",
+      "examples": [
+        {
+          "german": "Kann ich bitte ein Glas Wasser haben?",
+          "english": "Can I have a glass of water, please?"
+        },
+        {
+          "german": "Eine Cola und zwei Wasser, bitte!",
+          "english": "A cola and two waters, please!"
+        },
+        {
+          "german": "Gibt es hier kein warmes Wasser?",
+          "english": "Is there no hot water here?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-027",
+      "german": "WC",
+      "english": "toilet, WC",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "WCs",
+      "phonetics": "vay-TSAY",
+      "examples": [
+        {
+          "german": "Ich suche eine 3-Zimmer-Wohnung mit Küche, Bad und WC.",
+          "english": "I’m looking for a 3-room flat with kitchen, bathroom and toilet."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-028",
+      "german": "wechseln",
+      "english": "to change; to exchange",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wechselt",
+        "preterite": "wechselte",
+        "perfect": "hat gewechselt"
+      },
+      "phonetics": "VEK-seln",
+      "examples": [
+        {
+          "german": "Können Sie 50 Euro wechseln?",
+          "english": "Can you change 50 euros?"
+        },
+        {
+          "german": "Geld können Sie auch noch an der Grenze wechseln.",
+          "english": "You can also change money at the border."
+        },
+        {
+          "german": "Wir müssen das Rad wechseln.",
+          "english": "We have to change the wheel."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-029",
+      "german": "wecken",
+      "english": "to wake (sb) up",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "weckt",
+        "preterite": "weckte",
+        "perfect": "hat geweckt"
+      },
+      "phonetics": "VE-ken",
+      "examples": [
+        {
+          "german": "Können Sie mich morgen früh um sechs wecken?",
+          "english": "Can you wake me at six tomorrow morning?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-030",
+      "german": "Wecker",
+      "english": "alarm clock",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Wecker",
+      "phonetics": "VE-ker",
+      "examples": [
+        {
+          "german": "Hast du den Wecker schon gestellt?",
+          "english": "Have you set the alarm clock?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-031",
+      "german": "weder … noch",
+      "english": "neither … nor",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VAY-der ... nokh",
+      "examples": [
+        {
+          "german": "Für Urlaub haben wir weder Zeit noch Geld.",
+          "english": "We have neither time nor money for a holiday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w"
+      ]
+    },
+    {
+      "id": "de-w-032",
+      "german": "Weg",
+      "english": "way; path; route",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Wege",
+      "phonetics": "vayk",
+      "examples": [
+        {
+          "german": "Dieser Weg ist sehr schmutzig.",
+          "english": "This path is very dirty."
+        },
+        {
+          "german": "Können Sie mir den Weg zum Bahnhof erklären?",
+          "english": "Can you explain the way to the station?"
+        },
+        {
+          "german": "Was ist der kürzeste Weg zum Flughafen?",
+          "english": "What’s the shortest way to the airport?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-033",
+      "german": "weg",
+      "english": "away; gone",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "vek",
+      "examples": [
+        {
+          "german": "Meine Handtasche ist weg!",
+          "english": "My handbag is gone!"
+        },
+        {
+          "german": "Den Brief darfst du nicht wegwerfen.",
+          "english": "You mustn’t throw the letter away."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w"
+      ]
+    },
+    {
+      "id": "de-w-034",
+      "german": "wegen",
+      "english": "because of, due to",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VAY-gen",
+      "examples": [
+        {
+          "german": "Wegen Nebels konnte unser Flugzeug nicht landen.",
+          "english": "Because of fog our plane couldn’t land."
+        },
+        {
+          "german": "Ich rufe wegen meiner Tochter an.",
+          "english": "I’m calling about my daughter."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-w-035",
+      "german": "weh tun",
+      "english": "to hurt",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tut weh",
+        "preterite": "tat weh",
+        "perfect": "hat weh getan"
+      },
+      "phonetics": "vay toon",
+      "examples": [
+        {
+          "german": "Wo tut es weh?",
+          "english": "Where does it hurt?"
+        },
+        {
+          "german": "Mir tut der Rücken weh.",
+          "english": "My back hurts."
+        },
+        {
+          "german": "Hast du dir weh getan?",
+          "english": "Have you hurt yourself?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-w-036",
+      "german": "weiblich",
+      "english": "female, feminine",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VAIP-likh",
+      "examples": [
+        {
+          "german": "Kreuzen Sie bitte an: „weiblich“ oder „männlich“.",
+          "english": "Please tick: ‘female’ or ‘male’."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-w-037",
+      "german": "weich",
+      "english": "soft",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "vaikh",
+      "examples": [
+        {
+          "german": "Ich möchte zum Frühstück ein weiches Ei.",
+          "english": "I’d like a soft-boiled egg for breakfast."
+        },
+        {
+          "german": "Das Bett im Hotel ist mir zu weich.",
+          "english": "The bed in the hotel is too soft for me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-w-038",
+      "german": "weil",
+      "english": "because",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "vail",
+      "examples": [
+        {
+          "german": "Warum kommt dein Vater nicht? – Weil er arbeiten muss.",
+          "english": "Why isn’t your father coming? – Because he has to work."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w"
+      ]
+    },
+    {
+      "id": "de-w-039",
+      "german": "Wein",
+      "english": "wine",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Weine",
+      "phonetics": "vain",
+      "examples": [
+        {
+          "german": "In diesem Restaurant gibt es sehr guten Wein.",
+          "english": "This restaurant has very good wine."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-040",
+      "german": "weinen",
+      "english": "to cry",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "weint",
+        "preterite": "weinte",
+        "perfect": "hat geweint"
+      },
+      "phonetics": "VAI-nen",
+      "examples": [
+        {
+          "german": "Bitte nicht weinen. Du bekommst eine neue Puppe.",
+          "english": "Please don’t cry. You’ll get a new doll."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-041",
+      "german": "weiß",
+      "english": "white",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "vais",
+      "examples": [
+        {
+          "german": "Es hat geschneit. Alles ist ganz weiß.",
+          "english": "It has snowed. Everything is completely white."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-w-042",
+      "german": "weiter",
+      "english": "further; on",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VAI-ter",
+      "examples": [
+        {
+          "german": "Bitte essen Sie ruhig weiter.",
+          "english": "I don’t want to disturb. Please carry on eating."
+        },
+        {
+          "german": "Haben Sie noch weitere Fragen?",
+          "english": "Do you have any further questions?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w"
+      ]
+    },
+    {
+      "id": "de-w-043",
+      "german": "sich weiterbilden",
+      "english": "to continue one’s education",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bildet sich weiter",
+        "preterite": "bildete sich weiter",
+        "perfect": "hat sich weitergebildet"
+      },
+      "phonetics": "zikh VAI-ter-bil-den",
+      "examples": [
+        {
+          "german": "Du musst dich weiterbilden.",
+          "english": "You have to continue your education."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb",
+        "separable",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-w-044",
+      "german": "Weiterbildung",
+      "english": "further training, continuing education",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Weiterbildungen",
+      "phonetics": "VAI-ter-bil-doong",
+      "examples": [
+        {
+          "german": "Ich möchte eine Weiterbildung machen.",
+          "english": "I’d like to do some further training."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-045",
+      "german": "welch-",
+      "english": "which",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "velkh",
+      "examples": [
+        {
+          "german": "Welcher Tag ist heute?",
+          "english": "What day is it today?"
+        },
+        {
+          "german": "Welchen Kurs hast du gemacht?",
+          "english": "Which course did you do?"
+        },
+        {
+          "german": "Welche Äpfel möchten Sie?",
+          "english": "Which apples would you like?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w"
+      ]
+    },
+    {
+      "id": "de-w-046",
+      "german": "Welt",
+      "english": "world",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "velt",
+      "examples": [
+        {
+          "german": "Überall auf der Welt gibt es Probleme.",
+          "english": "There are problems all over the world."
+        },
+        {
+          "german": "Ich habe die besten Eltern der Welt.",
+          "english": "I have the best parents in the world."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-047",
+      "german": "Weltmeister",
+      "english": "world champion",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Weltmeister",
+      "phonetics": "VELT-mais-ter",
+      "examples": [
+        {
+          "german": "Wer wird der nächste Weltmeister?",
+          "english": "Who will be the next world champion?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-048",
+      "german": "Weltmeisterschaft",
+      "english": "world championship",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Weltmeisterschaften",
+      "phonetics": "VELT-mais-ter-shaft",
+      "examples": [
+        {
+          "german": "Hast du die Weltmeisterschaft gesehen?",
+          "english": "Did you watch the world championship?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-049",
+      "german": "weltweit",
+      "english": "worldwide, global",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VELT-vait",
+      "examples": [
+        {
+          "german": "Unsere Firma produziert für den weltweiten Markt.",
+          "english": "Our company produces for the global market."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-w-050",
+      "german": "wenden",
+      "english": "to turn (around)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wendet",
+        "preterite": "wendete",
+        "perfect": "hat gewendet"
+      },
+      "phonetics": "VEN-den",
+      "examples": [
+        {
+          "german": "Sie müssen zurückfahren, aber hier dürfen Sie nicht wenden.",
+          "english": "You have to turn back, but you’re not allowed to turn around here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-051",
+      "german": "wenig",
+      "english": "little, few",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VAY-nikh",
+      "examples": [
+        {
+          "german": "Essen Sie immer so wenig?",
+          "english": "Do you always eat so little?"
+        },
+        {
+          "german": "Ich habe nur wenig geschlafen.",
+          "english": "I only slept a little."
+        },
+        {
+          "german": "Hier gibt es nur wenige Geschäfte.",
+          "english": "There are only a few shops here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w"
+      ]
+    },
+    {
+      "id": "de-w-052",
+      "german": "wenigstens",
+      "english": "at least",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VAY-nikh-stens",
+      "examples": [
+        {
+          "german": "Ich habe keinen Hunger. – Ach, essen Sie wenigstens ein Stück Kuchen.",
+          "english": "I’m not hungry. – Oh, at least have a piece of cake."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-w-053",
+      "german": "wenn",
+      "english": "if; when",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ven",
+      "examples": [
+        {
+          "german": "Kommst du zu der Party? – Vielleicht, wenn ich nicht arbeiten muss.",
+          "english": "Are you coming to the party? – Maybe, if I don’t have to work."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w"
+      ]
+    },
+    {
+      "id": "de-w-054",
+      "german": "wer",
+      "english": "who",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "vayr",
+      "examples": [
+        {
+          "german": "Wer ist das? Kennst du die Frau?",
+          "english": "Who’s that? Do you know the woman?"
+        },
+        {
+          "german": "Wer will die Prüfung machen?",
+          "english": "Who wants to take the exam?"
+        },
+        {
+          "german": "Nur wer Eintrittskarten hat darf rein.",
+          "english": "Only those who have tickets may enter."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w"
+      ]
+    },
+    {
+      "id": "de-w-055",
+      "german": "Werbung",
+      "english": "advertising, adverts",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "VER-boong",
+      "examples": [
+        {
+          "german": "Ich sehe gern die Werbung im Fernsehen.",
+          "english": "I like watching the adverts on TV."
+        },
+        {
+          "german": "Ich möchte keine Werbung im Briefkasten.",
+          "english": "I don’t want any junk mail in the letterbox."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-056",
+      "german": "werden",
+      "english": "to become; will (future)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wird",
+        "preterite": "wurde",
+        "perfect": "ist geworden"
+      },
+      "phonetics": "VER-den",
+      "examples": [
+        {
+          "german": "Es wird kalt.",
+          "english": "It’s getting cold."
+        },
+        {
+          "german": "Ich habe morgen Geburtstag. – Wie alt wirst du denn?",
+          "english": "It’s my birthday tomorrow. – How old are you turning?"
+        },
+        {
+          "german": "Warum fährst du so schnell? Bist du verrückt geworden?",
+          "english": "My son would like to become a police officer."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-057",
+      "german": "werfen",
+      "english": "to throw",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wirft",
+        "preterite": "warf",
+        "perfect": "hat geworfen"
+      },
+      "phonetics": "VER-fen",
+      "examples": [
+        {
+          "german": "Die Kinder haben Steine ins Wasser geworfen.",
+          "english": "The children threw stones into the water."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-058",
+      "german": "Werk",
+      "english": "work; factory, plant",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Werke",
+      "phonetics": "verk",
+      "examples": [
+        {
+          "german": "Wir haben gestern das Werk besichtigt.",
+          "english": "We visited the factory yesterday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-059",
+      "german": "Werkstatt",
+      "english": "workshop, garage",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Werkstätten",
+      "phonetics": "VERK-shtat",
+      "examples": [
+        {
+          "german": "Mein Wagen ist zurzeit in der Werkstatt.",
+          "english": "My car is in the garage at the moment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-060",
+      "german": "wert",
+      "english": "worth",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "vayrt",
+      "examples": [
+        {
+          "german": "Das Auto ist vielleicht noch 1000 Euro wert.",
+          "english": "The car is maybe worth another 1,000 euros."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-w-061",
+      "german": "Wert",
+      "english": "value, worth",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Werte",
+      "phonetics": "vayrt",
+      "examples": [
+        {
+          "german": "Das Haus hat einen Wert von ca. Mio. Euro.",
+          "english": "The house has a value of about 1 million euros."
+        },
+        {
+          "german": "Ich trainiere nicht mehr. Es hat ja doch keinen Wert.",
+          "english": "I don’t train anymore. There’s no point."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-062",
+      "german": "wertvoll",
+      "english": "valuable",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VAYRT-fol",
+      "examples": [
+        {
+          "german": "Ich habe einen sehr wertvollen Ring von meiner Großmutter.",
+          "english": "I have a very valuable ring from my grandmother."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-w-063",
+      "german": "weshalb",
+      "english": "why",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ves-HALP",
+      "examples": [
+        {
+          "german": "Weshalb rufst du nicht mal an?",
+          "english": "Why don’t you call sometimes?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-w-064",
+      "german": "Westen",
+      "english": "west",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "VES-ten",
+      "examples": [
+        {
+          "german": "Das Zimmer geht nach Westen.",
+          "english": "The room faces west."
+        },
+        {
+          "german": "Der Ort liegt ganz im Westen von Deutschland.",
+          "english": "The place is right in the west of Germany."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-065",
+      "german": "westlich",
+      "english": "western; to the west",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VEST-likh",
+      "examples": [
+        {
+          "german": "Das Dorf liegt westlich von Frankfurt.",
+          "english": "The village lies to the west of Frankfurt."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-w-066",
+      "german": "Wettbewerb",
+      "english": "competition, contest",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Wettbewerbe",
+      "phonetics": "VET-be-verp",
+      "examples": [
+        {
+          "german": "Meine Tochter hat bei einem Malwettbewerb gewonnen.",
+          "english": "My daughter won a painting competition."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-067",
+      "german": "Wetter",
+      "english": "weather",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "VE-ter",
+      "examples": [
+        {
+          "german": "Ich habe Radio gehört. Das Wetter soll schön werden.",
+          "english": "I listened to the radio. The weather is supposed to be nice."
+        },
+        {
+          "german": "Wir hatten im Urlaub schlechtes Wetter.",
+          "english": "We had bad weather on holiday."
+        },
+        {
+          "german": "Bei schönem Wetter könnten wir ein Picknick machen.",
+          "english": "In nice weather we could have a picnic."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-068",
+      "german": "Wetterbericht",
+      "english": "weather forecast",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Wetterberichte",
+      "phonetics": "VE-ter-be-rikht",
+      "examples": [
+        {
+          "german": "Hast du schon den Wetterbericht gehört?",
+          "english": "Have you heard the weather forecast yet?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-069",
+      "german": "wichtig",
+      "english": "important",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VIKH-tikh",
+      "examples": [
+        {
+          "german": "Die Prüfung ist sehr wichtig für mich.",
+          "english": "The exam is very important to me."
+        },
+        {
+          "german": "Morgen habe ich einen wichtigen Termin.",
+          "english": "Tomorrow I have an important appointment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-w-070",
+      "german": "widersprechen",
+      "english": "to contradict",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "widerspricht",
+        "preterite": "widersprach",
+        "perfect": "hat widersprochen"
+      },
+      "phonetics": "vee-der-SHPRE-khen",
+      "examples": [
+        {
+          "german": "Da muss ich Ihnen widersprechen.",
+          "english": "I have to disagree with you there."
+        },
+        {
+          "german": "Er widerspricht sich ständig!",
+          "english": "He constantly contradicts himself!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-071",
+      "german": "wie",
+      "english": "how; as; like",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "vee",
+      "examples": [
+        {
+          "german": "Wie heißt du?",
+          "english": "What’s your name?"
+        },
+        {
+          "german": "Wie lange bist du schon hier?",
+          "english": "How long have you been here?"
+        },
+        {
+          "german": "Meine Frau ist so alt wie ich.",
+          "english": "My wife is as old as me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w"
+      ]
+    },
+    {
+      "id": "de-w-072",
+      "german": "wieder",
+      "english": "again",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VEE-der",
+      "examples": [
+        {
+          "german": "Wann kommst du wieder?",
+          "english": "When are you coming again?"
+        },
+        {
+          "german": "Meine Mutter war krank. Jetzt ist sie aber wieder gesund.",
+          "english": "My mother was ill. But now she’s well again."
+        },
+        {
+          "german": "Mein Bruder kommt schon wieder zu spät.",
+          "english": "My brother is late again."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w"
+      ]
+    },
+    {
+      "id": "de-w-073",
+      "german": "wiederholen",
+      "english": "to repeat",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wiederholt",
+        "preterite": "wiederholte",
+        "perfect": "hat wiederholt"
+      },
+      "phonetics": "vee-der-HOH-len",
+      "examples": [
+        {
+          "german": "Können Sie die Nummer bitte wiederholen?",
+          "english": "Can you repeat the number, please?"
+        },
+        {
+          "german": "Ich wiederhole: Die Nummer ist 3487.",
+          "english": "I repeat: the number is 3487."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-074",
+      "german": "Wiese",
+      "english": "meadow",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Wiesen",
+      "phonetics": "VEE-ze",
+      "examples": [
+        {
+          "german": "Vor unserem Haus ist eine Wiese mit Bäumen.",
+          "english": "In front of our house there’s a meadow with trees."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-075",
+      "german": "wieso",
+      "english": "why, how come",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "vee-ZOH",
+      "examples": [
+        {
+          "german": "Wie lange sind Sie hier? – Wieso fragen Sie?",
+          "english": "How long have you been here? – Why do you ask?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-w-076",
+      "german": "wie viel",
+      "english": "how much/many",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "vee FEEL",
+      "examples": [
+        {
+          "german": "Wie viel Geld hast du dabei?",
+          "english": "How much money do you have on you?"
+        },
+        {
+          "german": "Wie viel ist ein Euro hier wert?",
+          "english": "How much is a euro worth here?"
+        },
+        {
+          "german": "Wie viele Kinder haben Sie?",
+          "english": "How many children do you have?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w"
+      ]
+    },
+    {
+      "id": "de-w-077",
+      "german": "willkommen",
+      "english": "welcome",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "vil-KO-men",
+      "examples": [
+        {
+          "german": "Herzlich willkommen in Köln.",
+          "english": "Welcome to Cologne."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w"
+      ]
+    },
+    {
+      "id": "de-w-078",
+      "german": "Wind",
+      "english": "wind",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Winde",
+      "phonetics": "vint",
+      "examples": [
+        {
+          "german": "Der Wind kommt heute von Westen.",
+          "english": "The wind is coming from the west today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-079",
+      "german": "windig",
+      "english": "windy",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VIN-dikh",
+      "examples": [
+        {
+          "german": "Es ist heute sehr windig.",
+          "english": "It’s very windy today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-w-080",
+      "german": "winken",
+      "english": "to wave",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "winkt",
+        "preterite": "winkte",
+        "perfect": "hat gewinkt"
+      },
+      "phonetics": "VIN-ken",
+      "examples": [
+        {
+          "german": "Wir haben meine Mutter zum Zug gebracht. Die Kinder haben gewinkt.",
+          "english": "We took my mother to the train. The children waved."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-081",
+      "german": "wirken",
+      "english": "to have an effect, to work",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wirkt",
+        "preterite": "wirkte",
+        "perfect": "hat gewirkt"
+      },
+      "phonetics": "VIR-ken",
+      "examples": [
+        {
+          "german": "Die Tabletten haben nicht gewirkt.",
+          "english": "The tablets didn’t work."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-082",
+      "german": "Wirkung",
+      "english": "effect",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Wirkungen",
+      "phonetics": "VIR-koong",
+      "examples": [
+        {
+          "german": "Welche Nebenwirkungen hat dieses Medikament?",
+          "english": "What side effects does this medicine have?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-083",
+      "german": "wirklich",
+      "english": "really; real",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VIRK-likh",
+      "examples": [
+        {
+          "german": "Du glaubst mir nicht? Es ist aber wirklich so.",
+          "english": "You don’t believe me? But it’s really true."
+        },
+        {
+          "german": "Im Bahnhofsrestaurant isst man wirklich sehr gut.",
+          "english": "At the station restaurant you really eat very well."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-w-084",
+      "german": "Wirklichkeit",
+      "english": "reality",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "VIRK-likh-kait",
+      "examples": [
+        {
+          "german": "Im Reisebüro haben sie gesagt: ein schönes Hotel. Die Wirklichkeit sieht ganz anders aus.",
+          "english": "At the travel agency they said: a nice hotel. The reality looks quite different."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-085",
+      "german": "Wirt",
+      "english": "landlord, host (of a pub)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Wirte",
+      "phonetics": "virt",
+      "examples": [
+        {
+          "german": "Ich kenne die Wirtin von diesem Lokal. Sie ist sehr nett.",
+          "english": "I know the landlady of this pub. She’s very nice."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-086",
+      "german": "Wirtschaft",
+      "english": "economy",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "VIRT-shaft",
+      "examples": [
+        {
+          "german": "In der Schule lernen die Kinder viel über Wirtschaft und Politik.",
+          "english": "At school the children learn a lot about economics and politics."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-087",
+      "german": "wissen",
+      "english": "to know (a fact)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "weiß",
+        "preterite": "wusste",
+        "perfect": "hat gewusst"
+      },
+      "phonetics": "VI-sen",
+      "examples": [
+        {
+          "german": "Weißt du, wie der Hausmeister heißt?",
+          "english": "Do you know what the caretaker is called?"
+        },
+        {
+          "german": "Wissen Sie zufällig die Telefonnummer von Andreas?",
+          "english": "Do you happen to know Andreas’s phone number?"
+        },
+        {
+          "german": "Ich habe nicht gewusst, dass Pascal verheiratet ist.",
+          "english": "I didn’t know that Pascal is married."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-088",
+      "german": "Witz",
+      "english": "joke",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Witze",
+      "phonetics": "vits",
+      "examples": [
+        {
+          "german": "Wir haben Witze erzählt und viel gelacht.",
+          "english": "We told jokes and laughed a lot."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-089",
+      "german": "wo",
+      "english": "where",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "voh",
+      "examples": [
+        {
+          "german": "Wo waren Sie im Urlaub?",
+          "english": "Where were you on holiday?"
+        },
+        {
+          "german": "Wo wohnen Sie?",
+          "english": "Where do you live?"
+        },
+        {
+          "german": "Wo ist das Ausländeramt?",
+          "english": "Where’s the immigration office?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-w-090",
+      "german": "woher",
+      "english": "where from",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "voh-HAYR",
+      "examples": [
+        {
+          "german": "Woher kommst du?",
+          "english": "Where do you come from?"
+        },
+        {
+          "german": "Unsere Nachbarn ziehen nach Berlin. – Woher wissen Sie das?",
+          "english": "Our neighbours are moving to Berlin. – How do you know that?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-w-091",
+      "german": "wohin",
+      "english": "where to",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "voh-HIN",
+      "examples": [
+        {
+          "german": "Wohin kommt der Schrank?",
+          "english": "Where does the cupboard go?"
+        },
+        {
+          "german": "Wohin fährt dieser Bus?",
+          "english": "Where does this bus go?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-w-092",
+      "german": "wohnen",
+      "english": "to live, to reside",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wohnt",
+        "preterite": "wohnte",
+        "perfect": "hat gewohnt"
+      },
+      "phonetics": "VOH-nen",
+      "examples": [
+        {
+          "german": "Wir wohnen in einem alten Haus.",
+          "english": "We live in an old house."
+        },
+        {
+          "german": "Ich wohne in München.",
+          "english": "I live in Munich."
+        },
+        {
+          "german": "Wohnst du noch bei deinen Eltern?",
+          "english": "Do you still live with your parents?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-093",
+      "german": "Wohngeld",
+      "english": "housing benefit",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "VOHN-gelt",
+      "examples": [
+        {
+          "german": "Wo kann ich Wohngeld beantragen?",
+          "english": "Where can I apply for housing benefit?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-094",
+      "german": "Wohngemeinschaft",
+      "english": "shared flat, flatshare",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Wohngemeinschaften",
+      "phonetics": "VOHN-ge-main-shaft",
+      "examples": [
+        {
+          "german": "Früher habe ich in einer Wohngemeinschaft gewohnt.",
+          "english": "I used to live in a flatshare."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-095",
+      "german": "Wohnort",
+      "english": "place of residence",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Wohnorte",
+      "phonetics": "VOHN-ort",
+      "examples": [
+        {
+          "german": "Tragen Sie bitte Straße und Wohnort ein.",
+          "english": "Please enter your street and place of residence."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-096",
+      "german": "Wohnung",
+      "english": "flat, apartment",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Wohnungen",
+      "phonetics": "VOH-noong",
+      "examples": [
+        {
+          "german": "Wir suchen eine möblierte Wohnung, möglichst im Zentrum.",
+          "english": "We’re looking for a furnished flat, in the centre if possible."
+        },
+        {
+          "german": "Seit wann haben Sie diese Wohnung?",
+          "english": "Since when have you had this flat?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-097",
+      "german": "Wohnungsamt",
+      "english": "housing office",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Wohnungsämter",
+      "phonetics": "VOH-noongs-amt",
+      "examples": [
+        {
+          "german": "Sie müssen aufs Wohnungsamt gehen.",
+          "english": "You have to go to the housing office."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-098",
+      "german": "Wohnzimmer",
+      "english": "living room",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Wohnzimmer",
+      "phonetics": "VOHN-tsi-mer",
+      "examples": [
+        {
+          "german": "Wir sitzen im Wohnzimmer und sehen fern.",
+          "english": "We’re sitting in the living room watching TV."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-099",
+      "german": "Wolke",
+      "english": "cloud",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Wolken",
+      "phonetics": "VOL-ke",
+      "examples": [
+        {
+          "german": "Es sind viele Wolken am Himmel.",
+          "english": "There are lots of clouds in the sky."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-100",
+      "german": "Wolle",
+      "english": "wool",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "VO-le",
+      "examples": [
+        {
+          "german": "Dieser Pullover ist aus reiner Wolle.",
+          "english": "This jumper is made of pure wool."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-101",
+      "german": "wollen",
+      "english": "to want (to)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "will",
+        "preterite": "wollte",
+        "perfect": "hat gewollt"
+      },
+      "phonetics": "VO-len",
+      "examples": [
+        {
+          "german": "Peter will Arzt werden.",
+          "english": "Peter wants to become a doctor."
+        },
+        {
+          "german": "Wollen Sie einen Kaffee trinken?",
+          "english": "Would you like a coffee?"
+        },
+        {
+          "german": "Meine Eltern wollten nicht mitfahren.",
+          "english": "My parents didn’t want to come along."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-102",
+      "german": "worüber",
+      "english": "what about",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "vo-RÜ-ber",
+      "examples": [
+        {
+          "german": "Worüber lachen Sie?",
+          "english": "What are you laughing about?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w"
+      ]
+    },
+    {
+      "id": "de-w-103",
+      "german": "worum",
+      "english": "what about",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "vo-ROOM",
+      "examples": [
+        {
+          "german": "Kann ich Herrn Meier sprechen? – Worum geht es denn?",
+          "english": "Can I speak to Mr Meier? – What’s it about?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w"
+      ]
+    },
+    {
+      "id": "de-w-104",
+      "german": "Wort",
+      "english": "word (vocabulary item)",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Wörter",
+      "phonetics": "vort",
+      "examples": [
+        {
+          "german": "Ich kenne diese beiden Wörter nicht.",
+          "english": "I don’t know these two words."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-105",
+      "german": "Wort",
+      "english": "word (in connected speech)",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Worte",
+      "phonetics": "vort",
+      "examples": [
+        {
+          "german": "Sie hat mit wenigen Worten viel gesagt.",
+          "english": "She said a lot with few words."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-106",
+      "german": "Wörterbuch",
+      "english": "dictionary",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Wörterbücher",
+      "phonetics": "VÖR-ter-bookh",
+      "examples": [
+        {
+          "german": "Ich muss das Wort im Wörterbuch nachschlagen.",
+          "english": "I have to look up the word in the dictionary."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-107",
+      "german": "Wunde",
+      "english": "wound",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Wunden",
+      "phonetics": "VOON-de",
+      "examples": [
+        {
+          "german": "Die Wunde müssen wir sofort verbinden.",
+          "english": "We have to bandage the wound immediately."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-108",
+      "german": "wundern",
+      "english": "to surprise; (sich) to be surprised",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wundert",
+        "preterite": "wunderte",
+        "perfect": "hat gewundert"
+      },
+      "phonetics": "VOON-dern",
+      "examples": [
+        {
+          "german": "Es wundert mich, dass das Essen hier so günstig ist.",
+          "english": "It surprises me that the food here is so cheap."
+        },
+        {
+          "german": "Ich wundere mich, dass du schon so früh aus der Schule kommst. Was ist los?",
+          "english": "I’m surprised you’re home from school so early. What’s up?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-109",
+      "german": "Wunder",
+      "english": "miracle, wonder",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Wunder",
+      "phonetics": "VOON-der",
+      "examples": [
+        {
+          "german": "Ich bin mit dem Fahrrad gestürzt. Es war ein Wunder, dass nichts Schlimmes passiert ist.",
+          "english": "I fell off my bike. It was a miracle that nothing bad happened."
+        },
+        {
+          "german": "Du isst zu viel Schokolade. Kein Wunder, dass die Hose nicht mehr passt.",
+          "english": "You eat too much chocolate. No wonder the trousers don’t fit anymore."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-110",
+      "german": "wunderbar",
+      "english": "wonderful",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VOON-der-bar",
+      "examples": [
+        {
+          "german": "Im ganzen Urlaub hatten wir wunderbares Wetter.",
+          "english": "We had wonderful weather the whole holiday."
+        },
+        {
+          "german": "Diese Schokolade schmeckt wunderbar.",
+          "english": "This chocolate tastes wonderful."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-w-111",
+      "german": "wünschen",
+      "english": "to wish",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wünscht",
+        "preterite": "wünschte",
+        "perfect": "hat gewünscht"
+      },
+      "phonetics": "VÜN-shen",
+      "examples": [
+        {
+          "german": "Ich wünsche Ihnen alles Gute.",
+          "english": "I wish you all the best."
+        },
+        {
+          "german": "Was wünschst du dir zum Geburtstag?",
+          "english": "What would you like for your birthday?"
+        },
+        {
+          "german": "Wünsch mir Glück!",
+          "english": "Wish me luck!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-w-112",
+      "german": "Wunsch",
+      "english": "wish",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Wünsche",
+      "phonetics": "voonsh",
+      "examples": [
+        {
+          "german": "Haben Sie sonst noch einen Wunsch?",
+          "english": "Is there anything else you’d like?"
+        },
+        {
+          "german": "Mit den besten Wünschen für Sie und Ihre Familie.",
+          "english": "With best wishes for you and your family."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-113",
+      "german": "Wurst",
+      "english": "sausage",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Würste",
+      "phonetics": "voorst",
+      "examples": [
+        {
+          "german": "Diese Wurst ist mir zu fett.",
+          "english": "This sausage is too fatty for me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-114",
+      "german": "Woche",
+      "english": "week",
+      "phonetics": "VO-khe",
+      "examples": [
+        {
+          "german": "Ich habe nächste Woche Urlaub.",
+          "english": "I’m on holiday next week."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Wochen",
+      "tags": [
+        "common",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-115",
+      "german": "Wochenende",
+      "english": "weekend",
+      "phonetics": "VO-khen-en-de",
+      "examples": [
+        {
+          "german": "Am Wochenende bleiben wir zu Hause.",
+          "english": "At the weekend we stay at home."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Wochenenden",
+      "tags": [
+        "common",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-116",
+      "german": "Winter",
+      "english": "winter",
+      "phonetics": "VIN-ter",
+      "examples": [
+        {
+          "german": "Im Winter schneit es oft.",
+          "english": "In winter it often snows."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Winter",
+      "tags": [
+        "common",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-117",
+      "german": "Werkzeug",
+      "english": "tool",
+      "phonetics": "VERK-tsoyk",
+      "examples": [
+        {
+          "german": "Für die Reparatur brauche ich Werkzeug.",
+          "english": "I need tools for the repair."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Werkzeuge",
+      "tags": [
+        "common",
+        "letter-w",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-w-118",
+      "german": "weit",
+      "english": "far; wide",
+      "phonetics": "vait",
+      "examples": [
+        {
+          "german": "Wie weit ist es bis zum Bahnhof?",
+          "english": "How far is it to the station?"
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-w",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-w-119",
+      "german": "wütend",
+      "english": "angry, furious",
+      "phonetics": "VÜ-tent",
+      "examples": [
+        {
+          "german": "Er war sehr wütend über die Verspätung.",
+          "english": "He was very angry about the delay."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-w",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-w-120",
+      "german": "wiegen",
+      "english": "to weigh",
+      "phonetics": "VEE-gen",
+      "examples": [
+        {
+          "german": "Das Paket wiegt zwei Kilo.",
+          "english": "The parcel weighs two kilos."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wiegt",
+        "preterite": "wog",
+        "perfect": "hat gewogen"
+      },
+      "tags": [
+        "common",
+        "letter-w",
+        "verb"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent W-words added beyond the official DTZ list (Woche, Wochenende, Winter, weit, …).",
+    "das Wort has two plurals: Wörter (separate vocabulary items) and Worte (words in connected speech)."
+  ]
+}
