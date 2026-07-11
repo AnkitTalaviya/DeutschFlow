@@ -5,7 +5,7 @@
   "level": "A2",
   "category": "life",
   "icon": "🏠",
-  "description": "How we live in Germany — moving (Umzug), tenancy (Mietvertrag/Kaution/Nebenkosten), Hausordnung & waste separation, the building (floors/lift/cellar), WG life, rooms, furniture, appliances and utilities. Mixed A1–B2, with pronunciation, plurals, verb tenses and translated examples.",
+  "description": "How we live in Germany — moving (Umzug), tenancy (Mietvertrag/Kaution/Nebenkosten), Hausordnung & waste separation, the building (floors/lift/cellar), WG life, rooms, furniture, appliances, utilities, plus cleaning & decluttering (putzen, aussortieren, spenden, verschenken, falten). Mixed A1–B2, with pronunciation, plurals, verb tenses and translated examples.",
   "flashcards": [
     {
       "id": "wohnen-001",
@@ -2886,6 +2886,1378 @@
         "wohnen",
         "verb",
         "verbs"
+      ]
+    },
+    {
+      "id": "wohnen-133",
+      "german": "saubermachen",
+      "english": "to clean (up)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ZOW-ber-ma-khen",
+      "examples": [
+        {
+          "german": "Am Wochenende mache ich die ganze Wohnung sauber.",
+          "english": "At the weekend I clean the whole flat."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "macht sauber",
+        "preterite": "machte sauber",
+        "perfect": "hat saubergemacht"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-134",
+      "german": "staubsaugen",
+      "english": "to vacuum",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHTOWP-zow-gen",
+      "examples": [
+        {
+          "german": "Ich staubsauge den Teppich im Wohnzimmer.",
+          "english": "I vacuum the rug in the living room."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "staubsaugt",
+        "preterite": "staubsaugte",
+        "perfect": "hat gestaubsaugt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-135",
+      "german": "wischen",
+      "english": "to wipe, to mop",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VI-shen",
+      "examples": [
+        {
+          "german": "Ich wische den Boden in der Küche.",
+          "english": "I mop the kitchen floor."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wischt",
+        "preterite": "wischte",
+        "perfect": "hat gewischt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-136",
+      "german": "Staub wischen",
+      "english": "to dust",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "shtowp VI-shen",
+      "examples": [
+        {
+          "german": "Einmal pro Woche wische ich Staub.",
+          "english": "Once a week I dust."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wischt Staub",
+        "preterite": "wischte Staub",
+        "perfect": "hat Staub gewischt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-137",
+      "german": "fegen",
+      "english": "to sweep",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FAY-gen",
+      "examples": [
+        {
+          "german": "Er fegt den Gehweg vor dem Haus.",
+          "english": "He sweeps the pavement in front of the house."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fegt",
+        "preterite": "fegte",
+        "perfect": "hat gefegt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-138",
+      "german": "schrubben",
+      "english": "to scrub",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHROO-ben",
+      "examples": [
+        {
+          "german": "Ich schrubbe die Badewanne mit einer Bürste.",
+          "english": "I scrub the bathtub with a brush."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schrubbt",
+        "preterite": "schrubbte",
+        "perfect": "hat geschrubbt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-139",
+      "german": "abwaschen",
+      "english": "to wash up, to do the dishes",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-va-shen",
+      "examples": [
+        {
+          "german": "Nach dem Essen wasche ich ab.",
+          "english": "After the meal I do the dishes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wäscht ab",
+        "preterite": "wusch ab",
+        "perfect": "hat abgewaschen"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-140",
+      "german": "spülen",
+      "english": "to rinse, to wash the dishes",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHPÜ-len",
+      "examples": [
+        {
+          "german": "Ich spüle das Geschirr mit der Hand.",
+          "english": "I wash the dishes by hand."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "spült",
+        "preterite": "spülte",
+        "perfect": "hat gespült"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-141",
+      "german": "abtrocknen",
+      "english": "to dry (off)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-trok-nen",
+      "examples": [
+        {
+          "german": "Kannst du das Geschirr abtrocknen?",
+          "english": "Can you dry the dishes?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "trocknet ab",
+        "preterite": "trocknete ab",
+        "perfect": "hat abgetrocknet"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-142",
+      "german": "waschen",
+      "english": "to wash",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VA-shen",
+      "examples": [
+        {
+          "german": "Ich wasche heute die Bettwäsche.",
+          "english": "I’m washing the bed linen today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wäscht",
+        "preterite": "wusch",
+        "perfect": "hat gewaschen"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-143",
+      "german": "bügeln",
+      "english": "to iron",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "BÜ-geln",
+      "examples": [
+        {
+          "german": "Ich bügele die Hemden für die Woche.",
+          "english": "I iron the shirts for the week."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bügelt",
+        "preterite": "bügelte",
+        "perfect": "hat gebügelt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-144",
+      "german": "aufhängen",
+      "english": "to hang up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-heng-en",
+      "examples": [
+        {
+          "german": "Ich hänge die nasse Wäsche auf.",
+          "english": "I hang up the wet laundry."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hängt auf",
+        "preterite": "hängte auf",
+        "perfect": "hat aufgehängt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-145",
+      "german": "wegräumen",
+      "english": "to clear away, to put away",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VEK-roy-men",
+      "examples": [
+        {
+          "german": "Räum bitte das Spielzeug weg.",
+          "english": "Please put the toys away."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "räumt weg",
+        "preterite": "räumte weg",
+        "perfect": "hat weggeräumt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-146",
+      "german": "einräumen",
+      "english": "to put away, to load/stock",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-roy-men",
+      "examples": [
+        {
+          "german": "Ich räume die Spülmaschine ein.",
+          "english": "I load the dishwasher."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "räumt ein",
+        "preterite": "räumte ein",
+        "perfect": "hat eingeräumt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-147",
+      "german": "aussortieren",
+      "english": "to sort out, to weed out",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-zor-tee-ren",
+      "examples": [
+        {
+          "german": "Ich sortiere alte Kleidung aus.",
+          "english": "I sort out old clothes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sortiert aus",
+        "preterite": "sortierte aus",
+        "perfect": "hat aussortiert"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-148",
+      "german": "sortieren",
+      "english": "to sort",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zor-TEE-ren",
+      "examples": [
+        {
+          "german": "Ich sortiere die Papiere nach Datum.",
+          "english": "I sort the papers by date."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sortiert",
+        "preterite": "sortierte",
+        "perfect": "hat sortiert"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-149",
+      "german": "ordnen",
+      "english": "to arrange, to put in order",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ORD-nen",
+      "examples": [
+        {
+          "german": "Ich ordne die Bücher im Regal.",
+          "english": "I arrange the books on the shelf."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ordnet",
+        "preterite": "ordnete",
+        "perfect": "hat geordnet"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-150",
+      "german": "ausmisten",
+      "english": "to declutter, to clear out",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-mis-ten",
+      "examples": [
+        {
+          "german": "Einmal im Jahr miste ich den Keller aus.",
+          "english": "Once a year I clear out the cellar."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "mistet aus",
+        "preterite": "mistete aus",
+        "perfect": "hat ausgemistet"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-151",
+      "german": "entrümpeln",
+      "english": "to clear out (clutter)",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "ent-RÜM-peln",
+      "examples": [
+        {
+          "german": "Wir entrümpeln den ganzen Dachboden.",
+          "english": "We’re clearing out the whole loft."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "entrümpelt",
+        "preterite": "entrümpelte",
+        "perfect": "hat entrümpelt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-152",
+      "german": "wegwerfen",
+      "english": "to throw away",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VEK-ver-fen",
+      "examples": [
+        {
+          "german": "Wirf die kaputten Sachen weg.",
+          "english": "Throw the broken things away."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wirft weg",
+        "preterite": "warf weg",
+        "perfect": "hat weggeworfen"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-153",
+      "german": "entsorgen",
+      "english": "to dispose of",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ent-ZOR-gen",
+      "examples": [
+        {
+          "german": "Alte Farben muss man richtig entsorgen.",
+          "english": "You have to dispose of old paint properly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "entsorgt",
+        "preterite": "entsorgte",
+        "perfect": "hat entsorgt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-154",
+      "german": "verstauen",
+      "english": "to stow away",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-SHTOW-en",
+      "examples": [
+        {
+          "german": "Ich verstaue die Winterjacken im Schrank.",
+          "english": "I stow the winter coats in the wardrobe."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verstaut",
+        "preterite": "verstaute",
+        "perfect": "hat verstaut"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-155",
+      "german": "lagern",
+      "english": "to store",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "LAH-gern",
+      "examples": [
+        {
+          "german": "Wir lagern die Kartons im Keller.",
+          "english": "We store the boxes in the cellar."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lagert",
+        "preterite": "lagerte",
+        "perfect": "hat gelagert"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-156",
+      "german": "behalten",
+      "english": "to keep",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-HAL-ten",
+      "examples": [
+        {
+          "german": "Diese Jacke möchte ich behalten.",
+          "english": "I want to keep this jacket."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "behält",
+        "preterite": "behielt",
+        "perfect": "hat behalten"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-157",
+      "german": "spenden",
+      "english": "to donate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHPEN-den",
+      "examples": [
+        {
+          "german": "Wir spenden die alten Sachen an die Kirche.",
+          "english": "We donate the old things to the church."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "spendet",
+        "preterite": "spendete",
+        "perfect": "hat gespendet"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-158",
+      "german": "verschenken",
+      "english": "to give away",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-SHENK-en",
+      "examples": [
+        {
+          "german": "Die Bücher verschenke ich an Freunde.",
+          "english": "I give the books away to friends."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verschenkt",
+        "preterite": "verschenkte",
+        "perfect": "hat verschenkt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-159",
+      "german": "verkaufen",
+      "english": "to sell",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-KOW-fen",
+      "examples": [
+        {
+          "german": "Das alte Sofa verkaufe ich online.",
+          "english": "I’m selling the old sofa online."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verkauft",
+        "preterite": "verkaufte",
+        "perfect": "hat verkauft"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-160",
+      "german": "falten",
+      "english": "to fold",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FAL-ten",
+      "examples": [
+        {
+          "german": "Ich falte die Handtücher ordentlich.",
+          "english": "I fold the towels neatly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "faltet",
+        "preterite": "faltete",
+        "perfect": "hat gefaltet"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-161",
+      "german": "zusammenlegen",
+      "english": "to fold (up clothes)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "tsoo-ZA-men-lay-gen",
+      "examples": [
+        {
+          "german": "Ich lege die T-Shirts zusammen.",
+          "english": "I fold the T-shirts."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "legt zusammen",
+        "preterite": "legte zusammen",
+        "perfect": "hat zusammengelegt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-162",
+      "german": "zusammenklappen",
+      "english": "to fold up, to collapse",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "tsoo-ZA-men-kla-pen",
+      "examples": [
+        {
+          "german": "Man kann den Tisch zusammenklappen.",
+          "english": "The table can be folded up."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "klappt zusammen",
+        "preterite": "klappte zusammen",
+        "perfect": "hat zusammengeklappt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-163",
+      "german": "die Hausarbeit",
+      "english": "housework, chores",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWS-ar-bait",
+      "examples": [
+        {
+          "german": "Die Hausarbeit teilen wir uns in der Familie.",
+          "english": "We share the housework in the family."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hausarbeiten",
+      "tags": [
+        "wohnen",
+        "noun",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-164",
+      "german": "das Putzmittel",
+      "english": "cleaning product",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "POOTS-mi-tel",
+      "examples": [
+        {
+          "german": "Das Putzmittel steht unter der Spüle.",
+          "english": "The cleaning product is under the sink."
+        }
+      ],
+      "gender": "das",
+      "plural": "Putzmittel",
+      "tags": [
+        "wohnen",
+        "noun",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-165",
+      "german": "der Putzlappen",
+      "english": "cleaning cloth",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "POOTS-la-pen",
+      "examples": [
+        {
+          "german": "Wisch den Tisch mit einem Putzlappen ab.",
+          "english": "Wipe the table with a cleaning cloth."
+        }
+      ],
+      "gender": "der",
+      "plural": "Putzlappen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-166",
+      "german": "der Lappen",
+      "english": "cloth, rag",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LA-pen",
+      "examples": [
+        {
+          "german": "Nimm einen feuchten Lappen für den Staub.",
+          "english": "Use a damp cloth for the dust."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lappen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-167",
+      "german": "der Schwamm",
+      "english": "sponge",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shvam",
+      "examples": [
+        {
+          "german": "Mit dem Schwamm spüle ich das Geschirr.",
+          "english": "I wash the dishes with the sponge."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schwämme",
+      "tags": [
+        "wohnen",
+        "noun",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-168",
+      "german": "der Eimer",
+      "english": "bucket",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AI-mer",
+      "examples": [
+        {
+          "german": "Ich fülle den Eimer mit warmem Wasser.",
+          "english": "I fill the bucket with warm water."
+        }
+      ],
+      "gender": "der",
+      "plural": "Eimer",
+      "tags": [
+        "wohnen",
+        "noun",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-169",
+      "german": "der Besen",
+      "english": "broom",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BAY-zen",
+      "examples": [
+        {
+          "german": "Ich hole den Besen und fege die Küche.",
+          "english": "I get the broom and sweep the kitchen."
+        }
+      ],
+      "gender": "der",
+      "plural": "Besen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-170",
+      "german": "der Wischmopp",
+      "english": "mop",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VISH-mop",
+      "examples": [
+        {
+          "german": "Mit dem Wischmopp wische ich den Boden.",
+          "english": "I mop the floor with the mop."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wischmopps",
+      "tags": [
+        "wohnen",
+        "noun",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-171",
+      "german": "die Bürste",
+      "english": "brush",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BÜRS-te",
+      "examples": [
+        {
+          "german": "Mit der Bürste schrubbe ich die Fliesen.",
+          "english": "I scrub the tiles with the brush."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bürsten",
+      "tags": [
+        "wohnen",
+        "noun",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-172",
+      "german": "das Spülmittel",
+      "english": "washing-up liquid",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPÜL-mi-tel",
+      "examples": [
+        {
+          "german": "Das Spülmittel ist leer.",
+          "english": "The washing-up liquid is empty."
+        }
+      ],
+      "gender": "das",
+      "plural": "Spülmittel",
+      "tags": [
+        "wohnen",
+        "noun",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-173",
+      "german": "das Waschmittel",
+      "english": "laundry detergent",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VASH-mi-tel",
+      "examples": [
+        {
+          "german": "Gib etwas Waschmittel in die Waschmaschine.",
+          "english": "Put some detergent in the washing machine."
+        }
+      ],
+      "gender": "das",
+      "plural": "Waschmittel",
+      "tags": [
+        "wohnen",
+        "noun",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-174",
+      "german": "der Müllbeutel",
+      "english": "bin bag, rubbish bag",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MÜL-boy-tel",
+      "examples": [
+        {
+          "german": "Wechsel bitte den Müllbeutel.",
+          "english": "Please change the bin bag."
+        }
+      ],
+      "gender": "der",
+      "plural": "Müllbeutel",
+      "tags": [
+        "wohnen",
+        "noun",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-175",
+      "german": "die Wäsche",
+      "english": "laundry, washing",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VE-she",
+      "examples": [
+        {
+          "german": "Die Wäsche ist noch nass.",
+          "english": "The laundry is still wet."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-176",
+      "german": "der Wäschekorb",
+      "english": "laundry basket",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VE-she-korp",
+      "examples": [
+        {
+          "german": "Der Wäschekorb ist schon voll.",
+          "english": "The laundry basket is already full."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wäschekörbe",
+      "tags": [
+        "wohnen",
+        "noun",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-177",
+      "german": "das Bügeleisen",
+      "english": "iron",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BÜ-gel-ai-zen",
+      "examples": [
+        {
+          "german": "Vorsicht, das Bügeleisen ist noch heiß.",
+          "english": "Careful, the iron is still hot."
+        }
+      ],
+      "gender": "das",
+      "plural": "Bügeleisen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-178",
+      "german": "die Bettwäsche",
+      "english": "bed linen",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BET-ve-she",
+      "examples": [
+        {
+          "german": "Ich wechsle jede Woche die Bettwäsche.",
+          "english": "I change the bed linen every week."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-179",
+      "german": "der Sperrmüll",
+      "english": "bulky waste",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPER-mül",
+      "examples": [
+        {
+          "german": "Das alte Sofa stellen wir zum Sperrmüll.",
+          "english": "We put the old sofa out for bulky-waste collection."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-180",
+      "german": "der Flohmarkt",
+      "english": "flea market",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FLOH-markt",
+      "examples": [
+        {
+          "german": "Auf dem Flohmarkt verkaufe ich alte Sachen.",
+          "english": "I sell old things at the flea market."
+        }
+      ],
+      "gender": "der",
+      "plural": "Flohmärkte",
+      "tags": [
+        "wohnen",
+        "noun",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-181",
+      "german": "die Spende",
+      "english": "donation",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPEN-de",
+      "examples": [
+        {
+          "german": "Die Kleider sind eine Spende für Bedürftige.",
+          "english": "The clothes are a donation for people in need."
+        }
+      ],
+      "gender": "die",
+      "plural": "Spenden",
+      "tags": [
+        "wohnen",
+        "noun",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-182",
+      "german": "der Altkleidercontainer",
+      "english": "used-clothing bank",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ALT-klai-der-kon-TAI-ner",
+      "examples": [
+        {
+          "german": "Alte Kleidung werfe ich in den Altkleidercontainer.",
+          "english": "I put old clothes in the used-clothing bank."
+        }
+      ],
+      "gender": "der",
+      "plural": "Altkleidercontainer",
+      "tags": [
+        "wohnen",
+        "noun",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-183",
+      "german": "die Kiste",
+      "english": "crate, box",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KIS-te",
+      "examples": [
+        {
+          "german": "Ich packe die Bücher in eine Kiste.",
+          "english": "I pack the books into a crate."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kisten",
+      "tags": [
+        "wohnen",
+        "noun",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-184",
+      "german": "sauber",
+      "english": "clean",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ZOW-ber",
+      "examples": [
+        {
+          "german": "Die Küche ist jetzt wieder sauber.",
+          "english": "The kitchen is clean again now."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-185",
+      "german": "schmutzig",
+      "english": "dirty",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "SHMOO-tsikh",
+      "examples": [
+        {
+          "german": "Das Fenster ist ganz schmutzig.",
+          "english": "The window is really dirty."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-186",
+      "german": "dreckig",
+      "english": "filthy, dirty",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "DRE-kikh",
+      "examples": [
+        {
+          "german": "Deine Schuhe sind total dreckig.",
+          "english": "Your shoes are completely filthy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-187",
+      "german": "staubig",
+      "english": "dusty",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "SHTOW-bikh",
+      "examples": [
+        {
+          "german": "Die Regale sind sehr staubig.",
+          "english": "The shelves are very dusty."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "wohnen-188",
+      "german": "ordentlich",
+      "english": "tidy, neat",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "OR-dent-likh",
+      "examples": [
+        {
+          "german": "Sein Zimmer ist immer ordentlich.",
+          "english": "His room is always tidy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-189",
+      "german": "unordentlich",
+      "english": "messy, untidy",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "OON-or-dent-likh",
+      "examples": [
+        {
+          "german": "Bei mir ist es heute etwas unordentlich.",
+          "english": "My place is a bit messy today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-190",
+      "german": "aufgeräumt",
+      "english": "tidy, cleared up",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "OWF-ge-roymt",
+      "examples": [
+        {
+          "german": "Nach dem Putzen ist alles schön aufgeräumt.",
+          "english": "After cleaning, everything is nice and tidy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "declutter"
       ]
     }
   ],
