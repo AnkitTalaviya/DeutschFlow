@@ -14,10 +14,7 @@ import {
   normalizePartOfSpeech,
   normalizeSRSItem,
   normalizeWhitespace,
-  SRS_INITIAL_EASE,
-  SRS_INITIAL_INTERVAL,
 } from '../lib/srs/defaults';
-import { isCardDue } from '../lib/srs/filters';
 import type { FlashcardDraft, SRSItem, SRSRating } from '../types';
 
 export type { SRSReviewRating } from '../types';
@@ -300,37 +297,6 @@ export function useSRSDeck() {
     [user],
   );
 
-  // Reset scheduling progress back to "new". scope 'all' resets every card;
-  // 'due' resets only the cards currently due. User-initiated cram/re-learn.
-  const resetCards = useCallback(async (scope: 'all' | 'due') => {
-    const now = new Date();
-    const result = await srsApi.reset(scope);
-    setItems((prev) => sortItems(prev.map((item) => {
-      const affected = scope === 'all' || isCardDue(item, now);
-      if (!affected) return item;
-      return {
-        ...item,
-        status: 'new' as const,
-        interval: SRS_INITIAL_INTERVAL,
-        easeFactor: SRS_INITIAL_EASE,
-        repetitionCount: 0,
-        correctCount: 0,
-        mistakeCount: 0,
-        lapseCount: 0,
-        stability: 0,
-        difficulty: 5.0,
-        leech: false,
-        reviewHistory: [],
-        nextReview: now.toISOString(),
-        dueDate: now.toISOString(),
-        intervalDays: 0,
-        lastReviewedAt: undefined,
-        lastSeenAt: undefined,
-      };
-    })));
-    return result;
-  }, []);
-
   return {
     items,
     loading,
@@ -340,6 +306,5 @@ export function useSRSDeck() {
     updateCard,
     toggleStar,
     reviewCard,
-    resetCards,
   };
 }

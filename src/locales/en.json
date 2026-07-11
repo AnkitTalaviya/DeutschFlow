@@ -216,18 +216,6 @@
       "starred": "Starred",
       "learnAgain": "Learn Again"
     },
-    "reset": {
-      "label": "Reset progress",
-      "due": "Reset due ({{count}})",
-      "all": "Reset all ({{count}})",
-      "confirmTitle": "Reset cards to New?",
-      "confirmAll": "This resets all {{count}} cards in your library back to New and clears their review progress. This can't be undone.",
-      "confirmDue": "This resets the {{count}} cards currently due back to New and clears their review progress. This can't be undone.",
-      "confirmButton": "Reset",
-      "cancel": "Cancel",
-      "done": "{{count}} cards reset to New.",
-      "failed": "Couldn't reset cards. Please try again."
-    },
     "themePicker": {
       "title": "Choose a theme",
       "search": "Search themes…",

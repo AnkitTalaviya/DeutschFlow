@@ -1,9 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
 import confetti from 'canvas-confetti';
 import { motion } from 'motion/react';
-import { Brain, CheckCircle2, Filter, Loader2, PlusCircle, RefreshCw, RotateCcw, Sparkles, Star } from 'lucide-react';
+import { Brain, CheckCircle2, Filter, Loader2, PlusCircle, RefreshCw, Sparkles, Star } from 'lucide-react';
 
 import { GERMAN_LEVELS } from '../constants';
 import { useAIClient } from '../hooks/useAIClient';
@@ -85,7 +84,7 @@ function getMatchingDeck(items: SRSItem[], filters: DeckFiltersState) {
 export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   const { t } = useTranslation();
   const { user, profile } = useAuth();
-  const { items, loading, error, upsertCard, bulkAddCards, updateCard, toggleStar, reviewCard, resetCards } = useSRSDeck();
+  const { items, loading, error, upsertCard, bulkAddCards, updateCard, toggleStar, reviewCard } = useSRSDeck();
   // Keep a ref so the deck-intent effect always reads the latest items without
   // re-running (and cancelling mid-flight) every time the realtime subscription
   // delivers a new card after bulkAddCards writes to Appwrite.
@@ -172,27 +171,6 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   const resetQuickPracticePreset = () => {
     setActiveQuickPreset(null);
     persistQuickPracticePreset(null);
-  };
-
-  // ── Reset scheduling progress (whole library) ──────────────────────────────
-  const [resetScope, setResetScope] = useState<'all' | 'due' | null>(null);
-  const [resetting, setResetting] = useState(false);
-  const [resetMessage, setResetMessage] = useState<string | null>(null);
-
-  const handleReset = async (scope: 'all' | 'due') => {
-    setResetting(true);
-    setSessionError(null);
-    try {
-      const result = await resetCards(scope);
-      session.resetSession();
-      resetQuickPracticePreset();
-      setResetMessage(t('srs.reset.done', { count: result.reset }));
-    } catch (e) {
-      setSessionError(e instanceof Error ? e.message : t('srs.reset.failed'));
-    } finally {
-      setResetting(false);
-      setResetScope(null);
-    }
   };
 
   const updateFilters = (patch: Partial<DeckFiltersState>) => {
@@ -918,77 +896,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
             })}
           </div>
 
-          {/* Reset progress — user-initiated cram / re-learn */}
-          <div className="flex flex-wrap items-center gap-2 px-1 pt-1">
-            <span className="text-[10px] font-black uppercase tracking-[0.16em] text-slate-400 dark:text-slate-500">
-              {t('srs.reset.label')}
-            </span>
-            <button
-              type="button"
-              onClick={() => setResetScope('due')}
-              disabled={stats.due === 0 || resetting}
-              className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-[11px] font-bold text-slate-600 transition-colors hover:border-rose-300 hover:text-rose-600 disabled:cursor-not-allowed disabled:opacity-40 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-rose-500/50 dark:hover:text-rose-300"
-            >
-              <RotateCcw size={12} />
-              {t('srs.reset.due', { count: stats.due })}
-            </button>
-            <button
-              type="button"
-              onClick={() => setResetScope('all')}
-              disabled={items.length === 0 || resetting}
-              className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-[11px] font-bold text-slate-600 transition-colors hover:border-rose-300 hover:text-rose-600 disabled:cursor-not-allowed disabled:opacity-40 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-rose-500/50 dark:hover:text-rose-300"
-            >
-              <RotateCcw size={12} />
-              {t('srs.reset.all', { count: items.length })}
-            </button>
-          </div>
-          {resetMessage && (
-            <p className="px-1 text-xs font-semibold text-emerald-600 dark:text-emerald-400">{resetMessage}</p>
-          )}
         </motion.section>
-      )}
-
-      {/* ── Reset confirmation (portaled to escape the view's transform) ── */}
-      {resetScope && createPortal(
-        <div
-          className="fixed inset-0 z-[80] flex items-center justify-center bg-black/50 p-4 backdrop-blur-sm"
-          onClick={() => { if (!resetting) setResetScope(null); }}
-        >
-          <div
-            className="w-full max-w-sm rounded-3xl border border-slate-200 bg-white p-6 shadow-2xl dark:border-slate-800 dark:bg-slate-900"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-2xl bg-rose-50 text-rose-600 dark:bg-rose-950/40 dark:text-rose-300">
-              <RotateCcw size={20} />
-            </div>
-            <h3 className="text-lg font-black text-slate-900 dark:text-white">{t('srs.reset.confirmTitle')}</h3>
-            <p className="mt-2 text-sm font-medium text-slate-500 dark:text-slate-400">
-              {resetScope === 'all'
-                ? t('srs.reset.confirmAll', { count: items.length })
-                : t('srs.reset.confirmDue', { count: stats.due })}
-            </p>
-            <div className="mt-5 flex gap-2">
-              <button
-                type="button"
-                onClick={() => setResetScope(null)}
-                disabled={resetting}
-                className="flex-1 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 hover:bg-slate-50 disabled:opacity-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
-              >
-                {t('srs.reset.cancel')}
-              </button>
-              <button
-                type="button"
-                onClick={() => void handleReset(resetScope)}
-                disabled={resetting}
-                className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-rose-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-rose-700 disabled:bg-rose-400"
-              >
-                {resetting ? <Loader2 size={15} className="animate-spin" /> : <RotateCcw size={15} />}
-                {t('srs.reset.confirmButton')}
-              </button>
-            </div>
-          </div>
-        </div>,
-        document.body,
       )}
 
       {/* ── AI review story ────────────────────────────────────────── */}
