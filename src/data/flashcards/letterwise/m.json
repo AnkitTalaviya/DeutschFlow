@@ -1,0 +1,2729 @@
+{
+  "topicId": "german-words-m",
+  "topicTitle": "German Words: M",
+  "theme": "German Words: M",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with M — the DTZ word list plus common everyday M-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-m-001",
+      "german": "machen",
+      "english": "to do; to make",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "macht",
+        "preterite": "machte",
+        "perfect": "hat gemacht"
+      },
+      "phonetics": "MA-khen",
+      "examples": [
+        {
+          "german": "Was machst du am Wochenende?",
+          "english": "What are you doing at the weekend?"
+        },
+        {
+          "german": "Ich muss jetzt das Essen machen.",
+          "english": "I have to make dinner now."
+        },
+        {
+          "german": "Ich habe die Betten noch nicht gemacht.",
+          "english": "I haven’t made the beds yet."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-m-002",
+      "german": "Mädchen",
+      "english": "girl",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Mädchen",
+      "phonetics": "MET-khen",
+      "examples": [
+        {
+          "german": "Wir haben zwei Mädchen und einen Jungen.",
+          "english": "We have two girls and a boy."
+        },
+        {
+          "german": "Familie Kurz bekommt ein Baby. – Junge oder Mädchen?",
+          "english": "The Kurz family is having a baby. – Boy or girl?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-003",
+      "german": "Magen",
+      "english": "stomach",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Mägen",
+      "phonetics": "MAH-gen",
+      "examples": [
+        {
+          "german": "Mit tut der Magen weh. Ich habe Magenschmerzen.",
+          "english": "My stomach hurts. I have stomach ache."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-004",
+      "german": "mager",
+      "english": "lean; low-fat",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "MAH-ger",
+      "examples": [
+        {
+          "german": "Bitte 1 kg mageres Fleisch.",
+          "english": "1 kg of lean meat, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-m-005",
+      "german": "Mahlzeit",
+      "english": "meal",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Mahlzeiten",
+      "phonetics": "MAHL-tsait",
+      "examples": [
+        {
+          "german": "Die Tropfen bitte immer nach den Mahlzeiten einnehmen.",
+          "english": "Please always take the drops after meals."
+        },
+        {
+          "german": "In Deutschland gibt es meist nur einmal am Tag eine warme Mahlzeit.",
+          "english": "In Germany there’s usually only one hot meal a day."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-006",
+      "german": "Mahnung",
+      "english": "reminder (to pay)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Mahnungen",
+      "phonetics": "MAH-noong",
+      "examples": [
+        {
+          "german": "Wenn du die Rechnung nicht pünktlich bezahlst, bekommst du eine Mahnung.",
+          "english": "If you don’t pay the bill on time, you’ll get a reminder."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-007",
+      "german": "mal",
+      "english": "times; just (particle)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "mahl",
+      "examples": [
+        {
+          "german": "Kannst du mir mal helfen?",
+          "english": "Can you help me for a second?"
+        },
+        {
+          "german": "Drei mal vier ist zwölf.",
+          "english": "Three times four is twelve."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m"
+      ]
+    },
+    {
+      "id": "de-m-008",
+      "german": "Mal",
+      "english": "time (occasion)",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Male",
+      "phonetics": "mahl",
+      "examples": [
+        {
+          "german": "Das machen wir nächstes Mal.",
+          "english": "We’ll do that next time."
+        },
+        {
+          "german": "Das erste Mal war ich vor fünf Jahren in England.",
+          "english": "The first time I was in England was five years ago."
+        },
+        {
+          "german": "Bis zum nächsten Mal.",
+          "english": "Until next time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-009",
+      "german": "malen",
+      "english": "to paint",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "malt",
+        "preterite": "malte",
+        "perfect": "hat gemalt"
+      },
+      "phonetics": "MAH-len",
+      "examples": [
+        {
+          "german": "Das Bild hat mein Vater gemalt.",
+          "english": "My father painted the picture."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-m-010",
+      "german": "Maler",
+      "english": "painter",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Maler",
+      "phonetics": "MAH-ler",
+      "examples": [
+        {
+          "german": "Wir haben die Maler im Haus. Wir lassen die Wände neu streichen.",
+          "english": "We’ve got the painters in the house. We’re having the walls repainted."
+        },
+        {
+          "german": "Picasso ist vielleicht der bekannteste Maler der Welt.",
+          "english": "Picasso is perhaps the most famous painter in the world."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-011",
+      "german": "Mama",
+      "english": "mum, mummy",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Mamas",
+      "phonetics": "MA-ma",
+      "examples": [
+        {
+          "german": "Mama hat gesagt, dass ich um 18 Uhr zu Hause sein muss.",
+          "english": "Mum said I have to be home by 6 p.m."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-012",
+      "german": "man",
+      "english": "one, you (impersonal)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "man",
+      "examples": [
+        {
+          "german": "Wie schreibt man das?",
+          "english": "How do you spell that?"
+        },
+        {
+          "german": "Hier darf man nicht parken.",
+          "english": "You’re not allowed to park here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m"
+      ]
+    },
+    {
+      "id": "de-m-013",
+      "german": "manch-",
+      "english": "some, many a",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "mankh",
+      "examples": [
+        {
+          "german": "Manche Nachbarn sind unfreundlich.",
+          "english": "Some neighbours are unfriendly."
+        },
+        {
+          "german": "An manchen Tagen ist das Zugfahren billiger.",
+          "english": "On some days train travel is cheaper."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m"
+      ]
+    },
+    {
+      "id": "de-m-014",
+      "german": "manchmal",
+      "english": "sometimes",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "MANKH-mahl",
+      "examples": [
+        {
+          "german": "Manchmal gehe ich mit meiner Frau ins Café.",
+          "english": "Sometimes I go to a café with my wife."
+        },
+        {
+          "german": "Rauchen Sie? – Manchmal.",
+          "english": "Do you smoke? – Sometimes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-m-015",
+      "german": "Mann",
+      "english": "man; husband",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Männer",
+      "phonetics": "man",
+      "examples": [
+        {
+          "german": "In unserer Firma arbeiten fast nur Männer.",
+          "english": "Almost only men work in our company."
+        },
+        {
+          "german": "Mein Mann arbeitet bei der Post.",
+          "english": "My husband works at the post office."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-016",
+      "german": "männlich",
+      "english": "male, masculine",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "MEN-likh",
+      "examples": [
+        {
+          "german": "Kreuzen Sie bitte an: „weiblich“ oder „männlich“.",
+          "english": "Please tick: ‘female’ or ‘male’."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-m-017",
+      "german": "Mannschaft",
+      "english": "team",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Mannschaften",
+      "phonetics": "MAN-shaft",
+      "examples": [
+        {
+          "german": "Unsere Mannschaft hat 0 zu 1 verloren.",
+          "english": "Our team lost 1–0."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-018",
+      "german": "Mantel",
+      "english": "coat",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Mäntel",
+      "phonetics": "MAN-tel",
+      "examples": [
+        {
+          "german": "Es ist sehr kalt. Zieh deinen Mantel an.",
+          "english": "It’s very cold. Put your coat on."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-019",
+      "german": "Märchen",
+      "english": "fairy tale",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Märchen",
+      "phonetics": "MER-khen",
+      "examples": [
+        {
+          "german": "Meine Großmutter hat uns viele Märchen erzählt.",
+          "english": "My grandmother told us many fairy tales."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-020",
+      "german": "Margarine",
+      "english": "margarine",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "mar-ga-REE-ne",
+      "examples": [
+        {
+          "german": "Meine Frau isst nur Margarine und keine Butter.",
+          "english": "My wife only eats margarine and no butter."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-021",
+      "german": "Marke",
+      "english": "brand; token, stamp",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Marken",
+      "phonetics": "MAR-ke",
+      "examples": [
+        {
+          "german": "Ich habe meine Garderobenmarke verloren.",
+          "english": "I’ve lost my cloakroom token."
+        },
+        {
+          "german": "Markenschuhe sind mir zu teuer.",
+          "english": "Branded shoes are too expensive for me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-022",
+      "german": "markieren",
+      "english": "to mark",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "markiert",
+        "preterite": "markierte",
+        "perfect": "hat markiert"
+      },
+      "phonetics": "mar-KEE-ren",
+      "examples": [
+        {
+          "german": "Hier ist unser Hotel. Ich markiere Ihnen auf dem Plan den Weg zum Bahnhof.",
+          "english": "Here’s our hotel. I’ll mark the way to the station for you on the map."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-m-023",
+      "german": "Markt",
+      "english": "market",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Märkte",
+      "phonetics": "markt",
+      "examples": [
+        {
+          "german": "Ich gehe heute auf den Markt.",
+          "english": "I’m going to the market today."
+        },
+        {
+          "german": "Mittwochs und samstags ist bei uns Markt.",
+          "english": "There’s a market here on Wednesdays and Saturdays."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-024",
+      "german": "Marmelade",
+      "english": "jam, marmalade",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Marmeladen",
+      "phonetics": "mar-me-LAH-de",
+      "examples": [
+        {
+          "german": "Bring bitte noch ein Glas Marmelade mit.",
+          "english": "Please bring another jar of jam."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-025",
+      "german": "Maschine",
+      "english": "machine; (aero)plane",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Maschinen",
+      "phonetics": "ma-SHEE-ne",
+      "examples": [
+        {
+          "german": "Ich habe eine neue Kaffeemaschine.",
+          "english": "I have a new coffee machine."
+        },
+        {
+          "german": "Unsere Maschine soll um Uhr 10 starten.",
+          "english": "Our plane is supposed to take off at 7:10."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-026",
+      "german": "Material",
+      "english": "material",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Materialien",
+      "phonetics": "ma-te-RYAHL",
+      "examples": [
+        {
+          "german": "Aus welchem Material ist der Schrank? – Aus Holz.",
+          "english": "What material is the cupboard made of? – Wood."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-027",
+      "german": "Mathematik",
+      "english": "mathematics",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "ma-te-ma-TEEK",
+      "examples": [
+        {
+          "german": "Mein Neffe ist in Mathematik sehr gut.",
+          "english": "My nephew is very good at maths."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-028",
+      "german": "Mauer",
+      "english": "wall",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Mauern",
+      "phonetics": "MOW-er",
+      "examples": [
+        {
+          "german": "Die Kinder sind über die Mauer geklettert.",
+          "english": "The children climbed over the wall."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-029",
+      "german": "Maus",
+      "english": "mouse",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Mäuse",
+      "phonetics": "mows",
+      "examples": [
+        {
+          "german": "Du klickst einfach mit der Maus auf das Symbol.",
+          "english": "You just click on the symbol with the mouse."
+        },
+        {
+          "german": "Unsere Katze hat schon wieder eine Maus gefangen.",
+          "english": "Our cat has caught a mouse again."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-030",
+      "german": "maximal",
+      "english": "maximum, at most",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "MA-ksi-mahl",
+      "examples": [
+        {
+          "german": "Wie lange braucht ein Brief? – Maximal zwei Tage.",
+          "english": "How long does a letter take? – Two days at most."
+        },
+        {
+          "german": "Wie schwer darf der Brief sein? – Maximal 20 g.",
+          "english": "How heavy may the letter be? – 20 g maximum."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-m-031",
+      "german": "Mechaniker",
+      "english": "mechanic",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Mechaniker",
+      "phonetics": "me-KHAH-ni-ker",
+      "examples": [
+        {
+          "german": "Das kann nur ein Mechaniker reparieren.",
+          "english": "Only a mechanic can repair that."
+        },
+        {
+          "german": "Karim ist Automechaniker. Er arbeitet bei Opel.",
+          "english": "Karim is a car mechanic. He works at Opel."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-032",
+      "german": "Medikament",
+      "english": "medicine, drug",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Medikamente",
+      "phonetics": "me-di-ka-MENT",
+      "examples": [
+        {
+          "german": "Dieses Medikament gibt es nur auf Rezept.",
+          "english": "This medicine is only available on prescription."
+        },
+        {
+          "german": "Der Arzt hat mir ein Medikament verschrieben.",
+          "english": "The doctor prescribed me a medicine."
+        },
+        {
+          "german": "Dieses Medikament hat mir sehr gut geholfen.",
+          "english": "This medicine helped me a lot."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-033",
+      "german": "Medizin",
+      "english": "medicine",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "me-di-TSEEN",
+      "examples": [
+        {
+          "german": "Mein Sohn will Medizin studieren.",
+          "english": "My son wants to study medicine."
+        },
+        {
+          "german": "Du musst noch deine Medizin nehmen.",
+          "english": "You still have to take your medicine."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-034",
+      "german": "Meer",
+      "english": "sea",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Meere",
+      "phonetics": "mayr",
+      "examples": [
+        {
+          "german": "Wir machen immer Urlaub am Meer.",
+          "english": "We always go on holiday to the sea."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-035",
+      "german": "Mehl",
+      "english": "flour",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "mayl",
+      "examples": [
+        {
+          "german": "Ich möchte einen Kuchen backen. Ist noch genug Mehl da?",
+          "english": "I want to bake a cake. Is there still enough flour?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-036",
+      "german": "mehrere",
+      "english": "several",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "MAY-re-re",
+      "examples": [
+        {
+          "german": "Ich habe mehrere Leute gefragt. Aber niemand konnte mir helfen.",
+          "english": "I asked several people. But nobody could help me."
+        },
+        {
+          "german": "Viele Wörter haben mehrere Bedeutungen.",
+          "english": "Many words have several meanings."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m"
+      ]
+    },
+    {
+      "id": "de-m-037",
+      "german": "Mehrheit",
+      "english": "majority",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Mehrheiten",
+      "phonetics": "MAYR-hait",
+      "examples": [
+        {
+          "german": "Die Mehrheit der Menschen in Deutschland besitzt ein Handy.",
+          "english": "The majority of people in Germany own a mobile phone."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-038",
+      "german": "Mehrwertsteuer",
+      "english": "VAT (value-added tax)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "MAYR-vert-shtoy-er",
+      "examples": [
+        {
+          "german": "Zwei Wochen am Meer kosten 1.300 Euro plus Mehrwertsteuer.",
+          "english": "Two weeks by the sea cost 1,300 euros plus VAT."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-039",
+      "german": "meinen",
+      "english": "to think, to mean",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "meint",
+        "preterite": "meinte",
+        "perfect": "hat gemeint"
+      },
+      "phonetics": "MAI-nen",
+      "examples": [
+        {
+          "german": "Dieser Film ist gut. Was meinst du?",
+          "english": "This film is good. What do you think?"
+        },
+        {
+          "german": "Ich meine, du solltest weniger rauchen.",
+          "english": "I think you should smoke less."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-m-040",
+      "german": "Meinung",
+      "english": "opinion",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Meinungen",
+      "phonetics": "MAI-noong",
+      "examples": [
+        {
+          "german": "Ich bin der Meinung, dass du recht hast.",
+          "english": "I’m of the opinion that you’re right."
+        },
+        {
+          "german": "Ich habe meine Meinung geändert.",
+          "english": "I’ve changed my mind."
+        },
+        {
+          "german": "Meiner Meinung nach gibt es hier zu viele Autos.",
+          "english": "In my opinion there are too many cars here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-041",
+      "german": "meinetwegen",
+      "english": "as far as I’m concerned; for my sake",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "MAI-net-vay-gen",
+      "examples": [
+        {
+          "german": "Meinetwegen kannst du heute das Auto haben.",
+          "english": "As far as I’m concerned, you can have the car today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-m-042",
+      "german": "meistens",
+      "english": "mostly, usually",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "MAIS-tens",
+      "examples": [
+        {
+          "german": "Meistens trinke ich zum Frühstück nur einen Kaffee.",
+          "english": "I usually only drink a coffee for breakfast."
+        },
+        {
+          "german": "Seid ihr am Wochenende zu Hause? – Ja, meistens.",
+          "english": "Are you home at the weekend? – Yes, mostly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-m-043",
+      "german": "Meister",
+      "english": "master; champion",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Meister",
+      "phonetics": "MAIS-ter",
+      "examples": [
+        {
+          "german": "Ich weiß nicht, wie man das macht. – Dann frag doch den Meister.",
+          "english": "I don’t know how to do that. – Then ask the master."
+        },
+        {
+          "german": "Mein Vater ist Malermeister.",
+          "english": "My father is a master painter."
+        },
+        {
+          "german": "Unsere Mannschaft ist deutscher Meister geworden.",
+          "english": "Our team became German champions."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-044",
+      "german": "melden",
+      "english": "to report; (sich) to get in touch",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "meldet",
+        "preterite": "meldete",
+        "perfect": "hat gemeldet"
+      },
+      "phonetics": "MEL-den",
+      "examples": [
+        {
+          "german": "Ich habe schon zweimal angerufen. Aber es meldet sich niemand.",
+          "english": "I’ve already called twice. But nobody answers."
+        },
+        {
+          "german": "Den Unfall müssen Sie der Versicherung melden.",
+          "english": "You have to report the accident to the insurance company."
+        },
+        {
+          "german": "Ich melde mich auf Ihre Anzeige. Sie wollen ein Sofa verkaufen?",
+          "english": "I’m responding to your ad. You want to sell a sofa?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-m-045",
+      "german": "Meldung",
+      "english": "report, message",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Meldungen",
+      "phonetics": "MEL-doong",
+      "examples": [
+        {
+          "german": "Hast du die Meldung im Radio gehört? Es wird starken Sturm geben.",
+          "english": "Did you hear the report on the radio? There’s going to be a strong storm."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-046",
+      "german": "Menge",
+      "english": "quantity; a lot",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Mengen",
+      "phonetics": "MENG-e",
+      "examples": [
+        {
+          "german": "Diesen Preis gibt es nur, wenn Sie große Mengen kaufen.",
+          "english": "This price is only available if you buy large quantities."
+        },
+        {
+          "german": "Wir haben noch eine Menge Zeit.",
+          "english": "We still have plenty of time."
+        },
+        {
+          "german": "Ich kenne schon eine Menge Leute in der Stadt.",
+          "english": "I already know a lot of people in the city."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-047",
+      "german": "Mensch",
+      "english": "person, human being",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Menschen",
+      "phonetics": "mensh",
+      "examples": [
+        {
+          "german": "Die Menschen sind hier ein bisschen anders als im Süden.",
+          "english": "The people here are a bit different from in the south."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-048",
+      "german": "menschlich",
+      "english": "human",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "MENSH-likh",
+      "examples": [
+        {
+          "german": "Fehler zu machen ist menschlich.",
+          "english": "To err is human."
+        },
+        {
+          "german": "Der Chef hat uns immer menschlich behandelt.",
+          "english": "The boss has always treated us humanely."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-m-049",
+      "german": "merken",
+      "english": "to notice; (sich) to remember",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "merkt",
+        "preterite": "merkte",
+        "perfect": "hat gemerkt"
+      },
+      "phonetics": "MER-ken",
+      "examples": [
+        {
+          "german": "Ich habe nicht gemerkt, dass es schon so spät ist. Ich muss gehen.",
+          "english": "I didn’t notice that it’s already so late. I have to go."
+        },
+        {
+          "german": "Ich kann mir keine Zahlen merken. Ich vergesse sie sofort wieder.",
+          "english": "I can’t remember numbers. I forget them again straight away."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-m-050",
+      "german": "merkwürdig",
+      "english": "strange, odd",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "MERK-vür-dikh",
+      "examples": [
+        {
+          "german": "Das ist eine merkwürdige Geschichte.",
+          "english": "That’s a strange story."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-m-051",
+      "german": "Messe",
+      "english": "trade fair",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Messen",
+      "phonetics": "ME-se",
+      "examples": [
+        {
+          "german": "Kommst du mit zur Automobilmesse?",
+          "english": "Are you coming to the motor show?"
+        },
+        {
+          "german": "Vielleicht kann ich auf der Messe einen Job bekommen.",
+          "english": "Maybe I can get a job at the trade fair."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-052",
+      "german": "messen",
+      "english": "to measure",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "misst",
+        "preterite": "maß",
+        "perfect": "hat gemessen"
+      },
+      "phonetics": "ME-sen",
+      "examples": [
+        {
+          "german": "Haben Sie schon Fieber gemessen?",
+          "english": "Have you taken your temperature yet?"
+        },
+        {
+          "german": "Ich habe das Zimmer ausgemessen. Es sind genau 20 m2.",
+          "english": "I measured the room. It’s exactly 20 m²."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-m-053",
+      "german": "Messer",
+      "english": "knife",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Messer",
+      "phonetics": "ME-ser",
+      "examples": [
+        {
+          "german": "Das Messer schneidet nicht gut.",
+          "english": "The knife doesn’t cut well."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-054",
+      "german": "Metall",
+      "english": "metal",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Metalle",
+      "phonetics": "me-TAL",
+      "examples": [
+        {
+          "german": "Dieser Tisch hier ist ganz aus Metall.",
+          "english": "This table here is made entirely of metal."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-055",
+      "german": "Methode",
+      "english": "method",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Methoden",
+      "phonetics": "me-TOH-de",
+      "examples": [
+        {
+          "german": "Weißt du eine gute Methode, um schnell gut Deutsch zu lernen?",
+          "english": "Do you know a good method for learning German well quickly?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-056",
+      "german": "Metzgerei",
+      "english": "butcher’s shop",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Metzgereien",
+      "phonetics": "mets-ge-RAI",
+      "examples": [
+        {
+          "german": "Diese Metzgerei hat sehr gute Wurst.",
+          "english": "This butcher’s has very good sausage."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-057",
+      "german": "Miete",
+      "english": "rent",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Mieten",
+      "phonetics": "MEE-te",
+      "examples": [
+        {
+          "german": "Unsere Miete ist sehr hoch.",
+          "english": "Our rent is very high."
+        },
+        {
+          "german": "Wie viel Miete bezahlst du?",
+          "english": "How much rent do you pay?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-058",
+      "german": "Mieter",
+      "english": "tenant",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Mieter",
+      "phonetics": "MEE-ter",
+      "examples": [
+        {
+          "german": "Jeder Mieter muss zwei Monatsmieten als Kaution bezahlen.",
+          "english": "Every tenant has to pay two months’ rent as a deposit."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-059",
+      "german": "Migrant",
+      "english": "migrant",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Migranten",
+      "phonetics": "mi-GRANT",
+      "examples": [
+        {
+          "german": "Viele Migranten kommen aus Osteuropa.",
+          "english": "Many migrants come from Eastern Europe."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-060",
+      "german": "Migration",
+      "english": "migration",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "mi-gra-TSYOHN",
+      "examples": [
+        {
+          "german": "Der Verein berät zum Thema Migration.",
+          "english": "The association gives advice on the topic of migration."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-061",
+      "german": "Migrationshintergrund",
+      "english": "migration background",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Migrationshintergründe",
+      "phonetics": "mi-gra-TSYOHNS-hin-ter-groont",
+      "examples": [
+        {
+          "german": "Dieser Kurs ist für Menschen mit Migrationshintergrund.",
+          "english": "This course is for people with a migration background."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-062",
+      "german": "Milch",
+      "english": "milk",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "milkh",
+      "examples": [
+        {
+          "german": "Stellst du bitte die Milch in den Kühlschrank?",
+          "english": "Will you put the milk in the fridge, please?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-063",
+      "german": "mild",
+      "english": "mild",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "milt",
+      "examples": [
+        {
+          "german": "Möchten Sie die Soße scharf? – Nein, bitte ganz mild.",
+          "english": "Would you like the sauce hot? – No, very mild, please."
+        },
+        {
+          "german": "Wie wird das Wetter? – Es soll etwas milder werden.",
+          "english": "What’s the weather going to be like? – It should get a bit milder."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-m-064",
+      "german": "Minderheit",
+      "english": "minority",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Minderheiten",
+      "phonetics": "MIN-der-hait",
+      "examples": [
+        {
+          "german": "Frauen sind in unserer Firma in der Minderheit.",
+          "english": "Women are in the minority in our company."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-065",
+      "german": "mindestens",
+      "english": "at least",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "MIN-des-tens",
+      "examples": [
+        {
+          "german": "Ein guter Fernsehapparat kostet mindestens 1000 Euro.",
+          "english": "A good TV set costs at least 1,000 euros."
+        },
+        {
+          "german": "Bitte kommen Sie mindestens eine Stunde vor Abflug zum Flughafen.",
+          "english": "Please come to the airport at least an hour before departure."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-m-066",
+      "german": "Mineralwasser",
+      "english": "mineral water",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "mi-ne-RAHL-va-ser",
+      "examples": [
+        {
+          "german": "Kann ich bitte ein Mineralwasser haben?",
+          "english": "Can I have a mineral water, please?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-067",
+      "german": "mischen",
+      "english": "to mix",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "mischt",
+        "preterite": "mischte",
+        "perfect": "hat gemischt"
+      },
+      "phonetics": "MI-shen",
+      "examples": [
+        {
+          "german": "Ich möchte ein gemischtes Eis mit Sahne.",
+          "english": "I’d like a mixed ice cream with cream."
+        },
+        {
+          "german": "Wie möchten Sie das Geld? – Bitte gemischt, große und kleine Scheine.",
+          "english": "How would you like the money? – Mixed, please, big and small notes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-m-068",
+      "german": "missverstehen",
+      "english": "to misunderstand",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "missversteht",
+        "preterite": "missverstand",
+        "perfect": "hat missverstanden"
+      },
+      "phonetics": "MIS-fer-shtay-en",
+      "examples": [
+        {
+          "german": "Sie haben mich missverstanden.",
+          "english": "You’ve misunderstood me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-m-069",
+      "german": "Missverständnis",
+      "english": "misunderstanding",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Missverständnisse",
+      "phonetics": "MIS-fer-shtent-nis",
+      "examples": [
+        {
+          "german": "Das ist ein Missverständnis. Das habe ich nicht gesagt.",
+          "english": "That’s a misunderstanding. I didn’t say that."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-070",
+      "german": "mit",
+      "english": "with; by",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "mit",
+      "examples": [
+        {
+          "german": "Ich gehe heute Abend mit Maria aus.",
+          "english": "I’m going out with Maria tonight."
+        },
+        {
+          "german": "Wir suchen eine Dreizimmerwohnung mit Küche und Bad.",
+          "english": "We’re looking for a three-room flat with a kitchen and bathroom."
+        },
+        {
+          "german": "Ich hätte gern einen Tee mit Zitrone.",
+          "english": "I’d like a tea with lemon."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-m-071",
+      "german": "Mitarbeiter",
+      "english": "employee, co-worker",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Mitarbeiter",
+      "phonetics": "MIT-ar-bai-ter",
+      "examples": [
+        {
+          "german": "Unsere Firma hat sieben Mitarbeiter.",
+          "english": "Our company has seven employees."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-072",
+      "german": "miteinander",
+      "english": "with each other",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "mit-ai-NAN-der",
+      "examples": [
+        {
+          "german": "Sprechen Sie bitte miteinander.",
+          "english": "Please talk to each other."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-m-073",
+      "german": "Mitglied",
+      "english": "member",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Mitglieder",
+      "phonetics": "MIT-gleet",
+      "examples": [
+        {
+          "german": "Sind Sie Mitglied in unserem Verein?",
+          "english": "Are you a member of our club?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-074",
+      "german": "Mitte",
+      "english": "middle, centre",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "MI-te",
+      "examples": [
+        {
+          "german": "Wo möchten Sie sitzen? – In der Mitte.",
+          "english": "Where would you like to sit? – In the middle."
+        },
+        {
+          "german": "Bis Mitte der Woche bin ich fertig.",
+          "english": "I’ll be finished by the middle of the week."
+        },
+        {
+          "german": "Ich habe Urlaub bis Mitte August.",
+          "english": "I have holiday until mid-August."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-075",
+      "german": "Mittel",
+      "english": "means; remedy",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Mittel",
+      "phonetics": "MI-tel",
+      "examples": [
+        {
+          "german": "Haben Sie ein Mittel gegen Magenschmerzen?",
+          "english": "Do you have a remedy for stomach ache?"
+        },
+        {
+          "german": "Der Arzt hat mir ein Mittel gegen Grippe verschrieben.",
+          "english": "The doctor prescribed me something for the flu."
+        },
+        {
+          "german": "Das neue Waschmittel ist sehr gut.",
+          "english": "The new detergent is very good."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-076",
+      "german": "mitten",
+      "english": "in the middle (of)",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "MI-ten",
+      "examples": [
+        {
+          "german": "Wir haben eine Wohnung mitten in der Stadt.",
+          "english": "We have a flat right in the middle of the city."
+        },
+        {
+          "german": "Das Flugzeug hatte Verspätung. Wir sind erst mitten in der Nacht angekommen.",
+          "english": "The plane was delayed. We only arrived in the middle of the night."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-m-077",
+      "german": "mittler-",
+      "english": "middle",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "MIT-ler",
+      "examples": [
+        {
+          "german": "In den mittleren Reihen sind noch Plätze frei.",
+          "english": "There are still seats free in the middle rows."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-m-078",
+      "german": "Möbel",
+      "english": "(piece of) furniture",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Möbel",
+      "phonetics": "MÖ-bel",
+      "examples": [
+        {
+          "german": "Wir haben uns neue Möbel gekauft.",
+          "english": "We’ve bought new furniture."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-079",
+      "german": "möbliert",
+      "english": "furnished",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "mö-BLEERT",
+      "examples": [
+        {
+          "german": "Ich suche ein möbliertes Zimmer.",
+          "english": "I’m looking for a furnished room."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-m-080",
+      "german": "Mobiltelefon",
+      "english": "mobile phone",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Mobiltelefone",
+      "phonetics": "mo-BEEL-te-le-fohn",
+      "examples": [
+        {
+          "german": "Wir können Ihnen einen günstigen Vertrag für Ihr Mobiltelefon anbieten.",
+          "english": "We can offer you a cheap contract for your mobile phone."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-081",
+      "german": "Mode",
+      "english": "fashion",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Moden",
+      "phonetics": "MOH-de",
+      "examples": [
+        {
+          "german": "Wie findest du die neue Mode?",
+          "english": "What do you think of the new fashion?"
+        },
+        {
+          "german": "Welche Farbe ist denn jetzt gerade in Mode?",
+          "english": "Which colour is in fashion right now?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-082",
+      "german": "Modell",
+      "english": "model",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Modelle",
+      "phonetics": "mo-DEL",
+      "examples": [
+        {
+          "german": "Wie findest du dieses Auto? – Dieses Modell gefällt mir nicht.",
+          "english": "What do you think of this car? – I don’t like this model."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-083",
+      "german": "modern",
+      "english": "modern",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "mo-DERN",
+      "examples": [
+        {
+          "german": "Die Wohnung ist modern eingerichtet.",
+          "english": "The flat is furnished in a modern style."
+        },
+        {
+          "german": "Das Stadtzentrum von Frankfurt ist ganz modern.",
+          "english": "The centre of Frankfurt is quite modern."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-m-084",
+      "german": "mögen",
+      "english": "to like; (möchte) would like",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "mag",
+        "preterite": "mochte",
+        "perfect": "hat gemocht"
+      },
+      "phonetics": "MÖ-gen",
+      "examples": [
+        {
+          "german": "Ich mag keinen Reis.",
+          "english": "I don’t like rice."
+        },
+        {
+          "german": "Möchtest du noch ein Stück Kuchen?",
+          "english": "Would you like another piece of cake?"
+        },
+        {
+          "german": "Ich möchte gern Herrn Schmidt sprechen.",
+          "english": "I’d like to speak to Mr Schmidt, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-m-085",
+      "german": "möglich",
+      "english": "possible",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "MÖG-likh",
+      "examples": [
+        {
+          "german": "Kann ich bitte sofort einen Termin haben? – Das ist leider nicht möglich.",
+          "english": "Can I have an appointment right away, please? – Unfortunately that’s not possible."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-m-086",
+      "german": "Möglichkeit",
+      "english": "possibility, option",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Möglichkeiten",
+      "phonetics": "MÖG-likh-kait",
+      "examples": [
+        {
+          "german": "Sie wollen ans Meer? Da gibt es mehrere Möglichkeiten.",
+          "english": "You want to go to the sea? There are several options for that."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-087",
+      "german": "möglichst",
+      "english": "as … as possible",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "MÖG-likhst",
+      "examples": [
+        {
+          "german": "Sagen Sie mir bitte möglichst bald, ob Ihnen der Termin passt.",
+          "english": "Please tell me as soon as possible whether the appointment suits you."
+        },
+        {
+          "german": "Wir suchen eine Wohnung, möglichst im Erdgeschoss.",
+          "english": "We’re looking for a flat, on the ground floor if possible."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-m-088",
+      "german": "Moment",
+      "english": "moment",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Momente",
+      "phonetics": "mo-MENT",
+      "examples": [
+        {
+          "german": "Warten Sie bitte einen Moment.",
+          "english": "Please wait a moment."
+        },
+        {
+          "german": "Einen Moment bitte.",
+          "english": "One moment, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-089",
+      "german": "Mond",
+      "english": "moon",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Monde",
+      "phonetics": "mohnt",
+      "examples": [
+        {
+          "german": "Bei Vollmond kann ich nicht schlafen.",
+          "english": "When there’s a full moon I can’t sleep."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-090",
+      "german": "Monitor",
+      "english": "monitor, screen",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Monitore",
+      "phonetics": "MO-ni-tor",
+      "examples": [
+        {
+          "german": "Ich habe mir einen größeren Monitor gekauft. Der ist besser für meine Augen.",
+          "english": "I bought a bigger monitor. It’s better for my eyes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-091",
+      "german": "Motor",
+      "english": "engine, motor",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Motoren",
+      "phonetics": "MOH-tor",
+      "examples": [
+        {
+          "german": "Der Motor ist kaputt. Das Auto fährt nicht mehr.",
+          "english": "The engine is broken. The car won’t go anymore."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-092",
+      "german": "Motorrad",
+      "english": "motorbike",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Motorräder",
+      "phonetics": "MOH-tor-raht",
+      "examples": [
+        {
+          "german": "Oskar fährt jeden Tag mit dem Motorrad zur Arbeit.",
+          "english": "Oskar rides his motorbike to work every day."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-093",
+      "german": "müde",
+      "english": "tired",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "MÜ-de",
+      "examples": [
+        {
+          "german": "Ich bin müde. Ich gehe schlafen.",
+          "english": "I’m tired. I’m going to sleep."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-m-094",
+      "german": "Müll",
+      "english": "rubbish, waste",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "mül",
+      "examples": [
+        {
+          "german": "Wirf doch bitte die Dosen in den Müll!",
+          "english": "Please throw the cans in the bin!"
+        },
+        {
+          "german": "Wir müssen den Müll trennen!",
+          "english": "We have to separate the rubbish!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-095",
+      "german": "Müllabfuhr",
+      "english": "refuse collection",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "MÜL-ap-foor",
+      "examples": [
+        {
+          "german": "Wann kommt die Müllabfuhr?",
+          "english": "When does the refuse collection come?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-096",
+      "german": "Mülleimer",
+      "english": "rubbish bin",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Mülleimer",
+      "phonetics": "MÜL-ai-mer",
+      "examples": [
+        {
+          "german": "Wirf das bitte in den Mülleimer!",
+          "english": "Please throw that in the bin!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-097",
+      "german": "Mülltonne",
+      "english": "wheelie bin",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Mülltonnen",
+      "phonetics": "MÜL-to-ne",
+      "examples": [
+        {
+          "german": "Die Mülltonne ist voll.",
+          "english": "The bin is full."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-098",
+      "german": "Mund",
+      "english": "mouth",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Münder",
+      "phonetics": "moont",
+      "examples": [
+        {
+          "german": "Sie haben Halsschmerzen? Bitte machen Sie mal den Mund auf.",
+          "english": "Do you have a sore throat? Please open your mouth."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-099",
+      "german": "mündlich",
+      "english": "oral, spoken",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "MÜNT-likh",
+      "examples": [
+        {
+          "german": "Die mündliche Prüfung ist erst nächste Woche.",
+          "english": "The oral exam isn’t until next week."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-m-100",
+      "german": "Münze",
+      "english": "coin",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Münzen",
+      "phonetics": "MÜN-tse",
+      "examples": [
+        {
+          "german": "Der Automat nimmt nur Münzen.",
+          "english": "The machine only takes coins."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-101",
+      "german": "Museum",
+      "english": "museum",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Museen",
+      "phonetics": "mu-ZAY-oom",
+      "examples": [
+        {
+          "german": "Wir waren mit unserer Klasse im Museum.",
+          "english": "We were at the museum with our class."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-102",
+      "german": "Musik",
+      "english": "music",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "mu-ZEEK",
+      "examples": [
+        {
+          "german": "Wie findest du die Musik?",
+          "english": "What do you think of the music?"
+        },
+        {
+          "german": "Spanische Musik mag ich sehr.",
+          "english": "I like Spanish music a lot."
+        },
+        {
+          "german": "Was für Musik hörst du gern?",
+          "english": "What kind of music do you like listening to?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-103",
+      "german": "Musiker",
+      "english": "musician",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Musiker",
+      "phonetics": "MOO-zi-ker",
+      "examples": [
+        {
+          "german": "Mein Bruder möchte Musiker werden.",
+          "english": "My brother wants to become a musician."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-104",
+      "german": "Muskel",
+      "english": "muscle",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Muskeln",
+      "phonetics": "MOOS-kel",
+      "examples": [
+        {
+          "german": "Im Fitness-Studio trainieren wir unsere Muskeln.",
+          "english": "At the gym we train our muscles."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-105",
+      "german": "müssen",
+      "english": "must, to have to",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "muss",
+        "preterite": "musste",
+        "perfect": "hat gemusst"
+      },
+      "phonetics": "MÜ-sen",
+      "examples": [
+        {
+          "german": "Wie lange müssen Sie arbeiten?",
+          "english": "How long do you have to work?"
+        },
+        {
+          "german": "Sie müssen die Miete pünktlich überweisen.",
+          "english": "You have to transfer the rent on time."
+        },
+        {
+          "german": "Ich muss jeden Tag von 8 bis 18 Uhr arbeiten.",
+          "english": "I have to work every day from 8 to 6."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-m-106",
+      "german": "Mut",
+      "english": "courage",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "moot",
+      "examples": [
+        {
+          "german": "Man braucht viel Mut, um in einem fremden Land ganz neu anzufangen.",
+          "english": "You need a lot of courage to start all over again in a foreign country."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-107",
+      "german": "mutig",
+      "english": "brave, courageous",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "MOO-tikh",
+      "examples": [
+        {
+          "german": "Es war sehr mutig von dir, deine Meinung laut zu sagen.",
+          "english": "It was very brave of you to say your opinion out loud."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-m-108",
+      "german": "Monat",
+      "english": "month",
+      "phonetics": "MOH-nat",
+      "examples": [
+        {
+          "german": "Ein Jahr hat zwölf Monate.",
+          "english": "A year has twelve months."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Monate",
+      "tags": [
+        "common",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-109",
+      "german": "Montag",
+      "english": "Monday",
+      "phonetics": "MOHN-tahk",
+      "examples": [
+        {
+          "german": "Am Montag beginnt die Arbeitswoche.",
+          "english": "The working week starts on Monday."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Montage",
+      "tags": [
+        "common",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-110",
+      "german": "Morgen",
+      "english": "morning",
+      "phonetics": "MOR-gen",
+      "examples": [
+        {
+          "german": "Am Morgen trinke ich einen Kaffee.",
+          "english": "In the morning I drink a coffee."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Morgen",
+      "tags": [
+        "common",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-111",
+      "german": "Minute",
+      "english": "minute",
+      "phonetics": "mi-NOO-te",
+      "examples": [
+        {
+          "german": "Warte bitte fünf Minuten.",
+          "english": "Please wait five minutes."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Minuten",
+      "tags": [
+        "common",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-112",
+      "german": "Mutter",
+      "english": "mother",
+      "phonetics": "MOO-ter",
+      "examples": [
+        {
+          "german": "Meine Mutter kocht sehr gut.",
+          "english": "My mother cooks very well."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Mütter",
+      "tags": [
+        "common",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-113",
+      "german": "März",
+      "english": "March",
+      "phonetics": "merts",
+      "examples": [
+        {
+          "german": "Im März wird das Wetter langsam wärmer.",
+          "english": "In March the weather slowly gets warmer."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-114",
+      "german": "Mai",
+      "english": "May",
+      "phonetics": "mai",
+      "examples": [
+        {
+          "german": "Im Mai blühen viele Blumen.",
+          "english": "Many flowers bloom in May."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-115",
+      "german": "Meter",
+      "english": "metre",
+      "phonetics": "MAY-ter",
+      "examples": [
+        {
+          "german": "Das Zimmer ist vier Meter breit.",
+          "english": "The room is four metres wide."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Meter",
+      "tags": [
+        "common",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-116",
+      "german": "Mittagessen",
+      "english": "lunch",
+      "phonetics": "MI-tahk-e-sen",
+      "examples": [
+        {
+          "german": "Zum Mittagessen gibt es Suppe.",
+          "english": "There’s soup for lunch."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Mittagessen",
+      "tags": [
+        "common",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-117",
+      "german": "Mittag",
+      "english": "noon, midday",
+      "phonetics": "MI-tahk",
+      "examples": [
+        {
+          "german": "Am Mittag mache ich eine Pause.",
+          "english": "At midday I take a break."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Mittage",
+      "tags": [
+        "common",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-118",
+      "german": "morgen",
+      "english": "tomorrow",
+      "phonetics": "MOR-gen",
+      "examples": [
+        {
+          "german": "Morgen habe ich einen Termin beim Arzt.",
+          "english": "Tomorrow I have a doctor’s appointment."
+        }
+      ],
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-m",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-m-119",
+      "german": "mehr",
+      "english": "more",
+      "phonetics": "mayr",
+      "examples": [
+        {
+          "german": "Ich brauche mehr Zeit.",
+          "english": "I need more time."
+        }
+      ],
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-m",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-m-120",
+      "german": "mieten",
+      "english": "to rent (as tenant)",
+      "phonetics": "MEE-ten",
+      "examples": [
+        {
+          "german": "Wir mieten eine Wohnung in der Stadt.",
+          "english": "We’re renting a flat in the city."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "mietet",
+        "preterite": "mietete",
+        "perfect": "hat gemietet"
+      },
+      "tags": [
+        "common",
+        "letter-m",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-m-121",
+      "german": "mitkommen",
+      "english": "to come along",
+      "phonetics": "MIT-ko-men",
+      "examples": [
+        {
+          "german": "Kommst du heute Abend mit ins Kino?",
+          "english": "Are you coming to the cinema tonight?"
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kommt mit",
+        "preterite": "kam mit",
+        "perfect": "ist mitgekommen"
+      },
+      "tags": [
+        "common",
+        "letter-m",
+        "verb",
+        "separable"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent M-words added beyond the official DTZ list (Monat, Montag, Morgen, Mutter, morgen, mehr, …)."
+  ]
+}
