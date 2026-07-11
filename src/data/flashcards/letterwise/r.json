@@ -1,0 +1,2253 @@
+{
+  "topicId": "german-words-r",
+  "topicTitle": "German Words: R",
+  "theme": "German Words: R",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with R — the DTZ word list plus common everyday R-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-r-001",
+      "german": "Rabatt",
+      "english": "discount",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Rabatte",
+      "phonetics": "ra-BAT",
+      "examples": [
+        {
+          "german": "Sie bekommen zehn Prozent Rabatt.",
+          "english": "You get ten percent discount."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-002",
+      "german": "Rad",
+      "english": "wheel; bicycle",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Räder",
+      "phonetics": "raht",
+      "examples": [
+        {
+          "german": "Ich fahre jeden Morgen mit dem Rad zur Arbeit.",
+          "english": "I cycle to work every morning."
+        },
+        {
+          "german": "Hast du ein Ersatzrad dabei?",
+          "english": "Do you have a spare wheel with you?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-003",
+      "german": "Rad fahren",
+      "english": "to cycle, to ride a bike",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fährt Rad",
+        "preterite": "fuhr Rad",
+        "perfect": "ist Rad gefahren"
+      },
+      "phonetics": "raht FAH-ren",
+      "examples": [
+        {
+          "german": "Am Sonntag fahren wir oft Rad.",
+          "english": "On Sundays we often go cycling."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-004",
+      "german": "Radfahrer",
+      "english": "cyclist",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Radfahrer",
+      "phonetics": "RAHT-fah-rer",
+      "examples": [
+        {
+          "german": "Achtung! Da kommt ein Radfahrer.",
+          "english": "Watch out! There’s a cyclist coming."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-005",
+      "german": "Radio",
+      "english": "radio",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Radios",
+      "phonetics": "RAH-dyo",
+      "examples": [
+        {
+          "german": "Ich möchte mir ein neues Radio kaufen.",
+          "english": "I’d like to buy a new radio."
+        },
+        {
+          "german": "Ich höre gern Radio.",
+          "english": "I like listening to the radio."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-006",
+      "german": "Rand",
+      "english": "edge; outskirts",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ränder",
+      "phonetics": "rant",
+      "examples": [
+        {
+          "german": "Wir wohnen am Stadtrand.",
+          "english": "We live on the edge of the city."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-007",
+      "german": "rasieren",
+      "english": "to shave",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "rasiert",
+        "preterite": "rasierte",
+        "perfect": "hat rasiert"
+      },
+      "phonetics": "ra-ZEE-ren",
+      "examples": [
+        {
+          "german": "Ich komme gleich. Ich muss mich nur noch schnell rasieren.",
+          "english": "I’ll be right there. I just have to shave quickly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-008",
+      "german": "raten",
+      "english": "to advise; to guess",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "rät",
+        "preterite": "riet",
+        "perfect": "hat geraten"
+      },
+      "phonetics": "RAH-ten",
+      "examples": [
+        {
+          "german": "Ich möchte billig Urlaub machen. Was raten Sie mir?",
+          "english": "I want a cheap holiday. What do you advise?"
+        },
+        {
+          "german": "Rate mal, wen ich heute getroffen habe! Deinen Lehrer.",
+          "english": "Guess who I met today! Your teacher."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-009",
+      "german": "Rat",
+      "english": "advice",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "raht",
+      "examples": [
+        {
+          "german": "Was soll ich machen? Können Sie mir einen Rat geben?",
+          "english": "What should I do? Can you give me some advice?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-010",
+      "german": "Ratschlag",
+      "english": "piece of advice",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ratschläge",
+      "phonetics": "RAHT-shlahk",
+      "examples": [
+        {
+          "german": "Meine Tochter nimmt meine Ratschläge nicht an.",
+          "english": "My daughter doesn’t take my advice."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-011",
+      "german": "Rathaus",
+      "english": "town hall",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Rathäuser",
+      "phonetics": "RAHT-hows",
+      "examples": [
+        {
+          "german": "Hier links sehen Sie das Rathaus.",
+          "english": "Here on the left you can see the town hall."
+        },
+        {
+          "german": "Das Formular bekommen Sie im Rathaus.",
+          "english": "You get the form at the town hall."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-012",
+      "german": "rauchen",
+      "english": "to smoke",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "raucht",
+        "preterite": "rauchte",
+        "perfect": "hat geraucht"
+      },
+      "phonetics": "ROW-khen",
+      "examples": [
+        {
+          "german": "Hier ist Rauchen verboten!",
+          "english": "Smoking is forbidden here!"
+        },
+        {
+          "german": "Stört es Sie, wenn ich rauche?",
+          "english": "Does it bother you if I smoke?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-013",
+      "german": "Raucher",
+      "english": "smoker",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Raucher",
+      "phonetics": "ROW-kher",
+      "examples": [
+        {
+          "german": "Gibt es hier ein Raucherzimmer?",
+          "english": "Is there a smoking room here?"
+        },
+        {
+          "german": "Ich bin Nichtraucher.",
+          "english": "I’m a non-smoker."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-014",
+      "german": "reagieren",
+      "english": "to react, to respond",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "reagiert",
+        "preterite": "reagierte",
+        "perfect": "hat reagiert"
+      },
+      "phonetics": "re-a-GEE-ren",
+      "examples": [
+        {
+          "german": "Ich habe dem Vermieter geschrieben, aber er hat noch nicht reagiert.",
+          "english": "I wrote to the landlord, but he hasn’t responded yet."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-015",
+      "german": "Reaktion",
+      "english": "reaction",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Reaktionen",
+      "phonetics": "re-ak-TSYOHN",
+      "examples": [
+        {
+          "german": "Diese Reaktion ist typisch für ihn.",
+          "english": "This reaction is typical of him."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-016",
+      "german": "Realität",
+      "english": "reality",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Realitäten",
+      "phonetics": "re-a-li-TAYT",
+      "examples": [
+        {
+          "german": "Das gefällt dir nicht? Aber das ist die Realität.",
+          "english": "You don’t like that? But that’s reality."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-017",
+      "german": "realistisch",
+      "english": "realistic",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "re-a-LIS-tish",
+      "examples": [
+        {
+          "german": "Ich glaube nicht, dass du für das Auto noch so viel Geld bekommst. Das ist nicht realistisch.",
+          "english": "I don’t think you’ll still get that much money for the car. That’s not realistic."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-r-018",
+      "german": "rechnen",
+      "english": "to do maths, to calculate",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "rechnet",
+        "preterite": "rechnete",
+        "perfect": "hat gerechnet"
+      },
+      "phonetics": "REKH-nen",
+      "examples": [
+        {
+          "german": "Meine Tochter kann gut rechnen.",
+          "english": "My daughter is good at maths."
+        },
+        {
+          "german": "Sie hat in Rechnen eine Eins.",
+          "english": "She got an A in maths."
+        },
+        {
+          "german": "Mit solchen Schwierigkeiten hatten wir nicht gerechnet.",
+          "english": "We hadn’t reckoned with such difficulties."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-019",
+      "german": "Rechner",
+      "english": "computer; calculator",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Rechner",
+      "phonetics": "REKH-ner",
+      "examples": [
+        {
+          "german": "Mein Rechner ist kaputt.",
+          "english": "My computer is broken."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-020",
+      "german": "Rechnung",
+      "english": "bill, invoice",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Rechnungen",
+      "phonetics": "REKH-noong",
+      "examples": [
+        {
+          "german": "Bitte, die Rechnung!",
+          "english": "The bill, please!"
+        },
+        {
+          "german": "Brauchen Sie für diese Reparatur eine Rechnung?",
+          "english": "Do you need an invoice for this repair?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-021",
+      "german": "Recht",
+      "english": "right; law",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Rechte",
+      "phonetics": "rekht",
+      "examples": [
+        {
+          "german": "Nach deutschem Recht darf man Kinder nicht schlagen.",
+          "english": "Under German law you’re not allowed to hit children."
+        },
+        {
+          "german": "Ich hatte Vorfahrt. Ich war im Recht.",
+          "english": "I had right of way. I was in the right."
+        },
+        {
+          "german": "Die Rechnung stimmt nicht? Dann haben Sie das Recht, das Geld zurückzubekommen.",
+          "english": "The bill is wrong? Then you have the right to get the money back."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-022",
+      "german": "rechtlich",
+      "english": "legal",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "REKHT-likh",
+      "examples": [
+        {
+          "german": "Wir beraten Sie in rechtlichen Fragen.",
+          "english": "We advise you on legal matters."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-r-023",
+      "german": "Rechtsanwalt",
+      "english": "lawyer, solicitor",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Rechtsanwälte",
+      "phonetics": "REKHTS-an-valt",
+      "examples": [
+        {
+          "german": "Ich will mit meinem Rechtsanwalt sprechen.",
+          "english": "I want to speak to my lawyer."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-024",
+      "german": "recht",
+      "english": "right; correct; okay",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "rekht",
+      "examples": [
+        {
+          "german": "Ist es Ihnen recht, wenn ich morgen vorbeikomme?",
+          "english": "Is it all right with you if I come by tomorrow?"
+        },
+        {
+          "german": "Da haben Sie recht.",
+          "english": "You’re right about that."
+        },
+        {
+          "german": "Da muss ich Ihnen recht geben.",
+          "english": "I have to agree with you there."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r"
+      ]
+    },
+    {
+      "id": "de-r-025",
+      "german": "rechts",
+      "english": "(on/to the) right",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "rekhts",
+      "examples": [
+        {
+          "german": "An der nächsten Kreuzung müssen Sie rechts abbiegen.",
+          "english": "At the next junction you have to turn right."
+        },
+        {
+          "german": "Das Wohnungsamt ist hier rechts.",
+          "english": "The housing office is here on the right."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-r-026",
+      "german": "recht-",
+      "english": "right(-hand)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "REKH-te",
+      "examples": [
+        {
+          "german": "Ich habe mir den rechten Arm gebrochen.",
+          "english": "I broke my right arm."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-r-027",
+      "german": "rechtzeitig",
+      "english": "in time, on time",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "REKHT-tsai-tikh",
+      "examples": [
+        {
+          "german": "Bitte weck mich rechtzeitig. Ich muss pünktlich sein.",
+          "english": "Please wake me in time. I have to be punctual."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-r-028",
+      "german": "reden",
+      "english": "to talk, to speak",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "redet",
+        "preterite": "redete",
+        "perfect": "hat geredet"
+      },
+      "phonetics": "RAY-den",
+      "examples": [
+        {
+          "german": "Worüber habt ihr gestern geredet?",
+          "english": "What did you talk about yesterday?"
+        },
+        {
+          "german": "Kann ich mal kurz mit dir reden?",
+          "english": "Can I have a quick word with you?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-029",
+      "german": "Rede",
+      "english": "speech",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Reden",
+      "phonetics": "RAY-de",
+      "examples": [
+        {
+          "german": "Der Präsident hat eine Rede gehalten.",
+          "english": "The president gave a speech."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-030",
+      "german": "reduzieren",
+      "english": "to reduce",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "reduziert",
+        "preterite": "reduzierte",
+        "perfect": "hat reduziert"
+      },
+      "phonetics": "re-doo-TSEE-ren",
+      "examples": [
+        {
+          "german": "Wir haben jetzt unsere Preise reduziert.",
+          "english": "We’ve now reduced our prices."
+        },
+        {
+          "german": "Ist dieser Pullover auch reduziert?",
+          "english": "Is this jumper reduced too?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-031",
+      "german": "Reform",
+      "english": "reform",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Reformen",
+      "phonetics": "re-FORM",
+      "examples": [
+        {
+          "german": "Die Regierung plant für nächstes Jahr eine Steuerreform.",
+          "english": "The government is planning a tax reform for next year."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-032",
+      "german": "Regal",
+      "english": "shelf, shelving",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Regale",
+      "phonetics": "re-GAHL",
+      "examples": [
+        {
+          "german": "Das Buch steht im Regal oben rechts.",
+          "english": "The book is on the shelf, top right."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-033",
+      "german": "Regel",
+      "english": "rule",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Regeln",
+      "phonetics": "RAY-gel",
+      "examples": [
+        {
+          "german": "Meine Tochter lernt in der Schule gerade die Verkehrsregeln.",
+          "english": "My daughter is learning the traffic rules at school."
+        },
+        {
+          "german": "Wie geht dieses Spiel? Kennst du die Regeln?",
+          "english": "How does this game work? Do you know the rules?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-034",
+      "german": "regeln",
+      "english": "to regulate, to sort out",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "regelt",
+        "preterite": "regelte",
+        "perfect": "hat geregelt"
+      },
+      "phonetics": "RAY-geln",
+      "examples": [
+        {
+          "german": "Die Ampel ist kaputt. Ein Polizist regelt den Verkehr.",
+          "english": "The traffic light is broken. A police officer is directing the traffic."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-035",
+      "german": "regnen",
+      "english": "to rain",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "regnet",
+        "preterite": "regnete",
+        "perfect": "hat geregnet"
+      },
+      "phonetics": "RAYG-nen",
+      "examples": [
+        {
+          "german": "Es hat gestern den ganzen Tag geregnet.",
+          "english": "It rained all day yesterday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-036",
+      "german": "Regen",
+      "english": "rain",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "RAY-gen",
+      "examples": [
+        {
+          "german": "Bei Regen fällt das Konzert aus.",
+          "english": "If it rains, the concert is cancelled."
+        },
+        {
+          "german": "Wir hatten im Urlaub drei Wochen Regen.",
+          "english": "We had three weeks of rain on holiday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-037",
+      "german": "Region",
+      "english": "region",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Regionen",
+      "phonetics": "re-GYOHN",
+      "examples": [
+        {
+          "german": "In der Rhein-Main-Region sind die Mieten sehr hoch.",
+          "english": "In the Rhine-Main region rents are very high."
+        },
+        {
+          "german": "Die Milch ist aus der Region.",
+          "english": "The milk is from the region."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-038",
+      "german": "regional",
+      "english": "regional",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "re-gyo-NAHL",
+      "examples": [
+        {
+          "german": "Du kannst mit einer Regionalbahn fahren. Das ist billiger.",
+          "english": "You can take a regional train. That’s cheaper."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-r-039",
+      "german": "reich",
+      "english": "rich, wealthy",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "raikh",
+      "examples": [
+        {
+          "german": "Der Onkel von meinem Freund ist reich.",
+          "english": "My friend’s uncle is rich."
+        },
+        {
+          "german": "Meine Schwester hat einen reichen Mann geheiratet.",
+          "english": "My sister married a rich man."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-r-040",
+      "german": "reichen",
+      "english": "to be enough; to pass",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "reicht",
+        "preterite": "reichte",
+        "perfect": "hat gereicht"
+      },
+      "phonetics": "RAI-khen",
+      "examples": [
+        {
+          "german": "Ich nehme nur eine Suppe. Das reicht mir.",
+          "english": "I’ll just have a soup. That’s enough for me."
+        },
+        {
+          "german": "Wie lange reicht unser Öl noch? Ich glaube, wir müssen neues bestellen.",
+          "english": "How long will our oil last? I think we have to order new."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-041",
+      "german": "reif",
+      "english": "ripe; mature",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "raif",
+      "examples": [
+        {
+          "german": "Die Banane kannst du nicht essen. Sie ist noch nicht reif.",
+          "english": "You can’t eat the banana. It’s not ripe yet."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-r-042",
+      "german": "Reifen",
+      "english": "tyre",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Reifen",
+      "phonetics": "RAI-fen",
+      "examples": [
+        {
+          "german": "Ihr Wagen braucht neue Reifen.",
+          "english": "Your car needs new tyres."
+        },
+        {
+          "german": "Kannst du einen Reifen wechseln?",
+          "english": "Can you change a tyre?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-043",
+      "german": "Reihe",
+      "english": "row; series",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Reihen",
+      "phonetics": "RAI-e",
+      "examples": [
+        {
+          "german": "Ich habe Karten für das Konzert. Wir sitzen in der dritten Reihe.",
+          "english": "I have tickets for the concert. We’re sitting in the third row."
+        },
+        {
+          "german": "Wer ist jetzt an der Reihe?",
+          "english": "Whose turn is it now?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-044",
+      "german": "rein",
+      "english": "pure; (colloq.) in",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "rain",
+      "examples": [
+        {
+          "german": "Der Pullover ist aus reiner Wolle.",
+          "english": "The jumper is made of pure wool."
+        },
+        {
+          "german": "Es war reiner Zufall, dass ich die Uhr wiedergefunden habe.",
+          "english": "It was pure chance that I found the watch again."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-r-045",
+      "german": "reinigen",
+      "english": "to clean",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "reinigt",
+        "preterite": "reinigte",
+        "perfect": "hat gereinigt"
+      },
+      "phonetics": "RAI-ni-gen",
+      "examples": [
+        {
+          "german": "Ich möchte diesen Anzug reinigen lassen.",
+          "english": "I’d like to have this suit cleaned."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-046",
+      "german": "Reinigung",
+      "english": "cleaning; dry cleaner’s",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Reinigungen",
+      "phonetics": "RAI-ni-goong",
+      "examples": [
+        {
+          "german": "Kannst du bitte die Bluse in die Reinigung bringen?",
+          "english": "Can you take the blouse to the dry cleaner’s, please?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-047",
+      "german": "Reis",
+      "english": "rice",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "rais",
+      "examples": [
+        {
+          "german": "Eine Portion Huhn mit Reis, bitte.",
+          "english": "A portion of chicken with rice, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-048",
+      "german": "reisen",
+      "english": "to travel",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "reist",
+        "preterite": "reiste",
+        "perfect": "ist gereist"
+      },
+      "phonetics": "RAI-zen",
+      "examples": [
+        {
+          "german": "Ich reise gern.",
+          "english": "I like travelling."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-049",
+      "german": "Reise",
+      "english": "journey, trip",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Reisen",
+      "phonetics": "RAI-ze",
+      "examples": [
+        {
+          "german": "Wir haben eine Reise nach Österreich gebucht.",
+          "english": "We’ve booked a trip to Austria."
+        },
+        {
+          "german": "Auf der Reise haben wir nette Leute kennengelernt.",
+          "english": "On the trip we met some nice people."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-050",
+      "german": "Reisebüro",
+      "english": "travel agency",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Reisebüros",
+      "phonetics": "RAI-ze-bü-roh",
+      "examples": [
+        {
+          "german": "Wir haben die Reise im Reisebüro gebucht.",
+          "english": "We booked the trip at the travel agency."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-051",
+      "german": "reiten",
+      "english": "to ride (a horse)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "reitet",
+        "preterite": "ritt",
+        "perfect": "ist geritten"
+      },
+      "phonetics": "RAI-ten",
+      "examples": [
+        {
+          "german": "Meine Tochter möchte gerne reiten lernen.",
+          "english": "My daughter would like to learn to ride."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-052",
+      "german": "Rekord",
+      "english": "record",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Rekorde",
+      "phonetics": "re-KORT",
+      "examples": [
+        {
+          "german": "Es gibt einen neuen Weltrekord im Schwimmen.",
+          "english": "There’s a new world record in swimming."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-053",
+      "german": "relativ",
+      "english": "relatively; relative",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "RE-la-teef",
+      "examples": [
+        {
+          "german": "Die Wohnung ist relativ groß, aber sehr teuer.",
+          "english": "The flat is relatively big, but very expensive."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-r-054",
+      "german": "renovieren",
+      "english": "to renovate",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "renoviert",
+        "preterite": "renovierte",
+        "perfect": "hat renoviert"
+      },
+      "phonetics": "re-no-VEE-ren",
+      "examples": [
+        {
+          "german": "Wir müssen die Wohnung zuerst renovieren.",
+          "english": "We have to renovate the flat first."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-055",
+      "german": "Rente",
+      "english": "pension",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Renten",
+      "phonetics": "REN-te",
+      "examples": [
+        {
+          "german": "Mein Kollege bekommt eine Rente von 1000 Euro.",
+          "english": "My colleague gets a pension of 1,000 euros."
+        },
+        {
+          "german": "Seit dem Unfall bekommt meine Tante eine kleine Rente.",
+          "english": "Since the accident my aunt gets a small pension."
+        },
+        {
+          "german": "Wann gehen Sie in Rente?",
+          "english": "When are you retiring?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-056",
+      "german": "Rentner",
+      "english": "pensioner",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Rentner",
+      "phonetics": "RENT-ner",
+      "examples": [
+        {
+          "german": "Mein Großvater arbeitet nicht mehr. Er ist Rentner.",
+          "english": "My grandfather doesn’t work anymore. He’s a pensioner."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-057",
+      "german": "reparieren",
+      "english": "to repair",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "repariert",
+        "preterite": "reparierte",
+        "perfect": "hat repariert"
+      },
+      "phonetics": "re-pa-REE-ren",
+      "examples": [
+        {
+          "german": "Das Fahrrad kann man leider nicht mehr reparieren.",
+          "english": "Unfortunately the bike can’t be repaired anymore."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-058",
+      "german": "Reparatur",
+      "english": "repair",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Reparaturen",
+      "phonetics": "re-pa-ra-TOOR",
+      "examples": [
+        {
+          "german": "Eine Reparatur wäre zu teuer.",
+          "english": "A repair would be too expensive."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-059",
+      "german": "reservieren",
+      "english": "to reserve, to book",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "reserviert",
+        "preterite": "reservierte",
+        "perfect": "hat reserviert"
+      },
+      "phonetics": "re-zer-VEE-ren",
+      "examples": [
+        {
+          "german": "Dieser Tisch ist reserviert.",
+          "english": "This table is reserved."
+        },
+        {
+          "german": "Bitte reservieren Sie mir ein Doppelzimmer.",
+          "english": "Please reserve me a double room."
+        },
+        {
+          "german": "Möchten Sie Plätze reservieren?",
+          "english": "Would you like to reserve seats?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-060",
+      "german": "Reservierung",
+      "english": "reservation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Reservierungen",
+      "phonetics": "re-zer-VEE-roong",
+      "examples": [
+        {
+          "german": "Was kostet eine Reservierung?",
+          "english": "What does a reservation cost?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-061",
+      "german": "Rest",
+      "english": "rest, remainder",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Reste",
+      "phonetics": "rest",
+      "examples": [
+        {
+          "german": "Hier sind 100 Euro. Den Rest gebe ich dir später.",
+          "english": "Here’s 100 euros. I’ll give you the rest later."
+        },
+        {
+          "german": "Es ist noch ein Rest Wein da. Möchtest du noch?",
+          "english": "There’s still some wine left. Would you like some more?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-062",
+      "german": "Restaurant",
+      "english": "restaurant",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Restaurants",
+      "phonetics": "res-to-RANG",
+      "examples": [
+        {
+          "german": "Wir essen heute im Restaurant.",
+          "english": "We’re eating at a restaurant today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-063",
+      "german": "retten",
+      "english": "to save, to rescue",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "rettet",
+        "preterite": "rettete",
+        "perfect": "hat gerettet"
+      },
+      "phonetics": "RE-ten",
+      "examples": [
+        {
+          "german": "Der Arzt konnte das Kind noch retten.",
+          "english": "The doctor was still able to save the child."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-064",
+      "german": "Rezept",
+      "english": "prescription; recipe",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Rezepte",
+      "phonetics": "re-TSEPT",
+      "examples": [
+        {
+          "german": "Diese Tabletten gibt es nur auf Rezept.",
+          "english": "These tablets are only available on prescription."
+        },
+        {
+          "german": "Ich schreibe Ihnen ein Rezept für Schmerztabletten.",
+          "english": "I’ll write you a prescription for painkillers."
+        },
+        {
+          "german": "Weißt du ein gutes Rezept für Gemüsesuppe?",
+          "english": "Do you know a good recipe for vegetable soup?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-065",
+      "german": "Rezeption",
+      "english": "reception",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Rezeptionen",
+      "phonetics": "re-tsep-TSYOHN",
+      "examples": [
+        {
+          "german": "Geben Sie bitte den Schlüssel an der Rezeption ab.",
+          "english": "Please leave the key at reception."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-066",
+      "german": "Rhythmus",
+      "english": "rhythm",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Rhythmen",
+      "phonetics": "RÜT-moos",
+      "examples": [
+        {
+          "german": "Die Musik hat einen guten Rhythmus.",
+          "english": "The music has a good rhythm."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-067",
+      "german": "Richter",
+      "english": "judge",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Richter",
+      "phonetics": "RIKH-ter",
+      "examples": [
+        {
+          "german": "Der Richter hat noch kein Urteil gesprochen.",
+          "english": "The judge hasn’t passed a verdict yet."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-068",
+      "german": "richtig",
+      "english": "right, correct",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "RIKH-tikh",
+      "examples": [
+        {
+          "german": "Was Sie da sagen, ist richtig.",
+          "english": "What you’re saying is right."
+        },
+        {
+          "german": "Geht Ihre Uhr richtig?",
+          "english": "Is your watch right?"
+        },
+        {
+          "german": "Die Hose hat nicht die richtige Größe.",
+          "english": "The trousers aren’t the right size."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-r-069",
+      "german": "Richtung",
+      "english": "direction",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Richtungen",
+      "phonetics": "RIKH-toong",
+      "examples": [
+        {
+          "german": "Der Zug in Richtung Köln hat Verspätung.",
+          "english": "The train towards Cologne is delayed."
+        },
+        {
+          "german": "Wo ist der Bahnhof? In welche Richtung muss ich fahren?",
+          "english": "Where’s the station? Which direction do I have to go?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-070",
+      "german": "riechen",
+      "english": "to smell",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "riecht",
+        "preterite": "roch",
+        "perfect": "hat gerochen"
+      },
+      "phonetics": "REE-khen",
+      "examples": [
+        {
+          "german": "Dieses Parfüm riecht sehr gut.",
+          "english": "This perfume smells very good."
+        },
+        {
+          "german": "Im ganzen Haus riecht es nach Farbe.",
+          "english": "The whole house smells of paint."
+        },
+        {
+          "german": "Ich bin erkältet. Ich kann nichts riechen.",
+          "english": "I have a cold. I can’t smell anything."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-071",
+      "german": "riesig",
+      "english": "huge, enormous",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "REE-zikh",
+      "examples": [
+        {
+          "german": "Die Stadt ist riesig.",
+          "english": "The city is huge."
+        },
+        {
+          "german": "Ich habe mich über das Geschenk riesig gefreut.",
+          "english": "I was really delighted with the present."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-r-072",
+      "german": "Risiko",
+      "english": "risk",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Risiken",
+      "phonetics": "REE-zi-ko",
+      "examples": [
+        {
+          "german": "Ich nehme keinen Kredit auf. Das Risiko ist mir zu hoch.",
+          "english": "I won’t take out a loan. The risk is too high for me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-073",
+      "german": "Rock",
+      "english": "skirt",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Röcke",
+      "phonetics": "rok",
+      "examples": [
+        {
+          "german": "Diese Bluse passt nicht zu meinem Rock.",
+          "english": "This blouse doesn’t go with my skirt."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-074",
+      "german": "roh",
+      "english": "raw; rough",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "roh",
+      "examples": [
+        {
+          "german": "Du kannst das nicht essen. Das Fleisch ist noch roh.",
+          "english": "You can’t eat that. The meat is still raw."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-r-075",
+      "german": "Roman",
+      "english": "novel",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Romane",
+      "phonetics": "ro-MAHN",
+      "examples": [
+        {
+          "german": "Ich lese gern Romane.",
+          "english": "I like reading novels."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-076",
+      "german": "Rose",
+      "english": "rose",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Rosen",
+      "phonetics": "ROH-ze",
+      "examples": [
+        {
+          "german": "Meiner Mutter schenke ich zum Geburtstag Rosen.",
+          "english": "For my mother’s birthday I’m giving her roses."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-077",
+      "german": "rot",
+      "english": "red",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "roht",
+      "examples": [
+        {
+          "german": "Die rote Bluse steht dir gut.",
+          "english": "The red blouse suits you well."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-r-078",
+      "german": "Rückfahrt",
+      "english": "return journey",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Rückfahrten",
+      "phonetics": "RÜK-fahrt",
+      "examples": [
+        {
+          "german": "Auf der Rückfahrt besuche ich meine Eltern.",
+          "english": "On the return journey I’ll visit my parents."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-079",
+      "german": "Rückkehr",
+      "english": "return",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "RÜK-kayr",
+      "examples": [
+        {
+          "german": "Nach meiner Rückkehr haben wir ein großes Fest gefeiert.",
+          "english": "After my return we had a big celebration."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-080",
+      "german": "Rücken",
+      "english": "back",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Rücken",
+      "phonetics": "RÜ-ken",
+      "examples": [
+        {
+          "german": "Mir tut der Rücken weh.",
+          "english": "My back hurts."
+        },
+        {
+          "german": "Ich habe Rückenschmerzen.",
+          "english": "I have back pain."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-081",
+      "german": "rücken",
+      "english": "to move, to shift",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "rückt",
+        "preterite": "rückte",
+        "perfect": "hat gerückt"
+      },
+      "phonetics": "RÜ-ken",
+      "examples": [
+        {
+          "german": "Könnten Sie bitte ein Stück rücken? Dann kann ich auch sitzen.",
+          "english": "Could you move over a bit, please? Then I can sit too."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-082",
+      "german": "Rucksack",
+      "english": "rucksack, backpack",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Rucksäcke",
+      "phonetics": "ROOK-zak",
+      "examples": [
+        {
+          "german": "Ich brauche nicht viel. Ich nehme nur meinen Rucksack mit.",
+          "english": "I don’t need much. I’ll just take my backpack."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-083",
+      "german": "Rücksicht",
+      "english": "consideration",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "RÜK-zikht",
+      "examples": [
+        {
+          "german": "Nehmen Sie bitte Rücksicht auf die anderen Gäste.",
+          "english": "Please be considerate of the other guests."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-084",
+      "german": "rückwärts",
+      "english": "backwards",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "RÜK-verts",
+      "examples": [
+        {
+          "german": "Ich bin rückwärts aus der Garage gefahren.",
+          "english": "I reversed out of the garage."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-r-085",
+      "german": "rufen",
+      "english": "to call, to shout",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ruft",
+        "preterite": "rief",
+        "perfect": "hat gerufen"
+      },
+      "phonetics": "ROO-fen",
+      "examples": [
+        {
+          "german": "Ich habe die Kinder gerufen, aber sie haben mich nicht gehört.",
+          "english": "I called the children, but they didn’t hear me."
+        },
+        {
+          "german": "Wir haben sofort einen Arzt gerufen.",
+          "english": "We called a doctor immediately."
+        },
+        {
+          "german": "Bitte rufen Sie die Polizei.",
+          "english": "Please call the police."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-086",
+      "german": "Ruhe",
+      "english": "quiet, peace, rest",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "ROO-e",
+      "examples": [
+        {
+          "german": "Ruhe, bitte!",
+          "english": "Quiet, please!"
+        },
+        {
+          "german": "Lass mich jetzt endlich in Ruhe!",
+          "english": "Leave me in peace now!"
+        },
+        {
+          "german": "Ich brauche meine Ruhe.",
+          "english": "I need my peace and quiet."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-087",
+      "german": "ruhig",
+      "english": "quiet, calm",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ROO-ikh",
+      "examples": [
+        {
+          "german": "Ich suche ein ruhiges Zimmer.",
+          "english": "I’m looking for a quiet room."
+        },
+        {
+          "german": "Nachts ist es hier in der Straße sehr ruhig.",
+          "english": "At night it’s very quiet here on the street."
+        },
+        {
+          "german": "Du kannst ruhig rauchen.",
+          "english": "You can smoke, it’s fine."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-r-088",
+      "german": "rühren",
+      "english": "to stir",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "rührt",
+        "preterite": "rührte",
+        "perfect": "hat gerührt"
+      },
+      "phonetics": "RÜ-ren",
+      "examples": [
+        {
+          "german": "Die Suppe musst du gut umrühren.",
+          "english": "You have to stir the soup well."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-089",
+      "german": "rund",
+      "english": "round; about, roughly",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "roont",
+      "examples": [
+        {
+          "german": "Wir haben für unser Wohnzimmer einen runden Tisch gekauft.",
+          "english": "We bought a round table for our living room."
+        },
+        {
+          "german": "Bis Berlin sind es noch rund 40 Kilometer.",
+          "english": "It’s still about 40 kilometres to Berlin."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-r-090",
+      "german": "Rundfunk",
+      "english": "broadcasting, radio",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "ROONT-foonk",
+      "examples": [
+        {
+          "german": "Er zahlt keine Rundfunkgebühren.",
+          "english": "He doesn’t pay any broadcasting fees."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-091",
+      "german": "Regenschirm",
+      "english": "umbrella",
+      "phonetics": "RAY-gen-shirm",
+      "examples": [
+        {
+          "german": "Nimm den Regenschirm mit, es regnet.",
+          "english": "Take the umbrella, it’s raining."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Regenschirme",
+      "tags": [
+        "common",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-092",
+      "german": "Ring",
+      "english": "ring",
+      "phonetics": "ring",
+      "examples": [
+        {
+          "german": "Sie trägt einen goldenen Ring.",
+          "english": "She’s wearing a gold ring."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ringe",
+      "tags": [
+        "common",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-093",
+      "german": "Rolle",
+      "english": "role; roll",
+      "phonetics": "RO-le",
+      "examples": [
+        {
+          "german": "Geld spielt für ihn keine Rolle.",
+          "english": "Money plays no role for him."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Rollen",
+      "tags": [
+        "common",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-094",
+      "german": "Rätsel",
+      "english": "puzzle, riddle",
+      "phonetics": "RET-sel",
+      "examples": [
+        {
+          "german": "Am Sonntag löse ich gern ein Kreuzworträtsel.",
+          "english": "On Sundays I like solving a crossword."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Rätsel",
+      "tags": [
+        "common",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-095",
+      "german": "rennen",
+      "english": "to run",
+      "phonetics": "RE-nen",
+      "examples": [
+        {
+          "german": "Die Kinder rennen über den Spielplatz.",
+          "english": "The children run across the playground."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "rennt",
+        "preterite": "rannte",
+        "perfect": "ist gerannt"
+      },
+      "tags": [
+        "common",
+        "letter-r",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-r-096",
+      "german": "rosa",
+      "english": "pink",
+      "phonetics": "ROH-za",
+      "examples": [
+        {
+          "german": "Das Baby trägt eine rosa Mütze.",
+          "english": "The baby is wearing a pink hat."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-r",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-r-097",
+      "german": "romantisch",
+      "english": "romantic",
+      "phonetics": "ro-MAN-tish",
+      "examples": [
+        {
+          "german": "Sie hatten ein romantisches Abendessen.",
+          "english": "They had a romantic dinner."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-r",
+        "adjective"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent R-words added beyond the official DTZ list (Regenschirm, Ring, rennen, rosa, …)."
+  ]
+}
