@@ -1,0 +1,1589 @@
+{
+  "topicId": "gcse-tv-film-music",
+  "topicTitle": "GCSE: TV, Films & Music",
+  "theme": "GCSE: TV, Films & Music",
+  "level": "A2",
+  "category": "gcse",
+  "icon": "📺",
+  "description": "GCSE German topic vocabulary — TV, films, music, theatre and reading. Foundation words (A2) and Higher words (B1), each with gender/plural or verb tenses, pronunciation and a translated example.",
+  "flashcards": [
+    {
+      "id": "gcse-tvfm-001",
+      "german": "Blockflöte",
+      "english": "recorder",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BLOK-flö-te",
+      "examples": [
+        {
+          "german": "Ich spiele Blockflöte.",
+          "english": "I play the recorder."
+        }
+      ],
+      "gender": "die",
+      "plural": "Blockflöten",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-002",
+      "german": "Flöte",
+      "english": "flute",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FLÖ-te",
+      "examples": [
+        {
+          "german": "Sie lernt Flöte in der Schule.",
+          "english": "She’s learning the flute at school."
+        }
+      ],
+      "gender": "die",
+      "plural": "Flöten",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-003",
+      "german": "Geige",
+      "english": "violin",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "GAI-ge",
+      "examples": [
+        {
+          "german": "Er spielt sehr gut Geige.",
+          "english": "He plays the violin very well."
+        }
+      ],
+      "gender": "die",
+      "plural": "Geigen",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-004",
+      "german": "Gitarre",
+      "english": "guitar",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "gi-TA-re",
+      "examples": [
+        {
+          "german": "Ich habe eine neue Gitarre.",
+          "english": "I have a new guitar."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gitarren",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-005",
+      "german": "Klarinette",
+      "english": "clarinet",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kla-ri-NE-te",
+      "examples": [
+        {
+          "german": "Die Klarinette klingt sehr schön.",
+          "english": "The clarinet sounds very nice."
+        }
+      ],
+      "gender": "die",
+      "plural": "Klarinetten",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-006",
+      "german": "Klavier",
+      "english": "piano",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kla-VEER",
+      "examples": [
+        {
+          "german": "Meine Tochter lernt Klavier.",
+          "english": "My daughter is learning the piano."
+        }
+      ],
+      "gender": "das",
+      "plural": "Klaviere",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-007",
+      "german": "Schlagzeug",
+      "english": "drums, percussion",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHLAHK-tsoyk",
+      "examples": [
+        {
+          "german": "Mein Bruder spielt Schlagzeug in einer Band.",
+          "english": "My brother plays drums in a band."
+        }
+      ],
+      "gender": "das",
+      "plural": "Schlagzeuge",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-008",
+      "german": "Trompete",
+      "english": "trumpet",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "trom-PAY-te",
+      "examples": [
+        {
+          "german": "Er bläst laut auf der Trompete.",
+          "english": "He blows the trumpet loudly."
+        }
+      ],
+      "gender": "die",
+      "plural": "Trompeten",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-009",
+      "german": "üben",
+      "english": "to practise",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "Ü-ben",
+      "examples": [
+        {
+          "german": "Ich muss jeden Tag Klavier üben.",
+          "english": "I have to practise the piano every day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "übt",
+        "preterite": "übte",
+        "perfect": "hat geübt"
+      },
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "verb"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-010",
+      "german": "Dokumentarfilm",
+      "english": "documentary",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "do-koo-men-TAHR-film",
+      "examples": [
+        {
+          "german": "Gestern lief ein Dokumentarfilm über Afrika.",
+          "english": "Yesterday there was a documentary about Africa."
+        }
+      ],
+      "gender": "der",
+      "plural": "Dokumentarfilme",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-011",
+      "german": "Komödie",
+      "english": "comedy",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ko-MÖ-dye",
+      "examples": [
+        {
+          "german": "Wir haben eine lustige Komödie gesehen.",
+          "english": "We watched a funny comedy."
+        }
+      ],
+      "gender": "die",
+      "plural": "Komödien",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-012",
+      "german": "Krimi",
+      "english": "crime story, thriller",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KRI-mi",
+      "examples": [
+        {
+          "german": "Am Sonntag kommt ein spannender Krimi.",
+          "english": "On Sunday there’s an exciting thriller on."
+        }
+      ],
+      "gender": "der",
+      "plural": "Krimis",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-013",
+      "german": "Nachrichten",
+      "english": "news",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAKH-rikh-ten",
+      "examples": [
+        {
+          "german": "Ich sehe jeden Abend die Nachrichten.",
+          "english": "I watch the news every evening."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-014",
+      "german": "Quizsendung",
+      "english": "quiz show",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KVIS-zen-doong",
+      "examples": [
+        {
+          "german": "Meine Oma mag Quizsendungen.",
+          "english": "My grandma likes quiz shows."
+        }
+      ],
+      "gender": "die",
+      "plural": "Quizsendungen",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-015",
+      "german": "Seifenoper",
+      "english": "soap opera",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZAI-fen-oh-per",
+      "examples": [
+        {
+          "german": "Sie schaut jeden Tag eine Seifenoper.",
+          "english": "She watches a soap opera every day."
+        }
+      ],
+      "gender": "die",
+      "plural": "Seifenopern",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-016",
+      "german": "Sendung",
+      "english": "programme (TV)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZEN-doong",
+      "examples": [
+        {
+          "german": "Welche Sendung siehst du am liebsten?",
+          "english": "Which programme do you like watching most?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Sendungen",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-017",
+      "german": "Serie",
+      "english": "series",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZAY-rye",
+      "examples": [
+        {
+          "german": "Diese Serie hat viele Folgen.",
+          "english": "This series has many episodes."
+        }
+      ],
+      "gender": "die",
+      "plural": "Serien",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-018",
+      "german": "Zeichentrickfilm",
+      "english": "cartoon",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAI-khen-trik-film",
+      "examples": [
+        {
+          "german": "Die Kinder lieben Zeichentrickfilme.",
+          "english": "The children love cartoons."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zeichentrickfilme",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-019",
+      "german": "anschauen",
+      "english": "to look at, to watch",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-show-en",
+      "examples": [
+        {
+          "german": "Willst du dir das Foto anschauen?",
+          "english": "Do you want to look at the photo?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schaut an",
+        "preterite": "schaute an",
+        "perfect": "hat angeschaut"
+      },
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-020",
+      "german": "Ball",
+      "english": "ball; dance",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "bal",
+      "examples": [
+        {
+          "german": "Auf dem Ball haben wir viel getanzt.",
+          "english": "We danced a lot at the ball."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bälle",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-021",
+      "german": "fernsehen",
+      "english": "to watch TV",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "FERN-zay-en",
+      "examples": [
+        {
+          "german": "Abends sehen wir oft fern.",
+          "english": "In the evening we often watch TV."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sieht fern",
+        "preterite": "sah fern",
+        "perfect": "hat ferngesehen"
+      },
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-022",
+      "german": "Fernseher",
+      "english": "TV set",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FERN-zay-er",
+      "examples": [
+        {
+          "german": "Unser Fernseher ist kaputt.",
+          "english": "Our TV is broken."
+        }
+      ],
+      "gender": "der",
+      "plural": "Fernseher",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-023",
+      "german": "hören",
+      "english": "to hear; to listen",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "HÖ-ren",
+      "examples": [
+        {
+          "german": "Ich höre gern Musik.",
+          "english": "I like listening to music."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hört",
+        "preterite": "hörte",
+        "perfect": "hat gehört"
+      },
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "verb"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-024",
+      "german": "Hörer",
+      "english": "receiver (phone); listener",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HÖ-rer",
+      "examples": [
+        {
+          "german": "Nimm bitte den Hörer ab.",
+          "english": "Please pick up the receiver."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hörer",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-025",
+      "german": "Illustrierte",
+      "english": "(illustrated) magazine",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "i-loos-TREER-te",
+      "examples": [
+        {
+          "german": "Beim Arzt lese ich eine Illustrierte.",
+          "english": "At the doctor’s I read a magazine."
+        }
+      ],
+      "gender": "die",
+      "plural": "Illustrierten",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-026",
+      "german": "Konzert",
+      "english": "concert",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-TSERT",
+      "examples": [
+        {
+          "german": "Das Konzert war fantastisch.",
+          "english": "The concert was fantastic."
+        }
+      ],
+      "gender": "das",
+      "plural": "Konzerte",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-027",
+      "german": "Kopfhörer",
+      "english": "headphones",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KOPF-hö-rer",
+      "examples": [
+        {
+          "german": "Im Zug höre ich mit Kopfhörern Musik.",
+          "english": "On the train I listen to music with headphones."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kopfhörer",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-028",
+      "german": "Lieblings-",
+      "english": "favourite (prefix)",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "LEEP-lings",
+      "examples": [
+        {
+          "german": "z. B. das Lieblingslied, der Lieblingsfilm",
+          "english": "e.g. favourite song, favourite film"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "gcse",
+        "tv-film-music"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-029",
+      "german": "Lied",
+      "english": "song",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "leet",
+      "examples": [
+        {
+          "german": "Zum Geburtstag singen wir ein Lied.",
+          "english": "We sing a song for the birthday."
+        }
+      ],
+      "gender": "das",
+      "plural": "Lieder",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-030",
+      "german": "Musik",
+      "english": "music",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "mu-ZEEK",
+      "examples": [
+        {
+          "german": "Ich mag klassische Musik.",
+          "english": "I like classical music."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-031",
+      "german": "Musiker",
+      "english": "musician",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MOO-zi-ker",
+      "examples": [
+        {
+          "german": "Mein Bruder möchte Musiker werden.",
+          "english": "My brother wants to become a musician."
+        }
+      ],
+      "gender": "der",
+      "plural": "Musiker",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-032",
+      "german": "Oper",
+      "english": "opera",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OH-per",
+      "examples": [
+        {
+          "german": "Warst du schon mal in der Oper?",
+          "english": "Have you ever been to the opera?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Opern",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-033",
+      "german": "Roman",
+      "english": "novel",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ro-MAHN",
+      "examples": [
+        {
+          "german": "Ich lese gern Romane.",
+          "english": "I like reading novels."
+        }
+      ],
+      "gender": "der",
+      "plural": "Romane",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-034",
+      "german": "Sänger",
+      "english": "singer",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZENG-er",
+      "examples": [
+        {
+          "german": "Der Sänger hat eine tolle Stimme.",
+          "english": "The singer has a great voice."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sänger",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-035",
+      "german": "Schauspieler",
+      "english": "actor",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHOW-shpee-ler",
+      "examples": [
+        {
+          "german": "Die Schauspieler waren sehr gut.",
+          "english": "The actors were very good."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schauspieler",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-036",
+      "german": "sehen",
+      "english": "to see",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ZAY-en",
+      "examples": [
+        {
+          "german": "Ich habe einen schönen Film gesehen.",
+          "english": "I saw a lovely film."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sieht",
+        "preterite": "sah",
+        "perfect": "hat gesehen"
+      },
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "verb"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-037",
+      "german": "singen",
+      "english": "to sing",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ZING-en",
+      "examples": [
+        {
+          "german": "Wir haben zusammen gesungen.",
+          "english": "We sang together."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "singt",
+        "preterite": "sang",
+        "perfect": "hat gesungen"
+      },
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "verb"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-038",
+      "german": "Stereoanlage",
+      "english": "stereo system",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTAY-re-o-an-lah-ge",
+      "examples": [
+        {
+          "german": "Die Musik kommt aus der Stereoanlage.",
+          "english": "The music comes from the stereo."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stereoanlagen",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-039",
+      "german": "Tanz",
+      "english": "dance",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tants",
+      "examples": [
+        {
+          "german": "Diesen modernen Tanz kann ich nicht.",
+          "english": "I can’t do this modern dance."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tänze",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-040",
+      "german": "tanzen",
+      "english": "to dance",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "TAN-tsen",
+      "examples": [
+        {
+          "german": "Wir haben die ganze Nacht getanzt.",
+          "english": "We danced all night."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tanzt",
+        "preterite": "tanzte",
+        "perfect": "hat getanzt"
+      },
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "verb"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-041",
+      "german": "Taschenbuch",
+      "english": "paperback",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TA-shen-bookh",
+      "examples": [
+        {
+          "german": "Das Taschenbuch ist billiger als das Hardcover.",
+          "english": "The paperback is cheaper than the hardback."
+        }
+      ],
+      "gender": "das",
+      "plural": "Taschenbücher",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-042",
+      "german": "Theater",
+      "english": "theatre; play",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "te-AH-ter",
+      "examples": [
+        {
+          "german": "Wir gehen nächste Woche ins Theater.",
+          "english": "We’re going to the theatre next week."
+        }
+      ],
+      "gender": "das",
+      "plural": "Theater",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-043",
+      "german": "Tragödie",
+      "english": "tragedy",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tra-GÖ-dye",
+      "examples": [
+        {
+          "german": "Das Stück ist eine klassische Tragödie.",
+          "english": "The play is a classic tragedy."
+        }
+      ],
+      "gender": "die",
+      "plural": "Tragödien",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-044",
+      "german": "zeichnen",
+      "english": "to draw",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "TSAIKH-nen",
+      "examples": [
+        {
+          "german": "Meine Tochter zeichnet sehr gut.",
+          "english": "My daughter draws very well."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zeichnet",
+        "preterite": "zeichnete",
+        "perfect": "hat gezeichnet"
+      },
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "verb"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-045",
+      "german": "zeigen",
+      "english": "to show",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "TSAI-gen",
+      "examples": [
+        {
+          "german": "Ich zeige dir meine Urlaubsfotos.",
+          "english": "I’ll show you my holiday photos."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zeigt",
+        "preterite": "zeigte",
+        "perfect": "hat gezeigt"
+      },
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "verb"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-046",
+      "german": "Zeit",
+      "english": "time",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tsait",
+      "examples": [
+        {
+          "german": "Ich habe heute leider keine Zeit.",
+          "english": "Unfortunately I have no time today."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zeiten",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-047",
+      "german": "Zeitschrift",
+      "english": "magazine",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAIT-shrift",
+      "examples": [
+        {
+          "german": "Diese Zeitschrift kaufe ich jede Woche.",
+          "english": "I buy this magazine every week."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zeitschriften",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-048",
+      "german": "Zeitung",
+      "english": "newspaper",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAI-toong",
+      "examples": [
+        {
+          "german": "Ich lese morgens die Zeitung.",
+          "english": "I read the newspaper in the morning."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zeitungen",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-049",
+      "german": "Abenteuer",
+      "english": "adventure",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AH-ben-toy-er",
+      "examples": [
+        {
+          "german": "Der Film ist voller Abenteuer.",
+          "english": "The film is full of adventure."
+        }
+      ],
+      "gender": "das",
+      "plural": "Abenteuer",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-050",
+      "german": "aufführen",
+      "english": "to perform, to put on",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-fü-ren",
+      "examples": [
+        {
+          "german": "Die Schüler führen ein Theaterstück auf.",
+          "english": "The pupils are putting on a play."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "führt auf",
+        "preterite": "führte auf",
+        "perfect": "hat aufgeführt"
+      },
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-051",
+      "german": "Aufführung",
+      "english": "performance",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OWF-fü-roong",
+      "examples": [
+        {
+          "german": "Die Aufführung beginnt um 20 Uhr.",
+          "english": "The performance starts at 8 p.m."
+        }
+      ],
+      "gender": "die",
+      "plural": "Aufführungen",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-052",
+      "german": "Bildschirm",
+      "english": "screen",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BILT-shirm",
+      "examples": [
+        {
+          "german": "Der Bildschirm ist zu hell.",
+          "english": "The screen is too bright."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bildschirme",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-053",
+      "german": "blasen",
+      "english": "to blow",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "BLAH-zen",
+      "examples": [
+        {
+          "german": "Er bläst kräftig in die Trompete.",
+          "english": "He blows hard into the trumpet."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bläst",
+        "preterite": "blies",
+        "perfect": "hat geblasen"
+      },
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "verb"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-054",
+      "german": "Blaskapelle",
+      "english": "brass band",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BLAHS-ka-pe-le",
+      "examples": [
+        {
+          "german": "Auf dem Fest spielt eine Blaskapelle.",
+          "english": "A brass band is playing at the festival."
+        }
+      ],
+      "gender": "die",
+      "plural": "Blaskapellen",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-055",
+      "german": "Bühne",
+      "english": "stage",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BÜ-ne",
+      "examples": [
+        {
+          "german": "Die Sängerin steht schon auf der Bühne.",
+          "english": "The singer is already on the stage."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bühnen",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-056",
+      "german": "Fernbedienung",
+      "english": "remote control",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FERN-be-dee-noong",
+      "examples": [
+        {
+          "german": "Wo ist die Fernbedienung?",
+          "english": "Where’s the remote control?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Fernbedienungen",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-057",
+      "german": "Garderobe",
+      "english": "cloakroom",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "gar-de-ROH-be",
+      "examples": [
+        {
+          "german": "Die Jacken geben wir an der Garderobe ab.",
+          "english": "We leave our jackets at the cloakroom."
+        }
+      ],
+      "gender": "die",
+      "plural": "Garderoben",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-058",
+      "german": "Gerät",
+      "english": "device, appliance",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-RAYT",
+      "examples": [
+        {
+          "german": "Dieses Gerät ist leicht zu bedienen.",
+          "english": "This device is easy to operate."
+        }
+      ],
+      "gender": "das",
+      "plural": "Geräte",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-059",
+      "german": "Geräusch",
+      "english": "sound, noise",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-ROYSH",
+      "examples": [
+        {
+          "german": "Was ist das für ein Geräusch?",
+          "english": "What kind of noise is that?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Geräusche",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-060",
+      "german": "Medien",
+      "english": "media",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MAY-dyen",
+      "examples": [
+        {
+          "german": "Die Medien berichten über den Skandal.",
+          "english": "The media are reporting on the scandal."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-061",
+      "german": "Moderator",
+      "english": "presenter, host",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "mo-de-RAH-tor",
+      "examples": [
+        {
+          "german": "Der Moderator stellt die Fragen.",
+          "english": "The host asks the questions."
+        }
+      ],
+      "gender": "der",
+      "plural": "Moderatoren",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-062",
+      "german": "Parkett",
+      "english": "stalls (theatre)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "par-KET",
+      "examples": [
+        {
+          "german": "Wir sitzen im Parkett, ganz vorne.",
+          "english": "We’re sitting in the stalls, right at the front."
+        }
+      ],
+      "gender": "das",
+      "plural": "Parkette",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-063",
+      "german": "passieren",
+      "english": "to happen",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "pa-SEE-ren",
+      "examples": [
+        {
+          "german": "Was ist hier passiert?",
+          "english": "What happened here?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "passiert",
+        "preterite": "passierte",
+        "perfect": "ist passiert"
+      },
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "verb"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-064",
+      "german": "Rang",
+      "english": "circle (theatre); rank",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "rang",
+      "examples": [
+        {
+          "german": "Vom Rang sieht man die Bühne gut.",
+          "english": "From the circle you can see the stage well."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ränge",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-065",
+      "german": "Stimme",
+      "english": "voice",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTI-me",
+      "examples": [
+        {
+          "german": "Sie hat eine wunderschöne Stimme.",
+          "english": "She has a beautiful voice."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stimmen",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-066",
+      "german": "Stimmung",
+      "english": "mood, atmosphere",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTI-moong",
+      "examples": [
+        {
+          "german": "Die Stimmung im Konzert war toll.",
+          "english": "The atmosphere at the concert was great."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stimmungen",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-067",
+      "german": "Tagesschau",
+      "english": "(German) TV evening news",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TAH-ges-show",
+      "examples": [
+        {
+          "german": "Um 20 Uhr kommt die Tagesschau.",
+          "english": "The evening news is on at 8 p.m."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-068",
+      "german": "Unterhaltung",
+      "english": "entertainment; conversation",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "oon-ter-HAL-toong",
+      "examples": [
+        {
+          "german": "Wir wünschen Ihnen gute Unterhaltung.",
+          "english": "We wish you good entertainment."
+        }
+      ],
+      "gender": "die",
+      "plural": "Unterhaltungen",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-069",
+      "german": "Untertitel",
+      "english": "subtitle",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OON-ter-tee-tel",
+      "examples": [
+        {
+          "german": "Der Film läuft mit Untertiteln.",
+          "english": "The film is shown with subtitles."
+        }
+      ],
+      "gender": "der",
+      "plural": "Untertitel",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-070",
+      "german": "Vorstellung",
+      "english": "performance; introduction",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-shte-loong",
+      "examples": [
+        {
+          "german": "Die nächste Vorstellung ist um 15 Uhr.",
+          "english": "The next performance is at 3 p.m."
+        }
+      ],
+      "gender": "die",
+      "plural": "Vorstellungen",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-071",
+      "german": "Werbung",
+      "english": "advertising, adverts",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VER-boong",
+      "examples": [
+        {
+          "german": "Nach der Werbung geht der Film weiter.",
+          "english": "After the adverts the film continues."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-072",
+      "german": "Zuschauer",
+      "english": "spectator, viewer",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-show-er",
+      "examples": [
+        {
+          "german": "Die Zuschauer haben laut geklatscht.",
+          "english": "The audience clapped loudly."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zuschauer",
+      "tags": [
+        "gcse",
+        "tv-film-music",
+        "noun"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "From the OCR GCSE German vocabulary list. Foundation-tier words are tagged A2 and Higher-tier words B1 — pick 'Any level' to study the whole topic.",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+  ]
+}

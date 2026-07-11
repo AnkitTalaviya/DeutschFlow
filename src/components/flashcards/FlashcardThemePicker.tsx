@@ -3,7 +3,7 @@ import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'motion/react';
 import {
-  ALargeSmall, Blocks, Coffee, Briefcase, GraduationCap,
+  ALargeSmall, Blocks, Coffee, Briefcase, GraduationCap, BookMarked,
   Search, X, Check, Database, type LucideIcon,
 } from 'lucide-react';
 
@@ -19,6 +19,7 @@ const CATEGORY_ICONS: Record<ThemeCategory, LucideIcon> = {
   life: Coffee,
   work: Briefcase,
   specialized: GraduationCap,
+  gcse: BookMarked,
 };
 
 const ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');

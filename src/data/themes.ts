@@ -1,4 +1,4 @@
-export type ThemeCategory = 'letters' | 'core' | 'life' | 'work' | 'specialized';
+export type ThemeCategory = 'letters' | 'core' | 'life' | 'work' | 'specialized' | 'gcse';
 
 export interface ThemeOption {
   id: string;
@@ -13,7 +13,7 @@ export interface ThemeCategoryMeta {
   id: ThemeCategory;
   label: string;
   /** lucide icon key, resolved in the picker component. */
-  icon: 'letters' | 'core' | 'life' | 'work' | 'specialized';
+  icon: 'letters' | 'core' | 'life' | 'work' | 'specialized' | 'gcse';
   order: number;
 }
 
@@ -24,6 +24,7 @@ export const THEME_CATEGORIES: ThemeCategoryMeta[] = [
   { id: 'life',        label: 'Everyday Life',      icon: 'life',        order: 2 },
   { id: 'work',        label: 'Work & Career',      icon: 'work',        order: 3 },
   { id: 'specialized', label: 'Advanced & Society', icon: 'specialized', order: 4 },
+  { id: 'gcse',        label: 'GCSE Topics',        icon: 'gcse',        order: 5 },
 ];
 
 export const FLASHCARD_THEMES: ThemeOption[] = [
@@ -83,6 +84,9 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   { id: 'german-words-x', label: 'German Words: X', description: 'The handful of everyday German X-words (mostly loanwords), with plurals & examples.', category: 'letters', curated: true },
   { id: 'german-words-y', label: 'German Words: Y', description: 'The handful of everyday German Y-words (mostly loanwords), with plurals & examples.', category: 'letters', curated: true },
   { id: 'german-words-z', label: 'German Words: Z', description: 'Z-words from the DTZ list plus common everyday Z-words — the final letter, with tenses & plurals.', category: 'letters', curated: true },
+
+  // ── GCSE topics (OCR GCSE German vocabulary list, by topic) ──
+  { id: 'gcse-tv-film-music', label: 'GCSE: TV, Films & Music', description: 'TV, films, music, theatre & reading — Foundation (A2) + Higher (B1), with tenses & plurals.', category: 'gcse', curated: true },
 ];
 
 export const FLASHCARD_THEME_LABELS = FLASHCARD_THEMES.map((theme) => theme.label);
