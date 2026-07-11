@@ -33,11 +33,14 @@ import politicsInternationalRelations from './17_politics_international_relation
 import infrastructureUrbanLife from './18_infrastructure_urban_life.json';
 import rhetoricArgumentation from './19_rhetoric_argumentation.json';
 import globalIssuesSustainability from './20_globalIssues_Sustainability.json';
+import wieWirWohnen from './21_wie_wir_wohnen.json';
 
 export interface TopicwiseRawCard {
   id: string;
   german: string;
   english: string;
+  /** Optional per-card CEFR level; falls back to the deck's level when absent. */
+  level?: 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
   phonetics?: string;
   partOfSpeech?: string;
   gender?: string;
@@ -83,4 +86,5 @@ export const TOPICWISE_DECKS: TopicwiseDeck[] = [
   infrastructureUrbanLife as unknown as TopicwiseDeck,
   rhetoricArgumentation as unknown as TopicwiseDeck,
   globalIssuesSustainability as unknown as TopicwiseDeck,
+  wieWirWohnen as unknown as TopicwiseDeck,
 ];

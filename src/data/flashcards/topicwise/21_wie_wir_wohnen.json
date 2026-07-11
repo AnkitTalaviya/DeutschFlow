@@ -1,0 +1,2897 @@
+{
+  "topicId": "wie-wir-wohnen",
+  "topicTitle": "Wie wir wohnen",
+  "theme": "Wie wir wohnen",
+  "level": "A2",
+  "category": "life",
+  "icon": "🏠",
+  "description": "How we live in Germany — moving (Umzug), tenancy (Mietvertrag/Kaution/Nebenkosten), Hausordnung & waste separation, the building (floors/lift/cellar), WG life, rooms, furniture, appliances and utilities. Mixed A1–B2, with pronunciation, plurals, verb tenses and translated examples.",
+  "flashcards": [
+    {
+      "id": "wohnen-001",
+      "german": "der Umzug",
+      "english": "move, relocation",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-tsook",
+      "examples": [
+        {
+          "german": "Nächste Woche steht unser Umzug an.",
+          "english": "Our move is happening next week."
+        }
+      ],
+      "gender": "der",
+      "plural": "Umzüge",
+      "tags": [
+        "wohnen",
+        "noun",
+        "moving"
+      ]
+    },
+    {
+      "id": "wohnen-002",
+      "german": "umziehen",
+      "english": "to move (house)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OOM-tsee-en",
+      "examples": [
+        {
+          "german": "Wir ziehen nächsten Monat in eine größere Wohnung um.",
+          "english": "We’re moving into a bigger flat next month."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zieht um",
+        "preterite": "zog um",
+        "perfect": "ist umgezogen"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "moving"
+      ]
+    },
+    {
+      "id": "wohnen-003",
+      "german": "einziehen",
+      "english": "to move in",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-tsee-en",
+      "examples": [
+        {
+          "german": "Wann könnt ihr in die neue Wohnung einziehen?",
+          "english": "When can you move into the new flat?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zieht ein",
+        "preterite": "zog ein",
+        "perfect": "ist eingezogen"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "moving"
+      ]
+    },
+    {
+      "id": "wohnen-004",
+      "german": "ausziehen",
+      "english": "to move out",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-tsee-en",
+      "examples": [
+        {
+          "german": "Zum Monatsende müssen wir ausziehen.",
+          "english": "We have to move out at the end of the month."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zieht aus",
+        "preterite": "zog aus",
+        "perfect": "ist ausgezogen"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "moving"
+      ]
+    },
+    {
+      "id": "wohnen-005",
+      "german": "der Umzugskarton",
+      "english": "moving box",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-tsooks-kar-tong",
+      "examples": [
+        {
+          "german": "Wir haben dreißig Umzugskartons gepackt.",
+          "english": "We packed thirty moving boxes."
+        }
+      ],
+      "gender": "der",
+      "plural": "Umzugskartons",
+      "tags": [
+        "wohnen",
+        "noun",
+        "moving"
+      ]
+    },
+    {
+      "id": "wohnen-006",
+      "german": "das Umzugsunternehmen",
+      "english": "moving company",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-tsooks-oon-ter-nay-men",
+      "examples": [
+        {
+          "german": "Ein Umzugsunternehmen trägt die schweren Möbel.",
+          "english": "A moving company carries the heavy furniture."
+        }
+      ],
+      "gender": "das",
+      "plural": "Umzugsunternehmen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "moving"
+      ]
+    },
+    {
+      "id": "wohnen-007",
+      "german": "packen",
+      "english": "to pack",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "PA-ken",
+      "examples": [
+        {
+          "german": "Ich packe meine Sachen in Kartons.",
+          "english": "I’m packing my things into boxes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "packt",
+        "preterite": "packte",
+        "perfect": "hat gepackt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "moving"
+      ]
+    },
+    {
+      "id": "wohnen-008",
+      "german": "auspacken",
+      "english": "to unpack",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-pa-ken",
+      "examples": [
+        {
+          "german": "Nach dem Umzug müssen wir alles auspacken.",
+          "english": "After the move we have to unpack everything."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "packt aus",
+        "preterite": "packte aus",
+        "perfect": "hat ausgepackt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "moving"
+      ]
+    },
+    {
+      "id": "wohnen-009",
+      "german": "die Kaution",
+      "english": "deposit",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "kow-TSYOHN",
+      "examples": [
+        {
+          "german": "Die Kaution beträgt drei Monatsmieten.",
+          "english": "The deposit is three months’ rent."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kautionen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-010",
+      "german": "der Mietvertrag",
+      "english": "rental contract, lease",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MEET-fer-trahk",
+      "examples": [
+        {
+          "german": "Bitte unterschreiben Sie den Mietvertrag.",
+          "english": "Please sign the rental contract."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mietverträge",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-011",
+      "german": "die Wohnungsübergabe",
+      "english": "flat handover",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VOH-noongs-ü-ber-gah-be",
+      "examples": [
+        {
+          "german": "Bei der Wohnungsübergabe lesen wir die Zählerstände ab.",
+          "english": "At the flat handover we read the meter values."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wohnungsübergaben",
+      "tags": [
+        "wohnen",
+        "noun",
+        "moving"
+      ]
+    },
+    {
+      "id": "wohnen-012",
+      "german": "das Übergabeprotokoll",
+      "english": "handover protocol",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ü-ber-GAH-be-pro-to-kol",
+      "examples": [
+        {
+          "german": "Im Übergabeprotokoll stehen alle Schäden.",
+          "english": "All damages are noted in the handover protocol."
+        }
+      ],
+      "gender": "das",
+      "plural": "Übergabeprotokolle",
+      "tags": [
+        "wohnen",
+        "noun",
+        "moving"
+      ]
+    },
+    {
+      "id": "wohnen-013",
+      "german": "die Ummeldung",
+      "english": "change-of-address registration",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-mel-doong",
+      "examples": [
+        {
+          "german": "Die Ummeldung machst du beim Bürgeramt.",
+          "english": "You do the change-of-address registration at the citizens’ office."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ummeldungen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "moving"
+      ]
+    },
+    {
+      "id": "wohnen-014",
+      "german": "sich ummelden",
+      "english": "to re-register (new address)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh OOM-mel-den",
+      "examples": [
+        {
+          "german": "Nach dem Umzug musst du dich ummelden.",
+          "english": "After moving you have to re-register your address."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "meldet sich um",
+        "preterite": "meldete sich um",
+        "perfect": "hat sich umgemeldet"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "reflexive",
+        "moving"
+      ]
+    },
+    {
+      "id": "wohnen-015",
+      "german": "die Meldebescheinigung",
+      "english": "registration certificate",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MEL-de-be-shai-ni-goong",
+      "examples": [
+        {
+          "german": "Der Vermieter braucht eine Meldebescheinigung.",
+          "english": "The landlord needs a registration certificate."
+        }
+      ],
+      "gender": "die",
+      "plural": "Meldebescheinigungen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "moving"
+      ]
+    },
+    {
+      "id": "wohnen-016",
+      "german": "renovieren",
+      "english": "to renovate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "re-no-VEE-ren",
+      "examples": [
+        {
+          "german": "Vor dem Einzug wollen wir die Wohnung renovieren.",
+          "english": "Before moving in we want to renovate the flat."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "renoviert",
+        "preterite": "renovierte",
+        "perfect": "hat renoviert"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "moving"
+      ]
+    },
+    {
+      "id": "wohnen-017",
+      "german": "streichen",
+      "english": "to paint (a wall)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHTRAI-khen",
+      "examples": [
+        {
+          "german": "Wir streichen die Wände weiß.",
+          "english": "We’re painting the walls white."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "streicht",
+        "preterite": "strich",
+        "perfect": "hat gestrichen"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "moving"
+      ]
+    },
+    {
+      "id": "wohnen-018",
+      "german": "die Miete",
+      "english": "rent",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MEE-te",
+      "examples": [
+        {
+          "german": "Die Miete zahle ich am Ersten des Monats.",
+          "english": "I pay the rent on the first of the month."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mieten",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-019",
+      "german": "die Kaltmiete",
+      "english": "base rent (excl. utilities)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KALT-mee-te",
+      "examples": [
+        {
+          "german": "Die Kaltmiete ist die Miete ohne Nebenkosten.",
+          "english": "The base rent is the rent without utilities."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kaltmieten",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-020",
+      "german": "die Warmmiete",
+      "english": "rent incl. utilities",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VARM-mee-te",
+      "examples": [
+        {
+          "german": "Die Warmmiete enthält schon die Heizkosten.",
+          "english": "The all-in rent already includes heating costs."
+        }
+      ],
+      "gender": "die",
+      "plural": "Warmmieten",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-021",
+      "german": "die Nebenkosten",
+      "english": "utility/service charges",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NAY-ben-kos-ten",
+      "examples": [
+        {
+          "german": "Zur Miete kommen noch die Nebenkosten dazu.",
+          "english": "On top of the rent there are also the utility charges."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-022",
+      "german": "die Nebenkostenabrechnung",
+      "english": "utility bill statement",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAY-ben-kos-ten-ap-rekh-noong",
+      "examples": [
+        {
+          "german": "Die Nebenkostenabrechnung kommt einmal im Jahr.",
+          "english": "The utility statement comes once a year."
+        }
+      ],
+      "gender": "die",
+      "plural": "Nebenkostenabrechnungen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-023",
+      "german": "der Vermieter",
+      "english": "landlord",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-MEE-ter",
+      "examples": [
+        {
+          "german": "Der Vermieter kümmert sich um die Reparatur.",
+          "english": "The landlord takes care of the repair."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vermieter",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-024",
+      "german": "der Mieter",
+      "english": "tenant",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MEE-ter",
+      "examples": [
+        {
+          "german": "Der Mieter muss die Wohnung sauber halten.",
+          "english": "The tenant has to keep the flat clean."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mieter",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-025",
+      "german": "die Hausverwaltung",
+      "english": "property management",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWS-fer-val-toong",
+      "examples": [
+        {
+          "german": "Bei Problemen rufe ich die Hausverwaltung an.",
+          "english": "If there are problems I call the property management."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hausverwaltungen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-026",
+      "german": "kündigen",
+      "english": "to give notice, to terminate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "KÜN-di-gen",
+      "examples": [
+        {
+          "german": "Ich möchte meine Wohnung zum 30. Juni kündigen.",
+          "english": "I’d like to give notice on my flat for 30 June."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kündigt",
+        "preterite": "kündigte",
+        "perfect": "hat gekündigt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-027",
+      "german": "die Kündigung",
+      "english": "notice, termination",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KÜN-di-goong",
+      "examples": [
+        {
+          "german": "Die Kündigung muss schriftlich erfolgen.",
+          "english": "The notice must be given in writing."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kündigungen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-028",
+      "german": "die Kündigungsfrist",
+      "english": "notice period",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KÜN-di-goongs-frist",
+      "examples": [
+        {
+          "german": "Die Kündigungsfrist beträgt drei Monate.",
+          "english": "The notice period is three months."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kündigungsfristen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-029",
+      "german": "die Mieterhöhung",
+      "english": "rent increase",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MEET-er-hö-oong",
+      "examples": [
+        {
+          "german": "Wir haben eine Mieterhöhung bekommen.",
+          "english": "We got a rent increase."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mieterhöhungen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-030",
+      "german": "der Eigenbedarf",
+      "english": "owner’s own use (eviction ground)",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AI-gen-be-darf",
+      "examples": [
+        {
+          "german": "Der Vermieter kündigt wegen Eigenbedarfs.",
+          "english": "The landlord is terminating the lease for his own use."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-031",
+      "german": "die Wohnungsbesichtigung",
+      "english": "flat viewing",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VOH-noongs-be-zikh-ti-goong",
+      "examples": [
+        {
+          "german": "Zur Wohnungsbesichtigung kommen viele Interessenten.",
+          "english": "Many interested people come to the flat viewing."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wohnungsbesichtigungen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-032",
+      "german": "die Hausratversicherung",
+      "english": "home contents insurance",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWS-raht-fer-zi-khe-roong",
+      "examples": [
+        {
+          "german": "Eine Hausratversicherung zahlt bei Einbruch oder Wasserschaden.",
+          "english": "Home contents insurance pays out for burglary or water damage."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hausratversicherungen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-033",
+      "german": "der Makler",
+      "english": "estate agent, broker",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MAHK-ler",
+      "examples": [
+        {
+          "german": "Der Makler zeigt uns die Wohnung.",
+          "english": "The estate agent shows us the flat."
+        }
+      ],
+      "gender": "der",
+      "plural": "Makler",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-034",
+      "german": "die Wohnungssuche",
+      "english": "flat hunting",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VOH-noongs-zoo-khe",
+      "examples": [
+        {
+          "german": "Die Wohnungssuche in der Stadt ist schwierig.",
+          "english": "Flat hunting in the city is difficult."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "tenancy"
+      ]
+    },
+    {
+      "id": "wohnen-035",
+      "german": "die Hausordnung",
+      "english": "house rules",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWS-ord-noong",
+      "examples": [
+        {
+          "german": "In der Hausordnung stehen die Regeln für alle Mieter.",
+          "english": "The house rules list the rules for all tenants."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hausordnungen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "hausordnung"
+      ]
+    },
+    {
+      "id": "wohnen-036",
+      "german": "die Ruhezeit",
+      "english": "quiet hours",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ROO-e-tsait",
+      "examples": [
+        {
+          "german": "Während der Ruhezeit darf man keinen Lärm machen.",
+          "english": "During quiet hours you must not make noise."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ruhezeiten",
+      "tags": [
+        "wohnen",
+        "noun",
+        "hausordnung"
+      ]
+    },
+    {
+      "id": "wohnen-037",
+      "german": "die Nachtruhe",
+      "english": "night-time quiet",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NAKHT-roo-e",
+      "examples": [
+        {
+          "german": "Die Nachtruhe beginnt um 22 Uhr.",
+          "english": "Night-time quiet starts at 10 p.m."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "hausordnung"
+      ]
+    },
+    {
+      "id": "wohnen-038",
+      "german": "die Mittagsruhe",
+      "english": "midday quiet",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MI-tahks-roo-e",
+      "examples": [
+        {
+          "german": "Zwischen 13 und 15 Uhr gilt die Mittagsruhe.",
+          "english": "Midday quiet applies between 1 and 3 p.m."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "hausordnung"
+      ]
+    },
+    {
+      "id": "wohnen-039",
+      "german": "der Lärm",
+      "english": "noise",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "lerm",
+      "examples": [
+        {
+          "german": "Bitte macht nach 22 Uhr keinen Lärm.",
+          "english": "Please don’t make any noise after 10 p.m."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "hausordnung"
+      ]
+    },
+    {
+      "id": "wohnen-040",
+      "german": "die Mülltrennung",
+      "english": "waste separation",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MÜL-tre-noong",
+      "examples": [
+        {
+          "german": "Mülltrennung ist in Deutschland sehr wichtig.",
+          "english": "Waste separation is very important in Germany."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "hausordnung"
+      ]
+    },
+    {
+      "id": "wohnen-041",
+      "german": "der Müll",
+      "english": "rubbish, trash",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "mül",
+      "examples": [
+        {
+          "german": "Wer bringt heute den Müll raus?",
+          "english": "Who’s taking the rubbish out today?"
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "hausordnung"
+      ]
+    },
+    {
+      "id": "wohnen-042",
+      "german": "die Mülltonne",
+      "english": "rubbish bin",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MÜL-to-ne",
+      "examples": [
+        {
+          "german": "Die Mülltonne wird jeden Dienstag geleert.",
+          "english": "The bin is emptied every Tuesday."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mülltonnen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "hausordnung"
+      ]
+    },
+    {
+      "id": "wohnen-043",
+      "german": "der Restmüll",
+      "english": "residual waste",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "REST-mül",
+      "examples": [
+        {
+          "german": "Windeln gehören in den Restmüll.",
+          "english": "Nappies go in the residual waste."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "hausordnung"
+      ]
+    },
+    {
+      "id": "wohnen-044",
+      "german": "der Biomüll",
+      "english": "organic waste",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BEE-o-mül",
+      "examples": [
+        {
+          "german": "Essensreste kommen in den Biomüll.",
+          "english": "Food scraps go in the organic waste."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "hausordnung"
+      ]
+    },
+    {
+      "id": "wohnen-045",
+      "german": "das Altpapier",
+      "english": "waste paper",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ALT-pa-peer",
+      "examples": [
+        {
+          "german": "Zeitungen und Kartons kommen ins Altpapier.",
+          "english": "Newspapers and cardboard go in the waste paper."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "hausordnung"
+      ]
+    },
+    {
+      "id": "wohnen-046",
+      "german": "der Gelbe Sack",
+      "english": "yellow recycling bag",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GEL-be zak",
+      "examples": [
+        {
+          "german": "Plastik und Verpackungen kommen in den Gelben Sack.",
+          "english": "Plastic and packaging go in the yellow bag."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gelbe Säcke",
+      "tags": [
+        "wohnen",
+        "noun",
+        "hausordnung"
+      ]
+    },
+    {
+      "id": "wohnen-047",
+      "german": "der Putzplan",
+      "english": "cleaning rota",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "POOTS-plahn",
+      "examples": [
+        {
+          "german": "Im Treppenhaus hängt ein Putzplan.",
+          "english": "There’s a cleaning rota in the stairwell."
+        }
+      ],
+      "gender": "der",
+      "plural": "Putzpläne",
+      "tags": [
+        "wohnen",
+        "noun",
+        "hausordnung"
+      ]
+    },
+    {
+      "id": "wohnen-048",
+      "german": "das Treppenhaus",
+      "english": "stairwell",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TRE-pen-hows",
+      "examples": [
+        {
+          "german": "Diese Woche putzen wir das Treppenhaus.",
+          "english": "This week we clean the stairwell."
+        }
+      ],
+      "gender": "das",
+      "plural": "Treppenhäuser",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-049",
+      "german": "der Winterdienst",
+      "english": "winter (snow-clearing) duty",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VIN-ter-deenst",
+      "examples": [
+        {
+          "german": "Der Winterdienst bedeutet, Schnee zu schippen.",
+          "english": "Winter duty means shovelling snow."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "hausordnung"
+      ]
+    },
+    {
+      "id": "wohnen-050",
+      "german": "lüften",
+      "english": "to air (a room)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "LÜF-ten",
+      "examples": [
+        {
+          "german": "Man soll täglich lüften, damit kein Schimmel entsteht.",
+          "english": "You should air the rooms daily so no mould forms."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lüftet",
+        "preterite": "lüftete",
+        "perfect": "hat gelüftet"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "hausordnung"
+      ]
+    },
+    {
+      "id": "wohnen-051",
+      "german": "das Gebäude",
+      "english": "building",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-BOY-de",
+      "examples": [
+        {
+          "german": "Das Gebäude hat fünf Stockwerke.",
+          "english": "The building has five floors."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gebäude",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-052",
+      "german": "das Mehrfamilienhaus",
+      "english": "apartment block",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MAYR-fa-mee-lyen-hows",
+      "examples": [
+        {
+          "german": "Wir wohnen in einem Mehrfamilienhaus mit acht Parteien.",
+          "english": "We live in an apartment block with eight units."
+        }
+      ],
+      "gender": "das",
+      "plural": "Mehrfamilienhäuser",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-053",
+      "german": "das Einfamilienhaus",
+      "english": "detached (single-family) house",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-fa-mee-lyen-hows",
+      "examples": [
+        {
+          "german": "Am Stadtrand stehen viele Einfamilienhäuser.",
+          "english": "There are many detached houses on the edge of town."
+        }
+      ],
+      "gender": "das",
+      "plural": "Einfamilienhäuser",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-054",
+      "german": "der Neubau",
+      "english": "new build",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NOY-bow",
+      "examples": [
+        {
+          "german": "Die Wohnung ist in einem Neubau von 2020.",
+          "english": "The flat is in a new build from 2020."
+        }
+      ],
+      "gender": "der",
+      "plural": "Neubauten",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-055",
+      "german": "der Altbau",
+      "english": "old (pre-war) building",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ALT-bow",
+      "examples": [
+        {
+          "german": "Altbauwohnungen haben oft hohe Decken.",
+          "english": "Old-building flats often have high ceilings."
+        }
+      ],
+      "gender": "der",
+      "plural": "Altbauten",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-056",
+      "german": "das Stockwerk",
+      "english": "floor, storey",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTOK-verk",
+      "examples": [
+        {
+          "german": "Wir wohnen im dritten Stockwerk.",
+          "english": "We live on the third floor."
+        }
+      ],
+      "gender": "das",
+      "plural": "Stockwerke",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-057",
+      "german": "die Etage",
+      "english": "floor, storey",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "e-TAH-zhe",
+      "examples": [
+        {
+          "german": "Der Aufzug hält auf jeder Etage.",
+          "english": "The lift stops on every floor."
+        }
+      ],
+      "gender": "die",
+      "plural": "Etagen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-058",
+      "german": "das Erdgeschoss",
+      "english": "ground floor",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AYRT-ge-shos",
+      "examples": [
+        {
+          "german": "Die Praxis ist im Erdgeschoss.",
+          "english": "The practice is on the ground floor."
+        }
+      ],
+      "gender": "das",
+      "plural": "Erdgeschosse",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-059",
+      "german": "das Obergeschoss",
+      "english": "upper floor",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OH-ber-ge-shos",
+      "examples": [
+        {
+          "german": "Die Schlafzimmer sind im Obergeschoss.",
+          "english": "The bedrooms are on the upper floor."
+        }
+      ],
+      "gender": "das",
+      "plural": "Obergeschosse",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-060",
+      "german": "das Dachgeschoss",
+      "english": "attic/top floor",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "DAKH-ge-shos",
+      "examples": [
+        {
+          "german": "Im Dachgeschoss ist es im Sommer sehr warm.",
+          "english": "It gets very warm in the attic flat in summer."
+        }
+      ],
+      "gender": "das",
+      "plural": "Dachgeschosse",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-061",
+      "german": "der Keller",
+      "english": "cellar, basement",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KE-ler",
+      "examples": [
+        {
+          "german": "Die Fahrräder stehen im Keller.",
+          "english": "The bikes are in the cellar."
+        }
+      ],
+      "gender": "der",
+      "plural": "Keller",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-062",
+      "german": "der Dachboden",
+      "english": "loft, attic",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "DAKH-boh-den",
+      "examples": [
+        {
+          "german": "Alte Möbel lagern wir auf dem Dachboden.",
+          "english": "We store old furniture in the loft."
+        }
+      ],
+      "gender": "der",
+      "plural": "Dachböden",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-063",
+      "german": "der Aufzug",
+      "english": "lift, elevator",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWF-tsook",
+      "examples": [
+        {
+          "german": "Der Aufzug ist leider kaputt.",
+          "english": "Unfortunately the lift is broken."
+        }
+      ],
+      "gender": "der",
+      "plural": "Aufzüge",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-064",
+      "german": "der Fahrstuhl",
+      "english": "lift, elevator",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAHR-shtool",
+      "examples": [
+        {
+          "german": "Nehmen wir den Fahrstuhl oder die Treppe?",
+          "english": "Shall we take the lift or the stairs?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Fahrstühle",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-065",
+      "german": "der Balkon",
+      "english": "balcony",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "bal-KOHN",
+      "examples": [
+        {
+          "german": "Auf dem Balkon haben wir Blumen.",
+          "english": "We have flowers on the balcony."
+        }
+      ],
+      "gender": "der",
+      "plural": "Balkone",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-066",
+      "german": "die Terrasse",
+      "english": "terrace, patio",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "te-RA-se",
+      "examples": [
+        {
+          "german": "Im Sommer frühstücken wir auf der Terrasse.",
+          "english": "In summer we have breakfast on the terrace."
+        }
+      ],
+      "gender": "die",
+      "plural": "Terrassen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-067",
+      "german": "der Hof",
+      "english": "courtyard, yard",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "hohf",
+      "examples": [
+        {
+          "german": "Die Kinder spielen im Hof.",
+          "english": "The children play in the courtyard."
+        }
+      ],
+      "gender": "der",
+      "plural": "Höfe",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-068",
+      "german": "die Garage",
+      "english": "garage",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ga-RAH-zhe",
+      "examples": [
+        {
+          "german": "Das Auto steht in der Garage.",
+          "english": "The car is in the garage."
+        }
+      ],
+      "gender": "die",
+      "plural": "Garagen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-069",
+      "german": "der Stellplatz",
+      "english": "parking space",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTEL-plats",
+      "examples": [
+        {
+          "german": "Zur Wohnung gehört ein Stellplatz.",
+          "english": "A parking space comes with the flat."
+        }
+      ],
+      "gender": "der",
+      "plural": "Stellplätze",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-070",
+      "german": "der Briefkasten",
+      "english": "letterbox, mailbox",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BREEF-kas-ten",
+      "examples": [
+        {
+          "german": "Die Post liegt im Briefkasten.",
+          "english": "The mail is in the letterbox."
+        }
+      ],
+      "gender": "der",
+      "plural": "Briefkästen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-071",
+      "german": "die Klingel",
+      "english": "doorbell",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLING-el",
+      "examples": [
+        {
+          "german": "Die Klingel funktioniert nicht.",
+          "english": "The doorbell isn’t working."
+        }
+      ],
+      "gender": "die",
+      "plural": "Klingeln",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-072",
+      "german": "die Gegensprechanlage",
+      "english": "intercom",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "GAY-gen-shprekh-an-lah-ge",
+      "examples": [
+        {
+          "german": "Über die Gegensprechanlage frage ich, wer da ist.",
+          "english": "I ask who’s there over the intercom."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gegensprechanlagen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-073",
+      "german": "der Hausmeister",
+      "english": "caretaker, janitor",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWS-mais-ter",
+      "examples": [
+        {
+          "german": "Der Hausmeister repariert die Heizung.",
+          "english": "The caretaker fixes the heating."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hausmeister",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-074",
+      "german": "die Treppe",
+      "english": "stairs",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TRE-pe",
+      "examples": [
+        {
+          "german": "Wir nehmen die Treppe in den zweiten Stock.",
+          "english": "We take the stairs to the second floor."
+        }
+      ],
+      "gender": "die",
+      "plural": "Treppen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "building"
+      ]
+    },
+    {
+      "id": "wohnen-075",
+      "german": "die Wohngemeinschaft",
+      "english": "shared flat, flatshare",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VOHN-ge-main-shaft",
+      "examples": [
+        {
+          "german": "In einer Wohngemeinschaft teilt man sich Küche und Bad.",
+          "english": "In a flatshare you share the kitchen and bathroom."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wohngemeinschaften",
+      "tags": [
+        "wohnen",
+        "noun",
+        "wg"
+      ]
+    },
+    {
+      "id": "wohnen-076",
+      "german": "die WG",
+      "english": "flatshare (WG)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "vay-GAY",
+      "examples": [
+        {
+          "german": "Ich suche ein Zimmer in einer WG.",
+          "english": "I’m looking for a room in a flatshare."
+        }
+      ],
+      "gender": "die",
+      "plural": "WGs",
+      "tags": [
+        "wohnen",
+        "noun",
+        "wg"
+      ]
+    },
+    {
+      "id": "wohnen-077",
+      "german": "der Mitbewohner",
+      "english": "flatmate, housemate",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MIT-be-voh-ner",
+      "examples": [
+        {
+          "german": "Meine Mitbewohner sind sehr nett.",
+          "english": "My flatmates are very nice."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mitbewohner",
+      "tags": [
+        "wohnen",
+        "noun",
+        "wg"
+      ]
+    },
+    {
+      "id": "wohnen-078",
+      "german": "das WG-Zimmer",
+      "english": "room in a flatshare",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "vay-GAY-tsi-mer",
+      "examples": [
+        {
+          "german": "Das WG-Zimmer kostet 400 Euro warm.",
+          "english": "The flatshare room costs 400 euros all-in."
+        }
+      ],
+      "gender": "das",
+      "plural": "WG-Zimmer",
+      "tags": [
+        "wohnen",
+        "noun",
+        "wg"
+      ]
+    },
+    {
+      "id": "wohnen-079",
+      "german": "die Zwischenmiete",
+      "english": "short-term sublet",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSVI-shen-mee-te",
+      "examples": [
+        {
+          "german": "Für drei Monate suche ich eine Zwischenmiete.",
+          "english": "I’m looking for a short-term sublet for three months."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zwischenmieten",
+      "tags": [
+        "wohnen",
+        "noun",
+        "wg"
+      ]
+    },
+    {
+      "id": "wohnen-080",
+      "german": "der Untermieter",
+      "english": "subtenant",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "OON-ter-mee-ter",
+      "examples": [
+        {
+          "german": "Als Untermieter zahle ich an den Hauptmieter.",
+          "english": "As a subtenant I pay the main tenant."
+        }
+      ],
+      "gender": "der",
+      "plural": "Untermieter",
+      "tags": [
+        "wohnen",
+        "noun",
+        "wg"
+      ]
+    },
+    {
+      "id": "wohnen-081",
+      "german": "untervermieten",
+      "english": "to sublet",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "OON-ter-fer-mee-ten",
+      "examples": [
+        {
+          "german": "Darf ich mein Zimmer im Sommer untervermieten?",
+          "english": "May I sublet my room in the summer?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vermietet unter",
+        "preterite": "vermietete unter",
+        "perfect": "hat untervermietet"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "wg"
+      ]
+    },
+    {
+      "id": "wohnen-082",
+      "german": "das Zusammenleben",
+      "english": "living together",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "tsoo-ZA-men-lay-ben",
+      "examples": [
+        {
+          "german": "Das Zusammenleben in der WG klappt gut.",
+          "english": "Living together in the flatshare works well."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "wg"
+      ]
+    },
+    {
+      "id": "wohnen-083",
+      "german": "die Wohnung",
+      "english": "flat, apartment",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "VOH-noong",
+      "examples": [
+        {
+          "german": "Wir suchen eine Wohnung mit drei Zimmern.",
+          "english": "We’re looking for a flat with three rooms."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wohnungen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "rooms"
+      ]
+    },
+    {
+      "id": "wohnen-084",
+      "german": "das Haus",
+      "english": "house",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "hows",
+      "examples": [
+        {
+          "german": "Sie wohnen in einem großen Haus.",
+          "english": "They live in a big house."
+        }
+      ],
+      "gender": "das",
+      "plural": "Häuser",
+      "tags": [
+        "wohnen",
+        "noun",
+        "rooms"
+      ]
+    },
+    {
+      "id": "wohnen-085",
+      "german": "das Zimmer",
+      "english": "room",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSI-mer",
+      "examples": [
+        {
+          "german": "Mein Zimmer ist sehr hell.",
+          "english": "My room is very bright."
+        }
+      ],
+      "gender": "das",
+      "plural": "Zimmer",
+      "tags": [
+        "wohnen",
+        "noun",
+        "rooms"
+      ]
+    },
+    {
+      "id": "wohnen-086",
+      "german": "das Wohnzimmer",
+      "english": "living room",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "VOHN-tsi-mer",
+      "examples": [
+        {
+          "german": "Im Wohnzimmer steht ein großes Sofa.",
+          "english": "There’s a big sofa in the living room."
+        }
+      ],
+      "gender": "das",
+      "plural": "Wohnzimmer",
+      "tags": [
+        "wohnen",
+        "noun",
+        "rooms"
+      ]
+    },
+    {
+      "id": "wohnen-087",
+      "german": "das Schlafzimmer",
+      "english": "bedroom",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHLAHF-tsi-mer",
+      "examples": [
+        {
+          "german": "Das Schlafzimmer ist ruhig.",
+          "english": "The bedroom is quiet."
+        }
+      ],
+      "gender": "das",
+      "plural": "Schlafzimmer",
+      "tags": [
+        "wohnen",
+        "noun",
+        "rooms"
+      ]
+    },
+    {
+      "id": "wohnen-088",
+      "german": "die Küche",
+      "english": "kitchen",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "KÜ-khe",
+      "examples": [
+        {
+          "german": "In der Küche kochen wir zusammen.",
+          "english": "We cook together in the kitchen."
+        }
+      ],
+      "gender": "die",
+      "plural": "Küchen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "rooms"
+      ]
+    },
+    {
+      "id": "wohnen-089",
+      "german": "das Badezimmer",
+      "english": "bathroom",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "BAH-de-tsi-mer",
+      "examples": [
+        {
+          "german": "Das Badezimmer hat eine Dusche.",
+          "english": "The bathroom has a shower."
+        }
+      ],
+      "gender": "das",
+      "plural": "Badezimmer",
+      "tags": [
+        "wohnen",
+        "noun",
+        "rooms"
+      ]
+    },
+    {
+      "id": "wohnen-090",
+      "german": "das Bad",
+      "english": "bathroom",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "baht",
+      "examples": [
+        {
+          "german": "Das Bad ist gerade besetzt.",
+          "english": "The bathroom is occupied right now."
+        }
+      ],
+      "gender": "das",
+      "plural": "Bäder",
+      "tags": [
+        "wohnen",
+        "noun",
+        "rooms"
+      ]
+    },
+    {
+      "id": "wohnen-091",
+      "german": "die Toilette",
+      "english": "toilet",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "toy-LE-te",
+      "examples": [
+        {
+          "german": "Wo ist die Toilette, bitte?",
+          "english": "Where’s the toilet, please?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Toiletten",
+      "tags": [
+        "wohnen",
+        "noun",
+        "rooms"
+      ]
+    },
+    {
+      "id": "wohnen-092",
+      "german": "der Flur",
+      "english": "hallway, corridor",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "floor",
+      "examples": [
+        {
+          "german": "Im Flur hängen die Jacken.",
+          "english": "The jackets hang in the hallway."
+        }
+      ],
+      "gender": "der",
+      "plural": "Flure",
+      "tags": [
+        "wohnen",
+        "noun",
+        "rooms"
+      ]
+    },
+    {
+      "id": "wohnen-093",
+      "german": "der Abstellraum",
+      "english": "storage room",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-shtel-rowm",
+      "examples": [
+        {
+          "german": "Im Abstellraum steht der Staubsauger.",
+          "english": "The vacuum cleaner is in the storage room."
+        }
+      ],
+      "gender": "der",
+      "plural": "Abstellräume",
+      "tags": [
+        "wohnen",
+        "noun",
+        "rooms"
+      ]
+    },
+    {
+      "id": "wohnen-094",
+      "german": "das Arbeitszimmer",
+      "english": "study, home office",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-baits-tsi-mer",
+      "examples": [
+        {
+          "german": "Ich arbeite im Homeoffice in meinem Arbeitszimmer.",
+          "english": "I work from home in my study."
+        }
+      ],
+      "gender": "das",
+      "plural": "Arbeitszimmer",
+      "tags": [
+        "wohnen",
+        "noun",
+        "rooms"
+      ]
+    },
+    {
+      "id": "wohnen-095",
+      "german": "das Kinderzimmer",
+      "english": "children’s room",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KIN-der-tsi-mer",
+      "examples": [
+        {
+          "german": "Das Kinderzimmer ist bunt gestrichen.",
+          "english": "The children’s room is painted in bright colours."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kinderzimmer",
+      "tags": [
+        "wohnen",
+        "noun",
+        "rooms"
+      ]
+    },
+    {
+      "id": "wohnen-096",
+      "german": "die Möbel",
+      "english": "furniture",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MÖ-bel",
+      "examples": [
+        {
+          "german": "Wir kaufen neue Möbel für die Wohnung.",
+          "english": "We’re buying new furniture for the flat."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-097",
+      "german": "das Sofa",
+      "english": "sofa, couch",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZOH-fa",
+      "examples": [
+        {
+          "german": "Auf dem Sofa kann man gut liegen.",
+          "english": "You can lie comfortably on the sofa."
+        }
+      ],
+      "gender": "das",
+      "plural": "Sofas",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-098",
+      "german": "der Sessel",
+      "english": "armchair",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZE-sel",
+      "examples": [
+        {
+          "german": "Der Sessel steht neben dem Fenster.",
+          "english": "The armchair is next to the window."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sessel",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-099",
+      "german": "der Tisch",
+      "english": "table",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "tish",
+      "examples": [
+        {
+          "german": "Der Tisch ist aus Holz.",
+          "english": "The table is made of wood."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tische",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-100",
+      "german": "der Stuhl",
+      "english": "chair",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "shtool",
+      "examples": [
+        {
+          "german": "Am Tisch stehen vier Stühle.",
+          "english": "There are four chairs at the table."
+        }
+      ],
+      "gender": "der",
+      "plural": "Stühle",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-101",
+      "german": "das Bett",
+      "english": "bed",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "bet",
+      "examples": [
+        {
+          "german": "Das Bett ist sehr bequem.",
+          "english": "The bed is very comfortable."
+        }
+      ],
+      "gender": "das",
+      "plural": "Betten",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-102",
+      "german": "der Schrank",
+      "english": "cupboard, cabinet",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "shrank",
+      "examples": [
+        {
+          "german": "Im Schrank ist genug Platz für die Kleidung.",
+          "english": "There’s enough space in the cupboard for the clothes."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schränke",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-103",
+      "german": "der Kleiderschrank",
+      "english": "wardrobe",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLAI-der-shrank",
+      "examples": [
+        {
+          "german": "Der Kleiderschrank ist schon voll.",
+          "english": "The wardrobe is already full."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kleiderschränke",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-104",
+      "german": "das Regal",
+      "english": "shelf, shelving",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-GAHL",
+      "examples": [
+        {
+          "german": "Im Regal stehen viele Bücher.",
+          "english": "There are many books on the shelf."
+        }
+      ],
+      "gender": "das",
+      "plural": "Regale",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-105",
+      "german": "die Kommode",
+      "english": "chest of drawers",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ko-MOH-de",
+      "examples": [
+        {
+          "german": "In der Kommode liegen die Socken.",
+          "english": "The socks are in the chest of drawers."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kommoden",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-106",
+      "german": "der Kühlschrank",
+      "english": "fridge",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KÜL-shrank",
+      "examples": [
+        {
+          "german": "Der Kühlschrank ist leer, wir müssen einkaufen.",
+          "english": "The fridge is empty, we need to go shopping."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kühlschränke",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-107",
+      "german": "die Waschmaschine",
+      "english": "washing machine",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VASH-ma-shee-ne",
+      "examples": [
+        {
+          "german": "Die Waschmaschine ist im Keller.",
+          "english": "The washing machine is in the cellar."
+        }
+      ],
+      "gender": "die",
+      "plural": "Waschmaschinen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-108",
+      "german": "der Herd",
+      "english": "stove, cooker",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "hert",
+      "examples": [
+        {
+          "german": "Auf dem Herd koche ich das Essen.",
+          "english": "I cook the food on the stove."
+        }
+      ],
+      "gender": "der",
+      "plural": "Herde",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-109",
+      "german": "der Backofen",
+      "english": "oven",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BAK-oh-fen",
+      "examples": [
+        {
+          "german": "Der Kuchen ist im Backofen.",
+          "english": "The cake is in the oven."
+        }
+      ],
+      "gender": "der",
+      "plural": "Backöfen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-110",
+      "german": "die Spülmaschine",
+      "english": "dishwasher",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPÜL-ma-shee-ne",
+      "examples": [
+        {
+          "german": "Stell das Geschirr in die Spülmaschine.",
+          "english": "Put the dishes in the dishwasher."
+        }
+      ],
+      "gender": "die",
+      "plural": "Spülmaschinen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-111",
+      "german": "die Mikrowelle",
+      "english": "microwave",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MEE-kro-ve-le",
+      "examples": [
+        {
+          "german": "Ich wärme die Suppe in der Mikrowelle.",
+          "english": "I heat the soup in the microwave."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mikrowellen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-112",
+      "german": "der Staubsauger",
+      "english": "vacuum cleaner",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTOWP-zow-ger",
+      "examples": [
+        {
+          "german": "Der Staubsauger macht viel Lärm.",
+          "english": "The vacuum cleaner makes a lot of noise."
+        }
+      ],
+      "gender": "der",
+      "plural": "Staubsauger",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-113",
+      "german": "die Heizung",
+      "english": "heating",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAI-tsoong",
+      "examples": [
+        {
+          "german": "Die Heizung ist im Winter sehr wichtig.",
+          "english": "The heating is very important in winter."
+        }
+      ],
+      "gender": "die",
+      "plural": "Heizungen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-114",
+      "german": "die Lampe",
+      "english": "lamp, light",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "LAM-pe",
+      "examples": [
+        {
+          "german": "Über dem Tisch hängt eine Lampe.",
+          "english": "A lamp hangs above the table."
+        }
+      ],
+      "gender": "die",
+      "plural": "Lampen",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-115",
+      "german": "der Teppich",
+      "english": "carpet, rug",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TE-pikh",
+      "examples": [
+        {
+          "german": "Im Wohnzimmer liegt ein großer Teppich.",
+          "english": "There’s a big rug in the living room."
+        }
+      ],
+      "gender": "der",
+      "plural": "Teppiche",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-116",
+      "german": "der Vorhang",
+      "english": "curtain",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-hang",
+      "examples": [
+        {
+          "german": "Die Vorhänge halten das Licht ab.",
+          "english": "The curtains keep the light out."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vorhänge",
+      "tags": [
+        "wohnen",
+        "noun",
+        "furniture"
+      ]
+    },
+    {
+      "id": "wohnen-117",
+      "german": "der Strom",
+      "english": "electricity",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shtrohm",
+      "examples": [
+        {
+          "german": "Der Strom ist diesen Monat teurer geworden.",
+          "english": "Electricity has become more expensive this month."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "utilities"
+      ]
+    },
+    {
+      "id": "wohnen-118",
+      "german": "das Gas",
+      "english": "gas",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "gahs",
+      "examples": [
+        {
+          "german": "Wir heizen mit Gas.",
+          "english": "We heat with gas."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "utilities"
+      ]
+    },
+    {
+      "id": "wohnen-119",
+      "german": "die Heizkosten",
+      "english": "heating costs",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HAITS-kos-ten",
+      "examples": [
+        {
+          "german": "Die Heizkosten sind stark gestiegen.",
+          "english": "Heating costs have risen sharply."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "wohnen",
+        "noun",
+        "utilities"
+      ]
+    },
+    {
+      "id": "wohnen-120",
+      "german": "der Stromzähler",
+      "english": "electricity meter",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTROHM-tsay-ler",
+      "examples": [
+        {
+          "german": "Beim Einzug lesen wir den Stromzähler ab.",
+          "english": "When moving in we read the electricity meter."
+        }
+      ],
+      "gender": "der",
+      "plural": "Stromzähler",
+      "tags": [
+        "wohnen",
+        "noun",
+        "utilities"
+      ]
+    },
+    {
+      "id": "wohnen-121",
+      "german": "der Stromanbieter",
+      "english": "electricity provider",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTROHM-an-bee-ter",
+      "examples": [
+        {
+          "german": "Ich habe den Stromanbieter gewechselt.",
+          "english": "I switched electricity provider."
+        }
+      ],
+      "gender": "der",
+      "plural": "Stromanbieter",
+      "tags": [
+        "wohnen",
+        "noun",
+        "utilities"
+      ]
+    },
+    {
+      "id": "wohnen-122",
+      "german": "der Rundfunkbeitrag",
+      "english": "broadcasting fee",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ROONT-foonk-bai-trahk",
+      "examples": [
+        {
+          "german": "Den Rundfunkbeitrag zahlt jeder Haushalt.",
+          "english": "Every household pays the broadcasting fee."
+        }
+      ],
+      "gender": "der",
+      "plural": "Rundfunkbeiträge",
+      "tags": [
+        "wohnen",
+        "noun",
+        "utilities"
+      ]
+    },
+    {
+      "id": "wohnen-123",
+      "german": "der Internetanschluss",
+      "english": "internet connection",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "IN-ter-net-an-shloos",
+      "examples": [
+        {
+          "german": "Der Internetanschluss ist schon gelegt.",
+          "english": "The internet connection is already installed."
+        }
+      ],
+      "gender": "der",
+      "plural": "Internetanschlüsse",
+      "tags": [
+        "wohnen",
+        "noun",
+        "utilities"
+      ]
+    },
+    {
+      "id": "wohnen-124",
+      "german": "wohnen",
+      "english": "to live, to reside",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "VOH-nen",
+      "examples": [
+        {
+          "german": "Ich wohne seit zwei Jahren in Berlin.",
+          "english": "I’ve lived in Berlin for two years."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wohnt",
+        "preterite": "wohnte",
+        "perfect": "hat gewohnt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "verbs"
+      ]
+    },
+    {
+      "id": "wohnen-125",
+      "german": "mieten",
+      "english": "to rent (as tenant)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "MEE-ten",
+      "examples": [
+        {
+          "german": "Wir möchten diese Wohnung mieten.",
+          "english": "We’d like to rent this flat."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "mietet",
+        "preterite": "mietete",
+        "perfect": "hat gemietet"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "verbs"
+      ]
+    },
+    {
+      "id": "wohnen-126",
+      "german": "vermieten",
+      "english": "to rent out, to let",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-MEE-ten",
+      "examples": [
+        {
+          "german": "Er vermietet zwei Wohnungen.",
+          "english": "He rents out two flats."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vermietet",
+        "preterite": "vermietete",
+        "perfect": "hat vermietet"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "verbs"
+      ]
+    },
+    {
+      "id": "wohnen-127",
+      "german": "einrichten",
+      "english": "to furnish, to set up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-rikh-ten",
+      "examples": [
+        {
+          "german": "Wir richten die neue Wohnung gemütlich ein.",
+          "english": "We’re furnishing the new flat cosily."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "richtet ein",
+        "preterite": "richtete ein",
+        "perfect": "hat eingerichtet"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "verbs"
+      ]
+    },
+    {
+      "id": "wohnen-128",
+      "german": "aufräumen",
+      "english": "to tidy up",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-roy-men",
+      "examples": [
+        {
+          "german": "Räum bitte dein Zimmer auf.",
+          "english": "Please tidy up your room."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "räumt auf",
+        "preterite": "räumte auf",
+        "perfect": "hat aufgeräumt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "verbs"
+      ]
+    },
+    {
+      "id": "wohnen-129",
+      "german": "putzen",
+      "english": "to clean",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "POO-tsen",
+      "examples": [
+        {
+          "german": "Am Samstag putze ich die ganze Wohnung.",
+          "english": "On Saturday I clean the whole flat."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "putzt",
+        "preterite": "putzte",
+        "perfect": "hat geputzt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "verbs"
+      ]
+    },
+    {
+      "id": "wohnen-130",
+      "german": "teilen",
+      "english": "to share",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "TAI-len",
+      "examples": [
+        {
+          "german": "In der WG teilen wir uns die Küche.",
+          "english": "In the flatshare we share the kitchen."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "teilt",
+        "preterite": "teilte",
+        "perfect": "hat geteilt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "verbs"
+      ]
+    },
+    {
+      "id": "wohnen-131",
+      "german": "reparieren",
+      "english": "to repair, to fix",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "re-pa-REE-ren",
+      "examples": [
+        {
+          "german": "Der Hausmeister repariert das Fenster.",
+          "english": "The caretaker repairs the window."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "repariert",
+        "preterite": "reparierte",
+        "perfect": "hat repariert"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "verbs"
+      ]
+    },
+    {
+      "id": "wohnen-132",
+      "german": "heizen",
+      "english": "to heat",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "HAI-tsen",
+      "examples": [
+        {
+          "german": "Im Winter heizen wir mit Gas.",
+          "english": "In winter we heat with gas."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "heizt",
+        "preterite": "heizte",
+        "perfect": "hat geheizt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "verbs"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Cards carry their own CEFR level (A1–B2); pick “Any level” to study the whole theme, or a specific level to focus.",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front; separable verbs (einziehen, ausziehen, aufräumen…) split in a main clause.",
+    "German waste separation: Restmüll, Biomüll, Altpapier and the Gelber Sack each have their own bin/bag."
+  ]
+}

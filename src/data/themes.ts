@@ -48,6 +48,7 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   { id: 'doctor', label: 'Doctor Appointment', description: 'Symptoms, appointments, treatment, and recovery.', category: 'life' },
   { id: 'hospital', label: 'Hospital', description: 'Medical vocabulary for appointments, symptoms, and emergencies.', category: 'life' },
   { id: 'housing', label: 'Housing / Apartment', description: 'Renting, repairs, neighbors, and moving in or out.', category: 'life' },
+  { id: 'wie-wir-wohnen', label: 'Wie wir wohnen', description: 'How we live: moving, tenancy, Hausordnung, the building, WG life, rooms, furniture & utilities (A1–B2).', category: 'life', curated: true },
   { id: 'travel', label: 'Travel & Train Station', description: 'Routes, platforms, tickets, and travel problems.', category: 'life' },
   { id: 'university', label: 'University', description: 'Campus communication, enrollment, classes, and office hours.', category: 'life' },
   { id: 'emotions-psychology', label: 'Emotions & Psychology', description: 'Moods, feelings, mental states, and mental health (B2).', category: 'life', curated: true },

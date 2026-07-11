@@ -13,6 +13,8 @@ interface RawCard {
   id: string;
   german: string;
   english: string;
+  /** Optional per-card CEFR level; falls back to the deck's level when absent. */
+  level?: string;
   phonetics?: string;
   partOfSpeech?: string;
   gender?: string;
@@ -168,9 +170,12 @@ function buildIndex(): DeckIndex {
   // the dropdown), level = the deck's declared CEFR level. See the respective
   // ./topicwise/index.ts and ./letterwise/index.ts manifests.
   for (const deck of [...TOPICWISE_DECKS, ...LETTERWISE_DECKS]) {
-    const level = deck.level.toUpperCase() as StaticFlashcard['level'];
+    const deckLevel = deck.level.toUpperCase() as StaticFlashcard['level'];
     const theme = deck.theme || deck.topicTitle;
     for (const raw of deck.flashcards) {
+      // A card may declare its own level (a mixed-level theme); otherwise it
+      // inherits the deck's level. Keeps single-level decks working unchanged.
+      const level = (raw.level ? raw.level.toUpperCase() : deckLevel) as StaticFlashcard['level'];
       add(toStaticFlashcard(raw, level, theme));
     }
   }
