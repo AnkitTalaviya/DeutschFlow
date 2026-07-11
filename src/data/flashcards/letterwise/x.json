@@ -1,0 +1,115 @@
+{
+  "topicId": "german-words-x",
+  "topicTitle": "German Words: X",
+  "theme": "German Words: X",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Everyday German words starting with X — a short set, since almost no native German words begin with X (mostly loanwords). With pronunciation, plurals and translated examples.",
+  "flashcards": [
+    {
+      "id": "de-x-001",
+      "german": "Xylofon",
+      "english": "xylophone",
+      "phonetics": "KSÜ-lo-fohn",
+      "examples": [
+        {
+          "german": "Mein Sohn spielt Xylofon im Musikunterricht.",
+          "english": "My son plays the xylophone in music lessons."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Xylofone",
+      "tags": [
+        "common",
+        "letter-x",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-x-002",
+      "german": "X-Beine",
+      "english": "knock-knees",
+      "phonetics": "IKS-bai-ne",
+      "examples": [
+        {
+          "german": "Das Kind hat leichte X-Beine.",
+          "english": "The child has slightly knocked knees."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-x",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-x-003",
+      "german": "X-Achse",
+      "english": "x-axis",
+      "phonetics": "IKS-a-kse",
+      "examples": [
+        {
+          "german": "Auf der X-Achse steht die Zeit.",
+          "english": "Time is shown on the x-axis."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "X-Achsen",
+      "tags": [
+        "common",
+        "letter-x",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-x-004",
+      "german": "x-mal",
+      "english": "umpteen times, countless times",
+      "phonetics": "IKS-mahl",
+      "examples": [
+        {
+          "german": "Ich habe dir das schon x-mal erklärt.",
+          "english": "I’ve explained that to you umpteen times."
+        }
+      ],
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-x",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-x-005",
+      "german": "x-beliebig",
+      "english": "any (old), arbitrary",
+      "phonetics": "IKS-be-lee-bikh",
+      "examples": [
+        {
+          "german": "Nimm ein x-beliebiges Beispiel.",
+          "english": "Take any example you like."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-x",
+        "adjective"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "X is a very rare initial letter in German; these are the common loanwords and terms a learner will actually meet.",
+    "Not part of the official DTZ Wortliste (which has no X-words) — all cards are tagged 'common'."
+  ]
+}

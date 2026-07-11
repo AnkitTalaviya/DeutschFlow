@@ -1,0 +1,1793 @@
+{
+  "topicId": "german-words-z",
+  "topicTitle": "German Words: Z",
+  "theme": "German Words: Z",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with Z — the DTZ word list plus common everyday Z-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences. Z is the final letter of the alphabet.",
+  "flashcards": [
+    {
+      "id": "de-z-001",
+      "german": "Zahl",
+      "english": "number, figure",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Zahlen",
+      "phonetics": "tsahl",
+      "examples": [
+        {
+          "german": "Können Sie die Zahl bitte wiederholen?",
+          "english": "Can you repeat the number, please?"
+        },
+        {
+          "german": "Die Zahl der Internetnutzer wird immer größer.",
+          "english": "The number of internet users is getting bigger and bigger."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-002",
+      "german": "zahlen",
+      "english": "to pay",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zahlt",
+        "preterite": "zahlte",
+        "perfect": "hat gezahlt"
+      },
+      "phonetics": "TSAH-len",
+      "examples": [
+        {
+          "german": "Herr Ober, zahlen bitte!",
+          "english": "Waiter, the bill please!"
+        },
+        {
+          "german": "Ich hatte keinen Fahrschein und musste 60 Euro Strafe zahlen.",
+          "english": "I didn’t have a ticket and had to pay a 60-euro fine."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-z-003",
+      "german": "Zahlung",
+      "english": "payment",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Zahlungen",
+      "phonetics": "TSAH-loong",
+      "examples": [
+        {
+          "german": "Bitte geben Sie bei der Zahlung die Rechnungsnummer an.",
+          "english": "Please quote the invoice number with your payment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-004",
+      "german": "zählen",
+      "english": "to count",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zählt",
+        "preterite": "zählte",
+        "perfect": "hat gezählt"
+      },
+      "phonetics": "TSAY-len",
+      "examples": [
+        {
+          "german": "Bitte zählen Sie das Wechselgeld sofort nach.",
+          "english": "Please count the change immediately."
+        },
+        {
+          "german": "Ich habe das Geld noch nicht gezählt.",
+          "english": "My son can already count to 100."
+        },
+        {
+          "german": "Mein Sohn kann schon bis 100 zählen.",
+          "english": "I’m counting on you!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-z-005",
+      "german": "Zahn",
+      "english": "tooth",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zähne",
+      "phonetics": "tsahn",
+      "examples": [
+        {
+          "german": "Der Zahn tut mir schon lange weh.",
+          "english": "My tooth has been hurting for a long time."
+        },
+        {
+          "german": "Ich muss den Zahn leider ziehen.",
+          "english": "Unfortunately I have to have the tooth pulled."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-006",
+      "german": "Zahncreme",
+      "english": "toothpaste",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Zahncremes",
+      "phonetics": "TSAHN-kraym",
+      "examples": [
+        {
+          "german": "Die neue Zahncreme riecht sehr gut.",
+          "english": "The new toothpaste smells very nice."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-007",
+      "german": "Zahnpasta",
+      "english": "toothpaste",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Zahnpasten",
+      "phonetics": "TSAHN-pas-ta",
+      "examples": [
+        {
+          "german": "Welche Zahnpasta benutzt du?",
+          "english": "Which toothpaste do you use?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-008",
+      "german": "Zeichen",
+      "english": "sign, signal",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Zeichen",
+      "phonetics": "TSAI-khen",
+      "examples": [
+        {
+          "german": "Bitte fangen Sie erst an, wenn ich Ihnen ein Zeichen gebe.",
+          "english": "Please only start when I give you a sign."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-009",
+      "german": "zeichnen",
+      "english": "to draw",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zeichnet",
+        "preterite": "zeichnete",
+        "perfect": "hat gezeichnet"
+      },
+      "phonetics": "TSAIKH-nen",
+      "examples": [
+        {
+          "german": "Meine Tochter kann sehr gut zeichnen.",
+          "english": "My daughter can draw very well."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-z-010",
+      "german": "zeigen",
+      "english": "to show",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zeigt",
+        "preterite": "zeigte",
+        "perfect": "hat gezeigt"
+      },
+      "phonetics": "TSAI-gen",
+      "examples": [
+        {
+          "german": "Zeig mir bitte deine Hausaufgaben.",
+          "english": "Please show me your homework."
+        },
+        {
+          "german": "Der Bahnhof ist nicht weit. Ich zeige Ihnen den Weg.",
+          "english": "The station isn’t far. I’ll show you the way."
+        },
+        {
+          "german": "Soll ich dir meine Urlaubsfotos zeigen?",
+          "english": "Shall I show you my holiday photos?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-z-011",
+      "german": "Zeitarbeit",
+      "english": "temporary work",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "TSAIT-ar-bait",
+      "examples": [
+        {
+          "german": "Ich habe einen Job bei einer Zeitarbeitsfirma bekommen.",
+          "english": "I got a job with a temping agency."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-012",
+      "german": "Zeitpunkt",
+      "english": "moment, point in time",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zeitpunkte",
+      "phonetics": "TSAIT-poonkt",
+      "examples": [
+        {
+          "german": "Er ist krank. Das ist kein guter Zeitpunkt für einen Besuch.",
+          "english": "He’s ill. That’s not a good time for a visit."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-013",
+      "german": "zurzeit",
+      "english": "at the moment, currently",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "tsoor-TSAIT",
+      "examples": [
+        {
+          "german": "Zurzeit habe ich sehr viel zu tun.",
+          "english": "I have a lot to do at the moment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-z-014",
+      "german": "Zeitschrift",
+      "english": "magazine",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Zeitschriften",
+      "phonetics": "TSAIT-shrift",
+      "examples": [
+        {
+          "german": "Diese Zeitschrift kaufe ich jede Woche.",
+          "english": "I buy this magazine every week."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-015",
+      "german": "Zeitung",
+      "english": "newspaper",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Zeitungen",
+      "phonetics": "TSAI-toong",
+      "examples": [
+        {
+          "german": "Ich lese manchmal Zeitung.",
+          "english": "I sometimes read the newspaper."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-016",
+      "german": "Zelt",
+      "english": "tent",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Zelte",
+      "phonetics": "tselt",
+      "examples": [
+        {
+          "german": "Wir machen Camping-Urlaub und nehmen ein Zelt mit.",
+          "english": "We’re going camping and taking a tent."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-017",
+      "german": "zentral",
+      "english": "central",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "tsen-TRAHL",
+      "examples": [
+        {
+          "german": "Wir suchen eine Zweizimmerwohnung in zentraler Lage.",
+          "english": "We’re looking for a two-room flat in a central location."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-z-018",
+      "german": "Zentrum",
+      "english": "centre",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Zentren",
+      "phonetics": "TSEN-troom",
+      "examples": [
+        {
+          "german": "Im Zentrum gibt es fast keine Parkplätze.",
+          "english": "There are almost no parking spaces in the centre."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-019",
+      "german": "zerstören",
+      "english": "to destroy",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zerstört",
+        "preterite": "zerstörte",
+        "perfect": "hat zerstört"
+      },
+      "phonetics": "tser-SHTÖ-ren",
+      "examples": [
+        {
+          "german": "Der Sturm hat viele Häuser zerstört.",
+          "english": "The storm destroyed many houses."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-z-020",
+      "german": "Zertifikat",
+      "english": "certificate",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Zertifikate",
+      "phonetics": "tser-ti-fi-KAHT",
+      "examples": [
+        {
+          "german": "Wenn ich die Prüfung schaffe, bekomme ich ein Zertifikat.",
+          "english": "If I pass the exam, I get a certificate."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-021",
+      "german": "Zettel",
+      "english": "note, slip of paper",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zettel",
+      "phonetics": "TSE-tel",
+      "examples": [
+        {
+          "german": "Hast du einen Zettel für mich? Ich muss etwas aufschreiben.",
+          "english": "Do you have a slip of paper for me? I have to write something down."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-022",
+      "german": "Zeug",
+      "english": "stuff, things",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "tsoyk",
+      "examples": [
+        {
+          "german": "Ich habe dein ganzes Zeug in dein Zimmer getan.",
+          "english": "I put all your stuff in your room."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-023",
+      "german": "Zeuge",
+      "english": "witness",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zeugen",
+      "phonetics": "TSOY-ge",
+      "examples": [
+        {
+          "german": "Die Polizei sucht noch Zeugen für den Unfall.",
+          "english": "The police are still looking for witnesses to the accident."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-024",
+      "german": "Zeugnis",
+      "english": "report; reference",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Zeugnisse",
+      "phonetics": "TSOYK-nis",
+      "examples": [
+        {
+          "german": "Wenn Sie die Prüfung schaffen, bekommen Sie ein Zeugnis.",
+          "english": "If you pass the exam, you get a certificate."
+        },
+        {
+          "german": "Bringen Sie bitte Ihre Zeugnisse zum Termin mit.",
+          "english": "Please bring your references to the appointment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-025",
+      "german": "ziehen",
+      "english": "to pull; to move (house)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zieht",
+        "preterite": "zog",
+        "perfect": "hat gezogen"
+      },
+      "phonetics": "TSEE-en",
+      "examples": [
+        {
+          "german": "Sie müssen ziehen, nicht drücken.",
+          "english": "You have to pull, not push."
+        },
+        {
+          "german": "Wir müssen den Zahn leider ziehen.",
+          "english": "We moved to Hamburg three weeks ago."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-z-026",
+      "german": "Ziel",
+      "english": "goal, aim; destination",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Ziele",
+      "phonetics": "tseel",
+      "examples": [
+        {
+          "german": "Ich will die Prüfung unbedingt schaffen. Das ist mein Ziel.",
+          "english": "I really want to pass the exam. That’s my goal."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-027",
+      "german": "ziemlich",
+      "english": "quite, fairly",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "TSEEM-likh",
+      "examples": [
+        {
+          "german": "Ich bin ziemlich müde. Ich gehe ins Bett.",
+          "english": "I’m quite tired. I’m going to bed."
+        },
+        {
+          "german": "Es ist schon ziemlich spät. Wir müssen gehen.",
+          "english": "It’s already fairly late. We have to go."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-z-028",
+      "german": "Zigarette",
+      "english": "cigarette",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Zigaretten",
+      "phonetics": "tsi-ga-RE-te",
+      "examples": [
+        {
+          "german": "Wie viele Zigaretten rauchst du am Tag?",
+          "english": "How many cigarettes do you smoke a day?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-029",
+      "german": "Zinsen",
+      "english": "interest (on money)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "TSIN-zen",
+      "examples": [
+        {
+          "german": "Wie viele Zinsen bekomme ich für mein Sparkonto?",
+          "english": "How much interest do I get on my savings account?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-030",
+      "german": "zirka",
+      "english": "approximately, about",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "TSIR-ka",
+      "examples": [
+        {
+          "german": "Meine Wohnung ist zirka fünf Minuten vom Zentrum entfernt.",
+          "english": "My flat is about five minutes from the centre."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-z-031",
+      "german": "Zitrone",
+      "english": "lemon",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Zitronen",
+      "phonetics": "tsi-TROH-ne",
+      "examples": [
+        {
+          "german": "Ich hätte gern einen Tee mit Zitrone.",
+          "english": "I’d like a tea with lemon."
+        },
+        {
+          "german": "Bring bitte vom Markt noch Zitronen mit.",
+          "english": "Please bring some lemons back from the market."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-032",
+      "german": "Zoll",
+      "english": "customs; toll",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zölle",
+      "phonetics": "tsol",
+      "examples": [
+        {
+          "german": "Das war die Passkontrolle. Wir müssen jetzt noch durch den Zoll.",
+          "english": "That was passport control. Now we still have to go through customs."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-033",
+      "german": "Zone",
+      "english": "zone",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Zonen",
+      "phonetics": "TSOH-ne",
+      "examples": [
+        {
+          "german": "Hier musst du langsam fahren. Das ist eine verkehrsberuhigte Zone.",
+          "english": "You have to drive slowly here. It’s a traffic-calmed zone."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-034",
+      "german": "Zoo",
+      "english": "zoo",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zoos",
+      "phonetics": "tsoh",
+      "examples": [
+        {
+          "german": "Am Sonntag gehen wir mit den Kindern in den Zoo.",
+          "english": "On Sunday we’re going to the zoo with the children."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-035",
+      "german": "zu",
+      "english": "to; too; closed",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "tsoo",
+      "examples": [
+        {
+          "german": "Ich bringe Sie zum Bahnhof.",
+          "english": "I’ll take you to the station."
+        },
+        {
+          "german": "Wann sind Sie zu Hause?",
+          "english": "When are you at home?"
+        },
+        {
+          "german": "Das Kleid ist mir zu teuer.",
+          "english": "The dress is too expensive for me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z"
+      ]
+    },
+    {
+      "id": "de-z-036",
+      "german": "Zucker",
+      "english": "sugar",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "TSOO-ker",
+      "examples": [
+        {
+          "german": "Nehmen Sie Zucker in den Tee?",
+          "english": "Do you take sugar in your tea?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-037",
+      "german": "zuerst",
+      "english": "first, at first",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "tsoo-AYRST",
+      "examples": [
+        {
+          "german": "Wer war zuerst? – Der Herr hier.",
+          "english": "Who was first? – This gentleman here."
+        },
+        {
+          "german": "Zuerst gibt es Mittagessen. Dann könnt ihr Schokolade essen.",
+          "english": "First there’s lunch. Then you can eat chocolate."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-z-038",
+      "german": "Zufall",
+      "english": "coincidence, chance",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zufälle",
+      "phonetics": "TSOO-fal",
+      "examples": [
+        {
+          "german": "So ein Zufall, dass ich dich hier treffe.",
+          "english": "What a coincidence, meeting you here."
+        },
+        {
+          "german": "Durch Zufall habe ich gehört, dass die Wohnung frei ist.",
+          "english": "By chance I heard that the flat is free."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-039",
+      "german": "zufällig",
+      "english": "by chance; random",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "TSOO-fe-likh",
+      "examples": [
+        {
+          "german": "Wir haben uns zufällig am Bahnhof getroffen.",
+          "english": "We met by chance at the station."
+        },
+        {
+          "german": "Hast du zufällig meine Brille gesehen?",
+          "english": "Have you by any chance seen my glasses?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-z-040",
+      "german": "zufrieden",
+      "english": "satisfied, content",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "tsoo-FREE-den",
+      "examples": [
+        {
+          "german": "Meine Kinder haben heute Zeugnisse bekommen. Ich bin zufrieden.",
+          "english": "My children got their reports today. I’m satisfied."
+        },
+        {
+          "german": "Ich bin mit der Wohnung zufrieden. Sie ist nicht so groß, aber sie hat einen Balkon.",
+          "english": "I’m happy with the flat. It’s not very big, but it has a balcony."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-z-041",
+      "german": "Zug",
+      "english": "train; pull",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Züge",
+      "phonetics": "tsook",
+      "examples": [
+        {
+          "german": "Unser Zug hatte 40 Minuten Verspätung.",
+          "english": "Our train was 40 minutes late."
+        },
+        {
+          "german": "Ich fahre gern mit dem Zug.",
+          "english": "I like travelling by train."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-042",
+      "german": "Zuhause",
+      "english": "home",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "tsoo-HOW-ze",
+      "examples": [
+        {
+          "german": "Ich fühle mich hier wohl. Das ist mein Zuhause.",
+          "english": "I feel at home here. This is my home."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-043",
+      "german": "zuhören",
+      "english": "to listen",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hört zu",
+        "preterite": "hörte zu",
+        "perfect": "hat zugehört"
+      },
+      "phonetics": "TSOO-hö-ren",
+      "examples": [
+        {
+          "german": "Hör mir doch mal zu!",
+          "english": "Do listen to me!"
+        },
+        {
+          "german": "Du musst zuhören, wenn der Lehrer etwas erklärt.",
+          "english": "You have to listen when the teacher explains something."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-z-044",
+      "german": "Zuhörer",
+      "english": "listener",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zuhörer",
+      "phonetics": "TSOO-hö-rer",
+      "examples": [
+        {
+          "german": "Liebe Zuhörer. Ihre Meinung interessiert uns. Bitte rufen Sie an.",
+          "english": "Dear listeners. We’re interested in your opinion. Please call."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-045",
+      "german": "Zukunft",
+      "english": "future",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "TSOO-koonft",
+      "examples": [
+        {
+          "german": "Du musst mehr für die Schule lernen. Denk an die Zukunft.",
+          "english": "You have to study more for school. Think of the future."
+        },
+        {
+          "german": "In Zukunft werde ich vorsichtiger sein.",
+          "english": "In future I’ll be more careful."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-046",
+      "german": "zukünftig",
+      "english": "future, prospective",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "TSOO-künf-tikh",
+      "examples": [
+        {
+          "german": "Das ist Ihr zukünftiger Chef, Herr Weber.",
+          "english": "This is your future boss, Mr Weber."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-z-047",
+      "german": "zulassen",
+      "english": "to allow; to register (a car)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lässt zu",
+        "preterite": "ließ zu",
+        "perfect": "hat zugelassen"
+      },
+      "phonetics": "TSOO-la-sen",
+      "examples": [
+        {
+          "german": "Lassen Sie bitte die Fenster zu.",
+          "english": "Please keep the windows closed."
+        },
+        {
+          "german": "Sie müssen das Auto erst zulassen.",
+          "english": "You first have to register the car."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-z-048",
+      "german": "Zulassung",
+      "english": "admission; registration",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Zulassungen",
+      "phonetics": "TSOO-la-soong",
+      "examples": [
+        {
+          "german": "Ihre Zulassung, bitte.",
+          "english": "Your registration document, please."
+        },
+        {
+          "german": "Ich habe von der Universität keine Zulassung bekommen.",
+          "english": "I didn’t get admission from the university."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-049",
+      "german": "zuletzt",
+      "english": "last; last time",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "tsoo-LETST",
+      "examples": [
+        {
+          "german": "Die Kleider packen wir zuletzt ein.",
+          "english": "We’ll pack the clothes last."
+        },
+        {
+          "german": "Wir haben uns vor drei Jahren zuletzt gesehen.",
+          "english": "We last saw each other three years ago."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-z-050",
+      "german": "zumachen",
+      "english": "to close, to shut",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "macht zu",
+        "preterite": "machte zu",
+        "perfect": "hat zugemacht"
+      },
+      "phonetics": "TSOO-ma-khen",
+      "examples": [
+        {
+          "german": "Wenn es zieht, mache ich das Fenster zu.",
+          "english": "If there’s a draught, I close the window."
+        },
+        {
+          "german": "Mach bitte die Tür zu!",
+          "english": "Please close the door!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-z-051",
+      "german": "zumindest",
+      "english": "at least",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "tsoo-MIN-dest",
+      "examples": [
+        {
+          "german": "Ich möchte nicht in der Stadt wohnen, zumindest jetzt nicht, wenn die Kinder noch so klein sind.",
+          "english": "I don’t want to live in the city, at least not now, while the children are still so small."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-z-052",
+      "german": "zunehmen",
+      "english": "to increase; to put on weight",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nimmt zu",
+        "preterite": "nahm zu",
+        "perfect": "hat zugenommen"
+      },
+      "phonetics": "TSOO-nay-men",
+      "examples": [
+        {
+          "german": "Ich habe im Urlaub ein Kilo zugenommen.",
+          "english": "I put on a kilo on holiday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-z-053",
+      "german": "zurechtkommen",
+      "english": "to cope, to manage",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kommt zurecht",
+        "preterite": "kam zurecht",
+        "perfect": "ist zurechtgekommen"
+      },
+      "phonetics": "tsoo-REKHT-ko-men",
+      "examples": [
+        {
+          "german": "Danke. Ich komme schon zurecht.",
+          "english": "Thanks. I’m managing fine."
+        },
+        {
+          "german": "Kommen Sie allein zurecht?",
+          "english": "Can you cope on your own?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-z-054",
+      "german": "zurück",
+      "english": "back",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "tsoo-RÜK",
+      "examples": [
+        {
+          "german": "Einmal Frankfurt und zurück!",
+          "english": "A return to Frankfurt, please!"
+        },
+        {
+          "german": "Du musst schnell zurückkommen.",
+          "english": "You have to come back quickly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z"
+      ]
+    },
+    {
+      "id": "de-z-055",
+      "german": "zusagen",
+      "english": "to accept (an invitation); to agree",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sagt zu",
+        "preterite": "sagte zu",
+        "perfect": "hat zugesagt"
+      },
+      "phonetics": "TSOO-zah-gen",
+      "examples": [
+        {
+          "german": "Meine Eltern haben uns zum Essen eingeladen. Ich habe zugesagt.",
+          "english": "My parents invited us to dinner. I accepted."
+        },
+        {
+          "german": "Sie müssen bis Montag zusagen, wenn Sie die Stelle nehmen.",
+          "english": "You have to confirm by Monday if you’re taking the job."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-z-056",
+      "german": "zusammen",
+      "english": "together",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "tsoo-ZA-men",
+      "examples": [
+        {
+          "german": "Wir haben als Kinder oft zusammen gespielt.",
+          "english": "As children we often played together."
+        },
+        {
+          "german": "Zahlen bitte. – Das macht zusammen 10 Euro 80.",
+          "english": "The bill, please. – That comes to 10 euros 80 altogether."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z"
+      ]
+    },
+    {
+      "id": "de-z-057",
+      "german": "Zusammenarbeit",
+      "english": "cooperation, collaboration",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "tsoo-ZA-men-ar-bait",
+      "examples": [
+        {
+          "german": "Sie sind der neue Kollege? Auf gute Zusammenarbeit!",
+          "english": "You’re the new colleague? Here’s to good cooperation!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-058",
+      "german": "zusammenfassen",
+      "english": "to summarize",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fasst zusammen",
+        "preterite": "fasste zusammen",
+        "perfect": "hat zusammengefasst"
+      },
+      "phonetics": "tsoo-ZA-men-fa-sen",
+      "examples": [
+        {
+          "german": "Können Sie das bitte noch einmal kurz zusammenfassen?",
+          "english": "Can you summarize that briefly again, please?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-z-059",
+      "german": "zuschauen",
+      "english": "to watch",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schaut zu",
+        "preterite": "schaute zu",
+        "perfect": "hat zugeschaut"
+      },
+      "phonetics": "TSOO-show-en",
+      "examples": [
+        {
+          "german": "Willst du mitspielen? – Nein, ich schaue lieber nur zu.",
+          "english": "Do you want to join in? – No, I’d rather just watch."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-z-060",
+      "german": "Zuschauer",
+      "english": "spectator, viewer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zuschauer",
+      "phonetics": "TSOO-show-er",
+      "examples": [
+        {
+          "german": "Liebe Zuschauer, wir wünschen Ihnen gute Unterhaltung.",
+          "english": "Dear viewers, we wish you good entertainment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-061",
+      "german": "zu sein",
+      "english": "to be closed/shut",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ist zu",
+        "preterite": "war zu",
+        "perfect": "ist zu gewesen"
+      },
+      "phonetics": "tsoo zain",
+      "examples": [
+        {
+          "german": "Am Sonntag sind die die meisten Läden zu.",
+          "english": "On Sundays most shops are closed."
+        },
+        {
+          "german": "Das Fenster war nicht zu.",
+          "english": "The window wasn’t shut."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-z-062",
+      "german": "Zustand",
+      "english": "condition, state",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zustände",
+      "phonetics": "TSOO-shtant",
+      "examples": [
+        {
+          "german": "Als wir in die Wohnung eingezogen sind, war sie in sehr schlechtem Zustand.",
+          "english": "When we moved into the flat, it was in very bad condition."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-063",
+      "german": "zuständig",
+      "english": "responsible, in charge",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "TSOO-shten-dikh",
+      "examples": [
+        {
+          "german": "Wir haben ein Problem mit der Heizung. Wer ist dafür zuständig?",
+          "english": "We have a problem with the heating. Who’s responsible for that?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-z-064",
+      "german": "Zustimmung",
+      "english": "agreement, consent",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Zustimmungen",
+      "phonetics": "TSOO-shti-moong",
+      "examples": [
+        {
+          "german": "Wir brauchen vor der Klassenfahrt die Zustimmung der Eltern.",
+          "english": "Before the class trip we need the parents’ consent."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-065",
+      "german": "zuverlässig",
+      "english": "reliable",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "TSOO-fer-le-sikh",
+      "examples": [
+        {
+          "german": "Der Kollege kommt bestimmt gleich. Er ist immer sehr zuverlässig.",
+          "english": "The colleague is sure to be here soon. He’s always very reliable."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-z-066",
+      "german": "Zuwanderer",
+      "english": "immigrant",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zuwanderer",
+      "phonetics": "TSOO-van-de-rer",
+      "examples": [
+        {
+          "german": "In Bremen leben besonders viele Zuwanderer aus der Türkei.",
+          "english": "A particularly large number of immigrants from Turkey live in Bremen."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-067",
+      "german": "zwar",
+      "english": "admittedly; namely",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "tsvahr",
+      "examples": [
+        {
+          "german": "Diese Schuhe sind zwar teuer, aber gut.",
+          "english": "These shoes are expensive, admittedly, but good."
+        },
+        {
+          "german": "Ich kriege jetzt doch eine Woche Urlaub, und zwar nächsten Monat.",
+          "english": "I am getting a week’s holiday after all, namely next month."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z"
+      ]
+    },
+    {
+      "id": "de-z-068",
+      "german": "Zweck",
+      "english": "purpose, point",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zwecke",
+      "phonetics": "tsvek",
+      "examples": [
+        {
+          "german": "Ich glaube, es hat keinen Zweck, sich zu bewerben. Der Job ist sicher schon weg.",
+          "english": "I don’t think there’s any point applying. The job is surely already gone."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-069",
+      "german": "zweifeln",
+      "english": "to doubt",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zweifelt",
+        "preterite": "zweifelte",
+        "perfect": "hat gezweifelt"
+      },
+      "phonetics": "TSVAI-feln",
+      "examples": [
+        {
+          "german": "Ich zweifle nicht daran, dass Sie recht haben.",
+          "english": "I don’t doubt that you’re right."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-z-070",
+      "german": "Zwiebel",
+      "english": "onion",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Zwiebeln",
+      "phonetics": "TSVEE-bel",
+      "examples": [
+        {
+          "german": "Eine Zwiebel in kleine Stücke schneiden und zusammen mit dem Fleisch braten.",
+          "english": "Cut an onion into small pieces and fry it with the meat."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-071",
+      "german": "zwingen",
+      "english": "to force",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zwingt",
+        "preterite": "zwang",
+        "perfect": "hat gezwungen"
+      },
+      "phonetics": "TSVING-en",
+      "examples": [
+        {
+          "german": "Ich zwinge meine Kinder nicht, wenn sie nicht essen wollen.",
+          "english": "I don’t force my children if they don’t want to eat."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-z-072",
+      "german": "zwischen",
+      "english": "between; among",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "TSVI-shen",
+      "examples": [
+        {
+          "german": "Das Regal stellen wir zwischen die beiden Schränke.",
+          "english": "We’ll put the shelf between the two cupboards."
+        },
+        {
+          "german": "Heidelberg liegt zwischen Frankfurt und Stuttgart.",
+          "english": "Heidelberg lies between Frankfurt and Stuttgart."
+        },
+        {
+          "german": "Zwischen 8 und 10 Uhr bin ich zu Hause.",
+          "english": "Between 8 and 10 I’m at home."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-z-073",
+      "german": "Zeit",
+      "english": "time",
+      "phonetics": "tsait",
+      "examples": [
+        {
+          "german": "Ich habe heute leider keine Zeit.",
+          "english": "Unfortunately I have no time today."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Zeiten",
+      "tags": [
+        "common",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-074",
+      "german": "Zimmer",
+      "english": "room",
+      "phonetics": "TSI-mer",
+      "examples": [
+        {
+          "german": "Die Wohnung hat drei Zimmer.",
+          "english": "The flat has three rooms."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Zimmer",
+      "tags": [
+        "common",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-075",
+      "german": "Zahnarzt",
+      "english": "dentist",
+      "phonetics": "TSAHN-artst",
+      "examples": [
+        {
+          "german": "Ich habe morgen einen Termin beim Zahnarzt.",
+          "english": "I have a dentist appointment tomorrow."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Zahnärzte",
+      "tags": [
+        "common",
+        "letter-z",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-z-076",
+      "german": "zwei",
+      "english": "two",
+      "phonetics": "tsvai",
+      "examples": [
+        {
+          "german": "Ich habe zwei Kinder.",
+          "english": "I have two children."
+        }
+      ],
+      "partOfSpeech": "number",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-z",
+        "number"
+      ]
+    },
+    {
+      "id": "de-z-077",
+      "german": "zehn",
+      "english": "ten",
+      "phonetics": "tsayn",
+      "examples": [
+        {
+          "german": "Der Bus kommt in zehn Minuten.",
+          "english": "The bus comes in ten minutes."
+        }
+      ],
+      "partOfSpeech": "number",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-z",
+        "number"
+      ]
+    },
+    {
+      "id": "de-z-078",
+      "german": "zwanzig",
+      "english": "twenty",
+      "phonetics": "TSVAN-tsikh",
+      "examples": [
+        {
+          "german": "Das Buch kostet zwanzig Euro.",
+          "english": "The book costs twenty euros."
+        }
+      ],
+      "partOfSpeech": "number",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-z",
+        "number"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent Z-words added beyond the official DTZ list (Zeit, Zimmer, Zahnarzt, zwei, zehn, …)."
+  ]
+}

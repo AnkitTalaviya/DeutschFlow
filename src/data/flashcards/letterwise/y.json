@@ -1,0 +1,115 @@
+{
+  "topicId": "german-words-y",
+  "topicTitle": "German Words: Y",
+  "theme": "German Words: Y",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Everyday German words starting with Y — a short set, since almost no native German words begin with Y (mostly loanwords). With pronunciation, plurals and translated examples.",
+  "flashcards": [
+    {
+      "id": "de-y-001",
+      "german": "Yoga",
+      "english": "yoga",
+      "phonetics": "YOH-ga",
+      "examples": [
+        {
+          "german": "Ich mache jeden Morgen Yoga.",
+          "english": "I do yoga every morning."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-y",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-y-002",
+      "german": "Ypsilon",
+      "english": "the letter Y",
+      "phonetics": "ÜP-si-lon",
+      "examples": [
+        {
+          "german": "Das Wort schreibt man mit Ypsilon.",
+          "english": "You spell the word with a Y."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Ypsilons",
+      "tags": [
+        "common",
+        "letter-y",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-y-003",
+      "german": "Yeti",
+      "english": "yeti",
+      "phonetics": "YE-ti",
+      "examples": [
+        {
+          "german": "Angeblich lebt im Himalaya ein Yeti.",
+          "english": "A yeti supposedly lives in the Himalayas."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Yetis",
+      "tags": [
+        "common",
+        "letter-y",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-y-004",
+      "german": "Yen",
+      "english": "yen (Japanese currency)",
+      "phonetics": "yen",
+      "examples": [
+        {
+          "german": "In Japan bezahlt man mit Yen.",
+          "english": "In Japan you pay with yen."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-y",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-y-005",
+      "german": "Yacht",
+      "english": "yacht",
+      "phonetics": "yakht",
+      "examples": [
+        {
+          "german": "Die Familie hat eine große Yacht.",
+          "english": "The family has a big yacht."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Yachten",
+      "tags": [
+        "common",
+        "letter-y",
+        "noun"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Y is a very rare initial letter in German; these are the common loanwords and terms a learner will actually meet.",
+    "Not part of the official DTZ Wortliste (which has no Y-words) — all cards are tagged 'common'."
+  ]
+}
