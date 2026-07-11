@@ -175,11 +175,11 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   };
 
   // ── Reset scheduling progress (whole library) ──────────────────────────────
-  const [resetScope, setResetScope] = useState<'all' | 'due' | null>(null);
+  const [resetScope, setResetScope] = useState<'all' | 'due' | 'new' | null>(null);
   const [resetting, setResetting] = useState(false);
   const [resetMessage, setResetMessage] = useState<string | null>(null);
 
-  const handleReset = async (scope: 'all' | 'due') => {
+  const handleReset = async (scope: 'all' | 'due' | 'new') => {
     setResetting(true);
     setSessionError(null);
     try {
@@ -934,6 +934,15 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
             </button>
             <button
               type="button"
+              onClick={() => setResetScope('new')}
+              disabled={stats.newCards === 0 || resetting}
+              className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-[11px] font-bold text-slate-600 transition-colors hover:border-rose-300 hover:text-rose-600 disabled:cursor-not-allowed disabled:opacity-40 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-rose-500/50 dark:hover:text-rose-300"
+            >
+              <RotateCcw size={12} />
+              {t('srs.reset.new', { count: stats.newCards })}
+            </button>
+            <button
+              type="button"
               onClick={() => setResetScope('all')}
               disabled={items.length === 0 || resetting}
               className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-[11px] font-bold text-slate-600 transition-colors hover:border-rose-300 hover:text-rose-600 disabled:cursor-not-allowed disabled:opacity-40 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-rose-500/50 dark:hover:text-rose-300"
@@ -965,6 +974,8 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
             <p className="mt-2 text-sm font-medium text-slate-500 dark:text-slate-400">
               {resetScope === 'all'
                 ? t('srs.reset.confirmAll', { count: items.length })
+                : resetScope === 'new'
+                ? t('srs.reset.confirmNew', { count: stats.newCards })
                 : t('srs.reset.confirmDue', { count: stats.due })}
             </p>
             <div className="mt-5 flex gap-2">
