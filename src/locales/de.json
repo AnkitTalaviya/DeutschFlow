@@ -219,12 +219,10 @@
     "reset": {
       "label": "Fortschritt zurücksetzen",
       "due": "Fällige zurücksetzen ({{count}})",
-      "new": "Neue zurücksetzen ({{count}})",
       "all": "Alle zurücksetzen ({{count}})",
       "confirmTitle": "Karten auf „Neu“ zurücksetzen?",
       "confirmAll": "Damit werden alle {{count}} Karten in deiner Sammlung auf „Neu“ zurückgesetzt und ihr Lernfortschritt gelöscht. Das kann nicht rückgängig gemacht werden.",
       "confirmDue": "Damit werden die {{count}} aktuell fälligen Karten auf „Neu“ zurückgesetzt und ihr Lernfortschritt gelöscht. Das kann nicht rückgängig gemacht werden.",
-      "confirmNew": "Damit werden die {{count}} neuen Karten in einen frischen, ungelernten Zustand zurückgesetzt und ihr restlicher Fortschritt gelöscht. Das kann nicht rückgängig gemacht werden.",
       "confirmButton": "Zurücksetzen",
       "cancel": "Abbrechen",
       "done": "{{count}} Karten auf „Neu“ zurückgesetzt.",

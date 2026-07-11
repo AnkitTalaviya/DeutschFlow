@@ -170,7 +170,7 @@ router.post('/bulk', requireAuth, async (req, res) => {
 
 router.post('/reset', requireAuth, async (req, res) => {
   try {
-    const parsed = z.object({ scope: z.enum(['all', 'due', 'new']).default('all') }).safeParse(req.body ?? {});
+    const parsed = z.object({ scope: z.enum(['all', 'due']).default('all') }).safeParse(req.body ?? {});
     if (!parsed.success) {
       res.status(400).json({ error: parsed.error.flatten().fieldErrors });
       return;
@@ -193,18 +193,12 @@ router.post('/reset', requireAuth, async (req, res) => {
       reviewHistory:   [] as never[],
       updatedAt:       now,
     };
-    // scope 'due'  = cards that have entered the review cycle and are scheduled.
-    //   Excludes status 'new' so it matches the client's notion of due — new
-    //   cards have no review progress and belong to the "New" bucket.
-    // scope 'new'  = only the never-studied cards; re-initialises any stray
-    //   state (lastSeenAt, reviewHistory) back to a pristine New card.
-    // scope 'all'  = every card in the library.
-    const where =
-      parsed.data.scope === 'due'
-        ? and(eq(srsItem.userId, req.userId), lte(srsItem.nextReview, now), ne(srsItem.status, 'new'))
-        : parsed.data.scope === 'new'
-        ? and(eq(srsItem.userId, req.userId), eq(srsItem.status, 'new'))
-        : eq(srsItem.userId, req.userId);
+    // "due" = cards that have entered the review cycle and are now scheduled.
+    // Exclude status 'new' so it matches the client's notion of due (new cards
+    // have no progress to reset and belong to the "New" bucket).
+    const where = parsed.data.scope === 'due'
+      ? and(eq(srsItem.userId, req.userId), lte(srsItem.nextReview, now), ne(srsItem.status, 'new'))
+      : eq(srsItem.userId, req.userId);
 
     const updated = await db.update(srsItem).set(resetValues).where(where)
       .returning({ id: srsItem.id });

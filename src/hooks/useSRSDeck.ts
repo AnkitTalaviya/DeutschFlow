@@ -301,16 +301,12 @@ export function useSRSDeck() {
   );
 
   // Reset scheduling progress back to "new". scope 'all' resets every card;
-  // 'due' resets only the cards currently due; 'new' re-initialises the
-  // never-studied (New) pile. User-initiated cram/re-learn.
-  const resetCards = useCallback(async (scope: 'all' | 'due' | 'new') => {
+  // 'due' resets only the cards currently due. User-initiated cram/re-learn.
+  const resetCards = useCallback(async (scope: 'all' | 'due') => {
     const now = new Date();
     const result = await srsApi.reset(scope);
     setItems((prev) => sortItems(prev.map((item) => {
-      const affected =
-        scope === 'all'
-        || (scope === 'due' && isCardDue(item, now))
-        || (scope === 'new' && item.status === 'new');
+      const affected = scope === 'all' || isCardDue(item, now);
       if (!affected) return item;
       return {
         ...item,
