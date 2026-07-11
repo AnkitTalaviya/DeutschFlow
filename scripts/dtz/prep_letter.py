@@ -160,7 +160,22 @@ def main():
         return len(E)
 
     start = run_start(letter)
-    stop = run_start(nxt, start + 1)
+
+    # The section ends at the next *non-empty* letter's dense run (skipping
+    # letters with no entries, e.g. X/Y), capped by the start of any back-matter
+    # (appendix / bibliography / ISBNs), whose headwords begin with a digit.
+    def find_stop(start):
+        bm = next((i for i in range(start + 1, len(E))
+                   if re.match(r'^\s*(\d|ISBN|978)', E[i]['headword'])), len(E))
+        for i in range(start + 1, bm):
+            c = fls[i]
+            if c.isalpha() and c > letter:
+                win = fls[i:i + 20]
+                if win.count(c) >= len(win) * 0.6:
+                    return min(i, bm)
+        return bm
+
+    stop = find_stop(start)
     block = E[start:stop]
 
     struct = []
