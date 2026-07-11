@@ -1,0 +1,713 @@
+{
+  "topicId": "german-words-j",
+  "topicTitle": "German Words: J",
+  "theme": "German Words: J",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with J — the DTZ word list plus common everyday J-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-j-001",
+      "german": "ja",
+      "english": "yes; (softening particle)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "yah",
+      "examples": [
+        {
+          "german": "Sind Sie verheiratet? – Ja.",
+          "english": "Are you married? – Yes."
+        },
+        {
+          "german": "Hallo? – Ja, bitte? Wer spricht denn da?",
+          "english": "Hello? – Yes, who’s calling please?"
+        },
+        {
+          "german": "Denk bitte daran, die Tür abzuschließen. – Ja, ja, mach´ ich.",
+          "english": "Please remember to lock the door. – Yeah, yeah, I’ll do it."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j"
+      ]
+    },
+    {
+      "id": "de-j-002",
+      "german": "Jacke",
+      "english": "jacket",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Jacken",
+      "phonetics": "YA-ke",
+      "examples": [
+        {
+          "german": "Zieh dir eine Jacke an. Es ist kalt.",
+          "english": "Put a jacket on. It’s cold."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-j-003",
+      "german": "Jahreskarte",
+      "english": "annual (season) ticket",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Jahreskarten",
+      "phonetics": "YAH-res-kar-te",
+      "examples": [
+        {
+          "german": "Ich habe für die Fahrt zur Arbeit eine Jahreskarte.",
+          "english": "I have an annual ticket for the trip to work."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-j-004",
+      "german": "Jazz",
+      "english": "jazz",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "dzhes",
+      "examples": [
+        {
+          "german": "Mein Freund hört vor allem Jazz.",
+          "english": "My boyfriend mainly listens to jazz."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-j-005",
+      "german": "je",
+      "english": "each; per; depending (on)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "yay",
+      "examples": [
+        {
+          "german": "Die Pullover kosten je nach Qualität zwischen 40 und 60 Euro.",
+          "english": "Depending on the quality, the jumpers cost between 40 and 60 euros."
+        },
+        {
+          "german": "Fahren Sie im Juni oder im Juli? – Je nachdem, wann mein Mann Urlaub bekommt.",
+          "english": "Are you going in June or July? – Depending on when my husband gets his holiday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j"
+      ]
+    },
+    {
+      "id": "de-j-006",
+      "german": "je … desto …",
+      "english": "the … the … (comparative)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "yay … DES-to",
+      "examples": [
+        {
+          "german": "Je länger ich Deutsch lerne, desto besser kann ich verstehen.",
+          "english": "The longer I learn German, the better I can understand."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j"
+      ]
+    },
+    {
+      "id": "de-j-007",
+      "german": "Jeans",
+      "english": "jeans",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Jeans",
+      "phonetics": "dzheens",
+      "examples": [
+        {
+          "german": "Nicht nur junge Leute tragen Jeans.",
+          "english": "It’s not only young people who wear jeans."
+        },
+        {
+          "german": "Ich habe meine Jeans gerade gewaschen.",
+          "english": "I’ve just washed my jeans."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-j-008",
+      "german": "jeder",
+      "english": "every, each; everyone",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "YAY-der",
+      "examples": [
+        {
+          "german": "Das Restaurant hat jeden Tag geöffnet.",
+          "english": "The restaurant is open every day."
+        },
+        {
+          "german": "Jedes Kind bekommt ein Spiel.",
+          "english": "Every child gets a game."
+        },
+        {
+          "german": "Die Prospekte bekommen Sie in jedem Reisebüro.",
+          "english": "You get the brochures at every travel agency."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j"
+      ]
+    },
+    {
+      "id": "de-j-009",
+      "german": "jederzeit",
+      "english": "at any time",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "YAY-der-tsait",
+      "examples": [
+        {
+          "german": "Sie können mich jederzeit anrufen.",
+          "english": "You can call me at any time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-j-010",
+      "german": "jedes Mal",
+      "english": "every time",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "YAY-des mahl",
+      "examples": [
+        {
+          "german": "Inge erzählt die Geschichte jedes Mal anders.",
+          "english": "Inge tells the story differently every time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-j-011",
+      "german": "jemals",
+      "english": "ever",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "YAY-mahls",
+      "examples": [
+        {
+          "german": "Hast du jemals von dem Problem gehört? – Nein, nie.",
+          "english": "Have you ever heard of the problem? – No, never."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-j-012",
+      "german": "jemand",
+      "english": "someone, somebody",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "YAY-mant",
+      "examples": [
+        {
+          "german": "Hat jemand einen Kuli für mich?",
+          "english": "Does anyone have a pen for me?"
+        },
+        {
+          "german": "Kennst du jemand, der mir ein Fahrrad leihen kann?",
+          "english": "Do you know someone who can lend me a bike?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j"
+      ]
+    },
+    {
+      "id": "de-j-013",
+      "german": "jetzt",
+      "english": "now",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "yetst",
+      "examples": [
+        {
+          "german": "Ich muss jetzt gehen.",
+          "english": "I have to go now."
+        },
+        {
+          "german": "Bis jetzt hat alles gut geklappt.",
+          "english": "So far everything has gone well."
+        },
+        {
+          "german": "Ab jetzt werde ich wieder öfter ins Fitness-Studio gehen.",
+          "english": "From now on I’ll go to the gym more often again."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-j-014",
+      "german": "jobben",
+      "english": "to work (a casual/part-time job)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "jobbt",
+        "preterite": "jobbte",
+        "perfect": "hat gejobbt"
+      },
+      "phonetics": "DZHO-ben",
+      "examples": [
+        {
+          "german": "Viele Schüler und Studenten jobben in den Ferien.",
+          "english": "Many pupils and students work during the holidays."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-j-015",
+      "german": "Job",
+      "english": "job",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Jobs",
+      "phonetics": "dzhop",
+      "examples": [
+        {
+          "german": "Ich suche einen neuen Job.",
+          "english": "I’m looking for a new job."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-j-016",
+      "german": "joggen",
+      "english": "to jog",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "joggt",
+        "preterite": "joggte",
+        "perfect": "ist gejoggt"
+      },
+      "phonetics": "DZHO-gen",
+      "examples": [
+        {
+          "german": "Wir gehen dreimal pro Woche joggen.",
+          "english": "We go jogging three times a week."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-j-017",
+      "german": "Journalist",
+      "english": "journalist",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Journalisten",
+      "phonetics": "zhoor-na-LIST",
+      "examples": [
+        {
+          "german": "Mein Sohn will Journalist werden.",
+          "english": "My son wants to become a journalist."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-j-018",
+      "german": "Jugend",
+      "english": "youth",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "YOO-gent",
+      "examples": [
+        {
+          "german": "In meiner Jugend habe ich mich sehr für Musik interessiert.",
+          "english": "In my youth I was very interested in music."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-j-019",
+      "german": "Jugendamt",
+      "english": "youth welfare office",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Jugendämter",
+      "phonetics": "YOO-gent-amt",
+      "examples": [
+        {
+          "german": "Nächste Woche habe ich einen Termin beim Jugendamt.",
+          "english": "Next week I have an appointment at the youth welfare office."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-j-020",
+      "german": "Jugendliche",
+      "english": "teenager, young person",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Jugendliche",
+      "phonetics": "YOO-gent-li-khe",
+      "examples": [
+        {
+          "german": "Viele Jugendliche gehen gerne in die Disko.",
+          "english": "Many young people like going to the disco."
+        },
+        {
+          "german": "Der Eintritt ist für Kinder und Jugendliche bis 16 Jahre frei.",
+          "english": "Admission is free for children and young people up to 16."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-j-021",
+      "german": "jung",
+      "english": "young",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "yoong",
+      "examples": [
+        {
+          "german": "Für diesen Film bist du noch zu jung.",
+          "english": "You’re still too young for this film."
+        },
+        {
+          "german": "Meine Mutter ist jung geblieben.",
+          "english": "My mother has stayed young."
+        },
+        {
+          "german": "Ich habe sehr jung geheiratet.",
+          "english": "I got married very young."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-j",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-j-022",
+      "german": "Jahr",
+      "english": "year",
+      "phonetics": "yahr",
+      "examples": [
+        {
+          "german": "Das Jahr hat zwölf Monate.",
+          "english": "A year has twelve months."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Jahre",
+      "tags": [
+        "common",
+        "letter-j",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-j-023",
+      "german": "Junge",
+      "english": "boy",
+      "phonetics": "YOONG-e",
+      "examples": [
+        {
+          "german": "Der kleine Junge spielt im Garten.",
+          "english": "The little boy is playing in the garden."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Jungen",
+      "tags": [
+        "common",
+        "letter-j",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-j-024",
+      "german": "Januar",
+      "english": "January",
+      "phonetics": "YA-nu-ar",
+      "examples": [
+        {
+          "german": "Im Januar ist es oft sehr kalt.",
+          "english": "It’s often very cold in January."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-j",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-j-025",
+      "german": "Juni",
+      "english": "June",
+      "phonetics": "YOO-ni",
+      "examples": [
+        {
+          "german": "Im Juni beginnt der Sommer.",
+          "english": "Summer begins in June."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-j",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-j-026",
+      "german": "Juli",
+      "english": "July",
+      "phonetics": "YOO-li",
+      "examples": [
+        {
+          "german": "Wir machen im Juli Urlaub.",
+          "english": "We’re going on holiday in July."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-j",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-j-027",
+      "german": "Jahreszeit",
+      "english": "season",
+      "phonetics": "YAH-res-tsait",
+      "examples": [
+        {
+          "german": "Der Herbst ist meine liebste Jahreszeit.",
+          "english": "Autumn is my favourite season."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Jahreszeiten",
+      "tags": [
+        "common",
+        "letter-j",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-j-028",
+      "german": "Joghurt",
+      "english": "yoghurt",
+      "phonetics": "YOH-goort",
+      "examples": [
+        {
+          "german": "Zum Frühstück esse ich einen Joghurt.",
+          "english": "I eat a yoghurt for breakfast."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Joghurts",
+      "tags": [
+        "common",
+        "letter-j",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-j-029",
+      "german": "Jahrhundert",
+      "english": "century",
+      "phonetics": "yahr-HOON-dert",
+      "examples": [
+        {
+          "german": "Die Kirche ist mehrere Jahrhunderte alt.",
+          "english": "The church is several centuries old."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Jahrhunderte",
+      "tags": [
+        "common",
+        "letter-j",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-j-030",
+      "german": "jährlich",
+      "english": "yearly, annual",
+      "phonetics": "YER-likh",
+      "examples": [
+        {
+          "german": "Die Miete steigt jährlich ein bisschen.",
+          "english": "The rent rises a little every year."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-j",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-j-031",
+      "german": "jeweils",
+      "english": "in each case, respectively",
+      "phonetics": "YAY-vails",
+      "examples": [
+        {
+          "german": "Die Kurse dauern jeweils zwei Stunden.",
+          "english": "The courses last two hours each."
+        }
+      ],
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-j",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-j-032",
+      "german": "jucken",
+      "english": "to itch",
+      "phonetics": "YOO-ken",
+      "examples": [
+        {
+          "german": "Der Mückenstich juckt sehr.",
+          "english": "The mosquito bite itches a lot."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "juckt",
+        "preterite": "juckte",
+        "perfect": "hat gejuckt"
+      },
+      "tags": [
+        "common",
+        "letter-j",
+        "verb"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent J-words added beyond the official DTZ list (Jahr, Junge, Januar, Juni, Juli, Joghurt, …)."
+  ]
+}
