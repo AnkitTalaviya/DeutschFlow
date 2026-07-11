@@ -90,7 +90,12 @@ def all_entries():
 
 def firstl(hw):
     s = hw
-    for a in ('der ', 'die ', 'das ', '(der) ', '(die) ', '(das) '):
+    # The Wortliste alphabetises reflexive/placeholder entries by the *following*
+    # word (e.g. "sich amüsieren" sits under A, "jdn. loben" under L). Strip those
+    # leading markers so the letter key is the real headword — otherwise scattered
+    # "sich …" verbs make the S section look like it starts at the very top.
+    for a in ('der ', 'die ', 'das ', '(der) ', '(die) ', '(das) ',
+              'sich ', '(sich) ', 'jdn. ', 'jdm. ', 'jemanden ', 'jemandem ', 'etwas '):
         if s.startswith(a):
             s = s[len(a):]
             break
@@ -135,14 +140,21 @@ def main():
     nxt = chr(ord(letter) + 1)
     fls = [firstl(e['headword']) for e in E]
 
-    # A section begins where the letter first appears *twice in a row* — this pins
-    # the exact transition while ignoring isolated cross-letter headwords (e.g.
-    # "ein bisschen" starts with 'e' but sits alone in the B section).
-    def run_start(target, frm=0):
+    # A section begins where the letter starts a *dense* run — this pins the real
+    # alphabetical block while ignoring isolated cross-letter headwords ("ein
+    # bisschen" in B) and small themed boxes (e.g. an "S-Bahn / Straßenbahn /
+    # U-Bahn" transport box sitting inside the B section). Falls back to the old
+    # "twice in a row" rule, then a single match, for very small letters (Q, X…).
+    def run_start(target, frm=0, window=20, ratio=0.6):
         for i in range(frm, len(E) - 1):
             if fls[i] == target and fls[i + 1] == target:
+                win = fls[i:i + window]
+                if win.count(target) >= len(win) * ratio:
+                    return i
+        for i in range(frm, len(E) - 1):   # fallback: twice in a row
+            if fls[i] == target and fls[i + 1] == target:
                 return i
-        for i in range(frm, len(E)):   # fallback: first single match
+        for i in range(frm, len(E)):        # fallback: first single match
             if fls[i] == target:
                 return i
         return len(E)
