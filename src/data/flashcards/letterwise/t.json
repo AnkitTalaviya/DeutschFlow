@@ -1,0 +1,2490 @@
+{
+  "topicId": "german-words-t",
+  "topicTitle": "German Words: T",
+  "theme": "German Words: T",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with T — the DTZ word list plus common everyday T-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-t-001",
+      "german": "Tabelle",
+      "english": "table (chart)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Tabellen",
+      "phonetics": "ta-BE-le",
+      "examples": [
+        {
+          "german": "Tragen Sie die richtige Information in die Tabelle ein.",
+          "english": "Enter the correct information into the table."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-002",
+      "german": "Tablette",
+      "english": "tablet, pill",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Tabletten",
+      "phonetics": "ta-BLE-te",
+      "examples": [
+        {
+          "german": "Nehmen Sie dreimal täglich eine Tablette.",
+          "english": "Take one tablet three times a day."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-003",
+      "german": "Tafel",
+      "english": "board; bar (of chocolate)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Tafeln",
+      "phonetics": "TAH-fel",
+      "examples": [
+        {
+          "german": "Der Lehrer schreibt das neue Wort an die Tafel.",
+          "english": "The teacher writes the new word on the board."
+        },
+        {
+          "german": "Sie finden am Eingang eine Informationstafel.",
+          "english": "I’d like two bars of chocolate."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-004",
+      "german": "Tagesablauf",
+      "english": "daily routine",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Tagesabläufe",
+      "phonetics": "TAH-ges-ap-lowf",
+      "examples": [
+        {
+          "german": "Wie ist Ihr Tagesablauf?",
+          "english": "What’s your daily routine?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-005",
+      "german": "Tagesmutter",
+      "english": "childminder",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Tagesmütter",
+      "phonetics": "TAH-ges-moo-ter",
+      "examples": [
+        {
+          "german": "Wenn ich im Deutschkurs bin, ist mein Sohn bei der Tagesmutter.",
+          "english": "When I’m at my German course, my son is with the childminder."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-006",
+      "german": "Tal",
+      "english": "valley",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Täler",
+      "phonetics": "tahl",
+      "examples": [
+        {
+          "german": "Unser Dorf liegt in einem Tal.",
+          "english": "Our village is in a valley."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-007",
+      "german": "tanken",
+      "english": "to fill up (with fuel)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tankt",
+        "preterite": "tankte",
+        "perfect": "hat getankt"
+      },
+      "phonetics": "TAN-ken",
+      "examples": [
+        {
+          "german": "Wir müssen unbedingt tanken. Wir haben fast kein Benzin mehr.",
+          "english": "We really have to fill up. We’ve almost run out of petrol."
+        },
+        {
+          "german": "Bitte einmal volltanken!",
+          "english": "Fill it up, please!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-t-008",
+      "german": "Tankstelle",
+      "english": "petrol station",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Tankstellen",
+      "phonetics": "TANK-shte-le",
+      "examples": [
+        {
+          "german": "Wo ist die nächste Tankstelle?",
+          "english": "Where’s the nearest petrol station?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-009",
+      "german": "Tante",
+      "english": "aunt",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Tanten",
+      "phonetics": "TAN-te",
+      "examples": [
+        {
+          "german": "Meine Tante heißt Clara.",
+          "english": "My aunt is called Clara."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-010",
+      "german": "tanzen",
+      "english": "to dance",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tanzt",
+        "preterite": "tanzte",
+        "perfect": "hat getanzt"
+      },
+      "phonetics": "TAN-tsen",
+      "examples": [
+        {
+          "german": "Auf der Hochzeit haben wir viel getanzt.",
+          "english": "We danced a lot at the wedding."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-t-011",
+      "german": "Tanz",
+      "english": "dance",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Tänze",
+      "phonetics": "tants",
+      "examples": [
+        {
+          "german": "Diese modernen Tänze kann ich nicht.",
+          "english": "I can’t do these modern dances."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-012",
+      "german": "Tarif",
+      "english": "tariff, rate",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Tarife",
+      "phonetics": "ta-REEF",
+      "examples": [
+        {
+          "german": "Die Städtischen Verkehrsbetriebe wollen die Tarife erhöhen.",
+          "english": "The municipal transport company wants to raise the fares."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-013",
+      "german": "Tasche",
+      "english": "bag; pocket",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Taschen",
+      "phonetics": "TA-she",
+      "examples": [
+        {
+          "german": "Ich habe nicht viel Gepäck, nur eine Tasche.",
+          "english": "I don’t have much luggage, just one bag."
+        },
+        {
+          "german": "Meine Jacke hat keine Taschen.",
+          "english": "My jacket has no pockets."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-014",
+      "german": "Taschentuch",
+      "english": "handkerchief, tissue",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Taschentücher",
+      "phonetics": "TA-shen-tookh",
+      "examples": [
+        {
+          "german": "Hast du ein Taschentuch für mich?",
+          "english": "Do you have a tissue for me?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-015",
+      "german": "Tasse",
+      "english": "cup",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Tassen",
+      "phonetics": "TA-se",
+      "examples": [
+        {
+          "german": "Die Tassen sind von meiner Großmutter.",
+          "english": "The cups are from my grandmother."
+        },
+        {
+          "german": "Möchten Sie eine Tasse Kaffee?",
+          "english": "Would you like a cup of coffee?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-016",
+      "german": "Taste",
+      "english": "key, button",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Tasten",
+      "phonetics": "TAS-te",
+      "examples": [
+        {
+          "german": "An meinem Handy ist eine Taste kaputt.",
+          "english": "A key on my phone is broken."
+        },
+        {
+          "german": "Du musst jetzt die Stopp-Taste drücken.",
+          "english": "You have to press the stop button now."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-017",
+      "german": "Tastatur",
+      "english": "keyboard",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Tastaturen",
+      "phonetics": "tas-ta-TOOR",
+      "examples": [
+        {
+          "german": "Die Tastatur an meinem Computer ist ganz neu.",
+          "english": "The keyboard on my computer is brand-new."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-018",
+      "german": "Tat",
+      "english": "act, deed",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Taten",
+      "phonetics": "taht",
+      "examples": [
+        {
+          "german": "Danke für die Hilfe. Das war wirklich eine gute Tat!",
+          "english": "Thanks for the help. That was a really good deed!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-019",
+      "german": "Täter",
+      "english": "culprit, offender",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Täter",
+      "phonetics": "TE-ter",
+      "examples": [
+        {
+          "german": "Die Polizei hat den Täter endlich gefasst.",
+          "english": "The police finally caught the culprit."
+        },
+        {
+          "german": "Können Sie den Täter beschreiben?",
+          "english": "Can you describe the offender?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-020",
+      "german": "täuschen",
+      "english": "to deceive; (sich) to be mistaken",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "täuscht",
+        "preterite": "täuschte",
+        "perfect": "hat getäuscht"
+      },
+      "phonetics": "TOY-shen",
+      "examples": [
+        {
+          "german": "Ich habe mich getäuscht. Es war doch eine andere Hausnummer.",
+          "english": "I was mistaken. It was a different house number after all."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-t-021",
+      "german": "Taxi",
+      "english": "taxi",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Taxis",
+      "phonetics": "TA-ksi",
+      "examples": [
+        {
+          "german": "Soll ich ein Taxi für Sie bestellen?",
+          "english": "Shall I order a taxi for you?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-022",
+      "german": "Team",
+      "english": "team",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Teams",
+      "phonetics": "teem",
+      "examples": [
+        {
+          "german": "Ich arbeite gerne im Team.",
+          "english": "I like working in a team."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-023",
+      "german": "Technik",
+      "english": "technology; technique",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Techniken",
+      "phonetics": "TEKH-nik",
+      "examples": [
+        {
+          "german": "Ich verstehe nicht viel von Technik.",
+          "english": "I don’t understand much about technology."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-024",
+      "german": "technisch",
+      "english": "technical",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "TEKH-nish",
+      "examples": [
+        {
+          "german": "Es gab ein technisches Problem.",
+          "english": "There was a technical problem."
+        },
+        {
+          "german": "Mein Bruder ist technisch sehr interessiert.",
+          "english": "My brother is very interested in technical things."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-t-025",
+      "german": "Tee",
+      "english": "tea",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "tay",
+      "examples": [
+        {
+          "german": "Bitte einen Tee mit Zitrone.",
+          "english": "A tea with lemon, please."
+        },
+        {
+          "german": "Was kostet dieser Tee hier?",
+          "english": "How much is this tea here?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-026",
+      "german": "Teil",
+      "english": "part, component; thing",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Teile",
+      "phonetics": "tail",
+      "examples": [
+        {
+          "german": "Dieses Teil müssen wir erst bestellen.",
+          "english": "We have to order this part first."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-027",
+      "german": "Teil",
+      "english": "part, section, portion",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Teile",
+      "phonetics": "tail",
+      "examples": [
+        {
+          "german": "Ich habe den ersten Teil nicht verstanden.",
+          "english": "I didn’t understand the first part."
+        },
+        {
+          "german": "Gefällt dir der neue Job? – Nur zum Teil.",
+          "english": "Do you like the new job? – Only partly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-028",
+      "german": "Teilzeit",
+      "english": "part-time",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "TAIL-tsait",
+      "examples": [
+        {
+          "german": "Ich arbeite im Moment nur Teilzeit.",
+          "english": "At the moment I only work part-time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-029",
+      "german": "teilen",
+      "english": "to share; to divide",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "teilt",
+        "preterite": "teilte",
+        "perfect": "hat geteilt"
+      },
+      "phonetics": "TAI-len",
+      "examples": [
+        {
+          "german": "Mein Mann und ich teilen uns die Arbeit.",
+          "english": "My husband and I share the work."
+        },
+        {
+          "german": "Wollen wir uns eine Pizza teilen?",
+          "english": "Shall we share a pizza?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-t-030",
+      "german": "teilnehmen",
+      "english": "to take part, to participate",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nimmt teil",
+        "preterite": "nahm teil",
+        "perfect": "hat teilgenommen"
+      },
+      "phonetics": "TAIL-nay-men",
+      "examples": [
+        {
+          "german": "Leider konnte ich an dem Kurs nicht regelmäßig teilnehmen.",
+          "english": "Unfortunately I couldn’t take part in the course regularly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-t-031",
+      "german": "Teilnahme",
+      "english": "participation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "TAIL-nah-me",
+      "examples": [
+        {
+          "german": "Die Teilnahme am Gewinnspiel ist kostenlos.",
+          "english": "Participation in the competition is free."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-032",
+      "german": "Teilnehmer",
+      "english": "participant",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Teilnehmer",
+      "phonetics": "TAIL-nay-mer",
+      "examples": [
+        {
+          "german": "Die Teilnehmer aus unserem Kurs kommen aus verschiedenen Ländern.",
+          "english": "The participants in our course come from various countries."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-033",
+      "german": "teilweise",
+      "english": "partly, partially",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "TAIL-vai-ze",
+      "examples": [
+        {
+          "german": "War der Test schwierig? – Teilweise.",
+          "english": "Was the test difficult? – Partly."
+        },
+        {
+          "german": "Kannst du mir den Satz erklären? Ich verstehe ihn nur teilweise.",
+          "english": "Can you explain the sentence to me? I only partly understand it."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-t-034",
+      "german": "telefonieren",
+      "english": "to make a phone call",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "telefoniert",
+        "preterite": "telefonierte",
+        "perfect": "hat telefoniert"
+      },
+      "phonetics": "te-le-fo-NEE-ren",
+      "examples": [
+        {
+          "german": "Ich muss kurz telefonieren.",
+          "english": "I have to make a quick phone call."
+        },
+        {
+          "german": "Mein Mann telefoniert gerade. Er ruft Sie zurück.",
+          "english": "My husband is on the phone right now. He’ll call you back."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-t-035",
+      "german": "Telefon",
+      "english": "telephone",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Telefone",
+      "phonetics": "TE-le-fohn",
+      "examples": [
+        {
+          "german": "Darf ich bitte Ihr Telefon benutzen?",
+          "english": "May I use your phone, please?"
+        },
+        {
+          "german": "Haben Sie Telefon?",
+          "english": "Do you have a phone?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-036",
+      "german": "Teller",
+      "english": "plate",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Teller",
+      "phonetics": "TE-ler",
+      "examples": [
+        {
+          "german": "Stell bitte schon mal die Teller auf den Tisch!",
+          "english": "Please put the plates on the table!"
+        },
+        {
+          "german": "Willst du noch einen Teller Suppe?",
+          "english": "Do you want another plate of soup?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-037",
+      "german": "Temperatur",
+      "english": "temperature",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Temperaturen",
+      "phonetics": "tem-pe-ra-TOOR",
+      "examples": [
+        {
+          "german": "Mittagstemperaturen um 25 Grad.",
+          "english": "Midday temperatures around 25 degrees."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-038",
+      "german": "Tempo",
+      "english": "speed, pace",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "TEM-po",
+      "examples": [
+        {
+          "german": "Hier darfst du nur Tempo 30 fahren.",
+          "english": "You can only drive 30 km/h here."
+        },
+        {
+          "german": "Achtung. Hier ist eine Tempo-30-Zone.",
+          "english": "Careful. This is a 30 km/h zone."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-039",
+      "german": "Tennis",
+      "english": "tennis",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "TE-nis",
+      "examples": [
+        {
+          "german": "Meine Tochter spielt Tennis.",
+          "english": "My daughter plays tennis."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-040",
+      "german": "Termin",
+      "english": "appointment",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Termine",
+      "phonetics": "ter-MEEN",
+      "examples": [
+        {
+          "german": "Als Termin schlage ich den 3. Mai vor.",
+          "english": "I suggest 3 May as the date."
+        },
+        {
+          "german": "Ich hätte gern einen Termin.",
+          "english": "I’d like an appointment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-041",
+      "german": "Terrasse",
+      "english": "terrace, patio",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Terrassen",
+      "phonetics": "te-RA-se",
+      "examples": [
+        {
+          "german": "Setzen wir uns auf die Terrasse!",
+          "english": "Let’s sit on the terrace!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-042",
+      "german": "testen",
+      "english": "to test",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "testet",
+        "preterite": "testete",
+        "perfect": "hat getestet"
+      },
+      "phonetics": "TES-ten",
+      "examples": [
+        {
+          "german": "Testen Sie unsere Angebote kostenlos.",
+          "english": "Try our offers free of charge."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-t-043",
+      "german": "Test",
+      "english": "test",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Tests",
+      "phonetics": "test",
+      "examples": [
+        {
+          "german": "Ich bin ganz sicher: Du wirst den Test schaffen.",
+          "english": "I’m quite sure: you’ll pass the test."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-044",
+      "german": "teuer",
+      "english": "expensive",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "TOY-er",
+      "examples": [
+        {
+          "german": "Ich finde das nicht teuer.",
+          "english": "I don’t think that’s expensive."
+        },
+        {
+          "german": "Dieses Geschäft ist mir zu teuer.",
+          "english": "This shop is too expensive for me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-t-045",
+      "german": "Text",
+      "english": "text",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Texte",
+      "phonetics": "tekst",
+      "examples": [
+        {
+          "german": "Lesen Sie den Text.",
+          "english": "Read the text."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-046",
+      "german": "Theater",
+      "english": "theatre",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Theater",
+      "phonetics": "te-AH-ter",
+      "examples": [
+        {
+          "german": "Der Bus hält direkt am Theater.",
+          "english": "The bus stops right by the theatre."
+        },
+        {
+          "german": "Wir gehen nächste Woche ins Theater.",
+          "english": "We’re going to the theatre next week."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-047",
+      "german": "Thema",
+      "english": "topic, subject",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Themen",
+      "phonetics": "TAY-ma",
+      "examples": [
+        {
+          "german": "Wir haben im Kurs viel über das Thema Umwelt gesprochen.",
+          "english": "In the course we talked a lot about the topic of the environment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-048",
+      "german": "theoretisch",
+      "english": "theoretical",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "te-o-RAY-tish",
+      "examples": [
+        {
+          "german": "Ich habe die theoretische Prüfung bestanden. Nach der praktischen bekomme ich den Führerschein.",
+          "english": "I passed the theory test. After the practical one I’ll get my driving licence."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-t-049",
+      "german": "Therapie",
+      "english": "therapy",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Therapien",
+      "phonetics": "te-ra-PEE",
+      "examples": [
+        {
+          "german": "Die Therapie hat geholfen. Es geht mir schon viel besser.",
+          "english": "The therapy has helped. I already feel much better."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-050",
+      "german": "Ticket",
+      "english": "ticket",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Tickets",
+      "phonetics": "TI-ket",
+      "examples": [
+        {
+          "german": "Wir müssen die Flugtickets abholen.",
+          "english": "We have to pick up the flight tickets."
+        },
+        {
+          "german": "Wie viel kostet das Ticket?",
+          "english": "How much is the ticket?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-051",
+      "german": "tief",
+      "english": "deep; low",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "teef",
+      "examples": [
+        {
+          "german": "Vorsicht, Kinder! Das Wasser ist hier sehr tief.",
+          "english": "Careful, children! The water is very deep here."
+        },
+        {
+          "german": "Der Schrank ist drei Meter breit und 60 Zentimeter tief.",
+          "english": "The cupboard is three metres wide and 60 centimetres deep."
+        },
+        {
+          "german": "Bitte jetzt tief einatmen!",
+          "english": "Now breathe in deeply, please!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-t-052",
+      "german": "Tier",
+      "english": "animal",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Tiere",
+      "phonetics": "teer",
+      "examples": [
+        {
+          "german": "Meine Tochter mag Tiere.",
+          "english": "My daughter likes animals."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-053",
+      "german": "Haustier",
+      "english": "pet",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Haustiere",
+      "phonetics": "HOWS-teer",
+      "examples": [
+        {
+          "german": "Wir haben kein Haustier.",
+          "english": "We don’t have a pet."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-054",
+      "german": "Tierpark",
+      "english": "zoo, animal park",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Tierparks",
+      "phonetics": "TEER-park",
+      "examples": [
+        {
+          "german": "Wollen wir am Samstag mit den Kindern in den Tierpark gehen?",
+          "english": "Shall we go to the zoo with the children on Saturday?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-055",
+      "german": "Tipp",
+      "english": "tip",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Tipps",
+      "phonetics": "tip",
+      "examples": [
+        {
+          "german": "Kannst du mir einen Tipp geben? Wo finde ich billige Möbel?",
+          "english": "Can you give me a tip? Where do I find cheap furniture?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-056",
+      "german": "Tisch",
+      "english": "table",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Tische",
+      "phonetics": "tish",
+      "examples": [
+        {
+          "german": "Warum kommst du so spät? Das Essen steht schon auf dem Tisch.",
+          "english": "Why are you so late? The food is already on the table."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-057",
+      "german": "Titel",
+      "english": "title",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Titel",
+      "phonetics": "TEE-tel",
+      "examples": [
+        {
+          "german": "Wie heißt der Film? – Ich weiß den Titel nicht mehr.",
+          "english": "What’s the film called? – I can’t remember the title."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-058",
+      "german": "Tochter",
+      "english": "daughter",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Töchter",
+      "phonetics": "TOKH-ter",
+      "examples": [
+        {
+          "german": "Das ist meine Tochter Katharina.",
+          "english": "This is my daughter Katharina."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-059",
+      "german": "Tod",
+      "english": "death",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "toht",
+      "examples": [
+        {
+          "german": "Ich habe meinen Großvater vor seinem Tod noch einmal gesehen.",
+          "english": "I saw my grandfather once more before his death."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-060",
+      "german": "tödlich",
+      "english": "fatal, deadly",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "TÖT-likh",
+      "examples": [
+        {
+          "german": "Mein Kollege hatte einen tödlichen Unfall.",
+          "english": "My colleague had a fatal accident."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-t-061",
+      "german": "Toilette",
+      "english": "toilet",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Toiletten",
+      "phonetics": "toy-LE-te",
+      "examples": [
+        {
+          "german": "Wo ist die Toilette bitte?",
+          "english": "Where’s the toilet, please?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-062",
+      "german": "tolerant",
+      "english": "tolerant",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "to-le-RANT",
+      "examples": [
+        {
+          "german": "Die Nachbarn hören oft laut Musik. Wir müssen sehr tolerant sein.",
+          "english": "The neighbours often play loud music. We have to be very tolerant."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-t-063",
+      "german": "toll",
+      "english": "great, fantastic",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "tol",
+      "examples": [
+        {
+          "german": "Ich habe mir ein tolles Kleid gekauft.",
+          "english": "I bought a great dress."
+        },
+        {
+          "german": "Unser Urlaub war toll.",
+          "english": "Our holiday was fantastic."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-t-064",
+      "german": "Tonne",
+      "english": "(rubbish) bin; tonne",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Tonnen",
+      "phonetics": "TO-ne",
+      "examples": [
+        {
+          "german": "Der Bio-Müll kommt in die grüne Tonne.",
+          "english": "The organic waste goes in the green bin."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-065",
+      "german": "Top",
+      "english": "top (clothing)",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Tops",
+      "phonetics": "top",
+      "examples": [
+        {
+          "german": "Für den Sommer habe ich mir ein paar schöne Tops gekauft.",
+          "english": "For summer I bought a few nice tops."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-066",
+      "german": "Topf",
+      "english": "pot, pan",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Töpfe",
+      "phonetics": "topf",
+      "examples": [
+        {
+          "german": "Hast du keinen größeren Topf? Ich möchte Kartoffeln kochen.",
+          "english": "Don’t you have a bigger pot? I want to cook potatoes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-067",
+      "german": "Tor",
+      "english": "gate; goal",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Tore",
+      "phonetics": "tohr",
+      "examples": [
+        {
+          "german": "Hinter dem Tor geht es zur Fabrik.",
+          "english": "The way to the factory is behind the gate."
+        },
+        {
+          "german": "Mein Bruder hat gestern wieder ein Tor geschossen.",
+          "english": "My brother scored a goal again yesterday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-068",
+      "german": "tot",
+      "english": "dead",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "toht",
+      "examples": [
+        {
+          "german": "Meine Großeltern sind schon lange tot.",
+          "english": "My grandparents have been dead for a long time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-t-069",
+      "german": "Tote",
+      "english": "dead person, fatality",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Tote",
+      "phonetics": "TOH-te",
+      "examples": [
+        {
+          "german": "Bei dem Unfall gab es zwei Tote.",
+          "english": "There were two fatalities in the accident."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-070",
+      "german": "total",
+      "english": "total(ly), complete(ly)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "to-TAHL",
+      "examples": [
+        {
+          "german": "Der Film war total langweilig.",
+          "english": "The film was totally boring."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-t-071",
+      "german": "Tour",
+      "english": "tour, trip",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Touren",
+      "phonetics": "toor",
+      "examples": [
+        {
+          "german": "Am Wochenende machen wir eine Tour durch die Dörfer.",
+          "english": "At the weekend we’re doing a tour of the villages."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-072",
+      "german": "Tourismus",
+      "english": "tourism",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "too-RIS-moos",
+      "examples": [
+        {
+          "german": "In dieser Gegend gibt es viel Tourismus.",
+          "english": "There’s a lot of tourism in this area."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-073",
+      "german": "Tourist",
+      "english": "tourist",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Touristen",
+      "phonetics": "too-RIST",
+      "examples": [
+        {
+          "german": "Es kommen immer mehr Touristen in unsere Stadt.",
+          "english": "More and more tourists are coming to our town."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-074",
+      "german": "Tradition",
+      "english": "tradition",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Traditionen",
+      "phonetics": "tra-di-TSYOHN",
+      "examples": [
+        {
+          "german": "Eine große Hochzeit mit vielen Leuten ist bei uns Tradition.",
+          "english": "A big wedding with lots of people is a tradition where we come from."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-075",
+      "german": "traditionell",
+      "english": "traditional",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "tra-di-tsyo-NEL",
+      "examples": [
+        {
+          "german": "Ich mag die traditionelle Küche.",
+          "english": "I like traditional cuisine."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-t-076",
+      "german": "tragen",
+      "english": "to carry; to wear",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "trägt",
+        "preterite": "trug",
+        "perfect": "hat getragen"
+      },
+      "phonetics": "TRAH-gen",
+      "examples": [
+        {
+          "german": "Lass mich den Koffer tragen. Der ist zu schwer für dich.",
+          "english": "Let me carry the suitcase. It’s too heavy for you."
+        },
+        {
+          "german": "Mein Bruder trägt eine Brille.",
+          "english": "My brother wears glasses."
+        },
+        {
+          "german": "Die Kosten trägt die Krankenkasse.",
+          "english": "The health insurance covers the costs."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-t-077",
+      "german": "trainieren",
+      "english": "to train, to work out",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "trainiert",
+        "preterite": "trainierte",
+        "perfect": "hat trainiert"
+      },
+      "phonetics": "tre-NEE-ren",
+      "examples": [
+        {
+          "german": "Wir trainieren einmal pro Woche im Sportverein.",
+          "english": "We train once a week at the sports club."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-t-078",
+      "german": "Trainer",
+      "english": "coach, trainer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Trainer",
+      "phonetics": "TRE-ner",
+      "examples": [
+        {
+          "german": "Ich finde unseren Trainer sehr nett.",
+          "english": "I think our coach is very nice."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-079",
+      "german": "Training",
+      "english": "training",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "TRE-ning",
+      "examples": [
+        {
+          "german": "Jeden Dienstag ist Training.",
+          "english": "There’s training every Tuesday."
+        },
+        {
+          "german": "Ich gehe jede Woche zum Training.",
+          "english": "I go to training every week."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-080",
+      "german": "transportieren",
+      "english": "to transport",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "transportiert",
+        "preterite": "transportierte",
+        "perfect": "hat transportiert"
+      },
+      "phonetics": "trans-por-TEE-ren",
+      "examples": [
+        {
+          "german": "Wie willst du die Möbel denn transportieren?",
+          "english": "How are you going to transport the furniture?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-t-081",
+      "german": "Transport",
+      "english": "transport",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Transporte",
+      "phonetics": "trans-PORT",
+      "examples": [
+        {
+          "german": "Was kostet der Transport?",
+          "english": "How much does the transport cost?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-082",
+      "german": "Trauung",
+      "english": "wedding ceremony",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Trauungen",
+      "phonetics": "TROW-oong",
+      "examples": [
+        {
+          "german": "Ich bin zur Hochzeit eingeladen. Die Trauung ist um 11 Uhr.",
+          "english": "I’m invited to the wedding. The ceremony is at 11."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-083",
+      "german": "träumen",
+      "english": "to dream",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "träumt",
+        "preterite": "träumte",
+        "perfect": "hat geträumt"
+      },
+      "phonetics": "TROY-men",
+      "examples": [
+        {
+          "german": "Ich habe schlecht geträumt.",
+          "english": "I had a bad dream."
+        },
+        {
+          "german": "Ich träume von einem großen Haus mit Garten.",
+          "english": "I dream of a big house with a garden."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-t-084",
+      "german": "Traum",
+      "english": "dream",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Träume",
+      "phonetics": "trowm",
+      "examples": [
+        {
+          "german": "Mein Traum ist ein eigenes Geschäft.",
+          "english": "My dream is my own business."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-085",
+      "german": "Traum-",
+      "english": "dream- (prefix)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "trowm",
+      "examples": [
+        {
+          "german": "Mein Traumberuf ist Feuerwehrmann.",
+          "english": "My dream job is firefighter."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t"
+      ]
+    },
+    {
+      "id": "de-t-086",
+      "german": "traurig",
+      "english": "sad",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "TROW-rikh",
+      "examples": [
+        {
+          "german": "Ich bin traurig. Ich darf nicht mitfahren.",
+          "english": "I’m sad. I’m not allowed to come along."
+        },
+        {
+          "german": "Das war ein sehr trauriger Film.",
+          "english": "That was a very sad film."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-t-087",
+      "german": "Treffpunkt",
+      "english": "meeting point",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Treffpunkte",
+      "phonetics": "TREF-poonkt",
+      "examples": [
+        {
+          "german": "Unser Treffpunkt ist um 17 Uhr am Hauptbahnhof.",
+          "english": "Our meeting point is at 5 p.m. at the main station."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-088",
+      "german": "treiben",
+      "english": "to do (sport); to drive",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "treibt",
+        "preterite": "trieb",
+        "perfect": "hat getrieben"
+      },
+      "phonetics": "TRAI-ben",
+      "examples": [
+        {
+          "german": "Welchen Sport treibst du?",
+          "english": "What sport do you do?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-t-089",
+      "german": "trennen",
+      "english": "to separate; (sich) to split up",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "trennt",
+        "preterite": "trennte",
+        "perfect": "hat getrennt"
+      },
+      "phonetics": "TRE-nen",
+      "examples": [
+        {
+          "german": "Wir leben getrennt.",
+          "english": "We live separately."
+        },
+        {
+          "german": "Meine Freundin und ihr Mann haben sich getrennt.",
+          "english": "My friend and her husband have split up."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-t-090",
+      "german": "Trennung",
+      "english": "separation, split",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Trennungen",
+      "phonetics": "TRE-noong",
+      "examples": [
+        {
+          "german": "Meine Kollegin ist noch nicht geschieden, aber sie lebt in Trennung.",
+          "english": "My colleague isn’t divorced yet, but she’s separated."
+        },
+        {
+          "german": "Die Trennung von der Familie war schwierig.",
+          "english": "The separation from the family was hard."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-091",
+      "german": "Treppe",
+      "english": "stairs, staircase",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Treppen",
+      "phonetics": "TRE-pe",
+      "examples": [
+        {
+          "german": "Wo ist die Toilette? – Die Treppe hoch und dann links.",
+          "english": "Where’s the toilet? – Up the stairs and then left."
+        },
+        {
+          "german": "Meine Oma kann nicht gut Treppen steigen.",
+          "english": "My grandma can’t climb stairs well."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-092",
+      "german": "treten",
+      "english": "to step; to kick",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tritt",
+        "preterite": "trat",
+        "perfect": "ist getreten"
+      },
+      "phonetics": "TRAY-ten",
+      "examples": [
+        {
+          "german": "Ich bin in ein Stück Glas getreten.",
+          "english": "I stepped on a piece of glass."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-t-093",
+      "german": "treu",
+      "english": "loyal, faithful",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "troy",
+      "examples": [
+        {
+          "german": "Herr Maier ist ein treuer Kunde von uns.",
+          "english": "Mr Maier is a loyal customer of ours."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-t-094",
+      "german": "trinken",
+      "english": "to drink",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "trinkt",
+        "preterite": "trank",
+        "perfect": "hat getrunken"
+      },
+      "phonetics": "TRIN-ken",
+      "examples": [
+        {
+          "german": "Trinken Sie einen Tee mit uns?",
+          "english": "Will you have a tea with us?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-t-095",
+      "german": "Trinkgeld",
+      "english": "tip (gratuity)",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Trinkgelder",
+      "phonetics": "TRINK-gelt",
+      "examples": [
+        {
+          "german": "Ich habe dem Kellner zwei Euro Trinkgeld gegeben.",
+          "english": "I gave the waiter two euros tip."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-096",
+      "german": "trocknen",
+      "english": "to dry",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "trocknet",
+        "preterite": "trocknete",
+        "perfect": "hat getrocknet"
+      },
+      "phonetics": "TROK-nen",
+      "examples": [
+        {
+          "german": "Ich habe mir die Haare getrocknet.",
+          "english": "I dried my hair."
+        },
+        {
+          "german": "Haben Sie getrocknete Pflaumen?",
+          "english": "Do you have dried plums?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-t-097",
+      "german": "trocken",
+      "english": "dry",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "TRO-ken",
+      "examples": [
+        {
+          "german": "Die Wäsche ist noch nicht trocken.",
+          "english": "The washing isn’t dry yet."
+        },
+        {
+          "german": "Bitte einen trockenen Wein.",
+          "english": "A dry wine, please."
+        },
+        {
+          "german": "Hoffentlich regnet es bald. Alles ist ganz trocken.",
+          "english": "Hopefully it’ll rain soon. Everything is so dry."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-t-098",
+      "german": "Tropfen",
+      "english": "drop",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Tropfen",
+      "phonetics": "TRO-pfen",
+      "examples": [
+        {
+          "german": "Hast du die Tropfen schon genommen?",
+          "english": "Have you taken the drops yet?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-099",
+      "german": "trotz",
+      "english": "despite, in spite of",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "trots",
+      "examples": [
+        {
+          "german": "Trotz Grippe bin ich zur Arbeit gegangen.",
+          "english": "Despite the flu I went to work."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-t-100",
+      "german": "trotzdem",
+      "english": "nevertheless, all the same",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "TROTS-daym",
+      "examples": [
+        {
+          "german": "Es war ziemlich kalt. Trotzdem bin ich schwimmen gegangen.",
+          "english": "It was quite cold. Nevertheless I went swimming."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-t-101",
+      "german": "T-Shirt",
+      "english": "T-shirt",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "T-Shirts",
+      "phonetics": "TEE-shört",
+      "examples": [
+        {
+          "german": "Es ist sehr warm draußen. Zieh dir lieber nur ein T-Shirt an.",
+          "english": "It’s very warm outside. Better just wear a T-shirt."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-102",
+      "german": "tun",
+      "english": "to do; to put",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tut",
+        "preterite": "tat",
+        "perfect": "hat getan"
+      },
+      "phonetics": "toon",
+      "examples": [
+        {
+          "german": "Ich habe heute viel zu tun.",
+          "english": "I have a lot to do today."
+        },
+        {
+          "german": "Was kann ich für Sie tun?",
+          "english": "What can I do for you?"
+        },
+        {
+          "german": "Ich habe zu viel Zucker in den Kaffee getan.",
+          "english": "My arm hurts."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-t-103",
+      "german": "Tür",
+      "english": "door",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Türen",
+      "phonetics": "tür",
+      "examples": [
+        {
+          "german": "Machen Sie bitte die Tür zu! Es zieht.",
+          "english": "Please close the door! There’s a draught."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-104",
+      "german": "Turm",
+      "english": "tower",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Türme",
+      "phonetics": "toorm",
+      "examples": [
+        {
+          "german": "Kommen Sie auf den Turm, von hier sieht man die ganze Stadt.",
+          "english": "Come up the tower; from here you can see the whole city."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-105",
+      "german": "Tag",
+      "english": "day",
+      "phonetics": "tahk",
+      "examples": [
+        {
+          "german": "Ich arbeite jeden Tag acht Stunden.",
+          "english": "I work eight hours every day."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Tage",
+      "tags": [
+        "common",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-106",
+      "german": "Tomate",
+      "english": "tomato",
+      "phonetics": "to-MAH-te",
+      "examples": [
+        {
+          "german": "Ich kaufe ein Kilo Tomaten.",
+          "english": "I buy a kilo of tomatoes."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Tomaten",
+      "tags": [
+        "common",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-107",
+      "german": "Teppich",
+      "english": "carpet, rug",
+      "phonetics": "TE-pikh",
+      "examples": [
+        {
+          "german": "Im Wohnzimmer liegt ein großer Teppich.",
+          "english": "There’s a big rug in the living room."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Teppiche",
+      "tags": [
+        "common",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-108",
+      "german": "Tüte",
+      "english": "bag",
+      "phonetics": "TÜ-te",
+      "examples": [
+        {
+          "german": "Möchten Sie eine Tüte für den Einkauf?",
+          "english": "Would you like a bag for your shopping?"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Tüten",
+      "tags": [
+        "common",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-109",
+      "german": "tausend",
+      "english": "thousand",
+      "phonetics": "TOW-zent",
+      "examples": [
+        {
+          "german": "Das Auto kostet zehntausend Euro.",
+          "english": "The car costs ten thousand euros."
+        }
+      ],
+      "partOfSpeech": "number",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-t",
+        "number"
+      ]
+    },
+    {
+      "id": "de-t-110",
+      "german": "typisch",
+      "english": "typical",
+      "phonetics": "TÜ-pish",
+      "examples": [
+        {
+          "german": "Das ist typisch für ihn.",
+          "english": "That’s typical of him."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-t",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-t-111",
+      "german": "täglich",
+      "english": "daily, every day",
+      "phonetics": "TAYK-likh",
+      "examples": [
+        {
+          "german": "Nehmen Sie die Tablette täglich.",
+          "english": "Take the tablet daily."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-t",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-t-112",
+      "german": "treffen",
+      "english": "to meet; to hit",
+      "phonetics": "TRE-fen",
+      "examples": [
+        {
+          "german": "Wir treffen uns morgen um drei.",
+          "english": "We’re meeting tomorrow at three."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "trifft",
+        "preterite": "traf",
+        "perfect": "hat getroffen"
+      },
+      "tags": [
+        "common",
+        "letter-t",
+        "verb"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent T-words added beyond the official DTZ list (Tag, Tomate, treffen, täglich, …).",
+    "das Teil = part/component, der Teil = part/section — same spelling, different gender."
+  ]
+}

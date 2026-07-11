@@ -35,6 +35,7 @@ import letterP from './p.json';
 import letterQ from './q.json';
 import letterR from './r.json';
 import letterS from './s.json';
+import letterT from './t.json';
 
 export const LETTERWISE_DECKS: TopicwiseDeck[] = [
   letterA as unknown as TopicwiseDeck,
@@ -56,4 +57,5 @@ export const LETTERWISE_DECKS: TopicwiseDeck[] = [
   letterQ as unknown as TopicwiseDeck,
   letterR as unknown as TopicwiseDeck,
   letterS as unknown as TopicwiseDeck,
+  letterT as unknown as TopicwiseDeck,
 ];
