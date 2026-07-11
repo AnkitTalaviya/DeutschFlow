@@ -216,6 +216,17 @@
       "starred": "Starred",
       "learnAgain": "Learn Again"
     },
+    "reset": {
+      "aria": "Reset {{label}}",
+      "confirmTitle": "Reset {{label}}?",
+      "confirmDue": "This resets the {{count}} due cards back to New and clears their review history. This can't be undone.",
+      "confirmStarred": "This un-stars all {{count}} starred cards and clears their review history. This can't be undone.",
+      "confirmLearnAgain": "This resets the {{count}} “Learn again” cards back to New and clears their review history. This can't be undone.",
+      "confirmButton": "Reset",
+      "cancel": "Cancel",
+      "done": "{{count}} cards reset.",
+      "failed": "Couldn't reset cards. Please try again."
+    },
     "themePicker": {
       "title": "Choose a theme",
       "search": "Search themes…",

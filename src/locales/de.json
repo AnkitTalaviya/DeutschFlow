@@ -216,6 +216,17 @@
       "starred": "Favoriten",
       "learnAgain": "Nochmal lernen"
     },
+    "reset": {
+      "aria": "{{label}} zurücksetzen",
+      "confirmTitle": "{{label}} zurücksetzen?",
+      "confirmDue": "Damit werden die {{count}} fälligen Karten auf „Neu“ zurückgesetzt und ihr Lernverlauf gelöscht. Das kann nicht rückgängig gemacht werden.",
+      "confirmStarred": "Damit wird die Markierung aller {{count}} markierten Karten entfernt und ihr Lernverlauf gelöscht. Das kann nicht rückgängig gemacht werden.",
+      "confirmLearnAgain": "Damit werden die {{count}} Karten aus „Nochmal lernen“ auf „Neu“ zurückgesetzt und ihr Lernverlauf gelöscht. Das kann nicht rückgängig gemacht werden.",
+      "confirmButton": "Zurücksetzen",
+      "cancel": "Abbrechen",
+      "done": "{{count}} Karten zurückgesetzt.",
+      "failed": "Karten konnten nicht zurückgesetzt werden. Bitte versuche es erneut."
+    },
     "themePicker": {
       "title": "Thema auswählen",
       "search": "Themen suchen…",

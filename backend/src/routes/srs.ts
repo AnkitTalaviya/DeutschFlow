@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { and, eq, lte, sql } from 'drizzle-orm';
+import { and, eq, lte, ne, sql } from 'drizzle-orm';
 import { z } from 'zod';
 import { v4 as uuid } from 'uuid';
 import { db } from '../db/client.js';
@@ -160,6 +160,59 @@ router.post('/bulk', requireAuth, async (req, res) => {
   } catch (err) {
     console.error('[POST /srs/bulk]', err);
     res.status(500).json({ error: 'Failed to bulk-create cards.' });
+  }
+});
+
+// ── POST /api/srs/reset — clear one Quick-Practice bucket ────────────────────
+// User-initiated (never automatic). Resets the SRS progress of every card in a
+// bucket back to a pristine "new" card and clears its review history, so the
+// bucket's count drops to zero:
+//   due         → cards currently due (excl. new) go back to New
+//   learn_again → cards marked "learn again" go back to New
+//   starred     → starred cards are un-starred (and their history cleared)
+
+router.post('/reset', requireAuth, async (req, res) => {
+  try {
+    const parsed = z.object({ scope: z.enum(['due', 'starred', 'learn_again']) }).safeParse(req.body ?? {});
+    if (!parsed.success) {
+      res.status(400).json({ error: parsed.error.flatten().fieldErrors });
+      return;
+    }
+    const now = new Date();
+    const base = {
+      status:          'new' as const,
+      interval:        1,
+      easeFactor:      2.5,
+      nextReview:      now,
+      repetitionCount: 0,
+      correctCount:    0,
+      mistakeCount:    0,
+      lapseCount:      0,
+      stability:       0,
+      difficulty:      5.0,
+      leech:           false,
+      lastReviewedAt:  null,
+      lastSeenAt:      null,
+      reviewHistory:   [] as never[],
+      updatedAt:       now,
+    };
+    // Un-starring is what makes the Starred count reach zero.
+    const resetValues = parsed.data.scope === 'starred' ? { ...base, isStarred: false } : base;
+
+    const where =
+      parsed.data.scope === 'due'
+        ? and(eq(srsItem.userId, req.userId), lte(srsItem.nextReview, now), ne(srsItem.status, 'new'))
+        : parsed.data.scope === 'starred'
+        ? and(eq(srsItem.userId, req.userId), eq(srsItem.isStarred, true))
+        : and(eq(srsItem.userId, req.userId), eq(srsItem.status, 'learn_again'));
+
+    const updated = await db.update(srsItem).set(resetValues).where(where)
+      .returning({ id: srsItem.id });
+
+    res.json({ reset: updated.length, scope: parsed.data.scope });
+  } catch (err) {
+    console.error('[POST /srs/reset]', err);
+    res.status(500).json({ error: 'Failed to reset cards.' });
   }
 });
 

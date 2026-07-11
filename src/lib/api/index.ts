@@ -194,6 +194,8 @@ export const srsApi = {
   due:    () => api.get<SRSCard[]>('/api/srs/due'),
   create: (card: Partial<SRSCard>) => api.post<SRSCard>('/api/srs', card),
   bulk:   (cards: Partial<SRSCard>[]) => api.post<{ created: number; items: SRSCard[] }>('/api/srs/bulk', cards),
+  reset:  (scope: 'due' | 'starred' | 'learn_again') =>
+    api.post<{ reset: number; scope: 'due' | 'starred' | 'learn_again' }>('/api/srs/reset', { scope }),
   update: (id: string, data: Partial<SRSCard>) => api.patch<SRSCard>(`/api/srs/${id}`, data),
   delete: (id: string) => api.delete<{ deleted: boolean }>(`/api/srs/${id}`),
   star:   (id: string, value?: boolean) => api.post<{ isStarred: boolean }>(`/api/srs/${id}/star`, { value }),

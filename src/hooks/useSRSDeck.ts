@@ -14,7 +14,10 @@ import {
   normalizePartOfSpeech,
   normalizeSRSItem,
   normalizeWhitespace,
+  SRS_INITIAL_EASE,
+  SRS_INITIAL_INTERVAL,
 } from '../lib/srs/defaults';
+import { isCardDue } from '../lib/srs/filters';
 import type { FlashcardDraft, SRSItem, SRSRating } from '../types';
 
 export type { SRSReviewRating } from '../types';
@@ -297,6 +300,44 @@ export function useSRSDeck() {
     [user],
   );
 
+  // Clear one Quick-Practice bucket: reset every card in it back to a fresh
+  // "new" card and wipe its review history, so the bucket count drops to zero.
+  //   'due'         → cards currently due
+  //   'learn_again' → cards marked "learn again"
+  //   'starred'     → starred cards (also un-starred to zero the count)
+  const resetCards = useCallback(async (scope: 'due' | 'starred' | 'learn_again') => {
+    const now = new Date();
+    const result = await srsApi.reset(scope);
+    setItems((prev) => sortItems(prev.map((item) => {
+      const affected =
+        (scope === 'due' && isCardDue(item, now))
+        || (scope === 'learn_again' && item.status === 'learn_again')
+        || (scope === 'starred' && item.isStarred);
+      if (!affected) return item;
+      return {
+        ...item,
+        status: 'new' as const,
+        interval: SRS_INITIAL_INTERVAL,
+        easeFactor: SRS_INITIAL_EASE,
+        repetitionCount: 0,
+        correctCount: 0,
+        mistakeCount: 0,
+        lapseCount: 0,
+        stability: 0,
+        difficulty: 5.0,
+        leech: false,
+        reviewHistory: [],
+        nextReview: now.toISOString(),
+        dueDate: now.toISOString(),
+        intervalDays: 0,
+        lastReviewedAt: undefined,
+        lastSeenAt: undefined,
+        ...(scope === 'starred' ? { isStarred: false } : {}),
+      };
+    })));
+    return result;
+  }, []);
+
   return {
     items,
     loading,
@@ -306,5 +347,6 @@ export function useSRSDeck() {
     updateCard,
     toggleStar,
     reviewCard,
+    resetCards,
   };
 }
