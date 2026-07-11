@@ -1,0 +1,3632 @@
+{
+  "topicId": "german-words-k",
+  "topicTitle": "German Words: K",
+  "theme": "German Words: K",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with K — the DTZ word list plus common everyday K-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-k-001",
+      "german": "Kabine",
+      "english": "cabin, cubicle",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kabinen",
+      "phonetics": "ka-BEE-ne",
+      "examples": [
+        {
+          "german": "Gehen Sie bitte in Kabine 3.",
+          "english": "Please go to cubicle 3."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-002",
+      "german": "Kaffee",
+      "english": "coffee",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "KA-fay",
+      "examples": [
+        {
+          "german": "Bring bitte noch eine Packung Kaffee mit.",
+          "english": "Please bring another packet of coffee."
+        },
+        {
+          "german": "Zum Frühstück trinke ich gerne Kaffee.",
+          "english": "I like drinking coffee for breakfast."
+        },
+        {
+          "german": "Wir sind bei Müllers zum Kaffee eingeladen.",
+          "english": "We’re invited to the Müllers’ for coffee."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-003",
+      "german": "Kalender",
+      "english": "calendar, diary",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kalender",
+      "phonetics": "ka-LEN-der",
+      "examples": [
+        {
+          "german": "Ich habe den Termin in meinem Kalender notiert.",
+          "english": "I’ve noted the appointment in my calendar."
+        },
+        {
+          "german": "Haben Sie am Montag Zeit? – Moment. Ich muss erst in meinem Terminkalender nachschauen.",
+          "english": "Do you have time on Monday? – One moment, I have to check my diary first."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-004",
+      "german": "kalt",
+      "english": "cold",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "kalt",
+      "examples": [
+        {
+          "german": "Es ist kalt heute.",
+          "english": "It’s cold today."
+        },
+        {
+          "german": "Du hast ja ganz kalte Hände.",
+          "english": "Your hands are really cold."
+        },
+        {
+          "german": "Das Mittagessen ist kalt geworden.",
+          "english": "The lunch has gone cold."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-005",
+      "german": "Kamera",
+      "english": "camera",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kameras",
+      "phonetics": "KA-me-ra",
+      "examples": [
+        {
+          "german": "Ich habe eine ganz neue Kamera.",
+          "english": "I’ve got a brand-new camera."
+        },
+        {
+          "german": "Ich brauche noch einen Film für meine Kamera.",
+          "english": "I still need a film for my camera."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-006",
+      "german": "kämpfen",
+      "english": "to fight, to struggle",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kämpft",
+        "preterite": "kämpfte",
+        "perfect": "hat gekämpft"
+      },
+      "phonetics": "KEMP-fen",
+      "examples": [
+        {
+          "german": "Die Gewerkschaften kämpfen für höhere Löhne.",
+          "english": "The unions are fighting for higher wages."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-007",
+      "german": "Kampf",
+      "english": "fight, struggle",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kämpfe",
+      "phonetics": "kampf",
+      "examples": [
+        {
+          "german": "Im Schulbus gibt es immer einen Kampf um die Sitzplätze.",
+          "english": "On the school bus there’s always a fight over the seats."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-008",
+      "german": "Kanal",
+      "english": "canal; (TV) channel",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kanäle",
+      "phonetics": "ka-NAHL",
+      "examples": [
+        {
+          "german": "Mit Kabel bekommen Sie über 30 Fernsehkanäle.",
+          "english": "With cable you get over 30 TV channels."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-009",
+      "german": "Kanne",
+      "english": "pot, jug",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kannen",
+      "phonetics": "KA-ne",
+      "examples": [
+        {
+          "german": "Das ist aber eine schöne Teekanne. – Ja, die ist aus China.",
+          "english": "What a lovely teapot. – Yes, it’s from China."
+        },
+        {
+          "german": "Bitte einen Kaffee! – Eine Tasse oder ein Kännchen?",
+          "english": "A coffee, please! – A cup or a small pot?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-010",
+      "german": "Kantine",
+      "english": "canteen",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kantinen",
+      "phonetics": "kan-TEE-ne",
+      "examples": [
+        {
+          "german": "In unserer Kantine kann man günstig essen.",
+          "english": "You can eat cheaply in our canteen."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-011",
+      "german": "Kapitel",
+      "english": "chapter",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Kapitel",
+      "phonetics": "ka-PEE-tel",
+      "examples": [
+        {
+          "german": "Die Lehrerin hat gesagt, wir sollen zwei Kapitel im Buch wiederholen.",
+          "english": "The teacher said we should revise two chapters in the book."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-012",
+      "german": "kaputt",
+      "english": "broken; worn out",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ka-POOT",
+      "examples": [
+        {
+          "german": "Unsere Waschmaschine ist kaputt.",
+          "english": "Our washing machine is broken."
+        },
+        {
+          "german": "Ich bin noch ganz kaputt von der Reise.",
+          "english": "I’m completely worn out from the trip."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-013",
+      "german": "kaputtgehen",
+      "english": "to break, to get broken",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "geht kaputt",
+        "preterite": "ging kaputt",
+        "perfect": "ist kaputtgegangen"
+      },
+      "phonetics": "ka-POOT-gay-en",
+      "examples": [
+        {
+          "german": "Pass bitte mit diesem Glas auf. Es geht leicht kaputt.",
+          "english": "Please be careful with this glass. It breaks easily."
+        },
+        {
+          "german": "Der Fernseher ist gestern kaputtgegangen.",
+          "english": "The TV broke yesterday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-k-014",
+      "german": "kaputtmachen",
+      "english": "to break (sth)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "macht kaputt",
+        "preterite": "machte kaputt",
+        "perfect": "hat kaputtgemacht"
+      },
+      "phonetics": "ka-POOT-ma-khen",
+      "examples": [
+        {
+          "german": "Wer hat die Lampe kaputtgemacht?",
+          "english": "Who broke the lamp?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-k-015",
+      "german": "Karriere",
+      "english": "career",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Karrieren",
+      "phonetics": "ka-RYAY-re",
+      "examples": [
+        {
+          "german": "Mein Bruder hat große Pläne. Er will Karriere machen.",
+          "english": "My brother has big plans. He wants to make a career."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-016",
+      "german": "Karte",
+      "english": "card; ticket; map",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Karten",
+      "phonetics": "KAR-te",
+      "examples": [
+        {
+          "german": "Schreibst du mir eine Karte aus dem Urlaub?",
+          "english": "Will you write me a card from your holiday?"
+        },
+        {
+          "german": "Hast du schon die Karten für das Konzert abgeholt?",
+          "english": "Have you already picked up the tickets for the concert?"
+        },
+        {
+          "german": "Haben Sie eine Karte von Norddeutschland?",
+          "english": "Do you have a map of northern Germany?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-017",
+      "german": "Kartoffel",
+      "english": "potato",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kartoffeln",
+      "phonetics": "kar-TO-fel",
+      "examples": [
+        {
+          "german": "Kann ich bitte noch Kartoffeln bekommen?",
+          "english": "Can I please have some more potatoes?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-018",
+      "german": "Käse",
+      "english": "cheese",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "KAY-ze",
+      "examples": [
+        {
+          "german": "Möchtest du Käse aufs Brot?",
+          "english": "Would you like cheese on your bread?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-019",
+      "german": "Kasse",
+      "english": "checkout, till; cash desk",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kassen",
+      "phonetics": "KA-se",
+      "examples": [
+        {
+          "german": "Zahlen Sie bitte an der Kasse.",
+          "english": "Please pay at the checkout."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-020",
+      "german": "Kasten",
+      "english": "crate, box",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kästen",
+      "phonetics": "KAS-ten",
+      "examples": [
+        {
+          "german": "Bitte bring einen Kasten Mineralwasser mit.",
+          "english": "Please bring a crate of mineral water."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-021",
+      "german": "Katalog",
+      "english": "catalogue",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kataloge",
+      "phonetics": "ka-ta-LOHK",
+      "examples": [
+        {
+          "german": "Ich habe mir ein Kleid aus dem Katalog bestellt.",
+          "english": "I ordered a dress from the catalogue."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-022",
+      "german": "Katastrophe",
+      "english": "disaster, catastrophe",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Katastrophen",
+      "phonetics": "ka-tas-TROH-fe",
+      "examples": [
+        {
+          "german": "Der Urlaub war eine Katastrophe. Es hat nur geregnet.",
+          "english": "The holiday was a disaster. It only rained."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-023",
+      "german": "Katze",
+      "english": "cat",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Katzen",
+      "phonetics": "KA-tse",
+      "examples": [
+        {
+          "german": "Meine Tochter wünscht sich eine Katze.",
+          "english": "My daughter wants a cat."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-024",
+      "german": "Kauf",
+      "english": "purchase",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Käufe",
+      "phonetics": "kowf",
+      "examples": [
+        {
+          "german": "Der neue Esstisch war ein guter Kauf.",
+          "english": "The new dining table was a good buy."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-025",
+      "german": "Käufer",
+      "english": "buyer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Käufer",
+      "phonetics": "KOY-fer",
+      "examples": [
+        {
+          "german": "Ich habe schon einen Käufer für den alten Tisch.",
+          "english": "I already have a buyer for the old table."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-026",
+      "german": "Kaufhaus",
+      "english": "department store",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Kaufhäuser",
+      "phonetics": "KOWF-hows",
+      "examples": [
+        {
+          "german": "Im Kaufhaus können Sie fast alles kaufen.",
+          "english": "In the department store you can buy almost anything."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-027",
+      "german": "kaum",
+      "english": "hardly, barely",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "kowm",
+      "examples": [
+        {
+          "german": "Ich kann Sie kaum verstehen. Bitte sprechen Sie lauter.",
+          "english": "I can hardly hear you. Please speak louder."
+        },
+        {
+          "german": "Es hat letzte Woche kaum geregnet.",
+          "english": "It hardly rained last week."
+        },
+        {
+          "german": "Die Fahrt hat nicht lange gedauert. Kaum 20 Minuten.",
+          "english": "The trip didn’t take long. Barely 20 minutes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-k-028",
+      "german": "kein-",
+      "english": "no, not a/any",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "kain",
+      "examples": [
+        {
+          "german": "Ich habe leider heute keine Zeit.",
+          "english": "Unfortunately I have no time today."
+        },
+        {
+          "german": "Jetzt habe ich noch keinen Hunger.",
+          "english": "I’m not hungry yet."
+        },
+        {
+          "german": "Ich habe keine Kinder.",
+          "english": "I don’t have any children."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k"
+      ]
+    },
+    {
+      "id": "de-k-029",
+      "german": "Keller",
+      "english": "cellar, basement",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Keller",
+      "phonetics": "KE-ler",
+      "examples": [
+        {
+          "german": "Unser Keller ist nicht besonders groß.",
+          "english": "Our cellar isn’t particularly big."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-030",
+      "german": "Kellner",
+      "english": "waiter",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kellner",
+      "phonetics": "KEL-ner",
+      "examples": [
+        {
+          "german": "Ich bin Kellner von Beruf.",
+          "english": "I’m a waiter by profession."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-031",
+      "german": "kennen",
+      "english": "to know (be familiar with)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kennt",
+        "preterite": "kannte",
+        "perfect": "hat gekannt"
+      },
+      "phonetics": "KE-nen",
+      "examples": [
+        {
+          "german": "Kennen Sie hier in der Nähe ein gemütliches Café?",
+          "english": "Do you know a cosy café near here?"
+        },
+        {
+          "german": "Kennen Sie diese Frau? – Nein, leider nicht.",
+          "english": "Do you know this woman? – No, unfortunately not."
+        },
+        {
+          "german": "Kennen Sie Berlin? – Ja, eine tolle Stadt.",
+          "english": "Do you know Berlin? – Yes, a great city."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-032",
+      "german": "Kenntnisse",
+      "english": "knowledge, skills",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "KENT-ni-se",
+      "examples": [
+        {
+          "german": "In vielen Berufen braucht man heute Sprachkenntnisse.",
+          "english": "In many jobs you need language skills nowadays."
+        },
+        {
+          "german": "Ich möchte meine Deutschkenntnisse verbessern.",
+          "english": "I’d like to improve my German skills."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-033",
+      "german": "kennenlernen",
+      "english": "to get to know, to meet",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lernt kennen",
+        "preterite": "lernte kennen",
+        "perfect": "hat kennengelernt"
+      },
+      "phonetics": "KE-nen-ler-nen",
+      "examples": [
+        {
+          "german": "Wo habt ihr euch kennengelernt?",
+          "english": "Where did you two meet?"
+        },
+        {
+          "german": "Ich möchte gern reisen und andere Länder kennenlernen.",
+          "english": "I’d like to travel and get to know other countries."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-k-034",
+      "german": "Kennzeichen",
+      "english": "number plate; mark",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Kennzeichen",
+      "phonetics": "KEN-tsai-khen",
+      "examples": [
+        {
+          "german": "Welches Kennzeichen hat Ihr Auto?",
+          "english": "What number plate does your car have?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-035",
+      "german": "Kerze",
+      "english": "candle",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kerzen",
+      "phonetics": "KER-tse",
+      "examples": [
+        {
+          "german": "Für den Geburtstagstisch brauchen wir viele Blumen und Kerzen.",
+          "english": "For the birthday table we need lots of flowers and candles."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-036",
+      "german": "Kette",
+      "english": "chain; necklace",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Ketten",
+      "phonetics": "KE-te",
+      "examples": [
+        {
+          "german": "Ich habe zum Geburtstag eine goldene Kette bekommen.",
+          "english": "I got a gold necklace for my birthday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-037",
+      "german": "Kind",
+      "english": "child",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Kinder",
+      "phonetics": "kint",
+      "examples": [
+        {
+          "german": "Mein Bruder hat zwei Kinder.",
+          "english": "My brother has two children."
+        },
+        {
+          "german": "Wir haben ein Kind bekommen.",
+          "english": "We’ve had a baby."
+        },
+        {
+          "german": "Die Kinder spielen Fußball.",
+          "english": "The children are playing football."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-038",
+      "german": "Kindergarten",
+      "english": "kindergarten, nursery",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kindergärten",
+      "phonetics": "KIN-der-gar-ten",
+      "examples": [
+        {
+          "german": "Morgens bringe ich den Jungen in den Kindergarten.",
+          "english": "In the morning I take the boy to kindergarten."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-039",
+      "german": "Kinderwagen",
+      "english": "pram, buggy",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kinderwagen",
+      "phonetics": "KIN-der-vah-gen",
+      "examples": [
+        {
+          "german": "Sven und Iris brauchen für das Baby einen Kinderwagen.",
+          "english": "Sven and Iris need a pram for the baby."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-040",
+      "german": "Kindheit",
+      "english": "childhood",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "KINT-hait",
+      "examples": [
+        {
+          "german": "In meiner Kindheit war ich oft auf dem Land bei meinen Großeltern.",
+          "english": "In my childhood I was often in the country with my grandparents."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-041",
+      "german": "Kita",
+      "english": "day-care centre (Kita)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kitas",
+      "phonetics": "KEE-ta",
+      "examples": [
+        {
+          "german": "Ich bringe vormittags mein Kind in die Kita, weil ich bis 13 Uhr arbeiten muss.",
+          "english": "In the morning I take my child to the day-care centre because I have to work until 1 p.m."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-042",
+      "german": "Kino",
+      "english": "cinema",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Kinos",
+      "phonetics": "KEE-no",
+      "examples": [
+        {
+          "german": "Wollen wir ins Kino gehen?",
+          "english": "Shall we go to the cinema?"
+        },
+        {
+          "german": "Was gibt es denn heute im Kino?",
+          "english": "What’s on at the cinema today?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-043",
+      "german": "Kissen",
+      "english": "cushion, pillow",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Kissen",
+      "phonetics": "KI-sen",
+      "examples": [
+        {
+          "german": "Ohne Kopfkissen kann ich nicht schlafen.",
+          "english": "I can’t sleep without a pillow."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-044",
+      "german": "klappen",
+      "english": "to work out (well)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "klappt",
+        "preterite": "klappte",
+        "perfect": "hat geklappt"
+      },
+      "phonetics": "KLA-pen",
+      "examples": [
+        {
+          "german": "Wie war die Reise? – Gut. Es hat alles prima geklappt.",
+          "english": "How was the trip? – Good. Everything went really well."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-045",
+      "german": "klar",
+      "english": "clear; of course",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "klahr",
+      "examples": [
+        {
+          "german": "Sie müssen noch mehr Deutsch lernen. – Ja, das ist mir klar.",
+          "english": "You need to learn more German. – Yes, I’m aware of that."
+        },
+        {
+          "german": "Kommst du mit? – Klar!",
+          "english": "Are you coming? – Sure!"
+        },
+        {
+          "german": "Ich komme zu deinem Geburtstag, das ist doch klar.",
+          "english": "I’m coming to your birthday, of course."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-046",
+      "german": "klären",
+      "english": "to clarify, to sort out",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "klärt",
+        "preterite": "klärte",
+        "perfect": "hat geklärt"
+      },
+      "phonetics": "KLAY-ren",
+      "examples": [
+        {
+          "german": "Ich hoffe, wir können dieses Problem bald klären.",
+          "english": "I hope we can clear up this problem soon."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-047",
+      "german": "Klasse",
+      "english": "class; grade",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Klassen",
+      "phonetics": "KLA-se",
+      "examples": [
+        {
+          "german": "In unserer Klasse sind insgesamt 24 Schüler und Schülerinnen.",
+          "english": "There are 24 pupils in our class in total."
+        },
+        {
+          "german": "Im Herbst kommt meine Tochter in die siebte Klasse.",
+          "english": "In autumn my daughter goes into year seven."
+        },
+        {
+          "german": "Haben Sie den Führerschein Klasse zwei?",
+          "english": "Do you have a class-two driving licence?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-048",
+      "german": "Klassenarbeit",
+      "english": "class test",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Klassenarbeiten",
+      "phonetics": "KLA-sen-ar-bait",
+      "examples": [
+        {
+          "german": "Meine Tochter schreibt heute eine Klassenarbeit.",
+          "english": "My daughter is writing a class test today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-049",
+      "german": "klasse",
+      "english": "great, brilliant",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "KLA-se",
+      "examples": [
+        {
+          "german": "Ich finde unseren Lehrer klasse.",
+          "english": "I think our teacher is great."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-050",
+      "german": "Klavier",
+      "english": "piano",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Klaviere",
+      "phonetics": "kla-VEER",
+      "examples": [
+        {
+          "german": "Meine Tochter möchte Klavier spielen lernen.",
+          "english": "My daughter wants to learn to play the piano."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-051",
+      "german": "kleben",
+      "english": "to stick, to glue",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "klebt",
+        "preterite": "klebte",
+        "perfect": "hat geklebt"
+      },
+      "phonetics": "KLAY-ben",
+      "examples": [
+        {
+          "german": "Die Briefmarke klebt nicht mehr.",
+          "english": "The stamp doesn’t stick anymore."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-052",
+      "german": "Kleid",
+      "english": "dress",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Kleider",
+      "phonetics": "klait",
+      "examples": [
+        {
+          "german": "Ich habe mir ein neues Kleid gekauft.",
+          "english": "I bought myself a new dress."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-053",
+      "german": "Kleidung",
+      "english": "clothing",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "KLAI-doong",
+      "examples": [
+        {
+          "german": "Hier brauchen Sie auch im Sommer warme Kleidung.",
+          "english": "Here you need warm clothing even in summer."
+        },
+        {
+          "german": "Wo finde ich Damenkleidung? – Im ersten Stock.",
+          "english": "Where do I find women’s clothing? – On the first floor."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-054",
+      "german": "klein",
+      "english": "small, little",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "klain",
+      "examples": [
+        {
+          "german": "Unsere Wohnung ist klein.",
+          "english": "Our flat is small."
+        },
+        {
+          "german": "Unser Kind ist noch klein.",
+          "english": "Our child is still little."
+        },
+        {
+          "german": "Wir machen am Sonntag einen kleinen Ausflug.",
+          "english": "On Sunday we’re going on a little trip."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-055",
+      "german": "klicken",
+      "english": "to click",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "klickt",
+        "preterite": "klickte",
+        "perfect": "hat geklickt"
+      },
+      "phonetics": "KLI-ken",
+      "examples": [
+        {
+          "german": "Wenn du die Datei öffnen willst, musst du mit der Maus zweimal klicken.",
+          "english": "To open the file you have to click twice with the mouse."
+        },
+        {
+          "german": "Du musst das Bild anklicken. Dann wird es größer.",
+          "english": "You have to click on the picture. Then it gets bigger."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-056",
+      "german": "Klick",
+      "english": "click",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Klicks",
+      "phonetics": "klik",
+      "examples": [
+        {
+          "german": "Ein Doppelklick mit der linken Maustaste.",
+          "english": "A double-click with the left mouse button."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-057",
+      "german": "Klima",
+      "english": "climate",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "KLEE-ma",
+      "examples": [
+        {
+          "german": "Alle sagen, dass sich das Klima ändert.",
+          "english": "Everyone says the climate is changing."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-058",
+      "german": "Klimaanlage",
+      "english": "air conditioning",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Klimaanlagen",
+      "phonetics": "KLEE-ma-an-lah-ge",
+      "examples": [
+        {
+          "german": "Im Sommer brauchen wir eine Klimaanlage.",
+          "english": "In summer we need air conditioning."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-059",
+      "german": "klingeln",
+      "english": "to ring (the bell)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "klingelt",
+        "preterite": "klingelte",
+        "perfect": "hat geklingelt"
+      },
+      "phonetics": "KLING-eln",
+      "examples": [
+        {
+          "german": "Ich glaube, es hat an der Tür geklingelt.",
+          "english": "I think someone rang the doorbell."
+        },
+        {
+          "german": "Das Telefon klingelt.",
+          "english": "The phone is ringing."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-060",
+      "german": "Klingel",
+      "english": "doorbell",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Klingeln",
+      "phonetics": "KLING-el",
+      "examples": [
+        {
+          "german": "Drück bitte auf die Klingel!",
+          "english": "Please press the doorbell!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-061",
+      "german": "Klinik",
+      "english": "clinic, hospital",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kliniken",
+      "phonetics": "KLEE-nik",
+      "examples": [
+        {
+          "german": "Ich muss in die Klinik, um meinen kranken Onkel zu besuchen.",
+          "english": "I have to go to the clinic to visit my sick uncle."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-062",
+      "german": "klopfen",
+      "english": "to knock",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "klopft",
+        "preterite": "klopfte",
+        "perfect": "hat geklopft"
+      },
+      "phonetics": "KLOP-fen",
+      "examples": [
+        {
+          "german": "Da klopft jemand ans Fenster.",
+          "english": "Someone’s knocking on the window."
+        },
+        {
+          "german": "Hat es nicht eben geklopft?",
+          "english": "Didn’t someone just knock?"
+        },
+        {
+          "german": "Bitte klopfen Sie an.",
+          "english": "Please knock before entering."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-063",
+      "german": "Kloß",
+      "english": "dumpling",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Klöße",
+      "phonetics": "klohs",
+      "examples": [
+        {
+          "german": "Möchten Sie zum Fleisch Kartoffeln oder Klöße? – Klöße, bitte.",
+          "english": "Would you like potatoes or dumplings with the meat? – Dumplings, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-064",
+      "german": "knapp",
+      "english": "scarce; just under",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "knap",
+      "examples": [
+        {
+          "german": "Mach schnell. Die Zeit ist knapp.",
+          "english": "Hurry up. Time is short."
+        },
+        {
+          "german": "Unser Geld wird knapp. Wir müssen sparen.",
+          "english": "Our money is getting tight. We have to save."
+        },
+        {
+          "german": "Die Fahrt war kurz. Nur knapp eine Stunde.",
+          "english": "The trip was short. Just under an hour."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-065",
+      "german": "Kneipe",
+      "english": "pub",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kneipen",
+      "phonetics": "KNAI-pe",
+      "examples": [
+        {
+          "german": "Kommst du mit in die Kneipe ein Bier trinken?",
+          "english": "Are you coming to the pub for a beer?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-066",
+      "german": "Knie",
+      "english": "knee",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Knie",
+      "phonetics": "knee",
+      "examples": [
+        {
+          "german": "Ich habe mich am Knie verletzt. Jetzt kann ich nicht laufen.",
+          "english": "I hurt my knee. Now I can’t walk."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-067",
+      "german": "Knochen",
+      "english": "bone",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Knochen",
+      "phonetics": "KNO-khen",
+      "examples": [
+        {
+          "german": "Ich bin hingefallen. Jetzt tun mir alle Knochen weh.",
+          "english": "I fell down. Now all my bones hurt."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-068",
+      "german": "Knopf",
+      "english": "button",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Knöpfe",
+      "phonetics": "knopf",
+      "examples": [
+        {
+          "german": "An meiner Jacke fehlt ein Knopf.",
+          "english": "A button is missing from my jacket."
+        },
+        {
+          "german": "Der Fahrstuhl kommt nicht. – Sie müssen auf den Knopf drücken.",
+          "english": "The lift isn’t coming. – You have to press the button."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-069",
+      "german": "Koch",
+      "english": "cook, chef",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Köche",
+      "phonetics": "kokh",
+      "examples": [
+        {
+          "german": "Ein Freund von mir ist Koch.",
+          "english": "A friend of mine is a chef."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-070",
+      "german": "kochen",
+      "english": "to cook; to boil",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kocht",
+        "preterite": "kochte",
+        "perfect": "hat gekocht"
+      },
+      "phonetics": "KO-khen",
+      "examples": [
+        {
+          "german": "Ich koche gern.",
+          "english": "I like cooking."
+        },
+        {
+          "german": "Das Wasser kocht.",
+          "english": "The water is boiling."
+        },
+        {
+          "german": "Der Reis muss etwa 20 Minuten kochen.",
+          "english": "The rice has to boil for about 20 minutes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-071",
+      "german": "Koffer",
+      "english": "suitcase",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Koffer",
+      "phonetics": "KO-fer",
+      "examples": [
+        {
+          "german": "Ich habe den Koffer schon gepackt.",
+          "english": "I’ve already packed the suitcase."
+        },
+        {
+          "german": "Stellen Sie den Koffer auf das Band.",
+          "english": "Put the suitcase on the belt."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-072",
+      "german": "Kofferraum",
+      "english": "boot, trunk (of a car)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kofferräume",
+      "phonetics": "KO-fer-rowm",
+      "examples": [
+        {
+          "german": "Die Tasche geht nicht mehr in den Kofferraum.",
+          "english": "The bag doesn’t fit in the boot anymore."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-073",
+      "german": "Kollege",
+      "english": "colleague",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kollegen",
+      "phonetics": "ko-LAY-ge",
+      "examples": [
+        {
+          "german": "Ich habe guten Kontakt zu meinen Kollegen.",
+          "english": "I have good contact with my colleagues."
+        },
+        {
+          "german": "Mein neuer Kollege ist sehr nett.",
+          "english": "My new colleague is very nice."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-074",
+      "german": "komisch",
+      "english": "strange; funny",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "KOH-mish",
+      "examples": [
+        {
+          "german": "Das Essen schmeckt komisch. Probier mal.",
+          "english": "The food tastes strange. Try it."
+        },
+        {
+          "german": "Der Film war sehr komisch. Wir haben viel gelacht.",
+          "english": "The film was very funny. We laughed a lot."
+        },
+        {
+          "german": "Eine grüne Hose und gelbe Schuhe? Das sieht komisch aus.",
+          "english": "Green trousers and yellow shoes? That looks odd."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-075",
+      "german": "kommen",
+      "english": "to come",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kommt",
+        "preterite": "kam",
+        "perfect": "ist gekommen"
+      },
+      "phonetics": "KO-men",
+      "examples": [
+        {
+          "german": "Woher kommen Sie? – Aus Frankreich.",
+          "english": "Where do you come from? – From France."
+        },
+        {
+          "german": "Wir gehen heute Abend ins Konzert. Kommen Sie auch?",
+          "english": "We’re going to the concert tonight. Are you coming too?"
+        },
+        {
+          "german": "Kommen Sie doch mal wieder zu uns.",
+          "english": "Do come and see us again sometime."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-076",
+      "german": "Kommunikation",
+      "english": "communication",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "ko-moo-ni-ka-TSYOHN",
+      "examples": [
+        {
+          "german": "Die Kommunikation zwischen den Abteilungen ist gut.",
+          "english": "Communication between the departments is good."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-077",
+      "german": "komplett",
+      "english": "complete(ly)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "kom-PLET",
+      "examples": [
+        {
+          "german": "Ich habe den Termin komplett vergessen.",
+          "english": "I completely forgot the appointment."
+        },
+        {
+          "german": "Die Wohnung ist jetzt komplett eingerichtet.",
+          "english": "The flat is now completely furnished."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-078",
+      "german": "kompliziert",
+      "english": "complicated",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "kom-pli-TSEERT",
+      "examples": [
+        {
+          "german": "Die deutsche Sprache finde ich sehr kompliziert.",
+          "english": "I find the German language very complicated."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-079",
+      "german": "Kompromiss",
+      "english": "compromise",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kompromisse",
+      "phonetics": "kom-pro-MIS",
+      "examples": [
+        {
+          "german": "Alle wollen etwas anderes. Wir müssen einen Kompromiss finden.",
+          "english": "Everyone wants something different. We have to find a compromise."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-080",
+      "german": "König",
+      "english": "king",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Könige",
+      "phonetics": "KÖ-nikh",
+      "examples": [
+        {
+          "german": "Der spanische König ist in Deutschland zu Besuch.",
+          "english": "The Spanish king is visiting Germany."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-081",
+      "german": "Konkurrenz",
+      "english": "competition",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "kon-koo-RENTS",
+      "examples": [
+        {
+          "german": "Die Reparatur ist mir hier zu teuer. Bei der Konkurrenz bekomme ich sie für die Hälfte.",
+          "english": "The repair is too expensive for me here. At the competition I get it for half."
+        },
+        {
+          "german": "Es ist schwer, ein Geschäft aufzumachen. Die Konkurrenz ist groß.",
+          "english": "It’s hard to open a shop. The competition is fierce."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-082",
+      "german": "können",
+      "english": "can, to be able to",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kann",
+        "preterite": "konnte",
+        "perfect": "hat gekonnt"
+      },
+      "phonetics": "KÖ-nen",
+      "examples": [
+        {
+          "german": "Ich kann den schweren Koffer nicht tragen.",
+          "english": "I can’t carry the heavy suitcase."
+        },
+        {
+          "german": "Sie können mit dem Bus zum Bahnhof fahren.",
+          "english": "You can take the bus to the station."
+        },
+        {
+          "german": "Können Sie mir helfen?",
+          "english": "Can you help me?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-083",
+      "german": "Konsulat",
+      "english": "consulate",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Konsulate",
+      "phonetics": "kon-zoo-LAHT",
+      "examples": [
+        {
+          "german": "Ein Visum bekommst du auch im Konsulat.",
+          "english": "You can also get a visa at the consulate."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-084",
+      "german": "Kontakt",
+      "english": "contact",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kontakte",
+      "phonetics": "kon-TAKT",
+      "examples": [
+        {
+          "german": "Ich habe wenig Kontakt zu meinen Kollegen.",
+          "english": "I have little contact with my colleagues."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-085",
+      "german": "Konto",
+      "english": "(bank) account",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Konten",
+      "phonetics": "KON-to",
+      "examples": [
+        {
+          "german": "Ich möchte ein Konto eröffnen.",
+          "english": "I’d like to open an account."
+        },
+        {
+          "german": "Das Geld überweisen wir am ersten März auf Ihr Konto.",
+          "english": "We’ll transfer the money to your account on 1 March."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-086",
+      "german": "Girokonto",
+      "english": "current account",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Girokonten",
+      "phonetics": "ZHEE-ro-kon-to",
+      "examples": [
+        {
+          "german": "Mein Girokonto kostet gar nichts.",
+          "english": "My current account costs nothing at all."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-087",
+      "german": "kontrollieren",
+      "english": "to check, to inspect",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kontrolliert",
+        "preterite": "kontrollierte",
+        "perfect": "hat kontrolliert"
+      },
+      "phonetics": "kon-tro-LEE-ren",
+      "examples": [
+        {
+          "german": "Beim Auto müssen Sie regelmäßig das Öl kontrollieren.",
+          "english": "With a car you have to check the oil regularly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-088",
+      "german": "Kontrolle",
+      "english": "check, inspection",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kontrollen",
+      "phonetics": "kon-TRO-le",
+      "examples": [
+        {
+          "german": "An den Grenzen gibt es kaum noch Kontrollen.",
+          "english": "There are hardly any checks at the borders anymore."
+        },
+        {
+          "german": "Fahrkartenkontrolle! Bitte Ihre Fahrkarten!",
+          "english": "Ticket inspection! Your tickets, please!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-089",
+      "german": "sich konzentrieren",
+      "english": "to concentrate",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "konzentriert sich",
+        "preterite": "konzentrierte sich",
+        "perfect": "hat sich konzentriert"
+      },
+      "phonetics": "zikh kon-tsen-TREE-ren",
+      "examples": [
+        {
+          "german": "Bitte stör mich jetzt nicht. Ich muss mich auf meine Arbeit konzentrieren.",
+          "english": "Please don’t disturb me now. I have to concentrate on my work."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-k-090",
+      "german": "Konzert",
+      "english": "concert",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Konzerte",
+      "phonetics": "kon-TSERT",
+      "examples": [
+        {
+          "german": "Für das Konzert am Sonntag gibt es noch Karten.",
+          "english": "There are still tickets for the concert on Sunday."
+        },
+        {
+          "german": "Das Konzert war sehr gut.",
+          "english": "The concert was very good."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-091",
+      "german": "kopieren",
+      "english": "to copy",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kopiert",
+        "preterite": "kopierte",
+        "perfect": "hat kopiert"
+      },
+      "phonetics": "ko-PEE-ren",
+      "examples": [
+        {
+          "german": "Kann ich mir diesen Artikel kopieren?",
+          "english": "Can I copy this article?"
+        },
+        {
+          "german": "Ich kopiere dir die Datei auf die Speicherkarte.",
+          "english": "I’ll copy the file onto your memory card."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-092",
+      "german": "Kopie",
+      "english": "copy",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kopien",
+      "phonetics": "ko-PEE",
+      "examples": [
+        {
+          "german": "Machst du mir bitte eine Kopie?",
+          "english": "Will you make me a copy, please?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-093",
+      "german": "Körper",
+      "english": "body",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Körper",
+      "phonetics": "KÖR-per",
+      "examples": [
+        {
+          "german": "Der Arzt sagt, ich muss etwas für meinen Körper tun, z. B. schwimmen oder Fahrrad fahren.",
+          "english": "The doctor says I have to do something for my body, e.g. swimming or cycling."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-094",
+      "german": "körperlich",
+      "english": "physical",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "KÖR-per-likh",
+      "examples": [
+        {
+          "german": "Körperliche Arbeit macht mir nichts aus.",
+          "english": "Physical work doesn’t bother me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-095",
+      "german": "korrekt",
+      "english": "correct",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ko-REKT",
+      "examples": [
+        {
+          "german": "Ich habe die Rechnung geprüft. Alles ist korrekt.",
+          "english": "I’ve checked the bill. Everything is correct."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-096",
+      "german": "korrigieren",
+      "english": "to correct",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "korrigiert",
+        "preterite": "korrigierte",
+        "perfect": "hat korrigiert"
+      },
+      "phonetics": "ko-ri-GEE-ren",
+      "examples": [
+        {
+          "german": "Können Sie bitte meinen Brief korrigieren.",
+          "english": "Could you please correct my letter."
+        },
+        {
+          "german": "Der Lehrer hat meine Fehler korrigiert.",
+          "english": "The teacher corrected my mistakes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-097",
+      "german": "Kosmetik",
+      "english": "cosmetics",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "kos-MAY-tik",
+      "examples": [
+        {
+          "german": "Die Kosmetikabteilung ist im Erdgeschoss.",
+          "english": "The cosmetics department is on the ground floor."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-098",
+      "german": "kosten",
+      "english": "to cost",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kostet",
+        "preterite": "kostete",
+        "perfect": "hat gekostet"
+      },
+      "phonetics": "KOS-ten",
+      "examples": [
+        {
+          "german": "Wie viel kostet das T-Shirt? – 15 Euro.",
+          "english": "How much does the T-shirt cost? – 15 euros."
+        },
+        {
+          "german": "Eine Sprache zu lernen kostet viel Zeit.",
+          "english": "Learning a language takes a lot of time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-099",
+      "german": "Kosten",
+      "english": "costs, expenses",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "KOS-ten",
+      "examples": [
+        {
+          "german": "Die Kosten für die Zahnbehandlung zahlt die Krankenkasse.",
+          "english": "The costs for the dental treatment are paid by the health insurance."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-100",
+      "german": "kostenlos",
+      "english": "free (of charge)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "KOS-ten-lohs",
+      "examples": [
+        {
+          "german": "Diese Zeitschrift kostet nichts. Sie ist kostenlos.",
+          "english": "This magazine costs nothing. It’s free."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-101",
+      "german": "Kostüm",
+      "english": "costume; (woman’s) suit",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Kostüme",
+      "phonetics": "kos-TÜM",
+      "examples": [
+        {
+          "german": "Meine Frau trägt gerne Kostüme.",
+          "english": "My wife likes wearing suits."
+        },
+        {
+          "german": "In dem Film tragen die Leute bunte Kostüme.",
+          "english": "In the film the people wear colourful costumes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-102",
+      "german": "Kraft",
+      "english": "strength, force",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kräfte",
+      "phonetics": "kraft",
+      "examples": [
+        {
+          "german": "Für diese Arbeit braucht man viel Kraft.",
+          "english": "You need a lot of strength for this work."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-103",
+      "german": "kräftig",
+      "english": "strong; hearty",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "KREF-tikh",
+      "examples": [
+        {
+          "german": "Mein Sohn ist kräftig. Er macht viel Sport und isst viel.",
+          "english": "My son is strong. He does a lot of sport and eats a lot."
+        },
+        {
+          "german": "Die Suppe musst du kräftig würzen.",
+          "english": "You have to season the soup well."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-104",
+      "german": "Kraftfahrzeug",
+      "english": "motor vehicle",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Kraftfahrzeuge",
+      "phonetics": "KRAFT-fahr-tsoyk",
+      "examples": [
+        {
+          "german": "Mein Bruder ist KFZ-Mechaniker.",
+          "english": "My brother is a motor-vehicle mechanic."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-105",
+      "german": "krank",
+      "english": "ill, sick",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "krank",
+      "examples": [
+        {
+          "german": "Ich war zwei Wochen krank.",
+          "english": "I was ill for two weeks."
+        },
+        {
+          "german": "Ich muss mich um meine kranke Großmutter kümmern.",
+          "english": "I have to look after my sick grandmother."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-106",
+      "german": "krankschreiben",
+      "english": "to sign off sick, to give a sick note",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schreibt krank",
+        "preterite": "schrieb krank",
+        "perfect": "hat krankgeschrieben"
+      },
+      "phonetics": "KRANK-shrai-ben",
+      "examples": [
+        {
+          "german": "Der Arzt hat mich krankgeschrieben.",
+          "english": "The doctor signed me off sick."
+        },
+        {
+          "german": "Ich lasse mich morgen krank schreiben.",
+          "english": "I’ll get signed off sick tomorrow."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-k-107",
+      "german": "krankmelden",
+      "english": "to call/report in sick",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "meldet krank",
+        "preterite": "meldete krank",
+        "perfect": "hat krankgemeldet"
+      },
+      "phonetics": "KRANK-mel-den",
+      "examples": [
+        {
+          "german": "Er hat sich für heute krankgemeldet.",
+          "english": "He called in sick for today."
+        },
+        {
+          "german": "Ich melde meinen Mann krank. Er liegt im Krankenhaus.",
+          "english": "I’m reporting my husband sick. He’s in hospital."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-k-108",
+      "german": "Kranke",
+      "english": "sick person, patient",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kranke",
+      "phonetics": "KRAN-ke",
+      "examples": [
+        {
+          "german": "Kranke brauchen viel Ruhe.",
+          "english": "Sick people need a lot of rest."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-109",
+      "german": "Krankenhaus",
+      "english": "hospital",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Krankenhäuser",
+      "phonetics": "KRAN-ken-hows",
+      "examples": [
+        {
+          "german": "Mein Onkel musste ins Krankenhaus.",
+          "english": "My uncle had to go to hospital."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-110",
+      "german": "Krankenkasse",
+      "english": "health insurance fund",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Krankenkassen",
+      "phonetics": "KRAN-ken-ka-se",
+      "examples": [
+        {
+          "german": "Bei welcher Krankenkasse sind Sie versichert?",
+          "english": "Which health insurance fund are you insured with?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-111",
+      "german": "Krankenpfleger",
+      "english": "nurse (male)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Krankenpfleger",
+      "phonetics": "KRAN-ken-pflay-ger",
+      "examples": [
+        {
+          "german": "Mein Bruder arbeitet als Krankenpfleger im Krankenhaus.",
+          "english": "My brother works as a nurse in the hospital."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-112",
+      "german": "Krankenwagen",
+      "english": "ambulance",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Krankenwagen",
+      "phonetics": "KRAN-ken-vah-gen",
+      "examples": [
+        {
+          "german": "Wir müssen einen Krankenwagen rufen.",
+          "english": "We have to call an ambulance."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-113",
+      "german": "Krankheit",
+      "english": "illness, disease",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Krankheiten",
+      "phonetics": "KRANK-hait",
+      "examples": [
+        {
+          "german": "Gegen welche Krankheiten sollte ich mich impfen lassen?",
+          "english": "Which diseases should I get vaccinated against?"
+        },
+        {
+          "german": "Was für eine Krankheit hat Herr Brandl?",
+          "english": "What kind of illness does Mr Brandl have?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-114",
+      "german": "Kredit",
+      "english": "loan, credit",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kredite",
+      "phonetics": "kre-DEET",
+      "examples": [
+        {
+          "german": "Ich habe den Wagen auf Kredit gekauft.",
+          "english": "I bought the car on credit."
+        },
+        {
+          "german": "Wir haben von der Bank einen Kredit bekommen.",
+          "english": "We got a loan from the bank."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-115",
+      "german": "Kreditkarte",
+      "english": "credit card",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kreditkarten",
+      "phonetics": "kre-DEET-kar-te",
+      "examples": [
+        {
+          "german": "Kann ich mit Kreditkarte zahlen?",
+          "english": "Can I pay by credit card?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-116",
+      "german": "Kreis",
+      "english": "circle; district",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kreise",
+      "phonetics": "krais",
+      "examples": [
+        {
+          "german": "Die Kinder sitzen im Kindergarten im Kreis.",
+          "english": "The children sit in a circle in kindergarten."
+        },
+        {
+          "german": "Unser Ort gehört zum Kreis Frankfurt.",
+          "english": "Our town belongs to the district of Frankfurt."
+        },
+        {
+          "german": "Bitte malt jetzt alle einen Kreis in euer Heft.",
+          "english": "Now everyone please draw a circle in your exercise book."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-117",
+      "german": "Kreuz",
+      "english": "cross",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Kreuze",
+      "phonetics": "kroyts",
+      "examples": [
+        {
+          "german": "Was bedeutet dieses Kreuz hier?",
+          "english": "What does this cross here mean?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-118",
+      "german": "Kreuzung",
+      "english": "crossroads, junction",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kreuzungen",
+      "phonetics": "KROY-tsoong",
+      "examples": [
+        {
+          "german": "Fahren Sie an der nächsten Kreuzung rechts.",
+          "english": "Turn right at the next junction."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-119",
+      "german": "kriegen",
+      "english": "to get (colloquial)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kriegt",
+        "preterite": "kriegte",
+        "perfect": "hat gekriegt"
+      },
+      "phonetics": "KREE-gen",
+      "examples": [
+        {
+          "german": "Ich habe zum Geburtstag ein Fahrrad gekriegt.",
+          "english": "I got a bike for my birthday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-120",
+      "german": "Kriminal-",
+      "english": "crime-, criminal- (prefix)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "kri-mi-NAHL",
+      "examples": [
+        {
+          "german": "z. B. der Kriminalfilm, die Kriminalpolizei",
+          "english": "e.g. the crime film, the criminal police"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k"
+      ]
+    },
+    {
+      "id": "de-k-121",
+      "german": "Kriminalpolizei",
+      "english": "criminal investigation police",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "kri-mi-NAHL-po-li-tsai",
+      "examples": [
+        {
+          "german": "Ein Nachbar von uns arbeitet bei der Kriminalpolizei.",
+          "english": "A neighbour of ours works for the criminal investigation police."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-122",
+      "german": "Krimi",
+      "english": "crime story, thriller",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Krimis",
+      "phonetics": "KRI-mi",
+      "examples": [
+        {
+          "german": "Heute Abend kommt ein spannender Krimi im Fernsehen.",
+          "english": "There’s an exciting thriller on TV tonight."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-123",
+      "german": "kritisieren",
+      "english": "to criticize",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kritisiert",
+        "preterite": "kritisierte",
+        "perfect": "hat kritisiert"
+      },
+      "phonetics": "kri-ti-ZEE-ren",
+      "examples": [
+        {
+          "german": "Kritisier mich nicht so oft.",
+          "english": "Don’t criticize me so often."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-124",
+      "german": "Kritik",
+      "english": "criticism; review",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kritiken",
+      "phonetics": "kri-TEEK",
+      "examples": [
+        {
+          "german": "Es gibt viel Kritik an der Politik der Regierung.",
+          "english": "There’s a lot of criticism of the government’s policy."
+        },
+        {
+          "german": "Dieser Film hat sehr gute Kritiken bekommen.",
+          "english": "This film got very good reviews."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-125",
+      "german": "kritisch",
+      "english": "critical",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "KRI-tish",
+      "examples": [
+        {
+          "german": "Es gab eine Diskussion über die Lebensmittelpreise. Ein Journalist hat kritische Fragen gestellt.",
+          "english": "There was a discussion about food prices. A journalist asked critical questions."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-126",
+      "german": "Küche",
+      "english": "kitchen; cuisine",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Küchen",
+      "phonetics": "KÜ-khe",
+      "examples": [
+        {
+          "german": "Ich suche eine Wohnung mit Zimmern, Küche und Bad.",
+          "english": "I’m looking for a flat with 3 rooms, a kitchen and a bathroom."
+        },
+        {
+          "german": "Ich mag die deutsche Küche.",
+          "english": "I like German cuisine."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-127",
+      "german": "Kuchen",
+      "english": "cake",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kuchen",
+      "phonetics": "KOO-khen",
+      "examples": [
+        {
+          "german": "Ich habe einen Kuchen gebacken.",
+          "english": "I baked a cake."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-128",
+      "german": "Kugelschreiber",
+      "english": "ballpoint pen",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kugelschreiber",
+      "phonetics": "KOO-gel-shrai-ber",
+      "examples": [
+        {
+          "german": "Mein Kugelschreiber ist weg.",
+          "english": "My ballpoint pen is gone."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-129",
+      "german": "Kuli",
+      "english": "(ballpoint) pen",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kulis",
+      "phonetics": "KOO-li",
+      "examples": [
+        {
+          "german": "Hast du einen Kuli für mich?",
+          "english": "Do you have a pen for me?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-130",
+      "german": "Kuh",
+      "english": "cow",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kühe",
+      "phonetics": "koo",
+      "examples": [
+        {
+          "german": "Mein Großvater hatte noch Schafe und Kühe.",
+          "english": "My grandfather still had sheep and cows."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-131",
+      "german": "kühl",
+      "english": "cool",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "kühl",
+      "examples": [
+        {
+          "german": "Es ist kühl draußen. Zieh dir eine Jacke an.",
+          "english": "It’s cool outside. Put a jacket on."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-132",
+      "german": "Kühlschrank",
+      "english": "fridge",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kühlschränke",
+      "phonetics": "KÜL-shrank",
+      "examples": [
+        {
+          "german": "Stell die Milch in den Kühlschrank!",
+          "english": "Put the milk in the fridge!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-133",
+      "german": "Kultur",
+      "english": "culture",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kulturen",
+      "phonetics": "kool-TOOR",
+      "examples": [
+        {
+          "german": "Ich interessiere mich für andere Länder und Kulturen.",
+          "english": "I’m interested in other countries and cultures."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-134",
+      "german": "sich kümmern",
+      "english": "to take care (of), to look after",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kümmert sich",
+        "preterite": "kümmerte sich",
+        "perfect": "hat sich gekümmert"
+      },
+      "phonetics": "zikh KÜ-mern",
+      "examples": [
+        {
+          "german": "Ich kann nicht arbeiten. Ich muss mich um die Kinder kümmern.",
+          "english": "I can’t work. I have to look after the children."
+        },
+        {
+          "german": "Ich habe keine Zeit. Ich muss mich um das Essen kümmern.",
+          "english": "I don’t have time. I have to see to the food."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-k-135",
+      "german": "Kunde",
+      "english": "customer, client",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kunden",
+      "phonetics": "KOON-de",
+      "examples": [
+        {
+          "german": "Herr Sommer ist schon lange bei mir Kunde. Ich habe ihm einen Sonderpreis gegeben.",
+          "english": "Mr Sommer has been my customer for a long time. I gave him a special price."
+        },
+        {
+          "german": "Einen Augenblick, bitte. Ich habe eine Kundin.",
+          "english": "One moment please. I have a customer."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-136",
+      "german": "kündigen",
+      "english": "to give notice, to quit",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kündigt",
+        "preterite": "kündigte",
+        "perfect": "hat gekündigt"
+      },
+      "phonetics": "KÜN-di-gen",
+      "examples": [
+        {
+          "german": "Ich war mit meiner Stelle nicht zufrieden und habe gekündigt.",
+          "english": "I wasn’t happy with my job and quit."
+        },
+        {
+          "german": "Hast du deine Wohnung schon gekündigt?",
+          "english": "Have you already given notice on your flat?"
+        },
+        {
+          "german": "Ich möchte die Zeitschrift nicht mehr. – Dann musst du schriftlich kündigen.",
+          "english": "I don’t want the magazine anymore. – Then you have to cancel in writing."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-137",
+      "german": "Kündigung",
+      "english": "notice (of termination)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kündigungen",
+      "phonetics": "KÜN-di-goong",
+      "examples": [
+        {
+          "german": "Ich habe die Kündigung bekommen. Jetzt bin ich arbeitslos.",
+          "english": "I got my notice. Now I’m unemployed."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-138",
+      "german": "Kunst",
+      "english": "art",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Künste",
+      "phonetics": "koonst",
+      "examples": [
+        {
+          "german": "Ich verstehe nichts von moderner Kunst.",
+          "english": "I don’t understand anything about modern art."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-139",
+      "german": "Künstler",
+      "english": "artist",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Künstler",
+      "phonetics": "KÜNST-ler",
+      "examples": [
+        {
+          "german": "In diesem Stadtteil wohnen viele Künstler. Neben uns wohnt ein Musiker.",
+          "english": "Many artists live in this part of town. A musician lives next to us."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-140",
+      "german": "künstlich",
+      "english": "artificial",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "KÜNST-likh",
+      "examples": [
+        {
+          "german": "Ich mag kein künstliches Licht.",
+          "english": "I don’t like artificial light."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-141",
+      "german": "Kunststoff",
+      "english": "plastic",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kunststoffe",
+      "phonetics": "KOONST-shtof",
+      "examples": [
+        {
+          "german": "Der Stuhl ist aus Kunststoff.",
+          "english": "The chair is made of plastic."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-142",
+      "german": "Kurs",
+      "english": "course; (exchange) rate",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kurse",
+      "phonetics": "koors",
+      "examples": [
+        {
+          "german": "Ich besuche regelmäßig einen Deutschkurs.",
+          "english": "I regularly attend a German course."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-143",
+      "german": "Kursleiter",
+      "english": "course instructor",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kursleiter",
+      "phonetics": "KOORS-lai-ter",
+      "examples": [
+        {
+          "german": "Die Kursleiterin geht mit unserem Kurs manchmal in den Computerraum.",
+          "english": "The course instructor sometimes takes our class to the computer room."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-144",
+      "german": "Kurve",
+      "english": "bend, curve",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kurven",
+      "phonetics": "KOOR-ve",
+      "examples": [
+        {
+          "german": "Fahr bitte nicht so schnell in die Kurven.",
+          "english": "Please don’t drive so fast into the bends."
+        },
+        {
+          "german": "Achtung. Das Stauende ist gleich hinter einer Kurve.",
+          "english": "Careful. The end of the tailback is just around a bend."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-145",
+      "german": "kurz",
+      "english": "short; briefly",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "koorts",
+      "examples": [
+        {
+          "german": "Ricardo hat kurze Haare.",
+          "english": "Ricardo has short hair."
+        },
+        {
+          "german": "Kann ich Sie kurz sprechen?",
+          "english": "Can I speak to you briefly?"
+        },
+        {
+          "german": "Kurz vor Uhr hat das Telefon geklingelt.",
+          "english": "The phone rang shortly before 8 o’clock."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-k-146",
+      "german": "küssen",
+      "english": "to kiss",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "küsst",
+        "preterite": "küsste",
+        "perfect": "hat geküsst"
+      },
+      "phonetics": "KÜ-sen",
+      "examples": [
+        {
+          "german": "Zum Abschied haben wir uns alle geküsst.",
+          "english": "We all kissed goodbye."
+        },
+        {
+          "german": "Klaus nahm Heidi in den Arm und küsste sie.",
+          "english": "Klaus took Heidi in his arms and kissed her."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-147",
+      "german": "Kuss",
+      "english": "kiss",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Küsse",
+      "phonetics": "koos",
+      "examples": [
+        {
+          "german": "Gib der Mama einen Kuss.",
+          "english": "Give mummy a kiss."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-148",
+      "german": "Küste",
+      "english": "coast",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Küsten",
+      "phonetics": "KÜS-te",
+      "examples": [
+        {
+          "german": "Unser Dorf liegt direkt an der Küste.",
+          "english": "Our village lies right on the coast."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-149",
+      "german": "Kopf",
+      "english": "head",
+      "phonetics": "kopf",
+      "examples": [
+        {
+          "german": "Mir tut der Kopf weh.",
+          "english": "My head hurts."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Köpfe",
+      "tags": [
+        "common",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-150",
+      "german": "Kirche",
+      "english": "church",
+      "phonetics": "KIR-khe",
+      "examples": [
+        {
+          "german": "Die Kirche im Dorf ist sehr alt.",
+          "english": "The church in the village is very old."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Kirchen",
+      "tags": [
+        "common",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-151",
+      "german": "Kilo",
+      "english": "kilo(gram)",
+      "phonetics": "KEE-lo",
+      "examples": [
+        {
+          "german": "Ich hätte gern ein Kilo Äpfel.",
+          "english": "I’d like a kilo of apples."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Kilo",
+      "tags": [
+        "common",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-152",
+      "german": "Kilometer",
+      "english": "kilometre",
+      "phonetics": "ki-lo-MAY-ter",
+      "examples": [
+        {
+          "german": "Bis zur Stadt sind es zehn Kilometer.",
+          "english": "It’s ten kilometres to the town."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kilometer",
+      "tags": [
+        "common",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-153",
+      "german": "Kopfschmerzen",
+      "english": "headache",
+      "phonetics": "KOPF-shmer-tsen",
+      "examples": [
+        {
+          "german": "Ich habe seit gestern Kopfschmerzen.",
+          "english": "I’ve had a headache since yesterday."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-154",
+      "german": "Keks",
+      "english": "biscuit, cookie",
+      "phonetics": "kayks",
+      "examples": [
+        {
+          "german": "Möchtest du einen Keks zum Tee?",
+          "english": "Would you like a biscuit with your tea?"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kekse",
+      "tags": [
+        "common",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-155",
+      "german": "Krieg",
+      "english": "war",
+      "phonetics": "kreek",
+      "examples": [
+        {
+          "german": "Nach dem Krieg wurde die Stadt wieder aufgebaut.",
+          "english": "After the war the city was rebuilt."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kriege",
+      "tags": [
+        "common",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-156",
+      "german": "Kopfhörer",
+      "english": "headphones",
+      "phonetics": "KOPF-hö-rer",
+      "examples": [
+        {
+          "german": "Im Zug höre ich Musik mit Kopfhörern.",
+          "english": "On the train I listen to music with headphones."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kopfhörer",
+      "tags": [
+        "common",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-157",
+      "german": "kaufen",
+      "english": "to buy",
+      "phonetics": "KOW-fen",
+      "examples": [
+        {
+          "german": "Ich kaufe frisches Brot beim Bäcker.",
+          "english": "I buy fresh bread at the bakery."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kauft",
+        "preterite": "kaufte",
+        "perfect": "hat gekauft"
+      },
+      "tags": [
+        "common",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-158",
+      "german": "kämmen",
+      "english": "to comb",
+      "phonetics": "KE-men",
+      "examples": [
+        {
+          "german": "Ich kämme mir morgens die Haare.",
+          "english": "I comb my hair in the morning."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kämmt",
+        "preterite": "kämmte",
+        "perfect": "hat gekämmt"
+      },
+      "tags": [
+        "common",
+        "letter-k",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-k-159",
+      "german": "klug",
+      "english": "clever, smart",
+      "phonetics": "klook",
+      "examples": [
+        {
+          "german": "Deine Tochter ist sehr klug.",
+          "english": "Your daughter is very clever."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-k",
+        "adjective"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent K-words added beyond the official DTZ list (Kopf, kaufen, Kirche, Kilo, Krieg, …)."
+  ]
+}
