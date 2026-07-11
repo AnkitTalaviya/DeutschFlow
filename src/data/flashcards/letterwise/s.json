@@ -1,0 +1,6667 @@
+{
+  "topicId": "german-words-s",
+  "topicTitle": "German Words: S",
+  "theme": "German Words: S",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with S — the DTZ word list plus common everyday S-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences. S is the largest letter in German.",
+  "flashcards": [
+    {
+      "id": "de-s-001",
+      "german": "Saal",
+      "english": "hall",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Säle",
+      "phonetics": "zahl",
+      "examples": [
+        {
+          "german": "Für unsere Familienfeier haben wir einen kleinen Saal gemietet.",
+          "english": "We rented a small hall for our family celebration."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-002",
+      "german": "Sache",
+      "english": "thing; matter",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Sachen",
+      "phonetics": "ZA-khe",
+      "examples": [
+        {
+          "german": "Wir haben unsere Sachen im Hotel gelassen.",
+          "english": "We left our things at the hotel."
+        },
+        {
+          "german": "Unser Sohn hat zum Geburtstag viele Spielsachen bekommen.",
+          "english": "How you register is your business — by email or by post."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-003",
+      "german": "Sack",
+      "english": "sack, bag",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Säcke",
+      "phonetics": "zak",
+      "examples": [
+        {
+          "german": "Ich hätte gern einen Sack Kartoffeln.",
+          "english": "I’d like a sack of potatoes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-004",
+      "german": "Saft",
+      "english": "juice",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Säfte",
+      "phonetics": "zaft",
+      "examples": [
+        {
+          "german": "Haben Sie vielleicht einen Saft?",
+          "english": "Do you have a juice, perhaps?"
+        },
+        {
+          "german": "Ich trinke gern Apfelsaft.",
+          "english": "I like drinking apple juice."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-005",
+      "german": "sagen",
+      "english": "to say, to tell",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sagt",
+        "preterite": "sagte",
+        "perfect": "hat gesagt"
+      },
+      "phonetics": "ZAH-gen",
+      "examples": [
+        {
+          "german": "Entschuldigung! Was haben Sie gesagt?",
+          "english": "Sorry! What did you say?"
+        },
+        {
+          "german": "Können Sie mir bitte sagen, wo hier ein Geldautomat ist?",
+          "english": "Can you tell me where there’s a cash machine here?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-006",
+      "german": "Sahne",
+      "english": "cream",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "ZAH-ne",
+      "examples": [
+        {
+          "german": "Ich hätte gern ein Eis mit Sahne.",
+          "english": "I’d like an ice cream with cream."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-007",
+      "german": "Saison",
+      "english": "season (tourist/sports)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Saisons",
+      "phonetics": "ze-ZONG",
+      "examples": [
+        {
+          "german": "Urlaub in der Hauptsaison ist immer teurer.",
+          "english": "Holidays in high season are always more expensive."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-008",
+      "german": "Salon",
+      "english": "salon",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Salons",
+      "phonetics": "za-LONG",
+      "examples": [
+        {
+          "german": "Sie arbeitet in einem Friseursalon.",
+          "english": "She works in a hairdressing salon."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-009",
+      "german": "Salat",
+      "english": "salad; lettuce",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Salate",
+      "phonetics": "za-LAHT",
+      "examples": [
+        {
+          "german": "Möchten Sie zum Fisch einen Salat?",
+          "english": "Would you like a salad with the fish?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-010",
+      "german": "Salbe",
+      "english": "ointment",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Salben",
+      "phonetics": "ZAL-be",
+      "examples": [
+        {
+          "german": "Diese Salbe gibt es nur auf Rezept.",
+          "english": "This ointment is only available on prescription."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-011",
+      "german": "Salz",
+      "english": "salt",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "zalts",
+      "examples": [
+        {
+          "german": "Gib mir bitte mal das Salz!",
+          "english": "Pass me the salt, please!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-012",
+      "german": "sammeln",
+      "english": "to collect",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sammelt",
+        "preterite": "sammelte",
+        "perfect": "hat gesammelt"
+      },
+      "phonetics": "ZA-meln",
+      "examples": [
+        {
+          "german": "Mein Bruder sammelt Briefmarken.",
+          "english": "My brother collects stamps."
+        },
+        {
+          "german": "Im Herbst sammeln wir im Wald Pilze.",
+          "english": "In autumn we pick mushrooms in the woods."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-013",
+      "german": "sämtlich",
+      "english": "all, entire",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ZEMT-likh",
+      "examples": [
+        {
+          "german": "Bringen Sie bitte sämtliche Unterlagen mit.",
+          "english": "Please bring all the documents."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s"
+      ]
+    },
+    {
+      "id": "de-s-014",
+      "german": "Sand",
+      "english": "sand",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "zant",
+      "examples": [
+        {
+          "german": "Die Kinder spielen gern im Sand.",
+          "english": "The children like playing in the sand."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-015",
+      "german": "Sänger",
+      "english": "singer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Sänger",
+      "phonetics": "ZENG-er",
+      "examples": [
+        {
+          "german": "Wie findest du diesen Sänger? – Ich finde seine Stimme toll.",
+          "english": "What do you think of this singer? – I love his voice."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-016",
+      "german": "satt",
+      "english": "full (not hungry)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zat",
+      "examples": [
+        {
+          "german": "Möchten Sie noch etwas? – Nein danke, ich bin satt.",
+          "english": "Would you like some more? – No thanks, I’m full."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-017",
+      "german": "Satz",
+      "english": "sentence; set",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Sätze",
+      "phonetics": "zats",
+      "examples": [
+        {
+          "german": "Den letzten Satz verstehe ich nicht.",
+          "english": "I don’t understand the last sentence."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-018",
+      "german": "sauber",
+      "english": "clean",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ZOW-ber",
+      "examples": [
+        {
+          "german": "Bringen Sie mir bitte ein sauberes Glas!",
+          "english": "Please bring me a clean glass!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-019",
+      "german": "sauer",
+      "english": "sour; annoyed",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ZOW-er",
+      "examples": [
+        {
+          "german": "Die Äpfel sind mir zu sauer.",
+          "english": "The apples are too sour for me."
+        },
+        {
+          "german": "Die Milch ist sauer.",
+          "english": "You’re always late. I’m really annoyed with you."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-020",
+      "german": "Schachtel",
+      "english": "box, packet",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Schachteln",
+      "phonetics": "SHAKH-tel",
+      "examples": [
+        {
+          "german": "Ich hätte gern eine Schachtel Zigaretten.",
+          "english": "I’d like a packet of cigarettes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-021",
+      "german": "schaden",
+      "english": "to harm, to damage",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schadet",
+        "preterite": "schadete",
+        "perfect": "hat geschadet"
+      },
+      "phonetics": "SHAH-den",
+      "examples": [
+        {
+          "german": "Ein kleines Glas Wein kann nicht schaden.",
+          "english": "A small glass of wine can’t do any harm."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-022",
+      "german": "Schaden",
+      "english": "damage",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Schäden",
+      "phonetics": "SHAH-den",
+      "examples": [
+        {
+          "german": "Ich hatte einen Unfall mit dem Auto. Jetzt muss ich den Schaden der Versicherung melden.",
+          "english": "I had an accident with the car. Now I have to report the damage to the insurance."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-023",
+      "german": "schaffen",
+      "english": "to manage, to get done",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schafft",
+        "preterite": "schaffte",
+        "perfect": "hat geschafft"
+      },
+      "phonetics": "SHA-fen",
+      "examples": [
+        {
+          "german": "Kannst du mir helfen, die Party vorzubereiten? Ich schaffe das nicht allein.",
+          "english": "Can you help me prepare the party? I can’t manage it on my own."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-024",
+      "german": "schalten",
+      "english": "to switch; to change gear",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schaltet",
+        "preterite": "schaltete",
+        "perfect": "hat geschaltet"
+      },
+      "phonetics": "SHAL-ten",
+      "examples": [
+        {
+          "german": "Schalten Sie bitte das Licht aus, wenn Sie gehen.",
+          "english": "Please switch off the light when you leave."
+        },
+        {
+          "german": "Kannst du bitte den Fernseher einschalten. Jetzt kommen gleich die Nachrichten.",
+          "english": "You have to change into first gear now."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-025",
+      "german": "Schalter",
+      "english": "switch; counter",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Schalter",
+      "phonetics": "SHAL-ter",
+      "examples": [
+        {
+          "german": "Der Lichtschalter ist rechts neben der Tür.",
+          "english": "The light switch is on the right, next to the door."
+        },
+        {
+          "german": "Briefmarken bekommen Sie am Schalter 3.",
+          "english": "You get stamps at counter 3."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-026",
+      "german": "scharf",
+      "english": "sharp; spicy hot",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "sharf",
+      "examples": [
+        {
+          "german": "Die Suppe ist mir zu scharf.",
+          "english": "The soup is too spicy for me."
+        },
+        {
+          "german": "Bei uns zu Hause essen wir immer sehr scharf.",
+          "english": "At home we always eat very spicy food."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-027",
+      "german": "Schatten",
+      "english": "shade, shadow",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Schatten",
+      "phonetics": "SHA-ten",
+      "examples": [
+        {
+          "german": "Gestern hatten wir 25 Grad im Schatten.",
+          "english": "Yesterday we had 25 degrees in the shade."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-028",
+      "german": "schätzen",
+      "english": "to estimate; to value",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schätzt",
+        "preterite": "schätzte",
+        "perfect": "hat geschätzt"
+      },
+      "phonetics": "SHET-sen",
+      "examples": [
+        {
+          "german": "Wie alt ist der Chef? – Ich weiß nicht, ich schätze, um die Fünfzig.",
+          "english": "How old is the boss? – I don’t know, I’d guess around fifty."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-029",
+      "german": "schauen",
+      "english": "to look",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schaut",
+        "preterite": "schaute",
+        "perfect": "hat geschaut"
+      },
+      "phonetics": "SHOW-en",
+      "examples": [
+        {
+          "german": "Schau mal! Da vorne ist noch ein Platz frei.",
+          "english": "Look! There’s a free seat over there."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-030",
+      "german": "Schaufenster",
+      "english": "shop window",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Schaufenster",
+      "phonetics": "SHOW-fens-ter",
+      "examples": [
+        {
+          "german": "Ich habe im Schaufenster eine schicke Bluse gesehen.",
+          "english": "I saw a smart blouse in the shop window."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-031",
+      "german": "Schauspieler",
+      "english": "actor",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Schauspieler",
+      "phonetics": "SHOW-shpee-ler",
+      "examples": [
+        {
+          "german": "Der Film war toll. Die Schauspieler waren sehr gut.",
+          "english": "The film was great. The actors were very good."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-032",
+      "german": "Scheibe",
+      "english": "slice; pane",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Scheiben",
+      "phonetics": "SHAI-be",
+      "examples": [
+        {
+          "german": "Fünf Scheiben Käse, bitte.",
+          "english": "Five slices of cheese, please."
+        },
+        {
+          "german": "Möchtest du eine Scheibe Brot mit Wurst?",
+          "english": "Would you like a slice of bread with sausage?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-033",
+      "german": "sich scheiden lassen",
+      "english": "to get divorced",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lässt sich scheiden",
+        "preterite": "ließ sich scheiden",
+        "perfect": "hat sich scheiden lassen"
+      },
+      "phonetics": "zikh SHAI-den la-sen",
+      "examples": [
+        {
+          "german": "Meine Nachbarn haben sich scheiden lassen.",
+          "english": "My neighbours got divorced."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-s-034",
+      "german": "geschieden",
+      "english": "divorced",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ge-SHEE-den",
+      "examples": [
+        {
+          "german": "Meine Kollegin ist geschieden.",
+          "english": "My colleague is divorced."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-035",
+      "german": "Scheidung",
+      "english": "divorce",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Scheidungen",
+      "phonetics": "SHAI-doong",
+      "examples": [
+        {
+          "german": "Wann war die Scheidung?",
+          "english": "When was the divorce?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-036",
+      "german": "Schein",
+      "english": "(bank)note; certificate",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Scheine",
+      "phonetics": "shain",
+      "examples": [
+        {
+          "german": "Kannst du einen Fünfzigeuroschein wechseln?",
+          "english": "Can you change a fifty-euro note?"
+        },
+        {
+          "german": "Hast du Kleingeld für den Automaten? Ich habe nur Scheine.",
+          "english": "Do you have change for the machine? I only have notes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-037",
+      "german": "schenken",
+      "english": "to give (as a present)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schenkt",
+        "preterite": "schenkte",
+        "perfect": "hat geschenkt"
+      },
+      "phonetics": "SHENK-en",
+      "examples": [
+        {
+          "german": "Meiner Mutter haben wir zum Geburtstag Blumen geschenkt.",
+          "english": "We gave my mother flowers for her birthday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-038",
+      "german": "Schere",
+      "english": "scissors",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Scheren",
+      "phonetics": "SHAY-re",
+      "examples": [
+        {
+          "german": "Die Schere hier schneidet schlecht. Hast du noch eine andere?",
+          "english": "These scissors cut badly. Do you have another pair?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-039",
+      "german": "Schicht",
+      "english": "shift; layer",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Schichten",
+      "phonetics": "shikht",
+      "examples": [
+        {
+          "german": "Mein Mann arbeitet Schicht.",
+          "english": "My husband works shifts."
+        },
+        {
+          "german": "Schichtarbeit ist sehr anstrengend.",
+          "english": "Shift work is very tiring."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-040",
+      "german": "schick",
+      "english": "smart, chic",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shik",
+      "examples": [
+        {
+          "german": "Ich finde dein Kleid sehr schick.",
+          "english": "I think your dress is very smart."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-041",
+      "german": "schicken",
+      "english": "to send",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schickt",
+        "preterite": "schickte",
+        "perfect": "hat geschickt"
+      },
+      "phonetics": "SHI-ken",
+      "examples": [
+        {
+          "german": "Ich habe meinen Freunden eine Einladung zur Hochzeit geschickt.",
+          "english": "I sent my friends an invitation to the wedding."
+        },
+        {
+          "german": "Schick mir doch eine E-Mail.",
+          "english": "Just send me an email."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-042",
+      "german": "schieben",
+      "english": "to push",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schiebt",
+        "preterite": "schob",
+        "perfect": "hat geschoben"
+      },
+      "phonetics": "SHEE-ben",
+      "examples": [
+        {
+          "german": "Leider ist mein Fahrrad kaputtgegangen. Ich musste es nach Hause schieben.",
+          "english": "Unfortunately my bike broke down. I had to push it home."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-043",
+      "german": "schief",
+      "english": "crooked, slanting",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "sheef",
+      "examples": [
+        {
+          "german": "Der Spiegel hängt ganz schief.",
+          "english": "The mirror is hanging completely crooked."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-044",
+      "german": "schießen",
+      "english": "to shoot; to score",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schießt",
+        "preterite": "schoss",
+        "perfect": "hat geschossen"
+      },
+      "phonetics": "SHEE-sen",
+      "examples": [
+        {
+          "german": "Unsere Mannschaft hat ein Tor geschossen.",
+          "english": "Our team scored a goal."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-045",
+      "german": "Schiff",
+      "english": "ship",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Schiffe",
+      "phonetics": "shif",
+      "examples": [
+        {
+          "german": "Sind Sie mit dem Schiff oder mit dem Flugzeug gekommen?",
+          "english": "Did you come by ship or by plane?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-046",
+      "german": "Schild",
+      "english": "sign; label",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Schilder",
+      "phonetics": "shilt",
+      "examples": [
+        {
+          "german": "Kannst du lesen, was dort auf dem Schild steht?",
+          "english": "Can you read what it says on the sign there?"
+        },
+        {
+          "german": "Machen Sie bitte das Preisschild ab.",
+          "english": "Please take off the price tag."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-047",
+      "german": "schimpfen",
+      "english": "to grumble; to tell off",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schimpft",
+        "preterite": "schimpfte",
+        "perfect": "hat geschimpft"
+      },
+      "phonetics": "SHIMP-fen",
+      "examples": [
+        {
+          "german": "Der Arzt hat mit mir geschimpft, weil ich zu wenig Sport mache.",
+          "english": "The doctor told me off because I do too little sport."
+        },
+        {
+          "german": "Alle schimpfen auf das Wetter.",
+          "english": "Everyone is grumbling about the weather."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-048",
+      "german": "Schinken",
+      "english": "ham",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Schinken",
+      "phonetics": "SHIN-ken",
+      "examples": [
+        {
+          "german": "Bitte, ein Brötchen mit Schinken.",
+          "english": "A roll with ham, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-049",
+      "german": "Schirm",
+      "english": "umbrella",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Schirme",
+      "phonetics": "shirm",
+      "examples": [
+        {
+          "german": "Es regnet. Hast du einen Schirm dabei?",
+          "english": "It’s raining. Do you have an umbrella with you?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-050",
+      "german": "schlafen",
+      "english": "to sleep",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schläft",
+        "preterite": "schlief",
+        "perfect": "hat geschlafen"
+      },
+      "phonetics": "SHLAH-fen",
+      "examples": [
+        {
+          "german": "Haben Sie gut geschlafen?",
+          "english": "Did you sleep well?"
+        },
+        {
+          "german": "Wenn Sie mal nach München kommen, können Sie bei uns schlafen.",
+          "english": "If you ever come to Munich, you can sleep at our place."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-051",
+      "german": "Schlaf",
+      "english": "sleep",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "shlahf",
+      "examples": [
+        {
+          "german": "Mein Vater macht jeden Tag einen Mittagsschlaf.",
+          "english": "My father has a nap every day."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-052",
+      "german": "schlagen",
+      "english": "to hit; to beat",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schlägt",
+        "preterite": "schlug",
+        "perfect": "hat geschlagen"
+      },
+      "phonetics": "SHLAH-gen",
+      "examples": [
+        {
+          "german": "Wer hat den Weltmeister geschlagen?",
+          "english": "Who beat the world champion?"
+        },
+        {
+          "german": "Ich muss einen Nagel in die Wand schlagen. Wo ist der Hammer?",
+          "english": "I have to knock a nail into the wall. Where’s the hammer?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-053",
+      "german": "schlank",
+      "english": "slim",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shlank",
+      "examples": [
+        {
+          "german": "Meine Tochter ist groß und schlank.",
+          "english": "My daughter is tall and slim."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-054",
+      "german": "schlecht",
+      "english": "bad; badly",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shlekht",
+      "examples": [
+        {
+          "german": "Das Wetter ist schlecht.",
+          "english": "The weather is bad."
+        },
+        {
+          "german": "Du siehst aber schlecht aus? Bist du krank?",
+          "english": "You look ill. Are you sick?"
+        },
+        {
+          "german": "Es geht mir schlecht. Ich habe Fieber.",
+          "english": "I feel bad. I have a fever."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-055",
+      "german": "schließen",
+      "english": "to close, to shut",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schließt",
+        "preterite": "schloss",
+        "perfect": "hat geschlossen"
+      },
+      "phonetics": "SHLEE-sen",
+      "examples": [
+        {
+          "german": "Bitte, schließen Sie die Tür.",
+          "english": "Please close the door."
+        },
+        {
+          "german": "Die Tür schließt automatisch.",
+          "english": "The door closes automatically."
+        },
+        {
+          "german": "Die Banken sind am Samstag geschlossen.",
+          "english": "The banks are closed on Saturdays."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-056",
+      "german": "schließlich",
+      "english": "finally; after all",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "SHLEES-likh",
+      "examples": [
+        {
+          "german": "Ich musste lange warten. Aber schließlich habe ich den Job doch noch bekommen.",
+          "english": "I had to wait a long time. But in the end I got the job after all."
+        },
+        {
+          "german": "Ich helfe dir natürlich. Du bist schließlich mein Freund.",
+          "english": "Of course I’ll help you. You’re my friend, after all."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-s-057",
+      "german": "Schloss",
+      "english": "lock; castle",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "shlos",
+      "examples": [
+        {
+          "german": "An unserer Wohnungstür ist das Schloss kaputt.",
+          "english": "The lock on our flat door is broken."
+        },
+        {
+          "german": "Wir haben am Wochenende ein Schloss besichtigt.",
+          "english": "We visited a castle at the weekend."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-058",
+      "german": "Schluss",
+      "english": "end, conclusion",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "shloos",
+      "examples": [
+        {
+          "german": "Ich muss jetzt Schluss machen. Es klingelt an der Tür.",
+          "english": "I have to stop now. Someone’s at the door."
+        },
+        {
+          "german": "Kann ich heute etwas früher Schluss machen?",
+          "english": "Can I finish a bit earlier today?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-059",
+      "german": "Schlüssel",
+      "english": "key",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "SHLÜ-sel",
+      "examples": [
+        {
+          "german": "Ich kann meine Schlüssel nicht finden.",
+          "english": "I can’t find my keys."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-060",
+      "german": "schlimm",
+      "english": "bad, serious",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shlim",
+      "examples": [
+        {
+          "german": "Die Wunde sieht schlimm aus.",
+          "english": "The wound looks bad."
+        },
+        {
+          "german": "Keine Angst. Das ist nicht so schlimm.",
+          "english": "Don’t worry. It’s not that bad."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-061",
+      "german": "schmal",
+      "english": "narrow",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shmahl",
+      "examples": [
+        {
+          "german": "Hier kannst du nicht parken. Die Straße ist zu schmal.",
+          "english": "You can’t park here. The street is too narrow."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-062",
+      "german": "schmecken",
+      "english": "to taste",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schmeckt",
+        "preterite": "schmeckte",
+        "perfect": "hat geschmeckt"
+      },
+      "phonetics": "SHME-ken",
+      "examples": [
+        {
+          "german": "Wie schmeckt’s dir?",
+          "english": "How does it taste to you?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-063",
+      "german": "Schmerz",
+      "english": "pain",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Schmerzen",
+      "phonetics": "shmerts",
+      "examples": [
+        {
+          "german": "Haben Sie Schmerzen?",
+          "english": "Are you in pain?"
+        },
+        {
+          "german": "Ich kann vor Schmerzen nicht laufen.",
+          "english": "I can’t walk because of the pain."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-064",
+      "german": "Schmerzmittel",
+      "english": "painkiller",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Schmerzmittel",
+      "phonetics": "SHMERTS-mi-tel",
+      "examples": [
+        {
+          "german": "Sie haben Zahnschmerzen? Ich verschreibe Ihnen ein Schmerzmittel.",
+          "english": "You have toothache? I’ll prescribe you a painkiller."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-065",
+      "german": "Schmuck",
+      "english": "jewellery",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "shmook",
+      "examples": [
+        {
+          "german": "Dieser Schmuck ist von meiner Großmutter.",
+          "english": "This jewellery is from my grandmother."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-066",
+      "german": "schmutzig",
+      "english": "dirty",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "SHMOO-tsikh",
+      "examples": [
+        {
+          "german": "Leg bitte die schmutzige Wäsche in die Waschmaschine.",
+          "english": "Please put the dirty washing in the machine."
+        },
+        {
+          "german": "Das Handtuch ist schmutzig.",
+          "english": "The towel is dirty."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-067",
+      "german": "Schnee",
+      "english": "snow",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "shnay",
+      "examples": [
+        {
+          "german": "Im Februar gibt es oft viel Schnee.",
+          "english": "In February there’s often a lot of snow."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-068",
+      "german": "schneien",
+      "english": "to snow",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schneit",
+        "preterite": "schneite",
+        "perfect": "hat geschneit"
+      },
+      "phonetics": "SHNAI-en",
+      "examples": [
+        {
+          "german": "Heute Nacht hat es geschneit.",
+          "english": "It snowed last night."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-069",
+      "german": "schneiden",
+      "english": "to cut",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schneidet",
+        "preterite": "schnitt",
+        "perfect": "hat geschnitten"
+      },
+      "phonetics": "SHNAI-den",
+      "examples": [
+        {
+          "german": "Das Messer schneidet nicht.",
+          "english": "The knife doesn’t cut."
+        },
+        {
+          "german": "Hast du ein Pflaster? Ich habe mich geschnitten.",
+          "english": "Do you have a plaster? I’ve cut myself."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-070",
+      "german": "schnell",
+      "english": "fast, quick",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shnel",
+      "examples": [
+        {
+          "german": "Warum fährst du so schnell?",
+          "english": "Why are you driving so fast?"
+        },
+        {
+          "german": "Bitte sagen Sie mir so schnell wie möglich Bescheid.",
+          "english": "Please let me know as soon as possible."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-071",
+      "german": "Schnitzel",
+      "english": "schnitzel, cutlet",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Schnitzel",
+      "phonetics": "SHNI-tsel",
+      "examples": [
+        {
+          "german": "Bitte ein Schnitzel mit Kartoffeln und Salat.",
+          "english": "A schnitzel with potatoes and salad, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-072",
+      "german": "Schnupfen",
+      "english": "a cold (runny nose)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "SHNOOP-fen",
+      "examples": [
+        {
+          "german": "Ich habe Schnupfen. Welches Medikament empfehlen Sie?",
+          "english": "I have a cold. Which medicine do you recommend?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-073",
+      "german": "Schokolade",
+      "english": "chocolate",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "sho-ko-LAH-de",
+      "examples": [
+        {
+          "german": "Ich habe eine Tafel Schokolade gegessen.",
+          "english": "I ate a bar of chocolate."
+        },
+        {
+          "german": "Bringen Sie mir bitte eine Tasse heiße Schokolade.",
+          "english": "Please bring me a cup of hot chocolate."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-074",
+      "german": "schon",
+      "english": "already; (particle)",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shohn",
+      "examples": [
+        {
+          "german": "Ist das Essen schon fertig?",
+          "english": "Is the food ready yet?"
+        },
+        {
+          "german": "Mirko ist erst fünf. Aber er kann schon lesen.",
+          "english": "Mirko is only five. But he can already read."
+        },
+        {
+          "german": "Mach schon, ich kann nicht länger warten.",
+          "english": "Come on, I can’t wait any longer."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-s-075",
+      "german": "schön",
+      "english": "beautiful; nice",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shön",
+      "examples": [
+        {
+          "german": "Ich finde eure Wohnung sehr schön.",
+          "english": "I think your flat is very nice."
+        },
+        {
+          "german": "Es ist schön heute.",
+          "english": "It’s lovely today."
+        },
+        {
+          "german": "Wir wünschen Ihnen einen schönen Aufenthalt in Kiel.",
+          "english": "We wish you a pleasant stay in Kiel."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-076",
+      "german": "schrecklich",
+      "english": "terrible, dreadful",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "SHREK-likh",
+      "examples": [
+        {
+          "german": "Heute ist eine schreckliche Hitze.",
+          "english": "It’s terribly hot today."
+        },
+        {
+          "german": "Das Restaurant war schrecklich voll.",
+          "english": "The restaurant was terribly crowded."
+        },
+        {
+          "german": "Ich finde dieses Kleid schrecklich.",
+          "english": "I think this dress is dreadful."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-077",
+      "german": "schreiben",
+      "english": "to write",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schreibt",
+        "preterite": "schrieb",
+        "perfect": "hat geschrieben"
+      },
+      "phonetics": "SHRAI-ben",
+      "examples": [
+        {
+          "german": "Meine Großmutter hat mir geschrieben.",
+          "english": "My grandmother wrote to me."
+        },
+        {
+          "german": "Ich schreibe dir eine E-Mail.",
+          "english": "I’ll write you an email."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-078",
+      "german": "aufschreiben",
+      "english": "to write down",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schreibt auf",
+        "preterite": "schrieb auf",
+        "perfect": "hat aufgeschrieben"
+      },
+      "phonetics": "OWF-shrai-ben",
+      "examples": [
+        {
+          "german": "Ich habe mir deine Telefonnummer aufgeschrieben.",
+          "english": "I wrote down your phone number."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-s-079",
+      "german": "Schreiben",
+      "english": "letter (formal)",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Schreiben",
+      "phonetics": "SHRAI-ben",
+      "examples": [
+        {
+          "german": "Bitte bringen Sie das Schreiben vom Wohnungsamt mit.",
+          "english": "Please bring the letter from the housing office."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-080",
+      "german": "Schreibtisch",
+      "english": "desk",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Schreibtische",
+      "phonetics": "SHRAIP-tish",
+      "examples": [
+        {
+          "german": "Die Papiere liegen auf dem Schreibtisch.",
+          "english": "The papers are on the desk."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-081",
+      "german": "schreien",
+      "english": "to shout, to scream",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schreit",
+        "preterite": "schrie",
+        "perfect": "hat geschrien"
+      },
+      "phonetics": "SHRAI-en",
+      "examples": [
+        {
+          "german": "Kinder, hört bitte auf, so laut zu schreien. – Ich muss arbeiten.",
+          "english": "Children, please stop shouting so loudly. – I have to work."
+        },
+        {
+          "german": "Unser Baby hat heute Nacht viel geschrien.",
+          "english": "Our baby cried a lot last night."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-082",
+      "german": "Schrift",
+      "english": "writing, handwriting; font",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Schriften",
+      "phonetics": "shrift",
+      "examples": [
+        {
+          "german": "Ich kann leider deine Schrift nicht lesen.",
+          "english": "Unfortunately I can’t read your handwriting."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-083",
+      "german": "schriftlich",
+      "english": "written, in writing",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "SHRIFT-likh",
+      "examples": [
+        {
+          "german": "Die schriftliche Prüfung dauert einen halben Tag.",
+          "english": "The written exam lasts half a day."
+        },
+        {
+          "german": "Wir brauchen von Ihnen eine schriftliche Bestätigung.",
+          "english": "We need written confirmation from you."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-084",
+      "german": "Schritt",
+      "english": "step",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Schritte",
+      "phonetics": "shrit",
+      "examples": [
+        {
+          "german": "Die Sprachschule ist nur ein paar Schritte von hier.",
+          "english": "The language school is only a few steps from here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-085",
+      "german": "Schuh",
+      "english": "shoe",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Schuhe",
+      "phonetics": "shoo",
+      "examples": [
+        {
+          "german": "Die neuen Schuhe sind mir zu eng.",
+          "english": "The new shoes are too tight for me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-086",
+      "german": "Schuld",
+      "english": "guilt, fault; (pl) debts",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Schulden",
+      "phonetics": "shoolt",
+      "examples": [
+        {
+          "german": "Es ist nicht meine Schuld, dass das nicht geklappt hat.",
+          "english": "It’s not my fault that it didn’t work."
+        },
+        {
+          "german": "Jetzt habe ich alle meine Schulden bezahlt.",
+          "english": "Now I’ve paid off all my debts."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-087",
+      "german": "schuld sein",
+      "english": "to be to blame",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ist schuld",
+        "preterite": "war schuld",
+        "perfect": "ist schuld gewesen"
+      },
+      "phonetics": "shoolt zain",
+      "examples": [
+        {
+          "german": "Ich hatte einen Unfall. Aber ich war nicht schuld.",
+          "english": "I had an accident. But I wasn’t to blame."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-088",
+      "german": "schuldig",
+      "english": "guilty; owing",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "SHOOL-dikh",
+      "examples": [
+        {
+          "german": "Was bin ich Ihnen schuldig? – 50 Euro, bitte.",
+          "english": "What do I owe you? – 50 euros, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-089",
+      "german": "Schule",
+      "english": "school",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Schulen",
+      "phonetics": "SHOO-le",
+      "examples": [
+        {
+          "german": "Meine Tochter geht schon in die Schule.",
+          "english": "My daughter already goes to school."
+        },
+        {
+          "german": "Nächste Woche fängt die Schule wieder an.",
+          "english": "School starts again next week."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-090",
+      "german": "Schüler",
+      "english": "pupil, student",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Schüler",
+      "phonetics": "SHÜ-ler",
+      "examples": [
+        {
+          "german": "In der Klasse sind 25 Schüler.",
+          "english": "There are 25 pupils in the class."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-091",
+      "german": "Schulter",
+      "english": "shoulder",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Schultern",
+      "phonetics": "SHOOL-ter",
+      "examples": [
+        {
+          "german": "Ich habe Schmerzen in der rechten Schulter.",
+          "english": "I have a pain in my right shoulder."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-092",
+      "german": "schützen",
+      "english": "to protect",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schützt",
+        "preterite": "schützte",
+        "perfect": "hat geschützt"
+      },
+      "phonetics": "SHÜ-tsen",
+      "examples": [
+        {
+          "german": "Diese Impfung schützt vor Grippe.",
+          "english": "This vaccination protects against flu."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-093",
+      "german": "schwach",
+      "english": "weak",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shvakh",
+      "examples": [
+        {
+          "german": "Ich bin noch nicht gesund. Ich fühle mich noch sehr schwach.",
+          "english": "I’m not well yet. I still feel very weak."
+        },
+        {
+          "german": "Die Tabletten sind zu schwach. Sie helfen nicht.",
+          "english": "The tablets are too weak. They don’t help."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-094",
+      "german": "schwanger",
+      "english": "pregnant",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "SHVANG-er",
+      "examples": [
+        {
+          "german": "Meine Cousine ist im dritten Monat schwanger.",
+          "english": "My cousin is three months pregnant."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-095",
+      "german": "Schwangerschaft",
+      "english": "pregnancy",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Schwangerschaften",
+      "phonetics": "SHVANG-er-shaft",
+      "examples": [
+        {
+          "german": "Sie dürfen während der Schwangerschaft nicht rauchen.",
+          "english": "You’re not allowed to smoke during pregnancy."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-096",
+      "german": "schwarz",
+      "english": "black",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shvarts",
+      "examples": [
+        {
+          "german": "Ich mag die Farbe Schwarz.",
+          "english": "I like the colour black."
+        },
+        {
+          "german": "Meine Freundin hat schwarze Haare.",
+          "english": "My friend has black hair."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-097",
+      "german": "Schwein",
+      "english": "pig; pork",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Schweine",
+      "phonetics": "shvain",
+      "examples": [
+        {
+          "german": "Ich esse kein Fleisch vom Schwein.",
+          "english": "I don’t eat pork."
+        },
+        {
+          "german": "Bei dem Unfall ist wirklich nichts passiert? Du hast Schwein gehabt!",
+          "english": "Nothing happened in the accident? You were lucky!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-098",
+      "german": "schwer",
+      "english": "heavy; difficult",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shvayr",
+      "examples": [
+        {
+          "german": "Der Koffer ist viel zu schwer.",
+          "english": "The suitcase is far too heavy."
+        },
+        {
+          "german": "Die Prüfung war schwer.",
+          "english": "The exam was hard."
+        },
+        {
+          "german": "Das ist eine schwere Arbeit.",
+          "english": "That’s hard work."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-099",
+      "german": "Schwester",
+      "english": "sister; nurse",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Schwestern",
+      "phonetics": "SHVES-ter",
+      "examples": [
+        {
+          "german": "Meine Schwester heiratet morgen.",
+          "english": "My sister is getting married tomorrow."
+        },
+        {
+          "german": "Schwester Anna hat mir eine Schmerztablette gegeben.",
+          "english": "My friend is a nurse."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-100",
+      "german": "Schwieger-",
+      "english": "-in-law (prefix)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "SHVEE-ger",
+      "examples": [
+        {
+          "german": "Wir besuchen morgen meine Schwiegereltern.",
+          "english": "We’re visiting my parents-in-law tomorrow."
+        },
+        {
+          "german": "Mein Schwiegervater ist Lehrer.",
+          "english": "My father-in-law is a teacher."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s"
+      ]
+    },
+    {
+      "id": "de-s-101",
+      "german": "schwierig",
+      "english": "difficult",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "SHVEE-rikh",
+      "examples": [
+        {
+          "german": "Die Prüfung war sehr schwierig.",
+          "english": "The exam was very difficult."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-102",
+      "german": "Schwierigkeit",
+      "english": "difficulty",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Schwierigkeiten",
+      "phonetics": "SHVEE-rikh-kait",
+      "examples": [
+        {
+          "german": "Ich hatte große Schwierigkeiten mit dem Visum.",
+          "english": "I had big difficulties with the visa."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-103",
+      "german": "schwimmen",
+      "english": "to swim",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schwimmt",
+        "preterite": "schwamm",
+        "perfect": "ist geschwommen"
+      },
+      "phonetics": "SHVI-men",
+      "examples": [
+        {
+          "german": "Ich gehe regelmäßig schwimmen.",
+          "english": "I go swimming regularly."
+        },
+        {
+          "german": "Kannst du schwimmen?",
+          "english": "Can you swim?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-104",
+      "german": "Schwimmbad",
+      "english": "swimming pool",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Schwimmbäder",
+      "phonetics": "SHVIM-baht",
+      "examples": [
+        {
+          "german": "Kommst du mit ins Schwimmbad?",
+          "english": "Are you coming to the swimming pool?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-105",
+      "german": "schwitzen",
+      "english": "to sweat",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schwitzt",
+        "preterite": "schwitzte",
+        "perfect": "hat geschwitzt"
+      },
+      "phonetics": "SHVI-tsen",
+      "examples": [
+        {
+          "german": "Es war sehr heiß. Wir haben alle sehr geschwitzt.",
+          "english": "It was very hot. We all sweated a lot."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-106",
+      "german": "See",
+      "english": "lake (der); sea (die)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Seen",
+      "phonetics": "zay",
+      "examples": [
+        {
+          "german": "Unser Hotel war direkt am See.",
+          "english": "Our hotel was right by the lake."
+        },
+        {
+          "german": "Komm, wir fahren an den Bodensee.",
+          "english": "Come on, let’s drive to Lake Constance."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-107",
+      "german": "Nordsee",
+      "english": "North Sea",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "NORT-zay",
+      "examples": [
+        {
+          "german": "Warst du schon mal an der Nordsee?",
+          "english": "Have you ever been to the North Sea?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-108",
+      "german": "sehen",
+      "english": "to see",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sieht",
+        "preterite": "sah",
+        "perfect": "hat gesehen"
+      },
+      "phonetics": "ZAY-en",
+      "examples": [
+        {
+          "german": "Ich sehe nicht gut. Ich brauche eine Brille.",
+          "english": "I can’t see well. I need glasses."
+        },
+        {
+          "german": "Ich habe einen schönen Film gesehen.",
+          "english": "I saw a lovely film."
+        },
+        {
+          "german": "Wir haben uns lange nicht gesehen.",
+          "english": "We haven’t seen each other for a long time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-109",
+      "german": "sehr",
+      "english": "very; very much",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zayr",
+      "examples": [
+        {
+          "german": "Ich habe mich sehr über Ihren Besuch gefreut.",
+          "english": "I was very pleased about your visit."
+        },
+        {
+          "german": "Danke sehr!",
+          "english": "Thank you very much!"
+        },
+        {
+          "german": "Das Wetter ist heute sehr schön.",
+          "english": "The weather is very nice today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-s-110",
+      "german": "Seife",
+      "english": "soap",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Seifen",
+      "phonetics": "ZAI-fe",
+      "examples": [
+        {
+          "german": "Hier gibt es keine Seife.",
+          "english": "There’s no soap here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-111",
+      "german": "sein",
+      "english": "to be",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ist",
+        "preterite": "war",
+        "perfect": "ist gewesen"
+      },
+      "phonetics": "zain",
+      "examples": [
+        {
+          "german": "Ich bin Mechaniker.",
+          "english": "I’m a mechanic."
+        },
+        {
+          "german": "Das sind meine Kollegen.",
+          "english": "These are my colleagues."
+        },
+        {
+          "german": "Ich bin müde.",
+          "english": "I’m tired."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-112",
+      "german": "seit",
+      "english": "since; for",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zait",
+      "examples": [
+        {
+          "german": "Wir wohnen seit März in Dortmund.",
+          "english": "We’ve been living in Dortmund since March."
+        },
+        {
+          "german": "Seit ich in Deutschland wohne, lerne ich Deutsch.",
+          "english": "Since I’ve been living in Germany, I’ve been learning German."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-s-113",
+      "german": "seitdem",
+      "english": "since then",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zait-DAYM",
+      "examples": [
+        {
+          "german": "Ich bin vor zwei Jahren nach Deutschland gekommen. Seitdem lerne ich Deutsch.",
+          "english": "I came to Germany two years ago. Since then I’ve been learning German."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-s-114",
+      "german": "Seite",
+      "english": "side; page",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Seiten",
+      "phonetics": "ZAI-te",
+      "examples": [
+        {
+          "german": "Das hier ist die Goethestraße. Ich wohne auf der linken Seite.",
+          "english": "This is Goethestraße. I live on the left side."
+        },
+        {
+          "german": "Der Text steht auf Seite 20.",
+          "english": "The text is on page 20."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-115",
+      "german": "Sekretärin",
+      "english": "secretary (female)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Sekretärinnen",
+      "phonetics": "ze-kre-TEH-rin",
+      "examples": [
+        {
+          "german": "Ich arbeite als Sekretärin.",
+          "english": "I work as a secretary."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-116",
+      "german": "selb-",
+      "english": "same",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zelp",
+      "examples": [
+        {
+          "german": "Ich habe am selben Tag Geburtstag wie du.",
+          "english": "I have my birthday on the same day as you."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s"
+      ]
+    },
+    {
+      "id": "de-s-117",
+      "german": "selbst",
+      "english": "(one)self; even",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zelpst",
+      "examples": [
+        {
+          "german": "Den Kuchen habe ich selbst gebacken.",
+          "english": "I baked the cake myself."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s"
+      ]
+    },
+    {
+      "id": "de-s-118",
+      "german": "selbstständig",
+      "english": "self-employed; independent",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ZELPST-shten-dikh",
+      "examples": [
+        {
+          "german": "Jetzt bin ich angestellt. Früher war ich selbstständig.",
+          "english": "Now I’m employed. Before, I was self-employed."
+        },
+        {
+          "german": "Wir suchen eine Sekretärin, die selbstständig arbeiten kann.",
+          "english": "We’re looking for a secretary who can work independently."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-119",
+      "german": "selbstverständlich",
+      "english": "of course, naturally",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zelpst-fer-SHTENT-likh",
+      "examples": [
+        {
+          "german": "Selbstverständlich sagen wir Ihnen sofort Bescheid.",
+          "english": "Of course we’ll let you know straight away."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-s-120",
+      "german": "selten",
+      "english": "rare(ly), seldom",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ZEL-ten",
+      "examples": [
+        {
+          "german": "Ich gehe ganz selten ins Kino.",
+          "english": "I very rarely go to the cinema."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-s-121",
+      "german": "Semester",
+      "english": "semester",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Semester",
+      "phonetics": "ze-MES-ter",
+      "examples": [
+        {
+          "german": "Mein Neffe studiert im 7. Semester Medizin.",
+          "english": "My nephew is studying medicine in his 7th semester."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-122",
+      "german": "senden",
+      "english": "to send; to broadcast",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sendet",
+        "preterite": "sandte",
+        "perfect": "hat gesandt"
+      },
+      "phonetics": "ZEN-den",
+      "examples": [
+        {
+          "german": "Bitte senden Sie uns die Unterlagen per E-Mail.",
+          "english": "Please send us the documents by email."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-123",
+      "german": "Sender",
+      "english": "(TV/radio) channel, station",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Sender",
+      "phonetics": "ZEN-der",
+      "examples": [
+        {
+          "german": "Welchen Sender siehst du am liebsten?",
+          "english": "Which channel do you like watching best?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-124",
+      "german": "Senioren",
+      "english": "senior citizens, seniors",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "ze-NYOH-ren",
+      "examples": [
+        {
+          "german": "Dieser Kurs ist für Senioren.",
+          "english": "This course is for senior citizens."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-125",
+      "german": "senkrecht",
+      "english": "vertical",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ZENK-rekht",
+      "examples": [
+        {
+          "german": "Ziehen Sie bitte eine senkrechte Linie.",
+          "english": "Please draw a vertical line."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-126",
+      "german": "Serie",
+      "english": "series",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Serien",
+      "phonetics": "ZAY-rye",
+      "examples": [
+        {
+          "german": "Meine Tochter liebt Fernsehserien.",
+          "english": "My daughter loves TV series."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-127",
+      "german": "Service",
+      "english": "service",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "ZÖR-vis",
+      "examples": [
+        {
+          "german": "Rufst du beim Pizza-Service an?",
+          "english": "Will you call the pizza delivery service?"
+        },
+        {
+          "german": "Ich war mit dem Service in der Werkstatt nicht zufrieden.",
+          "english": "I wasn’t happy with the service at the garage."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-128",
+      "german": "Sessel",
+      "english": "armchair",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Sessel",
+      "phonetics": "ZE-sel",
+      "examples": [
+        {
+          "german": "Ich hätte gern einen bequemen Sessel.",
+          "english": "I’d like a comfortable armchair."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-129",
+      "german": "setzen",
+      "english": "to put, to set; (sich) to sit down",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "setzt",
+        "preterite": "setzte",
+        "perfect": "hat gesetzt"
+      },
+      "phonetics": "ZE-tsen",
+      "examples": [
+        {
+          "german": "Darf ich mich zu Ihnen setzen?",
+          "english": "May I sit with you?"
+        },
+        {
+          "german": "Ich setze meine kleine Tochter immer auf den hohen Stuhl.",
+          "english": "I always put my little daughter on the high chair."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-130",
+      "german": "sicher",
+      "english": "safe; sure; certainly",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ZI-kher",
+      "examples": [
+        {
+          "german": "Dieses Auto ist besonders sicher.",
+          "english": "This car is especially safe."
+        },
+        {
+          "german": "Bist du sicher, dass die Bank heute geöffnet ist?",
+          "english": "Are you sure the bank is open today?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-131",
+      "german": "Sicherheit",
+      "english": "safety, security",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "ZI-kher-hait",
+      "examples": [
+        {
+          "german": "Sicherheit ist für mich sehr wichtig.",
+          "english": "Safety is very important to me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-132",
+      "german": "sichern",
+      "english": "to secure; to back up",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sichert",
+        "preterite": "sicherte",
+        "perfect": "hat gesichert"
+      },
+      "phonetics": "ZI-khern",
+      "examples": [
+        {
+          "german": "Du musst immer alle Daten im Computer sichern.",
+          "english": "You should always back up all the data on your computer."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-s-133",
+      "german": "sichtbar",
+      "english": "visible",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ZIKHT-bar",
+      "examples": [
+        {
+          "german": "Es gibt keine sichtbaren Verletzungen. Aber wir müssen das Bein trotzdem untersuchen.",
+          "english": "There are no visible injuries. But we still have to examine the leg."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-134",
+      "german": "Sieg",
+      "english": "victory",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Siege",
+      "phonetics": "zeek",
+      "examples": [
+        {
+          "german": "Unsere Mannschaft hat gewonnen. Wir freuen uns über den Sieg.",
+          "english": "Our team won. We’re delighted with the victory."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-135",
+      "german": "Sieger",
+      "english": "winner",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Sieger",
+      "phonetics": "ZEE-ger",
+      "examples": [
+        {
+          "german": "Wer hat gewonnen? Wie heißt der Sieger?",
+          "english": "Who won? What’s the winner’s name?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-136",
+      "german": "singen",
+      "english": "to sing",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "singt",
+        "preterite": "sang",
+        "perfect": "hat gesungen"
+      },
+      "phonetics": "ZING-en",
+      "examples": [
+        {
+          "german": "Ich singe gern.",
+          "english": "I like singing."
+        },
+        {
+          "german": "Ich kann heute nicht singen, ich bin erkältet.",
+          "english": "I can’t sing today, I have a cold."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-137",
+      "german": "sinken",
+      "english": "to sink; to fall",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sinkt",
+        "preterite": "sank",
+        "perfect": "ist gesunken"
+      },
+      "phonetics": "ZIN-ken",
+      "examples": [
+        {
+          "german": "Das Schiff ist vor der Küste gesunken.",
+          "english": "The ship sank off the coast."
+        },
+        {
+          "german": "Der Preis ist um 3 % gesunken.",
+          "english": "The price fell by 3%."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-138",
+      "german": "Sinn",
+      "english": "sense; point",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "zin",
+      "examples": [
+        {
+          "german": "Bitte rufen Sie nicht jeden Tag an. Das hat keinen Sinn.",
+          "english": "Please don’t call every day. There’s no point."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-139",
+      "german": "Situation",
+      "english": "situation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Situationen",
+      "phonetics": "zi-too-a-TSYOHN",
+      "examples": [
+        {
+          "german": "Meine Situation ist schwierig.",
+          "english": "My situation is difficult."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-140",
+      "german": "sitzen",
+      "english": "to sit; to fit",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sitzt",
+        "preterite": "saß",
+        "perfect": "hat gesessen"
+      },
+      "phonetics": "ZI-tsen",
+      "examples": [
+        {
+          "german": "Wo möchten Sie sitzen? – Bitte ganz hinten.",
+          "english": "Where would you like to sit? – Right at the back, please."
+        },
+        {
+          "german": "Die Jacke sitzt sehr gut.",
+          "english": "The jacket fits very well."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-141",
+      "german": "Sitz",
+      "english": "seat",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Sitze",
+      "phonetics": "zits",
+      "examples": [
+        {
+          "german": "Ich suche für meinen Sohn einen Kindersitz fürs Auto.",
+          "english": "I’m looking for a child seat for the car for my son."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-142",
+      "german": "Ski",
+      "english": "ski",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Ski",
+      "phonetics": "shee",
+      "examples": [
+        {
+          "german": "Gehen wir am Wochenende Ski laufen?",
+          "english": "Shall we go skiing at the weekend?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-143",
+      "german": "SMS",
+      "english": "text message, SMS",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "es-em-ES",
+      "examples": [
+        {
+          "german": "Ich habe dir heute Morgen eine SMS geschickt. Warum antwortest du nicht?",
+          "english": "I sent you a text this morning. Why don’t you answer?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-144",
+      "german": "so",
+      "english": "so; like this",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zoh",
+      "examples": [
+        {
+          "german": "So, das war’s!",
+          "english": "So, that was it!"
+        },
+        {
+          "german": "Meine Frau ist so groß wie ich.",
+          "english": "My wife is as tall as me."
+        },
+        {
+          "german": "Die Tomaten sind im Moment nicht so teuer.",
+          "english": "The tomatoes aren’t that expensive at the moment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-s-145",
+      "german": "sobald",
+      "english": "as soon as",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zo-BALT",
+      "examples": [
+        {
+          "german": "Sobald ich den Termin weiß, gebe ich Ihnen Bescheid.",
+          "english": "As soon as I know the appointment, I’ll let you know."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s"
+      ]
+    },
+    {
+      "id": "de-s-146",
+      "german": "Socke",
+      "english": "sock",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Socken",
+      "phonetics": "ZO-ke",
+      "examples": [
+        {
+          "german": "Im Winter brauche ich warme Socken.",
+          "english": "In winter I need warm socks."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-147",
+      "german": "sodass",
+      "english": "so that",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zo-DAS",
+      "examples": [
+        {
+          "german": "Der Zug hatte zwei Stunden Verspätung, sodass ich erst um 23 Uhr nach Hause kam.",
+          "english": "The train was two hours late, so I only got home at 11 p.m."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s"
+      ]
+    },
+    {
+      "id": "de-s-148",
+      "german": "Sofa",
+      "english": "sofa",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Sofas",
+      "phonetics": "ZOH-fa",
+      "examples": [
+        {
+          "german": "Wir hätten gern ein modernes Sofa.",
+          "english": "We’d like a modern sofa."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-149",
+      "german": "sofort",
+      "english": "immediately, at once",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zo-FORT",
+      "examples": [
+        {
+          "german": "Sie müssen sich sofort anmelden.",
+          "english": "You have to register immediately."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-s-150",
+      "german": "Software",
+      "english": "software",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "SOFT-vayr",
+      "examples": [
+        {
+          "german": "Ich habe mir eine neue Software gekauft. Ich bin sehr zufrieden damit.",
+          "english": "I bought new software. I’m very happy with it."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-151",
+      "german": "sogar",
+      "english": "even",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zo-GAHR",
+      "examples": [
+        {
+          "german": "Mein Onkel hat uns zum Essen eingeladen. Danach hat er uns sogar zum Bahnhof gebracht.",
+          "english": "My uncle invited us to dinner. Afterwards he even took us to the station."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-s-152",
+      "german": "Sohn",
+      "english": "son",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Söhne",
+      "phonetics": "zohn",
+      "examples": [
+        {
+          "german": "Mein jüngster Sohn ist vier.",
+          "english": "My youngest son is four."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-153",
+      "german": "solange",
+      "english": "as long as",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zo-LANG-e",
+      "examples": [
+        {
+          "german": "Solange Sie Fieber haben, dürfen Sie auf keinen Fall arbeiten gehen.",
+          "english": "As long as you have a fever, you must not go to work under any circumstances."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s"
+      ]
+    },
+    {
+      "id": "de-s-154",
+      "german": "solch-",
+      "english": "such",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zolkh",
+      "examples": [
+        {
+          "german": "Solche Schuhe finde ich toll.",
+          "english": "I think shoes like that are great."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s"
+      ]
+    },
+    {
+      "id": "de-s-155",
+      "german": "sollen",
+      "english": "should, to be supposed to",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "soll",
+        "preterite": "sollte",
+        "perfect": "hat gesollt"
+      },
+      "phonetics": "ZO-len",
+      "examples": [
+        {
+          "german": "Sie sollen sofort zum Chef kommen.",
+          "english": "You’re to come to the boss immediately."
+        },
+        {
+          "german": "Wann soll ich kommen?",
+          "english": "When should I come?"
+        },
+        {
+          "german": "Ich habe im Radio gehört, es soll morgen regnen.",
+          "english": "I heard on the radio it’s supposed to rain tomorrow."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-156",
+      "german": "Sonderangebot",
+      "english": "special offer",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Sonderangebote",
+      "phonetics": "ZON-der-an-ge-boht",
+      "examples": [
+        {
+          "german": "Das ist ein Sonderangebot: 25 % reduziert.",
+          "english": "That’s a special offer: 25% off."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-157",
+      "german": "sondern",
+      "english": "but (rather)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ZON-dern",
+      "examples": [
+        {
+          "german": "Unser Besuch kommt nicht heute, sondern morgen.",
+          "english": "Our visitor isn’t coming today, but tomorrow."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s"
+      ]
+    },
+    {
+      "id": "de-s-158",
+      "german": "Sonne",
+      "english": "sun",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "ZO-ne",
+      "examples": [
+        {
+          "german": "Das Wetter ist schön. Die Sonne scheint.",
+          "english": "The weather’s nice. The sun is shining."
+        },
+        {
+          "german": "Ich habe zu lange in der Sonne gelegen.",
+          "english": "I lay in the sun too long."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-159",
+      "german": "sonstig",
+      "english": "other, further",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ZONS-tikh",
+      "examples": [
+        {
+          "german": "Schau mal unter « Sonstiges ».",
+          "english": "Have a look under ‘Other’."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-160",
+      "german": "sorgen",
+      "english": "to take care (of); (sich) to worry",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sorgt",
+        "preterite": "sorgte",
+        "perfect": "hat gesorgt"
+      },
+      "phonetics": "ZOR-gen",
+      "examples": [
+        {
+          "german": "Wer sorgt denn für die Kinder?",
+          "english": "Who’s looking after the children?"
+        },
+        {
+          "german": "Können Sie bitte dafür sorgen, dass die Heizung funktioniert?",
+          "english": "Can you please make sure the heating works?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-161",
+      "german": "Sorge",
+      "english": "worry, concern",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Sorgen",
+      "phonetics": "ZOR-ge",
+      "examples": [
+        {
+          "german": "Ich mache mir Sorgen um meinen Sohn. Er ruft nicht an.",
+          "english": "I’m worried about my son. He doesn’t call."
+        },
+        {
+          "german": "Um Ihre Zukunft brauchen Sie sich keine Sorgen zu machen.",
+          "english": "You don’t need to worry about your future."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-162",
+      "german": "Soße",
+      "english": "sauce, gravy",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Soßen",
+      "phonetics": "ZOH-se",
+      "examples": [
+        {
+          "german": "Gibst du mir bitte mal die Soße?",
+          "english": "Could you pass me the sauce?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-163",
+      "german": "Souvenir",
+      "english": "souvenir",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Souvenirs",
+      "phonetics": "zoo-ve-NEER",
+      "examples": [
+        {
+          "german": "Ich habe ein paar Souvenirs aus dem Urlaub mitgebracht.",
+          "english": "I brought a few souvenirs back from holiday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-164",
+      "german": "soviel",
+      "english": "as far as",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zo-FEEL",
+      "examples": [
+        {
+          "german": "Soviel ich weiß, hat dieses Restaurant heute Ruhetag.",
+          "english": "As far as I know, this restaurant is closed today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s"
+      ]
+    },
+    {
+      "id": "de-s-165",
+      "german": "so viel",
+      "english": "so much/many",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zo FEEL",
+      "examples": [
+        {
+          "german": "Ich verdiene nur halb so viel wie er.",
+          "english": "I earn only half as much as him."
+        },
+        {
+          "german": "Ich habe so viel gegessen. Jetzt ist mir schlecht.",
+          "english": "I ate so much. Now I feel sick."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s"
+      ]
+    },
+    {
+      "id": "de-s-166",
+      "german": "sowieso",
+      "english": "anyway",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zo-vee-ZOH",
+      "examples": [
+        {
+          "german": "Willst du mir den Brief mitgeben? Ich gehe sowieso zur Post.",
+          "english": "Do you want to give me the letter to take? I’m going to the post office anyway."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-s-167",
+      "german": "sowohl … als auch",
+      "english": "both … and …",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "zo-VOHL als owkh",
+      "examples": [
+        {
+          "german": "Sowohl Sie als auch Ihre Frau müssen unterschreiben.",
+          "english": "Both you and your wife have to sign."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s"
+      ]
+    },
+    {
+      "id": "de-s-168",
+      "german": "Sozialamt",
+      "english": "social welfare office",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Sozialämter",
+      "phonetics": "zo-TSYAHL-amt",
+      "examples": [
+        {
+          "german": "Sie müssen zum Sozialamt gehen.",
+          "english": "You have to go to the social welfare office."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-169",
+      "german": "Sozialarbeiter",
+      "english": "social worker",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Sozialarbeiter",
+      "phonetics": "zo-TSYAHL-ar-bai-ter",
+      "examples": [
+        {
+          "german": "Ein Schwager von mir arbeitet als Sozialarbeiter.",
+          "english": "A brother-in-law of mine works as a social worker."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-170",
+      "german": "Sozialhilfe",
+      "english": "social benefit, welfare",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "zo-TSYAHL-hil-fe",
+      "examples": [
+        {
+          "german": "Sie können Sozialhilfe beantragen.",
+          "english": "You can apply for social benefits."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-171",
+      "german": "spannend",
+      "english": "exciting, gripping",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "SHPA-nent",
+      "examples": [
+        {
+          "german": "Das Spiel war spannend bis zur letzten Minute.",
+          "english": "The match was exciting right up to the last minute."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-172",
+      "german": "sparen",
+      "english": "to save (money)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "spart",
+        "preterite": "sparte",
+        "perfect": "hat gespart"
+      },
+      "phonetics": "SHPAH-ren",
+      "examples": [
+        {
+          "german": "Ein Auto ist mir zu teuer, ich muss sparen.",
+          "english": "A car is too expensive for me, I have to save."
+        },
+        {
+          "german": "Um Strom zu sparen, schalten wir die Heizung nachts aus.",
+          "english": "To save electricity, we turn off the heating at night."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-173",
+      "german": "sparsam",
+      "english": "economical, thrifty",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "SHPAR-zahm",
+      "examples": [
+        {
+          "german": "Meine Frau ist sehr sparsam.",
+          "english": "My wife is very thrifty."
+        },
+        {
+          "german": "Mein Auto ist sehr sparsam. Es verbraucht nur 5 Liter.",
+          "english": "My car is very economical. It only uses 5 litres."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-174",
+      "german": "Spaß",
+      "english": "fun",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "shpahs",
+      "examples": [
+        {
+          "german": "Meine Arbeit macht mir viel Spaß.",
+          "english": "My work is a lot of fun."
+        },
+        {
+          "german": "Ich tanze gern. Das macht mir Spaß.",
+          "english": "Have fun at the party!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-175",
+      "german": "spät",
+      "english": "late",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shpayt",
+      "examples": [
+        {
+          "german": "Wie spät ist es?",
+          "english": "What time is it?"
+        },
+        {
+          "german": "Es ist schon spät, ich muss gehen.",
+          "english": "It’s already late, I have to go."
+        },
+        {
+          "german": "Ich muss mich beeilen. Sonst komme ich zu spät.",
+          "english": "I have to hurry. Otherwise I’ll be late."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-176",
+      "german": "spazieren gehen",
+      "english": "to go for a walk",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "geht spazieren",
+        "preterite": "ging spazieren",
+        "perfect": "ist spazieren gegangen"
+      },
+      "phonetics": "shpa-TSEE-ren gay-en",
+      "examples": [
+        {
+          "german": "Wir gehen sonntags immer spazieren.",
+          "english": "We always go for a walk on Sundays."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-177",
+      "german": "Spaziergang",
+      "english": "walk, stroll",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Spaziergänge",
+      "phonetics": "shpa-TSEER-gang",
+      "examples": [
+        {
+          "german": "Abends mache ich oft einen Spaziergang.",
+          "english": "In the evening I often go for a walk."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-178",
+      "german": "speichern",
+      "english": "to save (a file), to store",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "speichert",
+        "preterite": "speicherte",
+        "perfect": "hat gespeichert"
+      },
+      "phonetics": "SHPAI-khern",
+      "examples": [
+        {
+          "german": "Sie müssen die Datei speichern.",
+          "english": "You have to save the file."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-179",
+      "german": "Speisekarte",
+      "english": "menu",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Speisekarten",
+      "phonetics": "SHPAI-ze-kar-te",
+      "examples": [
+        {
+          "german": "Bitte, die Speisekarte.",
+          "english": "The menu, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-180",
+      "german": "Speisewagen",
+      "english": "dining car",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Speisewagen",
+      "phonetics": "SHPAI-ze-vah-gen",
+      "examples": [
+        {
+          "german": "Wo ist der Speisewagen?",
+          "english": "Where’s the dining car?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-181",
+      "german": "Vorspeise",
+      "english": "starter, appetizer",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Vorspeisen",
+      "phonetics": "FOR-shpai-ze",
+      "examples": [
+        {
+          "german": "Als Vorspeise nehme ich eine Suppe, aber dafür nehme ich keine Nachspeise.",
+          "english": "As a starter I’ll have a soup, but then I won’t have a dessert."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-182",
+      "german": "Spezial-",
+      "english": "special- (prefix)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shpe-TSYAHL",
+      "examples": [
+        {
+          "german": "Ich brauche eine Spezialpflege für trockenes Haar.",
+          "english": "I need a special treatment for dry hair."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s"
+      ]
+    },
+    {
+      "id": "de-s-183",
+      "german": "Spezialist",
+      "english": "specialist",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Spezialisten",
+      "phonetics": "shpe-tsya-LIST",
+      "examples": [
+        {
+          "german": "Mein Arzt hat mich zum Spezialisten geschickt.",
+          "english": "My doctor sent me to a specialist."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-184",
+      "german": "speziell",
+      "english": "special; specific",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shpe-TSYEL",
+      "examples": [
+        {
+          "german": "Ich suche einen ganz speziellen Ring für meine Freundin.",
+          "english": "I’m looking for a very special ring for my girlfriend."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-185",
+      "german": "Spiegel",
+      "english": "mirror",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Spiegel",
+      "phonetics": "SHPEE-gel",
+      "examples": [
+        {
+          "german": "Ich möchte gerne sehen, wie mein Kleid sitzt. Hast du einen Spiegel?",
+          "english": "I’d like to see how my dress fits. Do you have a mirror?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-186",
+      "german": "spielen",
+      "english": "to play",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "spielt",
+        "preterite": "spielte",
+        "perfect": "hat gespielt"
+      },
+      "phonetics": "SHPEE-len",
+      "examples": [
+        {
+          "german": "Wir haben einen großen Garten, da können die Kinder spielen.",
+          "english": "We have a big garden, so the children can play there."
+        },
+        {
+          "german": "Mein Cousin spielt sehr gut Fußball.",
+          "english": "My cousin plays football very well."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-187",
+      "german": "Spiel",
+      "english": "game; match",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Spiele",
+      "phonetics": "shpeel",
+      "examples": [
+        {
+          "german": "Monopoly ist ein ganz bekanntes Spiel.",
+          "english": "Monopoly is a very well-known game."
+        },
+        {
+          "german": "Nach 20 Minuten stand das Spiel 2 : 1.",
+          "english": "After 20 minutes the game was 2–1."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-188",
+      "german": "Spieler",
+      "english": "player",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Spieler",
+      "phonetics": "SHPEE-ler",
+      "examples": [
+        {
+          "german": "Mein Sohn möchte Fußballspieler werden.",
+          "english": "My son wants to become a footballer."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-189",
+      "german": "Spielplatz",
+      "english": "playground",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Spielplätze",
+      "phonetics": "SHPEEL-plats",
+      "examples": [
+        {
+          "german": "Die Kinder sind auf dem Spielplatz.",
+          "english": "The children are at the playground."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-190",
+      "german": "Spielzeug",
+      "english": "toy(s)",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "SHPEEL-tsoyk",
+      "examples": [
+        {
+          "german": "Zu Weihnachten wünschen sich die Kinder vor allem Spielzeug.",
+          "english": "For Christmas the children mainly want toys."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-191",
+      "german": "spitz",
+      "english": "pointed, sharp",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shpits",
+      "examples": [
+        {
+          "german": "Der Bleistift ist nicht spitz.",
+          "english": "The pencil isn’t sharp."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-192",
+      "german": "Sport",
+      "english": "sport",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "shport",
+      "examples": [
+        {
+          "german": "Für Sport interessiere ich mich sehr.",
+          "english": "I’m very interested in sport."
+        },
+        {
+          "german": "Ich mache viel Sport.",
+          "english": "I do a lot of sport."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-193",
+      "german": "Sportart",
+      "english": "(type of) sport",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Sportarten",
+      "phonetics": "SHPORT-art",
+      "examples": [
+        {
+          "german": "Welche Sportart findest du am besten?",
+          "english": "Which sport do you like best?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-194",
+      "german": "Sportler",
+      "english": "athlete, sportsperson",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Sportler",
+      "phonetics": "SHPORT-ler",
+      "examples": [
+        {
+          "german": "Meine Mutter war früher Sportlerin.",
+          "english": "My mother used to be a sportswoman."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-195",
+      "german": "sportlich",
+      "english": "sporty; athletic",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "SHPORT-likh",
+      "examples": [
+        {
+          "german": "Mein Bruder ist sehr sportlich.",
+          "english": "My brother is very athletic."
+        },
+        {
+          "german": "Ich mag bequeme und sportliche Kleidung.",
+          "english": "I like comfortable, sporty clothes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-196",
+      "german": "Sprache",
+      "english": "language",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Sprachen",
+      "phonetics": "SHPRAH-khe",
+      "examples": [
+        {
+          "german": "Franco spricht mehrere Sprachen.",
+          "english": "Franco speaks several languages."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-197",
+      "german": "Muttersprache",
+      "english": "mother tongue",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Muttersprachen",
+      "phonetics": "MOO-ter-shprah-khe",
+      "examples": [
+        {
+          "german": "Was ist Ihre Muttersprache?",
+          "english": "What’s your mother tongue?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-198",
+      "german": "Sprechstunde",
+      "english": "consultation hours; surgery",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Sprechstunden",
+      "phonetics": "SHPREKH-shtoon-de",
+      "examples": [
+        {
+          "german": "Dr. Müller hat nachmittags keine Sprechstunde.",
+          "english": "Dr Müller doesn’t have consultation hours in the afternoon."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-199",
+      "german": "springen",
+      "english": "to jump",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "springt",
+        "preterite": "sprang",
+        "perfect": "ist gesprungen"
+      },
+      "phonetics": "SHPRING-en",
+      "examples": [
+        {
+          "german": "Wir waren im Schwimmbad. Mein Sohn ist immer wieder ins Wasser gesprungen.",
+          "english": "We were at the pool. My son kept jumping into the water."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-200",
+      "german": "Spritze",
+      "english": "injection, jab",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Spritzen",
+      "phonetics": "SHPRI-tse",
+      "examples": [
+        {
+          "german": "Ich habe heute vom Arzt eine Spritze gegen die Schmerzen bekommen.",
+          "english": "I got an injection for the pain from the doctor today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-201",
+      "german": "spülen",
+      "english": "to rinse; to wash up",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "spült",
+        "preterite": "spülte",
+        "perfect": "hat gespült"
+      },
+      "phonetics": "SHPÜ-len",
+      "examples": [
+        {
+          "german": "Hast du das Geschirr gespült?",
+          "english": "Have you washed the dishes?"
+        },
+        {
+          "german": "Sie können jetzt den Mund ausspülen.",
+          "english": "You can rinse your mouth out now."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-202",
+      "german": "Spülmaschine",
+      "english": "dishwasher",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Spülmaschinen",
+      "phonetics": "SHPÜL-ma-shee-ne",
+      "examples": [
+        {
+          "german": "Ich habe eine Spülmaschine.",
+          "english": "I have a dishwasher."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-203",
+      "german": "Spur",
+      "english": "trace; (traffic) lane",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Spuren",
+      "phonetics": "shpoor",
+      "examples": [
+        {
+          "german": "Die Polizei hat noch keine Spur.",
+          "english": "The police don’t have any leads yet."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-204",
+      "german": "spüren",
+      "english": "to feel, to sense",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "spürt",
+        "preterite": "spürte",
+        "perfect": "hat gespürt"
+      },
+      "phonetics": "SHPÜ-ren",
+      "examples": [
+        {
+          "german": "Wo tut es weh? Spüren Sie das hier?",
+          "english": "Where does it hurt? Can you feel this here?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-205",
+      "german": "Staat",
+      "english": "state, country",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Staaten",
+      "phonetics": "shtaht",
+      "examples": [
+        {
+          "german": "Sie bekommen vom Staat einen Teil der Miete bezahlt.",
+          "english": "The state pays part of your rent."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-206",
+      "german": "staatlich",
+      "english": "state, public",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "SHTAHT-likh",
+      "examples": [
+        {
+          "german": "Für dieses Projekt gibt es staatliche Unterstützung.",
+          "english": "There’s state support for this project."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-207",
+      "german": "Staatsangehörigkeit",
+      "english": "nationality, citizenship",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "SHTAHTS-an-ge-hö-rikh-kait",
+      "examples": [
+        {
+          "german": "Tragen Sie bitte hier die Staatsangehörigkeit ein.",
+          "english": "Please enter your nationality here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-208",
+      "german": "Stadion",
+      "english": "stadium",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Stadien",
+      "phonetics": "SHTAH-dyon",
+      "examples": [
+        {
+          "german": "Ich möchte am Samstag ins Stadion gehen. Da spielt meine Mannschaft.",
+          "english": "I want to go to the stadium on Saturday. My team is playing there."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-209",
+      "german": "Stadt",
+      "english": "town, city",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Städte",
+      "phonetics": "shtat",
+      "examples": [
+        {
+          "german": "Heidelberg ist eine alte Stadt.",
+          "english": "Heidelberg is an old town."
+        },
+        {
+          "german": "Ich wohne lieber auf dem Land als in der Stadt.",
+          "english": "I’d rather live in the country than in the city."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-210",
+      "german": "städtisch",
+      "english": "municipal, urban",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "SHTET-ish",
+      "examples": [
+        {
+          "german": "Die städtischen Verkehrsbetriebe wollen die Tarife erhöhen.",
+          "english": "The municipal transport company wants to raise the fares."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-211",
+      "german": "Stadtplan",
+      "english": "city map",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Stadtpläne",
+      "phonetics": "SHTAT-plahn",
+      "examples": [
+        {
+          "german": "Haben Sie einen Stadtplan?",
+          "english": "Do you have a city map?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-212",
+      "german": "stammen",
+      "english": "to come (from), to originate",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stammt",
+        "preterite": "stammte",
+        "perfect": "hat gestammt"
+      },
+      "phonetics": "SHTA-men",
+      "examples": [
+        {
+          "german": "Woher stammen Sie eigentlich?",
+          "english": "Where do you actually come from?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-213",
+      "german": "Standesamt",
+      "english": "registry office",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Standesämter",
+      "phonetics": "SHTAN-des-amt",
+      "examples": [
+        {
+          "german": "Die Hochzeit ist am 3. Mai im Standesamt Weilburg.",
+          "english": "The wedding is on 3 May at Weilburg registry office."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-214",
+      "german": "ständig",
+      "english": "constant(ly)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "SHTEN-dikh",
+      "examples": [
+        {
+          "german": "Ich habe schon ein paar Mal bei meiner Freundin angerufen. Es ist ständig besetzt.",
+          "english": "I’ve called my friend a few times. It’s constantly engaged."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-215",
+      "german": "Standpunkt",
+      "english": "point of view",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Standpunkte",
+      "phonetics": "SHTANT-poonkt",
+      "examples": [
+        {
+          "german": "Von seinem Standpunkt aus hat er recht.",
+          "english": "From his point of view he’s right."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-216",
+      "german": "Star",
+      "english": "star (celebrity)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Stars",
+      "phonetics": "shtar",
+      "examples": [
+        {
+          "german": "Diese Sängerin ist ein großer Star in Deutschland.",
+          "english": "This singer is a big star in Germany."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-217",
+      "german": "starten",
+      "english": "to start; to take off",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "startet",
+        "preterite": "startete",
+        "perfect": "ist gestartet"
+      },
+      "phonetics": "SHTAR-ten",
+      "examples": [
+        {
+          "german": "Die Maschine ist pünktlich gestartet.",
+          "english": "The plane took off on time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-218",
+      "german": "Start",
+      "english": "start; take-off",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Starts",
+      "phonetics": "shtart",
+      "examples": [
+        {
+          "german": "Bleiben Sie bitte während des Starts auf Ihren Sitzen.",
+          "english": "Please stay in your seats during take-off."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-219",
+      "german": "Station",
+      "english": "stop, station; (hospital) ward",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Stationen",
+      "phonetics": "shta-TSYOHN",
+      "examples": [
+        {
+          "german": "Sie müssen an der nächsten Station aussteigen.",
+          "english": "You have to get off at the next stop."
+        },
+        {
+          "german": "Meine Nachbarin liegt auf Station III.",
+          "english": "My neighbour is on ward III."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-220",
+      "german": "statt",
+      "english": "instead of",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shtat",
+      "examples": [
+        {
+          "german": "Kann ich diese Woche statt Donnerstag am Freitag kommen?",
+          "english": "Can I come on Friday this week instead of Thursday?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-s-221",
+      "german": "stattfinden",
+      "english": "to take place",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "findet statt",
+        "preterite": "fand statt",
+        "perfect": "hat stattgefunden"
+      },
+      "phonetics": "SHTAT-fin-den",
+      "examples": [
+        {
+          "german": "Die Versammlung findet morgen Abend um 18 Uhr statt.",
+          "english": "The meeting takes place tomorrow evening at 6."
+        },
+        {
+          "german": "Das Spiel findet auch bei Regen statt.",
+          "english": "The match takes place even if it rains."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-s-222",
+      "german": "Stau",
+      "english": "traffic jam",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Staus",
+      "phonetics": "shtow",
+      "examples": [
+        {
+          "german": "Auf der A3 wegen eines Unfalls 5 km Stau.",
+          "english": "There’s a 5 km tailback on the A3 because of an accident."
+        },
+        {
+          "german": "Wir standen eine Stunde im Stau.",
+          "english": "We stood in a traffic jam for an hour."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-223",
+      "german": "Staub",
+      "english": "dust",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "shtowp",
+      "examples": [
+        {
+          "german": "Ich habe überall Staub gewischt.",
+          "english": "I dusted everywhere."
+        },
+        {
+          "german": "Ich muss noch Staub saugen.",
+          "english": "I still have to vacuum."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-224",
+      "german": "Steak",
+      "english": "steak",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Steaks",
+      "phonetics": "stayk",
+      "examples": [
+        {
+          "german": "Bitte ein Steak mit Salat.",
+          "english": "A steak with salad, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-225",
+      "german": "stecken",
+      "english": "to put, to stick; to be (stuck)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "steckt",
+        "preterite": "steckte",
+        "perfect": "hat gesteckt"
+      },
+      "phonetics": "SHTE-ken",
+      "examples": [
+        {
+          "german": "Wo ist denn mein Pass? Ich hatte ihn doch in die Handtasche gesteckt.",
+          "english": "Where’s my passport? I put it in my handbag."
+        },
+        {
+          "german": "Du kannst reingehen. Der Schlüssel steckt.",
+          "english": "You can go in. The key is in the lock."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-226",
+      "german": "Steckdose",
+      "english": "socket, power point",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Steckdosen",
+      "phonetics": "SHTEK-doh-ze",
+      "examples": [
+        {
+          "german": "Wir haben keine Steckdose in diesem Zimmer.",
+          "english": "We don’t have a socket in this room."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-227",
+      "german": "Stecker",
+      "english": "plug",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Stecker",
+      "phonetics": "SHTE-ker",
+      "examples": [
+        {
+          "german": "Der Stecker passt nicht in diese Steckdose.",
+          "english": "The plug doesn’t fit this socket."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-228",
+      "german": "stehen",
+      "english": "to stand; to be (written/located)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "steht",
+        "preterite": "stand",
+        "perfect": "hat gestanden"
+      },
+      "phonetics": "SHTAY-en",
+      "examples": [
+        {
+          "german": "In meinem Beruf muss ich viel stehen.",
+          "english": "In my job I have to stand a lot."
+        },
+        {
+          "german": "Als wir kamen, stand das Essen schon auf dem Tisch.",
+          "english": "When we arrived, the food was already on the table."
+        },
+        {
+          "german": "Der Bus steht schon an der Haltestelle.",
+          "english": "The bus is already at the stop."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-229",
+      "german": "stehen bleiben",
+      "english": "to stop; to stand still",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bleibt stehen",
+        "preterite": "blieb stehen",
+        "perfect": "ist stehen geblieben"
+      },
+      "phonetics": "SHTAY-en blai-ben",
+      "examples": [
+        {
+          "german": "Bitte bleiben Sie stehen.",
+          "english": "Please stop."
+        },
+        {
+          "german": "Meine Uhr ist stehen geblieben.",
+          "english": "My watch has stopped."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-230",
+      "german": "stehlen",
+      "english": "to steal",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stiehlt",
+        "preterite": "stahl",
+        "perfect": "hat gestohlen"
+      },
+      "phonetics": "SHTAY-len",
+      "examples": [
+        {
+          "german": "Gestern hat mir jemand im Zug meine Uhr gestohlen.",
+          "english": "Yesterday someone stole my watch on the train."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-231",
+      "german": "steigen",
+      "english": "to climb; to rise",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "steigt",
+        "preterite": "stieg",
+        "perfect": "ist gestiegen"
+      },
+      "phonetics": "SHTAI-gen",
+      "examples": [
+        {
+          "german": "Die Preise für Milch und Gemüse steigen.",
+          "english": "The prices for milk and vegetables are rising."
+        },
+        {
+          "german": "Gegen Abend ist das Fieber wieder gestiegen.",
+          "english": "Towards evening the fever rose again."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-232",
+      "german": "Stein",
+      "english": "stone",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Steine",
+      "phonetics": "shtain",
+      "examples": [
+        {
+          "german": "Die Kinder werfen Steine ins Wasser.",
+          "english": "The children throw stones into the water."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-233",
+      "german": "Stelle",
+      "english": "place, spot; job; passage",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Stellen",
+      "phonetics": "SHTE-le",
+      "examples": [
+        {
+          "german": "Ich habe eine neue Stelle.",
+          "english": "I have a new job."
+        },
+        {
+          "german": "Wir treffen uns hier an dieser Stelle.",
+          "english": "We’ll meet here at this spot."
+        },
+        {
+          "german": "Diese Stelle in seinem Brief ist mir nicht ganz klar.",
+          "english": "In your place I wouldn’t sign the contract."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-234",
+      "german": "stellen",
+      "english": "to put, to place; to set",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stellt",
+        "preterite": "stellte",
+        "perfect": "hat gestellt"
+      },
+      "phonetics": "SHTE-len",
+      "examples": [
+        {
+          "german": "Stell das Bier in den Kühlschrank!",
+          "english": "Put the beer in the fridge!"
+        },
+        {
+          "german": "Ich hole noch Milch. Stell dich bitte schon mal in die Schlange an der Kasse.",
+          "english": "Would you turn the radio down a bit, please?"
+        },
+        {
+          "german": "Wo kann ich mein Auto hinstellen?",
+          "english": "I set the alarm for 5 o’clock."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-235",
+      "german": "Stempel",
+      "english": "stamp",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Stempel",
+      "phonetics": "SHTEM-pel",
+      "examples": [
+        {
+          "german": "Es gilt das Datum des Poststempels.",
+          "english": "The date of the postmark applies."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-236",
+      "german": "sterben",
+      "english": "to die",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stirbt",
+        "preterite": "starb",
+        "perfect": "ist gestorben"
+      },
+      "phonetics": "SHTER-ben",
+      "examples": [
+        {
+          "german": "Mein Kollege kommt heute nicht. Sein Vater ist gestern gestorben.",
+          "english": "My colleague isn’t coming today. His father died yesterday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-237",
+      "german": "Stern",
+      "english": "star",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Sterne",
+      "phonetics": "shtern",
+      "examples": [
+        {
+          "german": "Heute sieht man viele Sterne am Himmel.",
+          "english": "Today you can see many stars in the sky."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-238",
+      "german": "Steuer",
+      "english": "tax",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Steuern",
+      "phonetics": "SHTOY-er",
+      "examples": [
+        {
+          "german": "Wir müssen immer mehr Steuern zahlen.",
+          "english": "We have to pay more and more taxes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-239",
+      "german": "still",
+      "english": "quiet, still",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shtil",
+      "examples": [
+        {
+          "german": "Sei doch mal einen Moment still!",
+          "english": "Be quiet for a moment!"
+        },
+        {
+          "german": "Maria kann nicht still sitzen.",
+          "english": "Maria can’t sit still."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-240",
+      "german": "Stiefel",
+      "english": "boot",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Stiefel",
+      "phonetics": "SHTEE-fel",
+      "examples": [
+        {
+          "german": "Ich habe mir für den Winter ein Paar warme Stiefel gekauft.",
+          "english": "I bought a pair of warm boots for winter."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-241",
+      "german": "Stimme",
+      "english": "voice; vote",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Stimmen",
+      "phonetics": "SHTI-me",
+      "examples": [
+        {
+          "german": "Ich habe dich sofort an der Stimme erkannt.",
+          "english": "I recognized you immediately by your voice."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-242",
+      "german": "stimmen",
+      "english": "to be right/correct",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stimmt",
+        "preterite": "stimmte",
+        "perfect": "hat gestimmt"
+      },
+      "phonetics": "SHTI-men",
+      "examples": [
+        {
+          "german": "Meine Adresse stimmt nicht mehr.",
+          "english": "My address is no longer correct."
+        },
+        {
+          "german": "Das Wetter in Deutschland könnte besser sein. – Das stimmt.",
+          "english": "The weather in Germany could be better. – That’s true."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-243",
+      "german": "Stimmung",
+      "english": "mood, atmosphere",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Stimmungen",
+      "phonetics": "SHTI-moong",
+      "examples": [
+        {
+          "german": "Es war eine tolle Party. Die Stimmung war sehr gut.",
+          "english": "It was a great party. The atmosphere was very good."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-244",
+      "german": "Stirn",
+      "english": "forehead",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Stirnen",
+      "phonetics": "shtirn",
+      "examples": [
+        {
+          "german": "Mach dir die Haare aus der Stirn.",
+          "english": "Get your hair out of your face."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-245",
+      "german": "stinken",
+      "english": "to stink, to smell bad",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stinkt",
+        "preterite": "stank",
+        "perfect": "hat gestunken"
+      },
+      "phonetics": "SHTIN-ken",
+      "examples": [
+        {
+          "german": "Was stinkt denn hier so? – Das ist die Farbe. Wir haben frisch gestrichen.",
+          "english": "What’s that smell in here? – It’s the paint. We’ve just decorated."
+        },
+        {
+          "german": "Der Fisch ist nicht mehr gut. Er stinkt schon.",
+          "english": "The fish is off. It already stinks."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-246",
+      "german": "Stock",
+      "english": "floor, storey",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "shtok",
+      "examples": [
+        {
+          "german": "Mein Büro ist im 3. Stock, Zimmer 305.",
+          "english": "My office is on the 3rd floor, room 305."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-247",
+      "german": "Stockwerk",
+      "english": "floor, storey",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Stockwerke",
+      "phonetics": "SHTOK-verk",
+      "examples": [
+        {
+          "german": "Das Gebäude hat zwanzig Stockwerke.",
+          "english": "The building has twenty floors."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-248",
+      "german": "stolz",
+      "english": "proud",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shtolts",
+      "examples": [
+        {
+          "german": "Mein Sohn ist ganz stolz, dass er die Prüfung bestanden hat.",
+          "english": "My son is very proud that he passed the exam."
+        },
+        {
+          "german": "Ich bin stolz auf dich. Das hast du sehr gut gemacht.",
+          "english": "I’m proud of you."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-249",
+      "german": "stoppen",
+      "english": "to stop",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stoppt",
+        "preterite": "stoppte",
+        "perfect": "hat gestoppt"
+      },
+      "phonetics": "SHTO-pen",
+      "examples": [
+        {
+          "german": "Die Polizei hat mich gestoppt, weil ich bei Rot über die Ampel gegangen bin.",
+          "english": "The police stopped me because I crossed at a red light."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-250",
+      "german": "stören",
+      "english": "to disturb, to bother",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stört",
+        "preterite": "störte",
+        "perfect": "hat gestört"
+      },
+      "phonetics": "SHTÖ-ren",
+      "examples": [
+        {
+          "german": "Darf ich Sie einen Augenblick stören?",
+          "english": "May I disturb you for a moment?"
+        },
+        {
+          "german": "Du kannst das Radio anlassen. Das stört mich nicht.",
+          "english": "You can leave the radio on. It doesn’t bother me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-251",
+      "german": "Störung",
+      "english": "disturbance; fault",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "SHTÖ-roong",
+      "examples": [
+        {
+          "german": "Entschuldigen Sie bitte die Störung.",
+          "english": "Please excuse the interruption."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-252",
+      "german": "stoßen",
+      "english": "to bump, to knock",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stößt",
+        "preterite": "stieß",
+        "perfect": "hat gestoßen"
+      },
+      "phonetics": "SHTOH-sen",
+      "examples": [
+        {
+          "german": "Wie haben Sie sich denn verletzt? – Ich habe mich an der Autotür gestoßen.",
+          "english": "How did you hurt yourself? – I bumped into the car door."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-253",
+      "german": "Strafe",
+      "english": "punishment; fine",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Strafen",
+      "phonetics": "SHTRAH-fe",
+      "examples": [
+        {
+          "german": "Schwarzfahren kostet 60 Euro Strafe.",
+          "english": "Fare-dodging costs a 60-euro fine."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-254",
+      "german": "Strafzettel",
+      "english": "(parking) ticket, fine",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Strafzettel",
+      "phonetics": "SHTRAHF-tse-tel",
+      "examples": [
+        {
+          "german": "So ein Pech! Ich habe einmal falsch geparkt und sofort einen Strafzettel bekommen.",
+          "english": "What bad luck! I parked wrongly once and immediately got a ticket."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-255",
+      "german": "Strand",
+      "english": "beach",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Strände",
+      "phonetics": "shtrant",
+      "examples": [
+        {
+          "german": "Im Urlaub bin ich am liebsten am Strand.",
+          "english": "On holiday I like being on the beach best."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-256",
+      "german": "Straße",
+      "english": "street, road",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Straßen",
+      "phonetics": "SHTRAH-se",
+      "examples": [
+        {
+          "german": "Wir wohnen in der Gartenstraße.",
+          "english": "We live on Gartenstraße."
+        },
+        {
+          "german": "Unser Haus ist eine Straße weiter.",
+          "english": "Our house is one street further on."
+        },
+        {
+          "german": "Fahren Sie die erste Straße links.",
+          "english": "Take the first street on the left."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-257",
+      "german": "Straßenbahn",
+      "english": "tram",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Straßenbahnen",
+      "phonetics": "SHTRAH-sen-bahn",
+      "examples": [
+        {
+          "german": "Ich bin heute mit der Straßenbahn gekommen.",
+          "english": "I came by tram today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-258",
+      "german": "Strecke",
+      "english": "route, distance",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Strecken",
+      "phonetics": "SHTRE-ke",
+      "examples": [
+        {
+          "german": "Sind Sie die ganze Strecke zu Fuß gegangen?",
+          "english": "Did you walk the whole way?"
+        },
+        {
+          "german": "Auf der Strecke München – Salzburg 8 km Stau.",
+          "english": "I want to go to Hamburg. Can you tell me which route is best?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-259",
+      "german": "streichen",
+      "english": "to paint; to cancel/cut",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "streicht",
+        "preterite": "strich",
+        "perfect": "hat gestrichen"
+      },
+      "phonetics": "SHTRAI-khen",
+      "examples": [
+        {
+          "german": "Ich muss meine Wohnung neu streichen.",
+          "english": "I have to repaint my flat."
+        },
+        {
+          "german": "Das Wohngeld ist gestrichen. Wir verdienen jetzt zu viel.",
+          "english": "The housing benefit has been cut. We now earn too much."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-260",
+      "german": "Streichholz",
+      "english": "match",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Streichhölzer",
+      "phonetics": "SHTRAIKH-holts",
+      "examples": [
+        {
+          "german": "Ich hätte gern eine Schachtel Streichhölzer.",
+          "english": "I’d like a box of matches."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-261",
+      "german": "streiken",
+      "english": "to strike, to go on strike",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "streikt",
+        "preterite": "streikte",
+        "perfect": "hat gestreikt"
+      },
+      "phonetics": "SHTRAI-ken",
+      "examples": [
+        {
+          "german": "Die Mitarbeiter streiken für höhere Löhne.",
+          "english": "The employees are striking for higher wages."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-262",
+      "german": "Streik",
+      "english": "strike",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Streiks",
+      "phonetics": "shtraik",
+      "examples": [
+        {
+          "german": "Es gab einen Streik am Flughafen. Deshalb hatte unsere Maschine Verspätung.",
+          "english": "There was a strike at the airport. That’s why our plane was delayed."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-263",
+      "german": "streiten",
+      "english": "to argue, to quarrel",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "streitet",
+        "preterite": "stritt",
+        "perfect": "hat gestritten"
+      },
+      "phonetics": "SHTRAI-ten",
+      "examples": [
+        {
+          "german": "Die Kinder streiten sich oft.",
+          "english": "The children often argue."
+        },
+        {
+          "german": "Es hat keinen Sinn, mit Ihnen zu streiten.",
+          "english": "There’s no point arguing with you."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-264",
+      "german": "Streit",
+      "english": "argument, quarrel",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "shtrait",
+      "examples": [
+        {
+          "german": "Ich möchte keinen Streit mit den Nachbarn.",
+          "english": "I don’t want an argument with the neighbours."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-265",
+      "german": "streng",
+      "english": "strict",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shtreng",
+      "examples": [
+        {
+          "german": "Unsere Tochter hat einen sehr strengen Lehrer.",
+          "english": "Our daughter has a very strict teacher."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-266",
+      "german": "Strumpf",
+      "english": "stocking; sock",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Strümpfe",
+      "phonetics": "shtroompf",
+      "examples": [
+        {
+          "german": "Wo sind meine roten Strümpfe?",
+          "english": "Where are my red stockings?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-267",
+      "german": "Stück",
+      "english": "piece; (theatre) play",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Stücke",
+      "phonetics": "shtük",
+      "examples": [
+        {
+          "german": "Ich nehme zwei Stück Zucker in den Kaffee.",
+          "english": "I take two lumps of sugar in my coffee."
+        },
+        {
+          "german": "Möchten Sie noch ein Stück Kuchen?",
+          "english": "Would you like another piece of cake?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-268",
+      "german": "studieren",
+      "english": "to study (at university)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "studiert",
+        "preterite": "studierte",
+        "perfect": "hat studiert"
+      },
+      "phonetics": "shtoo-DEE-ren",
+      "examples": [
+        {
+          "german": "Mein Sohn will Medizin studieren.",
+          "english": "My son wants to study medicine."
+        },
+        {
+          "german": "Ich studiere in Mainz.",
+          "english": "I study in Mainz."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-269",
+      "german": "Student",
+      "english": "(university) student",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Studenten",
+      "phonetics": "shtoo-DENT",
+      "examples": [
+        {
+          "german": "Schüler und Studenten zahlen die Hälfte.",
+          "english": "Pupils and students pay half price."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-270",
+      "german": "Studium",
+      "english": "(university) studies",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Studien",
+      "phonetics": "SHTOO-dyoom",
+      "examples": [
+        {
+          "german": "Sie brauchen für diese Stelle ein fertiges Studium.",
+          "english": "You need a completed degree for this job."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-271",
+      "german": "Studio",
+      "english": "studio",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Studios",
+      "phonetics": "SHTOO-dyo",
+      "examples": [
+        {
+          "german": "Zu Gast im Studio sind heute ...",
+          "english": "Today’s guests in the studio are…"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-272",
+      "german": "Stufe",
+      "english": "step; level",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Stufen",
+      "phonetics": "SHTOO-fe",
+      "examples": [
+        {
+          "german": "Vorsicht, Stufe!",
+          "english": "Careful, step!"
+        },
+        {
+          "german": "Die Volkshochschule bietet Sprachkurse auf verschiedenen Stufen an.",
+          "english": "The adult education centre offers language courses at different levels."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-273",
+      "german": "Stuhl",
+      "english": "chair",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Stühle",
+      "phonetics": "shtool",
+      "examples": [
+        {
+          "german": "Da hinten ist noch ein Stuhl frei.",
+          "english": "There’s still a chair free over there."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-274",
+      "german": "stumm",
+      "english": "mute, silent",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shtoom",
+      "examples": [
+        {
+          "german": "Stell bitte dein Handy leise oder auf stumm.",
+          "english": "Please put your phone on silent or mute."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-275",
+      "german": "Stunde",
+      "english": "hour; lesson",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Stunden",
+      "phonetics": "SHTOON-de",
+      "examples": [
+        {
+          "german": "Ich bin in einer Stunde wieder zurück.",
+          "english": "I’ll be back in an hour."
+        },
+        {
+          "german": "Wir haben heute nur vier Stunden Schule.",
+          "english": "We only have four lessons of school today."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-276",
+      "german": "Sturm",
+      "english": "storm",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Stürme",
+      "phonetics": "shtoorm",
+      "examples": [
+        {
+          "german": "Im Radio haben sie Regen und Sturm angesagt.",
+          "english": "They forecast rain and storms on the radio."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-277",
+      "german": "stürzen",
+      "english": "to fall (heavily); to plunge",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stürzt",
+        "preterite": "stürzte",
+        "perfect": "ist gestürzt"
+      },
+      "phonetics": "SHTÜR-tsen",
+      "examples": [
+        {
+          "german": "Ich bin auf der Straße gestürzt und habe mir den Fuß gebrochen.",
+          "english": "I fell on the street and broke my foot."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-278",
+      "german": "suchen",
+      "english": "to look for, to search",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sucht",
+        "preterite": "suchte",
+        "perfect": "hat gesucht"
+      },
+      "phonetics": "ZOO-khen",
+      "examples": [
+        {
+          "german": "Ich suche meine Brille.",
+          "english": "I’m looking for my glasses."
+        },
+        {
+          "german": "Wir suchen eine größere Wohnung.",
+          "english": "We’re looking for a bigger flat."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-s-279",
+      "german": "Süden",
+      "english": "south",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "ZÜ-den",
+      "examples": [
+        {
+          "german": "Dieser Ort liegt im Süden der Schweiz.",
+          "english": "This place is in the south of Switzerland."
+        },
+        {
+          "german": "Menschen aus Nord und Süd feiern dieses Fest.",
+          "english": "People from north and south celebrate this festival."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-280",
+      "german": "südlich",
+      "english": "southern; to the south",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ZÜT-likh",
+      "examples": [
+        {
+          "german": "Mein Dorf liegt südlich von München.",
+          "english": "My village lies to the south of Munich."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-281",
+      "german": "Supermarkt",
+      "english": "supermarket",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Supermärkte",
+      "phonetics": "ZOO-per-markt",
+      "examples": [
+        {
+          "german": "Donnerstags gehe ich immer in den Supermarkt.",
+          "english": "I always go to the supermarket on Thursdays."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-282",
+      "german": "Suppe",
+      "english": "soup",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Suppen",
+      "phonetics": "ZOO-pe",
+      "examples": [
+        {
+          "german": "Schmeckt dir die Suppe?",
+          "english": "Do you like the soup?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-283",
+      "german": "süß",
+      "english": "sweet; cute",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "züs",
+      "examples": [
+        {
+          "german": "Ich esse gern süße Sachen.",
+          "english": "I like eating sweet things."
+        },
+        {
+          "german": "Die kleine Eva ist aber wirklich süß.",
+          "english": "Little Eva is really cute."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-s-284",
+      "german": "Symbol",
+      "english": "symbol; icon",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Symbole",
+      "phonetics": "züm-BOHL",
+      "examples": [
+        {
+          "german": "Das Herz ist ein Symbol für die Liebe.",
+          "english": "The heart is a symbol of love."
+        },
+        {
+          "german": "Auf dem Bildschirm finden Sie viele Symbole.",
+          "english": "You’ll find many icons on the screen."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-285",
+      "german": "Samstag",
+      "english": "Saturday",
+      "phonetics": "ZAMS-tahk",
+      "examples": [
+        {
+          "german": "Am Samstag gehe ich einkaufen.",
+          "english": "On Saturday I go shopping."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Samstage",
+      "tags": [
+        "common",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-286",
+      "german": "Sonntag",
+      "english": "Sunday",
+      "phonetics": "ZON-tahk",
+      "examples": [
+        {
+          "german": "Am Sonntag schlafe ich lange.",
+          "english": "On Sunday I sleep in."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Sonntage",
+      "tags": [
+        "common",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-287",
+      "german": "September",
+      "english": "September",
+      "phonetics": "zep-TEM-ber",
+      "examples": [
+        {
+          "german": "Die Schule beginnt im September.",
+          "english": "School starts in September."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-288",
+      "german": "Sekunde",
+      "english": "second",
+      "phonetics": "ze-KOON-de",
+      "examples": [
+        {
+          "german": "Eine Minute hat sechzig Sekunden.",
+          "english": "A minute has sixty seconds."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Sekunden",
+      "tags": [
+        "common",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-289",
+      "german": "Sommer",
+      "english": "summer",
+      "phonetics": "ZO-mer",
+      "examples": [
+        {
+          "german": "Im Sommer fahren wir ans Meer.",
+          "english": "In summer we go to the sea."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Sommer",
+      "tags": [
+        "common",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-290",
+      "german": "Schrank",
+      "english": "cupboard, wardrobe",
+      "phonetics": "shrank",
+      "examples": [
+        {
+          "german": "Die Teller sind im Schrank.",
+          "english": "The plates are in the cupboard."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Schränke",
+      "tags": [
+        "common",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-291",
+      "german": "Stress",
+      "english": "stress",
+      "phonetics": "shtres",
+      "examples": [
+        {
+          "german": "Ich habe im Moment viel Stress bei der Arbeit.",
+          "english": "I have a lot of stress at work at the moment."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-292",
+      "german": "sechs",
+      "english": "six",
+      "phonetics": "zeks",
+      "examples": [
+        {
+          "german": "Ich habe sechs Euro dabei.",
+          "english": "I have six euros on me."
+        }
+      ],
+      "partOfSpeech": "number",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-s",
+        "number"
+      ]
+    },
+    {
+      "id": "de-s-293",
+      "german": "sieben",
+      "english": "seven",
+      "phonetics": "ZEE-ben",
+      "examples": [
+        {
+          "german": "Die Woche hat sieben Tage.",
+          "english": "A week has seven days."
+        }
+      ],
+      "partOfSpeech": "number",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-s",
+        "number"
+      ]
+    },
+    {
+      "id": "de-s-294",
+      "german": "sprechen",
+      "english": "to speak, to talk",
+      "phonetics": "SHPRE-khen",
+      "examples": [
+        {
+          "german": "Sprechen Sie Deutsch?",
+          "english": "Do you speak German?"
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "spricht",
+        "preterite": "sprach",
+        "perfect": "hat gesprochen"
+      },
+      "tags": [
+        "common",
+        "letter-s",
+        "verb"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent S-words added beyond the official DTZ list (sprechen, Samstag, Sonntag, Sommer, Schrank, …)."
+  ]
+}
