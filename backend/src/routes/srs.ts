@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { and, eq, lte, sql } from 'drizzle-orm';
+import { and, eq, lte, ne, sql } from 'drizzle-orm';
 import { z } from 'zod';
 import { v4 as uuid } from 'uuid';
 import { db } from '../db/client.js';
@@ -193,8 +193,11 @@ router.post('/reset', requireAuth, async (req, res) => {
       reviewHistory:   [] as never[],
       updatedAt:       now,
     };
+    // "due" = cards that have entered the review cycle and are now scheduled.
+    // Exclude status 'new' so it matches the client's notion of due (new cards
+    // have no progress to reset and belong to the "New" bucket).
     const where = parsed.data.scope === 'due'
-      ? and(eq(srsItem.userId, req.userId), lte(srsItem.nextReview, now))
+      ? and(eq(srsItem.userId, req.userId), lte(srsItem.nextReview, now), ne(srsItem.status, 'new'))
       : eq(srsItem.userId, req.userId);
 
     const updated = await db.update(srsItem).set(resetValues).where(where)

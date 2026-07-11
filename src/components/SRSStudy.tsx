@@ -709,7 +709,9 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     ? Math.round((items.filter((i) => i.status === 'mastered').length / items.length) * 100)
     : 0;
 
-  const allCaughtUp = !loading && items.length > 0 && stats.due === 0;
+  // "Caught up" means nothing to do right now: no reviews due AND no new cards
+  // waiting to be learned. A fresh library full of new cards is NOT caught up.
+  const allCaughtUp = !loading && items.length > 0 && stats.due === 0 && stats.newCards === 0;
 
   const PRESETS = [
     { preset: 'due' as const,         label: t('srs.preset.due'),         count: stats.due,        color: 'text-rose-600 bg-rose-50 dark:text-rose-300 dark:bg-rose-950/40' },

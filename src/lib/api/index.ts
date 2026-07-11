@@ -178,7 +178,19 @@ export const userApi = {
 // ── SRS ───────────────────────────────────────────────────────────────────────
 
 export const srsApi = {
-  all:    () => api.get<SRSCard[]>('/api/srs'),
+  // Load the WHOLE deck. GET /api/srs is paginated (max 500/page), so walk the
+  // pages until a short one — otherwise a large library (1000s of cards) would
+  // silently truncate at the 200-card default and skew all due/new counts.
+  all:    async () => {
+    const pageSize = 500;
+    const out: SRSCard[] = [];
+    for (let offset = 0; ; offset += pageSize) {
+      const page = await api.get<SRSCard[]>(`/api/srs?limit=${pageSize}&offset=${offset}`);
+      out.push(...page);
+      if (page.length < pageSize) break;
+    }
+    return out;
+  },
   due:    () => api.get<SRSCard[]>('/api/srs/due'),
   create: (card: Partial<SRSCard>) => api.post<SRSCard>('/api/srs', card),
   bulk:   (cards: Partial<SRSCard>[]) => api.post<{ created: number; items: SRSCard[] }>('/api/srs/bulk', cards),

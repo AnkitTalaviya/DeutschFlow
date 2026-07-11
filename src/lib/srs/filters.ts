@@ -21,6 +21,11 @@ export const DEFAULT_DECK_FILTERS: DeckFiltersState = {
 };
 
 export function isCardDue(item: SRSItem, now = new Date()) {
+  // A brand-new, never-studied card belongs to the "New" bucket, not "Due for
+  // review" — even though it carries nextReview = createdAt. Only cards that
+  // have actually entered the learning/review cycle can be "due". Without this,
+  // every freshly added (or reset-to-new) card is double-counted as due.
+  if (item.status === 'new') return false;
   const due = item.dueDate ?? item.nextReview;
   return new Date(due) <= now;
 }
