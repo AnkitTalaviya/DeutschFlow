@@ -1,0 +1,3168 @@
+{
+  "topicId": "german-words-v",
+  "topicTitle": "German Words: V",
+  "theme": "German Words: V",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with V — the DTZ word list plus common everyday V-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-v-001",
+      "german": "Vater",
+      "english": "father",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Väter",
+      "phonetics": "FAH-ter",
+      "examples": [
+        {
+          "german": "Mein Vater arbeitet in einem Restaurant.",
+          "english": "My father works in a restaurant."
+        },
+        {
+          "german": "Herr Müller ist Vater geworden.",
+          "english": "Mr Müller has become a father."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-002",
+      "german": "vegetarisch",
+      "english": "vegetarian",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ve-ge-TAH-rish",
+      "examples": [
+        {
+          "german": "Ich mag kein Fleisch. Ich esse am liebsten vegetarisch.",
+          "english": "I don’t like meat. I prefer to eat vegetarian."
+        },
+        {
+          "german": "Haben Sie auch vegetarische Gerichte?",
+          "english": "Do you have vegetarian dishes too?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-v-003",
+      "german": "verabreden",
+      "english": "to arrange (to meet)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verabredet",
+        "preterite": "verabredete",
+        "perfect": "hat verabredet"
+      },
+      "phonetics": "fer-AP-ray-den",
+      "examples": [
+        {
+          "german": "Wir haben uns mit Freunden verabredet. Wir wollen zusammen essen.",
+          "english": "We’ve arranged to meet friends. We want to eat together."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-004",
+      "german": "verabredet sein",
+      "english": "to have arranged to meet, to have a date",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fer-AP-ray-det zain",
+      "examples": [
+        {
+          "german": "Tut mir leid, ich habe keine Zeit. Ich bin mit meiner Freundin verabredet.",
+          "english": "Sorry, I don’t have time. I have a date with my friend."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v"
+      ]
+    },
+    {
+      "id": "de-v-005",
+      "german": "verabschieden",
+      "english": "to say goodbye",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verabschiedet",
+        "preterite": "verabschiedete",
+        "perfect": "hat verabschiedet"
+      },
+      "phonetics": "fer-AP-shee-den",
+      "examples": [
+        {
+          "german": "Es ist schon 23 Uhr. Ich möchte mich verabschieden.",
+          "english": "It’s already 11 p.m. I’d like to say goodbye."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-006",
+      "german": "verändern",
+      "english": "to change, to alter",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verändert",
+        "preterite": "veränderte",
+        "perfect": "hat verändert"
+      },
+      "phonetics": "fer-EN-dern",
+      "examples": [
+        {
+          "german": "Wir haben uns lange nicht gesehen. Aber du hast dich gar nicht verändert.",
+          "english": "We haven’t seen each other for a long time. But you haven’t changed at all."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-007",
+      "german": "Veranstaltung",
+      "english": "event",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Veranstaltungen",
+      "phonetics": "fer-AN-shtal-toong",
+      "examples": [
+        {
+          "german": "Am Samstag ist unser Lokal geschlossen. Wir haben eine Veranstaltung.",
+          "english": "On Saturday our restaurant is closed. We have an event."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-008",
+      "german": "verantwortlich",
+      "english": "responsible",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fer-ANT-vort-likh",
+      "examples": [
+        {
+          "german": "Sie sind für Ihre Kinder verantwortlich.",
+          "english": "You’re responsible for your children."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-v-009",
+      "german": "Verantwortung",
+      "english": "responsibility",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "fer-ANT-vor-toong",
+      "examples": [
+        {
+          "german": "Sie tragen die Verantwortung für Ihre Kinder.",
+          "english": "You bear the responsibility for your children."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-010",
+      "german": "verbieten",
+      "english": "to forbid, to ban",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verbietet",
+        "preterite": "verbot",
+        "perfect": "hat verboten"
+      },
+      "phonetics": "fer-BEE-ten",
+      "examples": [
+        {
+          "german": "Ich habe meinen Kindern das Rauchen verboten.",
+          "english": "I’ve forbidden my children to smoke."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-011",
+      "german": "Verbot",
+      "english": "ban, prohibition",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Verbote",
+      "phonetics": "fer-BOHT",
+      "examples": [
+        {
+          "german": "Hier ist Parkverbot.",
+          "english": "There’s a parking ban here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-012",
+      "german": "verbinden",
+      "english": "to connect; to bandage",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verbindet",
+        "preterite": "verband",
+        "perfect": "hat verbunden"
+      },
+      "phonetics": "fer-BIN-den",
+      "examples": [
+        {
+          "german": "Wir müssen die Wunde sofort verbinden.",
+          "english": "We have to bandage the wound immediately."
+        },
+        {
+          "german": "Sie sind falsch verbunden! Hier ist Müller, nicht Meyer.",
+          "english": "You’ve got the wrong number! This is Müller, not Meyer."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-013",
+      "german": "Verband",
+      "english": "bandage; association",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Verbände",
+      "phonetics": "fer-BANT",
+      "examples": [
+        {
+          "german": "Der Arm ist gebrochen. Sie müssen einen Verband tragen.",
+          "english": "The arm is broken. You have to wear a bandage."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-014",
+      "german": "Verbindung",
+      "english": "connection",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Verbindungen",
+      "phonetics": "fer-BIN-doong",
+      "examples": [
+        {
+          "german": "Die Verbindung ist sehr gut. Ich kann direkt fahren und muss nicht umsteigen.",
+          "english": "The connection is very good. I can go direct and don’t have to change."
+        },
+        {
+          "german": "Kannst du bitte lauter sprechen? Die Verbindung ist sehr schlecht.",
+          "english": "Can you speak louder, please? The line is very bad."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-015",
+      "german": "verbrauchen",
+      "english": "to use up, to consume",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verbraucht",
+        "preterite": "verbrauchte",
+        "perfect": "hat verbraucht"
+      },
+      "phonetics": "fer-BROW-khen",
+      "examples": [
+        {
+          "german": "Wie viel Benzin verbraucht dein Auto?",
+          "english": "How much petrol does your car use?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-016",
+      "german": "Verbraucher",
+      "english": "consumer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Verbraucher",
+      "phonetics": "fer-BROW-kher",
+      "examples": [
+        {
+          "german": "Die Verbraucher sollten sich vor dem Kauf genau informieren.",
+          "english": "Consumers should inform themselves carefully before buying."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-017",
+      "german": "Verbrecher",
+      "english": "criminal",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Verbrecher",
+      "phonetics": "fer-BRE-kher",
+      "examples": [
+        {
+          "german": "Die Polizei hat den Verbrecher verhaftet.",
+          "english": "The police arrested the criminal."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-018",
+      "german": "verbrennen",
+      "english": "to burn",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verbrennt",
+        "preterite": "verbrannte",
+        "perfect": "hat verbrannt"
+      },
+      "phonetics": "fer-BRE-nen",
+      "examples": [
+        {
+          "german": "Der Herd war noch heiß. Ich habe mich verbrannt.",
+          "english": "The stove was still hot. I burned myself."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-019",
+      "german": "verbringen",
+      "english": "to spend (time)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verbringt",
+        "preterite": "verbrachte",
+        "perfect": "hat verbracht"
+      },
+      "phonetics": "fer-BRING-en",
+      "examples": [
+        {
+          "german": "Wie haben Sie Ihren Urlaub verbracht?",
+          "english": "How did you spend your holiday?"
+        },
+        {
+          "german": "Die Feiertage haben wir mit der Familie verbracht.",
+          "english": "We spent the holidays with the family."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-020",
+      "german": "Verdacht",
+      "english": "suspicion",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "fer-DAKHT",
+      "examples": [
+        {
+          "german": "Wer hat das Geld aus der Kasse genommen? – Ich weiß es nicht, aber ich habe einen Verdacht.",
+          "english": "Who took the money from the till? – I don’t know, but I have a suspicion."
+        },
+        {
+          "german": "Wen haben Sie in Verdacht?",
+          "english": "Who do you suspect?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-021",
+      "german": "verdächtig",
+      "english": "suspicious",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fer-DEKH-tikh",
+      "examples": [
+        {
+          "german": "Haben Sie etwas Verdächtiges gesehen?",
+          "english": "Did you see anything suspicious?"
+        },
+        {
+          "german": "Die Tür war nicht abgeschlossen. Das ist verdächtig.",
+          "english": "The door wasn’t locked. That’s suspicious."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-v-022",
+      "german": "verdienen",
+      "english": "to earn; to deserve",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verdient",
+        "preterite": "verdiente",
+        "perfect": "hat verdient"
+      },
+      "phonetics": "fer-DEE-nen",
+      "examples": [
+        {
+          "german": "In diesem Beruf verdient man gut.",
+          "english": "You earn well in this job."
+        },
+        {
+          "german": "Rita hat den Urlaub wirklich verdient.",
+          "english": "Rita really deserved the holiday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-023",
+      "german": "Verein",
+      "english": "club, association",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Vereine",
+      "phonetics": "fer-AIN",
+      "examples": [
+        {
+          "german": "Bist du auch Mitglied in einem Verein?",
+          "english": "Are you a member of a club too?"
+        },
+        {
+          "german": "Ich bin schon seit 15 Jahren im Sportverein.",
+          "english": "I’ve been in the sports club for 15 years."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-024",
+      "german": "vereinbaren",
+      "english": "to agree, to arrange",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vereinbart",
+        "preterite": "vereinbarte",
+        "perfect": "hat vereinbart"
+      },
+      "phonetics": "fer-AIN-bah-ren",
+      "examples": [
+        {
+          "german": "Können wir einen Termin vereinbaren?",
+          "english": "Can we arrange an appointment?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-025",
+      "german": "Verfallsdatum",
+      "english": "expiry date",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Verfallsdaten",
+      "phonetics": "fer-FALS-dah-toom",
+      "examples": [
+        {
+          "german": "Dieses Medikament dürfen Sie nach dem Verfallsdatum nicht mehr nehmen.",
+          "english": "You mustn’t take this medicine after the expiry date."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-026",
+      "german": "Vergangenheit",
+      "english": "past",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "fer-GANG-en-hait",
+      "examples": [
+        {
+          "german": "Das ist ein Teil meiner Vergangenheit.",
+          "english": "That’s part of my past."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-027",
+      "german": "vergessen",
+      "english": "to forget",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vergisst",
+        "preterite": "vergaß",
+        "perfect": "hat vergessen"
+      },
+      "phonetics": "fer-GE-sen",
+      "examples": [
+        {
+          "german": "Ich habe den Termin ganz vergessen.",
+          "english": "I completely forgot the appointment."
+        },
+        {
+          "german": "Ich habe meinen Pass vergessen.",
+          "english": "I forgot my passport."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-028",
+      "german": "Vergleich",
+      "english": "comparison",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Vergleiche",
+      "phonetics": "fer-GLAIKH",
+      "examples": [
+        {
+          "german": "Ein Vergleich ist schwer möglich.",
+          "english": "A comparison is hardly possible."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-029",
+      "german": "vergrößern",
+      "english": "to enlarge; to expand",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vergrößert",
+        "preterite": "vergrößerte",
+        "perfect": "hat vergrößert"
+      },
+      "phonetics": "fer-GRÖ-sern",
+      "examples": [
+        {
+          "german": "Können Sie das Foto vergrößern?",
+          "english": "Can you enlarge the photo?"
+        },
+        {
+          "german": "Wir wollen unser Geschäft vergrößern.",
+          "english": "We want to expand our business."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-030",
+      "german": "verhaften",
+      "english": "to arrest",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verhaftet",
+        "preterite": "verhaftete",
+        "perfect": "hat verhaftet"
+      },
+      "phonetics": "fer-HAF-ten",
+      "examples": [
+        {
+          "german": "Die Polizei hat einen Mann verhaftet.",
+          "english": "The police arrested a man."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-031",
+      "german": "sich verhalten",
+      "english": "to behave",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verhält sich",
+        "preterite": "verhielt sich",
+        "perfect": "hat sich verhalten"
+      },
+      "phonetics": "zikh fer-HAL-ten",
+      "examples": [
+        {
+          "german": "Der Mann hat sich uns gegenüber merkwürdig verhalten.",
+          "english": "The man behaved strangely towards us."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-v-032",
+      "german": "Verhalten",
+      "english": "behaviour",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "fer-HAL-ten",
+      "examples": [
+        {
+          "german": "Die Kinder bekommen in der Schule auch Noten für ihr Sozialverhalten.",
+          "english": "At school the children also get grades for their social behaviour."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-033",
+      "german": "Verhältnis",
+      "english": "relationship; ratio",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Verhältnisse",
+      "phonetics": "fer-HELT-nis",
+      "examples": [
+        {
+          "german": "Ich habe ein gutes Verhältnis zu meinen Eltern.",
+          "english": "I have a good relationship with my parents."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-034",
+      "german": "verheiratet",
+      "english": "married",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fer-HAI-ra-tet",
+      "examples": [
+        {
+          "german": "Ich bin mit einem Deutschen verheiratet.",
+          "english": "I’m married to a German."
+        },
+        {
+          "german": "Meine Eltern sind seit 30 Jahren verheiratet.",
+          "english": "My parents have been married for 30 years."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-v-035",
+      "german": "verhindern",
+      "english": "to prevent",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verhindert",
+        "preterite": "verhinderte",
+        "perfect": "hat verhindert"
+      },
+      "phonetics": "fer-HIN-dern",
+      "examples": [
+        {
+          "german": "Wir konnten den Unfall nicht verhindern.",
+          "english": "We couldn’t prevent the accident."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-036",
+      "german": "verkaufen",
+      "english": "to sell",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verkauft",
+        "preterite": "verkaufte",
+        "perfect": "hat verkauft"
+      },
+      "phonetics": "fer-KOW-fen",
+      "examples": [
+        {
+          "german": "Ich habe unser altes Auto verkauft.",
+          "english": "I sold our old car."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-037",
+      "german": "Verkäufer",
+      "english": "shop assistant, seller",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Verkäufer",
+      "phonetics": "fer-KOY-fer",
+      "examples": [
+        {
+          "german": "Wir suchen einen freundlichen Verkäufer.",
+          "english": "We’re looking for a friendly shop assistant."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-038",
+      "german": "Verkehr",
+      "english": "traffic",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "fer-KAYR",
+      "examples": [
+        {
+          "german": "Morgens ist hier immer viel Verkehr.",
+          "english": "In the morning there’s always a lot of traffic here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-039",
+      "german": "Verkehrsmittel",
+      "english": "means of transport",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Verkehrsmittel",
+      "phonetics": "fer-KAYRS-mi-tel",
+      "examples": [
+        {
+          "german": "Es gibt kaum Parkplätze. Sie sollten mit öffentlichen Verkehrsmitteln fahren.",
+          "english": "There are hardly any parking spaces. You should use public transport."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-040",
+      "german": "verlangen",
+      "english": "to demand; to ask for; to want to speak to",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verlangt",
+        "preterite": "verlangte",
+        "perfect": "hat verlangt"
+      },
+      "phonetics": "fer-LANG-en",
+      "examples": [
+        {
+          "german": "Jeden Tag Überstunden? Das können Sie nicht verlangen.",
+          "english": "Overtime every day? You can’t demand that."
+        },
+        {
+          "german": "Wie viel verlangen Sie für das Auto?",
+          "english": "How much are you asking for the car?"
+        },
+        {
+          "german": "Frau Müller, Sie werden am Telefon verlangt.",
+          "english": "Mrs Müller, you’re wanted on the phone."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-041",
+      "german": "verlängern",
+      "english": "to extend, to renew",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verlängert",
+        "preterite": "verlängerte",
+        "perfect": "hat verlängert"
+      },
+      "phonetics": "fer-LENG-ern",
+      "examples": [
+        {
+          "german": "Ich muss meinen Pass verlängern lassen.",
+          "english": "I have to have my passport renewed."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-042",
+      "german": "verlassen",
+      "english": "to leave",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verlässt",
+        "preterite": "verließ",
+        "perfect": "hat verlassen"
+      },
+      "phonetics": "fer-LA-sen",
+      "examples": [
+        {
+          "german": "Er hat um 17 Uhr das Haus verlassen.",
+          "english": "He left the house at 5 p.m."
+        },
+        {
+          "german": "Mein Mann hat mich verlassen.",
+          "english": "My husband has left me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-043",
+      "german": "sich verlassen auf",
+      "english": "to rely on",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verlässt sich",
+        "preterite": "verließ sich",
+        "perfect": "hat sich verlassen"
+      },
+      "phonetics": "zikh fer-LA-sen owf",
+      "examples": [
+        {
+          "german": "Du kannst dich auf mich verlassen. Ich helfe dir auf jeden Fall.",
+          "english": "You can rely on me. I’ll definitely help you."
+        },
+        {
+          "german": "Kann ich mich darauf verlassen?",
+          "english": "Can I count on that?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-v-044",
+      "german": "sich verlaufen",
+      "english": "to get lost",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verläuft sich",
+        "preterite": "verlief sich",
+        "perfect": "hat sich verlaufen"
+      },
+      "phonetics": "zikh fer-LOW-fen",
+      "examples": [
+        {
+          "german": "Gestern haben wir uns im Wald verlaufen. Wir haben erst eine Stunde später den richtigen Weg gefunden.",
+          "english": "Yesterday we got lost in the woods. We only found the right way an hour later."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-v-045",
+      "german": "verleihen",
+      "english": "to lend (out); to award",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verleiht",
+        "preterite": "verlieh",
+        "perfect": "hat verliehen"
+      },
+      "phonetics": "fer-LAI-en",
+      "examples": [
+        {
+          "german": "Mein Auto habe ich verliehen.",
+          "english": "I lent out my car."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-046",
+      "german": "verletzen",
+      "english": "to injure, to hurt",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verletzt",
+        "preterite": "verletzte",
+        "perfect": "hat verletzt"
+      },
+      "phonetics": "fer-LE-tsen",
+      "examples": [
+        {
+          "german": "Ich habe mich an der Hand verletzt.",
+          "english": "I hurt my hand."
+        },
+        {
+          "german": "Ich habe mir den Arm verletzt.",
+          "english": "I injured my arm."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-047",
+      "german": "Verletzung",
+      "english": "injury",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Verletzungen",
+      "phonetics": "fer-LE-tsoong",
+      "examples": [
+        {
+          "german": "Keine Angst. Die Verletzung ist nicht so schlimm.",
+          "english": "Don’t worry. The injury isn’t that bad."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-048",
+      "german": "verliebt sein",
+      "english": "to be in love",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fer-LEEPT zain",
+      "examples": [
+        {
+          "german": "Ich bin in Francesco verliebt.",
+          "english": "I’m in love with Francesco."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v"
+      ]
+    },
+    {
+      "id": "de-v-049",
+      "german": "verlieren",
+      "english": "to lose",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verliert",
+        "preterite": "verlor",
+        "perfect": "hat verloren"
+      },
+      "phonetics": "fer-LEE-ren",
+      "examples": [
+        {
+          "german": "Ich habe meine Brieftasche verloren.",
+          "english": "I lost my wallet."
+        },
+        {
+          "german": "Jennifer hat ihre Stelle verloren.",
+          "english": "Jennifer lost her job."
+        },
+        {
+          "german": "Sie dürfen den Mut nicht verlieren.",
+          "english": "You mustn’t lose heart."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-050",
+      "german": "Verlust",
+      "english": "loss",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Verluste",
+      "phonetics": "fer-LOOST",
+      "examples": [
+        {
+          "german": "Sie müssen den Verlust Ihrer Versicherung melden.",
+          "english": "You have to report the loss to your insurance."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-051",
+      "german": "vermeiden",
+      "english": "to avoid",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vermeidet",
+        "preterite": "vermied",
+        "perfect": "hat vermieden"
+      },
+      "phonetics": "fer-MAI-den",
+      "examples": [
+        {
+          "german": "Der Arzt sagt, ich soll Stress vermeiden.",
+          "english": "The doctor says I should avoid stress."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-052",
+      "german": "vermieten",
+      "english": "to rent out, to let",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vermietet",
+        "preterite": "vermietete",
+        "perfect": "hat vermietet"
+      },
+      "phonetics": "fer-MEE-ten",
+      "examples": [
+        {
+          "german": "Bei uns im Haus ist ein Zimmer zu vermieten.",
+          "english": "A room in our building is up for rent."
+        },
+        {
+          "german": "Die Wohnung ist schon vermietet.",
+          "english": "The flat is already let."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-053",
+      "german": "Vermieter",
+      "english": "landlord",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Vermieter",
+      "phonetics": "fer-MEE-ter",
+      "examples": [
+        {
+          "german": "Unsere Vermieterin ist eine sehr nette ältere Frau.",
+          "english": "Our landlady is a very nice older woman."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-054",
+      "german": "vermissen",
+      "english": "to miss",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vermisst",
+        "preterite": "vermisste",
+        "perfect": "hat vermisst"
+      },
+      "phonetics": "fer-MI-sen",
+      "examples": [
+        {
+          "german": "Ich vermisse meine Familie.",
+          "english": "I miss my family."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-055",
+      "german": "Vermittlung",
+      "english": "agency; switchboard",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Vermittlungen",
+      "phonetics": "fer-MIT-loong",
+      "examples": [
+        {
+          "german": "Die Zimmervermittlung ist am Bahnhof.",
+          "english": "The room agency is at the station."
+        },
+        {
+          "german": "Entschuldigen Sie, wo ist hier die Jobvermittlung?",
+          "english": "Excuse me, where’s the job centre here?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-056",
+      "german": "vernünftig",
+      "english": "sensible, reasonable",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fer-NÜNF-tikh",
+      "examples": [
+        {
+          "german": "Seien Sie doch vernünftig!",
+          "english": "Do be sensible!"
+        },
+        {
+          "german": "Das ist ein ganz vernünftiger Vorschlag.",
+          "english": "That’s a very reasonable suggestion."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-v-057",
+      "german": "verpacken",
+      "english": "to pack, to wrap",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verpackt",
+        "preterite": "verpackte",
+        "perfect": "hat verpackt"
+      },
+      "phonetics": "fer-PA-ken",
+      "examples": [
+        {
+          "german": "Hast Du die Pakete gut verpackt?",
+          "english": "Did you pack the parcels well?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-058",
+      "german": "verpassen",
+      "english": "to miss (a train/event)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verpasst",
+        "preterite": "verpasste",
+        "perfect": "hat verpasst"
+      },
+      "phonetics": "fer-PA-sen",
+      "examples": [
+        {
+          "german": "Ich habe den Zug verpasst.",
+          "english": "I missed the train."
+        },
+        {
+          "german": "Ich habe die Nachrichten verpasst.",
+          "english": "I missed the news."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-059",
+      "german": "verpflichtet sein",
+      "english": "to be obliged",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fer-PFLIKH-tet zain",
+      "examples": [
+        {
+          "german": "Sie sind verpflichtet, den Unfall zu melden.",
+          "english": "You’re obliged to report the accident."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v"
+      ]
+    },
+    {
+      "id": "de-v-060",
+      "german": "verreisen",
+      "english": "to go away (on a trip)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verreist",
+        "preterite": "verreiste",
+        "perfect": "ist verreist"
+      },
+      "phonetics": "fer-RAI-zen",
+      "examples": [
+        {
+          "german": "Frau Dr. Müller ist zurzeit verreist.",
+          "english": "Dr Müller is away at the moment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-061",
+      "german": "verrückt",
+      "english": "crazy, mad",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fer-RÜKT",
+      "examples": [
+        {
+          "german": "Bist du verrückt geworden?",
+          "english": "Have you gone crazy?"
+        },
+        {
+          "german": "So eine verrückte Idee.",
+          "english": "What a crazy idea."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-v-062",
+      "german": "verschieben",
+      "english": "to postpone; to move",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verschiebt",
+        "preterite": "verschob",
+        "perfect": "hat verschoben"
+      },
+      "phonetics": "fer-SHEE-ben",
+      "examples": [
+        {
+          "german": "Leider muss ich den Termin verschieben. Morgen kann ich nicht.",
+          "english": "Unfortunately I have to postpone the appointment. I can’t tomorrow."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-063",
+      "german": "verschieden",
+      "english": "different, various",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fer-SHEE-den",
+      "examples": [
+        {
+          "german": "Unsere beiden Kinder sind sehr verschieden.",
+          "english": "Our two children are very different."
+        },
+        {
+          "german": "Wir haben dieses Kleid in verschiedenen Farben.",
+          "english": "We have this dress in various colours."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-v-064",
+      "german": "verschreiben",
+      "english": "to prescribe",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verschreibt",
+        "preterite": "verschrieb",
+        "perfect": "hat verschrieben"
+      },
+      "phonetics": "fer-SHRAI-ben",
+      "examples": [
+        {
+          "german": "Die Ärztin hat mir Tabletten verschrieben.",
+          "english": "The doctor prescribed me tablets."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-065",
+      "german": "verschwinden",
+      "english": "to disappear",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verschwindet",
+        "preterite": "verschwand",
+        "perfect": "ist verschwunden"
+      },
+      "phonetics": "fer-SHVIN-den",
+      "examples": [
+        {
+          "german": "Mein Ausweis ist verschwunden. Hast du ihn vielleicht gesehen?",
+          "english": "My ID has disappeared. Have you seen it, by any chance?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-066",
+      "german": "versichern",
+      "english": "to insure; to assure",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "versichert",
+        "preterite": "versicherte",
+        "perfect": "hat versichert"
+      },
+      "phonetics": "fer-ZI-khern",
+      "examples": [
+        {
+          "german": "Wollen Sie Ihr Gepäck versichern?",
+          "english": "Do you want to insure your luggage?"
+        },
+        {
+          "german": "Wie sind Sie versichert?",
+          "english": "How are you insured?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-067",
+      "german": "Versicherung",
+      "english": "insurance",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Versicherungen",
+      "phonetics": "fer-ZI-khe-roong",
+      "examples": [
+        {
+          "german": "Sie sollten eine Gepäckversicherung abschließen.",
+          "english": "You should take out luggage insurance."
+        },
+        {
+          "german": "Sie müssen den Unfall der Versicherung melden.",
+          "english": "You have to report the accident to the insurance."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-068",
+      "german": "versorgen",
+      "english": "to provide for, to look after",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "versorgt",
+        "preterite": "versorgte",
+        "perfect": "hat versorgt"
+      },
+      "phonetics": "fer-ZOR-gen",
+      "examples": [
+        {
+          "german": "Ich muss meine Kinder allein versorgen.",
+          "english": "I have to provide for my children on my own."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-069",
+      "german": "Verspätung",
+      "english": "delay",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Verspätungen",
+      "phonetics": "fer-SHPAY-toong",
+      "examples": [
+        {
+          "german": "Unser Zug hatte 10 Minuten Verspätung.",
+          "english": "Our train was 10 minutes late."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-070",
+      "german": "versprechen",
+      "english": "to promise",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verspricht",
+        "preterite": "versprach",
+        "perfect": "hat versprochen"
+      },
+      "phonetics": "fer-SHPRE-khen",
+      "examples": [
+        {
+          "german": "Meine Mutter hat mir versprochen, mich abzuholen.",
+          "english": "My mother promised to pick me up."
+        },
+        {
+          "german": "Entschuldigen Sie, ich habe mich versprochen.",
+          "english": "Sorry, I made a slip of the tongue."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-071",
+      "german": "verstecken",
+      "english": "to hide",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "versteckt",
+        "preterite": "versteckte",
+        "perfect": "hat versteckt"
+      },
+      "phonetics": "fer-SHTE-ken",
+      "examples": [
+        {
+          "german": "Ich habe das Geld hinter dem Regal versteckt.",
+          "english": "I hid the money behind the shelf."
+        },
+        {
+          "german": "Die Kinder verstecken sich im Wald.",
+          "english": "The children hide in the woods."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-072",
+      "german": "verstehen",
+      "english": "to understand",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "versteht",
+        "preterite": "verstand",
+        "perfect": "hat verstanden"
+      },
+      "phonetics": "fer-SHTAY-en",
+      "examples": [
+        {
+          "german": "Ich kann Sie kaum verstehen. Sprechen Sie bitte lauter.",
+          "english": "I can hardly hear you. Please speak louder."
+        },
+        {
+          "german": "Den Satz verstehe ich nicht.",
+          "english": "I don’t understand the sentence."
+        },
+        {
+          "german": "Ich verstehe nichts von Computern.",
+          "english": "Our two children get on very well."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-073",
+      "german": "verständlich",
+      "english": "understandable",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fer-SHTENT-likh",
+      "examples": [
+        {
+          "german": "Nach acht Stunden Schule haben die Kinder keine Lust mehr zu den Hausaufgaben. Ich finde das verständlich.",
+          "english": "After eight hours of school the children don’t feel like doing homework. I find that understandable."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-v-074",
+      "german": "Verständnis",
+      "english": "understanding",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "fer-SHTENT-nis",
+      "examples": [
+        {
+          "german": "Wir bitten um Ihr Verständnis.",
+          "english": "We ask for your understanding."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-075",
+      "german": "versuchen",
+      "english": "to try",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "versucht",
+        "preterite": "versuchte",
+        "perfect": "hat versucht"
+      },
+      "phonetics": "fer-ZOO-khen",
+      "examples": [
+        {
+          "german": "Versuchen Sie doch mal meinen Apfelkuchen.",
+          "english": "Do try my apple cake."
+        },
+        {
+          "german": "Ich habe immer wieder versucht, Sie zu erreichen.",
+          "english": "I tried again and again to reach you."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-076",
+      "german": "Versuch",
+      "english": "attempt; experiment",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Versuche",
+      "phonetics": "fer-ZOOKH",
+      "examples": [
+        {
+          "german": "In der Forschung werden viele Versuche gemacht.",
+          "english": "In research many experiments are carried out."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-077",
+      "german": "verteilen",
+      "english": "to distribute, to hand out",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verteilt",
+        "preterite": "verteilte",
+        "perfect": "hat verteilt"
+      },
+      "phonetics": "fer-TAI-len",
+      "examples": [
+        {
+          "german": "Kannst du bitte schon mal die Gläser verteilen?",
+          "english": "Can you hand out the glasses already?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-078",
+      "german": "Vertrag",
+      "english": "contract",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Verträge",
+      "phonetics": "fer-TRAHK",
+      "examples": [
+        {
+          "german": "Sie beide müssen den Vertrag unterschreiben.",
+          "english": "You both have to sign the contract."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-079",
+      "german": "vertrauen",
+      "english": "to trust",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vertraut",
+        "preterite": "vertraute",
+        "perfect": "hat vertraut"
+      },
+      "phonetics": "fer-TROW-en",
+      "examples": [
+        {
+          "german": "Ich kenne dich gut. Ich vertraue dir.",
+          "english": "I know you well. I trust you."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-080",
+      "german": "Vertrauen",
+      "english": "trust, confidence",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "fer-TROW-en",
+      "examples": [
+        {
+          "german": "Ich habe Vertrauen zu Ihnen.",
+          "english": "I have confidence in you."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-081",
+      "german": "vertreten",
+      "english": "to represent; to stand in for",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vertritt",
+        "preterite": "vertrat",
+        "perfect": "hat vertreten"
+      },
+      "phonetics": "fer-TRAY-ten",
+      "examples": [
+        {
+          "german": "Wer vertritt Sie, wenn Sie Urlaub machen?",
+          "english": "Who stands in for you when you’re on holiday?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-082",
+      "german": "Vertreter",
+      "english": "representative; stand-in",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Vertreter",
+      "phonetics": "fer-TRAY-ter",
+      "examples": [
+        {
+          "german": "Herr Dr. Müller war in Urlaub. Da bin ich zu seinem Vertreter gegangen.",
+          "english": "Dr Müller was on holiday. So I went to his stand-in."
+        },
+        {
+          "german": "Die Elternvertreter treffen sich morgen Abend in der Schule.",
+          "english": "The parent representatives are meeting at school tomorrow evening."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-083",
+      "german": "Vertretung",
+      "english": "stand-in, cover",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Vertretungen",
+      "phonetics": "fer-TRAY-toong",
+      "examples": [
+        {
+          "german": "Herr Dr. Meyer macht für mich Vertretung.",
+          "english": "Dr Meyer is covering for me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-084",
+      "german": "verurteilen",
+      "english": "to sentence, to condemn",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verurteilt",
+        "preterite": "verurteilte",
+        "perfect": "hat verurteilt"
+      },
+      "phonetics": "fer-OOR-tai-len",
+      "examples": [
+        {
+          "german": "Das Gericht hat den Täter zu drei Jahren Gefängnis verurteilt.",
+          "english": "The court sentenced the offender to three years in prison."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-085",
+      "german": "verwandt",
+      "english": "related",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fer-VANT",
+      "examples": [
+        {
+          "german": "Sind Sie mit Frau Meyer verwandt?",
+          "english": "Are you related to Mrs Meyer?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-v-086",
+      "german": "Verwandte",
+      "english": "relative",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Verwandte",
+      "phonetics": "fer-VAN-te",
+      "examples": [
+        {
+          "german": "Ich wohne zurzeit bei Verwandten von meinem Mann.",
+          "english": "At the moment I’m staying with relatives of my husband’s."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-087",
+      "german": "verwechseln",
+      "english": "to confuse, to mix up",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verwechselt",
+        "preterite": "verwechselte",
+        "perfect": "hat verwechselt"
+      },
+      "phonetics": "fer-VEK-seln",
+      "examples": [
+        {
+          "german": "Entschuldigen Sie, ich habe Sie mit jemand verwechselt.",
+          "english": "Excuse me, I mixed you up with someone."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-088",
+      "german": "verwenden",
+      "english": "to use",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verwendet",
+        "preterite": "verwendete",
+        "perfect": "hat verwendet"
+      },
+      "phonetics": "fer-VEN-den",
+      "examples": [
+        {
+          "german": "Dieses Wort wird oft verwendet.",
+          "english": "This word is often used."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-089",
+      "german": "verwitwet",
+      "english": "widowed",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fer-VIT-vet",
+      "examples": [
+        {
+          "german": "Familienstand: verwitwet.",
+          "english": "Marital status: widowed."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-v-090",
+      "german": "Verzeihung",
+      "english": "forgiveness; (sorry)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "fer-TSAI-oong",
+      "examples": [
+        {
+          "german": "Verzeihung! Ich habe die falsche Nummer gewählt.",
+          "english": "Sorry! I dialled the wrong number."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-091",
+      "german": "viel",
+      "english": "much, a lot; many",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "feel",
+      "examples": [
+        {
+          "german": "Ich habe schon viel gelernt.",
+          "english": "I’ve already learnt a lot."
+        },
+        {
+          "german": "Ich wünsche Ihnen viel Spaß.",
+          "english": "I wish you lots of fun."
+        },
+        {
+          "german": "Das ist mir viel zu teuer.",
+          "english": "That’s far too expensive for me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v"
+      ]
+    },
+    {
+      "id": "de-v-092",
+      "german": "vielleicht",
+      "english": "maybe, perhaps",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fee-LAIKHT",
+      "examples": [
+        {
+          "german": "Kommst du mit in die Stadt? – Ich weiß noch nicht. Vielleicht.",
+          "english": "Are you coming into town? – I don’t know yet. Maybe."
+        },
+        {
+          "german": "Vielleicht bekomme ich den Job.",
+          "english": "Maybe I’ll get the job."
+        },
+        {
+          "german": "Die Fahrkarte war vielleicht teuer!",
+          "english": "Do you have any change for me, by any chance?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-v-093",
+      "german": "Visum",
+      "english": "visa",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Visa",
+      "phonetics": "VEE-zoom",
+      "examples": [
+        {
+          "german": "Talal muss sein Visum bald verlängern.",
+          "english": "Talal has to renew his visa soon."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-094",
+      "german": "Vitamin",
+      "english": "vitamin",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Vitamine",
+      "phonetics": "vi-ta-MEEN",
+      "examples": [
+        {
+          "german": "Der Arzt sagt, ich soll viele Vitamine essen.",
+          "english": "The doctor says I should eat lots of vitamins."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-095",
+      "german": "Vogel",
+      "english": "bird",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Vögel",
+      "phonetics": "FOH-gel",
+      "examples": [
+        {
+          "german": "Unsere Katze hat einen Vogel gefangen.",
+          "english": "Our cat caught a bird."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-096",
+      "german": "voll",
+      "english": "full",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fol",
+      "examples": [
+        {
+          "german": "Die Flasche ist noch ganz voll.",
+          "english": "The bottle is still completely full."
+        },
+        {
+          "german": "Vor den Feiertagen sind die Züge immer sehr voll.",
+          "english": "Before the holidays the trains are always very full."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-v-097",
+      "german": "Vollzeit",
+      "english": "full-time",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "FOL-tsait",
+      "examples": [
+        {
+          "german": "Ich möchte gerne Vollzeit arbeiten.",
+          "english": "I’d like to work full-time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-098",
+      "german": "von",
+      "english": "from; of; by",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fon",
+      "examples": [
+        {
+          "german": "Ich komme gerade vom Zahnarzt.",
+          "english": "I’ve just come from the dentist."
+        },
+        {
+          "german": "Meine Frau kommt gleich von der Arbeit.",
+          "english": "My wife is coming home from work soon."
+        },
+        {
+          "german": "Emil ist ein Freund von mir.",
+          "english": "Emil is a friend of mine."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-v-099",
+      "german": "voneinander",
+      "english": "from each other",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fon-ai-NAN-der",
+      "examples": [
+        {
+          "german": "Wir haben lange nichts voneinander gehört.",
+          "english": "We haven’t heard from each other for a long time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-v-100",
+      "german": "vor",
+      "english": "before; in front of; ago",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "for",
+      "examples": [
+        {
+          "german": "Ich bin vor einer Woche zurückgekommen.",
+          "english": "I came back a week ago."
+        },
+        {
+          "german": "Das Auto steht vor der Tür.",
+          "english": "The car is parked in front of the door."
+        },
+        {
+          "german": "Ich konnte vor Schmerzen nicht schlafen.",
+          "english": "I couldn’t sleep because of the pain."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-v-101",
+      "german": "voraussichtlich",
+      "english": "probably, expected to",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "for-OWS-zikht-likh",
+      "examples": [
+        {
+          "german": "Der Zug hat voraussichtlich 20 Minuten Verspätung.",
+          "english": "The train is expected to be 20 minutes late."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-v-102",
+      "german": "vorbei",
+      "english": "past; over",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "for-BAI",
+      "examples": [
+        {
+          "german": "Die Linie 8 fährt am Krankenhaus vorbei.",
+          "english": "The number 8 goes past the hospital."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-v-103",
+      "german": "vorbereiten",
+      "english": "to prepare",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bereitet vor",
+        "preterite": "bereitete vor",
+        "perfect": "hat vorbereitet"
+      },
+      "phonetics": "FOR-be-rai-ten",
+      "examples": [
+        {
+          "german": "Ich muss mich auf meine Prüfung vorbereiten.",
+          "english": "I have to prepare for my exam."
+        },
+        {
+          "german": "Am Sonntag machen wir ein kleines Fest. Ich muss noch viel dafür vorbereiten.",
+          "english": "On Sunday we’re having a little party. I still have a lot to prepare for it."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-v-104",
+      "german": "Vorbereitung",
+      "english": "preparation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Vorbereitungen",
+      "phonetics": "FOR-be-rai-toong",
+      "examples": [
+        {
+          "german": "Nächste Woche beginnen wir mit der Prüfungsvorbereitung.",
+          "english": "Next week we start with the exam preparation."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-105",
+      "german": "vorder-",
+      "english": "front",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "FOR-der",
+      "examples": [
+        {
+          "german": "In den vorderen Reihen sind noch Plätze frei.",
+          "english": "There are still seats free in the front rows."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-v-106",
+      "german": "Vorfahrt",
+      "english": "right of way, priority",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "FOR-fahrt",
+      "examples": [
+        {
+          "german": "Achtung! Rechts hat Vorfahrt.",
+          "english": "Watch out! Traffic from the right has priority."
+        },
+        {
+          "german": "Sie haben die Vorfahrt nicht beachtet.",
+          "english": "You did not give way."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-107",
+      "german": "vorgestern",
+      "english": "the day before yesterday",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "FOR-ges-tern",
+      "examples": [
+        {
+          "german": "Er hat mich vorgestern angerufen.",
+          "english": "He called me the day before yesterday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-v-108",
+      "german": "vorhaben",
+      "english": "to plan, to have planned",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hat vor",
+        "preterite": "hatte vor",
+        "perfect": "hat vorgehabt"
+      },
+      "phonetics": "FOR-hah-ben",
+      "examples": [
+        {
+          "german": "Haben Sie morgen Abend schon etwas vor?",
+          "english": "Do you have anything planned for tomorrow evening?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-v-109",
+      "german": "vorher",
+      "english": "beforehand, before",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "FOR-hayr",
+      "examples": [
+        {
+          "german": "Ich komme mit ins Café. Vorher muss ich aber noch zur Bank.",
+          "english": "I’ll come to the café. But first I have to go to the bank."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-v-110",
+      "german": "vorhin",
+      "english": "just now, a moment ago",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "for-HIN",
+      "examples": [
+        {
+          "german": "Vorhin hat Heidrun angerufen. Du sollst sie zurückrufen.",
+          "english": "Heidrun called just now. You’re to call her back."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-v-111",
+      "german": "vorig-",
+      "english": "last, previous",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "FOH-rikh",
+      "examples": [
+        {
+          "german": "Mirko durfte erst vorige Woche aus dem Krankenhaus.",
+          "english": "Mirko was only allowed out of hospital last week."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-v-112",
+      "german": "vorkommen",
+      "english": "to happen, to occur",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kommt vor",
+        "preterite": "kam vor",
+        "perfect": "ist vorgekommen"
+      },
+      "phonetics": "FOR-ko-men",
+      "examples": [
+        {
+          "german": "Tut mir leid. Ich habe den Termin vergessen. – Das kann vorkommen.",
+          "english": "Sorry. I forgot the appointment. – That can happen."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-v-113",
+      "german": "vorläufig",
+      "english": "provisional; for the time being",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "FOR-loy-fikh",
+      "examples": [
+        {
+          "german": "Ich habe noch keine Wohnung. Ich wohne vorläufig bei einem Freund.",
+          "english": "I don’t have a flat yet. For now I’m staying with a friend."
+        },
+        {
+          "german": "Das ist ein vorläufiger Bescheid.",
+          "english": "That’s a provisional decision."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-v-114",
+      "german": "vorlesen",
+      "english": "to read aloud",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "liest vor",
+        "preterite": "las vor",
+        "perfect": "hat vorgelesen"
+      },
+      "phonetics": "FOR-lay-zen",
+      "examples": [
+        {
+          "german": "Soll ich dir etwas vorlesen?",
+          "english": "Shall I read you something?"
+        },
+        {
+          "german": "Ich lese meinen Kindern oft etwas vor.",
+          "english": "I often read something to my children."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-v-115",
+      "german": "vorne",
+      "english": "at the front",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "FOR-ne",
+      "examples": [
+        {
+          "german": "Bitte vorn beim Fahrer einsteigen!",
+          "english": "Please get on at the front, by the driver!"
+        },
+        {
+          "german": "Wo möchten Sie sitzen, vorne oder hinten?",
+          "english": "Where would you like to sit, at the front or the back?"
+        },
+        {
+          "german": "Bitte noch mal von vorne.",
+          "english": "Please from the start again."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v"
+      ]
+    },
+    {
+      "id": "de-v-116",
+      "german": "sich vornehmen",
+      "english": "to resolve, to plan (to do)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nimmt sich vor",
+        "preterite": "nahm sich vor",
+        "perfect": "hat sich vorgenommen"
+      },
+      "phonetics": "zikh FOR-nay-men",
+      "examples": [
+        {
+          "german": "Ich habe mir vorgenommen, nicht mehr zu rauchen.",
+          "english": "I’ve resolved not to smoke anymore."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb",
+        "separable",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "de-v-117",
+      "german": "Vorort",
+      "english": "suburb",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Vororte",
+      "phonetics": "FOR-ort",
+      "examples": [
+        {
+          "german": "Wir wohnen in einem Vorort von Köln.",
+          "english": "We live in a suburb of Cologne."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-118",
+      "german": "vorschlagen",
+      "english": "to suggest, to propose",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schlägt vor",
+        "preterite": "schlug vor",
+        "perfect": "hat vorgeschlagen"
+      },
+      "phonetics": "FOR-shlah-gen",
+      "examples": [
+        {
+          "german": "Ich schlage vor, dass wir eine Pause machen.",
+          "english": "I suggest we take a break."
+        },
+        {
+          "german": "Was wollen wir am Wochenende machen? Was schlägst du vor?",
+          "english": "What shall we do at the weekend? What do you suggest?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-v-119",
+      "german": "Vorschrift",
+      "english": "regulation, rule",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Vorschriften",
+      "phonetics": "FOR-shrift",
+      "examples": [
+        {
+          "german": "Beachten Sie bitte die Vorschriften.",
+          "english": "Please observe the regulations."
+        },
+        {
+          "german": "Bitte melden Sie sich bis 9 Uhr krank. Das ist Vorschrift.",
+          "english": "Please call in sick by 9 a.m. That’s the rule."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-120",
+      "german": "Vorsicht",
+      "english": "caution, care",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "FOR-zikht",
+      "examples": [
+        {
+          "german": "Vorsicht! Der Teller ist heiß.",
+          "english": "Careful! The plate is hot."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-121",
+      "german": "vorsichtig",
+      "english": "careful, cautious",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "FOR-zikh-tikh",
+      "examples": [
+        {
+          "german": "Sei vorsichtig!",
+          "english": "Be careful!"
+        },
+        {
+          "german": "Bitte fahr vorsichtig, die Straße ist glatt.",
+          "english": "Please drive carefully, the road is slippery."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-v-122",
+      "german": "vorstellen",
+      "english": "to introduce; (sich) to imagine",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stellt vor",
+        "preterite": "stellte vor",
+        "perfect": "hat vorgestellt"
+      },
+      "phonetics": "FOR-shte-len",
+      "examples": [
+        {
+          "german": "Ich möchte mich vorstellen: Mein Name ist Schuster.",
+          "english": "I’d like to introduce myself: my name is Schuster."
+        },
+        {
+          "german": "Darf ich dir meine Frau vorstellen?",
+          "english": "May I introduce my wife?"
+        },
+        {
+          "german": "So schwierig habe ich mir die Arbeit nicht vorgestellt.",
+          "english": "I didn’t imagine the work would be so difficult."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-v-123",
+      "german": "Vorstellung",
+      "english": "performance; idea",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Vorstellungen",
+      "phonetics": "FOR-shte-loong",
+      "examples": [
+        {
+          "german": "Wann läuft der Film? – Die nächste Vorstellung ist um 15 Uhr.",
+          "english": "When’s the film on? – The next performance is at 3 p.m."
+        },
+        {
+          "german": "Wann hast du dein Vorstellungsgespräch?",
+          "english": "When’s your job interview?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-124",
+      "german": "Vorteil",
+      "english": "advantage",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Vorteile",
+      "phonetics": "FOR-tail",
+      "examples": [
+        {
+          "german": "Der Vorteil von dieser Wohnung ist, dass sie direkt im Zentrum liegt.",
+          "english": "The advantage of this flat is that it’s right in the centre."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-125",
+      "german": "Vorwahl",
+      "english": "dialling code",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Vorwahlen",
+      "phonetics": "FOR-vahl",
+      "examples": [
+        {
+          "german": "Wie ist die Vorwahl von Hamburg?",
+          "english": "What’s the dialling code for Hamburg?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-126",
+      "german": "vorwärts",
+      "english": "forwards",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "FOR-verts",
+      "examples": [
+        {
+          "german": "Ich kann nicht vorbei. Bitte fahr noch ein Stück vorwärts.",
+          "english": "I can’t get past. Please move forward a bit."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-v-127",
+      "german": "Vormittag",
+      "english": "morning, forenoon",
+      "phonetics": "FOR-mi-tahk",
+      "examples": [
+        {
+          "german": "Am Vormittag habe ich einen Termin.",
+          "english": "I have an appointment in the morning."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Vormittage",
+      "tags": [
+        "common",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-128",
+      "german": "Video",
+      "english": "video",
+      "phonetics": "VEE-de-o",
+      "examples": [
+        {
+          "german": "Ich schaue ein Video im Internet.",
+          "english": "I’m watching a video on the internet."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Videos",
+      "tags": [
+        "common",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-129",
+      "german": "Viertel",
+      "english": "quarter; district",
+      "phonetics": "FIR-tel",
+      "examples": [
+        {
+          "german": "Es ist Viertel nach acht.",
+          "english": "It’s a quarter past eight."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Viertel",
+      "tags": [
+        "common",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-130",
+      "german": "Vorschlag",
+      "english": "suggestion, proposal",
+      "phonetics": "FOR-shlahk",
+      "examples": [
+        {
+          "german": "Das ist ein guter Vorschlag.",
+          "english": "That’s a good suggestion."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Vorschläge",
+      "tags": [
+        "common",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-131",
+      "german": "vier",
+      "english": "four",
+      "phonetics": "feer",
+      "examples": [
+        {
+          "german": "Wir sind vier Personen.",
+          "english": "There are four of us."
+        }
+      ],
+      "partOfSpeech": "number",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-v",
+        "number"
+      ]
+    },
+    {
+      "id": "de-v-132",
+      "german": "vergleichen",
+      "english": "to compare",
+      "phonetics": "fer-GLAI-khen",
+      "examples": [
+        {
+          "german": "Vergleichen Sie die Preise, bevor Sie kaufen.",
+          "english": "Compare the prices before you buy."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vergleicht",
+        "preterite": "verglich",
+        "perfect": "hat verglichen"
+      },
+      "tags": [
+        "common",
+        "letter-v",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-v-133",
+      "german": "vorbeikommen",
+      "english": "to come by, to drop in",
+      "phonetics": "for-BAI-ko-men",
+      "examples": [
+        {
+          "german": "Kommst du morgen bei mir vorbei?",
+          "english": "Are you coming by to see me tomorrow?"
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kommt vorbei",
+        "preterite": "kam vorbei",
+        "perfect": "ist vorbeigekommen"
+      },
+      "tags": [
+        "common",
+        "letter-v",
+        "verb",
+        "separable"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent V-words added beyond the official DTZ list (Vormittag, Video, vier, vergleichen, …)."
+  ]
+}
