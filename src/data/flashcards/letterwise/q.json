@@ -1,0 +1,235 @@
+{
+  "topicId": "german-words-q",
+  "topicTitle": "German Words: Q",
+  "theme": "German Words: Q",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with Q — the DTZ word list plus common everyday Q-words — with pronunciation, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-q-001",
+      "german": "Qualifikation",
+      "english": "qualification",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Qualifikationen",
+      "phonetics": "kva-li-fi-ka-TSYOHN",
+      "examples": [
+        {
+          "german": "Für diese Arbeit haben Sie nicht die richtige Qualifikation.",
+          "english": "You don’t have the right qualification for this job."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-q",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-q-002",
+      "german": "Qualität",
+      "english": "quality",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Qualitäten",
+      "phonetics": "kva-li-TAYT",
+      "examples": [
+        {
+          "german": "Für mich ist nicht nur der Preis wichtig, sondern auch die Qualität.",
+          "english": "For me it’s not only the price that matters, but the quality too."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-q",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-q-003",
+      "german": "Quark",
+      "english": "quark (soft curd cheese)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "kvark",
+      "examples": [
+        {
+          "german": "Zum Frühstück esse ich gerne Quark mit Früchten.",
+          "english": "For breakfast I like eating quark with fruit."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-q",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-q-004",
+      "german": "Quartal",
+      "english": "quarter (of a year)",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Quartale",
+      "phonetics": "kvar-TAHL",
+      "examples": [
+        {
+          "german": "Für dieses Quartal müssen Sie wieder die Praxisgebühr bezahlen.",
+          "english": "For this quarter you have to pay the practice fee again."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-q",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-q-005",
+      "german": "Quatsch",
+      "english": "nonsense, rubbish",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "kvatsh",
+      "examples": [
+        {
+          "german": "Was du da redest, ist Quatsch! Die Ampel war grün, nicht rot.",
+          "english": "What you’re saying is nonsense! The light was green, not red."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-q",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-q-006",
+      "german": "quer",
+      "english": "across, crosswise",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "kvayr",
+      "examples": [
+        {
+          "german": "Ich muss zu meiner Arbeit quer durch die ganze Stadt fahren.",
+          "english": "To get to work I have to travel right across the whole city."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-q",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-q-007",
+      "german": "Querstraße",
+      "english": "side street, cross street",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Querstraßen",
+      "phonetics": "KVAYR-shtrah-se",
+      "examples": [
+        {
+          "german": "Meine Schwester wohnt in einer Querstraße zur Bahnhofstraße.",
+          "english": "My sister lives in a side street off Bahnhofstraße."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-q",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-q-008",
+      "german": "Quittung",
+      "english": "receipt",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Quittungen",
+      "phonetics": "KVI-toong",
+      "examples": [
+        {
+          "german": "Kann ich bitte eine Quittung haben?",
+          "english": "Can I have a receipt, please?"
+        }
+      ],
+      "tags": [
+        "common",
+        "letter-q",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-q-009",
+      "german": "Quiz",
+      "english": "quiz",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Quiz",
+      "phonetics": "kvis",
+      "examples": [
+        {
+          "german": "Am Abend läuft im Fernsehen ein Quiz.",
+          "english": "In the evening there’s a quiz on TV."
+        }
+      ],
+      "tags": [
+        "common",
+        "letter-q",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-q-010",
+      "german": "Quadratmeter",
+      "english": "square metre",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Quadratmeter",
+      "phonetics": "kva-DRAHT-may-ter",
+      "examples": [
+        {
+          "german": "Die Wohnung hat sechzig Quadratmeter.",
+          "english": "The flat has sixty square metres."
+        }
+      ],
+      "tags": [
+        "common",
+        "letter-q",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-q-011",
+      "german": "Quelle",
+      "english": "source; spring",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Quellen",
+      "phonetics": "KVE-le",
+      "examples": [
+        {
+          "german": "Woher hast du das? Nenne bitte deine Quelle.",
+          "english": "Where did you get that? Please name your source."
+        }
+      ],
+      "tags": [
+        "common",
+        "letter-q",
+        "noun"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Q is a small letter in German; most words are Qual-/Quali- terms plus a few everyday items.",
+    "Cards tagged 'common' are frequent Q-words added beyond the official DTZ list (Quittung, Quiz, Quadratmeter, Quelle)."
+  ]
+}
