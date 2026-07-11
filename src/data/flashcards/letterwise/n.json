@@ -1,0 +1,1908 @@
+{
+  "topicId": "german-words-n",
+  "topicTitle": "German Words: N",
+  "theme": "German Words: N",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with N — the DTZ word list plus common everyday N-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-n-001",
+      "german": "nach",
+      "english": "to; after; past",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "nakh",
+      "examples": [
+        {
+          "german": "Ich fahre morgen nach Hamburg.",
+          "english": "I’m going to Hamburg tomorrow."
+        },
+        {
+          "german": "Ich muss jetzt nach Hause.",
+          "english": "I have to go home now."
+        },
+        {
+          "german": "Wir treffen uns nach dem Essen.",
+          "english": "We’ll meet after the meal."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-n-002",
+      "german": "Nachbar",
+      "english": "neighbour",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Nachbarn",
+      "phonetics": "NAKH-bar",
+      "examples": [
+        {
+          "german": "Unsere neuen Nachbarn sind sehr nett.",
+          "english": "Our new neighbours are very nice."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-003",
+      "german": "nachdem",
+      "english": "after (conjunction)",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "nakh-DAYM",
+      "examples": [
+        {
+          "german": "Nachdem wir gegessen hatten, sind wir spazieren gegangen.",
+          "english": "After we had eaten, we went for a walk."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n"
+      ]
+    },
+    {
+      "id": "de-n-004",
+      "german": "nachdenken",
+      "english": "to think (about), to reflect",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "denkt nach",
+        "preterite": "dachte nach",
+        "perfect": "hat nachgedacht"
+      },
+      "phonetics": "NAKH-den-ken",
+      "examples": [
+        {
+          "german": "Ich muss über deinen Vorschlag nachdenken.",
+          "english": "I have to think about your suggestion."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-n-005",
+      "german": "nachher",
+      "english": "later, afterwards",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "nakh-HAYR",
+      "examples": [
+        {
+          "german": "Ich rufe nachher noch mal an.",
+          "english": "I’ll call again later."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-n-006",
+      "german": "nachholen",
+      "english": "to catch up on; to bring over (family)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "holt nach",
+        "preterite": "holte nach",
+        "perfect": "hat nachgeholt"
+      },
+      "phonetics": "NAKH-hoh-len",
+      "examples": [
+        {
+          "german": "Ich möchte gerne meine Familie nach Deutschland nachholen.",
+          "english": "I’d like to bring my family over to Germany."
+        },
+        {
+          "german": "Sie können die Prüfung nächsten Monat nachholen.",
+          "english": "You can retake the exam next month."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-n-007",
+      "german": "Nachricht",
+      "english": "message; (pl) news",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Nachrichten",
+      "phonetics": "NAKH-rikht",
+      "examples": [
+        {
+          "german": "Ich habe eine gute Nachricht für Sie. Sie haben die Prüfung bestanden.",
+          "english": "I have good news for you. You’ve passed the exam."
+        },
+        {
+          "german": "Ich habe im Radio die Nachrichten gehört.",
+          "english": "I heard the news on the radio."
+        },
+        {
+          "german": "Im Moment bin ich nicht zu Hause. Aber Sie können eine Nachricht hinterlassen.",
+          "english": "I’m not at home at the moment. But you can leave a message."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-008",
+      "german": "nachschlagen",
+      "english": "to look up",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schlägt nach",
+        "preterite": "schlug nach",
+        "perfect": "hat nachgeschlagen"
+      },
+      "phonetics": "NAKH-shlah-gen",
+      "examples": [
+        {
+          "german": "Ich kenne das Wort nicht. Das musst du im Wörterbuch nachschlagen.",
+          "english": "I don’t know the word. You have to look it up in the dictionary."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "de-n-009",
+      "german": "Nachspeise",
+      "english": "dessert",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Nachspeisen",
+      "phonetics": "NAKH-shpai-ze",
+      "examples": [
+        {
+          "german": "Was möchten Sie als Nachspeise?",
+          "english": "What would you like for dessert?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-010",
+      "german": "Nachteil",
+      "english": "disadvantage",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Nachteile",
+      "phonetics": "NAKH-tail",
+      "examples": [
+        {
+          "german": "Einen Nachteil hat die Wohnung. Sie liegt nicht zentral.",
+          "english": "The flat has one disadvantage. It’s not central."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-011",
+      "german": "Nachtisch",
+      "english": "dessert",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Nachtische",
+      "phonetics": "NAKH-tish",
+      "examples": [
+        {
+          "german": "Was gibt es zum Nachtisch?",
+          "english": "What’s for dessert?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-012",
+      "german": "Nadel",
+      "english": "needle",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Nadeln",
+      "phonetics": "NAH-del",
+      "examples": [
+        {
+          "german": "Hast du eine Nadel für mich? Ich muss einen Knopf annähen.",
+          "english": "Do you have a needle for me? I have to sew on a button."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-013",
+      "german": "Nagel",
+      "english": "nail",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Nägel",
+      "phonetics": "NAH-gel",
+      "examples": [
+        {
+          "german": "Kannst du mir den Nagel in die Wand schlagen?",
+          "english": "Can you knock the nail into the wall for me?"
+        },
+        {
+          "german": "Ich muss mir die Fingernägel schneiden.",
+          "english": "I have to cut my fingernails."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-014",
+      "german": "nah",
+      "english": "near, close",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "nah",
+      "examples": [
+        {
+          "german": "Wie weit ist es zum Bahnhof? – Das ist ganz nah, nur zwei Minuten von hier.",
+          "english": "How far is it to the station? – It’s very close, just two minutes from here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-n-015",
+      "german": "Nähe",
+      "english": "vicinity, closeness",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "NAY-e",
+      "examples": [
+        {
+          "german": "Die Post ist ganz in der Nähe.",
+          "english": "The post office is very close by."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-016",
+      "german": "nächst-",
+      "english": "next; nearest",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "NEKHST",
+      "examples": [
+        {
+          "german": "Wo ist hier die nächste Apotheke?",
+          "english": "Where’s the nearest pharmacy here?"
+        },
+        {
+          "german": "Rufen Sie bitte nächste Woche noch einmal an.",
+          "english": "Please call again next week."
+        },
+        {
+          "german": "Wann fährt der nächste Zug nach Frankfurt?",
+          "english": "When does the next train to Frankfurt leave?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-n-017",
+      "german": "nähen",
+      "english": "to sew",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "näht",
+        "preterite": "nähte",
+        "perfect": "hat genäht"
+      },
+      "phonetics": "NAY-en",
+      "examples": [
+        {
+          "german": "Meine Mutter näht ihre Kleider selbst.",
+          "english": "My mother sews her clothes herself."
+        },
+        {
+          "german": "Wir müssen die Wunde nähen.",
+          "english": "We have to stitch the wound."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-n-018",
+      "german": "naja",
+      "english": "well, oh well",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "na-YAH",
+      "examples": [
+        {
+          "german": "Tut mir leid, wir haben schon geschlossen. – Naja, da kann man nichts machen.",
+          "english": "Sorry, we’ve already closed. – Oh well, nothing to be done."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n"
+      ]
+    },
+    {
+      "id": "de-n-019",
+      "german": "Name",
+      "english": "name",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Namen",
+      "phonetics": "NAH-me",
+      "examples": [
+        {
+          "german": "Wie ist Ihr Name?",
+          "english": "What’s your name?"
+        },
+        {
+          "german": "An den Namen kann ich mich nicht mehr erinnern.",
+          "english": "I can’t remember the name anymore."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-020",
+      "german": "Familienname",
+      "english": "surname, family name",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Familiennamen",
+      "phonetics": "fa-MEE-lyen-nah-me",
+      "examples": [
+        {
+          "german": "Ludin ist mein Familienname.",
+          "english": "Ludin is my surname."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-021",
+      "german": "Mädchenname",
+      "english": "maiden name",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Mädchennamen",
+      "phonetics": "MET-khen-nah-me",
+      "examples": [
+        {
+          "german": "Wie ist Ihr Mädchenname?",
+          "english": "What’s your maiden name?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-022",
+      "german": "Vorname",
+      "english": "first name",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Vornamen",
+      "phonetics": "FOR-nah-me",
+      "examples": [
+        {
+          "german": "Mein Vorname ist Thomas.",
+          "english": "My first name is Thomas."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-023",
+      "german": "Nase",
+      "english": "nose",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Nasen",
+      "phonetics": "NAH-ze",
+      "examples": [
+        {
+          "german": "Haben Sie Nasentropfen? Ich bin sehr erkältet.",
+          "english": "Do you have nasal drops? I have a bad cold."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-024",
+      "german": "nass",
+      "english": "wet",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "nas",
+      "examples": [
+        {
+          "german": "Es hat schrecklich geregnet. Ich bin ganz nass geworden.",
+          "english": "It rained terribly. I got completely wet."
+        },
+        {
+          "german": "Geh nicht mit den nassen Schuhen ins Wohnzimmer.",
+          "english": "Don’t go into the living room with your wet shoes."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-n-025",
+      "german": "Natur",
+      "english": "nature",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "na-TOOR",
+      "examples": [
+        {
+          "german": "Ich bin gern draußen in der Natur.",
+          "english": "I like being outdoors in nature."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-026",
+      "german": "natürlich",
+      "english": "of course; natural",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "na-TÜR-likh",
+      "examples": [
+        {
+          "german": "Natürlich helfen wir dir.",
+          "english": "Of course we’ll help you."
+        },
+        {
+          "german": "Kommst du auch wirklich zu meiner Party? – Natürlich.",
+          "english": "Are you really coming to my party? – Of course."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-n-027",
+      "german": "Nebel",
+      "english": "fog, mist",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Nebel",
+      "phonetics": "NAY-bel",
+      "examples": [
+        {
+          "german": "Wegen Nebels konnten wir gestern nicht in Frankfurt landen.",
+          "english": "Because of fog we couldn’t land in Frankfurt yesterday."
+        },
+        {
+          "german": "Fahren Sie bei Nebel besonders vorsichtig!",
+          "english": "Drive especially carefully in fog!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-028",
+      "german": "neblig",
+      "english": "foggy, misty",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "NAY-blikh",
+      "examples": [
+        {
+          "german": "Fahr vorsichtig! Es ist neblig.",
+          "english": "Drive carefully! It’s foggy."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-n-029",
+      "german": "neben",
+      "english": "next to, beside",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "NAY-ben",
+      "examples": [
+        {
+          "german": "Neben mir ist noch ein Platz frei.",
+          "english": "There’s a seat free next to me."
+        },
+        {
+          "german": "Darf ich mich neben dich setzen?",
+          "english": "May I sit next to you?"
+        },
+        {
+          "german": "Die Apotheke ist gleich links neben der Post.",
+          "english": "The pharmacy is just to the left of the post office."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-n-030",
+      "german": "nebenan",
+      "english": "next door",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "nay-ben-AN",
+      "examples": [
+        {
+          "german": "Das ist José, er wohnt nebenan.",
+          "english": "That’s José, he lives next door."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-n-031",
+      "german": "nebenbei",
+      "english": "on the side; at the same time",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "nay-ben-BAI",
+      "examples": [
+        {
+          "german": "Mein Freund studiert Geschichte. Und nebenbei arbeitet er in einer Kneipe.",
+          "english": "My friend is studying history. And on the side he works in a pub."
+        },
+        {
+          "german": "Ich mache die Hausarbeit und nebenbei höre ich Radio.",
+          "english": "I do the housework and listen to the radio at the same time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-n-032",
+      "german": "Neffe",
+      "english": "nephew",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Neffen",
+      "phonetics": "NE-fe",
+      "examples": [
+        {
+          "german": "Mein Neffe studiert Medizin.",
+          "english": "My nephew is studying medicine."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-033",
+      "german": "negativ",
+      "english": "negative",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "NAY-ga-teef",
+      "examples": [
+        {
+          "german": "Du solltest nicht alles negativ sehen.",
+          "english": "You shouldn’t see everything negatively."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-n-034",
+      "german": "nehmen",
+      "english": "to take",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nimmt",
+        "preterite": "nahm",
+        "perfect": "hat genommen"
+      },
+      "phonetics": "NAY-men",
+      "examples": [
+        {
+          "german": "Was möchten Sie? – Ich nehme einen Salat.",
+          "english": "What would you like? – I’ll have a salad."
+        },
+        {
+          "german": "Nehmen Sie die Tabletten vor dem Essen!",
+          "english": "Take the tablets before eating!"
+        },
+        {
+          "german": "Wer hat die Flasche aus dem Kühlschrank genommen?",
+          "english": "Who took the bottle out of the fridge?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-n-035",
+      "german": "nein",
+      "english": "no",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "nain",
+      "examples": [
+        {
+          "german": "Noch ein Bier? – Nein, danke.",
+          "english": "Another beer? – No, thanks."
+        },
+        {
+          "german": "Kommst du auch mit nach München? – Nein, ich habe keine Zeit.",
+          "english": "Are you coming to Munich too? – No, I don’t have time."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n"
+      ]
+    },
+    {
+      "id": "de-n-036",
+      "german": "nennen",
+      "english": "to call, to name",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nennt",
+        "preterite": "nannte",
+        "perfect": "hat genannt"
+      },
+      "phonetics": "NE-nen",
+      "examples": [
+        {
+          "german": "Mein Freund heißt Alexander, aber alle nennen ihn Alex.",
+          "english": "My friend is called Alexander, but everyone calls him Alex."
+        },
+        {
+          "german": "Wie nennt man dieses Gerät?",
+          "english": "What do you call this device?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-n-037",
+      "german": "Nerv",
+      "english": "nerve",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Nerven",
+      "phonetics": "nerf",
+      "examples": [
+        {
+          "german": "Mach bitte das Radio aus. Die Musik geht mir auf die Nerven.",
+          "english": "Please turn the radio off. The music is getting on my nerves."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-038",
+      "german": "nervös",
+      "english": "nervous",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "ner-VÖS",
+      "examples": [
+        {
+          "german": "Das Warten macht mich ganz nervös.",
+          "english": "The waiting is making me really nervous."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-n-039",
+      "german": "nett",
+      "english": "nice, kind",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "net",
+      "examples": [
+        {
+          "german": "Die Leute sind hier sehr nett.",
+          "english": "The people here are very nice."
+        },
+        {
+          "german": "Ich habe viele nette Kollegen.",
+          "english": "I have a lot of nice colleagues."
+        },
+        {
+          "german": "Vielen Dank! Das ist sehr nett von Ihnen.",
+          "english": "Thank you very much! That’s very kind of you."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-n-040",
+      "german": "neu",
+      "english": "new",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "noy",
+      "examples": [
+        {
+          "german": "Mein Wagen ist noch ganz neu.",
+          "english": "My car is still brand-new."
+        },
+        {
+          "german": "Wir haben eine neue Wohnung.",
+          "english": "We have a new flat."
+        },
+        {
+          "german": "Man darf hier nicht mehr rauchen? Das ist mir ganz neu.",
+          "english": "You’re not allowed to smoke here anymore? That’s news to me."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-n-041",
+      "german": "neugierig",
+      "english": "curious, nosy",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "NOY-gee-rikh",
+      "examples": [
+        {
+          "german": "Die Nachbarn sind ziemlich neugierig.",
+          "english": "The neighbours are quite nosy."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-n-042",
+      "german": "neulich",
+      "english": "recently, the other day",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "NOY-likh",
+      "examples": [
+        {
+          "german": "Stell dir vor, ich habe neulich unseren Lehrer gesehen.",
+          "english": "Imagine, I saw our teacher the other day."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-n-043",
+      "german": "nicht",
+      "english": "not",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "nikht",
+      "examples": [
+        {
+          "german": "Zigarette? - Danke, ich rauche nicht.",
+          "english": "Cigarette? – Thanks, I don’t smoke."
+        },
+        {
+          "german": "Wie geht es dir? – Nicht so gut.",
+          "english": "How are you? – Not so good."
+        },
+        {
+          "german": "Das Essen in der Kantine ist gar nicht schlecht.",
+          "english": "The food in the canteen isn’t bad at all."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-n-044",
+      "german": "Nichte",
+      "english": "niece",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Nichten",
+      "phonetics": "NIKH-te",
+      "examples": [
+        {
+          "german": "Die Tasche ist ein Geschenk von meiner Nichte.",
+          "english": "The bag is a present from my niece."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-045",
+      "german": "Nichtraucher",
+      "english": "non-smoker",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Nichtraucher",
+      "phonetics": "NIKHT-row-kher",
+      "examples": [
+        {
+          "german": "In unserer Familie sind alle Nichtraucher.",
+          "english": "Everyone in our family is a non-smoker."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-046",
+      "german": "nichts",
+      "english": "nothing",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "nikhts",
+      "examples": [
+        {
+          "german": "Ich habe noch nichts gegessen.",
+          "english": "I haven’t eaten anything yet."
+        },
+        {
+          "german": "Ich weiß auch nichts Genaues.",
+          "english": "I don’t know anything specific either."
+        },
+        {
+          "german": "Ich habe nichts zum Schreiben dabei.",
+          "english": "I don’t have anything to write with."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n"
+      ]
+    },
+    {
+      "id": "de-n-047",
+      "german": "nie",
+      "english": "never",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "nee",
+      "examples": [
+        {
+          "german": "Der Chef ist nie da.",
+          "english": "The boss is never there."
+        },
+        {
+          "german": "Warum bist du nie zufrieden?",
+          "english": "Why are you never satisfied?"
+        },
+        {
+          "german": "Bis morgen Abend schaffe ich die Arbeit nie.",
+          "english": "I’ll never get the work done by tomorrow evening."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-n-048",
+      "german": "niedrig",
+      "english": "low",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "NEE-drikh",
+      "examples": [
+        {
+          "german": "Die Räume hier sind mir zu niedrig.",
+          "english": "The rooms here are too low for me."
+        },
+        {
+          "german": "Für die Jahreszeit sind die Temperaturen zu niedrig.",
+          "english": "The temperatures are too low for the time of year."
+        },
+        {
+          "german": "Die Firma zahlt sehr niedrige Löhne.",
+          "english": "The company pays very low wages."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-n-049",
+      "german": "niemand",
+      "english": "nobody, no one",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "NEE-mant",
+      "examples": [
+        {
+          "german": "Ich habe geklingelt. Aber es war niemand zu Hause.",
+          "english": "I rang the bell. But nobody was home."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n"
+      ]
+    },
+    {
+      "id": "de-n-050",
+      "german": "nirgends",
+      "english": "nowhere",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "NIR-gents",
+      "examples": [
+        {
+          "german": "Ich kann die Quittung nirgends finden.",
+          "english": "I can’t find the receipt anywhere."
+        },
+        {
+          "german": "Hier kann man nirgends parken.",
+          "english": "You can’t park anywhere here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-n-051",
+      "german": "nirgendwo",
+      "english": "nowhere",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "NIR-gent-voh",
+      "examples": [
+        {
+          "german": "Die Schlüssel kann ich nirgendwo finden.",
+          "english": "I can’t find the keys anywhere."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-n-052",
+      "german": "noch",
+      "english": "still; yet; another",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "nokh",
+      "examples": [
+        {
+          "german": "Mein Bruder geht noch zur Schule.",
+          "english": "My brother is still at school."
+        },
+        {
+          "german": "Bist du fertig. – Nein, noch nicht ganz.",
+          "english": "Are you finished? – No, not quite yet."
+        },
+        {
+          "german": "Haben Sie noch einen Wunsch? – Ja, bitte noch ein Bier.",
+          "english": "Would you like anything else? – Yes, another beer, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-n-053",
+      "german": "nochmal",
+      "english": "again, once more",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "NOKH-mahl",
+      "examples": [
+        {
+          "german": "Vielen Dank nochmal.",
+          "english": "Thanks again."
+        },
+        {
+          "german": "Bitte sagen Sie das nochmal.",
+          "english": "Please say that again."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-n-054",
+      "german": "nochmals",
+      "english": "once again",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "NOKH-mahls",
+      "examples": [
+        {
+          "german": "Nochmals vielen Dank!",
+          "english": "Thanks once again!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-n-055",
+      "german": "normal",
+      "english": "normal",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "nor-MAHL",
+      "examples": [
+        {
+          "german": "Fehler zu machen ist doch ganz normal.",
+          "english": "Making mistakes is completely normal."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-n-056",
+      "german": "normalerweise",
+      "english": "normally, usually",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "nor-MAH-ler-vai-ze",
+      "examples": [
+        {
+          "german": "Wann haben Sie normalerweise Pause?",
+          "english": "When do you normally have your break?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-n-057",
+      "german": "Norden",
+      "english": "north",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "NOR-den",
+      "examples": [
+        {
+          "german": "Der Wind kommt von Norden.",
+          "english": "The wind is coming from the north."
+        },
+        {
+          "german": "Menschen aus Nord und Süd feiern dieses Fest.",
+          "english": "People from north and south celebrate this festival."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-058",
+      "german": "nördlich",
+      "english": "northern; to the north",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "NÖRT-likh",
+      "examples": [
+        {
+          "german": "Mein Dorf liegt nördlich von Köln.",
+          "english": "My village lies to the north of Cologne."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-n-059",
+      "german": "Not",
+      "english": "need, hardship, distress",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Nöte",
+      "phonetics": "noht",
+      "examples": [
+        {
+          "german": "Die Menschen im Katastrophengebiet leiden große Not.",
+          "english": "The people in the disaster area are suffering great hardship."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-060",
+      "german": "Notaufnahme",
+      "english": "emergency room, A&E",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Notaufnahmen",
+      "phonetics": "NOHT-owf-nah-me",
+      "examples": [
+        {
+          "german": "Die Notaufnahme ist gleich hier links.",
+          "english": "A&E is just here on the left."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-061",
+      "german": "Notausgang",
+      "english": "emergency exit",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Notausgänge",
+      "phonetics": "NOHT-ows-gang",
+      "examples": [
+        {
+          "german": "Der Notausgang ist gleich hier bei der Treppe.",
+          "english": "The emergency exit is right here by the stairs."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-062",
+      "german": "Notfall",
+      "english": "emergency",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Notfälle",
+      "phonetics": "NOHT-fal",
+      "examples": [
+        {
+          "german": "Wir haben einen Notfall. Bitte schicken Sie einen Krankenwagen.",
+          "english": "We have an emergency. Please send an ambulance."
+        },
+        {
+          "german": "Im Notfall rufen Sie bitte diese Nummer an.",
+          "english": "In an emergency, please call this number."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-063",
+      "german": "Notruf",
+      "english": "emergency call/number",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Notrufe",
+      "phonetics": "NOHT-roof",
+      "examples": [
+        {
+          "german": "Der Notruf hat die Nummer 110.",
+          "english": "The emergency number is 110."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-064",
+      "german": "notwendig",
+      "english": "necessary",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "NOHT-ven-dikh",
+      "examples": [
+        {
+          "german": "Muss ich nochmal wiederkommen? – Nein, das ist nicht notwendig.",
+          "english": "Do I have to come back again? – No, that’s not necessary."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-n-065",
+      "german": "Note",
+      "english": "grade, mark; (musical) note",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Noten",
+      "phonetics": "NOH-te",
+      "examples": [
+        {
+          "german": "Eva hat immer sehr gute Noten in Mathematik.",
+          "english": "Eva always gets very good marks in maths."
+        },
+        {
+          "german": "Meine Kinder lernen im Musikunterricht gerade Noten lesen.",
+          "english": "My children are learning to read music in their music lessons."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-066",
+      "german": "notieren",
+      "english": "to note down, to jot down",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "notiert",
+        "preterite": "notierte",
+        "perfect": "hat notiert"
+      },
+      "phonetics": "no-TEE-ren",
+      "examples": [
+        {
+          "german": "Ich habe mir den Termin notiert.",
+          "english": "I noted down the appointment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-n-067",
+      "german": "Notiz",
+      "english": "note",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Notizen",
+      "phonetics": "no-TEETS",
+      "examples": [
+        {
+          "german": "Ich habe Ihnen eine Notiz geschrieben.",
+          "english": "I wrote you a note."
+        },
+        {
+          "german": "Hast du einen Notizzettel für mich?",
+          "english": "Do you have a notepad for me?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-068",
+      "german": "nötig",
+      "english": "necessary",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "NÖ-tikh",
+      "examples": [
+        {
+          "german": "Wenn es nötig ist, nehmen Sie noch eine Tablette.",
+          "english": "If it’s necessary, take another tablet."
+        },
+        {
+          "german": "Kann ich Ihnen helfen? – Danke, nicht nötig.",
+          "english": "Can I help you? – Thanks, not necessary."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-n-069",
+      "german": "Nudel",
+      "english": "noodle, pasta",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Nudeln",
+      "phonetics": "NOO-del",
+      "examples": [
+        {
+          "german": "Möchten Sie Nudeln oder Reis? – Lieber Nudeln.",
+          "english": "Would you like noodles or rice? – Noodles, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-070",
+      "german": "Nummer",
+      "english": "number",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Nummern",
+      "phonetics": "NOO-mer",
+      "examples": [
+        {
+          "german": "Ich habe mich in der Hausnummer geirrt.",
+          "english": "I got the house number wrong."
+        },
+        {
+          "german": "Ich habe die falsche Nummer gewählt.",
+          "english": "I dialled the wrong number."
+        },
+        {
+          "german": "Der Wagen hatte eine Münchner Nummer.",
+          "english": "The car had a Munich number plate."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-071",
+      "german": "nun",
+      "english": "now; well",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "noon",
+      "examples": [
+        {
+          "german": "Schade, dass du arbeiten musst. – Das ist nun mal so.",
+          "english": "Shame that you have to work. – That’s just how it is."
+        },
+        {
+          "german": "Was ist jetzt? Kommst du nun endlich?",
+          "english": "What now? Are you finally coming?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-n-072",
+      "german": "nur",
+      "english": "only, just",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "noor",
+      "examples": [
+        {
+          "german": "Im Kaufhaus gibt's T-Shirts für nur fünf Euro.",
+          "english": "In the department store there are T-shirts for only five euros."
+        },
+        {
+          "german": "Ich habe keinen Hunger. Ich möchte nur etwas trinken.",
+          "english": "I’m not hungry. I just want something to drink."
+        },
+        {
+          "german": "Ich habe nur heute Abend Zeit.",
+          "english": "I only have time this evening."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-n-073",
+      "german": "nutzen",
+      "english": "to use, to make use of",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nutzt",
+        "preterite": "nutzte",
+        "perfect": "hat genutzt"
+      },
+      "phonetics": "NOO-tsen",
+      "examples": [
+        {
+          "german": "Nutzen Sie unser Angebot.",
+          "english": "Take advantage of our offer."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-n-074",
+      "german": "nützen",
+      "english": "to be of use, to help",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nützt",
+        "preterite": "nützte",
+        "perfect": "hat genützt"
+      },
+      "phonetics": "NÜ-tsen",
+      "examples": [
+        {
+          "german": "Ich habe jeden Tag eine Tablette genommen. Aber es hat nichts genützt.",
+          "english": "I took a tablet every day. But it didn’t help at all."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-n-075",
+      "german": "Nacht",
+      "english": "night",
+      "phonetics": "nakht",
+      "examples": [
+        {
+          "german": "In der Nacht war es sehr kalt.",
+          "english": "It was very cold during the night."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Nächte",
+      "tags": [
+        "common",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-076",
+      "german": "November",
+      "english": "November",
+      "phonetics": "no-VEM-ber",
+      "examples": [
+        {
+          "german": "Im November wird es früh dunkel.",
+          "english": "It gets dark early in November."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-077",
+      "german": "Netz",
+      "english": "net; network",
+      "phonetics": "nets",
+      "examples": [
+        {
+          "german": "Ich habe kein Netz auf meinem Handy.",
+          "english": "I have no signal on my phone."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Netze",
+      "tags": [
+        "common",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-078",
+      "german": "Null",
+      "english": "zero, nought",
+      "phonetics": "nool",
+      "examples": [
+        {
+          "german": "Die Zahl beginnt mit einer Null.",
+          "english": "The number starts with a zero."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Nullen",
+      "tags": [
+        "common",
+        "letter-n",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-n-079",
+      "german": "neun",
+      "english": "nine",
+      "phonetics": "noyn",
+      "examples": [
+        {
+          "german": "Der Kurs beginnt um neun Uhr.",
+          "english": "The course starts at nine o’clock."
+        }
+      ],
+      "partOfSpeech": "number",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-n",
+        "number"
+      ]
+    },
+    {
+      "id": "de-n-080",
+      "german": "nützlich",
+      "english": "useful",
+      "phonetics": "NÜTS-likh",
+      "examples": [
+        {
+          "german": "Deine Tipps waren sehr nützlich.",
+          "english": "Your tips were very useful."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-n",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-n-081",
+      "german": "nervig",
+      "english": "annoying",
+      "phonetics": "NER-vikh",
+      "examples": [
+        {
+          "german": "Der Lärm von der Baustelle ist echt nervig.",
+          "english": "The noise from the building site is really annoying."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-n",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-n-082",
+      "german": "nachts",
+      "english": "at night",
+      "phonetics": "nakhts",
+      "examples": [
+        {
+          "german": "Nachts arbeite ich nicht gern.",
+          "english": "I don’t like working at night."
+        }
+      ],
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-n",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-n-083",
+      "german": "nachfragen",
+      "english": "to ask, to enquire",
+      "phonetics": "NAKH-frah-gen",
+      "examples": [
+        {
+          "german": "Ich frage im Büro noch einmal nach.",
+          "english": "I’ll ask again at the office."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fragt nach",
+        "preterite": "fragte nach",
+        "perfect": "hat nachgefragt"
+      },
+      "tags": [
+        "common",
+        "letter-n",
+        "verb",
+        "separable"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent N-words added beyond the official DTZ list (Nacht, November, neun, nützlich, …)."
+  ]
+}
