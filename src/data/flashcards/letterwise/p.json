@@ -1,0 +1,2225 @@
+{
+  "topicId": "german-words-p",
+  "topicTitle": "German Words: P",
+  "theme": "German Words: P",
+  "level": "A2",
+  "category": "letters",
+  "icon": "🔤",
+  "description": "Vocabulary starting with P — the DTZ word list plus common everyday P-words — with pronunciation, verb tenses (Präsens/Präteritum/Perfekt) on the front, noun plurals, and translated example sentences.",
+  "flashcards": [
+    {
+      "id": "de-p-001",
+      "german": "Paar",
+      "english": "pair; couple",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Paare",
+      "phonetics": "pahr",
+      "examples": [
+        {
+          "german": "Ina und Pedro sind ein Paar.",
+          "english": "Ina and Pedro are a couple."
+        },
+        {
+          "german": "Gestern habe ich mir ein Paar neue Schuhe gekauft.",
+          "english": "Yesterday I bought a pair of new shoes."
+        },
+        {
+          "german": "Ich hätte gern drei Paar Würstchen, bitte.",
+          "english": "I’d like three pairs of sausages, please."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-002",
+      "german": "Päckchen",
+      "english": "small parcel, packet",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Päckchen",
+      "phonetics": "PEK-khen",
+      "examples": [
+        {
+          "german": "Meine Tante hat mir ein Päckchen geschickt.",
+          "english": "My aunt sent me a small parcel."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-003",
+      "german": "packen",
+      "english": "to pack",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "packt",
+        "preterite": "packte",
+        "perfect": "hat gepackt"
+      },
+      "phonetics": "PA-ken",
+      "examples": [
+        {
+          "german": "Ich muss noch meinen Koffer packen.",
+          "english": "I still have to pack my suitcase."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-p-004",
+      "german": "Paket",
+      "english": "parcel, package",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Pakete",
+      "phonetics": "pa-KAYT",
+      "examples": [
+        {
+          "german": "Hast du das Paket zur Post gebracht?",
+          "english": "Did you take the parcel to the post office?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-005",
+      "german": "Panne",
+      "english": "breakdown; mishap",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Pannen",
+      "phonetics": "PA-ne",
+      "examples": [
+        {
+          "german": "Kurz vor München hatten wir eine Panne mit dem Auto.",
+          "english": "Just before Munich we had a breakdown with the car."
+        },
+        {
+          "german": "Die Reise war schlecht organisiert, es gab eine Panne nach der anderen.",
+          "english": "The trip was badly organized, there was one mishap after another."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-006",
+      "german": "Papa",
+      "english": "dad, daddy",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Papas",
+      "phonetics": "PA-pa",
+      "examples": [
+        {
+          "german": "Heute holt dich der Papa von der Schule ab.",
+          "english": "Today dad is picking you up from school."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-007",
+      "german": "Papier",
+      "english": "paper; (pl) documents",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Papiere",
+      "phonetics": "pa-PEER",
+      "examples": [
+        {
+          "german": "Hast du ein Blatt Papier für mich?",
+          "english": "Do you have a sheet of paper for me?"
+        },
+        {
+          "german": "Bitte bringen Sie zu dem Termin alle Papiere mit.",
+          "english": "Please bring all your documents to the appointment."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-008",
+      "german": "parallel",
+      "english": "parallel",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "pa-ra-LAYL",
+      "examples": [
+        {
+          "german": "Die Goethestraße ist parallel zur Hauptstraße.",
+          "english": "Goethestraße runs parallel to the main street."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-p-009",
+      "german": "Parfüm",
+      "english": "perfume",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Parfüms",
+      "phonetics": "par-FÜM",
+      "examples": [
+        {
+          "german": "Zum Geburtstag habe ich von meinem Mann ein Parfüm bekommen.",
+          "english": "For my birthday I got a perfume from my husband."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-010",
+      "german": "Park",
+      "english": "park",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Parks",
+      "phonetics": "park",
+      "examples": [
+        {
+          "german": "Ich gehe gern im Park spazieren.",
+          "english": "I like walking in the park."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-011",
+      "german": "parken",
+      "english": "to park",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "parkt",
+        "preterite": "parkte",
+        "perfect": "hat geparkt"
+      },
+      "phonetics": "PAR-ken",
+      "examples": [
+        {
+          "german": "Hier dürfen Sie nicht parken.",
+          "english": "You’re not allowed to park here."
+        },
+        {
+          "german": "Hier ist Parken verboten.",
+          "english": "Parking is forbidden here."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-p-012",
+      "german": "Parkhaus",
+      "english": "multi-storey car park",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Parkhäuser",
+      "phonetics": "PARK-hows",
+      "examples": [
+        {
+          "german": "Am besten fahren wir gleich ins Parkhaus.",
+          "english": "We’d best go straight to the multi-storey car park."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-013",
+      "german": "Parkplatz",
+      "english": "parking space; car park",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Parkplätze",
+      "phonetics": "PARK-plats",
+      "examples": [
+        {
+          "german": "Um diese Uhrzeit finden wir sicher keinen Parkplatz.",
+          "english": "At this time of day we definitely won’t find a parking space."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-014",
+      "german": "Parkuhr",
+      "english": "parking meter",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Parkuhren",
+      "phonetics": "PARK-oor",
+      "examples": [
+        {
+          "german": "Für die Parkuhr brauchst du Kleingeld.",
+          "english": "You need change for the parking meter."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-015",
+      "german": "Partner",
+      "english": "partner",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Partner",
+      "phonetics": "PART-ner",
+      "examples": [
+        {
+          "german": "Wir haben das Geschäft zusammen. Wir sind Partner.",
+          "english": "We run the business together. We’re partners."
+        },
+        {
+          "german": "Beide Partner kümmern sich um die Kinder.",
+          "english": "Both partners look after the children."
+        },
+        {
+          "german": "Herr Aydin ist mein Geschäftspartner.",
+          "english": "Mr Aydin is my business partner."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-016",
+      "german": "Party",
+      "english": "party",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Partys",
+      "phonetics": "PAR-ti",
+      "examples": [
+        {
+          "german": "Letzte Woche war ich auf einer Geburtstagsparty.",
+          "english": "Last week I was at a birthday party."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-017",
+      "german": "Pass",
+      "english": "passport",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Pässe",
+      "phonetics": "pas",
+      "examples": [
+        {
+          "german": "Ich muss meinen Pass verlängern lassen.",
+          "english": "I have to have my passport renewed."
+        },
+        {
+          "german": "Im Hotel brauchst du bei der Anmeldung deinen Pass.",
+          "english": "At the hotel you need your passport when you check in."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-018",
+      "german": "Passagier",
+      "english": "passenger",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Passagiere",
+      "phonetics": "pa-sa-ZHEER",
+      "examples": [
+        {
+          "german": "Die Passagiere Schulz und Kaufmann sollen bitte zur Information kommen.",
+          "english": "Would passengers Schulz and Kaufmann please come to the information desk."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-019",
+      "german": "passieren",
+      "english": "to happen",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "passiert",
+        "preterite": "passierte",
+        "perfect": "ist passiert"
+      },
+      "phonetics": "pa-SEE-ren",
+      "examples": [
+        {
+          "german": "Entschuldigung! – Kein Problem. Es ist nichts passiert.",
+          "english": "Sorry! – No problem. Nothing happened."
+        },
+        {
+          "german": "Wie ist der Unfall passiert?",
+          "english": "How did the accident happen?"
+        },
+        {
+          "german": "Man hat mir die Brieftasche gestohlen. – Das ist mir auch schon passiert.",
+          "english": "My wallet was stolen. – That’s happened to me too."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-p-020",
+      "german": "passiv",
+      "english": "passive",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "PA-seef",
+      "examples": [
+        {
+          "german": "Man sollte im Kurs nicht passiv sein, sondern mitdiskutieren.",
+          "english": "You shouldn’t be passive in the course, but join in the discussion."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-p-021",
+      "german": "Patient",
+      "english": "patient",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Patienten",
+      "phonetics": "pa-TSYENT",
+      "examples": [
+        {
+          "german": "Ich bin Patientin bei Dr. Hausner. Kann ich einen Termin haben?",
+          "english": "I’m a patient of Dr Hausner. Can I have an appointment?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-022",
+      "german": "Pause",
+      "english": "break, pause",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Pausen",
+      "phonetics": "POW-ze",
+      "examples": [
+        {
+          "german": "Wir machen zehn Minuten Pause.",
+          "english": "We’ll take a ten-minute break."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-023",
+      "german": "Pech",
+      "english": "bad luck",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "pekh",
+      "examples": [
+        {
+          "german": "Es regnet. Unser Picknick fällt leider aus. – So ein Pech!",
+          "english": "It’s raining. Our picnic is off, unfortunately. – What bad luck!"
+        },
+        {
+          "german": "Wir hatten im Urlaub Pech mit dem Wetter.",
+          "english": "We had bad luck with the weather on holiday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-024",
+      "german": "Pension",
+      "english": "guesthouse; pension",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Pensionen",
+      "phonetics": "pang-ZYOHN",
+      "examples": [
+        {
+          "german": "Im Urlaub haben wir in einer kleinen Pension gewohnt.",
+          "english": "On holiday we stayed in a small guesthouse."
+        },
+        {
+          "german": "Eine Tante von mir war Beamtin und bekommt jetzt eine sehr gute Pension.",
+          "english": "An aunt of mine was a civil servant and now gets a very good pension."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-025",
+      "german": "pensioniert",
+      "english": "retired",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "pang-zyo-NEERT",
+      "examples": [
+        {
+          "german": "Mein Nachbar ist seit drei Jahren pensioniert.",
+          "english": "My neighbour has been retired for three years."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-p-026",
+      "german": "per",
+      "english": "by, per",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "per",
+      "examples": [
+        {
+          "german": "Wie kann ich mich für den Kurs anmelden? – Per Fax oder E-Mail.",
+          "english": "How can I register for the course? – By fax or email."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-p-027",
+      "german": "perfekt",
+      "english": "perfect",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "per-FEKT",
+      "examples": [
+        {
+          "german": "Die Reiseorganisation war perfekt.",
+          "english": "The travel arrangements were perfect."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-p-028",
+      "german": "Person",
+      "english": "person",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Personen",
+      "phonetics": "per-ZOHN",
+      "examples": [
+        {
+          "german": "Eintritt pro Person: 2 Euro.",
+          "english": "Admission per person: 2 euros."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-029",
+      "german": "persönlich",
+      "english": "personal(ly), in person",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "per-ZÖN-likh",
+      "examples": [
+        {
+          "german": "Hier gibt es zu viele Autos. Das ist meine persönliche Meinung.",
+          "english": "There are too many cars here. That’s my personal opinion."
+        },
+        {
+          "german": "Ich muss Herrn Meier persönlich sprechen.",
+          "english": "I have to speak to Mr Meier in person."
+        },
+        {
+          "german": "Dafür müssen Sie persönlich vorbeikommen.",
+          "english": "You have to come by in person for that."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-p-030",
+      "german": "Personal",
+      "english": "staff, personnel",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "per-zo-NAHL",
+      "examples": [
+        {
+          "german": "Dieser Eingang ist nur für das Personal.",
+          "english": "This entrance is for staff only."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-031",
+      "german": "Pfeffer",
+      "english": "pepper",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "PFE-fer",
+      "examples": [
+        {
+          "german": "Bringen Sie uns bitte Pfeffer und Salz.",
+          "english": "Please bring us pepper and salt."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-032",
+      "german": "Pferd",
+      "english": "horse",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Pferde",
+      "phonetics": "pfert",
+      "examples": [
+        {
+          "german": "Meine Tochter wünscht sich ein Pferd.",
+          "english": "My daughter wants a horse."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-033",
+      "german": "Pflanze",
+      "english": "plant",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Pflanzen",
+      "phonetics": "PFLAN-tse",
+      "examples": [
+        {
+          "german": "Wenn wir im Urlaub sind, gießt die Nachbarin unsere Pflanzen.",
+          "english": "When we’re on holiday, the neighbour waters our plants."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-034",
+      "german": "Pflaster",
+      "english": "plaster, band-aid",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Pflaster",
+      "phonetics": "PFLAS-ter",
+      "examples": [
+        {
+          "german": "Hast du ein Pflaster? Ich habe mich geschnitten.",
+          "english": "Do you have a plaster? I’ve cut myself."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-035",
+      "german": "Pflaume",
+      "english": "plum",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Pflaumen",
+      "phonetics": "PFLOW-me",
+      "examples": [
+        {
+          "german": "Ich esse gern Pflaumen und noch lieber Pflaumenkuchen.",
+          "english": "I like eating plums, and plum cake even more."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-036",
+      "german": "pflegen",
+      "english": "to care for, to look after",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "pflegt",
+        "preterite": "pflegte",
+        "perfect": "hat gepflegt"
+      },
+      "phonetics": "PFLAY-gen",
+      "examples": [
+        {
+          "german": "Meine Mutter ist sehr krank. Ich muss sie pflegen.",
+          "english": "My mother is very ill. I have to look after her."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-p-037",
+      "german": "Pfleger",
+      "english": "carer, nurse",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Pfleger",
+      "phonetics": "PFLAY-ger",
+      "examples": [
+        {
+          "german": "Meine Freundin hat eine Stelle als Altenpflegerin gefunden.",
+          "english": "My friend found a job as a carer for the elderly."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-038",
+      "german": "Pflegeversicherung",
+      "english": "long-term care insurance",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Pflegeversicherungen",
+      "phonetics": "PFLAY-ge-fer-zi-khe-roong",
+      "examples": [
+        {
+          "german": "Für die Pflegeversicherung muss ich jeden Monat Beiträge zahlen.",
+          "english": "I have to pay contributions to the care insurance every month."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-039",
+      "german": "Phantasie",
+      "english": "imagination",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Phantasien",
+      "phonetics": "fan-ta-ZEE",
+      "examples": [
+        {
+          "german": "Kinder haben oft eine große Phantasie.",
+          "english": "Children often have a great imagination."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-040",
+      "german": "Philosophie",
+      "english": "philosophy",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Philosophien",
+      "phonetics": "fi-lo-zo-FEE",
+      "examples": [
+        {
+          "german": "Meine Kinder haben in der Schule einmal in der Woche Philosophieunterricht.",
+          "english": "My children have philosophy lessons once a week at school."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-041",
+      "german": "Physik",
+      "english": "physics",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "fü-ZEEK",
+      "examples": [
+        {
+          "german": "Mein Schwiegersohn studiert Physik.",
+          "english": "My son-in-law studies physics."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-042",
+      "german": "Picknick",
+      "english": "picnic",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Picknicks",
+      "phonetics": "PIK-nik",
+      "examples": [
+        {
+          "german": "Am Sonntag machen wir ein Picknick.",
+          "english": "On Sunday we’re having a picnic."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-043",
+      "german": "Pille",
+      "english": "pill",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Pillen",
+      "phonetics": "PI-le",
+      "examples": [
+        {
+          "german": "Der Arzt hat mir neue Pillen verschrieben.",
+          "english": "The doctor prescribed me new pills."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-044",
+      "german": "Pilz",
+      "english": "mushroom; fungus",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Pilze",
+      "phonetics": "pilts",
+      "examples": [
+        {
+          "german": "Haben Sie frische Pilze?",
+          "english": "Do you have fresh mushrooms?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-045",
+      "german": "PKW",
+      "english": "car (passenger vehicle)",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "PKWs",
+      "phonetics": "PAY-kah-vay",
+      "examples": [
+        {
+          "german": "Das Parkhaus ist nur für PKWs.",
+          "english": "The car park is only for cars."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-046",
+      "german": "planen",
+      "english": "to plan",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "plant",
+        "preterite": "plante",
+        "perfect": "hat geplant"
+      },
+      "phonetics": "PLAH-nen",
+      "examples": [
+        {
+          "german": "Wir haben geplant, diesmal im Urlaub nach Österreich zu fahren.",
+          "english": "We’ve planned to go to Austria on holiday this time."
+        },
+        {
+          "german": "Unser Familientreffen ist für Juni geplant.",
+          "english": "Our family gathering is planned for June."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-p-047",
+      "german": "Plan",
+      "english": "plan; map",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Pläne",
+      "phonetics": "plahn",
+      "examples": [
+        {
+          "german": "Was macht ihr im Sommer? Ich weiß noch nicht, wir haben noch keine Pläne.",
+          "english": "What are you doing in summer? I don’t know yet, we don’t have any plans."
+        },
+        {
+          "german": "Haben Sie einen Stadtplan von Berlin?",
+          "english": "Do you have a map of Berlin?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-048",
+      "german": "Plastik",
+      "english": "plastic",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "PLAS-tik",
+      "examples": [
+        {
+          "german": "Was für ein Spielzeug möchten Sie? Aus Plastik oder aus Holz?",
+          "english": "What kind of toy would you like? Plastic or wood?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-049",
+      "german": "Platz",
+      "english": "space, room; seat; square",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Plätze",
+      "phonetics": "plats",
+      "examples": [
+        {
+          "german": "In unserer Wohnung haben wir nicht genug Platz.",
+          "english": "We don’t have enough space in our flat."
+        },
+        {
+          "german": "Ist dieser Platz noch frei?",
+          "english": "Is this seat still free?"
+        },
+        {
+          "german": "Nehmen Sie bitte Platz.",
+          "english": "Please take a seat."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-050",
+      "german": "plötzlich",
+      "english": "sudden(ly)",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "PLÖTS-likh",
+      "examples": [
+        {
+          "german": "Es war zuerst so schön. Plötzlich hat es angefangen zu regnen.",
+          "english": "At first it was so nice. Suddenly it started to rain."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-p-051",
+      "german": "Politik",
+      "english": "politics; policy",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "po-li-TEEK",
+      "examples": [
+        {
+          "german": "Ich interessiere mich nicht für Politik.",
+          "english": "I’m not interested in politics."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-052",
+      "german": "Politiker",
+      "english": "politician",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Politiker",
+      "phonetics": "po-LEE-ti-ker",
+      "examples": [
+        {
+          "german": "Weißt du, wie dieser Politiker heißt?",
+          "english": "Do you know what this politician is called?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-053",
+      "german": "politisch",
+      "english": "political",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "po-LEE-tish",
+      "examples": [
+        {
+          "german": "Ich diskutiere mit meinem Schwiegervater oft über politische Probleme.",
+          "english": "I often discuss political problems with my father-in-law."
+        },
+        {
+          "german": "Über meine politische Meinung möchte ich nicht sprechen.",
+          "english": "I don’t want to talk about my political opinions."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-p-054",
+      "german": "Polizei",
+      "english": "police",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "po-li-TSAI",
+      "examples": [
+        {
+          "german": "Mein Bruder ist bei der Polizei.",
+          "english": "My brother is in the police."
+        },
+        {
+          "german": "Rufen Sie bitte die Polizei.",
+          "english": "Please call the police."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-055",
+      "german": "Polizist",
+      "english": "police officer",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Polizisten",
+      "phonetics": "po-li-TSIST",
+      "examples": [
+        {
+          "german": "Die Ampel war kaputt. Ein Polizist hat den Verkehr geregelt.",
+          "english": "The traffic light was broken. A police officer directed the traffic."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-056",
+      "german": "Pommes frites",
+      "english": "chips, French fries",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "pom frit",
+      "examples": [
+        {
+          "german": "Die Kinder essen gern Würstchen mit Pommes frites.",
+          "english": "The children like eating sausages with chips."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-057",
+      "german": "Portion",
+      "english": "portion, helping",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Portionen",
+      "phonetics": "por-TSYOHN",
+      "examples": [
+        {
+          "german": "Bitte, eine Portion Sahne!",
+          "english": "A portion of cream, please!"
+        },
+        {
+          "german": "Ich nehme eine kleine Portion Eis.",
+          "english": "I’ll have a small portion of ice cream."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-058",
+      "german": "positiv",
+      "english": "positive",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "PO-zi-teef",
+      "examples": [
+        {
+          "german": "Wir haben eine positive Nachricht für Sie. Sie bekommen die Stelle.",
+          "english": "We have positive news for you. You’re getting the job."
+        },
+        {
+          "german": "Man muss positiv denken.",
+          "english": "You have to think positively."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-p-059",
+      "german": "Post",
+      "english": "post, mail; post office",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "post",
+      "examples": [
+        {
+          "german": "Meine Frau arbeitet bei der Post.",
+          "english": "My wife works at the post office."
+        },
+        {
+          "german": "Die Post macht erst um 8 Uhr auf.",
+          "english": "The post office doesn’t open until 8."
+        },
+        {
+          "german": "Ist Post für mich da?",
+          "english": "Is there any post for me?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-060",
+      "german": "Postkarte",
+      "english": "postcard",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Postkarten",
+      "phonetics": "POST-kar-te",
+      "examples": [
+        {
+          "german": "Ich schicke dir aus dem Urlaub eine Postkarte.",
+          "english": "I’ll send you a postcard from my holiday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-061",
+      "german": "Postleitzahl",
+      "english": "postcode",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Postleitzahlen",
+      "phonetics": "POST-lait-tsahl",
+      "examples": [
+        {
+          "german": "Weißt du die Postleitzahl von Berlin-Wedding?",
+          "english": "Do you know the postcode for Berlin-Wedding?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-062",
+      "german": "Praktikum",
+      "english": "internship, work placement",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Praktika",
+      "phonetics": "PRAK-ti-koom",
+      "examples": [
+        {
+          "german": "Ich mache diesen Sommer drei Monate ein Praktikum bei einer Firma.",
+          "english": "This summer I’m doing a three-month internship at a company."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-063",
+      "german": "Praktikant",
+      "english": "intern, trainee",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Praktikanten",
+      "phonetics": "prak-ti-KANT",
+      "examples": [
+        {
+          "german": "Bei dieser Firma habe ich zwei Jahre als Praktikant gearbeitet.",
+          "english": "I worked as an intern at this company for two years."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-064",
+      "german": "praktisch",
+      "english": "practical; handy",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "PRAK-tish",
+      "examples": [
+        {
+          "german": "Ich finde diese Küchenmaschine sehr praktisch.",
+          "english": "I find this food processor very practical."
+        },
+        {
+          "german": "Ich habe letzte Woche den Führerschein gemacht. Jetzt fehlt mir noch praktische Erfahrung.",
+          "english": "I got my driving licence last week. Now I just lack practical experience."
+        },
+        {
+          "german": "Dieses Handy kann praktisch alles, was ein Computer kann.",
+          "english": "This phone can do practically everything a computer can."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-p-065",
+      "german": "präsentieren",
+      "english": "to present",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "präsentiert",
+        "preterite": "präsentierte",
+        "perfect": "hat präsentiert"
+      },
+      "phonetics": "pre-zen-TEE-ren",
+      "examples": [
+        {
+          "german": "Präsentieren Sie Ihre Ergebnisse bitte im Kurs.",
+          "english": "Please present your results in the course."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-p-066",
+      "german": "Praxis",
+      "english": "practice; (doctor’s) surgery",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Praxen",
+      "phonetics": "PRA-ksis",
+      "examples": [
+        {
+          "german": "Die Praxis bleibt bis zum Januar geschlossen.",
+          "english": "The surgery is closed until January."
+        },
+        {
+          "german": "Das ist die Theorie. In der Praxis ist vieles ganz anders.",
+          "english": "That’s the theory. In practice a lot is quite different."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-067",
+      "german": "Preis",
+      "english": "price; prize",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Preise",
+      "phonetics": "prais",
+      "examples": [
+        {
+          "german": "Die Preise sind schon wieder gestiegen.",
+          "english": "The prices have gone up again."
+        },
+        {
+          "german": "Wer hat den ersten Preis gewonnen?",
+          "english": "Who won first prize?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-068",
+      "german": "preiswert",
+      "english": "good value, cheap",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "PRAIS-vert",
+      "examples": [
+        {
+          "german": "Die Jacke ist sehr preiswert.",
+          "english": "The jacket is very good value."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-p-069",
+      "german": "prima",
+      "english": "great, excellent",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "PREE-ma",
+      "examples": [
+        {
+          "german": "Mit meinem Bruder verstehe ich mich prima.",
+          "english": "I get on great with my brother."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-p-070",
+      "german": "privat",
+      "english": "private",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "pri-VAHT",
+      "examples": [
+        {
+          "german": "Hier meine Nummer im Büro und meine Privatnummer.",
+          "english": "Here’s my number at the office and my private number."
+        },
+        {
+          "german": "Über meine Probleme möchte ich nicht sprechen. Das ist privat.",
+          "english": "I don’t want to talk about my problems. That’s private."
+        },
+        {
+          "german": "Ich treffe meine Kollegen auch privat.",
+          "english": "I also meet my colleagues privately."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-p-071",
+      "german": "pro",
+      "english": "per",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "proh",
+      "examples": [
+        {
+          "german": "Eintritt pro Person: zwei Euro.",
+          "english": "Admission per person: two euros."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "preposition"
+      ]
+    },
+    {
+      "id": "de-p-072",
+      "german": "probieren",
+      "english": "to try, to taste",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "probiert",
+        "preterite": "probierte",
+        "perfect": "hat probiert"
+      },
+      "phonetics": "pro-BEE-ren",
+      "examples": [
+        {
+          "german": "Haben Sie dieses Mittel schon einmal probiert?",
+          "english": "Have you ever tried this remedy?"
+        },
+        {
+          "german": "Möchten Sie den Käse mal probieren?",
+          "english": "Would you like to taste the cheese?"
+        },
+        {
+          "german": "Ich habe probiert, die Zeitung zu lesen, aber es war zu schwer.",
+          "english": "I tried to read the newspaper, but it was too hard."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-p-073",
+      "german": "Problem",
+      "english": "problem",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Probleme",
+      "phonetics": "pro-BLAYM",
+      "examples": [
+        {
+          "german": "José spricht nicht gern über seine Probleme.",
+          "english": "José doesn’t like talking about his problems."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-074",
+      "german": "produzieren",
+      "english": "to produce",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "produziert",
+        "preterite": "produzierte",
+        "perfect": "hat produziert"
+      },
+      "phonetics": "pro-doo-TSEE-ren",
+      "examples": [
+        {
+          "german": "Unsere Firma produziert Feuerzeuge.",
+          "english": "Our company produces lighters."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-p-075",
+      "german": "Produkt",
+      "english": "product",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Produkte",
+      "phonetics": "pro-DOOKT",
+      "examples": [
+        {
+          "german": "Unsere Produkte haben eine hohe Qualität.",
+          "english": "Our products are of high quality."
+        },
+        {
+          "german": "Der Arzt sagt, ich soll viel Obst und Milchprodukte essen.",
+          "english": "The doctor says I should eat lots of fruit and dairy products."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-076",
+      "german": "Produktion",
+      "english": "production",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "pro-dook-TSYOHN",
+      "examples": [
+        {
+          "german": "Mein Onkel arbeitet in der Autoproduktion.",
+          "english": "My uncle works in car production."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-077",
+      "german": "Professor",
+      "english": "professor",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Professoren",
+      "phonetics": "pro-FE-sor",
+      "examples": [
+        {
+          "german": "Unsere Nachbarin ist Professorin an der Universität.",
+          "english": "Our neighbour is a professor at the university."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-078",
+      "german": "Programm",
+      "english": "programme; (TV) channel; (computer) program",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Programme",
+      "phonetics": "pro-GRAM",
+      "examples": [
+        {
+          "german": "Hast du schon ins Fernsehprogramm geguckt? Gibt es heute einen schönen Film?",
+          "english": "Have you looked at the TV guide yet? Is there a good film on today?"
+        },
+        {
+          "german": "Mit welchen Computerprogrammen arbeitest du?",
+          "english": "Which computer programs do you work with?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-079",
+      "german": "Projekt",
+      "english": "project",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Projekte",
+      "phonetics": "pro-YEKT",
+      "examples": [
+        {
+          "german": "Der Staat fördert dieses neue Umweltprojekt.",
+          "english": "The state is funding this new environmental project."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-080",
+      "german": "Prospekt",
+      "english": "brochure, leaflet",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Prospekte",
+      "phonetics": "pro-SPEKT",
+      "examples": [
+        {
+          "german": "Diese Prospekte bekommen Sie in jedem Reisebüro.",
+          "english": "You get these brochures at every travel agency."
+        },
+        {
+          "german": "Bitte schicken Sie mir einen Prospekt von Ihrem Hotel.",
+          "english": "Please send me a brochure for your hotel."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-081",
+      "german": "Prost",
+      "english": "cheers!",
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "phonetics": "prohst",
+      "examples": [
+        {
+          "german": "Wir trinken auf Ihre Gesundheit! Prost!",
+          "english": "Here’s to your health! Cheers!"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p"
+      ]
+    },
+    {
+      "id": "de-p-082",
+      "german": "protestieren",
+      "english": "to protest",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "protestiert",
+        "preterite": "protestierte",
+        "perfect": "hat protestiert"
+      },
+      "phonetics": "pro-tes-TEE-ren",
+      "examples": [
+        {
+          "german": "Wir protestieren gegen die langen Arbeitszeiten.",
+          "english": "We’re protesting against the long working hours."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-p-083",
+      "german": "Protest",
+      "english": "protest",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Proteste",
+      "phonetics": "pro-TEST",
+      "examples": [
+        {
+          "german": "Alle Proteste haben nichts genützt.",
+          "english": "All the protests were of no use."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-084",
+      "german": "Prozess",
+      "english": "trial; process",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Prozesse",
+      "phonetics": "pro-TSES",
+      "examples": [
+        {
+          "german": "Mein Nachbar hat den Prozess verloren.",
+          "english": "My neighbour lost the trial."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-085",
+      "german": "prüfen",
+      "english": "to check, to examine",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "prüft",
+        "preterite": "prüfte",
+        "perfect": "hat geprüft"
+      },
+      "phonetics": "PRÜ-fen",
+      "examples": [
+        {
+          "german": "Bitte prüfen Sie sofort, ob die Rechnung stimmt.",
+          "english": "Please check straight away whether the bill is correct."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-p-086",
+      "german": "Prüfung",
+      "english": "exam; test",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Prüfungen",
+      "phonetics": "PRÜ-foong",
+      "examples": [
+        {
+          "german": "Mein Freund hat die Prüfung bestanden.",
+          "english": "My friend passed the exam."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-087",
+      "german": "Publikum",
+      "english": "audience",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "POO-bli-koom",
+      "examples": [
+        {
+          "german": "Es war ein tolles Konzert. Das Publikum war begeistert.",
+          "english": "It was a great concert. The audience was thrilled."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-088",
+      "german": "Pullover",
+      "english": "jumper, pullover",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Pullover",
+      "phonetics": "poo-LOH-ver",
+      "examples": [
+        {
+          "german": "Ich habe mir einen Pullover gekauft.",
+          "english": "I bought myself a jumper."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-089",
+      "german": "Punkt",
+      "english": "point; dot; full stop",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Punkte",
+      "phonetics": "poonkt",
+      "examples": [
+        {
+          "german": "Das Konzert beginnt um Punkt 20 Uhr.",
+          "english": "The concert begins at 8 o’clock sharp."
+        },
+        {
+          "german": "Beim letzten Satz fehlt der Punkt.",
+          "english": "There’s a full stop missing at the end of the last sentence."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-090",
+      "german": "pünktlich",
+      "english": "punctual, on time",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "PÜNKT-likh",
+      "examples": [
+        {
+          "german": "Seien Sie bitte pünktlich.",
+          "english": "Please be on time."
+        },
+        {
+          "german": "Der Bus fährt pünktlich um acht Uhr.",
+          "english": "The bus leaves punctually at eight o’clock."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-p-091",
+      "german": "Puppe",
+      "english": "doll",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Puppen",
+      "phonetics": "POO-pe",
+      "examples": [
+        {
+          "german": "Unsere kleine Tochter bekommt zum Geburtstag eine Puppe.",
+          "english": "Our little daughter is getting a doll for her birthday."
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-092",
+      "german": "putzen",
+      "english": "to clean",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "putzt",
+        "preterite": "putzte",
+        "perfect": "hat geputzt"
+      },
+      "phonetics": "POO-tsen",
+      "examples": [
+        {
+          "german": "Ich muss heute noch die Wohnung putzen.",
+          "english": "I still have to clean the flat today."
+        },
+        {
+          "german": "Hast du dir schon die Zähne geputzt?",
+          "english": "Have you brushed your teeth yet?"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "verb"
+      ]
+    },
+    {
+      "id": "de-p-093",
+      "german": "Pizza",
+      "english": "pizza",
+      "phonetics": "PI-tsa",
+      "examples": [
+        {
+          "german": "Am Freitag bestellen wir eine Pizza.",
+          "english": "On Friday we order a pizza."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Pizzas",
+      "tags": [
+        "common",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-094",
+      "german": "Pfanne",
+      "english": "(frying) pan",
+      "phonetics": "PFA-ne",
+      "examples": [
+        {
+          "german": "Ich brate das Ei in der Pfanne.",
+          "english": "I fry the egg in the pan."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Pfannen",
+      "tags": [
+        "common",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-095",
+      "german": "Pfirsich",
+      "english": "peach",
+      "phonetics": "PFIR-zikh",
+      "examples": [
+        {
+          "german": "Im Sommer esse ich gern Pfirsiche.",
+          "english": "In summer I like eating peaches."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Pfirsiche",
+      "tags": [
+        "common",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-096",
+      "german": "Pflicht",
+      "english": "duty, obligation",
+      "phonetics": "pflikht",
+      "examples": [
+        {
+          "german": "Jeder Mitarbeiter hat Rechte und Pflichten.",
+          "english": "Every employee has rights and duties."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Pflichten",
+      "tags": [
+        "common",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-097",
+      "german": "Präsentation",
+      "english": "presentation",
+      "phonetics": "pre-zen-ta-TSYOHN",
+      "examples": [
+        {
+          "german": "Morgen halte ich eine Präsentation im Büro.",
+          "english": "Tomorrow I’m giving a presentation at the office."
+        }
+      ],
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Präsentationen",
+      "tags": [
+        "common",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-098",
+      "german": "ein paar",
+      "english": "a few, a couple",
+      "phonetics": "ain pahr",
+      "examples": [
+        {
+          "german": "Ich komme gleich. Es dauert nur ein paar Minuten.",
+          "english": "I’ll be right there. It only takes a few minutes."
+        }
+      ],
+      "partOfSpeech": "other",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-p"
+      ]
+    },
+    {
+      "id": "de-p-099",
+      "german": "peinlich",
+      "english": "embarrassing",
+      "phonetics": "PAIN-likh",
+      "examples": [
+        {
+          "german": "Das war mir sehr peinlich.",
+          "english": "That was very embarrassing for me."
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "common",
+        "letter-p",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-p-100",
+      "german": "passen",
+      "english": "to fit; to suit",
+      "phonetics": "PA-sen",
+      "examples": [
+        {
+          "german": "Die Hose passt mir nicht mehr.",
+          "english": "The trousers don’t fit me anymore."
+        }
+      ],
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "passt",
+        "preterite": "passte",
+        "perfect": "hat gepasst"
+      },
+      "tags": [
+        "common",
+        "letter-p",
+        "verb"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Verb cards show the conjugation on the front: Präsens (3rd person), Präteritum and Perfekt (with auxiliary haben/sein).",
+    "Cards tagged 'common' are frequent P-words added beyond the official DTZ list (Pizza, Pfanne, passen, ein paar, …)."
+  ]
+}
