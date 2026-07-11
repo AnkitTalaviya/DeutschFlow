@@ -4259,6 +4259,86 @@
         "wohnen",
         "declutter"
       ]
+    },
+    {
+      "id": "wohnen-191",
+      "german": "klappen",
+      "english": "to fold, to flip (up/down)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "KLA-pen",
+      "examples": [
+        {
+          "german": "Man kann die Rückenlehne nach hinten klappen.",
+          "english": "You can fold the backrest backwards."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "klappt",
+        "preterite": "klappte",
+        "perfect": "hat geklappt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-192",
+      "german": "aufklappen",
+      "english": "to fold open, to flip up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-kla-pen",
+      "examples": [
+        {
+          "german": "Das Sofa lässt sich zum Bett aufklappen.",
+          "english": "The sofa folds out into a bed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "klappt auf",
+        "preterite": "klappte auf",
+        "perfect": "hat aufgeklappt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "declutter"
+      ]
+    },
+    {
+      "id": "wohnen-193",
+      "german": "zuklappen",
+      "english": "to fold shut, to flip down",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "TSOO-kla-pen",
+      "examples": [
+        {
+          "german": "Klapp bitte den Deckel wieder zu.",
+          "english": "Please fold the lid shut again."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "klappt zu",
+        "preterite": "klappte zu",
+        "perfect": "hat zugeklappt"
+      },
+      "tags": [
+        "wohnen",
+        "verb",
+        "separable",
+        "declutter"
+      ]
     }
   ],
   "usageNotes": [
