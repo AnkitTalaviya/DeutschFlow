@@ -1,0 +1,2353 @@
+{
+  "topicId": "chapter-4",
+  "topicTitle": "Chapter 4 · The World of Work",
+  "theme": "Chapter 4 · The World of Work",
+  "level": "B1",
+  "category": "chapters",
+  "icon": "💼",
+  "description": "Chapter 4 — the world of work, full A1→C2: jobs & the office, applications & interviews (Lebenslauf, Vorstellungsgespräch), the employment contract, careers & promotion, and the language of the labour market (Tarifvertrag, Fachkräftemangel, Mitbestimmung…). Each card has gender/plural or verb tenses, pronunciation and a translated example.",
+  "flashcards": [
+    {
+      "id": "ch4-001",
+      "german": "Arbeit",
+      "english": "work",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-bait",
+      "examples": [
+        {
+          "german": "Ich fahre jeden Morgen zur Arbeit.",
+          "english": "I go to work every morning."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-002",
+      "german": "arbeiten",
+      "english": "to work",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "AR-bai-ten",
+      "examples": [
+        {
+          "german": "Ich arbeite acht Stunden am Tag.",
+          "english": "I work eight hours a day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "arbeitet",
+        "preterite": "arbeitete",
+        "perfect": "hat gearbeitet"
+      },
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-003",
+      "german": "Beruf",
+      "english": "job, profession",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-ROOF",
+      "examples": [
+        {
+          "german": "Was sind Sie von Beruf?",
+          "english": "What’s your profession?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Berufe",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-004",
+      "german": "Job",
+      "english": "job",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "job",
+      "examples": [
+        {
+          "german": "Ich suche einen neuen Job.",
+          "english": "I’m looking for a new job."
+        }
+      ],
+      "gender": "der",
+      "plural": "Jobs",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-005",
+      "german": "Büro",
+      "english": "office",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "bü-ROH",
+      "examples": [
+        {
+          "german": "Mein Büro ist im dritten Stock.",
+          "english": "My office is on the third floor."
+        }
+      ],
+      "gender": "das",
+      "plural": "Büros",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-006",
+      "german": "Chef",
+      "english": "boss",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "shef",
+      "examples": [
+        {
+          "german": "Mein Chef ist sehr freundlich.",
+          "english": "My boss is very friendly."
+        }
+      ],
+      "gender": "der",
+      "plural": "Chefs",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-007",
+      "german": "Geld",
+      "english": "money",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "gelt",
+      "examples": [
+        {
+          "german": "Mit dieser Arbeit verdiene ich gutes Geld.",
+          "english": "I earn good money with this job."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-008",
+      "german": "Firma",
+      "english": "company, firm",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "FIR-ma",
+      "examples": [
+        {
+          "german": "Ich arbeite bei einer großen Firma.",
+          "english": "I work for a big company."
+        }
+      ],
+      "gender": "die",
+      "plural": "Firmen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-009",
+      "german": "Kollege",
+      "english": "colleague",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "ko-LAY-ge",
+      "examples": [
+        {
+          "german": "Mein Kollege hilft mir oft.",
+          "english": "My colleague often helps me."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kollegen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-010",
+      "german": "verdienen",
+      "english": "to earn",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-DEE-nen",
+      "examples": [
+        {
+          "german": "In diesem Beruf verdient man gut.",
+          "english": "You earn well in this job."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verdient",
+        "preterite": "verdiente",
+        "perfect": "hat verdient"
+      },
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-011",
+      "german": "Stunde",
+      "english": "hour",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTOON-de",
+      "examples": [
+        {
+          "german": "Ich arbeite vierzig Stunden pro Woche.",
+          "english": "I work forty hours a week."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stunden",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-012",
+      "german": "Stelle",
+      "english": "position, job",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTE-le",
+      "examples": [
+        {
+          "german": "Ich habe eine neue Stelle gefunden.",
+          "english": "I’ve found a new position."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stellen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-013",
+      "german": "Bewerbung",
+      "english": "job application",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-VER-boong",
+      "examples": [
+        {
+          "german": "Ich schreibe eine Bewerbung.",
+          "english": "I’m writing a job application."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bewerbungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-014",
+      "german": "sich bewerben",
+      "english": "to apply (for a job)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh be-VER-ben",
+      "examples": [
+        {
+          "german": "Ich bewerbe mich um die Stelle.",
+          "english": "I’m applying for the job."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bewirbt sich",
+        "preterite": "bewarb sich",
+        "perfect": "hat sich beworben"
+      },
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch4-015",
+      "german": "Gehalt",
+      "english": "salary",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-HALT",
+      "examples": [
+        {
+          "german": "Mein Gehalt ist nicht sehr hoch.",
+          "english": "My salary isn’t very high."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gehälter",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-016",
+      "german": "Ausbildung",
+      "english": "training, apprenticeship",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-bil-doong",
+      "examples": [
+        {
+          "german": "Ich mache eine Ausbildung zum Mechaniker.",
+          "english": "I’m training to be a mechanic."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ausbildungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-017",
+      "german": "arbeitslos",
+      "english": "unemployed",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AR-baits-lohs",
+      "examples": [
+        {
+          "german": "Seit einem Monat bin ich arbeitslos.",
+          "english": "I’ve been unemployed for a month."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-018",
+      "german": "Kollegin",
+      "english": "colleague (f)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ko-LAY-gin",
+      "examples": [
+        {
+          "german": "Meine Kollegin ist heute krank.",
+          "english": "My colleague is ill today."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kolleginnen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-019",
+      "german": "Termin",
+      "english": "appointment",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ter-MEEN",
+      "examples": [
+        {
+          "german": "Ich habe morgen einen wichtigen Termin.",
+          "english": "I have an important appointment tomorrow."
+        }
+      ],
+      "gender": "der",
+      "plural": "Termine",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-020",
+      "german": "Pause",
+      "english": "break",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "POW-ze",
+      "examples": [
+        {
+          "german": "In der Pause trinke ich einen Kaffee.",
+          "english": "In the break I have a coffee."
+        }
+      ],
+      "gender": "die",
+      "plural": "Pausen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-021",
+      "german": "Aufgabe",
+      "english": "task",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWF-gah-be",
+      "examples": [
+        {
+          "german": "Diese Aufgabe ist ziemlich schwer.",
+          "english": "This task is quite hard."
+        }
+      ],
+      "gender": "die",
+      "plural": "Aufgaben",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-022",
+      "german": "Erfahrung",
+      "english": "experience",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "er-FAH-roong",
+      "examples": [
+        {
+          "german": "Für die Stelle braucht man Erfahrung.",
+          "english": "You need experience for the job."
+        }
+      ],
+      "gender": "die",
+      "plural": "Erfahrungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-023",
+      "german": "Lohn",
+      "english": "wage(s)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "lohn",
+      "examples": [
+        {
+          "german": "Wie hoch ist Ihr Lohn?",
+          "english": "How high is your wage?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Löhne",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-024",
+      "german": "Fabrik",
+      "english": "factory",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fa-BREEK",
+      "examples": [
+        {
+          "german": "Mein Vater arbeitet in einer Fabrik.",
+          "english": "My father works in a factory."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fabriken",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-025",
+      "german": "kündigen",
+      "english": "to give notice, to quit",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "KÜN-di-gen",
+      "examples": [
+        {
+          "german": "Ich habe meinen Job gekündigt.",
+          "english": "I quit my job."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kündigt",
+        "preterite": "kündigte",
+        "perfect": "hat gekündigt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-026",
+      "german": "Kantine",
+      "english": "canteen",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kan-TEE-ne",
+      "examples": [
+        {
+          "german": "Wir essen in der Kantine.",
+          "english": "We eat in the canteen."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kantinen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-027",
+      "german": "Praktikum",
+      "english": "work placement, internship",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PRAK-ti-koom",
+      "examples": [
+        {
+          "german": "Ich mache ein Praktikum in einer Bank.",
+          "english": "I’m doing an internship at a bank."
+        }
+      ],
+      "gender": "das",
+      "plural": "Praktika",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-028",
+      "german": "anfangen",
+      "english": "to begin, to start",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-fang-en",
+      "examples": [
+        {
+          "german": "Ich fange nächste Woche im neuen Job an.",
+          "english": "I start the new job next week."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fängt an",
+        "preterite": "fing an",
+        "perfect": "hat angefangen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-029",
+      "german": "beruflich",
+      "english": "professional, work-related",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-ROOF-likh",
+      "examples": [
+        {
+          "german": "Was machen Sie beruflich?",
+          "english": "What do you do for a living?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-030",
+      "german": "organisieren",
+      "english": "to organise",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "or-ga-ni-ZEE-ren",
+      "examples": [
+        {
+          "german": "Ich organisiere das Team-Meeting.",
+          "english": "I’m organising the team meeting."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "organisiert",
+        "preterite": "organisierte",
+        "perfect": "hat organisiert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-031",
+      "german": "Stellenanzeige",
+      "english": "job advert",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTE-len-an-tsai-ge",
+      "examples": [
+        {
+          "german": "Ich habe die Stelle in einer Stellenanzeige gefunden.",
+          "english": "I found the job in a job advert."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stellenanzeigen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-032",
+      "german": "Vorstellungsgespräch",
+      "english": "job interview",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-shte-loongs-ge-shpraykh",
+      "examples": [
+        {
+          "german": "Morgen habe ich ein Vorstellungsgespräch.",
+          "english": "I have a job interview tomorrow."
+        }
+      ],
+      "gender": "das",
+      "plural": "Vorstellungsgespräche",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-033",
+      "german": "Lebenslauf",
+      "english": "CV",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-bens-lowf",
+      "examples": [
+        {
+          "german": "Schicken Sie bitte Ihren Lebenslauf.",
+          "english": "Please send your CV."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lebensläufe",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-034",
+      "german": "Bewerbungsschreiben",
+      "english": "cover letter",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-VER-boongs-shrai-ben",
+      "examples": [
+        {
+          "german": "Das Bewerbungsschreiben ist eine Seite lang.",
+          "english": "The cover letter is one page long."
+        }
+      ],
+      "gender": "das",
+      "plural": "Bewerbungsschreiben",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-035",
+      "german": "Fortbildung",
+      "english": "further training, CPD",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FORT-bil-doong",
+      "examples": [
+        {
+          "german": "Die Firma bezahlt eine Fortbildung.",
+          "english": "The company pays for further training."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fortbildungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-036",
+      "german": "Arbeitsvertrag",
+      "english": "employment contract",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-baits-fer-trahk",
+      "examples": [
+        {
+          "german": "Ich unterschreibe morgen den Arbeitsvertrag.",
+          "english": "I sign the employment contract tomorrow."
+        }
+      ],
+      "gender": "der",
+      "plural": "Arbeitsverträge",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-037",
+      "german": "Kündigung",
+      "english": "notice, termination",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KÜN-di-goong",
+      "examples": [
+        {
+          "german": "Er hat gestern die Kündigung bekommen.",
+          "english": "He got his notice yesterday."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kündigungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-038",
+      "german": "Karriere",
+      "english": "career",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ka-RYAY-re",
+      "examples": [
+        {
+          "german": "Sie hat eine steile Karriere gemacht.",
+          "english": "She’s had a meteoric career."
+        }
+      ],
+      "gender": "die",
+      "plural": "Karrieren",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-039",
+      "german": "selbstständig",
+      "english": "self-employed, independent",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ZELPST-shten-dikh",
+      "examples": [
+        {
+          "german": "Seit zwei Jahren ist sie selbstständig.",
+          "english": "She’s been self-employed for two years."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-040",
+      "german": "Abteilung",
+      "english": "department",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ap-TAI-loong",
+      "examples": [
+        {
+          "german": "Ich arbeite in der Marketing-Abteilung.",
+          "english": "I work in the marketing department."
+        }
+      ],
+      "gender": "die",
+      "plural": "Abteilungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-041",
+      "german": "Arbeitsplatz",
+      "english": "workplace, job",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-baits-plats",
+      "examples": [
+        {
+          "german": "Mein Arbeitsplatz ist gut ausgestattet.",
+          "english": "My workplace is well equipped."
+        }
+      ],
+      "gender": "der",
+      "plural": "Arbeitsplätze",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-042",
+      "german": "Homeoffice",
+      "english": "working from home",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HOHM-o-fis",
+      "examples": [
+        {
+          "german": "Zweimal pro Woche mache ich Homeoffice.",
+          "english": "Twice a week I work from home."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-043",
+      "german": "Teilzeit",
+      "english": "part-time",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TAIL-tsait",
+      "examples": [
+        {
+          "german": "Nach der Elternzeit arbeite ich in Teilzeit.",
+          "english": "After parental leave I work part-time."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-044",
+      "german": "Vollzeit",
+      "english": "full-time",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOL-tsait",
+      "examples": [
+        {
+          "german": "Ich arbeite Vollzeit, vierzig Stunden.",
+          "english": "I work full-time, forty hours."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-045",
+      "german": "Überstunde",
+      "english": "overtime hour",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "Ü-ber-shtoon-de",
+      "examples": [
+        {
+          "german": "Diese Woche mache ich viele Überstunden.",
+          "english": "This week I’m doing a lot of overtime."
+        }
+      ],
+      "gender": "die",
+      "plural": "Überstunden",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-046",
+      "german": "Feierabend",
+      "english": "end of the working day",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FAI-er-ah-bent",
+      "examples": [
+        {
+          "german": "Nach Feierabend gehe ich ins Fitnessstudio.",
+          "english": "After work I go to the gym."
+        }
+      ],
+      "gender": "der",
+      "plural": "Feierabende",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-047",
+      "german": "Praktikant",
+      "english": "intern, trainee",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "prak-ti-KANT",
+      "examples": [
+        {
+          "german": "Der Praktikant hilft im Büro.",
+          "english": "The intern helps in the office."
+        }
+      ],
+      "gender": "der",
+      "plural": "Praktikanten",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-048",
+      "german": "Berufswunsch",
+      "english": "desired career",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-ROOFS-voonsh",
+      "examples": [
+        {
+          "german": "Mein Berufswunsch war schon immer Ärztin.",
+          "english": "My dream job was always to be a doctor."
+        }
+      ],
+      "gender": "der",
+      "plural": "Berufswünsche",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-049",
+      "german": "Berufswahl",
+      "english": "career choice",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-ROOFS-vahl",
+      "examples": [
+        {
+          "german": "Bei der Berufswahl helfen die Eltern oft.",
+          "english": "Parents often help with the career choice."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-050",
+      "german": "unterstützen",
+      "english": "to support",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "oon-ter-SHTÜ-tsen",
+      "examples": [
+        {
+          "german": "Meine Familie unterstützt mich sehr.",
+          "english": "My family supports me a lot."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "unterstützt",
+        "preterite": "unterstützte",
+        "perfect": "hat unterstützt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-051",
+      "german": "leiten",
+      "english": "to lead, to run",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "LAI-ten",
+      "examples": [
+        {
+          "german": "Sie leitet ein kleines Team.",
+          "english": "She leads a small team."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "leitet",
+        "preterite": "leitete",
+        "perfect": "hat geleitet"
+      },
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-052",
+      "german": "Verantwortung",
+      "english": "responsibility",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-ANT-vor-toong",
+      "examples": [
+        {
+          "german": "In diesem Job trägt man viel Verantwortung.",
+          "english": "In this job you carry a lot of responsibility."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-053",
+      "german": "ehrenamtlich",
+      "english": "voluntary, unpaid",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "AY-ren-amt-likh",
+      "examples": [
+        {
+          "german": "Sie arbeitet ehrenamtlich im Tierheim.",
+          "english": "She works voluntarily at the animal shelter."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-054",
+      "german": "Team",
+      "english": "team",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "teem",
+      "examples": [
+        {
+          "german": "Wir arbeiten im Team gut zusammen.",
+          "english": "We work well together as a team."
+        }
+      ],
+      "gender": "das",
+      "plural": "Teams",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-055",
+      "german": "Einkommen",
+      "english": "income",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-ko-men",
+      "examples": [
+        {
+          "german": "Das Einkommen reicht für die Familie.",
+          "english": "The income is enough for the family."
+        }
+      ],
+      "gender": "das",
+      "plural": "Einkommen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-056",
+      "german": "Arbeitgeber",
+      "english": "employer",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-bait-gay-ber",
+      "examples": [
+        {
+          "german": "Mein Arbeitgeber zahlt sehr gut.",
+          "english": "My employer pays very well."
+        }
+      ],
+      "gender": "der",
+      "plural": "Arbeitgeber",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-057",
+      "german": "Arbeitnehmer",
+      "english": "employee",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-bait-nay-mer",
+      "examples": [
+        {
+          "german": "Die Arbeitnehmer fordern höhere Löhne.",
+          "english": "The employees demand higher wages."
+        }
+      ],
+      "gender": "der",
+      "plural": "Arbeitnehmer",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-058",
+      "german": "Beförderung",
+      "english": "promotion",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-FÖR-de-roong",
+      "examples": [
+        {
+          "german": "Sie hat eine Beförderung bekommen.",
+          "english": "She got a promotion."
+        }
+      ],
+      "gender": "die",
+      "plural": "Beförderungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-059",
+      "german": "befördern",
+      "english": "to promote",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-FÖR-dern",
+      "examples": [
+        {
+          "german": "Man hat ihn zum Abteilungsleiter befördert.",
+          "english": "He was promoted to department head."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "befördert",
+        "preterite": "beförderte",
+        "perfect": "hat befördert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-060",
+      "german": "Führungskraft",
+      "english": "manager, executive",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FÜ-roongs-kraft",
+      "examples": [
+        {
+          "german": "Als Führungskraft trägt sie viel Verantwortung.",
+          "english": "As an executive she has a lot of responsibility."
+        }
+      ],
+      "gender": "die",
+      "plural": "Führungskräfte",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-061",
+      "german": "Geschäftsführer",
+      "english": "managing director",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-SHEFTS-fü-rer",
+      "examples": [
+        {
+          "german": "Der Geschäftsführer stellt das neue Projekt vor.",
+          "english": "The managing director presents the new project."
+        }
+      ],
+      "gender": "der",
+      "plural": "Geschäftsführer",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-062",
+      "german": "Probezeit",
+      "english": "probationary period",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PROH-be-tsait",
+      "examples": [
+        {
+          "german": "Die Probezeit dauert sechs Monate.",
+          "english": "The probationary period lasts six months."
+        }
+      ],
+      "gender": "die",
+      "plural": "Probezeiten",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-063",
+      "german": "Selbstständigkeit",
+      "english": "self-employment",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZELPST-shten-dikh-kait",
+      "examples": [
+        {
+          "german": "Der Schritt in die Selbstständigkeit war mutig.",
+          "english": "The step into self-employment was brave."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-064",
+      "german": "Arbeitsklima",
+      "english": "working atmosphere",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-baits-klee-ma",
+      "examples": [
+        {
+          "german": "Das Arbeitsklima in der Firma ist sehr gut.",
+          "english": "The working atmosphere in the company is very good."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-065",
+      "german": "Belastung",
+      "english": "strain, workload",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-LAS-toong",
+      "examples": [
+        {
+          "german": "Die psychische Belastung im Job ist hoch.",
+          "english": "The psychological strain in the job is high."
+        }
+      ],
+      "gender": "die",
+      "plural": "Belastungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-066",
+      "german": "Leistungsdruck",
+      "english": "pressure to perform",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAIS-toongs-drook",
+      "examples": [
+        {
+          "german": "Viele leiden unter dem hohen Leistungsdruck.",
+          "english": "Many suffer from the high pressure to perform."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-067",
+      "german": "Work-Life-Balance",
+      "english": "work-life balance",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "verk-laif-BE-lens",
+      "examples": [
+        {
+          "german": "Mir ist eine gute Work-Life-Balance wichtig.",
+          "english": "A good work-life balance is important to me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch4-068",
+      "german": "Fachkraft",
+      "english": "skilled worker",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAKH-kraft",
+      "examples": [
+        {
+          "german": "Die Firma sucht dringend Fachkräfte.",
+          "english": "The company urgently needs skilled workers."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fachkräfte",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-069",
+      "german": "Fachkräftemangel",
+      "english": "skills shortage",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAKH-kref-te-mang-el",
+      "examples": [
+        {
+          "german": "In vielen Branchen herrscht Fachkräftemangel.",
+          "english": "Many sectors have a skills shortage."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-070",
+      "german": "Branche",
+      "english": "sector, industry",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "BRANG-she",
+      "examples": [
+        {
+          "german": "In dieser Branche verdient man gut.",
+          "english": "You earn well in this industry."
+        }
+      ],
+      "gender": "die",
+      "plural": "Branchen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-071",
+      "german": "sich vernetzen",
+      "english": "to network",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh fer-NE-tsen",
+      "examples": [
+        {
+          "german": "Auf der Messe vernetze ich mich mit Kollegen.",
+          "english": "At the trade fair I network with colleagues."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vernetzt sich",
+        "preterite": "vernetzte sich",
+        "perfect": "hat sich vernetzt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch4-072",
+      "german": "Gehaltsverhandlung",
+      "english": "salary negotiation",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-HALTS-fer-hand-loong",
+      "examples": [
+        {
+          "german": "Die Gehaltsverhandlung verlief erfolgreich.",
+          "english": "The salary negotiation went well."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gehaltsverhandlungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-073",
+      "german": "Tarifvertrag",
+      "english": "collective agreement",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ta-REEF-fer-trahk",
+      "examples": [
+        {
+          "german": "Der Lohn ist im Tarifvertrag geregelt.",
+          "english": "The wage is set in the collective agreement."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tarifverträge",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-074",
+      "german": "Gewerkschaft",
+      "english": "trade union",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-VERK-shaft",
+      "examples": [
+        {
+          "german": "Die Gewerkschaft fordert mehr Lohn.",
+          "english": "The union demands higher pay."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gewerkschaften",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-075",
+      "german": "Ehrenamt",
+      "english": "honorary/voluntary post",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AY-ren-amt",
+      "examples": [
+        {
+          "german": "Sie engagiert sich in einem Ehrenamt.",
+          "english": "She’s involved in voluntary work."
+        }
+      ],
+      "gender": "das",
+      "plural": "Ehrenämter",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-076",
+      "german": "sich engagieren",
+      "english": "to get involved, to be committed",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh ang-ga-ZHEE-ren",
+      "examples": [
+        {
+          "german": "Er engagiert sich für den Umweltschutz.",
+          "english": "He’s committed to protecting the environment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "engagiert sich",
+        "preterite": "engagierte sich",
+        "perfect": "hat sich engagiert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch4-077",
+      "german": "Abwechslung",
+      "english": "variety, change",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-vek-sloong",
+      "examples": [
+        {
+          "german": "Ich mag die Abwechslung in meinem Job.",
+          "english": "I like the variety in my job."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-078",
+      "german": "abgesichert",
+      "english": "financially secure",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AP-ge-zi-khert",
+      "examples": [
+        {
+          "german": "Finanziell ist sie gut abgesichert.",
+          "english": "Financially she’s well secured."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-079",
+      "german": "Arbeitsbedingungen",
+      "english": "working conditions",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-baits-be-ding-oong-en",
+      "examples": [
+        {
+          "german": "Die Arbeitsbedingungen haben sich verbessert.",
+          "english": "Working conditions have improved."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-080",
+      "german": "Vergütung",
+      "english": "remuneration, pay",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-GÜ-toong",
+      "examples": [
+        {
+          "german": "Die Vergütung entspricht der Qualifikation.",
+          "english": "The pay matches the qualification."
+        }
+      ],
+      "gender": "die",
+      "plural": "Vergütungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-081",
+      "german": "Sozialleistungen",
+      "english": "social/employee benefits",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "zo-TSYAHL-lais-toong-en",
+      "examples": [
+        {
+          "german": "Der Betrieb bietet gute Sozialleistungen.",
+          "english": "The company offers good employee benefits."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-082",
+      "german": "Personalabteilung",
+      "english": "HR department",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "per-zo-NAHL-ap-tai-loong",
+      "examples": [
+        {
+          "german": "Wenden Sie sich an die Personalabteilung.",
+          "english": "Please contact the HR department."
+        }
+      ],
+      "gender": "die",
+      "plural": "Personalabteilungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-083",
+      "german": "Qualifikation",
+      "english": "qualification",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "kva-li-fi-ka-TSYOHN",
+      "examples": [
+        {
+          "german": "Für die Stelle fehlt ihm die Qualifikation.",
+          "english": "He lacks the qualification for the job."
+        }
+      ],
+      "gender": "die",
+      "plural": "Qualifikationen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-084",
+      "german": "sich qualifizieren",
+      "english": "to qualify",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh kva-li-fi-TSEE-ren",
+      "examples": [
+        {
+          "german": "Mit dem Kurs qualifiziert sie sich weiter.",
+          "english": "With the course she gains further qualifications."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "qualifiziert sich",
+        "preterite": "qualifizierte sich",
+        "perfect": "hat sich qualifiziert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch4-085",
+      "german": "zuständig",
+      "english": "responsible, in charge",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "TSOO-shten-dikh",
+      "examples": [
+        {
+          "german": "Wer ist für dieses Projekt zuständig?",
+          "english": "Who’s in charge of this project?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-086",
+      "german": "Eigeninitiative",
+      "english": "initiative, self-motivation",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AI-gen-i-ni-tsya-tee-ve",
+      "examples": [
+        {
+          "german": "Der Job verlangt viel Eigeninitiative.",
+          "english": "The job requires a lot of initiative."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-087",
+      "german": "belastbar",
+      "english": "resilient, able to cope",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-LAST-bar",
+      "examples": [
+        {
+          "german": "Für diesen Job muss man belastbar sein.",
+          "english": "For this job you have to be resilient."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-088",
+      "german": "Belastbarkeit",
+      "english": "resilience",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-LAST-bar-kait",
+      "examples": [
+        {
+          "german": "Hohe Belastbarkeit ist im Job gefragt.",
+          "english": "High resilience is required in the job."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-089",
+      "german": "Werdegang",
+      "english": "career path, background",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "VER-de-gang",
+      "examples": [
+        {
+          "german": "Ihr beruflicher Werdegang ist beeindruckend.",
+          "english": "Her career path is impressive."
+        }
+      ],
+      "gender": "der",
+      "plural": "Werdegänge",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-090",
+      "german": "Quereinsteiger",
+      "english": "career changer",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KVAYR-ain-shtai-ger",
+      "examples": [
+        {
+          "german": "Als Quereinsteiger bringt er neue Ideen mit.",
+          "english": "As a career changer he brings new ideas."
+        }
+      ],
+      "gender": "der",
+      "plural": "Quereinsteiger",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-091",
+      "german": "Entlassung",
+      "english": "dismissal, layoff",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ent-LA-soong",
+      "examples": [
+        {
+          "german": "Nach der Fusion gab es viele Entlassungen.",
+          "english": "After the merger there were many layoffs."
+        }
+      ],
+      "gender": "die",
+      "plural": "Entlassungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-092",
+      "german": "entlassen",
+      "english": "to dismiss, to lay off",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "ent-LA-sen",
+      "examples": [
+        {
+          "german": "Die Firma musste Mitarbeiter entlassen.",
+          "english": "The company had to lay off staff."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "entlässt",
+        "preterite": "entließ",
+        "perfect": "hat entlassen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch4-093",
+      "german": "Fluktuation",
+      "english": "staff turnover",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "flook-too-a-TSYOHN",
+      "examples": [
+        {
+          "german": "In der Branche ist die Fluktuation hoch.",
+          "english": "Staff turnover in the sector is high."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-094",
+      "german": "Anforderungsprofil",
+      "english": "job requirements profile",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-for-de-roongs-pro-feel",
+      "examples": [
+        {
+          "german": "Ich erfülle das Anforderungsprofil der Stelle.",
+          "english": "I meet the job’s requirements profile."
+        }
+      ],
+      "gender": "das",
+      "plural": "Anforderungsprofile",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-095",
+      "german": "Zuständigkeit",
+      "english": "area of responsibility",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-shten-dikh-kait",
+      "examples": [
+        {
+          "german": "Das fällt nicht in meine Zuständigkeit.",
+          "english": "That’s not within my area of responsibility."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zuständigkeiten",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-096",
+      "german": "erwerbstätig",
+      "english": "in gainful employment",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "er-VERPS-tay-tikh",
+      "examples": [
+        {
+          "german": "Beide Elternteile sind erwerbstätig.",
+          "english": "Both parents are in gainful employment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-097",
+      "german": "Erwerbstätigkeit",
+      "english": "gainful employment",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "er-VERPS-tay-tikh-kait",
+      "examples": [
+        {
+          "german": "Die Erwerbstätigkeit von Frauen ist gestiegen.",
+          "english": "Women’s employment has increased."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-098",
+      "german": "Arbeitsmarktpolitik",
+      "english": "labour market policy",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-baits-markt-po-li-teek",
+      "examples": [
+        {
+          "german": "Die Arbeitsmarktpolitik ist umstritten.",
+          "english": "Labour market policy is controversial."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-099",
+      "german": "Mitbestimmung",
+      "english": "co-determination, worker participation",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "MIT-be-shti-moong",
+      "examples": [
+        {
+          "german": "Die Mitbestimmung stärkt die Rechte der Belegschaft.",
+          "english": "Co-determination strengthens the workforce’s rights."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-100",
+      "german": "Betriebsvereinbarung",
+      "english": "works agreement",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-TREEPS-fer-ain-bah-roong",
+      "examples": [
+        {
+          "german": "Die Betriebsvereinbarung regelt die Arbeitszeit.",
+          "english": "The works agreement governs working hours."
+        }
+      ],
+      "gender": "die",
+      "plural": "Betriebsvereinbarungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-101",
+      "german": "prekär",
+      "english": "precarious",
+      "level": "C2",
+      "partOfSpeech": "adjective",
+      "phonetics": "pre-KAYR",
+      "examples": [
+        {
+          "german": "Immer mehr Menschen haben prekäre Jobs.",
+          "english": "More and more people have precarious jobs."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-102",
+      "german": "Scheinselbstständigkeit",
+      "english": "bogus self-employment",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHAIN-zelpst-shten-dikh-kait",
+      "examples": [
+        {
+          "german": "Bei Scheinselbstständigkeit drohen Strafen.",
+          "english": "Bogus self-employment carries penalties."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-103",
+      "german": "Abfindung",
+      "english": "severance payment",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-fin-doong",
+      "examples": [
+        {
+          "german": "Nach der Kündigung erhielt sie eine Abfindung.",
+          "english": "After the dismissal she received a severance payment."
+        }
+      ],
+      "gender": "die",
+      "plural": "Abfindungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-104",
+      "german": "Kündigungsfrist",
+      "english": "notice period",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "KÜN-di-goongs-frist",
+      "examples": [
+        {
+          "german": "Die Kündigungsfrist beträgt drei Monate.",
+          "english": "The notice period is three months."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kündigungsfristen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-105",
+      "german": "Aufstiegschancen",
+      "english": "promotion prospects",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWF-shteeks-shang-sen",
+      "examples": [
+        {
+          "german": "Die Aufstiegschancen im Betrieb sind gut.",
+          "english": "Promotion prospects in the company are good."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-106",
+      "german": "tariflich",
+      "english": "under a collective agreement",
+      "level": "C2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ta-REEF-likh",
+      "examples": [
+        {
+          "german": "Die Löhne sind tariflich geregelt.",
+          "english": "Wages are set by collective agreement."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-107",
+      "german": "Betriebszugehörigkeit",
+      "english": "length of service",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-TREEPS-tsoo-ge-hö-rikh-kait",
+      "examples": [
+        {
+          "german": "Mit langer Betriebszugehörigkeit steigt der Urlaub.",
+          "english": "Holiday increases with length of service."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-108",
+      "german": "Sorgfaltspflicht",
+      "english": "duty of care",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZORK-falts-pflikht",
+      "examples": [
+        {
+          "german": "Der Arbeitgeber hat eine Sorgfaltspflicht.",
+          "english": "The employer has a duty of care."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sorgfaltspflichten",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Full CEFR range: filter by level (A1–C2) or pick “Any level” to study the whole chapter.",
+    "Pairs with the Chapter 4 grammar quiz (the genitive + causal/concessive/consecutive clauses).",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+  ]
+}

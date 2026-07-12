@@ -48,6 +48,7 @@ import topicHomeLife from './topic_home_life.json';
 import chapter1Time from './chapter_1_time.json';
 import chapter2Learning from './chapter_2_learning.json';
 import chapter3Home from './chapter_3_home.json';
+import chapter4Work from './chapter_4_work.json';
 
 export interface TopicwiseRawCard {
   id: string;
@@ -115,4 +116,5 @@ export const TOPICWISE_DECKS: TopicwiseDeck[] = [
   chapter1Time as unknown as TopicwiseDeck,
   chapter2Learning as unknown as TopicwiseDeck,
   chapter3Home as unknown as TopicwiseDeck,
+  chapter4Work as unknown as TopicwiseDeck,
 ];
