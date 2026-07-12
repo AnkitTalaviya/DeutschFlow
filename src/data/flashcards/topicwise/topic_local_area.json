@@ -1,0 +1,5123 @@
+{
+  "topicId": "local-area",
+  "topicTitle": "Local Area & Getting Around",
+  "theme": "Local Area & Getting Around",
+  "level": "A2",
+  "category": "topics",
+  "icon": "🗺️",
+  "description": "Your local area & getting around — the countryside, shops & town facilities, cars & the road, trains & the station, boats/planes/bikes, and directions. Foundation words (A2) and Higher words (B1), each with gender/plural or verb tenses, pronunciation and a translated example.",
+  "flashcards": [
+    {
+      "id": "local-001",
+      "german": "Acker",
+      "english": "field (arable)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "A-ker",
+      "examples": [
+        {
+          "german": "Der Bauer pflügt den Acker.",
+          "english": "The farmer ploughs the field."
+        }
+      ],
+      "gender": "der",
+      "plural": "Äcker",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-002",
+      "german": "Allee",
+      "english": "avenue",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "a-LAY",
+      "examples": [
+        {
+          "german": "Wir gehen die Allee entlang.",
+          "english": "We walk along the avenue."
+        }
+      ],
+      "gender": "die",
+      "plural": "Alleen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-003",
+      "german": "Bach",
+      "english": "stream",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "bakh",
+      "examples": [
+        {
+          "german": "Der Bach fließt durch den Wald.",
+          "english": "The stream flows through the forest."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bäche",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-004",
+      "german": "bauen",
+      "english": "to build",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "BOW-en",
+      "examples": [
+        {
+          "german": "Sie bauen ein neues Haus.",
+          "english": "They’re building a new house."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "baut",
+        "preterite": "baute",
+        "perfect": "hat gebaut"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-005",
+      "german": "Bauer",
+      "english": "farmer",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BOW-er",
+      "examples": [
+        {
+          "german": "Der Bauer steht früh auf.",
+          "english": "The farmer gets up early."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bauern",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-006",
+      "german": "Bauernhof",
+      "english": "farm",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BOW-ern-hohf",
+      "examples": [
+        {
+          "german": "Auf dem Bauernhof gibt es Kühe.",
+          "english": "There are cows on the farm."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bauernhöfe",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-007",
+      "german": "Baum",
+      "english": "tree",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "bowm",
+      "examples": [
+        {
+          "german": "Im Garten steht ein alter Baum.",
+          "english": "There’s an old tree in the garden."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bäume",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-008",
+      "german": "Berg",
+      "english": "mountain",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "berk",
+      "examples": [
+        {
+          "german": "Wir wandern auf den Berg.",
+          "english": "We hike up the mountain."
+        }
+      ],
+      "gender": "der",
+      "plural": "Berge",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-009",
+      "german": "Blatt",
+      "english": "leaf; sheet",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "blat",
+      "examples": [
+        {
+          "german": "Im Herbst fallen die Blätter.",
+          "english": "In autumn the leaves fall."
+        }
+      ],
+      "gender": "das",
+      "plural": "Blätter",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-010",
+      "german": "Boden",
+      "english": "ground; floor",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BOH-den",
+      "examples": [
+        {
+          "german": "Das Buch liegt auf dem Boden.",
+          "english": "The book is on the floor."
+        }
+      ],
+      "gender": "der",
+      "plural": "Böden",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-011",
+      "german": "Bundesstraße",
+      "english": "A-road",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BOON-des-shtrah-se",
+      "examples": [
+        {
+          "german": "Die Bundesstraße führt zur Stadt.",
+          "english": "The A-road leads to town."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bundesstraßen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-012",
+      "german": "Bürgersteig",
+      "english": "pavement",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BÜR-ger-shtaik",
+      "examples": [
+        {
+          "german": "Geh bitte auf dem Bürgersteig.",
+          "english": "Please walk on the pavement."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bürgersteige",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-013",
+      "german": "Bushaltestelle",
+      "english": "bus stop",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BOOS-hal-te-shte-le",
+      "examples": [
+        {
+          "german": "An der Bushaltestelle warten viele Leute.",
+          "english": "A lot of people wait at the bus stop."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bushaltestellen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-014",
+      "german": "Dach",
+      "english": "roof",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "dakh",
+      "examples": [
+        {
+          "german": "Der Sturm hat das Dach beschädigt.",
+          "english": "The storm damaged the roof."
+        }
+      ],
+      "gender": "das",
+      "plural": "Dächer",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-015",
+      "german": "Einbahnstraße",
+      "english": "one-way street",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-bahn-shtrah-se",
+      "examples": [
+        {
+          "german": "Das ist eine Einbahnstraße.",
+          "english": "This is a one-way street."
+        }
+      ],
+      "gender": "die",
+      "plural": "Einbahnstraßen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-016",
+      "german": "Feld",
+      "english": "field",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "felt",
+      "examples": [
+        {
+          "german": "Auf dem Feld wächst Getreide.",
+          "english": "Grain grows in the field."
+        }
+      ],
+      "gender": "das",
+      "plural": "Felder",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-017",
+      "german": "flach",
+      "english": "flat",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "flakh",
+      "examples": [
+        {
+          "german": "Die Landschaft ist hier ganz flach.",
+          "english": "The landscape here is quite flat."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "adjective"
+      ]
+    },
+    {
+      "id": "local-018",
+      "german": "Fluss",
+      "english": "river",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "floos",
+      "examples": [
+        {
+          "german": "Der Fluss ist hier sehr breit.",
+          "english": "The river is very wide here."
+        }
+      ],
+      "gender": "der",
+      "plural": "Flüsse",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-019",
+      "german": "Gebiet",
+      "english": "region, area",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-BEET",
+      "examples": [
+        {
+          "german": "Das ist ein ländliches Gebiet.",
+          "english": "This is a rural area."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gebiete",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-020",
+      "german": "Gebirge",
+      "english": "mountain range",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-BIR-ge",
+      "examples": [
+        {
+          "german": "Im Gebirge liegt noch Schnee.",
+          "english": "There’s still snow in the mountains."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gebirge",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-021",
+      "german": "Gegend",
+      "english": "district, area",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "GAY-gent",
+      "examples": [
+        {
+          "german": "Ich wohne in einer schönen Gegend.",
+          "english": "I live in a nice area."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gegenden",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-022",
+      "german": "Hecke",
+      "english": "hedge",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HE-ke",
+      "examples": [
+        {
+          "german": "Die Hecke trennt die beiden Gärten.",
+          "english": "The hedge separates the two gardens."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hecken",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-023",
+      "german": "Hügel",
+      "english": "hill",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HÜ-gel",
+      "examples": [
+        {
+          "german": "Hinter dem Hügel liegt ein Dorf.",
+          "english": "There’s a village behind the hill."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hügel",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-024",
+      "german": "Kanal",
+      "english": "canal; channel",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ka-NAHL",
+      "examples": [
+        {
+          "german": "Am Kanal kann man spazieren gehen.",
+          "english": "You can go for a walk along the canal."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kanäle",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-025",
+      "german": "Loch",
+      "english": "hole",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "lokh",
+      "examples": [
+        {
+          "german": "In der Straße ist ein großes Loch.",
+          "english": "There’s a big hole in the road."
+        }
+      ],
+      "gender": "das",
+      "plural": "Löcher",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-026",
+      "german": "Straße",
+      "english": "street, road",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTRAH-se",
+      "examples": [
+        {
+          "german": "Ich wohne in einer ruhigen Straße.",
+          "english": "I live on a quiet street."
+        }
+      ],
+      "gender": "die",
+      "plural": "Straßen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-027",
+      "german": "Straßenbahn",
+      "english": "tram",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTRAH-sen-bahn",
+      "examples": [
+        {
+          "german": "Ich fahre mit der Straßenbahn zur Arbeit.",
+          "english": "I take the tram to work."
+        }
+      ],
+      "gender": "die",
+      "plural": "Straßenbahnen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-028",
+      "german": "Tal",
+      "english": "valley",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tahl",
+      "examples": [
+        {
+          "german": "Im Tal fließt ein Fluss.",
+          "english": "A river flows through the valley."
+        }
+      ],
+      "gender": "das",
+      "plural": "Täler",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-029",
+      "german": "Ufer",
+      "english": "(river)bank",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OO-fer",
+      "examples": [
+        {
+          "german": "Wir sitzen am Ufer des Flusses.",
+          "english": "We sit on the bank of the river."
+        }
+      ],
+      "gender": "das",
+      "plural": "Ufer",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-030",
+      "german": "Wald",
+      "english": "wood, forest",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "valt",
+      "examples": [
+        {
+          "german": "Im Wald ist es kühl und ruhig.",
+          "english": "In the forest it’s cool and quiet."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wälder",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-031",
+      "german": "Wiese",
+      "english": "meadow",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VEE-ze",
+      "examples": [
+        {
+          "german": "Auf der Wiese blühen Blumen.",
+          "english": "Flowers are blooming in the meadow."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wiesen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-032",
+      "german": "Wohnblock",
+      "english": "block of flats",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VOHN-blok",
+      "examples": [
+        {
+          "german": "Sie wohnt in einem großen Wohnblock.",
+          "english": "She lives in a big block of flats."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wohnblocks",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-033",
+      "german": "wohnen",
+      "english": "to live",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VOH-nen",
+      "examples": [
+        {
+          "german": "Ich wohne im dritten Stock.",
+          "english": "I live on the third floor."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wohnt",
+        "preterite": "wohnte",
+        "perfect": "hat gewohnt"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-034",
+      "german": "Wohnung",
+      "english": "flat",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VOH-noong",
+      "examples": [
+        {
+          "german": "Unsere Wohnung hat drei Zimmer.",
+          "english": "Our flat has three rooms."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wohnungen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-035",
+      "german": "Apotheke",
+      "english": "chemist’s (pharmacy)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "a-po-TAY-ke",
+      "examples": [
+        {
+          "german": "In der Apotheke kaufe ich Medikamente.",
+          "english": "I buy medicine at the pharmacy."
+        }
+      ],
+      "gender": "die",
+      "plural": "Apotheken",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-036",
+      "german": "Bäckerei",
+      "english": "baker’s shop",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-ke-RAI",
+      "examples": [
+        {
+          "german": "In der Bäckerei kaufe ich frische Brötchen.",
+          "english": "I buy fresh rolls at the baker’s."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bäckereien",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-037",
+      "german": "Bibliothek",
+      "english": "library",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "bi-blyo-TAYK",
+      "examples": [
+        {
+          "german": "In der Bibliothek leihe ich Bücher aus.",
+          "english": "I borrow books from the library."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bibliotheken",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-038",
+      "german": "Briefkasten",
+      "english": "letter box, postbox",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BREEF-kas-ten",
+      "examples": [
+        {
+          "german": "Ich werfe den Brief in den Briefkasten.",
+          "english": "I put the letter in the postbox."
+        }
+      ],
+      "gender": "der",
+      "plural": "Briefkästen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-039",
+      "german": "Briefmarke",
+      "english": "postage stamp",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BREEF-mar-ke",
+      "examples": [
+        {
+          "german": "Ich klebe eine Briefmarke auf den Umschlag.",
+          "english": "I stick a stamp on the envelope."
+        }
+      ],
+      "gender": "die",
+      "plural": "Briefmarken",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-040",
+      "german": "Brücke",
+      "english": "bridge",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BRÜ-ke",
+      "examples": [
+        {
+          "german": "Wir gehen über die Brücke.",
+          "english": "We walk over the bridge."
+        }
+      ],
+      "gender": "die",
+      "plural": "Brücken",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-041",
+      "german": "Buchhandlung",
+      "english": "bookshop",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BOOKH-hand-loong",
+      "examples": [
+        {
+          "german": "In der Buchhandlung stöbere ich gern.",
+          "english": "I like browsing in the bookshop."
+        }
+      ],
+      "gender": "die",
+      "plural": "Buchhandlungen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-042",
+      "german": "Burg",
+      "english": "castle (fortress)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "boork",
+      "examples": [
+        {
+          "german": "Auf dem Berg steht eine alte Burg.",
+          "english": "There’s an old castle on the hill."
+        }
+      ],
+      "gender": "die",
+      "plural": "Burgen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-043",
+      "german": "Delikatessengeschäft",
+      "english": "delicatessen",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "de-li-ka-TE-sen-ge-sheft",
+      "examples": [
+        {
+          "german": "Im Delikatessengeschäft gibt es Käse aus Frankreich.",
+          "english": "The deli has cheese from France."
+        }
+      ],
+      "gender": "das",
+      "plural": "Delikatessengeschäfte",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-044",
+      "german": "Dom",
+      "english": "cathedral",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "dohm",
+      "examples": [
+        {
+          "german": "Der Kölner Dom ist weltberühmt.",
+          "english": "Cologne Cathedral is world-famous."
+        }
+      ],
+      "gender": "der",
+      "plural": "Dome",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-045",
+      "german": "Drogerie",
+      "english": "drugstore, chemist’s",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "dro-ge-REE",
+      "examples": [
+        {
+          "german": "In der Drogerie kaufe ich Shampoo.",
+          "english": "I buy shampoo at the drugstore."
+        }
+      ],
+      "gender": "die",
+      "plural": "Drogerien",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-046",
+      "german": "Einkaufszentrum",
+      "english": "shopping centre",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-kowfs-tsen-troom",
+      "examples": [
+        {
+          "german": "Im Einkaufszentrum gibt es viele Geschäfte.",
+          "english": "There are lots of shops in the shopping centre."
+        }
+      ],
+      "gender": "das",
+      "plural": "Einkaufszentren",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-047",
+      "german": "einwerfen",
+      "english": "to post",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-ver-fen",
+      "examples": [
+        {
+          "german": "Ich werfe die Karte in den Briefkasten ein.",
+          "english": "I post the card in the letter box."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wirft ein",
+        "preterite": "warf ein",
+        "perfect": "hat eingeworfen"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-048",
+      "german": "Gemüsehändler",
+      "english": "greengrocer",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-MÜ-ze-hend-ler",
+      "examples": [
+        {
+          "german": "Der Gemüsehändler verkauft frisches Obst.",
+          "english": "The greengrocer sells fresh fruit."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gemüsehändler",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-049",
+      "german": "Geschäft",
+      "english": "shop",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-SHEFT",
+      "examples": [
+        {
+          "german": "Das Geschäft öffnet um neun Uhr.",
+          "english": "The shop opens at nine."
+        }
+      ],
+      "gender": "das",
+      "plural": "Geschäfte",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-050",
+      "german": "Juwelier",
+      "english": "jeweller",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "yoo-ve-LEER",
+      "examples": [
+        {
+          "german": "Den Ring kaufe ich beim Juwelier.",
+          "english": "I buy the ring at the jeweller’s."
+        }
+      ],
+      "gender": "der",
+      "plural": "Juweliere",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-051",
+      "german": "Kapelle",
+      "english": "chapel",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ka-PE-le",
+      "examples": [
+        {
+          "german": "Neben dem Friedhof steht eine kleine Kapelle.",
+          "english": "There’s a small chapel next to the cemetery."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kapellen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-052",
+      "german": "Kino",
+      "english": "cinema",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KEE-no",
+      "examples": [
+        {
+          "german": "Am Freitag gehen wir ins Kino.",
+          "english": "On Friday we go to the cinema."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kinos",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-053",
+      "german": "Kirche",
+      "english": "church",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KIR-khe",
+      "examples": [
+        {
+          "german": "Die Kirche steht mitten im Dorf.",
+          "english": "The church is in the middle of the village."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kirchen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-054",
+      "german": "Kneipe",
+      "english": "pub",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KNAI-pe",
+      "examples": [
+        {
+          "german": "Wir treffen uns in der Kneipe.",
+          "english": "We meet up at the pub."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kneipen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-055",
+      "german": "Konditorei",
+      "english": "cake shop, patisserie",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-di-to-RAI",
+      "examples": [
+        {
+          "german": "In der Konditorei kaufe ich eine Torte.",
+          "english": "I buy a cake at the patisserie."
+        }
+      ],
+      "gender": "die",
+      "plural": "Konditoreien",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-056",
+      "german": "Kunstgalerie",
+      "english": "art gallery",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KOONST-ga-le-ree",
+      "examples": [
+        {
+          "german": "In der Kunstgalerie hängen moderne Bilder.",
+          "english": "Modern paintings hang in the art gallery."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kunstgalerien",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-057",
+      "german": "Leben",
+      "english": "life",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-ben",
+      "examples": [
+        {
+          "german": "Das Leben in der Stadt ist teuer.",
+          "english": "Life in the city is expensive."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-058",
+      "german": "leben",
+      "english": "to live",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "LAY-ben",
+      "examples": [
+        {
+          "german": "Meine Großeltern leben auf dem Land.",
+          "english": "My grandparents live in the countryside."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lebt",
+        "preterite": "lebte",
+        "perfect": "hat gelebt"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-059",
+      "german": "Lebensmittel",
+      "english": "groceries, food",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-bens-mi-tel",
+      "examples": [
+        {
+          "german": "Ich kaufe die Lebensmittel im Supermarkt.",
+          "english": "I buy the groceries at the supermarket."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-060",
+      "german": "Markt",
+      "english": "market",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "markt",
+      "examples": [
+        {
+          "german": "Auf dem Markt gibt es frisches Gemüse.",
+          "english": "There’s fresh veg at the market."
+        }
+      ],
+      "gender": "der",
+      "plural": "Märkte",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-061",
+      "german": "Metzgerei",
+      "english": "butcher’s shop",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "mets-ge-RAI",
+      "examples": [
+        {
+          "german": "In der Metzgerei kaufe ich Wurst.",
+          "english": "I buy sausage at the butcher’s."
+        }
+      ],
+      "gender": "die",
+      "plural": "Metzgereien",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-062",
+      "german": "Modegeschäft",
+      "english": "clothes shop",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MOH-de-ge-sheft",
+      "examples": [
+        {
+          "german": "Im Modegeschäft gibt es neue Jacken.",
+          "english": "There are new jackets in the clothes shop."
+        }
+      ],
+      "gender": "das",
+      "plural": "Modegeschäfte",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-063",
+      "german": "Post",
+      "english": "post office; post",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "post",
+      "examples": [
+        {
+          "german": "Ich bringe das Paket zur Post.",
+          "english": "I take the parcel to the post office."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-064",
+      "german": "Postleitzahl",
+      "english": "post code",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "POST-lait-tsahl",
+      "examples": [
+        {
+          "german": "Schreib bitte die Postleitzahl dazu.",
+          "english": "Please add the post code."
+        }
+      ],
+      "gender": "die",
+      "plural": "Postleitzahlen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-065",
+      "german": "Rathaus",
+      "english": "town hall",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAHT-hows",
+      "examples": [
+        {
+          "german": "Das Rathaus steht am Marktplatz.",
+          "english": "The town hall is on the market square."
+        }
+      ],
+      "gender": "das",
+      "plural": "Rathäuser",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-066",
+      "german": "Schloss",
+      "english": "castle, palace",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shlos",
+      "examples": [
+        {
+          "german": "Das Schloss hat einen großen Garten.",
+          "english": "The palace has a large garden."
+        }
+      ],
+      "gender": "das",
+      "plural": "Schlösser",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-067",
+      "german": "sparen",
+      "english": "to save",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHPAH-ren",
+      "examples": [
+        {
+          "german": "Ich spare für ein neues Fahrrad.",
+          "english": "I’m saving for a new bike."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "spart",
+        "preterite": "sparte",
+        "perfect": "hat gespart"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-068",
+      "german": "Sparkasse",
+      "english": "savings bank",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPAHR-ka-se",
+      "examples": [
+        {
+          "german": "Ich habe ein Konto bei der Sparkasse.",
+          "english": "I have an account at the savings bank."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sparkassen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-069",
+      "german": "tanken",
+      "english": "to fill up with petrol",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "TAN-ken",
+      "examples": [
+        {
+          "german": "Wir müssen noch tanken.",
+          "english": "We still need to fill up."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tankt",
+        "preterite": "tankte",
+        "perfect": "hat getankt"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-070",
+      "german": "Tankstelle",
+      "english": "petrol station",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TANK-shte-le",
+      "examples": [
+        {
+          "german": "An der Tankstelle gibt es auch einen Kiosk.",
+          "english": "There’s a kiosk at the petrol station too."
+        }
+      ],
+      "gender": "die",
+      "plural": "Tankstellen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-071",
+      "german": "Turm",
+      "english": "tower",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "toorm",
+      "examples": [
+        {
+          "german": "Vom Turm hat man eine gute Aussicht.",
+          "english": "You get a good view from the tower."
+        }
+      ],
+      "gender": "der",
+      "plural": "Türme",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-072",
+      "german": "Verkehrsamt",
+      "english": "tourist office",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-KAYRS-amt",
+      "examples": [
+        {
+          "german": "Im Verkehrsamt bekommt man Stadtpläne.",
+          "english": "You can get maps at the tourist office."
+        }
+      ],
+      "gender": "das",
+      "plural": "Verkehrsämter",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-073",
+      "german": "Zentrum",
+      "english": "centre",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSEN-troom",
+      "examples": [
+        {
+          "german": "Im Zentrum ist immer viel los.",
+          "english": "There’s always a lot going on in the centre."
+        }
+      ],
+      "gender": "das",
+      "plural": "Zentren",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-074",
+      "german": "Ausgang",
+      "english": "exit",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-gang",
+      "examples": [
+        {
+          "german": "Der Ausgang ist am Ende des Gangs.",
+          "english": "The exit is at the end of the corridor."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ausgänge",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-075",
+      "german": "Auto",
+      "english": "car",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OW-to",
+      "examples": [
+        {
+          "german": "Wir fahren mit dem Auto in den Urlaub.",
+          "english": "We go on holiday by car."
+        }
+      ],
+      "gender": "das",
+      "plural": "Autos",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-076",
+      "german": "Autobahn",
+      "english": "motorway",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OW-to-bahn",
+      "examples": [
+        {
+          "german": "Auf der Autobahn darf man schnell fahren.",
+          "english": "You can drive fast on the motorway."
+        }
+      ],
+      "gender": "die",
+      "plural": "Autobahnen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-077",
+      "german": "Benzin",
+      "english": "petrol",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ben-TSEEN",
+      "examples": [
+        {
+          "german": "Das Benzin ist teuer geworden.",
+          "english": "Petrol has got expensive."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-078",
+      "german": "bremsen",
+      "english": "to brake",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "BREM-zen",
+      "examples": [
+        {
+          "german": "Der Fahrer bremst vor der Ampel.",
+          "english": "The driver brakes at the traffic lights."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bremst",
+        "preterite": "bremste",
+        "perfect": "hat gebremst"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-079",
+      "german": "Bremsen",
+      "english": "brakes",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BREM-zen",
+      "examples": [
+        {
+          "german": "Die Bremsen am Auto sind kaputt.",
+          "english": "The brakes on the car are broken."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-080",
+      "german": "Eingang",
+      "english": "entrance",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-gang",
+      "examples": [
+        {
+          "german": "Der Eingang ist auf der anderen Seite.",
+          "english": "The entrance is on the other side."
+        }
+      ],
+      "gender": "der",
+      "plural": "Eingänge",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-081",
+      "german": "einsteigen",
+      "english": "to get in/on",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-shtai-gen",
+      "examples": [
+        {
+          "german": "Wir steigen in den Bus ein.",
+          "english": "We get on the bus."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "steigt ein",
+        "preterite": "stieg ein",
+        "perfect": "ist eingestiegen"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-082",
+      "german": "Fähre",
+      "english": "ferry",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAY-re",
+      "examples": [
+        {
+          "german": "Mit der Fähre fahren wir auf die Insel.",
+          "english": "We take the ferry to the island."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fähren",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-083",
+      "german": "fahren",
+      "english": "to go, to drive",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "FAH-ren",
+      "examples": [
+        {
+          "german": "Ich fahre mit dem Rad zur Schule.",
+          "english": "I go to school by bike."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fährt",
+        "preterite": "fuhr",
+        "perfect": "ist gefahren"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-084",
+      "german": "Fahrer",
+      "english": "driver",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAH-rer",
+      "examples": [
+        {
+          "german": "Der Fahrer kennt den Weg nicht.",
+          "english": "The driver doesn’t know the way."
+        }
+      ],
+      "gender": "der",
+      "plural": "Fahrer",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-085",
+      "german": "Fahrgast",
+      "english": "passenger",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAHR-gast",
+      "examples": [
+        {
+          "german": "Die Fahrgäste steigen am Bahnhof aus.",
+          "english": "The passengers get off at the station."
+        }
+      ],
+      "gender": "der",
+      "plural": "Fahrgäste",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-086",
+      "german": "führen",
+      "english": "to lead",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "FÜ-ren",
+      "examples": [
+        {
+          "german": "Dieser Weg führt zum See.",
+          "english": "This path leads to the lake."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "führt",
+        "preterite": "führte",
+        "perfect": "hat geführt"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-087",
+      "german": "Führerschein",
+      "english": "driving licence",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FÜ-rer-shain",
+      "examples": [
+        {
+          "german": "Mit achtzehn macht man den Führerschein.",
+          "english": "You take your driving test at eighteen."
+        }
+      ],
+      "gender": "der",
+      "plural": "Führerscheine",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-088",
+      "german": "Fußgängerzone",
+      "english": "pedestrian area",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOOS-geng-er-tsoh-ne",
+      "examples": [
+        {
+          "german": "In der Fußgängerzone dürfen keine Autos fahren.",
+          "english": "No cars are allowed in the pedestrian area."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fußgängerzonen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-089",
+      "german": "gehen",
+      "english": "to go, to walk",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "GAY-en",
+      "examples": [
+        {
+          "german": "Ich gehe zu Fuß zur Arbeit.",
+          "english": "I walk to work."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "geht",
+        "preterite": "ging",
+        "perfect": "ist gegangen"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-090",
+      "german": "holen",
+      "english": "to fetch",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "HOH-len",
+      "examples": [
+        {
+          "german": "Kannst du bitte Brot vom Bäcker holen?",
+          "english": "Can you fetch some bread from the baker’s?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "holt",
+        "preterite": "holte",
+        "perfect": "hat geholt"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-091",
+      "german": "kommen",
+      "english": "to come",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "KO-men",
+      "examples": [
+        {
+          "german": "Wann kommst du nach Hause?",
+          "english": "When are you coming home?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kommt",
+        "preterite": "kam",
+        "perfect": "ist gekommen"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-092",
+      "german": "Kreuzung",
+      "english": "crossroads",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KROY-tsoong",
+      "examples": [
+        {
+          "german": "An der Kreuzung musst du links abbiegen.",
+          "english": "Turn left at the crossroads."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kreuzungen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-093",
+      "german": "Kurve",
+      "english": "bend",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KOOR-ve",
+      "examples": [
+        {
+          "german": "Fahr in der Kurve langsam.",
+          "english": "Drive slowly round the bend."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kurven",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-094",
+      "german": "Lastwagen",
+      "english": "lorry",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAST-vah-gen",
+      "examples": [
+        {
+          "german": "Der Lastwagen blockiert die Straße.",
+          "english": "The lorry is blocking the road."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lastwagen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-095",
+      "german": "Lieferwagen",
+      "english": "delivery van",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LEE-fer-vah-gen",
+      "examples": [
+        {
+          "german": "Der Lieferwagen bringt die Pakete.",
+          "english": "The van delivers the parcels."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lieferwagen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-096",
+      "german": "Linie",
+      "english": "line; bus route",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LEE-nye",
+      "examples": [
+        {
+          "german": "Nimm die Linie drei bis zum Markt.",
+          "english": "Take the number three to the market."
+        }
+      ],
+      "gender": "die",
+      "plural": "Linien",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-097",
+      "german": "Marke",
+      "english": "make, brand",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MAR-ke",
+      "examples": [
+        {
+          "german": "Welche Marke hat dein Auto?",
+          "english": "What make is your car?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Marken",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-098",
+      "german": "Mofa",
+      "english": "moped",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MOH-fa",
+      "examples": [
+        {
+          "german": "Mit fünfzehn darf man Mofa fahren.",
+          "english": "You can ride a moped at fifteen."
+        }
+      ],
+      "gender": "das",
+      "plural": "Mofas",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-099",
+      "german": "Motorrad",
+      "english": "motorbike",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MOH-tor-raht",
+      "examples": [
+        {
+          "german": "Im Sommer fährt er gern Motorrad.",
+          "english": "In summer he likes riding his motorbike."
+        }
+      ],
+      "gender": "das",
+      "plural": "Motorräder",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-100",
+      "german": "Raststätte",
+      "english": "motorway services",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAST-shte-te",
+      "examples": [
+        {
+          "german": "An der Raststätte machen wir eine Pause.",
+          "english": "We take a break at the services."
+        }
+      ],
+      "gender": "die",
+      "plural": "Raststätten",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-101",
+      "german": "Schild",
+      "english": "sign",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shilt",
+      "examples": [
+        {
+          "german": "Das Schild zeigt nach links.",
+          "english": "The sign points left."
+        }
+      ],
+      "gender": "das",
+      "plural": "Schilder",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-102",
+      "german": "verlassen",
+      "english": "to leave (a place)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-LA-sen",
+      "examples": [
+        {
+          "german": "Wir verlassen das Haus um acht.",
+          "english": "We leave the house at eight."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verlässt",
+        "preterite": "verließ",
+        "perfect": "hat verlassen"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-103",
+      "german": "Wagen",
+      "english": "car",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VAH-gen",
+      "examples": [
+        {
+          "german": "Mein Wagen steht in der Garage.",
+          "english": "My car is in the garage."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wagen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-104",
+      "german": "Weg",
+      "english": "way, path",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "vayk",
+      "examples": [
+        {
+          "german": "Der Weg zum Strand ist kurz.",
+          "english": "The path to the beach is short."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wege",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-105",
+      "german": "weggehen",
+      "english": "to go away, to leave",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VEK-gay-en",
+      "examples": [
+        {
+          "german": "Sie geht früh von der Party weg.",
+          "english": "She leaves the party early."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "geht weg",
+        "preterite": "ging weg",
+        "perfect": "ist weggegangen"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-106",
+      "german": "Werkstatt",
+      "english": "garage, workshop",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VERK-shtat",
+      "examples": [
+        {
+          "german": "Das Auto ist in der Werkstatt.",
+          "english": "The car is at the garage."
+        }
+      ],
+      "gender": "die",
+      "plural": "Werkstätten",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-107",
+      "german": "Werkzeug",
+      "english": "tools",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VERK-tsoyk",
+      "examples": [
+        {
+          "german": "Der Mechaniker braucht sein Werkzeug.",
+          "english": "The mechanic needs his tools."
+        }
+      ],
+      "gender": "das",
+      "plural": "Werkzeuge",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-108",
+      "german": "abfahren",
+      "english": "to depart",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-fah-ren",
+      "examples": [
+        {
+          "german": "Der Zug fährt um zehn Uhr ab.",
+          "english": "The train departs at ten."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fährt ab",
+        "preterite": "fuhr ab",
+        "perfect": "ist abgefahren"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-109",
+      "german": "Abfahrt",
+      "english": "departure",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-fahrt",
+      "examples": [
+        {
+          "german": "Die Abfahrt ist um Viertel nach acht.",
+          "english": "Departure is at a quarter past eight."
+        }
+      ],
+      "gender": "die",
+      "plural": "Abfahrten",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-110",
+      "german": "abholen",
+      "english": "to pick up, to meet",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-hoh-len",
+      "examples": [
+        {
+          "german": "Ich hole dich vom Flughafen ab.",
+          "english": "I’ll pick you up from the airport."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "holt ab",
+        "preterite": "holte ab",
+        "perfect": "hat abgeholt"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-111",
+      "german": "Abteil",
+      "english": "compartment",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ap-TAIL",
+      "examples": [
+        {
+          "german": "Wir suchen ein leeres Abteil.",
+          "english": "We’re looking for an empty compartment."
+        }
+      ],
+      "gender": "das",
+      "plural": "Abteile",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-112",
+      "german": "anhalten",
+      "english": "to stop (a vehicle)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-hal-ten",
+      "examples": [
+        {
+          "german": "Der Bus hält an der Haltestelle an.",
+          "english": "The bus stops at the bus stop."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hält an",
+        "preterite": "hielt an",
+        "perfect": "hat angehalten"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-113",
+      "german": "ankommen",
+      "english": "to arrive",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-ko-men",
+      "examples": [
+        {
+          "german": "Der Zug kommt pünktlich an.",
+          "english": "The train arrives on time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kommt an",
+        "preterite": "kam an",
+        "perfect": "ist angekommen"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-114",
+      "german": "Ankunft",
+      "english": "arrival",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-koonft",
+      "examples": [
+        {
+          "german": "Die Ankunft ist für zwölf Uhr geplant.",
+          "english": "Arrival is scheduled for twelve."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ankünfte",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-115",
+      "german": "aussteigen",
+      "english": "to get off",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-shtai-gen",
+      "examples": [
+        {
+          "german": "An der nächsten Station steigen wir aus.",
+          "english": "We get off at the next stop."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "steigt aus",
+        "preterite": "stieg aus",
+        "perfect": "ist ausgestiegen"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-116",
+      "german": "Automat",
+      "english": "machine",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ow-to-MAHT",
+      "examples": [
+        {
+          "german": "Am Automaten kann man Fahrkarten kaufen.",
+          "english": "You can buy tickets from the machine."
+        }
+      ],
+      "gender": "der",
+      "plural": "Automaten",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-117",
+      "german": "Bahn",
+      "english": "railway",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "bahn",
+      "examples": [
+        {
+          "german": "Ich fahre mit der Bahn nach Berlin.",
+          "english": "I go to Berlin by train."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bahnen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-118",
+      "german": "Bahnhof",
+      "english": "station",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BAHN-hohf",
+      "examples": [
+        {
+          "german": "Der Bahnhof ist gleich um die Ecke.",
+          "english": "The station is just round the corner."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bahnhöfe",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-119",
+      "german": "besetzt",
+      "english": "occupied, taken",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-ZETST",
+      "examples": [
+        {
+          "german": "Ist dieser Platz besetzt?",
+          "english": "Is this seat taken?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "adjective"
+      ]
+    },
+    {
+      "id": "local-120",
+      "german": "D-Zug",
+      "english": "express train",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "DAY-tsook",
+      "examples": [
+        {
+          "german": "Der D-Zug hält nur in großen Städten.",
+          "english": "The express only stops in big cities."
+        }
+      ],
+      "gender": "der",
+      "plural": "D-Züge",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-121",
+      "german": "einfach",
+      "english": "easy; single (ticket)",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AIN-fakh",
+      "examples": [
+        {
+          "german": "Einmal einfach nach Hamburg, bitte.",
+          "english": "A single to Hamburg, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "adjective"
+      ]
+    },
+    {
+      "id": "local-122",
+      "german": "Eisen",
+      "english": "iron",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AI-zen",
+      "examples": [
+        {
+          "german": "Das Tor ist aus Eisen.",
+          "english": "The gate is made of iron."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-123",
+      "german": "Eisenbahnlinie",
+      "english": "railway line",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AI-zen-bahn-lee-nye",
+      "examples": [
+        {
+          "german": "Die Eisenbahnlinie führt durch das Tal.",
+          "english": "The railway line runs through the valley."
+        }
+      ],
+      "gender": "die",
+      "plural": "Eisenbahnlinien",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-124",
+      "german": "Fahrgeld",
+      "english": "fare",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAHR-gelt",
+      "examples": [
+        {
+          "german": "Das Fahrgeld ist wieder teurer geworden.",
+          "english": "The fare has gone up again."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-125",
+      "german": "Fahrkarte",
+      "english": "ticket",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAHR-kar-te",
+      "examples": [
+        {
+          "german": "Ich kaufe eine Fahrkarte am Schalter.",
+          "english": "I buy a ticket at the counter."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fahrkarten",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-126",
+      "german": "Fahrkartenschalter",
+      "english": "ticket office",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAHR-kar-ten-shal-ter",
+      "examples": [
+        {
+          "german": "Am Fahrkartenschalter ist eine lange Schlange.",
+          "english": "There’s a long queue at the ticket office."
+        }
+      ],
+      "gender": "der",
+      "plural": "Fahrkartenschalter",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-127",
+      "german": "Fahrplan",
+      "english": "timetable",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAHR-plahn",
+      "examples": [
+        {
+          "german": "Auf dem Fahrplan steht die Abfahrtszeit.",
+          "english": "The departure time is on the timetable."
+        }
+      ],
+      "gender": "der",
+      "plural": "Fahrpläne",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-128",
+      "german": "Fahrt",
+      "english": "journey",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fahrt",
+      "examples": [
+        {
+          "german": "Die Fahrt dauert zwei Stunden.",
+          "english": "The journey takes two hours."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fahrten",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-129",
+      "german": "Gleis",
+      "english": "platform, track",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "glais",
+      "examples": [
+        {
+          "german": "Der Zug fährt von Gleis drei ab.",
+          "english": "The train leaves from platform three."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gleise",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-130",
+      "german": "hin und zurück",
+      "english": "return (there and back)",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "hin oont tsoo-RÜK",
+      "examples": [
+        {
+          "german": "Einmal Berlin hin und zurück, bitte.",
+          "english": "A return to Berlin, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area"
+      ]
+    },
+    {
+      "id": "local-131",
+      "german": "Rücken",
+      "english": "back (body)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RÜ-ken",
+      "examples": [
+        {
+          "german": "Mein Rücken tut weh.",
+          "english": "My back hurts."
+        }
+      ],
+      "gender": "der",
+      "plural": "Rücken",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-132",
+      "german": "Rückfahrt",
+      "english": "return journey",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RÜK-fahrt",
+      "examples": [
+        {
+          "german": "Die Rückfahrt war sehr lang.",
+          "english": "The journey back was very long."
+        }
+      ],
+      "gender": "die",
+      "plural": "Rückfahrten",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-133",
+      "german": "S-Bahn",
+      "english": "suburban railway",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ES-bahn",
+      "examples": [
+        {
+          "german": "Mit der S-Bahn bin ich in zwanzig Minuten da.",
+          "english": "I’m there in twenty minutes on the S-Bahn."
+        }
+      ],
+      "gender": "die",
+      "plural": "S-Bahnen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-134",
+      "german": "U-Bahn",
+      "english": "underground, tube",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OO-bahn",
+      "examples": [
+        {
+          "german": "Die U-Bahn fährt alle fünf Minuten.",
+          "english": "The underground runs every five minutes."
+        }
+      ],
+      "gender": "die",
+      "plural": "U-Bahnen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-135",
+      "german": "umsteigen",
+      "english": "to change (trains)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OOM-shtai-gen",
+      "examples": [
+        {
+          "german": "In Köln müssen wir umsteigen.",
+          "english": "We have to change in Cologne."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "steigt um",
+        "preterite": "stieg um",
+        "perfect": "ist umgestiegen"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-136",
+      "german": "Verbindung",
+      "english": "connection",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-BIN-doong",
+      "examples": [
+        {
+          "german": "Es gibt eine gute Verbindung nach München.",
+          "english": "There’s a good connection to Munich."
+        }
+      ],
+      "gender": "die",
+      "plural": "Verbindungen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-137",
+      "german": "Verkehr",
+      "english": "traffic",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-KAYR",
+      "examples": [
+        {
+          "german": "Heute Morgen war viel Verkehr.",
+          "english": "There was a lot of traffic this morning."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-138",
+      "german": "verpassen",
+      "english": "to miss (a train/bus)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-PA-sen",
+      "examples": [
+        {
+          "german": "Beeil dich, sonst verpassen wir den Bus.",
+          "english": "Hurry up or we’ll miss the bus."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verpasst",
+        "preterite": "verpasste",
+        "perfect": "hat verpasst"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-139",
+      "german": "Verspätung",
+      "english": "delay",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-SHPAY-toong",
+      "examples": [
+        {
+          "german": "Der Zug hat zehn Minuten Verspätung.",
+          "english": "The train is ten minutes late."
+        }
+      ],
+      "gender": "die",
+      "plural": "Verspätungen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-140",
+      "german": "warten",
+      "english": "to wait",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VAR-ten",
+      "examples": [
+        {
+          "german": "Ich warte auf den nächsten Bus.",
+          "english": "I’m waiting for the next bus."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wartet",
+        "preterite": "wartete",
+        "perfect": "hat gewartet"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-141",
+      "german": "Warteraum",
+      "english": "waiting room",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VAR-te-rowm",
+      "examples": [
+        {
+          "german": "Im Warteraum ist es warm.",
+          "english": "It’s warm in the waiting room."
+        }
+      ],
+      "gender": "der",
+      "plural": "Warteräume",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-142",
+      "german": "Zug",
+      "english": "train",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tsook",
+      "examples": [
+        {
+          "german": "Der Zug nach Wien ist pünktlich.",
+          "english": "The train to Vienna is on time."
+        }
+      ],
+      "gender": "der",
+      "plural": "Züge",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-143",
+      "german": "zurück",
+      "english": "back",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "tsoo-RÜK",
+      "examples": [
+        {
+          "german": "Wann kommst du zurück?",
+          "english": "When are you coming back?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "adverb"
+      ]
+    },
+    {
+      "id": "local-144",
+      "german": "zurückkommen",
+      "english": "to come back, to return",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "tsoo-RÜK-ko-men",
+      "examples": [
+        {
+          "german": "Ich komme in einer Stunde zurück.",
+          "english": "I’ll be back in an hour."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kommt zurück",
+        "preterite": "kam zurück",
+        "perfect": "ist zurückgekommen"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-145",
+      "german": "Boot",
+      "english": "boat",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "boht",
+      "examples": [
+        {
+          "german": "Wir fahren mit dem Boot über den See.",
+          "english": "We cross the lake by boat."
+        }
+      ],
+      "gender": "das",
+      "plural": "Boote",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-146",
+      "german": "an Bord",
+      "english": "on board",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "an bort",
+      "examples": [
+        {
+          "german": "Willkommen an Bord!",
+          "english": "Welcome on board!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area"
+      ]
+    },
+    {
+      "id": "local-147",
+      "german": "Fahrrad",
+      "english": "bicycle",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAHR-raht",
+      "examples": [
+        {
+          "german": "Ich fahre mit dem Fahrrad zur Schule.",
+          "english": "I go to school by bike."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fahrräder",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-148",
+      "german": "fliegen",
+      "english": "to fly",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "FLEE-gen",
+      "examples": [
+        {
+          "german": "Wir fliegen nach Spanien.",
+          "english": "We’re flying to Spain."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fliegt",
+        "preterite": "flog",
+        "perfect": "ist geflogen"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-149",
+      "german": "Flug",
+      "english": "flight",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "flook",
+      "examples": [
+        {
+          "german": "Der Flug dauert zwei Stunden.",
+          "english": "The flight takes two hours."
+        }
+      ],
+      "gender": "der",
+      "plural": "Flüge",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-150",
+      "german": "Flughafen",
+      "english": "airport",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FLOOK-hah-fen",
+      "examples": [
+        {
+          "german": "Der Flughafen liegt außerhalb der Stadt.",
+          "english": "The airport is outside the city."
+        }
+      ],
+      "gender": "der",
+      "plural": "Flughäfen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-151",
+      "german": "Flugzeug",
+      "english": "plane",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FLOOK-tsoyk",
+      "examples": [
+        {
+          "german": "Das Flugzeug landet pünktlich.",
+          "english": "The plane lands on time."
+        }
+      ],
+      "gender": "das",
+      "plural": "Flugzeuge",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-152",
+      "german": "Hubschrauber",
+      "english": "helicopter",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOOP-shrow-ber",
+      "examples": [
+        {
+          "german": "Der Hubschrauber landet auf dem Dach.",
+          "english": "The helicopter lands on the roof."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hubschrauber",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-153",
+      "german": "Miete",
+      "english": "rent",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MEE-te",
+      "examples": [
+        {
+          "german": "Die Miete ist ziemlich hoch.",
+          "english": "The rent is quite high."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mieten",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-154",
+      "german": "mieten",
+      "english": "to rent, to hire",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "MEE-ten",
+      "examples": [
+        {
+          "german": "Im Urlaub mieten wir ein Auto.",
+          "english": "On holiday we hire a car."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "mietet",
+        "preterite": "mietete",
+        "perfect": "hat gemietet"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-155",
+      "german": "Rad",
+      "english": "wheel",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "raht",
+      "examples": [
+        {
+          "german": "Am Auto ist ein Rad kaputt.",
+          "english": "One wheel on the car is broken."
+        }
+      ],
+      "gender": "das",
+      "plural": "Räder",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-156",
+      "german": "Radfahren",
+      "english": "cycling",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAHT-fah-ren",
+      "examples": [
+        {
+          "german": "Radfahren hält fit.",
+          "english": "Cycling keeps you fit."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-157",
+      "german": "radfahren",
+      "english": "to cycle",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "RAHT-fah-ren",
+      "examples": [
+        {
+          "german": "Am Wochenende fahren wir gern Rad.",
+          "english": "At the weekend we like cycling."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fährt Rad",
+        "preterite": "fuhr Rad",
+        "perfect": "ist radgefahren"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-158",
+      "german": "Radfahrer",
+      "english": "cyclist",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAHT-fah-rer",
+      "examples": [
+        {
+          "german": "Der Radfahrer trägt einen Helm.",
+          "english": "The cyclist wears a helmet."
+        }
+      ],
+      "gender": "der",
+      "plural": "Radfahrer",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-159",
+      "german": "Schiff",
+      "english": "ship",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shif",
+      "examples": [
+        {
+          "german": "Das Schiff fährt nach England.",
+          "english": "The ship sails to England."
+        }
+      ],
+      "gender": "das",
+      "plural": "Schiffe",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-160",
+      "german": "starten",
+      "english": "to take off",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHTAR-ten",
+      "examples": [
+        {
+          "german": "Das Flugzeug startet in zehn Minuten.",
+          "english": "The plane takes off in ten minutes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "startet",
+        "preterite": "startete",
+        "perfect": "ist gestartet"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-161",
+      "german": "vermieten",
+      "english": "to rent out",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-MEE-ten",
+      "examples": [
+        {
+          "german": "Sie vermietet ein Zimmer an Studenten.",
+          "english": "She rents out a room to students."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vermietet",
+        "preterite": "vermietete",
+        "perfect": "hat vermietet"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-162",
+      "german": "Dorf",
+      "english": "village",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "dorf",
+      "examples": [
+        {
+          "german": "Ich bin in einem kleinen Dorf aufgewachsen.",
+          "english": "I grew up in a small village."
+        }
+      ],
+      "gender": "das",
+      "plural": "Dörfer",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-163",
+      "german": "dort",
+      "english": "there",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "dort",
+      "examples": [
+        {
+          "german": "Dort drüben ist die Post.",
+          "english": "The post office is over there."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "adverb"
+      ]
+    },
+    {
+      "id": "local-164",
+      "german": "dort drüben",
+      "english": "over there",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "dort DRÜ-ben",
+      "examples": [
+        {
+          "german": "Das Geschäft ist dort drüben.",
+          "english": "The shop is over there."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area"
+      ]
+    },
+    {
+      "id": "local-165",
+      "german": "draußen",
+      "english": "outside",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "DROW-sen",
+      "examples": [
+        {
+          "german": "Die Kinder spielen draußen.",
+          "english": "The children are playing outside."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "adverb"
+      ]
+    },
+    {
+      "id": "local-166",
+      "german": "drinnen",
+      "english": "inside",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "DRI-nen",
+      "examples": [
+        {
+          "german": "Bei Regen bleiben wir drinnen.",
+          "english": "When it rains we stay inside."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "adverb"
+      ]
+    },
+    {
+      "id": "local-167",
+      "german": "Ecke",
+      "english": "corner",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "E-ke",
+      "examples": [
+        {
+          "german": "Die Bäckerei ist gleich um die Ecke.",
+          "english": "The baker’s is just round the corner."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ecken",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-168",
+      "german": "Einwohner",
+      "english": "inhabitant",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-voh-ner",
+      "examples": [
+        {
+          "german": "Die Stadt hat fünfzigtausend Einwohner.",
+          "english": "The town has fifty thousand inhabitants."
+        }
+      ],
+      "gender": "der",
+      "plural": "Einwohner",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-169",
+      "german": "geradeaus",
+      "english": "straight ahead",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "ge-RAH-de-ows",
+      "examples": [
+        {
+          "german": "Gehen Sie geradeaus bis zur Ampel.",
+          "english": "Go straight on to the traffic lights."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "adverb"
+      ]
+    },
+    {
+      "id": "local-170",
+      "german": "Großstadt",
+      "english": "city",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "GROHS-shtat",
+      "examples": [
+        {
+          "german": "In einer Großstadt gibt es viel zu tun.",
+          "english": "There’s a lot to do in a city."
+        }
+      ],
+      "gender": "die",
+      "plural": "Großstädte",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-171",
+      "german": "Hafen",
+      "english": "harbour, port",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAH-fen",
+      "examples": [
+        {
+          "german": "Im Hafen liegen große Schiffe.",
+          "english": "There are big ships in the harbour."
+        }
+      ],
+      "gender": "der",
+      "plural": "Häfen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-172",
+      "german": "Hauptbahnhof",
+      "english": "main station",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWPT-bahn-hohf",
+      "examples": [
+        {
+          "german": "Wir treffen uns am Hauptbahnhof.",
+          "english": "We meet at the main station."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hauptbahnhöfe",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-173",
+      "german": "Hauptstadt",
+      "english": "capital",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWPT-shtat",
+      "examples": [
+        {
+          "german": "Berlin ist die Hauptstadt von Deutschland.",
+          "english": "Berlin is the capital of Germany."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hauptstädte",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-174",
+      "german": "hinten",
+      "english": "at the back",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "HIN-ten",
+      "examples": [
+        {
+          "german": "Im Bus sitze ich gern hinten.",
+          "english": "I like sitting at the back of the bus."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "adverb"
+      ]
+    },
+    {
+      "id": "local-175",
+      "german": "hinter",
+      "english": "behind",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "HIN-ter",
+      "examples": [
+        {
+          "german": "Der Garten ist hinter dem Haus.",
+          "english": "The garden is behind the house."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area"
+      ]
+    },
+    {
+      "id": "local-176",
+      "german": "links",
+      "english": "left",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "links",
+      "examples": [
+        {
+          "german": "An der Ecke gehen Sie links.",
+          "english": "Turn left at the corner."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "adverb"
+      ]
+    },
+    {
+      "id": "local-177",
+      "german": "Nähe",
+      "english": "vicinity, nearby",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAY-e",
+      "examples": [
+        {
+          "german": "In der Nähe gibt es einen Supermarkt.",
+          "english": "There’s a supermarket nearby."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-178",
+      "german": "Rand",
+      "english": "edge",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "rant",
+      "examples": [
+        {
+          "german": "Wir wohnen am Rand der Stadt.",
+          "english": "We live on the edge of town."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ränder",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-179",
+      "german": "rechts",
+      "english": "right",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "rekhts",
+      "examples": [
+        {
+          "german": "Das Rathaus ist rechts.",
+          "english": "The town hall is on the right."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "adverb"
+      ]
+    },
+    {
+      "id": "local-180",
+      "german": "Richtung",
+      "english": "direction",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RIKH-toong",
+      "examples": [
+        {
+          "german": "In welche Richtung muss ich gehen?",
+          "english": "Which direction do I have to go?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Richtungen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-181",
+      "german": "Stadt",
+      "english": "town, city",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shtat",
+      "examples": [
+        {
+          "german": "Die Stadt hat eine schöne Altstadt.",
+          "english": "The town has a lovely old quarter."
+        }
+      ],
+      "gender": "die",
+      "plural": "Städte",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-182",
+      "german": "Stadtrundfahrt",
+      "english": "city tour",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTAT-roont-fahrt",
+      "examples": [
+        {
+          "german": "Wir machen eine Stadtrundfahrt mit dem Bus.",
+          "english": "We take a bus tour of the city."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stadtrundfahrten",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-183",
+      "german": "vor",
+      "english": "in front of; before",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "for",
+      "examples": [
+        {
+          "german": "Wir treffen uns vor dem Kino.",
+          "english": "We meet in front of the cinema."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area"
+      ]
+    },
+    {
+      "id": "local-184",
+      "german": "vorbeigehen",
+      "english": "to go past",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "for-BAI-gay-en",
+      "examples": [
+        {
+          "german": "Ich gehe jeden Tag an der Schule vorbei.",
+          "english": "I go past the school every day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "geht vorbei",
+        "preterite": "ging vorbei",
+        "perfect": "ist vorbeigegangen"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-185",
+      "german": "vorne",
+      "english": "at the front",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "FOR-ne",
+      "examples": [
+        {
+          "german": "Vorne im Bus ist noch ein Platz frei.",
+          "english": "There’s a free seat at the front of the bus."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "adverb"
+      ]
+    },
+    {
+      "id": "local-186",
+      "german": "Vorort",
+      "english": "suburb",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-ort",
+      "examples": [
+        {
+          "german": "Sie wohnt in einem Vorort von Hamburg.",
+          "english": "She lives in a suburb of Hamburg."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vororte",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-187",
+      "german": "weit",
+      "english": "far",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "vait",
+      "examples": [
+        {
+          "german": "Der Bahnhof ist nicht weit von hier.",
+          "english": "The station isn’t far from here."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "adjective"
+      ]
+    },
+    {
+      "id": "local-188",
+      "german": "anbauen",
+      "english": "to grow (crops)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-bow-en",
+      "examples": [
+        {
+          "german": "Der Bauer baut Kartoffeln an.",
+          "english": "The farmer grows potatoes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "baut an",
+        "preterite": "baute an",
+        "perfect": "hat angebaut"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-189",
+      "german": "sich anschnallen",
+      "english": "to fasten one’s seatbelt",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh AN-shna-len",
+      "examples": [
+        {
+          "german": "Bitte schnallen Sie sich an.",
+          "english": "Please fasten your seatbelt."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schnallt sich an",
+        "preterite": "schnallte sich an",
+        "perfect": "hat sich angeschnallt"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "local-190",
+      "german": "außer Betrieb",
+      "english": "out of order",
+      "level": "B1",
+      "partOfSpeech": "other",
+      "phonetics": "OW-ser be-TREEP",
+      "examples": [
+        {
+          "german": "Der Aufzug ist außer Betrieb.",
+          "english": "The lift is out of order."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area"
+      ]
+    },
+    {
+      "id": "local-191",
+      "german": "Autobahnkreuz",
+      "english": "motorway junction",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OW-to-bahn-kroyts",
+      "examples": [
+        {
+          "german": "Am Autobahnkreuz fahren wir nach Süden.",
+          "english": "At the junction we head south."
+        }
+      ],
+      "gender": "das",
+      "plural": "Autobahnkreuze",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-192",
+      "german": "Bahnübergang",
+      "english": "level crossing",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BAHN-ü-ber-gang",
+      "examples": [
+        {
+          "german": "Am Bahnübergang muss man oft warten.",
+          "english": "You often have to wait at the level crossing."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bahnübergänge",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-193",
+      "german": "Baustelle",
+      "english": "building site, roadworks",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BOW-shte-le",
+      "examples": [
+        {
+          "german": "Wegen der Baustelle gibt es einen Stau.",
+          "english": "There’s a jam because of the roadworks."
+        }
+      ],
+      "gender": "die",
+      "plural": "Baustellen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-194",
+      "german": "sich befinden",
+      "english": "to be situated",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh be-FIN-den",
+      "examples": [
+        {
+          "german": "Das Museum befindet sich im Zentrum.",
+          "english": "The museum is in the centre."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "befindet sich",
+        "preterite": "befand sich",
+        "perfect": "hat sich befunden"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "local-195",
+      "german": "beilegen",
+      "english": "to enclose",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "BAI-lay-gen",
+      "examples": [
+        {
+          "german": "Ich lege dem Brief ein Foto bei.",
+          "english": "I enclose a photo with the letter."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "legt bei",
+        "preterite": "legte bei",
+        "perfect": "hat beigelegt"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-196",
+      "german": "Eimer",
+      "english": "bucket",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AI-mer",
+      "examples": [
+        {
+          "german": "Der Eimer ist voll Wasser.",
+          "english": "The bucket is full of water."
+        }
+      ],
+      "gender": "der",
+      "plural": "Eimer",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-197",
+      "german": "entwerten",
+      "english": "to validate/cancel (a ticket)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ent-VAYR-ten",
+      "examples": [
+        {
+          "german": "Entwerte deine Fahrkarte vor der Fahrt.",
+          "english": "Validate your ticket before travelling."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "entwertet",
+        "preterite": "entwertete",
+        "perfect": "hat entwertet"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-198",
+      "german": "Fahrzeug",
+      "english": "vehicle",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FAHR-tsoyk",
+      "examples": [
+        {
+          "german": "Auf der Straße stehen viele Fahrzeuge.",
+          "english": "There are many vehicles on the road."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fahrzeuge",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-199",
+      "german": "Fels",
+      "english": "rock",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fels",
+      "examples": [
+        {
+          "german": "Am Ufer liegt ein großer Fels.",
+          "english": "There’s a big rock on the bank."
+        }
+      ],
+      "gender": "der",
+      "plural": "Felsen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-200",
+      "german": "fließen",
+      "english": "to flow",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FLEE-sen",
+      "examples": [
+        {
+          "german": "Der Fluss fließt ins Meer.",
+          "english": "The river flows into the sea."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fließt",
+        "preterite": "floss",
+        "perfect": "ist geflossen"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-201",
+      "german": "gebrauchen",
+      "english": "to use",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ge-BROW-khen",
+      "examples": [
+        {
+          "german": "Ich habe ein gebrauchtes Auto gekauft.",
+          "english": "I bought a used car."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gebraucht",
+        "preterite": "gebrauchte",
+        "perfect": "hat gebraucht"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-202",
+      "german": "Gegenteil",
+      "english": "opposite",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GAY-gen-tail",
+      "examples": [
+        {
+          "german": "Das Gegenteil von groß ist klein.",
+          "english": "The opposite of big is small."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gegenteile",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-203",
+      "german": "Geschwindigkeit",
+      "english": "speed",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-SHVIN-dikh-kait",
+      "examples": [
+        {
+          "german": "Auf der Autobahn ist die Geschwindigkeit hoch.",
+          "english": "The speed on the motorway is high."
+        }
+      ],
+      "gender": "die",
+      "plural": "Geschwindigkeiten",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-204",
+      "german": "Gipfel",
+      "english": "summit, peak",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GI-pfel",
+      "examples": [
+        {
+          "german": "Vom Gipfel hat man eine tolle Aussicht.",
+          "english": "From the summit you have a great view."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gipfel",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-205",
+      "german": "Hauptverkehrszeit",
+      "english": "rush hour",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWPT-fer-kayrs-tsait",
+      "examples": [
+        {
+          "german": "In der Hauptverkehrszeit sind die Straßen voll.",
+          "english": "The roads are full during rush hour."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hauptverkehrszeiten",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-206",
+      "german": "hupen",
+      "english": "to hoot, to honk",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "HOO-pen",
+      "examples": [
+        {
+          "german": "Der Fahrer hupt laut.",
+          "english": "The driver hoots loudly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hupt",
+        "preterite": "hupte",
+        "perfect": "hat gehupt"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-207",
+      "german": "Kennzeichen",
+      "english": "number plate, registration",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KEN-tsai-khen",
+      "examples": [
+        {
+          "german": "Ich habe mir das Kennzeichen gemerkt.",
+          "english": "I noted down the number plate."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kennzeichen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-208",
+      "german": "Klippe",
+      "english": "cliff",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KLI-pe",
+      "examples": [
+        {
+          "german": "Von der Klippe sieht man das Meer.",
+          "english": "You can see the sea from the cliff."
+        }
+      ],
+      "gender": "die",
+      "plural": "Klippen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-209",
+      "german": "Kofferraum",
+      "english": "boot (of a car)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KO-fer-rowm",
+      "examples": [
+        {
+          "german": "Die Koffer sind im Kofferraum.",
+          "english": "The suitcases are in the boot."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kofferräume",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-210",
+      "german": "Kreisverkehr",
+      "english": "roundabout",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KRAIS-fer-kayr",
+      "examples": [
+        {
+          "german": "Am Kreisverkehr nimmst du die zweite Ausfahrt.",
+          "english": "At the roundabout take the second exit."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kreisverkehre",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-211",
+      "german": "Leitung",
+      "english": "cable, pipes; line",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LAI-toong",
+      "examples": [
+        {
+          "german": "Die Leitung für das Wasser ist kaputt.",
+          "english": "The water pipe is broken."
+        }
+      ],
+      "gender": "die",
+      "plural": "Leitungen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-212",
+      "german": "Lenkrad",
+      "english": "steering wheel",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LENK-raht",
+      "examples": [
+        {
+          "german": "Halte das Lenkrad mit beiden Händen.",
+          "english": "Hold the steering wheel with both hands."
+        }
+      ],
+      "gender": "das",
+      "plural": "Lenkräder",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-213",
+      "german": "liefern",
+      "english": "to deliver",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "LEE-fern",
+      "examples": [
+        {
+          "german": "Die Firma liefert die Möbel nach Hause.",
+          "english": "The company delivers the furniture to your home."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "liefert",
+        "preterite": "lieferte",
+        "perfect": "hat geliefert"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-214",
+      "german": "Luftdruck",
+      "english": "tyre/air pressure",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LOOFT-drook",
+      "examples": [
+        {
+          "german": "Prüf bitte den Luftdruck der Reifen.",
+          "english": "Please check the tyre pressure."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-215",
+      "german": "öffentlich",
+      "english": "public",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "Ö-fent-likh",
+      "examples": [
+        {
+          "german": "Ich fahre mit öffentlichen Verkehrsmitteln.",
+          "english": "I travel by public transport."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "adjective"
+      ]
+    },
+    {
+      "id": "local-216",
+      "german": "Reinigung",
+      "english": "dry cleaner’s",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "RAI-ni-goong",
+      "examples": [
+        {
+          "german": "Ich bringe den Anzug in die Reinigung.",
+          "english": "I take the suit to the dry cleaner’s."
+        }
+      ],
+      "gender": "die",
+      "plural": "Reinigungen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-217",
+      "german": "Rückspiegel",
+      "english": "rear-view mirror",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "RÜK-shpee-gel",
+      "examples": [
+        {
+          "german": "Schau in den Rückspiegel, bevor du bremst.",
+          "english": "Look in the rear-view mirror before you brake."
+        }
+      ],
+      "gender": "der",
+      "plural": "Rückspiegel",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-218",
+      "german": "Rundfunk",
+      "english": "radio, broadcasting",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ROONT-foonk",
+      "examples": [
+        {
+          "german": "Die Nachrichten kommen im Rundfunk.",
+          "english": "The news is on the radio."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-219",
+      "german": "Sicherheit",
+      "english": "safety, security",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZI-kher-hait",
+      "examples": [
+        {
+          "german": "Die Sicherheit der Kinder ist wichtig.",
+          "english": "The children’s safety is important."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-220",
+      "german": "Sicherheitsgurt",
+      "english": "seatbelt",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZI-kher-haits-goort",
+      "examples": [
+        {
+          "german": "Leg bitte den Sicherheitsgurt an.",
+          "english": "Please put on your seatbelt."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sicherheitsgurte",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-221",
+      "german": "Stau",
+      "english": "traffic jam",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "shtow",
+      "examples": [
+        {
+          "german": "Auf der Autobahn stehen wir im Stau.",
+          "english": "We’re stuck in a jam on the motorway."
+        }
+      ],
+      "gender": "der",
+      "plural": "Staus",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-222",
+      "german": "Steuerrad",
+      "english": "steering wheel (helm)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTOY-er-raht",
+      "examples": [
+        {
+          "german": "Der Kapitän steht am Steuerrad.",
+          "english": "The captain stands at the helm."
+        }
+      ],
+      "gender": "das",
+      "plural": "Steuerräder",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-223",
+      "german": "überfahren",
+      "english": "to run over",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ü-ber-FAH-ren",
+      "examples": [
+        {
+          "german": "Pass auf, dass du die Katze nicht überfährst.",
+          "english": "Be careful you don’t run over the cat."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "überfährt",
+        "preterite": "überfuhr",
+        "perfect": "hat überfahren"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-224",
+      "german": "überholen",
+      "english": "to overtake",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ü-ber-HOH-len",
+      "examples": [
+        {
+          "german": "Auf der Autobahn überholt er einen Lastwagen.",
+          "english": "On the motorway he overtakes a lorry."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "überholt",
+        "preterite": "überholte",
+        "perfect": "hat überholt"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-225",
+      "german": "überqueren",
+      "english": "to cross (a road)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ü-ber-KVAY-ren",
+      "examples": [
+        {
+          "german": "Wir überqueren die Straße an der Ampel.",
+          "english": "We cross the road at the lights."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "überquert",
+        "preterite": "überquerte",
+        "perfect": "hat überquert"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-226",
+      "german": "umgeben von",
+      "english": "surrounded by",
+      "level": "B1",
+      "partOfSpeech": "other",
+      "phonetics": "oom-GAY-ben fon",
+      "examples": [
+        {
+          "german": "Das Dorf ist von Wäldern umgeben.",
+          "english": "The village is surrounded by forests."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area"
+      ]
+    },
+    {
+      "id": "local-227",
+      "german": "Umleitung",
+      "english": "diversion",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-lai-toong",
+      "examples": [
+        {
+          "german": "Wegen der Baustelle gibt es eine Umleitung.",
+          "english": "There’s a diversion because of the roadworks."
+        }
+      ],
+      "gender": "die",
+      "plural": "Umleitungen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-228",
+      "german": "Vorfahrt",
+      "english": "right of way, priority",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-fahrt",
+      "examples": [
+        {
+          "german": "An dieser Kreuzung hat der Verkehr von rechts Vorfahrt.",
+          "english": "At this junction traffic from the right has priority."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-229",
+      "german": "wachsen",
+      "english": "to grow",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "VAK-sen",
+      "examples": [
+        {
+          "german": "Auf dem Feld wächst Mais.",
+          "english": "Maize grows in the field."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wächst",
+        "preterite": "wuchs",
+        "perfect": "ist gewachsen"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    },
+    {
+      "id": "local-230",
+      "german": "Weinberg",
+      "english": "vineyard",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VAIN-berk",
+      "examples": [
+        {
+          "german": "Am Hang liegt ein großer Weinberg.",
+          "english": "There’s a big vineyard on the slope."
+        }
+      ],
+      "gender": "der",
+      "plural": "Weinberge",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-231",
+      "german": "Windschutzscheibe",
+      "english": "windscreen",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VINT-shoots-shai-be",
+      "examples": [
+        {
+          "german": "Die Windschutzscheibe ist schmutzig.",
+          "english": "The windscreen is dirty."
+        }
+      ],
+      "gender": "die",
+      "plural": "Windschutzscheiben",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-232",
+      "german": "Zebrastreifen",
+      "english": "zebra crossing",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAY-bra-shtrai-fen",
+      "examples": [
+        {
+          "german": "Am Zebrastreifen darf man über die Straße gehen.",
+          "english": "You can cross the road at the zebra crossing."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zebrastreifen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-233",
+      "german": "zusammenstoßen",
+      "english": "to collide",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "tsoo-ZA-men-shtoh-sen",
+      "examples": [
+        {
+          "german": "Die beiden Autos sind zusammengestoßen.",
+          "english": "The two cars collided."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stößt zusammen",
+        "preterite": "stieß zusammen",
+        "perfect": "ist zusammengestoßen"
+      },
+      "tags": [
+        "topic",
+        "local-area",
+        "verb"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Foundation-tier words are tagged A2 and Higher-tier words B1 — pick “Any level” to study the whole topic.",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+  ]
+}
