@@ -1,0 +1,2595 @@
+{
+  "topicId": "chapter-3",
+  "topicTitle": "Chapter 3 · Living & Homes",
+  "theme": "Chapter 3 · Living & Homes",
+  "level": "B1",
+  "category": "chapters",
+  "icon": "🏠",
+  "description": "Chapter 3 — living & homes, full A1→C2: rooms & furniture, moving in & out, renting & the tenancy contract, tidying & DIY, and the language of the housing market (Kaution, Nebenkosten, Sanierung, Gentrifizierung…). Each card has gender/plural or verb tenses, pronunciation and a translated example.",
+  "flashcards": [
+    {
+      "id": "ch3-001",
+      "german": "Haus",
+      "english": "house",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "hows",
+      "examples": [
+        {
+          "german": "Wir wohnen in einem kleinen Haus.",
+          "english": "We live in a small house."
+        }
+      ],
+      "gender": "das",
+      "plural": "Häuser",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-002",
+      "german": "Wohnung",
+      "english": "flat, apartment",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "VOH-noong",
+      "examples": [
+        {
+          "german": "Meine Wohnung hat drei Zimmer.",
+          "english": "My flat has three rooms."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wohnungen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-003",
+      "german": "Zimmer",
+      "english": "room",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSI-mer",
+      "examples": [
+        {
+          "german": "Mein Zimmer ist ziemlich klein.",
+          "english": "My room is quite small."
+        }
+      ],
+      "gender": "das",
+      "plural": "Zimmer",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-004",
+      "german": "Küche",
+      "english": "kitchen",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "KÜ-khe",
+      "examples": [
+        {
+          "german": "In der Küche kochen wir zusammen.",
+          "english": "We cook together in the kitchen."
+        }
+      ],
+      "gender": "die",
+      "plural": "Küchen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-005",
+      "german": "Bad",
+      "english": "bathroom",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "baht",
+      "examples": [
+        {
+          "german": "Das Bad ist am Ende des Flurs.",
+          "english": "The bathroom is at the end of the hall."
+        }
+      ],
+      "gender": "das",
+      "plural": "Bäder",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-006",
+      "german": "Bett",
+      "english": "bed",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "bet",
+      "examples": [
+        {
+          "german": "Ich gehe früh ins Bett.",
+          "english": "I go to bed early."
+        }
+      ],
+      "gender": "das",
+      "plural": "Betten",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-007",
+      "german": "Tisch",
+      "english": "table",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "tish",
+      "examples": [
+        {
+          "german": "Das Essen steht auf dem Tisch.",
+          "english": "The food is on the table."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tische",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-008",
+      "german": "Stuhl",
+      "english": "chair",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "shtool",
+      "examples": [
+        {
+          "german": "Setz dich bitte auf den Stuhl.",
+          "english": "Please sit down on the chair."
+        }
+      ],
+      "gender": "der",
+      "plural": "Stühle",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-009",
+      "german": "Tür",
+      "english": "door",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "tür",
+      "examples": [
+        {
+          "german": "Mach bitte die Tür zu.",
+          "english": "Please close the door."
+        }
+      ],
+      "gender": "die",
+      "plural": "Türen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-010",
+      "german": "Fenster",
+      "english": "window",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "FENS-ter",
+      "examples": [
+        {
+          "german": "Öffne bitte das Fenster.",
+          "english": "Please open the window."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fenster",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-011",
+      "german": "wohnen",
+      "english": "to live",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "VOH-nen",
+      "examples": [
+        {
+          "german": "Ich wohne im dritten Stock.",
+          "english": "I live on the third floor."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wohnt",
+        "preterite": "wohnte",
+        "perfect": "hat gewohnt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-012",
+      "german": "Miete",
+      "english": "rent",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "MEE-te",
+      "examples": [
+        {
+          "german": "Die Miete ist ziemlich hoch.",
+          "english": "The rent is quite high."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mieten",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-013",
+      "german": "Garten",
+      "english": "garden",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "GAR-ten",
+      "examples": [
+        {
+          "german": "Im Garten spielen die Kinder.",
+          "english": "The children play in the garden."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gärten",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-014",
+      "german": "Sofa",
+      "english": "sofa",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZOH-fa",
+      "examples": [
+        {
+          "german": "Wir sitzen gemütlich auf dem Sofa.",
+          "english": "We sit comfortably on the sofa."
+        }
+      ],
+      "gender": "das",
+      "plural": "Sofas",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-015",
+      "german": "Lampe",
+      "english": "lamp",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "LAM-pe",
+      "examples": [
+        {
+          "german": "Mach bitte die Lampe an.",
+          "english": "Please turn on the lamp."
+        }
+      ],
+      "gender": "die",
+      "plural": "Lampen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-016",
+      "german": "Wand",
+      "english": "wall",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "vant",
+      "examples": [
+        {
+          "german": "An der Wand hängt ein Bild.",
+          "english": "There’s a picture on the wall."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wände",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-017",
+      "german": "Vermieter",
+      "english": "landlord",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-MEE-ter",
+      "examples": [
+        {
+          "german": "Der Vermieter wohnt im Erdgeschoss.",
+          "english": "The landlord lives on the ground floor."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vermieter",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-018",
+      "german": "Mieter",
+      "english": "tenant",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MEE-ter",
+      "examples": [
+        {
+          "german": "Der neue Mieter zieht am Montag ein.",
+          "english": "The new tenant moves in on Monday."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mieter",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-019",
+      "german": "umziehen",
+      "english": "to move house",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OOM-tsee-en",
+      "examples": [
+        {
+          "german": "Nächsten Monat ziehen wir um.",
+          "english": "Next month we’re moving house."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zieht um",
+        "preterite": "zog um",
+        "perfect": "ist umgezogen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-020",
+      "german": "Umzug",
+      "english": "move, relocation",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-tsook",
+      "examples": [
+        {
+          "german": "Der Umzug war sehr anstrengend.",
+          "english": "The move was very exhausting."
+        }
+      ],
+      "gender": "der",
+      "plural": "Umzüge",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-021",
+      "german": "einziehen",
+      "english": "to move in",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-tsee-en",
+      "examples": [
+        {
+          "german": "Wir ziehen am ersten Mai ein.",
+          "english": "We move in on the first of May."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zieht ein",
+        "preterite": "zog ein",
+        "perfect": "ist eingezogen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-022",
+      "german": "ausziehen",
+      "english": "to move out",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-tsee-en",
+      "examples": [
+        {
+          "german": "Sie zieht bald aus der WG aus.",
+          "english": "She’s moving out of the shared flat soon."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zieht aus",
+        "preterite": "zog aus",
+        "perfect": "ist ausgezogen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-023",
+      "german": "mieten",
+      "english": "to rent",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "MEE-ten",
+      "examples": [
+        {
+          "german": "Wir mieten eine Wohnung in der Stadt.",
+          "english": "We’re renting a flat in the city."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "mietet",
+        "preterite": "mietete",
+        "perfect": "hat gemietet"
+      },
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-024",
+      "german": "Möbel",
+      "english": "furniture",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MÖ-bel",
+      "examples": [
+        {
+          "german": "Wir kaufen neue Möbel für das Wohnzimmer.",
+          "english": "We’re buying new furniture for the living room."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-025",
+      "german": "Schrank",
+      "english": "cupboard, wardrobe",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shrank",
+      "examples": [
+        {
+          "german": "Die Kleidung ist im Schrank.",
+          "english": "The clothes are in the wardrobe."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schränke",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-026",
+      "german": "Kühlschrank",
+      "english": "fridge",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KÜL-shrank",
+      "examples": [
+        {
+          "german": "Die Milch ist im Kühlschrank.",
+          "english": "The milk is in the fridge."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kühlschränke",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-027",
+      "german": "aufräumen",
+      "english": "to tidy up",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-roy-men",
+      "examples": [
+        {
+          "german": "Ich räume mein Zimmer auf.",
+          "english": "I tidy up my room."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "räumt auf",
+        "preterite": "räumte auf",
+        "perfect": "hat aufgeräumt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-028",
+      "german": "putzen",
+      "english": "to clean",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "POO-tsen",
+      "examples": [
+        {
+          "german": "Am Samstag putze ich die ganze Wohnung.",
+          "english": "On Saturday I clean the whole flat."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "putzt",
+        "preterite": "putzte",
+        "perfect": "hat geputzt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-029",
+      "german": "Nachbar",
+      "english": "neighbour",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAKH-bar",
+      "examples": [
+        {
+          "german": "Unser Nachbar ist sehr freundlich.",
+          "english": "Our neighbour is very friendly."
+        }
+      ],
+      "gender": "der",
+      "plural": "Nachbarn",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-030",
+      "german": "Balkon",
+      "english": "balcony",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "bal-KOHN",
+      "examples": [
+        {
+          "german": "Auf dem Balkon stehen viele Pflanzen.",
+          "english": "There are lots of plants on the balcony."
+        }
+      ],
+      "gender": "der",
+      "plural": "Balkone",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-031",
+      "german": "Keller",
+      "english": "cellar",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KE-ler",
+      "examples": [
+        {
+          "german": "Die Fahrräder sind im Keller.",
+          "english": "The bikes are in the cellar."
+        }
+      ],
+      "gender": "der",
+      "plural": "Keller",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-032",
+      "german": "Stock",
+      "english": "floor, storey",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shtok",
+      "examples": [
+        {
+          "german": "Wir wohnen im zweiten Stock.",
+          "english": "We live on the second floor."
+        }
+      ],
+      "gender": "der",
+      "plural": "Stockwerke",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-033",
+      "german": "Aufzug",
+      "english": "lift",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWF-tsook",
+      "examples": [
+        {
+          "german": "Der Aufzug ist leider kaputt.",
+          "english": "Unfortunately the lift is broken."
+        }
+      ],
+      "gender": "der",
+      "plural": "Aufzüge",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-034",
+      "german": "Teppich",
+      "english": "carpet",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TE-pikh",
+      "examples": [
+        {
+          "german": "Auf dem Boden liegt ein Teppich.",
+          "english": "There’s a carpet on the floor."
+        }
+      ],
+      "gender": "der",
+      "plural": "Teppiche",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-035",
+      "german": "Heizung",
+      "english": "heating",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAI-tsoong",
+      "examples": [
+        {
+          "german": "Die Heizung funktioniert nicht.",
+          "english": "The heating isn’t working."
+        }
+      ],
+      "gender": "die",
+      "plural": "Heizungen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-036",
+      "german": "Treppe",
+      "english": "stairs",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TRE-pe",
+      "examples": [
+        {
+          "german": "Ich nehme lieber die Treppe.",
+          "english": "I’d rather take the stairs."
+        }
+      ],
+      "gender": "die",
+      "plural": "Treppen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-037",
+      "german": "Boden",
+      "english": "floor, ground",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BOH-den",
+      "examples": [
+        {
+          "german": "Das Buch liegt auf dem Boden.",
+          "english": "The book is on the floor."
+        }
+      ],
+      "gender": "der",
+      "plural": "Böden",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-038",
+      "german": "Wohnzimmer",
+      "english": "living room",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VOHN-tsi-mer",
+      "examples": [
+        {
+          "german": "Wir sehen im Wohnzimmer fern.",
+          "english": "We watch TV in the living room."
+        }
+      ],
+      "gender": "das",
+      "plural": "Wohnzimmer",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-039",
+      "german": "Erdgeschoss",
+      "english": "ground floor",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AYRT-ge-shos",
+      "examples": [
+        {
+          "german": "Die Praxis ist im Erdgeschoss.",
+          "english": "The surgery is on the ground floor."
+        }
+      ],
+      "gender": "das",
+      "plural": "Erdgeschosse",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-040",
+      "german": "Mietvertrag",
+      "english": "tenancy agreement",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MEET-fer-trahk",
+      "examples": [
+        {
+          "german": "Wir unterschreiben morgen den Mietvertrag.",
+          "english": "We sign the tenancy agreement tomorrow."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mietverträge",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-041",
+      "german": "Kaution",
+      "english": "deposit",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "kow-TSYOHN",
+      "examples": [
+        {
+          "german": "Die Kaution beträgt zwei Monatsmieten.",
+          "english": "The deposit is two months’ rent."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kautionen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-042",
+      "german": "Nebenkosten",
+      "english": "service charges, utilities",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NAY-ben-kos-ten",
+      "examples": [
+        {
+          "german": "Die Nebenkosten kommen noch dazu.",
+          "english": "The utilities come on top."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-043",
+      "german": "Kaltmiete",
+      "english": "rent excluding bills",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KALT-mee-te",
+      "examples": [
+        {
+          "german": "Die Kaltmiete liegt bei 700 Euro.",
+          "english": "The basic rent is 700 euros."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kaltmieten",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-044",
+      "german": "Warmmiete",
+      "english": "rent including bills",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VARM-mee-te",
+      "examples": [
+        {
+          "german": "Die Warmmiete ist inklusive Heizung.",
+          "english": "The all-in rent includes heating."
+        }
+      ],
+      "gender": "die",
+      "plural": "Warmmieten",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-045",
+      "german": "Hausordnung",
+      "english": "house rules",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWS-ord-noong",
+      "examples": [
+        {
+          "german": "Laut Hausordnung ist nach 22 Uhr Ruhe.",
+          "english": "According to the house rules it’s quiet after 10 p.m."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hausordnungen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-046",
+      "german": "Renovierung",
+      "english": "renovation, redecorating",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "re-no-VEE-roong",
+      "examples": [
+        {
+          "german": "Die Renovierung dauert zwei Wochen.",
+          "english": "The renovation takes two weeks."
+        }
+      ],
+      "gender": "die",
+      "plural": "Renovierungen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-047",
+      "german": "renovieren",
+      "english": "to renovate, to redecorate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "re-no-VEE-ren",
+      "examples": [
+        {
+          "german": "Vor dem Einzug renovieren wir das Bad.",
+          "english": "Before moving in we redecorate the bathroom."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "renoviert",
+        "preterite": "renovierte",
+        "perfect": "hat renoviert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-048",
+      "german": "Anzeige",
+      "english": "advert",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-tsai-ge",
+      "examples": [
+        {
+          "german": "Ich habe die Wohnung über eine Anzeige gefunden.",
+          "english": "I found the flat through an advert."
+        }
+      ],
+      "gender": "die",
+      "plural": "Anzeigen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-049",
+      "german": "Makler",
+      "english": "estate agent",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MAHK-ler",
+      "examples": [
+        {
+          "german": "Der Makler zeigt uns die Wohnung.",
+          "english": "The estate agent shows us the flat."
+        }
+      ],
+      "gender": "der",
+      "plural": "Makler",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-050",
+      "german": "besichtigen",
+      "english": "to view (a property)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-ZIKH-ti-gen",
+      "examples": [
+        {
+          "german": "Wir besichtigen morgen die Wohnung.",
+          "english": "We’re viewing the flat tomorrow."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "besichtigt",
+        "preterite": "besichtigte",
+        "perfect": "hat besichtigt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-051",
+      "german": "Besichtigung",
+      "english": "viewing",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-ZIKH-ti-goong",
+      "examples": [
+        {
+          "german": "Die Besichtigung ist um 15 Uhr.",
+          "english": "The viewing is at 3 p.m."
+        }
+      ],
+      "gender": "die",
+      "plural": "Besichtigungen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-052",
+      "german": "Lage",
+      "english": "location",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LAH-ge",
+      "examples": [
+        {
+          "german": "Die Wohnung hat eine ruhige Lage.",
+          "english": "The flat is in a quiet location."
+        }
+      ],
+      "gender": "die",
+      "plural": "Lagen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-053",
+      "german": "möbliert",
+      "english": "furnished",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "mö-BLEERT",
+      "examples": [
+        {
+          "german": "Wir suchen ein möbliertes Zimmer.",
+          "english": "We’re looking for a furnished room."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-054",
+      "german": "WG",
+      "english": "shared flat (Wohngemeinschaft)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "vay-GAY",
+      "examples": [
+        {
+          "german": "Ich wohne in einer WG mit drei Leuten.",
+          "english": "I live in a shared flat with three people."
+        }
+      ],
+      "gender": "die",
+      "plural": "WGs",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-055",
+      "german": "aussortieren",
+      "english": "to sort out, to declutter",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-zor-tee-ren",
+      "examples": [
+        {
+          "german": "Beim Umzug sortiere ich alte Sachen aus.",
+          "english": "When moving I declutter old things."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sortiert aus",
+        "preterite": "sortierte aus",
+        "perfect": "hat aussortiert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-056",
+      "german": "Ordnung",
+      "english": "order, tidiness",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ORD-noong",
+      "examples": [
+        {
+          "german": "Ordnung ist das halbe Leben.",
+          "english": "Tidiness is half the battle."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-057",
+      "german": "ordentlich",
+      "english": "tidy",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "OR-dent-likh",
+      "examples": [
+        {
+          "german": "Sein Zimmer ist immer ordentlich.",
+          "english": "His room is always tidy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-058",
+      "german": "unordentlich",
+      "english": "untidy",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "OON-or-dent-likh",
+      "examples": [
+        {
+          "german": "Mein Schreibtisch ist heute unordentlich.",
+          "english": "My desk is untidy today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-059",
+      "german": "Chaos",
+      "english": "chaos, mess",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KAH-os",
+      "examples": [
+        {
+          "german": "Nach dem Umzug herrscht totales Chaos.",
+          "english": "After the move there’s total chaos."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-060",
+      "german": "Haushalt",
+      "english": "household",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWS-halt",
+      "examples": [
+        {
+          "german": "Wir teilen uns die Arbeit im Haushalt.",
+          "english": "We share the housework."
+        }
+      ],
+      "gender": "der",
+      "plural": "Haushalte",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-061",
+      "german": "Einrichtung",
+      "english": "furnishings, interior",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-rikh-toong",
+      "examples": [
+        {
+          "german": "Die Einrichtung ist modern und gemütlich.",
+          "english": "The furnishings are modern and cosy."
+        }
+      ],
+      "gender": "die",
+      "plural": "Einrichtungen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-062",
+      "german": "einrichten",
+      "english": "to furnish, to set up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-rikh-ten",
+      "examples": [
+        {
+          "german": "Wir richten die neue Wohnung gemütlich ein.",
+          "english": "We’re furnishing the new flat cosily."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "richtet ein",
+        "preterite": "richtete ein",
+        "perfect": "hat eingerichtet"
+      },
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-063",
+      "german": "streichen",
+      "english": "to paint (a wall)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHTRAI-khen",
+      "examples": [
+        {
+          "german": "Wir streichen die Wände weiß.",
+          "english": "We’re painting the walls white."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "streicht",
+        "preterite": "strich",
+        "perfect": "hat gestrichen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-064",
+      "german": "Umzugskarton",
+      "english": "moving box",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-tsooks-kar-tong",
+      "examples": [
+        {
+          "german": "Wir packen alles in Umzugskartons.",
+          "english": "We pack everything into moving boxes."
+        }
+      ],
+      "gender": "der",
+      "plural": "Umzugskartons",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-065",
+      "german": "Nachbarschaft",
+      "english": "neighbourhood",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NAKH-bar-shaft",
+      "examples": [
+        {
+          "german": "Die Nachbarschaft ist sehr ruhig.",
+          "english": "The neighbourhood is very quiet."
+        }
+      ],
+      "gender": "die",
+      "plural": "Nachbarschaften",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-066",
+      "german": "Hausmeister",
+      "english": "caretaker",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWS-mais-ter",
+      "examples": [
+        {
+          "german": "Der Hausmeister kümmert sich um das Gebäude.",
+          "english": "The caretaker looks after the building."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hausmeister",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-067",
+      "german": "Wohnraum",
+      "english": "living space",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VOHN-rowm",
+      "examples": [
+        {
+          "german": "In der Stadt fehlt bezahlbarer Wohnraum.",
+          "english": "The city lacks affordable living space."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wohnräume",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-068",
+      "german": "Immobilie",
+      "english": "property, real estate",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "i-mo-BEE-lye",
+      "examples": [
+        {
+          "german": "Er investiert sein Geld in Immobilien.",
+          "english": "He invests his money in property."
+        }
+      ],
+      "gender": "die",
+      "plural": "Immobilien",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-069",
+      "german": "Wohnungsmarkt",
+      "english": "housing market",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VOH-noongs-markt",
+      "examples": [
+        {
+          "german": "Der Wohnungsmarkt ist stark angespannt.",
+          "english": "The housing market is very tight."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wohnungsmärkte",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-070",
+      "german": "Kündigung",
+      "english": "notice, termination",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KÜN-di-goong",
+      "examples": [
+        {
+          "german": "Die Kündigung muss schriftlich erfolgen.",
+          "english": "Notice has to be given in writing."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kündigungen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-071",
+      "german": "kündigen",
+      "english": "to give notice, to terminate",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "KÜN-di-gen",
+      "examples": [
+        {
+          "german": "Wir haben die Wohnung zum 30. Juni gekündigt.",
+          "english": "We gave notice on the flat for 30 June."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kündigt",
+        "preterite": "kündigte",
+        "perfect": "hat gekündigt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-072",
+      "german": "Einzug",
+      "english": "moving in",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-tsook",
+      "examples": [
+        {
+          "german": "Vor dem Einzug lassen wir die Wohnung reinigen.",
+          "english": "Before moving in we have the flat cleaned."
+        }
+      ],
+      "gender": "der",
+      "plural": "Einzüge",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-073",
+      "german": "Auszug",
+      "english": "moving out",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-tsook",
+      "examples": [
+        {
+          "german": "Beim Auszug muss man die Wohnung besenrein übergeben.",
+          "english": "When moving out you must hand the flat over clean."
+        }
+      ],
+      "gender": "der",
+      "plural": "Auszüge",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-074",
+      "german": "Mieterhöhung",
+      "english": "rent increase",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MEE-ter-hö-oong",
+      "examples": [
+        {
+          "german": "Wir haben eine Mieterhöhung bekommen.",
+          "english": "We got a rent increase."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mieterhöhungen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-075",
+      "german": "Eigentum",
+      "english": "property, ownership",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AI-gen-toom",
+      "examples": [
+        {
+          "german": "Das Haus ist ihr Eigentum.",
+          "english": "The house is her property."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-076",
+      "german": "Eigentumswohnung",
+      "english": "owner-occupied flat",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AI-gen-tooms-voh-noong",
+      "examples": [
+        {
+          "german": "Sie haben eine Eigentumswohnung gekauft.",
+          "english": "They bought an owner-occupied flat."
+        }
+      ],
+      "gender": "die",
+      "plural": "Eigentumswohnungen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-077",
+      "german": "sanieren",
+      "english": "to refurbish, to do up",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "za-NEE-ren",
+      "examples": [
+        {
+          "german": "Das alte Haus wurde komplett saniert.",
+          "english": "The old house was completely refurbished."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "saniert",
+        "preterite": "sanierte",
+        "perfect": "hat saniert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-078",
+      "german": "Sanierung",
+      "english": "refurbishment",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "za-NEE-roong",
+      "examples": [
+        {
+          "german": "Die Sanierung des Dachs war teuer.",
+          "english": "Refurbishing the roof was expensive."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sanierungen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-079",
+      "german": "Reihenhaus",
+      "english": "terraced house",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAI-en-hows",
+      "examples": [
+        {
+          "german": "Sie wohnen in einem Reihenhaus mit Garten.",
+          "english": "They live in a terraced house with a garden."
+        }
+      ],
+      "gender": "das",
+      "plural": "Reihenhäuser",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-080",
+      "german": "Mehrfamilienhaus",
+      "english": "block of flats",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MAYR-fa-mee-lyen-hows",
+      "examples": [
+        {
+          "german": "Die meisten Menschen wohnen in Mehrfamilienhäusern.",
+          "english": "Most people live in blocks of flats."
+        }
+      ],
+      "gender": "das",
+      "plural": "Mehrfamilienhäuser",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-081",
+      "german": "Einfamilienhaus",
+      "english": "detached house",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-fa-mee-lyen-hows",
+      "examples": [
+        {
+          "german": "Ein Einfamilienhaus mit Garten ist ihr Traum.",
+          "english": "A detached house with a garden is their dream."
+        }
+      ],
+      "gender": "das",
+      "plural": "Einfamilienhäuser",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-082",
+      "german": "geräumig",
+      "english": "spacious",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-ROY-mikh",
+      "examples": [
+        {
+          "german": "Die Wohnung ist hell und geräumig.",
+          "english": "The flat is bright and spacious."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-083",
+      "german": "gemütlich",
+      "english": "cosy",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-MÜT-likh",
+      "examples": [
+        {
+          "german": "Das Wohnzimmer ist sehr gemütlich.",
+          "english": "The living room is very cosy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-084",
+      "german": "bezahlbar",
+      "english": "affordable",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-TSAHL-bar",
+      "examples": [
+        {
+          "german": "Bezahlbarer Wohnraum wird immer knapper.",
+          "english": "Affordable housing is getting scarcer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-085",
+      "german": "Grundriss",
+      "english": "floor plan",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "GROONT-ris",
+      "examples": [
+        {
+          "german": "Der Grundriss der Wohnung ist sehr praktisch.",
+          "english": "The flat’s floor plan is very practical."
+        }
+      ],
+      "gender": "der",
+      "plural": "Grundrisse",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-086",
+      "german": "Instandhaltung",
+      "english": "maintenance",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "in-SHTANT-hal-toong",
+      "examples": [
+        {
+          "german": "Der Vermieter ist für die Instandhaltung zuständig.",
+          "english": "The landlord is responsible for maintenance."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-087",
+      "german": "Wohnungsmangel",
+      "english": "housing shortage",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VOH-noongs-mang-el",
+      "examples": [
+        {
+          "german": "In Großstädten herrscht Wohnungsmangel.",
+          "english": "There’s a housing shortage in big cities."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-088",
+      "german": "Zwischenmiete",
+      "english": "sublet, interim rental",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSVI-shen-mee-te",
+      "examples": [
+        {
+          "german": "Für drei Monate suche ich eine Zwischenmiete.",
+          "english": "For three months I’m looking for a sublet."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zwischenmieten",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-089",
+      "german": "untervermieten",
+      "english": "to sublet",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "OON-ter-fer-mee-ten",
+      "examples": [
+        {
+          "german": "Sie vermietet ihr Zimmer im Sommer unter.",
+          "english": "She sublets her room in summer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vermietet unter",
+        "preterite": "vermietete unter",
+        "perfect": "hat untervermietet"
+      },
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-090",
+      "german": "Altbau",
+      "english": "period building, old building",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ALT-bow",
+      "examples": [
+        {
+          "german": "Wir wohnen in einem schönen Altbau.",
+          "english": "We live in a lovely period building."
+        }
+      ],
+      "gender": "der",
+      "plural": "Altbauten",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-091",
+      "german": "Wohnfläche",
+      "english": "floor space, living area",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "VOHN-fle-khe",
+      "examples": [
+        {
+          "german": "Die Wohnfläche beträgt achtzig Quadratmeter.",
+          "english": "The living area is eighty square metres."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wohnflächen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-092",
+      "german": "Quadratmeter",
+      "english": "square metre",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "kva-DRAHT-may-ter",
+      "examples": [
+        {
+          "german": "Die Wohnung hat sechzig Quadratmeter.",
+          "english": "The flat is sixty square metres."
+        }
+      ],
+      "gender": "der",
+      "plural": "Quadratmeter",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-093",
+      "german": "Betriebskosten",
+      "english": "operating costs",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-TREEPS-kos-ten",
+      "examples": [
+        {
+          "german": "Die Betriebskosten sind deutlich gestiegen.",
+          "english": "The operating costs have risen sharply."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-094",
+      "german": "Mietpreisbremse",
+      "english": "rent cap",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "MEET-prais-brem-ze",
+      "examples": [
+        {
+          "german": "Die Mietpreisbremse soll Mieter schützen.",
+          "english": "The rent cap is meant to protect tenants."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-095",
+      "german": "Wohnungsbau",
+      "english": "housing construction",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "VOH-noongs-bow",
+      "examples": [
+        {
+          "german": "Die Stadt fördert den sozialen Wohnungsbau.",
+          "english": "The city promotes social housing construction."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-096",
+      "german": "Leerstand",
+      "english": "vacancy (of buildings)",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "LAYR-shtant",
+      "examples": [
+        {
+          "german": "In manchen Regionen gibt es viel Leerstand.",
+          "english": "In some regions there’s a lot of vacancy."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-097",
+      "german": "Genossenschaft",
+      "english": "cooperative",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-NO-sen-shaft",
+      "examples": [
+        {
+          "german": "Wir wohnen bei einer Wohnungsgenossenschaft.",
+          "english": "We live with a housing cooperative."
+        }
+      ],
+      "gender": "die",
+      "plural": "Genossenschaften",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-098",
+      "german": "Mietverhältnis",
+      "english": "tenancy",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "MEET-fer-helt-nis",
+      "examples": [
+        {
+          "german": "Das Mietverhältnis besteht seit fünf Jahren.",
+          "english": "The tenancy has existed for five years."
+        }
+      ],
+      "gender": "das",
+      "plural": "Mietverhältnisse",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-099",
+      "german": "barrierefrei",
+      "english": "accessible, barrier-free",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ba-ri-AY-re-frai",
+      "examples": [
+        {
+          "german": "Die Wohnung ist komplett barrierefrei.",
+          "english": "The flat is completely barrier-free."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-100",
+      "german": "Modernisierung",
+      "english": "modernisation",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "mo-der-ni-ZEE-roong",
+      "examples": [
+        {
+          "german": "Nach der Modernisierung stieg die Miete.",
+          "english": "After the modernisation the rent went up."
+        }
+      ],
+      "gender": "die",
+      "plural": "Modernisierungen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-101",
+      "german": "modernisieren",
+      "english": "to modernise",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "mo-der-ni-ZEE-ren",
+      "examples": [
+        {
+          "german": "Der Eigentümer modernisiert das ganze Haus.",
+          "english": "The owner is modernising the whole building."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "modernisiert",
+        "preterite": "modernisierte",
+        "perfect": "hat modernisiert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch3-102",
+      "german": "Wohnungsnot",
+      "english": "housing crisis",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "VOH-noongs-noht",
+      "examples": [
+        {
+          "german": "Die Wohnungsnot in den Städten wächst.",
+          "english": "The housing crisis in the cities is growing."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-103",
+      "german": "Inventar",
+      "english": "inventory, contents",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "in-ven-TAHR",
+      "examples": [
+        {
+          "german": "Das Inventar der Wohnung steht im Vertrag.",
+          "english": "The flat’s inventory is in the contract."
+        }
+      ],
+      "gender": "das",
+      "plural": "Inventare",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-104",
+      "german": "Instandsetzung",
+      "english": "repair, restoration",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "in-SHTANT-ze-tsoong",
+      "examples": [
+        {
+          "german": "Die Instandsetzung der Fassade dauert Monate.",
+          "english": "Restoring the façade takes months."
+        }
+      ],
+      "gender": "die",
+      "plural": "Instandsetzungen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-105",
+      "german": "verwohnt",
+      "english": "worn, run-down (from use)",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-VOHNT",
+      "examples": [
+        {
+          "german": "Die Wohnung war ziemlich verwohnt.",
+          "english": "The flat was quite run-down."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-106",
+      "german": "Wohnlage",
+      "english": "residential location",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "VOHN-lah-ge",
+      "examples": [
+        {
+          "german": "Die Wohnung liegt in einer guten Wohnlage.",
+          "english": "The flat is in a good residential location."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wohnlagen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-107",
+      "german": "Grundmiete",
+      "english": "basic rent",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "GROONT-mee-te",
+      "examples": [
+        {
+          "german": "Zur Grundmiete kommen die Betriebskosten.",
+          "english": "On top of the basic rent come the operating costs."
+        }
+      ],
+      "gender": "die",
+      "plural": "Grundmieten",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-108",
+      "german": "Wohnungsbestand",
+      "english": "housing stock",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "VOH-noongs-be-shtant",
+      "examples": [
+        {
+          "german": "Der Wohnungsbestand ist teilweise veraltet.",
+          "english": "Part of the housing stock is outdated."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wohnungsbestände",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-109",
+      "german": "Gentrifizierung",
+      "english": "gentrification",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "gen-tri-fi-TSEE-roong",
+      "examples": [
+        {
+          "german": "Die Gentrifizierung verdrängt alteingesessene Mieter.",
+          "english": "Gentrification displaces long-established tenants."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-110",
+      "german": "Wohneigentum",
+      "english": "home ownership",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "VOHN-ai-gen-toom",
+      "examples": [
+        {
+          "german": "Wohneigentum ist in Deutschland weniger verbreitet.",
+          "english": "Home ownership is less common in Germany."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-111",
+      "german": "Immobilienblase",
+      "english": "property bubble",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "i-mo-BEE-lyen-blah-ze",
+      "examples": [
+        {
+          "german": "Experten warnen vor einer Immobilienblase.",
+          "english": "Experts warn of a property bubble."
+        }
+      ],
+      "gender": "die",
+      "plural": "Immobilienblasen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-112",
+      "german": "Nachverdichtung",
+      "english": "urban densification",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAKH-fer-dikh-toong",
+      "examples": [
+        {
+          "german": "Durch Nachverdichtung entsteht neuer Wohnraum.",
+          "english": "Densification creates new living space."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-113",
+      "german": "Milieuschutz",
+      "english": "neighbourhood protection",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "mi-LYÖ-shoots",
+      "examples": [
+        {
+          "german": "Der Milieuschutz soll Verdrängung verhindern.",
+          "english": "Neighbourhood protection is meant to prevent displacement."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-114",
+      "german": "Zwangsräumung",
+      "english": "forced eviction",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSVANGS-roy-moong",
+      "examples": [
+        {
+          "german": "Nach der Kündigung drohte die Zwangsräumung.",
+          "english": "After the notice, forced eviction loomed."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zwangsräumungen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-115",
+      "german": "Erbpacht",
+      "english": "leasehold, hereditary lease",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "AYRP-pakht",
+      "examples": [
+        {
+          "german": "Das Grundstück steht in Erbpacht.",
+          "english": "The plot is on a hereditary lease."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-116",
+      "german": "denkmalgeschützt",
+      "english": "listed, heritage-protected",
+      "level": "C2",
+      "partOfSpeech": "adjective",
+      "phonetics": "DENK-mahl-ge-shützt",
+      "examples": [
+        {
+          "german": "Das Gebäude ist denkmalgeschützt.",
+          "english": "The building is heritage-protected."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-117",
+      "german": "Verdrängung",
+      "english": "displacement",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-DRENG-oong",
+      "examples": [
+        {
+          "german": "Steigende Mieten führen zur Verdrängung.",
+          "english": "Rising rents lead to displacement."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-118",
+      "german": "Bausubstanz",
+      "english": "building fabric",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "BOW-zoop-stants",
+      "examples": [
+        {
+          "german": "Die Bausubstanz des Altbaus ist erstaunlich gut.",
+          "english": "The old building’s fabric is surprisingly good."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-119",
+      "german": "Nutzfläche",
+      "english": "usable floor area",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "NOOTS-fle-khe",
+      "examples": [
+        {
+          "german": "Die Nutzfläche umfasst auch den ausgebauten Keller.",
+          "english": "The usable area also includes the converted cellar."
+        }
+      ],
+      "gender": "die",
+      "plural": "Nutzflächen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Full CEFR range: filter by level (A1–C2) or pick “Any level” to study the whole chapter.",
+    "Pairs with the Chapter 3 grammar quiz (two-way prepositions & adjective endings).",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+  ]
+}
