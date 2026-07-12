@@ -1,0 +1,3774 @@
+{
+  "topicId": "food-drink",
+  "topicTitle": "Food & Drink",
+  "theme": "Food & Drink",
+  "level": "A2",
+  "category": "topics",
+  "icon": "🍽️",
+  "description": "Food & drink vocabulary — meals & eating out, tableware, drinks, fruit, vegetables, meat & fish, and packaging. Foundation words (A2) and Higher words (B1), each with gender/plural or verb tenses, pronunciation and a translated example.",
+  "flashcards": [
+    {
+      "id": "food-001",
+      "german": "Abendessen",
+      "english": "dinner, evening meal",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AH-bent-e-sen",
+      "examples": [
+        {
+          "german": "Zum Abendessen gibt es Suppe.",
+          "english": "There’s soup for dinner."
+        }
+      ],
+      "gender": "das",
+      "plural": "Abendessen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-002",
+      "german": "Appetit",
+      "english": "appetite",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "a-pe-TEET",
+      "examples": [
+        {
+          "german": "Guten Appetit!",
+          "english": "Enjoy your meal!"
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-003",
+      "german": "Durst",
+      "english": "thirst",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "doorst",
+      "examples": [
+        {
+          "german": "Ich habe großen Durst.",
+          "english": "I’m very thirsty."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-004",
+      "german": "Flamme",
+      "english": "flame",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FLA-me",
+      "examples": [
+        {
+          "german": "Die Kerze hat eine kleine Flamme.",
+          "english": "The candle has a small flame."
+        }
+      ],
+      "gender": "die",
+      "plural": "Flammen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-005",
+      "german": "Flasche",
+      "english": "bottle",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FLA-she",
+      "examples": [
+        {
+          "german": "Eine Flasche Wasser, bitte.",
+          "english": "A bottle of water, please."
+        }
+      ],
+      "gender": "die",
+      "plural": "Flaschen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-006",
+      "german": "frisch",
+      "english": "fresh",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "frish",
+      "examples": [
+        {
+          "german": "Das Brot ist ganz frisch.",
+          "english": "The bread is quite fresh."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "adjective"
+      ]
+    },
+    {
+      "id": "food-007",
+      "german": "Frühstück",
+      "english": "breakfast",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FRÜ-shtük",
+      "examples": [
+        {
+          "german": "Zum Frühstück esse ich ein Brötchen.",
+          "english": "I have a roll for breakfast."
+        }
+      ],
+      "gender": "das",
+      "plural": "Frühstücke",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-008",
+      "german": "Gabel",
+      "english": "fork",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "GAH-bel",
+      "examples": [
+        {
+          "german": "Ich brauche noch eine Gabel.",
+          "english": "I still need a fork."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gabeln",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-009",
+      "german": "gemischt",
+      "english": "mixed",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-MISHT",
+      "examples": [
+        {
+          "german": "Ich nehme einen gemischten Salat.",
+          "english": "I’ll have a mixed salad."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "adjective"
+      ]
+    },
+    {
+      "id": "food-010",
+      "german": "Gericht",
+      "english": "dish, course",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-RIKHT",
+      "examples": [
+        {
+          "german": "Das ist mein Lieblingsgericht.",
+          "english": "That’s my favourite dish."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gerichte",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-011",
+      "german": "Geschirr",
+      "english": "crockery, dishes",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-SHIR",
+      "examples": [
+        {
+          "german": "Ich spüle das Geschirr.",
+          "english": "I’m washing the dishes."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-012",
+      "german": "Getränk",
+      "english": "drink",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-TRENK",
+      "examples": [
+        {
+          "german": "Möchtest du ein Getränk?",
+          "english": "Would you like a drink?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Getränke",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-013",
+      "german": "Glas",
+      "english": "glass; jar",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "glahs",
+      "examples": [
+        {
+          "german": "Ein Glas Marmelade, bitte.",
+          "english": "A jar of jam, please."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gläser",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-014",
+      "german": "grillen",
+      "english": "to grill, to barbecue",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "GRI-len",
+      "examples": [
+        {
+          "german": "Im Sommer grillen wir im Garten.",
+          "english": "In summer we barbecue in the garden."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "grillt",
+        "preterite": "grillte",
+        "perfect": "hat gegrillt"
+      },
+      "tags": [
+        "topic",
+        "food-drink",
+        "verb"
+      ]
+    },
+    {
+      "id": "food-015",
+      "german": "Imbiss",
+      "english": "snack bar",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "IM-bis",
+      "examples": [
+        {
+          "german": "Am Imbiss essen wir eine Bratwurst.",
+          "english": "We eat a sausage at the snack bar."
+        }
+      ],
+      "gender": "der",
+      "plural": "Imbisse",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-016",
+      "german": "Kännchen",
+      "english": "small pot",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KEN-khen",
+      "examples": [
+        {
+          "german": "Ein Kännchen Kaffee, bitte.",
+          "english": "A small pot of coffee, please."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kännchen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-017",
+      "german": "Kantine",
+      "english": "canteen",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kan-TEE-ne",
+      "examples": [
+        {
+          "german": "Mittags esse ich in der Kantine.",
+          "english": "At lunchtime I eat in the canteen."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kantinen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-018",
+      "german": "Küche",
+      "english": "kitchen; cuisine",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KÜ-khe",
+      "examples": [
+        {
+          "german": "Ich mag die italienische Küche.",
+          "english": "I like Italian cuisine."
+        }
+      ],
+      "gender": "die",
+      "plural": "Küchen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-019",
+      "german": "lecker",
+      "english": "delicious",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "LE-ker",
+      "examples": [
+        {
+          "german": "Das Essen schmeckt sehr lecker.",
+          "english": "The food tastes delicious."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "adjective"
+      ]
+    },
+    {
+      "id": "food-020",
+      "german": "Löffel",
+      "english": "spoon",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LÖ-fel",
+      "examples": [
+        {
+          "german": "Ich nehme zwei Löffel Zucker.",
+          "english": "I take two spoons of sugar."
+        }
+      ],
+      "gender": "der",
+      "plural": "Löffel",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-021",
+      "german": "Mahlzeit",
+      "english": "meal",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MAHL-tsait",
+      "examples": [
+        {
+          "german": "Nehmen Sie die Tabletten nach den Mahlzeiten.",
+          "english": "Take the tablets after meals."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mahlzeiten",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-022",
+      "german": "Messer",
+      "english": "knife",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ME-ser",
+      "examples": [
+        {
+          "german": "Das Messer ist stumpf.",
+          "english": "The knife is blunt."
+        }
+      ],
+      "gender": "das",
+      "plural": "Messer",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-023",
+      "german": "Mittagessen",
+      "english": "lunch, midday meal",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MI-tahk-e-sen",
+      "examples": [
+        {
+          "german": "Zum Mittagessen gibt es Nudeln.",
+          "english": "There’s pasta for lunch."
+        }
+      ],
+      "gender": "das",
+      "plural": "Mittagessen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-024",
+      "german": "Nachtisch",
+      "english": "dessert",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAKH-tish",
+      "examples": [
+        {
+          "german": "Als Nachtisch nehme ich Eis.",
+          "english": "For dessert I’ll have ice cream."
+        }
+      ],
+      "gender": "der",
+      "plural": "Nachtische",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-025",
+      "german": "schmecken",
+      "english": "to taste",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHME-ken",
+      "examples": [
+        {
+          "german": "Wie schmeckt dir die Suppe?",
+          "english": "How does the soup taste to you?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schmeckt",
+        "preterite": "schmeckte",
+        "perfect": "hat geschmeckt"
+      },
+      "tags": [
+        "topic",
+        "food-drink",
+        "verb"
+      ]
+    },
+    {
+      "id": "food-026",
+      "german": "schnell",
+      "english": "quick, fast",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "shnel",
+      "examples": [
+        {
+          "german": "Wir essen nur schnell etwas.",
+          "english": "We’ll just grab something quick."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "adjective"
+      ]
+    },
+    {
+      "id": "food-027",
+      "german": "Schnellimbiss",
+      "english": "fast-food place",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHNEL-im-bis",
+      "examples": [
+        {
+          "german": "Am Bahnhof gibt es einen Schnellimbiss.",
+          "english": "There’s a fast-food place at the station."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schnellimbisse",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-028",
+      "german": "Schüssel",
+      "english": "bowl",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHÜ-sel",
+      "examples": [
+        {
+          "german": "Der Salat ist in der Schüssel.",
+          "english": "The salad is in the bowl."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schüsseln",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-029",
+      "german": "Selbstbedienung",
+      "english": "self-service",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZELPST-be-dee-noong",
+      "examples": [
+        {
+          "german": "Hier ist Selbstbedienung.",
+          "english": "It’s self-service here."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-030",
+      "german": "Speisekarte",
+      "english": "menu",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPAI-ze-kar-te",
+      "examples": [
+        {
+          "german": "Bringen Sie mir bitte die Speisekarte.",
+          "english": "Please bring me the menu."
+        }
+      ],
+      "gender": "die",
+      "plural": "Speisekarten",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-031",
+      "german": "Speisewagen",
+      "english": "dining car",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPAI-ze-vah-gen",
+      "examples": [
+        {
+          "german": "Der Speisewagen ist im vierten Wagen.",
+          "english": "The dining car is in the fourth carriage."
+        }
+      ],
+      "gender": "der",
+      "plural": "Speisewagen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-032",
+      "german": "Supermarkt",
+      "english": "supermarket",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZOO-per-markt",
+      "examples": [
+        {
+          "german": "Ich kaufe im Supermarkt ein.",
+          "english": "I shop at the supermarket."
+        }
+      ],
+      "gender": "der",
+      "plural": "Supermärkte",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-033",
+      "german": "süß",
+      "english": "sweet",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "züs",
+      "examples": [
+        {
+          "german": "Der Kuchen ist mir zu süß.",
+          "english": "The cake is too sweet for me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "adjective"
+      ]
+    },
+    {
+      "id": "food-034",
+      "german": "Tageskarte",
+      "english": "menu of the day",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TAH-ges-kar-te",
+      "examples": [
+        {
+          "german": "Was steht heute auf der Tageskarte?",
+          "english": "What’s on today’s menu?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Tageskarten",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-035",
+      "german": "Tasse",
+      "english": "cup",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TA-se",
+      "examples": [
+        {
+          "german": "Möchten Sie eine Tasse Kaffee?",
+          "english": "Would you like a cup of coffee?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Tassen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-036",
+      "german": "Tee",
+      "english": "tea",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tay",
+      "examples": [
+        {
+          "german": "Ich trinke einen Tee mit Zitrone.",
+          "english": "I’m having a tea with lemon."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tees",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-037",
+      "german": "Teller",
+      "english": "plate",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TE-ler",
+      "examples": [
+        {
+          "german": "Stell die Teller auf den Tisch.",
+          "english": "Put the plates on the table."
+        }
+      ],
+      "gender": "der",
+      "plural": "Teller",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-038",
+      "german": "trinken",
+      "english": "to drink",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "TRIN-ken",
+      "examples": [
+        {
+          "german": "Was möchtest du trinken?",
+          "english": "What would you like to drink?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "trinkt",
+        "preterite": "trank",
+        "perfect": "hat getrunken"
+      },
+      "tags": [
+        "topic",
+        "food-drink",
+        "verb"
+      ]
+    },
+    {
+      "id": "food-039",
+      "german": "Untertasse",
+      "english": "saucer",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OON-ter-ta-se",
+      "examples": [
+        {
+          "german": "Die Tasse steht auf der Untertasse.",
+          "english": "The cup is on the saucer."
+        }
+      ],
+      "gender": "die",
+      "plural": "Untertassen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-040",
+      "german": "Vorspeise",
+      "english": "starter",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-shpai-ze",
+      "examples": [
+        {
+          "german": "Als Vorspeise nehme ich eine Suppe.",
+          "english": "As a starter I’ll have a soup."
+        }
+      ],
+      "gender": "die",
+      "plural": "Vorspeisen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-041",
+      "german": "zum Mitnehmen",
+      "english": "to take away",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "tsoom MIT-nay-men",
+      "examples": [
+        {
+          "german": "Einen Kaffee zum Mitnehmen, bitte.",
+          "english": "A coffee to take away, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink"
+      ]
+    },
+    {
+      "id": "food-042",
+      "german": "zum Wohl",
+      "english": "cheers!",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "tsoom vohl",
+      "examples": [
+        {
+          "german": "Zum Wohl! Auf deine Gesundheit!",
+          "english": "Cheers! To your health!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink"
+      ]
+    },
+    {
+      "id": "food-043",
+      "german": "Alkohol",
+      "english": "alcohol",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "al-ko-HOHL",
+      "examples": [
+        {
+          "german": "Ich trinke keinen Alkohol.",
+          "english": "I don’t drink alcohol."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-044",
+      "german": "Bier",
+      "english": "beer",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "beer",
+      "examples": [
+        {
+          "german": "Ein kaltes Bier, bitte.",
+          "english": "A cold beer, please."
+        }
+      ],
+      "gender": "das",
+      "plural": "Biere",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-045",
+      "german": "Cola",
+      "english": "cola",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KOH-la",
+      "examples": [
+        {
+          "german": "Ich hätte gern eine Cola.",
+          "english": "I’d like a cola."
+        }
+      ],
+      "gender": "die",
+      "plural": "Cola",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-046",
+      "german": "Fruchtsaft",
+      "english": "fruit juice",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FROOKHT-zaft",
+      "examples": [
+        {
+          "german": "Möchtest du einen Fruchtsaft?",
+          "english": "Would you like a fruit juice?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Fruchtsäfte",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-047",
+      "german": "Kaffee",
+      "english": "coffee",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KA-fay",
+      "examples": [
+        {
+          "german": "Zum Frühstück trinke ich Kaffee.",
+          "english": "I drink coffee for breakfast."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kaffees",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-048",
+      "german": "Limonade",
+      "english": "lemonade, soft drink",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "li-mo-NAH-de",
+      "examples": [
+        {
+          "german": "Die Limonade ist sehr süß.",
+          "english": "The lemonade is very sweet."
+        }
+      ],
+      "gender": "die",
+      "plural": "Limonaden",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-049",
+      "german": "Milch",
+      "english": "milk",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "milkh",
+      "examples": [
+        {
+          "german": "Nimmst du Milch in den Kaffee?",
+          "english": "Do you take milk in your coffee?"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-050",
+      "german": "Saft",
+      "english": "juice",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "zaft",
+      "examples": [
+        {
+          "german": "Ich trinke gern Apfelsaft.",
+          "english": "I like drinking apple juice."
+        }
+      ],
+      "gender": "der",
+      "plural": "Säfte",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-051",
+      "german": "Schnaps",
+      "english": "schnaps, spirits",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shnaps",
+      "examples": [
+        {
+          "german": "Nach dem Essen trinkt er einen Schnaps.",
+          "english": "After the meal he has a schnaps."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schnäpse",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-052",
+      "german": "Sekt",
+      "english": "sparkling wine",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "zekt",
+      "examples": [
+        {
+          "german": "Zum Feiern öffnen wir eine Flasche Sekt.",
+          "english": "To celebrate we open a bottle of sparkling wine."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sekte",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-053",
+      "german": "Sprudel",
+      "english": "sparkling water, pop",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPROO-del",
+      "examples": [
+        {
+          "german": "Ich hätte gern einen Sprudel.",
+          "english": "I’d like a sparkling water."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-054",
+      "german": "Wasser",
+      "english": "water",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VA-ser",
+      "examples": [
+        {
+          "german": "Ein Glas Wasser, bitte.",
+          "english": "A glass of water, please."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-055",
+      "german": "Wein",
+      "english": "wine",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "vain",
+      "examples": [
+        {
+          "german": "Zum Fisch trinken wir Weißwein.",
+          "english": "With the fish we drink white wine."
+        }
+      ],
+      "gender": "der",
+      "plural": "Weine",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-056",
+      "german": "Ananas",
+      "english": "pineapple",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "A-na-nas",
+      "examples": [
+        {
+          "german": "Ananas schmeckt süß und sauer.",
+          "english": "Pineapple tastes sweet and sour."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ananas",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-057",
+      "german": "Apfel",
+      "english": "apple",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "A-pfel",
+      "examples": [
+        {
+          "german": "Ich esse jeden Tag einen Apfel.",
+          "english": "I eat an apple every day."
+        }
+      ],
+      "gender": "der",
+      "plural": "Äpfel",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-058",
+      "german": "Apfelsine",
+      "english": "orange",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "a-pfel-ZEE-ne",
+      "examples": [
+        {
+          "german": "Apfelsinen haben viel Vitamin C.",
+          "english": "Oranges have lots of vitamin C."
+        }
+      ],
+      "gender": "die",
+      "plural": "Apfelsinen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-059",
+      "german": "Aprikose",
+      "english": "apricot",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "a-pri-KOH-ze",
+      "examples": [
+        {
+          "german": "Im Sommer gibt es frische Aprikosen.",
+          "english": "In summer there are fresh apricots."
+        }
+      ],
+      "gender": "die",
+      "plural": "Aprikosen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-060",
+      "german": "Aufschnitt",
+      "english": "sliced cold meats",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWF-shnit",
+      "examples": [
+        {
+          "german": "Zum Frühstück essen wir Aufschnitt.",
+          "english": "We have cold cuts for breakfast."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-061",
+      "german": "Birne",
+      "english": "pear; light bulb",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BIR-ne",
+      "examples": [
+        {
+          "german": "Die Birne ist noch nicht reif.",
+          "english": "The pear isn’t ripe yet."
+        }
+      ],
+      "gender": "die",
+      "plural": "Birnen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-062",
+      "german": "Blumenkohl",
+      "english": "cauliflower",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BLOO-men-kohl",
+      "examples": [
+        {
+          "german": "Es gibt Blumenkohl mit Soße.",
+          "english": "There’s cauliflower with sauce."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-063",
+      "german": "Bockwurst",
+      "english": "boiled sausage",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BOK-voorst",
+      "examples": [
+        {
+          "german": "Ich hätte gern eine Bockwurst mit Senf.",
+          "english": "I’d like a boiled sausage with mustard."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bockwürste",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-064",
+      "german": "Bohnen",
+      "english": "beans",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BOH-nen",
+      "examples": [
+        {
+          "german": "Zum Fleisch gibt es grüne Bohnen.",
+          "english": "With the meat there are green beans."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-065",
+      "german": "Bonbons",
+      "english": "sweets",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "bong-BONGS",
+      "examples": [
+        {
+          "german": "Die Kinder mögen Bonbons.",
+          "english": "The children like sweets."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-066",
+      "german": "Braten",
+      "english": "roast, joint",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BRAH-ten",
+      "examples": [
+        {
+          "german": "Am Sonntag gibt es einen Braten.",
+          "english": "On Sunday there’s a roast."
+        }
+      ],
+      "gender": "der",
+      "plural": "Braten",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-067",
+      "german": "braten",
+      "english": "to fry, to roast",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "BRAH-ten",
+      "examples": [
+        {
+          "german": "Ich brate das Fleisch in der Pfanne.",
+          "english": "I fry the meat in the pan."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "brät",
+        "preterite": "briet",
+        "perfect": "hat gebraten"
+      },
+      "tags": [
+        "topic",
+        "food-drink",
+        "verb"
+      ]
+    },
+    {
+      "id": "food-068",
+      "german": "Bratkartoffeln",
+      "english": "fried potatoes",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BRAHT-kar-to-feln",
+      "examples": [
+        {
+          "german": "Es gibt Bratkartoffeln mit Ei.",
+          "english": "There are fried potatoes with egg."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-069",
+      "german": "Bratwurst",
+      "english": "fried sausage",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BRAHT-voorst",
+      "examples": [
+        {
+          "german": "Am Imbiss esse ich eine Bratwurst.",
+          "english": "At the snack bar I eat a fried sausage."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bratwürste",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-070",
+      "german": "Brot",
+      "english": "bread, loaf",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "broht",
+      "examples": [
+        {
+          "german": "Ich kaufe frisches Brot beim Bäcker.",
+          "english": "I buy fresh bread at the bakery."
+        }
+      ],
+      "gender": "das",
+      "plural": "Brote",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-071",
+      "german": "Brötchen",
+      "english": "bread roll",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BRÖT-khen",
+      "examples": [
+        {
+          "german": "Zum Frühstück esse ich zwei Brötchen.",
+          "english": "I eat two rolls for breakfast."
+        }
+      ],
+      "gender": "das",
+      "plural": "Brötchen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-072",
+      "german": "Butterbrot",
+      "english": "sandwich",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BOO-ter-broht",
+      "examples": [
+        {
+          "german": "In der Pause esse ich ein Butterbrot.",
+          "english": "In the break I eat a sandwich."
+        }
+      ],
+      "gender": "das",
+      "plural": "Butterbrote",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-073",
+      "german": "Chips",
+      "english": "crisps",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ships",
+      "examples": [
+        {
+          "german": "Beim Fernsehen essen wir Chips.",
+          "english": "We eat crisps while watching TV."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-074",
+      "german": "Cornflakes",
+      "english": "cornflakes, cereal",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KORN-flaiks",
+      "examples": [
+        {
+          "german": "Zum Frühstück esse ich Cornflakes mit Milch.",
+          "english": "For breakfast I eat cornflakes with milk."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-075",
+      "german": "Ei",
+      "english": "egg",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ai",
+      "examples": [
+        {
+          "german": "Zum Frühstück esse ich ein Ei.",
+          "english": "I eat an egg for breakfast."
+        }
+      ],
+      "gender": "das",
+      "plural": "Eier",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-076",
+      "german": "Eintopf",
+      "english": "stew",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-topf",
+      "examples": [
+        {
+          "german": "Im Winter koche ich gern einen Eintopf.",
+          "english": "In winter I like cooking a stew."
+        }
+      ],
+      "gender": "der",
+      "plural": "Eintöpfe",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-077",
+      "german": "Eis",
+      "english": "ice cream",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ais",
+      "examples": [
+        {
+          "german": "Im Sommer essen wir gern Eis.",
+          "english": "In summer we like eating ice cream."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-078",
+      "german": "Erbsen",
+      "english": "peas",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ERP-zen",
+      "examples": [
+        {
+          "german": "Es gibt Fisch mit Erbsen und Kartoffeln.",
+          "english": "There’s fish with peas and potatoes."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-079",
+      "german": "Erdbeere",
+      "english": "strawberry",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AYRT-bay-re",
+      "examples": [
+        {
+          "german": "Im Juni gibt es frische Erdbeeren.",
+          "english": "In June there are fresh strawberries."
+        }
+      ],
+      "gender": "die",
+      "plural": "Erdbeeren",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-080",
+      "german": "essen",
+      "english": "to eat",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "E-sen",
+      "examples": [
+        {
+          "german": "Am Abend essen wir warm.",
+          "english": "In the evening we eat a hot meal."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "isst",
+        "preterite": "aß",
+        "perfect": "hat gegessen"
+      },
+      "tags": [
+        "topic",
+        "food-drink",
+        "verb"
+      ]
+    },
+    {
+      "id": "food-081",
+      "german": "Essen",
+      "english": "food, meal",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "E-sen",
+      "examples": [
+        {
+          "german": "Das Essen war sehr lecker.",
+          "english": "The food was very delicious."
+        }
+      ],
+      "gender": "das",
+      "plural": "Essen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-082",
+      "german": "Essig",
+      "english": "vinegar",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "E-sikh",
+      "examples": [
+        {
+          "german": "Auf den Salat kommt Öl und Essig.",
+          "english": "The salad gets oil and vinegar."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-083",
+      "german": "Fleisch",
+      "english": "meat",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "flaish",
+      "examples": [
+        {
+          "german": "Ich esse kein Fleisch, ich bin Vegetarier.",
+          "english": "I don’t eat meat, I’m a vegetarian."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-084",
+      "german": "Forelle",
+      "english": "trout",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fo-RE-le",
+      "examples": [
+        {
+          "german": "Die Forelle schmeckt frisch am besten.",
+          "english": "Trout tastes best fresh."
+        }
+      ],
+      "gender": "die",
+      "plural": "Forellen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-085",
+      "german": "Frikadelle",
+      "english": "meatball, rissole",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fri-ka-DE-le",
+      "examples": [
+        {
+          "german": "Es gibt Frikadellen mit Kartoffelsalat.",
+          "english": "There are meatballs with potato salad."
+        }
+      ],
+      "gender": "die",
+      "plural": "Frikadellen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-086",
+      "german": "Gans",
+      "english": "goose",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "gans",
+      "examples": [
+        {
+          "german": "An Weihnachten essen wir eine Gans.",
+          "english": "At Christmas we eat a goose."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gänse",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-087",
+      "german": "Gemüse",
+      "english": "vegetables",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-MÜ-ze",
+      "examples": [
+        {
+          "german": "Iss viel Obst und Gemüse.",
+          "english": "Eat lots of fruit and vegetables."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-088",
+      "german": "Gewürz",
+      "english": "spice",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-VÜRTS",
+      "examples": [
+        {
+          "german": "In das Curry kommen viele Gewürze.",
+          "english": "Many spices go into the curry."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gewürze",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-089",
+      "german": "Gurke",
+      "english": "cucumber",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "GOOR-ke",
+      "examples": [
+        {
+          "german": "Auf das Brot lege ich Gurke.",
+          "english": "I put cucumber on the bread."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gurken",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-090",
+      "german": "Hähnchen",
+      "english": "chicken (food)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HEHN-khen",
+      "examples": [
+        {
+          "german": "Ich esse ein halbes Hähnchen mit Pommes.",
+          "english": "I eat half a chicken with chips."
+        }
+      ],
+      "gender": "das",
+      "plural": "Hähnchen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-091",
+      "german": "Himbeere",
+      "english": "raspberry",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HIM-bay-re",
+      "examples": [
+        {
+          "german": "Ich mag Joghurt mit Himbeeren.",
+          "english": "I like yoghurt with raspberries."
+        }
+      ],
+      "gender": "die",
+      "plural": "Himbeeren",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-092",
+      "german": "Honig",
+      "english": "honey",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOH-nikh",
+      "examples": [
+        {
+          "german": "Ich esse Brötchen mit Honig.",
+          "english": "I eat rolls with honey."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-093",
+      "german": "Kalbfleisch",
+      "english": "veal",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KALP-flaish",
+      "examples": [
+        {
+          "german": "Das Schnitzel ist aus Kalbfleisch.",
+          "english": "The schnitzel is made of veal."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-094",
+      "german": "Karotte",
+      "english": "carrot",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ka-RO-te",
+      "examples": [
+        {
+          "german": "Karotten sind gut für die Augen.",
+          "english": "Carrots are good for the eyes."
+        }
+      ],
+      "gender": "die",
+      "plural": "Karotten",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-095",
+      "german": "Kartoffel",
+      "english": "potato",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kar-TO-fel",
+      "examples": [
+        {
+          "german": "Es gibt Fleisch mit Kartoffeln.",
+          "english": "There’s meat with potatoes."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kartoffeln",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-096",
+      "german": "Kartoffelbrei",
+      "english": "mashed potato",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kar-TO-fel-brai",
+      "examples": [
+        {
+          "german": "Zum Braten esse ich Kartoffelbrei.",
+          "english": "With the roast I eat mashed potato."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-097",
+      "german": "Käse",
+      "english": "cheese",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KAY-ze",
+      "examples": [
+        {
+          "german": "Möchtest du Käse aufs Brot?",
+          "english": "Would you like cheese on your bread?"
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-098",
+      "german": "Kaugummi",
+      "english": "chewing gum",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KOW-goo-mi",
+      "examples": [
+        {
+          "german": "Im Kino kaue ich Kaugummi.",
+          "english": "At the cinema I chew gum."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kaugummis",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-099",
+      "german": "Kekse",
+      "english": "biscuits",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KAYK-ze",
+      "examples": [
+        {
+          "german": "Zum Tee gibt es Kekse.",
+          "english": "There are biscuits with the tea."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-100",
+      "german": "Kirsche",
+      "english": "cherry",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KIR-she",
+      "examples": [
+        {
+          "german": "Im Sommer essen wir Kirschen.",
+          "english": "In summer we eat cherries."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kirschen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-101",
+      "german": "Kohl",
+      "english": "cabbage",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kohl",
+      "examples": [
+        {
+          "german": "Kohl ist ein typisches Wintergemüse.",
+          "english": "Cabbage is a typical winter vegetable."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-102",
+      "german": "Kopfsalat",
+      "english": "lettuce",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KOPF-za-laht",
+      "examples": [
+        {
+          "german": "Ich mache einen Salat aus Kopfsalat.",
+          "english": "I make a salad from lettuce."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kopfsalate",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-103",
+      "german": "Kotelett",
+      "english": "chop, cutlet",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kot-LET",
+      "examples": [
+        {
+          "german": "Es gibt ein Kotelett mit Bohnen.",
+          "english": "There’s a chop with beans."
+        }
+      ],
+      "gender": "das",
+      "plural": "Koteletts",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-104",
+      "german": "Kuchen",
+      "english": "cake",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KOO-khen",
+      "examples": [
+        {
+          "german": "Zum Kaffee gibt es Kuchen.",
+          "english": "There’s cake with the coffee."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kuchen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-105",
+      "german": "Lachs",
+      "english": "salmon",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "laks",
+      "examples": [
+        {
+          "german": "Zum Brot esse ich Lachs.",
+          "english": "I eat salmon with my bread."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lachse",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-106",
+      "german": "Lamm",
+      "english": "lamb",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "lam",
+      "examples": [
+        {
+          "german": "An Ostern essen wir oft Lamm.",
+          "english": "At Easter we often eat lamb."
+        }
+      ],
+      "gender": "das",
+      "plural": "Lämmer",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-107",
+      "german": "Leber",
+      "english": "liver",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-ber",
+      "examples": [
+        {
+          "german": "Leber esse ich nicht so gern.",
+          "english": "I don’t really like eating liver."
+        }
+      ],
+      "gender": "die",
+      "plural": "Lebern",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-108",
+      "german": "Marmelade",
+      "english": "jam",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "mar-me-LAH-de",
+      "examples": [
+        {
+          "german": "Zum Frühstück gibt es Brötchen mit Marmelade.",
+          "english": "For breakfast there are rolls with jam."
+        }
+      ],
+      "gender": "die",
+      "plural": "Marmeladen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-109",
+      "german": "Nudeln",
+      "english": "pasta, noodles",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "NOO-deln",
+      "examples": [
+        {
+          "german": "Zum Mittagessen gibt es Nudeln mit Soße.",
+          "english": "For lunch there’s pasta with sauce."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-110",
+      "german": "Nuss",
+      "english": "nut",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "noos",
+      "examples": [
+        {
+          "german": "Im Müsli sind Nüsse und Rosinen.",
+          "english": "There are nuts and raisins in the muesli."
+        }
+      ],
+      "gender": "die",
+      "plural": "Nüsse",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-111",
+      "german": "Obst",
+      "english": "fruit",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ohpst",
+      "examples": [
+        {
+          "german": "Obst kaufe ich am liebsten auf dem Markt.",
+          "english": "I prefer to buy fruit at the market."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-112",
+      "german": "Öl",
+      "english": "oil",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "öl",
+      "examples": [
+        {
+          "german": "Auf den Salat kommt etwas Öl.",
+          "english": "A little oil goes on the salad."
+        }
+      ],
+      "gender": "das",
+      "plural": "Öle",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-113",
+      "german": "Orangenmarmelade",
+      "english": "marmalade",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "o-RANG-zhen-mar-me-lah-de",
+      "examples": [
+        {
+          "german": "Ich mag Orangenmarmelade auf Toast.",
+          "english": "I like marmalade on toast."
+        }
+      ],
+      "gender": "die",
+      "plural": "Orangenmarmeladen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-114",
+      "german": "Pampelmuse",
+      "english": "grapefruit",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PAM-pel-moo-ze",
+      "examples": [
+        {
+          "german": "Zum Frühstück esse ich eine halbe Pampelmuse.",
+          "english": "For breakfast I eat half a grapefruit."
+        }
+      ],
+      "gender": "die",
+      "plural": "Pampelmusen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-115",
+      "german": "Pfeffer",
+      "english": "pepper",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PFE-fer",
+      "examples": [
+        {
+          "german": "Bring uns bitte Pfeffer und Salz.",
+          "english": "Please bring us pepper and salt."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-116",
+      "german": "Pfirsich",
+      "english": "peach",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PFIR-zikh",
+      "examples": [
+        {
+          "german": "Im Sommer esse ich gern Pfirsiche.",
+          "english": "In summer I like eating peaches."
+        }
+      ],
+      "gender": "der",
+      "plural": "Pfirsiche",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-117",
+      "german": "Pflaume",
+      "english": "plum",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PFLOW-me",
+      "examples": [
+        {
+          "german": "Ich mag Pflaumenkuchen sehr gern.",
+          "english": "I really like plum cake."
+        }
+      ],
+      "gender": "die",
+      "plural": "Pflaumen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-118",
+      "german": "Pilz",
+      "english": "mushroom",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "pilts",
+      "examples": [
+        {
+          "german": "Haben Sie frische Pilze?",
+          "english": "Do you have fresh mushrooms?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Pilze",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-119",
+      "german": "Pommes",
+      "english": "chips, fries",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "POM-fris",
+      "examples": [
+        {
+          "german": "Ich hätte gern eine Bratwurst mit Pommes.",
+          "english": "I’d like a sausage with chips."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-120",
+      "german": "Pralinen",
+      "english": "chocolates",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "pra-LEE-nen",
+      "examples": [
+        {
+          "german": "Zum Geburtstag schenke ich ihr Pralinen.",
+          "english": "For her birthday I give her chocolates."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-121",
+      "german": "Riegel",
+      "english": "bar (of chocolate)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "REE-gel",
+      "examples": [
+        {
+          "german": "Ich esse einen Riegel Schokolade.",
+          "english": "I eat a bar of chocolate."
+        }
+      ],
+      "gender": "der",
+      "plural": "Riegel",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-122",
+      "german": "Rindfleisch",
+      "english": "beef",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RINT-flaish",
+      "examples": [
+        {
+          "german": "Die Suppe kocht man aus Rindfleisch.",
+          "english": "The soup is made from beef."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-123",
+      "german": "Rosenkohl",
+      "english": "brussels sprouts",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ROH-zen-kohl",
+      "examples": [
+        {
+          "german": "Rosenkohl mag nicht jeder.",
+          "english": "Not everyone likes brussels sprouts."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-124",
+      "german": "Salz",
+      "english": "salt",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "zalts",
+      "examples": [
+        {
+          "german": "Gib mir bitte das Salz.",
+          "english": "Please pass me the salt."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-125",
+      "german": "Salzkartoffeln",
+      "english": "boiled potatoes",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZALTS-kar-to-feln",
+      "examples": [
+        {
+          "german": "Zum Fisch gibt es Salzkartoffeln.",
+          "english": "With the fish there are boiled potatoes."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-126",
+      "german": "Sauerkraut",
+      "english": "pickled cabbage, sauerkraut",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZOW-er-krowt",
+      "examples": [
+        {
+          "german": "Zu Würstchen esse ich Sauerkraut.",
+          "english": "With sausages I eat sauerkraut."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-127",
+      "german": "Schaschlik",
+      "english": "kebab, shashlik",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHASH-lik",
+      "examples": [
+        {
+          "german": "Am Imbiss gibt es Schaschlik.",
+          "english": "At the snack bar there’s shashlik."
+        }
+      ],
+      "gender": "das",
+      "plural": "Schaschliks",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-128",
+      "german": "Scheibe",
+      "english": "slice",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHAI-be",
+      "examples": [
+        {
+          "german": "Ich möchte eine Scheibe Brot.",
+          "english": "I’d like a slice of bread."
+        }
+      ],
+      "gender": "die",
+      "plural": "Scheiben",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-129",
+      "german": "Schinken",
+      "english": "ham",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHIN-ken",
+      "examples": [
+        {
+          "german": "Ich hätte gern ein Brötchen mit Schinken.",
+          "english": "I’d like a roll with ham."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-130",
+      "german": "Schlagsahne",
+      "english": "whipped cream",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHLAHK-zah-ne",
+      "examples": [
+        {
+          "german": "Auf den Kuchen kommt Schlagsahne.",
+          "english": "Whipped cream goes on the cake."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-131",
+      "german": "Schnitzel",
+      "english": "schnitzel, escalope",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHNI-tsel",
+      "examples": [
+        {
+          "german": "Ein Schnitzel mit Pommes, bitte.",
+          "english": "A schnitzel with chips, please."
+        }
+      ],
+      "gender": "das",
+      "plural": "Schnitzel",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-132",
+      "german": "Schokolade",
+      "english": "chocolate",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "sho-ko-LAH-de",
+      "examples": [
+        {
+          "german": "Ich esse gern eine Tafel Schokolade.",
+          "english": "I like eating a bar of chocolate."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schokoladen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-133",
+      "german": "Johannisbeere",
+      "english": "currant",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "yo-HA-nis-bay-re",
+      "examples": [
+        {
+          "german": "Aus schwarzen Johannisbeeren macht man Saft.",
+          "english": "Blackcurrants are made into juice."
+        }
+      ],
+      "gender": "die",
+      "plural": "Johannisbeeren",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-134",
+      "german": "Schweinefleisch",
+      "english": "pork",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHVAI-ne-flaish",
+      "examples": [
+        {
+          "german": "Ich esse kein Schweinefleisch.",
+          "english": "I don’t eat pork."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-135",
+      "german": "Senf",
+      "english": "mustard",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "zenf",
+      "examples": [
+        {
+          "german": "Auf die Wurst kommt Senf.",
+          "english": "Mustard goes on the sausage."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-136",
+      "german": "Soße",
+      "english": "sauce, gravy",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZOH-se",
+      "examples": [
+        {
+          "german": "Gibst du mir bitte die Soße?",
+          "english": "Will you pass me the sauce?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Soßen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-137",
+      "german": "Speck",
+      "english": "bacon",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shpek",
+      "examples": [
+        {
+          "german": "Zum Frühstück gibt es Eier mit Speck.",
+          "english": "For breakfast there are eggs and bacon."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-138",
+      "german": "Spiegelei",
+      "english": "fried egg",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPEE-gel-ai",
+      "examples": [
+        {
+          "german": "Ich esse ein Spiegelei zum Frühstück.",
+          "english": "I eat a fried egg for breakfast."
+        }
+      ],
+      "gender": "das",
+      "plural": "Spiegeleier",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-139",
+      "german": "Spinat",
+      "english": "spinach",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shpi-NAHT",
+      "examples": [
+        {
+          "german": "Es gibt Spinat mit Kartoffeln und Ei.",
+          "english": "There’s spinach with potatoes and egg."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-140",
+      "german": "Suppe",
+      "english": "soup",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZOO-pe",
+      "examples": [
+        {
+          "german": "Als Vorspeise nehme ich eine Suppe.",
+          "english": "As a starter I’ll have a soup."
+        }
+      ],
+      "gender": "die",
+      "plural": "Suppen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-141",
+      "german": "Süßigkeiten",
+      "english": "sweets",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZÜ-sikh-kai-ten",
+      "examples": [
+        {
+          "german": "Iss nicht so viele Süßigkeiten!",
+          "english": "Don’t eat so many sweets!"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-142",
+      "german": "Toastbrot",
+      "english": "sliced/toast bread",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TOHST-broht",
+      "examples": [
+        {
+          "german": "Zum Frühstück esse ich Toastbrot.",
+          "english": "I eat toast for breakfast."
+        }
+      ],
+      "gender": "das",
+      "plural": "Toastbrote",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-143",
+      "german": "Traube",
+      "english": "grape",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TROW-be",
+      "examples": [
+        {
+          "german": "Ich kaufe ein Kilo Trauben.",
+          "english": "I buy a kilo of grapes."
+        }
+      ],
+      "gender": "die",
+      "plural": "Trauben",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-144",
+      "german": "Truthahn",
+      "english": "turkey",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TROOT-hahn",
+      "examples": [
+        {
+          "german": "An Weihnachten essen manche einen Truthahn.",
+          "english": "At Christmas some people eat a turkey."
+        }
+      ],
+      "gender": "der",
+      "plural": "Truthähne",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-145",
+      "german": "Weißbrot",
+      "english": "white bread",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VAIS-broht",
+      "examples": [
+        {
+          "german": "Ich esse lieber Weißbrot als Vollkornbrot.",
+          "english": "I prefer white bread to wholemeal."
+        }
+      ],
+      "gender": "das",
+      "plural": "Weißbrote",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-146",
+      "german": "Wurst",
+      "english": "sausage",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "voorst",
+      "examples": [
+        {
+          "german": "Diese Wurst ist mir zu fett.",
+          "english": "This sausage is too fatty for me."
+        }
+      ],
+      "gender": "die",
+      "plural": "Würste",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-147",
+      "german": "Zitrone",
+      "english": "lemon",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tsi-TROH-ne",
+      "examples": [
+        {
+          "german": "Ich hätte gern einen Tee mit Zitrone.",
+          "english": "I’d like a tea with lemon."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zitronen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-148",
+      "german": "Zucker",
+      "english": "sugar",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-ker",
+      "examples": [
+        {
+          "german": "Nehmen Sie Zucker in den Tee?",
+          "english": "Do you take sugar in your tea?"
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-149",
+      "german": "Zwiebel",
+      "english": "onion",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSVEE-bel",
+      "examples": [
+        {
+          "german": "Schneide bitte eine Zwiebel klein.",
+          "english": "Please chop an onion."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zwiebeln",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-150",
+      "german": "Büchse",
+      "english": "can, tin",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BÜK-se",
+      "examples": [
+        {
+          "german": "Eine Büchse Erbsen, bitte.",
+          "english": "A can of peas, please."
+        }
+      ],
+      "gender": "die",
+      "plural": "Büchsen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-151",
+      "german": "Dose",
+      "english": "tin, can",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "DOH-ze",
+      "examples": [
+        {
+          "german": "Ich öffne eine Dose Tomaten.",
+          "english": "I open a can of tomatoes."
+        }
+      ],
+      "gender": "die",
+      "plural": "Dosen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-152",
+      "german": "Karton",
+      "english": "cardboard box",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kar-TONG",
+      "examples": [
+        {
+          "german": "Die Eier sind in einem Karton.",
+          "english": "The eggs are in a box."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kartons",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-153",
+      "german": "Korb",
+      "english": "basket",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "korp",
+      "examples": [
+        {
+          "german": "Ich lege das Obst in den Korb.",
+          "english": "I put the fruit in the basket."
+        }
+      ],
+      "gender": "der",
+      "plural": "Körbe",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-154",
+      "german": "Packung",
+      "english": "packet, pack",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PA-koong",
+      "examples": [
+        {
+          "german": "Bring bitte eine Packung Kaffee mit.",
+          "english": "Please bring a packet of coffee."
+        }
+      ],
+      "gender": "die",
+      "plural": "Packungen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-155",
+      "german": "Portion",
+      "english": "portion, helping",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "por-TSYOHN",
+      "examples": [
+        {
+          "german": "Ich nehme eine kleine Portion Pommes.",
+          "english": "I’ll have a small portion of chips."
+        }
+      ],
+      "gender": "die",
+      "plural": "Portionen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-156",
+      "german": "Schachtel",
+      "english": "box (e.g. of chocolates)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHAKH-tel",
+      "examples": [
+        {
+          "german": "Eine Schachtel Pralinen, bitte.",
+          "english": "A box of chocolates, please."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schachteln",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-157",
+      "german": "Tüte",
+      "english": "bag",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TÜ-te",
+      "examples": [
+        {
+          "german": "Möchten Sie eine Tüte für den Einkauf?",
+          "english": "Would you like a bag for your shopping?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Tüten",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-158",
+      "german": "Besteck",
+      "english": "cutlery",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-SHTEK",
+      "examples": [
+        {
+          "german": "Das Besteck liegt neben dem Teller.",
+          "english": "The cutlery is next to the plate."
+        }
+      ],
+      "gender": "das",
+      "plural": "Bestecke",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-159",
+      "german": "bestehen aus",
+      "english": "to consist of",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHTAY-en ows",
+      "examples": [
+        {
+          "german": "Das Menü besteht aus drei Gängen.",
+          "english": "The set menu consists of three courses."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "besteht",
+        "preterite": "bestand",
+        "perfect": "hat bestanden"
+      },
+      "tags": [
+        "topic",
+        "food-drink",
+        "verb"
+      ]
+    },
+    {
+      "id": "food-160",
+      "german": "Diät",
+      "english": "diet",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "di-AYT",
+      "examples": [
+        {
+          "german": "Sie hält eine strenge Diät.",
+          "english": "She’s on a strict diet."
+        }
+      ],
+      "gender": "die",
+      "plural": "Diäten",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-161",
+      "german": "dienen",
+      "english": "to serve",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "DEE-nen",
+      "examples": [
+        {
+          "german": "Womit kann ich Ihnen dienen?",
+          "english": "How can I help you?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "dient",
+        "preterite": "diente",
+        "perfect": "hat gedient"
+      },
+      "tags": [
+        "topic",
+        "food-drink",
+        "verb"
+      ]
+    },
+    {
+      "id": "food-162",
+      "german": "enthalten",
+      "english": "to contain",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ent-HAL-ten",
+      "examples": [
+        {
+          "german": "Dieses Getränk enthält viel Zucker.",
+          "english": "This drink contains a lot of sugar."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "enthält",
+        "preterite": "enthielt",
+        "perfect": "hat enthalten"
+      },
+      "tags": [
+        "topic",
+        "food-drink",
+        "verb"
+      ]
+    },
+    {
+      "id": "food-163",
+      "german": "Fett",
+      "english": "fat, grease",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fet",
+      "examples": [
+        {
+          "german": "Zu viel Fett ist ungesund.",
+          "english": "Too much fat is unhealthy."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fette",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-164",
+      "german": "Geflügel",
+      "english": "poultry",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-FLÜ-gel",
+      "examples": [
+        {
+          "german": "Geflügel ist magerer als Rindfleisch.",
+          "english": "Poultry is leaner than beef."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-165",
+      "german": "Geschmack",
+      "english": "taste, flavour",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-SHMAK",
+      "examples": [
+        {
+          "german": "Die Soße hat einen kräftigen Geschmack.",
+          "english": "The sauce has a strong flavour."
+        }
+      ],
+      "gender": "der",
+      "plural": "Geschmäcker",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-166",
+      "german": "gießen",
+      "english": "to pour",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "GEE-sen",
+      "examples": [
+        {
+          "german": "Gieß bitte noch etwas Wasser nach.",
+          "english": "Please pour a bit more water."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gießt",
+        "preterite": "goss",
+        "perfect": "hat gegossen"
+      },
+      "tags": [
+        "topic",
+        "food-drink",
+        "verb"
+      ]
+    },
+    {
+      "id": "food-167",
+      "german": "pikant",
+      "english": "spicy, savoury",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "pi-KANT",
+      "examples": [
+        {
+          "german": "Die Soße ist schön pikant.",
+          "english": "The sauce is nicely spicy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "adjective"
+      ]
+    },
+    {
+      "id": "food-168",
+      "german": "probieren",
+      "english": "to try, to taste",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "pro-BEE-ren",
+      "examples": [
+        {
+          "german": "Möchten Sie den Käse mal probieren?",
+          "english": "Would you like to taste the cheese?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "probiert",
+        "preterite": "probierte",
+        "perfect": "hat probiert"
+      },
+      "tags": [
+        "topic",
+        "food-drink",
+        "verb"
+      ]
+    },
+    {
+      "id": "food-169",
+      "german": "reichen",
+      "english": "to pass; to be enough",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "RAI-khen",
+      "examples": [
+        {
+          "german": "Reichst du mir bitte das Salz?",
+          "english": "Will you pass me the salt?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "reicht",
+        "preterite": "reichte",
+        "perfect": "hat gereicht"
+      },
+      "tags": [
+        "topic",
+        "food-drink",
+        "verb"
+      ]
+    },
+    {
+      "id": "food-170",
+      "german": "riechen",
+      "english": "to smell",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "REE-khen",
+      "examples": [
+        {
+          "german": "Das frische Brot riecht sehr gut.",
+          "english": "The fresh bread smells lovely."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "riecht",
+        "preterite": "roch",
+        "perfect": "hat gerochen"
+      },
+      "tags": [
+        "topic",
+        "food-drink",
+        "verb"
+      ]
+    },
+    {
+      "id": "food-171",
+      "german": "satt",
+      "english": "full (up)",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "zat",
+      "examples": [
+        {
+          "german": "Nein danke, ich bin satt.",
+          "english": "No thanks, I’m full."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "food-drink",
+        "adjective"
+      ]
+    },
+    {
+      "id": "food-172",
+      "german": "schälen",
+      "english": "to peel",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHAY-len",
+      "examples": [
+        {
+          "german": "Ich schäle die Kartoffeln.",
+          "english": "I peel the potatoes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schält",
+        "preterite": "schälte",
+        "perfect": "hat geschält"
+      },
+      "tags": [
+        "topic",
+        "food-drink",
+        "verb"
+      ]
+    },
+    {
+      "id": "food-173",
+      "german": "Spargel",
+      "english": "asparagus",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPAR-gel",
+      "examples": [
+        {
+          "german": "Im Frühling gibt es frischen Spargel.",
+          "english": "In spring there’s fresh asparagus."
+        }
+      ],
+      "gender": "der",
+      "plural": "Spargel",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-174",
+      "german": "Vegetarier",
+      "english": "vegetarian",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ve-ge-TAH-ryer",
+      "examples": [
+        {
+          "german": "Als Vegetarier esse ich kein Fleisch.",
+          "english": "As a vegetarian I don’t eat meat."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vegetarier",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-175",
+      "german": "Verpackung",
+      "english": "packaging",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-PA-koong",
+      "examples": [
+        {
+          "german": "Die Verpackung ist aus Plastik.",
+          "english": "The packaging is made of plastic."
+        }
+      ],
+      "gender": "die",
+      "plural": "Verpackungen",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-176",
+      "german": "Weinprobe",
+      "english": "wine tasting",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VAIN-proh-be",
+      "examples": [
+        {
+          "german": "Wir waren auf einer Weinprobe.",
+          "english": "We went to a wine tasting."
+        }
+      ],
+      "gender": "die",
+      "plural": "Weinproben",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Foundation-tier words are tagged A2 and Higher-tier words B1 — pick “Any level” to study the whole topic.",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+  ]
+}

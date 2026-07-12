@@ -3662,6 +3662,484 @@
         "sport-health",
         "noun"
       ]
+    },
+    {
+      "id": "sport-164",
+      "german": "Schiedsrichter",
+      "english": "referee",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHEETS-rikh-ter",
+      "examples": [
+        {
+          "german": "Der Schiedsrichter zeigt die rote Karte.",
+          "english": "The referee shows the red card."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schiedsrichter",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-165",
+      "german": "schlucken",
+      "english": "to swallow",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHLOO-ken",
+      "examples": [
+        {
+          "german": "Ich kann die große Tablette kaum schlucken.",
+          "english": "I can hardly swallow the big tablet."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schluckt",
+        "preterite": "schluckte",
+        "perfect": "hat geschluckt"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-166",
+      "german": "Sieg",
+      "english": "win, victory",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "zeek",
+      "examples": [
+        {
+          "german": "Wir feiern den Sieg unserer Mannschaft.",
+          "english": "We’re celebrating our team’s victory."
+        }
+      ],
+      "gender": "der",
+      "plural": "Siege",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-167",
+      "german": "Sonnenstich",
+      "english": "sunstroke",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZO-nen-shtikh",
+      "examples": [
+        {
+          "german": "In der Hitze bekam er einen Sonnenstich.",
+          "english": "In the heat he got sunstroke."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sonnenstiche",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-168",
+      "german": "Sorge",
+      "english": "worry, concern",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZOR-ge",
+      "examples": [
+        {
+          "german": "Ich mache mir große Sorgen um dich.",
+          "english": "I’m very worried about you."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sorgen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-169",
+      "german": "sorgen für",
+      "english": "to look after, to provide for",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ZOR-gen für",
+      "examples": [
+        {
+          "german": "Wer sorgt für die Kinder?",
+          "english": "Who looks after the children?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sorgt",
+        "preterite": "sorgte",
+        "perfect": "hat gesorgt"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-170",
+      "german": "Spritze",
+      "english": "injection",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPRI-tse",
+      "examples": [
+        {
+          "german": "Der Arzt gibt mir eine Spritze.",
+          "english": "The doctor gives me an injection."
+        }
+      ],
+      "gender": "die",
+      "plural": "Spritzen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-171",
+      "german": "tauchen",
+      "english": "to dive",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "TOW-khen",
+      "examples": [
+        {
+          "german": "Im Meer tauchen wir gern.",
+          "english": "We like diving in the sea."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "taucht",
+        "preterite": "tauchte",
+        "perfect": "ist getaucht"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-172",
+      "german": "teilnehmen",
+      "english": "to take part",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "TAIL-nay-men",
+      "examples": [
+        {
+          "german": "Ich nehme an dem Wettkampf teil.",
+          "english": "I’m taking part in the contest."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nimmt teil",
+        "preterite": "nahm teil",
+        "perfect": "hat teilgenommen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-173",
+      "german": "Turnier",
+      "english": "tournament",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "toor-NEER",
+      "examples": [
+        {
+          "german": "Unser Verein veranstaltet ein Turnier.",
+          "english": "Our club is holding a tournament."
+        }
+      ],
+      "gender": "das",
+      "plural": "Turniere",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-174",
+      "german": "sich übergeben",
+      "english": "to be sick, to vomit",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh ü-ber-GAY-ben",
+      "examples": [
+        {
+          "german": "Mir ist schlecht, ich muss mich übergeben.",
+          "english": "I feel sick, I have to be sick."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "übergibt sich",
+        "preterite": "übergab sich",
+        "perfect": "hat sich übergeben"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "sport-175",
+      "german": "unentschieden",
+      "english": "drawn, undecided",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "OON-ent-shee-den",
+      "examples": [
+        {
+          "german": "Das Spiel endete unentschieden.",
+          "english": "The match ended in a draw."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "adjective"
+      ]
+    },
+    {
+      "id": "sport-176",
+      "german": "untersuchen",
+      "english": "to examine",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "oon-ter-ZOO-khen",
+      "examples": [
+        {
+          "german": "Der Arzt untersucht den Patienten.",
+          "english": "The doctor examines the patient."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "untersucht",
+        "preterite": "untersuchte",
+        "perfect": "hat untersucht"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-177",
+      "german": "Verband",
+      "english": "bandage",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-BANT",
+      "examples": [
+        {
+          "german": "Der Verband muss gewechselt werden.",
+          "english": "The bandage needs changing."
+        }
+      ],
+      "gender": "der",
+      "plural": "Verbände",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-178",
+      "german": "sich verstauchen",
+      "english": "to sprain",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh fer-SHTOW-khen",
+      "examples": [
+        {
+          "german": "Ich habe mir den Knöchel verstaucht.",
+          "english": "I sprained my ankle."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verstaucht sich",
+        "preterite": "verstauchte sich",
+        "perfect": "hat sich verstaucht"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "sport-179",
+      "german": "verstopft",
+      "english": "blocked; constipated",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-SHTOPFT",
+      "examples": [
+        {
+          "german": "Meine Nase ist verstopft.",
+          "english": "My nose is blocked."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "adjective"
+      ]
+    },
+    {
+      "id": "sport-180",
+      "german": "Wange",
+      "english": "cheek",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VANG-e",
+      "examples": [
+        {
+          "german": "Sie küsste ihn auf die Wange.",
+          "english": "She kissed him on the cheek."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wangen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-181",
+      "german": "Wettbewerb",
+      "english": "competition",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VET-be-verp",
+      "examples": [
+        {
+          "german": "Sie hat den Wettbewerb gewonnen.",
+          "english": "She won the competition."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wettbewerbe",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-182",
+      "german": "Wettkampf",
+      "english": "contest, competition",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VET-kampf",
+      "examples": [
+        {
+          "german": "Der Wettkampf beginnt um zehn Uhr.",
+          "english": "The contest begins at ten o’clock."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wettkämpfe",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-183",
+      "german": "Zeh",
+      "english": "toe",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "tsay",
+      "examples": [
+        {
+          "german": "Ich habe mir den Zeh gestoßen.",
+          "english": "I stubbed my toe."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zehen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-184",
+      "german": "Zunge",
+      "english": "tongue",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOONG-e",
+      "examples": [
+        {
+          "german": "Streck bitte die Zunge heraus!",
+          "english": "Please stick out your tongue!"
+        }
+      ],
+      "gender": "die",
+      "plural": "Zungen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
     }
   ],
   "usageNotes": [
