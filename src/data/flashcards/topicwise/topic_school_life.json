@@ -1,0 +1,3756 @@
+{
+  "topicId": "school-life",
+  "topicTitle": "School Life",
+  "theme": "School Life",
+  "level": "A2",
+  "category": "topics",
+  "icon": "🎒",
+  "description": "School life — lessons & school activities, the school building, stationery, subjects and types of school, plus exams & school reports. Foundation words (A2) and Higher words (B1), each with gender/plural or verb tenses, pronunciation and a translated example.",
+  "flashcards": [
+    {
+      "id": "school-001",
+      "german": "Abitur",
+      "english": "A-level exam",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "A-bi-toor",
+      "examples": [
+        {
+          "german": "Nach dem Abitur möchte ich studieren.",
+          "english": "After A-levels I’d like to study."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-002",
+      "german": "Aufgabe",
+      "english": "exercise, task",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWF-gah-be",
+      "examples": [
+        {
+          "german": "Die Aufgabe war ziemlich schwer.",
+          "english": "The exercise was quite hard."
+        }
+      ],
+      "gender": "die",
+      "plural": "Aufgaben",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-003",
+      "german": "aufhören",
+      "english": "to stop (doing sth)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-hö-ren",
+      "examples": [
+        {
+          "german": "Hör bitte auf zu reden!",
+          "english": "Please stop talking!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hört auf",
+        "preterite": "hörte auf",
+        "perfect": "hat aufgehört"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-004",
+      "german": "aufmachen",
+      "english": "to open",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-ma-khen",
+      "examples": [
+        {
+          "german": "Mach bitte das Fenster auf.",
+          "english": "Please open the window."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "macht auf",
+        "preterite": "machte auf",
+        "perfect": "hat aufgemacht"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-005",
+      "german": "aufräumen",
+      "english": "to tidy up",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-roy-men",
+      "examples": [
+        {
+          "german": "Nach dem Unterricht räumen wir das Zimmer auf.",
+          "english": "After the lesson we tidy the room."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "räumt auf",
+        "preterite": "räumte auf",
+        "perfect": "hat aufgeräumt"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-006",
+      "german": "aufpassen",
+      "english": "to pay attention",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-pa-sen",
+      "examples": [
+        {
+          "german": "Pass im Unterricht gut auf!",
+          "english": "Pay attention in class!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "passt auf",
+        "preterite": "passte auf",
+        "perfect": "hat aufgepasst"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-007",
+      "german": "Aula",
+      "english": "school hall",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OW-la",
+      "examples": [
+        {
+          "german": "Die Versammlung findet in der Aula statt.",
+          "english": "The assembly takes place in the hall."
+        }
+      ],
+      "gender": "die",
+      "plural": "Aulen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-008",
+      "german": "ausmachen",
+      "english": "to turn off",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-ma-khen",
+      "examples": [
+        {
+          "german": "Mach bitte das Licht aus.",
+          "english": "Please turn off the light."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "macht aus",
+        "preterite": "machte aus",
+        "perfect": "hat ausgemacht"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-009",
+      "german": "Doppelstunde",
+      "english": "double period",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "DO-pel-shtoon-de",
+      "examples": [
+        {
+          "german": "Wir haben heute eine Doppelstunde Mathe.",
+          "english": "We have a double maths period today."
+        }
+      ],
+      "gender": "die",
+      "plural": "Doppelstunden",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-010",
+      "german": "Gebäude",
+      "english": "building",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-BOY-de",
+      "examples": [
+        {
+          "german": "Die Schule ist ein großes Gebäude.",
+          "english": "The school is a big building."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gebäude",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-011",
+      "german": "Gespräch",
+      "english": "conversation",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-SHPRAYKH",
+      "examples": [
+        {
+          "german": "Wir hatten ein langes Gespräch.",
+          "english": "We had a long conversation."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gespräche",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-012",
+      "german": "Gruppe",
+      "english": "group",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "GROO-pe",
+      "examples": [
+        {
+          "german": "Wir arbeiten in kleinen Gruppen.",
+          "english": "We work in small groups."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gruppen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-013",
+      "german": "Hausaufgaben",
+      "english": "homework",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWS-owf-gah-ben",
+      "examples": [
+        {
+          "german": "Ich mache jeden Tag meine Hausaufgaben.",
+          "english": "I do my homework every day."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-014",
+      "german": "zu Hause",
+      "english": "at home",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "tsoo HOW-ze",
+      "examples": [
+        {
+          "german": "Am Wochenende bin ich zu Hause.",
+          "english": "At the weekend I’m at home."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life"
+      ]
+    },
+    {
+      "id": "school-015",
+      "german": "Hausmeister",
+      "english": "caretaker",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWS-mais-ter",
+      "examples": [
+        {
+          "german": "Der Hausmeister schließt die Schule ab.",
+          "english": "The caretaker locks up the school."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hausmeister",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-016",
+      "german": "Haustür",
+      "english": "front door",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWS-tür",
+      "examples": [
+        {
+          "german": "Die Haustür ist abgeschlossen.",
+          "english": "The front door is locked."
+        }
+      ],
+      "gender": "die",
+      "plural": "Haustüren",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-017",
+      "german": "Heft",
+      "english": "exercise book",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "heft",
+      "examples": [
+        {
+          "german": "Schreib das bitte in dein Heft.",
+          "english": "Please write that in your exercise book."
+        }
+      ],
+      "gender": "das",
+      "plural": "Hefte",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-018",
+      "german": "interessant",
+      "english": "interesting",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "in-te-re-SANT",
+      "examples": [
+        {
+          "german": "Der Unterricht war heute sehr interessant.",
+          "english": "The lesson was very interesting today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "adjective"
+      ]
+    },
+    {
+      "id": "school-019",
+      "german": "sich interessieren für",
+      "english": "to be interested in",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh in-te-re-SEE-ren",
+      "examples": [
+        {
+          "german": "Ich interessiere mich für Geschichte.",
+          "english": "I’m interested in history."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "interessiert sich",
+        "preterite": "interessierte sich",
+        "perfect": "hat sich interessiert"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "school-020",
+      "german": "Kind",
+      "english": "child",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kint",
+      "examples": [
+        {
+          "german": "In der Klasse sind dreißig Kinder.",
+          "english": "There are thirty children in the class."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kinder",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-021",
+      "german": "Klasse",
+      "english": "class",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLA-se",
+      "examples": [
+        {
+          "german": "Ich gehe in die zehnte Klasse.",
+          "english": "I’m in year ten."
+        }
+      ],
+      "gender": "die",
+      "plural": "Klassen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-022",
+      "german": "Klassenarbeit",
+      "english": "test, assessment",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLA-sen-ar-bait",
+      "examples": [
+        {
+          "german": "Morgen schreiben wir eine Klassenarbeit.",
+          "english": "Tomorrow we’re writing a test."
+        }
+      ],
+      "gender": "die",
+      "plural": "Klassenarbeiten",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-023",
+      "german": "Klassenkamerad",
+      "english": "classmate",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLA-sen-ka-me-raht",
+      "examples": [
+        {
+          "german": "Mein Klassenkamerad hilft mir bei den Aufgaben.",
+          "english": "My classmate helps me with the exercises."
+        }
+      ],
+      "gender": "der",
+      "plural": "Klassenkameraden",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-024",
+      "german": "Klassenzimmer",
+      "english": "classroom",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLA-sen-tsi-mer",
+      "examples": [
+        {
+          "german": "Unser Klassenzimmer ist im ersten Stock.",
+          "english": "Our classroom is on the first floor."
+        }
+      ],
+      "gender": "das",
+      "plural": "Klassenzimmer",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-025",
+      "german": "kompliziert",
+      "english": "complicated",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "kom-pli-TSEERT",
+      "examples": [
+        {
+          "german": "Diese Aufgabe ist zu kompliziert.",
+          "english": "This exercise is too complicated."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "adjective"
+      ]
+    },
+    {
+      "id": "school-026",
+      "german": "korrigieren",
+      "english": "to correct, to mark",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ko-ri-GEE-ren",
+      "examples": [
+        {
+          "german": "Der Lehrer korrigiert die Klassenarbeiten.",
+          "english": "The teacher marks the tests."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "korrigiert",
+        "preterite": "korrigierte",
+        "perfect": "hat korrigiert"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-027",
+      "german": "Labor",
+      "english": "laboratory",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "la-BOHR",
+      "examples": [
+        {
+          "german": "Im Labor machen wir Experimente.",
+          "english": "In the lab we do experiments."
+        }
+      ],
+      "gender": "das",
+      "plural": "Labore",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-028",
+      "german": "sich langweilen",
+      "english": "to be bored",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh LANG-vai-len",
+      "examples": [
+        {
+          "german": "Im Unterricht langweile ich mich manchmal.",
+          "english": "Sometimes I get bored in class."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "langweilt sich",
+        "preterite": "langweilte sich",
+        "perfect": "hat sich gelangweilt"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "school-029",
+      "german": "langweilig",
+      "english": "boring",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "LANG-vai-likh",
+      "examples": [
+        {
+          "german": "Der Film war ziemlich langweilig.",
+          "english": "The film was quite boring."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "adjective"
+      ]
+    },
+    {
+      "id": "school-030",
+      "german": "Lärm",
+      "english": "noise",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "lerm",
+      "examples": [
+        {
+          "german": "Bitte macht nicht so viel Lärm!",
+          "english": "Please don’t make so much noise!"
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-031",
+      "german": "lehren",
+      "english": "to teach",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "LAY-ren",
+      "examples": [
+        {
+          "german": "Sie lehrt Deutsch an einer Schule.",
+          "english": "She teaches German at a school."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lehrt",
+        "preterite": "lehrte",
+        "perfect": "hat gelehrt"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-032",
+      "german": "Lehrer",
+      "english": "teacher",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-rer",
+      "examples": [
+        {
+          "german": "Unser Lehrer erklärt das sehr gut.",
+          "english": "Our teacher explains it very well."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lehrer",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-033",
+      "german": "Lehrling",
+      "english": "apprentice",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAYR-ling",
+      "examples": [
+        {
+          "german": "Er ist Lehrling in einer Werkstatt.",
+          "english": "He’s an apprentice in a workshop."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lehrlinge",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-034",
+      "german": "leicht",
+      "english": "easy; light",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "laikht",
+      "examples": [
+        {
+          "german": "Die Prüfung war zum Glück leicht.",
+          "english": "Luckily the exam was easy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "adjective"
+      ]
+    },
+    {
+      "id": "school-035",
+      "german": "lernen",
+      "english": "to learn",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "LER-nen",
+      "examples": [
+        {
+          "german": "Ich lerne seit zwei Jahren Deutsch.",
+          "english": "I’ve been learning German for two years."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lernt",
+        "preterite": "lernte",
+        "perfect": "hat gelernt"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-036",
+      "german": "lesen",
+      "english": "to read",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "LAY-zen",
+      "examples": [
+        {
+          "german": "Wir lesen ein Buch im Deutschunterricht.",
+          "english": "We read a book in German class."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "liest",
+        "preterite": "las",
+        "perfect": "hat gelesen"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-037",
+      "german": "Lesen",
+      "english": "reading",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-zen",
+      "examples": [
+        {
+          "german": "Das Lesen macht mir Spaß.",
+          "english": "I enjoy reading."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-038",
+      "german": "Note",
+      "english": "mark, grade",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "NOH-te",
+      "examples": [
+        {
+          "german": "Ich habe eine gute Note bekommen.",
+          "english": "I got a good mark."
+        }
+      ],
+      "gender": "die",
+      "plural": "Noten",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-039",
+      "german": "nötig",
+      "english": "necessary",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "NÖ-tikh",
+      "examples": [
+        {
+          "german": "Das ist wirklich nicht nötig.",
+          "english": "That’s really not necessary."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "adjective"
+      ]
+    },
+    {
+      "id": "school-040",
+      "german": "notwendig",
+      "english": "necessary",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "NOHT-ven-dikh",
+      "examples": [
+        {
+          "german": "Ein Wörterbuch ist für die Prüfung notwendig.",
+          "english": "A dictionary is necessary for the exam."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "adjective"
+      ]
+    },
+    {
+      "id": "school-041",
+      "german": "nützlich",
+      "english": "useful",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "NÜTS-likh",
+      "examples": [
+        {
+          "german": "Dieses Buch ist sehr nützlich.",
+          "english": "This book is very useful."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "adjective"
+      ]
+    },
+    {
+      "id": "school-042",
+      "german": "nutzlos",
+      "english": "useless",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "NUTS-lohs",
+      "examples": [
+        {
+          "german": "Ohne Batterie ist der Rechner nutzlos.",
+          "english": "Without a battery the calculator is useless."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "adjective"
+      ]
+    },
+    {
+      "id": "school-043",
+      "german": "Oberstufe",
+      "english": "sixth form, upper school",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OH-ber-shtoo-fe",
+      "examples": [
+        {
+          "german": "In der Oberstufe wählt man seine Fächer.",
+          "english": "In the sixth form you choose your subjects."
+        }
+      ],
+      "gender": "die",
+      "plural": "Oberstufen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-044",
+      "german": "Pause",
+      "english": "break",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "POW-ze",
+      "examples": [
+        {
+          "german": "In der Pause esse ich mein Pausenbrot.",
+          "english": "In the break I eat my snack."
+        }
+      ],
+      "gender": "die",
+      "plural": "Pausen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-045",
+      "german": "Platz",
+      "english": "seat; place; square",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "plats",
+      "examples": [
+        {
+          "german": "Ist dieser Platz noch frei?",
+          "english": "Is this seat still free?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Plätze",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-046",
+      "german": "prüfen",
+      "english": "to test, to check",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "PRÜ-fen",
+      "examples": [
+        {
+          "german": "Der Lehrer prüft unsere Hausaufgaben.",
+          "english": "The teacher checks our homework."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "prüft",
+        "preterite": "prüfte",
+        "perfect": "hat geprüft"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-047",
+      "german": "Prüfung",
+      "english": "exam",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PRÜ-foong",
+      "examples": [
+        {
+          "german": "Nächste Woche habe ich eine Prüfung.",
+          "english": "Next week I have an exam."
+        }
+      ],
+      "gender": "die",
+      "plural": "Prüfungen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-048",
+      "german": "Punkt",
+      "english": "point; full stop",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "poonkt",
+      "examples": [
+        {
+          "german": "Für jede richtige Antwort gibt es einen Punkt.",
+          "english": "You get a point for each correct answer."
+        }
+      ],
+      "gender": "der",
+      "plural": "Punkte",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-049",
+      "german": "pünktlich",
+      "english": "punctual, on time",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "PÜNKT-likh",
+      "examples": [
+        {
+          "german": "Sei bitte pünktlich zum Unterricht.",
+          "english": "Please be on time for the lesson."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "adjective"
+      ]
+    },
+    {
+      "id": "school-050",
+      "german": "richtig",
+      "english": "right, correct",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "RIKH-tikh",
+      "examples": [
+        {
+          "german": "Deine Antwort ist richtig.",
+          "english": "Your answer is correct."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "adjective"
+      ]
+    },
+    {
+      "id": "school-051",
+      "german": "Saal",
+      "english": "hall (large room)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "zahl",
+      "examples": [
+        {
+          "german": "Die Feier findet im großen Saal statt.",
+          "english": "The celebration is in the big hall."
+        }
+      ],
+      "gender": "der",
+      "plural": "Säle",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-052",
+      "german": "schreiben",
+      "english": "to write",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHRAI-ben",
+      "examples": [
+        {
+          "german": "Wir schreiben einen Aufsatz.",
+          "english": "We’re writing an essay."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schreibt",
+        "preterite": "schrieb",
+        "perfect": "hat geschrieben"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-053",
+      "german": "Schreibpapier",
+      "english": "writing paper",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHRAIP-pa-peer",
+      "examples": [
+        {
+          "german": "Ich brauche noch Schreibpapier.",
+          "english": "I still need some writing paper."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-054",
+      "german": "Schreibwarengeschäft",
+      "english": "stationer’s",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHRAIP-vah-ren-ge-sheft",
+      "examples": [
+        {
+          "german": "Im Schreibwarengeschäft kaufe ich Hefte.",
+          "english": "I buy exercise books at the stationer’s."
+        }
+      ],
+      "gender": "das",
+      "plural": "Schreibwarengeschäfte",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-055",
+      "german": "Schuldirektor",
+      "english": "head teacher",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHOOL-di-rek-tor",
+      "examples": [
+        {
+          "german": "Der Schuldirektor hält eine Rede.",
+          "english": "The head teacher gives a speech."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schuldirektoren",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-056",
+      "german": "Schule",
+      "english": "school",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHOO-le",
+      "examples": [
+        {
+          "german": "Ich gehe gern in die Schule.",
+          "english": "I like going to school."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schulen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-057",
+      "german": "Schüler",
+      "english": "pupil",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHÜ-ler",
+      "examples": [
+        {
+          "german": "Die Schüler machen eine Klassenfahrt.",
+          "english": "The pupils go on a school trip."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schüler",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-058",
+      "german": "Schüleraustausch",
+      "english": "school exchange",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHÜ-ler-ows-towsh",
+      "examples": [
+        {
+          "german": "Beim Schüleraustausch war ich in Frankreich.",
+          "english": "On the school exchange I went to France."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schüleraustausche",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-059",
+      "german": "Schulhof",
+      "english": "school playground",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHOOL-hohf",
+      "examples": [
+        {
+          "german": "In der Pause spielen wir auf dem Schulhof.",
+          "english": "In the break we play in the playground."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schulhöfe",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-060",
+      "german": "Schulstunde",
+      "english": "lesson",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHOOL-shtoon-de",
+      "examples": [
+        {
+          "german": "Eine Schulstunde dauert 45 Minuten.",
+          "english": "A lesson lasts 45 minutes."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schulstunden",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-061",
+      "german": "schwach",
+      "english": "weak, poor",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "shvakh",
+      "examples": [
+        {
+          "german": "In Mathe bin ich leider schwach.",
+          "english": "Unfortunately I’m weak at maths."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "adjective"
+      ]
+    },
+    {
+      "id": "school-062",
+      "german": "schweigen",
+      "english": "to be silent",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHVAI-gen",
+      "examples": [
+        {
+          "german": "Bitte schweigt während der Prüfung.",
+          "english": "Please be silent during the exam."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schweigt",
+        "preterite": "schwieg",
+        "perfect": "hat geschwiegen"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-063",
+      "german": "schwer",
+      "english": "hard, difficult; heavy",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "shvayr",
+      "examples": [
+        {
+          "german": "Die Prüfung war sehr schwer.",
+          "english": "The exam was very hard."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "adjective"
+      ]
+    },
+    {
+      "id": "school-064",
+      "german": "schwierig",
+      "english": "difficult",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "SHVEE-rikh",
+      "examples": [
+        {
+          "german": "Diese Frage ist zu schwierig.",
+          "english": "This question is too difficult."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "adjective"
+      ]
+    },
+    {
+      "id": "school-065",
+      "german": "Seite",
+      "english": "page; side",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZAI-te",
+      "examples": [
+        {
+          "german": "Öffnet bitte das Buch auf Seite zehn.",
+          "english": "Please open the book on page ten."
+        }
+      ],
+      "gender": "die",
+      "plural": "Seiten",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-066",
+      "german": "Semester",
+      "english": "term, semester",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ze-MES-ter",
+      "examples": [
+        {
+          "german": "Das Semester beginnt im Oktober.",
+          "english": "Term starts in October."
+        }
+      ],
+      "gender": "das",
+      "plural": "Semester",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-067",
+      "german": "Student",
+      "english": "student",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shtoo-DENT",
+      "examples": [
+        {
+          "german": "Die Studenten schreiben eine Klausur.",
+          "english": "The students are sitting an exam."
+        }
+      ],
+      "gender": "der",
+      "plural": "Studenten",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-068",
+      "german": "studieren",
+      "english": "to study (at university)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "shtoo-DEE-ren",
+      "examples": [
+        {
+          "german": "Ich möchte Medizin studieren.",
+          "english": "I’d like to study medicine."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "studiert",
+        "preterite": "studierte",
+        "perfect": "hat studiert"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-069",
+      "german": "Stunde",
+      "english": "hour; lesson",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTOON-de",
+      "examples": [
+        {
+          "german": "Die erste Stunde ist Englisch.",
+          "english": "The first lesson is English."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stunden",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-070",
+      "german": "Stundenplan",
+      "english": "timetable",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTOON-den-plahn",
+      "examples": [
+        {
+          "german": "Auf dem Stundenplan steht heute Sport.",
+          "english": "P.E. is on the timetable today."
+        }
+      ],
+      "gender": "der",
+      "plural": "Stundenpläne",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-071",
+      "german": "Tafel",
+      "english": "board (black/white)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TAH-fel",
+      "examples": [
+        {
+          "german": "Der Lehrer schreibt an die Tafel.",
+          "english": "The teacher writes on the board."
+        }
+      ],
+      "gender": "die",
+      "plural": "Tafeln",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-072",
+      "german": "Tag",
+      "english": "day",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tahk",
+      "examples": [
+        {
+          "german": "Jeden Tag habe ich sechs Stunden Unterricht.",
+          "english": "Every day I have six lessons."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tage",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-073",
+      "german": "Tagebuch",
+      "english": "diary",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TAH-ge-bookh",
+      "examples": [
+        {
+          "german": "Ich schreibe jeden Abend Tagebuch.",
+          "english": "I write a diary every evening."
+        }
+      ],
+      "gender": "das",
+      "plural": "Tagebücher",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-074",
+      "german": "Unterricht",
+      "english": "lessons, teaching",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OON-ter-rikht",
+      "examples": [
+        {
+          "german": "Der Unterricht beginnt um acht Uhr.",
+          "english": "Lessons start at eight o’clock."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-075",
+      "german": "unterrichten",
+      "english": "to teach",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "oon-ter-RIKH-ten",
+      "examples": [
+        {
+          "german": "Sie unterrichtet Mathematik.",
+          "english": "She teaches maths."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "unterrichtet",
+        "preterite": "unterrichtete",
+        "perfect": "hat unterrichtet"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-076",
+      "german": "Versuch",
+      "english": "experiment; attempt",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-ZOOKH",
+      "examples": [
+        {
+          "german": "Der Versuch im Labor war interessant.",
+          "english": "The experiment in the lab was interesting."
+        }
+      ],
+      "gender": "der",
+      "plural": "Versuche",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-077",
+      "german": "versuchen",
+      "english": "to try",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-ZOO-khen",
+      "examples": [
+        {
+          "german": "Ich versuche, besser zu werden.",
+          "english": "I’m trying to get better."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "versucht",
+        "preterite": "versuchte",
+        "perfect": "hat versucht"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-078",
+      "german": "Wahlfach",
+      "english": "optional subject",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VAHL-fakh",
+      "examples": [
+        {
+          "german": "Spanisch ist mein Wahlfach.",
+          "english": "Spanish is my optional subject."
+        }
+      ],
+      "gender": "das",
+      "plural": "Wahlfächer",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-079",
+      "german": "wählen",
+      "english": "to choose",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VAY-len",
+      "examples": [
+        {
+          "german": "Ich wähle Kunst als Wahlfach.",
+          "english": "I choose art as my option."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wählt",
+        "preterite": "wählte",
+        "perfect": "hat gewählt"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-080",
+      "german": "wissen",
+      "english": "to know (facts)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VI-sen",
+      "examples": [
+        {
+          "german": "Ich weiß die Antwort nicht.",
+          "english": "I don’t know the answer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "weiß",
+        "preterite": "wusste",
+        "perfect": "hat gewusst"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-081",
+      "german": "Woche",
+      "english": "week",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VO-khe",
+      "examples": [
+        {
+          "german": "Wir haben nächste Woche Ferien.",
+          "english": "We have holidays next week."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wochen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-082",
+      "german": "Wochenende",
+      "english": "weekend",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VO-khen-en-de",
+      "examples": [
+        {
+          "german": "Am Wochenende lerne ich für die Prüfung.",
+          "english": "At the weekend I study for the exam."
+        }
+      ],
+      "gender": "das",
+      "plural": "Wochenenden",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-083",
+      "german": "Wort",
+      "english": "word",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "vort",
+      "examples": [
+        {
+          "german": "Wie sagt man dieses Wort auf Deutsch?",
+          "english": "How do you say this word in German?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Wörter",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-084",
+      "german": "zuhören",
+      "english": "to listen to",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "TSOO-hö-ren",
+      "examples": [
+        {
+          "german": "Hör dem Lehrer gut zu!",
+          "english": "Listen to the teacher carefully!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hört zu",
+        "preterite": "hörte zu",
+        "perfect": "hat zugehört"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-085",
+      "german": "Bleistift",
+      "english": "pencil",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BLAI-shtift",
+      "examples": [
+        {
+          "german": "Ich schreibe mit einem Bleistift.",
+          "english": "I write with a pencil."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bleistifte",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-086",
+      "german": "Etui",
+      "english": "pencil case",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "e-TWEE",
+      "examples": [
+        {
+          "german": "Meine Stifte sind im Etui.",
+          "english": "My pens are in the pencil case."
+        }
+      ],
+      "gender": "das",
+      "plural": "Etuis",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-087",
+      "german": "Filzstift",
+      "english": "felt-tip pen",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FILTS-shtift",
+      "examples": [
+        {
+          "german": "Mal das Bild mit einem Filzstift an.",
+          "english": "Colour the picture with a felt-tip."
+        }
+      ],
+      "gender": "der",
+      "plural": "Filzstifte",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-088",
+      "german": "füllen",
+      "english": "to fill",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "FÜ-len",
+      "examples": [
+        {
+          "german": "Ich fülle die Flasche mit Wasser.",
+          "english": "I fill the bottle with water."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "füllt",
+        "preterite": "füllte",
+        "perfect": "hat gefüllt"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-089",
+      "german": "Füller",
+      "english": "fountain pen",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FÜ-ler",
+      "examples": [
+        {
+          "german": "Mit dem Füller schreibe ich sauberer.",
+          "english": "I write more neatly with a fountain pen."
+        }
+      ],
+      "gender": "der",
+      "plural": "Füller",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-090",
+      "german": "Gummi",
+      "english": "rubber, eraser",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "GOO-mi",
+      "examples": [
+        {
+          "german": "Kannst du mir deinen Gummi leihen?",
+          "english": "Can you lend me your rubber?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Gummis",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-091",
+      "german": "Kugelschreiber",
+      "english": "biro, ballpoint pen",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KOO-gel-shrai-ber",
+      "examples": [
+        {
+          "german": "Unterschreib bitte mit einem Kugelschreiber.",
+          "english": "Please sign with a ballpoint pen."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kugelschreiber",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-092",
+      "german": "Lineal",
+      "english": "ruler",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "li-ne-AHL",
+      "examples": [
+        {
+          "german": "Zeichne die Linie mit einem Lineal.",
+          "english": "Draw the line with a ruler."
+        }
+      ],
+      "gender": "das",
+      "plural": "Lineale",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-093",
+      "german": "Notizbuch",
+      "english": "notebook",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "no-TEETS-bookh",
+      "examples": [
+        {
+          "german": "Ich schreibe die Vokabeln in mein Notizbuch.",
+          "english": "I write the vocabulary in my notebook."
+        }
+      ],
+      "gender": "das",
+      "plural": "Notizbücher",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-094",
+      "german": "Papier",
+      "english": "paper",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "pa-PEER",
+      "examples": [
+        {
+          "german": "Hast du ein Blatt Papier für mich?",
+          "english": "Do you have a sheet of paper for me?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Papiere",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-095",
+      "german": "Radiergummi",
+      "english": "eraser",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ra-DEER-goo-mi",
+      "examples": [
+        {
+          "german": "Mit dem Radiergummi kann man Fehler löschen.",
+          "english": "With an eraser you can rub out mistakes."
+        }
+      ],
+      "gender": "der",
+      "plural": "Radiergummis",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-096",
+      "german": "Sache",
+      "english": "thing",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZA-khe",
+      "examples": [
+        {
+          "german": "Pack deine Sachen in die Tasche.",
+          "english": "Put your things in your bag."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sachen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-097",
+      "german": "Schere",
+      "english": "scissors",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHAY-re",
+      "examples": [
+        {
+          "german": "Ich schneide das Papier mit der Schere.",
+          "english": "I cut the paper with the scissors."
+        }
+      ],
+      "gender": "die",
+      "plural": "Scheren",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-098",
+      "german": "Stift",
+      "english": "pen, pencil",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shtift",
+      "examples": [
+        {
+          "german": "Hast du einen Stift zum Schreiben?",
+          "english": "Do you have a pen to write with?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Stifte",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-099",
+      "german": "Stück",
+      "english": "piece",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shtük",
+      "examples": [
+        {
+          "german": "Gib mir bitte ein Stück Papier.",
+          "english": "Please give me a piece of paper."
+        }
+      ],
+      "gender": "das",
+      "plural": "Stücke",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-100",
+      "german": "Taschenrechner",
+      "english": "calculator",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TA-shen-rekh-ner",
+      "examples": [
+        {
+          "german": "In der Mathestunde brauchen wir einen Taschenrechner.",
+          "english": "In maths we need a calculator."
+        }
+      ],
+      "gender": "der",
+      "plural": "Taschenrechner",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-101",
+      "german": "Taschentuch",
+      "english": "handkerchief, tissue",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TA-shen-tookh",
+      "examples": [
+        {
+          "german": "Ich brauche ein Taschentuch.",
+          "english": "I need a tissue."
+        }
+      ],
+      "gender": "das",
+      "plural": "Taschentücher",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-102",
+      "german": "Wörterbuch",
+      "english": "dictionary",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VÖR-ter-bookh",
+      "examples": [
+        {
+          "german": "Schlag das Wort im Wörterbuch nach.",
+          "english": "Look the word up in the dictionary."
+        }
+      ],
+      "gender": "das",
+      "plural": "Wörterbücher",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-103",
+      "german": "Zettel",
+      "english": "note, piece of paper",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSE-tel",
+      "examples": [
+        {
+          "german": "Schreib mir die Nummer auf einen Zettel.",
+          "english": "Write the number down on a note for me."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zettel",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-104",
+      "german": "Chemie",
+      "english": "chemistry",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "khe-MEE",
+      "examples": [
+        {
+          "german": "In Chemie machen wir Experimente.",
+          "english": "In chemistry we do experiments."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-105",
+      "german": "Erdkunde",
+      "english": "geography",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AYRT-koon-de",
+      "examples": [
+        {
+          "german": "In Erdkunde lernen wir über andere Länder.",
+          "english": "In geography we learn about other countries."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-106",
+      "german": "Fach",
+      "english": "subject",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fakh",
+      "examples": [
+        {
+          "german": "Mein Lieblingsfach ist Biologie.",
+          "english": "My favourite subject is biology."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fächer",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-107",
+      "german": "Fremdsprache",
+      "english": "foreign language",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FREMT-shprah-khe",
+      "examples": [
+        {
+          "german": "Deutsch ist eine schöne Fremdsprache.",
+          "english": "German is a beautiful foreign language."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fremdsprachen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-108",
+      "german": "Abschlussprüfung",
+      "english": "final exam",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-shloos-prü-foong",
+      "examples": [
+        {
+          "german": "Im Sommer haben wir die Abschlussprüfungen.",
+          "english": "In summer we have the final exams."
+        }
+      ],
+      "gender": "die",
+      "plural": "Abschlussprüfungen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-109",
+      "german": "Geschichte",
+      "english": "history",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-SHIKH-te",
+      "examples": [
+        {
+          "german": "In Geschichte lernen wir über den Krieg.",
+          "english": "In history we learn about the war."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-110",
+      "german": "Hauswirtschaftslehre",
+      "english": "home economics",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWS-virt-shafts-lay-re",
+      "examples": [
+        {
+          "german": "In Hauswirtschaftslehre kochen wir.",
+          "english": "In home economics we cook."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-111",
+      "german": "Informatik",
+      "english": "IT, computing",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "in-for-MAH-tik",
+      "examples": [
+        {
+          "german": "In Informatik programmieren wir.",
+          "english": "In IT we do programming."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-112",
+      "german": "Mathematik",
+      "english": "maths",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ma-te-MAH-tik",
+      "examples": [
+        {
+          "german": "Mathematik ist mein schwerstes Fach.",
+          "english": "Maths is my hardest subject."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-113",
+      "german": "Naturwissenschaften",
+      "english": "science(s)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "na-TOOR-vi-sen-shaf-ten",
+      "examples": [
+        {
+          "german": "Die Naturwissenschaften finde ich spannend.",
+          "english": "I find the sciences exciting."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-114",
+      "german": "Pflichtfach",
+      "english": "compulsory subject",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PFLIKHT-fakh",
+      "examples": [
+        {
+          "german": "Englisch ist bei uns ein Pflichtfach.",
+          "english": "English is a compulsory subject for us."
+        }
+      ],
+      "gender": "das",
+      "plural": "Pflichtfächer",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-115",
+      "german": "Physik",
+      "english": "physics",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fü-ZEEK",
+      "examples": [
+        {
+          "german": "In Physik lernen wir über Energie.",
+          "english": "In physics we learn about energy."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-116",
+      "german": "Religion",
+      "english": "R.E., religion",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-li-GYOHN",
+      "examples": [
+        {
+          "german": "Wir haben zweimal die Woche Religion.",
+          "english": "We have R.E. twice a week."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-117",
+      "german": "Technologie",
+      "english": "technology, D&T",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tekh-no-lo-GEE",
+      "examples": [
+        {
+          "german": "In Technologie bauen wir kleine Maschinen.",
+          "english": "In technology we build small machines."
+        }
+      ],
+      "gender": "die",
+      "plural": "Technologien",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-118",
+      "german": "Turnen",
+      "english": "P.E., gymnastics",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TOOR-nen",
+      "examples": [
+        {
+          "german": "Beim Turnen springen wir über den Kasten.",
+          "english": "In P.E. we vault over the box."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-119",
+      "german": "Turnhalle",
+      "english": "gymnasium, sports hall",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TOORN-ha-le",
+      "examples": [
+        {
+          "german": "Der Sportunterricht ist in der Turnhalle.",
+          "english": "P.E. is in the sports hall."
+        }
+      ],
+      "gender": "die",
+      "plural": "Turnhallen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-120",
+      "german": "Berufsschule",
+      "english": "vocational college",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-ROOFS-shoo-le",
+      "examples": [
+        {
+          "german": "Nach der Schule geht er auf die Berufsschule.",
+          "english": "After school he goes to vocational college."
+        }
+      ],
+      "gender": "die",
+      "plural": "Berufsschulen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-121",
+      "german": "Gesamtschule",
+      "english": "comprehensive school",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-ZAMT-shoo-le",
+      "examples": [
+        {
+          "german": "Ich besuche eine Gesamtschule.",
+          "english": "I go to a comprehensive school."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gesamtschulen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-122",
+      "german": "Grundschule",
+      "english": "primary school",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "GROONT-shoo-le",
+      "examples": [
+        {
+          "german": "Meine Schwester geht noch in die Grundschule.",
+          "english": "My sister still goes to primary school."
+        }
+      ],
+      "gender": "die",
+      "plural": "Grundschulen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-123",
+      "german": "Gymnasium",
+      "english": "grammar school",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "güm-NAH-zyoom",
+      "examples": [
+        {
+          "german": "Auf dem Gymnasium macht man das Abitur.",
+          "english": "At grammar school you take A-levels."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gymnasien",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-124",
+      "german": "Hauptschule",
+      "english": "secondary modern school",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWPT-shoo-le",
+      "examples": [
+        {
+          "german": "Er hat einen Abschluss von der Hauptschule.",
+          "english": "He has a leaving certificate from a secondary modern."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hauptschulen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-125",
+      "german": "Internat",
+      "english": "boarding school",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "in-ter-NAHT",
+      "examples": [
+        {
+          "german": "Sie wohnt während der Woche im Internat.",
+          "english": "She lives at boarding school during the week."
+        }
+      ],
+      "gender": "das",
+      "plural": "Internate",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-126",
+      "german": "Kindergarten",
+      "english": "nursery, kindergarten",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KIN-der-gar-ten",
+      "examples": [
+        {
+          "german": "Mein Bruder geht noch in den Kindergarten.",
+          "english": "My brother still goes to nursery."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kindergärten",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-127",
+      "german": "Privatschule",
+      "english": "private school",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "pri-VAHT-shoo-le",
+      "examples": [
+        {
+          "german": "Eine Privatschule kostet viel Geld.",
+          "english": "A private school costs a lot of money."
+        }
+      ],
+      "gender": "die",
+      "plural": "Privatschulen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-128",
+      "german": "Realschule",
+      "english": "secondary technical school",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-AHL-shoo-le",
+      "examples": [
+        {
+          "german": "Nach der Realschule beginnt sie eine Ausbildung.",
+          "english": "After secondary school she starts an apprenticeship."
+        }
+      ],
+      "gender": "die",
+      "plural": "Realschulen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-129",
+      "german": "Universität",
+      "english": "university",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "oo-ni-ver-zi-TAYT",
+      "examples": [
+        {
+          "german": "Nach dem Abitur gehe ich an die Universität.",
+          "english": "After A-levels I’m going to university."
+        }
+      ],
+      "gender": "die",
+      "plural": "Universitäten",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-130",
+      "german": "Aufsatz",
+      "english": "essay",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OWF-zats",
+      "examples": [
+        {
+          "german": "Ich schreibe einen Aufsatz über meine Ferien.",
+          "english": "I’m writing an essay about my holidays."
+        }
+      ],
+      "gender": "der",
+      "plural": "Aufsätze",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-131",
+      "german": "Belohnung",
+      "english": "reward",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-LOH-noong",
+      "examples": [
+        {
+          "german": "Für gute Noten bekomme ich eine Belohnung.",
+          "english": "I get a reward for good marks."
+        }
+      ],
+      "gender": "die",
+      "plural": "Belohnungen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-132",
+      "german": "bemerken",
+      "english": "to notice",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-MER-ken",
+      "examples": [
+        {
+          "german": "Der Lehrer hat den Fehler sofort bemerkt.",
+          "english": "The teacher noticed the mistake immediately."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bemerkt",
+        "preterite": "bemerkte",
+        "perfect": "hat bemerkt"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-133",
+      "german": "sich benehmen",
+      "english": "to behave",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh be-NAY-men",
+      "examples": [
+        {
+          "german": "Benimm dich bitte im Unterricht!",
+          "english": "Please behave yourself in class!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "benimmt sich",
+        "preterite": "benahm sich",
+        "perfect": "hat sich benommen"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "school-134",
+      "german": "beobachten",
+      "english": "to watch, to observe",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-OH-bakh-ten",
+      "examples": [
+        {
+          "german": "Wir beobachten das Experiment genau.",
+          "english": "We observe the experiment closely."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beobachtet",
+        "preterite": "beobachtete",
+        "perfect": "hat beobachtet"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-135",
+      "german": "Betriebswirtschaft",
+      "english": "business studies",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-TREEPS-virt-shaft",
+      "examples": [
+        {
+          "german": "Sie studiert Betriebswirtschaft.",
+          "english": "She studies business."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-136",
+      "german": "Bildung",
+      "english": "education",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BIL-doong",
+      "examples": [
+        {
+          "german": "Bildung ist sehr wichtig für die Zukunft.",
+          "english": "Education is very important for the future."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-137",
+      "german": "brav",
+      "english": "well-behaved",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "brahf",
+      "examples": [
+        {
+          "german": "Die Kinder waren heute sehr brav.",
+          "english": "The children were very well-behaved today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "adjective"
+      ]
+    },
+    {
+      "id": "school-138",
+      "german": "Brett",
+      "english": "notice board",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "bret",
+      "examples": [
+        {
+          "german": "Der Aushang hängt am schwarzen Brett.",
+          "english": "The notice hangs on the notice board."
+        }
+      ],
+      "gender": "das",
+      "plural": "Bretter",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-139",
+      "german": "durchfallen",
+      "english": "to fail (an exam)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "DOORKH-fa-len",
+      "examples": [
+        {
+          "german": "Ich habe Angst, durch die Prüfung zu fallen.",
+          "english": "I’m afraid of failing the exam."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fällt durch",
+        "preterite": "fiel durch",
+        "perfect": "ist durchgefallen"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-140",
+      "german": "einreichen",
+      "english": "to hand in, to submit",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-rai-khen",
+      "examples": [
+        {
+          "german": "Reich deinen Aufsatz bis Freitag ein.",
+          "english": "Hand in your essay by Friday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "reicht ein",
+        "preterite": "reichte ein",
+        "perfect": "hat eingereicht"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-141",
+      "german": "falten",
+      "english": "to fold",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FAL-ten",
+      "examples": [
+        {
+          "german": "Falte das Blatt in der Mitte.",
+          "english": "Fold the sheet in the middle."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "faltet",
+        "preterite": "faltete",
+        "perfect": "hat gefaltet"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-142",
+      "german": "Fortschritt",
+      "english": "progress",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FORT-shrit",
+      "examples": [
+        {
+          "german": "Du machst gute Fortschritte im Deutschen.",
+          "english": "You’re making good progress in German."
+        }
+      ],
+      "gender": "der",
+      "plural": "Fortschritte",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-143",
+      "german": "Gang",
+      "english": "corridor; gear",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "gang",
+      "examples": [
+        {
+          "german": "Die Klassenzimmer sind am Ende des Gangs.",
+          "english": "The classrooms are at the end of the corridor."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gänge",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-144",
+      "german": "herausfinden",
+      "english": "to find out",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "he-ROWS-fin-den",
+      "examples": [
+        {
+          "german": "Ich möchte herausfinden, wie das funktioniert.",
+          "english": "I want to find out how it works."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "findet heraus",
+        "preterite": "fand heraus",
+        "perfect": "hat herausgefunden"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-145",
+      "german": "herunterladen",
+      "english": "to download",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "he-ROON-ter-lah-den",
+      "examples": [
+        {
+          "german": "Lade die Präsentation von der Website herunter.",
+          "english": "Download the presentation from the website."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lädt herunter",
+        "preterite": "lud herunter",
+        "perfect": "hat heruntergeladen"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-146",
+      "german": "kleben",
+      "english": "to stick, to glue",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "KLAY-ben",
+      "examples": [
+        {
+          "german": "Ich klebe das Bild in mein Heft.",
+          "english": "I stick the picture in my exercise book."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "klebt",
+        "preterite": "klebte",
+        "perfect": "hat geklebt"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-147",
+      "german": "loben",
+      "english": "to praise",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "LOH-ben",
+      "examples": [
+        {
+          "german": "Die Lehrerin lobt die guten Schüler.",
+          "english": "The teacher praises the good pupils."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lobt",
+        "preterite": "lobte",
+        "perfect": "hat gelobt"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-148",
+      "german": "sich lohnen",
+      "english": "to be worthwhile",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh LOH-nen",
+      "examples": [
+        {
+          "german": "Das Lernen lohnt sich am Ende.",
+          "english": "The studying pays off in the end."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lohnt sich",
+        "preterite": "lohnte sich",
+        "perfect": "hat sich gelohnt"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "school-149",
+      "german": "mangelhaft",
+      "english": "poor, inadequate (grade)",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "MANG-el-haft",
+      "examples": [
+        {
+          "german": "Seine Leistungen sind leider mangelhaft.",
+          "english": "Unfortunately his work is inadequate."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "adjective"
+      ]
+    },
+    {
+      "id": "school-150",
+      "german": "meinen",
+      "english": "to mean, to think",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "MAI-nen",
+      "examples": [
+        {
+          "german": "Was meinst du zu diesem Thema?",
+          "english": "What do you think about this topic?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "meint",
+        "preterite": "meinte",
+        "perfect": "hat gemeint"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-151",
+      "german": "mündlich",
+      "english": "oral",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "MÜNT-likh",
+      "examples": [
+        {
+          "german": "Nächste Woche ist die mündliche Prüfung.",
+          "english": "Next week is the oral exam."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "adjective"
+      ]
+    },
+    {
+      "id": "school-152",
+      "german": "nachdenken",
+      "english": "to think over, to reflect",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "NAKH-den-ken",
+      "examples": [
+        {
+          "german": "Ich muss über die Frage nachdenken.",
+          "english": "I have to think about the question."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "denkt nach",
+        "preterite": "dachte nach",
+        "perfect": "hat nachgedacht"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-153",
+      "german": "nachsitzen",
+      "english": "to be in detention",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "NAKH-zi-tsen",
+      "examples": [
+        {
+          "german": "Wer stört, muss nachsitzen.",
+          "english": "Whoever disrupts has to stay in detention."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sitzt nach",
+        "preterite": "saß nach",
+        "perfect": "hat nachgesessen"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-154",
+      "german": "rechnen",
+      "english": "to calculate, to do sums",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "REKH-nen",
+      "examples": [
+        {
+          "german": "In Mathe rechnen wir mit Brüchen.",
+          "english": "In maths we work with fractions."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "rechnet",
+        "preterite": "rechnete",
+        "perfect": "hat gerechnet"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-155",
+      "german": "Rolle",
+      "english": "role, part",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "RO-le",
+      "examples": [
+        {
+          "german": "Im Theaterstück spiele ich die Hauptrolle.",
+          "english": "I play the lead role in the play."
+        }
+      ],
+      "gender": "die",
+      "plural": "Rollen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-156",
+      "german": "schaffen",
+      "english": "to manage, to succeed",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHA-fen",
+      "examples": [
+        {
+          "german": "Ich habe die Prüfung geschafft!",
+          "english": "I passed the exam!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schafft",
+        "preterite": "schaffte",
+        "perfect": "hat geschafft"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-157",
+      "german": "schriftlich",
+      "english": "written, in writing",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "SHRIFT-likh",
+      "examples": [
+        {
+          "german": "Die schriftliche Prüfung dauert zwei Stunden.",
+          "english": "The written exam lasts two hours."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "adjective"
+      ]
+    },
+    {
+      "id": "school-158",
+      "german": "Schulzeugnis",
+      "english": "school report",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHOOL-tsoyk-nis",
+      "examples": [
+        {
+          "german": "Mein Schulzeugnis war dieses Jahr gut.",
+          "english": "My school report was good this year."
+        }
+      ],
+      "gender": "das",
+      "plural": "Schulzeugnisse",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-159",
+      "german": "sitzenbleiben",
+      "english": "to repeat the year",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ZI-tsen-blai-ben",
+      "examples": [
+        {
+          "german": "Wenn er durchfällt, muss er sitzenbleiben.",
+          "english": "If he fails, he has to repeat the year."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bleibt sitzen",
+        "preterite": "blieb sitzen",
+        "perfect": "ist sitzengeblieben"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-160",
+      "german": "Sozialkunde",
+      "english": "social studies",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "zo-TSYAHL-koon-de",
+      "examples": [
+        {
+          "german": "In Sozialkunde sprechen wir über Politik.",
+          "english": "In social studies we talk about politics."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-161",
+      "german": "stören",
+      "english": "to disturb, to interrupt",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHTÖ-ren",
+      "examples": [
+        {
+          "german": "Bitte stör den Unterricht nicht.",
+          "english": "Please don’t disrupt the lesson."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stört",
+        "preterite": "störte",
+        "perfect": "hat gestört"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-162",
+      "german": "übersetzen",
+      "english": "to translate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ü-ber-ZE-tsen",
+      "examples": [
+        {
+          "german": "Kannst du diesen Satz ins Englische übersetzen?",
+          "english": "Can you translate this sentence into English?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "übersetzt",
+        "preterite": "übersetzte",
+        "perfect": "hat übersetzt"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-163",
+      "german": "Übersetzung",
+      "english": "translation",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ü-ber-ZE-tsoong",
+      "examples": [
+        {
+          "german": "Die Übersetzung ist nicht ganz richtig.",
+          "english": "The translation isn’t quite right."
+        }
+      ],
+      "gender": "die",
+      "plural": "Übersetzungen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-164",
+      "german": "Umfrage",
+      "english": "survey",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-frah-ge",
+      "examples": [
+        {
+          "german": "Für das Projekt machen wir eine Umfrage.",
+          "english": "For the project we’re doing a survey."
+        }
+      ],
+      "gender": "die",
+      "plural": "Umfragen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-165",
+      "german": "verbessern",
+      "english": "to correct, to improve",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-BE-sern",
+      "examples": [
+        {
+          "german": "Der Lehrer verbessert meine Fehler.",
+          "english": "The teacher corrects my mistakes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verbessert",
+        "preterite": "verbesserte",
+        "perfect": "hat verbessert"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    },
+    {
+      "id": "school-166",
+      "german": "Versammlung",
+      "english": "assembly, meeting",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-ZAM-loong",
+      "examples": [
+        {
+          "german": "Am Montag ist eine Versammlung in der Aula.",
+          "english": "On Monday there’s an assembly in the hall."
+        }
+      ],
+      "gender": "die",
+      "plural": "Versammlungen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-167",
+      "german": "Vokabeln",
+      "english": "vocabulary",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "vo-KAH-beln",
+      "examples": [
+        {
+          "german": "Ich lerne jeden Tag zehn neue Vokabeln.",
+          "english": "I learn ten new words every day."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-168",
+      "german": "zählen",
+      "english": "to count",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "TSAY-len",
+      "examples": [
+        {
+          "german": "Die Kinder lernen, bis zwanzig zu zählen.",
+          "english": "The children learn to count to twenty."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zählt",
+        "preterite": "zählte",
+        "perfect": "hat gezählt"
+      },
+      "tags": [
+        "topic",
+        "school-life",
+        "verb"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Foundation-tier words are tagged A2 and Higher-tier words B1 — pick “Any level” to study the whole topic.",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+  ]
+}
