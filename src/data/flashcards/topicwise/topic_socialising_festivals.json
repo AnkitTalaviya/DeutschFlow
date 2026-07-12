@@ -1,0 +1,2403 @@
+{
+  "topicId": "socialising-festivals",
+  "topicTitle": "Socialising, Occasions & Festivals",
+  "theme": "Socialising, Occasions & Festivals",
+  "level": "A2",
+  "category": "topics",
+  "icon": "🎉",
+  "description": "Going out & socialising, shopping, special occasions & festivals (Weihnachten, Ostern, Karneval), and going online. Foundation words (A2) and Higher words (B1), each with gender/plural or verb tenses, pronunciation and a translated example.",
+  "flashcards": [
+    {
+      "id": "social-001",
+      "german": "sich amüsieren",
+      "english": "to enjoy oneself",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh a-mü-ZEE-ren",
+      "examples": [
+        {
+          "german": "Auf der Party haben wir uns gut amüsiert.",
+          "english": "We enjoyed ourselves at the party."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "amüsiert sich",
+        "preterite": "amüsierte sich",
+        "perfect": "hat sich amüsiert"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "social-002",
+      "german": "Ansichtskarte",
+      "english": "picture postcard",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-zikhts-kar-te",
+      "examples": [
+        {
+          "german": "Aus dem Urlaub schicke ich eine Ansichtskarte.",
+          "english": "I send a picture postcard from holiday."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ansichtskarten",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-003",
+      "german": "ausgeben",
+      "english": "to spend (money)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-gay-ben",
+      "examples": [
+        {
+          "german": "Ich gebe zu viel Geld für Kleidung aus.",
+          "english": "I spend too much money on clothes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gibt aus",
+        "preterite": "gab aus",
+        "perfect": "hat ausgegeben"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-004",
+      "german": "ausgehen",
+      "english": "to go out",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-gay-en",
+      "examples": [
+        {
+          "german": "Am Wochenende gehen wir gern aus.",
+          "english": "At the weekend we like going out."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "geht aus",
+        "preterite": "ging aus",
+        "perfect": "ist ausgegangen"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-005",
+      "german": "Auskunft",
+      "english": "information",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-koonft",
+      "examples": [
+        {
+          "german": "An der Auskunft bekommst du einen Stadtplan.",
+          "english": "You get a map at the information desk."
+        }
+      ],
+      "gender": "die",
+      "plural": "Auskünfte",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-006",
+      "german": "Ausstellung",
+      "english": "exhibition",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-shte-loong",
+      "examples": [
+        {
+          "german": "Im Museum gibt es eine neue Ausstellung.",
+          "english": "There’s a new exhibition at the museum."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ausstellungen",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-007",
+      "german": "basteln",
+      "english": "to make things, to do craft",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "BAS-teln",
+      "examples": [
+        {
+          "german": "Die Kinder basteln gern.",
+          "english": "The children like doing crafts."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bastelt",
+        "preterite": "bastelte",
+        "perfect": "hat gebastelt"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-008",
+      "german": "bestellen",
+      "english": "to order",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHTE-len",
+      "examples": [
+        {
+          "german": "Ich bestelle eine Pizza.",
+          "english": "I’ll order a pizza."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bestellt",
+        "preterite": "bestellte",
+        "perfect": "hat bestellt"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-009",
+      "german": "bezahlen",
+      "english": "to pay (for)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-TSAH-len",
+      "examples": [
+        {
+          "german": "Ich bezahle die Rechnung.",
+          "english": "I’ll pay the bill."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bezahlt",
+        "preterite": "bezahlte",
+        "perfect": "hat bezahlt"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-010",
+      "german": "Bild",
+      "english": "picture",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "bilt",
+      "examples": [
+        {
+          "german": "An der Wand hängt ein schönes Bild.",
+          "english": "A lovely picture hangs on the wall."
+        }
+      ],
+      "gender": "das",
+      "plural": "Bilder",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-011",
+      "german": "Blume",
+      "english": "flower",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BLOO-me",
+      "examples": [
+        {
+          "german": "Ich schenke ihr Blumen.",
+          "english": "I give her flowers."
+        }
+      ],
+      "gender": "die",
+      "plural": "Blumen",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-012",
+      "german": "Chor",
+      "english": "choir",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kohr",
+      "examples": [
+        {
+          "german": "Ich singe in einem Chor.",
+          "english": "I sing in a choir."
+        }
+      ],
+      "gender": "der",
+      "plural": "Chöre",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-013",
+      "german": "Computerspiel",
+      "english": "computer game",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kom-PYOO-ter-shpeel",
+      "examples": [
+        {
+          "german": "Er spielt gern Computerspiele.",
+          "english": "He likes playing computer games."
+        }
+      ],
+      "gender": "das",
+      "plural": "Computerspiele",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-014",
+      "german": "Sehenswürdigkeit",
+      "english": "sight, place of interest",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZAY-ens-vür-dikh-kait",
+      "examples": [
+        {
+          "german": "Wir besichtigen die Sehenswürdigkeiten der Stadt.",
+          "english": "We’re seeing the sights of the city."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sehenswürdigkeiten",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-015",
+      "german": "einkaufen",
+      "english": "to shop, to go shopping",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-kow-fen",
+      "examples": [
+        {
+          "german": "Am Samstag gehe ich einkaufen.",
+          "english": "On Saturday I go shopping."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kauft ein",
+        "preterite": "kaufte ein",
+        "perfect": "hat eingekauft"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-016",
+      "german": "Einladung",
+      "english": "invitation",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-lah-doong",
+      "examples": [
+        {
+          "german": "Danke für die Einladung zur Party.",
+          "english": "Thanks for the invitation to the party."
+        }
+      ],
+      "gender": "die",
+      "plural": "Einladungen",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-017",
+      "german": "Eintritt",
+      "english": "admission (charge)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-trit",
+      "examples": [
+        {
+          "german": "Der Eintritt kostet fünf Euro.",
+          "english": "Admission costs five euros."
+        }
+      ],
+      "gender": "der",
+      "plural": "Eintritte",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-018",
+      "german": "Eisbahn",
+      "english": "ice rink",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIS-bahn",
+      "examples": [
+        {
+          "german": "Im Winter gehen wir auf die Eisbahn.",
+          "english": "In winter we go to the ice rink."
+        }
+      ],
+      "gender": "die",
+      "plural": "Eisbahnen",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-019",
+      "german": "Erfrischungen",
+      "english": "refreshments",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "er-FRI-shoong-en",
+      "examples": [
+        {
+          "german": "Auf dem Fest gibt es Erfrischungen.",
+          "english": "There are refreshments at the festival."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-020",
+      "german": "Fest",
+      "english": "festival, party",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fest",
+      "examples": [
+        {
+          "german": "Am Wochenende feiern wir ein Fest.",
+          "english": "At the weekend we’re having a party."
+        }
+      ],
+      "gender": "das",
+      "plural": "Feste",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-021",
+      "german": "Feuerwerk",
+      "english": "fireworks",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOY-er-verk",
+      "examples": [
+        {
+          "german": "An Silvester gibt es ein Feuerwerk.",
+          "english": "On New Year’s Eve there are fireworks."
+        }
+      ],
+      "gender": "das",
+      "plural": "Feuerwerke",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-022",
+      "german": "frei",
+      "english": "free",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "frai",
+      "examples": [
+        {
+          "german": "Ist dieser Platz noch frei?",
+          "english": "Is this seat still free?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "adjective"
+      ]
+    },
+    {
+      "id": "social-023",
+      "german": "Freizeit",
+      "english": "free time, leisure",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FRAI-tsait",
+      "examples": [
+        {
+          "german": "In meiner Freizeit spiele ich Fußball.",
+          "english": "In my free time I play football."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-024",
+      "german": "Fröhliche Weihnachten",
+      "english": "Merry Christmas",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "FRÖ-li-khe VAI-nakh-ten",
+      "examples": [
+        {
+          "german": "Fröhliche Weihnachten und ein gutes neues Jahr!",
+          "english": "Merry Christmas and a happy New Year!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising"
+      ]
+    },
+    {
+      "id": "social-025",
+      "german": "Heiligabend",
+      "english": "Christmas Eve",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAI-likh-ah-bent",
+      "examples": [
+        {
+          "german": "An Heiligabend gibt es Geschenke.",
+          "english": "On Christmas Eve there are presents."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-026",
+      "german": "Ostern",
+      "english": "Easter",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OHS-tern",
+      "examples": [
+        {
+          "german": "An Ostern besuchen wir die Großeltern.",
+          "english": "At Easter we visit the grandparents."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-027",
+      "german": "Silvester",
+      "english": "New Year’s Eve",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "zil-VES-ter",
+      "examples": [
+        {
+          "german": "An Silvester feiern wir mit Freunden.",
+          "english": "On New Year’s Eve we celebrate with friends."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-028",
+      "german": "Weihnachten",
+      "english": "Christmas",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VAI-nakh-ten",
+      "examples": [
+        {
+          "german": "Zu Weihnachten fahren wir nach Hause.",
+          "english": "At Christmas we go home."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-029",
+      "german": "Weihnachtsbaum",
+      "english": "Christmas tree",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VAI-nakhts-bowm",
+      "examples": [
+        {
+          "german": "Wir schmücken den Weihnachtsbaum.",
+          "english": "We decorate the Christmas tree."
+        }
+      ],
+      "gender": "der",
+      "plural": "Weihnachtsbäume",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-030",
+      "german": "funktionieren",
+      "english": "to work, to function",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "foonk-tsyo-NEE-ren",
+      "examples": [
+        {
+          "german": "Das Handy funktioniert nicht mehr.",
+          "english": "The mobile doesn’t work anymore."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "funktioniert",
+        "preterite": "funktionierte",
+        "perfect": "hat funktioniert"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-031",
+      "german": "genießen",
+      "english": "to enjoy",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ge-NEE-sen",
+      "examples": [
+        {
+          "german": "Wir genießen den schönen Abend.",
+          "english": "We enjoy the lovely evening."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "genießt",
+        "preterite": "genoss",
+        "perfect": "hat genossen"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-032",
+      "german": "Geschenk",
+      "english": "present, gift",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-SHENK",
+      "examples": [
+        {
+          "german": "Ich habe ein Geschenk für dich.",
+          "english": "I have a present for you."
+        }
+      ],
+      "gender": "das",
+      "plural": "Geschenke",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-033",
+      "german": "Handy",
+      "english": "mobile phone",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HEN-di",
+      "examples": [
+        {
+          "german": "Ich habe mein Handy zu Hause vergessen.",
+          "english": "I left my mobile at home."
+        }
+      ],
+      "gender": "das",
+      "plural": "Handys",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-034",
+      "german": "Herr",
+      "english": "Mr; gentleman",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "her",
+      "examples": [
+        {
+          "german": "Guten Tag, Herr Müller.",
+          "english": "Hello, Mr Müller."
+        }
+      ],
+      "gender": "der",
+      "plural": "Herren",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-035",
+      "german": "Herr Ober",
+      "english": "waiter!",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "her OH-ber",
+      "examples": [
+        {
+          "german": "Herr Ober, die Rechnung bitte!",
+          "english": "Waiter, the bill please!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising"
+      ]
+    },
+    {
+      "id": "social-036",
+      "german": "Herz",
+      "english": "heart",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "herts",
+      "examples": [
+        {
+          "german": "Das Herz ist ein Symbol für die Liebe.",
+          "english": "The heart is a symbol of love."
+        }
+      ],
+      "gender": "das",
+      "plural": "Herzen",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-037",
+      "german": "im Freien",
+      "english": "in the open air",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "im FRAI-en",
+      "examples": [
+        {
+          "german": "Im Sommer essen wir im Freien.",
+          "english": "In summer we eat outdoors."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising"
+      ]
+    },
+    {
+      "id": "social-038",
+      "german": "Jugendklub",
+      "english": "youth club",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "YOO-gent-kloop",
+      "examples": [
+        {
+          "german": "Am Freitag treffen wir uns im Jugendklub.",
+          "english": "On Friday we meet at the youth club."
+        }
+      ],
+      "gender": "der",
+      "plural": "Jugendklubs",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-039",
+      "german": "Jugendliche",
+      "english": "young person, teenager",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "YOO-gent-li-khe",
+      "examples": [
+        {
+          "german": "Viele Jugendliche gehen gern in die Disko.",
+          "english": "Many young people like going to the disco."
+        }
+      ],
+      "gender": "der",
+      "plural": "Jugendlichen",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-040",
+      "german": "jung",
+      "english": "young",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "yoong",
+      "examples": [
+        {
+          "german": "Für diesen Film bist du noch zu jung.",
+          "english": "You’re still too young for this film."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "adjective"
+      ]
+    },
+    {
+      "id": "social-041",
+      "german": "Kalender",
+      "english": "calendar, diary",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ka-LEN-der",
+      "examples": [
+        {
+          "german": "Ich trage den Termin in meinen Kalender ein.",
+          "english": "I write the appointment in my diary."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kalender",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-042",
+      "german": "Karte",
+      "english": "card",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KAR-te",
+      "examples": [
+        {
+          "german": "Ich schreibe dir eine Karte aus dem Urlaub.",
+          "english": "I’ll write you a card from holiday."
+        }
+      ],
+      "gender": "die",
+      "plural": "Karten",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-043",
+      "german": "kaufen",
+      "english": "to buy",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "KOW-fen",
+      "examples": [
+        {
+          "german": "Ich kaufe frisches Brot beim Bäcker.",
+          "english": "I buy fresh bread at the bakery."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kauft",
+        "preterite": "kaufte",
+        "perfect": "hat gekauft"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-044",
+      "german": "Kaufhaus",
+      "english": "department store",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KOWF-hows",
+      "examples": [
+        {
+          "german": "Im Kaufhaus kann man fast alles kaufen.",
+          "english": "You can buy almost anything at the department store."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kaufhäuser",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-045",
+      "german": "kennen",
+      "english": "to know (people)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "KE-nen",
+      "examples": [
+        {
+          "german": "Kennst du diese Frau?",
+          "english": "Do you know this woman?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kennt",
+        "preterite": "kannte",
+        "perfect": "hat gekannt"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-046",
+      "german": "kennenlernen",
+      "english": "to get to know, to meet",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "KE-nen-ler-nen",
+      "examples": [
+        {
+          "german": "Wo habt ihr euch kennengelernt?",
+          "english": "Where did you two meet?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lernt kennen",
+        "preterite": "lernte kennen",
+        "perfect": "hat kennengelernt"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-047",
+      "german": "kosten",
+      "english": "to cost",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "KOS-ten",
+      "examples": [
+        {
+          "german": "Wie viel kostet das T-Shirt?",
+          "english": "How much does the T-shirt cost?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kostet",
+        "preterite": "kostete",
+        "perfect": "hat gekostet"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-048",
+      "german": "Kuss",
+      "english": "kiss",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "koos",
+      "examples": [
+        {
+          "german": "Sie gibt ihm einen Kuss.",
+          "english": "She gives him a kiss."
+        }
+      ],
+      "gender": "der",
+      "plural": "Küsse",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-049",
+      "german": "lachen",
+      "english": "to laugh",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "LA-khen",
+      "examples": [
+        {
+          "german": "Wir haben viel gelacht.",
+          "english": "We laughed a lot."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lacht",
+        "preterite": "lachte",
+        "perfect": "hat gelacht"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-050",
+      "german": "Lust haben",
+      "english": "to feel like (doing sth)",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "loost HAH-ben",
+      "examples": [
+        {
+          "german": "Hast du Lust, ins Kino zu gehen?",
+          "english": "Do you feel like going to the cinema?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising"
+      ]
+    },
+    {
+      "id": "social-051",
+      "german": "malen",
+      "english": "to paint",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "MAH-len",
+      "examples": [
+        {
+          "german": "Meine Tochter malt ein Bild.",
+          "english": "My daughter is painting a picture."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "malt",
+        "preterite": "malte",
+        "perfect": "hat gemalt"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-052",
+      "german": "Mitglied",
+      "english": "member",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MIT-gleet",
+      "examples": [
+        {
+          "german": "Ich bin Mitglied in einem Sportverein.",
+          "english": "I’m a member of a sports club."
+        }
+      ],
+      "gender": "das",
+      "plural": "Mitglieder",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-053",
+      "german": "Preis",
+      "english": "price; prize",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "prais",
+      "examples": [
+        {
+          "german": "Der Preis ist mir zu hoch.",
+          "english": "The price is too high for me."
+        }
+      ],
+      "gender": "der",
+      "plural": "Preise",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-054",
+      "german": "preiswert",
+      "english": "good value, cheap",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "PRAIS-vert",
+      "examples": [
+        {
+          "german": "Die Jacke ist sehr preiswert.",
+          "english": "The jacket is very good value."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "adjective"
+      ]
+    },
+    {
+      "id": "social-055",
+      "german": "Rechnung",
+      "english": "bill",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "REKH-noong",
+      "examples": [
+        {
+          "german": "Herr Ober, die Rechnung bitte.",
+          "english": "Waiter, the bill please."
+        }
+      ],
+      "gender": "die",
+      "plural": "Rechnungen",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-056",
+      "german": "reservieren",
+      "english": "to reserve, to book",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "re-zer-VEE-ren",
+      "examples": [
+        {
+          "german": "Ich möchte einen Tisch reservieren.",
+          "english": "I’d like to reserve a table."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "reserviert",
+        "preterite": "reservierte",
+        "perfect": "hat reserviert"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-057",
+      "german": "sammeln",
+      "english": "to collect",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ZA-meln",
+      "examples": [
+        {
+          "german": "Mein Bruder sammelt Briefmarken.",
+          "english": "My brother collects stamps."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sammelt",
+        "preterite": "sammelte",
+        "perfect": "hat gesammelt"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-058",
+      "german": "Schach",
+      "english": "chess",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shakh",
+      "examples": [
+        {
+          "german": "Spielst du gern Schach?",
+          "english": "Do you like playing chess?"
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-059",
+      "german": "schenken",
+      "english": "to give (a present)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHEN-ken",
+      "examples": [
+        {
+          "german": "Ich schenke ihr zum Geburtstag Blumen.",
+          "english": "I give her flowers for her birthday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schenkt",
+        "preterite": "schenkte",
+        "perfect": "hat geschenkt"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-060",
+      "german": "schicken",
+      "english": "to send",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHI-ken",
+      "examples": [
+        {
+          "german": "Ich schicke dir eine SMS.",
+          "english": "I’ll send you a text."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schickt",
+        "preterite": "schickte",
+        "perfect": "hat geschickt"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-061",
+      "german": "Schlussverkauf",
+      "english": "sale",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHLOOS-fer-kowf",
+      "examples": [
+        {
+          "german": "Im Schlussverkauf sind viele Sachen billig.",
+          "english": "In the sale a lot of things are cheap."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schlussverkäufe",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-062",
+      "german": "Sonderangebot",
+      "english": "special offer",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZON-der-an-ge-boht",
+      "examples": [
+        {
+          "german": "Das ist ein Sonderangebot: 25 % reduziert.",
+          "english": "That’s a special offer: 25% off."
+        }
+      ],
+      "gender": "das",
+      "plural": "Sonderangebote",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-063",
+      "german": "spannend",
+      "english": "exciting",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "SHPA-nent",
+      "examples": [
+        {
+          "german": "Der Film war sehr spannend.",
+          "english": "The film was very exciting."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "adjective"
+      ]
+    },
+    {
+      "id": "social-064",
+      "german": "Spaß",
+      "english": "fun",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shpahs",
+      "examples": [
+        {
+          "german": "Die Party hat viel Spaß gemacht.",
+          "english": "The party was a lot of fun."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-065",
+      "german": "spät",
+      "english": "late",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "shpayt",
+      "examples": [
+        {
+          "german": "Es ist schon spät, ich muss gehen.",
+          "english": "It’s already late, I have to go."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "adjective"
+      ]
+    },
+    {
+      "id": "social-066",
+      "german": "teuer",
+      "english": "expensive, dear",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "TOY-er",
+      "examples": [
+        {
+          "german": "Dieses Geschäft ist mir zu teuer.",
+          "english": "This shop is too expensive for me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "adjective"
+      ]
+    },
+    {
+      "id": "social-067",
+      "german": "treffen",
+      "english": "to meet (by arrangement)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "TRE-fen",
+      "examples": [
+        {
+          "german": "Wir treffen uns um drei am Bahnhof.",
+          "english": "We’re meeting at three at the station."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "trifft",
+        "preterite": "traf",
+        "perfect": "hat getroffen"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-068",
+      "german": "Treffpunkt",
+      "english": "meeting place",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TREF-poonkt",
+      "examples": [
+        {
+          "german": "Unser Treffpunkt ist der Hauptbahnhof.",
+          "english": "Our meeting point is the main station."
+        }
+      ],
+      "gender": "der",
+      "plural": "Treffpunkte",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-069",
+      "german": "verbringen",
+      "english": "to spend (time)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-BRING-en",
+      "examples": [
+        {
+          "german": "Wir verbringen den Urlaub am Meer.",
+          "english": "We spend the holiday by the sea."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verbringt",
+        "preterite": "verbrachte",
+        "perfect": "hat verbracht"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-070",
+      "german": "verkaufen",
+      "english": "to sell",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-KOW-fen",
+      "examples": [
+        {
+          "german": "Ich verkaufe mein altes Fahrrad.",
+          "english": "I’m selling my old bike."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verkauft",
+        "preterite": "verkaufte",
+        "perfect": "hat verkauft"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-071",
+      "german": "sich vorstellen",
+      "english": "to introduce oneself",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh FOR-shte-len",
+      "examples": [
+        {
+          "german": "Darf ich mich vorstellen? Mein Name ist Schuster.",
+          "english": "May I introduce myself? My name is Schuster."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stellt sich vor",
+        "preterite": "stellte sich vor",
+        "perfect": "hat sich vorgestellt"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "social-072",
+      "german": "zahlen",
+      "english": "to pay",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "TSAH-len",
+      "examples": [
+        {
+          "german": "Herr Ober, zahlen bitte!",
+          "english": "Waiter, the bill please!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zahlt",
+        "preterite": "zahlte",
+        "perfect": "hat gezahlt"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-073",
+      "german": "begegnen",
+      "english": "to meet, to encounter",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-GAYG-nen",
+      "examples": [
+        {
+          "german": "Auf der Straße bin ich einem alten Freund begegnet.",
+          "english": "On the street I ran into an old friend."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "begegnet",
+        "preterite": "begegnete",
+        "perfect": "ist begegnet"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-074",
+      "german": "begleiten",
+      "english": "to accompany",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-GLAI-ten",
+      "examples": [
+        {
+          "german": "Ich begleite dich zum Bahnhof.",
+          "english": "I’ll go with you to the station."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "begleitet",
+        "preterite": "begleitete",
+        "perfect": "hat begleitet"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-075",
+      "german": "bekannt",
+      "english": "well-known, famous",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-KANT",
+      "examples": [
+        {
+          "german": "Dieser Sänger ist sehr bekannt.",
+          "english": "This singer is very famous."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "adjective"
+      ]
+    },
+    {
+      "id": "social-076",
+      "german": "Bekannter",
+      "english": "acquaintance",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-KAN-ter",
+      "examples": [
+        {
+          "german": "Ein Bekannter von mir arbeitet dort.",
+          "english": "An acquaintance of mine works there."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bekannten",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-077",
+      "german": "drucken",
+      "english": "to print",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "DROO-ken",
+      "examples": [
+        {
+          "german": "Ich drucke das Dokument aus.",
+          "english": "I print out the document."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "druckt",
+        "preterite": "druckte",
+        "perfect": "hat gedruckt"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-078",
+      "german": "Drucker",
+      "english": "printer",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "DROO-ker",
+      "examples": [
+        {
+          "german": "Mein Drucker ist leider kaputt.",
+          "english": "Unfortunately my printer is broken."
+        }
+      ],
+      "gender": "der",
+      "plural": "Drucker",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-079",
+      "german": "empfehlen",
+      "english": "to recommend",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "emp-FAY-len",
+      "examples": [
+        {
+          "german": "Können Sie mir ein gutes Restaurant empfehlen?",
+          "english": "Can you recommend a good restaurant?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "empfiehlt",
+        "preterite": "empfahl",
+        "perfect": "hat empfohlen"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-080",
+      "german": "Ergebnis",
+      "english": "result, score",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "er-GAYP-nis",
+      "examples": [
+        {
+          "german": "Das Ergebnis des Spiels war zwei zu eins.",
+          "english": "The result of the match was two–one."
+        }
+      ],
+      "gender": "das",
+      "plural": "Ergebnisse",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-081",
+      "german": "Ermäßigung",
+      "english": "discount, reduction",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "er-ME-si-goong",
+      "examples": [
+        {
+          "german": "Studenten bekommen eine Ermäßigung.",
+          "english": "Students get a discount."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ermäßigungen",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-082",
+      "german": "Faschingsdienstag",
+      "english": "Shrove Tuesday",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FA-shings-deens-tahk",
+      "examples": [
+        {
+          "german": "Am Faschingsdienstag verkleiden sich viele Leute.",
+          "english": "On Shrove Tuesday many people dress up."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-083",
+      "german": "faulenzen",
+      "english": "to laze about",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FOW-len-tsen",
+      "examples": [
+        {
+          "german": "Am Sonntag faulenze ich gern.",
+          "english": "On Sunday I like lazing about."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "faulenzt",
+        "preterite": "faulenzte",
+        "perfect": "hat gefaulenzt"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-084",
+      "german": "feiern",
+      "english": "to celebrate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FAI-ern",
+      "examples": [
+        {
+          "german": "Wir feiern seinen Geburtstag.",
+          "english": "We’re celebrating his birthday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "feiert",
+        "preterite": "feierte",
+        "perfect": "hat gefeiert"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-085",
+      "german": "Festtag",
+      "english": "public holiday, feast day",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FEST-tahk",
+      "examples": [
+        {
+          "german": "An Festtagen sind die Geschäfte geschlossen.",
+          "english": "On public holidays the shops are closed."
+        }
+      ],
+      "gender": "der",
+      "plural": "Festtage",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-086",
+      "german": "Gebühr",
+      "english": "fee, charge",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-BÜR",
+      "examples": [
+        {
+          "german": "Für die Anmeldung gibt es eine kleine Gebühr.",
+          "english": "There’s a small fee for registering."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gebühren",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-087",
+      "german": "gratis",
+      "english": "free (of charge)",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "GRAH-tis",
+      "examples": [
+        {
+          "german": "Der Eintritt ist heute gratis.",
+          "english": "Admission is free today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "adjective"
+      ]
+    },
+    {
+      "id": "social-088",
+      "german": "Gemälde",
+      "english": "painting",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-MEL-de",
+      "examples": [
+        {
+          "german": "Im Museum hängen alte Gemälde.",
+          "english": "Old paintings hang in the museum."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gemälde",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-089",
+      "german": "herunterladen",
+      "english": "to download",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "he-ROON-ter-lah-den",
+      "examples": [
+        {
+          "german": "Ich habe die App heruntergeladen.",
+          "english": "I downloaded the app."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lädt herunter",
+        "preterite": "lud herunter",
+        "perfect": "hat heruntergeladen"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-090",
+      "german": "Hochzeit",
+      "english": "wedding",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HOKH-tsait",
+      "examples": [
+        {
+          "german": "Zur Hochzeit kommen viele Gäste.",
+          "english": "Many guests are coming to the wedding."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hochzeiten",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-091",
+      "german": "Kabel",
+      "english": "cable, wire",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KAH-bel",
+      "examples": [
+        {
+          "german": "Das Kabel ist leider zu kurz.",
+          "english": "Unfortunately the cable is too short."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kabel",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-092",
+      "german": "Karneval",
+      "english": "carnival",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KAR-ne-val",
+      "examples": [
+        {
+          "german": "In Köln feiert man Karneval.",
+          "english": "In Cologne they celebrate carnival."
+        }
+      ],
+      "gender": "der",
+      "plural": "Karnevale",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-093",
+      "german": "Kerze",
+      "english": "candle",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KER-tse",
+      "examples": [
+        {
+          "german": "Auf dem Tisch brennt eine Kerze.",
+          "english": "A candle is burning on the table."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kerzen",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-094",
+      "german": "Messe",
+      "english": "mass (church); trade fair",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ME-se",
+      "examples": [
+        {
+          "german": "Am Sonntag gehen wir zur Messe.",
+          "english": "On Sunday we go to mass."
+        }
+      ],
+      "gender": "die",
+      "plural": "Messen",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-095",
+      "german": "plaudern",
+      "english": "to chat",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "PLOW-dern",
+      "examples": [
+        {
+          "german": "Wir haben lange geplaudert.",
+          "english": "We chatted for a long time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "plaudert",
+        "preterite": "plauderte",
+        "perfect": "hat geplaudert"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-096",
+      "german": "Schaufensterbummel",
+      "english": "window shopping",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHOW-fens-ter-boo-mel",
+      "examples": [
+        {
+          "german": "Wir machen einen Schaufensterbummel in der Stadt.",
+          "english": "We go window shopping in town."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schaufensterbummel",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-097",
+      "german": "schieben",
+      "english": "to push",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHEE-ben",
+      "examples": [
+        {
+          "german": "Ich schiebe das Fahrrad den Berg hinauf.",
+          "english": "I push the bike up the hill."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schiebt",
+        "preterite": "schob",
+        "perfect": "hat geschoben"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-098",
+      "german": "schmücken",
+      "english": "to decorate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHMÜ-ken",
+      "examples": [
+        {
+          "german": "Wir schmücken den Baum mit Kugeln.",
+          "english": "We decorate the tree with baubles."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schmückt",
+        "preterite": "schmückte",
+        "perfect": "hat geschmückt"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-099",
+      "german": "Sitten",
+      "english": "customs, traditions",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZI-ten",
+      "examples": [
+        {
+          "german": "In jedem Land gibt es andere Sitten.",
+          "english": "Every country has different customs."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-100",
+      "german": "Tastatur",
+      "english": "keyboard",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "tas-ta-TOOR",
+      "examples": [
+        {
+          "german": "Die Tastatur an meinem Computer ist neu.",
+          "english": "The keyboard on my computer is new."
+        }
+      ],
+      "gender": "die",
+      "plural": "Tastaturen",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-101",
+      "german": "tippen",
+      "english": "to type",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "TI-pen",
+      "examples": [
+        {
+          "german": "Ich tippe den Brief am Computer.",
+          "english": "I type the letter on the computer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tippt",
+        "preterite": "tippte",
+        "perfect": "hat getippt"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-102",
+      "german": "überraschen",
+      "english": "to surprise",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ü-ber-RA-shen",
+      "examples": [
+        {
+          "german": "Ich möchte sie mit einem Geschenk überraschen.",
+          "english": "I want to surprise her with a present."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "überrascht",
+        "preterite": "überraschte",
+        "perfect": "hat überrascht"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    },
+    {
+      "id": "social-103",
+      "german": "Verabredung",
+      "english": "appointment, date",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-AP-ray-doong",
+      "examples": [
+        {
+          "german": "Ich habe heute eine Verabredung mit Freunden.",
+          "english": "I have a date with friends today."
+        }
+      ],
+      "gender": "die",
+      "plural": "Verabredungen",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-104",
+      "german": "Veranstaltung",
+      "english": "event",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-AN-shtal-toong",
+      "examples": [
+        {
+          "german": "Die Veranstaltung findet im Saal statt.",
+          "english": "The event takes place in the hall."
+        }
+      ],
+      "gender": "die",
+      "plural": "Veranstaltungen",
+      "tags": [
+        "topic",
+        "socialising",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-105",
+      "german": "vorziehen",
+      "english": "to prefer",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FOR-tsee-en",
+      "examples": [
+        {
+          "german": "Ich ziehe Tee dem Kaffee vor.",
+          "english": "I prefer tea to coffee."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zieht vor",
+        "preterite": "zog vor",
+        "perfect": "hat vorgezogen"
+      },
+      "tags": [
+        "topic",
+        "socialising",
+        "verb"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Foundation-tier words are tagged A2 and Higher-tier words B1 — pick “Any level” to study the whole topic.",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+  ]
+}

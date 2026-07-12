@@ -38,6 +38,7 @@ import gcseTvFilmMusic from './gcse_tv_film_music.json';
 import topicSportHealth from './topic_sport_healthy_lifestyle.json';
 import topicFoodDrink from './topic_food_drink.json';
 import topicHolidays from './topic_holidays_exchanges.json';
+import topicSocialising from './topic_socialising_festivals.json';
 
 export interface TopicwiseRawCard {
   id: string;
@@ -95,4 +96,5 @@ export const TOPICWISE_DECKS: TopicwiseDeck[] = [
   topicSportHealth as unknown as TopicwiseDeck,
   topicFoodDrink as unknown as TopicwiseDeck,
   topicHolidays as unknown as TopicwiseDeck,
+  topicSocialising as unknown as TopicwiseDeck,
 ];
