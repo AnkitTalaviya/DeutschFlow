@@ -249,6 +249,8 @@
     "editFlashcard": "Lernkarte bearbeiten",
     "saveChanges": "Änderungen speichern",
     "studySession": "Lernsitzung",
+    "colourThemeOn": "Nach Genus gefärbt – für einfach tippen",
+    "colourThemeOff": "Einfache Karten – zum Färben nach Genus tippen",
     "tapToFlip": "Tippen zum Umdrehen",
     "hardKnown": "← Schwer · Bekannt →",
     "sessionCompleteDesc": "Schwere Karten werden in deinem Stapel gespeichert und für die Wiederholung eingeplant.",

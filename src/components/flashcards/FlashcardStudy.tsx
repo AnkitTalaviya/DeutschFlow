@@ -1,6 +1,6 @@
-import { useState } from 'react';
+import { useCallback, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, Palette } from 'lucide-react';
 import { motion } from 'motion/react';
 
 import { cn } from '../../lib/utils';
@@ -8,6 +8,13 @@ import type { SRSItem, SRSRating } from '../../types';
 import { FlashcardCard } from './FlashcardCard';
 import { LeechWarningCard } from './LeechWarningCard';
 import { SRSDifficultyButtons } from './SRSDifficultyButtons';
+
+const COLOR_MODE_KEY = 'df:flashcard-color-mode';
+
+function readColorMode(): boolean {
+  if (typeof window === 'undefined') return false;
+  return window.localStorage.getItem(COLOR_MODE_KEY) === 'coloured';
+}
 
 interface FlashcardStudyProps {
   title: string;
@@ -56,7 +63,18 @@ export function FlashcardStudy({
 }: FlashcardStudyProps) {
   const { t } = useTranslation();
   const [leechDismissed, setLeechDismissed] = useState(false);
+  const [colored, setColored] = useState(readColorMode);
   const showLeechWarning = item.leech && !leechDismissed && flipped;
+
+  const toggleColored = useCallback(() => {
+    setColored((prev) => {
+      const next = !prev;
+      if (typeof window !== 'undefined') {
+        window.localStorage.setItem(COLOR_MODE_KEY, next ? 'coloured' : 'simple');
+      }
+      return next;
+    });
+  }, []);
 
   return (
     <div className="flex min-h-[100dvh] flex-col gap-3 p-3 sm:gap-4 sm:p-4">
@@ -78,6 +96,21 @@ export function FlashcardStudy({
               {title}
             </h2>
           </div>
+          <button
+            type="button"
+            onClick={toggleColored}
+            aria-pressed={colored}
+            title={colored ? t('srs.colourThemeOn', { defaultValue: 'Coloured by gender — tap for simple' }) : t('srs.colourThemeOff', { defaultValue: 'Simple cards — tap to colour by gender' })}
+            aria-label={colored ? 'Switch to simple flashcard theme' : 'Switch to coloured flashcard theme'}
+            className={cn(
+              'flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border transition-all active:scale-90',
+              colored
+                ? 'border-transparent bg-gradient-to-br from-indigo-500 to-violet-500 text-white shadow-sm shadow-indigo-500/30'
+                : 'border-slate-200 bg-slate-100 text-slate-500 hover:bg-slate-200 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-400',
+            )}
+          >
+            <Palette size={17} />
+          </button>
           <span className="shrink-0 rounded-full bg-slate-100 px-2.5 py-1 text-[10px] font-black uppercase tracking-widest text-slate-500 dark:bg-slate-800 dark:text-slate-400">
             {currentIndex + 1}/{queueLength}
           </span>
@@ -108,6 +141,7 @@ export function FlashcardStudy({
           flipped={flipped}
           disabled={pending}
           editable={editable}
+          colored={colored}
           onFlip={onFlip}
           onRate={onRate}
           onKnown={onKnown}

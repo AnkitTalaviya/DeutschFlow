@@ -13,6 +13,8 @@ interface FlashcardCardProps {
   flipped: boolean;
   disabled?: boolean;
   editable?: boolean;
+  /** When true, tint the card background by grammatical gender / word type. */
+  colored?: boolean;
   onFlip: () => void;
   onRate: (rating: SRSRating) => void;
   onKnown: () => void;
@@ -81,11 +83,77 @@ function getTranslationSizeClass(value: string) {
   return 'text-[clamp(1.9rem,7vw,2.6rem)]';
 }
 
+// ── Coloured-theme surfaces ──────────────────────────────────────────────────
+// Front-face background tinted by the word's grammatical type. Genders follow
+// the app's design tokens (der #7B8CFF blue · die #FF7A8A pink · das green in
+// the token set, rendered as grey here per product choice) and the common
+// "colour the article" learning convention; verbs/adjectives/adverbs and
+// plural-only nouns get their own tints so a deck is scannable at a glance.
+type CardColorKey =
+  | 'masculine' | 'feminine' | 'neuter' | 'plural'
+  | 'verb' | 'adjective' | 'adverb' | 'other';
+
+const CARD_SURFACE: Record<CardColorKey, string> = {
+  masculine: 'border-blue-200/70 bg-blue-50 dark:border-blue-900/50 dark:bg-blue-950/40',
+  feminine:  'border-pink-200/70 bg-pink-50 dark:border-pink-900/50 dark:bg-pink-950/40',
+  // Product choice: neuter = grey. (Design token das = mint #6BE2B5 — swap here to switch.)
+  neuter:    'border-slate-300/70 bg-slate-100 dark:border-slate-600/50 dark:bg-slate-800/70',
+  plural:    'border-emerald-200/70 bg-emerald-50 dark:border-emerald-900/50 dark:bg-emerald-950/40',
+  verb:      'border-amber-200/70 bg-amber-50 dark:border-amber-900/50 dark:bg-amber-950/40',
+  adjective: 'border-violet-200/70 bg-violet-50 dark:border-violet-900/50 dark:bg-violet-950/40',
+  adverb:    'border-sky-200/70 bg-sky-50 dark:border-sky-900/50 dark:bg-sky-950/40',
+  other:     'border-slate-200/70 bg-white dark:border-slate-700/50 dark:bg-slate-900',
+};
+
+// Soft top accent matching the surface (replaces the default indigo wash).
+const CARD_ACCENT: Record<CardColorKey, string> = {
+  masculine: 'from-blue-100/80 dark:from-blue-950/40',
+  feminine:  'from-pink-100/80 dark:from-pink-950/40',
+  neuter:    'from-slate-200/80 dark:from-slate-800/50',
+  plural:    'from-emerald-100/80 dark:from-emerald-950/40',
+  verb:      'from-amber-100/80 dark:from-amber-950/40',
+  adjective: 'from-violet-100/80 dark:from-violet-950/40',
+  adverb:    'from-sky-100/80 dark:from-sky-950/40',
+  other:     'from-indigo-50/80 dark:from-indigo-950/25',
+};
+
+function isPluralOnly(item: SRSItem): boolean {
+  // Best-effort: cards can be tagged as plural-only. (Most plural-only nouns in
+  // the current decks carry the article "die" and colour as feminine, which is
+  // grammatically correct — plural always takes "die".)
+  return (item.tags ?? []).some((tag) => {
+    const t = tag.toLowerCase();
+    return t === 'plural' || t === 'pluraletantum' || t === 'pl';
+  });
+}
+
+function resolveCardColorKey(item: SRSItem): CardColorKey {
+  const hasVerbForms = Boolean(
+    item.forms && (item.forms.present || item.forms.preterite || item.forms.perfect),
+  );
+  if (item.partOfSpeech === 'verb' || hasVerbForms) return 'verb';
+  if (item.partOfSpeech === 'adjective') return 'adjective';
+  if (item.partOfSpeech === 'adverb') return 'adverb';
+  if (isPluralOnly(item)) return 'plural';
+
+  const article = resolveArticle(item);
+  if (article === 'der') return 'masculine';
+  if (article === 'die') return 'feminine';
+  if (article === 'das') return 'neuter';
+
+  if (item.gender === 'masculine') return 'masculine';
+  if (item.gender === 'feminine') return 'feminine';
+  if (item.gender === 'neuter') return 'neuter';
+
+  return 'other';
+}
+
 export function FlashcardCard({
   item,
   flipped,
   disabled,
   editable = false,
+  colored = false,
   onFlip,
   onRate,
   onKnown,
@@ -95,6 +163,7 @@ export function FlashcardCard({
   onSpeakExample,
 }: FlashcardCardProps) {
   const { t } = useTranslation();
+  const colorKey = resolveCardColorKey(item);
   const suppressTapRef = useRef(false);
   const x = useMotionValue(0);
   const rotate = useTransform(x, [-140, 0, 140], [-7, 0, 7]);
@@ -172,12 +241,20 @@ export function FlashcardCard({
             tabIndex={0}
             onClick={handleCardClick}
             onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onFlip(); } }}
-            className="absolute inset-0 flex flex-col overflow-hidden rounded-[2rem] border border-slate-200/70 bg-white [backface-visibility:hidden] dark:border-slate-700/50 dark:bg-slate-900"
+            className={cn(
+              'absolute inset-0 flex flex-col overflow-hidden rounded-[2rem] border [backface-visibility:hidden] transition-colors',
+              colored ? CARD_SURFACE[colorKey] : CARD_SURFACE.other,
+            )}
             style={{ boxShadow: '0 4px 6px -1px rgba(0,0,0,0.07), 0 16px 48px -10px rgba(15,23,42,0.16)' }}
             aria-label={`Flip flashcard for ${item.word}`}
           >
-            {/* Top gradient accent */}
-            <div className="pointer-events-none absolute inset-x-0 top-0 h-28 rounded-t-[2rem] bg-gradient-to-b from-indigo-50/80 to-transparent dark:from-indigo-950/25" />
+            {/* Top gradient accent — matches the surface tint in coloured mode */}
+            <div
+              className={cn(
+                'pointer-events-none absolute inset-x-0 top-0 h-28 rounded-t-[2rem] bg-gradient-to-b to-transparent',
+                colored ? CARD_ACCENT[colorKey] : CARD_ACCENT.other,
+              )}
+            />
 
             {/* ── Row 1: meta badges + star ── */}
             <div className="relative flex shrink-0 items-center justify-between gap-2 px-5 pt-5">
@@ -259,11 +336,6 @@ export function FlashcardCard({
                 </div>
               )}
 
-              {item.theme && (
-                <span className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-[9px] font-black uppercase tracking-[0.18em] text-emerald-700 dark:border-emerald-900/50 dark:bg-emerald-950/30 dark:text-emerald-300">
-                  {item.theme}
-                </span>
-              )}
             </div>
 
             {/* ── Row 3: audio + flip hint (always at bottom, never overlaps) ── */}

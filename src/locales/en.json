@@ -249,6 +249,8 @@
     "editFlashcard": "Edit Flashcard",
     "saveChanges": "Save Changes",
     "studySession": "Study Session",
+    "colourThemeOn": "Coloured by gender — tap for simple",
+    "colourThemeOff": "Simple cards — tap to colour by gender",
     "tapToFlip": "Tap to flip",
     "hardKnown": "← Hard · Known →",
     "sessionCompleteDesc": "Hard cards are saved to your deck and scheduled for review.",
