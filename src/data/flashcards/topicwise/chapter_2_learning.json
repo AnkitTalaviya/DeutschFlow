@@ -1,0 +1,2696 @@
+{
+  "topicId": "chapter-2",
+  "topicTitle": "Chapter 2 · Learning & the Mind",
+  "theme": "Chapter 2 · Learning & the Mind",
+  "level": "B1",
+  "category": "chapters",
+  "icon": "🧠",
+  "description": "Chapter 2 — learning, memory & knowledge, from the very basics to advanced study language. Full A1→C2 coverage: school & studying, memory & skills, opinions & research, and the vocabulary of cognition and lifelong learning. Every card has gender/plural or verb tenses, pronunciation and a translated example.",
+  "flashcards": [
+    {
+      "id": "ch2-001",
+      "german": "lernen",
+      "english": "to learn",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "LER-nen",
+      "examples": [
+        {
+          "german": "Ich lerne jeden Tag Deutsch.",
+          "english": "I learn German every day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lernt",
+        "preterite": "lernte",
+        "perfect": "hat gelernt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-002",
+      "german": "lesen",
+      "english": "to read",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "LAY-zen",
+      "examples": [
+        {
+          "german": "Ich lese gern Bücher.",
+          "english": "I like reading books."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "liest",
+        "preterite": "las",
+        "perfect": "hat gelesen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-003",
+      "german": "schreiben",
+      "english": "to write",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHRAI-ben",
+      "examples": [
+        {
+          "german": "Schreib bitte deinen Namen.",
+          "english": "Please write your name."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schreibt",
+        "preterite": "schrieb",
+        "perfect": "hat geschrieben"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-004",
+      "german": "verstehen",
+      "english": "to understand",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-SHTAY-en",
+      "examples": [
+        {
+          "german": "Ich verstehe die Frage nicht.",
+          "english": "I don’t understand the question."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "versteht",
+        "preterite": "verstand",
+        "perfect": "hat verstanden"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-005",
+      "german": "fragen",
+      "english": "to ask",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "FRAH-gen",
+      "examples": [
+        {
+          "german": "Darf ich etwas fragen?",
+          "english": "May I ask something?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fragt",
+        "preterite": "fragte",
+        "perfect": "hat gefragt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-006",
+      "german": "antworten",
+      "english": "to answer",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "ANT-vor-ten",
+      "examples": [
+        {
+          "german": "Bitte antworten Sie auf Deutsch.",
+          "english": "Please answer in German."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "antwortet",
+        "preterite": "antwortete",
+        "perfect": "hat geantwortet"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-007",
+      "german": "Schule",
+      "english": "school",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHOO-le",
+      "examples": [
+        {
+          "german": "Die Kinder gehen zur Schule.",
+          "english": "The children go to school."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schulen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-008",
+      "german": "Klasse",
+      "english": "class, year",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "KLA-se",
+      "examples": [
+        {
+          "german": "Ich bin in der zehnten Klasse.",
+          "english": "I’m in year ten."
+        }
+      ],
+      "gender": "die",
+      "plural": "Klassen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-009",
+      "german": "Kurs",
+      "english": "course",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "koors",
+      "examples": [
+        {
+          "german": "Ich mache einen Deutschkurs.",
+          "english": "I’m doing a German course."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kurse",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-010",
+      "german": "Buch",
+      "english": "book",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "bookh",
+      "examples": [
+        {
+          "german": "Das Buch ist sehr interessant.",
+          "english": "The book is very interesting."
+        }
+      ],
+      "gender": "das",
+      "plural": "Bücher",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-011",
+      "german": "Lehrer",
+      "english": "teacher",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-rer",
+      "examples": [
+        {
+          "german": "Der Lehrer erklärt die Aufgabe.",
+          "english": "The teacher explains the task."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lehrer",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-012",
+      "german": "Schüler",
+      "english": "pupil, student",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHÜ-ler",
+      "examples": [
+        {
+          "german": "Die Schüler machen eine Übung.",
+          "english": "The pupils do an exercise."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schüler",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-013",
+      "german": "Frage",
+      "english": "question",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "FRAH-ge",
+      "examples": [
+        {
+          "german": "Ich habe eine Frage.",
+          "english": "I have a question."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fragen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-014",
+      "german": "Antwort",
+      "english": "answer",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "ANT-vort",
+      "examples": [
+        {
+          "german": "Deine Antwort ist richtig.",
+          "english": "Your answer is correct."
+        }
+      ],
+      "gender": "die",
+      "plural": "Antworten",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-015",
+      "german": "Wort",
+      "english": "word",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "vort",
+      "examples": [
+        {
+          "german": "Wie sagt man dieses Wort?",
+          "english": "How do you say this word?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Wörter",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-016",
+      "german": "Heft",
+      "english": "exercise book",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "heft",
+      "examples": [
+        {
+          "german": "Schreib das in dein Heft.",
+          "english": "Write that in your exercise book."
+        }
+      ],
+      "gender": "das",
+      "plural": "Hefte",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-017",
+      "german": "richtig",
+      "english": "right, correct",
+      "level": "A1",
+      "partOfSpeech": "adjective",
+      "phonetics": "RIKH-tikh",
+      "examples": [
+        {
+          "german": "Das ist genau richtig.",
+          "english": "That’s exactly right."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-018",
+      "german": "falsch",
+      "english": "wrong",
+      "level": "A1",
+      "partOfSpeech": "adjective",
+      "phonetics": "falsh",
+      "examples": [
+        {
+          "german": "Die Antwort ist leider falsch.",
+          "english": "Unfortunately the answer is wrong."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-019",
+      "german": "üben",
+      "english": "to practise",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "Ü-ben",
+      "examples": [
+        {
+          "german": "Ich übe jeden Tag Vokabeln.",
+          "english": "I practise vocabulary every day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "übt",
+        "preterite": "übte",
+        "perfect": "hat geübt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-020",
+      "german": "wiederholen",
+      "english": "to repeat, to revise",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "vee-der-HOH-len",
+      "examples": [
+        {
+          "german": "Vor der Prüfung wiederhole ich alles.",
+          "english": "Before the exam I revise everything."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wiederholt",
+        "preterite": "wiederholte",
+        "perfect": "hat wiederholt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-021",
+      "german": "erklären",
+      "english": "to explain",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "er-KLAY-ren",
+      "examples": [
+        {
+          "german": "Kannst du mir das erklären?",
+          "english": "Can you explain that to me?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erklärt",
+        "preterite": "erklärte",
+        "perfect": "hat erklärt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-022",
+      "german": "studieren",
+      "english": "to study (at university)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "shtoo-DEE-ren",
+      "examples": [
+        {
+          "german": "Sie studiert Medizin in Berlin.",
+          "english": "She studies medicine in Berlin."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "studiert",
+        "preterite": "studierte",
+        "perfect": "hat studiert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-023",
+      "german": "notieren",
+      "english": "to note down",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "no-TEE-ren",
+      "examples": [
+        {
+          "german": "Ich notiere die wichtigsten Punkte.",
+          "english": "I note down the most important points."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "notiert",
+        "preterite": "notierte",
+        "perfect": "hat notiert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-024",
+      "german": "buchstabieren",
+      "english": "to spell",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "bookh-shta-BEE-ren",
+      "examples": [
+        {
+          "german": "Können Sie das Wort buchstabieren?",
+          "english": "Can you spell the word?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "buchstabiert",
+        "preterite": "buchstabierte",
+        "perfect": "hat buchstabiert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-025",
+      "german": "sich konzentrieren",
+      "english": "to concentrate",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh kon-tsen-TREE-ren",
+      "examples": [
+        {
+          "german": "Ich kann mich nicht konzentrieren.",
+          "english": "I can’t concentrate."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "konzentriert sich",
+        "preterite": "konzentrierte sich",
+        "perfect": "hat sich konzentriert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch2-026",
+      "german": "Prüfung",
+      "english": "exam",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PRÜ-foong",
+      "examples": [
+        {
+          "german": "Nächste Woche habe ich eine Prüfung.",
+          "english": "Next week I have an exam."
+        }
+      ],
+      "gender": "die",
+      "plural": "Prüfungen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-027",
+      "german": "Note",
+      "english": "mark, grade",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "NOH-te",
+      "examples": [
+        {
+          "german": "Ich habe eine gute Note bekommen.",
+          "english": "I got a good grade."
+        }
+      ],
+      "gender": "die",
+      "plural": "Noten",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-028",
+      "german": "Aufgabe",
+      "english": "task, exercise",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWF-gah-be",
+      "examples": [
+        {
+          "german": "Die Aufgabe war ziemlich schwer.",
+          "english": "The task was quite hard."
+        }
+      ],
+      "gender": "die",
+      "plural": "Aufgaben",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-029",
+      "german": "Hausaufgabe",
+      "english": "homework",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWS-owf-gah-be",
+      "examples": [
+        {
+          "german": "Ich mache jeden Tag Hausaufgaben.",
+          "english": "I do homework every day."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hausaufgaben",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-030",
+      "german": "Fehler",
+      "english": "mistake",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAY-ler",
+      "examples": [
+        {
+          "german": "Du hast nur einen kleinen Fehler gemacht.",
+          "english": "You only made one small mistake."
+        }
+      ],
+      "gender": "der",
+      "plural": "Fehler",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-031",
+      "german": "Beispiel",
+      "english": "example",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BAI-shpeel",
+      "examples": [
+        {
+          "german": "Gib mir bitte ein Beispiel.",
+          "english": "Please give me an example."
+        }
+      ],
+      "gender": "das",
+      "plural": "Beispiele",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-032",
+      "german": "Universität",
+      "english": "university",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "oo-ni-ver-zi-TAYT",
+      "examples": [
+        {
+          "german": "Nach der Schule geht er an die Universität.",
+          "english": "After school he goes to university."
+        }
+      ],
+      "gender": "die",
+      "plural": "Universitäten",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-033",
+      "german": "Fach",
+      "english": "subject",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fakh",
+      "examples": [
+        {
+          "german": "Mein Lieblingsfach ist Biologie.",
+          "english": "My favourite subject is biology."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fächer",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-034",
+      "german": "Sprache",
+      "english": "language",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPRAH-khe",
+      "examples": [
+        {
+          "german": "Deutsch ist eine schöne Sprache.",
+          "english": "German is a beautiful language."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sprachen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-035",
+      "german": "Vokabeln",
+      "english": "vocabulary",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "vo-KAH-beln",
+      "examples": [
+        {
+          "german": "Ich lerne jeden Tag zehn neue Vokabeln.",
+          "english": "I learn ten new words every day."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-036",
+      "german": "Wörterbuch",
+      "english": "dictionary",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VÖR-ter-bookh",
+      "examples": [
+        {
+          "german": "Schlag das Wort im Wörterbuch nach.",
+          "english": "Look the word up in the dictionary."
+        }
+      ],
+      "gender": "das",
+      "plural": "Wörterbücher",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-037",
+      "german": "schwierig",
+      "english": "difficult",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "SHVEE-rikh",
+      "examples": [
+        {
+          "german": "Diese Übung ist zu schwierig.",
+          "english": "This exercise is too difficult."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-038",
+      "german": "einfach",
+      "english": "easy, simple",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AIN-fakh",
+      "examples": [
+        {
+          "german": "Der Test war ganz einfach.",
+          "english": "The test was quite easy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-039",
+      "german": "wichtig",
+      "english": "important",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "VIKH-tikh",
+      "examples": [
+        {
+          "german": "Es ist wichtig, regelmäßig zu üben.",
+          "english": "It’s important to practise regularly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-040",
+      "german": "Gedächtnis",
+      "english": "memory",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-DEKHT-nis",
+      "examples": [
+        {
+          "german": "Sie hat ein sehr gutes Gedächtnis.",
+          "english": "She has a very good memory."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-041",
+      "german": "sich merken",
+      "english": "to memorise, to remember",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh MER-ken",
+      "examples": [
+        {
+          "german": "Ich kann mir Namen schlecht merken.",
+          "english": "I’m bad at remembering names."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "merkt sich",
+        "preterite": "merkte sich",
+        "perfect": "hat sich gemerkt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch2-042",
+      "german": "sich einprägen",
+      "english": "to memorise, to fix in mind",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh AIN-pray-gen",
+      "examples": [
+        {
+          "german": "Präge dir die Vokabeln gut ein.",
+          "english": "Fix the words firmly in your mind."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "prägt sich ein",
+        "preterite": "prägte sich ein",
+        "perfect": "hat sich eingeprägt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch2-043",
+      "german": "googeln",
+      "english": "to google",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "GOO-geln",
+      "examples": [
+        {
+          "german": "Das googele ich schnell.",
+          "english": "I’ll quickly google that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "googelt",
+        "preterite": "googelte",
+        "perfect": "hat gegoogelt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-044",
+      "german": "sich trauen",
+      "english": "to dare",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh TROW-en",
+      "examples": [
+        {
+          "german": "Früher habe ich mich nicht getraut zu sprechen.",
+          "english": "I used not to dare to speak."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "traut sich",
+        "preterite": "traute sich",
+        "perfect": "hat sich getraut"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch2-045",
+      "german": "aufhören",
+      "english": "to stop",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-hö-ren",
+      "examples": [
+        {
+          "german": "Hör nie auf zu lernen.",
+          "english": "Never stop learning."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hört auf",
+        "preterite": "hörte auf",
+        "perfect": "hat aufgehört"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-046",
+      "german": "vorhaben",
+      "english": "to plan, to intend",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FOR-hah-ben",
+      "examples": [
+        {
+          "german": "Ich habe vor, im Ausland zu studieren.",
+          "english": "I plan to study abroad."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hat vor",
+        "preterite": "hatte vor",
+        "perfect": "hat vorgehabt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-047",
+      "german": "versuchen",
+      "english": "to try",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-ZOO-khen",
+      "examples": [
+        {
+          "german": "Versuch, es selbst zu lösen.",
+          "english": "Try to solve it yourself."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "versucht",
+        "preterite": "versuchte",
+        "perfect": "hat versucht"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-048",
+      "german": "gelingen",
+      "english": "to succeed, to work out",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ge-LING-en",
+      "examples": [
+        {
+          "german": "Die Prüfung ist mir gut gelungen.",
+          "english": "The exam went well for me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gelingt",
+        "preterite": "gelang",
+        "perfect": "ist gelungen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-049",
+      "german": "scheitern",
+      "english": "to fail",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHAI-tern",
+      "examples": [
+        {
+          "german": "Viele Projekte scheitern an der Zeit.",
+          "english": "Many projects fail because of time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "scheitert",
+        "preterite": "scheiterte",
+        "perfect": "ist gescheitert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-050",
+      "german": "Fähigkeit",
+      "english": "ability",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FAY-ikh-kait",
+      "examples": [
+        {
+          "german": "Sprachen zu lernen ist eine tolle Fähigkeit.",
+          "english": "Learning languages is a great ability."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fähigkeiten",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-051",
+      "german": "Talent",
+      "english": "talent",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ta-LENT",
+      "examples": [
+        {
+          "german": "Sie hat ein Talent für Musik.",
+          "english": "She has a talent for music."
+        }
+      ],
+      "gender": "das",
+      "plural": "Talente",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-052",
+      "german": "begabt",
+      "english": "gifted, talented",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-GAHPT",
+      "examples": [
+        {
+          "german": "Er ist sehr sprachlich begabt.",
+          "english": "He’s very gifted at languages."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-053",
+      "german": "Erfahrung",
+      "english": "experience",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "er-FAH-roong",
+      "examples": [
+        {
+          "german": "Ich habe gute Erfahrungen gemacht.",
+          "english": "I’ve had good experiences."
+        }
+      ],
+      "gender": "die",
+      "plural": "Erfahrungen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-054",
+      "german": "Kenntnis",
+      "english": "knowledge (of sth)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KENT-nis",
+      "examples": [
+        {
+          "german": "Sie hat gute Englischkenntnisse.",
+          "english": "She has a good knowledge of English."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kenntnisse",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-055",
+      "german": "Wissen",
+      "english": "knowledge",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VI-sen",
+      "examples": [
+        {
+          "german": "Wissen ist Macht.",
+          "english": "Knowledge is power."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-056",
+      "german": "Umfrage",
+      "english": "survey",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-frah-ge",
+      "examples": [
+        {
+          "german": "Wir machen eine Umfrage zum Thema Lernen.",
+          "english": "We’re doing a survey on learning."
+        }
+      ],
+      "gender": "die",
+      "plural": "Umfragen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-057",
+      "german": "Meinung",
+      "english": "opinion",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MAI-noong",
+      "examples": [
+        {
+          "german": "Was ist deine Meinung dazu?",
+          "english": "What’s your opinion on it?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Meinungen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-058",
+      "german": "Kommentar",
+      "english": "comment",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ko-men-TAHR",
+      "examples": [
+        {
+          "german": "Sie schreibt einen Kommentar zum Artikel.",
+          "english": "She writes a comment on the article."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kommentare",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-059",
+      "german": "Reihenfolge",
+      "english": "order, sequence",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "RAI-en-fol-ge",
+      "examples": [
+        {
+          "german": "Bring die Wörter in die richtige Reihenfolge.",
+          "english": "Put the words in the right order."
+        }
+      ],
+      "gender": "die",
+      "plural": "Reihenfolgen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-060",
+      "german": "Fortschritt",
+      "english": "progress",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FORT-shrit",
+      "examples": [
+        {
+          "german": "Du machst gute Fortschritte.",
+          "english": "You’re making good progress."
+        }
+      ],
+      "gender": "der",
+      "plural": "Fortschritte",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-061",
+      "german": "Ziel",
+      "english": "goal, aim",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "tseel",
+      "examples": [
+        {
+          "german": "Mein Ziel ist es, fließend zu sprechen.",
+          "english": "My goal is to speak fluently."
+        }
+      ],
+      "gender": "das",
+      "plural": "Ziele",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-062",
+      "german": "Motivation",
+      "english": "motivation",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "mo-ti-va-TSYOHN",
+      "examples": [
+        {
+          "german": "Ohne Motivation lernt man schlecht.",
+          "english": "Without motivation you learn badly."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-063",
+      "german": "motiviert",
+      "english": "motivated",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "mo-ti-VEERT",
+      "examples": [
+        {
+          "german": "Ich bin sehr motiviert, Deutsch zu lernen.",
+          "english": "I’m very motivated to learn German."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-064",
+      "german": "neugierig",
+      "english": "curious",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "NOY-gee-rikh",
+      "examples": [
+        {
+          "german": "Kinder sind von Natur aus neugierig.",
+          "english": "Children are naturally curious."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-065",
+      "german": "aufmerksam",
+      "english": "attentive",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "OWF-merk-zam",
+      "examples": [
+        {
+          "german": "Sie hört im Unterricht aufmerksam zu.",
+          "english": "She listens attentively in class."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-066",
+      "german": "Konzentration",
+      "english": "concentration",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-tsen-tra-TSYOHN",
+      "examples": [
+        {
+          "german": "Für die Prüfung braucht man Konzentration.",
+          "english": "You need concentration for the exam."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-067",
+      "german": "regelmäßig",
+      "english": "regular(ly)",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "RAY-gel-may-sikh",
+      "examples": [
+        {
+          "german": "Regelmäßiges Üben hilft am meisten.",
+          "english": "Regular practice helps most."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-068",
+      "german": "Bildung",
+      "english": "education",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "BIL-doong",
+      "examples": [
+        {
+          "german": "Bildung öffnet viele Türen.",
+          "english": "Education opens many doors."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-069",
+      "german": "Weiterbildung",
+      "english": "further training, CPD",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VAI-ter-bil-doong",
+      "examples": [
+        {
+          "german": "Die Firma bietet Weiterbildungen an.",
+          "english": "The company offers further training."
+        }
+      ],
+      "gender": "die",
+      "plural": "Weiterbildungen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-070",
+      "german": "sich weiterbilden",
+      "english": "to develop one’s skills",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh VAI-ter-bil-den",
+      "examples": [
+        {
+          "german": "Ich bilde mich in meiner Freizeit weiter.",
+          "english": "I develop my skills in my free time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bildet sich weiter",
+        "preterite": "bildete sich weiter",
+        "perfect": "hat sich weitergebildet"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch2-071",
+      "german": "Konzept",
+      "english": "concept",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-TSEPT",
+      "examples": [
+        {
+          "german": "Das Konzept ist einfach zu verstehen.",
+          "english": "The concept is easy to understand."
+        }
+      ],
+      "gender": "das",
+      "plural": "Konzepte",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-072",
+      "german": "Erkenntnis",
+      "english": "insight, realisation",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "er-KENT-nis",
+      "examples": [
+        {
+          "german": "Das war eine wichtige Erkenntnis für mich.",
+          "english": "That was an important realisation for me."
+        }
+      ],
+      "gender": "die",
+      "plural": "Erkenntnisse",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-073",
+      "german": "Herausforderung",
+      "english": "challenge",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "he-ROWS-for-de-roong",
+      "examples": [
+        {
+          "german": "Eine neue Sprache ist eine echte Herausforderung.",
+          "english": "A new language is a real challenge."
+        }
+      ],
+      "gender": "die",
+      "plural": "Herausforderungen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-074",
+      "german": "Verständnis",
+      "english": "understanding",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-SHTENT-nis",
+      "examples": [
+        {
+          "german": "Für dieses Thema braucht man Grundverständnis.",
+          "english": "This topic needs basic understanding."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-075",
+      "german": "verinnerlichen",
+      "english": "to internalise",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-I-ner-li-khen",
+      "examples": [
+        {
+          "german": "Man muss die Regeln verinnerlichen.",
+          "english": "You have to internalise the rules."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verinnerlicht",
+        "preterite": "verinnerlichte",
+        "perfect": "hat verinnerlicht"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-076",
+      "german": "Vorwissen",
+      "english": "prior knowledge",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-vi-sen",
+      "examples": [
+        {
+          "german": "Mit Vorwissen versteht man Texte leichter.",
+          "english": "With prior knowledge you understand texts more easily."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-077",
+      "german": "Strategie",
+      "english": "strategy",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "shtra-te-GEE",
+      "examples": [
+        {
+          "german": "Jeder braucht seine eigene Lernstrategie.",
+          "english": "Everyone needs their own learning strategy."
+        }
+      ],
+      "gender": "die",
+      "plural": "Strategien",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-078",
+      "german": "effektiv",
+      "english": "effective",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "e-fek-TEEF",
+      "examples": [
+        {
+          "german": "Diese Methode ist sehr effektiv.",
+          "english": "This method is very effective."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-079",
+      "german": "Missverständnis",
+      "english": "misunderstanding",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MIS-fer-shtent-nis",
+      "examples": [
+        {
+          "german": "Das war nur ein kleines Missverständnis.",
+          "english": "That was just a small misunderstanding."
+        }
+      ],
+      "gender": "das",
+      "plural": "Missverständnisse",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-080",
+      "german": "recherchieren",
+      "english": "to research",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "re-sher-SHEE-ren",
+      "examples": [
+        {
+          "german": "Ich recherchiere online zu dem Thema.",
+          "english": "I research the topic online."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "recherchiert",
+        "preterite": "recherchierte",
+        "perfect": "hat recherchiert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-081",
+      "german": "Quelle",
+      "english": "source",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KVE-le",
+      "examples": [
+        {
+          "german": "Prüfe immer, ob die Quelle seriös ist.",
+          "english": "Always check whether the source is reliable."
+        }
+      ],
+      "gender": "die",
+      "plural": "Quellen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-082",
+      "german": "hinterfragen",
+      "english": "to question, to scrutinise",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "HIN-ter-frah-gen",
+      "examples": [
+        {
+          "german": "Man sollte Informationen kritisch hinterfragen.",
+          "english": "You should critically question information."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hinterfragt",
+        "preterite": "hinterfragte",
+        "perfect": "hat hinterfragt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-083",
+      "german": "verarbeiten",
+      "english": "to process",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-AR-bai-ten",
+      "examples": [
+        {
+          "german": "Das Gehirn muss viele Informationen verarbeiten.",
+          "english": "The brain has to process a lot of information."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verarbeitet",
+        "preterite": "verarbeitete",
+        "perfect": "hat verarbeitet"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-084",
+      "german": "Argument",
+      "english": "argument, point",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ar-goo-MENT",
+      "examples": [
+        {
+          "german": "Das ist ein überzeugendes Argument.",
+          "english": "That’s a convincing argument."
+        }
+      ],
+      "gender": "das",
+      "plural": "Argumente",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-085",
+      "german": "überzeugen",
+      "english": "to convince",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "ü-ber-TSOY-gen",
+      "examples": [
+        {
+          "german": "Seine Erklärung hat mich überzeugt.",
+          "english": "His explanation convinced me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "überzeugt",
+        "preterite": "überzeugte",
+        "perfect": "hat überzeugt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-086",
+      "german": "Fertigkeit",
+      "english": "skill",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FER-tikh-kait",
+      "examples": [
+        {
+          "german": "Lesen und Schreiben sind wichtige Fertigkeiten.",
+          "english": "Reading and writing are important skills."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fertigkeiten",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-087",
+      "german": "lebenslanges Lernen",
+      "english": "lifelong learning",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "LAY-bens-lang-es LER-nen",
+      "examples": [
+        {
+          "german": "Lebenslanges Lernen wird immer wichtiger.",
+          "english": "Lifelong learning is becoming more and more important."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch2-088",
+      "german": "anspruchsvoll",
+      "english": "demanding, challenging",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AN-shprookhs-fol",
+      "examples": [
+        {
+          "german": "Der Kurs ist ziemlich anspruchsvoll.",
+          "english": "The course is quite demanding."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-089",
+      "german": "beherrschen",
+      "english": "to master",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-HER-shen",
+      "examples": [
+        {
+          "german": "Sie beherrscht drei Sprachen fließend.",
+          "english": "She has mastered three languages fluently."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beherrscht",
+        "preterite": "beherrschte",
+        "perfect": "hat beherrscht"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-090",
+      "german": "Kompetenz",
+      "english": "competence, skill",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "kom-pe-TENTS",
+      "examples": [
+        {
+          "german": "Interkulturelle Kompetenz ist heute gefragt.",
+          "english": "Intercultural competence is in demand today."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kompetenzen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-091",
+      "german": "Fachwissen",
+      "english": "specialist knowledge",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "FAKH-vi-sen",
+      "examples": [
+        {
+          "german": "Für diese Stelle braucht man viel Fachwissen.",
+          "english": "This job requires a lot of specialist knowledge."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-092",
+      "german": "Sachverhalt",
+      "english": "state of affairs, matter",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZAKH-fer-halt",
+      "examples": [
+        {
+          "german": "Er erklärt den komplexen Sachverhalt verständlich.",
+          "english": "He explains the complex matter clearly."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sachverhalte",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-093",
+      "german": "kognitiv",
+      "english": "cognitive",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "kog-ni-TEEF",
+      "examples": [
+        {
+          "german": "Lernen ist ein kognitiver Prozess.",
+          "english": "Learning is a cognitive process."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-094",
+      "german": "Wahrnehmung",
+      "english": "perception",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "VAHR-nay-moong",
+      "examples": [
+        {
+          "german": "Wahrnehmung und Wirklichkeit sind nicht dasselbe.",
+          "english": "Perception and reality are not the same."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wahrnehmungen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-095",
+      "german": "wahrnehmen",
+      "english": "to perceive",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "VAHR-nay-men",
+      "examples": [
+        {
+          "german": "Wir nehmen die Welt selektiv wahr.",
+          "english": "We perceive the world selectively."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nimmt wahr",
+        "preterite": "nahm wahr",
+        "perfect": "hat wahrgenommen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-096",
+      "german": "reflektieren",
+      "english": "to reflect (on)",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "re-flek-TEE-ren",
+      "examples": [
+        {
+          "german": "Gute Lernende reflektieren ihren Lernprozess.",
+          "english": "Good learners reflect on their learning process."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "reflektiert",
+        "preterite": "reflektierte",
+        "perfect": "hat reflektiert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-097",
+      "german": "Reflexion",
+      "english": "reflection",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "re-fle-KSYOHN",
+      "examples": [
+        {
+          "german": "Die Reflexion hilft, aus Fehlern zu lernen.",
+          "english": "Reflection helps you learn from mistakes."
+        }
+      ],
+      "gender": "die",
+      "plural": "Reflexionen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-098",
+      "german": "sich aneignen",
+      "english": "to acquire (knowledge/skills)",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh AN-aig-nen",
+      "examples": [
+        {
+          "german": "Sie hat sich das Wissen selbst angeeignet.",
+          "english": "She acquired the knowledge on her own."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "eignet sich an",
+        "preterite": "eignete sich an",
+        "perfect": "hat sich angeeignet"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch2-099",
+      "german": "vertiefen",
+      "english": "to deepen, to go deeper into",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-TEE-fen",
+      "examples": [
+        {
+          "german": "Im Kurs vertiefen wir die Grammatik.",
+          "english": "In the course we deepen our grammar."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vertieft",
+        "preterite": "vertiefte",
+        "perfect": "hat vertieft"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-100",
+      "german": "Auffassungsgabe",
+      "english": "powers of comprehension",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "OWF-fa-soongs-gah-be",
+      "examples": [
+        {
+          "german": "Sie hat eine schnelle Auffassungsgabe.",
+          "english": "She’s quick on the uptake."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-101",
+      "german": "Selbsteinschätzung",
+      "english": "self-assessment",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZELPST-ain-shet-tsoong",
+      "examples": [
+        {
+          "german": "Eine realistische Selbsteinschätzung ist wichtig.",
+          "english": "A realistic self-assessment is important."
+        }
+      ],
+      "gender": "die",
+      "plural": "Selbsteinschätzungen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-102",
+      "german": "nachvollziehen",
+      "english": "to comprehend, to follow",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "NAKH-fol-tsee-en",
+      "examples": [
+        {
+          "german": "Ich kann deine Argumente gut nachvollziehen.",
+          "english": "I can follow your arguments well."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vollzieht nach",
+        "preterite": "vollzog nach",
+        "perfect": "hat nachvollzogen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-103",
+      "german": "versiert",
+      "english": "experienced, well-versed",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ver-ZEERT",
+      "examples": [
+        {
+          "german": "Er ist versiert im Umgang mit Statistik.",
+          "english": "He’s well-versed in handling statistics."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-104",
+      "german": "souverän",
+      "english": "confident, assured",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "zoo-ve-RAYN",
+      "examples": [
+        {
+          "german": "Sie beantwortet die Fragen souverän.",
+          "english": "She answers the questions with assurance."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-105",
+      "german": "Lernkurve",
+      "english": "learning curve",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "LERN-koor-ve",
+      "examples": [
+        {
+          "german": "Am Anfang ist die Lernkurve steil.",
+          "english": "At the start the learning curve is steep."
+        }
+      ],
+      "gender": "die",
+      "plural": "Lernkurven",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-106",
+      "german": "Fachgebiet",
+      "english": "specialist field",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "FAKH-ge-beet",
+      "examples": [
+        {
+          "german": "Das liegt außerhalb meines Fachgebiets.",
+          "english": "That’s outside my specialist field."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fachgebiete",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-107",
+      "german": "nachhaltig",
+      "english": "lasting, sustainable",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "NAKH-hal-tikh",
+      "examples": [
+        {
+          "german": "Man lernt nur durch Wiederholung nachhaltig.",
+          "english": "You only learn lastingly through repetition."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-108",
+      "german": "Erkenntnistheorie",
+      "english": "epistemology",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "er-KENT-nis-te-o-ree",
+      "examples": [
+        {
+          "german": "Die Erkenntnistheorie fragt, was wir wissen können.",
+          "english": "Epistemology asks what we can know."
+        }
+      ],
+      "gender": "die",
+      "plural": "Erkenntnistheorien",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-109",
+      "german": "Kognition",
+      "english": "cognition",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "kog-ni-TSYOHN",
+      "examples": [
+        {
+          "german": "Kognition umfasst Denken, Erinnern und Wahrnehmen.",
+          "english": "Cognition includes thinking, remembering and perceiving."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-110",
+      "german": "Metakognition",
+      "english": "metacognition",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "ME-ta-kog-ni-tsyohn",
+      "examples": [
+        {
+          "german": "Metakognition ist das Nachdenken über das eigene Denken.",
+          "english": "Metacognition is thinking about one’s own thinking."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-111",
+      "german": "Selbstreflexion",
+      "english": "self-reflection",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZELPST-re-fle-ksyohn",
+      "examples": [
+        {
+          "german": "Selbstreflexion fördert das lebenslange Lernen.",
+          "english": "Self-reflection promotes lifelong learning."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-112",
+      "german": "Wissensdurst",
+      "english": "thirst for knowledge",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "VI-sens-doorst",
+      "examples": [
+        {
+          "german": "Ihr Wissensdurst ist unstillbar.",
+          "english": "Her thirst for knowledge is insatiable."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-113",
+      "german": "Wissbegierde",
+      "english": "eagerness to learn",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "VIS-be-geer-de",
+      "examples": [
+        {
+          "german": "Mit großer Wissbegierde stellte er Fragen.",
+          "english": "With great eagerness to learn he asked questions."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-114",
+      "german": "Urteilsfähigkeit",
+      "english": "power of judgement",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "OOR-tails-fay-ikh-kait",
+      "examples": [
+        {
+          "german": "Kritische Urteilsfähigkeit muss man schulen.",
+          "english": "Critical judgement has to be trained."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-115",
+      "german": "Abstraktionsvermögen",
+      "english": "capacity for abstraction",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "ap-strak-TSYOHNS-fer-mö-gen",
+      "examples": [
+        {
+          "german": "Mathematik verlangt ein hohes Abstraktionsvermögen.",
+          "english": "Maths demands a high capacity for abstraction."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-116",
+      "german": "Denkweise",
+      "english": "way of thinking, mindset",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "DENK-vai-ze",
+      "examples": [
+        {
+          "german": "Eine offene Denkweise erleichtert das Lernen.",
+          "english": "An open mindset makes learning easier."
+        }
+      ],
+      "gender": "die",
+      "plural": "Denkweisen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-117",
+      "german": "durchdringen",
+      "english": "to fully grasp, to penetrate",
+      "level": "C2",
+      "partOfSpeech": "verb",
+      "phonetics": "doorkh-DRING-en",
+      "examples": [
+        {
+          "german": "Er hat die Theorie vollständig durchdrungen.",
+          "english": "He has fully grasped the theory."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "durchdringt",
+        "preterite": "durchdrang",
+        "perfect": "hat durchdrungen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch2-118",
+      "german": "Gelehrsamkeit",
+      "english": "erudition, scholarship",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-LAYRS-am-kait",
+      "examples": [
+        {
+          "german": "Seine Gelehrsamkeit beeindruckt alle.",
+          "english": "His erudition impresses everyone."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-119",
+      "german": "mühelos",
+      "english": "effortless",
+      "level": "C2",
+      "partOfSpeech": "adjective",
+      "phonetics": "MÜ-e-lohs",
+      "examples": [
+        {
+          "german": "Sie wechselt mühelos zwischen den Sprachen.",
+          "english": "She switches effortlessly between languages."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Full CEFR range: filter by level (A1–C2) or pick “Any level” to study the whole chapter.",
+    "Pairs with the Chapter 2 grammar quiz (infinitive with/without zu + modal verbs & alternatives).",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+  ]
+}

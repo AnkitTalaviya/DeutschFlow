@@ -101,6 +101,7 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
 
   // ── Guided chapters (a step-by-step B1+ course; each chapter pairs with a grammar quiz) ──
   { id: 'chapter-1', label: 'Chapter 1 · Time & Everyday Life', description: 'Time & everyday life: past/present/future, chronotypes, work & appointments, time adverbs & routine verbs — B1 (with A2 basics & some B2). Grammar focus: the past tenses.', category: 'chapters', curated: true },
+  { id: 'chapter-2', label: 'Chapter 2 · Learning & the Mind', description: 'Learning, memory & knowledge — full A1→C2: school & studying, memory & skills, opinions & research, cognition & lifelong learning. Grammar focus: infinitive with/without zu + modal verbs.', category: 'chapters', curated: true },
 ];
 
 export const FLASHCARD_THEME_LABELS = FLASHCARD_THEMES.map((theme) => theme.label);
