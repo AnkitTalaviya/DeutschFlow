@@ -93,6 +93,7 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   { id: 'socialising-festivals', label: 'Socialising, Occasions & Festivals', description: 'Going out, shopping, festivals (Weihnachten, Ostern, Karneval) & going online — A2 + B1, with tenses & plurals.', category: 'topics', curated: true },
   { id: 'work-future-jobs', label: 'Work, Future Study & Jobs', description: 'The office, money & pay, jobs & professions, and applying for work (CV, interview) — A2 + B1, with tenses & plurals.', category: 'topics', curated: true },
   { id: 'school-life', label: 'School Life', description: 'Lessons & school activities, the building, stationery, subjects & types of school, exams & reports — A2 + B1, with tenses & plurals.', category: 'topics', curated: true },
+  { id: 'environment-society', label: 'Environment, Culture & Social Issues', description: 'Pollution & recycling, nature, the town & directions, crime & the law, cars & government — A2 + B1, with tenses & plurals.', category: 'topics', curated: true },
 ];
 
 export const FLASHCARD_THEME_LABELS = FLASHCARD_THEMES.map((theme) => theme.label);

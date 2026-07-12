@@ -1,0 +1,3122 @@
+{
+  "topicId": "environment-society",
+  "topicTitle": "Environment, Culture & Social Issues",
+  "theme": "Environment, Culture & Social Issues",
+  "level": "A2",
+  "category": "topics",
+  "icon": "🌍",
+  "description": "Environmental, cultural & social issues — pollution & recycling, the natural world, the town & directions, crime & the law, cars & breakdowns, and government. Foundation words (A2) and Higher words (B1), each with gender/plural or verb tenses, pronunciation and a translated example.",
+  "flashcards": [
+    {
+      "id": "env-001",
+      "german": "Abfall",
+      "english": "rubbish, waste",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-fal",
+      "examples": [
+        {
+          "german": "Trenne bitte den Abfall zum Recyceln.",
+          "english": "Please separate the rubbish for recycling."
+        }
+      ],
+      "gender": "der",
+      "plural": "Abfälle",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-002",
+      "german": "Ampel",
+      "english": "traffic lights",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AM-pel",
+      "examples": [
+        {
+          "german": "An der Ampel musst du halten.",
+          "english": "You have to stop at the traffic lights."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ampeln",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-003",
+      "german": "Angst haben",
+      "english": "to be afraid",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "angst HAH-ben",
+      "examples": [
+        {
+          "german": "Ich habe Angst vor großen Hunden.",
+          "english": "I’m afraid of big dogs."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society"
+      ]
+    },
+    {
+      "id": "env-004",
+      "german": "anspringen",
+      "english": "to start (of an engine)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-shpring-en",
+      "examples": [
+        {
+          "german": "Bei der Kälte springt das Auto nicht an.",
+          "english": "In the cold the car won’t start."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "springt an",
+        "preterite": "sprang an",
+        "perfect": "ist angesprungen"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-005",
+      "german": "arm",
+      "english": "poor",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "arm",
+      "examples": [
+        {
+          "german": "Viele Menschen auf der Welt sind arm.",
+          "english": "Many people in the world are poor."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "adjective"
+      ]
+    },
+    {
+      "id": "env-006",
+      "german": "Blei",
+      "english": "lead (metal)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "blai",
+      "examples": [
+        {
+          "german": "Früher enthielt Benzin Blei.",
+          "english": "Petrol used to contain lead."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-007",
+      "german": "Brand",
+      "english": "fire",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "brant",
+      "examples": [
+        {
+          "german": "Die Feuerwehr löschte den Brand.",
+          "english": "The fire brigade put out the fire."
+        }
+      ],
+      "gender": "der",
+      "plural": "Brände",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-008",
+      "german": "Erde",
+      "english": "earth, soil; the Earth",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AYR-de",
+      "examples": [
+        {
+          "german": "Wir müssen die Erde schützen.",
+          "english": "We have to protect the Earth."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-009",
+      "german": "Grad",
+      "english": "degree",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "graht",
+      "examples": [
+        {
+          "german": "Heute sind es dreißig Grad.",
+          "english": "It’s thirty degrees today."
+        }
+      ],
+      "gender": "der",
+      "plural": "Grade",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-010",
+      "german": "Grenze",
+      "english": "border",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "GREN-tse",
+      "examples": [
+        {
+          "german": "An der Grenze zeigt man den Pass.",
+          "english": "At the border you show your passport."
+        }
+      ],
+      "gender": "die",
+      "plural": "Grenzen",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-011",
+      "german": "herrlich",
+      "english": "splendid, wonderful",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "HER-likh",
+      "examples": [
+        {
+          "german": "Wir hatten herrliches Wetter.",
+          "english": "We had wonderful weather."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "adjective"
+      ]
+    },
+    {
+      "id": "env-012",
+      "german": "Himmel",
+      "english": "sky; heaven",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HI-mel",
+      "examples": [
+        {
+          "german": "Der Himmel ist blau und wolkenlos.",
+          "english": "The sky is blue and cloudless."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-013",
+      "german": "hoch",
+      "english": "high",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "hohkh",
+      "examples": [
+        {
+          "german": "Die Berge hier sind sehr hoch.",
+          "english": "The mountains here are very high."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "adjective"
+      ]
+    },
+    {
+      "id": "env-014",
+      "german": "Jahreszeit",
+      "english": "season",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "YAH-res-tsait",
+      "examples": [
+        {
+          "german": "Der Herbst ist meine liebste Jahreszeit.",
+          "english": "Autumn is my favourite season."
+        }
+      ],
+      "gender": "die",
+      "plural": "Jahreszeiten",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-015",
+      "german": "jährlich",
+      "english": "annual, yearly",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "YAYR-likh",
+      "examples": [
+        {
+          "german": "Das Fest findet jährlich statt.",
+          "english": "The festival takes place annually."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "adjective"
+      ]
+    },
+    {
+      "id": "env-016",
+      "german": "Luft",
+      "english": "air",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "looft",
+      "examples": [
+        {
+          "german": "Auf dem Land ist die Luft sauberer.",
+          "english": "In the countryside the air is cleaner."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-017",
+      "german": "Müll",
+      "english": "rubbish, waste",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "mül",
+      "examples": [
+        {
+          "german": "Wir trennen den Müll zu Hause.",
+          "english": "We separate the rubbish at home."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-018",
+      "german": "Nachteil",
+      "english": "disadvantage",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAKH-tail",
+      "examples": [
+        {
+          "german": "Ein Nachteil ist der hohe Preis.",
+          "english": "One disadvantage is the high price."
+        }
+      ],
+      "gender": "der",
+      "plural": "Nachteile",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-019",
+      "german": "niedrig",
+      "english": "low",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "NEE-drikh",
+      "examples": [
+        {
+          "german": "Die Temperaturen sind heute niedrig.",
+          "english": "The temperatures are low today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "adjective"
+      ]
+    },
+    {
+      "id": "env-020",
+      "german": "Norden",
+      "english": "north",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "NOR-den",
+      "examples": [
+        {
+          "german": "Im Norden ist es meist kälter.",
+          "english": "It’s usually colder in the north."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-021",
+      "german": "Osten",
+      "english": "east",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OS-ten",
+      "examples": [
+        {
+          "german": "Die Sonne geht im Osten auf.",
+          "english": "The sun rises in the east."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-022",
+      "german": "Panne",
+      "english": "breakdown",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PA-ne",
+      "examples": [
+        {
+          "german": "Wir hatten eine Panne auf der Autobahn.",
+          "english": "We had a breakdown on the motorway."
+        }
+      ],
+      "gender": "die",
+      "plural": "Pannen",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-023",
+      "german": "Parkhaus",
+      "english": "multi-storey car park",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PARK-hows",
+      "examples": [
+        {
+          "german": "Ich parke im Parkhaus.",
+          "english": "I park in the multi-storey car park."
+        }
+      ],
+      "gender": "das",
+      "plural": "Parkhäuser",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-024",
+      "german": "Parkplatz",
+      "english": "car park, parking space",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PARK-plats",
+      "examples": [
+        {
+          "german": "Vor dem Supermarkt gibt es einen großen Parkplatz.",
+          "english": "There’s a big car park in front of the supermarket."
+        }
+      ],
+      "gender": "der",
+      "plural": "Parkplätze",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-025",
+      "german": "Partei",
+      "english": "party (political)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "par-TAI",
+      "examples": [
+        {
+          "german": "Welche Partei hast du gewählt?",
+          "english": "Which party did you vote for?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Parteien",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-026",
+      "german": "Polizei",
+      "english": "police",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "po-li-TSAI",
+      "examples": [
+        {
+          "german": "Bei einem Unfall ruft man die Polizei.",
+          "english": "In an accident you call the police."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-027",
+      "german": "Polizist",
+      "english": "policeman",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "po-li-TSIST",
+      "examples": [
+        {
+          "german": "Der Polizist regelt den Verkehr.",
+          "english": "The policeman directs the traffic."
+        }
+      ],
+      "gender": "der",
+      "plural": "Polizisten",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-028",
+      "german": "Portemonnaie",
+      "english": "purse",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "port-mo-NAY",
+      "examples": [
+        {
+          "german": "Ich habe mein Portemonnaie verloren.",
+          "english": "I lost my purse."
+        }
+      ],
+      "gender": "das",
+      "plural": "Portemonnaies",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-029",
+      "german": "Rauch",
+      "english": "smoke",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "rowkh",
+      "examples": [
+        {
+          "german": "Aus dem Schornstein kommt Rauch.",
+          "english": "Smoke comes out of the chimney."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-030",
+      "german": "rauchen",
+      "english": "to smoke",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ROW-khen",
+      "examples": [
+        {
+          "german": "Hier darf man nicht rauchen.",
+          "english": "You’re not allowed to smoke here."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "raucht",
+        "preterite": "rauchte",
+        "perfect": "hat geraucht"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-031",
+      "german": "Recht haben",
+      "english": "to be right",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "rekht HAH-ben",
+      "examples": [
+        {
+          "german": "Du hast völlig recht.",
+          "english": "You’re completely right."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society"
+      ]
+    },
+    {
+      "id": "env-032",
+      "german": "Rechtsanwalt",
+      "english": "lawyer",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "REKHTS-an-valt",
+      "examples": [
+        {
+          "german": "Der Rechtsanwalt verteidigt seinen Mandanten.",
+          "english": "The lawyer defends his client."
+        }
+      ],
+      "gender": "der",
+      "plural": "Rechtsanwälte",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-033",
+      "german": "Rede",
+      "english": "speech",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAY-de",
+      "examples": [
+        {
+          "german": "Der Politiker hält eine Rede.",
+          "english": "The politician gives a speech."
+        }
+      ],
+      "gender": "die",
+      "plural": "Reden",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-034",
+      "german": "reden",
+      "english": "to talk",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "RAY-den",
+      "examples": [
+        {
+          "german": "Wir haben lange über Politik geredet.",
+          "english": "We talked about politics for a long time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "redet",
+        "preterite": "redete",
+        "perfect": "hat geredet"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-035",
+      "german": "Reifen",
+      "english": "tyre",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAI-fen",
+      "examples": [
+        {
+          "german": "Der Reifen hat zu wenig Luft.",
+          "english": "The tyre has too little air."
+        }
+      ],
+      "gender": "der",
+      "plural": "Reifen",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-036",
+      "german": "Reifenpanne",
+      "english": "puncture, flat tyre",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAI-fen-pa-ne",
+      "examples": [
+        {
+          "german": "Wir hatten unterwegs eine Reifenpanne.",
+          "english": "We had a puncture on the way."
+        }
+      ],
+      "gender": "die",
+      "plural": "Reifenpannen",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-037",
+      "german": "Reparatur",
+      "english": "repair",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-pa-ra-TOOR",
+      "examples": [
+        {
+          "german": "Die Reparatur des Autos war teuer.",
+          "english": "The repair of the car was expensive."
+        }
+      ],
+      "gender": "die",
+      "plural": "Reparaturen",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-038",
+      "german": "reparieren",
+      "english": "to repair",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "re-pa-REE-ren",
+      "examples": [
+        {
+          "german": "Der Mechaniker repariert den Motor.",
+          "english": "The mechanic repairs the engine."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "repariert",
+        "preterite": "reparierte",
+        "perfect": "hat repariert"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-039",
+      "german": "Scheinwerfer",
+      "english": "headlight",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHAIN-ver-fer",
+      "examples": [
+        {
+          "german": "Bei Nebel schaltet man die Scheinwerfer ein.",
+          "english": "In fog you switch on the headlights."
+        }
+      ],
+      "gender": "der",
+      "plural": "Scheinwerfer",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-040",
+      "german": "Schornstein",
+      "english": "chimney",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHORN-shtain",
+      "examples": [
+        {
+          "german": "Der Rauch steigt aus dem Schornstein.",
+          "english": "The smoke rises from the chimney."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schornsteine",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-041",
+      "german": "Strom",
+      "english": "electricity; current",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shtrohm",
+      "examples": [
+        {
+          "german": "Ohne Strom funktioniert nichts.",
+          "english": "Without electricity nothing works."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-042",
+      "german": "Süden",
+      "english": "south",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZÜ-den",
+      "examples": [
+        {
+          "german": "Im Süden ist es meist wärmer.",
+          "english": "It’s usually warmer in the south."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-043",
+      "german": "Umwelt",
+      "english": "environment",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-velt",
+      "examples": [
+        {
+          "german": "Wir müssen die Umwelt schützen.",
+          "english": "We have to protect the environment."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-044",
+      "german": "verbieten",
+      "english": "to forbid",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-BEE-ten",
+      "examples": [
+        {
+          "german": "Das Parken ist hier verboten.",
+          "english": "Parking is forbidden here."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verbietet",
+        "preterite": "verbot",
+        "perfect": "hat verboten"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-045",
+      "german": "vergessen",
+      "english": "to forget",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-GE-sen",
+      "examples": [
+        {
+          "german": "Ich habe meinen Regenschirm vergessen.",
+          "english": "I forgot my umbrella."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vergisst",
+        "preterite": "vergaß",
+        "perfect": "hat vergessen"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-046",
+      "german": "Vorteil",
+      "english": "advantage",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-tail",
+      "examples": [
+        {
+          "german": "Ein Vorteil des Zugs ist die Schnelligkeit.",
+          "english": "One advantage of the train is the speed."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vorteile",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-047",
+      "german": "Welt",
+      "english": "world",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "velt",
+      "examples": [
+        {
+          "german": "Er möchte die ganze Welt bereisen.",
+          "english": "He wants to travel the whole world."
+        }
+      ],
+      "gender": "die",
+      "plural": "Welten",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-048",
+      "german": "Westen",
+      "english": "west",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VES-ten",
+      "examples": [
+        {
+          "german": "Im Westen geht die Sonne unter.",
+          "english": "The sun sets in the west."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-049",
+      "german": "Zigarette",
+      "english": "cigarette",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tsi-ga-RE-te",
+      "examples": [
+        {
+          "german": "Er raucht zwanzig Zigaretten am Tag.",
+          "english": "He smokes twenty cigarettes a day."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zigaretten",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-050",
+      "german": "Zoll",
+      "english": "customs",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tsol",
+      "examples": [
+        {
+          "german": "Am Flughafen gab es eine Kontrolle beim Zoll.",
+          "english": "At the airport there was a customs check."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zölle",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-051",
+      "german": "Abschleppwagen",
+      "english": "breakdown lorry, tow truck",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-shlep-vah-gen",
+      "examples": [
+        {
+          "german": "Der Abschleppwagen holt das kaputte Auto.",
+          "english": "The tow truck collects the broken-down car."
+        }
+      ],
+      "gender": "der",
+      "plural": "Abschleppwagen",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-052",
+      "german": "abschließen",
+      "english": "to lock (up)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-shlee-sen",
+      "examples": [
+        {
+          "german": "Schließ bitte die Tür ab.",
+          "english": "Please lock the door."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schließt ab",
+        "preterite": "schloss ab",
+        "perfect": "hat abgeschlossen"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-053",
+      "german": "Altpapier",
+      "english": "waste paper",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ALT-pa-peer",
+      "examples": [
+        {
+          "german": "Altpapier kommt in die blaue Tonne.",
+          "english": "Waste paper goes in the blue bin."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-054",
+      "german": "anzünden",
+      "english": "to light, to set fire to",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-tsün-den",
+      "examples": [
+        {
+          "german": "Er zündet eine Kerze an.",
+          "english": "He lights a candle."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zündet an",
+        "preterite": "zündete an",
+        "perfect": "hat angezündet"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-055",
+      "german": "aufgeben",
+      "english": "to give up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-gay-ben",
+      "examples": [
+        {
+          "german": "Sie hat das Rauchen aufgegeben.",
+          "english": "She gave up smoking."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gibt auf",
+        "preterite": "gab auf",
+        "perfect": "hat aufgegeben"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-056",
+      "german": "behandeln",
+      "english": "to treat",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-HAN-deln",
+      "examples": [
+        {
+          "german": "Der Arzt behandelt den Patienten.",
+          "english": "The doctor treats the patient."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "behandelt",
+        "preterite": "behandelte",
+        "perfect": "hat behandelt"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-057",
+      "german": "Behandlung",
+      "english": "treatment",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-HAND-loong",
+      "examples": [
+        {
+          "german": "Die Behandlung dauert eine Woche.",
+          "english": "The treatment lasts a week."
+        }
+      ],
+      "gender": "die",
+      "plural": "Behandlungen",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-058",
+      "german": "behindert",
+      "english": "disabled",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-HIN-dert",
+      "examples": [
+        {
+          "german": "Der Eingang ist auch für behinderte Menschen zugänglich.",
+          "english": "The entrance is accessible to disabled people too."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "adjective"
+      ]
+    },
+    {
+      "id": "env-059",
+      "german": "sich beklagen",
+      "english": "to complain",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh be-KLAH-gen",
+      "examples": [
+        {
+          "german": "Die Nachbarn beklagen sich über den Lärm.",
+          "english": "The neighbours complain about the noise."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beklagt sich",
+        "preterite": "beklagte sich",
+        "perfect": "hat sich beklagt"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "env-060",
+      "german": "beleuchten",
+      "english": "to light up, to illuminate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-LOYKH-ten",
+      "examples": [
+        {
+          "german": "Scheinwerfer beleuchten das Denkmal.",
+          "english": "Floodlights illuminate the monument."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beleuchtet",
+        "preterite": "beleuchtete",
+        "perfect": "hat beleuchtet"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-061",
+      "german": "beschädigen",
+      "english": "to damage",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHE-di-gen",
+      "examples": [
+        {
+          "german": "Der Sturm hat viele Dächer beschädigt.",
+          "english": "The storm damaged many roofs."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beschädigt",
+        "preterite": "beschädigte",
+        "perfect": "hat beschädigt"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-062",
+      "german": "beschäftigt",
+      "english": "busy",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-SHEF-tikht",
+      "examples": [
+        {
+          "german": "Ich bin diese Woche sehr beschäftigt.",
+          "english": "I’m very busy this week."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "adjective"
+      ]
+    },
+    {
+      "id": "env-063",
+      "german": "beschließen",
+      "english": "to decide",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHLEE-sen",
+      "examples": [
+        {
+          "german": "Die Regierung hat ein neues Gesetz beschlossen.",
+          "english": "The government passed a new law."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beschließt",
+        "preterite": "beschloss",
+        "perfect": "hat beschlossen"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-064",
+      "german": "sich beschweren",
+      "english": "to complain",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh be-SHVAY-ren",
+      "examples": [
+        {
+          "german": "Der Kunde beschwert sich über den Service.",
+          "english": "The customer complains about the service."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beschwert sich",
+        "preterite": "beschwerte sich",
+        "perfect": "hat sich beschwert"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "env-065",
+      "german": "sich bessern",
+      "english": "to improve",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh BE-sern",
+      "examples": [
+        {
+          "german": "Das Wetter bessert sich langsam.",
+          "english": "The weather is slowly improving."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bessert sich",
+        "preterite": "besserte sich",
+        "perfect": "hat sich gebessert"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "env-066",
+      "german": "Besserung",
+      "english": "improvement, recovery",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BE-se-roong",
+      "examples": [
+        {
+          "german": "Ich wünsche dir gute Besserung!",
+          "english": "I hope you get better soon!"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-067",
+      "german": "bestätigen",
+      "english": "to confirm",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHTAY-ti-gen",
+      "examples": [
+        {
+          "german": "Bitte bestätigen Sie den Termin.",
+          "english": "Please confirm the appointment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bestätigt",
+        "preterite": "bestätigte",
+        "perfect": "hat bestätigt"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-068",
+      "german": "bestehen auf",
+      "english": "to insist on",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHTAY-en owf",
+      "examples": [
+        {
+          "german": "Sie besteht auf einer Entschuldigung.",
+          "english": "She insists on an apology."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "besteht auf",
+        "preterite": "bestand auf",
+        "perfect": "hat bestanden"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-069",
+      "german": "betrügen",
+      "english": "to deceive, to cheat",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-TRÜ-gen",
+      "examples": [
+        {
+          "german": "Der Händler hat die Kunden betrogen.",
+          "english": "The trader cheated the customers."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "betrügt",
+        "preterite": "betrog",
+        "perfect": "hat betrogen"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-070",
+      "german": "betrunken",
+      "english": "drunk",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-TROON-ken",
+      "examples": [
+        {
+          "german": "Betrunken darf man nicht Auto fahren.",
+          "english": "You mustn’t drive when drunk."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "adjective"
+      ]
+    },
+    {
+      "id": "env-071",
+      "german": "beweisen",
+      "english": "to prove",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-VAI-zen",
+      "examples": [
+        {
+          "german": "Er kann seine Unschuld beweisen.",
+          "english": "He can prove his innocence."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beweist",
+        "preterite": "bewies",
+        "perfect": "hat bewiesen"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-072",
+      "german": "Dieb",
+      "english": "thief",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "deep",
+      "examples": [
+        {
+          "german": "Der Dieb hat mein Fahrrad gestohlen.",
+          "english": "The thief stole my bike."
+        }
+      ],
+      "gender": "der",
+      "plural": "Diebe",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-073",
+      "german": "dringend",
+      "english": "urgent",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "DRING-ent",
+      "examples": [
+        {
+          "german": "Ich muss dich dringend sprechen.",
+          "english": "I urgently need to talk to you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "adjective"
+      ]
+    },
+    {
+      "id": "env-074",
+      "german": "drogensüchtig",
+      "english": "drug-addicted",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "DROH-gen-zükh-tikh",
+      "examples": [
+        {
+          "german": "Er ist drogensüchtig und braucht Hilfe.",
+          "english": "He’s drug-addicted and needs help."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "adjective"
+      ]
+    },
+    {
+      "id": "env-075",
+      "german": "drohen",
+      "english": "to threaten",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "DROH-en",
+      "examples": [
+        {
+          "german": "Er drohte ihm mit der Polizei.",
+          "english": "He threatened him with the police."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "droht",
+        "preterite": "drohte",
+        "perfect": "hat gedroht"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-076",
+      "german": "Einbrecher",
+      "english": "burglar",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-bre-kher",
+      "examples": [
+        {
+          "german": "Der Einbrecher stieg durch das Fenster ein.",
+          "english": "The burglar climbed in through the window."
+        }
+      ],
+      "gender": "der",
+      "plural": "Einbrecher",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-077",
+      "german": "ertrinken",
+      "english": "to drown",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "er-TRING-ken",
+      "examples": [
+        {
+          "german": "Pass auf, dass du nicht ertrinkst.",
+          "english": "Be careful you don’t drown."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ertrinkt",
+        "preterite": "ertrank",
+        "perfect": "ist ertrunken"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-078",
+      "german": "Flaschencontainer",
+      "english": "bottle bank",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FLA-shen-kon-tai-ner",
+      "examples": [
+        {
+          "german": "Das Altglas kommt in den Flaschencontainer.",
+          "english": "The used glass goes in the bottle bank."
+        }
+      ],
+      "gender": "der",
+      "plural": "Flaschencontainer",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-079",
+      "german": "Fleck",
+      "english": "stain, spot",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "flek",
+      "examples": [
+        {
+          "german": "Auf dem Hemd ist ein Fleck.",
+          "english": "There’s a stain on the shirt."
+        }
+      ],
+      "gender": "der",
+      "plural": "Flecken",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-080",
+      "german": "Gefängnis",
+      "english": "prison",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-FENG-nis",
+      "examples": [
+        {
+          "german": "Der Dieb kam ins Gefängnis.",
+          "english": "The thief went to prison."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gefängnisse",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-081",
+      "german": "Geldstrafe",
+      "english": "fine",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GELT-shtrah-fe",
+      "examples": [
+        {
+          "german": "Er musste eine hohe Geldstrafe zahlen.",
+          "english": "He had to pay a high fine."
+        }
+      ],
+      "gender": "die",
+      "plural": "Geldstrafen",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-082",
+      "german": "Gesetz",
+      "english": "law",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-ZETS",
+      "examples": [
+        {
+          "german": "Jeder muss das Gesetz befolgen.",
+          "english": "Everyone has to obey the law."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gesetze",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-083",
+      "german": "gestattet",
+      "english": "permitted",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-SHTA-tet",
+      "examples": [
+        {
+          "german": "Rauchen ist hier nicht gestattet.",
+          "english": "Smoking is not permitted here."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "adjective"
+      ]
+    },
+    {
+      "id": "env-084",
+      "german": "Gewohnheit",
+      "english": "habit, custom",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-VOHN-hait",
+      "examples": [
+        {
+          "german": "Rauchen ist eine schlechte Gewohnheit.",
+          "english": "Smoking is a bad habit."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gewohnheiten",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-085",
+      "german": "globale Erwärmung",
+      "english": "global warming",
+      "level": "B1",
+      "partOfSpeech": "other",
+      "phonetics": "glo-BAH-le er-VER-moong",
+      "examples": [
+        {
+          "german": "Die globale Erwärmung bedroht die Erde.",
+          "english": "Global warming threatens the Earth."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society"
+      ]
+    },
+    {
+      "id": "env-086",
+      "german": "klagen",
+      "english": "to complain, to moan",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "KLAH-gen",
+      "examples": [
+        {
+          "german": "Sie klagt über Kopfschmerzen.",
+          "english": "She complains of a headache."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "klagt",
+        "preterite": "klagte",
+        "perfect": "hat geklagt"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-087",
+      "german": "Kraftwerk",
+      "english": "power station",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KRAFT-verk",
+      "examples": [
+        {
+          "german": "Das Kraftwerk erzeugt Strom.",
+          "english": "The power station generates electricity."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kraftwerke",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-088",
+      "german": "löschen",
+      "english": "to extinguish; to delete",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "LÖ-shen",
+      "examples": [
+        {
+          "german": "Die Feuerwehr löscht das Feuer.",
+          "english": "The fire brigade puts out the fire."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "löscht",
+        "preterite": "löschte",
+        "perfect": "hat gelöscht"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-089",
+      "german": "lösen",
+      "english": "to solve",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "LÖ-zen",
+      "examples": [
+        {
+          "german": "Wir müssen das Problem gemeinsam lösen.",
+          "english": "We have to solve the problem together."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "löst",
+        "preterite": "löste",
+        "perfect": "hat gelöst"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-090",
+      "german": "lügen",
+      "english": "to lie",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "LÜ-gen",
+      "examples": [
+        {
+          "german": "Du sollst nicht lügen.",
+          "english": "You shouldn’t lie."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lügt",
+        "preterite": "log",
+        "perfect": "hat gelogen"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-091",
+      "german": "Missverständnis",
+      "english": "misunderstanding",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MIS-fer-shtent-nis",
+      "examples": [
+        {
+          "german": "Das war nur ein Missverständnis.",
+          "english": "That was just a misunderstanding."
+        }
+      ],
+      "gender": "das",
+      "plural": "Missverständnisse",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-092",
+      "german": "Mond",
+      "english": "moon",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "mohnt",
+      "examples": [
+        {
+          "german": "Heute Nacht scheint der Mond hell.",
+          "english": "Tonight the moon is shining brightly."
+        }
+      ],
+      "gender": "der",
+      "plural": "Monde",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-093",
+      "german": "Mord",
+      "english": "murder",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "mort",
+      "examples": [
+        {
+          "german": "Die Polizei untersucht den Mord.",
+          "english": "The police are investigating the murder."
+        }
+      ],
+      "gender": "der",
+      "plural": "Morde",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-094",
+      "german": "Notruf",
+      "english": "emergency call",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NOHT-roof",
+      "examples": [
+        {
+          "german": "Wähl bei einem Unfall den Notruf.",
+          "english": "In an accident dial the emergency number."
+        }
+      ],
+      "gender": "der",
+      "plural": "Notrufe",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-095",
+      "german": "Rat",
+      "english": "advice; council",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "raht",
+      "examples": [
+        {
+          "german": "Kannst du mir einen Rat geben?",
+          "english": "Can you give me some advice?"
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-096",
+      "german": "raten",
+      "english": "to advise; to guess",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "RAH-ten",
+      "examples": [
+        {
+          "german": "Ich rate dir, früh zu kommen.",
+          "english": "I advise you to come early."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "rät",
+        "preterite": "riet",
+        "perfect": "hat geraten"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-097",
+      "german": "recyceln",
+      "english": "to recycle",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ri-SAI-keln",
+      "examples": [
+        {
+          "german": "Wir recyceln Papier und Glas.",
+          "english": "We recycle paper and glass."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "recycelt",
+        "preterite": "recycelte",
+        "perfect": "hat recycelt"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-098",
+      "german": "reduzieren",
+      "english": "to reduce",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "re-doo-TSEE-ren",
+      "examples": [
+        {
+          "german": "Wir müssen den Müll reduzieren.",
+          "english": "We have to reduce waste."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "reduziert",
+        "preterite": "reduzierte",
+        "perfect": "hat reduziert"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-099",
+      "german": "Regel",
+      "english": "rule",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "RAY-gel",
+      "examples": [
+        {
+          "german": "In der Schule gibt es viele Regeln.",
+          "english": "There are many rules at school."
+        }
+      ],
+      "gender": "die",
+      "plural": "Regeln",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-100",
+      "german": "Regierung",
+      "english": "government",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "re-GEE-roong",
+      "examples": [
+        {
+          "german": "Die Regierung plant neue Gesetze.",
+          "english": "The government is planning new laws."
+        }
+      ],
+      "gender": "die",
+      "plural": "Regierungen",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-101",
+      "german": "retten",
+      "english": "to save, to rescue",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "RE-ten",
+      "examples": [
+        {
+          "german": "Der Schwimmer hat das Kind gerettet.",
+          "english": "The swimmer rescued the child."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "rettet",
+        "preterite": "rettete",
+        "perfect": "hat gerettet"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-102",
+      "german": "Rettung",
+      "english": "rescue",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "RE-toong",
+      "examples": [
+        {
+          "german": "Die Rettung kam in letzter Minute.",
+          "english": "The rescue came at the last minute."
+        }
+      ],
+      "gender": "die",
+      "plural": "Rettungen",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-103",
+      "german": "Risiko",
+      "english": "risk",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "RI-zi-ko",
+      "examples": [
+        {
+          "german": "Rauchen ist ein großes Risiko für die Gesundheit.",
+          "english": "Smoking is a big risk to health."
+        }
+      ],
+      "gender": "das",
+      "plural": "Risiken",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-104",
+      "german": "Rollstuhl",
+      "english": "wheelchair",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ROL-shtool",
+      "examples": [
+        {
+          "german": "Nach dem Unfall sitzt er im Rollstuhl.",
+          "english": "After the accident he’s in a wheelchair."
+        }
+      ],
+      "gender": "der",
+      "plural": "Rollstühle",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-105",
+      "german": "sich schämen",
+      "english": "to be ashamed",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh SHAY-men",
+      "examples": [
+        {
+          "german": "Ich schäme mich für meinen Fehler.",
+          "english": "I’m ashamed of my mistake."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schämt sich",
+        "preterite": "schämte sich",
+        "perfect": "hat sich geschämt"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "env-106",
+      "german": "schulden",
+      "english": "to owe",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHOOL-den",
+      "examples": [
+        {
+          "german": "Ich schulde dir noch zehn Euro.",
+          "english": "I still owe you ten euros."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schuldet",
+        "preterite": "schuldete",
+        "perfect": "hat geschuldet"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-107",
+      "german": "schuldig",
+      "english": "guilty",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "SHOOL-dikh",
+      "examples": [
+        {
+          "german": "Das Gericht hat ihn schuldig gesprochen.",
+          "english": "The court found him guilty."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "adjective"
+      ]
+    },
+    {
+      "id": "env-108",
+      "german": "schützen",
+      "english": "to protect",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHÜ-tsen",
+      "examples": [
+        {
+          "german": "Wir müssen die Natur schützen.",
+          "english": "We have to protect nature."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schützt",
+        "preterite": "schützte",
+        "perfect": "hat geschützt"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-109",
+      "german": "Sozialwohnung",
+      "english": "council flat",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "zo-TSYAHL-voh-noong",
+      "examples": [
+        {
+          "german": "Die Familie wohnt in einer Sozialwohnung.",
+          "english": "The family lives in a council flat."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sozialwohnungen",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-110",
+      "german": "stehlen",
+      "english": "to steal",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHTAY-len",
+      "examples": [
+        {
+          "german": "Jemand hat mein Fahrrad gestohlen.",
+          "english": "Someone stole my bike."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stiehlt",
+        "preterite": "stahl",
+        "perfect": "hat gestohlen"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-111",
+      "german": "sterben",
+      "english": "to die",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHTER-ben",
+      "examples": [
+        {
+          "german": "Viele Bäume sterben durch die Trockenheit.",
+          "english": "Many trees are dying due to the drought."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "stirbt",
+        "preterite": "starb",
+        "perfect": "ist gestorben"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-112",
+      "german": "Tod",
+      "english": "death",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "toht",
+      "examples": [
+        {
+          "german": "Sein Tod war ein großer Schock.",
+          "english": "His death was a great shock."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tode",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-113",
+      "german": "töten",
+      "english": "to kill",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "TÖ-ten",
+      "examples": [
+        {
+          "german": "Der Unfall hat zwei Menschen getötet.",
+          "english": "The accident killed two people."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tötet",
+        "preterite": "tötete",
+        "perfect": "hat getötet"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-114",
+      "german": "trampen",
+      "english": "to hitch-hike",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "TREM-pen",
+      "examples": [
+        {
+          "german": "Als Student bin ich oft getrampt.",
+          "english": "As a student I often hitch-hiked."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "trampt",
+        "preterite": "trampte",
+        "perfect": "ist getrampt"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-115",
+      "german": "Treibhauseffekt",
+      "english": "greenhouse effect",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TRAIP-hows-e-fekt",
+      "examples": [
+        {
+          "german": "Der Treibhauseffekt erwärmt die Erde.",
+          "english": "The greenhouse effect warms the Earth."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-116",
+      "german": "überschwemmen",
+      "english": "to flood",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ü-ber-SHVE-men",
+      "examples": [
+        {
+          "german": "Der Fluss hat die Felder überschwemmt.",
+          "english": "The river flooded the fields."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "überschwemmt",
+        "preterite": "überschwemmte",
+        "perfect": "hat überschwemmt"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-117",
+      "german": "umkommen",
+      "english": "to die, to be killed",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OOM-ko-men",
+      "examples": [
+        {
+          "german": "Bei dem Unglück kamen viele Menschen um.",
+          "english": "Many people died in the disaster."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kommt um",
+        "preterite": "kam um",
+        "perfect": "ist umgekommen"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-118",
+      "german": "umtauschen",
+      "english": "to exchange",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OOM-tow-shen",
+      "examples": [
+        {
+          "german": "Ich möchte diese Hose umtauschen.",
+          "english": "I’d like to exchange these trousers."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tauscht um",
+        "preterite": "tauschte um",
+        "perfect": "hat umgetauscht"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-119",
+      "german": "Unterschied",
+      "english": "difference",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OON-ter-sheet",
+      "examples": [
+        {
+          "german": "Es gibt einen großen Unterschied zwischen den beiden.",
+          "english": "There’s a big difference between the two."
+        }
+      ],
+      "gender": "der",
+      "plural": "Unterschiede",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-120",
+      "german": "verbrauchen",
+      "english": "to consume, to use up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-BROW-khen",
+      "examples": [
+        {
+          "german": "Das alte Auto verbraucht viel Benzin.",
+          "english": "The old car uses a lot of petrol."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verbraucht",
+        "preterite": "verbrauchte",
+        "perfect": "hat verbraucht"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-121",
+      "german": "verderben",
+      "english": "to spoil, to ruin",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-DER-ben",
+      "examples": [
+        {
+          "german": "Der Regen hat uns den Ausflug verdorben.",
+          "english": "The rain ruined our trip."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verdirbt",
+        "preterite": "verdarb",
+        "perfect": "hat verdorben"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-122",
+      "german": "vergiften",
+      "english": "to poison",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-GIF-ten",
+      "examples": [
+        {
+          "german": "Die Fabrik vergiftet das Wasser.",
+          "english": "The factory poisons the water."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vergiftet",
+        "preterite": "vergiftete",
+        "perfect": "hat vergiftet"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-123",
+      "german": "Vergleich",
+      "english": "comparison",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-GLAIKH",
+      "examples": [
+        {
+          "german": "Im Vergleich zu früher ist es besser.",
+          "english": "Compared with before, it’s better."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vergleiche",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    },
+    {
+      "id": "env-124",
+      "german": "verhaften",
+      "english": "to arrest",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-HAF-ten",
+      "examples": [
+        {
+          "german": "Die Polizei hat den Dieb verhaftet.",
+          "english": "The police arrested the thief."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verhaftet",
+        "preterite": "verhaftete",
+        "perfect": "hat verhaftet"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-125",
+      "german": "sich verirren",
+      "english": "to get lost",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh fer-IR-ren",
+      "examples": [
+        {
+          "german": "Im Wald haben wir uns verirrt.",
+          "english": "We got lost in the forest."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verirrt sich",
+        "preterite": "verirrte sich",
+        "perfect": "hat sich verirrt"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "env-126",
+      "german": "vermeiden",
+      "english": "to avoid",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-MAI-den",
+      "examples": [
+        {
+          "german": "Man sollte unnötiges Plastik vermeiden.",
+          "english": "You should avoid unnecessary plastic."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vermeidet",
+        "preterite": "vermied",
+        "perfect": "hat vermieden"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-127",
+      "german": "verschmutzen",
+      "english": "to pollute",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-SHMOO-tsen",
+      "examples": [
+        {
+          "german": "Abgase verschmutzen die Luft.",
+          "english": "Exhaust fumes pollute the air."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verschmutzt",
+        "preterite": "verschmutzte",
+        "perfect": "hat verschmutzt"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-128",
+      "german": "verschwenden",
+      "english": "to waste",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-SHVEN-den",
+      "examples": [
+        {
+          "german": "Wir verschwenden zu viel Wasser.",
+          "english": "We waste too much water."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verschwendet",
+        "preterite": "verschwendete",
+        "perfect": "hat verschwendet"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-129",
+      "german": "verschwinden",
+      "english": "to disappear",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-SHVIN-den",
+      "examples": [
+        {
+          "german": "Viele Tierarten verschwinden für immer.",
+          "english": "Many animal species are disappearing forever."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verschwindet",
+        "preterite": "verschwand",
+        "perfect": "ist verschwunden"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-130",
+      "german": "versichern",
+      "english": "to insure",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-ZI-khern",
+      "examples": [
+        {
+          "german": "Das Auto ist gut versichert.",
+          "english": "The car is well insured."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "versichert",
+        "preterite": "versicherte",
+        "perfect": "hat versichert"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-131",
+      "german": "verstecken",
+      "english": "to hide",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-SHTE-ken",
+      "examples": [
+        {
+          "german": "Das Kind versteckt sich hinter dem Baum.",
+          "english": "The child hides behind the tree."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "versteckt",
+        "preterite": "versteckte",
+        "perfect": "hat versteckt"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-132",
+      "german": "wegwerfen",
+      "english": "to throw away",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "VEK-ver-fen",
+      "examples": [
+        {
+          "german": "Wirf den Müll nicht auf die Straße.",
+          "english": "Don’t throw the rubbish on the street."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wirft weg",
+        "preterite": "warf weg",
+        "perfect": "hat weggeworfen"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-133",
+      "german": "wiederverwerten",
+      "english": "to recycle, to reuse",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "VEE-der-fer-ver-ten",
+      "examples": [
+        {
+          "german": "Man kann Glas gut wiederverwerten.",
+          "english": "Glass can be recycled well."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verwertet wieder",
+        "preterite": "verwertete wieder",
+        "perfect": "hat wiederverwertet"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-134",
+      "german": "zerstören",
+      "english": "to destroy",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "tser-SHTÖ-ren",
+      "examples": [
+        {
+          "german": "Der Krieg hat die Stadt zerstört.",
+          "english": "The war destroyed the city."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zerstört",
+        "preterite": "zerstörte",
+        "perfect": "hat zerstört"
+      },
+      "tags": [
+        "topic",
+        "environment-society",
+        "verb"
+      ]
+    },
+    {
+      "id": "env-135",
+      "german": "Zeuge",
+      "english": "witness",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOY-ge",
+      "examples": [
+        {
+          "german": "Der Zeuge sagt vor Gericht aus.",
+          "english": "The witness testifies in court."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zeugen",
+      "tags": [
+        "topic",
+        "environment-society",
+        "noun"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Foundation-tier words are tagged A2 and Higher-tier words B1 — pick “Any level” to study the whole topic.",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+  ]
+}
