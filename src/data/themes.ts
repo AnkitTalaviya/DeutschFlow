@@ -91,6 +91,7 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   { id: 'food-drink', label: 'Food & Drink', description: 'Meals & eating out, tableware, drinks, fruit, veg, meat & fish, packaging — A2 + B1, with tenses & plurals.', category: 'topics', curated: true },
   { id: 'holidays-exchanges', label: 'Holidays & Exchanges', description: 'Travel & accommodation, the weather, the coast, camping & documents — A2 + B1, with tenses & plurals.', category: 'topics', curated: true },
   { id: 'socialising-festivals', label: 'Socialising, Occasions & Festivals', description: 'Going out, shopping, festivals (Weihnachten, Ostern, Karneval) & going online — A2 + B1, with tenses & plurals.', category: 'topics', curated: true },
+  { id: 'work-future-jobs', label: 'Work, Future Study & Jobs', description: 'The office, money & pay, jobs & professions, and applying for work (CV, interview) — A2 + B1, with tenses & plurals.', category: 'topics', curated: true },
 ];
 
 export const FLASHCARD_THEME_LABELS = FLASHCARD_THEMES.map((theme) => theme.label);

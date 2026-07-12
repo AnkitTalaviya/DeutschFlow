@@ -1,0 +1,2217 @@
+{
+  "topicId": "work-future-jobs",
+  "topicTitle": "Work, Future Study & Jobs",
+  "theme": "Work, Future Study & Jobs",
+  "level": "A2",
+  "category": "topics",
+  "icon": "💼",
+  "description": "The world of work — the office, money & pay, jobs & professions, and applying for work (CV, job interview, careers advice). Foundation words (A2) and Higher words (B1), each with gender/plural or verb tenses, pronunciation and a translated example.",
+  "flashcards": [
+    {
+      "id": "work-001",
+      "german": "Aktentasche",
+      "english": "briefcase",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AK-ten-ta-she",
+      "examples": [
+        {
+          "german": "Ich packe die Unterlagen in meine Aktentasche.",
+          "english": "I put the documents in my briefcase."
+        }
+      ],
+      "gender": "die",
+      "plural": "Aktentaschen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-002",
+      "german": "am Apparat",
+      "english": "speaking! (on the phone)",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "am a-pa-RAHT",
+      "examples": [
+        {
+          "german": "Müller am Apparat. Wer spricht bitte?",
+          "english": "Müller speaking. Who’s calling please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future"
+      ]
+    },
+    {
+      "id": "work-003",
+      "german": "Anzeige",
+      "english": "advertisement",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-tsai-ge",
+      "examples": [
+        {
+          "german": "Ich habe die Stelle in einer Anzeige gefunden.",
+          "english": "I found the job in an advert."
+        }
+      ],
+      "gender": "die",
+      "plural": "Anzeigen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-004",
+      "german": "Arbeit",
+      "english": "work",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-bait",
+      "examples": [
+        {
+          "german": "Ich fahre jeden Morgen zur Arbeit.",
+          "english": "I go to work every morning."
+        }
+      ],
+      "gender": "die",
+      "plural": "Arbeiten",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-005",
+      "german": "arbeiten",
+      "english": "to work",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AR-bai-ten",
+      "examples": [
+        {
+          "german": "Ich arbeite acht Stunden am Tag.",
+          "english": "I work eight hours a day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "arbeitet",
+        "preterite": "arbeitete",
+        "perfect": "hat gearbeitet"
+      },
+      "tags": [
+        "topic",
+        "work-future",
+        "verb"
+      ]
+    },
+    {
+      "id": "work-006",
+      "german": "Arbeiter",
+      "english": "worker",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-bai-ter",
+      "examples": [
+        {
+          "german": "In der Fabrik arbeiten viele Arbeiter.",
+          "english": "Many workers work in the factory."
+        }
+      ],
+      "gender": "der",
+      "plural": "Arbeiter",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-007",
+      "german": "Ausbildung",
+      "english": "training, apprenticeship",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-bil-doong",
+      "examples": [
+        {
+          "german": "Ich mache eine Ausbildung zum Mechaniker.",
+          "english": "I’m training to be a mechanic."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ausbildungen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-008",
+      "german": "ausbilden",
+      "english": "to train",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-bil-den",
+      "examples": [
+        {
+          "german": "Die Firma bildet junge Leute aus.",
+          "english": "The company trains young people."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bildet aus",
+        "preterite": "bildete aus",
+        "perfect": "hat ausgebildet"
+      },
+      "tags": [
+        "topic",
+        "work-future",
+        "verb"
+      ]
+    },
+    {
+      "id": "work-009",
+      "german": "Bericht",
+      "english": "report",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-RIKHT",
+      "examples": [
+        {
+          "german": "Ich habe den Bericht schon gelesen.",
+          "english": "I’ve already read the report."
+        }
+      ],
+      "gender": "der",
+      "plural": "Berichte",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-010",
+      "german": "Beruf",
+      "english": "profession, job",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-ROOF",
+      "examples": [
+        {
+          "german": "Was sind Sie von Beruf?",
+          "english": "What’s your profession?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Berufe",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-011",
+      "german": "Betriebspraktikum",
+      "english": "work experience",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-TREEPS-prak-ti-koom",
+      "examples": [
+        {
+          "german": "Ich mache ein Betriebspraktikum bei einer Firma.",
+          "english": "I’m doing work experience at a company."
+        }
+      ],
+      "gender": "das",
+      "plural": "Betriebspraktika",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-012",
+      "german": "Brieftasche",
+      "english": "wallet",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BREEF-ta-she",
+      "examples": [
+        {
+          "german": "Ich habe meine Brieftasche verloren.",
+          "english": "I lost my wallet."
+        }
+      ],
+      "gender": "die",
+      "plural": "Brieftaschen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-013",
+      "german": "Büro",
+      "english": "office",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "bü-ROH",
+      "examples": [
+        {
+          "german": "Mein Büro ist im dritten Stock.",
+          "english": "My office is on the third floor."
+        }
+      ],
+      "gender": "das",
+      "plural": "Büros",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-014",
+      "german": "Fabrik",
+      "english": "factory",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fa-BREEK",
+      "examples": [
+        {
+          "german": "Mein Vater arbeitet in einer Fabrik.",
+          "english": "My father works in a factory."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fabriken",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-015",
+      "german": "Feierabend",
+      "english": "end of the working day",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAI-er-ah-bent",
+      "examples": [
+        {
+          "german": "Nach Feierabend gehe ich nach Hause.",
+          "english": "After work I go home."
+        }
+      ],
+      "gender": "der",
+      "plural": "Feierabende",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-016",
+      "german": "Feiertag",
+      "english": "public holiday",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAI-er-tahk",
+      "examples": [
+        {
+          "german": "Am Feiertag sind die Geschäfte geschlossen.",
+          "english": "On a public holiday the shops are closed."
+        }
+      ],
+      "gender": "der",
+      "plural": "Feiertage",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-017",
+      "german": "Firma",
+      "english": "firm, company",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FIR-ma",
+      "examples": [
+        {
+          "german": "Ich arbeite bei einer großen Firma.",
+          "english": "I work for a big company."
+        }
+      ],
+      "gender": "die",
+      "plural": "Firmen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-018",
+      "german": "Ganztagsstelle",
+      "english": "full-time job",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "GANTS-tahks-shte-le",
+      "examples": [
+        {
+          "german": "Ich suche eine Ganztagsstelle.",
+          "english": "I’m looking for a full-time job."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ganztagsstellen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-019",
+      "german": "Gehalt",
+      "english": "salary",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-HALT",
+      "examples": [
+        {
+          "german": "Mein Gehalt ist nicht sehr hoch.",
+          "english": "My salary isn’t very high."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gehälter",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-020",
+      "german": "Geldtasche",
+      "english": "purse, wallet",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "GELT-ta-she",
+      "examples": [
+        {
+          "german": "Meine Geldtasche ist leer.",
+          "english": "My purse is empty."
+        }
+      ],
+      "gender": "die",
+      "plural": "Geldtaschen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-021",
+      "german": "Kasse",
+      "english": "till, checkout",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KA-se",
+      "examples": [
+        {
+          "german": "Bitte zahlen Sie an der Kasse.",
+          "english": "Please pay at the checkout."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kassen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-022",
+      "german": "Kleingeld",
+      "english": "change (coins)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLAIN-gelt",
+      "examples": [
+        {
+          "german": "Hast du Kleingeld für den Automaten?",
+          "english": "Do you have change for the machine?"
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-023",
+      "german": "Konto",
+      "english": "(bank) account",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KON-to",
+      "examples": [
+        {
+          "german": "Ich möchte ein Konto eröffnen.",
+          "english": "I’d like to open an account."
+        }
+      ],
+      "gender": "das",
+      "plural": "Konten",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-024",
+      "german": "Kreditkarte",
+      "english": "credit card",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kre-DEET-kar-te",
+      "examples": [
+        {
+          "german": "Kann ich mit Kreditkarte zahlen?",
+          "english": "Can I pay by credit card?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Kreditkarten",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-025",
+      "german": "Kunde",
+      "english": "customer",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KOON-de",
+      "examples": [
+        {
+          "german": "Der Kunde hat immer recht.",
+          "english": "The customer is always right."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kunden",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-026",
+      "german": "Lohn",
+      "english": "wage(s)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "lohn",
+      "examples": [
+        {
+          "german": "Wie hoch ist Ihr Lohn?",
+          "english": "How high is your wage?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Löhne",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-027",
+      "german": "Münze",
+      "english": "coin",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MÜN-tse",
+      "examples": [
+        {
+          "german": "Der Automat nimmt nur Münzen.",
+          "english": "The machine only takes coins."
+        }
+      ],
+      "gender": "die",
+      "plural": "Münzen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-028",
+      "german": "Pfund",
+      "english": "pound (sterling / weight)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "pfoont",
+      "examples": [
+        {
+          "german": "Ein Pfund sind fünfhundert Gramm.",
+          "english": "A pound is five hundred grams."
+        }
+      ],
+      "gender": "das",
+      "plural": "Pfund",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-029",
+      "german": "Reklame",
+      "english": "advert, advertising",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-KLAH-me",
+      "examples": [
+        {
+          "german": "Im Fernsehen gibt es viel Reklame.",
+          "english": "There’s a lot of advertising on TV."
+        }
+      ],
+      "gender": "die",
+      "plural": "Reklamen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-030",
+      "german": "Schein",
+      "english": "(bank)note",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shain",
+      "examples": [
+        {
+          "german": "Hast du einen Fünfzigeuroschein?",
+          "english": "Do you have a fifty-euro note?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Scheine",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-031",
+      "german": "Stelle",
+      "english": "job, position",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTE-le",
+      "examples": [
+        {
+          "german": "Ich habe eine neue Stelle gefunden.",
+          "english": "I’ve found a new job."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stellen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-032",
+      "german": "Taschengeld",
+      "english": "pocket money",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TA-shen-gelt",
+      "examples": [
+        {
+          "german": "Ich bekomme jede Woche Taschengeld.",
+          "english": "I get pocket money every week."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-033",
+      "german": "Teilzeitarbeit",
+      "english": "part-time work",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TAIL-tsait-ar-bait",
+      "examples": [
+        {
+          "german": "Ich mache im Moment nur Teilzeitarbeit.",
+          "english": "At the moment I only do part-time work."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-034",
+      "german": "Telefonbuch",
+      "english": "phone book",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "te-le-FOHN-bookh",
+      "examples": [
+        {
+          "german": "Die Nummer steht im Telefonbuch.",
+          "english": "The number is in the phone book."
+        }
+      ],
+      "gender": "das",
+      "plural": "Telefonbücher",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-035",
+      "german": "Telefonzelle",
+      "english": "phone box",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "te-le-FOHN-tse-le",
+      "examples": [
+        {
+          "german": "Früher gab es überall Telefonzellen.",
+          "english": "There used to be phone boxes everywhere."
+        }
+      ],
+      "gender": "die",
+      "plural": "Telefonzellen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-036",
+      "german": "Termin",
+      "english": "appointment",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ter-MEEN",
+      "examples": [
+        {
+          "german": "Ich hätte gern einen Termin.",
+          "english": "I’d like an appointment."
+        }
+      ],
+      "gender": "der",
+      "plural": "Termine",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-037",
+      "german": "Theke",
+      "english": "counter, bar",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TAY-ke",
+      "examples": [
+        {
+          "german": "Der Kellner steht hinter der Theke.",
+          "english": "The waiter stands behind the counter."
+        }
+      ],
+      "gender": "die",
+      "plural": "Theken",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-038",
+      "german": "Trinkgeld",
+      "english": "tip",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TRINK-gelt",
+      "examples": [
+        {
+          "german": "Ich gebe dem Kellner Trinkgeld.",
+          "english": "I give the waiter a tip."
+        }
+      ],
+      "gender": "das",
+      "plural": "Trinkgelder",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-039",
+      "german": "Umschlag",
+      "english": "envelope",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-shlahk",
+      "examples": [
+        {
+          "german": "Ich stecke den Brief in einen Umschlag.",
+          "english": "I put the letter in an envelope."
+        }
+      ],
+      "gender": "der",
+      "plural": "Umschläge",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-040",
+      "german": "unterschreiben",
+      "english": "to sign",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "oon-ter-SHRAI-ben",
+      "examples": [
+        {
+          "german": "Unterschreiben Sie bitte hier unten.",
+          "english": "Please sign here at the bottom."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "unterschreibt",
+        "preterite": "unterschrieb",
+        "perfect": "hat unterschrieben"
+      },
+      "tags": [
+        "topic",
+        "work-future",
+        "verb"
+      ]
+    },
+    {
+      "id": "work-041",
+      "german": "Unterschrift",
+      "english": "signature",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OON-ter-shrift",
+      "examples": [
+        {
+          "german": "Auf dem Formular fehlt Ihre Unterschrift.",
+          "english": "Your signature is missing on the form."
+        }
+      ],
+      "gender": "die",
+      "plural": "Unterschriften",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-042",
+      "german": "verdienen",
+      "english": "to earn",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-DEE-nen",
+      "examples": [
+        {
+          "german": "In diesem Beruf verdient man gut.",
+          "english": "You earn well in this job."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verdient",
+        "preterite": "verdiente",
+        "perfect": "hat verdient"
+      },
+      "tags": [
+        "topic",
+        "work-future",
+        "verb"
+      ]
+    },
+    {
+      "id": "work-043",
+      "german": "Vorwahl",
+      "english": "dialling code",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-vahl",
+      "examples": [
+        {
+          "german": "Wie ist die Vorwahl von Berlin?",
+          "english": "What’s the dialling code for Berlin?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Vorwahlen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-044",
+      "german": "weitermachen",
+      "english": "to carry on, to continue",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VAI-ter-ma-khen",
+      "examples": [
+        {
+          "german": "Nach der Pause machen wir weiter.",
+          "english": "After the break we carry on."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "macht weiter",
+        "preterite": "machte weiter",
+        "perfect": "hat weitergemacht"
+      },
+      "tags": [
+        "topic",
+        "work-future",
+        "verb"
+      ]
+    },
+    {
+      "id": "work-045",
+      "german": "Zukunft",
+      "english": "future",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-koonft",
+      "examples": [
+        {
+          "german": "Denk an deine Zukunft.",
+          "english": "Think of your future."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-046",
+      "german": "arbeitslos",
+      "english": "unemployed",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AR-baits-lohs",
+      "examples": [
+        {
+          "german": "Seit einem Monat bin ich arbeitslos.",
+          "english": "I’ve been unemployed for a month."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future",
+        "adjective"
+      ]
+    },
+    {
+      "id": "work-047",
+      "german": "Armee",
+      "english": "army",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ar-MAY",
+      "examples": [
+        {
+          "german": "Mein Bruder ist bei der Armee.",
+          "english": "My brother is in the army."
+        }
+      ],
+      "gender": "die",
+      "plural": "Armeen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-048",
+      "german": "Arzt",
+      "english": "doctor",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "artst",
+      "examples": [
+        {
+          "german": "Ich muss heute zum Arzt gehen.",
+          "english": "I have to go to the doctor today."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ärzte",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-049",
+      "german": "Babysitten",
+      "english": "babysitting",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BAY-bi-si-ten",
+      "examples": [
+        {
+          "german": "Mit Babysitten verdiene ich etwas Geld.",
+          "english": "I earn some money babysitting."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-050",
+      "german": "babysitten",
+      "english": "to babysit",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "BAY-bi-si-ten",
+      "examples": [
+        {
+          "german": "Am Freitag babysitte ich bei den Nachbarn.",
+          "english": "On Friday I babysit for the neighbours."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "babysittet",
+        "preterite": "babysittete",
+        "perfect": "hat gebabysittet"
+      },
+      "tags": [
+        "topic",
+        "work-future",
+        "verb"
+      ]
+    },
+    {
+      "id": "work-051",
+      "german": "Beamte",
+      "english": "civil servant",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-AM-te",
+      "examples": [
+        {
+          "german": "Als Beamter hat man einen sicheren Job.",
+          "english": "As a civil servant you have a secure job."
+        }
+      ],
+      "gender": "der",
+      "plural": "Beamten",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-052",
+      "german": "Briefträger",
+      "english": "postman",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BREEF-tray-ger",
+      "examples": [
+        {
+          "german": "Der Briefträger bringt jeden Tag die Post.",
+          "english": "The postman delivers the post every day."
+        }
+      ],
+      "gender": "der",
+      "plural": "Briefträger",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-053",
+      "german": "Chef",
+      "english": "boss",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shef",
+      "examples": [
+        {
+          "german": "Mein Chef ist sehr freundlich.",
+          "english": "My boss is very friendly."
+        }
+      ],
+      "gender": "der",
+      "plural": "Chefs",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-054",
+      "german": "Elektriker",
+      "english": "electrician",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "e-LEK-tri-ker",
+      "examples": [
+        {
+          "german": "Der Elektriker repariert die Lampe.",
+          "english": "The electrician repairs the lamp."
+        }
+      ],
+      "gender": "der",
+      "plural": "Elektriker",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-055",
+      "german": "Feuerwehr",
+      "english": "fire brigade",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOY-er-vayr",
+      "examples": [
+        {
+          "german": "Bei einem Brand ruft man die Feuerwehr.",
+          "english": "In a fire you call the fire brigade."
+        }
+      ],
+      "gender": "die",
+      "plural": "Feuerwehren",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-056",
+      "german": "Feuerwehrmann",
+      "english": "fireman",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOY-er-vayr-man",
+      "examples": [
+        {
+          "german": "Mein Onkel ist Feuerwehrmann.",
+          "english": "My uncle is a fireman."
+        }
+      ],
+      "gender": "der",
+      "plural": "Feuerwehrmänner",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-057",
+      "german": "Friseur",
+      "english": "hairdresser",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fri-ZÖR",
+      "examples": [
+        {
+          "german": "Ich gehe heute zum Friseur.",
+          "english": "I’m going to the hairdresser today."
+        }
+      ],
+      "gender": "der",
+      "plural": "Friseure",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-058",
+      "german": "Geschäftsmann",
+      "english": "businessman",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-SHEFTS-man",
+      "examples": [
+        {
+          "german": "Der Geschäftsmann reist sehr viel.",
+          "english": "The businessman travels a lot."
+        }
+      ],
+      "gender": "der",
+      "plural": "Geschäftsleute",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-059",
+      "german": "Händler",
+      "english": "trader, shopkeeper",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HEND-ler",
+      "examples": [
+        {
+          "german": "Der Händler verkauft Obst und Gemüse.",
+          "english": "The trader sells fruit and vegetables."
+        }
+      ],
+      "gender": "der",
+      "plural": "Händler",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-060",
+      "german": "Ingenieur",
+      "english": "engineer",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "in-zhe-NYÖR",
+      "examples": [
+        {
+          "german": "Mein Sohn will Ingenieur werden.",
+          "english": "My son wants to become an engineer."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ingenieure",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-061",
+      "german": "Kassierer",
+      "english": "cashier",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ka-SEE-rer",
+      "examples": [
+        {
+          "german": "Der Kassierer sitzt an der Kasse.",
+          "english": "The cashier sits at the till."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kassierer",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-062",
+      "german": "Kellner",
+      "english": "waiter",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KEL-ner",
+      "examples": [
+        {
+          "german": "Ich bin Kellner von Beruf.",
+          "english": "I’m a waiter by profession."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kellner",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-063",
+      "german": "Klempner",
+      "english": "plumber",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLEMP-ner",
+      "examples": [
+        {
+          "german": "Der Klempner repariert das Rohr.",
+          "english": "The plumber repairs the pipe."
+        }
+      ],
+      "gender": "der",
+      "plural": "Klempner",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-064",
+      "german": "Koch",
+      "english": "cook, chef",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kokh",
+      "examples": [
+        {
+          "german": "Ein Freund von mir ist Koch.",
+          "english": "A friend of mine is a chef."
+        }
+      ],
+      "gender": "der",
+      "plural": "Köche",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-065",
+      "german": "kochen",
+      "english": "to cook",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "KO-khen",
+      "examples": [
+        {
+          "german": "Ich koche heute Nudeln mit Soße.",
+          "english": "Today I’m cooking pasta with sauce."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kocht",
+        "preterite": "kochte",
+        "perfect": "hat gekocht"
+      },
+      "tags": [
+        "topic",
+        "work-future",
+        "verb"
+      ]
+    },
+    {
+      "id": "work-066",
+      "german": "Künstler",
+      "english": "artist",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KÜNST-ler",
+      "examples": [
+        {
+          "german": "Der Künstler malt schöne Bilder.",
+          "english": "The artist paints lovely pictures."
+        }
+      ],
+      "gender": "der",
+      "plural": "Künstler",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-067",
+      "german": "Ladenbesitzer",
+      "english": "shopkeeper",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAH-den-be-zi-tser",
+      "examples": [
+        {
+          "german": "Der Ladenbesitzer öffnet um acht Uhr.",
+          "english": "The shopkeeper opens at eight."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ladenbesitzer",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-068",
+      "german": "Leiter",
+      "english": "manager, leader",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAI-ter",
+      "examples": [
+        {
+          "german": "Wie heißt der Leiter der Schule?",
+          "english": "What’s the name of the head of the school?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Leiter",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-069",
+      "german": "Leiter",
+      "english": "ladder",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAI-ter",
+      "examples": [
+        {
+          "german": "Ich brauche eine Leiter für die Lampe.",
+          "english": "I need a ladder for the lamp."
+        }
+      ],
+      "gender": "die",
+      "plural": "Leitern",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-070",
+      "german": "Mauer",
+      "english": "wall (exterior)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MOW-er",
+      "examples": [
+        {
+          "german": "Die Kinder klettern über die Mauer.",
+          "english": "The children climb over the wall."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mauern",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-071",
+      "german": "Maurer",
+      "english": "builder, bricklayer",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MOW-rer",
+      "examples": [
+        {
+          "german": "Der Maurer baut eine neue Mauer.",
+          "english": "The builder is building a new wall."
+        }
+      ],
+      "gender": "der",
+      "plural": "Maurer",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-072",
+      "german": "Mechaniker",
+      "english": "mechanic",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "me-KHAH-ni-ker",
+      "examples": [
+        {
+          "german": "Der Mechaniker repariert das Auto.",
+          "english": "The mechanic repairs the car."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mechaniker",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-073",
+      "german": "Programmierer",
+      "english": "computer programmer",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "pro-gra-MEE-rer",
+      "examples": [
+        {
+          "german": "Als Programmierer schreibe ich Software.",
+          "english": "As a programmer I write software."
+        }
+      ],
+      "gender": "der",
+      "plural": "Programmierer",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-074",
+      "german": "Sekretär",
+      "english": "secretary",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ze-kre-TAYR",
+      "examples": [
+        {
+          "german": "Der Sekretär schreibt die Briefe.",
+          "english": "The secretary writes the letters."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sekretäre",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-075",
+      "german": "Soldat",
+      "english": "soldier",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "zol-DAHT",
+      "examples": [
+        {
+          "german": "Der Soldat trägt eine Uniform.",
+          "english": "The soldier wears a uniform."
+        }
+      ],
+      "gender": "der",
+      "plural": "Soldaten",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-076",
+      "german": "Tierarzt",
+      "english": "vet",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TEER-artst",
+      "examples": [
+        {
+          "german": "Die kranke Katze muss zum Tierarzt.",
+          "english": "The sick cat has to go to the vet."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tierärzte",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-077",
+      "german": "Verkäufer",
+      "english": "sales assistant",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-KOY-fer",
+      "examples": [
+        {
+          "german": "Der Verkäufer hilft den Kunden.",
+          "english": "The sales assistant helps the customers."
+        }
+      ],
+      "gender": "der",
+      "plural": "Verkäufer",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-078",
+      "german": "Arbeitgeber",
+      "english": "employer",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-bait-gay-ber",
+      "examples": [
+        {
+          "german": "Mein Arbeitgeber zahlt sehr gut.",
+          "english": "My employer pays very well."
+        }
+      ],
+      "gender": "der",
+      "plural": "Arbeitgeber",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-079",
+      "german": "Arbeitnehmer",
+      "english": "employee",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-bait-nay-mer",
+      "examples": [
+        {
+          "german": "Die Arbeitnehmer streiken für höhere Löhne.",
+          "english": "The employees are striking for higher wages."
+        }
+      ],
+      "gender": "der",
+      "plural": "Arbeitnehmer",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-080",
+      "german": "Arbeitsamt",
+      "english": "job centre",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-baits-amt",
+      "examples": [
+        {
+          "german": "Als Arbeitsloser gehe ich zum Arbeitsamt.",
+          "english": "As an unemployed person I go to the job centre."
+        }
+      ],
+      "gender": "das",
+      "plural": "Arbeitsämter",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-081",
+      "german": "Arbeitslosigkeit",
+      "english": "unemployment",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-baits-loh-zikh-kait",
+      "examples": [
+        {
+          "german": "Die Arbeitslosigkeit ist wieder gestiegen.",
+          "english": "Unemployment has risen again."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-082",
+      "german": "Berufsberatung",
+      "english": "careers advice",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-ROOFS-be-rah-toong",
+      "examples": [
+        {
+          "german": "Ich gehe zur Berufsberatung.",
+          "english": "I go for careers advice."
+        }
+      ],
+      "gender": "die",
+      "plural": "Berufsberatungen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-083",
+      "german": "sich bewerben",
+      "english": "to apply (for a job)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh be-VER-ben",
+      "examples": [
+        {
+          "german": "Ich bewerbe mich um die Stelle.",
+          "english": "I’m applying for the job."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bewirbt sich",
+        "preterite": "bewarb sich",
+        "perfect": "hat sich beworben"
+      },
+      "tags": [
+        "topic",
+        "work-future",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "work-084",
+      "german": "Bewerbungsgespräch",
+      "english": "job interview",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-VER-boongs-ge-shpraykh",
+      "examples": [
+        {
+          "german": "Morgen habe ich ein Bewerbungsgespräch.",
+          "english": "Tomorrow I have a job interview."
+        }
+      ],
+      "gender": "das",
+      "plural": "Bewerbungsgespräche",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-085",
+      "german": "Gelegenheit",
+      "english": "opportunity, chance",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-LAY-gen-hait",
+      "examples": [
+        {
+          "german": "Das ist eine gute Gelegenheit.",
+          "english": "That’s a good opportunity."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gelegenheiten",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-086",
+      "german": "gelingen",
+      "english": "to succeed, to work out",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ge-LING-en",
+      "examples": [
+        {
+          "german": "Der Kuchen ist mir gut gelungen.",
+          "english": "The cake turned out well."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gelingt",
+        "preterite": "gelang",
+        "perfect": "ist gelungen"
+      },
+      "tags": [
+        "topic",
+        "work-future",
+        "verb"
+      ]
+    },
+    {
+      "id": "work-087",
+      "german": "Hochschulabschluss",
+      "english": "(university) degree",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HOHKH-shool-ap-shloos",
+      "examples": [
+        {
+          "german": "Für diese Stelle braucht man einen Hochschulabschluss.",
+          "english": "You need a degree for this job."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hochschulabschlüsse",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-088",
+      "german": "Jura",
+      "english": "law (as a subject)",
+      "level": "B1",
+      "partOfSpeech": "other",
+      "phonetics": "YOO-ra",
+      "examples": [
+        {
+          "german": "Meine Tochter studiert Jura.",
+          "english": "My daughter is studying law."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future"
+      ]
+    },
+    {
+      "id": "work-089",
+      "german": "Lebenslauf",
+      "english": "CV",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-bens-lowf",
+      "examples": [
+        {
+          "german": "Schicken Sie bitte Ihren Lebenslauf.",
+          "english": "Please send your CV."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lebensläufe",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-090",
+      "german": "leisten",
+      "english": "to achieve; (sich) to afford",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "LAIS-ten",
+      "examples": [
+        {
+          "german": "Sie hat in ihrem Beruf viel geleistet.",
+          "english": "She has achieved a lot in her career."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "leistet",
+        "preterite": "leistete",
+        "perfect": "hat geleistet"
+      },
+      "tags": [
+        "topic",
+        "work-future",
+        "verb"
+      ]
+    },
+    {
+      "id": "work-091",
+      "german": "Leistung",
+      "english": "achievement, performance",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LAIS-toong",
+      "examples": [
+        {
+          "german": "Seine Leistungen in der Schule sind gut.",
+          "english": "His performance at school is good."
+        }
+      ],
+      "gender": "die",
+      "plural": "Leistungen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-092",
+      "german": "Matrose",
+      "english": "sailor",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ma-TROH-ze",
+      "examples": [
+        {
+          "german": "Der Matrose arbeitet auf einem Schiff.",
+          "english": "The sailor works on a ship."
+        }
+      ],
+      "gender": "der",
+      "plural": "Matrosen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-093",
+      "german": "Pension",
+      "english": "pension (retirement)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "pang-ZYOHN",
+      "examples": [
+        {
+          "german": "Mein Vater geht bald in Pension.",
+          "english": "My father is retiring soon."
+        }
+      ],
+      "gender": "die",
+      "plural": "Pensionen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-094",
+      "german": "Personal",
+      "english": "staff, personnel",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "per-zo-NAHL",
+      "examples": [
+        {
+          "german": "Dieser Eingang ist nur für das Personal.",
+          "english": "This entrance is for staff only."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-095",
+      "german": "qualifiziert",
+      "english": "qualified",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "kva-li-fi-TSEERT",
+      "examples": [
+        {
+          "german": "Für diese Arbeit bin ich gut qualifiziert.",
+          "english": "I’m well qualified for this job."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future",
+        "adjective"
+      ]
+    },
+    {
+      "id": "work-096",
+      "german": "Quittung",
+      "english": "receipt",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KVI-toong",
+      "examples": [
+        {
+          "german": "Kann ich bitte eine Quittung haben?",
+          "english": "Can I have a receipt, please?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Quittungen",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-097",
+      "german": "Rente",
+      "english": "pension",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "REN-te",
+      "examples": [
+        {
+          "german": "Mein Opa bekommt nur eine kleine Rente.",
+          "english": "My grandpa only gets a small pension."
+        }
+      ],
+      "gender": "die",
+      "plural": "Renten",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-098",
+      "german": "tippen",
+      "english": "to type",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "TI-pen",
+      "examples": [
+        {
+          "german": "Ich tippe den Brief am Computer.",
+          "english": "I type the letter on the computer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tippt",
+        "preterite": "tippte",
+        "perfect": "hat getippt"
+      },
+      "tags": [
+        "topic",
+        "work-future",
+        "verb"
+      ]
+    },
+    {
+      "id": "work-099",
+      "german": "Universitätsabschluss",
+      "english": "university degree",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "oo-ni-ver-zi-TAYTS-ap-shloos",
+      "examples": [
+        {
+          "german": "Er hat einen Universitätsabschluss in Physik.",
+          "english": "He has a university degree in physics."
+        }
+      ],
+      "gender": "der",
+      "plural": "Universitätsabschlüsse",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-100",
+      "german": "vorhaben",
+      "english": "to plan, to intend",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FOR-hah-ben",
+      "examples": [
+        {
+          "german": "Was hast du am Wochenende vor?",
+          "english": "What are you planning for the weekend?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hat vor",
+        "preterite": "hatte vor",
+        "perfect": "hat vorgehabt"
+      },
+      "tags": [
+        "topic",
+        "work-future",
+        "verb"
+      ]
+    },
+    {
+      "id": "work-101",
+      "german": "Vorschlag",
+      "english": "suggestion",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-shlahk",
+      "examples": [
+        {
+          "german": "Das ist ein sehr guter Vorschlag.",
+          "english": "That’s a very good suggestion."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vorschläge",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-102",
+      "german": "Vorstellungsgespräch",
+      "english": "job interview",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-shte-loongs-ge-shpraykh",
+      "examples": [
+        {
+          "german": "Ich habe morgen ein Vorstellungsgespräch.",
+          "english": "I have a job interview tomorrow."
+        }
+      ],
+      "gender": "das",
+      "plural": "Vorstellungsgespräche",
+      "tags": [
+        "topic",
+        "work-future",
+        "noun"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Foundation-tier words are tagged A2 and Higher-tier words B1 — pick “Any level” to study the whole topic.",
+    "der Leiter = manager, die Leiter = ladder — same spelling, different gender.",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+  ]
+}

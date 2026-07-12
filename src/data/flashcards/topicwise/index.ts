@@ -39,6 +39,7 @@ import topicSportHealth from './topic_sport_healthy_lifestyle.json';
 import topicFoodDrink from './topic_food_drink.json';
 import topicHolidays from './topic_holidays_exchanges.json';
 import topicSocialising from './topic_socialising_festivals.json';
+import topicWork from './topic_work_future_jobs.json';
 
 export interface TopicwiseRawCard {
   id: string;
@@ -97,4 +98,5 @@ export const TOPICWISE_DECKS: TopicwiseDeck[] = [
   topicFoodDrink as unknown as TopicwiseDeck,
   topicHolidays as unknown as TopicwiseDeck,
   topicSocialising as unknown as TopicwiseDeck,
+  topicWork as unknown as TopicwiseDeck,
 ];
