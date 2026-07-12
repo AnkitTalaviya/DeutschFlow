@@ -1,0 +1,2348 @@
+{
+  "topicId": "holidays-exchanges",
+  "topicTitle": "Holidays & Exchanges",
+  "theme": "Holidays & Exchanges",
+  "level": "A2",
+  "category": "topics",
+  "icon": "🏖️",
+  "description": "Holidays, travel & exchanges — accommodation & reception, the weather, and getting away (the coast, camping, luggage, documents). Mostly everyday A2 vocabulary with some B1, each with gender/plural or verb tenses, pronunciation and a translated example.",
+  "flashcards": [
+    {
+      "id": "holiday-001",
+      "german": "Affe",
+      "english": "monkey",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "A-fe",
+      "examples": [
+        {
+          "german": "Im Zoo haben wir die Affen gesehen.",
+          "english": "We saw the monkeys at the zoo."
+        }
+      ],
+      "gender": "der",
+      "plural": "Affen",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-002",
+      "german": "anders",
+      "english": "differently, otherwise",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "AN-ders",
+      "examples": [
+        {
+          "german": "Ich sehe das ganz anders.",
+          "english": "I see it quite differently."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "adverb"
+      ]
+    },
+    {
+      "id": "holiday-003",
+      "german": "Anmeldung",
+      "english": "reception; registration",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-mel-doong",
+      "examples": [
+        {
+          "german": "Bitte melden Sie sich an der Anmeldung.",
+          "english": "Please check in at reception."
+        }
+      ],
+      "gender": "die",
+      "plural": "Anmeldungen",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-004",
+      "german": "annehmen",
+      "english": "to accept",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-nay-men",
+      "examples": [
+        {
+          "german": "Ich nehme deine Einladung gern an.",
+          "english": "I’ll gladly accept your invitation."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nimmt an",
+        "preterite": "nahm an",
+        "perfect": "hat angenommen"
+      },
+      "tags": [
+        "topic",
+        "holidays",
+        "verb"
+      ]
+    },
+    {
+      "id": "holiday-005",
+      "german": "anrufen",
+      "english": "to phone",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-roo-fen",
+      "examples": [
+        {
+          "german": "Ich rufe dich heute Abend an.",
+          "english": "I’ll call you tonight."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ruft an",
+        "preterite": "rief an",
+        "perfect": "hat angerufen"
+      },
+      "tags": [
+        "topic",
+        "holidays",
+        "verb"
+      ]
+    },
+    {
+      "id": "holiday-006",
+      "german": "Aufenthalt",
+      "english": "stay",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWF-ent-halt",
+      "examples": [
+        {
+          "german": "Wir wünschen Ihnen einen schönen Aufenthalt.",
+          "english": "We wish you a pleasant stay."
+        }
+      ],
+      "gender": "der",
+      "plural": "Aufenthalte",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-007",
+      "german": "Aufzug",
+      "english": "lift",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWF-tsook",
+      "examples": [
+        {
+          "german": "Der Aufzug ist leider kaputt.",
+          "english": "Unfortunately the lift is broken."
+        }
+      ],
+      "gender": "der",
+      "plural": "Aufzüge",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-008",
+      "german": "Ausflug",
+      "english": "excursion, trip",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-flook",
+      "examples": [
+        {
+          "german": "Am Sonntag machen wir einen Ausflug.",
+          "english": "On Sunday we’re going on an outing."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ausflüge",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-009",
+      "german": "ausfüllen",
+      "english": "to fill in (a form)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-fü-len",
+      "examples": [
+        {
+          "german": "Bitte füllen Sie das Formular aus.",
+          "english": "Please fill in the form."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "füllt aus",
+        "preterite": "füllte aus",
+        "perfect": "hat ausgefüllt"
+      },
+      "tags": [
+        "topic",
+        "holidays",
+        "verb"
+      ]
+    },
+    {
+      "id": "holiday-010",
+      "german": "Auskunft",
+      "english": "information",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-koonft",
+      "examples": [
+        {
+          "german": "Fragen Sie bitte an der Auskunft.",
+          "english": "Please ask at the information desk."
+        }
+      ],
+      "gender": "die",
+      "plural": "Auskünfte",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-011",
+      "german": "Ausland",
+      "english": "abroad",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-lant",
+      "examples": [
+        {
+          "german": "Im Urlaub fahren wir gern ins Ausland.",
+          "english": "On holiday we like going abroad."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-012",
+      "german": "Ausländer",
+      "english": "foreigner",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-len-der",
+      "examples": [
+        {
+          "german": "Viele Ausländer besuchen Berlin.",
+          "english": "Many foreigners visit Berlin."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ausländer",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-013",
+      "german": "Aussicht",
+      "english": "view",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-zikht",
+      "examples": [
+        {
+          "german": "Vom Turm hat man eine tolle Aussicht.",
+          "english": "From the tower you have a great view."
+        }
+      ],
+      "gender": "die",
+      "plural": "Aussichten",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-014",
+      "german": "Auswahl",
+      "english": "choice, selection",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-vahl",
+      "examples": [
+        {
+          "german": "Im Geschäft gibt es eine große Auswahl.",
+          "english": "The shop has a big selection."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-015",
+      "german": "Ausweis",
+      "english": "ID card",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-vais",
+      "examples": [
+        {
+          "german": "Zeigen Sie bitte Ihren Ausweis.",
+          "english": "Please show your ID."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ausweise",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-016",
+      "german": "Bär",
+      "english": "bear",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "bayr",
+      "examples": [
+        {
+          "german": "Im Wald leben keine Bären mehr.",
+          "english": "There are no bears left in the forest."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bären",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-017",
+      "german": "bedienen",
+      "english": "to serve",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-DEE-nen",
+      "examples": [
+        {
+          "german": "Der Kellner bedient uns sehr freundlich.",
+          "english": "The waiter serves us very kindly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bedient",
+        "preterite": "bediente",
+        "perfect": "hat bedient"
+      },
+      "tags": [
+        "topic",
+        "holidays",
+        "verb"
+      ]
+    },
+    {
+      "id": "holiday-018",
+      "german": "Bedienung",
+      "english": "service; waiter",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-DEE-noong",
+      "examples": [
+        {
+          "german": "Die Bedienung ist im Preis inbegriffen.",
+          "english": "Service is included in the price."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bedienungen",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-019",
+      "german": "Bett",
+      "english": "bed",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "bet",
+      "examples": [
+        {
+          "german": "Das Zimmer hat ein Einzelbett.",
+          "english": "The room has a single bed."
+        }
+      ],
+      "gender": "das",
+      "plural": "Betten",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-020",
+      "german": "Bettwäsche",
+      "english": "bed linen",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BET-ve-she",
+      "examples": [
+        {
+          "german": "Die Bettwäsche wird täglich gewechselt.",
+          "english": "The bed linen is changed daily."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-021",
+      "german": "bedecken",
+      "english": "to cover",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-DE-ken",
+      "examples": [
+        {
+          "german": "Schnee bedeckt die Berge.",
+          "english": "Snow covers the mountains."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bedeckt",
+        "preterite": "bedeckte",
+        "perfect": "hat bedeckt"
+      },
+      "tags": [
+        "topic",
+        "holidays",
+        "verb"
+      ]
+    },
+    {
+      "id": "holiday-022",
+      "german": "bedeckt",
+      "english": "overcast",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-DEKT",
+      "examples": [
+        {
+          "german": "Der Himmel ist heute bedeckt.",
+          "english": "The sky is overcast today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "adjective"
+      ]
+    },
+    {
+      "id": "holiday-023",
+      "german": "bewölkt",
+      "english": "overcast, cloudy",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-VÖLKT",
+      "examples": [
+        {
+          "german": "Morgen wird es bewölkt.",
+          "english": "Tomorrow it’ll be cloudy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "adjective"
+      ]
+    },
+    {
+      "id": "holiday-024",
+      "german": "donnern",
+      "english": "to thunder",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "DO-nern",
+      "examples": [
+        {
+          "german": "Es blitzt und donnert.",
+          "english": "There’s lightning and thunder."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "donnert",
+        "preterite": "donnerte",
+        "perfect": "hat gedonnert"
+      },
+      "tags": [
+        "topic",
+        "holidays",
+        "verb"
+      ]
+    },
+    {
+      "id": "holiday-025",
+      "german": "dunkel",
+      "english": "dark",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "DOON-kel",
+      "examples": [
+        {
+          "german": "Im Winter wird es früh dunkel.",
+          "english": "In winter it gets dark early."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "adjective"
+      ]
+    },
+    {
+      "id": "holiday-026",
+      "german": "frieren",
+      "english": "to freeze, to be cold",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "FREE-ren",
+      "examples": [
+        {
+          "german": "Ich friere, mach bitte das Fenster zu.",
+          "english": "I’m cold, please close the window."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "friert",
+        "preterite": "fror",
+        "perfect": "hat gefroren"
+      },
+      "tags": [
+        "topic",
+        "holidays",
+        "verb"
+      ]
+    },
+    {
+      "id": "holiday-027",
+      "german": "Gewitter",
+      "english": "thunderstorm",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-VI-ter",
+      "examples": [
+        {
+          "german": "Am Nachmittag gab es ein Gewitter.",
+          "english": "There was a thunderstorm in the afternoon."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gewitter",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-028",
+      "german": "Hagel",
+      "english": "hail",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAH-gel",
+      "examples": [
+        {
+          "german": "Der Hagel hat die Autos beschädigt.",
+          "english": "The hail damaged the cars."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-029",
+      "german": "hageln",
+      "english": "to hail",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "HAH-geln",
+      "examples": [
+        {
+          "german": "Gestern hat es stark gehagelt.",
+          "english": "Yesterday it hailed heavily."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hagelt",
+        "preterite": "hagelte",
+        "perfect": "hat gehagelt"
+      },
+      "tags": [
+        "topic",
+        "holidays",
+        "verb"
+      ]
+    },
+    {
+      "id": "holiday-030",
+      "german": "heiß",
+      "english": "hot",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "hais",
+      "examples": [
+        {
+          "german": "Im Sommer ist es oft sehr heiß.",
+          "english": "In summer it’s often very hot."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "adjective"
+      ]
+    },
+    {
+      "id": "holiday-031",
+      "german": "heiter",
+      "english": "bright, clear (weather)",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "HAI-ter",
+      "examples": [
+        {
+          "german": "Morgen wird es heiter und sonnig.",
+          "english": "Tomorrow it’ll be bright and sunny."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "adjective"
+      ]
+    },
+    {
+      "id": "holiday-032",
+      "german": "Hitze",
+      "english": "heat",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HI-tse",
+      "examples": [
+        {
+          "german": "Bei dieser Hitze bleibe ich im Schatten.",
+          "english": "In this heat I stay in the shade."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-033",
+      "german": "kalt",
+      "english": "cold",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "kalt",
+      "examples": [
+        {
+          "german": "Zieh dich warm an, es ist kalt.",
+          "english": "Dress warmly, it’s cold."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "adjective"
+      ]
+    },
+    {
+      "id": "holiday-034",
+      "german": "Klima",
+      "english": "climate",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLEE-ma",
+      "examples": [
+        {
+          "german": "Das Klima ändert sich.",
+          "english": "The climate is changing."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-035",
+      "german": "kühl",
+      "english": "cool",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "kühl",
+      "examples": [
+        {
+          "german": "Am Abend wird es kühl.",
+          "english": "In the evening it gets cool."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "adjective"
+      ]
+    },
+    {
+      "id": "holiday-036",
+      "german": "Löwe",
+      "english": "lion",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LÖ-ve",
+      "examples": [
+        {
+          "german": "Im Zoo haben wir einen Löwen gesehen.",
+          "english": "We saw a lion at the zoo."
+        }
+      ],
+      "gender": "der",
+      "plural": "Löwen",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-037",
+      "german": "nass",
+      "english": "wet",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "nas",
+      "examples": [
+        {
+          "german": "Nach dem Regen ist alles nass.",
+          "english": "After the rain everything is wet."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "adjective"
+      ]
+    },
+    {
+      "id": "holiday-038",
+      "german": "Nebel",
+      "english": "fog, mist",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAY-bel",
+      "examples": [
+        {
+          "german": "Bei Nebel muss man langsam fahren.",
+          "english": "In fog you have to drive slowly."
+        }
+      ],
+      "gender": "der",
+      "plural": "Nebel",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-039",
+      "german": "Regen",
+      "english": "rain",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAY-gen",
+      "examples": [
+        {
+          "german": "Bei Regen bleiben wir zu Hause.",
+          "english": "When it rains we stay at home."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-040",
+      "german": "Regenschirm",
+      "english": "umbrella",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAY-gen-shirm",
+      "examples": [
+        {
+          "german": "Nimm den Regenschirm mit.",
+          "english": "Take the umbrella with you."
+        }
+      ],
+      "gender": "der",
+      "plural": "Regenschirme",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-041",
+      "german": "regnen",
+      "english": "to rain",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "RAYG-nen",
+      "examples": [
+        {
+          "german": "Es hat den ganzen Tag geregnet.",
+          "english": "It rained all day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "regnet",
+        "preterite": "regnete",
+        "perfect": "hat geregnet"
+      },
+      "tags": [
+        "topic",
+        "holidays",
+        "verb"
+      ]
+    },
+    {
+      "id": "holiday-042",
+      "german": "regnerisch",
+      "english": "rainy",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "RAYG-ne-rish",
+      "examples": [
+        {
+          "german": "Das Wetter ist heute regnerisch.",
+          "english": "The weather is rainy today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "adjective"
+      ]
+    },
+    {
+      "id": "holiday-043",
+      "german": "Schauer",
+      "english": "shower (rain)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHOW-er",
+      "examples": [
+        {
+          "german": "Am Nachmittag gibt es einzelne Schauer.",
+          "english": "In the afternoon there are scattered showers."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schauer",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-044",
+      "german": "scheinen",
+      "english": "to shine",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHAI-nen",
+      "examples": [
+        {
+          "german": "Die Sonne scheint den ganzen Tag.",
+          "english": "The sun shines all day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "scheint",
+        "preterite": "schien",
+        "perfect": "hat geschienen"
+      },
+      "tags": [
+        "topic",
+        "holidays",
+        "verb"
+      ]
+    },
+    {
+      "id": "holiday-045",
+      "german": "Schnee",
+      "english": "snow",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shnay",
+      "examples": [
+        {
+          "german": "Im Februar liegt oft viel Schnee.",
+          "english": "In February there’s often a lot of snow."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-046",
+      "german": "schneien",
+      "english": "to snow",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHNAI-en",
+      "examples": [
+        {
+          "german": "Heute Nacht hat es geschneit.",
+          "english": "It snowed last night."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schneit",
+        "preterite": "schneite",
+        "perfect": "hat geschneit"
+      },
+      "tags": [
+        "topic",
+        "holidays",
+        "verb"
+      ]
+    },
+    {
+      "id": "holiday-047",
+      "german": "schön",
+      "english": "nice, fine (weather)",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "shön",
+      "examples": [
+        {
+          "german": "Bei schönem Wetter machen wir ein Picknick.",
+          "english": "In nice weather we have a picnic."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "adjective"
+      ]
+    },
+    {
+      "id": "holiday-048",
+      "german": "sich sonnen",
+      "english": "to sunbathe",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh ZO-nen",
+      "examples": [
+        {
+          "german": "Am Strand sonnen wir uns.",
+          "english": "We sunbathe on the beach."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sonnt sich",
+        "preterite": "sonnte sich",
+        "perfect": "hat sich gesonnt"
+      },
+      "tags": [
+        "topic",
+        "holidays",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "holiday-049",
+      "german": "Sonne",
+      "english": "sun",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZO-ne",
+      "examples": [
+        {
+          "german": "Die Sonne scheint hell.",
+          "english": "The sun is shining brightly."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sonnen",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-050",
+      "german": "sonnig",
+      "english": "sunny",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ZO-nikh",
+      "examples": [
+        {
+          "german": "Morgen wird es sonnig und warm.",
+          "english": "Tomorrow it’ll be sunny and warm."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "adjective"
+      ]
+    },
+    {
+      "id": "holiday-051",
+      "german": "Sturm",
+      "english": "storm",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shtoorm",
+      "examples": [
+        {
+          "german": "Im Radio haben sie Sturm angesagt.",
+          "english": "They forecast a storm on the radio."
+        }
+      ],
+      "gender": "der",
+      "plural": "Stürme",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-052",
+      "german": "Wetter",
+      "english": "weather",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VE-ter",
+      "examples": [
+        {
+          "german": "Wie wird das Wetter morgen?",
+          "english": "What’s the weather going to be like tomorrow?"
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-053",
+      "german": "windig",
+      "english": "windy",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "VIN-dikh",
+      "examples": [
+        {
+          "german": "Am Meer ist es oft windig.",
+          "english": "At the sea it’s often windy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "adjective"
+      ]
+    },
+    {
+      "id": "holiday-054",
+      "german": "Wolke",
+      "english": "cloud",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VOL-ke",
+      "examples": [
+        {
+          "german": "Am Himmel sind viele Wolken.",
+          "english": "There are many clouds in the sky."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wolken",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-055",
+      "german": "wolkig",
+      "english": "cloudy",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "VOL-kikh",
+      "examples": [
+        {
+          "german": "Heute ist es wolkig, aber trocken.",
+          "english": "Today it’s cloudy but dry."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "adjective"
+      ]
+    },
+    {
+      "id": "holiday-056",
+      "german": "Blick",
+      "english": "look, glance; view",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "blik",
+      "examples": [
+        {
+          "german": "Vom Balkon hat man einen schönen Blick.",
+          "english": "From the balcony you have a lovely view."
+        }
+      ],
+      "gender": "der",
+      "plural": "Blicke",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-057",
+      "german": "bleiben",
+      "english": "to stay, to remain",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "BLAI-ben",
+      "examples": [
+        {
+          "german": "Wir bleiben eine Woche im Hotel.",
+          "english": "We’re staying a week at the hotel."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bleibt",
+        "preterite": "blieb",
+        "perfect": "ist geblieben"
+      },
+      "tags": [
+        "topic",
+        "holidays",
+        "verb"
+      ]
+    },
+    {
+      "id": "holiday-058",
+      "german": "Broschüre",
+      "english": "brochure",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "bro-SHÜ-re",
+      "examples": [
+        {
+          "german": "Im Reisebüro gibt es viele Broschüren.",
+          "english": "There are lots of brochures at the travel agency."
+        }
+      ],
+      "gender": "die",
+      "plural": "Broschüren",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-059",
+      "german": "Campingplatz",
+      "english": "campsite",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KEM-ping-plats",
+      "examples": [
+        {
+          "german": "Wir übernachten auf dem Campingplatz.",
+          "english": "We stay overnight at the campsite."
+        }
+      ],
+      "gender": "der",
+      "plural": "Campingplätze",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-060",
+      "german": "Empfang",
+      "english": "reception",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "emp-FANG",
+      "examples": [
+        {
+          "german": "Den Schlüssel bekommen Sie am Empfang.",
+          "english": "You get the key at reception."
+        }
+      ],
+      "gender": "der",
+      "plural": "Empfänge",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-061",
+      "german": "Ferien",
+      "english": "holidays",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAY-ryen",
+      "examples": [
+        {
+          "german": "In den Ferien fahren wir ans Meer.",
+          "english": "In the holidays we go to the sea."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-062",
+      "german": "Formular",
+      "english": "form",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "for-moo-LAHR",
+      "examples": [
+        {
+          "german": "Füllen Sie bitte dieses Formular aus.",
+          "english": "Please fill in this form."
+        }
+      ],
+      "gender": "das",
+      "plural": "Formulare",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-063",
+      "german": "Fotoapparat",
+      "english": "camera",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOH-to-a-pa-raht",
+      "examples": [
+        {
+          "german": "Ich habe meinen Fotoapparat vergessen.",
+          "english": "I forgot my camera."
+        }
+      ],
+      "gender": "der",
+      "plural": "Fotoapparate",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-064",
+      "german": "Fotograf",
+      "english": "photographer",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fo-to-GRAHF",
+      "examples": [
+        {
+          "german": "Der Fotograf macht schöne Bilder.",
+          "english": "The photographer takes lovely pictures."
+        }
+      ],
+      "gender": "der",
+      "plural": "Fotografen",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-065",
+      "german": "Fundbüro",
+      "english": "lost property office",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOONT-bü-roh",
+      "examples": [
+        {
+          "german": "Ich habe meine Tasche im Fundbüro abgeholt.",
+          "english": "I picked up my bag at the lost property office."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fundbüros",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-066",
+      "german": "Gast",
+      "english": "guest",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "gast",
+      "examples": [
+        {
+          "german": "Wir haben heute Gäste zum Essen.",
+          "english": "We have guests for dinner today."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gäste",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-067",
+      "german": "Gastgeber",
+      "english": "host",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GAST-gay-ber",
+      "examples": [
+        {
+          "german": "Der Gastgeber begrüßt seine Gäste.",
+          "english": "The host welcomes his guests."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gastgeber",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-068",
+      "german": "Gasthaus",
+      "english": "inn, pub",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "GAST-hows",
+      "examples": [
+        {
+          "german": "Wir essen in einem gemütlichen Gasthaus.",
+          "english": "We eat at a cosy inn."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gasthäuser",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-069",
+      "german": "Gaststätte",
+      "english": "restaurant, pub",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GAST-shte-te",
+      "examples": [
+        {
+          "german": "In der Gaststätte gibt es regionale Küche.",
+          "english": "The pub serves regional food."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gaststätten",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-070",
+      "german": "Gepäck",
+      "english": "luggage",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-PEK",
+      "examples": [
+        {
+          "german": "Mein Gepäck ist sehr schwer.",
+          "english": "My luggage is very heavy."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-071",
+      "german": "gültig",
+      "english": "valid",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "GÜL-tikh",
+      "examples": [
+        {
+          "german": "Die Fahrkarte ist zwei Tage gültig.",
+          "english": "The ticket is valid for two days."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "adjective"
+      ]
+    },
+    {
+      "id": "holiday-072",
+      "german": "Herbergseltern",
+      "english": "youth-hostel wardens",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HER-berks-el-tern",
+      "examples": [
+        {
+          "german": "Die Herbergseltern sind sehr freundlich.",
+          "english": "The hostel wardens are very friendly."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-073",
+      "german": "Insel",
+      "english": "island",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "IN-zel",
+      "examples": [
+        {
+          "german": "Wir machen Urlaub auf einer Insel.",
+          "english": "We’re holidaying on an island."
+        }
+      ],
+      "gender": "die",
+      "plural": "Inseln",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-074",
+      "german": "Jugendherberge",
+      "english": "youth hostel",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "YOO-gent-her-ber-ge",
+      "examples": [
+        {
+          "german": "Wir übernachten in einer Jugendherberge.",
+          "english": "We stay at a youth hostel."
+        }
+      ],
+      "gender": "die",
+      "plural": "Jugendherbergen",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-075",
+      "german": "Koffer",
+      "english": "suitcase",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KO-fer",
+      "examples": [
+        {
+          "german": "Ich habe den Koffer schon gepackt.",
+          "english": "I’ve already packed the suitcase."
+        }
+      ],
+      "gender": "der",
+      "plural": "Koffer",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-076",
+      "german": "Küste",
+      "english": "coast",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KÜS-te",
+      "examples": [
+        {
+          "german": "Unser Hotel liegt an der Küste.",
+          "english": "Our hotel is on the coast."
+        }
+      ],
+      "gender": "die",
+      "plural": "Küsten",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-077",
+      "german": "Lagerfeuer",
+      "english": "campfire",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LAH-ger-foy-er",
+      "examples": [
+        {
+          "german": "Abends sitzen wir am Lagerfeuer.",
+          "english": "In the evening we sit by the campfire."
+        }
+      ],
+      "gender": "das",
+      "plural": "Lagerfeuer",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-078",
+      "german": "Land",
+      "english": "country; countryside",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "lant",
+      "examples": [
+        {
+          "german": "Wir wohnen lieber auf dem Land.",
+          "english": "We prefer living in the countryside."
+        }
+      ],
+      "gender": "das",
+      "plural": "Länder",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-079",
+      "german": "Landkarte",
+      "english": "map",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LANT-kar-te",
+      "examples": [
+        {
+          "german": "Hast du eine Landkarte von Italien?",
+          "english": "Do you have a map of Italy?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Landkarten",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-080",
+      "german": "Landschaft",
+      "english": "landscape, scenery",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LANT-shaft",
+      "examples": [
+        {
+          "german": "Die Landschaft hier ist wunderschön.",
+          "english": "The scenery here is beautiful."
+        }
+      ],
+      "gender": "die",
+      "plural": "Landschaften",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-081",
+      "german": "Luxus",
+      "english": "luxury",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LOO-ksoos",
+      "examples": [
+        {
+          "german": "Ein Urlaub im Luxushotel ist teuer.",
+          "english": "A holiday in a luxury hotel is expensive."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-082",
+      "german": "Meer",
+      "english": "sea",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "mayr",
+      "examples": [
+        {
+          "german": "Wir machen Urlaub am Meer.",
+          "english": "We holiday by the sea."
+        }
+      ],
+      "gender": "das",
+      "plural": "Meere",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-083",
+      "german": "mitnehmen",
+      "english": "to take (with you)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "MIT-nay-men",
+      "examples": [
+        {
+          "german": "Vergiss nicht, den Regenschirm mitzunehmen.",
+          "english": "Don’t forget to take the umbrella."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nimmt mit",
+        "preterite": "nahm mit",
+        "perfect": "hat mitgenommen"
+      },
+      "tags": [
+        "topic",
+        "holidays",
+        "verb"
+      ]
+    },
+    {
+      "id": "holiday-084",
+      "german": "Ort",
+      "english": "place, town",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ort",
+      "examples": [
+        {
+          "german": "Dieser Ort liegt in den Bergen.",
+          "english": "This place is in the mountains."
+        }
+      ],
+      "gender": "der",
+      "plural": "Orte",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-085",
+      "german": "Pass",
+      "english": "passport",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "pas",
+      "examples": [
+        {
+          "german": "Ich muss meinen Pass verlängern lassen.",
+          "english": "I have to have my passport renewed."
+        }
+      ],
+      "gender": "der",
+      "plural": "Pässe",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-086",
+      "german": "Pension",
+      "english": "guesthouse; pension",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "pang-ZYOHN",
+      "examples": [
+        {
+          "german": "Wir wohnen in einer kleinen Pension.",
+          "english": "We’re staying in a small guesthouse."
+        }
+      ],
+      "gender": "die",
+      "plural": "Pensionen",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-087",
+      "german": "Personalausweis",
+      "english": "identity card",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "per-zo-NAHL-ows-vais",
+      "examples": [
+        {
+          "german": "Bitte zeigen Sie Ihren Personalausweis.",
+          "english": "Please show your ID card."
+        }
+      ],
+      "gender": "der",
+      "plural": "Personalausweise",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-088",
+      "german": "Prospekt",
+      "english": "leaflet",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "pro-SPEKT",
+      "examples": [
+        {
+          "german": "Diese Prospekte bekommen Sie im Reisebüro.",
+          "english": "You get these leaflets at the travel agency."
+        }
+      ],
+      "gender": "der",
+      "plural": "Prospekte",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-089",
+      "german": "Reise",
+      "english": "journey, trip",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAI-ze",
+      "examples": [
+        {
+          "german": "Wir haben eine Reise nach Österreich gebucht.",
+          "english": "We’ve booked a trip to Austria."
+        }
+      ],
+      "gender": "die",
+      "plural": "Reisen",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-090",
+      "german": "Reisebüro",
+      "english": "travel agency",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAI-ze-bü-roh",
+      "examples": [
+        {
+          "german": "Wir buchen die Reise im Reisebüro.",
+          "english": "We book the trip at the travel agency."
+        }
+      ],
+      "gender": "das",
+      "plural": "Reisebüros",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-091",
+      "german": "Reisebus",
+      "english": "coach",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAI-ze-boos",
+      "examples": [
+        {
+          "german": "Wir fahren mit dem Reisebus nach Paris.",
+          "english": "We’re going to Paris by coach."
+        }
+      ],
+      "gender": "der",
+      "plural": "Reisebusse",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-092",
+      "german": "reisen",
+      "english": "to travel",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "RAI-zen",
+      "examples": [
+        {
+          "german": "Ich reise sehr gern.",
+          "english": "I love travelling."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "reist",
+        "preterite": "reiste",
+        "perfect": "ist gereist"
+      },
+      "tags": [
+        "topic",
+        "holidays",
+        "verb"
+      ]
+    },
+    {
+      "id": "holiday-093",
+      "german": "Reisende",
+      "english": "traveller",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "RAI-zen-de",
+      "examples": [
+        {
+          "german": "Die Reisenden warten auf den Zug.",
+          "english": "The travellers are waiting for the train."
+        }
+      ],
+      "gender": "der",
+      "plural": "Reisenden",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-094",
+      "german": "Reisescheck",
+      "english": "traveller’s cheque",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "RAI-ze-shek",
+      "examples": [
+        {
+          "german": "Im Ausland zahle ich mit Reiseschecks.",
+          "english": "Abroad I pay with traveller’s cheques."
+        }
+      ],
+      "gender": "der",
+      "plural": "Reiseschecks",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-095",
+      "german": "Reiseziel",
+      "english": "destination",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "RAI-ze-tseel",
+      "examples": [
+        {
+          "german": "Unser Reiseziel ist die Küste.",
+          "english": "Our destination is the coast."
+        }
+      ],
+      "gender": "das",
+      "plural": "Reiseziele",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-096",
+      "german": "Sand",
+      "english": "sand",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "zant",
+      "examples": [
+        {
+          "german": "Die Kinder spielen im Sand am Strand.",
+          "english": "The children play in the sand on the beach."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-097",
+      "german": "Scheckheft",
+      "english": "cheque book",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHEK-heft",
+      "examples": [
+        {
+          "german": "Ich habe mein Scheckheft vergessen.",
+          "english": "I forgot my cheque book."
+        }
+      ],
+      "gender": "das",
+      "plural": "Scheckhefte",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-098",
+      "german": "Schlafsack",
+      "english": "sleeping bag",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHLAHF-zak",
+      "examples": [
+        {
+          "german": "Beim Camping brauche ich einen Schlafsack.",
+          "english": "When camping I need a sleeping bag."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schlafsäcke",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-099",
+      "german": "Sonnenbrand",
+      "english": "sunburn",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZO-nen-brant",
+      "examples": [
+        {
+          "german": "Ohne Creme bekommst du einen Sonnenbrand.",
+          "english": "Without cream you’ll get sunburn."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sonnenbrände",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-100",
+      "german": "Sonnencreme",
+      "english": "sun cream",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZO-nen-kraym",
+      "examples": [
+        {
+          "german": "Vergiss die Sonnencreme nicht.",
+          "english": "Don’t forget the sun cream."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sonnencremes",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-101",
+      "german": "Steward",
+      "english": "steward",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "STYOO-art",
+      "examples": [
+        {
+          "german": "Der Steward bringt uns Getränke.",
+          "english": "The steward brings us drinks."
+        }
+      ],
+      "gender": "der",
+      "plural": "Stewards",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-102",
+      "german": "Strand",
+      "english": "beach",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shtrant",
+      "examples": [
+        {
+          "german": "Am Strand liegen viele Menschen.",
+          "english": "There are lots of people on the beach."
+        }
+      ],
+      "gender": "der",
+      "plural": "Strände",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-103",
+      "german": "suchen",
+      "english": "to look for",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ZOO-khen",
+      "examples": [
+        {
+          "german": "Ich suche ein günstiges Hotel.",
+          "english": "I’m looking for a cheap hotel."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sucht",
+        "preterite": "suchte",
+        "perfect": "hat gesucht"
+      },
+      "tags": [
+        "topic",
+        "holidays",
+        "verb"
+      ]
+    },
+    {
+      "id": "holiday-104",
+      "german": "Taschenlampe",
+      "english": "torch",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TA-shen-lam-pe",
+      "examples": [
+        {
+          "german": "Beim Camping brauche ich eine Taschenlampe.",
+          "english": "When camping I need a torch."
+        }
+      ],
+      "gender": "die",
+      "plural": "Taschenlampen",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-105",
+      "german": "Taschenmesser",
+      "english": "penknife",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TA-shen-me-ser",
+      "examples": [
+        {
+          "german": "Mit dem Taschenmesser schneide ich das Brot.",
+          "english": "I cut the bread with the penknife."
+        }
+      ],
+      "gender": "das",
+      "plural": "Taschenmesser",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-106",
+      "german": "Überfahrt",
+      "english": "crossing (by sea)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "Ü-ber-fahrt",
+      "examples": [
+        {
+          "german": "Die Überfahrt nach England dauert zwei Stunden.",
+          "english": "The crossing to England takes two hours."
+        }
+      ],
+      "gender": "die",
+      "plural": "Überfahrten",
+      "tags": [
+        "topic",
+        "holidays",
+        "noun"
+      ]
+    },
+    {
+      "id": "holiday-107",
+      "german": "übernachten",
+      "english": "to stay the night",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ü-ber-NAKH-ten",
+      "examples": [
+        {
+          "german": "Wir übernachten in einem Hotel.",
+          "english": "We stay the night in a hotel."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "übernachtet",
+        "preterite": "übernachtete",
+        "perfect": "hat übernachtet"
+      },
+      "tags": [
+        "topic",
+        "holidays",
+        "verb"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "A GCSE Foundation topic — most words are tagged A2, with the more advanced ones B1. Pick “Any level” to study the whole topic.",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+  ]
+}

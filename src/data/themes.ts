@@ -89,6 +89,7 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   { id: 'tv-film-music', label: 'TV, Films & Music', description: 'TV, films, music, theatre & reading — Foundation (A2) + Higher (B1), with tenses & plurals.', category: 'topics', curated: true },
   { id: 'sport-healthy-lifestyle', label: 'Sport & Healthy Lifestyle', description: 'Body, sports & outdoor pursuits, health, illness & the doctor — A2 + B1, with tenses & plurals.', category: 'topics', curated: true },
   { id: 'food-drink', label: 'Food & Drink', description: 'Meals & eating out, tableware, drinks, fruit, veg, meat & fish, packaging — A2 + B1, with tenses & plurals.', category: 'topics', curated: true },
+  { id: 'holidays-exchanges', label: 'Holidays & Exchanges', description: 'Travel & accommodation, the weather, the coast, camping & documents — A2 + B1, with tenses & plurals.', category: 'topics', curated: true },
 ];
 
 export const FLASHCARD_THEME_LABELS = FLASHCARD_THEMES.map((theme) => theme.label);
