@@ -27,6 +27,7 @@ const VIEW_TO_TAB: Record<AppView, DFTab> = {
   'grammar-browser': 'lernen',
   'grammar-topic': 'lernen',
   'grammar-quiz':  'lernen',
+  quizzes:         'lernen',
   srs:             'lernen',
   dictionary:      'lernen',
   phrasebook:      'lernen',

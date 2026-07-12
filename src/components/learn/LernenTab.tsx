@@ -47,7 +47,7 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
           justifyContent: 'space-between',
           width: '100%',
           padding: '12px 16px',
-          marginBottom: 20,
+          marginBottom: 10,
           background: `linear-gradient(135deg, ${colors.surface.s2} 0%, ${colors.surface.s1} 100%)`,
           border: `1px solid ${colors.line.default}`,
           borderRadius: radius.xl,
@@ -67,6 +67,44 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
             </div>
             <div style={{ fontFamily: fonts.body, fontSize: 11, color: colors.text.tertiary, marginTop: 1 }}>
               Spaced repetition review
+            </div>
+          </div>
+        </div>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={colors.text.tertiary} strokeWidth={2} strokeLinecap="round">
+          <path d="M9 18l6-6-6-6" />
+        </svg>
+      </button>
+
+      {/* Grammar quizzes — true/false, MCQ, fill-in-the-blank & more */}
+      <button
+        onClick={() => setView('quizzes')}
+        aria-label="Open grammar quizzes"
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          width: '100%',
+          padding: '12px 16px',
+          marginBottom: 20,
+          background: `linear-gradient(135deg, ${colors.surface.s2} 0%, ${colors.surface.s1} 100%)`,
+          border: `1px solid ${colors.line.default}`,
+          borderRadius: radius.xl,
+          cursor: 'pointer',
+          textAlign: 'left',
+          transition: `opacity ${motion.duration.micro} ${motion.easing.standard}`,
+        }}
+      >
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke={colors.semantic.attention} strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
+            <path d="M9 11l3 3L22 4" />
+            <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" />
+          </svg>
+          <div>
+            <div style={{ fontFamily: fonts.body, fontSize: 13, fontWeight: 600, color: colors.text.primary }}>
+              Grammatik-Quiz
+            </div>
+            <div style={{ fontFamily: fonts.body, fontSize: 11, color: colors.text.tertiary, marginTop: 1 }}>
+              Test yourself — modal verbs & more
             </div>
           </div>
         </div>

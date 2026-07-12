@@ -1,0 +1,987 @@
+{
+  "id": "modal-verbs",
+  "title": "Modal Verbs",
+  "subtitle": "können · müssen · dürfen · sollen · wollen · mögen/möchten",
+  "category": "grammar",
+  "icon": "🔑",
+  "levels": [
+    "A1",
+    "A2",
+    "B1"
+  ],
+  "description": "Master the six German modal verbs — their meanings, present & past forms, the modal + infinitive word order, the tricky negations (muss nicht vs darf nicht) and the Perfekt double infinitive. Easy, medium and hard questions in true/false, multiple-choice, fill-in-the-blank and sentence-order styles.",
+  "questions": [
+    {
+      "id": "modal-001",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“können” means “to be able to / can”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "können expresses ability: Ich kann schwimmen = I can swim."
+    },
+    {
+      "id": "modal-002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“müssen” means “to be allowed to”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Falsch",
+      "explanation": "müssen = must / to have to. “To be allowed to” is dürfen."
+    },
+    {
+      "id": "modal-003",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“dürfen” is used for permission (“to be allowed to / may”).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "dürfen = permission. Darf ich? = May I? Du darfst = You may."
+    },
+    {
+      "id": "modal-004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“wollen” means “to want to”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "wollen expresses a strong wish or intention: Ich will gehen = I want to go."
+    },
+    {
+      "id": "modal-005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "With a modal verb, the second (main) verb goes to the END of the clause as an infinitive.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Modal + … + infinitive: Ich muss heute arbeiten. The infinitive “arbeiten” is last."
+    },
+    {
+      "id": "modal-006",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "After a modal verb the main verb takes a normal ending, e.g. “ich kann schwimme”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Falsch",
+      "explanation": "The main verb stays in the infinitive: Ich kann schwimmen (not “schwimme”)."
+    },
+    {
+      "id": "modal-007",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“möchten” is a polite way to say “would like to”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "möchten softens a wish: Ich möchte einen Kaffee = I would like a coffee."
+    },
+    {
+      "id": "modal-008",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "In the present tense the “ich” form of a modal usually has NO -e ending (e.g. “ich kann”, not “ich kanne”).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Modals are irregular: ich kann / muss / darf / will / soll / mag — no -e."
+    },
+    {
+      "id": "modal-009",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“sollen” means “to like”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Falsch",
+      "explanation": "sollen = should / to be supposed to. “To like” is mögen."
+    },
+    {
+      "id": "modal-010",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "The “ich” and “er/sie/es” forms of a modal in the present are identical (e.g. ich kann / er kann).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "1st and 3rd person singular are the same: ich muss / er muss, ich will / sie will."
+    },
+    {
+      "id": "modal-011",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Which modal verb expresses ability (“can”)?",
+      "options": [
+        "können",
+        "müssen",
+        "dürfen",
+        "sollen"
+      ],
+      "correctAnswer": "können",
+      "explanation": "können = to be able to / can."
+    },
+    {
+      "id": "modal-012",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Which modal verb expresses obligation (“must / have to”)?",
+      "options": [
+        "müssen",
+        "dürfen",
+        "mögen",
+        "wollen"
+      ],
+      "correctAnswer": "müssen",
+      "explanation": "müssen = must / to have to."
+    },
+    {
+      "id": "modal-013",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Which modal verb expresses permission (“may / be allowed to”)?",
+      "options": [
+        "dürfen",
+        "sollen",
+        "können",
+        "müssen"
+      ],
+      "correctAnswer": "dürfen",
+      "explanation": "dürfen = to be allowed to / may."
+    },
+    {
+      "id": "modal-014",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Which modal expresses a wish or intention (“want to”)?",
+      "options": [
+        "wollen",
+        "sollen",
+        "dürfen",
+        "können"
+      ],
+      "correctAnswer": "wollen",
+      "explanation": "wollen = to want to."
+    },
+    {
+      "id": "modal-015",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Ich ___ gut Deutsch. (können, ich-form)",
+      "options": [
+        "kann",
+        "kannst",
+        "könnt",
+        "können"
+      ],
+      "correctAnswer": "kann",
+      "explanation": "1st person singular of können is “kann”. (können + object = to know/speak.)"
+    },
+    {
+      "id": "modal-016",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Du ___ jetzt gehen. (dürfen — you may go)",
+      "options": [
+        "darfst",
+        "darf",
+        "dürfen",
+        "dürft"
+      ],
+      "correctAnswer": "darfst",
+      "explanation": "du-form of dürfen is “darfst”."
+    },
+    {
+      "id": "modal-017",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Er ___ heute arbeiten. (müssen)",
+      "options": [
+        "muss",
+        "musst",
+        "müssen",
+        "müsst"
+      ],
+      "correctAnswer": "muss",
+      "explanation": "er/sie/es form of müssen is “muss”."
+    },
+    {
+      "id": "modal-018",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Wir ___ ins Kino gehen. (wollen)",
+      "options": [
+        "wollen",
+        "will",
+        "willst",
+        "wollt"
+      ],
+      "correctAnswer": "wollen",
+      "explanation": "wir-form of wollen is “wollen”."
+    },
+    {
+      "id": "modal-019",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Ihr ___ leise sein. (sollen)",
+      "options": [
+        "sollt",
+        "soll",
+        "sollst",
+        "sollen"
+      ],
+      "correctAnswer": "sollt",
+      "explanation": "ihr-form of sollen is “sollt”."
+    },
+    {
+      "id": "modal-020",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "The correct “du” form of “können” is ___.",
+      "options": [
+        "kannst",
+        "kann",
+        "könnst",
+        "könnt"
+      ],
+      "correctAnswer": "kannst",
+      "explanation": "du kannst — with the vowel change a→a and ending -st."
+    },
+    {
+      "id": "modal-021",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Ich ___ schwimmen. (können, ich-form)",
+      "correctAnswer": "kann",
+      "explanation": "ich kann — 1st person singular of können."
+    },
+    {
+      "id": "modal-022",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Du ___ nicht rauchen. (dürfen, du-form — you may not)",
+      "correctAnswer": "darfst",
+      "explanation": "du darfst — dürfen for permission; “darfst nicht” = are not allowed to."
+    },
+    {
+      "id": "modal-023",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Er ___ pünktlich sein. (müssen, er-form)",
+      "correctAnswer": "muss",
+      "explanation": "er muss — obligation."
+    },
+    {
+      "id": "modal-024",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Wir ___ heute viel lernen. (müssen, wir-form)",
+      "correctAnswer": "müssen",
+      "explanation": "wir müssen — plural forms keep the infinitive stem “müss-”."
+    },
+    {
+      "id": "modal-025",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "___ ich das Fenster öffnen? (dürfen, ich-form — May I…?)",
+      "correctAnswer": "darf",
+      "explanation": "Darf ich…? = May I…? — asking permission."
+    },
+    {
+      "id": "modal-026",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Sie ___ sehr gut singen. (können, sie = they)",
+      "correctAnswer": "können",
+      "explanation": "sie/Sie können — plural form of können."
+    },
+    {
+      "id": "modal-027",
+      "type": "sentence_order",
+      "difficulty": "easy",
+      "prompt": "Put the words in order: “I can swim well.”",
+      "tokens": [
+        "Ich",
+        "kann",
+        "gut",
+        "schwimmen"
+      ],
+      "correctAnswer": [
+        "Ich",
+        "kann",
+        "gut",
+        "schwimmen"
+      ],
+      "explanation": "The infinitive “schwimmen” goes to the end after the modal."
+    },
+    {
+      "id": "modal-028",
+      "type": "sentence_order",
+      "difficulty": "easy",
+      "prompt": "Put the words in order: “He must work today.”",
+      "tokens": [
+        "Er",
+        "muss",
+        "heute",
+        "arbeiten"
+      ],
+      "correctAnswer": [
+        "Er",
+        "muss",
+        "heute",
+        "arbeiten"
+      ],
+      "explanation": "Modal “muss” in position 2, infinitive “arbeiten” at the end."
+    },
+    {
+      "id": "modal-029",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "In the Präteritum (simple past), modal verbs lose the umlaut: können → konnte, müssen → musste.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Past-tense modals drop the umlaut and add -te: konnte, musste, durfte, wollte, sollte, mochte."
+    },
+    {
+      "id": "modal-030",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“Ich muss nicht” means “I must not / I am forbidden to”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Falsch",
+      "explanation": "“Ich muss nicht” = I don’t have to (no obligation). “Forbidden” is “Ich darf nicht”."
+    },
+    {
+      "id": "modal-031",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“Ich darf nicht” means “I am not allowed to”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "dürfen + nicht = prohibition: Ich darf nicht = I’m not allowed to."
+    },
+    {
+      "id": "modal-032",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“möchten” is really a subjunctive (Konjunktiv II) form of “mögen”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "möchte(n) comes from mögen and is used as a polite “would like”."
+    },
+    {
+      "id": "modal-033",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "The Präteritum “ich” form of “dürfen” is “durfte”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "dürfen → durfte (no umlaut) for ich and er/sie/es."
+    },
+    {
+      "id": "modal-034",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“wollen” and “möchten” mean exactly the same and are always interchangeable.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Falsch",
+      "explanation": "möchten is softer/more polite (“would like”); wollen is a firmer “want”."
+    },
+    {
+      "id": "modal-035",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "In the Präteritum, the “ich” and “er/sie/es” modal forms are identical (e.g. ich konnte = er konnte).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "As in the present, 1st and 3rd person singular match: ich musste / er musste."
+    },
+    {
+      "id": "modal-036",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "It’s forbidden. Choose: “Du ___ hier nicht parken.”",
+      "options": [
+        "darfst",
+        "musst",
+        "willst",
+        "magst"
+      ],
+      "correctAnswer": "darfst",
+      "explanation": "A prohibition uses dürfen + nicht: Du darfst hier nicht parken."
+    },
+    {
+      "id": "modal-037",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "No obligation. Choose: “Ich habe frei, ich ___ heute nicht arbeiten.”",
+      "options": [
+        "muss",
+        "darf",
+        "soll",
+        "will"
+      ],
+      "correctAnswer": "muss",
+      "explanation": "“muss nicht” = don’t have to (it’s not required)."
+    },
+    {
+      "id": "modal-038",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Präteritum: “Als Kind ___ ich nicht schwimmen.” (können, past, ich)",
+      "options": [
+        "konnte",
+        "kann",
+        "könnte",
+        "konnten"
+      ],
+      "correctAnswer": "konnte",
+      "explanation": "können → konnte in the simple past (ich/er form)."
+    },
+    {
+      "id": "modal-039",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Präteritum: “Wir ___ gestern lange arbeiten.” (müssen, past, wir)",
+      "options": [
+        "mussten",
+        "müssten",
+        "müssen",
+        "musste"
+      ],
+      "correctAnswer": "mussten",
+      "explanation": "müssen → wir mussten (past, plural)."
+    },
+    {
+      "id": "modal-040",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Which is the polite request?",
+      "options": [
+        "Ich will einen Kaffee.",
+        "Ich möchte einen Kaffee, bitte.",
+        "Ich muss einen Kaffee."
+      ],
+      "correctAnswer": "Ich möchte einen Kaffee, bitte.",
+      "explanation": "möchten is the polite “would like”; “will” sounds demanding here."
+    },
+    {
+      "id": "modal-041",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Which word order is correct?",
+      "options": [
+        "Ich kann heute nicht kommen.",
+        "Ich heute kann nicht kommen.",
+        "Ich kann kommen heute nicht."
+      ],
+      "correctAnswer": "Ich kann heute nicht kommen.",
+      "explanation": "Modal in position 2; infinitive “kommen” at the very end."
+    },
+    {
+      "id": "modal-042",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "“sollen” most often expresses ___.",
+      "options": [
+        "an instruction or expectation (should / be supposed to)",
+        "physical ability",
+        "permission from a rule"
+      ],
+      "correctAnswer": "an instruction or expectation (should / be supposed to)",
+      "explanation": "sollen = a duty/expectation set by someone else: Ich soll pünktlich sein."
+    },
+    {
+      "id": "modal-043",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The “du” form of “müssen” is ___.",
+      "options": [
+        "musst",
+        "muss",
+        "müsst",
+        "musse"
+      ],
+      "correctAnswer": "musst",
+      "explanation": "du musst — note only one “s” difference from ihr müsst."
+    },
+    {
+      "id": "modal-044",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The “ihr” form of “dürfen” is ___.",
+      "options": [
+        "dürft",
+        "darfst",
+        "dürfen",
+        "darf"
+      ],
+      "correctAnswer": "dürft",
+      "explanation": "ihr dürft — plural stem “dürf-” + ending -t."
+    },
+    {
+      "id": "modal-045",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Which sentence is correct (main verb last)?",
+      "options": [
+        "Sie möchte ein Eis essen.",
+        "Sie möchte essen ein Eis.",
+        "Sie ein Eis möchte essen."
+      ],
+      "correctAnswer": "Sie möchte ein Eis essen.",
+      "explanation": "The infinitive “essen” must stand at the end of the clause."
+    },
+    {
+      "id": "modal-046",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Als Kind ___ ich nicht schwimmen. (können, Präteritum, ich)",
+      "correctAnswer": "konnte",
+      "explanation": "ich konnte — simple past of können, no umlaut."
+    },
+    {
+      "id": "modal-047",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Gestern ___ wir viel arbeiten. (müssen, Präteritum, wir)",
+      "correctAnswer": "mussten",
+      "explanation": "wir mussten — plural simple past of müssen."
+    },
+    {
+      "id": "modal-048",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "___ du mir bitte helfen? (können, du-form — can you…?)",
+      "correctAnswer": "kannst",
+      "explanation": "Kannst du…? — a request with können."
+    },
+    {
+      "id": "modal-049",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Ich ___ ein Glas Wasser, bitte. (möchten, ich)",
+      "correctAnswer": "möchte",
+      "explanation": "ich möchte — the polite “would like”."
+    },
+    {
+      "id": "modal-050",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Er ___ gestern nicht kommen. (dürfen, Präteritum, er)",
+      "correctAnswer": "durfte",
+      "explanation": "er durfte — simple past of dürfen."
+    },
+    {
+      "id": "modal-051",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Man ___ hier nicht rauchen. (dürfen — one may not)",
+      "correctAnswer": "darf",
+      "explanation": "Man darf nicht… expresses a general prohibition."
+    },
+    {
+      "id": "modal-052",
+      "type": "sentence_order",
+      "difficulty": "medium",
+      "prompt": "Put the words in order: “I would like to drink a coffee.”",
+      "tokens": [
+        "Ich",
+        "möchte",
+        "einen",
+        "Kaffee",
+        "trinken"
+      ],
+      "correctAnswer": [
+        "Ich",
+        "möchte",
+        "einen",
+        "Kaffee",
+        "trinken"
+      ],
+      "explanation": "möchte in position 2; the infinitive “trinken” goes last."
+    },
+    {
+      "id": "modal-053",
+      "type": "sentence_order",
+      "difficulty": "medium",
+      "prompt": "Put the words in order: “You must not smoke here.”",
+      "tokens": [
+        "Du",
+        "darfst",
+        "hier",
+        "nicht",
+        "rauchen"
+      ],
+      "correctAnswer": [
+        "Du",
+        "darfst",
+        "hier",
+        "nicht",
+        "rauchen"
+      ],
+      "explanation": "Prohibition = dürfen + nicht; infinitive “rauchen” at the end."
+    },
+    {
+      "id": "modal-054",
+      "type": "sentence_order",
+      "difficulty": "medium",
+      "prompt": "Put the words in order: “We wanted to go to the cinema.”",
+      "tokens": [
+        "Wir",
+        "wollten",
+        "ins",
+        "Kino",
+        "gehen"
+      ],
+      "correctAnswer": [
+        "Wir",
+        "wollten",
+        "ins",
+        "Kino",
+        "gehen"
+      ],
+      "explanation": "Präteritum “wollten” in position 2; infinitive “gehen” last."
+    },
+    {
+      "id": "modal-055",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "In the Perfekt, a modal + main verb uses a “double infinitive”: “Ich habe nicht kommen können.”",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "With a second verb, the modal appears as an infinitive, not a participle: … kommen können."
+    },
+    {
+      "id": "modal-056",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "In the double-infinitive Perfekt, the auxiliary is always “haben”, never “sein”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Modal-verb Perfekt always takes haben: Ich habe … müssen/können/…"
+    },
+    {
+      "id": "modal-057",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "The Perfekt of “Ich muss arbeiten” is “Ich habe gemusst zu arbeiten”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Falsch",
+      "explanation": "It is “Ich habe arbeiten müssen” — double infinitive, no “zu”, no “gemusst”."
+    },
+    {
+      "id": "modal-058",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“Du hättest kommen sollen” means “You should have come”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Konjunktiv II of haben + double infinitive expresses a past “should have”."
+    },
+    {
+      "id": "modal-059",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“sollte” can express advice or a recommendation (“should”), a softened form of sollen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Du solltest mehr schlafen = You should sleep more (friendly advice)."
+    },
+    {
+      "id": "modal-060",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "When a modal is used ALONE (no second verb), the Perfekt uses the normal past participle, e.g. “Ich habe es gekonnt.”",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "No infinitive present → real participle: gekonnt, gemusst, gedurft, gewollt, gesollt, gemocht."
+    },
+    {
+      "id": "modal-061",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“Ich muss nicht” and “Ich darf nicht” mean the same thing.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Falsch",
+      "explanation": "“muss nicht” = don’t have to; “darf nicht” = am not allowed to. Very different!"
+    },
+    {
+      "id": "modal-062",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Perfekt of “Ich kann nicht kommen”:",
+      "options": [
+        "Ich habe nicht kommen können.",
+        "Ich habe nicht gekonnt kommen.",
+        "Ich bin nicht kommen können."
+      ],
+      "correctAnswer": "Ich habe nicht kommen können.",
+      "explanation": "haben + double infinitive (kommen können); the modal is NOT a participle here."
+    },
+    {
+      "id": "modal-063",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Perfekt of “Wir müssen lange warten”:",
+      "options": [
+        "Wir haben lange warten müssen.",
+        "Wir haben lange gemusst warten.",
+        "Wir sind lange warten müssen."
+      ],
+      "correctAnswer": "Wir haben lange warten müssen.",
+      "explanation": "haben + “warten müssen” (double infinitive at the end)."
+    },
+    {
+      "id": "modal-064",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "“Du solltest mehr schlafen.” best translates as ___.",
+      "options": [
+        "You should sleep more (advice).",
+        "You must sleep more (obligation).",
+        "You are allowed to sleep more."
+      ],
+      "correctAnswer": "You should sleep more (advice).",
+      "explanation": "solltest (Konjunktiv II of sollen) softens it to friendly advice."
+    },
+    {
+      "id": "modal-065",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Which subordinate clause is correct?",
+      "options": [
+        "…, dass er gestern hat arbeiten müssen.",
+        "…, dass er gestern arbeiten müssen hat.",
+        "…, dass er gestern arbeiten gemusst hat."
+      ],
+      "correctAnswer": "…, dass er gestern hat arbeiten müssen.",
+      "explanation": "In a subordinate clause the auxiliary “hat” moves BEFORE the double infinitive."
+    },
+    {
+      "id": "modal-066",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "“Du musst nicht gehen.” means ___.",
+      "options": [
+        "You don’t have to go.",
+        "You must not go.",
+        "You can’t go."
+      ],
+      "correctAnswer": "You don’t have to go.",
+      "explanation": "müssen + nicht removes the obligation — it does NOT forbid."
+    },
+    {
+      "id": "modal-067",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "“Du darfst nicht gehen.” means ___.",
+      "options": [
+        "You’re not allowed to go.",
+        "You don’t have to go.",
+        "You could go."
+      ],
+      "correctAnswer": "You’re not allowed to go.",
+      "explanation": "dürfen + nicht = prohibition."
+    },
+    {
+      "id": "modal-068",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "“I couldn’t do it.” (modal alone, Perfekt) = ___.",
+      "options": [
+        "Ich habe es nicht gekonnt.",
+        "Ich habe es nicht können.",
+        "Ich bin es nicht gekonnt."
+      ],
+      "correctAnswer": "Ich habe es nicht gekonnt.",
+      "explanation": "No second verb → the real participle “gekonnt” is used."
+    },
+    {
+      "id": "modal-069",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "A firm rule: “Man ___ im Museum nicht fotografieren.”",
+      "options": [
+        "darf",
+        "muss",
+        "will",
+        "möchte"
+      ],
+      "correctAnswer": "darf",
+      "explanation": "A rule/prohibition uses dürfen + nicht."
+    },
+    {
+      "id": "modal-070",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Reported expectation: “Er sagt, ich ___ pünktlich sein.” (I’m supposed to)",
+      "options": [
+        "soll",
+        "kann",
+        "darf",
+        "mag"
+      ],
+      "correctAnswer": "soll",
+      "explanation": "sollen conveys an expectation/instruction passed on from someone."
+    },
+    {
+      "id": "modal-071",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Perfekt: Ich habe gestern lange arbeiten ___. (müssen)",
+      "correctAnswer": "müssen",
+      "explanation": "Double infinitive: “arbeiten müssen” — the modal stays an infinitive."
+    },
+    {
+      "id": "modal-072",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Perfekt: Sie hat das Fenster nicht öffnen ___. (können)",
+      "correctAnswer": "können",
+      "explanation": "… öffnen können — double infinitive with haben."
+    },
+    {
+      "id": "modal-073",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Advice: Du ___ mehr Wasser trinken. (sollen → Konjunktiv II “should”, du)",
+      "correctAnswer": "solltest",
+      "explanation": "du solltest — the polite/advice form of sollen."
+    },
+    {
+      "id": "modal-074",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Polite request: ___ Sie mir bitte helfen? (können → Konjunktiv II “could”, Sie)",
+      "correctAnswer": "könnten",
+      "explanation": "Könnten Sie…? = Could you…? — very polite."
+    },
+    {
+      "id": "modal-075",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Perfekt, modal alone: Er hat früher sehr gut Deutsch ___. (können — no second verb)",
+      "correctAnswer": "gekonnt",
+      "explanation": "No infinitive present → real participle “gekonnt”."
+    },
+    {
+      "id": "modal-076",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Ich ___ gern mitkommen, aber ich habe leider keine Zeit. (möchten, ich — would like)",
+      "correctAnswer": "möchte",
+      "explanation": "ich möchte — softened wish; “gern” reinforces the polite tone."
+    },
+    {
+      "id": "modal-077",
+      "type": "sentence_order",
+      "difficulty": "hard",
+      "prompt": "Put the words in order (Perfekt): “I couldn’t come yesterday.”",
+      "tokens": [
+        "Ich",
+        "habe",
+        "gestern",
+        "nicht",
+        "kommen",
+        "können"
+      ],
+      "correctAnswer": [
+        "Ich",
+        "habe",
+        "gestern",
+        "nicht",
+        "kommen",
+        "können"
+      ],
+      "explanation": "haben in position 2; the double infinitive “kommen können” closes the clause."
+    },
+    {
+      "id": "modal-078",
+      "type": "sentence_order",
+      "difficulty": "hard",
+      "prompt": "Put the words in order: “You should have asked me.”",
+      "tokens": [
+        "Du",
+        "hättest",
+        "mich",
+        "fragen",
+        "sollen"
+      ],
+      "correctAnswer": [
+        "Du",
+        "hättest",
+        "mich",
+        "fragen",
+        "sollen"
+      ],
+      "explanation": "Konjunktiv II “hättest” + double infinitive “fragen sollen” = should have asked."
+    }
+  ]
+}

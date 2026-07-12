@@ -6,7 +6,10 @@ import { loadB2GrammarTopics } from './grammar/b2';
 import { loadC1GrammarTopics } from './grammar/c1';
 import { loadC2GrammarTopics } from './grammar/c2';
 
-export type GrammarQuizType = 'multiple_choice' | 'fill_blank' | 'sentence_order';
+// `true_false` is used by the standalone Quizzes section (src/data/quizzes); the
+// grammar-browser data never produces it, and the shared engine (quizScoring)
+// compares answers as plain strings, so it is handled generically.
+export type GrammarQuizType = 'multiple_choice' | 'fill_blank' | 'sentence_order' | 'true_false';
 
 export interface GrammarExample {
   german: string;

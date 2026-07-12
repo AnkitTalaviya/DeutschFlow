@@ -23,6 +23,7 @@ import { LernenTab } from './components/learn/LernenTab';
 import { SprechenPage } from './components/sprechen/SprechenPage';
 import { GrammarTopicPage } from './components/grammar/GrammarTopicPage';
 import { GrammarQuizPage } from './components/grammar/GrammarQuizPage';
+import { QuizzesLibraryPage } from './components/quizzes/QuizzesLibraryPage';
 import { StarredVocab } from './components/StarredVocab';
 import { Phrasebook } from './components/phrasebook/Phrasebook';
 import { AIProviderProvider } from './hooks/useAIProvider';
@@ -337,6 +338,7 @@ function AuthenticatedApp() {
       case 'grammar-browser': return <LearningPath setView={setView} onBack={() => goBack()} />;
       case 'grammar-topic':   return <GrammarTopicPage setView={setView} onBack={() => goBack()} />;
       case 'grammar-quiz':    return <GrammarQuizPage setView={setView} onBack={() => goBack()} />;
+      case 'quizzes':         return <QuizzesLibraryPage onBack={() => goBack()} />;
       case 'daily-tips':  return <TipHistoryPage onBack={() => goBack()} />;
       case 'games':       return <GamesHub setView={setView} onBack={() => goBack()} />;
       case 'credits':     return <CreditsPage onBack={() => goBack()} />;

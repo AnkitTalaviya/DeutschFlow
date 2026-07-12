@@ -1,0 +1,73 @@
+// ─── Quiz registry ───────────────────────────────────────────────────────────
+//
+// TO ADD A NEW QUIZ:
+//   1. Drop a `<quiz>.json` file in this folder (shape = QuizDefinition).
+//   2. Import it below and add it to the QUIZZES array.
+// The Quizzes section (src/components/quizzes) picks it up automatically.
+
+import type { QuizDefinition, QuizDifficulty, QuizQuestion } from './types';
+import modalVerbs from './modal_verbs.json';
+
+export const QUIZZES: QuizDefinition[] = [
+  modalVerbs as unknown as QuizDefinition,
+];
+
+export function getQuizById(id: string): QuizDefinition | undefined {
+  return QUIZZES.find((quiz) => quiz.id === id);
+}
+
+/** Questions of a given difficulty, or all when `difficulty` is null (Mixed). */
+export function questionsForDifficulty(
+  quiz: QuizDefinition,
+  difficulty: QuizDifficulty | null,
+): QuizQuestion[] {
+  if (!difficulty) return quiz.questions;
+  return quiz.questions.filter((q) => q.difficulty === difficulty);
+}
+
+/** Count of questions per difficulty (for the library cards). */
+export function difficultyCounts(quiz: QuizDefinition): Record<QuizDifficulty, number> {
+  return quiz.questions.reduce(
+    (acc, q) => {
+      acc[q.difficulty] += 1;
+      return acc;
+    },
+    { easy: 0, medium: 0, hard: 0 } as Record<QuizDifficulty, number>,
+  );
+}
+
+function shuffle<T>(arr: T[]): T[] {
+  const out = [...arr];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [out[i], out[j]] = [out[j]!, out[i]!];
+  }
+  return out;
+}
+
+/**
+ * Build one quiz run: sample up to `limit` questions of the chosen difficulty
+ * (or all difficulties when Mixed), shuffle their order, and shuffle the answer
+ * options / tokens within each question so retakes stay fresh. `true_false`
+ * options keep their fixed order (Richtig, Falsch).
+ */
+export function buildQuizRun(
+  quiz: QuizDefinition,
+  difficulty: QuizDifficulty | null,
+  limit = 12,
+): QuizQuestion[] {
+  const pool = questionsForDifficulty(quiz, difficulty);
+  return shuffle(pool)
+    .slice(0, Math.min(limit, pool.length))
+    .map((q) => {
+      if (q.type === 'multiple_choice' && q.options) {
+        return { ...q, options: shuffle(q.options) };
+      }
+      if (q.type === 'sentence_order' && q.tokens) {
+        return { ...q, tokens: shuffle(q.tokens) };
+      }
+      return q;
+    });
+}
+
+export type { QuizDefinition, QuizDifficulty, QuizQuestion } from './types';
