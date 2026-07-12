@@ -1,0 +1,3671 @@
+{
+  "topicId": "sport-healthy-lifestyle",
+  "topicTitle": "Sport & Healthy Lifestyle",
+  "theme": "Sport & Healthy Lifestyle",
+  "level": "A2",
+  "category": "topics",
+  "icon": "🏃",
+  "description": "Body parts, sport & outdoor pursuits, health, illness and the doctor — everyday German vocabulary. Foundation words (A2) and Higher words (B1), each with gender/plural or verb tenses, pronunciation and a translated example.",
+  "flashcards": [
+    {
+      "id": "sport-001",
+      "german": "Auge",
+      "english": "eye",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OW-ge",
+      "examples": [
+        {
+          "german": "Ich habe braune Augen.",
+          "english": "I have brown eyes."
+        }
+      ],
+      "gender": "das",
+      "plural": "Augen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-002",
+      "german": "Bauch",
+      "english": "tummy, belly",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "bowkh",
+      "examples": [
+        {
+          "german": "Mir tut der Bauch weh.",
+          "english": "My tummy hurts."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bäuche",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-003",
+      "german": "Bein",
+      "english": "leg",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "bain",
+      "examples": [
+        {
+          "german": "Ich habe mir das Bein gebrochen.",
+          "english": "I broke my leg."
+        }
+      ],
+      "gender": "das",
+      "plural": "Beine",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-004",
+      "german": "Gesicht",
+      "english": "face",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-ZIKHT",
+      "examples": [
+        {
+          "german": "Sie hat ein freundliches Gesicht.",
+          "english": "She has a friendly face."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gesichter",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-005",
+      "german": "Haar",
+      "english": "hair",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "har",
+      "examples": [
+        {
+          "german": "Meine Haare sind zu lang.",
+          "english": "My hair is too long."
+        }
+      ],
+      "gender": "das",
+      "plural": "Haare",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-006",
+      "german": "Hals",
+      "english": "neck, throat",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "hals",
+      "examples": [
+        {
+          "german": "Mein Hals tut weh.",
+          "english": "My throat hurts."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hälse",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-007",
+      "german": "Knie",
+      "english": "knee",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "knee",
+      "examples": [
+        {
+          "german": "Ich habe mich am Knie verletzt.",
+          "english": "I hurt my knee."
+        }
+      ],
+      "gender": "das",
+      "plural": "Knie",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-008",
+      "german": "Körper",
+      "english": "body",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KÖR-per",
+      "examples": [
+        {
+          "german": "Sport ist gut für den Körper.",
+          "english": "Sport is good for the body."
+        }
+      ],
+      "gender": "der",
+      "plural": "Körper",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-009",
+      "german": "Mund",
+      "english": "mouth",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "moont",
+      "examples": [
+        {
+          "german": "Mach bitte den Mund auf.",
+          "english": "Please open your mouth."
+        }
+      ],
+      "gender": "der",
+      "plural": "Münder",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-010",
+      "german": "Nase",
+      "english": "nose",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAH-ze",
+      "examples": [
+        {
+          "german": "Meine Nase läuft.",
+          "english": "My nose is running."
+        }
+      ],
+      "gender": "die",
+      "plural": "Nasen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-011",
+      "german": "Ohr",
+      "english": "ear",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ohr",
+      "examples": [
+        {
+          "german": "Ich habe Schmerzen im Ohr.",
+          "english": "I have a pain in my ear."
+        }
+      ],
+      "gender": "das",
+      "plural": "Ohren",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-012",
+      "german": "Schulter",
+      "english": "shoulder",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHOOL-ter",
+      "examples": [
+        {
+          "german": "Meine Schulter tut weh.",
+          "english": "My shoulder hurts."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schultern",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-013",
+      "german": "angeln",
+      "english": "to fish",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ANG-eln",
+      "examples": [
+        {
+          "german": "Mein Opa angelt gern am See.",
+          "english": "My grandpa likes fishing at the lake."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "angelt",
+        "preterite": "angelte",
+        "perfect": "hat geangelt"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-014",
+      "german": "Angelrute",
+      "english": "fishing rod",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ANG-el-roo-te",
+      "examples": [
+        {
+          "german": "Vergiss die Angelrute nicht.",
+          "english": "Don’t forget the fishing rod."
+        }
+      ],
+      "gender": "die",
+      "plural": "Angelruten",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-015",
+      "german": "Bad",
+      "english": "bath",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "baht",
+      "examples": [
+        {
+          "german": "Ich nehme ein warmes Bad.",
+          "english": "I’m having a warm bath."
+        }
+      ],
+      "gender": "das",
+      "plural": "Bäder",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-016",
+      "german": "baden",
+      "english": "to bathe",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "BAH-den",
+      "examples": [
+        {
+          "german": "Im Sommer baden wir im See.",
+          "english": "In summer we bathe in the lake."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "badet",
+        "preterite": "badete",
+        "perfect": "hat gebadet"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-017",
+      "german": "Badeanzug",
+      "english": "swimming costume",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BAH-de-an-tsook",
+      "examples": [
+        {
+          "german": "Pack deinen Badeanzug ein.",
+          "english": "Pack your swimming costume."
+        }
+      ],
+      "gender": "der",
+      "plural": "Badeanzüge",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-018",
+      "german": "Badeort",
+      "english": "seaside resort",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BAH-de-ort",
+      "examples": [
+        {
+          "german": "Sylt ist ein beliebter Badeort.",
+          "english": "Sylt is a popular seaside resort."
+        }
+      ],
+      "gender": "der",
+      "plural": "Badeorte",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-019",
+      "german": "bewegen",
+      "english": "to move",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-VAY-gen",
+      "examples": [
+        {
+          "german": "Man soll sich jeden Tag bewegen.",
+          "english": "You should move (exercise) every day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bewegt",
+        "preterite": "bewegte",
+        "perfect": "hat bewegt"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-020",
+      "german": "Endspiel",
+      "english": "final (sport)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ENT-shpeel",
+      "examples": [
+        {
+          "german": "Unsere Mannschaft steht im Endspiel.",
+          "english": "Our team is in the final."
+        }
+      ],
+      "gender": "das",
+      "plural": "Endspiele",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-021",
+      "german": "Freibad",
+      "english": "open-air swimming pool",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FRAI-baht",
+      "examples": [
+        {
+          "german": "Im Sommer gehen wir ins Freibad.",
+          "english": "In summer we go to the open-air pool."
+        }
+      ],
+      "gender": "das",
+      "plural": "Freibäder",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-022",
+      "german": "Fuß",
+      "english": "foot",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "foos",
+      "examples": [
+        {
+          "german": "Ich gehe zu Fuß zur Arbeit.",
+          "english": "I walk to work."
+        }
+      ],
+      "gender": "der",
+      "plural": "Füße",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-023",
+      "german": "Fußball",
+      "english": "football",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOOS-bal",
+      "examples": [
+        {
+          "german": "Am Wochenende spielen wir Fußball.",
+          "english": "At the weekend we play football."
+        }
+      ],
+      "gender": "der",
+      "plural": "Fußbälle",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-024",
+      "german": "gewinnen",
+      "english": "to win",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ge-VI-nen",
+      "examples": [
+        {
+          "german": "Unsere Mannschaft hat das Spiel gewonnen.",
+          "english": "Our team won the match."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gewinnt",
+        "preterite": "gewann",
+        "perfect": "hat gewonnen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-025",
+      "german": "Hallenbad",
+      "english": "indoor swimming pool",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HA-len-baht",
+      "examples": [
+        {
+          "german": "Im Winter schwimme ich im Hallenbad.",
+          "english": "In winter I swim at the indoor pool."
+        }
+      ],
+      "gender": "das",
+      "plural": "Hallenbäder",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-026",
+      "german": "joggen",
+      "english": "to jog",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "DZHO-gen",
+      "examples": [
+        {
+          "german": "Ich jogge dreimal pro Woche.",
+          "english": "I jog three times a week."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "joggt",
+        "preterite": "joggte",
+        "perfect": "ist gejoggt"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-027",
+      "german": "Kanufahren",
+      "english": "canoeing",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KAH-noo-fah-ren",
+      "examples": [
+        {
+          "german": "Kanufahren macht großen Spaß.",
+          "english": "Canoeing is great fun."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-028",
+      "german": "kegeln",
+      "english": "to play skittles",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "KAY-geln",
+      "examples": [
+        {
+          "german": "Am Freitag gehen wir kegeln.",
+          "english": "On Friday we go bowling."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kegelt",
+        "preterite": "kegelte",
+        "perfect": "hat gekegelt"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-029",
+      "german": "klettern",
+      "english": "to climb",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "KLE-tern",
+      "examples": [
+        {
+          "german": "Die Kinder klettern gern auf Bäume.",
+          "english": "The children like climbing trees."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "klettert",
+        "preterite": "kletterte",
+        "perfect": "ist geklettert"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-030",
+      "german": "laufen",
+      "english": "to run",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "LOW-fen",
+      "examples": [
+        {
+          "german": "Jeden Morgen laufe ich eine halbe Stunde.",
+          "english": "Every morning I run for half an hour."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "läuft",
+        "preterite": "lief",
+        "perfect": "ist gelaufen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-031",
+      "german": "Leichtathletik",
+      "english": "athletics",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAIKHT-at-lay-tik",
+      "examples": [
+        {
+          "german": "In der Schule mache ich Leichtathletik.",
+          "english": "At school I do athletics."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-032",
+      "german": "Liga",
+      "english": "league",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LEE-ga",
+      "examples": [
+        {
+          "german": "Sein Verein spielt in der ersten Liga.",
+          "english": "His club plays in the first league."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ligen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-033",
+      "german": "Mannschaft",
+      "english": "team",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MAN-shaft",
+      "examples": [
+        {
+          "german": "Unsere Mannschaft hat leider verloren.",
+          "english": "Unfortunately our team lost."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mannschaften",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-034",
+      "german": "Netz",
+      "english": "net",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "nets",
+      "examples": [
+        {
+          "german": "Der Ball ist über das Netz geflogen.",
+          "english": "The ball flew over the net."
+        }
+      ],
+      "gender": "das",
+      "plural": "Netze",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-035",
+      "german": "Reiten",
+      "english": "horse riding",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAI-ten",
+      "examples": [
+        {
+          "german": "Reiten ist ein teures Hobby.",
+          "english": "Horse riding is an expensive hobby."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-036",
+      "german": "rennen",
+      "english": "to run",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "RE-nen",
+      "examples": [
+        {
+          "german": "Die Kinder rennen über den Sportplatz.",
+          "english": "The children run across the sports field."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "rennt",
+        "preterite": "rannte",
+        "perfect": "ist gerannt"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-037",
+      "german": "Rennen",
+      "english": "race",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RE-nen",
+      "examples": [
+        {
+          "german": "Wer hat das Rennen gewonnen?",
+          "english": "Who won the race?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Rennen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-038",
+      "german": "Rollbrett",
+      "english": "skateboard",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ROL-bret",
+      "examples": [
+        {
+          "german": "Er fährt gern mit dem Rollbrett.",
+          "english": "He likes riding his skateboard."
+        }
+      ],
+      "gender": "das",
+      "plural": "Rollbretter",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-039",
+      "german": "Roller",
+      "english": "scooter",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RO-ler",
+      "examples": [
+        {
+          "german": "Das Kind fährt Roller.",
+          "english": "The child is riding a scooter."
+        }
+      ],
+      "gender": "der",
+      "plural": "Roller",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-040",
+      "german": "Rollschuh laufen",
+      "english": "to roller skate",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ROL-shoo low-fen",
+      "examples": [
+        {
+          "german": "Im Park laufen wir Rollschuh.",
+          "english": "We roller-skate in the park."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "läuft Rollschuh",
+        "preterite": "lief Rollschuh",
+        "perfect": "ist Rollschuh gelaufen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-041",
+      "german": "Ruderboot",
+      "english": "rowing boat",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ROO-der-boht",
+      "examples": [
+        {
+          "german": "Wir mieten ein Ruderboot.",
+          "english": "We’re renting a rowing boat."
+        }
+      ],
+      "gender": "das",
+      "plural": "Ruderboote",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-042",
+      "german": "rudern",
+      "english": "to row",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ROO-dern",
+      "examples": [
+        {
+          "german": "Wir rudern über den See.",
+          "english": "We row across the lake."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "rudert",
+        "preterite": "ruderte",
+        "perfect": "ist gerudert"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-043",
+      "german": "schießen",
+      "english": "to shoot",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHEE-sen",
+      "examples": [
+        {
+          "german": "Er hat ein Tor geschossen.",
+          "english": "He scored a goal."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schießt",
+        "preterite": "schoss",
+        "perfect": "hat geschossen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-044",
+      "german": "schlagen",
+      "english": "to hit",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHLAH-gen",
+      "examples": [
+        {
+          "german": "Sie schlägt den Ball über das Netz.",
+          "english": "She hits the ball over the net."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schlägt",
+        "preterite": "schlug",
+        "perfect": "hat geschlagen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-045",
+      "german": "Schläger",
+      "english": "racquet, bat",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHLAY-ger",
+      "examples": [
+        {
+          "german": "Ich brauche einen neuen Schläger.",
+          "english": "I need a new racquet."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schläger",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-046",
+      "german": "Schließfach",
+      "english": "locker",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHLEES-fakh",
+      "examples": [
+        {
+          "german": "Leg deine Sachen ins Schließfach.",
+          "english": "Put your things in the locker."
+        }
+      ],
+      "gender": "das",
+      "plural": "Schließfächer",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-047",
+      "german": "Schlittschuh laufen",
+      "english": "to ice skate",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHLIT-shoo low-fen",
+      "examples": [
+        {
+          "german": "Im Winter laufen wir Schlittschuh.",
+          "english": "In winter we go ice skating."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "läuft Schlittschuh",
+        "preterite": "lief Schlittschuh",
+        "perfect": "ist Schlittschuh gelaufen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-048",
+      "german": "Schwimmbad",
+      "english": "swimming pool",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHVIM-baht",
+      "examples": [
+        {
+          "german": "Kommst du mit ins Schwimmbad?",
+          "english": "Are you coming to the pool?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Schwimmbäder",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-049",
+      "german": "schwimmen",
+      "english": "to swim",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHVI-men",
+      "examples": [
+        {
+          "german": "Ich schwimme jeden Tag.",
+          "english": "I swim every day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schwimmt",
+        "preterite": "schwamm",
+        "perfect": "ist geschwommen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-050",
+      "german": "See",
+      "english": "lake; sea",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "zay",
+      "examples": [
+        {
+          "german": "Unser Hotel liegt direkt am See.",
+          "english": "Our hotel is right by the lake."
+        }
+      ],
+      "gender": "der",
+      "plural": "Seen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-051",
+      "german": "segeln",
+      "english": "to sail",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ZAY-geln",
+      "examples": [
+        {
+          "german": "Im Urlaub gehen wir segeln.",
+          "english": "On holiday we go sailing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "segelt",
+        "preterite": "segelte",
+        "perfect": "ist gesegelt"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-052",
+      "german": "Ski fahren",
+      "english": "to ski",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "shee fah-ren",
+      "examples": [
+        {
+          "german": "Im Winter fahren wir in den Alpen Ski.",
+          "english": "In winter we ski in the Alps."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fährt Ski",
+        "preterite": "fuhr Ski",
+        "perfect": "ist Ski gefahren"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-053",
+      "german": "Skilehrer",
+      "english": "ski instructor",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHEE-lay-rer",
+      "examples": [
+        {
+          "german": "Der Skilehrer zeigt uns alles.",
+          "english": "The ski instructor shows us everything."
+        }
+      ],
+      "gender": "der",
+      "plural": "Skilehrer",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-054",
+      "german": "spazieren gehen",
+      "english": "to go for a walk",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "shpa-TSEE-ren gay-en",
+      "examples": [
+        {
+          "german": "Sonntags gehen wir spazieren.",
+          "english": "On Sundays we go for a walk."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "geht spazieren",
+        "preterite": "ging spazieren",
+        "perfect": "ist spazieren gegangen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-055",
+      "german": "Spaziergang",
+      "english": "walk",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shpa-TSEER-gang",
+      "examples": [
+        {
+          "german": "Wir machen einen Spaziergang im Wald.",
+          "english": "We’re going for a walk in the woods."
+        }
+      ],
+      "gender": "der",
+      "plural": "Spaziergänge",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-056",
+      "german": "Spiel",
+      "english": "game, match",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shpeel",
+      "examples": [
+        {
+          "german": "Das Spiel endete zwei zu eins.",
+          "english": "The match ended two–one."
+        }
+      ],
+      "gender": "das",
+      "plural": "Spiele",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-057",
+      "german": "spielen",
+      "english": "to play",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHPEE-len",
+      "examples": [
+        {
+          "german": "Ich spiele gern Fußball.",
+          "english": "I like playing football."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "spielt",
+        "preterite": "spielte",
+        "perfect": "hat gespielt"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-058",
+      "german": "Spieler",
+      "english": "player",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPEE-ler",
+      "examples": [
+        {
+          "german": "Der Spieler hat ein Tor geschossen.",
+          "english": "The player scored a goal."
+        }
+      ],
+      "gender": "der",
+      "plural": "Spieler",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-059",
+      "german": "Spielzeug",
+      "english": "toy(s)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPEEL-tsoyk",
+      "examples": [
+        {
+          "german": "Die Kinder räumen ihr Spielzeug auf.",
+          "english": "The children tidy up their toys."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-060",
+      "german": "Sport treiben",
+      "english": "to do sport",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "shport TRAI-ben",
+      "examples": [
+        {
+          "german": "Man sollte regelmäßig Sport treiben.",
+          "english": "You should do sport regularly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "treibt Sport",
+        "preterite": "trieb Sport",
+        "perfect": "hat Sport getrieben"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-061",
+      "german": "Sportplatz",
+      "english": "sports ground",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPORT-plats",
+      "examples": [
+        {
+          "german": "Die Schüler spielen auf dem Sportplatz.",
+          "english": "The pupils play on the sports ground."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sportplätze",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-062",
+      "german": "springen",
+      "english": "to jump",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHPRING-en",
+      "examples": [
+        {
+          "german": "Er ist ins Wasser gesprungen.",
+          "english": "He jumped into the water."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "springt",
+        "preterite": "sprang",
+        "perfect": "ist gesprungen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-063",
+      "german": "Stadion",
+      "english": "stadium",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTAH-dyon",
+      "examples": [
+        {
+          "german": "Am Samstag gehen wir ins Stadion.",
+          "english": "On Saturday we go to the stadium."
+        }
+      ],
+      "gender": "das",
+      "plural": "Stadien",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-064",
+      "german": "steigen",
+      "english": "to climb, to rise",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHTAI-gen",
+      "examples": [
+        {
+          "german": "Wir steigen auf den Berg.",
+          "english": "We climb up the mountain."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "steigt",
+        "preterite": "stieg",
+        "perfect": "ist gestiegen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-065",
+      "german": "Surfbrett",
+      "english": "surfboard",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZÖRF-bret",
+      "examples": [
+        {
+          "german": "Ich habe ein neues Surfbrett.",
+          "english": "I have a new surfboard."
+        }
+      ],
+      "gender": "das",
+      "plural": "Surfbretter",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-066",
+      "german": "Tor",
+      "english": "goal; gate",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tohr",
+      "examples": [
+        {
+          "german": "Er hat das erste Tor geschossen.",
+          "english": "He scored the first goal."
+        }
+      ],
+      "gender": "das",
+      "plural": "Tore",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-067",
+      "german": "Umkleideraum",
+      "english": "changing room",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-klai-de-rowm",
+      "examples": [
+        {
+          "german": "Zieh dich im Umkleideraum um.",
+          "english": "Get changed in the changing room."
+        }
+      ],
+      "gender": "der",
+      "plural": "Umkleideräume",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-068",
+      "german": "Verein",
+      "english": "club",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-AIN",
+      "examples": [
+        {
+          "german": "Ich bin in einem Sportverein.",
+          "english": "I’m in a sports club."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vereine",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-069",
+      "german": "verlieren",
+      "english": "to lose",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-LEE-ren",
+      "examples": [
+        {
+          "german": "Wir haben das Spiel verloren.",
+          "english": "We lost the match."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verliert",
+        "preterite": "verlor",
+        "perfect": "hat verloren"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-070",
+      "german": "wandern",
+      "english": "to hike",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VAN-dern",
+      "examples": [
+        {
+          "german": "Im Urlaub wandern wir viel.",
+          "english": "On holiday we hike a lot."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wandert",
+        "preterite": "wanderte",
+        "perfect": "ist gewandert"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-071",
+      "german": "Wanderung",
+      "english": "hike",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VAN-de-roong",
+      "examples": [
+        {
+          "german": "Wir machen eine lange Wanderung.",
+          "english": "We’re going on a long hike."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wanderungen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-072",
+      "german": "werfen",
+      "english": "to throw",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VER-fen",
+      "examples": [
+        {
+          "german": "Er wirft den Ball ins Tor.",
+          "english": "He throws the ball into the goal."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wirft",
+        "preterite": "warf",
+        "perfect": "hat geworfen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-073",
+      "german": "windsurfen",
+      "english": "to windsurf",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VINT-zör-fen",
+      "examples": [
+        {
+          "german": "Am Meer gehen wir windsurfen.",
+          "english": "At the sea we go windsurfing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "windsurft",
+        "preterite": "windsurfte",
+        "perfect": "ist gewindsurft"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-074",
+      "german": "Biene",
+      "english": "bee",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BEE-ne",
+      "examples": [
+        {
+          "german": "Eine Biene hat mich gestochen.",
+          "english": "A bee stung me."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bienen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-075",
+      "german": "Erkältung",
+      "english": "a cold",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "er-KEL-toong",
+      "examples": [
+        {
+          "german": "Ich habe eine starke Erkältung.",
+          "english": "I have a bad cold."
+        }
+      ],
+      "gender": "die",
+      "plural": "Erkältungen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-076",
+      "german": "Fieber",
+      "english": "fever, temperature",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FEE-ber",
+      "examples": [
+        {
+          "german": "Das Kind hat hohes Fieber.",
+          "english": "The child has a high temperature."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-077",
+      "german": "Fliege",
+      "english": "fly",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FLEE-ge",
+      "examples": [
+        {
+          "german": "Eine Fliege sitzt auf dem Tisch.",
+          "english": "A fly is sitting on the table."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fliegen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-078",
+      "german": "fühlen",
+      "english": "to feel",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "FÜ-len",
+      "examples": [
+        {
+          "german": "Ich fühle mich heute nicht gut.",
+          "english": "I don’t feel well today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fühlt",
+        "preterite": "fühlte",
+        "perfect": "hat gefühlt"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-079",
+      "german": "Gefühl",
+      "english": "feeling",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-FÜL",
+      "examples": [
+        {
+          "german": "Ich habe ein komisches Gefühl.",
+          "english": "I have a strange feeling."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gefühle",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-080",
+      "german": "gesund",
+      "english": "healthy",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-ZOONT",
+      "examples": [
+        {
+          "german": "Obst und Gemüse sind sehr gesund.",
+          "english": "Fruit and vegetables are very healthy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "adjective"
+      ]
+    },
+    {
+      "id": "sport-081",
+      "german": "Grippe",
+      "english": "flu",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "GRI-pe",
+      "examples": [
+        {
+          "german": "Er liegt mit Grippe im Bett.",
+          "english": "He’s in bed with the flu."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-082",
+      "german": "Halsschmerzen",
+      "english": "sore throat",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HALS-shmer-tsen",
+      "examples": [
+        {
+          "german": "Ich habe seit gestern Halsschmerzen.",
+          "english": "I’ve had a sore throat since yesterday."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-083",
+      "german": "Hansaplast",
+      "english": "sticking plaster",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAN-za-plast",
+      "examples": [
+        {
+          "german": "Klebe ein Hansaplast auf die Wunde.",
+          "english": "Put a plaster on the wound."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-084",
+      "german": "Heftpflaster",
+      "english": "sticking plaster",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HEFT-pflas-ter",
+      "examples": [
+        {
+          "german": "Hast du ein Heftpflaster für mich?",
+          "english": "Do you have a plaster for me?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Heftpflaster",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-085",
+      "german": "helfen",
+      "english": "to help",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "HEL-fen",
+      "examples": [
+        {
+          "german": "Kannst du mir bitte helfen?",
+          "english": "Can you help me, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hilft",
+        "preterite": "half",
+        "perfect": "hat geholfen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-086",
+      "german": "Husten",
+      "english": "cough",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOOS-ten",
+      "examples": [
+        {
+          "german": "Ich habe einen starken Husten.",
+          "english": "I have a bad cough."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-087",
+      "german": "husten",
+      "english": "to cough",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "HOOS-ten",
+      "examples": [
+        {
+          "german": "Das Kind hustet die ganze Nacht.",
+          "english": "The child coughs all night."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hustet",
+        "preterite": "hustete",
+        "perfect": "hat gehustet"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-088",
+      "german": "Kopfschmerzen",
+      "english": "headache",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KOPF-shmer-tsen",
+      "examples": [
+        {
+          "german": "Ich habe furchtbare Kopfschmerzen.",
+          "english": "I have a terrible headache."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-089",
+      "german": "krank",
+      "english": "ill, sick",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "krank",
+      "examples": [
+        {
+          "german": "Ich war eine Woche krank.",
+          "english": "I was ill for a week."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "adjective"
+      ]
+    },
+    {
+      "id": "sport-090",
+      "german": "Krankenhaus",
+      "english": "hospital",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KRAN-ken-hows",
+      "examples": [
+        {
+          "german": "Er musste ins Krankenhaus.",
+          "english": "He had to go to hospital."
+        }
+      ],
+      "gender": "das",
+      "plural": "Krankenhäuser",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-091",
+      "german": "Krankenpfleger",
+      "english": "nurse (male)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KRAN-ken-pflay-ger",
+      "examples": [
+        {
+          "german": "Mein Bruder arbeitet als Krankenpfleger.",
+          "english": "My brother works as a nurse."
+        }
+      ],
+      "gender": "der",
+      "plural": "Krankenpfleger",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-092",
+      "german": "Krankenwagen",
+      "english": "ambulance",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KRAN-ken-vah-gen",
+      "examples": [
+        {
+          "german": "Wir müssen einen Krankenwagen rufen.",
+          "english": "We have to call an ambulance."
+        }
+      ],
+      "gender": "der",
+      "plural": "Krankenwagen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-093",
+      "german": "Magen",
+      "english": "stomach",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MAH-gen",
+      "examples": [
+        {
+          "german": "Mein Magen tut weh.",
+          "english": "My stomach hurts."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mägen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-094",
+      "german": "Medikament",
+      "english": "medicine",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "me-di-ka-MENT",
+      "examples": [
+        {
+          "german": "Nimm dein Medikament nach dem Essen.",
+          "english": "Take your medicine after eating."
+        }
+      ],
+      "gender": "das",
+      "plural": "Medikamente",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-095",
+      "german": "Operation",
+      "english": "operation",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "o-pe-ra-TSYOHN",
+      "examples": [
+        {
+          "german": "Die Operation hat lange gedauert.",
+          "english": "The operation took a long time."
+        }
+      ],
+      "gender": "die",
+      "plural": "Operationen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-096",
+      "german": "Patient",
+      "english": "patient",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "pa-TSYENT",
+      "examples": [
+        {
+          "german": "Der Arzt untersucht den Patienten.",
+          "english": "The doctor examines the patient."
+        }
+      ],
+      "gender": "der",
+      "plural": "Patienten",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-097",
+      "german": "Rezept",
+      "english": "prescription; recipe",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-TSEPT",
+      "examples": [
+        {
+          "german": "Das Medikament gibt es nur auf Rezept.",
+          "english": "The medicine is only available on prescription."
+        }
+      ],
+      "gender": "das",
+      "plural": "Rezepte",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-098",
+      "german": "Schmerzen",
+      "english": "pain",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHMER-tsen",
+      "examples": [
+        {
+          "german": "Haben Sie Schmerzen?",
+          "english": "Are you in pain?"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-099",
+      "german": "Schnupfen",
+      "english": "a cold (runny nose)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHNOOP-fen",
+      "examples": [
+        {
+          "german": "Ich habe Schnupfen und Husten.",
+          "english": "I have a runny nose and a cough."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-100",
+      "german": "seekrank",
+      "english": "seasick",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ZAY-krank",
+      "examples": [
+        {
+          "german": "Auf dem Schiff wurde ich seekrank.",
+          "english": "On the ship I got seasick."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "adjective"
+      ]
+    },
+    {
+      "id": "sport-101",
+      "german": "sprechen",
+      "english": "to speak",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHPRE-khen",
+      "examples": [
+        {
+          "german": "Ich muss mit dem Arzt sprechen.",
+          "english": "I have to speak to the doctor."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "spricht",
+        "preterite": "sprach",
+        "perfect": "hat gesprochen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-102",
+      "german": "Sprechstunde",
+      "english": "surgery hours",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPREKH-shtoon-de",
+      "examples": [
+        {
+          "german": "Die Sprechstunde ist von 9 bis 12 Uhr.",
+          "english": "Surgery hours are from 9 to 12."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sprechstunden",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-103",
+      "german": "stechen",
+      "english": "to sting",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHTE-khen",
+      "examples": [
+        {
+          "german": "Eine Mücke hat mich gestochen.",
+          "english": "A mosquito stung me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sticht",
+        "preterite": "stach",
+        "perfect": "hat gestochen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-104",
+      "german": "Stich",
+      "english": "sting, bite",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shtikh",
+      "examples": [
+        {
+          "german": "Der Stich juckt sehr.",
+          "english": "The sting itches a lot."
+        }
+      ],
+      "gender": "der",
+      "plural": "Stiche",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-105",
+      "german": "Tablette",
+      "english": "tablet, pill",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ta-BLE-te",
+      "examples": [
+        {
+          "german": "Nehmen Sie dreimal täglich eine Tablette.",
+          "english": "Take one tablet three times a day."
+        }
+      ],
+      "gender": "die",
+      "plural": "Tabletten",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-106",
+      "german": "Unfall",
+      "english": "accident",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OON-fal",
+      "examples": [
+        {
+          "german": "Er hatte einen Unfall mit dem Auto.",
+          "english": "He had a car accident."
+        }
+      ],
+      "gender": "der",
+      "plural": "Unfälle",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-107",
+      "german": "sich verletzen",
+      "english": "to injure (o.s.)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh fer-LE-tsen",
+      "examples": [
+        {
+          "german": "Ich habe mich am Fuß verletzt.",
+          "english": "I hurt my foot."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verletzt sich",
+        "preterite": "verletzte sich",
+        "perfect": "hat sich verletzt"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "sport-108",
+      "german": "weh tun",
+      "english": "to hurt",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "vay toon",
+      "examples": [
+        {
+          "german": "Mein Arm tut weh.",
+          "english": "My arm hurts."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tut weh",
+        "preterite": "tat weh",
+        "perfect": "hat weh getan"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-109",
+      "german": "Wespe",
+      "english": "wasp",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VES-pe",
+      "examples": [
+        {
+          "german": "Eine Wespe ist ins Zimmer geflogen.",
+          "english": "A wasp flew into the room."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wespen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-110",
+      "german": "Wunde",
+      "english": "wound",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VOON-de",
+      "examples": [
+        {
+          "german": "Die Wunde muss verbunden werden.",
+          "english": "The wound needs to be bandaged."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wunden",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-111",
+      "german": "Zahn",
+      "english": "tooth",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tsahn",
+      "examples": [
+        {
+          "german": "Der Zahn tut mir schon lange weh.",
+          "english": "My tooth has been hurting for a while."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zähne",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-112",
+      "german": "Zahnarzt",
+      "english": "dentist",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAHN-artst",
+      "examples": [
+        {
+          "german": "Ich habe Angst vor dem Zahnarzt.",
+          "english": "I’m afraid of the dentist."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zahnärzte",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-113",
+      "german": "Zahnbürste",
+      "english": "toothbrush",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAHN-bürs-te",
+      "examples": [
+        {
+          "german": "Ich brauche eine neue Zahnbürste.",
+          "english": "I need a new toothbrush."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zahnbürsten",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-114",
+      "german": "Zahnpasta",
+      "english": "toothpaste",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAHN-pas-ta",
+      "examples": [
+        {
+          "german": "Die Zahnpasta ist alle.",
+          "english": "The toothpaste has run out."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zahnpasten",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-115",
+      "german": "Anfänger",
+      "english": "beginner",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-feng-er",
+      "examples": [
+        {
+          "german": "Dieser Kurs ist für Anfänger.",
+          "english": "This course is for beginners."
+        }
+      ],
+      "gender": "der",
+      "plural": "Anfänger",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-116",
+      "german": "bluten",
+      "english": "to bleed",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "BLOO-ten",
+      "examples": [
+        {
+          "german": "Die Wunde blutet stark.",
+          "english": "The wound is bleeding heavily."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "blutet",
+        "preterite": "blutete",
+        "perfect": "hat geblutet"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-117",
+      "german": "Blutprobe",
+      "english": "blood test",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BLOOT-proh-be",
+      "examples": [
+        {
+          "german": "Der Arzt macht eine Blutprobe.",
+          "english": "The doctor takes a blood test."
+        }
+      ],
+      "gender": "die",
+      "plural": "Blutproben",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-118",
+      "german": "brennen",
+      "english": "to burn",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "BRE-nen",
+      "examples": [
+        {
+          "german": "Die Wunde brennt.",
+          "english": "The wound is stinging."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "brennt",
+        "preterite": "brannte",
+        "perfect": "hat gebrannt"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-119",
+      "german": "Brust",
+      "english": "chest, breast",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "broost",
+      "examples": [
+        {
+          "german": "Ich habe Schmerzen in der Brust.",
+          "english": "I have a pain in my chest."
+        }
+      ],
+      "gender": "die",
+      "plural": "Brüste",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-120",
+      "german": "Chirurg",
+      "english": "surgeon",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "khi-ROORK",
+      "examples": [
+        {
+          "german": "Der Chirurg operiert am Herzen.",
+          "english": "The surgeon operates on the heart."
+        }
+      ],
+      "gender": "der",
+      "plural": "Chirurgen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-121",
+      "german": "Durchfall",
+      "english": "diarrhoea",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "DOORKH-fal",
+      "examples": [
+        {
+          "german": "Nach dem Essen hatte ich Durchfall.",
+          "english": "After eating I had diarrhoea."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-122",
+      "german": "Ellbogen",
+      "english": "elbow",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "EL-boh-gen",
+      "examples": [
+        {
+          "german": "Ich habe mir den Ellbogen gestoßen.",
+          "english": "I banged my elbow."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ellbogen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-123",
+      "german": "sich erbrechen",
+      "english": "to be sick, to vomit",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh er-BRE-khen",
+      "examples": [
+        {
+          "german": "Das Kind hat sich erbrochen.",
+          "english": "The child was sick."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erbricht sich",
+        "preterite": "erbrach sich",
+        "perfect": "hat sich erbrochen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "sport-124",
+      "german": "Ereignis",
+      "english": "event",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "er-AIK-nis",
+      "examples": [
+        {
+          "german": "Die Hochzeit war ein großes Ereignis.",
+          "english": "The wedding was a big event."
+        }
+      ],
+      "gender": "das",
+      "plural": "Ereignisse",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-125",
+      "german": "Erfolg",
+      "english": "success",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "er-FOLK",
+      "examples": [
+        {
+          "german": "Ich wünsche dir viel Erfolg.",
+          "english": "I wish you lots of success."
+        }
+      ],
+      "gender": "der",
+      "plural": "Erfolge",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-126",
+      "german": "Ergebnis",
+      "english": "result, score",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "er-GAYP-nis",
+      "examples": [
+        {
+          "german": "Das Ergebnis des Spiels war drei zu eins.",
+          "english": "The result of the match was three–one."
+        }
+      ],
+      "gender": "das",
+      "plural": "Ergebnisse",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-127",
+      "german": "erhalten",
+      "english": "to receive",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "er-HAL-ten",
+      "examples": [
+        {
+          "german": "Ich habe deinen Brief erhalten.",
+          "english": "I received your letter."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erhält",
+        "preterite": "erhielt",
+        "perfect": "hat erhalten"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-128",
+      "german": "sich erholen",
+      "english": "to recover",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh er-HOH-len",
+      "examples": [
+        {
+          "german": "Nach der Krankheit muss ich mich erholen.",
+          "english": "After the illness I have to recover."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erholt sich",
+        "preterite": "erholte sich",
+        "perfect": "hat sich erholt"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "sport-129",
+      "german": "Erleichterung",
+      "english": "relief",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "er-LAIKH-te-roong",
+      "examples": [
+        {
+          "german": "Was für eine Erleichterung!",
+          "english": "What a relief!"
+        }
+      ],
+      "gender": "die",
+      "plural": "Erleichterungen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-130",
+      "german": "erreichen",
+      "english": "to reach, to catch",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "er-RAI-khen",
+      "examples": [
+        {
+          "german": "Ich habe den Zug gerade noch erreicht.",
+          "english": "I just caught the train."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erreicht",
+        "preterite": "erreichte",
+        "perfect": "hat erreicht"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-131",
+      "german": "erste Hilfe",
+      "english": "first aid",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ERS-te HIL-fe",
+      "examples": [
+        {
+          "german": "Er hat einen Kurs in erster Hilfe gemacht.",
+          "english": "He did a first-aid course."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-132",
+      "german": "fangen",
+      "english": "to catch",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FANG-en",
+      "examples": [
+        {
+          "german": "Der Torwart fängt den Ball.",
+          "english": "The goalkeeper catches the ball."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fängt",
+        "preterite": "fing",
+        "perfect": "hat gefangen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-133",
+      "german": "Fußgelenk",
+      "english": "ankle",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOOS-ge-lenk",
+      "examples": [
+        {
+          "german": "Ich habe mir das Fußgelenk verstaucht.",
+          "english": "I sprained my ankle."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fußgelenke",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-134",
+      "german": "Gehirn",
+      "english": "brain",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-HIRN",
+      "examples": [
+        {
+          "german": "Das Gehirn steuert den Körper.",
+          "english": "The brain controls the body."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gehirne",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-135",
+      "german": "Geruch",
+      "english": "smell",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-ROOKH",
+      "examples": [
+        {
+          "german": "Der Geruch von Kaffee gefällt mir.",
+          "english": "I like the smell of coffee."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gerüche",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-136",
+      "german": "geschwollen",
+      "english": "swollen",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-SHVO-len",
+      "examples": [
+        {
+          "german": "Mein Knie ist stark geschwollen.",
+          "english": "My knee is badly swollen."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "adjective"
+      ]
+    },
+    {
+      "id": "sport-137",
+      "german": "Gips",
+      "english": "plaster (cast)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "gips",
+      "examples": [
+        {
+          "german": "Mein Arm ist im Gips.",
+          "english": "My arm is in plaster."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gipse",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-138",
+      "german": "Glatze",
+      "english": "bald head",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GLA-tse",
+      "examples": [
+        {
+          "german": "Mein Onkel hat eine Glatze.",
+          "english": "My uncle is bald."
+        }
+      ],
+      "gender": "die",
+      "plural": "Glatzen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-139",
+      "german": "Handgelenk",
+      "english": "wrist",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HANT-ge-lenk",
+      "examples": [
+        {
+          "german": "Ich habe mir das Handgelenk gebrochen.",
+          "english": "I broke my wrist."
+        }
+      ],
+      "gender": "das",
+      "plural": "Handgelenke",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-140",
+      "german": "Haut",
+      "english": "skin",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "howt",
+      "examples": [
+        {
+          "german": "Ich habe empfindliche Haut.",
+          "english": "I have sensitive skin."
+        }
+      ],
+      "gender": "die",
+      "plural": "Häute",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-141",
+      "german": "heben",
+      "english": "to lift, to raise",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "HAY-ben",
+      "examples": [
+        {
+          "german": "Er hebt die schwere Kiste.",
+          "english": "He lifts the heavy box."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hebt",
+        "preterite": "hob",
+        "perfect": "hat gehoben"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-142",
+      "german": "Heimweh",
+      "english": "homesickness",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HAIM-vay",
+      "examples": [
+        {
+          "german": "Im Ausland hatte ich starkes Heimweh.",
+          "english": "Abroad I was very homesick."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-143",
+      "german": "Helm",
+      "english": "helmet",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "helm",
+      "examples": [
+        {
+          "german": "Beim Radfahren trage ich einen Helm.",
+          "english": "When cycling I wear a helmet."
+        }
+      ],
+      "gender": "der",
+      "plural": "Helme",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-144",
+      "german": "Heuschnupfen",
+      "english": "hay fever",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HOY-shnoop-fen",
+      "examples": [
+        {
+          "german": "Im Frühling habe ich Heuschnupfen.",
+          "english": "In spring I get hay fever."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-145",
+      "german": "Höhe",
+      "english": "height",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HÖ-e",
+      "examples": [
+        {
+          "german": "Wir fliegen in großer Höhe.",
+          "english": "We’re flying at a great height."
+        }
+      ],
+      "gender": "die",
+      "plural": "Höhen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-146",
+      "german": "Höhle",
+      "english": "cave",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HÖ-le",
+      "examples": [
+        {
+          "german": "Wir haben eine dunkle Höhle besichtigt.",
+          "english": "We visited a dark cave."
+        }
+      ],
+      "gender": "die",
+      "plural": "Höhlen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-147",
+      "german": "Hustensaft",
+      "english": "cough mixture",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HOOS-ten-zaft",
+      "examples": [
+        {
+          "german": "Nimm einen Löffel Hustensaft.",
+          "english": "Take a spoon of cough mixture."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hustensäfte",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-148",
+      "german": "jagen",
+      "english": "to hunt",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "YAH-gen",
+      "examples": [
+        {
+          "german": "Die Katze jagt eine Maus.",
+          "english": "The cat is hunting a mouse."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "jagt",
+        "preterite": "jagte",
+        "perfect": "hat gejagt"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-149",
+      "german": "Kinn",
+      "english": "chin",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "kin",
+      "examples": [
+        {
+          "german": "Er hat einen Bart am Kinn.",
+          "english": "He has a beard on his chin."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kinne",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-150",
+      "german": "Knochen",
+      "english": "bone",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KNO-khen",
+      "examples": [
+        {
+          "german": "Ich bin gefallen, jetzt tun alle Knochen weh.",
+          "english": "I fell and now all my bones hurt."
+        }
+      ],
+      "gender": "der",
+      "plural": "Knochen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-151",
+      "german": "leiden",
+      "english": "to suffer",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "LAI-den",
+      "examples": [
+        {
+          "german": "Sie leidet an einer schweren Krankheit.",
+          "english": "She suffers from a serious illness."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "leidet",
+        "preterite": "litt",
+        "perfect": "hat gelitten"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-152",
+      "german": "Magenverstimmung",
+      "english": "stomach upset",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MAH-gen-fer-shti-moong",
+      "examples": [
+        {
+          "german": "Nach dem Essen hatte ich eine Magenverstimmung.",
+          "english": "After the meal I had a stomach upset."
+        }
+      ],
+      "gender": "die",
+      "plural": "Magenverstimmungen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-153",
+      "german": "Meister",
+      "english": "champion",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MAIS-ter",
+      "examples": [
+        {
+          "german": "Unsere Mannschaft ist Meister geworden.",
+          "english": "Our team became champions."
+        }
+      ],
+      "gender": "der",
+      "plural": "Meister",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-154",
+      "german": "Menge",
+      "english": "quantity; crowd",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MENG-e",
+      "examples": [
+        {
+          "german": "Auf dem Konzert war eine große Menge.",
+          "english": "There was a big crowd at the concert."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mengen",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-155",
+      "german": "messen",
+      "english": "to measure",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ME-sen",
+      "examples": [
+        {
+          "german": "Der Arzt misst das Fieber.",
+          "english": "The doctor measures the temperature."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "misst",
+        "preterite": "maß",
+        "perfect": "hat gemessen"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-156",
+      "german": "nackt",
+      "english": "naked",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "nakt",
+      "examples": [
+        {
+          "german": "Das Baby liegt nackt auf der Decke.",
+          "english": "The baby lies naked on the blanket."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "sport-health",
+        "adjective"
+      ]
+    },
+    {
+      "id": "sport-157",
+      "german": "Pfeil",
+      "english": "arrow",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "pfail",
+      "examples": [
+        {
+          "german": "Folgen Sie dem grünen Pfeil.",
+          "english": "Follow the green arrow."
+        }
+      ],
+      "gender": "der",
+      "plural": "Pfeile",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-158",
+      "german": "pflegen",
+      "english": "to care for, to look after",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "PFLAY-gen",
+      "examples": [
+        {
+          "german": "Sie pflegt ihre kranke Mutter.",
+          "english": "She looks after her sick mother."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "pflegt",
+        "preterite": "pflegte",
+        "perfect": "hat gepflegt"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-159",
+      "german": "Pokal",
+      "english": "cup, trophy",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "po-KAHL",
+      "examples": [
+        {
+          "german": "Der Sieger bekommt einen Pokal.",
+          "english": "The winner gets a trophy."
+        }
+      ],
+      "gender": "der",
+      "plural": "Pokale",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-160",
+      "german": "Röntgenbild",
+      "english": "X-ray",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "RÖNT-gen-bilt",
+      "examples": [
+        {
+          "german": "Der Arzt schaut sich das Röntgenbild an.",
+          "english": "The doctor looks at the X-ray."
+        }
+      ],
+      "gender": "das",
+      "plural": "Röntgenbilder",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-161",
+      "german": "Salbe",
+      "english": "cream, ointment",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZAL-be",
+      "examples": [
+        {
+          "german": "Diese Salbe hilft gegen Schmerzen.",
+          "english": "This cream helps against pain."
+        }
+      ],
+      "gender": "die",
+      "plural": "Salben",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    },
+    {
+      "id": "sport-162",
+      "german": "schaden",
+      "english": "to do harm",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHAH-den",
+      "examples": [
+        {
+          "german": "Rauchen schadet der Gesundheit.",
+          "english": "Smoking harms your health."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schadet",
+        "preterite": "schadete",
+        "perfect": "hat geschadet"
+      },
+      "tags": [
+        "topic",
+        "sport-health",
+        "verb"
+      ]
+    },
+    {
+      "id": "sport-163",
+      "german": "Schaden",
+      "english": "damage",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHAH-den",
+      "examples": [
+        {
+          "german": "Der Unfall hat großen Schaden verursacht.",
+          "english": "The accident caused a lot of damage."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schäden",
+      "tags": [
+        "topic",
+        "sport-health",
+        "noun"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Foundation-tier words are tagged A2 and Higher-tier words B1 — pick “Any level” to study the whole topic.",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+  ]
+}

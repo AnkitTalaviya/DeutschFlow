@@ -1,11 +1,11 @@
 {
-  "topicId": "gcse-tv-film-music",
-  "topicTitle": "GCSE: TV, Films & Music",
-  "theme": "GCSE: TV, Films & Music",
+  "topicId": "tv-film-music",
+  "topicTitle": "TV, Films & Music",
+  "theme": "TV, Films & Music",
   "level": "A2",
-  "category": "gcse",
+  "category": "topics",
   "icon": "📺",
-  "description": "GCSE German topic vocabulary — TV, films, music, theatre and reading. Foundation words (A2) and Higher words (B1), each with gender/plural or verb tenses, pronunciation and a translated example.",
+  "description": "TV, films, music, theatre and reading — everyday German vocabulary. Foundation words (A2) and Higher words (B1), each with gender/plural or verb tenses, pronunciation and a translated example.",
   "flashcards": [
     {
       "id": "gcse-tvfm-001",
@@ -23,7 +23,7 @@
       "gender": "die",
       "plural": "Blockflöten",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -44,7 +44,7 @@
       "gender": "die",
       "plural": "Flöten",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -65,7 +65,7 @@
       "gender": "die",
       "plural": "Geigen",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -86,7 +86,7 @@
       "gender": "die",
       "plural": "Gitarren",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -107,7 +107,7 @@
       "gender": "die",
       "plural": "Klarinetten",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -128,7 +128,7 @@
       "gender": "das",
       "plural": "Klaviere",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -149,7 +149,7 @@
       "gender": "das",
       "plural": "Schlagzeuge",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -170,7 +170,7 @@
       "gender": "die",
       "plural": "Trompeten",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -196,7 +196,7 @@
         "perfect": "hat geübt"
       },
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "verb"
       ]
@@ -217,7 +217,7 @@
       "gender": "der",
       "plural": "Dokumentarfilme",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -238,7 +238,7 @@
       "gender": "die",
       "plural": "Komödien",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -259,7 +259,7 @@
       "gender": "der",
       "plural": "Krimis",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -280,7 +280,7 @@
       "gender": "die",
       "plural": "",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -301,7 +301,7 @@
       "gender": "die",
       "plural": "Quizsendungen",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -322,7 +322,7 @@
       "gender": "die",
       "plural": "Seifenopern",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -343,7 +343,7 @@
       "gender": "die",
       "plural": "Sendungen",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -364,7 +364,7 @@
       "gender": "die",
       "plural": "Serien",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -385,7 +385,7 @@
       "gender": "der",
       "plural": "Zeichentrickfilme",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -411,7 +411,7 @@
         "perfect": "hat angeschaut"
       },
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "verb",
         "separable"
@@ -433,7 +433,7 @@
       "gender": "der",
       "plural": "Bälle",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -459,7 +459,7 @@
         "perfect": "hat ferngesehen"
       },
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "verb",
         "separable"
@@ -481,7 +481,7 @@
       "gender": "der",
       "plural": "Fernseher",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -507,7 +507,7 @@
         "perfect": "hat gehört"
       },
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "verb"
       ]
@@ -528,7 +528,7 @@
       "gender": "der",
       "plural": "Hörer",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -549,7 +549,7 @@
       "gender": "die",
       "plural": "Illustrierten",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -570,7 +570,7 @@
       "gender": "das",
       "plural": "Konzerte",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -591,7 +591,7 @@
       "gender": "der",
       "plural": "Kopfhörer",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -612,7 +612,7 @@
       "gender": "",
       "plural": "",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music"
       ]
     },
@@ -632,7 +632,7 @@
       "gender": "das",
       "plural": "Lieder",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -653,7 +653,7 @@
       "gender": "die",
       "plural": "",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -674,7 +674,7 @@
       "gender": "der",
       "plural": "Musiker",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -695,7 +695,7 @@
       "gender": "die",
       "plural": "Opern",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -716,7 +716,7 @@
       "gender": "der",
       "plural": "Romane",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -737,7 +737,7 @@
       "gender": "der",
       "plural": "Sänger",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -758,7 +758,7 @@
       "gender": "der",
       "plural": "Schauspieler",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -784,7 +784,7 @@
         "perfect": "hat gesehen"
       },
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "verb"
       ]
@@ -810,7 +810,7 @@
         "perfect": "hat gesungen"
       },
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "verb"
       ]
@@ -831,7 +831,7 @@
       "gender": "die",
       "plural": "Stereoanlagen",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -852,7 +852,7 @@
       "gender": "der",
       "plural": "Tänze",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -878,7 +878,7 @@
         "perfect": "hat getanzt"
       },
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "verb"
       ]
@@ -899,7 +899,7 @@
       "gender": "das",
       "plural": "Taschenbücher",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -920,7 +920,7 @@
       "gender": "das",
       "plural": "Theater",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -941,7 +941,7 @@
       "gender": "die",
       "plural": "Tragödien",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -967,7 +967,7 @@
         "perfect": "hat gezeichnet"
       },
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "verb"
       ]
@@ -993,7 +993,7 @@
         "perfect": "hat gezeigt"
       },
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "verb"
       ]
@@ -1014,7 +1014,7 @@
       "gender": "die",
       "plural": "Zeiten",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1035,7 +1035,7 @@
       "gender": "die",
       "plural": "Zeitschriften",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1056,7 +1056,7 @@
       "gender": "die",
       "plural": "Zeitungen",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1077,7 +1077,7 @@
       "gender": "das",
       "plural": "Abenteuer",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1103,7 +1103,7 @@
         "perfect": "hat aufgeführt"
       },
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "verb",
         "separable"
@@ -1125,7 +1125,7 @@
       "gender": "die",
       "plural": "Aufführungen",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1146,7 +1146,7 @@
       "gender": "der",
       "plural": "Bildschirme",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1172,7 +1172,7 @@
         "perfect": "hat geblasen"
       },
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "verb"
       ]
@@ -1193,7 +1193,7 @@
       "gender": "die",
       "plural": "Blaskapellen",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1214,7 +1214,7 @@
       "gender": "die",
       "plural": "Bühnen",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1235,7 +1235,7 @@
       "gender": "die",
       "plural": "Fernbedienungen",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1256,7 +1256,7 @@
       "gender": "die",
       "plural": "Garderoben",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1277,7 +1277,7 @@
       "gender": "das",
       "plural": "Geräte",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1298,7 +1298,7 @@
       "gender": "das",
       "plural": "Geräusche",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1319,7 +1319,7 @@
       "gender": "die",
       "plural": "",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1340,7 +1340,7 @@
       "gender": "der",
       "plural": "Moderatoren",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1361,7 +1361,7 @@
       "gender": "das",
       "plural": "Parkette",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1387,7 +1387,7 @@
         "perfect": "ist passiert"
       },
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "verb"
       ]
@@ -1408,7 +1408,7 @@
       "gender": "der",
       "plural": "Ränge",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1429,7 +1429,7 @@
       "gender": "die",
       "plural": "Stimmen",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1450,7 +1450,7 @@
       "gender": "die",
       "plural": "Stimmungen",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1471,7 +1471,7 @@
       "gender": "die",
       "plural": "",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1492,7 +1492,7 @@
       "gender": "die",
       "plural": "Unterhaltungen",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1513,7 +1513,7 @@
       "gender": "der",
       "plural": "Untertitel",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1534,7 +1534,7 @@
       "gender": "die",
       "plural": "Vorstellungen",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1555,7 +1555,7 @@
       "gender": "die",
       "plural": "",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
@@ -1576,14 +1576,14 @@
       "gender": "der",
       "plural": "Zuschauer",
       "tags": [
-        "gcse",
+        "topic",
         "tv-film-music",
         "noun"
       ]
     }
   ],
   "usageNotes": [
-    "From the OCR GCSE German vocabulary list. Foundation-tier words are tagged A2 and Higher-tier words B1 — pick 'Any level' to study the whole topic.",
+    "Foundation-tier words are tagged A2 and Higher-tier words B1 — pick “Any level” to study the whole topic.",
     "Verb cards show Präsens/Präteritum/Perfekt on the front."
   ]
 }

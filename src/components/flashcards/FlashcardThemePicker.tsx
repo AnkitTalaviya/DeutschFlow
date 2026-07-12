@@ -19,7 +19,7 @@ const CATEGORY_ICONS: Record<ThemeCategory, LucideIcon> = {
   life: Coffee,
   work: Briefcase,
   specialized: GraduationCap,
-  gcse: BookMarked,
+  topics: BookMarked,
 };
 
 const ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');

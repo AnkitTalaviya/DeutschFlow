@@ -35,6 +35,7 @@ import rhetoricArgumentation from './19_rhetoric_argumentation.json';
 import globalIssuesSustainability from './20_globalIssues_Sustainability.json';
 import wieWirWohnen from './21_wie_wir_wohnen.json';
 import gcseTvFilmMusic from './gcse_tv_film_music.json';
+import topicSportHealth from './topic_sport_healthy_lifestyle.json';
 
 export interface TopicwiseRawCard {
   id: string;
@@ -89,4 +90,5 @@ export const TOPICWISE_DECKS: TopicwiseDeck[] = [
   globalIssuesSustainability as unknown as TopicwiseDeck,
   wieWirWohnen as unknown as TopicwiseDeck,
   gcseTvFilmMusic as unknown as TopicwiseDeck,
+  topicSportHealth as unknown as TopicwiseDeck,
 ];
