@@ -57,3 +57,10 @@ df_design/
 
 # Security audit reports
 security/
+
+# Python bytecode (deck-generation helper scripts)
+__pycache__/
+*.pyc
+
+# Source vocabulary PDFs (kept local, not committed)
+src/data/flashcards/*.pdf
