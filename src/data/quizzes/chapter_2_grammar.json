@@ -1,0 +1,686 @@
+{
+  "id": "chapter-2-grammar",
+  "title": "Chapter 2 · Learning — Grammar",
+  "subtitle": "Infinitive with / without “zu” · modal verbs & alternatives",
+  "category": "grammar",
+  "icon": "🧠",
+  "levels": [
+    "B1"
+  ],
+  "description": "Chapter 2's grammar: when an infinitive takes “zu” and when it doesn't (modals, werden, gehen, lassen, perception verbs), the clauses um/ohne/(an)statt … zu, separable verbs (aufzumachen), and formal alternatives to the modal verbs (in der Lage sein, gezwungen sein, die Absicht haben, nicht brauchen zu). Easy → hard, in all four question styles.",
+  "questions": [
+    {
+      "id": "c2g-001",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "After a modal verb, the second verb is an infinitive WITHOUT “zu” (Ich muss lernen).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Modals + bare infinitive: Ich kann/muss/will … lernen."
+    },
+    {
+      "id": "c2g-002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "After “Es ist wichtig, …” the infinitive takes “zu” (Es ist wichtig, zu üben).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "es ist + adjective → infinitive clause with zu."
+    },
+    {
+      "id": "c2g-003",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "You always put “zu” before an infinitive in German.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Falsch",
+      "explanation": "Not after modals, werden, or gehen/kommen/lassen/hören/sehen."
+    },
+    {
+      "id": "c2g-004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "In “Ich gehe schwimmen” the verb “schwimmen” has no “zu”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "After gehen/kommen/fahren/bleiben the infinitive is bare."
+    },
+    {
+      "id": "c2g-005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "With “werden” (future), the infinitive has no “zu”: Ich werde kommen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Future: werden + bare infinitive."
+    },
+    {
+      "id": "c2g-006",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“um … zu …” expresses a purpose (in order to).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Ich lerne, um die Prüfung zu bestehen = I study in order to pass."
+    },
+    {
+      "id": "c2g-007",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Which is correct?",
+      "options": [
+        "Ich habe Lust, ins Kino zu gehen.",
+        "Ich habe Lust, ins Kino gehen.",
+        "Ich habe Lust, ins Kino um zu gehen."
+      ],
+      "correctAnswer": "Ich habe Lust, ins Kino zu gehen.",
+      "explanation": "“Lust haben” (noun + haben) → infinitive with zu."
+    },
+    {
+      "id": "c2g-008",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Choose: „Ich muss heute ___.“",
+      "options": [
+        "arbeiten",
+        "zu arbeiten",
+        "um zu arbeiten"
+      ],
+      "correctAnswer": "arbeiten",
+      "explanation": "After a modal (muss) the infinitive is bare — no zu."
+    },
+    {
+      "id": "c2g-009",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Choose: „Es macht Spaß, Deutsch ___ lernen.“",
+      "options": [
+        "zu",
+        "—",
+        "um zu"
+      ],
+      "correctAnswer": "zu",
+      "explanation": "“Spaß machen” takes an infinitive clause with zu."
+    },
+    {
+      "id": "c2g-010",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Which needs NO “zu”? „Ich kann gut ___.“",
+      "options": [
+        "schwimmen",
+        "zu schwimmen",
+        "um zu schwimmen"
+      ],
+      "correctAnswer": "schwimmen",
+      "explanation": "After the modal “kann” the infinitive is bare."
+    },
+    {
+      "id": "c2g-011",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Purpose: „Ich lerne Deutsch, ___ in Berlin zu studieren.“",
+      "options": [
+        "um",
+        "ohne",
+        "statt"
+      ],
+      "correctAnswer": "um",
+      "explanation": "um … zu … = in order to."
+    },
+    {
+      "id": "c2g-012",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Which is correct?",
+      "options": [
+        "Ich hoffe, dich bald zu sehen.",
+        "Ich hoffe, dich bald sehen."
+      ],
+      "correctAnswer": "Ich hoffe, dich bald zu sehen.",
+      "explanation": "“hoffen” is followed by an infinitive with zu."
+    },
+    {
+      "id": "c2g-013",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Es ist wichtig, jeden Tag ___ üben.",
+      "correctAnswer": "zu",
+      "explanation": "es ist + adjective → infinitive with zu."
+    },
+    {
+      "id": "c2g-014",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Vergiss nicht, die Tür ___ schließen!",
+      "correctAnswer": "zu",
+      "explanation": "“vergessen” takes an infinitive with zu."
+    },
+    {
+      "id": "c2g-015",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Ich habe keine Zeit, ins Kino ___ gehen.",
+      "correctAnswer": "zu",
+      "explanation": "“Zeit haben” (noun + haben) → infinitive with zu."
+    },
+    {
+      "id": "c2g-016",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Purpose: Ich spare Geld, ___ eine Reise zu machen.",
+      "correctAnswer": "um",
+      "explanation": "um … zu … expresses purpose."
+    },
+    {
+      "id": "c2g-017",
+      "type": "sentence_order",
+      "difficulty": "easy",
+      "prompt": "Order: “I have to work today.”",
+      "tokens": [
+        "Ich",
+        "muss",
+        "heute",
+        "arbeiten"
+      ],
+      "correctAnswer": [
+        "Ich",
+        "muss",
+        "heute",
+        "arbeiten"
+      ],
+      "explanation": "Modal “muss” in position 2; bare infinitive “arbeiten” at the end."
+    },
+    {
+      "id": "c2g-018",
+      "type": "sentence_order",
+      "difficulty": "easy",
+      "prompt": "Order: “It’s important to practise every day.” (comma after “wichtig”)",
+      "tokens": [
+        "Es",
+        "ist",
+        "wichtig",
+        "jeden",
+        "Tag",
+        "zu",
+        "üben"
+      ],
+      "correctAnswer": [
+        "Es",
+        "ist",
+        "wichtig",
+        "jeden",
+        "Tag",
+        "zu",
+        "üben"
+      ],
+      "explanation": "es ist + adjective, then an infinitive clause: … , jeden Tag zu üben."
+    },
+    {
+      "id": "c2g-019",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "With separable verbs, “zu” goes INSIDE the verb: aufmachen → aufzumachen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Prefix + zu + stem: auf-zu-machen, ein-zu-kaufen."
+    },
+    {
+      "id": "c2g-020",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“ohne … zu …” means doing one thing WITHOUT doing another.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Er ging, ohne sich zu verabschieden = he left without saying goodbye."
+    },
+    {
+      "id": "c2g-021",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "After “lassen” the infinitive takes “zu” (Ich lasse das Auto zu reparieren).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Falsch",
+      "explanation": "After lassen the infinitive is bare: Ich lasse das Auto reparieren."
+    },
+    {
+      "id": "c2g-022",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "After verbs of perception like “hören”/“sehen”, the infinitive has no “zu” (Ich höre ihn singen).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "sehen, hören, fühlen + bare infinitive."
+    },
+    {
+      "id": "c2g-023",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“Ich habe vor, …” is followed by an infinitive with “zu”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "vorhaben → … vor, etwas zu tun."
+    },
+    {
+      "id": "c2g-024",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Separable + zu: „Ich habe vergessen, das Fenster ___.“",
+      "options": [
+        "aufzumachen",
+        "zu aufmachen",
+        "aufmachen"
+      ],
+      "correctAnswer": "aufzumachen",
+      "explanation": "“zu” goes inside the separable verb: auf-zu-machen."
+    },
+    {
+      "id": "c2g-025",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Which is correct (lassen)?",
+      "options": [
+        "Er lässt sein Auto reparieren.",
+        "Er lässt sein Auto zu reparieren."
+      ],
+      "correctAnswer": "Er lässt sein Auto reparieren.",
+      "explanation": "After lassen the infinitive is bare — no zu."
+    },
+    {
+      "id": "c2g-026",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "„Sie ging einkaufen, ___ eine Liste zu schreiben.“ (she forgot the list)",
+      "options": [
+        "ohne",
+        "um",
+        "statt"
+      ],
+      "correctAnswer": "ohne",
+      "explanation": "ohne … zu … = without doing something."
+    },
+    {
+      "id": "c2g-027",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "„___ zu lernen, spielt er den ganzen Tag.“ (instead of)",
+      "options": [
+        "Anstatt",
+        "Um",
+        "Ohne"
+      ],
+      "correctAnswer": "Anstatt",
+      "explanation": "(an)statt … zu … = instead of doing something."
+    },
+    {
+      "id": "c2g-028",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Which verb is followed by “zu” + infinitive?",
+      "options": [
+        "versuchen (Ich versuche zu schlafen)",
+        "müssen",
+        "können"
+      ],
+      "correctAnswer": "versuchen (Ich versuche zu schlafen)",
+      "explanation": "versuchen, aufhören, planen, hoffen… take zu; modals do not."
+    },
+    {
+      "id": "c2g-029",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Choose the correct sentence:",
+      "options": [
+        "Ich freue mich darauf, dich zu sehen.",
+        "Ich freue mich darauf, dich sehen."
+      ],
+      "correctAnswer": "Ich freue mich darauf, dich zu sehen.",
+      "explanation": "“sich freuen (darauf)” → infinitive with zu."
+    },
+    {
+      "id": "c2g-030",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Separable verb: Es ist verboten, hier ___ parken.",
+      "correctAnswer": "zu",
+      "explanation": "es ist + adjective → infinitive with zu (here a simple verb: zu parken)."
+    },
+    {
+      "id": "c2g-031",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Separable verb + zu: Ich habe vor, einen Laden ___ eröffnen.",
+      "correctAnswer": "zu",
+      "explanation": "vorhaben → … zu … ; eröffnen is inseparable, so just “zu eröffnen”."
+    },
+    {
+      "id": "c2g-032",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Purpose: Ich stehe früh auf, ___ pünktlich zu sein.",
+      "correctAnswer": "um",
+      "explanation": "um … zu … = in order to."
+    },
+    {
+      "id": "c2g-033",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Without: Er verließ den Raum, ___ etwas zu sagen.",
+      "correctAnswer": "ohne",
+      "explanation": "ohne … zu … = without doing something."
+    },
+    {
+      "id": "c2g-034",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Instead of: ___ zu arbeiten, surft er im Internet.",
+      "correctAnswer": "anstatt",
+      "explanation": "(an)statt … zu … = instead of. (“statt” is also accepted.)"
+    },
+    {
+      "id": "c2g-035",
+      "type": "sentence_order",
+      "difficulty": "medium",
+      "prompt": "Order: “I’m planning to study abroad.”",
+      "tokens": [
+        "Ich",
+        "habe",
+        "vor",
+        "im",
+        "Ausland",
+        "zu",
+        "studieren"
+      ],
+      "correctAnswer": [
+        "Ich",
+        "habe",
+        "vor",
+        "im",
+        "Ausland",
+        "zu",
+        "studieren"
+      ],
+      "explanation": "vorhaben → … vor, im Ausland zu studieren (infinitive with zu at the end)."
+    },
+    {
+      "id": "c2g-036",
+      "type": "sentence_order",
+      "difficulty": "medium",
+      "prompt": "Order: “I hear him singing.”",
+      "tokens": [
+        "Ich",
+        "höre",
+        "ihn",
+        "singen"
+      ],
+      "correctAnswer": [
+        "Ich",
+        "höre",
+        "ihn",
+        "singen"
+      ],
+      "explanation": "After “hören” the infinitive is bare — no zu."
+    },
+    {
+      "id": "c2g-037",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“nicht brauchen zu” is a common alternative to “nicht müssen” (Du brauchst nicht zu kommen = you don’t have to come).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "With “brauchen” in the negative/with “nur”, the infinitive takes zu."
+    },
+    {
+      "id": "c2g-038",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“in der Lage sein, etwas zu tun” is a more formal alternative to “können”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Ich bin in der Lage, das zu machen = I’m able to do that."
+    },
+    {
+      "id": "c2g-039",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“die Absicht haben, etwas zu tun” is an alternative to “wollen”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "It expresses intention, like wollen / beabsichtigen."
+    },
+    {
+      "id": "c2g-040",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“Es ist nötig, …” can replace “müssen”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Es ist nötig, pünktlich zu sein ≈ Man muss pünktlich sein."
+    },
+    {
+      "id": "c2g-041",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“imstande sein, etwas zu tun” means roughly the same as “müssen”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Falsch",
+      "explanation": "“imstande sein” ≈ “können” (to be able to), not “müssen”."
+    },
+    {
+      "id": "c2g-042",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "After “brauchen”, an infinitive can take “zu” (Du brauchst nur anzurufen).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "brauchen + zu-infinitive, especially with “nur” or a negative."
+    },
+    {
+      "id": "c2g-043",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Rewrite “Ich kann gut kochen”: „Ich bin ___, gut zu kochen.“",
+      "options": [
+        "in der Lage",
+        "gezwungen",
+        "verboten"
+      ],
+      "correctAnswer": "in der Lage",
+      "explanation": "“in der Lage sein zu” = to be able to = können."
+    },
+    {
+      "id": "c2g-044",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Rewrite “Du musst nicht kommen”: „Du ___ nicht zu kommen.“",
+      "options": [
+        "brauchst",
+        "darfst",
+        "sollst"
+      ],
+      "correctAnswer": "brauchst",
+      "explanation": "“nicht brauchen zu” = don’t have to = nicht müssen."
+    },
+    {
+      "id": "c2g-045",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "“Ich habe die Absicht, …” is closest to which modal?",
+      "options": [
+        "wollen",
+        "dürfen",
+        "können"
+      ],
+      "correctAnswer": "wollen",
+      "explanation": "die Absicht haben = to intend = wollen/beabsichtigen."
+    },
+    {
+      "id": "c2g-046",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "“Es ist nicht erlaubt, hier zu rauchen” corresponds to which modal?",
+      "options": [
+        "man darf nicht",
+        "man muss nicht",
+        "man kann nicht"
+      ],
+      "correctAnswer": "man darf nicht",
+      "explanation": "nicht erlaubt = prohibition = dürfen + nicht."
+    },
+    {
+      "id": "c2g-047",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Which correctly replaces “Er muss den Text lesen”?",
+      "options": [
+        "Er ist gezwungen, den Text zu lesen.",
+        "Er ist in der Lage, den Text zu lesen.",
+        "Er hat vor, den Text zu lesen."
+      ],
+      "correctAnswer": "Er ist gezwungen, den Text zu lesen.",
+      "explanation": "“gezwungen sein zu” = to be forced to = müssen."
+    },
+    {
+      "id": "c2g-048",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Choose the correct form: „Sie ist imstande, drei Sprachen ___ sprechen.“",
+      "options": [
+        "zu",
+        "um zu",
+        "—"
+      ],
+      "correctAnswer": "zu",
+      "explanation": "“imstande sein, … zu …” takes a zu-infinitive."
+    },
+    {
+      "id": "c2g-049",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Alternative to “nicht müssen”: Du brauchst dir keine Sorgen ___ machen.",
+      "correctAnswer": "zu",
+      "explanation": "“brauchen” + zu-infinitive (negative): brauchst … zu machen."
+    },
+    {
+      "id": "c2g-050",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Alternative to “können”: Ich bin leider nicht in der Lage, das allein ___ schaffen.",
+      "correctAnswer": "zu",
+      "explanation": "“in der Lage sein, … zu …” takes zu."
+    },
+    {
+      "id": "c2g-051",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Alternative to “müssen”: Es ist nicht nötig, extra dafür ___ bezahlen.",
+      "correctAnswer": "zu",
+      "explanation": "“es ist nötig, … zu …” takes zu."
+    },
+    {
+      "id": "c2g-052",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Alternative to “wollen”: Sie hat die Absicht, Medizin ___ studieren.",
+      "correctAnswer": "zu",
+      "explanation": "“die Absicht haben, … zu …” takes zu."
+    },
+    {
+      "id": "c2g-053",
+      "type": "sentence_order",
+      "difficulty": "hard",
+      "prompt": "Order: “You don’t need to come.”",
+      "tokens": [
+        "Du",
+        "brauchst",
+        "nicht",
+        "zu",
+        "kommen"
+      ],
+      "correctAnswer": [
+        "Du",
+        "brauchst",
+        "nicht",
+        "zu",
+        "kommen"
+      ],
+      "explanation": "“nicht brauchen zu” replaces “nicht müssen”; the zu-infinitive closes the clause."
+    },
+    {
+      "id": "c2g-054",
+      "type": "sentence_order",
+      "difficulty": "hard",
+      "prompt": "Order: “I intend to learn German.”",
+      "tokens": [
+        "Ich",
+        "habe",
+        "die",
+        "Absicht",
+        "Deutsch",
+        "zu",
+        "lernen"
+      ],
+      "correctAnswer": [
+        "Ich",
+        "habe",
+        "die",
+        "Absicht",
+        "Deutsch",
+        "zu",
+        "lernen"
+      ],
+      "explanation": "“die Absicht haben, … zu …” = to intend to."
+    }
+  ]
+}
