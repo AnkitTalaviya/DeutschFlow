@@ -7,9 +7,11 @@
 
 import type { QuizDefinition, QuizDifficulty, QuizQuestion } from './types';
 import modalVerbs from './modal_verbs.json';
+import chapter1Grammar from './chapter_1_grammar.json';
 
 export const QUIZZES: QuizDefinition[] = [
   modalVerbs as unknown as QuizDefinition,
+  chapter1Grammar as unknown as QuizDefinition,
 ];
 
 export function getQuizById(id: string): QuizDefinition | undefined {

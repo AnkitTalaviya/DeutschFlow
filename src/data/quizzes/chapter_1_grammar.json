@@ -1,0 +1,820 @@
+{
+  "id": "chapter-1-grammar",
+  "title": "Chapter 1 · Time — Grammar",
+  "subtitle": "The past tenses: Perfekt · Präteritum · Plusquamperfekt",
+  "category": "grammar",
+  "icon": "⏳",
+  "levels": [
+    "B1"
+  ],
+  "description": "Chapter 1's grammar: talking about the past. Perfekt vs Präteritum vs Plusquamperfekt, forming the Partizip II (regular, separable, inseparable, -ieren, irregular & mixed verbs), the haben-vs-sein choice, and the sequence of tenses with nachdem. Easy → hard, in true/false, multiple-choice, fill-in-the-blank and sentence-order styles.",
+  "questions": [
+    {
+      "id": "c1g-001",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "The Perfekt is formed with “haben” or “sein” + the past participle (Partizip II).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "e.g. Ich habe gearbeitet / Ich bin gelaufen."
+    },
+    {
+      "id": "c1g-002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "In spoken German, the Perfekt is the normal way to talk about the past.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Conversations, e-mails and letters use the Perfekt; writing/narration often uses the Präteritum."
+    },
+    {
+      "id": "c1g-003",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "The past participle of a regular verb looks like ge- + stem + -t (e.g. machen → gemacht).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Regular (weak) verbs: ge…t — gemacht, gefragt, gelernt."
+    },
+    {
+      "id": "c1g-004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "Verbs of movement like “gehen” and “fahren” form the Perfekt with “haben”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Falsch",
+      "explanation": "Movement/change-of-state verbs take “sein”: ich bin gegangen, ich bin gefahren."
+    },
+    {
+      "id": "c1g-005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "The Präteritum is used mainly in writing (stories, news) — and for haben, sein and the modal verbs.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "war, hatte, musste, konnte are normally used in the Präteritum even when speaking."
+    },
+    {
+      "id": "c1g-006",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“sein” and “haben” have their own Präteritum forms: war and hatte.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "ich war / ich hatte — used constantly even in speech."
+    },
+    {
+      "id": "c1g-007",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "In the Präteritum, the “ich” and “er/sie/es” forms are identical (e.g. ich war = er war).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "1st and 3rd person singular match: ich ging = er ging, ich hatte = sie hatte."
+    },
+    {
+      "id": "c1g-008",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Past participle (Partizip II) of “machen”?",
+      "options": [
+        "gemacht",
+        "gemachen",
+        "machte",
+        "gemackt"
+      ],
+      "correctAnswer": "gemacht",
+      "explanation": "Regular verb: ge + mach + t = gemacht."
+    },
+    {
+      "id": "c1g-009",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Past participle of “arbeiten”?",
+      "options": [
+        "gearbeitet",
+        "gearbeit",
+        "arbeitet",
+        "gearbeiten"
+      ],
+      "correctAnswer": "gearbeitet",
+      "explanation": "Stem ends in -t, so we add -et: ge-arbeit-et."
+    },
+    {
+      "id": "c1g-010",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Which auxiliary? „Ich ___ gestern nach Hause gelaufen.“",
+      "options": [
+        "bin",
+        "habe",
+        "war",
+        "hatte"
+      ],
+      "correctAnswer": "bin",
+      "explanation": "laufen = movement → sein: ich bin gelaufen."
+    },
+    {
+      "id": "c1g-011",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Which auxiliary? „Wir ___ einen Film gesehen.“",
+      "options": [
+        "haben",
+        "sind",
+        "waren",
+        "hatten"
+      ],
+      "correctAnswer": "haben",
+      "explanation": "sehen takes haben: wir haben gesehen."
+    },
+    {
+      "id": "c1g-012",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Perfekt: „Ich ___ das Frühstück gemacht.“",
+      "options": [
+        "habe",
+        "bin",
+        "hatte",
+        "war"
+      ],
+      "correctAnswer": "habe",
+      "explanation": "machen → haben: ich habe gemacht."
+    },
+    {
+      "id": "c1g-013",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Präteritum of “sein” (ich)?",
+      "options": [
+        "war",
+        "bin",
+        "gewesen",
+        "wäre"
+      ],
+      "correctAnswer": "war",
+      "explanation": "sein → ich war."
+    },
+    {
+      "id": "c1g-014",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Präteritum of “haben” (ich)?",
+      "options": [
+        "hatte",
+        "habe",
+        "gehabt",
+        "hätte"
+      ],
+      "correctAnswer": "hatte",
+      "explanation": "haben → ich hatte."
+    },
+    {
+      "id": "c1g-015",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Perfekt of “gehen” (er): „Er ___ nach Hause ___.“",
+      "options": [
+        "ist … gegangen",
+        "hat … gegangen",
+        "ist … gegehen",
+        "war … gegangen"
+      ],
+      "correctAnswer": "ist … gegangen",
+      "explanation": "gehen = movement → sein + gegangen."
+    },
+    {
+      "id": "c1g-016",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Perfekt: Gestern ___ ich einen Kuchen gebacken. (haben, ich)",
+      "correctAnswer": "habe",
+      "explanation": "backen takes haben: ich habe … gebacken."
+    },
+    {
+      "id": "c1g-017",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Perfekt: Sie ___ um sechs Uhr aufgestanden. (sein, sie – Singular)",
+      "correctAnswer": "ist",
+      "explanation": "aufstehen = change of state → sein: sie ist aufgestanden."
+    },
+    {
+      "id": "c1g-018",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Partizip II von „kochen“: Ich habe eine Suppe ___.",
+      "correctAnswer": "gekocht",
+      "explanation": "Regular: ge-koch-t."
+    },
+    {
+      "id": "c1g-019",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Partizip II von „lernen“: Wir haben viel ___.",
+      "correctAnswer": "gelernt",
+      "explanation": "Regular: ge-lern-t."
+    },
+    {
+      "id": "c1g-020",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Präteritum von „sein“ (wir): Wir ___ gestern im Kino.",
+      "correctAnswer": "waren",
+      "explanation": "sein → wir waren."
+    },
+    {
+      "id": "c1g-021",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Präteritum von „haben“ (er): Er ___ gestern keine Zeit.",
+      "correctAnswer": "hatte",
+      "explanation": "haben → er hatte."
+    },
+    {
+      "id": "c1g-022",
+      "type": "sentence_order",
+      "difficulty": "easy",
+      "prompt": "Order (Perfekt): “Yesterday I made breakfast.”",
+      "tokens": [
+        "Gestern",
+        "habe",
+        "ich",
+        "Frühstück",
+        "gemacht"
+      ],
+      "correctAnswer": [
+        "Gestern",
+        "habe",
+        "ich",
+        "Frühstück",
+        "gemacht"
+      ],
+      "explanation": "Time first, then the finite verb (habe) in position 2; the participle “gemacht” goes last."
+    },
+    {
+      "id": "c1g-023",
+      "type": "sentence_order",
+      "difficulty": "easy",
+      "prompt": "Order (Perfekt): “She got up at six.”",
+      "tokens": [
+        "Sie",
+        "ist",
+        "um",
+        "sechs",
+        "aufgestanden"
+      ],
+      "correctAnswer": [
+        "Sie",
+        "ist",
+        "um",
+        "sechs",
+        "aufgestanden"
+      ],
+      "explanation": "sein-verb: ist in position 2, participle “aufgestanden” at the end."
+    },
+    {
+      "id": "c1g-024",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "Separable verbs put “ge” in the middle of the participle: einkaufen → eingekauft.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Prefix + ge + stem + t/en: ein-ge-kauf-t."
+    },
+    {
+      "id": "c1g-025",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "Inseparable verbs (be-, er-, ver-, ent-…) take NO “ge-” in the participle: erzählen → erzählt.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Also gilt für verstehen → verstanden, bekommen → bekommen."
+    },
+    {
+      "id": "c1g-026",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "Verbs ending in -ieren form the participle without “ge-”: studieren → studiert.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "programmieren → programmiert, funktionieren → funktioniert."
+    },
+    {
+      "id": "c1g-027",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "The Perfekt of “passieren” uses “haben”: „Es hat etwas passiert.“",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Falsch",
+      "explanation": "passieren = sein: Es ist etwas passiert."
+    },
+    {
+      "id": "c1g-028",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "Modal verbs in the past are normally used in the Präteritum, not the Perfekt (e.g. „ich musste“).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "musste, konnte, wollte, durfte — the Präteritum is the everyday past for modals."
+    },
+    {
+      "id": "c1g-029",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Past participle of “einkaufen”?",
+      "options": [
+        "eingekauft",
+        "geeinkauft",
+        "einkaufte",
+        "gekauft ein"
+      ],
+      "correctAnswer": "eingekauft",
+      "explanation": "Separable: ein-ge-kauf-t."
+    },
+    {
+      "id": "c1g-030",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Past participle of “verstehen”?",
+      "options": [
+        "verstanden",
+        "geverstanden",
+        "versteht",
+        "gestanden"
+      ],
+      "correctAnswer": "verstanden",
+      "explanation": "Inseparable + irregular: no ge-, stem change → verstanden."
+    },
+    {
+      "id": "c1g-031",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Past participle of “programmieren”?",
+      "options": [
+        "programmiert",
+        "geprogrammiert",
+        "programmierte",
+        "programmieren"
+      ],
+      "correctAnswer": "programmiert",
+      "explanation": "-ieren verbs take no ge-: programmiert."
+    },
+    {
+      "id": "c1g-032",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Past participle of “gießen” (to water)?",
+      "options": [
+        "gegossen",
+        "gegießt",
+        "goss",
+        "gegiessen"
+      ],
+      "correctAnswer": "gegossen",
+      "explanation": "Irregular strong verb: ge-goss-en."
+    },
+    {
+      "id": "c1g-033",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Präteritum of “gehen” (er)?",
+      "options": [
+        "ging",
+        "gehte",
+        "gegangen",
+        "ginge"
+      ],
+      "correctAnswer": "ging",
+      "explanation": "Strong verb, no ending in 3rd person sg: er ging."
+    },
+    {
+      "id": "c1g-034",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Präteritum of “kommen” (sie – Singular)?",
+      "options": [
+        "kam",
+        "kommte",
+        "gekommen",
+        "käme"
+      ],
+      "correctAnswer": "kam",
+      "explanation": "Strong verb: sie kam."
+    },
+    {
+      "id": "c1g-035",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Choose the auxiliary: „Der Joghurt ___ mir runtergefallen.“",
+      "options": [
+        "ist",
+        "hat",
+        "war",
+        "hatte"
+      ],
+      "correctAnswer": "ist",
+      "explanation": "runterfallen = movement → sein: ist runtergefallen."
+    },
+    {
+      "id": "c1g-036",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "In a written story you would most naturally use ___.",
+      "options": [
+        "Sie stand früh auf. (Präteritum)",
+        "Sie ist früh aufgestanden. (Perfekt)",
+        "Sie steht früh auf. (Präsens)"
+      ],
+      "correctAnswer": "Sie stand früh auf. (Präteritum)",
+      "explanation": "Narrative writing prefers the Präteritum; the Perfekt is more for speech."
+    },
+    {
+      "id": "c1g-037",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Partizip II von „erzählen“: Er hat eine Geschichte ___.",
+      "correctAnswer": "erzählt",
+      "explanation": "Inseparable prefix er-: no ge-, so “erzählt”."
+    },
+    {
+      "id": "c1g-038",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Partizip II von „aufstehen“: Ich bin früh ___.",
+      "correctAnswer": "aufgestanden",
+      "explanation": "Separable + strong: auf-ge-stand-en."
+    },
+    {
+      "id": "c1g-039",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Präteritum von „gehen“ (ich): Ich ___ gestern früh ins Bett.",
+      "correctAnswer": "ging",
+      "explanation": "gehen → ich ging."
+    },
+    {
+      "id": "c1g-040",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Präteritum von „fahren“ (wir): Wir ___ ans Meer.",
+      "correctAnswer": "fuhren",
+      "explanation": "fahren → wir fuhren."
+    },
+    {
+      "id": "c1g-041",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Modalverb im Präteritum: Ich ___ gestern lange arbeiten. (müssen, ich)",
+      "correctAnswer": "musste",
+      "explanation": "Modals prefer the Präteritum: ich musste."
+    },
+    {
+      "id": "c1g-042",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Präteritum von „sein“: Als ich ankam, ___ der Bus schon weg. (sein, er)",
+      "correctAnswer": "war",
+      "explanation": "sein → der Bus war (schon) weg."
+    },
+    {
+      "id": "c1g-043",
+      "type": "sentence_order",
+      "difficulty": "medium",
+      "prompt": "Order (Perfekt): “We bought bread and milk.”",
+      "tokens": [
+        "Wir",
+        "haben",
+        "Brot",
+        "und",
+        "Milch",
+        "eingekauft"
+      ],
+      "correctAnswer": [
+        "Wir",
+        "haben",
+        "Brot",
+        "und",
+        "Milch",
+        "eingekauft"
+      ],
+      "explanation": "haben in position 2; the separable participle “eingekauft” closes the clause."
+    },
+    {
+      "id": "c1g-044",
+      "type": "sentence_order",
+      "difficulty": "medium",
+      "prompt": "Order (Präteritum): “She sewed clothes at home.”",
+      "tokens": [
+        "Sie",
+        "nähte",
+        "Kleider",
+        "zu",
+        "Hause"
+      ],
+      "correctAnswer": [
+        "Sie",
+        "nähte",
+        "Kleider",
+        "zu",
+        "Hause"
+      ],
+      "explanation": "Simple past “nähte” in position 2 — no auxiliary needed."
+    },
+    {
+      "id": "c1g-045",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "The Plusquamperfekt describes an event that happened BEFORE another past event.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "It’s the “past before the past”: … war der Bus schon weg (because it had left earlier)."
+    },
+    {
+      "id": "c1g-046",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "The Plusquamperfekt is formed with hatte / war (Präteritum of haben/sein) + Partizip II.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "e.g. ich hatte gearbeitet, sie war gelaufen."
+    },
+    {
+      "id": "c1g-047",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "After “nachdem”, the earlier action usually stands in the Plusquamperfekt while the main clause is Perfekt/Präteritum.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Nachdem ich gegessen hatte, ging ich spazieren."
+    },
+    {
+      "id": "c1g-048",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“kennen → kannte → hat gekannt” is a mixed verb (vowel change PLUS a -t ending).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Mixed verbs: kennen, brennen, denken, bringen, wissen — strong stem change but weak -te/-t."
+    },
+    {
+      "id": "c1g-049",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "In the Präteritum, “denken” becomes “dachte”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Mixed verb: denken → dachte → gedacht."
+    },
+    {
+      "id": "c1g-050",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“bringen” becomes “brachte” in the Präteritum and its participle is “gebracht”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Mixed verb: bringen → brachte → gebracht."
+    },
+    {
+      "id": "c1g-051",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Plusquamperfekt: „Nachdem ich alles ___, war der Bus schon weg.“ (putzen)",
+      "options": [
+        "geputzt hatte",
+        "geputzt habe",
+        "putzte",
+        "geputzt bin"
+      ],
+      "correctAnswer": "geputzt hatte",
+      "explanation": "Earlier action → Plusquamperfekt: hatte + geputzt."
+    },
+    {
+      "id": "c1g-052",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Correct sequence: „Nachdem sie gegessen ___, ___ sie spazieren.“",
+      "options": [
+        "hatte … ging",
+        "hat … geht",
+        "hatte … geht",
+        "war … ging"
+      ],
+      "correctAnswer": "hatte … ging",
+      "explanation": "nachdem-clause in Plusquamperfekt (hatte gegessen); main clause in Präteritum (ging)."
+    },
+    {
+      "id": "c1g-053",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Präteritum of “wissen” (ich)?",
+      "options": [
+        "wusste",
+        "weißte",
+        "gewusst",
+        "wisste"
+      ],
+      "correctAnswer": "wusste",
+      "explanation": "Mixed verb: wissen → wusste."
+    },
+    {
+      "id": "c1g-054",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Past participle of “bringen”?",
+      "options": [
+        "gebracht",
+        "gebringt",
+        "gebrungen",
+        "brachte"
+      ],
+      "correctAnswer": "gebracht",
+      "explanation": "Mixed verb participle: gebracht."
+    },
+    {
+      "id": "c1g-055",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Plusquamperfekt of “Er kauft ein”?",
+      "options": [
+        "Er hatte eingekauft.",
+        "Er hat eingekauft.",
+        "Er war eingekauft.",
+        "Er hätte eingekauft."
+      ],
+      "correctAnswer": "Er hatte eingekauft.",
+      "explanation": "hatte (Präteritum of haben) + eingekauft."
+    },
+    {
+      "id": "c1g-056",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "„Großmutters Mann ___ schon gestorben.“ (sterben, Plusquamperfekt, er)",
+      "options": [
+        "war gestorben",
+        "hatte gestorben",
+        "ist gestorben",
+        "war gestorbt"
+      ],
+      "correctAnswer": "war gestorben",
+      "explanation": "sterben takes sein → war + gestorben."
+    },
+    {
+      "id": "c1g-057",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "„Nachdem wir ___, suchten wir das Hotel.“ (ankommen, Plusquamperfekt, wir)",
+      "options": [
+        "angekommen waren",
+        "angekommen hatten",
+        "angekommen sind",
+        "ankamen"
+      ],
+      "correctAnswer": "angekommen waren",
+      "explanation": "ankommen = sein → waren + angekommen."
+    },
+    {
+      "id": "c1g-058",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Plusquamperfekt: Nachdem ich die Kinder in den Kindergarten ___ hatte, kaufte ich ein. (bringen → Partizip II)",
+      "correctAnswer": "gebracht",
+      "explanation": "Mixed verb participle: gebracht (with the auxiliary “hatte”)."
+    },
+    {
+      "id": "c1g-059",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Mischverb, Präteritum: Ich ___ ihn schon seit Jahren. (kennen, ich)",
+      "correctAnswer": "kannte",
+      "explanation": "kennen → kannte."
+    },
+    {
+      "id": "c1g-060",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Mischverb, Perfekt: Ich habe die Antwort nicht ___. (wissen)",
+      "correctAnswer": "gewusst",
+      "explanation": "wissen → gewusst."
+    },
+    {
+      "id": "c1g-061",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Plusquamperfekt (Hilfsverb): Nachdem er nach Hause gekommen ___, aß er zu Abend. (sein, er)",
+      "correctAnswer": "war",
+      "explanation": "kommen = sein → war (gekommen)."
+    },
+    {
+      "id": "c1g-062",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Präteritum: Als Kind ___ ich Schokolade sehr gern. (mögen, ich)",
+      "correctAnswer": "mochte",
+      "explanation": "Mixed/modal verb: mögen → mochte."
+    },
+    {
+      "id": "c1g-063",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Plusquamperfekt: Sie ___ schon gegangen, als wir ankamen. (sein, sie – Singular)",
+      "correctAnswer": "war",
+      "explanation": "gehen = sein → sie war (gegangen)."
+    },
+    {
+      "id": "c1g-064",
+      "type": "sentence_order",
+      "difficulty": "hard",
+      "prompt": "Order (Plusquamperfekt): “I had already eaten.”",
+      "tokens": [
+        "Ich",
+        "hatte",
+        "schon",
+        "gegessen"
+      ],
+      "correctAnswer": [
+        "Ich",
+        "hatte",
+        "schon",
+        "gegessen"
+      ],
+      "explanation": "Plusquamperfekt = hatte (position 2) + participle “gegessen” at the end."
+    },
+    {
+      "id": "c1g-065",
+      "type": "sentence_order",
+      "difficulty": "hard",
+      "prompt": "Order (Perfekt, mixed verb): “I thought of you.”",
+      "tokens": [
+        "Ich",
+        "habe",
+        "an",
+        "dich",
+        "gedacht"
+      ],
+      "correctAnswer": [
+        "Ich",
+        "habe",
+        "an",
+        "dich",
+        "gedacht"
+      ],
+      "explanation": "habe in position 2; the mixed-verb participle “gedacht” closes the clause."
+    }
+  ]
+}
