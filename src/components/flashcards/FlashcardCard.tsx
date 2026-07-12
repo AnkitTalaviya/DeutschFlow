@@ -105,6 +105,18 @@ const CARD_SURFACE: Record<CardColorKey, string> = {
   other:     'border-slate-200/70 bg-white dark:border-slate-700/50 dark:bg-slate-900',
 };
 
+// Headword colour matching the surface — readable on the tinted background.
+const CARD_TEXT: Record<CardColorKey, string> = {
+  masculine: 'text-blue-700 dark:text-blue-200',
+  feminine:  'text-pink-700 dark:text-pink-200',
+  neuter:    'text-slate-800 dark:text-slate-200',
+  plural:    'text-emerald-700 dark:text-emerald-200',
+  verb:      'text-amber-700 dark:text-amber-200',
+  adjective: 'text-violet-700 dark:text-violet-200',
+  adverb:    'text-sky-700 dark:text-sky-200',
+  other:     'text-slate-950 dark:text-white',
+};
+
 // Soft top accent matching the surface (replaces the default indigo wash).
 const CARD_ACCENT: Record<CardColorKey, string> = {
   masculine: 'from-blue-100/80 dark:from-blue-950/40',
@@ -287,12 +299,15 @@ export function FlashcardCard({
 
             {/* ── Row 2: word (grows to fill space) ── */}
             <div className="relative flex min-h-0 flex-1 flex-col items-center justify-center gap-2.5 px-5 py-3 text-center">
-              {genderArticle && <GenderChip article={genderArticle} size="md" />}
+              {genderArticle && <GenderChip article={genderArticle} size="lg" />}
               <div ref={wordContainerRef} className="w-full">
                 <h2
                   ref={wordRef}
                   style={{ fontSize: `${wordFontSize}px` }}
-                  className="max-w-full text-center font-black leading-[1.02] tracking-tight text-slate-950 dark:text-white"
+                  className={cn(
+                    'max-w-full text-center font-black leading-[1.02] tracking-tight transition-colors',
+                    colored ? CARD_TEXT[colorKey] : CARD_TEXT.other,
+                  )}
                 >
                   {displayWord}
                 </h2>

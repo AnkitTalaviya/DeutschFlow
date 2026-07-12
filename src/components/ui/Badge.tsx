@@ -59,14 +59,19 @@ interface GenderChipProps {
   article: Article;
   /** Show the article label alongside the chip (default: true) */
   showLabel?: boolean;
-  size?: 'sm' | 'md';
+  size?: 'sm' | 'md' | 'lg';
   className?: string;
 }
 
+const chipSize: Record<NonNullable<GenderChipProps['size']>, { fontSize: string; padding: string }> = {
+  sm: { fontSize: '10px', padding: '2px 6px' },
+  md: { fontSize: '12px', padding: '3px 8px' },
+  lg: { fontSize: '15px', padding: '4px 12px' },
+};
+
 export function GenderChip({ article, showLabel = true, size = 'md', className }: GenderChipProps) {
   const c = articleColor[article];
-  const fontSize = size === 'sm' ? '10px' : '12px';
-  const padding = size === 'sm' ? '2px 6px' : '3px 8px';
+  const { fontSize, padding } = chipSize[size];
 
   return (
     <span
