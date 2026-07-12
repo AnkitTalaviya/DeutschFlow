@@ -147,19 +147,23 @@ Eight chapters. Names are ours and theme-based; each chapter's **exact** vocabul
 scope and grammar focus are confirmed by reading that chapter's pages **at build
 time** (this table is the map, not the final word list).
 
-| # | Our chapter name | Theme | Likely grammar focus |
+| # | Our chapter name | Theme | Grammar focus (confirmed from source) |
 |---|---|---|---|
-| 1 | **Living & Homes** | flat-hunting, moving in, tenancy, tidying, DIY | adjective endings; two-way prepositions (Wechselpräpositionen) |
-| 2 | **Time & Everyday Routine** | time expressions, appointments, scheduling, seasons | time adverbs; temporal clauses (als/wenn/während); word order |
-| 3 | **Learning & Knowledge** | studying, skills, memory, practice, digital know-how | infinitive clauses (um…zu / ohne…zu); modal verbs |
-| 4 | **Work & What We Need** | jobs, work rhythm, needs, sharing & lending | dative verbs; comparatives/superlatives |
-| 5 | **Shopping & Consumption** | regional/organic, unpackaged, zero-waste, money | passive voice; genitive |
-| 6 | **Food & Eating Well** | cooking, diets (vegan), eating together | relative clauses; adjective declension |
-| 7 | **Values & the Unpredictable** | opinions, what matters, plans & uncertainty | Konjunktiv II (wishes/advice); future tense |
-| 8 | **Environment & Fair Fashion** | climate, sustainability, fair fashion | connectors (deshalb/trotzdem/obwohl); passive with modals |
+| 1 | **Time & Everyday Life** | time expressions, daily routine, appointments, past events | **past tenses** (Perfekt / Präteritum, Partizip II); verbs & their complements |
+| 2 | **Learning & the Mind** | learning, memory, knowledge, practice, digital know-how | infinitive with / without *zu*; modal verbs & alternatives |
+| 3 | **Living & Homes** | flat-hunting, moving in, tenancy, tidying, DIY | two-way prepositions (Wechselpräpositionen) + local prepositions; adjective declension |
+| 4 | **The World of Work** | jobs, careers, applications, workplace | genitive & genitive prepositions; causal / concessive / consecutive clauses |
+| 5 | **What We Buy** | consumption, sharing, money, adverts, complaints | passive (tenses + with modals); temporal prepositions |
+| 6 | **Health & Fitness** | body, food & diet, health, the pharmacy | final clauses (*damit* / *um … zu*); verbs with prepositions, da(r)-/wo(r)- |
+| 7 | **Living Together** | community, values, moving abroad, relationships | relative clauses; temporal subordinate clauses (als/wenn/nachdem) |
+| 8 | **Nature & Environment** | climate, sustainability, clothing & fashion | relative clauses with *wo/was/wo(r)-*; Konjunktiv II (wishes, unreal, requests) |
 
 Each will get a distinct emoji + `theme` label, e.g.
-`{ id: 'chapter-1', label: 'Chapter 1 · Living & Homes', category: 'chapters' }`.
+`{ id: 'chapter-1', label: 'Chapter 1 · Time & Everyday Life', category: 'chapters' }`.
+
+> The physical page order in the source is misleading (a board-game intro for the
+> housing chapter is printed near the front); the table above follows the **actual
+> chapter sequence** from the contents.
 
 ---
 
@@ -178,13 +182,14 @@ Card-id prefixes: `ch1-*`, `ch2-*`, … Quiz-question prefixes: `c1g-*`, `c2g-*`
 
 ## 9. Open decisions / notes
 
-- **Chapter 1 overlaps the existing "Wie wir wohnen" topic deck** (housing). To avoid
-  a near-duplicate deck, Chapter 1's vocabulary should **focus on what that deck does
-  not already cover** (flat-hunting adverts, the tenancy contract vocabulary, tidying
-  & decluttering, DIY/Heimwerken), and we skip words already present there. Confirm at
-  build time.
-- **Chapter 2 (time) & the General/topic decks** also overlap on time adverbs — again,
-  extend rather than duplicate.
+- **Chapter 1 (time) overlaps the "General & Everyday Words" deck** on the basic time
+  adverbs. The chapter deck is self-contained (duplicate *words* across decks are fine —
+  different ids), but it should earn its place by going **deeper**: B1 time vocabulary
+  (Öffnungs-/Arbeits-/Besuchszeiten, Termin vereinbaren/verschieben/absagen,
+  Vergangenheit/Gegenwart/Zukunft, sich verspäten…) and the appointment phrases.
+- **Chapter 3 (housing) overlaps the existing "Wie wir wohnen" topic deck.** Same rule:
+  self-contained, but lean into the chapter's angle (flat-hunting adverts, tenancy
+  contract, tidying & decluttering, DIY/Heimwerken).
 - Levels lean **B1**, with **B2** for advanced items — this sits above the mostly-A2/B1
   topic decks and gives the app real B1+ depth.
 - Grammar quizzes reuse the existing quiz engine; no backend/schema changes.

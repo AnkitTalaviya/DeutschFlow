@@ -45,6 +45,7 @@ import topicEnvironment from './topic_environment_society.json';
 import topicLocalArea from './topic_local_area.json';
 import topicGeneral from './topic_general_everyday.json';
 import topicHomeLife from './topic_home_life.json';
+import chapter1Time from './chapter_1_time.json';
 
 export interface TopicwiseRawCard {
   id: string;
@@ -109,4 +110,5 @@ export const TOPICWISE_DECKS: TopicwiseDeck[] = [
   topicLocalArea as unknown as TopicwiseDeck,
   topicGeneral as unknown as TopicwiseDeck,
   topicHomeLife as unknown as TopicwiseDeck,
+  chapter1Time as unknown as TopicwiseDeck,
 ];

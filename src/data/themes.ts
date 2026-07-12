@@ -1,4 +1,4 @@
-export type ThemeCategory = 'letters' | 'core' | 'life' | 'work' | 'specialized' | 'topics';
+export type ThemeCategory = 'letters' | 'core' | 'life' | 'work' | 'specialized' | 'topics' | 'chapters';
 
 export interface ThemeOption {
   id: string;
@@ -13,7 +13,7 @@ export interface ThemeCategoryMeta {
   id: ThemeCategory;
   label: string;
   /** lucide icon key, resolved in the picker component. */
-  icon: 'letters' | 'core' | 'life' | 'work' | 'specialized' | 'topics';
+  icon: 'letters' | 'core' | 'life' | 'work' | 'specialized' | 'topics' | 'chapters';
   order: number;
 }
 
@@ -25,6 +25,7 @@ export const THEME_CATEGORIES: ThemeCategoryMeta[] = [
   { id: 'work',        label: 'Work & Career',      icon: 'work',        order: 3 },
   { id: 'specialized', label: 'Advanced & Society', icon: 'specialized', order: 4 },
   { id: 'topics',      label: 'Vocabulary Topics',  icon: 'topics',      order: 5 },
+  { id: 'chapters',    label: 'Guided Chapters',    icon: 'chapters',    order: 6 },
 ];
 
 export const FLASHCARD_THEMES: ThemeOption[] = [
@@ -97,6 +98,9 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   { id: 'local-area', label: 'Local Area & Getting Around', description: 'Countryside, shops & town facilities, cars, trains, planes & boats, and directions — A2 + B1, with tenses & plurals.', category: 'topics', curated: true },
   { id: 'general-everyday', label: 'General & Everyday Words', description: 'Time & sequence words, connectors & question words, modal & common verbs, greetings & quantities — A2 + B1.', category: 'topics', curated: true },
   { id: 'home-life', label: 'Home Life, Friends & Relationships', description: 'Daily routine & chores, describing people, clothes, the house & furniture, family & friends, pets, materials & colours — A2 + B1.', category: 'topics', curated: true },
+
+  // ── Guided chapters (a step-by-step B1+ course; each chapter pairs with a grammar quiz) ──
+  { id: 'chapter-1', label: 'Chapter 1 · Time & Everyday Life', description: 'Time & everyday life: past/present/future, chronotypes, work & appointments, time adverbs & routine verbs — B1 (with A2 basics & some B2). Grammar focus: the past tenses.', category: 'chapters', curated: true },
 ];
 
 export const FLASHCARD_THEME_LABELS = FLASHCARD_THEMES.map((theme) => theme.label);

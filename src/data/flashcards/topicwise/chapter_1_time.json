@@ -1,0 +1,1810 @@
+{
+  "topicId": "chapter-1",
+  "topicTitle": "Chapter 1 · Time & Everyday Life",
+  "theme": "Chapter 1 · Time & Everyday Life",
+  "level": "B1",
+  "category": "chapters",
+  "icon": "⏳",
+  "description": "Chapter 1 — time & everyday life: the past/present/future, times of day & chronotypes, work & appointments, time adverbs and frequency, plus routine verbs and the phrases for making, moving and cancelling appointments. B1 with A2 basics and a few B2 items; each card has gender/plural or verb tenses, pronunciation and a translated example.",
+  "flashcards": [
+    {
+      "id": "ch1-001",
+      "german": "Zeit",
+      "english": "time",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tsait",
+      "examples": [
+        {
+          "german": "Ich habe heute leider keine Zeit.",
+          "english": "Unfortunately I have no time today."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zeiten",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-002",
+      "german": "Vergangenheit",
+      "english": "the past",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-GANG-en-hait",
+      "examples": [
+        {
+          "german": "In der Vergangenheit war vieles anders.",
+          "english": "In the past a lot was different."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-003",
+      "german": "Gegenwart",
+      "english": "the present",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GAY-gen-vart",
+      "examples": [
+        {
+          "german": "Lebe in der Gegenwart, nicht in der Zukunft.",
+          "english": "Live in the present, not in the future."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-004",
+      "german": "Zukunft",
+      "english": "the future",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-koonft",
+      "examples": [
+        {
+          "german": "Was planst du für die Zukunft?",
+          "english": "What are you planning for the future?"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-005",
+      "german": "Zeitpunkt",
+      "english": "moment, point in time",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAIT-poonkt",
+      "examples": [
+        {
+          "german": "Zu diesem Zeitpunkt war ich nicht zu Hause.",
+          "english": "At that point in time I wasn’t home."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zeitpunkte",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-006",
+      "german": "Zeitraum",
+      "english": "period of time",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAIT-rowm",
+      "examples": [
+        {
+          "german": "In diesem Zeitraum habe ich viel gelernt.",
+          "english": "In this period I learned a lot."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zeiträume",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-007",
+      "german": "Uhrzeit",
+      "english": "time (of day)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OOR-tsait",
+      "examples": [
+        {
+          "german": "Welche Uhrzeit haben wir gerade?",
+          "english": "What time is it right now?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Uhrzeiten",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-008",
+      "german": "Alltag",
+      "english": "everyday life",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AL-tahk",
+      "examples": [
+        {
+          "german": "Im Alltag bleibt wenig Zeit für Hobbys.",
+          "english": "In everyday life there’s little time for hobbies."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-009",
+      "german": "Freizeit",
+      "english": "free time, leisure",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FRAI-tsait",
+      "examples": [
+        {
+          "german": "In meiner Freizeit treffe ich Freunde.",
+          "english": "In my free time I meet friends."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-010",
+      "german": "Pause",
+      "english": "break",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "POW-ze",
+      "examples": [
+        {
+          "german": "Nach der Pause geht die Arbeit weiter.",
+          "english": "After the break, work continues."
+        }
+      ],
+      "gender": "die",
+      "plural": "Pausen",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-011",
+      "german": "Urlaub",
+      "english": "holiday, leave",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OOR-lowp",
+      "examples": [
+        {
+          "german": "Wir haben 30 Tage Urlaub im Jahr.",
+          "english": "We have 30 days of holiday a year."
+        }
+      ],
+      "gender": "der",
+      "plural": "Urlaube",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-012",
+      "german": "Rhythmus",
+      "english": "rhythm",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "RÜT-moos",
+      "examples": [
+        {
+          "german": "Jeder Mensch hat seinen eigenen Rhythmus.",
+          "english": "Everyone has their own rhythm."
+        }
+      ],
+      "gender": "der",
+      "plural": "Rhythmen",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-013",
+      "german": "Nachtmensch",
+      "english": "night owl",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NAKHT-mensh",
+      "examples": [
+        {
+          "german": "Als Nachtmensch bin ich abends am fittesten.",
+          "english": "As a night owl I’m at my best in the evening."
+        }
+      ],
+      "gender": "der",
+      "plural": "Nachtmenschen",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-014",
+      "german": "Tagmensch",
+      "english": "morning person",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TAHK-mensh",
+      "examples": [
+        {
+          "german": "Ein Tagmensch steht gern früh auf.",
+          "english": "A morning person likes getting up early."
+        }
+      ],
+      "gender": "der",
+      "plural": "Tagmenschen",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-015",
+      "german": "Frühaufsteher",
+      "english": "early riser",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FRÜ-owf-shtay-er",
+      "examples": [
+        {
+          "german": "Frühaufsteher sind schon um sechs wach.",
+          "english": "Early risers are awake by six."
+        }
+      ],
+      "gender": "der",
+      "plural": "Frühaufsteher",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-016",
+      "german": "Langschläfer",
+      "english": "late sleeper, lie-in lover",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LANG-shlay-fer",
+      "examples": [
+        {
+          "german": "Am Wochenende bin ich ein Langschläfer.",
+          "english": "At the weekend I’m a late sleeper."
+        }
+      ],
+      "gender": "der",
+      "plural": "Langschläfer",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-017",
+      "german": "Nachtschicht",
+      "english": "night shift",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NAKHT-shikht",
+      "examples": [
+        {
+          "german": "Nächste Woche habe ich zwei Nachtschichten.",
+          "english": "Next week I have two night shifts."
+        }
+      ],
+      "gender": "die",
+      "plural": "Nachtschichten",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-018",
+      "german": "Termin",
+      "english": "appointment",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ter-MEEN",
+      "examples": [
+        {
+          "german": "Ich habe morgen einen wichtigen Termin.",
+          "english": "I have an important appointment tomorrow."
+        }
+      ],
+      "gender": "der",
+      "plural": "Termine",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-019",
+      "german": "Sprechstunde",
+      "english": "consultation hour",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPREKH-shtoon-de",
+      "examples": [
+        {
+          "german": "Die Sprechstunde ist mittwochs am Nachmittag.",
+          "english": "The consultation hour is Wednesday afternoon."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sprechstunden",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-020",
+      "german": "Besprechung",
+      "english": "meeting",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-SHPRE-khoong",
+      "examples": [
+        {
+          "german": "Die Besprechung dauert eine Stunde.",
+          "english": "The meeting lasts an hour."
+        }
+      ],
+      "gender": "die",
+      "plural": "Besprechungen",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-021",
+      "german": "Geschäftsreise",
+      "english": "business trip",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-SHEFTS-rai-ze",
+      "examples": [
+        {
+          "german": "Sie ist diese Woche auf Geschäftsreise.",
+          "english": "She’s on a business trip this week."
+        }
+      ],
+      "gender": "die",
+      "plural": "Geschäftsreisen",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-022",
+      "german": "Öffnungszeiten",
+      "english": "opening hours",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ÖF-noongs-tsai-ten",
+      "examples": [
+        {
+          "german": "Wie sind die Öffnungszeiten des Geschäfts?",
+          "english": "What are the shop’s opening hours?"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-023",
+      "german": "Arbeitszeit",
+      "english": "working hours",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-baits-tsait",
+      "examples": [
+        {
+          "german": "Meine Arbeitszeiten sind sehr flexibel.",
+          "english": "My working hours are very flexible."
+        }
+      ],
+      "gender": "die",
+      "plural": "Arbeitszeiten",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-024",
+      "german": "Besuchszeit",
+      "english": "visiting hours",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-ZOOKHS-tsait",
+      "examples": [
+        {
+          "german": "Die Besuchszeiten sind täglich bis 18 Uhr.",
+          "english": "Visiting hours are daily until 6 p.m."
+        }
+      ],
+      "gender": "die",
+      "plural": "Besuchszeiten",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-025",
+      "german": "Ferien",
+      "english": "holidays (school)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAY-ryen",
+      "examples": [
+        {
+          "german": "In den Ferien fahren wir ans Meer.",
+          "english": "In the holidays we go to the seaside."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-026",
+      "german": "Stress",
+      "english": "stress",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shtres",
+      "examples": [
+        {
+          "german": "Im Job habe ich zurzeit viel Stress.",
+          "english": "I have a lot of stress at work right now."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-027",
+      "german": "Wahnsinn",
+      "english": "madness",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VAHN-zin",
+      "examples": [
+        {
+          "german": "Der ganz normale Wahnsinn eben!",
+          "english": "Just the usual madness!"
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-028",
+      "german": "heute",
+      "english": "today",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "HOY-te",
+      "examples": [
+        {
+          "german": "Heute habe ich sehr viel zu tun.",
+          "english": "Today I have a lot to do."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-029",
+      "german": "gestern",
+      "english": "yesterday",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "GES-tern",
+      "examples": [
+        {
+          "german": "Gestern war ich den ganzen Tag zu Hause.",
+          "english": "Yesterday I was home all day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-030",
+      "german": "morgen",
+      "english": "tomorrow",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "MOR-gen",
+      "examples": [
+        {
+          "german": "Morgen fängt mein Urlaub an.",
+          "english": "My holiday starts tomorrow."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-031",
+      "german": "vorgestern",
+      "english": "the day before yesterday",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "FOR-ges-tern",
+      "examples": [
+        {
+          "german": "Vorgestern hat es den ganzen Tag geregnet.",
+          "english": "It rained all day the day before yesterday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-032",
+      "german": "übermorgen",
+      "english": "the day after tomorrow",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "Ü-ber-mor-gen",
+      "examples": [
+        {
+          "german": "Übermorgen habe ich einen Termin beim Arzt.",
+          "english": "I have a doctor’s appointment the day after tomorrow."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-033",
+      "german": "früher",
+      "english": "in the past, earlier",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "FRÜ-er",
+      "examples": [
+        {
+          "german": "Früher gab es noch kein Internet.",
+          "english": "In the past there was no internet."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-034",
+      "german": "heutzutage",
+      "english": "nowadays",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "HOYT-tsoo-tah-ge",
+      "examples": [
+        {
+          "german": "Heutzutage ist fast jeder online.",
+          "english": "Nowadays almost everyone is online."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-035",
+      "german": "damals",
+      "english": "back then",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "DAH-mals",
+      "examples": [
+        {
+          "german": "Damals war das Leben einfacher.",
+          "english": "Back then life was simpler."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-036",
+      "german": "neulich",
+      "english": "recently, the other day",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "NOY-likh",
+      "examples": [
+        {
+          "german": "Neulich habe ich einen alten Freund getroffen.",
+          "english": "I ran into an old friend the other day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-037",
+      "german": "gerade",
+      "english": "just (now)",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "ge-RAH-de",
+      "examples": [
+        {
+          "german": "Ich habe gerade keine Zeit.",
+          "english": "I don’t have time right now."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-038",
+      "german": "sofort",
+      "english": "immediately",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "zo-FORT",
+      "examples": [
+        {
+          "german": "Ich muss sofort nachsehen, wer angerufen hat.",
+          "english": "I have to check immediately who called."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-039",
+      "german": "bald",
+      "english": "soon",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "balt",
+      "examples": [
+        {
+          "german": "Bald beginnt das neue Semester.",
+          "english": "The new term starts soon."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-040",
+      "german": "vorher",
+      "english": "beforehand",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "FOR-her",
+      "examples": [
+        {
+          "german": "Ruf mich vorher kurz an.",
+          "english": "Give me a quick call beforehand."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-041",
+      "german": "nachher",
+      "english": "afterwards",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "nakh-HER",
+      "examples": [
+        {
+          "german": "Wir können nachher noch etwas essen.",
+          "english": "We can grab something to eat afterwards."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-042",
+      "german": "danach",
+      "english": "after that",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "da-NAKH",
+      "examples": [
+        {
+          "german": "Zuerst arbeite ich, danach entspanne ich mich.",
+          "english": "First I work, after that I relax."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-043",
+      "german": "gleichzeitig",
+      "english": "at the same time",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "GLAIKH-tsai-tikh",
+      "examples": [
+        {
+          "german": "Ich kann nicht alles gleichzeitig machen.",
+          "english": "I can’t do everything at the same time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-044",
+      "german": "ständig",
+      "english": "constantly",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "SHTEN-dikh",
+      "examples": [
+        {
+          "german": "Mein Handy klingelt ständig.",
+          "english": "My phone rings constantly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-045",
+      "german": "rechtzeitig",
+      "english": "in time, on time",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "REKHT-tsai-tikh",
+      "examples": [
+        {
+          "german": "Wir sind rechtzeitig am Bahnhof angekommen.",
+          "english": "We got to the station in time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-046",
+      "german": "täglich",
+      "english": "daily",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "TAYK-likh",
+      "examples": [
+        {
+          "german": "Ich fahre täglich mit dem Rad zur Arbeit.",
+          "english": "I cycle to work every day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch1-047",
+      "german": "wöchentlich",
+      "english": "weekly",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "VÖ-khent-likh",
+      "examples": [
+        {
+          "german": "Das Meeting findet wöchentlich statt.",
+          "english": "The meeting takes place weekly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch1-048",
+      "german": "monatlich",
+      "english": "monthly",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "MOH-nat-likh",
+      "examples": [
+        {
+          "german": "Die Miete zahle ich monatlich.",
+          "english": "I pay the rent monthly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch1-049",
+      "german": "jährlich",
+      "english": "yearly, annual",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "YAYR-likh",
+      "examples": [
+        {
+          "german": "Das Fest wird jährlich gefeiert.",
+          "english": "The festival is celebrated every year."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch1-050",
+      "german": "stündlich",
+      "english": "hourly",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "SHTÜNT-likh",
+      "examples": [
+        {
+          "german": "Der Bus fährt stündlich.",
+          "english": "The bus runs every hour."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch1-051",
+      "german": "pünktlich",
+      "english": "punctual, on time",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "PÜNKT-likh",
+      "examples": [
+        {
+          "german": "Bitte sei pünktlich zum Termin.",
+          "english": "Please be on time for the appointment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch1-052",
+      "german": "spät",
+      "english": "late",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "shpayt",
+      "examples": [
+        {
+          "german": "Es ist schon spät, ich muss los.",
+          "english": "It’s already late, I have to go."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch1-053",
+      "german": "spontan",
+      "english": "spontaneous",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "shpon-TAHN",
+      "examples": [
+        {
+          "german": "Wir haben ganz spontan eine Reise gebucht.",
+          "english": "We booked a trip completely spontaneously."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch1-054",
+      "german": "geplant",
+      "english": "planned",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-PLAHNT",
+      "examples": [
+        {
+          "german": "Alles lief genau wie geplant.",
+          "english": "Everything went exactly as planned."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch1-055",
+      "german": "gestresst",
+      "english": "stressed",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-SHTREST",
+      "examples": [
+        {
+          "german": "Nach der Arbeit bin ich oft gestresst.",
+          "english": "After work I’m often stressed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch1-056",
+      "german": "vergangen",
+      "english": "past, last",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-GANG-en",
+      "examples": [
+        {
+          "german": "Vergangene Woche war ich krank.",
+          "english": "Last week I was ill."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch1-057",
+      "german": "zukünftig",
+      "english": "future",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "TSOO-künf-tikh",
+      "examples": [
+        {
+          "german": "Wir sprechen über zukünftige Pläne.",
+          "english": "We’re talking about future plans."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch1-058",
+      "german": "übersichtlich",
+      "english": "clear, well-organised",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "Ü-ber-zikht-likh",
+      "examples": [
+        {
+          "german": "Der Zeitplan ist schön übersichtlich.",
+          "english": "The schedule is nice and clear."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch1-059",
+      "german": "aufstehen",
+      "english": "to get up",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-shtay-en",
+      "examples": [
+        {
+          "german": "Ich stehe unter der Woche um sechs auf.",
+          "english": "On weekdays I get up at six."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "steht auf",
+        "preterite": "stand auf",
+        "perfect": "ist aufgestanden"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch1-060",
+      "german": "wecken",
+      "english": "to wake (someone)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VE-ken",
+      "examples": [
+        {
+          "german": "Der Wecker weckt mich um halb sieben.",
+          "english": "The alarm wakes me at half past six."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "weckt",
+        "preterite": "weckte",
+        "perfect": "hat geweckt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch1-061",
+      "german": "dauern",
+      "english": "to last, to take",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "DOW-ern",
+      "examples": [
+        {
+          "german": "Die Fahrt dauert etwa zwei Stunden.",
+          "english": "The trip takes about two hours."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "dauert",
+        "preterite": "dauerte",
+        "perfect": "hat gedauert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch1-062",
+      "german": "vergehen",
+      "english": "to pass (of time)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-GAY-en",
+      "examples": [
+        {
+          "german": "Mit Freunden vergeht die Zeit schnell.",
+          "english": "With friends time passes quickly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vergeht",
+        "preterite": "verging",
+        "perfect": "ist vergangen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch1-063",
+      "german": "verbringen",
+      "english": "to spend (time)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-BRING-en",
+      "examples": [
+        {
+          "german": "Ich verbringe den Sonntag mit der Familie.",
+          "english": "I spend Sunday with the family."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verbringt",
+        "preterite": "verbrachte",
+        "perfect": "hat verbracht"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch1-064",
+      "german": "planen",
+      "english": "to plan",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "PLAH-nen",
+      "examples": [
+        {
+          "german": "Wir planen einen Ausflug für Samstag.",
+          "english": "We’re planning a trip for Saturday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "plant",
+        "preterite": "plante",
+        "perfect": "hat geplant"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch1-065",
+      "german": "vereinbaren",
+      "english": "to arrange, to agree on",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-AIN-bah-ren",
+      "examples": [
+        {
+          "german": "Können wir einen Termin vereinbaren?",
+          "english": "Can we arrange an appointment?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vereinbart",
+        "preterite": "vereinbarte",
+        "perfect": "hat vereinbart"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch1-066",
+      "german": "verschieben",
+      "english": "to postpone, to move",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-SHEE-ben",
+      "examples": [
+        {
+          "german": "Wir müssen die Besprechung verschieben.",
+          "english": "We have to postpone the meeting."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verschiebt",
+        "preterite": "verschob",
+        "perfect": "hat verschoben"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch1-067",
+      "german": "absagen",
+      "english": "to cancel, to call off",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-zah-gen",
+      "examples": [
+        {
+          "german": "Ich muss den Termin leider absagen.",
+          "english": "Unfortunately I have to cancel the appointment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sagt ab",
+        "preterite": "sagte ab",
+        "perfect": "hat abgesagt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch1-068",
+      "german": "sich verspäten",
+      "english": "to be late",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh fer-SHPAY-ten",
+      "examples": [
+        {
+          "german": "Der Zug hat sich um zehn Minuten verspätet.",
+          "english": "The train was ten minutes late."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verspätet sich",
+        "preterite": "verspätete sich",
+        "perfect": "hat sich verspätet"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch1-069",
+      "german": "unterbrechen",
+      "english": "to interrupt",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "oon-ter-BRE-khen",
+      "examples": [
+        {
+          "german": "Sie unterbrach ihre Arbeit für eine Pause.",
+          "english": "She interrupted her work for a break."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "unterbricht",
+        "preterite": "unterbrach",
+        "perfect": "hat unterbrochen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch1-070",
+      "german": "übernehmen",
+      "english": "to take on, to take over",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ü-ber-NAY-men",
+      "examples": [
+        {
+          "german": "Kannst du diese Aufgabe übernehmen?",
+          "english": "Can you take on this task?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "übernimmt",
+        "preterite": "übernahm",
+        "perfect": "hat übernommen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch1-071",
+      "german": "erledigen",
+      "english": "to get done, to deal with",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "er-LAY-di-gen",
+      "examples": [
+        {
+          "german": "Ich muss noch ein paar Sachen erledigen.",
+          "english": "I still have a few things to get done."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erledigt",
+        "preterite": "erledigte",
+        "perfect": "hat erledigt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch1-072",
+      "german": "sich beeilen",
+      "english": "to hurry",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh be-AI-len",
+      "examples": [
+        {
+          "german": "Beeil dich, sonst kommen wir zu spät!",
+          "english": "Hurry up or we’ll be late!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beeilt sich",
+        "preterite": "beeilte sich",
+        "perfect": "hat sich beeilt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch1-073",
+      "german": "einteilen",
+      "english": "to organise, to divide up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-tai-len",
+      "examples": [
+        {
+          "german": "Ich teile mir meine Zeit gut ein.",
+          "english": "I organise my time well."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "teilt ein",
+        "preterite": "teilte ein",
+        "perfect": "hat eingeteilt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch1-074",
+      "german": "nachholen",
+      "english": "to catch up on, to make up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "NAKH-hoh-len",
+      "examples": [
+        {
+          "german": "Am Wochenende hole ich den Schlaf nach.",
+          "english": "At the weekend I catch up on sleep."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "holt nach",
+        "preterite": "holte nach",
+        "perfect": "hat nachgeholt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch1-075",
+      "german": "sich langweilen",
+      "english": "to be bored",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh LANG-vai-len",
+      "examples": [
+        {
+          "german": "Wenn ich mich langweile, vergeht die Zeit langsam.",
+          "english": "When I’m bored, time passes slowly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "langweilt sich",
+        "preterite": "langweilte sich",
+        "perfect": "hat sich gelangweilt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch1-076",
+      "german": "wahrnehmen",
+      "english": "to perceive",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "VAHR-nay-men",
+      "examples": [
+        {
+          "german": "Jeder nimmt Zeit anders wahr.",
+          "english": "Everyone perceives time differently."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nimmt wahr",
+        "preterite": "nahm wahr",
+        "perfect": "hat wahrgenommen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch1-077",
+      "german": "Ich hätte gern einen Termin.",
+      "english": "I’d like an appointment.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh HE-te gern",
+      "examples": [
+        {
+          "german": "Guten Tag, ich hätte gern einen Termin.",
+          "english": "Hello, I’d like an appointment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch1-078",
+      "german": "Passt es Ihnen am Dienstag?",
+      "english": "Does Tuesday suit you?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "past es EE-nen",
+      "examples": [
+        {
+          "german": "Passt es Ihnen am Dienstag um 15 Uhr?",
+          "english": "Does Tuesday at 3 p.m. suit you?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch1-079",
+      "german": "Könnten wir den Termin verschieben?",
+      "english": "Could we move the appointment?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "KÖN-ten veer",
+      "examples": [
+        {
+          "german": "Könnten wir den Termin auf Mittwoch verschieben?",
+          "english": "Could we move the appointment to Wednesday?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch1-080",
+      "german": "Ich muss den Termin leider absagen.",
+      "english": "I’m afraid I have to cancel.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh moos den ter-MEEN",
+      "examples": [
+        {
+          "german": "Ich muss den Termin leider absagen, mir ist etwas dazwischengekommen.",
+          "english": "I’m afraid I have to cancel; something came up."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch1-081",
+      "german": "Ich richte mich ganz nach Ihnen.",
+      "english": "I’ll fit in with you completely.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh RIKH-te mikh",
+      "examples": [
+        {
+          "german": "Wann passt es? Ich richte mich ganz nach Ihnen.",
+          "english": "When suits you? I’ll fit in with you entirely."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "phrase"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Pairs with the Chapter 1 grammar quiz (the past tenses: Perfekt, Präteritum, Plusquamperfekt).",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front — handy for the past-tense grammar.",
+    "Pick “Any level” to study the whole chapter."
+  ]
+}
