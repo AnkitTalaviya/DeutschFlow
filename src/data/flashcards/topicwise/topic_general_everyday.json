@@ -1,0 +1,6833 @@
+{
+  "topicId": "general-everyday",
+  "topicTitle": "General & Everyday Words",
+  "theme": "General & Everyday Words",
+  "level": "A2",
+  "category": "topics",
+  "icon": "💬",
+  "description": "The everyday glue of German — time & sequence words, connectors & question words, modal & common verbs, greetings & polite phrases, and quantities. Foundation words (A2) and Higher words (B1), each with a translation, pronunciation and an example (gender/plural or verb tenses where they apply).",
+  "flashcards": [
+    {
+      "id": "gen-001",
+      "german": "ab",
+      "english": "from (e.g. a time)",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "ap",
+      "examples": [
+        {
+          "german": "Ab morgen habe ich Ferien.",
+          "english": "From tomorrow I’m on holiday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-002",
+      "german": "ab und zu",
+      "english": "now and again",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "ap oont tsoo",
+      "examples": [
+        {
+          "german": "Ab und zu gehe ich ins Kino.",
+          "english": "Now and again I go to the cinema."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-003",
+      "german": "Abend",
+      "english": "evening",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AH-bent",
+      "examples": [
+        {
+          "german": "Am Abend sehen wir fern.",
+          "english": "In the evening we watch TV."
+        }
+      ],
+      "gender": "der",
+      "plural": "Abende",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-004",
+      "german": "als",
+      "english": "when (past)",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "als",
+      "examples": [
+        {
+          "german": "Als ich klein war, wohnten wir in Berlin.",
+          "english": "When I was little, we lived in Berlin."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-005",
+      "german": "bald",
+      "english": "soon",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "balt",
+      "examples": [
+        {
+          "german": "Bis bald!",
+          "english": "See you soon!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-006",
+      "german": "bevor",
+      "english": "before",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "be-FOR",
+      "examples": [
+        {
+          "german": "Iss etwas, bevor du gehst.",
+          "english": "Eat something before you leave."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-007",
+      "german": "damals",
+      "english": "then, at that time",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "DAH-mals",
+      "examples": [
+        {
+          "german": "Damals gab es noch keine Handys.",
+          "english": "Back then there were no mobiles."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-008",
+      "german": "dann",
+      "english": "then",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "dan",
+      "examples": [
+        {
+          "german": "Erst esse ich, dann lerne ich.",
+          "english": "First I eat, then I study."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-009",
+      "german": "endlich",
+      "english": "finally, at last",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "ENT-likh",
+      "examples": [
+        {
+          "german": "Endlich sind die Ferien da!",
+          "english": "The holidays are finally here!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-010",
+      "german": "erst",
+      "english": "not until, only",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "ayrst",
+      "examples": [
+        {
+          "german": "Der Zug kommt erst um acht.",
+          "english": "The train doesn’t come until eight."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-011",
+      "german": "früh",
+      "english": "early",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "frü",
+      "examples": [
+        {
+          "german": "Ich stehe früh auf.",
+          "english": "I get up early."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-012",
+      "german": "gestern",
+      "english": "yesterday",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "GES-tern",
+      "examples": [
+        {
+          "german": "Gestern war ich krank.",
+          "english": "Yesterday I was ill."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-013",
+      "german": "gewöhnlich",
+      "english": "usually",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "ge-VÖN-likh",
+      "examples": [
+        {
+          "german": "Gewöhnlich frühstücke ich um sieben.",
+          "english": "I usually have breakfast at seven."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-014",
+      "german": "heute",
+      "english": "today",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "HOY-te",
+      "examples": [
+        {
+          "german": "Heute habe ich viel zu tun.",
+          "english": "I have a lot to do today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-015",
+      "german": "immer",
+      "english": "always",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "I-mer",
+      "examples": [
+        {
+          "german": "Sie kommt immer zu spät.",
+          "english": "She’s always late."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-016",
+      "german": "manchmal",
+      "english": "sometimes",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "MANKH-mahl",
+      "examples": [
+        {
+          "german": "Manchmal spiele ich Fußball.",
+          "english": "Sometimes I play football."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-017",
+      "german": "Mittag",
+      "english": "midday",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MI-tahk",
+      "examples": [
+        {
+          "german": "Am Mittag esse ich warm.",
+          "english": "At midday I have a hot meal."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mittage",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-018",
+      "german": "Mitte",
+      "english": "middle",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MI-te",
+      "examples": [
+        {
+          "german": "In der Mitte des Zimmers steht ein Tisch.",
+          "english": "There’s a table in the middle of the room."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-019",
+      "german": "Mitternacht",
+      "english": "midnight",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MI-ter-nakht",
+      "examples": [
+        {
+          "german": "Um Mitternacht gab es ein Feuerwerk.",
+          "english": "At midnight there were fireworks."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-020",
+      "german": "Monat",
+      "english": "month",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MOH-naht",
+      "examples": [
+        {
+          "german": "Nächsten Monat fahre ich weg.",
+          "english": "Next month I’m going away."
+        }
+      ],
+      "gender": "der",
+      "plural": "Monate",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-021",
+      "german": "morgen",
+      "english": "tomorrow",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "MOR-gen",
+      "examples": [
+        {
+          "german": "Morgen habe ich frei.",
+          "english": "I have the day off tomorrow."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-022",
+      "german": "Morgen",
+      "english": "morning",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MOR-gen",
+      "examples": [
+        {
+          "german": "Am Morgen trinke ich Kaffee.",
+          "english": "In the morning I drink coffee."
+        }
+      ],
+      "gender": "der",
+      "plural": "Morgen",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-023",
+      "german": "nachdem",
+      "english": "after",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "nakh-DAYM",
+      "examples": [
+        {
+          "german": "Nachdem wir gegessen hatten, gingen wir spazieren.",
+          "english": "After we had eaten, we went for a walk."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-024",
+      "german": "nachher",
+      "english": "afterwards",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "nakh-HAYR",
+      "examples": [
+        {
+          "german": "Nachher rufe ich dich an.",
+          "english": "I’ll call you afterwards."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-025",
+      "german": "Nachmittag",
+      "english": "afternoon",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAKH-mi-tahk",
+      "examples": [
+        {
+          "german": "Am Nachmittag treffe ich Freunde.",
+          "english": "In the afternoon I meet friends."
+        }
+      ],
+      "gender": "der",
+      "plural": "Nachmittage",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-026",
+      "german": "nächste",
+      "english": "next, following",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "NAYKH-ste",
+      "examples": [
+        {
+          "german": "Nächste Woche fahren wir nach Wien.",
+          "english": "Next week we go to Vienna."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-027",
+      "german": "neulich",
+      "english": "recently",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "NOY-likh",
+      "examples": [
+        {
+          "german": "Neulich habe ich sie getroffen.",
+          "english": "I met her recently."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-028",
+      "german": "nicht mehr",
+      "english": "no longer",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "nikht mayr",
+      "examples": [
+        {
+          "german": "Ich rauche nicht mehr.",
+          "english": "I don’t smoke anymore."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-029",
+      "german": "nie",
+      "english": "never",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "nee",
+      "examples": [
+        {
+          "german": "Ich war noch nie in Amerika.",
+          "english": "I’ve never been to America."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-030",
+      "german": "noch",
+      "english": "still",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "nokh",
+      "examples": [
+        {
+          "german": "Bist du noch da?",
+          "english": "Are you still there?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-031",
+      "german": "noch nicht",
+      "english": "not yet",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "nokh nikht",
+      "examples": [
+        {
+          "german": "Ich bin noch nicht fertig.",
+          "english": "I’m not finished yet."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-032",
+      "german": "plötzlich",
+      "english": "suddenly",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "PLÖTS-likh",
+      "examples": [
+        {
+          "german": "Plötzlich fing es an zu regnen.",
+          "english": "Suddenly it started to rain."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-033",
+      "german": "schon",
+      "english": "already",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "shohn",
+      "examples": [
+        {
+          "german": "Bist du schon fertig?",
+          "english": "Are you finished already?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-034",
+      "german": "sobald",
+      "english": "as soon as",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "zo-BALT",
+      "examples": [
+        {
+          "german": "Ruf mich an, sobald du ankommst.",
+          "english": "Call me as soon as you arrive."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-035",
+      "german": "sofort",
+      "english": "immediately",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "zo-FORT",
+      "examples": [
+        {
+          "german": "Komm bitte sofort!",
+          "english": "Please come immediately!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-036",
+      "german": "täglich",
+      "english": "daily",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "TAYK-likh",
+      "examples": [
+        {
+          "german": "Ich fahre täglich mit dem Bus.",
+          "english": "I take the bus every day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-037",
+      "german": "übermorgen",
+      "english": "the day after tomorrow",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "Ü-ber-mor-gen",
+      "examples": [
+        {
+          "german": "Übermorgen ist ihr Geburtstag.",
+          "english": "Her birthday is the day after tomorrow."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-038",
+      "german": "vorgestern",
+      "english": "the day before yesterday",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "FOR-ges-tern",
+      "examples": [
+        {
+          "german": "Vorgestern hat es geschneit.",
+          "english": "It snowed the day before yesterday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-039",
+      "german": "vorher",
+      "english": "beforehand",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "FOR-hayr",
+      "examples": [
+        {
+          "german": "Ruf vorher an!",
+          "english": "Call beforehand!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-040",
+      "german": "Vormittag",
+      "english": "morning (late)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-mi-tahk",
+      "examples": [
+        {
+          "german": "Am Vormittag habe ich einen Termin.",
+          "english": "I have an appointment in the morning."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vormittage",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-041",
+      "german": "zuerst",
+      "english": "at first",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "tsoo-AYRST",
+      "examples": [
+        {
+          "german": "Zuerst müssen wir einkaufen.",
+          "english": "First we have to go shopping."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-042",
+      "german": "aber",
+      "english": "but, however",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "AH-ber",
+      "examples": [
+        {
+          "german": "Ich möchte kommen, aber ich habe keine Zeit.",
+          "english": "I’d like to come, but I have no time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-043",
+      "german": "alle",
+      "english": "all, everyone",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "A-le",
+      "examples": [
+        {
+          "german": "Alle sind schon da.",
+          "english": "Everyone is already here."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-044",
+      "german": "allein",
+      "english": "alone",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "a-LAIN",
+      "examples": [
+        {
+          "german": "Ich bin heute allein zu Hause.",
+          "english": "I’m home alone today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-045",
+      "german": "also",
+      "english": "therefore, so",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "AL-zo",
+      "examples": [
+        {
+          "german": "Es regnet, also bleiben wir zu Hause.",
+          "english": "It’s raining, so we’re staying home."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-046",
+      "german": "andere",
+      "english": "other",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "AN-de-re",
+      "examples": [
+        {
+          "german": "Die anderen Kinder spielen draußen.",
+          "english": "The other children are playing outside."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-047",
+      "german": "anderthalb",
+      "english": "one and a half",
+      "level": "A2",
+      "partOfSpeech": "number",
+      "phonetics": "AN-dert-halp",
+      "examples": [
+        {
+          "german": "Ich warte schon anderthalb Stunden.",
+          "english": "I’ve been waiting an hour and a half."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "number"
+      ]
+    },
+    {
+      "id": "gen-048",
+      "german": "anfangen",
+      "english": "to begin, to start",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-fang-en",
+      "examples": [
+        {
+          "german": "Der Film fängt um acht an.",
+          "english": "The film starts at eight."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fängt an",
+        "preterite": "fing an",
+        "perfect": "hat angefangen"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-049",
+      "german": "Antwort",
+      "english": "answer",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ANT-vort",
+      "examples": [
+        {
+          "german": "Ich warte noch auf deine Antwort.",
+          "english": "I’m still waiting for your answer."
+        }
+      ],
+      "gender": "die",
+      "plural": "Antworten",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-050",
+      "german": "antworten",
+      "english": "to answer",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ANT-vor-ten",
+      "examples": [
+        {
+          "german": "Er antwortet nicht auf meine Frage.",
+          "english": "He doesn’t answer my question."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "antwortet",
+        "preterite": "antwortete",
+        "perfect": "hat geantwortet"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-051",
+      "german": "Art",
+      "english": "sort, kind",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "art",
+      "examples": [
+        {
+          "german": "Welche Art von Musik magst du?",
+          "english": "What kind of music do you like?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Arten",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-052",
+      "german": "auch",
+      "english": "also, too",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "owkh",
+      "examples": [
+        {
+          "german": "Ich komme auch mit.",
+          "english": "I’m coming too."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-053",
+      "german": "Auf Wiedersehen",
+      "english": "goodbye",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "owf VEE-der-zay-en",
+      "examples": [
+        {
+          "german": "Auf Wiedersehen und bis morgen!",
+          "english": "Goodbye and see you tomorrow!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-054",
+      "german": "Augenblick",
+      "english": "moment",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OW-gen-blik",
+      "examples": [
+        {
+          "german": "Einen Augenblick, bitte.",
+          "english": "One moment, please."
+        }
+      ],
+      "gender": "der",
+      "plural": "Augenblicke",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-055",
+      "german": "ausgezeichnet",
+      "english": "excellent",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "OWS-ge-tsaikh-net",
+      "examples": [
+        {
+          "german": "Das Essen war ausgezeichnet.",
+          "english": "The food was excellent."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-056",
+      "german": "außer",
+      "english": "except for",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "OW-ser",
+      "examples": [
+        {
+          "german": "Alle außer mir waren da.",
+          "english": "Everyone except me was there."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-057",
+      "german": "befriedigend",
+      "english": "satisfactory",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-FREE-di-gent",
+      "examples": [
+        {
+          "german": "Seine Note war nur befriedigend.",
+          "english": "His mark was only satisfactory."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-058",
+      "german": "beginnen",
+      "english": "to begin, to start",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-GI-nen",
+      "examples": [
+        {
+          "german": "Der Unterricht beginnt um neun.",
+          "english": "Lessons begin at nine."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beginnt",
+        "preterite": "begann",
+        "perfect": "hat begonnen"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-059",
+      "german": "begrüßen",
+      "english": "to greet",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-GRÜ-sen",
+      "examples": [
+        {
+          "german": "Der Gastgeber begrüßt die Gäste.",
+          "english": "The host greets the guests."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "begrüßt",
+        "preterite": "begrüßte",
+        "perfect": "hat begrüßt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-060",
+      "german": "behalten",
+      "english": "to keep",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-HAL-ten",
+      "examples": [
+        {
+          "german": "Du kannst das Buch behalten.",
+          "english": "You can keep the book."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "behält",
+        "preterite": "behielt",
+        "perfect": "hat behalten"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-061",
+      "german": "behandeln",
+      "english": "to treat",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-HAN-deln",
+      "examples": [
+        {
+          "german": "Man soll alle gleich behandeln.",
+          "english": "You should treat everyone equally."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "behandelt",
+        "preterite": "behandelte",
+        "perfect": "hat behandelt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-062",
+      "german": "Behandlung",
+      "english": "treatment",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-HAND-loong",
+      "examples": [
+        {
+          "german": "Die Behandlung hat geholfen.",
+          "english": "The treatment helped."
+        }
+      ],
+      "gender": "die",
+      "plural": "Behandlungen",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-063",
+      "german": "beide",
+      "english": "both",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "BAI-de",
+      "examples": [
+        {
+          "german": "Beide Antworten sind richtig.",
+          "english": "Both answers are correct."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-064",
+      "german": "Beispiel",
+      "english": "example",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BAI-shpeel",
+      "examples": [
+        {
+          "german": "Kannst du mir ein Beispiel geben?",
+          "english": "Can you give me an example?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Beispiele",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-065",
+      "german": "bekommen",
+      "english": "to receive, to get",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-KO-men",
+      "examples": [
+        {
+          "german": "Ich habe einen Brief bekommen.",
+          "english": "I received a letter."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bekommt",
+        "preterite": "bekam",
+        "perfect": "hat bekommen"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-066",
+      "german": "beliebt",
+      "english": "popular",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-LEEPT",
+      "examples": [
+        {
+          "german": "Dieses Lied ist sehr beliebt.",
+          "english": "This song is very popular."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-067",
+      "german": "bemerken",
+      "english": "to notice",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-MER-ken",
+      "examples": [
+        {
+          "german": "Ich habe den Fehler nicht bemerkt.",
+          "english": "I didn’t notice the mistake."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bemerkt",
+        "preterite": "bemerkte",
+        "perfect": "hat bemerkt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-068",
+      "german": "benutzen",
+      "english": "to use",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-NOO-tsen",
+      "examples": [
+        {
+          "german": "Darf ich dein Handy benutzen?",
+          "english": "May I use your phone?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "benutzt",
+        "preterite": "benutzte",
+        "perfect": "hat benutzt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-069",
+      "german": "bequem",
+      "english": "comfortable",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-KVAYM",
+      "examples": [
+        {
+          "german": "Der Sessel ist sehr bequem.",
+          "english": "The armchair is very comfortable."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-070",
+      "german": "besitzen",
+      "english": "to own",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-ZI-tsen",
+      "examples": [
+        {
+          "german": "Sie besitzt ein kleines Haus.",
+          "english": "She owns a small house."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "besitzt",
+        "preterite": "besaß",
+        "perfect": "hat besessen"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-071",
+      "german": "besonders",
+      "english": "particularly",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "be-ZON-ders",
+      "examples": [
+        {
+          "german": "Ich mag besonders italienisches Essen.",
+          "english": "I particularly like Italian food."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-072",
+      "german": "besser",
+      "english": "better",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "BE-ser",
+      "examples": [
+        {
+          "german": "Heute geht es mir besser.",
+          "english": "I feel better today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-073",
+      "german": "besprechen",
+      "english": "to discuss",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHPRE-khen",
+      "examples": [
+        {
+          "german": "Wir besprechen das Problem morgen.",
+          "english": "We’ll discuss the problem tomorrow."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bespricht",
+        "preterite": "besprach",
+        "perfect": "hat besprochen"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-074",
+      "german": "bestimmt",
+      "english": "definitely",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "be-SHTIMT",
+      "examples": [
+        {
+          "german": "Das schaffst du bestimmt.",
+          "english": "You’ll definitely manage it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-075",
+      "german": "bestrafen",
+      "english": "to punish",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHTRAH-fen",
+      "examples": [
+        {
+          "german": "Der Lehrer bestraft ihn nicht.",
+          "english": "The teacher doesn’t punish him."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bestraft",
+        "preterite": "bestrafte",
+        "perfect": "hat bestraft"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-076",
+      "german": "besuchen",
+      "english": "to visit",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-ZOO-khen",
+      "examples": [
+        {
+          "german": "Wir besuchen die Großeltern.",
+          "english": "We visit our grandparents."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "besucht",
+        "preterite": "besuchte",
+        "perfect": "hat besucht"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-077",
+      "german": "anbieten",
+      "english": "to offer",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-bee-ten",
+      "examples": [
+        {
+          "german": "Er bietet mir seine Hilfe an.",
+          "english": "He offers me his help."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bietet an",
+        "preterite": "bot an",
+        "perfect": "hat angeboten"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-078",
+      "german": "billig",
+      "english": "cheap",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "BI-likh",
+      "examples": [
+        {
+          "german": "Das T-Shirt war sehr billig.",
+          "english": "The T-shirt was very cheap."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-079",
+      "german": "ein bisschen",
+      "english": "a little",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "ain BIS-khen",
+      "examples": [
+        {
+          "german": "Ich spreche ein bisschen Deutsch.",
+          "english": "I speak a little German."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-080",
+      "german": "bitte",
+      "english": "please",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "BI-te",
+      "examples": [
+        {
+          "german": "Ein Kaffee, bitte.",
+          "english": "A coffee, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-081",
+      "german": "brauchen",
+      "english": "to need",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "BROW-khen",
+      "examples": [
+        {
+          "german": "Ich brauche einen neuen Stift.",
+          "english": "I need a new pen."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "braucht",
+        "preterite": "brauchte",
+        "perfect": "hat gebraucht"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-082",
+      "german": "brechen",
+      "english": "to break",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "BRE-khen",
+      "examples": [
+        {
+          "german": "Er hat sich das Bein gebrochen.",
+          "english": "He broke his leg."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bricht",
+        "preterite": "brach",
+        "perfect": "hat gebrochen"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-083",
+      "german": "breit",
+      "english": "wide",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "brait",
+      "examples": [
+        {
+          "german": "Die Straße ist sehr breit.",
+          "english": "The road is very wide."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-084",
+      "german": "bringen",
+      "english": "to bring",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "BRING-en",
+      "examples": [
+        {
+          "german": "Bring mir bitte ein Glas Wasser.",
+          "english": "Please bring me a glass of water."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bringt",
+        "preterite": "brachte",
+        "perfect": "hat gebracht"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-085",
+      "german": "d.h. (das heißt)",
+      "english": "i.e., that is",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "das haist",
+      "examples": [
+        {
+          "german": "Am Wochenende, d.h. Samstag und Sonntag.",
+          "english": "At the weekend, i.e. Saturday and Sunday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-086",
+      "german": "danken",
+      "english": "to thank",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "DAN-ken",
+      "examples": [
+        {
+          "german": "Ich danke dir für die Hilfe.",
+          "english": "Thank you for your help."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "dankt",
+        "preterite": "dankte",
+        "perfect": "hat gedankt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-087",
+      "german": "dass",
+      "english": "that",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "das",
+      "examples": [
+        {
+          "german": "Ich hoffe, dass du kommst.",
+          "english": "I hope that you come."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-088",
+      "german": "Datum",
+      "english": "date",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "DAH-toom",
+      "examples": [
+        {
+          "german": "Welches Datum haben wir heute?",
+          "english": "What’s the date today?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Daten",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-089",
+      "german": "dauern",
+      "english": "to last",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "DOW-ern",
+      "examples": [
+        {
+          "german": "Der Film dauert zwei Stunden.",
+          "english": "The film lasts two hours."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "dauert",
+        "preterite": "dauerte",
+        "perfect": "hat gedauert"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-090",
+      "german": "denken",
+      "english": "to think",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "DEN-ken",
+      "examples": [
+        {
+          "german": "Ich denke oft an dich.",
+          "english": "I often think of you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "denkt",
+        "preterite": "dachte",
+        "perfect": "hat gedacht"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-091",
+      "german": "dies",
+      "english": "this",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "dees",
+      "examples": [
+        {
+          "german": "Dies ist mein Bruder.",
+          "english": "This is my brother."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-092",
+      "german": "Ding",
+      "english": "thing",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ding",
+      "examples": [
+        {
+          "german": "Ich habe noch viele Dinge zu tun.",
+          "english": "I still have many things to do."
+        }
+      ],
+      "gender": "das",
+      "plural": "Dinge",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-093",
+      "german": "doch",
+      "english": "yes (contradicting)",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "dokh",
+      "examples": [
+        {
+          "german": "„Du kommst nicht.“ – „Doch!“",
+          "english": "“You’re not coming.” – “Yes I am!”"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-094",
+      "german": "drücken",
+      "english": "to press, to push",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "DRÜ-ken",
+      "examples": [
+        {
+          "german": "Drück auf den grünen Knopf.",
+          "english": "Press the green button."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "drückt",
+        "preterite": "drückte",
+        "perfect": "hat gedrückt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-095",
+      "german": "dürfen",
+      "english": "to be allowed to",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "DÜR-fen",
+      "examples": [
+        {
+          "german": "Darf ich hier rauchen?",
+          "english": "Am I allowed to smoke here?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "darf",
+        "preterite": "durfte",
+        "perfect": "hat gedurft"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-096",
+      "german": "Dutzend",
+      "english": "a dozen",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "DOO-tsent",
+      "examples": [
+        {
+          "german": "Ich kaufe ein Dutzend Eier.",
+          "english": "I buy a dozen eggs."
+        }
+      ],
+      "gender": "das",
+      "plural": "Dutzende",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-097",
+      "german": "eben",
+      "english": "just",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "AY-ben",
+      "examples": [
+        {
+          "german": "Er ist eben erst gegangen.",
+          "english": "He’s only just left."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-098",
+      "german": "ebenso",
+      "english": "just as, likewise",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "AY-ben-zo",
+      "examples": [
+        {
+          "german": "Sie ist ebenso groß wie ich.",
+          "english": "She’s just as tall as me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-099",
+      "german": "egal",
+      "english": "all the same",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "e-GAHL",
+      "examples": [
+        {
+          "german": "Das ist mir egal.",
+          "english": "I don’t mind / I don’t care."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-100",
+      "german": "ehemalig",
+      "english": "former, previous",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AY-e-mah-likh",
+      "examples": [
+        {
+          "german": "Das ist mein ehemaliger Lehrer.",
+          "english": "That’s my former teacher."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-101",
+      "german": "eigen",
+      "english": "own",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AI-gen",
+      "examples": [
+        {
+          "german": "Sie hat ihr eigenes Zimmer.",
+          "english": "She has her own room."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-102",
+      "german": "sich beeilen",
+      "english": "to hurry (up)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh be-AI-len",
+      "examples": [
+        {
+          "german": "Beeil dich, wir sind spät dran!",
+          "english": "Hurry up, we’re late!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beeilt sich",
+        "preterite": "beeilte sich",
+        "perfect": "hat sich beeilt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "gen-103",
+      "german": "einander",
+      "english": "one another, each other",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "ai-NAN-der",
+      "examples": [
+        {
+          "german": "Wir helfen einander.",
+          "english": "We help each other."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-104",
+      "german": "einige",
+      "english": "some, a few",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "AI-ni-ge",
+      "examples": [
+        {
+          "german": "Ich habe einige Fragen.",
+          "english": "I have a few questions."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-105",
+      "german": "einmal",
+      "english": "once",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "AIN-mahl",
+      "examples": [
+        {
+          "german": "Sag das bitte noch einmal.",
+          "english": "Please say that once more."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-106",
+      "german": "einverstanden",
+      "english": "agreed, in agreement",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AIN-fer-shtan-den",
+      "examples": [
+        {
+          "german": "Bist du einverstanden?",
+          "english": "Do you agree?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-107",
+      "german": "Ende",
+      "english": "end",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "EN-de",
+      "examples": [
+        {
+          "german": "Am Ende des Films weinte ich.",
+          "english": "I cried at the end of the film."
+        }
+      ],
+      "gender": "das",
+      "plural": "Enden",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-108",
+      "german": "eng",
+      "english": "narrow, tight",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "eng",
+      "examples": [
+        {
+          "german": "Die Gasse ist sehr eng.",
+          "english": "The lane is very narrow."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-109",
+      "german": "entfernt",
+      "english": "away, distant",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ent-FERNT",
+      "examples": [
+        {
+          "german": "Der Ort ist zehn Kilometer entfernt.",
+          "english": "The place is ten kilometres away."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-110",
+      "german": "sich entschuldigen",
+      "english": "to apologise",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh ent-SHOOL-di-gen",
+      "examples": [
+        {
+          "german": "Er entschuldigt sich für den Fehler.",
+          "english": "He apologises for the mistake."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "entschuldigt sich",
+        "preterite": "entschuldigte sich",
+        "perfect": "hat sich entschuldigt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "gen-111",
+      "german": "Entschuldigung",
+      "english": "apology; sorry",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ent-SHOOL-di-goong",
+      "examples": [
+        {
+          "german": "Entschuldigung, wo ist der Bahnhof?",
+          "english": "Excuse me, where’s the station?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Entschuldigungen",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-112",
+      "german": "entweder … oder",
+      "english": "either … or",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "ENT-vay-der OH-der",
+      "examples": [
+        {
+          "german": "Entweder heute oder morgen.",
+          "english": "Either today or tomorrow."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-113",
+      "german": "sich erinnern",
+      "english": "to remember",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh er-I-nern",
+      "examples": [
+        {
+          "german": "Ich erinnere mich gut an den Tag.",
+          "english": "I remember the day well."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erinnert sich",
+        "preterite": "erinnerte sich",
+        "perfect": "hat sich erinnert"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "gen-114",
+      "german": "erkennen",
+      "english": "to recognise",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "er-KE-nen",
+      "examples": [
+        {
+          "german": "Ich habe dich sofort erkannt.",
+          "english": "I recognised you at once."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erkennt",
+        "preterite": "erkannte",
+        "perfect": "hat erkannt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-115",
+      "german": "erzählen",
+      "english": "to tell, to recount",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "er-TSAY-len",
+      "examples": [
+        {
+          "german": "Erzähl mir von deinem Urlaub.",
+          "english": "Tell me about your holiday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erzählt",
+        "preterite": "erzählte",
+        "perfect": "hat erzählt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-116",
+      "german": "es gibt",
+      "english": "there is / there are",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "es gipt",
+      "examples": [
+        {
+          "german": "In der Stadt gibt es ein Kino.",
+          "english": "There’s a cinema in town."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-117",
+      "german": "es macht nichts",
+      "english": "it doesn’t matter",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "es makht nikhts",
+      "examples": [
+        {
+          "german": "„Entschuldigung!“ – „Es macht nichts.“",
+          "english": "“Sorry!” – “It doesn’t matter.”"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-118",
+      "german": "ungefähr",
+      "english": "about, roughly",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "OON-ge-fair",
+      "examples": [
+        {
+          "german": "Es sind ungefähr zehn Kilometer.",
+          "english": "It’s roughly ten kilometres."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-119",
+      "german": "etwas",
+      "english": "something",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "ET-vas",
+      "examples": [
+        {
+          "german": "Möchtest du etwas trinken?",
+          "english": "Would you like something to drink?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-120",
+      "german": "fallen",
+      "english": "to fall",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "FA-len",
+      "examples": [
+        {
+          "german": "Im Herbst fallen die Blätter.",
+          "english": "In autumn the leaves fall."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fällt",
+        "preterite": "fiel",
+        "perfect": "ist gefallen"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-121",
+      "german": "falsch",
+      "english": "wrong",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "falsh",
+      "examples": [
+        {
+          "german": "Deine Antwort ist falsch.",
+          "english": "Your answer is wrong."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-122",
+      "german": "fast",
+      "english": "almost",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "fast",
+      "examples": [
+        {
+          "german": "Ich bin fast fertig.",
+          "english": "I’m almost finished."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-123",
+      "german": "fehlen",
+      "english": "to be missing",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "FAY-len",
+      "examples": [
+        {
+          "german": "Auf dem Bild fehlt etwas.",
+          "english": "Something is missing in the picture."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fehlt",
+        "preterite": "fehlte",
+        "perfect": "hat gefehlt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-124",
+      "german": "Fehler",
+      "english": "mistake",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAY-ler",
+      "examples": [
+        {
+          "german": "Du hast einen Fehler gemacht.",
+          "english": "You made a mistake."
+        }
+      ],
+      "gender": "der",
+      "plural": "Fehler",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-125",
+      "german": "fertig",
+      "english": "ready, finished",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "FER-tikh",
+      "examples": [
+        {
+          "german": "Bist du endlich fertig?",
+          "english": "Are you finally ready?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-126",
+      "german": "finden",
+      "english": "to find",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "FIN-den",
+      "examples": [
+        {
+          "german": "Ich finde meinen Schlüssel nicht.",
+          "english": "I can’t find my key."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "findet",
+        "preterite": "fand",
+        "perfect": "hat gefunden"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-127",
+      "german": "folgen",
+      "english": "to follow",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "FOL-gen",
+      "examples": [
+        {
+          "german": "Folgen Sie mir bitte.",
+          "english": "Please follow me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "folgt",
+        "preterite": "folgte",
+        "perfect": "ist gefolgt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-128",
+      "german": "Frage",
+      "english": "question",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FRAH-ge",
+      "examples": [
+        {
+          "german": "Ich habe eine Frage.",
+          "english": "I have a question."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fragen",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-129",
+      "german": "fragen",
+      "english": "to ask",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "FRAH-gen",
+      "examples": [
+        {
+          "german": "Ich frage den Lehrer.",
+          "english": "I’ll ask the teacher."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fragt",
+        "preterite": "fragte",
+        "perfect": "hat gefragt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-130",
+      "german": "gar nicht",
+      "english": "not at all",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "gar nikht",
+      "examples": [
+        {
+          "german": "Das gefällt mir gar nicht.",
+          "english": "I don’t like that at all."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-131",
+      "german": "geben",
+      "english": "to give",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "GAY-ben",
+      "examples": [
+        {
+          "german": "Gib mir bitte das Buch.",
+          "english": "Please give me the book."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gibt",
+        "preterite": "gab",
+        "perfect": "hat gegeben"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-132",
+      "german": "genau",
+      "english": "exactly",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "ge-NOW",
+      "examples": [
+        {
+          "german": "Das ist genau richtig.",
+          "english": "That’s exactly right."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-133",
+      "german": "genug",
+      "english": "enough",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "ge-NOOK",
+      "examples": [
+        {
+          "german": "Ich habe genug gegessen.",
+          "english": "I’ve eaten enough."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-134",
+      "german": "gern",
+      "english": "gladly",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "gern",
+      "examples": [
+        {
+          "german": "Ich trinke gern Kaffee.",
+          "english": "I like drinking coffee."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-135",
+      "german": "geschlossen",
+      "english": "closed",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-SHLO-sen",
+      "examples": [
+        {
+          "german": "Das Geschäft ist geschlossen.",
+          "english": "The shop is closed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-136",
+      "german": "getrennt",
+      "english": "separately",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "ge-TRENT",
+      "examples": [
+        {
+          "german": "Wir zahlen getrennt.",
+          "english": "We’re paying separately."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-137",
+      "german": "glauben",
+      "english": "to think, to believe",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "GLOW-ben",
+      "examples": [
+        {
+          "german": "Ich glaube, du hast recht.",
+          "english": "I think you’re right."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "glaubt",
+        "preterite": "glaubte",
+        "perfect": "hat geglaubt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-138",
+      "german": "gleich",
+      "english": "same; immediately",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "glaikh",
+      "examples": [
+        {
+          "german": "Wir haben das gleiche Auto.",
+          "english": "We have the same car."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-139",
+      "german": "glücklich",
+      "english": "happy",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "GLÜK-likh",
+      "examples": [
+        {
+          "german": "Ich bin sehr glücklich.",
+          "english": "I’m very happy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-140",
+      "german": "Gott",
+      "english": "God",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "got",
+      "examples": [
+        {
+          "german": "Gott sei Dank!",
+          "english": "Thank God!"
+        }
+      ],
+      "gender": "der",
+      "plural": "Götter",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-141",
+      "german": "gratulieren",
+      "english": "to congratulate",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "gra-too-LEE-ren",
+      "examples": [
+        {
+          "german": "Ich gratuliere dir zum Geburtstag.",
+          "english": "Happy birthday / I congratulate you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gratuliert",
+        "preterite": "gratulierte",
+        "perfect": "hat gratuliert"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-142",
+      "german": "Grund",
+      "english": "reason",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "groont",
+      "examples": [
+        {
+          "german": "Was ist der Grund dafür?",
+          "english": "What’s the reason for it?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Gründe",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-143",
+      "german": "Gruß",
+      "english": "greeting",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "groos",
+      "examples": [
+        {
+          "german": "Viele Grüße an deine Familie.",
+          "english": "Best wishes to your family."
+        }
+      ],
+      "gender": "der",
+      "plural": "Grüße",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-144",
+      "german": "günstig",
+      "english": "favourable, good-value",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "GÜNS-tikh",
+      "examples": [
+        {
+          "german": "Das Angebot ist sehr günstig.",
+          "english": "The offer is very good value."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-145",
+      "german": "gut",
+      "english": "good",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "goot",
+      "examples": [
+        {
+          "german": "Das Essen schmeckt gut.",
+          "english": "The food tastes good."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-146",
+      "german": "guten Tag",
+      "english": "hello",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "GOO-ten tahk",
+      "examples": [
+        {
+          "german": "Guten Tag, wie geht es Ihnen?",
+          "english": "Hello, how are you?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-147",
+      "german": "haben",
+      "english": "to have",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "HAH-ben",
+      "examples": [
+        {
+          "german": "Ich habe zwei Geschwister.",
+          "english": "I have two siblings."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hat",
+        "preterite": "hatte",
+        "perfect": "hat gehabt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-148",
+      "german": "halb",
+      "english": "half",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "halp",
+      "examples": [
+        {
+          "german": "Es ist halb neun.",
+          "english": "It’s half past eight."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-149",
+      "german": "Hälfte",
+      "english": "a half",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HELF-te",
+      "examples": [
+        {
+          "german": "Die Hälfte des Kuchens ist weg.",
+          "english": "Half of the cake is gone."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hälften",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-150",
+      "german": "halten",
+      "english": "to hold; to stop",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "HAL-ten",
+      "examples": [
+        {
+          "german": "Halt bitte meine Tasche.",
+          "english": "Please hold my bag."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hält",
+        "preterite": "hielt",
+        "perfect": "hat gehalten"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-151",
+      "german": "hier",
+      "english": "here",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "heer",
+      "examples": [
+        {
+          "german": "Hier ist es sehr ruhig.",
+          "english": "It’s very quiet here."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-152",
+      "german": "hochachtungsvoll",
+      "english": "yours faithfully",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "HOHKH-akh-toongs-fol",
+      "examples": [
+        {
+          "german": "Mit Dank, hochachtungsvoll, …",
+          "english": "With thanks, yours faithfully, …"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-153",
+      "german": "hoffen",
+      "english": "to hope",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "HO-fen",
+      "examples": [
+        {
+          "german": "Ich hoffe, es klappt.",
+          "english": "I hope it works out."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hofft",
+        "preterite": "hoffte",
+        "perfect": "hat gehofft"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-154",
+      "german": "Idee",
+      "english": "idea",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "i-DAY",
+      "examples": [
+        {
+          "german": "Das ist eine gute Idee.",
+          "english": "That’s a good idea."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ideen",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-155",
+      "german": "in Ordnung",
+      "english": "OK, all right",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "in ORD-noong",
+      "examples": [
+        {
+          "german": "Alles in Ordnung?",
+          "english": "Is everything OK?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-156",
+      "german": "inbegriffen",
+      "english": "included",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "IN-be-gri-fen",
+      "examples": [
+        {
+          "german": "Das Frühstück ist im Preis inbegriffen.",
+          "english": "Breakfast is included in the price."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-157",
+      "german": "irgendwo",
+      "english": "somewhere",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "IR-gent-vo",
+      "examples": [
+        {
+          "german": "Mein Schlüssel ist irgendwo hier.",
+          "english": "My key is somewhere here."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-158",
+      "german": "ja",
+      "english": "yes",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "yah",
+      "examples": [
+        {
+          "german": "Ja, das stimmt.",
+          "english": "Yes, that’s right."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-159",
+      "german": "je",
+      "english": "each, per",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "yay",
+      "examples": [
+        {
+          "german": "Die Äpfel kosten je fünfzig Cent.",
+          "english": "The apples cost fifty cents each."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-160",
+      "german": "jeder",
+      "english": "each, every",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "YAY-der",
+      "examples": [
+        {
+          "german": "Jeder kann mitmachen.",
+          "english": "Anyone can take part."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-161",
+      "german": "jemand",
+      "english": "someone",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "YAY-mant",
+      "examples": [
+        {
+          "german": "Jemand hat angerufen.",
+          "english": "Someone called."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-162",
+      "german": "jener",
+      "english": "that",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "YAY-ner",
+      "examples": [
+        {
+          "german": "Jenes Haus dort ist alt.",
+          "english": "That house over there is old."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-163",
+      "german": "jetzt",
+      "english": "now",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "yetst",
+      "examples": [
+        {
+          "german": "Jetzt müssen wir gehen.",
+          "english": "Now we have to go."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-164",
+      "german": "kaputt",
+      "english": "broken",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ka-POOT",
+      "examples": [
+        {
+          "german": "Mein Fahrrad ist kaputt.",
+          "english": "My bike is broken."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-165",
+      "german": "kein",
+      "english": "no, not any",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "kain",
+      "examples": [
+        {
+          "german": "Ich habe keine Zeit.",
+          "english": "I have no time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-166",
+      "german": "klar",
+      "english": "clear",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "klahr",
+      "examples": [
+        {
+          "german": "Das Wasser ist ganz klar.",
+          "english": "The water is completely clear."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-167",
+      "german": "können",
+      "english": "to be able to",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "KÖ-nen",
+      "examples": [
+        {
+          "german": "Ich kann gut schwimmen.",
+          "english": "I can swim well."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kann",
+        "preterite": "konnte",
+        "perfect": "hat gekonnt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-168",
+      "german": "kriegen",
+      "english": "to get",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "KREE-gen",
+      "examples": [
+        {
+          "german": "Was kriege ich zum Geburtstag?",
+          "english": "What do I get for my birthday?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kriegt",
+        "preterite": "kriegte",
+        "perfect": "hat gekriegt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-169",
+      "german": "lang",
+      "english": "long",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "lang",
+      "examples": [
+        {
+          "german": "Der Film war sehr lang.",
+          "english": "The film was very long."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-170",
+      "german": "lange",
+      "english": "long (time)",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "LANG-e",
+      "examples": [
+        {
+          "german": "Ich habe lange gewartet.",
+          "english": "I waited a long time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-171",
+      "german": "langsam",
+      "english": "slow",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "LANG-zam",
+      "examples": [
+        {
+          "german": "Fahr bitte langsam.",
+          "english": "Please drive slowly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-172",
+      "german": "lassen",
+      "english": "to let, to leave",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "LA-sen",
+      "examples": [
+        {
+          "german": "Lass mich in Ruhe!",
+          "english": "Leave me alone!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lässt",
+        "preterite": "ließ",
+        "perfect": "hat gelassen"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-173",
+      "german": "leider",
+      "english": "unfortunately",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "LAI-der",
+      "examples": [
+        {
+          "german": "Leider kann ich nicht kommen.",
+          "english": "Unfortunately I can’t come."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-174",
+      "german": "leidtun",
+      "english": "to feel sorry",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "LAIT-toon",
+      "examples": [
+        {
+          "german": "Es tut mir leid.",
+          "english": "I’m sorry."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-175",
+      "german": "leihen",
+      "english": "to lend, to borrow",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "LAI-en",
+      "examples": [
+        {
+          "german": "Kannst du mir zehn Euro leihen?",
+          "english": "Can you lend me ten euros?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "leiht",
+        "preterite": "lieh",
+        "perfect": "hat geliehen"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-176",
+      "german": "letzt",
+      "english": "last",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "letst",
+      "examples": [
+        {
+          "german": "Letzte Woche war ich krank.",
+          "english": "Last week I was ill."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-177",
+      "german": "machen",
+      "english": "to do, to make",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "MA-khen",
+      "examples": [
+        {
+          "german": "Was machst du am Wochenende?",
+          "english": "What are you doing at the weekend?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "macht",
+        "preterite": "machte",
+        "perfect": "hat gemacht"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-178",
+      "german": "mal",
+      "english": "times (e.g. twice)",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "mahl",
+      "examples": [
+        {
+          "german": "Ich war zweimal in Berlin.",
+          "english": "I’ve been to Berlin twice."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-179",
+      "german": "mäßig",
+      "english": "moderate",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "MAY-sikh",
+      "examples": [
+        {
+          "german": "Das Wetter ist heute mäßig.",
+          "english": "The weather is moderate today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-180",
+      "german": "mehr",
+      "english": "more",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "mayr",
+      "examples": [
+        {
+          "german": "Ich möchte mehr davon.",
+          "english": "I’d like more of it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-181",
+      "german": "mehrere",
+      "english": "several",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "MAY-re-re",
+      "examples": [
+        {
+          "german": "Ich habe mehrere Ideen.",
+          "english": "I have several ideas."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-182",
+      "german": "Meinung",
+      "english": "opinion",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MAI-noong",
+      "examples": [
+        {
+          "german": "Was ist deine Meinung?",
+          "english": "What’s your opinion?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Meinungen",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-183",
+      "german": "mit freundlichen Grüßen",
+      "english": "yours sincerely",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "mit FROYNT-li-khen GRÜ-sen",
+      "examples": [
+        {
+          "german": "… mit freundlichen Grüßen, Anna Weber",
+          "english": "… yours sincerely, Anna Weber"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-184",
+      "german": "mögen",
+      "english": "to like",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "MÖ-gen",
+      "examples": [
+        {
+          "german": "Ich mag keine Spinnen.",
+          "english": "I don’t like spiders."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "mag",
+        "preterite": "mochte",
+        "perfect": "hat gemocht"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-185",
+      "german": "möglich",
+      "english": "possible",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "MÖK-likh",
+      "examples": [
+        {
+          "german": "Ist das möglich?",
+          "english": "Is that possible?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-186",
+      "german": "müssen",
+      "english": "to have to, must",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "MÜ-sen",
+      "examples": [
+        {
+          "german": "Ich muss jetzt gehen.",
+          "english": "I have to go now."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "muss",
+        "preterite": "musste",
+        "perfect": "hat gemusst"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-187",
+      "german": "natürlich",
+      "english": "of course",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "na-TÜR-likh",
+      "examples": [
+        {
+          "german": "Natürlich helfe ich dir.",
+          "english": "Of course I’ll help you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-188",
+      "german": "nehmen",
+      "english": "to take",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "NAY-men",
+      "examples": [
+        {
+          "german": "Ich nehme den Bus.",
+          "english": "I’ll take the bus."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nimmt",
+        "preterite": "nahm",
+        "perfect": "hat genommen"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-189",
+      "german": "nein",
+      "english": "no",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "nain",
+      "examples": [
+        {
+          "german": "Nein, danke.",
+          "english": "No, thank you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-190",
+      "german": "neu",
+      "english": "new",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "noy",
+      "examples": [
+        {
+          "german": "Ich habe ein neues Handy.",
+          "english": "I have a new phone."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-191",
+      "german": "nicht",
+      "english": "not",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "nikht",
+      "examples": [
+        {
+          "german": "Ich verstehe das nicht.",
+          "english": "I don’t understand that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-192",
+      "german": "nichts",
+      "english": "nothing",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "nikhts",
+      "examples": [
+        {
+          "german": "Ich habe nichts gehört.",
+          "english": "I heard nothing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-193",
+      "german": "niemand",
+      "english": "no one, nobody",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "NEE-mant",
+      "examples": [
+        {
+          "german": "Niemand war zu Hause.",
+          "english": "Nobody was home."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-194",
+      "german": "Nummer",
+      "english": "number",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "NOO-mer",
+      "examples": [
+        {
+          "german": "Wie ist deine Nummer?",
+          "english": "What’s your number?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Nummern",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-195",
+      "german": "nur",
+      "english": "only",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "noor",
+      "examples": [
+        {
+          "german": "Ich habe nur fünf Euro.",
+          "english": "I only have five euros."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-196",
+      "german": "oder",
+      "english": "or",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "OH-der",
+      "examples": [
+        {
+          "german": "Tee oder Kaffee?",
+          "english": "Tea or coffee?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-197",
+      "german": "offen",
+      "english": "open",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "O-fen",
+      "examples": [
+        {
+          "german": "Das Fenster ist offen.",
+          "english": "The window is open."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-198",
+      "german": "öffnen",
+      "english": "to open",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ÖF-nen",
+      "examples": [
+        {
+          "german": "Öffne bitte die Tür.",
+          "english": "Please open the door."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "öffnet",
+        "preterite": "öffnete",
+        "perfect": "hat geöffnet"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-199",
+      "german": "oft",
+      "english": "often",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "oft",
+      "examples": [
+        {
+          "german": "Wir gehen oft schwimmen.",
+          "english": "We often go swimming."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-200",
+      "german": "ohne",
+      "english": "without",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "OH-ne",
+      "examples": [
+        {
+          "german": "Ich trinke den Kaffee ohne Zucker.",
+          "english": "I drink my coffee without sugar."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-201",
+      "german": "Paar",
+      "english": "pair, couple",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "pahr",
+      "examples": [
+        {
+          "german": "Ich brauche ein Paar Schuhe.",
+          "english": "I need a pair of shoes."
+        }
+      ],
+      "gender": "das",
+      "plural": "Paare",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-202",
+      "german": "ein paar",
+      "english": "a few",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "ain pahr",
+      "examples": [
+        {
+          "german": "Ich bleibe noch ein paar Tage.",
+          "english": "I’m staying a few more days."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-203",
+      "german": "prima",
+      "english": "great!",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "PREE-ma",
+      "examples": [
+        {
+          "german": "Prima, das freut mich!",
+          "english": "Great, I’m glad!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-204",
+      "german": "pro",
+      "english": "per",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "pro",
+      "examples": [
+        {
+          "german": "Es kostet zehn Euro pro Person.",
+          "english": "It costs ten euros per person."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-205",
+      "german": "Prost",
+      "english": "cheers!",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "prohst",
+      "examples": [
+        {
+          "german": "Prost! Auf dein Wohl!",
+          "english": "Cheers! To your health!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-206",
+      "german": "Prozent",
+      "english": "per cent",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "pro-TSENT",
+      "examples": [
+        {
+          "german": "Der Preis ist um zehn Prozent gestiegen.",
+          "english": "The price rose by ten per cent."
+        }
+      ],
+      "gender": "das",
+      "plural": "Prozent",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-207",
+      "german": "Qualität",
+      "english": "quality",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kva-li-TAYT",
+      "examples": [
+        {
+          "german": "Die Qualität ist sehr gut.",
+          "english": "The quality is very good."
+        }
+      ],
+      "gender": "die",
+      "plural": "Qualitäten",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-208",
+      "german": "Quatsch",
+      "english": "nonsense",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kvatsh",
+      "examples": [
+        {
+          "german": "Red keinen Quatsch!",
+          "english": "Don’t talk nonsense!"
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-209",
+      "german": "rufen",
+      "english": "to call, to shout",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ROO-fen",
+      "examples": [
+        {
+          "german": "Ruf bitte einen Arzt.",
+          "english": "Please call a doctor."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ruft",
+        "preterite": "rief",
+        "perfect": "hat gerufen"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-210",
+      "german": "ruhig",
+      "english": "quiet, calm",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ROO-ikh",
+      "examples": [
+        {
+          "german": "Sei bitte ruhig!",
+          "english": "Please be quiet!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-211",
+      "german": "rund",
+      "english": "round",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "roont",
+      "examples": [
+        {
+          "german": "Der Tisch ist rund.",
+          "english": "The table is round."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-212",
+      "german": "sagen",
+      "english": "to say, to tell",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ZAH-gen",
+      "examples": [
+        {
+          "german": "Was hast du gesagt?",
+          "english": "What did you say?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "sagt",
+        "preterite": "sagte",
+        "perfect": "hat gesagt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-213",
+      "german": "Schade",
+      "english": "a pity!",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "SHAH-de",
+      "examples": [
+        {
+          "german": "Schade, dass du nicht kommst.",
+          "english": "It’s a pity you’re not coming."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-214",
+      "german": "schlecht",
+      "english": "bad",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "shlekht",
+      "examples": [
+        {
+          "german": "Das Wetter ist heute schlecht.",
+          "english": "The weather is bad today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-215",
+      "german": "schließen",
+      "english": "to close",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHLEE-sen",
+      "examples": [
+        {
+          "german": "Schließ bitte das Fenster.",
+          "english": "Please close the window."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schließt",
+        "preterite": "schloss",
+        "perfect": "hat geschlossen"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-216",
+      "german": "schließlich",
+      "english": "finally, after all",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "SHLEES-likh",
+      "examples": [
+        {
+          "german": "Schließlich sind wir doch gekommen.",
+          "english": "In the end we came after all."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-217",
+      "german": "schlimm",
+      "english": "bad",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "shlim",
+      "examples": [
+        {
+          "german": "Das ist nicht so schlimm.",
+          "english": "That’s not so bad."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-218",
+      "german": "schrecklich",
+      "english": "terrible",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "SHREK-likh",
+      "examples": [
+        {
+          "german": "Das Wetter war schrecklich.",
+          "english": "The weather was terrible."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-219",
+      "german": "schreien",
+      "english": "to shout, to scream",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHRAI-en",
+      "examples": [
+        {
+          "german": "Das Baby schreit die ganze Nacht.",
+          "english": "The baby screams all night."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schreit",
+        "preterite": "schrie",
+        "perfect": "hat geschrien"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-220",
+      "german": "sehr",
+      "english": "very",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "zayr",
+      "examples": [
+        {
+          "german": "Ich bin sehr müde.",
+          "english": "I’m very tired."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-221",
+      "german": "sein",
+      "english": "to be",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zain",
+      "examples": [
+        {
+          "german": "Ich bin sehr glücklich.",
+          "english": "I’m very happy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ist",
+        "preterite": "war",
+        "perfect": "ist gewesen"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-222",
+      "german": "seitdem",
+      "english": "since (then)",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "zait-DAYM",
+      "examples": [
+        {
+          "german": "Seitdem habe ich sie nicht mehr gesehen.",
+          "english": "I haven’t seen her since."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-223",
+      "german": "Sekunde",
+      "english": "second",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ze-KOON-de",
+      "examples": [
+        {
+          "german": "Warte eine Sekunde!",
+          "english": "Wait a second!"
+        }
+      ],
+      "gender": "die",
+      "plural": "Sekunden",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-224",
+      "german": "derselbe",
+      "english": "the same",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "dayr-ZEL-be",
+      "examples": [
+        {
+          "german": "Wir hatten denselben Gedanken.",
+          "english": "We had the same thought."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-225",
+      "german": "sicher",
+      "english": "certain, safe",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ZI-kher",
+      "examples": [
+        {
+          "german": "Bist du sicher?",
+          "english": "Are you sure?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-226",
+      "german": "sogar",
+      "english": "even",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "zo-GAR",
+      "examples": [
+        {
+          "german": "Er hat sogar am Sonntag gearbeitet.",
+          "english": "He even worked on Sunday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-227",
+      "german": "sollen",
+      "english": "ought to, should",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ZO-len",
+      "examples": [
+        {
+          "german": "Du sollst mehr schlafen.",
+          "english": "You should sleep more."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "soll",
+        "preterite": "sollte",
+        "perfect": "hat gesollt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-228",
+      "german": "sonst",
+      "english": "otherwise",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "zonst",
+      "examples": [
+        {
+          "german": "Beeil dich, sonst kommst du zu spät.",
+          "english": "Hurry up, otherwise you’ll be late."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-229",
+      "german": "sowohl … als auch",
+      "english": "both … and",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "zo-VOHL als owkh",
+      "examples": [
+        {
+          "german": "Sowohl er als auch sie kommen.",
+          "english": "Both he and she are coming."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-230",
+      "german": "toll",
+      "english": "great!, cool!",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "tol",
+      "examples": [
+        {
+          "german": "Das ist ja toll!",
+          "english": "That’s great!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-231",
+      "german": "Tschüss",
+      "english": "bye, cheerio",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "chüs",
+      "examples": [
+        {
+          "german": "Tschüss, bis morgen!",
+          "english": "Bye, see you tomorrow!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-232",
+      "german": "tun",
+      "english": "to do",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "toon",
+      "examples": [
+        {
+          "german": "Ich habe nichts zu tun.",
+          "english": "I have nothing to do."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tut",
+        "preterite": "tat",
+        "perfect": "hat getan"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-233",
+      "german": "überall",
+      "english": "everywhere",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "ü-ber-AL",
+      "examples": [
+        {
+          "german": "Ich habe überall gesucht.",
+          "english": "I looked everywhere."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-234",
+      "german": "Uhr",
+      "english": "clock, watch; o’clock",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "oor",
+      "examples": [
+        {
+          "german": "Es ist acht Uhr.",
+          "english": "It’s eight o’clock."
+        }
+      ],
+      "gender": "die",
+      "plural": "Uhren",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-235",
+      "german": "um … zu",
+      "english": "(in order) to",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "oom tsoo",
+      "examples": [
+        {
+          "german": "Ich lerne, um die Prüfung zu bestehen.",
+          "english": "I study in order to pass the exam."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-236",
+      "german": "und",
+      "english": "and",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "oont",
+      "examples": [
+        {
+          "german": "Ich und mein Bruder spielen Fußball.",
+          "english": "My brother and I play football."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-237",
+      "german": "unmöglich",
+      "english": "impossible",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "OON-mök-likh",
+      "examples": [
+        {
+          "german": "Das ist völlig unmöglich.",
+          "english": "That’s completely impossible."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-238",
+      "german": "verschieden",
+      "english": "different, various",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-SHEE-den",
+      "examples": [
+        {
+          "german": "Wir haben verschiedene Meinungen.",
+          "english": "We have different opinions."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-239",
+      "german": "Verzeihung",
+      "english": "sorry!, excuse me",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "fer-TSAI-oong",
+      "examples": [
+        {
+          "german": "Verzeihung, darf ich vorbei?",
+          "english": "Excuse me, may I get past?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-240",
+      "german": "viel",
+      "english": "a lot, much",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "feel",
+      "examples": [
+        {
+          "german": "Ich habe viel zu tun.",
+          "english": "I have a lot to do."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-241",
+      "german": "vielleicht",
+      "english": "perhaps, maybe",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "fee-LAIKHT",
+      "examples": [
+        {
+          "german": "Vielleicht komme ich später.",
+          "english": "Maybe I’ll come later."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-242",
+      "german": "Viertel",
+      "english": "a quarter",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FIR-tel",
+      "examples": [
+        {
+          "german": "Es ist Viertel vor acht.",
+          "english": "It’s a quarter to eight."
+        }
+      ],
+      "gender": "das",
+      "plural": "Viertel",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-243",
+      "german": "voll",
+      "english": "full",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "fol",
+      "examples": [
+        {
+          "german": "Der Bus war ganz voll.",
+          "english": "The bus was completely full."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-244",
+      "german": "wahr",
+      "english": "true",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "vahr",
+      "examples": [
+        {
+          "german": "Das ist nicht wahr!",
+          "english": "That’s not true!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-245",
+      "german": "wechseln",
+      "english": "to change",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VEK-seln",
+      "examples": [
+        {
+          "german": "Ich muss Geld wechseln.",
+          "english": "I have to change some money."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wechselt",
+        "preterite": "wechselte",
+        "perfect": "hat gewechselt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-246",
+      "german": "weil",
+      "english": "because",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "vail",
+      "examples": [
+        {
+          "german": "Ich bleibe zu Hause, weil ich krank bin.",
+          "english": "I’m staying home because I’m ill."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-247",
+      "german": "Weise",
+      "english": "way, manner",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VAI-ze",
+      "examples": [
+        {
+          "german": "Auf diese Weise geht es schneller.",
+          "english": "This way it’s quicker."
+        }
+      ],
+      "gender": "die",
+      "plural": "Weisen",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-248",
+      "german": "wenig",
+      "english": "little, few",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "VAY-nikh",
+      "examples": [
+        {
+          "german": "Ich habe wenig Zeit.",
+          "english": "I have little time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-249",
+      "german": "wenigstens",
+      "english": "at least",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "VAY-nikhs-tens",
+      "examples": [
+        {
+          "german": "Komm wenigstens zum Essen.",
+          "english": "At least come for dinner."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-250",
+      "german": "wenn",
+      "english": "when, if",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "ven",
+      "examples": [
+        {
+          "german": "Wenn es regnet, bleiben wir zu Hause.",
+          "english": "If it rains, we’ll stay home."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-251",
+      "german": "werden",
+      "english": "to become, to get",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VER-den",
+      "examples": [
+        {
+          "german": "Ich möchte Arzt werden.",
+          "english": "I want to become a doctor."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wird",
+        "preterite": "wurde",
+        "perfect": "ist geworden"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-252",
+      "german": "wichtig",
+      "english": "important",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "VIKH-tikh",
+      "examples": [
+        {
+          "german": "Das ist mir sehr wichtig.",
+          "english": "That’s very important to me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-253",
+      "german": "wie",
+      "english": "as, like; how",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "vee",
+      "examples": [
+        {
+          "german": "Sie ist so groß wie ich.",
+          "english": "She’s as tall as me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-254",
+      "german": "Wie bitte?",
+      "english": "pardon?",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "vee BI-te",
+      "examples": [
+        {
+          "german": "Wie bitte? Das habe ich nicht verstanden.",
+          "english": "Pardon? I didn’t understand that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-255",
+      "german": "Wie geht’s?",
+      "english": "how are you?",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "vee gayts",
+      "examples": [
+        {
+          "german": "Hallo! Wie geht’s?",
+          "english": "Hi! How are you?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-256",
+      "german": "wieder",
+      "english": "again",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "VEE-der",
+      "examples": [
+        {
+          "german": "Bitte komm bald wieder.",
+          "english": "Please come again soon."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-257",
+      "german": "wiederholen",
+      "english": "to repeat",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "vee-der-HOH-len",
+      "examples": [
+        {
+          "german": "Können Sie das bitte wiederholen?",
+          "english": "Could you please repeat that?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wiederholt",
+        "preterite": "wiederholte",
+        "perfect": "hat wiederholt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-258",
+      "german": "willkommen",
+      "english": "welcome",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "vil-KO-men",
+      "examples": [
+        {
+          "german": "Herzlich willkommen!",
+          "english": "Welcome!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-259",
+      "german": "wirklich",
+      "english": "really",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "VIRK-likh",
+      "examples": [
+        {
+          "german": "Das ist wirklich schön.",
+          "english": "That’s really lovely."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-260",
+      "german": "wollen",
+      "english": "to want to",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VO-len",
+      "examples": [
+        {
+          "german": "Ich will nach Hause gehen.",
+          "english": "I want to go home."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "will",
+        "preterite": "wollte",
+        "perfect": "hat gewollt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-261",
+      "german": "wunderbar",
+      "english": "wonderful",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "VOON-der-bar",
+      "examples": [
+        {
+          "german": "Das Wetter ist wunderbar.",
+          "english": "The weather is wonderful."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-262",
+      "german": "Wunsch",
+      "english": "wish",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "voonsh",
+      "examples": [
+        {
+          "german": "Hast du einen besonderen Wunsch?",
+          "english": "Do you have a special wish?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Wünsche",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-263",
+      "german": "wünschen",
+      "english": "to wish",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VÜN-shen",
+      "examples": [
+        {
+          "german": "Ich wünsche dir alles Gute.",
+          "english": "I wish you all the best."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wünscht",
+        "preterite": "wünschte",
+        "perfect": "hat gewünscht"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-264",
+      "german": "Zahl",
+      "english": "figure, number",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tsahl",
+      "examples": [
+        {
+          "german": "Schreib die Zahl auf.",
+          "english": "Write down the number."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zahlen",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-265",
+      "german": "ziehen",
+      "english": "to pull",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "TSEE-en",
+      "examples": [
+        {
+          "german": "Zieh bitte die Tür zu.",
+          "english": "Please pull the door shut."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "zieht",
+        "preterite": "zog",
+        "perfect": "hat gezogen"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-266",
+      "german": "Ziel",
+      "english": "aim, goal",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tseel",
+      "examples": [
+        {
+          "german": "Mein Ziel ist es, Deutsch zu lernen.",
+          "english": "My goal is to learn German."
+        }
+      ],
+      "gender": "das",
+      "plural": "Ziele",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-267",
+      "german": "ziemlich",
+      "english": "quite, fairly",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "TSEEM-likh",
+      "examples": [
+        {
+          "german": "Es ist ziemlich kalt heute.",
+          "english": "It’s quite cold today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-268",
+      "german": "zu",
+      "english": "too; closed",
+      "level": "A2",
+      "partOfSpeech": "other",
+      "phonetics": "tsoo",
+      "examples": [
+        {
+          "german": "Das ist mir zu teuer.",
+          "english": "That’s too expensive for me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-269",
+      "german": "zufrieden",
+      "english": "contented, satisfied",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "tsoo-FREE-den",
+      "examples": [
+        {
+          "german": "Ich bin mit meiner Note zufrieden.",
+          "english": "I’m happy with my mark."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-270",
+      "german": "zumachen",
+      "english": "to close, to shut",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "TSOO-ma-khen",
+      "examples": [
+        {
+          "german": "Mach bitte das Fenster zu.",
+          "english": "Please close the window."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "macht zu",
+        "preterite": "machte zu",
+        "perfect": "hat zugemacht"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-271",
+      "german": "zusammen",
+      "english": "together",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "tsoo-ZA-men",
+      "examples": [
+        {
+          "german": "Wir machen die Aufgabe zusammen.",
+          "english": "We do the exercise together."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-272",
+      "german": "Absicht",
+      "english": "intention",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-zikht",
+      "examples": [
+        {
+          "german": "Das war keine Absicht.",
+          "english": "That wasn’t on purpose."
+        }
+      ],
+      "gender": "die",
+      "plural": "Absichten",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-273",
+      "german": "Achtung",
+      "english": "attention; watch out",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AKH-toong",
+      "examples": [
+        {
+          "german": "Achtung, ein Auto kommt!",
+          "english": "Watch out, a car’s coming!"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-274",
+      "german": "ähnlich",
+      "english": "similar",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "AY-likh",
+      "examples": [
+        {
+          "german": "Die beiden sind sich sehr ähnlich.",
+          "english": "The two are very similar."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-275",
+      "german": "ahnen",
+      "english": "to suspect, to sense",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AH-nen",
+      "examples": [
+        {
+          "german": "Ich ahnte, dass etwas passiert war.",
+          "english": "I sensed that something had happened."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ahnt",
+        "preterite": "ahnte",
+        "perfect": "hat geahnt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-276",
+      "german": "Ahnung",
+      "english": "idea, clue",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AH-noong",
+      "examples": [
+        {
+          "german": "Ich habe keine Ahnung.",
+          "english": "I have no idea."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ahnungen",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-277",
+      "german": "außerdem",
+      "english": "besides, moreover",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "OW-ser-daym",
+      "examples": [
+        {
+          "german": "Es ist spät, außerdem bin ich müde.",
+          "english": "It’s late, and besides I’m tired."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-278",
+      "german": "äußerst",
+      "english": "extremely",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "OY-serst",
+      "examples": [
+        {
+          "german": "Das ist äußerst wichtig.",
+          "english": "That’s extremely important."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-279",
+      "german": "bedeuten",
+      "english": "to mean",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-DOY-ten",
+      "examples": [
+        {
+          "german": "Was bedeutet dieses Wort?",
+          "english": "What does this word mean?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bedeutet",
+        "preterite": "bedeutete",
+        "perfect": "hat bedeutet"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-280",
+      "german": "damit",
+      "english": "so that",
+      "level": "B1",
+      "partOfSpeech": "other",
+      "phonetics": "da-MIT",
+      "examples": [
+        {
+          "german": "Ich schreibe es auf, damit ich es nicht vergesse.",
+          "english": "I’ll write it down so I don’t forget it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-281",
+      "german": "enttäuschen",
+      "english": "to disappoint",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ent-TOY-shen",
+      "examples": [
+        {
+          "german": "Ich möchte dich nicht enttäuschen.",
+          "english": "I don’t want to disappoint you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "enttäuscht",
+        "preterite": "enttäuschte",
+        "perfect": "hat enttäuscht"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-282",
+      "german": "enttäuscht",
+      "english": "disappointed",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ent-TOYSHT",
+      "examples": [
+        {
+          "german": "Ich bin von dem Film enttäuscht.",
+          "english": "I’m disappointed by the film."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-283",
+      "german": "erklären",
+      "english": "to explain",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "er-KLAY-ren",
+      "examples": [
+        {
+          "german": "Kannst du mir das erklären?",
+          "english": "Can you explain that to me?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erklärt",
+        "preterite": "erklärte",
+        "perfect": "hat erklärt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-284",
+      "german": "erlauben",
+      "english": "to allow, to permit",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "er-LOW-ben",
+      "examples": [
+        {
+          "german": "Meine Eltern erlauben mir das nicht.",
+          "english": "My parents don’t allow me that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erlaubt",
+        "preterite": "erlaubte",
+        "perfect": "hat erlaubt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-285",
+      "german": "es kommt darauf an",
+      "english": "it depends",
+      "level": "B1",
+      "partOfSpeech": "other",
+      "phonetics": "es komt da-ROWF an",
+      "examples": [
+        {
+          "german": "„Kommst du mit?“ – „Es kommt darauf an.“",
+          "english": "“Are you coming?” – “It depends.”"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-286",
+      "german": "fließend",
+      "english": "fluently",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "FLEE-sent",
+      "examples": [
+        {
+          "german": "Sie spricht fließend Französisch.",
+          "english": "She speaks French fluently."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-287",
+      "german": "Folge",
+      "english": "consequence",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOL-ge",
+      "examples": [
+        {
+          "german": "Das hatte schlimme Folgen.",
+          "english": "That had bad consequences."
+        }
+      ],
+      "gender": "die",
+      "plural": "Folgen",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-288",
+      "german": "gehören",
+      "english": "to belong to",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ge-HÖ-ren",
+      "examples": [
+        {
+          "german": "Wem gehört dieses Buch?",
+          "english": "Whose book is this?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gehört",
+        "preterite": "gehörte",
+        "perfect": "hat gehört"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-289",
+      "german": "genügen",
+      "english": "to suffice, to be enough",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ge-NÜ-gen",
+      "examples": [
+        {
+          "german": "Zwanzig Euro genügen.",
+          "english": "Twenty euros will be enough."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "genügt",
+        "preterite": "genügte",
+        "perfect": "hat genügt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-290",
+      "german": "geschehen",
+      "english": "to happen",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ge-SHAY-en",
+      "examples": [
+        {
+          "german": "Was ist hier geschehen?",
+          "english": "What happened here?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "geschieht",
+        "preterite": "geschah",
+        "perfect": "ist geschehen"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-291",
+      "german": "häufig",
+      "english": "frequently, often",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "HOY-fikh",
+      "examples": [
+        {
+          "german": "Solche Fehler passieren häufig.",
+          "english": "Such mistakes happen frequently."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-292",
+      "german": "heutzutage",
+      "english": "nowadays",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "HOYT-tsoo-tah-ge",
+      "examples": [
+        {
+          "german": "Heutzutage hat fast jeder ein Handy.",
+          "english": "Nowadays almost everyone has a phone."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-293",
+      "german": "höchstens",
+      "english": "at most",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "HÖKHS-tens",
+      "examples": [
+        {
+          "german": "Es dauert höchstens zehn Minuten.",
+          "english": "It takes ten minutes at most."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-294",
+      "german": "im Voraus",
+      "english": "in advance",
+      "level": "B1",
+      "partOfSpeech": "other",
+      "phonetics": "im fo-ROWS",
+      "examples": [
+        {
+          "german": "Vielen Dank im Voraus.",
+          "english": "Many thanks in advance."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-295",
+      "german": "insgesamt",
+      "english": "altogether, in total",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "ins-ge-ZAMT",
+      "examples": [
+        {
+          "german": "Wir waren insgesamt zwölf Personen.",
+          "english": "There were twelve of us in total."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-296",
+      "german": "sich irren",
+      "english": "to be wrong",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh I-ren",
+      "examples": [
+        {
+          "german": "Da irrst du dich!",
+          "english": "You’re wrong there!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "irrt sich",
+        "preterite": "irrte sich",
+        "perfect": "hat sich geirrt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "gen-297",
+      "german": "kaum",
+      "english": "hardly, scarcely",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "kowm",
+      "examples": [
+        {
+          "german": "Ich kann es kaum glauben.",
+          "english": "I can hardly believe it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-298",
+      "german": "ob",
+      "english": "whether",
+      "level": "B1",
+      "partOfSpeech": "other",
+      "phonetics": "op",
+      "examples": [
+        {
+          "german": "Ich weiß nicht, ob er kommt.",
+          "english": "I don’t know whether he’s coming."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-299",
+      "german": "obwohl",
+      "english": "although",
+      "level": "B1",
+      "partOfSpeech": "other",
+      "phonetics": "op-VOHL",
+      "examples": [
+        {
+          "german": "Obwohl es regnet, gehen wir spazieren.",
+          "english": "Although it’s raining, we’re going for a walk."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-300",
+      "german": "statt",
+      "english": "instead of",
+      "level": "B1",
+      "partOfSpeech": "other",
+      "phonetics": "shtat",
+      "examples": [
+        {
+          "german": "Nimm Tee statt Kaffee.",
+          "english": "Have tea instead of coffee."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-301",
+      "german": "umsonst",
+      "english": "in vain; free",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "oom-ZONST",
+      "examples": [
+        {
+          "german": "Die ganze Arbeit war umsonst.",
+          "english": "All the work was in vain."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adverb"
+      ]
+    },
+    {
+      "id": "gen-302",
+      "german": "völlig",
+      "english": "complete, total",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "FÖ-likh",
+      "examples": [
+        {
+          "german": "Das ist völlig richtig.",
+          "english": "That’s completely right."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-303",
+      "german": "vor allem",
+      "english": "above all",
+      "level": "B1",
+      "partOfSpeech": "other",
+      "phonetics": "for A-lem",
+      "examples": [
+        {
+          "german": "Ich mag Obst, vor allem Äpfel.",
+          "english": "I like fruit, above all apples."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-304",
+      "german": "vor kurzem",
+      "english": "recently",
+      "level": "B1",
+      "partOfSpeech": "other",
+      "phonetics": "for KOOR-tsem",
+      "examples": [
+        {
+          "german": "Wir sind vor kurzem umgezogen.",
+          "english": "We moved recently."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-305",
+      "german": "Vorsicht",
+      "english": "caution, care",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-zikht",
+      "examples": [
+        {
+          "german": "Vorsicht, der Boden ist nass!",
+          "english": "Careful, the floor is wet!"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "gen-306",
+      "german": "wagen",
+      "english": "to dare",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "VAH-gen",
+      "examples": [
+        {
+          "german": "Ich wage es nicht, ihn zu fragen.",
+          "english": "I don’t dare to ask him."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wagt",
+        "preterite": "wagte",
+        "perfect": "hat gewagt"
+      },
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "gen-307",
+      "german": "während",
+      "english": "while, during",
+      "level": "B1",
+      "partOfSpeech": "other",
+      "phonetics": "VAY-rent",
+      "examples": [
+        {
+          "german": "Während des Films schlief er ein.",
+          "english": "He fell asleep during the film."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-308",
+      "german": "weder … noch",
+      "english": "neither … nor",
+      "level": "B1",
+      "partOfSpeech": "other",
+      "phonetics": "VAY-der nokh",
+      "examples": [
+        {
+          "german": "Weder er noch sie war da.",
+          "english": "Neither he nor she was there."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    },
+    {
+      "id": "gen-309",
+      "german": "wertvoll",
+      "english": "valuable",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "VAYRT-fol",
+      "examples": [
+        {
+          "german": "Der Ring ist sehr wertvoll.",
+          "english": "The ring is very valuable."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-310",
+      "german": "zusätzlich",
+      "english": "additional, extra",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "TSOO-zets-likh",
+      "examples": [
+        {
+          "german": "Es gibt zusätzliche Kosten.",
+          "english": "There are additional costs."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-311",
+      "german": "zwar",
+      "english": "indeed, admittedly",
+      "level": "B1",
+      "partOfSpeech": "other",
+      "phonetics": "tsvar",
+      "examples": [
+        {
+          "german": "Es ist zwar teuer, aber sehr gut.",
+          "english": "It’s expensive, admittedly, but very good."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Foundation-tier words are tagged A2 and Higher-tier words B1 — pick “Any level” to study the whole topic.",
+    "Many entries here are function words (conjunctions, adverbs, particles) — the example sentence shows them in use.",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front, including the modal verbs."
+  ]
+}

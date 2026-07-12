@@ -95,6 +95,7 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   { id: 'school-life', label: 'School Life', description: 'Lessons & school activities, the building, stationery, subjects & types of school, exams & reports — A2 + B1, with tenses & plurals.', category: 'topics', curated: true },
   { id: 'environment-society', label: 'Environment, Culture & Social Issues', description: 'Pollution & recycling, nature, the town & directions, crime & the law, cars & government — A2 + B1, with tenses & plurals.', category: 'topics', curated: true },
   { id: 'local-area', label: 'Local Area & Getting Around', description: 'Countryside, shops & town facilities, cars, trains, planes & boats, and directions — A2 + B1, with tenses & plurals.', category: 'topics', curated: true },
+  { id: 'general-everyday', label: 'General & Everyday Words', description: 'Time & sequence words, connectors & question words, modal & common verbs, greetings & quantities — A2 + B1.', category: 'topics', curated: true },
 ];
 
 export const FLASHCARD_THEME_LABELS = FLASHCARD_THEMES.map((theme) => theme.label);

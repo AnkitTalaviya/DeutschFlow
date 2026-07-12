@@ -43,6 +43,7 @@ import topicWork from './topic_work_future_jobs.json';
 import topicSchool from './topic_school_life.json';
 import topicEnvironment from './topic_environment_society.json';
 import topicLocalArea from './topic_local_area.json';
+import topicGeneral from './topic_general_everyday.json';
 
 export interface TopicwiseRawCard {
   id: string;
@@ -105,4 +106,5 @@ export const TOPICWISE_DECKS: TopicwiseDeck[] = [
   topicSchool as unknown as TopicwiseDeck,
   topicEnvironment as unknown as TopicwiseDeck,
   topicLocalArea as unknown as TopicwiseDeck,
+  topicGeneral as unknown as TopicwiseDeck,
 ];
