@@ -1,0 +1,749 @@
+{
+  "id": "chapter-8-grammar",
+  "title": "Chapter 8 · Nature & Environment — Grammar",
+  "subtitle": "Konjunktiv II (unreal, wishes, polite) · relative clauses with was/wo",
+  "category": "grammar",
+  "icon": "🌍",
+  "levels": [
+    "B1"
+  ],
+  "description": "Chapter 8's grammar: the Konjunktiv II — würde + infinitive, the real forms (hätte, wäre, könnte, müsste, wüsste, gäbe), unreal conditions (wenn … hätte/wäre), unreal wishes (Wenn ich doch …!), polite requests (Könnten Sie…? / Ich hätte gern…), advice (An deiner Stelle würde ich…) and the PAST Konjunktiv II with hätte/wäre + Partizip II, including the double infinitive (Du hättest kommen sollen). Plus relative clauses with “was” (after alles/nichts/etwas and whole clauses) and “wo”/wo(r)-. Easy → hard, in all four question styles.",
+  "questions": [
+    {
+      "id": "c8g-001",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "Konjunktiv II is used for unreal/hypothetical situations, wishes and polite requests.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Wenn ich Zeit hätte, … / Könnten Sie mir helfen?"
+    },
+    {
+      "id": "c8g-002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "Most verbs form the Konjunktiv II with “würde” + infinitive.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Ich würde gern mehr Sport machen."
+    },
+    {
+      "id": "c8g-003",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "The Konjunktiv II of “haben” is “hätte” and of “sein” is “wäre”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "These two are used directly, not with würde."
+    },
+    {
+      "id": "c8g-004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“Könnten Sie mir helfen?” is a polite request.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Konjunktiv II makes requests softer and more polite."
+    },
+    {
+      "id": "c8g-005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "In a “wenn” clause the verb goes to the END.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Wenn ich Zeit hätte, … (hätte at the end of the clause)."
+    },
+    {
+      "id": "c8g-006",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "After “alles”, “nichts” and “etwas” the relative pronoun is “was”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Alles, was du sagst, stimmt."
+    },
+    {
+      "id": "c8g-007",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Polite: „___ Sie mir bitte helfen?“ (können)",
+      "options": [
+        "Könnten",
+        "Konnten",
+        "Können"
+      ],
+      "correctAnswer": "Könnten",
+      "explanation": "Konjunktiv II “könnten” = could → polite."
+    },
+    {
+      "id": "c8g-008",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Unreal: „Wenn ich Zeit ___, würde ich kommen.“ (haben)",
+      "options": [
+        "hätte",
+        "habe",
+        "hatte"
+      ],
+      "correctAnswer": "hätte",
+      "explanation": "Konjunktiv II of haben = hätte."
+    },
+    {
+      "id": "c8g-009",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Unreal: „Wenn ich reich ___, würde ich viel reisen.“ (sein)",
+      "options": [
+        "wäre",
+        "war",
+        "bin"
+      ],
+      "correctAnswer": "wäre",
+      "explanation": "Konjunktiv II of sein = wäre."
+    },
+    {
+      "id": "c8g-010",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Advice: „Du ___ mehr schlafen.“ (sollen)",
+      "options": [
+        "solltest",
+        "sollst",
+        "sollte"
+      ],
+      "correctAnswer": "solltest",
+      "explanation": "solltest = you should (friendly advice)."
+    },
+    {
+      "id": "c8g-011",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Most verbs: „Ich ___ gern mehr Sport machen.“",
+      "options": [
+        "würde",
+        "werde",
+        "wurde"
+      ],
+      "correctAnswer": "würde",
+      "explanation": "würde + infinitive for most verbs."
+    },
+    {
+      "id": "c8g-012",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "„Alles, ___ er sagt, ist wahr.“",
+      "options": [
+        "was",
+        "das",
+        "dass"
+      ],
+      "correctAnswer": "was",
+      "explanation": "After “alles” the relative pronoun is “was”."
+    },
+    {
+      "id": "c8g-013",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Polite request: ___ Sie mir bitte helfen? (können, Konjunktiv II)",
+      "correctAnswer": "könnten",
+      "explanation": "Könnten Sie…? = Could you…?"
+    },
+    {
+      "id": "c8g-014",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Unreal: Wenn ich mehr Zeit ___, würde ich Sport machen. (haben)",
+      "correctAnswer": "hätte",
+      "explanation": "Konjunktiv II of haben."
+    },
+    {
+      "id": "c8g-015",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Unreal: Wenn das Wetter besser ___, würden wir wandern. (sein)",
+      "correctAnswer": "wäre",
+      "explanation": "Konjunktiv II of sein."
+    },
+    {
+      "id": "c8g-016",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Nichts, ___ du sagst, überrascht mich.",
+      "correctAnswer": "was",
+      "explanation": "After “nichts” → was."
+    },
+    {
+      "id": "c8g-017",
+      "type": "sentence_order",
+      "difficulty": "easy",
+      "prompt": "Order: “If I had time, I would come.” (comma omitted)",
+      "tokens": [
+        "Wenn",
+        "ich",
+        "Zeit",
+        "hätte",
+        "würde",
+        "ich",
+        "kommen"
+      ],
+      "correctAnswer": [
+        "Wenn",
+        "ich",
+        "Zeit",
+        "hätte",
+        "würde",
+        "ich",
+        "kommen"
+      ],
+      "explanation": "wenn-clause with “hätte” at the end; main clause with würde + infinitive."
+    },
+    {
+      "id": "c8g-018",
+      "type": "sentence_order",
+      "difficulty": "easy",
+      "prompt": "Order (polite): “Could you help me, please?”",
+      "tokens": [
+        "Könnten",
+        "Sie",
+        "mir",
+        "bitte",
+        "helfen"
+      ],
+      "correctAnswer": [
+        "Könnten",
+        "Sie",
+        "mir",
+        "bitte",
+        "helfen"
+      ],
+      "explanation": "Konjunktiv II “könnten” in first position for a polite question."
+    },
+    {
+      "id": "c8g-019",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“Ich hätte gern einen Kaffee” is more polite than “Ich will einen Kaffee”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "hätte gern = would like — the standard polite form."
+    },
+    {
+      "id": "c8g-020",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“wüsste” is the Konjunktiv II of “wissen”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Wenn ich das wüsste, würde ich es dir sagen."
+    },
+    {
+      "id": "c8g-021",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "In an unreal wish you often add “doch” or “nur”: Wenn ich doch mehr Zeit hätte!",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "doch/nur intensify the wish."
+    },
+    {
+      "id": "c8g-022",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "A “wenn” clause can drop the “wenn” — then the verb comes FIRST: Hätte ich Zeit, würde ich kommen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Verb-first conditional, a more elegant variant."
+    },
+    {
+      "id": "c8g-023",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "The Konjunktiv II of “können” is “könnte”, with an umlaut.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "konnte (past) vs könnte (Konjunktiv II)."
+    },
+    {
+      "id": "c8g-024",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Wish: „Wenn ich doch mehr Zeit ___!“",
+      "options": [
+        "hätte",
+        "habe",
+        "hatte"
+      ],
+      "correctAnswer": "hätte",
+      "explanation": "Unreal wish → Konjunktiv II hätte."
+    },
+    {
+      "id": "c8g-025",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Polite: „Ich ___ gern ein Glas Wasser.“",
+      "options": [
+        "hätte",
+        "habe",
+        "will"
+      ],
+      "correctAnswer": "hätte",
+      "explanation": "“Ich hätte gern …” = I would like …"
+    },
+    {
+      "id": "c8g-026",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "„Wenn ich das ___, würde ich es dir sagen.“ (wissen)",
+      "options": [
+        "wüsste",
+        "weiß",
+        "wusste"
+      ],
+      "correctAnswer": "wüsste",
+      "explanation": "Konjunktiv II of wissen = wüsste."
+    },
+    {
+      "id": "c8g-027",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Without “wenn”: „___ ich Zeit, würde ich mitkommen.“",
+      "options": [
+        "Hätte",
+        "Habe",
+        "Hatte"
+      ],
+      "correctAnswer": "Hätte",
+      "explanation": "Dropping “wenn” puts the verb first: Hätte ich Zeit, …"
+    },
+    {
+      "id": "c8g-028",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Advice: „An deiner Stelle ___ ich mehr Sport machen.“",
+      "options": [
+        "würde",
+        "werde",
+        "wurde"
+      ],
+      "correctAnswer": "würde",
+      "explanation": "An deiner Stelle würde ich … = If I were you, I would …"
+    },
+    {
+      "id": "c8g-029",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Referring to a whole clause: „Er kam zu spät, ___ mich sehr geärgert hat.“",
+      "options": [
+        "was",
+        "das",
+        "welches"
+      ],
+      "correctAnswer": "was",
+      "explanation": "“was” refers back to the whole preceding clause."
+    },
+    {
+      "id": "c8g-030",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Place: „Das ist der Ort, ___ ich aufgewachsen bin.“",
+      "options": [
+        "wo",
+        "was",
+        "der"
+      ],
+      "correctAnswer": "wo",
+      "explanation": "“wo” works as a relative pronoun for places."
+    },
+    {
+      "id": "c8g-031",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Assumption: „Das ___ stimmen.“ (that might be true)",
+      "options": [
+        "könnte",
+        "kann",
+        "konnte"
+      ],
+      "correctAnswer": "könnte",
+      "explanation": "könnte = might / could (a cautious assumption)."
+    },
+    {
+      "id": "c8g-032",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Wish: Wenn ich doch mehr Geld ___! (haben)",
+      "correctAnswer": "hätte",
+      "explanation": "Unreal wish → hätte."
+    },
+    {
+      "id": "c8g-033",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Polite: Ich ___ gern einen Termin. (haben)",
+      "correctAnswer": "hätte",
+      "explanation": "Ich hätte gern … = I would like …"
+    },
+    {
+      "id": "c8g-034",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Konjunktiv II of wissen: Wenn ich das ___, würde ich dir helfen.",
+      "correctAnswer": "wüsste",
+      "explanation": "wissen → wüsste."
+    },
+    {
+      "id": "c8g-035",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Advice: An deiner Stelle ___ ich zum Arzt gehen.",
+      "correctAnswer": "würde",
+      "explanation": "würde + infinitive for advice."
+    },
+    {
+      "id": "c8g-036",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Superlative: Das ist das Beste, ___ mir passieren konnte.",
+      "correctAnswer": "was",
+      "explanation": "After a neuter superlative (das Beste) → was."
+    },
+    {
+      "id": "c8g-037",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Place: Die Stadt, ___ ich wohne, ist ziemlich klein.",
+      "correctAnswer": "wo",
+      "explanation": "“wo” = relative pronoun for a place."
+    },
+    {
+      "id": "c8g-038",
+      "type": "sentence_order",
+      "difficulty": "medium",
+      "prompt": "Order (wish): “If only I had more time!”",
+      "tokens": [
+        "Wenn",
+        "ich",
+        "doch",
+        "mehr",
+        "Zeit",
+        "hätte"
+      ],
+      "correctAnswer": [
+        "Wenn",
+        "ich",
+        "doch",
+        "mehr",
+        "Zeit",
+        "hätte"
+      ],
+      "explanation": "“doch” intensifies the unreal wish; hätte closes the clause."
+    },
+    {
+      "id": "c8g-039",
+      "type": "sentence_order",
+      "difficulty": "medium",
+      "prompt": "Order (advice): “In your place I would go to the doctor.”",
+      "tokens": [
+        "An",
+        "deiner",
+        "Stelle",
+        "würde",
+        "ich",
+        "zum",
+        "Arzt",
+        "gehen"
+      ],
+      "correctAnswer": [
+        "An",
+        "deiner",
+        "Stelle",
+        "würde",
+        "ich",
+        "zum",
+        "Arzt",
+        "gehen"
+      ],
+      "explanation": "An deiner Stelle + würde + … + infinitive at the end."
+    },
+    {
+      "id": "c8g-040",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "The PAST Konjunktiv II is formed with “hätte”/“wäre” + Partizip II.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Wenn ich Zeit gehabt hätte, wäre ich gekommen."
+    },
+    {
+      "id": "c8g-041",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“Wenn ich Zeit gehabt hätte, wäre ich gekommen” refers to the past — and it did NOT happen.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Past Konjunktiv II always describes an unreal past."
+    },
+    {
+      "id": "c8g-042",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "With a modal in the past Konjunktiv II you get a double infinitive: “Du hättest kommen sollen.”",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "hätte + Infinitiv + Modal-Infinitiv."
+    },
+    {
+      "id": "c8g-043",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“bräuchte” is a common Konjunktiv II form of “brauchen”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Ich bräuchte noch etwas Zeit."
+    },
+    {
+      "id": "c8g-044",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“Es gäbe” is the Konjunktiv II of “es gibt”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Wenn es mehr Regen gäbe, gäbe es keine Dürre."
+    },
+    {
+      "id": "c8g-045",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Past unreal: „Wenn ich Zeit ___, wäre ich gekommen.“",
+      "options": [
+        "gehabt hätte",
+        "hätte gehabt",
+        "hatte"
+      ],
+      "correctAnswer": "gehabt hätte",
+      "explanation": "Past Konjunktiv II: Partizip II + hätte at the end of the wenn-clause."
+    },
+    {
+      "id": "c8g-046",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Past unreal: „Wenn es nicht geregnet hätte, ___ wir gewandert.“",
+      "options": [
+        "wären",
+        "hätten",
+        "würden"
+      ],
+      "correctAnswer": "wären",
+      "explanation": "wandern takes sein → wären … gewandert."
+    },
+    {
+      "id": "c8g-047",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Regret with a modal: „Du ___ mich fragen sollen.“",
+      "options": [
+        "hättest",
+        "wärst",
+        "würdest"
+      ],
+      "correctAnswer": "hättest",
+      "explanation": "hättest + fragen + sollen (double infinitive)."
+    },
+    {
+      "id": "c8g-048",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "„Ich wünschte, ich ___ mehr Zeit.“ (haben)",
+      "options": [
+        "hätte",
+        "habe",
+        "hatte"
+      ],
+      "correctAnswer": "hätte",
+      "explanation": "After “Ich wünschte” → Konjunktiv II."
+    },
+    {
+      "id": "c8g-049",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Which is correct?",
+      "options": [
+        "Wenn ich reich wäre, würde ich ein Haus kaufen.",
+        "Wenn ich reich wäre, würde ich ein Haus kaufen würde."
+      ],
+      "correctAnswer": "Wenn ich reich wäre, würde ich ein Haus kaufen.",
+      "explanation": "Only ONE würde — in the main clause."
+    },
+    {
+      "id": "c8g-050",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "„Das ist etwas, ___ ich schon lange nachdenke.“ (nachdenken über)",
+      "options": [
+        "worüber",
+        "darüber",
+        "über was"
+      ],
+      "correctAnswer": "worüber",
+      "explanation": "wo + über → worüber as a relative pronoun for a thing."
+    },
+    {
+      "id": "c8g-051",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "„Ich hätte das nicht sagen ___.“ (dürfen — I shouldn’t have)",
+      "options": [
+        "dürfen",
+        "gedurft",
+        "durfte"
+      ],
+      "correctAnswer": "dürfen",
+      "explanation": "Double infinitive: hätte … sagen dürfen."
+    },
+    {
+      "id": "c8g-052",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Past unreal: Wenn ich Zeit gehabt ___, wäre ich gekommen.",
+      "correctAnswer": "hätte",
+      "explanation": "Past Konjunktiv II: Partizip II + hätte."
+    },
+    {
+      "id": "c8g-053",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Past unreal (sein-verb): Wenn es nicht geregnet hätte, ___ wir gewandert.",
+      "correctAnswer": "wären",
+      "explanation": "wandern → sein → wären … gewandert."
+    },
+    {
+      "id": "c8g-054",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Regret + modal: Du ___ mich fragen sollen.",
+      "correctAnswer": "hättest",
+      "explanation": "hättest + fragen sollen (double infinitive)."
+    },
+    {
+      "id": "c8g-055",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Wish: Ich wünschte, ich ___ mehr Zeit. (haben)",
+      "correctAnswer": "hätte",
+      "explanation": "“Ich wünschte” is followed by Konjunktiv II."
+    },
+    {
+      "id": "c8g-056",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Relative wo(r)-: Das ist ein Thema, ___ ich oft nachdenke. (über)",
+      "correctAnswer": "worüber",
+      "explanation": "wo + über → worüber."
+    },
+    {
+      "id": "c8g-057",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Konjunktiv II: Wenn es mehr Regen ___, gäbe es keine Dürre. (geben)",
+      "correctAnswer": "gäbe",
+      "explanation": "geben → gäbe."
+    },
+    {
+      "id": "c8g-058",
+      "type": "sentence_order",
+      "difficulty": "hard",
+      "prompt": "Order (past unreal): “If I had had time, I would have come.” (comma omitted)",
+      "tokens": [
+        "Wenn",
+        "ich",
+        "Zeit",
+        "gehabt",
+        "hätte",
+        "wäre",
+        "ich",
+        "gekommen"
+      ],
+      "correctAnswer": [
+        "Wenn",
+        "ich",
+        "Zeit",
+        "gehabt",
+        "hätte",
+        "wäre",
+        "ich",
+        "gekommen"
+      ],
+      "explanation": "Past Konjunktiv II in both clauses: gehabt hätte … wäre … gekommen."
+    },
+    {
+      "id": "c8g-059",
+      "type": "sentence_order",
+      "difficulty": "hard",
+      "prompt": "Order (regret): “You should have asked me.”",
+      "tokens": [
+        "Du",
+        "hättest",
+        "mich",
+        "fragen",
+        "sollen"
+      ],
+      "correctAnswer": [
+        "Du",
+        "hättest",
+        "mich",
+        "fragen",
+        "sollen"
+      ],
+      "explanation": "hättest + double infinitive “fragen sollen”."
+    }
+  ]
+}
