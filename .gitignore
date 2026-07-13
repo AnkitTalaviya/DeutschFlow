@@ -62,5 +62,11 @@ security/
 __pycache__/
 *.pyc
 
+# Local content database — generated from src/data by `npm run content:build`.
+# The schema and the build script are committed; the binary is not.
+content/db/*.db
+content/db/*.db-wal
+content/db/*.db-shm
+
 # Source vocabulary PDFs (kept local, not committed)
 src/data/flashcards/*.pdf

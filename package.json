@@ -43,7 +43,10 @@
     "deploy:logcat": "powershell -ExecutionPolicy Bypass -File deploy-android.ps1 -Logcat",
     "test": "vitest",
     "test:run": "vitest run",
-    "test:ui": "vitest --ui"
+    "test:ui": "vitest --ui",
+    "content:build": "tsx scripts/content/build-db.ts",
+    "content:query": "tsx scripts/content/query.ts",
+    "content:tables": "tsx scripts/content/query.ts --tables"
   },
   "dependencies": {
     "@capacitor-community/speech-recognition": "^7.0.1",
