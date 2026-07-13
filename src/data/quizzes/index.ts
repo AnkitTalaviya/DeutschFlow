@@ -12,6 +12,7 @@ import chapter2Grammar from './chapter_2_grammar.json';
 import chapter3Grammar from './chapter_3_grammar.json';
 import chapter4Grammar from './chapter_4_grammar.json';
 import chapter5Grammar from './chapter_5_grammar.json';
+import chapter6Grammar from './chapter_6_grammar.json';
 
 export const QUIZZES: QuizDefinition[] = [
   modalVerbs as unknown as QuizDefinition,
@@ -20,6 +21,7 @@ export const QUIZZES: QuizDefinition[] = [
   chapter3Grammar as unknown as QuizDefinition,
   chapter4Grammar as unknown as QuizDefinition,
   chapter5Grammar as unknown as QuizDefinition,
+  chapter6Grammar as unknown as QuizDefinition,
 ];
 
 export function getQuizById(id: string): QuizDefinition | undefined {

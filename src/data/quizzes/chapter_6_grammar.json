@@ -1,0 +1,773 @@
+{
+  "id": "chapter-6-grammar",
+  "title": "Chapter 6 · Health & Fitness — Grammar",
+  "subtitle": "Final clauses (damit / um…zu) · verbs with prepositions, da(r)- & wo(r)-",
+  "category": "grammar",
+  "icon": "💪",
+  "levels": [
+    "B1"
+  ],
+  "description": "Chapter 6's grammar: expressing purpose — “um … zu” (same subject) vs “damit” (different subjects, or with a modal) — and verbs with fixed prepositions (warten auf, denken an, leiden an/unter, sich freuen auf, Angst haben vor, bestehen aus…), including the da(r)- forms (darauf, daran, damit) and the wo(r)- question forms (worauf, worüber) versus preposition + wen/wem for people. Easy → hard, in all four question styles.",
+  "questions": [
+    {
+      "id": "c6g-001",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“um … zu …” expresses a purpose (in order to).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Ich treibe Sport, um fit zu bleiben."
+    },
+    {
+      "id": "c6g-002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“um … zu” is used when BOTH clauses have the SAME subject.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Same subject → um … zu; different subjects → damit."
+    },
+    {
+      "id": "c6g-003",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“damit” is used when the two clauses have DIFFERENT subjects.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Ich koche frisch, damit meine Kinder gesund essen."
+    },
+    {
+      "id": "c6g-004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“sich freuen auf” is followed by the accusative.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Ich freue mich auf den Urlaub (Akk)."
+    },
+    {
+      "id": "c6g-005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "When a preposition begins with a vowel, an -r- is inserted: da + auf = darauf.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "darauf, daran, darüber — but damit, davon, dafür."
+    },
+    {
+      "id": "c6g-006",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "To ask about a THING you use wo(r)- (worauf, womit); for a PERSON you use the preposition + wen/wem.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Worauf wartest du? vs. Auf wen wartest du?"
+    },
+    {
+      "id": "c6g-007",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Purpose (same subject): „Ich treibe Sport, ___ fit zu bleiben.“",
+      "options": [
+        "um",
+        "damit",
+        "weil"
+      ],
+      "correctAnswer": "um",
+      "explanation": "Same subject in both clauses → um … zu."
+    },
+    {
+      "id": "c6g-008",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Different subjects: „Ich koche frisch, ___ meine Kinder gesund essen.“",
+      "options": [
+        "damit",
+        "um",
+        "weil"
+      ],
+      "correctAnswer": "damit",
+      "explanation": "Different subjects → damit."
+    },
+    {
+      "id": "c6g-009",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "„Ich warte ___ den Arzt.“",
+      "options": [
+        "auf",
+        "an",
+        "für"
+      ],
+      "correctAnswer": "auf",
+      "explanation": "warten auf + Akkusativ."
+    },
+    {
+      "id": "c6g-010",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "„Ich interessiere mich ___ Ernährung.“",
+      "options": [
+        "für",
+        "auf",
+        "an"
+      ],
+      "correctAnswer": "für",
+      "explanation": "sich interessieren für + Akkusativ."
+    },
+    {
+      "id": "c6g-011",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "„Ich denke ___ meine Gesundheit.“",
+      "options": [
+        "an",
+        "auf",
+        "über"
+      ],
+      "correctAnswer": "an",
+      "explanation": "denken an + Akkusativ."
+    },
+    {
+      "id": "c6g-012",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Refers to a thing: „Ich freue mich ___.“ (auf den Urlaub)",
+      "options": [
+        "darauf",
+        "dafür",
+        "damit"
+      ],
+      "correctAnswer": "darauf",
+      "explanation": "da + auf → darauf (an -r- is inserted before the vowel)."
+    },
+    {
+      "id": "c6g-013",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Ask about a thing: „___ wartest du?“ (auf den Bus)",
+      "options": [
+        "Worauf",
+        "Auf wen",
+        "Wofür"
+      ],
+      "correctAnswer": "Worauf",
+      "explanation": "wo + auf → worauf (things). For people: Auf wen?"
+    },
+    {
+      "id": "c6g-014",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Purpose (same subject): Ich gehe ins Fitnessstudio, ___ fit zu bleiben.",
+      "correctAnswer": "um",
+      "explanation": "um … zu … = in order to."
+    },
+    {
+      "id": "c6g-015",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Different subjects: Ich koche gesund, ___ meine Familie sich gut ernährt.",
+      "correctAnswer": "damit",
+      "explanation": "Different subjects → damit."
+    },
+    {
+      "id": "c6g-016",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Ich warte ___ das Ergebnis.",
+      "correctAnswer": "auf",
+      "explanation": "warten auf + Akkusativ."
+    },
+    {
+      "id": "c6g-017",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Ich interessiere mich ___ Sport.",
+      "correctAnswer": "für",
+      "explanation": "sich interessieren für + Akkusativ."
+    },
+    {
+      "id": "c6g-018",
+      "type": "sentence_order",
+      "difficulty": "easy",
+      "prompt": "Order: “I do sport in order to stay healthy.”",
+      "tokens": [
+        "Ich",
+        "treibe",
+        "Sport",
+        "um",
+        "gesund",
+        "zu",
+        "bleiben"
+      ],
+      "correctAnswer": [
+        "Ich",
+        "treibe",
+        "Sport",
+        "um",
+        "gesund",
+        "zu",
+        "bleiben"
+      ],
+      "explanation": "um … zu …: the infinitive with zu closes the clause."
+    },
+    {
+      "id": "c6g-019",
+      "type": "sentence_order",
+      "difficulty": "easy",
+      "prompt": "Order: “I’m waiting for the doctor.”",
+      "tokens": [
+        "Ich",
+        "warte",
+        "auf",
+        "den",
+        "Arzt"
+      ],
+      "correctAnswer": [
+        "Ich",
+        "warte",
+        "auf",
+        "den",
+        "Arzt"
+      ],
+      "explanation": "warten auf + accusative (den Arzt)."
+    },
+    {
+      "id": "c6g-020",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "You cannot use “um … zu” when the two clauses have different subjects.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "With different subjects you must use damit."
+    },
+    {
+      "id": "c6g-021",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "If the purpose clause contains a modal verb, you normally use “damit”, not “um … zu”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Ich spare, damit ich mir ein Auto kaufen kann."
+    },
+    {
+      "id": "c6g-022",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“leiden an/unter” takes the dative.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Sie leidet an Migräne / unter dem Stress."
+    },
+    {
+      "id": "c6g-023",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“sich erinnern an” takes the accusative.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Ich erinnere mich an den Termin (Akk)."
+    },
+    {
+      "id": "c6g-024",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“Angst haben vor” takes the dative.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Er hat Angst vor der Operation (Dat)."
+    },
+    {
+      "id": "c6g-025",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Which is correct?",
+      "options": [
+        "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+        "Ich lerne Deutsch, um ich in Deutschland arbeite."
+      ],
+      "correctAnswer": "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+      "explanation": "um … zu takes an infinitive — no subject and no conjugated verb."
+    },
+    {
+      "id": "c6g-026",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Modal in the purpose clause: „Ich spare, ___ ich mir ein Auto kaufen kann.“",
+      "options": [
+        "damit",
+        "um",
+        "um zu"
+      ],
+      "correctAnswer": "damit",
+      "explanation": "A modal in the purpose clause → damit."
+    },
+    {
+      "id": "c6g-027",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "„Sie leidet ___ Migräne.“",
+      "options": [
+        "an",
+        "auf",
+        "über"
+      ],
+      "correctAnswer": "an",
+      "explanation": "leiden an + Dativ (an illness)."
+    },
+    {
+      "id": "c6g-028",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "„Ich ärgere mich ___ den Lärm.“",
+      "options": [
+        "über",
+        "auf",
+        "an"
+      ],
+      "correctAnswer": "über",
+      "explanation": "sich ärgern über + Akkusativ."
+    },
+    {
+      "id": "c6g-029",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "„Er hat Angst ___ der Operation.“",
+      "options": [
+        "vor",
+        "für",
+        "über"
+      ],
+      "correctAnswer": "vor",
+      "explanation": "Angst haben vor + Dativ."
+    },
+    {
+      "id": "c6g-030",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "„Ich kümmere mich ___ meine Eltern.“",
+      "options": [
+        "um",
+        "für",
+        "an"
+      ],
+      "correctAnswer": "um",
+      "explanation": "sich kümmern um + Akkusativ."
+    },
+    {
+      "id": "c6g-031",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "„Das Gericht besteht ___ Gemüse und Reis.“",
+      "options": [
+        "aus",
+        "von",
+        "mit"
+      ],
+      "correctAnswer": "aus",
+      "explanation": "bestehen aus + Dativ = to consist of."
+    },
+    {
+      "id": "c6g-032",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "„Ich nehme ___ dem Kurs teil.“",
+      "options": [
+        "an",
+        "auf",
+        "in"
+      ],
+      "correctAnswer": "an",
+      "explanation": "teilnehmen an + Dativ."
+    },
+    {
+      "id": "c6g-033",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Ich achte ___ eine gesunde Ernährung.",
+      "correctAnswer": "auf",
+      "explanation": "achten auf + Akkusativ."
+    },
+    {
+      "id": "c6g-034",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Sie leidet ___ starken Rückenschmerzen. (leiden + Dativ)",
+      "correctAnswer": "unter",
+      "explanation": "leiden unter + Dativ (a burden/condition)."
+    },
+    {
+      "id": "c6g-035",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Ich erinnere mich ___ den Termin.",
+      "correctAnswer": "an",
+      "explanation": "sich erinnern an + Akkusativ."
+    },
+    {
+      "id": "c6g-036",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Er träumt ___ einer Weltreise.",
+      "correctAnswer": "von",
+      "explanation": "träumen von + Dativ."
+    },
+    {
+      "id": "c6g-037",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Purpose with a modal: Ich lerne viel, ___ ich die Prüfung bestehen kann.",
+      "correctAnswer": "damit",
+      "explanation": "A modal in the purpose clause → damit."
+    },
+    {
+      "id": "c6g-038",
+      "type": "sentence_order",
+      "difficulty": "medium",
+      "prompt": "Order (damit): “I cook fresh food so that my children eat healthily.”",
+      "tokens": [
+        "Ich",
+        "koche",
+        "frisch",
+        "damit",
+        "meine",
+        "Kinder",
+        "gesund",
+        "essen"
+      ],
+      "correctAnswer": [
+        "Ich",
+        "koche",
+        "frisch",
+        "damit",
+        "meine",
+        "Kinder",
+        "gesund",
+        "essen"
+      ],
+      "explanation": "damit-clause: the verb “essen” goes to the end."
+    },
+    {
+      "id": "c6g-039",
+      "type": "sentence_order",
+      "difficulty": "medium",
+      "prompt": "Order: “I’m looking forward to the holiday.”",
+      "tokens": [
+        "Ich",
+        "freue",
+        "mich",
+        "auf",
+        "den",
+        "Urlaub"
+      ],
+      "correctAnswer": [
+        "Ich",
+        "freue",
+        "mich",
+        "auf",
+        "den",
+        "Urlaub"
+      ],
+      "explanation": "sich freuen auf + accusative."
+    },
+    {
+      "id": "c6g-040",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "In “Ich freue mich darauf, dich zu sehen”, the “darauf” anticipates the following infinitive clause.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "The da(r)- form points forward to the zu-clause."
+    },
+    {
+      "id": "c6g-041",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "For people you say “Auf wen wartest du?”, not “Worauf wartest du?”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "wo(r)- forms are only for things."
+    },
+    {
+      "id": "c6g-042",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "A “da(r)-” + preposition form replaces a THING, never a person.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "For people: preposition + ihn/ihm/sie… (Ich warte auf ihn.)"
+    },
+    {
+      "id": "c6g-043",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“sich gewöhnen an” takes the accusative.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Ich gewöhne mich an das Medikament (Akk)."
+    },
+    {
+      "id": "c6g-044",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“schützen vor” takes the dative.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Die Impfung schützt vor einer Grippe (Dat)."
+    },
+    {
+      "id": "c6g-045",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Anticipatory da-: „Ich denke ___, mehr Sport zu machen.“",
+      "options": [
+        "daran",
+        "darauf",
+        "dafür"
+      ],
+      "correctAnswer": "daran",
+      "explanation": "denken an → daran + zu-clause."
+    },
+    {
+      "id": "c6g-046",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "„Ich freue mich ___, dich bald zu sehen.“",
+      "options": [
+        "darauf",
+        "daran",
+        "damit"
+      ],
+      "correctAnswer": "darauf",
+      "explanation": "sich freuen auf → darauf + zu-clause."
+    },
+    {
+      "id": "c6g-047",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Ask about a PERSON: „___ wartest du?“ (auf meinen Arzt)",
+      "options": [
+        "Auf wen",
+        "Worauf",
+        "Wofür"
+      ],
+      "correctAnswer": "Auf wen",
+      "explanation": "People → preposition + wen/wem, not wo(r)-."
+    },
+    {
+      "id": "c6g-048",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Ask about a THING: „___ interessierst du dich?“ (für Sport)",
+      "options": [
+        "Wofür",
+        "Für wen",
+        "Woran"
+      ],
+      "correctAnswer": "Wofür",
+      "explanation": "wo + für → wofür (things)."
+    },
+    {
+      "id": "c6g-049",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "„Die Impfung schützt ___ einer Grippe.“",
+      "options": [
+        "vor",
+        "gegen",
+        "für"
+      ],
+      "correctAnswer": "vor",
+      "explanation": "schützen vor + Dativ."
+    },
+    {
+      "id": "c6g-050",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "„Ich habe mich ___ diese Therapie entschieden.“",
+      "options": [
+        "für",
+        "auf",
+        "an"
+      ],
+      "correctAnswer": "für",
+      "explanation": "sich entscheiden für + Akkusativ."
+    },
+    {
+      "id": "c6g-051",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Which is correct?",
+      "options": [
+        "Ich verzichte auf Zucker.",
+        "Ich verzichte von Zucker.",
+        "Ich verzichte über Zucker."
+      ],
+      "correctAnswer": "Ich verzichte auf Zucker.",
+      "explanation": "verzichten auf + Akkusativ = to do without."
+    },
+    {
+      "id": "c6g-052",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "„Ich gewöhne mich langsam ___ das neue Medikament.“",
+      "options": [
+        "an",
+        "auf",
+        "mit"
+      ],
+      "correctAnswer": "an",
+      "explanation": "sich gewöhnen an + Akkusativ."
+    },
+    {
+      "id": "c6g-053",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Anticipatory da-: Ich freue mich ___, dich zu sehen.",
+      "correctAnswer": "darauf",
+      "explanation": "sich freuen auf → darauf + zu-clause."
+    },
+    {
+      "id": "c6g-054",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Anticipatory da-: Ich denke ___, mehr zu schlafen.",
+      "correctAnswer": "daran",
+      "explanation": "denken an → daran + zu-clause."
+    },
+    {
+      "id": "c6g-055",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Ask about a thing: ___ sprichst du? (über das Ergebnis)",
+      "correctAnswer": "worüber",
+      "explanation": "wo + über → worüber (things)."
+    },
+    {
+      "id": "c6g-056",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Ask about a person: Mit ___ sprichst du? (mit dem Arzt)",
+      "correctAnswer": "wem",
+      "explanation": "People take the preposition + wem (dative)."
+    },
+    {
+      "id": "c6g-057",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Die Impfung schützt ___ schweren Verläufen.",
+      "correctAnswer": "vor",
+      "explanation": "schützen vor + Dativ."
+    },
+    {
+      "id": "c6g-058",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Ich habe mich ___ eine vegetarische Ernährung entschieden.",
+      "correctAnswer": "für",
+      "explanation": "sich entscheiden für + Akkusativ."
+    },
+    {
+      "id": "c6g-059",
+      "type": "sentence_order",
+      "difficulty": "hard",
+      "prompt": "Order: “I’m looking forward to seeing you.”",
+      "tokens": [
+        "Ich",
+        "freue",
+        "mich",
+        "darauf",
+        "dich",
+        "zu",
+        "sehen"
+      ],
+      "correctAnswer": [
+        "Ich",
+        "freue",
+        "mich",
+        "darauf",
+        "dich",
+        "zu",
+        "sehen"
+      ],
+      "explanation": "darauf anticipates the zu-clause that follows."
+    },
+    {
+      "id": "c6g-060",
+      "type": "sentence_order",
+      "difficulty": "hard",
+      "prompt": "Order (damit + modal): “I save money so that I can buy a car.”",
+      "tokens": [
+        "Ich",
+        "spare",
+        "damit",
+        "ich",
+        "mir",
+        "ein",
+        "Auto",
+        "kaufen",
+        "kann"
+      ],
+      "correctAnswer": [
+        "Ich",
+        "spare",
+        "damit",
+        "ich",
+        "mir",
+        "ein",
+        "Auto",
+        "kaufen",
+        "kann"
+      ],
+      "explanation": "damit-clause with a modal: “kann” goes to the very end."
+    }
+  ]
+}
