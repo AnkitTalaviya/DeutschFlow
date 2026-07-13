@@ -1,0 +1,2071 @@
+{
+  "topicId": "chapter-8",
+  "topicTitle": "Chapter 8 · Nature & Environment",
+  "theme": "Chapter 8 · Nature & Environment",
+  "level": "B1",
+  "category": "chapters",
+  "icon": "🌍",
+  "description": "Chapter 8 — nature & the environment, full A1→C2: the natural world & weather, waste & recycling, climate change & energy, sustainable fashion & supply chains, and the language of the climate debate (Artenvielfalt, Energiewende, Kipppunkt, Greenwashing…). Each card has gender/plural or verb tenses, pronunciation and a translated example.",
+  "flashcards": [
+    {
+      "id": "ch8-001",
+      "german": "Natur",
+      "english": "nature",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "na-TOOR",
+      "examples": [
+        {
+          "german": "Am Wochenende sind wir gern in der Natur.",
+          "english": "At the weekend we like being in nature."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-002",
+      "german": "Baum",
+      "english": "tree",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "bowm",
+      "examples": [
+        {
+          "german": "Im Garten steht ein alter Baum.",
+          "english": "There’s an old tree in the garden."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bäume",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-003",
+      "german": "Blume",
+      "english": "flower",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "BLOO-me",
+      "examples": [
+        {
+          "german": "Im Frühling blühen die Blumen.",
+          "english": "In spring the flowers bloom."
+        }
+      ],
+      "gender": "die",
+      "plural": "Blumen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-004",
+      "german": "Wasser",
+      "english": "water",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "VA-ser",
+      "examples": [
+        {
+          "german": "Trink genug Wasser!",
+          "english": "Drink enough water!"
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-005",
+      "german": "Sonne",
+      "english": "sun",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZO-ne",
+      "examples": [
+        {
+          "german": "Heute scheint die Sonne.",
+          "english": "The sun is shining today."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sonnen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-006",
+      "german": "Regen",
+      "english": "rain",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "RAY-gen",
+      "examples": [
+        {
+          "german": "Bei Regen bleiben wir zu Hause.",
+          "english": "When it rains we stay at home."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-007",
+      "german": "Wetter",
+      "english": "weather",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "VE-ter",
+      "examples": [
+        {
+          "german": "Wie wird das Wetter morgen?",
+          "english": "What will the weather be like tomorrow?"
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-008",
+      "german": "Wald",
+      "english": "forest, wood",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "valt",
+      "examples": [
+        {
+          "german": "Im Wald ist es kühl und ruhig.",
+          "english": "In the forest it’s cool and quiet."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wälder",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-009",
+      "german": "Tier",
+      "english": "animal",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "teer",
+      "examples": [
+        {
+          "german": "Im Wald leben viele Tiere.",
+          "english": "Many animals live in the forest."
+        }
+      ],
+      "gender": "das",
+      "plural": "Tiere",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-010",
+      "german": "Berg",
+      "english": "mountain",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "berk",
+      "examples": [
+        {
+          "german": "Wir wandern auf den Berg.",
+          "english": "We hike up the mountain."
+        }
+      ],
+      "gender": "der",
+      "plural": "Berge",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-011",
+      "german": "Meer",
+      "english": "sea",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "mayr",
+      "examples": [
+        {
+          "german": "Im Sommer fahren wir ans Meer.",
+          "english": "In summer we go to the sea."
+        }
+      ],
+      "gender": "das",
+      "plural": "Meere",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-012",
+      "german": "warm",
+      "english": "warm",
+      "level": "A1",
+      "partOfSpeech": "adjective",
+      "phonetics": "varm",
+      "examples": [
+        {
+          "german": "Heute ist es angenehm warm.",
+          "english": "Today it’s pleasantly warm."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch8-013",
+      "german": "Umwelt",
+      "english": "environment",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-velt",
+      "examples": [
+        {
+          "german": "Wir müssen die Umwelt schützen.",
+          "english": "We have to protect the environment."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-014",
+      "german": "Müll",
+      "english": "rubbish, waste",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "mül",
+      "examples": [
+        {
+          "german": "Wir trennen den Müll zu Hause.",
+          "english": "We separate our rubbish at home."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-015",
+      "german": "Klima",
+      "english": "climate",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLEE-ma",
+      "examples": [
+        {
+          "german": "Das Klima verändert sich schnell.",
+          "english": "The climate is changing fast."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-016",
+      "german": "Erde",
+      "english": "earth, soil; the Earth",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AYR-de",
+      "examples": [
+        {
+          "german": "Wir haben nur eine Erde.",
+          "english": "We only have one Earth."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-017",
+      "german": "Luft",
+      "english": "air",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "looft",
+      "examples": [
+        {
+          "german": "Auf dem Land ist die Luft sauberer.",
+          "english": "In the countryside the air is cleaner."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-018",
+      "german": "Fluss",
+      "english": "river",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "floos",
+      "examples": [
+        {
+          "german": "Der Fluss ist leider verschmutzt.",
+          "english": "Unfortunately the river is polluted."
+        }
+      ],
+      "gender": "der",
+      "plural": "Flüsse",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-019",
+      "german": "See",
+      "english": "lake",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "zay",
+      "examples": [
+        {
+          "german": "Im Sommer schwimmen wir im See.",
+          "english": "In summer we swim in the lake."
+        }
+      ],
+      "gender": "der",
+      "plural": "Seen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-020",
+      "german": "sauber",
+      "english": "clean",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ZOW-ber",
+      "examples": [
+        {
+          "german": "Das Wasser hier ist sehr sauber.",
+          "english": "The water here is very clean."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch8-021",
+      "german": "schmutzig",
+      "english": "dirty",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "SHMOO-tsikh",
+      "examples": [
+        {
+          "german": "Die Luft in der Stadt ist schmutzig.",
+          "english": "The air in the city is dirty."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch8-022",
+      "german": "Papier",
+      "english": "paper",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "pa-PEER",
+      "examples": [
+        {
+          "german": "Altpapier kommt in die blaue Tonne.",
+          "english": "Waste paper goes in the blue bin."
+        }
+      ],
+      "gender": "das",
+      "plural": "Papiere",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-023",
+      "german": "Glas",
+      "english": "glass",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "glahs",
+      "examples": [
+        {
+          "german": "Glas kann man gut recyceln.",
+          "english": "Glass can be recycled well."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gläser",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-024",
+      "german": "Plastik",
+      "english": "plastic",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PLAS-tik",
+      "examples": [
+        {
+          "german": "Wir wollen weniger Plastik benutzen.",
+          "english": "We want to use less plastic."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-025",
+      "german": "trennen",
+      "english": "to separate",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "TRE-nen",
+      "examples": [
+        {
+          "german": "Wir trennen Papier und Plastik.",
+          "english": "We separate paper and plastic."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "trennt",
+        "preterite": "trennte",
+        "perfect": "hat getrennt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-026",
+      "german": "Energie",
+      "english": "energy",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "e-ner-GEE",
+      "examples": [
+        {
+          "german": "Wir sparen zu Hause Energie.",
+          "english": "We save energy at home."
+        }
+      ],
+      "gender": "die",
+      "plural": "Energien",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-027",
+      "german": "Strom",
+      "english": "electricity",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shtrohm",
+      "examples": [
+        {
+          "german": "Ohne Strom funktioniert nichts.",
+          "english": "Without electricity nothing works."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-028",
+      "german": "Klimawandel",
+      "english": "climate change",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KLEE-ma-van-del",
+      "examples": [
+        {
+          "german": "Der Klimawandel betrifft uns alle.",
+          "english": "Climate change affects us all."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-029",
+      "german": "Umweltschutz",
+      "english": "environmental protection",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-velt-shoots",
+      "examples": [
+        {
+          "german": "Umweltschutz beginnt im Alltag.",
+          "english": "Environmental protection starts in everyday life."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-030",
+      "german": "schützen",
+      "english": "to protect",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHÜ-tsen",
+      "examples": [
+        {
+          "german": "Wir müssen die Natur schützen.",
+          "english": "We must protect nature."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schützt",
+        "preterite": "schützte",
+        "perfect": "hat geschützt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-031",
+      "german": "Verschmutzung",
+      "english": "pollution",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-SHMOO-tsoong",
+      "examples": [
+        {
+          "german": "Die Verschmutzung der Meere nimmt zu.",
+          "english": "Pollution of the oceans is increasing."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-032",
+      "german": "verschmutzen",
+      "english": "to pollute",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-SHMOO-tsen",
+      "examples": [
+        {
+          "german": "Abgase verschmutzen die Luft.",
+          "english": "Exhaust fumes pollute the air."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verschmutzt",
+        "preterite": "verschmutzte",
+        "perfect": "hat verschmutzt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-033",
+      "german": "Abfall",
+      "english": "waste, rubbish",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-fal",
+      "examples": [
+        {
+          "german": "Wir vermeiden unnötigen Abfall.",
+          "english": "We avoid unnecessary waste."
+        }
+      ],
+      "gender": "der",
+      "plural": "Abfälle",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-034",
+      "german": "Mülltrennung",
+      "english": "waste separation",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MÜL-tre-noong",
+      "examples": [
+        {
+          "german": "Mülltrennung ist in Deutschland Pflicht.",
+          "english": "Waste separation is compulsory in Germany."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-035",
+      "german": "recyceln",
+      "english": "to recycle",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ri-SAI-keln",
+      "examples": [
+        {
+          "german": "Wir recyceln Papier, Glas und Metall.",
+          "english": "We recycle paper, glass and metal."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "recycelt",
+        "preterite": "recycelte",
+        "perfect": "hat recycelt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-036",
+      "german": "erneuerbar",
+      "english": "renewable",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "er-NOY-er-bar",
+      "examples": [
+        {
+          "german": "Erneuerbare Energien sind die Zukunft.",
+          "english": "Renewable energies are the future."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch8-037",
+      "german": "Solarenergie",
+      "english": "solar energy",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "zo-LAHR-e-ner-gee",
+      "examples": [
+        {
+          "german": "Auf dem Dach nutzen wir Solarenergie.",
+          "english": "On the roof we use solar energy."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-038",
+      "german": "Windkraft",
+      "english": "wind power",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VINT-kraft",
+      "examples": [
+        {
+          "german": "Windkraft liefert sauberen Strom.",
+          "english": "Wind power supplies clean electricity."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-039",
+      "german": "Treibhauseffekt",
+      "english": "greenhouse effect",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TRAIP-hows-e-fekt",
+      "examples": [
+        {
+          "german": "Der Treibhauseffekt erwärmt die Erde.",
+          "english": "The greenhouse effect warms the Earth."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-040",
+      "german": "Dürre",
+      "english": "drought",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "DÜ-re",
+      "examples": [
+        {
+          "german": "Die Dürre zerstörte die Ernte.",
+          "english": "The drought destroyed the harvest."
+        }
+      ],
+      "gender": "die",
+      "plural": "Dürren",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-041",
+      "german": "Überschwemmung",
+      "english": "flood",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ü-ber-SHVE-moong",
+      "examples": [
+        {
+          "german": "Nach dem Regen gab es Überschwemmungen.",
+          "english": "After the rain there were floods."
+        }
+      ],
+      "gender": "die",
+      "plural": "Überschwemmungen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-042",
+      "german": "Verbrauch",
+      "english": "consumption (of resources)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-BROWKH",
+      "examples": [
+        {
+          "german": "Unser Verbrauch an Wasser ist zu hoch.",
+          "english": "Our water consumption is too high."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-043",
+      "german": "verbrauchen",
+      "english": "to consume, to use up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-BROW-khen",
+      "examples": [
+        {
+          "german": "Das alte Gerät verbraucht viel Strom.",
+          "english": "The old device uses a lot of electricity."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verbraucht",
+        "preterite": "verbrauchte",
+        "perfect": "hat verbraucht"
+      },
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-044",
+      "german": "vermeiden",
+      "english": "to avoid",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-MAI-den",
+      "examples": [
+        {
+          "german": "Man sollte Plastik vermeiden.",
+          "english": "You should avoid plastic."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "vermeidet",
+        "preterite": "vermied",
+        "perfect": "hat vermieden"
+      },
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-045",
+      "german": "Kleidung",
+      "english": "clothing",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KLAI-doong",
+      "examples": [
+        {
+          "german": "Ich kaufe Kleidung nur noch selten.",
+          "english": "I rarely buy clothes anymore."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-046",
+      "german": "Mode",
+      "english": "fashion",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MOH-de",
+      "examples": [
+        {
+          "german": "Mode verändert sich jede Saison.",
+          "english": "Fashion changes every season."
+        }
+      ],
+      "gender": "die",
+      "plural": "Moden",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-047",
+      "german": "wegwerfen",
+      "english": "to throw away",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "VEK-ver-fen",
+      "examples": [
+        {
+          "german": "Wirf das nicht einfach weg!",
+          "english": "Don’t just throw that away!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wirft weg",
+        "preterite": "warf weg",
+        "perfect": "hat weggeworfen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-048",
+      "german": "umweltbewusst",
+      "english": "environmentally aware",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "OOM-velt-be-voost",
+      "examples": [
+        {
+          "german": "Sie lebt sehr umweltbewusst.",
+          "english": "She lives in a very environmentally aware way."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch8-049",
+      "german": "Klimaschutz",
+      "english": "climate protection",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLEE-ma-shoots",
+      "examples": [
+        {
+          "german": "Klimaschutz braucht politische Entscheidungen.",
+          "english": "Climate protection needs political decisions."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-050",
+      "german": "Emission",
+      "english": "emission",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "e-mi-SYOHN",
+      "examples": [
+        {
+          "german": "Die Emissionen müssen sinken.",
+          "english": "Emissions have to fall."
+        }
+      ],
+      "gender": "die",
+      "plural": "Emissionen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-051",
+      "german": "Ausstoß",
+      "english": "output, emissions",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-shtohs",
+      "examples": [
+        {
+          "german": "Der CO2-Ausstoß ist gestiegen.",
+          "english": "CO2 output has risen."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-052",
+      "german": "Ressource",
+      "english": "resource",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-SOOR-se",
+      "examples": [
+        {
+          "german": "Wir gehen mit Ressourcen verschwenderisch um.",
+          "english": "We are wasteful with resources."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ressourcen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-053",
+      "german": "Artenvielfalt",
+      "english": "biodiversity, species diversity",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-ten-feel-falt",
+      "examples": [
+        {
+          "german": "Die Artenvielfalt nimmt dramatisch ab.",
+          "english": "Species diversity is declining dramatically."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-054",
+      "german": "Artensterben",
+      "english": "species extinction",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-ten-shter-ben",
+      "examples": [
+        {
+          "german": "Das Artensterben ist eine stille Krise.",
+          "english": "Species extinction is a silent crisis."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-055",
+      "german": "Lebensraum",
+      "english": "habitat",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-bens-rowm",
+      "examples": [
+        {
+          "german": "Der Lebensraum vieler Tiere verschwindet.",
+          "english": "The habitat of many animals is disappearing."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lebensräume",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-056",
+      "german": "Energiewende",
+      "english": "energy transition",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "e-ner-GEE-ven-de",
+      "examples": [
+        {
+          "german": "Die Energiewende kostet Milliarden.",
+          "english": "The energy transition costs billions."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-057",
+      "german": "Erderwärmung",
+      "english": "global warming",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AYRT-er-ver-moong",
+      "examples": [
+        {
+          "german": "Die Erderwärmung beschleunigt sich.",
+          "english": "Global warming is accelerating."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-058",
+      "german": "Textilindustrie",
+      "english": "textile industry",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "teks-TEEL-in-doos-tree",
+      "examples": [
+        {
+          "german": "Die Textilindustrie verbraucht sehr viel Wasser.",
+          "english": "The textile industry uses a huge amount of water."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-059",
+      "german": "Lieferkette",
+      "english": "supply chain",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LEE-fer-ke-te",
+      "examples": [
+        {
+          "german": "Die Lieferkette ist kaum transparent.",
+          "english": "The supply chain is hardly transparent."
+        }
+      ],
+      "gender": "die",
+      "plural": "Lieferketten",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-060",
+      "german": "Baumwolle",
+      "english": "cotton",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "BOWM-vo-le",
+      "examples": [
+        {
+          "german": "Der Anbau von Baumwolle braucht viel Wasser.",
+          "english": "Growing cotton needs a lot of water."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-061",
+      "german": "Ausbeutung",
+      "english": "exploitation",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-boy-toong",
+      "examples": [
+        {
+          "german": "Billige Mode beruht oft auf Ausbeutung.",
+          "english": "Cheap fashion is often based on exploitation."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-062",
+      "german": "ausbeuten",
+      "english": "to exploit",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-boy-ten",
+      "examples": [
+        {
+          "german": "Konzerne beuten Arbeiterinnen aus.",
+          "english": "Corporations exploit workers."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beutet aus",
+        "preterite": "beutete aus",
+        "perfect": "hat ausgebeutet"
+      },
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-063",
+      "german": "fair",
+      "english": "fair",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "fayr",
+      "examples": [
+        {
+          "german": "Wir kaufen fair produzierte Kleidung.",
+          "english": "We buy fairly produced clothing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch8-064",
+      "german": "Umweltkatastrophe",
+      "english": "environmental disaster",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-velt-ka-tas-tro-fe",
+      "examples": [
+        {
+          "german": "Die Ölpest war eine Umweltkatastrophe.",
+          "english": "The oil spill was an environmental disaster."
+        }
+      ],
+      "gender": "die",
+      "plural": "Umweltkatastrophen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-065",
+      "german": "reduzieren",
+      "english": "to reduce",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "re-doo-TSEE-ren",
+      "examples": [
+        {
+          "german": "Wir müssen den Verbrauch reduzieren.",
+          "english": "We have to reduce consumption."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "reduziert",
+        "preterite": "reduzierte",
+        "perfect": "hat reduziert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-066",
+      "german": "Naturschutz",
+      "english": "nature conservation",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "na-TOOR-shoots",
+      "examples": [
+        {
+          "german": "Der Naturschutz hat Vorrang.",
+          "english": "Nature conservation takes priority."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-067",
+      "german": "schädlich",
+      "english": "harmful",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "SHAYT-likh",
+      "examples": [
+        {
+          "german": "Diese Stoffe sind schädlich für die Umwelt.",
+          "english": "These substances are harmful to the environment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch8-068",
+      "german": "Biodiversität",
+      "english": "biodiversity",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "bee-o-di-ver-zi-TAYT",
+      "examples": [
+        {
+          "german": "Der Verlust der Biodiversität ist alarmierend.",
+          "english": "The loss of biodiversity is alarming."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-069",
+      "german": "Klimaneutralität",
+      "english": "climate neutrality",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KLEE-ma-noy-tra-li-tayt",
+      "examples": [
+        {
+          "german": "Das Land strebt Klimaneutralität an.",
+          "english": "The country is aiming for climate neutrality."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-070",
+      "german": "klimaneutral",
+      "english": "climate-neutral",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "KLEE-ma-noy-trahl",
+      "examples": [
+        {
+          "german": "Der Betrieb arbeitet klimaneutral.",
+          "english": "The company operates climate-neutrally."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch8-071",
+      "german": "Ökobilanz",
+      "english": "life-cycle assessment, eco-balance",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "Ö-ko-bi-lants",
+      "examples": [
+        {
+          "german": "Die Ökobilanz des Produkts ist schlecht.",
+          "english": "The product’s eco-balance is poor."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ökobilanzen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-072",
+      "german": "ökologischer Fußabdruck",
+      "english": "ecological footprint",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ö-ko-LOH-gi-sher FOOS-ap-drook",
+      "examples": [
+        {
+          "german": "Mein ökologischer Fußabdruck ist zu groß.",
+          "english": "My ecological footprint is too big."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch8-073",
+      "german": "Schadstoff",
+      "english": "pollutant",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHAHT-shtof",
+      "examples": [
+        {
+          "german": "Schadstoffe belasten die Atemluft.",
+          "english": "Pollutants contaminate the air we breathe."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schadstoffe",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-074",
+      "german": "entsorgen",
+      "english": "to dispose of",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "ent-ZOR-gen",
+      "examples": [
+        {
+          "german": "Batterien muss man fachgerecht entsorgen.",
+          "english": "Batteries must be disposed of properly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "entsorgt",
+        "preterite": "entsorgte",
+        "perfect": "hat entsorgt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-075",
+      "german": "Entsorgung",
+      "english": "disposal",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ent-ZOR-goong",
+      "examples": [
+        {
+          "german": "Die Entsorgung von Elektroschrott ist teuer.",
+          "english": "Disposing of electronic waste is expensive."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-076",
+      "german": "wiederverwerten",
+      "english": "to recycle, to reuse",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "VEE-der-fer-ver-ten",
+      "examples": [
+        {
+          "german": "Glas lässt sich fast unbegrenzt wiederverwerten.",
+          "english": "Glass can be recycled almost indefinitely."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verwertet wieder",
+        "preterite": "verwertete wieder",
+        "perfect": "hat wiederverwertet"
+      },
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-077",
+      "german": "Aufforstung",
+      "english": "reforestation",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "OWF-fors-toong",
+      "examples": [
+        {
+          "german": "Aufforstung bindet Kohlenstoff.",
+          "english": "Reforestation captures carbon."
+        }
+      ],
+      "gender": "die",
+      "plural": "Aufforstungen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-078",
+      "german": "Kohlenstoff",
+      "english": "carbon",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KOH-len-shtof",
+      "examples": [
+        {
+          "german": "Wälder speichern Kohlenstoff.",
+          "english": "Forests store carbon."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-079",
+      "german": "Umweltverträglichkeit",
+      "english": "environmental compatibility",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-velt-fer-trayk-likh-kait",
+      "examples": [
+        {
+          "german": "Die Umweltverträglichkeit wird geprüft.",
+          "english": "Environmental compatibility is being assessed."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-080",
+      "german": "umweltschädlich",
+      "english": "environmentally damaging",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "OOM-velt-shayt-likh",
+      "examples": [
+        {
+          "german": "Kurzstreckenflüge sind besonders umweltschädlich.",
+          "english": "Short-haul flights are especially damaging."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch8-081",
+      "german": "Bodenerosion",
+      "english": "soil erosion",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "BOH-den-e-ro-zyohn",
+      "examples": [
+        {
+          "german": "Bodenerosion bedroht die Landwirtschaft.",
+          "english": "Soil erosion threatens agriculture."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-082",
+      "german": "Dekarbonisierung",
+      "english": "decarbonisation",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "de-kar-bo-ni-ZEE-roong",
+      "examples": [
+        {
+          "german": "Die Dekarbonisierung der Industrie ist teuer.",
+          "english": "Decarbonising industry is expensive."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-083",
+      "german": "bewahren",
+      "english": "to preserve, to conserve",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-VAH-ren",
+      "examples": [
+        {
+          "german": "Wir wollen die Natur für die Zukunft bewahren.",
+          "english": "We want to preserve nature for the future."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bewahrt",
+        "preterite": "bewahrte",
+        "perfect": "hat bewahrt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch8-084",
+      "german": "Nachhaltigkeitsstrategie",
+      "english": "sustainability strategy",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "NAKH-hal-tikh-kaits-shtra-te-gee",
+      "examples": [
+        {
+          "german": "Die Firma hat eine Nachhaltigkeitsstrategie.",
+          "english": "The company has a sustainability strategy."
+        }
+      ],
+      "gender": "die",
+      "plural": "Nachhaltigkeitsstrategien",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-085",
+      "german": "Greenwashing",
+      "english": "greenwashing",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "GREEN-vo-shing",
+      "examples": [
+        {
+          "german": "Der Werbespot ist reines Greenwashing.",
+          "english": "The advert is pure greenwashing."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-086",
+      "german": "Kipppunkt",
+      "english": "tipping point",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "KIP-poonkt",
+      "examples": [
+        {
+          "german": "Manche Kipppunkte könnten bald erreicht sein.",
+          "english": "Some tipping points may soon be reached."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kipppunkte",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-087",
+      "german": "Klimagerechtigkeit",
+      "english": "climate justice",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLEE-ma-ge-rekh-tikh-kait",
+      "examples": [
+        {
+          "german": "Klimagerechtigkeit ist eine globale Frage.",
+          "english": "Climate justice is a global question."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-088",
+      "german": "Renaturierung",
+      "english": "renaturation, rewilding",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-na-too-REE-roong",
+      "examples": [
+        {
+          "german": "Die Renaturierung der Flüsse hilft der Artenvielfalt.",
+          "english": "Rewilding the rivers helps biodiversity."
+        }
+      ],
+      "gender": "die",
+      "plural": "Renaturierungen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-089",
+      "german": "Ressourcenknappheit",
+      "english": "resource scarcity",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-SOOR-sen-knap-hait",
+      "examples": [
+        {
+          "german": "Ressourcenknappheit verschärft Konflikte.",
+          "english": "Resource scarcity intensifies conflicts."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-090",
+      "german": "Externalisierung",
+      "english": "externalisation (of costs)",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "eks-ter-na-li-ZEE-roong",
+      "examples": [
+        {
+          "german": "Billigpreise beruhen auf der Externalisierung von Kosten.",
+          "english": "Low prices rest on externalising costs."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-091",
+      "german": "Ökosystem",
+      "english": "ecosystem",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "Ö-ko-züs-taym",
+      "examples": [
+        {
+          "german": "Jedes Ökosystem ist empfindlich.",
+          "english": "Every ecosystem is fragile."
+        }
+      ],
+      "gender": "das",
+      "plural": "Ökosysteme",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-092",
+      "german": "Transformation",
+      "english": "transformation",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "trans-for-ma-TSYOHN",
+      "examples": [
+        {
+          "german": "Die ökologische Transformation braucht Zeit.",
+          "english": "The ecological transformation takes time."
+        }
+      ],
+      "gender": "die",
+      "plural": "Transformationen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-093",
+      "german": "Klimaresilienz",
+      "english": "climate resilience",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLEE-ma-re-zi-lyents",
+      "examples": [
+        {
+          "german": "Städte müssen ihre Klimaresilienz erhöhen.",
+          "english": "Cities have to increase their climate resilience."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-094",
+      "german": "Anthropozän",
+      "english": "Anthropocene",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "an-tro-po-TSAYN",
+      "examples": [
+        {
+          "german": "Wir leben im Zeitalter des Anthropozäns.",
+          "english": "We live in the age of the Anthropocene."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-095",
+      "german": "verschwenderisch",
+      "english": "wasteful",
+      "level": "C2",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-SHVEN-de-rish",
+      "examples": [
+        {
+          "german": "Wir gehen verschwenderisch mit Wasser um.",
+          "english": "We are wasteful with water."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Full CEFR range: filter by level (A1–C2) or pick “Any level” to study the whole chapter.",
+    "Pairs with the Chapter 8 grammar quiz (Konjunktiv II + relative clauses with was/wo).",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+  ]
+}
