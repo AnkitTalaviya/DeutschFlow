@@ -1,0 +1,2232 @@
+{
+  "topicId": "chapter-5",
+  "topicTitle": "Chapter 5 · What We Buy",
+  "theme": "Chapter 5 · What We Buy",
+  "level": "B1",
+  "category": "chapters",
+  "icon": "🛒",
+  "description": "Chapter 5 — what we buy, full A1→C2: shopping & paying, advertising & brands, borrowing, swapping & the sharing economy, complaints & returns, and the language of consumption (Nachhaltigkeit, Wegwerfgesellschaft, Kreislaufwirtschaft…). Each card has gender/plural or verb tenses, pronunciation and a translated example.",
+  "flashcards": [
+    {
+      "id": "ch5-001",
+      "german": "kaufen",
+      "english": "to buy",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "KOW-fen",
+      "examples": [
+        {
+          "german": "Ich kaufe frisches Brot.",
+          "english": "I buy fresh bread."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kauft",
+        "preterite": "kaufte",
+        "perfect": "hat gekauft"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-002",
+      "german": "Geschäft",
+      "english": "shop",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-SHEFT",
+      "examples": [
+        {
+          "german": "Das Geschäft öffnet um neun.",
+          "english": "The shop opens at nine."
+        }
+      ],
+      "gender": "das",
+      "plural": "Geschäfte",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-003",
+      "german": "Supermarkt",
+      "english": "supermarket",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZOO-per-markt",
+      "examples": [
+        {
+          "german": "Im Supermarkt kaufe ich alles.",
+          "english": "I buy everything at the supermarket."
+        }
+      ],
+      "gender": "der",
+      "plural": "Supermärkte",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-004",
+      "german": "Geld",
+      "english": "money",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "gelt",
+      "examples": [
+        {
+          "german": "Ich habe nicht genug Geld dabei.",
+          "english": "I don’t have enough money with me."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-005",
+      "german": "Preis",
+      "english": "price",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "prais",
+      "examples": [
+        {
+          "german": "Der Preis ist zu hoch.",
+          "english": "The price is too high."
+        }
+      ],
+      "gender": "der",
+      "plural": "Preise",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-006",
+      "german": "bezahlen",
+      "english": "to pay",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-TSAH-len",
+      "examples": [
+        {
+          "german": "Ich bezahle mit Karte.",
+          "english": "I pay by card."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bezahlt",
+        "preterite": "bezahlte",
+        "perfect": "hat bezahlt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-007",
+      "german": "Kasse",
+      "english": "till, checkout",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "KA-se",
+      "examples": [
+        {
+          "german": "Bitte zahlen Sie an der Kasse.",
+          "english": "Please pay at the checkout."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kassen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-008",
+      "german": "teuer",
+      "english": "expensive",
+      "level": "A1",
+      "partOfSpeech": "adjective",
+      "phonetics": "TOY-er",
+      "examples": [
+        {
+          "german": "Dieses Handy ist zu teuer.",
+          "english": "This phone is too expensive."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-009",
+      "german": "billig",
+      "english": "cheap",
+      "level": "A1",
+      "partOfSpeech": "adjective",
+      "phonetics": "BI-likh",
+      "examples": [
+        {
+          "german": "Die Schuhe waren sehr billig.",
+          "english": "The shoes were very cheap."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-010",
+      "german": "kosten",
+      "english": "to cost",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "KOS-ten",
+      "examples": [
+        {
+          "german": "Wie viel kostet das?",
+          "english": "How much does that cost?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kostet",
+        "preterite": "kostete",
+        "perfect": "hat gekostet"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-011",
+      "german": "Euro",
+      "english": "euro",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "OY-ro",
+      "examples": [
+        {
+          "german": "Das Buch kostet zwölf Euro.",
+          "english": "The book costs twelve euros."
+        }
+      ],
+      "gender": "der",
+      "plural": "Euro",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-012",
+      "german": "verkaufen",
+      "english": "to sell",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-KOW-fen",
+      "examples": [
+        {
+          "german": "Ich verkaufe mein altes Fahrrad.",
+          "english": "I’m selling my old bike."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verkauft",
+        "preterite": "verkaufte",
+        "perfect": "hat verkauft"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-013",
+      "german": "Kunde",
+      "english": "customer",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KOON-de",
+      "examples": [
+        {
+          "german": "Der Kunde hat immer recht.",
+          "english": "The customer is always right."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kunden",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-014",
+      "german": "Angebot",
+      "english": "offer",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-ge-boht",
+      "examples": [
+        {
+          "german": "Das ist ein gutes Angebot.",
+          "english": "That’s a good offer."
+        }
+      ],
+      "gender": "das",
+      "plural": "Angebote",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-015",
+      "german": "Sonderangebot",
+      "english": "special offer",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZON-der-an-ge-boht",
+      "examples": [
+        {
+          "german": "Die Äpfel sind im Sonderangebot.",
+          "english": "The apples are on special offer."
+        }
+      ],
+      "gender": "das",
+      "plural": "Sonderangebote",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-016",
+      "german": "Rechnung",
+      "english": "bill, invoice",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "REKH-noong",
+      "examples": [
+        {
+          "german": "Die Rechnung bitte!",
+          "english": "The bill, please!"
+        }
+      ],
+      "gender": "die",
+      "plural": "Rechnungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-017",
+      "german": "günstig",
+      "english": "good value, cheap",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "GÜNS-tikh",
+      "examples": [
+        {
+          "german": "Das Angebot ist sehr günstig.",
+          "english": "The offer is very good value."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-018",
+      "german": "einkaufen",
+      "english": "to shop, to go shopping",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-kow-fen",
+      "examples": [
+        {
+          "german": "Am Samstag gehe ich einkaufen.",
+          "english": "On Saturday I go shopping."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kauft ein",
+        "preterite": "kaufte ein",
+        "perfect": "hat eingekauft"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-019",
+      "german": "sparen",
+      "english": "to save (money)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHPAH-ren",
+      "examples": [
+        {
+          "german": "Ich spare für ein neues Auto.",
+          "english": "I’m saving for a new car."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "spart",
+        "preterite": "sparte",
+        "perfect": "hat gespart"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-020",
+      "german": "ausgeben",
+      "english": "to spend (money)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-gay-ben",
+      "examples": [
+        {
+          "german": "Ich gebe zu viel Geld für Kleidung aus.",
+          "english": "I spend too much money on clothes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "gibt aus",
+        "preterite": "gab aus",
+        "perfect": "hat ausgegeben"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-021",
+      "german": "Markt",
+      "english": "market",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "markt",
+      "examples": [
+        {
+          "german": "Auf dem Markt gibt es frisches Gemüse.",
+          "english": "There’s fresh veg at the market."
+        }
+      ],
+      "gender": "der",
+      "plural": "Märkte",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-022",
+      "german": "Produkt",
+      "english": "product",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "pro-DOOKT",
+      "examples": [
+        {
+          "german": "Dieses Produkt ist sehr beliebt.",
+          "english": "This product is very popular."
+        }
+      ],
+      "gender": "das",
+      "plural": "Produkte",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-023",
+      "german": "Kreditkarte",
+      "english": "credit card",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kre-DEET-kar-te",
+      "examples": [
+        {
+          "german": "Kann ich mit Kreditkarte zahlen?",
+          "english": "Can I pay by credit card?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Kreditkarten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-024",
+      "german": "Quittung",
+      "english": "receipt",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KVI-toong",
+      "examples": [
+        {
+          "german": "Kann ich bitte eine Quittung haben?",
+          "english": "Can I have a receipt, please?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Quittungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-025",
+      "german": "Einkaufszentrum",
+      "english": "shopping centre",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-kowfs-tsen-troom",
+      "examples": [
+        {
+          "german": "Im Einkaufszentrum gibt es viele Läden.",
+          "english": "There are lots of shops in the shopping centre."
+        }
+      ],
+      "gender": "das",
+      "plural": "Einkaufszentren",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-026",
+      "german": "umtauschen",
+      "english": "to exchange (goods)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "OOM-tow-shen",
+      "examples": [
+        {
+          "german": "Ich möchte diese Hose umtauschen.",
+          "english": "I’d like to exchange these trousers."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tauscht um",
+        "preterite": "tauschte um",
+        "perfect": "hat umgetauscht"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-027",
+      "german": "Werbung",
+      "english": "advertising, advert",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VER-boong",
+      "examples": [
+        {
+          "german": "Im Fernsehen läuft zu viel Werbung.",
+          "english": "There’s too much advertising on TV."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-028",
+      "german": "Marke",
+      "english": "brand",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MAR-ke",
+      "examples": [
+        {
+          "german": "Diese Marke ist sehr bekannt.",
+          "english": "This brand is very well known."
+        }
+      ],
+      "gender": "die",
+      "plural": "Marken",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-029",
+      "german": "Konsum",
+      "english": "consumption",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-ZOOM",
+      "examples": [
+        {
+          "german": "Geteilter Konsum schont die Umwelt.",
+          "english": "Shared consumption protects the environment."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-030",
+      "german": "Verbraucher",
+      "english": "consumer",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-BROW-kher",
+      "examples": [
+        {
+          "german": "Die Verbraucher achten mehr auf Qualität.",
+          "english": "Consumers pay more attention to quality."
+        }
+      ],
+      "gender": "der",
+      "plural": "Verbraucher",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-031",
+      "german": "Reklamation",
+      "english": "complaint (about goods)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "re-kla-ma-TSYOHN",
+      "examples": [
+        {
+          "german": "Ich möchte eine Reklamation aufgeben.",
+          "english": "I’d like to make a complaint."
+        }
+      ],
+      "gender": "die",
+      "plural": "Reklamationen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-032",
+      "german": "reklamieren",
+      "english": "to complain (about goods)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "re-kla-MEE-ren",
+      "examples": [
+        {
+          "german": "Ich reklamiere das defekte Gerät.",
+          "english": "I’m complaining about the faulty device."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "reklamiert",
+        "preterite": "reklamierte",
+        "perfect": "hat reklamiert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-033",
+      "german": "Garantie",
+      "english": "guarantee, warranty",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ga-ran-TEE",
+      "examples": [
+        {
+          "german": "Auf das Gerät gibt es zwei Jahre Garantie.",
+          "english": "The device has a two-year guarantee."
+        }
+      ],
+      "gender": "die",
+      "plural": "Garantien",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-034",
+      "german": "Rabatt",
+      "english": "discount",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ra-BAT",
+      "examples": [
+        {
+          "german": "Als Student bekomme ich Rabatt.",
+          "english": "As a student I get a discount."
+        }
+      ],
+      "gender": "der",
+      "plural": "Rabatte",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-035",
+      "german": "Dienstleistung",
+      "english": "service",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "DEENST-lais-toong",
+      "examples": [
+        {
+          "german": "Die Firma bietet viele Dienstleistungen an.",
+          "english": "The company offers many services."
+        }
+      ],
+      "gender": "die",
+      "plural": "Dienstleistungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-036",
+      "german": "ausleihen",
+      "english": "to borrow, to lend out",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-lai-en",
+      "examples": [
+        {
+          "german": "Ich leihe mir ein Werkzeug aus.",
+          "english": "I borrow a tool."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "leiht aus",
+        "preterite": "lieh aus",
+        "perfect": "hat ausgeliehen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-037",
+      "german": "verleihen",
+      "english": "to lend (out)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-LAI-en",
+      "examples": [
+        {
+          "german": "Er verleiht sein Auto an Nachbarn.",
+          "english": "He lends his car to neighbours."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verleiht",
+        "preterite": "verlieh",
+        "perfect": "hat verliehen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-038",
+      "german": "tauschen",
+      "english": "to swap, to exchange",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "TOW-shen",
+      "examples": [
+        {
+          "german": "Wir tauschen Bücher statt sie zu kaufen.",
+          "english": "We swap books instead of buying them."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tauscht",
+        "preterite": "tauschte",
+        "perfect": "hat getauscht"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-039",
+      "german": "teilen",
+      "english": "to share",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "TAI-len",
+      "examples": [
+        {
+          "german": "Wir teilen uns ein Auto.",
+          "english": "We share a car."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "teilt",
+        "preterite": "teilte",
+        "perfect": "hat geteilt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-040",
+      "german": "gebraucht",
+      "english": "used, second-hand",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-BROWKHT",
+      "examples": [
+        {
+          "german": "Ich habe ein gebrauchtes Fahrrad gekauft.",
+          "english": "I bought a second-hand bike."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-041",
+      "german": "Qualität",
+      "english": "quality",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "kva-li-TAYT",
+      "examples": [
+        {
+          "german": "Die Qualität ist ausgezeichnet.",
+          "english": "The quality is excellent."
+        }
+      ],
+      "gender": "die",
+      "plural": "Qualitäten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-042",
+      "german": "Nachfrage",
+      "english": "demand",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NAKH-frah-ge",
+      "examples": [
+        {
+          "german": "Die Nachfrage nach Bio-Produkten steigt.",
+          "english": "Demand for organic products is rising."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-043",
+      "german": "Trend",
+      "english": "trend",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "trent",
+      "examples": [
+        {
+          "german": "Teilen statt Besitzen ist ein neuer Trend.",
+          "english": "Sharing instead of owning is a new trend."
+        }
+      ],
+      "gender": "der",
+      "plural": "Trends",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-044",
+      "german": "Entwicklung",
+      "english": "development",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ent-VIK-loong",
+      "examples": [
+        {
+          "german": "Die Entwicklung der Preise ist besorgniserregend.",
+          "english": "The development of prices is worrying."
+        }
+      ],
+      "gender": "die",
+      "plural": "Entwicklungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-045",
+      "german": "Kassenbon",
+      "english": "receipt (till slip)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KA-sen-bong",
+      "examples": [
+        {
+          "german": "Ohne Kassenbon kein Umtausch.",
+          "english": "No exchange without a receipt."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kassenbons",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-046",
+      "german": "besitzen",
+      "english": "to own",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-ZI-tsen",
+      "examples": [
+        {
+          "german": "Ich besitze kein eigenes Auto.",
+          "english": "I don’t own a car."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "besitzt",
+        "preterite": "besaß",
+        "perfect": "hat besessen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-047",
+      "german": "Besitz",
+      "english": "possession, ownership",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-ZITS",
+      "examples": [
+        {
+          "german": "Teilen ist wichtiger als Besitz.",
+          "english": "Sharing matters more than ownership."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-048",
+      "german": "defekt",
+      "english": "faulty, broken",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "de-FEKT",
+      "examples": [
+        {
+          "german": "Das Gerät ist leider defekt.",
+          "english": "Unfortunately the device is faulty."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-049",
+      "german": "bestellen",
+      "english": "to order",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHTE-len",
+      "examples": [
+        {
+          "german": "Ich habe die Schuhe online bestellt.",
+          "english": "I ordered the shoes online."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bestellt",
+        "preterite": "bestellte",
+        "perfect": "hat bestellt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-050",
+      "german": "Lieferung",
+      "english": "delivery",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LEE-fe-roong",
+      "examples": [
+        {
+          "german": "Die Lieferung kommt am Freitag.",
+          "english": "The delivery arrives on Friday."
+        }
+      ],
+      "gender": "die",
+      "plural": "Lieferungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-051",
+      "german": "Verbraucherschutz",
+      "english": "consumer protection",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-BROW-kher-shoots",
+      "examples": [
+        {
+          "german": "Der Verbraucherschutz ist gesetzlich geregelt.",
+          "english": "Consumer protection is regulated by law."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-052",
+      "german": "Konsumverhalten",
+      "english": "consumer behaviour",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-ZOOM-fer-hal-ten",
+      "examples": [
+        {
+          "german": "Unser Konsumverhalten muss sich ändern.",
+          "english": "Our consumer behaviour has to change."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-053",
+      "german": "Nachhaltigkeit",
+      "english": "sustainability",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAKH-hal-tikh-kait",
+      "examples": [
+        {
+          "german": "Nachhaltigkeit wird immer wichtiger.",
+          "english": "Sustainability is becoming more and more important."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-054",
+      "german": "nachhaltig",
+      "english": "sustainable",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "NAKH-hal-tikh",
+      "examples": [
+        {
+          "german": "Wir kaufen möglichst nachhaltig ein.",
+          "english": "We shop as sustainably as possible."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-055",
+      "german": "Wegwerfgesellschaft",
+      "english": "throwaway society",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VEK-verf-ge-zel-shaft",
+      "examples": [
+        {
+          "german": "Wir leben in einer Wegwerfgesellschaft.",
+          "english": "We live in a throwaway society."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-056",
+      "german": "Anbieter",
+      "english": "provider, supplier",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-bee-ter",
+      "examples": [
+        {
+          "german": "Es gibt viele Anbieter auf dem Markt.",
+          "english": "There are many providers on the market."
+        }
+      ],
+      "gender": "der",
+      "plural": "Anbieter",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-057",
+      "german": "Widerrufsrecht",
+      "english": "right of withdrawal",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VEE-der-roofs-rekht",
+      "examples": [
+        {
+          "german": "Beim Onlinekauf gilt ein Widerrufsrecht.",
+          "english": "Online purchases have a right of withdrawal."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-058",
+      "german": "Zielgruppe",
+      "english": "target group",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSEEL-groo-pe",
+      "examples": [
+        {
+          "german": "Die Werbung spricht eine junge Zielgruppe an.",
+          "english": "The advert targets a young audience."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zielgruppen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-059",
+      "german": "Werbekampagne",
+      "english": "advertising campaign",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VER-be-kam-pan-ye",
+      "examples": [
+        {
+          "german": "Die Werbekampagne war sehr erfolgreich.",
+          "english": "The advertising campaign was very successful."
+        }
+      ],
+      "gender": "die",
+      "plural": "Werbekampagnen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-060",
+      "german": "Konkurrenz",
+      "english": "competition, rivals",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-koo-RENTS",
+      "examples": [
+        {
+          "german": "Die Konkurrenz ist billiger.",
+          "english": "The competition is cheaper."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-061",
+      "german": "Wettbewerb",
+      "english": "competition (market)",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VET-be-verp",
+      "examples": [
+        {
+          "german": "Der Wettbewerb senkt die Preise.",
+          "english": "Competition lowers prices."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wettbewerbe",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-062",
+      "german": "Inflation",
+      "english": "inflation",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "in-fla-TSYOHN",
+      "examples": [
+        {
+          "german": "Die Inflation trifft vor allem Familien.",
+          "english": "Inflation hits families especially hard."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-063",
+      "german": "Preissteigerung",
+      "english": "price increase",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PRAIS-shtai-ge-roong",
+      "examples": [
+        {
+          "german": "Die Preissteigerungen sind enorm.",
+          "english": "The price increases are enormous."
+        }
+      ],
+      "gender": "die",
+      "plural": "Preissteigerungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-064",
+      "german": "Kredit",
+      "english": "loan, credit",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "kre-DEET",
+      "examples": [
+        {
+          "german": "Für das Auto nimmt er einen Kredit auf.",
+          "english": "He’s taking out a loan for the car."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kredite",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-065",
+      "german": "Schulden",
+      "english": "debts",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHOOL-den",
+      "examples": [
+        {
+          "german": "Viele junge Leute machen Schulden.",
+          "english": "Many young people run up debts."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-066",
+      "german": "Kaufkraft",
+      "english": "purchasing power",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KOWF-kraft",
+      "examples": [
+        {
+          "german": "Die Kaufkraft der Löhne sinkt.",
+          "english": "The purchasing power of wages is falling."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-067",
+      "german": "verzichten",
+      "english": "to do without, to give up",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-TSIKH-ten",
+      "examples": [
+        {
+          "german": "Ich verzichte bewusst auf Plastik.",
+          "english": "I deliberately do without plastic."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verzichtet",
+        "preterite": "verzichtete",
+        "perfect": "hat verzichtet"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-068",
+      "german": "Verzicht",
+      "english": "doing without, renunciation",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-TSIKHT",
+      "examples": [
+        {
+          "german": "Nachhaltigkeit bedeutet manchmal Verzicht.",
+          "english": "Sustainability sometimes means doing without."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-069",
+      "german": "umweltfreundlich",
+      "english": "environmentally friendly",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "OOM-velt-froynt-likh",
+      "examples": [
+        {
+          "german": "Das Produkt ist umweltfreundlich verpackt.",
+          "english": "The product is packaged in an environmentally friendly way."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-070",
+      "german": "Verpackung",
+      "english": "packaging",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-PA-koong",
+      "examples": [
+        {
+          "german": "Die Verpackung ist völlig unnötig.",
+          "english": "The packaging is completely unnecessary."
+        }
+      ],
+      "gender": "die",
+      "plural": "Verpackungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-071",
+      "german": "werben",
+      "english": "to advertise",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "VER-ben",
+      "examples": [
+        {
+          "german": "Die Firma wirbt mit günstigen Preisen.",
+          "english": "The company advertises with low prices."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "wirbt",
+        "preterite": "warb",
+        "perfect": "hat geworben"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-072",
+      "german": "Grafik",
+      "english": "chart, graph",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "GRAH-fik",
+      "examples": [
+        {
+          "german": "Die Grafik zeigt die Entwicklung des Konsums.",
+          "english": "The chart shows the development of consumption."
+        }
+      ],
+      "gender": "die",
+      "plural": "Grafiken",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-073",
+      "german": "Kaufentscheidung",
+      "english": "purchase decision",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KOWF-ent-shai-doong",
+      "examples": [
+        {
+          "german": "Werbung beeinflusst unsere Kaufentscheidung.",
+          "english": "Advertising influences our purchase decision."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kaufentscheidungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-074",
+      "german": "Impulskauf",
+      "english": "impulse purchase",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "im-POOLS-kowf",
+      "examples": [
+        {
+          "german": "An der Kasse kommt es oft zu Impulskäufen.",
+          "english": "Impulse purchases often happen at the checkout."
+        }
+      ],
+      "gender": "der",
+      "plural": "Impulskäufe",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-075",
+      "german": "Preis-Leistungs-Verhältnis",
+      "english": "value for money",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "prais-LAIS-toongs-fer-helt-nis",
+      "examples": [
+        {
+          "german": "Das Preis-Leistungs-Verhältnis stimmt.",
+          "english": "The value for money is right."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch5-076",
+      "german": "Gewährleistung",
+      "english": "statutory warranty",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-VAYR-lais-toong",
+      "examples": [
+        {
+          "german": "Die Gewährleistung beträgt zwei Jahre.",
+          "english": "The statutory warranty is two years."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gewährleistungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-077",
+      "german": "Verbraucherzentrale",
+      "english": "consumer advice centre",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-BROW-kher-tsen-trah-le",
+      "examples": [
+        {
+          "german": "Die Verbraucherzentrale berät bei Problemen.",
+          "english": "The consumer advice centre helps with problems."
+        }
+      ],
+      "gender": "die",
+      "plural": "Verbraucherzentralen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-078",
+      "german": "Marktforschung",
+      "english": "market research",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "MARKT-for-shoong",
+      "examples": [
+        {
+          "german": "Die Marktforschung untersucht das Kaufverhalten.",
+          "english": "Market research studies buying behaviour."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-079",
+      "german": "Kundenbindung",
+      "english": "customer retention",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KOON-den-bin-doong",
+      "examples": [
+        {
+          "german": "Rabatte dienen der Kundenbindung.",
+          "english": "Discounts serve customer retention."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-080",
+      "german": "Absatz",
+      "english": "sales, turnover (of goods)",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-zats",
+      "examples": [
+        {
+          "german": "Der Absatz ist im letzten Quartal gestiegen.",
+          "english": "Sales rose in the last quarter."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-081",
+      "german": "Abonnement",
+      "english": "subscription",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "a-bo-ne-MANG",
+      "examples": [
+        {
+          "german": "Ich habe ein Abonnement gekündigt.",
+          "english": "I cancelled a subscription."
+        }
+      ],
+      "gender": "das",
+      "plural": "Abonnements",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-082",
+      "german": "abonnieren",
+      "english": "to subscribe",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "a-bo-NEE-ren",
+      "examples": [
+        {
+          "german": "Sie abonniert einen Streamingdienst.",
+          "english": "She subscribes to a streaming service."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "abonniert",
+        "preterite": "abonnierte",
+        "perfect": "hat abonniert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-083",
+      "german": "Ratenzahlung",
+      "english": "payment in instalments",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "RAH-ten-tsah-loong",
+      "examples": [
+        {
+          "german": "Das Sofa kann man per Ratenzahlung kaufen.",
+          "english": "You can buy the sofa in instalments."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ratenzahlungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-084",
+      "german": "Bonität",
+      "english": "creditworthiness",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "bo-ni-TAYT",
+      "examples": [
+        {
+          "german": "Die Bank prüft die Bonität des Kunden.",
+          "english": "The bank checks the customer’s creditworthiness."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-085",
+      "german": "beanstanden",
+      "english": "to object to, to take issue with",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-AN-shtan-den",
+      "examples": [
+        {
+          "german": "Der Kunde beanstandet die schlechte Qualität.",
+          "english": "The customer objects to the poor quality."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beanstandet",
+        "preterite": "beanstandete",
+        "perfect": "hat beanstandet"
+      },
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch5-086",
+      "german": "Mangel",
+      "english": "defect, shortcoming",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "MANG-el",
+      "examples": [
+        {
+          "german": "Die Ware weist einen Mangel auf.",
+          "english": "The goods have a defect."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mängel",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-087",
+      "german": "Ware",
+      "english": "goods, merchandise",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "VAH-re",
+      "examples": [
+        {
+          "german": "Die Ware wurde beschädigt geliefert.",
+          "english": "The goods were delivered damaged."
+        }
+      ],
+      "gender": "die",
+      "plural": "Waren",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-088",
+      "german": "erschwinglich",
+      "english": "affordable",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "er-SHVING-likh",
+      "examples": [
+        {
+          "german": "Der Preis ist gerade noch erschwinglich.",
+          "english": "The price is just about affordable."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-089",
+      "german": "Rendite",
+      "english": "return, yield",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ren-DEE-te",
+      "examples": [
+        {
+          "german": "Die Rendite dieser Anlage ist gering.",
+          "english": "The return on this investment is low."
+        }
+      ],
+      "gender": "die",
+      "plural": "Renditen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-090",
+      "german": "Kaufverhalten",
+      "english": "buying behaviour",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KOWF-fer-hal-ten",
+      "examples": [
+        {
+          "german": "Das Kaufverhalten hat sich stark verändert.",
+          "english": "Buying behaviour has changed a lot."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-091",
+      "german": "Konsumgesellschaft",
+      "english": "consumer society",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-ZOOM-ge-zel-shaft",
+      "examples": [
+        {
+          "german": "Die Konsumgesellschaft steht in der Kritik.",
+          "english": "Consumer society is under criticism."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-092",
+      "german": "Obsoleszenz",
+      "english": "obsolescence",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "op-zo-les-TSENTS",
+      "examples": [
+        {
+          "german": "Geplante Obsoleszenz verkürzt die Lebensdauer.",
+          "english": "Planned obsolescence shortens product life."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-093",
+      "german": "Kreislaufwirtschaft",
+      "english": "circular economy",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "KRAIS-lowf-virt-shaft",
+      "examples": [
+        {
+          "german": "Die Kreislaufwirtschaft vermeidet Abfall.",
+          "english": "The circular economy avoids waste."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-094",
+      "german": "Marktsättigung",
+      "english": "market saturation",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "MARKT-ze-ti-goong",
+      "examples": [
+        {
+          "german": "Bei Marktsättigung stagnieren die Umsätze.",
+          "english": "With market saturation, revenues stagnate."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-095",
+      "german": "Warenkorb",
+      "english": "shopping basket (also statistical)",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "VAH-ren-korp",
+      "examples": [
+        {
+          "german": "Der Warenkorb misst die Inflation.",
+          "english": "The shopping basket measures inflation."
+        }
+      ],
+      "gender": "der",
+      "plural": "Warenkörbe",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-096",
+      "german": "Kaufrausch",
+      "english": "shopping frenzy",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "KOWF-rowsh",
+      "examples": [
+        {
+          "german": "Im Kaufrausch gibt man zu viel aus.",
+          "english": "In a shopping frenzy you spend too much."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kaufräusche",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-097",
+      "german": "Preiselastizität",
+      "english": "price elasticity",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "PRAIS-e-las-ti-tsi-tayt",
+      "examples": [
+        {
+          "german": "Die Preiselastizität der Nachfrage ist hoch.",
+          "english": "The price elasticity of demand is high."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-098",
+      "german": "Werbewirkung",
+      "english": "advertising impact",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "VER-be-vir-koong",
+      "examples": [
+        {
+          "german": "Die Werbewirkung lässt sich schwer messen.",
+          "english": "Advertising impact is hard to measure."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-099",
+      "german": "Suffizienz",
+      "english": "sufficiency (consuming less)",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "zoo-fi-TSYENTS",
+      "examples": [
+        {
+          "german": "Suffizienz bedeutet, mit weniger auszukommen.",
+          "english": "Sufficiency means getting by with less."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-100",
+      "german": "Konsumkritik",
+      "english": "critique of consumerism",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-ZOOM-kri-teek",
+      "examples": [
+        {
+          "german": "Ihre Konsumkritik ist gut begründet.",
+          "english": "Her critique of consumerism is well founded."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-101",
+      "german": "entbehrlich",
+      "english": "dispensable, unnecessary",
+      "level": "C2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ent-BAYR-likh",
+      "examples": [
+        {
+          "german": "Vieles im Warenkorb ist entbehrlich.",
+          "english": "Much in the basket is dispensable."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Full CEFR range: filter by level (A1–C2) or pick “Any level” to study the whole chapter.",
+    "Pairs with the Chapter 5 grammar quiz (the passive + temporal prepositions).",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+  ]
+}

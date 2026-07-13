@@ -104,6 +104,7 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   { id: 'chapter-2', label: 'Chapter 2 · Learning & the Mind', description: 'Learning, memory & knowledge — full A1→C2: school & studying, memory & skills, opinions & research, cognition & lifelong learning. Grammar focus: infinitive with/without zu + modal verbs.', category: 'chapters', curated: true },
   { id: 'chapter-3', label: 'Chapter 3 · Living & Homes', description: 'Living & homes — full A1→C2: rooms & furniture, moving, renting & the tenancy contract, tidying & DIY, the housing market. Grammar focus: two-way prepositions & adjective endings.', category: 'chapters', curated: true },
   { id: 'chapter-4', label: 'Chapter 4 · The World of Work', description: 'The world of work — full A1→C2: jobs & the office, applications & interviews, the contract, careers & promotion, the labour market. Grammar focus: the genitive + causal/concessive/consecutive clauses.', category: 'chapters', curated: true },
+  { id: 'chapter-5', label: 'Chapter 5 · What We Buy', description: 'What we buy — full A1→C2: shopping & paying, advertising & brands, borrowing & the sharing economy, complaints & returns, sustainable consumption. Grammar focus: the passive + temporal prepositions.', category: 'chapters', curated: true },
 ];
 
 export const FLASHCARD_THEME_LABELS = FLASHCARD_THEMES.map((theme) => theme.label);
