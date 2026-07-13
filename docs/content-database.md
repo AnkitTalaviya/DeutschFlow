@@ -103,11 +103,15 @@ preserved as JSON in `card.extra` (mnemonics, synonyms, grammar tips…) and
 npm run content:query "SELECT kind, COUNT(*) n FROM integrity_issue GROUP BY kind"
 ```
 
-**Known warning (pre-existing, found by the first build):** 208
-`learn_grammar_ref_missing` — the B2/C1/C2 learn-path chapters reference grammar
-topic ids that don't exist in the local grammar content. There are only 16–20
-grammar topics at those levels versus 49–67 at A1–B1, so most of those chapter
-references dangle. Worth fixing separately; it is not caused by the database.
+**The table is currently empty — the content is clean.**
+
+The very first build earned its keep: it found **208 dangling references** —
+every B2/C1/C2 learn-path chapter pointed at grammar topics that existed
+nowhere, so a learner at those levels got a "coming soon" screen instead of the
+lesson. The cause was a granularity mismatch (chapters referenced ~60
+fine-grained ids per level; the grammar content has 16–20 broader topics that
+cover them). All 180 references were re-pointed at the real topics that cover
+them (commit `8e96b5b`), and the check now passes with zero issues.
 
 ---
 
