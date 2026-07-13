@@ -1,0 +1,742 @@
+{
+  "id": "chapter-7-grammar",
+  "title": "Chapter 7 · Living Together — Grammar",
+  "subtitle": "Relative clauses (all cases) · temporal subordinate clauses",
+  "category": "grammar",
+  "icon": "🤝",
+  "levels": [
+    "B1"
+  ],
+  "description": "Chapter 7's grammar: relative clauses in every case — Nominativ/Akkusativ/Dativ (incl. the plural “denen”), the genitive “dessen/deren”, relative clauses with prepositions, and “was” (after alles/nichts/etwas) and “wo” for places. Plus the temporal subordinate clauses: als vs wenn vs wann, nachdem (with its tense shift), bevor, während, seitdem, bis and sobald. Easy → hard, in all four question styles.",
+  "questions": [
+    {
+      "id": "c7g-001",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "In a relative clause the verb goes to the END.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Der Mann, der dort steht, ist mein Chef."
+    },
+    {
+      "id": "c7g-002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "The relative pronoun takes its GENDER and NUMBER from the noun it refers back to.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "der Mann → der; die Frau → die; das Buch → das."
+    },
+    {
+      "id": "c7g-003",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "The relative pronoun’s CASE depends on its role INSIDE the relative clause.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Subject → Nominativ; direct object → Akkusativ; etc."
+    },
+    {
+      "id": "c7g-004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "A relative clause is separated from the main clause by a comma.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Commas always frame the relative clause."
+    },
+    {
+      "id": "c7g-005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“als” is used for a single event in the past.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Als ich ein Kind war, wohnten wir in Berlin."
+    },
+    {
+      "id": "c7g-006",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“wenn” is used for repeated events, or for the present/future.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Immer wenn es regnet, bleiben wir zu Hause."
+    },
+    {
+      "id": "c7g-007",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "„Der Mann, ___ dort steht, ist mein Chef.“ (Nominativ, masc.)",
+      "options": [
+        "der",
+        "den",
+        "dem"
+      ],
+      "correctAnswer": "der",
+      "explanation": "Subject of the relative clause → Nominativ: der."
+    },
+    {
+      "id": "c7g-008",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "„Die Frau, ___ ich gestern getroffen habe, ist Ärztin.“ (Akkusativ, fem.)",
+      "options": [
+        "die",
+        "der",
+        "dem"
+      ],
+      "correctAnswer": "die",
+      "explanation": "Direct object → Akkusativ; feminine → die."
+    },
+    {
+      "id": "c7g-009",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "„Das Buch, ___ ich lese, ist spannend.“ (Akkusativ, neut.)",
+      "options": [
+        "das",
+        "den",
+        "dem"
+      ],
+      "correctAnswer": "das",
+      "explanation": "Neuter accusative relative pronoun = das."
+    },
+    {
+      "id": "c7g-010",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Single past event: „___ ich ein Kind war, wohnten wir in Berlin.“",
+      "options": [
+        "Als",
+        "Wenn",
+        "Wann"
+      ],
+      "correctAnswer": "Als",
+      "explanation": "als = one single event/period in the past."
+    },
+    {
+      "id": "c7g-011",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Repeated: „Immer ___ ich ihn sehe, lacht er.“",
+      "options": [
+        "wenn",
+        "als",
+        "wann"
+      ],
+      "correctAnswer": "wenn",
+      "explanation": "Repeated events → (immer) wenn."
+    },
+    {
+      "id": "c7g-012",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Question word: „Ich weiß nicht, ___ er kommt.“",
+      "options": [
+        "wann",
+        "wenn",
+        "als"
+      ],
+      "correctAnswer": "wann",
+      "explanation": "wann = the question word “when”."
+    },
+    {
+      "id": "c7g-013",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Der Mann, ___ dort wartet, ist mein Nachbar. (Nominativ, masc.)",
+      "correctAnswer": "der",
+      "explanation": "Subject of the relative clause → der."
+    },
+    {
+      "id": "c7g-014",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Die Frau, ___ ich gut kenne, wohnt nebenan. (Akkusativ, fem.)",
+      "correctAnswer": "die",
+      "explanation": "Object of the relative clause, feminine → die."
+    },
+    {
+      "id": "c7g-015",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Single past event: ___ ich klein war, hatte ich einen Hund.",
+      "correctAnswer": "als",
+      "explanation": "als = a one-off event/period in the past."
+    },
+    {
+      "id": "c7g-016",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Repeated: Immer ___ es regnet, bleiben wir zu Hause.",
+      "correctAnswer": "wenn",
+      "explanation": "Repeated events → wenn."
+    },
+    {
+      "id": "c7g-017",
+      "type": "sentence_order",
+      "difficulty": "easy",
+      "prompt": "Order: “The man who is standing there is my boss.” (commas omitted)",
+      "tokens": [
+        "Der",
+        "Mann",
+        "der",
+        "dort",
+        "steht",
+        "ist",
+        "mein",
+        "Chef"
+      ],
+      "correctAnswer": [
+        "Der",
+        "Mann",
+        "der",
+        "dort",
+        "steht",
+        "ist",
+        "mein",
+        "Chef"
+      ],
+      "explanation": "The relative clause “der dort steht” has its verb at the end."
+    },
+    {
+      "id": "c7g-018",
+      "type": "sentence_order",
+      "difficulty": "easy",
+      "prompt": "Order: “When I was a child, we lived in Berlin.” (commas omitted)",
+      "tokens": [
+        "Als",
+        "ich",
+        "ein",
+        "Kind",
+        "war",
+        "wohnten",
+        "wir",
+        "in",
+        "Berlin"
+      ],
+      "correctAnswer": [
+        "Als",
+        "ich",
+        "ein",
+        "Kind",
+        "war",
+        "wohnten",
+        "wir",
+        "in",
+        "Berlin"
+      ],
+      "explanation": "als-clause first (verb “war” last), then the main clause starts with its verb."
+    },
+    {
+      "id": "c7g-019",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "The dative PLURAL relative pronoun is “denen”, not “den”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Die Freunde, denen ich vertraue, …"
+    },
+    {
+      "id": "c7g-020",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“nachdem” means “after” and needs a tense shift (Plusquamperfekt + Präteritum).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Nachdem ich gegessen hatte, ging ich schlafen."
+    },
+    {
+      "id": "c7g-021",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“bevor” means “before” and sends the verb to the end.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Bevor ich gehe, räume ich auf."
+    },
+    {
+      "id": "c7g-022",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "As a conjunction, “während” means “while” and sends the verb to the end.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Während ich koche, hört sie Musik."
+    },
+    {
+      "id": "c7g-023",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“seitdem” means “since” (from a point in time onwards).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Seitdem ich hier wohne, bin ich glücklicher."
+    },
+    {
+      "id": "c7g-024",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Dativ: „Der Kollege, ___ ich geholfen habe, ist neu.“ (helfen + Dativ)",
+      "options": [
+        "dem",
+        "den",
+        "der"
+      ],
+      "correctAnswer": "dem",
+      "explanation": "helfen takes the dative → masculine dative relative pronoun “dem”."
+    },
+    {
+      "id": "c7g-025",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Dativ Plural: „Die Freunde, ___ ich vertraue, sind wichtig.“",
+      "options": [
+        "denen",
+        "den",
+        "die"
+      ],
+      "correctAnswer": "denen",
+      "explanation": "Dative plural relative pronoun = denen."
+    },
+    {
+      "id": "c7g-026",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "With a preposition: „Der Mann, ___ ich spreche, ist Lehrer.“ (sprechen mit)",
+      "options": [
+        "mit dem",
+        "mit den",
+        "mit der"
+      ],
+      "correctAnswer": "mit dem",
+      "explanation": "The preposition comes first; mit + Dativ (masc.) → mit dem."
+    },
+    {
+      "id": "c7g-027",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "„___ ich gegessen hatte, ging ich schlafen.“ (after)",
+      "options": [
+        "Nachdem",
+        "Bevor",
+        "Während"
+      ],
+      "correctAnswer": "Nachdem",
+      "explanation": "nachdem = after (with the tense shift)."
+    },
+    {
+      "id": "c7g-028",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "„___ ich gehe, räume ich auf.“ (before)",
+      "options": [
+        "Bevor",
+        "Nachdem",
+        "Seitdem"
+      ],
+      "correctAnswer": "Bevor",
+      "explanation": "bevor = before."
+    },
+    {
+      "id": "c7g-029",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "„___ ich in Berlin wohne, bin ich glücklicher.“ (since)",
+      "options": [
+        "Seitdem",
+        "Bevor",
+        "Bis"
+      ],
+      "correctAnswer": "Seitdem",
+      "explanation": "seitdem = since (that time)."
+    },
+    {
+      "id": "c7g-030",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "„Wir warten, ___ der Regen aufhört.“ (until)",
+      "options": [
+        "bis",
+        "seit",
+        "als"
+      ],
+      "correctAnswer": "bis",
+      "explanation": "bis = until."
+    },
+    {
+      "id": "c7g-031",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Dativ: Die Frau, ___ ich das Buch gegeben habe, ist meine Lehrerin.",
+      "correctAnswer": "der",
+      "explanation": "Feminine dative relative pronoun = der."
+    },
+    {
+      "id": "c7g-032",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Dativ Plural: Die Leute, ___ wir geholfen haben, sind dankbar.",
+      "correctAnswer": "denen",
+      "explanation": "Dative plural = denen."
+    },
+    {
+      "id": "c7g-033",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "After (tense shift): ___ er gegessen hatte, ging er ins Bett.",
+      "correctAnswer": "nachdem",
+      "explanation": "nachdem + Plusquamperfekt → main clause in the Präteritum."
+    },
+    {
+      "id": "c7g-034",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "While: ___ ich koche, hört sie Musik.",
+      "correctAnswer": "während",
+      "explanation": "während = while (verb to the end)."
+    },
+    {
+      "id": "c7g-035",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "As soon as: ___ ich ankomme, rufe ich dich an.",
+      "correctAnswer": "sobald",
+      "explanation": "sobald = as soon as."
+    },
+    {
+      "id": "c7g-036",
+      "type": "sentence_order",
+      "difficulty": "medium",
+      "prompt": "Order: “The colleague I helped is new.” (commas omitted)",
+      "tokens": [
+        "Der",
+        "Kollege",
+        "dem",
+        "ich",
+        "geholfen",
+        "habe",
+        "ist",
+        "neu"
+      ],
+      "correctAnswer": [
+        "Der",
+        "Kollege",
+        "dem",
+        "ich",
+        "geholfen",
+        "habe",
+        "ist",
+        "neu"
+      ],
+      "explanation": "helfen + Dativ → “dem”; the verb “habe” ends the relative clause."
+    },
+    {
+      "id": "c7g-037",
+      "type": "sentence_order",
+      "difficulty": "medium",
+      "prompt": "Order (nachdem): “After I had eaten, I went to bed.” (commas omitted)",
+      "tokens": [
+        "Nachdem",
+        "ich",
+        "gegessen",
+        "hatte",
+        "ging",
+        "ich",
+        "ins",
+        "Bett"
+      ],
+      "correctAnswer": [
+        "Nachdem",
+        "ich",
+        "gegessen",
+        "hatte",
+        "ging",
+        "ich",
+        "ins",
+        "Bett"
+      ],
+      "explanation": "nachdem + Plusquamperfekt (hatte gegessen), main clause in the Präteritum (ging)."
+    },
+    {
+      "id": "c7g-038",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "The genitive relative pronouns are “dessen” (masc./neut.) and “deren” (fem./plural).",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Der Mann, dessen Auto … / Die Frau, deren Sohn …"
+    },
+    {
+      "id": "c7g-039",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "After “alles”, “nichts”, “etwas” and “viel”, the relative pronoun is “was”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Alles, was du sagst, stimmt."
+    },
+    {
+      "id": "c7g-040",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“wo” can be used as a relative pronoun for places.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Die Stadt, wo ich wohne (= in der ich wohne)."
+    },
+    {
+      "id": "c7g-041",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "With “nachdem” + Perfekt, the main clause is in the present tense.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Nachdem ich gefrühstückt habe, gehe ich zur Arbeit."
+    },
+    {
+      "id": "c7g-042",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“als” can also be used for repeated events in the past.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Falsch",
+      "explanation": "Repeated past events take “(immer) wenn”, not “als”."
+    },
+    {
+      "id": "c7g-043",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Genitiv: „Der Mann, ___ Auto kaputt ist, wartet draußen.“",
+      "options": [
+        "dessen",
+        "deren",
+        "dem"
+      ],
+      "correctAnswer": "dessen",
+      "explanation": "Masculine genitive relative pronoun = dessen."
+    },
+    {
+      "id": "c7g-044",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Genitiv (fem.): „Die Frau, ___ Sohn hier arbeitet, ist nett.“",
+      "options": [
+        "deren",
+        "dessen",
+        "der"
+      ],
+      "correctAnswer": "deren",
+      "explanation": "Feminine genitive relative pronoun = deren."
+    },
+    {
+      "id": "c7g-045",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "„Alles, ___ du sagst, stimmt.“",
+      "options": [
+        "was",
+        "das",
+        "dass"
+      ],
+      "correctAnswer": "was",
+      "explanation": "After alles/nichts/etwas/viel → was."
+    },
+    {
+      "id": "c7g-046",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Place: „Die Stadt, ___ ich geboren bin, ist klein.“",
+      "options": [
+        "in der",
+        "in die",
+        "der"
+      ],
+      "correctAnswer": "in der",
+      "explanation": "Location → in + Dativ (die Stadt → der)."
+    },
+    {
+      "id": "c7g-047",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "„Das ist etwas, ___ mich sehr freut.“",
+      "options": [
+        "was",
+        "das",
+        "dem"
+      ],
+      "correctAnswer": "was",
+      "explanation": "After “etwas” the relative pronoun is “was”."
+    },
+    {
+      "id": "c7g-048",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "„___ er angekommen ist, ruft er seine Mutter an.“ (nachdem + Perfekt)",
+      "options": [
+        "Nachdem",
+        "Bevor",
+        "Als"
+      ],
+      "correctAnswer": "Nachdem",
+      "explanation": "nachdem + Perfekt → main clause in the present."
+    },
+    {
+      "id": "c7g-049",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Which is correct?",
+      "options": [
+        "Die Freunde, denen ich vertraue, sind wenige.",
+        "Die Freunde, den ich vertraue, sind wenige."
+      ],
+      "correctAnswer": "Die Freunde, denen ich vertraue, sind wenige.",
+      "explanation": "vertrauen + Dativ; dative plural = denen."
+    },
+    {
+      "id": "c7g-050",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Genitiv: Der Kollege, ___ Frau Ärztin ist, kommt aus Wien.",
+      "correctAnswer": "dessen",
+      "explanation": "Masculine genitive = dessen."
+    },
+    {
+      "id": "c7g-051",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Genitiv (fem.): Die Nachbarin, ___ Kinder laut sind, hat sich entschuldigt.",
+      "correctAnswer": "deren",
+      "explanation": "Feminine genitive = deren."
+    },
+    {
+      "id": "c7g-052",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Nichts, ___ er sagt, ist wahr.",
+      "correctAnswer": "was",
+      "explanation": "After “nichts” → was."
+    },
+    {
+      "id": "c7g-053",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Place: Das Dorf, in ___ ich aufgewachsen bin, liegt in den Bergen.",
+      "correctAnswer": "dem",
+      "explanation": "in + Dativ (das Dorf → dem)."
+    },
+    {
+      "id": "c7g-054",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "nachdem + Perfekt → present: ___ ich gefrühstückt habe, gehe ich zur Arbeit.",
+      "correctAnswer": "nachdem",
+      "explanation": "The tense shift: Perfekt in the subordinate clause, present in the main clause."
+    },
+    {
+      "id": "c7g-055",
+      "type": "sentence_order",
+      "difficulty": "hard",
+      "prompt": "Order (genitive relative): “The man whose car is broken is waiting outside.” (commas omitted)",
+      "tokens": [
+        "Der",
+        "Mann",
+        "dessen",
+        "Auto",
+        "kaputt",
+        "ist",
+        "wartet",
+        "draußen"
+      ],
+      "correctAnswer": [
+        "Der",
+        "Mann",
+        "dessen",
+        "Auto",
+        "kaputt",
+        "ist",
+        "wartet",
+        "draußen"
+      ],
+      "explanation": "dessen = masculine genitive; the verb “ist” ends the relative clause."
+    },
+    {
+      "id": "c7g-056",
+      "type": "sentence_order",
+      "difficulty": "hard",
+      "prompt": "Order (relative + preposition): “The woman I’m talking to is my boss.” (commas omitted)",
+      "tokens": [
+        "Die",
+        "Frau",
+        "mit",
+        "der",
+        "ich",
+        "spreche",
+        "ist",
+        "meine",
+        "Chefin"
+      ],
+      "correctAnswer": [
+        "Die",
+        "Frau",
+        "mit",
+        "der",
+        "ich",
+        "spreche",
+        "ist",
+        "meine",
+        "Chefin"
+      ],
+      "explanation": "The preposition “mit” precedes the relative pronoun: mit der."
+    }
+  ]
+}
