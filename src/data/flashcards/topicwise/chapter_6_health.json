@@ -1,0 +1,2359 @@
+{
+  "topicId": "chapter-6",
+  "topicTitle": "Chapter 6 · Health & Fitness",
+  "theme": "Chapter 6 · Health & Fitness",
+  "level": "B1",
+  "category": "chapters",
+  "icon": "💪",
+  "description": "Chapter 6 — health & fitness, full A1→C2: the body, illness & the doctor, the pharmacy & medicines, food, diet & nutrition, sport & relaxation, and the language of prevention and medicine (Immunsystem, Stoffwechsel, Prophylaxe…). Each card has gender/plural or verb tenses, pronunciation and a translated example.",
+  "flashcards": [
+    {
+      "id": "ch6-001",
+      "german": "Kopf",
+      "english": "head",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "kopf",
+      "examples": [
+        {
+          "german": "Mein Kopf tut weh.",
+          "english": "My head hurts."
+        }
+      ],
+      "gender": "der",
+      "plural": "Köpfe",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-002",
+      "german": "Arm",
+      "english": "arm",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "arm",
+      "examples": [
+        {
+          "german": "Ich habe mir den Arm gebrochen.",
+          "english": "I broke my arm."
+        }
+      ],
+      "gender": "der",
+      "plural": "Arme",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-003",
+      "german": "Bein",
+      "english": "leg",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "bain",
+      "examples": [
+        {
+          "german": "Mein linkes Bein tut weh.",
+          "english": "My left leg hurts."
+        }
+      ],
+      "gender": "das",
+      "plural": "Beine",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-004",
+      "german": "Hand",
+      "english": "hand",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "hant",
+      "examples": [
+        {
+          "german": "Wasch dir bitte die Hände.",
+          "english": "Please wash your hands."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hände",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-005",
+      "german": "Auge",
+      "english": "eye",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "OW-ge",
+      "examples": [
+        {
+          "german": "Sie hat blaue Augen.",
+          "english": "She has blue eyes."
+        }
+      ],
+      "gender": "das",
+      "plural": "Augen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-006",
+      "german": "Bauch",
+      "english": "stomach, belly",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "bowkh",
+      "examples": [
+        {
+          "german": "Mir tut der Bauch weh.",
+          "english": "My stomach hurts."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bäuche",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-007",
+      "german": "Rücken",
+      "english": "back",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "RÜ-ken",
+      "examples": [
+        {
+          "german": "Mein Rücken schmerzt seit Tagen.",
+          "english": "My back has hurt for days."
+        }
+      ],
+      "gender": "der",
+      "plural": "Rücken",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-008",
+      "german": "krank",
+      "english": "ill, sick",
+      "level": "A1",
+      "partOfSpeech": "adjective",
+      "phonetics": "krank",
+      "examples": [
+        {
+          "german": "Ich bin seit gestern krank.",
+          "english": "I’ve been ill since yesterday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-009",
+      "german": "gesund",
+      "english": "healthy",
+      "level": "A1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-ZOONT",
+      "examples": [
+        {
+          "german": "Obst ist sehr gesund.",
+          "english": "Fruit is very healthy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-010",
+      "german": "Arzt",
+      "english": "doctor",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "artst",
+      "examples": [
+        {
+          "german": "Ich gehe heute zum Arzt.",
+          "english": "I’m going to the doctor today."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ärzte",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-011",
+      "german": "essen",
+      "english": "to eat",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "E-sen",
+      "examples": [
+        {
+          "german": "Ich esse gern Obst.",
+          "english": "I like eating fruit."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "isst",
+        "preterite": "aß",
+        "perfect": "hat gegessen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch6-012",
+      "german": "trinken",
+      "english": "to drink",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "TRIN-ken",
+      "examples": [
+        {
+          "german": "Trink genug Wasser!",
+          "english": "Drink enough water!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "trinkt",
+        "preterite": "trank",
+        "perfect": "hat getrunken"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch6-013",
+      "german": "Sport",
+      "english": "sport",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "shport",
+      "examples": [
+        {
+          "german": "Ich mache dreimal pro Woche Sport.",
+          "english": "I do sport three times a week."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-014",
+      "german": "schlafen",
+      "english": "to sleep",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHLAH-fen",
+      "examples": [
+        {
+          "german": "Ich schlafe acht Stunden.",
+          "english": "I sleep eight hours."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "schläft",
+        "preterite": "schlief",
+        "perfect": "hat geschlafen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch6-015",
+      "german": "müde",
+      "english": "tired",
+      "level": "A1",
+      "partOfSpeech": "adjective",
+      "phonetics": "MÜ-de",
+      "examples": [
+        {
+          "german": "Ich bin heute sehr müde.",
+          "english": "I’m very tired today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-016",
+      "german": "Schmerz",
+      "english": "pain",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shmerts",
+      "examples": [
+        {
+          "german": "Ich habe starke Schmerzen im Rücken.",
+          "english": "I have severe back pain."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schmerzen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-017",
+      "german": "wehtun",
+      "english": "to hurt",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VAY-toon",
+      "examples": [
+        {
+          "german": "Mein Hals tut weh.",
+          "english": "My throat hurts."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "tut weh",
+        "preterite": "tat weh",
+        "perfect": "hat wehgetan"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch6-018",
+      "german": "Erkältung",
+      "english": "cold (illness)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "er-KEL-toong",
+      "examples": [
+        {
+          "german": "Ich habe eine leichte Erkältung.",
+          "english": "I have a slight cold."
+        }
+      ],
+      "gender": "die",
+      "plural": "Erkältungen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-019",
+      "german": "Fieber",
+      "english": "fever",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FEE-ber",
+      "examples": [
+        {
+          "german": "Sie hat hohes Fieber.",
+          "english": "She has a high fever."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-020",
+      "german": "Husten",
+      "english": "cough",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOOS-ten",
+      "examples": [
+        {
+          "german": "Der Husten hält schon zwei Wochen an.",
+          "english": "The cough has lasted two weeks."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-021",
+      "german": "Grippe",
+      "english": "flu",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "GRI-pe",
+      "examples": [
+        {
+          "german": "Er liegt mit Grippe im Bett.",
+          "english": "He’s in bed with flu."
+        }
+      ],
+      "gender": "die",
+      "plural": "Grippen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-022",
+      "german": "Apotheke",
+      "english": "pharmacy",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "a-po-TAY-ke",
+      "examples": [
+        {
+          "german": "In der Apotheke hole ich meine Medikamente.",
+          "english": "I collect my medicine at the pharmacy."
+        }
+      ],
+      "gender": "die",
+      "plural": "Apotheken",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-023",
+      "german": "Medikament",
+      "english": "medicine, drug",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "me-di-ka-MENT",
+      "examples": [
+        {
+          "german": "Nehmen Sie das Medikament dreimal täglich.",
+          "english": "Take the medicine three times a day."
+        }
+      ],
+      "gender": "das",
+      "plural": "Medikamente",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-024",
+      "german": "Tablette",
+      "english": "tablet, pill",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ta-BLE-te",
+      "examples": [
+        {
+          "german": "Ich nehme eine Tablette gegen Kopfschmerzen.",
+          "english": "I take a tablet for a headache."
+        }
+      ],
+      "gender": "die",
+      "plural": "Tabletten",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-025",
+      "german": "Rezept",
+      "english": "prescription; recipe",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-TSEPT",
+      "examples": [
+        {
+          "german": "Der Arzt schreibt mir ein Rezept.",
+          "english": "The doctor writes me a prescription."
+        }
+      ],
+      "gender": "das",
+      "plural": "Rezepte",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-026",
+      "german": "Praxis",
+      "english": "doctor’s surgery, practice",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PRAK-sis",
+      "examples": [
+        {
+          "german": "Die Praxis ist heute geschlossen.",
+          "english": "The surgery is closed today."
+        }
+      ],
+      "gender": "die",
+      "plural": "Praxen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-027",
+      "german": "sich fühlen",
+      "english": "to feel",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh FÜ-len",
+      "examples": [
+        {
+          "german": "Ich fühle mich heute besser.",
+          "english": "I feel better today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "fühlt sich",
+        "preterite": "fühlte sich",
+        "perfect": "hat sich gefühlt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch6-028",
+      "german": "sich erholen",
+      "english": "to recover, to rest",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh er-HOH-len",
+      "examples": [
+        {
+          "german": "Nach der Grippe erhole ich mich langsam.",
+          "english": "After the flu I’m slowly recovering."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "erholt sich",
+        "preterite": "erholte sich",
+        "perfect": "hat sich erholt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch6-029",
+      "german": "Obst",
+      "english": "fruit",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ohpst",
+      "examples": [
+        {
+          "german": "Ich esse jeden Tag Obst.",
+          "english": "I eat fruit every day."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-030",
+      "german": "Gemüse",
+      "english": "vegetables",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-MÜ-ze",
+      "examples": [
+        {
+          "german": "Gemüse gehört zu jeder Mahlzeit.",
+          "english": "Vegetables belong in every meal."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-031",
+      "german": "kochen",
+      "english": "to cook",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "KO-khen",
+      "examples": [
+        {
+          "german": "Ich koche gern frisch.",
+          "english": "I like cooking fresh food."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kocht",
+        "preterite": "kochte",
+        "perfect": "hat gekocht"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch6-032",
+      "german": "Fitnessstudio",
+      "english": "gym",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FIT-nes-shtoo-dyo",
+      "examples": [
+        {
+          "german": "Nach der Arbeit gehe ich ins Fitnessstudio.",
+          "english": "After work I go to the gym."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fitnessstudios",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-033",
+      "german": "laufen",
+      "english": "to run",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "LOW-fen",
+      "examples": [
+        {
+          "german": "Ich laufe jeden Morgen im Park.",
+          "english": "I run in the park every morning."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "läuft",
+        "preterite": "lief",
+        "perfect": "ist gelaufen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch6-034",
+      "german": "Mahlzeit",
+      "english": "meal",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MAHL-tsait",
+      "examples": [
+        {
+          "german": "Wir essen drei Mahlzeiten am Tag.",
+          "english": "We eat three meals a day."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mahlzeiten",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-035",
+      "german": "Gesundheit",
+      "english": "health",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-ZOONT-hait",
+      "examples": [
+        {
+          "german": "Gesundheit ist das Wichtigste.",
+          "english": "Health is the most important thing."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-036",
+      "german": "Ernährung",
+      "english": "nutrition, diet",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "er-NAY-roong",
+      "examples": [
+        {
+          "german": "Eine ausgewogene Ernährung ist wichtig.",
+          "english": "A balanced diet is important."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-037",
+      "german": "sich ernähren",
+      "english": "to eat, to feed oneself",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh er-NAY-ren",
+      "examples": [
+        {
+          "german": "Sie ernährt sich vegetarisch.",
+          "english": "She eats a vegetarian diet."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "ernährt sich",
+        "preterite": "ernährte sich",
+        "perfect": "hat sich ernährt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch6-038",
+      "german": "Bewegung",
+      "english": "exercise, movement",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-VAY-goong",
+      "examples": [
+        {
+          "german": "Zu wenig Bewegung macht krank.",
+          "english": "Too little exercise makes you ill."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bewegungen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-039",
+      "german": "sich bewegen",
+      "english": "to move, to exercise",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh be-VAY-gen",
+      "examples": [
+        {
+          "german": "Man sollte sich täglich bewegen.",
+          "english": "You should exercise every day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "bewegt sich",
+        "preterite": "bewegte sich",
+        "perfect": "hat sich bewegt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch6-040",
+      "german": "abnehmen",
+      "english": "to lose weight",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-nay-men",
+      "examples": [
+        {
+          "german": "Ich möchte fünf Kilo abnehmen.",
+          "english": "I’d like to lose five kilos."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "nimmt ab",
+        "preterite": "nahm ab",
+        "perfect": "hat abgenommen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch6-041",
+      "german": "Diät",
+      "english": "diet (slimming)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "di-AYT",
+      "examples": [
+        {
+          "german": "Er macht schon wieder eine Diät.",
+          "english": "He’s on a diet again."
+        }
+      ],
+      "gender": "die",
+      "plural": "Diäten",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-042",
+      "german": "Kalorie",
+      "english": "calorie",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ka-lo-REE",
+      "examples": [
+        {
+          "german": "Dieses Gericht hat wenig Kalorien.",
+          "english": "This dish has few calories."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kalorien",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-043",
+      "german": "Vitamin",
+      "english": "vitamin",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "vi-ta-MEEN",
+      "examples": [
+        {
+          "german": "Obst enthält viele Vitamine.",
+          "english": "Fruit contains a lot of vitamins."
+        }
+      ],
+      "gender": "das",
+      "plural": "Vitamine",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-044",
+      "german": "vegetarisch",
+      "english": "vegetarian",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ve-ge-TAH-rish",
+      "examples": [
+        {
+          "german": "Ich esse seit Jahren vegetarisch.",
+          "english": "I’ve eaten vegetarian for years."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-045",
+      "german": "vegan",
+      "english": "vegan",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ve-GAHN",
+      "examples": [
+        {
+          "german": "Immer mehr Menschen leben vegan.",
+          "english": "More and more people live vegan."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-046",
+      "german": "Verletzung",
+      "english": "injury",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-LE-tsoong",
+      "examples": [
+        {
+          "german": "Die Verletzung heilt langsam.",
+          "english": "The injury is healing slowly."
+        }
+      ],
+      "gender": "die",
+      "plural": "Verletzungen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-047",
+      "german": "sich verletzen",
+      "english": "to injure oneself",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh fer-LE-tsen",
+      "examples": [
+        {
+          "german": "Beim Sport habe ich mich verletzt.",
+          "english": "I injured myself doing sport."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verletzt sich",
+        "preterite": "verletzte sich",
+        "perfect": "hat sich verletzt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch6-048",
+      "german": "Behandlung",
+      "english": "treatment",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-HAND-loong",
+      "examples": [
+        {
+          "german": "Die Behandlung dauert zwei Wochen.",
+          "english": "The treatment lasts two weeks."
+        }
+      ],
+      "gender": "die",
+      "plural": "Behandlungen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-049",
+      "german": "Patient",
+      "english": "patient",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "pa-TSYENT",
+      "examples": [
+        {
+          "german": "Der Patient wartet im Wartezimmer.",
+          "english": "The patient is waiting in the waiting room."
+        }
+      ],
+      "gender": "der",
+      "plural": "Patienten",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-050",
+      "german": "Krankenkasse",
+      "english": "health insurance fund",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KRAN-ken-ka-se",
+      "examples": [
+        {
+          "german": "Die Krankenkasse zahlt die Behandlung.",
+          "english": "The health insurance pays for the treatment."
+        }
+      ],
+      "gender": "die",
+      "plural": "Krankenkassen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-051",
+      "german": "Impfung",
+      "english": "vaccination",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "IMP-foong",
+      "examples": [
+        {
+          "german": "Die Impfung schützt vor Grippe.",
+          "english": "The vaccination protects against flu."
+        }
+      ],
+      "gender": "die",
+      "plural": "Impfungen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-052",
+      "german": "impfen",
+      "english": "to vaccinate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "IMP-fen",
+      "examples": [
+        {
+          "german": "Ich lasse mich gegen Grippe impfen.",
+          "english": "I’m getting vaccinated against flu."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "impft",
+        "preterite": "impfte",
+        "perfect": "hat geimpft"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch6-053",
+      "german": "sich entspannen",
+      "english": "to relax",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh ent-SHPA-nen",
+      "examples": [
+        {
+          "german": "Beim Yoga entspanne ich mich.",
+          "english": "I relax doing yoga."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "entspannt sich",
+        "preterite": "entspannte sich",
+        "perfect": "hat sich entspannt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch6-054",
+      "german": "Entspannung",
+      "english": "relaxation",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ent-SHPA-noong",
+      "examples": [
+        {
+          "german": "Entspannung ist genauso wichtig wie Sport.",
+          "english": "Relaxation is as important as sport."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-055",
+      "german": "fit",
+      "english": "fit",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "fit",
+      "examples": [
+        {
+          "german": "Mit 60 ist sie noch sehr fit.",
+          "english": "At 60 she’s still very fit."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-056",
+      "german": "Ausdauer",
+      "english": "stamina, endurance",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-dow-er",
+      "examples": [
+        {
+          "german": "Beim Laufen trainiert man die Ausdauer.",
+          "english": "Running trains your stamina."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-057",
+      "german": "Wartezimmer",
+      "english": "waiting room",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VAR-te-tsi-mer",
+      "examples": [
+        {
+          "german": "Im Wartezimmer sitzen viele Leute.",
+          "english": "A lot of people are sitting in the waiting room."
+        }
+      ],
+      "gender": "das",
+      "plural": "Wartezimmer",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-058",
+      "german": "Beschwerden",
+      "english": "complaints, symptoms",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-SHVAYR-den",
+      "examples": [
+        {
+          "german": "Haben Sie noch andere Beschwerden?",
+          "english": "Do you have any other symptoms?"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-059",
+      "german": "Wohlbefinden",
+      "english": "well-being",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VOHL-be-fin-den",
+      "examples": [
+        {
+          "german": "Sport steigert das Wohlbefinden.",
+          "english": "Sport increases well-being."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-060",
+      "german": "Nährstoff",
+      "english": "nutrient",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAYR-shtof",
+      "examples": [
+        {
+          "german": "Gemüse liefert wichtige Nährstoffe.",
+          "english": "Vegetables provide important nutrients."
+        }
+      ],
+      "gender": "der",
+      "plural": "Nährstoffe",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-061",
+      "german": "Eiweiß",
+      "english": "protein",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AI-vais",
+      "examples": [
+        {
+          "german": "Hülsenfrüchte enthalten viel Eiweiß.",
+          "english": "Pulses contain a lot of protein."
+        }
+      ],
+      "gender": "das",
+      "plural": "Eiweiße",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-062",
+      "german": "Kohlenhydrat",
+      "english": "carbohydrate",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KOH-len-hü-draht",
+      "examples": [
+        {
+          "german": "Nudeln bestehen vor allem aus Kohlenhydraten.",
+          "english": "Pasta consists mainly of carbohydrates."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kohlenhydrate",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-063",
+      "german": "Zucker",
+      "english": "sugar",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-ker",
+      "examples": [
+        {
+          "german": "Zu viel Zucker schadet den Zähnen.",
+          "english": "Too much sugar harms your teeth."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-064",
+      "german": "Übergewicht",
+      "english": "excess weight, obesity",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "Ü-ber-ge-vikht",
+      "examples": [
+        {
+          "german": "Übergewicht erhöht das Krankheitsrisiko.",
+          "english": "Excess weight raises the risk of illness."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-065",
+      "german": "Blutdruck",
+      "english": "blood pressure",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "BLOOT-drook",
+      "examples": [
+        {
+          "german": "Sein Blutdruck ist zu hoch.",
+          "english": "His blood pressure is too high."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-066",
+      "german": "Diagnose",
+      "english": "diagnosis",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "di-ag-NOH-ze",
+      "examples": [
+        {
+          "german": "Die Diagnose war zum Glück harmlos.",
+          "english": "Fortunately the diagnosis was harmless."
+        }
+      ],
+      "gender": "die",
+      "plural": "Diagnosen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-067",
+      "german": "Therapie",
+      "english": "therapy",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "te-ra-PEE",
+      "examples": [
+        {
+          "german": "Die Therapie hilft ihm sehr.",
+          "english": "The therapy helps him a lot."
+        }
+      ],
+      "gender": "die",
+      "plural": "Therapien",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-068",
+      "german": "chronisch",
+      "english": "chronic",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "KROH-nish",
+      "examples": [
+        {
+          "german": "Sie leidet an einer chronischen Krankheit.",
+          "english": "She suffers from a chronic illness."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-069",
+      "german": "Nebenwirkung",
+      "english": "side effect",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAY-ben-vir-koong",
+      "examples": [
+        {
+          "german": "Das Medikament hat kaum Nebenwirkungen.",
+          "english": "The medicine has hardly any side effects."
+        }
+      ],
+      "gender": "die",
+      "plural": "Nebenwirkungen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-070",
+      "german": "Dosis",
+      "english": "dose",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "DOH-zis",
+      "examples": [
+        {
+          "german": "Überschreiten Sie die Dosis nicht.",
+          "english": "Do not exceed the dose."
+        }
+      ],
+      "gender": "die",
+      "plural": "Dosen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-071",
+      "german": "verschreiben",
+      "english": "to prescribe",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-SHRAI-ben",
+      "examples": [
+        {
+          "german": "Der Arzt hat mir Antibiotika verschrieben.",
+          "english": "The doctor prescribed me antibiotics."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "verschreibt",
+        "preterite": "verschrieb",
+        "perfect": "hat verschrieben"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch6-072",
+      "german": "vorbeugen",
+      "english": "to prevent, to guard against",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "FOR-boy-gen",
+      "examples": [
+        {
+          "german": "Bewegung beugt vielen Krankheiten vor.",
+          "english": "Exercise prevents many illnesses."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "beugt vor",
+        "preterite": "beugte vor",
+        "perfect": "hat vorgebeugt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch6-073",
+      "german": "Vorsorge",
+      "english": "prevention, check-up",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-zor-ge",
+      "examples": [
+        {
+          "german": "Zur Vorsorge gehe ich jährlich zum Arzt.",
+          "english": "For a check-up I go to the doctor yearly."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-074",
+      "german": "Lebenserwartung",
+      "english": "life expectancy",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-bens-er-var-toong",
+      "examples": [
+        {
+          "german": "Die Lebenserwartung steigt weiter.",
+          "english": "Life expectancy keeps rising."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-075",
+      "german": "Sucht",
+      "english": "addiction",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "zookht",
+      "examples": [
+        {
+          "german": "Rauchen kann zur Sucht werden.",
+          "english": "Smoking can become an addiction."
+        }
+      ],
+      "gender": "die",
+      "plural": "Süchte",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-076",
+      "german": "süchtig",
+      "english": "addicted",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ZÜKH-tikh",
+      "examples": [
+        {
+          "german": "Er ist süchtig nach Zucker.",
+          "english": "He’s addicted to sugar."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-077",
+      "german": "ausgewogen",
+      "english": "balanced",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "OWS-ge-voh-gen",
+      "examples": [
+        {
+          "german": "Achte auf eine ausgewogene Ernährung.",
+          "english": "Pay attention to a balanced diet."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-078",
+      "german": "Krankheit",
+      "english": "illness, disease",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KRANK-hait",
+      "examples": [
+        {
+          "german": "Diese Krankheit ist gut behandelbar.",
+          "english": "This illness is easily treatable."
+        }
+      ],
+      "gender": "die",
+      "plural": "Krankheiten",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-079",
+      "german": "Immunsystem",
+      "english": "immune system",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "i-MOON-züs-taym",
+      "examples": [
+        {
+          "german": "Schlaf stärkt das Immunsystem.",
+          "english": "Sleep strengthens the immune system."
+        }
+      ],
+      "gender": "das",
+      "plural": "Immunsysteme",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-080",
+      "german": "Stoffwechsel",
+      "english": "metabolism",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTOF-vek-sel",
+      "examples": [
+        {
+          "german": "Sport regt den Stoffwechsel an.",
+          "english": "Exercise stimulates the metabolism."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-081",
+      "german": "Verdauung",
+      "english": "digestion",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-DOW-oong",
+      "examples": [
+        {
+          "german": "Ballaststoffe fördern die Verdauung.",
+          "english": "Fibre aids digestion."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-082",
+      "german": "Unverträglichkeit",
+      "english": "intolerance",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "OON-fer-trayk-likh-kait",
+      "examples": [
+        {
+          "german": "Er hat eine Laktose-Unverträglichkeit.",
+          "english": "He has a lactose intolerance."
+        }
+      ],
+      "gender": "die",
+      "plural": "Unverträglichkeiten",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-083",
+      "german": "Allergie",
+      "english": "allergy",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "a-ler-GEE",
+      "examples": [
+        {
+          "german": "Im Frühling wird ihre Allergie schlimmer.",
+          "english": "In spring her allergy gets worse."
+        }
+      ],
+      "gender": "die",
+      "plural": "Allergien",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-084",
+      "german": "allergisch",
+      "english": "allergic",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "a-LER-gish",
+      "examples": [
+        {
+          "german": "Ich bin allergisch gegen Nüsse.",
+          "english": "I’m allergic to nuts."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-085",
+      "german": "Genesung",
+      "english": "recovery",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-NAY-zoong",
+      "examples": [
+        {
+          "german": "Wir wünschen gute Genesung.",
+          "english": "We wish you a speedy recovery."
+        }
+      ],
+      "gender": "die",
+      "plural": "Genesungen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-086",
+      "german": "genesen",
+      "english": "to recover, to convalesce",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "ge-NAY-zen",
+      "examples": [
+        {
+          "german": "Er ist von der Operation gut genesen.",
+          "english": "He recovered well from the operation."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "genest",
+        "preterite": "genas",
+        "perfect": "ist genesen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch6-087",
+      "german": "Rehabilitation",
+      "english": "rehabilitation",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "re-ha-bi-li-ta-TSYOHN",
+      "examples": [
+        {
+          "german": "Nach dem Unfall folgt die Rehabilitation.",
+          "english": "After the accident comes rehabilitation."
+        }
+      ],
+      "gender": "die",
+      "plural": "Rehabilitationen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-088",
+      "german": "Befund",
+      "english": "findings, medical result",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-FOONT",
+      "examples": [
+        {
+          "german": "Der Befund war zum Glück unauffällig.",
+          "english": "Fortunately the result was unremarkable."
+        }
+      ],
+      "gender": "der",
+      "plural": "Befunde",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-089",
+      "german": "Symptom",
+      "english": "symptom",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "züm-PTOHM",
+      "examples": [
+        {
+          "german": "Fieber ist ein typisches Symptom.",
+          "english": "Fever is a typical symptom."
+        }
+      ],
+      "gender": "das",
+      "plural": "Symptome",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-090",
+      "german": "akut",
+      "english": "acute",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "a-KOOT",
+      "examples": [
+        {
+          "german": "Er hat akute Beschwerden.",
+          "english": "He has acute symptoms."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-091",
+      "german": "Regeneration",
+      "english": "regeneration, recovery",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "re-ge-ne-ra-TSYOHN",
+      "examples": [
+        {
+          "german": "Nach dem Training braucht der Körper Regeneration.",
+          "english": "After training the body needs recovery."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-092",
+      "german": "Achtsamkeit",
+      "english": "mindfulness",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AKHT-zam-kait",
+      "examples": [
+        {
+          "german": "Achtsamkeit hilft gegen Stress.",
+          "english": "Mindfulness helps against stress."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-093",
+      "german": "Mangelernährung",
+      "english": "malnutrition",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "MANG-el-er-nay-roong",
+      "examples": [
+        {
+          "german": "Mangelernährung schwächt den Körper.",
+          "english": "Malnutrition weakens the body."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-094",
+      "german": "leiden",
+      "english": "to suffer",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "LAI-den",
+      "examples": [
+        {
+          "german": "Sie leidet an Migräne.",
+          "english": "She suffers from migraines."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "leidet",
+        "preterite": "litt",
+        "perfect": "hat gelitten"
+      },
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch6-095",
+      "german": "Prävention",
+      "english": "prevention",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "pre-ven-TSYOHN",
+      "examples": [
+        {
+          "german": "Prävention ist billiger als Behandlung.",
+          "english": "Prevention is cheaper than treatment."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-096",
+      "german": "belastend",
+      "english": "stressful, taxing",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-LAS-tent",
+      "examples": [
+        {
+          "german": "Die Diagnose war sehr belastend.",
+          "english": "The diagnosis was very stressful."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-097",
+      "german": "Prophylaxe",
+      "english": "prophylaxis, preventive care",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "pro-fü-LAK-se",
+      "examples": [
+        {
+          "german": "Zur Prophylaxe geht man zweimal jährlich zum Zahnarzt.",
+          "english": "For prophylaxis you see the dentist twice a year."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-098",
+      "german": "Adipositas",
+      "english": "obesity (medical)",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "a-di-PO-zi-tas",
+      "examples": [
+        {
+          "german": "Adipositas gilt als Volkskrankheit.",
+          "english": "Obesity is regarded as a widespread disease."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-099",
+      "german": "Volkskrankheit",
+      "english": "widespread disease",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOLKS-krank-hait",
+      "examples": [
+        {
+          "german": "Diabetes ist eine Volkskrankheit.",
+          "english": "Diabetes is a widespread disease."
+        }
+      ],
+      "gender": "die",
+      "plural": "Volkskrankheiten",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-100",
+      "german": "Selbstmedikation",
+      "english": "self-medication",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZELPST-me-di-ka-tsyohn",
+      "examples": [
+        {
+          "german": "Selbstmedikation kann gefährlich sein.",
+          "english": "Self-medication can be dangerous."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-101",
+      "german": "Kontraindikation",
+      "english": "contraindication",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "KON-tra-in-di-ka-tsyohn",
+      "examples": [
+        {
+          "german": "Beachten Sie mögliche Kontraindikationen.",
+          "english": "Note any possible contraindications."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kontraindikationen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-102",
+      "german": "Rekonvaleszenz",
+      "english": "convalescence",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-kon-va-les-TSENTS",
+      "examples": [
+        {
+          "german": "Die Rekonvaleszenz dauerte Monate.",
+          "english": "The convalescence lasted months."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-103",
+      "german": "Krankheitsbild",
+      "english": "clinical picture",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "KRANK-haits-bilt",
+      "examples": [
+        {
+          "german": "Das Krankheitsbild ist komplex.",
+          "english": "The clinical picture is complex."
+        }
+      ],
+      "gender": "das",
+      "plural": "Krankheitsbilder",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-104",
+      "german": "Lebensqualität",
+      "english": "quality of life",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-bens-kva-li-tayt",
+      "examples": [
+        {
+          "german": "Die Therapie verbessert die Lebensqualität.",
+          "english": "The therapy improves quality of life."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-105",
+      "german": "Resilienz",
+      "english": "resilience",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-zi-LYENTS",
+      "examples": [
+        {
+          "german": "Resilienz hilft, Krisen zu bewältigen.",
+          "english": "Resilience helps you cope with crises."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-106",
+      "german": "Morbidität",
+      "english": "morbidity",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "mor-bi-di-TAYT",
+      "examples": [
+        {
+          "german": "Die Morbidität ist in der Region hoch.",
+          "english": "Morbidity is high in the region."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-107",
+      "german": "Ballaststoff",
+      "english": "dietary fibre",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "BA-last-shtof",
+      "examples": [
+        {
+          "german": "Vollkornbrot enthält viele Ballaststoffe.",
+          "english": "Wholemeal bread contains a lot of fibre."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ballaststoffe",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Full CEFR range: filter by level (A1–C2) or pick “Any level” to study the whole chapter.",
+    "Pairs with the Chapter 6 grammar quiz (final clauses damit/um…zu + verbs with prepositions).",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+  ]
+}
