@@ -1,0 +1,2149 @@
+{
+  "topicId": "chapter-7",
+  "topicTitle": "Chapter 7 · Living Together",
+  "theme": "Chapter 7 · Living Together",
+  "level": "B1",
+  "category": "chapters",
+  "icon": "🤝",
+  "description": "Chapter 7 — living together, full A1→C2: friends & relationships, the community & clubs, values, respect & tolerance, conflict & compromise, integration & diversity, and the language of society (Teilhabe, Zivilcourage, Pluralität…). Each card has gender/plural or verb tenses, pronunciation and a translated example.",
+  "flashcards": [
+    {
+      "id": "ch7-001",
+      "german": "Freund",
+      "english": "friend",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "froynt",
+      "examples": [
+        {
+          "german": "Mein bester Freund heißt Tom.",
+          "english": "My best friend is called Tom."
+        }
+      ],
+      "gender": "der",
+      "plural": "Freunde",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-002",
+      "german": "Familie",
+      "english": "family",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "fa-MEE-lye",
+      "examples": [
+        {
+          "german": "Meine Familie ist ziemlich groß.",
+          "english": "My family is quite big."
+        }
+      ],
+      "gender": "die",
+      "plural": "Familien",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-003",
+      "german": "Leute",
+      "english": "people",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "LOY-te",
+      "examples": [
+        {
+          "german": "Auf dem Fest waren viele Leute.",
+          "english": "There were lots of people at the party."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-004",
+      "german": "zusammen",
+      "english": "together",
+      "level": "A1",
+      "partOfSpeech": "adverb",
+      "phonetics": "tsoo-ZA-men",
+      "examples": [
+        {
+          "german": "Wir essen jeden Abend zusammen.",
+          "english": "We eat together every evening."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch7-005",
+      "german": "helfen",
+      "english": "to help",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "HEL-fen",
+      "examples": [
+        {
+          "german": "Ich helfe meinem Nachbarn gern.",
+          "english": "I like helping my neighbour."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "hilft",
+        "preterite": "half",
+        "perfect": "hat geholfen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-006",
+      "german": "sprechen",
+      "english": "to speak, to talk",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHPRE-khen",
+      "examples": [
+        {
+          "german": "Wir sprechen oft über Politik.",
+          "english": "We often talk about politics."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "spricht",
+        "preterite": "sprach",
+        "perfect": "hat gesprochen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-007",
+      "german": "kennen",
+      "english": "to know (someone)",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "KE-nen",
+      "examples": [
+        {
+          "german": "Ich kenne sie schon lange.",
+          "english": "I’ve known her for a long time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "kennt",
+        "preterite": "kannte",
+        "perfect": "hat gekannt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-008",
+      "german": "Fest",
+      "english": "party, celebration",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "fest",
+      "examples": [
+        {
+          "german": "Am Wochenende feiern wir ein Fest.",
+          "english": "At the weekend we’re having a party."
+        }
+      ],
+      "gender": "das",
+      "plural": "Feste",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-009",
+      "german": "treffen",
+      "english": "to meet",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "TRE-fen",
+      "examples": [
+        {
+          "german": "Wir treffen uns um sechs.",
+          "english": "We’re meeting at six."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "trifft",
+        "preterite": "traf",
+        "perfect": "hat getroffen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-010",
+      "german": "nett",
+      "english": "nice, kind",
+      "level": "A1",
+      "partOfSpeech": "adjective",
+      "phonetics": "net",
+      "examples": [
+        {
+          "german": "Unsere Nachbarn sind sehr nett.",
+          "english": "Our neighbours are very nice."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-011",
+      "german": "Kind",
+      "english": "child",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "kint",
+      "examples": [
+        {
+          "german": "Die Kinder spielen draußen.",
+          "english": "The children are playing outside."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kinder",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-012",
+      "german": "Freundschaft",
+      "english": "friendship",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FROYNT-shaft",
+      "examples": [
+        {
+          "german": "Unsere Freundschaft ist mir wichtig.",
+          "english": "Our friendship is important to me."
+        }
+      ],
+      "gender": "die",
+      "plural": "Freundschaften",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-013",
+      "german": "Beziehung",
+      "english": "relationship",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-TSEE-oong",
+      "examples": [
+        {
+          "german": "Sie führen eine gute Beziehung.",
+          "english": "They have a good relationship."
+        }
+      ],
+      "gender": "die",
+      "plural": "Beziehungen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-014",
+      "german": "sich streiten",
+      "english": "to argue, to quarrel",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh SHTRAI-ten",
+      "examples": [
+        {
+          "german": "Manchmal streiten wir uns über Kleinigkeiten.",
+          "english": "Sometimes we argue over little things."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "streitet sich",
+        "preterite": "stritt sich",
+        "perfect": "hat sich gestritten"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch7-015",
+      "german": "Streit",
+      "english": "argument, quarrel",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shtrait",
+      "examples": [
+        {
+          "german": "Wir hatten einen kurzen Streit.",
+          "english": "We had a short argument."
+        }
+      ],
+      "gender": "der",
+      "plural": "Streits",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-016",
+      "german": "einladen",
+      "english": "to invite",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-lah-den",
+      "examples": [
+        {
+          "german": "Ich lade dich zum Essen ein.",
+          "english": "I’m inviting you to dinner."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lädt ein",
+        "preterite": "lud ein",
+        "perfect": "hat eingeladen"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-017",
+      "german": "Einladung",
+      "english": "invitation",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-lah-doong",
+      "examples": [
+        {
+          "german": "Danke für die Einladung!",
+          "english": "Thanks for the invitation!"
+        }
+      ],
+      "gender": "die",
+      "plural": "Einladungen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-018",
+      "german": "Verein",
+      "english": "club, association",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-AIN",
+      "examples": [
+        {
+          "german": "Ich bin Mitglied in einem Sportverein.",
+          "english": "I’m a member of a sports club."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vereine",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-019",
+      "german": "feiern",
+      "english": "to celebrate",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "FAI-ern",
+      "examples": [
+        {
+          "german": "Wir feiern seinen Geburtstag.",
+          "english": "We’re celebrating his birthday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "feiert",
+        "preterite": "feierte",
+        "perfect": "hat gefeiert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-020",
+      "german": "gemeinsam",
+      "english": "joint, together",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-MAIN-zam",
+      "examples": [
+        {
+          "german": "Wir haben ein gemeinsames Projekt.",
+          "english": "We have a joint project."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-021",
+      "german": "sich verstehen",
+      "english": "to get on (with each other)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh fer-SHTAY-en",
+      "examples": [
+        {
+          "german": "Wir verstehen uns sehr gut.",
+          "english": "We get on very well."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "versteht sich",
+        "preterite": "verstand sich",
+        "perfect": "hat sich verstanden"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch7-022",
+      "german": "höflich",
+      "english": "polite",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "HÖF-likh",
+      "examples": [
+        {
+          "german": "Sei bitte höflich zu den Gästen.",
+          "english": "Please be polite to the guests."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-023",
+      "german": "Hilfe",
+      "english": "help",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HIL-fe",
+      "examples": [
+        {
+          "german": "Danke für deine Hilfe!",
+          "english": "Thanks for your help!"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-024",
+      "german": "Gast",
+      "english": "guest",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "gast",
+      "examples": [
+        {
+          "german": "Heute Abend kommen Gäste.",
+          "english": "Guests are coming this evening."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gäste",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-025",
+      "german": "sich kennenlernen",
+      "english": "to get to know each other",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh KE-nen-ler-nen",
+      "examples": [
+        {
+          "german": "Wir haben uns im Kurs kennengelernt.",
+          "english": "We got to know each other in the course."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "lernt sich kennen",
+        "preterite": "lernte sich kennen",
+        "perfect": "hat sich kennengelernt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch7-026",
+      "german": "Gesellschaft",
+      "english": "society",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-ZEL-shaft",
+      "examples": [
+        {
+          "german": "Unsere Gesellschaft verändert sich schnell.",
+          "english": "Our society is changing fast."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gesellschaften",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-027",
+      "german": "Gemeinschaft",
+      "english": "community",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-MAIN-shaft",
+      "examples": [
+        {
+          "german": "In der Gemeinschaft hilft man sich.",
+          "english": "In the community people help each other."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gemeinschaften",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-028",
+      "german": "Zusammenleben",
+      "english": "living together, coexistence",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "tsoo-ZA-men-lay-ben",
+      "examples": [
+        {
+          "german": "Das Zusammenleben funktioniert gut.",
+          "english": "Living together works well."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-029",
+      "german": "Integration",
+      "english": "integration",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "in-te-gra-TSYOHN",
+      "examples": [
+        {
+          "german": "Sprache ist der Schlüssel zur Integration.",
+          "english": "Language is the key to integration."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-030",
+      "german": "sich integrieren",
+      "english": "to integrate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh in-te-GREE-ren",
+      "examples": [
+        {
+          "german": "Sie hat sich schnell integriert.",
+          "english": "She integrated quickly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "integriert sich",
+        "preterite": "integrierte sich",
+        "perfect": "hat sich integriert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch7-031",
+      "german": "Kultur",
+      "english": "culture",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "kool-TOOR",
+      "examples": [
+        {
+          "german": "Ich interessiere mich für fremde Kulturen.",
+          "english": "I’m interested in other cultures."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kulturen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-032",
+      "german": "Tradition",
+      "english": "tradition",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "tra-di-TSYOHN",
+      "examples": [
+        {
+          "german": "Diese Tradition ist sehr alt.",
+          "english": "This tradition is very old."
+        }
+      ],
+      "gender": "die",
+      "plural": "Traditionen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-033",
+      "german": "Wert",
+      "english": "value",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "vert",
+      "examples": [
+        {
+          "german": "Ehrlichkeit ist ein wichtiger Wert.",
+          "english": "Honesty is an important value."
+        }
+      ],
+      "gender": "der",
+      "plural": "Werte",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-034",
+      "german": "Toleranz",
+      "english": "tolerance",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "to-le-RANTS",
+      "examples": [
+        {
+          "german": "Toleranz ist die Basis des Zusammenlebens.",
+          "english": "Tolerance is the basis of coexistence."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-035",
+      "german": "tolerant",
+      "english": "tolerant",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "to-le-RANT",
+      "examples": [
+        {
+          "german": "Man sollte tolerant gegenüber anderen sein.",
+          "english": "You should be tolerant towards others."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-036",
+      "german": "Respekt",
+      "english": "respect",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "re-SPEKT",
+      "examples": [
+        {
+          "german": "Respekt ist wichtiger als Sympathie.",
+          "english": "Respect matters more than liking someone."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-037",
+      "german": "respektieren",
+      "english": "to respect",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "re-spek-TEE-ren",
+      "examples": [
+        {
+          "german": "Wir respektieren die Meinung der anderen.",
+          "english": "We respect other people’s opinions."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "respektiert",
+        "preterite": "respektierte",
+        "perfect": "hat respektiert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-038",
+      "german": "Konflikt",
+      "english": "conflict",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-FLIKT",
+      "examples": [
+        {
+          "german": "Der Konflikt wurde friedlich gelöst.",
+          "english": "The conflict was resolved peacefully."
+        }
+      ],
+      "gender": "der",
+      "plural": "Konflikte",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-039",
+      "german": "lösen",
+      "english": "to solve, to resolve",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "LÖ-zen",
+      "examples": [
+        {
+          "german": "Wir müssen das Problem gemeinsam lösen.",
+          "english": "We have to solve the problem together."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "löst",
+        "preterite": "löste",
+        "perfect": "hat gelöst"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-040",
+      "german": "Diskussion",
+      "english": "discussion",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "dis-koo-SYOHN",
+      "examples": [
+        {
+          "german": "Die Diskussion war sehr lebhaft.",
+          "english": "The discussion was very lively."
+        }
+      ],
+      "gender": "die",
+      "plural": "Diskussionen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-041",
+      "german": "diskutieren",
+      "english": "to discuss",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "dis-koo-TEE-ren",
+      "examples": [
+        {
+          "german": "Wir diskutieren über Klimapolitik.",
+          "english": "We’re discussing climate policy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "diskutiert",
+        "preterite": "diskutierte",
+        "perfect": "hat diskutiert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-042",
+      "german": "akzeptieren",
+      "english": "to accept",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ak-tsep-TEE-ren",
+      "examples": [
+        {
+          "german": "Man muss andere Meinungen akzeptieren.",
+          "english": "You have to accept other opinions."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "akzeptiert",
+        "preterite": "akzeptierte",
+        "perfect": "hat akzeptiert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-043",
+      "german": "Gleichberechtigung",
+      "english": "equal rights",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GLAIKH-be-rekh-ti-goong",
+      "examples": [
+        {
+          "german": "Gleichberechtigung ist noch nicht erreicht.",
+          "english": "Equal rights have not yet been achieved."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-044",
+      "german": "Rücksicht",
+      "english": "consideration",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "RÜK-zikht",
+      "examples": [
+        {
+          "german": "Nimm bitte Rücksicht auf die Nachbarn.",
+          "english": "Please show consideration for the neighbours."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-045",
+      "german": "Vorurteil",
+      "english": "prejudice",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-oor-tail",
+      "examples": [
+        {
+          "german": "Man sollte Vorurteile abbauen.",
+          "english": "We should break down prejudices."
+        }
+      ],
+      "gender": "das",
+      "plural": "Vorurteile",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-046",
+      "german": "Heimat",
+      "english": "home, homeland",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HAI-maht",
+      "examples": [
+        {
+          "german": "Deutschland ist inzwischen meine Heimat.",
+          "english": "Germany is now my home."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-047",
+      "german": "Heimweh",
+      "english": "homesickness",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HAIM-vay",
+      "examples": [
+        {
+          "german": "Am Anfang hatte ich starkes Heimweh.",
+          "english": "At first I was very homesick."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-048",
+      "german": "sich anpassen",
+      "english": "to adapt",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh AN-pa-sen",
+      "examples": [
+        {
+          "german": "Man muss sich an neue Regeln anpassen.",
+          "english": "You have to adapt to new rules."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "passt sich an",
+        "preterite": "passte sich an",
+        "perfect": "hat sich angepasst"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch7-049",
+      "german": "Vielfalt",
+      "english": "diversity",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FEEL-falt",
+      "examples": [
+        {
+          "german": "Die kulturelle Vielfalt bereichert die Stadt.",
+          "english": "Cultural diversity enriches the city."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-050",
+      "german": "vielfältig",
+      "english": "diverse, varied",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "FEEL-fel-tikh",
+      "examples": [
+        {
+          "german": "Die Gesellschaft ist heute sehr vielfältig.",
+          "english": "Society today is very diverse."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-051",
+      "german": "Herkunft",
+      "english": "origin, background",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAYR-koonft",
+      "examples": [
+        {
+          "german": "Ihre Herkunft spielt für uns keine Rolle.",
+          "english": "Her background doesn’t matter to us."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-052",
+      "german": "Minderheit",
+      "english": "minority",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MIN-der-hait",
+      "examples": [
+        {
+          "german": "Die Rechte von Minderheiten müssen geschützt werden.",
+          "english": "Minority rights must be protected."
+        }
+      ],
+      "gender": "die",
+      "plural": "Minderheiten",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-053",
+      "german": "Mehrheit",
+      "english": "majority",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MAYR-hait",
+      "examples": [
+        {
+          "german": "Die Mehrheit stimmte dafür.",
+          "english": "The majority voted in favour."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mehrheiten",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-054",
+      "german": "Diskriminierung",
+      "english": "discrimination",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "dis-kri-mi-NEE-roong",
+      "examples": [
+        {
+          "german": "Diskriminierung ist gesetzlich verboten.",
+          "english": "Discrimination is prohibited by law."
+        }
+      ],
+      "gender": "die",
+      "plural": "Diskriminierungen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-055",
+      "german": "diskriminieren",
+      "english": "to discriminate against",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "dis-kri-mi-NEE-ren",
+      "examples": [
+        {
+          "german": "Niemand darf diskriminiert werden.",
+          "english": "No one may be discriminated against."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "diskriminiert",
+        "preterite": "diskriminierte",
+        "perfect": "hat diskriminiert"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-056",
+      "german": "ausgrenzen",
+      "english": "to exclude, to marginalise",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-gren-tsen",
+      "examples": [
+        {
+          "german": "Man darf niemanden ausgrenzen.",
+          "english": "No one should be excluded."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "grenzt aus",
+        "preterite": "grenzte aus",
+        "perfect": "hat ausgegrenzt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ]
+    },
+    {
+      "id": "ch7-057",
+      "german": "Zusammenhalt",
+      "english": "cohesion, solidarity",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "tsoo-ZA-men-halt",
+      "examples": [
+        {
+          "german": "In der Krise zeigt sich der Zusammenhalt.",
+          "english": "In a crisis, cohesion shows itself."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-058",
+      "german": "Solidarität",
+      "english": "solidarity",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "zo-li-da-ri-TAYT",
+      "examples": [
+        {
+          "german": "Solidarität hilft in schweren Zeiten.",
+          "english": "Solidarity helps in hard times."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-059",
+      "german": "solidarisch",
+      "english": "in solidarity, supportive",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "zo-li-DAH-rish",
+      "examples": [
+        {
+          "german": "Wir zeigen uns solidarisch mit den Betroffenen.",
+          "english": "We show solidarity with those affected."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-060",
+      "german": "Engagement",
+      "english": "commitment, involvement",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ang-gazh-MANG",
+      "examples": [
+        {
+          "german": "Ihr soziales Engagement ist vorbildlich.",
+          "english": "Her social commitment is exemplary."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-061",
+      "german": "Teilhabe",
+      "english": "participation, inclusion",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TAIL-hah-be",
+      "examples": [
+        {
+          "german": "Politische Teilhabe ist ein Grundrecht.",
+          "english": "Political participation is a basic right."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-062",
+      "german": "Chancengleichheit",
+      "english": "equality of opportunity",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHANG-sen-glaikh-hait",
+      "examples": [
+        {
+          "german": "Bildung schafft Chancengleichheit.",
+          "english": "Education creates equality of opportunity."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-063",
+      "german": "Migration",
+      "english": "migration",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "mi-gra-TSYOHN",
+      "examples": [
+        {
+          "german": "Migration prägt viele Gesellschaften.",
+          "english": "Migration shapes many societies."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-064",
+      "german": "Staatsbürgerschaft",
+      "english": "citizenship",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTAHTS-bür-ger-shaft",
+      "examples": [
+        {
+          "german": "Nach acht Jahren beantragte er die Staatsbürgerschaft.",
+          "english": "After eight years he applied for citizenship."
+        }
+      ],
+      "gender": "die",
+      "plural": "Staatsbürgerschaften",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-065",
+      "german": "Kompromiss",
+      "english": "compromise",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "kom-pro-MIS",
+      "examples": [
+        {
+          "german": "Wir haben einen guten Kompromiss gefunden.",
+          "english": "We found a good compromise."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kompromisse",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-066",
+      "german": "Verständigung",
+      "english": "communication, mutual understanding",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-SHTEN-di-goong",
+      "examples": [
+        {
+          "german": "Sprache ermöglicht Verständigung.",
+          "english": "Language makes mutual understanding possible."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-067",
+      "german": "rücksichtsvoll",
+      "english": "considerate",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "RÜK-zikhts-fol",
+      "examples": [
+        {
+          "german": "Er ist immer rücksichtsvoll gegenüber anderen.",
+          "english": "He’s always considerate towards others."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-068",
+      "german": "Nachbarschaftshilfe",
+      "english": "neighbourly help",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAKH-bar-shafts-hil-fe",
+      "examples": [
+        {
+          "german": "Nachbarschaftshilfe funktioniert hier gut.",
+          "english": "Neighbourly help works well here."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-069",
+      "german": "Inklusion",
+      "english": "inclusion",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "in-kloo-ZYOHN",
+      "examples": [
+        {
+          "german": "Inklusion bedeutet Teilhabe für alle.",
+          "english": "Inclusion means participation for everyone."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-070",
+      "german": "inklusiv",
+      "english": "inclusive",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "in-kloo-ZEEF",
+      "examples": [
+        {
+          "german": "Wir wollen eine inklusive Gesellschaft.",
+          "english": "We want an inclusive society."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-071",
+      "german": "Gemeinwohl",
+      "english": "common good",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-MAIN-vohl",
+      "examples": [
+        {
+          "german": "Politik sollte dem Gemeinwohl dienen.",
+          "english": "Politics should serve the common good."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-072",
+      "german": "Zugehörigkeit",
+      "english": "belonging, affiliation",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-ge-hö-rikh-kait",
+      "examples": [
+        {
+          "german": "Das Gefühl der Zugehörigkeit ist wichtig.",
+          "english": "The feeling of belonging is important."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-073",
+      "german": "Identität",
+      "english": "identity",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "i-den-ti-TAYT",
+      "examples": [
+        {
+          "german": "Sprache ist Teil der Identität.",
+          "english": "Language is part of one’s identity."
+        }
+      ],
+      "gender": "die",
+      "plural": "Identitäten",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-074",
+      "german": "Sozialisation",
+      "english": "socialisation",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "zo-tsya-li-za-TSYOHN",
+      "examples": [
+        {
+          "german": "Die Sozialisation prägt unser Verhalten.",
+          "english": "Socialisation shapes our behaviour."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-075",
+      "german": "Zivilcourage",
+      "english": "moral courage, civil courage",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "tsi-VEEL-koo-rah-zhe",
+      "examples": [
+        {
+          "german": "Zivilcourage bedeutet, nicht wegzusehen.",
+          "english": "Civil courage means not looking away."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-076",
+      "german": "Empathie",
+      "english": "empathy",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "em-pa-TEE",
+      "examples": [
+        {
+          "german": "Empathie erleichtert das Zusammenleben.",
+          "english": "Empathy makes living together easier."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-077",
+      "german": "empathisch",
+      "english": "empathetic",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "em-PAH-tish",
+      "examples": [
+        {
+          "german": "Sie reagiert sehr empathisch.",
+          "english": "She responds very empathetically."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-078",
+      "german": "Rücksichtnahme",
+      "english": "consideration (for others)",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "RÜK-zikht-nah-me",
+      "examples": [
+        {
+          "german": "Gegenseitige Rücksichtnahme ist entscheidend.",
+          "english": "Mutual consideration is decisive."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-079",
+      "german": "kompromissbereit",
+      "english": "willing to compromise",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "kom-pro-MIS-be-rait",
+      "examples": [
+        {
+          "german": "Beide Seiten sind kompromissbereit.",
+          "english": "Both sides are willing to compromise."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-080",
+      "german": "Eigenverantwortung",
+      "english": "personal responsibility",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AI-gen-fer-ant-vor-toong",
+      "examples": [
+        {
+          "german": "Eigenverantwortung ist Teil des Erwachsenseins.",
+          "english": "Personal responsibility is part of being an adult."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-081",
+      "german": "Norm",
+      "english": "norm, standard",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "norm",
+      "examples": [
+        {
+          "german": "Gesellschaftliche Normen ändern sich.",
+          "english": "Social norms change."
+        }
+      ],
+      "gender": "die",
+      "plural": "Normen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-082",
+      "german": "Konvention",
+      "english": "convention",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-ven-TSYOHN",
+      "examples": [
+        {
+          "german": "Wir hinterfragen alte Konventionen.",
+          "english": "We question old conventions."
+        }
+      ],
+      "gender": "die",
+      "plural": "Konventionen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-083",
+      "german": "Entfremdung",
+      "english": "alienation",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ent-FREM-doong",
+      "examples": [
+        {
+          "german": "Anonymität führt oft zu Entfremdung.",
+          "english": "Anonymity often leads to alienation."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-084",
+      "german": "Mitmenschlichkeit",
+      "english": "humanity, compassion",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "MIT-mensh-likh-kait",
+      "examples": [
+        {
+          "german": "Mitmenschlichkeit kostet nichts.",
+          "english": "Compassion costs nothing."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-085",
+      "german": "sich einsetzen",
+      "english": "to stand up for, to campaign",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh AIN-ze-tsen",
+      "examples": [
+        {
+          "german": "Sie setzt sich für Geflüchtete ein.",
+          "english": "She campaigns for refugees."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "forms": {
+        "present": "setzt sich ein",
+        "preterite": "setzte sich ein",
+        "perfect": "hat sich eingesetzt"
+      },
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch7-086",
+      "german": "Wertvorstellung",
+      "english": "set of values",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "VERT-for-shte-loong",
+      "examples": [
+        {
+          "german": "Unsere Wertvorstellungen unterscheiden sich.",
+          "english": "Our sets of values differ."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wertvorstellungen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-087",
+      "german": "Marginalisierung",
+      "english": "marginalisation",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "mar-gi-na-li-ZEE-roong",
+      "examples": [
+        {
+          "german": "Armut führt oft zu Marginalisierung.",
+          "english": "Poverty often leads to marginalisation."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-088",
+      "german": "Assimilation",
+      "english": "assimilation",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "a-si-mi-la-TSYOHN",
+      "examples": [
+        {
+          "german": "Integration ist nicht dasselbe wie Assimilation.",
+          "english": "Integration is not the same as assimilation."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-089",
+      "german": "Parallelgesellschaft",
+      "english": "parallel society",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "pa-ra-LAYL-ge-zel-shaft",
+      "examples": [
+        {
+          "german": "Der Begriff Parallelgesellschaft ist umstritten.",
+          "english": "The term “parallel society” is contested."
+        }
+      ],
+      "gender": "die",
+      "plural": "Parallelgesellschaften",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-090",
+      "german": "Segregation",
+      "english": "segregation",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "ze-gre-ga-TSYOHN",
+      "examples": [
+        {
+          "german": "Räumliche Segregation verstärkt Ungleichheit.",
+          "english": "Spatial segregation reinforces inequality."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-091",
+      "german": "Pluralität",
+      "english": "plurality",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "ploo-ra-li-TAYT",
+      "examples": [
+        {
+          "german": "Pluralität ist ein Merkmal moderner Gesellschaften.",
+          "english": "Plurality is a feature of modern societies."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-092",
+      "german": "Interkulturalität",
+      "english": "interculturality",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "IN-ter-kool-too-ra-li-tayt",
+      "examples": [
+        {
+          "german": "Interkulturalität erfordert Offenheit.",
+          "english": "Interculturality requires openness."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-093",
+      "german": "Diskurs",
+      "english": "discourse",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "dis-KOORS",
+      "examples": [
+        {
+          "german": "Der gesellschaftliche Diskurs hat sich verschärft.",
+          "english": "The public discourse has become harsher."
+        }
+      ],
+      "gender": "der",
+      "plural": "Diskurse",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-094",
+      "german": "Kohäsion",
+      "english": "cohesion",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "ko-hay-ZYOHN",
+      "examples": [
+        {
+          "german": "Sozialer Kohäsion droht Erosion.",
+          "english": "Social cohesion is at risk of erosion."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-095",
+      "german": "Xenophobie",
+      "english": "xenophobia",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "kse-no-fo-BEE",
+      "examples": [
+        {
+          "german": "Xenophobie muss entschieden bekämpft werden.",
+          "english": "Xenophobia must be firmly opposed."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-096",
+      "german": "Emanzipation",
+      "english": "emancipation",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "e-man-tsi-pa-TSYOHN",
+      "examples": [
+        {
+          "german": "Die Emanzipation ist noch nicht abgeschlossen.",
+          "english": "Emancipation is not yet complete."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-097",
+      "german": "Solidargemeinschaft",
+      "english": "community of solidarity",
+      "level": "C2",
+      "partOfSpeech": "noun",
+      "phonetics": "zo-li-DAHR-ge-main-shaft",
+      "examples": [
+        {
+          "german": "Die Krankenkasse ist eine Solidargemeinschaft.",
+          "english": "Health insurance is a community of solidarity."
+        }
+      ],
+      "gender": "die",
+      "plural": "Solidargemeinschaften",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    }
+  ],
+  "usageNotes": [
+    "Full CEFR range: filter by level (A1–C2) or pick “Any level” to study the whole chapter.",
+    "Pairs with the Chapter 7 grammar quiz (relative clauses + temporal subordinate clauses).",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+  ]
+}

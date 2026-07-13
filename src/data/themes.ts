@@ -106,6 +106,7 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   { id: 'chapter-4', label: 'Chapter 4 · The World of Work', description: 'The world of work — full A1→C2: jobs & the office, applications & interviews, the contract, careers & promotion, the labour market. Grammar focus: the genitive + causal/concessive/consecutive clauses.', category: 'chapters', curated: true },
   { id: 'chapter-5', label: 'Chapter 5 · What We Buy', description: 'What we buy — full A1→C2: shopping & paying, advertising & brands, borrowing & the sharing economy, complaints & returns, sustainable consumption. Grammar focus: the passive + temporal prepositions.', category: 'chapters', curated: true },
   { id: 'chapter-6', label: 'Chapter 6 · Health & Fitness', description: 'Health & fitness — full A1→C2: the body, illness & the doctor, the pharmacy, food & nutrition, sport & relaxation, prevention. Grammar focus: final clauses (damit/um…zu) + verbs with prepositions.', category: 'chapters', curated: true },
+  { id: 'chapter-7', label: 'Chapter 7 · Living Together', description: 'Living together — full A1→C2: friends & relationships, community & clubs, values, respect & tolerance, conflict, integration & diversity. Grammar focus: relative clauses + temporal subordinate clauses.', category: 'chapters', curated: true },
 ];
 
 export const FLASHCARD_THEME_LABELS = FLASHCARD_THEMES.map((theme) => theme.label);
