@@ -1,0 +1,747 @@
+{
+  "id": "chapter-5-grammar",
+  "title": "Chapter 5 · What We Buy — Grammar",
+  "subtitle": "The passive (all tenses, with modals) · temporal prepositions",
+  "category": "grammar",
+  "icon": "🛒",
+  "levels": [
+    "B1"
+  ],
+  "description": "Chapter 5's grammar: the passive — present, Präteritum, Perfekt (…worden), future and with modal verbs — plus the agent (von + Dativ) and the cause (durch + Akkusativ), the impersonal passive and the Zustandspassiv (sein + Partizip II). Then the temporal prepositions: am/im/um, seit/vor/in/für/ab, and während + genitive. Easy → hard, in all four question styles.",
+  "questions": [
+    {
+      "id": "c5g-001",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "The passive is formed with “werden” + Partizip II.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Das Auto wird repariert. (werden + repariert)"
+    },
+    {
+      "id": "c5g-002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "In the Perfekt passive, the participle of “werden” is “worden”, not “geworden”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Das Haus ist gebaut worden — never “geworden” in the passive."
+    },
+    {
+      "id": "c5g-003",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "The passive puts the focus on the ACTION, not on who does it.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "That’s why the agent is often left out entirely."
+    },
+    {
+      "id": "c5g-004",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“um” is used with clock times: um acht Uhr.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "um + clock time; am + day/date; im + month/season."
+    },
+    {
+      "id": "c5g-005",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“am” is used with days and dates: am Montag, am 3. Mai.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "an + dem = am (days, dates, parts of the day)."
+    },
+    {
+      "id": "c5g-006",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "“im” is used with months, seasons and years: im Mai, im Sommer.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "in + dem = im."
+    },
+    {
+      "id": "c5g-007",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Passive (present): „Das Auto ___ repariert.“",
+      "options": [
+        "wird",
+        "ist",
+        "hat"
+      ],
+      "correctAnswer": "wird",
+      "explanation": "Present passive = werden (wird) + Partizip II."
+    },
+    {
+      "id": "c5g-008",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Passive (Präteritum): „Das Haus ___ 1990 gebaut.“",
+      "options": [
+        "wurde",
+        "ist",
+        "hat"
+      ],
+      "correctAnswer": "wurde",
+      "explanation": "Past passive = wurde + Partizip II."
+    },
+    {
+      "id": "c5g-009",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Passive (Perfekt): „Das Haus ist 1990 gebaut ___.“",
+      "options": [
+        "worden",
+        "geworden",
+        "gewesen"
+      ],
+      "correctAnswer": "worden",
+      "explanation": "Perfekt passive ends in “worden”."
+    },
+    {
+      "id": "c5g-010",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Time: „Der Kurs beginnt ___ Montag.“",
+      "options": [
+        "am",
+        "im",
+        "um"
+      ],
+      "correctAnswer": "am",
+      "explanation": "Days take “am”: am Montag."
+    },
+    {
+      "id": "c5g-011",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Time: „Ich habe ___ Mai Geburtstag.“",
+      "options": [
+        "im",
+        "am",
+        "um"
+      ],
+      "correctAnswer": "im",
+      "explanation": "Months take “im”: im Mai."
+    },
+    {
+      "id": "c5g-012",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Time: „Der Film beginnt ___ 20 Uhr.“",
+      "options": [
+        "um",
+        "am",
+        "im"
+      ],
+      "correctAnswer": "um",
+      "explanation": "Clock times take “um”: um 20 Uhr."
+    },
+    {
+      "id": "c5g-013",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Active → passive: „Der Mechaniker repariert das Auto.“ → „Das Auto ___ vom Mechaniker repariert.“",
+      "options": [
+        "wird",
+        "hat",
+        "ist"
+      ],
+      "correctAnswer": "wird",
+      "explanation": "The accusative object becomes the subject; werden + Partizip II."
+    },
+    {
+      "id": "c5g-014",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Passive (present): Die Rechnung ___ heute bezahlt. (werden)",
+      "correctAnswer": "wird",
+      "explanation": "Present passive: wird + bezahlt."
+    },
+    {
+      "id": "c5g-015",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Passive (Präteritum): Das Produkt ___ letztes Jahr entwickelt.",
+      "correctAnswer": "wurde",
+      "explanation": "Past passive: wurde + entwickelt."
+    },
+    {
+      "id": "c5g-016",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Time: Ich stehe ___ sieben Uhr auf.",
+      "correctAnswer": "um",
+      "explanation": "Clock time → um."
+    },
+    {
+      "id": "c5g-017",
+      "type": "fill_blank",
+      "difficulty": "easy",
+      "prompt": "Time: ___ Sommer fahren wir ans Meer.",
+      "correctAnswer": "im",
+      "explanation": "Season → im (in dem) Sommer."
+    },
+    {
+      "id": "c5g-018",
+      "type": "sentence_order",
+      "difficulty": "easy",
+      "prompt": "Order (passive): “The car is being repaired.”",
+      "tokens": [
+        "Das",
+        "Auto",
+        "wird",
+        "repariert"
+      ],
+      "correctAnswer": [
+        "Das",
+        "Auto",
+        "wird",
+        "repariert"
+      ],
+      "explanation": "Present passive: werden in position 2, Partizip II at the end."
+    },
+    {
+      "id": "c5g-019",
+      "type": "sentence_order",
+      "difficulty": "easy",
+      "prompt": "Order (passive): “The house was built in 1990.”",
+      "tokens": [
+        "Das",
+        "Haus",
+        "wurde",
+        "1990",
+        "gebaut"
+      ],
+      "correctAnswer": [
+        "Das",
+        "Haus",
+        "wurde",
+        "1990",
+        "gebaut"
+      ],
+      "explanation": "Präteritum passive: wurde + … + gebaut."
+    },
+    {
+      "id": "c5g-020",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "In the passive, the PERSON doing the action is introduced with “von” + dative.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Der Brief wurde von meiner Chefin geschrieben."
+    },
+    {
+      "id": "c5g-021",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“durch” + accusative introduces a means or a cause in the passive.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Die Stadt wurde durch ein Erdbeben zerstört."
+    },
+    {
+      "id": "c5g-022",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“seit” + dative describes a period that began in the past and still continues.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Ich lerne seit zwei Jahren Deutsch (and still do)."
+    },
+    {
+      "id": "c5g-023",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“vor” + dative means “ago”: vor drei Jahren.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "vor drei Jahren = three years ago."
+    },
+    {
+      "id": "c5g-024",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "“während” takes the genitive.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "während des Urlaubs, während der Arbeit."
+    },
+    {
+      "id": "c5g-025",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Passive with a modal: „Das Auto ___ repariert werden.“ (must)",
+      "options": [
+        "muss",
+        "wird",
+        "ist"
+      ],
+      "correctAnswer": "muss",
+      "explanation": "Modal + Partizip II + werden: muss repariert werden."
+    },
+    {
+      "id": "c5g-026",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Agent (a person): „Der Brief wurde ___ meiner Chefin geschrieben.“",
+      "options": [
+        "von",
+        "durch",
+        "mit"
+      ],
+      "correctAnswer": "von",
+      "explanation": "von + dative for the person doing it."
+    },
+    {
+      "id": "c5g-027",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Cause / means: „Die Stadt wurde ___ ein Erdbeben zerstört.“",
+      "options": [
+        "durch",
+        "von",
+        "mit"
+      ],
+      "correctAnswer": "durch",
+      "explanation": "durch + accusative for a means or cause."
+    },
+    {
+      "id": "c5g-028",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "„Ich lerne ___ zwei Jahren Deutsch.“ (and still do)",
+      "options": [
+        "seit",
+        "vor",
+        "für"
+      ],
+      "correctAnswer": "seit",
+      "explanation": "seit = since/for, still ongoing."
+    },
+    {
+      "id": "c5g-029",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "„Ich war ___ zwei Jahren in Berlin.“ (two years ago)",
+      "options": [
+        "vor",
+        "seit",
+        "in"
+      ],
+      "correctAnswer": "vor",
+      "explanation": "vor + dative = ago."
+    },
+    {
+      "id": "c5g-030",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "„Ich fahre ___ eine Woche nach Wien.“ (planned duration)",
+      "options": [
+        "für",
+        "seit",
+        "vor"
+      ],
+      "correctAnswer": "für",
+      "explanation": "für + accusative = for a planned period."
+    },
+    {
+      "id": "c5g-031",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "„Ich komme ___ einer Stunde.“ (in an hour)",
+      "options": [
+        "in",
+        "nach",
+        "vor"
+      ],
+      "correctAnswer": "in",
+      "explanation": "in + dative = in (an hour’s time)."
+    },
+    {
+      "id": "c5g-032",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Passive + modal (Präteritum): „Das Problem ___ schnell gelöst werden.“",
+      "options": [
+        "musste",
+        "wurde",
+        "ist"
+      ],
+      "correctAnswer": "musste",
+      "explanation": "The modal carries the tense: musste … gelöst werden."
+    },
+    {
+      "id": "c5g-033",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Passive with a modal: Die Rechnung ___ sofort bezahlt werden. (müssen)",
+      "correctAnswer": "muss",
+      "explanation": "Modal + Partizip II + werden."
+    },
+    {
+      "id": "c5g-034",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Agent (person): Das Paket wurde ___ dem Postboten gebracht.",
+      "correctAnswer": "von",
+      "explanation": "von + dative for the person."
+    },
+    {
+      "id": "c5g-035",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Cause: Das Fenster wurde ___ den Sturm beschädigt.",
+      "correctAnswer": "durch",
+      "explanation": "durch + accusative for the cause."
+    },
+    {
+      "id": "c5g-036",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Ongoing: Ich wohne ___ 2019 in Berlin.",
+      "correctAnswer": "seit",
+      "explanation": "seit = since (still true now)."
+    },
+    {
+      "id": "c5g-037",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "Ago: Wir haben uns ___ einem Jahr kennengelernt.",
+      "correctAnswer": "vor",
+      "explanation": "vor + dative = ago."
+    },
+    {
+      "id": "c5g-038",
+      "type": "fill_blank",
+      "difficulty": "medium",
+      "prompt": "During (genitive): ___ des Urlaubs war das Wetter schön.",
+      "correctAnswer": "während",
+      "explanation": "während + genitive = during."
+    },
+    {
+      "id": "c5g-039",
+      "type": "sentence_order",
+      "difficulty": "medium",
+      "prompt": "Order (passive + modal): “The bill must be paid today.”",
+      "tokens": [
+        "Die",
+        "Rechnung",
+        "muss",
+        "heute",
+        "bezahlt",
+        "werden"
+      ],
+      "correctAnswer": [
+        "Die",
+        "Rechnung",
+        "muss",
+        "heute",
+        "bezahlt",
+        "werden"
+      ],
+      "explanation": "Modal in position 2; Partizip II + werden close the clause."
+    },
+    {
+      "id": "c5g-040",
+      "type": "sentence_order",
+      "difficulty": "medium",
+      "prompt": "Order (passive + agent): “The letter was written by my boss.”",
+      "tokens": [
+        "Der",
+        "Brief",
+        "wurde",
+        "von",
+        "meiner",
+        "Chefin",
+        "geschrieben"
+      ],
+      "correctAnswer": [
+        "Der",
+        "Brief",
+        "wurde",
+        "von",
+        "meiner",
+        "Chefin",
+        "geschrieben"
+      ],
+      "explanation": "wurde + von + dative agent + Partizip II at the end."
+    },
+    {
+      "id": "c5g-041",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "The Zustandspassiv (sein + Partizip II) describes the RESULT/state: Das Auto ist repariert.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "sein = the state; werden = the process."
+    },
+    {
+      "id": "c5g-042",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "In a passive with a modal verb the structure is: modal + Partizip II + werden.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Das Auto muss repariert werden."
+    },
+    {
+      "id": "c5g-043",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“Es wird viel gearbeitet” is an impersonal passive — no one is named as the doer.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Impersonal passive focuses purely on the activity."
+    },
+    {
+      "id": "c5g-044",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "The Perfekt passive with a modal is: “Das Auto hat repariert werden müssen.”",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "haben + Partizip II + werden + modal-infinitive (double infinitive)."
+    },
+    {
+      "id": "c5g-045",
+      "type": "true_false",
+      "difficulty": "hard",
+      "prompt": "“ab” + dative means “from (a point in time) onwards”.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "correctAnswer": "Richtig",
+      "explanation": "Ab nächstem Monat gelten neue Preise."
+    },
+    {
+      "id": "c5g-046",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Perfekt passive: „Der Vertrag ___ gestern unterschrieben ___.“",
+      "options": [
+        "ist … worden",
+        "hat … worden",
+        "ist … geworden"
+      ],
+      "correctAnswer": "ist … worden",
+      "explanation": "Perfekt passive = sein + Partizip II + worden."
+    },
+    {
+      "id": "c5g-047",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "State (Zustandspassiv): „Das Geschäft ___ geschlossen.“ (it IS closed)",
+      "options": [
+        "ist",
+        "wird",
+        "hat"
+      ],
+      "correctAnswer": "ist",
+      "explanation": "sein + Partizip II describes the resulting state."
+    },
+    {
+      "id": "c5g-048",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Process (Vorgangspassiv): „Das Geschäft ___ um 20 Uhr geschlossen.“ (the closing happens)",
+      "options": [
+        "wird",
+        "ist",
+        "hat"
+      ],
+      "correctAnswer": "wird",
+      "explanation": "werden + Partizip II describes the action itself."
+    },
+    {
+      "id": "c5g-049",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Passive + modal (Präteritum): „Das Auto ___ repariert werden.“ (had to be)",
+      "options": [
+        "musste",
+        "wurde",
+        "ist"
+      ],
+      "correctAnswer": "musste",
+      "explanation": "The modal takes the past tense: musste … repariert werden."
+    },
+    {
+      "id": "c5g-050",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Which is the correct impersonal passive?",
+      "options": [
+        "Es wird hier viel gearbeitet.",
+        "Es ist hier viel gearbeitet.",
+        "Es hat hier viel gearbeitet."
+      ],
+      "correctAnswer": "Es wird hier viel gearbeitet.",
+      "explanation": "Impersonal passive uses werden + Partizip II."
+    },
+    {
+      "id": "c5g-051",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Future passive: „Das Haus ___ nächstes Jahr gebaut ___.“",
+      "options": [
+        "wird … werden",
+        "wird … worden",
+        "ist … werden"
+      ],
+      "correctAnswer": "wird … werden",
+      "explanation": "Futur I passive: wird + Partizip II + werden."
+    },
+    {
+      "id": "c5g-052",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Formal, genitive: „___ der Verhandlungen wurde viel diskutiert.“",
+      "options": [
+        "Während",
+        "Seit",
+        "Vor"
+      ],
+      "correctAnswer": "Während",
+      "explanation": "während + genitive = during."
+    },
+    {
+      "id": "c5g-053",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Perfekt passive: Der Vertrag ist gestern unterschrieben ___.",
+      "correctAnswer": "worden",
+      "explanation": "Perfekt passive always ends in “worden”."
+    },
+    {
+      "id": "c5g-054",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Zustandspassiv (state): Die Tür ___ schon geschlossen.",
+      "correctAnswer": "ist",
+      "explanation": "sein + Partizip II = the resulting state."
+    },
+    {
+      "id": "c5g-055",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Passive + modal (Präteritum): Das Problem ___ sofort gelöst werden. (müssen)",
+      "correctAnswer": "musste",
+      "explanation": "The modal carries the past tense."
+    },
+    {
+      "id": "c5g-056",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "From … onwards: ___ nächstem Monat gelten neue Preise.",
+      "correctAnswer": "ab",
+      "explanation": "ab + dative = from … onwards."
+    },
+    {
+      "id": "c5g-057",
+      "type": "fill_blank",
+      "difficulty": "hard",
+      "prompt": "Impersonal passive: Es ___ sonntags nicht gearbeitet. (werden)",
+      "correctAnswer": "wird",
+      "explanation": "Es wird … gearbeitet — no named agent."
+    },
+    {
+      "id": "c5g-058",
+      "type": "sentence_order",
+      "difficulty": "hard",
+      "prompt": "Order (Perfekt passive): “The contract was signed yesterday.”",
+      "tokens": [
+        "Der",
+        "Vertrag",
+        "ist",
+        "gestern",
+        "unterschrieben",
+        "worden"
+      ],
+      "correctAnswer": [
+        "Der",
+        "Vertrag",
+        "ist",
+        "gestern",
+        "unterschrieben",
+        "worden"
+      ],
+      "explanation": "sein (ist) + Partizip II + worden at the very end."
+    },
+    {
+      "id": "c5g-059",
+      "type": "sentence_order",
+      "difficulty": "hard",
+      "prompt": "Order (passive + durch): “The city was destroyed by an earthquake.”",
+      "tokens": [
+        "Die",
+        "Stadt",
+        "wurde",
+        "durch",
+        "ein",
+        "Erdbeben",
+        "zerstört"
+      ],
+      "correctAnswer": [
+        "Die",
+        "Stadt",
+        "wurde",
+        "durch",
+        "ein",
+        "Erdbeben",
+        "zerstört"
+      ],
+      "explanation": "durch + accusative names the cause; Partizip II last."
+    }
+  ]
+}
