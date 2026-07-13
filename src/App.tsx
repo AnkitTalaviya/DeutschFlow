@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback, useRef } from 'react';
+import { useState, useEffect, useCallback, useRef, lazy, Suspense } from 'react';
 import './lib/i18n'; // initialise i18next before anything renders
 import { Capacitor } from '@capacitor/core';
 import { App as CapacitorApp } from '@capacitor/app';
@@ -10,25 +10,7 @@ import { VersionGate } from './components/update/VersionGate';
 import { isForceUpdateBlocking } from './lib/version/forceUpdateState';
 import { Navigation } from './components/Navigation';
 import { NotificationBell } from './components/social/NotificationBell';
-import { Dashboard } from './components/Dashboard';
-import { SRSStudy } from './components/SRSStudy';
-import { AIStoryGenerator } from './components/AIStoryGenerator';
-import { PronunciationPractice } from './components/PronunciationPractice';
-import { DictionarySearch } from './components/DictionarySearch';
-import { Profile } from './components/Profile';
-import { QRScannerPage } from './components/social/QRScannerPage';
-import { LearningPath } from './components/LearningPath';
-import { LearnPathPage } from './components/learn/LearnPathPage';
-import { LernenTab } from './components/learn/LernenTab';
-import { SprechenPage } from './components/sprechen/SprechenPage';
-import { GrammarTopicPage } from './components/grammar/GrammarTopicPage';
-import { GrammarQuizPage } from './components/grammar/GrammarQuizPage';
-import { QuizzesLibraryPage } from './components/quizzes/QuizzesLibraryPage';
-import { StarredVocab } from './components/StarredVocab';
-import { Phrasebook } from './components/phrasebook/Phrasebook';
 import { AIProviderProvider } from './hooks/useAIProvider';
-import { TipHistoryPage } from './components/tips/TipHistoryPage';
-import { GamesHub } from './components/games/GamesHub';
 import { PendingChallengeModal } from './components/games/PendingChallengeModal';
 import { GameToast } from './components/games/GameToast';
 import { ChallengeResultModal, parseChallengeResultFromMeta } from './components/games/ChallengeResultModal';
@@ -38,11 +20,7 @@ import { useGameToast } from './hooks/useGameToast';
 import type { GameToastData } from './hooks/useGameToast';
 import { DailyTipBubble } from './components/tips/DailyTipBubble';
 import { CreditsProvider } from './hooks/useCredits';
-import { CreditsPage } from './components/billing/CreditsPage';
-import { PaymentResultPage } from './components/billing/PaymentResultPage';
 import { AIProviderSetup } from './components/AIProviderSetup';
-import { PrivacyPolicyPage } from './components/legal/PrivacyPolicyPage';
-import { TermsOfServicePage } from './components/legal/TermsOfServicePage';
 import { ConsentGate } from './components/ConsentGate';
 import { CURRENT_TOS_VERSION } from './lib/tos';
 import { XpToast } from './components/xp/XpToast';
@@ -63,6 +41,42 @@ import logo from './assets/icon-mark.svg?url';
 import { motion, AnimatePresence } from 'motion/react';
 import { InstallAppButton } from './components/InstallAppButton';
 import { OpenInPWABanner } from './components/OpenInPWABanner';
+
+// ─── Route-level code splitting ──────────────────────────────────────────────
+// Each screen is fetched only when it is first opened, instead of every user
+// downloading every screen (and its content) up front. Chrome that is always
+// on screen — Navigation, VersionGate, the game modals — stays eager.
+const Dashboard = lazy(() => import('./components/Dashboard').then((m) => ({ default: m.Dashboard })));
+const SRSStudy = lazy(() => import('./components/SRSStudy').then((m) => ({ default: m.SRSStudy })));
+const AIStoryGenerator = lazy(() => import('./components/AIStoryGenerator').then((m) => ({ default: m.AIStoryGenerator })));
+const PronunciationPractice = lazy(() => import('./components/PronunciationPractice').then((m) => ({ default: m.PronunciationPractice })));
+const DictionarySearch = lazy(() => import('./components/DictionarySearch').then((m) => ({ default: m.DictionarySearch })));
+const Profile = lazy(() => import('./components/Profile').then((m) => ({ default: m.Profile })));
+const QRScannerPage = lazy(() => import('./components/social/QRScannerPage').then((m) => ({ default: m.QRScannerPage })));
+const LearningPath = lazy(() => import('./components/LearningPath').then((m) => ({ default: m.LearningPath })));
+const LernenTab = lazy(() => import('./components/learn/LernenTab').then((m) => ({ default: m.LernenTab })));
+const SprechenPage = lazy(() => import('./components/sprechen/SprechenPage').then((m) => ({ default: m.SprechenPage })));
+const GrammarTopicPage = lazy(() => import('./components/grammar/GrammarTopicPage').then((m) => ({ default: m.GrammarTopicPage })));
+const GrammarQuizPage = lazy(() => import('./components/grammar/GrammarQuizPage').then((m) => ({ default: m.GrammarQuizPage })));
+const QuizzesLibraryPage = lazy(() => import('./components/quizzes/QuizzesLibraryPage').then((m) => ({ default: m.QuizzesLibraryPage })));
+const StarredVocab = lazy(() => import('./components/StarredVocab').then((m) => ({ default: m.StarredVocab })));
+const Phrasebook = lazy(() => import('./components/phrasebook/Phrasebook').then((m) => ({ default: m.Phrasebook })));
+const TipHistoryPage = lazy(() => import('./components/tips/TipHistoryPage').then((m) => ({ default: m.TipHistoryPage })));
+const GamesHub = lazy(() => import('./components/games/GamesHub').then((m) => ({ default: m.GamesHub })));
+const CreditsPage = lazy(() => import('./components/billing/CreditsPage').then((m) => ({ default: m.CreditsPage })));
+const PaymentResultPage = lazy(() => import('./components/billing/PaymentResultPage').then((m) => ({ default: m.PaymentResultPage })));
+const PrivacyPolicyPage = lazy(() => import('./components/legal/PrivacyPolicyPage').then((m) => ({ default: m.PrivacyPolicyPage })));
+const TermsOfServicePage = lazy(() => import('./components/legal/TermsOfServicePage').then((m) => ({ default: m.TermsOfServicePage })));
+
+/** Shown while a screen's chunk is being fetched. Deliberately minimal — the
+ *  chunks are local assets on native, so this is usually a single frame. */
+function ViewFallback() {
+  return (
+    <div className="flex min-h-[50dvh] items-center justify-center" role="status" aria-live="polite">
+      <div className="h-8 w-8 animate-spin rounded-full border-2 border-slate-200 border-t-indigo-600 dark:border-slate-700 dark:border-t-indigo-400" />
+    </div>
+  );
+}
 
 function SystemStatusBarBackdrop() {
   return (
@@ -395,7 +409,9 @@ function AuthenticatedApp() {
       )}>
         <AnimatePresence mode="wait">
           <motion.div key={view} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.2 }}>
-            {renderView()}
+            <Suspense fallback={<ViewFallback />}>
+              {renderView()}
+            </Suspense>
           </motion.div>
         </AnimatePresence>
       </main>

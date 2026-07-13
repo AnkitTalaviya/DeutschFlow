@@ -2,9 +2,26 @@ import type { CEFRLevel } from '../../types';
 import type { GrammarTopic } from '../../types/grammar';
 import type { GrammarTopicDefinition } from '../../data/grammarTopics';
 import type { IGrammarRepository, GrammarQuery } from './contentTypes';
-import { GRAMMAR_TOPICS_BY_LEVEL, adaptBackendGrammarTopic } from '../../data/grammarTopics';
 import { staleWhileRevalidate } from './contentCache';
 import { learningContentApi } from '../api/index';
+
+// ─── Lazy-loaded grammar content ─────────────────────────────────────────────
+//
+// The A1–B1 grammar topics are a large static payload. This repository's methods
+// are all async already, so the content is imported on first use instead of
+// being pulled into the entry chunk — the same treatment the static decks get in
+// flashcardRepository. No call site changes.
+//
+// This module is the ONE place that reaches for the grammar content.
+
+type GrammarModule = typeof import('../../data/grammarTopics');
+
+let grammarPromise: Promise<GrammarModule> | null = null;
+
+function loadGrammar(): Promise<GrammarModule> {
+  grammarPromise ??= import('../../data/grammarTopics');
+  return grammarPromise;
+}
 
 function mergeTopics(
   staticTopics: GrammarTopicDefinition[],
@@ -26,6 +43,7 @@ class GrammarRepository implements IGrammarRepository {
 
   async getTopicsForLevel(level: CEFRLevel): Promise<GrammarTopicDefinition[]> {
     const topics = await staleWhileRevalidate(`grammar-topics:${level}`, async () => {
+      const { GRAMMAR_TOPICS_BY_LEVEL, adaptBackendGrammarTopic } = await loadGrammar();
       const staticTopics = GRAMMAR_TOPICS_BY_LEVEL[level] ?? [];
       try {
         const backendRaw = await learningContentApi.grammar(level);
@@ -41,6 +59,7 @@ class GrammarRepository implements IGrammarRepository {
 
   async getTopicById(id: string): Promise<GrammarTopicDefinition | null> {
     return staleWhileRevalidate(`grammar-topic:${id}`, async () => {
+      const { GRAMMAR_TOPICS_BY_LEVEL, adaptBackendGrammarTopic } = await loadGrammar();
       // Search all levels' cached lists first
       for (const level of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as CEFRLevel[]) {
         const staticTopics = GRAMMAR_TOPICS_BY_LEVEL[level] ?? [];
