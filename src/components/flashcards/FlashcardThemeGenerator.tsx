@@ -9,7 +9,6 @@ import { useFeatureToggle } from '../../hooks/useAIFeatureToggles';
 import { FeatureOffBanner } from '../billing/FeatureOffBanner';
 import { FLASHCARD_CARD_COUNTS, FLASHCARD_THEME_OPTIONS, mapAIFlashcardToDraft } from '../../lib/ai/flashcards';
 import { flashcardRepository } from '../../lib/content/flashcardRepository';
-import { getStaticFlashcardsForTheme } from '../../data/flashcards/staticDecks';
 import { convertContentFlashcardToSRSItem } from '../../lib/flashcards/contentDeck';
 import { buildDuplicateKey, buildNormalizedWord } from '../../lib/srs/defaults';
 import type { CEFRLevel, FlashcardDraft, SRSItem } from '../../types';
@@ -108,7 +107,7 @@ export function FlashcardThemeGenerator({
         // decks only); a specific level keeps the existing repo path (incl. the
         // backend fallback for levels with no bundled data).
         const contentCards = level === ANY_LEVEL
-          ? getStaticFlashcardsForTheme(theme)
+          ? await flashcardRepository.getFlashcardsForTheme(theme)
           : await flashcardRepository.getFlashcards({ level, theme });
         const normalizedExclude = existingWords.map((word) => buildNormalizedWord(word, ''));
         const availableCards = contentCards.filter(

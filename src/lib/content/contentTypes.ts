@@ -36,4 +36,6 @@ export interface IFlashcardRepository {
   getFlashcards(query?: FlashcardQuery): Promise<StaticFlashcard[]>;
   getFlashcardById(id: string): Promise<StaticFlashcard | null>;
   getThemesForLevel(level: CEFRLevel): Promise<string[]>;
+  /** Every bundled card for a theme, across all CEFR levels ("any level"). */
+  getFlashcardsForTheme(theme: string): Promise<StaticFlashcard[]>;
 }

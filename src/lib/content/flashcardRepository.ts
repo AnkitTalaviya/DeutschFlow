@@ -3,7 +3,29 @@ import type { StaticFlashcard } from '../../types/flashcards';
 import type { FlashcardQuery, IFlashcardRepository } from './contentTypes';
 import { staleWhileRevalidate } from './contentCache';
 import { learningContentApi, type BackendFlashcard } from '../api/index';
-import { getStaticFlashcards, getStaticThemesForLevel } from '../../data/flashcards/staticDecks';
+
+// ─── Lazy-loaded static decks ────────────────────────────────────────────────
+//
+// The bundled decks (every level/topic/letter deck — thousands of cards) are by
+// far the largest thing the app ships. Importing them statically pulled all of
+// it into the entry chunk, so every user downloaded every deck just to open the
+// home screen.
+//
+// This repository's methods are all async already, so we can import the decks on
+// first use instead. Vite then emits them as their own chunk, fetched only when
+// flashcards are actually touched. No call site changes.
+//
+// This module is the ONE place that reaches for the static decks — everything
+// else goes through the repository.
+
+type StaticDecks = typeof import('../../data/flashcards/staticDecks');
+
+let staticDecksPromise: Promise<StaticDecks> | null = null;
+
+function loadStaticDecks(): Promise<StaticDecks> {
+  staticDecksPromise ??= import('../../data/flashcards/staticDecks');
+  return staticDecksPromise;
+}
 
 function toStaticFlashcard(card: BackendFlashcard): StaticFlashcard {
   return {
@@ -25,8 +47,14 @@ function toStaticFlashcard(card: BackendFlashcard): StaticFlashcard {
 }
 
 class FlashcardRepository implements IFlashcardRepository {
+  async getFlashcardsForTheme(theme: string): Promise<StaticFlashcard[]> {
+    const { getStaticFlashcardsForTheme } = await loadStaticDecks();
+    return getStaticFlashcardsForTheme(theme);
+  }
+
   async getThemesForLevel(level: CEFRLevel): Promise<string[]> {
     // Local data is authoritative; no need to hit the API
+    const { getStaticThemesForLevel } = await loadStaticDecks();
     const local = getStaticThemesForLevel(level);
     if (local.length > 0) return local;
 
@@ -54,6 +82,7 @@ class FlashcardRepository implements IFlashcardRepository {
     }
 
     // Serve from bundled JSON data first
+    const { getStaticFlashcards } = await loadStaticDecks();
     const local = getStaticFlashcards(query.level ?? '', query.theme);
     if (local.length > 0) return local;
 
