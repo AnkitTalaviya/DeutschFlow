@@ -1,43 +1,43 @@
 {
   "id": "chapter-3-grammar",
-  "title": "Chapter 3 · Living & Homes — Grammar",
-  "subtitle": "Two-way prepositions (Wohin?/Wo?) · adjective endings",
+  "title": "Kapitel 3 · Wohnen — Grammatik",
+  "subtitle": "Wechselpräpositionen (Wohin?/Wo?) · Adjektivendungen",
   "category": "grammar",
   "icon": "🏠",
   "levels": [
     "B1"
   ],
-  "description": "Chapter 3's grammar: saying where things are and go. The two-way prepositions (accusative for movement/Wohin?, dative for position/Wo?), the fixed-case prepositions, and adjective declension — after der/die/das (Typ I), after ein (Typ II) and with no article (Typ III), across all four cases. Easy → hard, in all four question styles.",
+  "description": "Die Grammatik von Kapitel 3: Wo ist etwas und wohin geht es? Die Wechselpräpositionen (Akkusativ bei Bewegung, Dativ bei Position), die Präpositionen mit festem Kasus und die Adjektivendungen — nach der/die/das (Typ I), nach ein (Typ II) und ohne Artikel (Typ III), in allen vier Fällen. Leicht, mittel und schwer — in vier Aufgabentypen.",
   "questions": [
     {
       "id": "c3g-001",
       "type": "true_false",
       "difficulty": "easy",
-      "prompt": "Two-way prepositions (an, auf, in, über…) take the ACCUSATIVE for movement (Wohin?) and the DATIVE for position (Wo?).",
+      "prompt": "Wechselpräpositionen (an, auf, in, über …) stehen bei einer Bewegung (Wohin?) mit dem AKKUSATIV und bei einer Position (Wo?) mit dem DATIV.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Richtig",
-      "explanation": "Wohin? → Akkusativ; Wo? → Dativ."
+      "explanation": "Wohin? → Akkusativ. Wo? → Dativ."
     },
     {
       "id": "c3g-002",
       "type": "true_false",
       "difficulty": "easy",
-      "prompt": "“in dem” is shortened to “im”, and “in das” to “ins”.",
+      "prompt": "„in dem“ wird zu „im“ und „in das“ wird zu „ins“.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Richtig",
-      "explanation": "Also an dem → am, an das → ans."
+      "explanation": "Genauso: an dem → am, an das → ans."
     },
     {
       "id": "c3g-003",
       "type": "true_false",
       "difficulty": "easy",
-      "prompt": "With “stehen”, “liegen” and “sitzen” (position), a two-way preposition takes the accusative.",
+      "prompt": "Bei „stehen“, „liegen“ und „sitzen“ (Position) steht die Wechselpräposition mit dem Akkusativ.",
       "options": [
         "Richtig",
         "Falsch"
@@ -49,49 +49,49 @@
       "id": "c3g-004",
       "type": "true_false",
       "difficulty": "easy",
-      "prompt": "After “legen”, “stellen”, “setzen” (movement to a place), a two-way preposition takes the accusative.",
+      "prompt": "Nach „legen“, „stellen“ und „setzen“ (Bewegung) steht die Wechselpräposition mit dem Akkusativ.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Richtig",
-      "explanation": "Movement = Wohin? → Akkusativ: Ich lege das Buch auf den Tisch."
+      "explanation": "Bewegung = Wohin? → Akkusativ: Ich lege das Buch auf den Tisch."
     },
     {
       "id": "c3g-005",
       "type": "true_false",
       "difficulty": "easy",
-      "prompt": "An adjective standing before a noun in German usually has NO ending.",
+      "prompt": "Ein Adjektiv vor einem Nomen hat im Deutschen normalerweise keine Endung.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Falsch",
-      "explanation": "A pre-noun adjective must be declined: der neue Tisch, ein neuer Tisch."
+      "explanation": "Es bekommt fast immer eine Endung: der neue Tisch, ein neuer Tisch."
     },
     {
       "id": "c3g-006",
       "type": "true_false",
       "difficulty": "easy",
-      "prompt": "“durch”, “für”, “gegen”, “ohne” and “um” always take the accusative.",
+      "prompt": "„durch“, „für“, „gegen“, „ohne“ und „um“ stehen immer mit dem Akkusativ.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Richtig",
-      "explanation": "These are fixed-accusative prepositions."
+      "explanation": "Diese Präpositionen haben immer den Akkusativ."
     },
     {
       "id": "c3g-007",
       "type": "true_false",
       "difficulty": "easy",
-      "prompt": "“mit”, “bei”, “nach”, “zu”, “von” and “aus” always take the dative.",
+      "prompt": "„mit“, „bei“, „nach“, „zu“, „von“ und „aus“ stehen immer mit dem Dativ.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Richtig",
-      "explanation": "These are fixed-dative prepositions."
+      "explanation": "Diese Präpositionen haben immer den Dativ."
     },
     {
       "id": "c3g-008",
@@ -104,7 +104,7 @@
         "auf der"
       ],
       "correctAnswer": "auf den",
-      "explanation": "Movement → accusative: auf den Tisch."
+      "explanation": "Bewegung → Akkusativ: auf den Tisch."
     },
     {
       "id": "c3g-009",
@@ -117,33 +117,33 @@
         "auf das"
       ],
       "correctAnswer": "auf dem",
-      "explanation": "Position → dative: auf dem Tisch."
+      "explanation": "Position → Dativ: auf dem Tisch."
     },
     {
       "id": "c3g-010",
       "type": "multiple_choice",
       "difficulty": "easy",
-      "prompt": "„Ich hänge das Bild ___ Wand.“ (an, movement)",
+      "prompt": "„Ich hänge das Bild ___ Wand.“ (an, Bewegung)",
       "options": [
         "an die",
         "an der",
         "an das"
       ],
       "correctAnswer": "an die",
-      "explanation": "Movement → accusative (die Wand): an die Wand."
+      "explanation": "Bewegung → Akkusativ (die Wand): an die Wand."
     },
     {
       "id": "c3g-011",
       "type": "multiple_choice",
       "difficulty": "easy",
-      "prompt": "„Das Bild hängt ___ Wand.“ (an, position)",
+      "prompt": "„Das Bild hängt ___ Wand.“ (an, Position)",
       "options": [
         "an der",
         "an die",
         "an dem"
       ],
       "correctAnswer": "an der",
-      "explanation": "Position → dative (die Wand → der): an der Wand."
+      "explanation": "Position → Dativ (die Wand → der): an der Wand."
     },
     {
       "id": "c3g-012",
@@ -156,33 +156,33 @@
         "neuen"
       ],
       "correctAnswer": "neue",
-      "explanation": "After “der” the adjective ends in -e: der neue Tisch."
+      "explanation": "Nach „der“ endet das Adjektiv auf -e: der neue Tisch."
     },
     {
       "id": "c3g-013",
       "type": "multiple_choice",
       "difficulty": "easy",
-      "prompt": "das ___ Haus (alt, Nom./Akk.)",
+      "prompt": "das ___ Haus (alt, Nominativ/Akkusativ)",
       "options": [
         "alte",
         "altes",
         "alten"
       ],
       "correctAnswer": "alte",
-      "explanation": "After “das” the adjective ends in -e: das alte Haus."
+      "explanation": "Nach „das“ endet das Adjektiv auf -e: das alte Haus."
     },
     {
       "id": "c3g-014",
       "type": "multiple_choice",
       "difficulty": "easy",
-      "prompt": "die ___ Wohnung (schön, Nom./Akk.)",
+      "prompt": "die ___ Wohnung (schön, Nominativ/Akkusativ)",
       "options": [
         "schöne",
         "schöner",
         "schönen"
       ],
       "correctAnswer": "schöne",
-      "explanation": "After “die” (fem. sg.) the adjective ends in -e: die schöne Wohnung."
+      "explanation": "Nach „die“ (feminin Singular) endet das Adjektiv auf -e."
     },
     {
       "id": "c3g-015",
@@ -190,7 +190,7 @@
       "difficulty": "easy",
       "prompt": "Ich lege das Buch auf ___ Tisch. (Wohin? – der Tisch)",
       "correctAnswer": "den",
-      "explanation": "Movement → accusative: auf den Tisch."
+      "explanation": "Bewegung → Akkusativ: auf den Tisch."
     },
     {
       "id": "c3g-016",
@@ -198,7 +198,7 @@
       "difficulty": "easy",
       "prompt": "Das Buch liegt auf ___ Tisch. (Wo? – der Tisch)",
       "correctAnswer": "dem",
-      "explanation": "Position → dative: auf dem Tisch."
+      "explanation": "Position → Dativ: auf dem Tisch."
     },
     {
       "id": "c3g-017",
@@ -206,21 +206,21 @@
       "difficulty": "easy",
       "prompt": "der ___ Schrank (neu, Nominativ)",
       "correctAnswer": "neue",
-      "explanation": "After the definite article: der neue Schrank."
+      "explanation": "Nach dem bestimmten Artikel: der neue Schrank."
     },
     {
       "id": "c3g-018",
       "type": "fill_blank",
       "difficulty": "easy",
-      "prompt": "das ___ Sofa (bequem, Nom./Akk.)",
+      "prompt": "das ___ Sofa (bequem, Nominativ/Akkusativ)",
       "correctAnswer": "bequeme",
-      "explanation": "After “das”: das bequeme Sofa."
+      "explanation": "Nach „das“: das bequeme Sofa."
     },
     {
       "id": "c3g-019",
       "type": "sentence_order",
       "difficulty": "easy",
-      "prompt": "Order: “I’m putting the vase on the table.”",
+      "prompt": "Bring die Wörter in die richtige Reihenfolge. (Bewegung: die Vase auf den Tisch)",
       "tokens": [
         "Ich",
         "stelle",
@@ -239,13 +239,13 @@
         "den",
         "Tisch"
       ],
-      "explanation": "stellen = movement → accusative “auf den Tisch”."
+      "explanation": "„stellen“ = Bewegung → Akkusativ „auf den Tisch“."
     },
     {
       "id": "c3g-020",
       "type": "sentence_order",
       "difficulty": "easy",
-      "prompt": "Order: “The book is lying on the table.”",
+      "prompt": "Bring die Wörter in die richtige Reihenfolge. (Position: das Buch auf dem Tisch)",
       "tokens": [
         "Das",
         "Buch",
@@ -262,82 +262,82 @@
         "dem",
         "Tisch"
       ],
-      "explanation": "liegen = position → dative “auf dem Tisch”."
+      "explanation": "„liegen“ = Position → Dativ „auf dem Tisch“."
     },
     {
       "id": "c3g-021",
       "type": "true_false",
       "difficulty": "medium",
-      "prompt": "After the indefinite article “ein” (masculine nominative), the adjective ends in -er: ein neuer Tisch.",
+      "prompt": "Nach dem unbestimmten Artikel „ein“ (maskulin Nominativ) endet das Adjektiv auf -er: ein neuer Tisch.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Richtig",
-      "explanation": "ein has no ending in masc. nom., so the adjective “carries” it: ein neuer Tisch."
+      "explanation": "„ein“ hat keine Endung, deshalb zeigt das Adjektiv den Kasus: ein neuer Tisch."
     },
     {
       "id": "c3g-022",
       "type": "true_false",
       "difficulty": "medium",
-      "prompt": "“gegenüber”, “ab”, “bei” and “aus” take the dative.",
+      "prompt": "„gegenüber“, „ab“, „bei“ und „aus“ stehen mit dem Dativ.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Richtig",
-      "explanation": "All fixed-dative prepositions."
+      "explanation": "Alle vier haben immer den Dativ."
     },
     {
       "id": "c3g-023",
       "type": "true_false",
       "difficulty": "medium",
-      "prompt": "“entlang” after the noun takes the accusative: den Fluss entlang.",
+      "prompt": "„entlang“ nach dem Nomen steht mit dem Akkusativ: den Fluss entlang.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Richtig",
-      "explanation": "Post-positioned “entlang” → accusative."
+      "explanation": "Nachgestelltes „entlang“ → Akkusativ."
     },
     {
       "id": "c3g-024",
       "type": "multiple_choice",
       "difficulty": "medium",
-      "prompt": "ein ___ Tisch (neu, masc. Nom.)",
+      "prompt": "ein ___ Tisch (neu, maskulin Nominativ)",
       "options": [
         "neuer",
         "neue",
         "neues"
       ],
       "correctAnswer": "neuer",
-      "explanation": "ein + neuer (the adjective shows the masculine ending): ein neuer Tisch."
+      "explanation": "ein + neuer — das Adjektiv zeigt die maskuline Endung."
     },
     {
       "id": "c3g-025",
       "type": "multiple_choice",
       "difficulty": "medium",
-      "prompt": "ein ___ Zimmer (gemütlich, neut. Nom./Akk.)",
+      "prompt": "ein ___ Zimmer (gemütlich, neutral Nominativ/Akkusativ)",
       "options": [
         "gemütliches",
         "gemütlicher",
         "gemütliche"
       ],
       "correctAnswer": "gemütliches",
-      "explanation": "ein + gemütliches (neuter -es): ein gemütliches Zimmer."
+      "explanation": "ein + gemütliches (neutral -es)."
     },
     {
       "id": "c3g-026",
       "type": "multiple_choice",
       "difficulty": "medium",
-      "prompt": "eine ___ Wohnung (hell, Akk.)",
+      "prompt": "eine ___ Wohnung (hell, Akkusativ)",
       "options": [
         "helle",
         "hellen",
         "heller"
       ],
       "correctAnswer": "helle",
-      "explanation": "eine + helle (fem. -e): eine helle Wohnung."
+      "explanation": "eine + helle (feminin -e)."
     },
     {
       "id": "c3g-027",
@@ -350,33 +350,33 @@
         "alter"
       ],
       "correctAnswer": "alten",
-      "explanation": "Dative → adjective ends in -en: in einem alten Haus."
+      "explanation": "Im Dativ endet das Adjektiv auf -en: in einem alten Haus."
     },
     {
       "id": "c3g-028",
       "type": "multiple_choice",
       "difficulty": "medium",
-      "prompt": "Wir ziehen in eine ___ Wohnung. (größer, Akk.)",
+      "prompt": "Wir ziehen in eine ___ Wohnung. (größer, Akkusativ)",
       "options": [
         "größere",
         "größeren",
         "größerer"
       ],
       "correctAnswer": "größere",
-      "explanation": "eine + größere (fem. accusative -e): in eine größere Wohnung."
+      "explanation": "eine + größere (feminin Akkusativ -e)."
     },
     {
       "id": "c3g-029",
       "type": "multiple_choice",
       "difficulty": "medium",
-      "prompt": "Choose: „Ich gehe ___ Küche.“ (in, Wohin?)",
+      "prompt": "Wähle: „Ich gehe ___ Küche.“ (in, Wohin?)",
       "options": [
         "in die",
         "in der",
         "ins"
       ],
       "correctAnswer": "in die",
-      "explanation": "Movement into (die Küche) → accusative: in die Küche."
+      "explanation": "Bewegung in die Küche → Akkusativ."
     },
     {
       "id": "c3g-030",
@@ -389,7 +389,7 @@
         "aus dem"
       ],
       "correctAnswer": "aus der",
-      "explanation": "aus = fixed dative (die Küche → der): aus der Küche."
+      "explanation": "„aus“ steht immer mit dem Dativ (die Küche → der)."
     },
     {
       "id": "c3g-031",
@@ -402,23 +402,23 @@
         "gegenüber den"
       ],
       "correctAnswer": "gegenüber der",
-      "explanation": "gegenüber = dative (die Post → der)."
+      "explanation": "„gegenüber“ steht mit dem Dativ (die Post → der)."
     },
     {
       "id": "c3g-032",
       "type": "fill_blank",
       "difficulty": "medium",
-      "prompt": "ein ___ Balkon (groß, masc. Nom.)",
+      "prompt": "ein ___ Balkon (groß, maskulin Nominativ)",
       "correctAnswer": "großer",
-      "explanation": "ein + großer (masculine ending on the adjective)."
+      "explanation": "ein + großer — die maskuline Endung steht am Adjektiv."
     },
     {
       "id": "c3g-033",
       "type": "fill_blank",
       "difficulty": "medium",
-      "prompt": "eine ___ Küche (modern, Akk.)",
+      "prompt": "eine ___ Küche (modern, Akkusativ)",
       "correctAnswer": "moderne",
-      "explanation": "eine + moderne (feminine -e)."
+      "explanation": "eine + moderne (feminin -e)."
     },
     {
       "id": "c3g-034",
@@ -426,15 +426,15 @@
       "difficulty": "medium",
       "prompt": "in einem ___ Zimmer (klein, Dativ)",
       "correctAnswer": "kleinen",
-      "explanation": "Dative singular → -en: in einem kleinen Zimmer."
+      "explanation": "Dativ Singular → Endung -en."
     },
     {
       "id": "c3g-035",
       "type": "fill_blank",
       "difficulty": "medium",
-      "prompt": "Wir suchen eine ___ Wohnung. (bezahlbar, Akk.)",
+      "prompt": "Wir suchen eine ___ Wohnung. (bezahlbar, Akkusativ)",
       "correctAnswer": "bezahlbare",
-      "explanation": "eine + bezahlbare (feminine accusative -e)."
+      "explanation": "eine + bezahlbare (feminin Akkusativ -e)."
     },
     {
       "id": "c3g-036",
@@ -442,13 +442,13 @@
       "difficulty": "medium",
       "prompt": "Ich fahre durch ___ Stadt. (durch = Akkusativ, die Stadt)",
       "correctAnswer": "die",
-      "explanation": "durch = fixed accusative: durch die Stadt."
+      "explanation": "„durch“ steht immer mit dem Akkusativ."
     },
     {
       "id": "c3g-037",
       "type": "sentence_order",
       "difficulty": "medium",
-      "prompt": "Order: “We’re moving into a bigger flat.”",
+      "prompt": "Bring die Wörter in die richtige Reihenfolge. (Umzug: in eine größere Wohnung)",
       "tokens": [
         "Wir",
         "ziehen",
@@ -465,13 +465,13 @@
         "größere",
         "Wohnung"
       ],
-      "explanation": "ziehen (movement) → accusative “in eine größere Wohnung”."
+      "explanation": "„ziehen“ = Bewegung → Akkusativ „in eine größere Wohnung“."
     },
     {
       "id": "c3g-038",
       "type": "sentence_order",
       "difficulty": "medium",
-      "prompt": "Order: “The picture hangs on the wall.”",
+      "prompt": "Bring die Wörter in die richtige Reihenfolge. (Position: das Bild an der Wand)",
       "tokens": [
         "Das",
         "Bild",
@@ -488,69 +488,69 @@
         "der",
         "Wand"
       ],
-      "explanation": "hängen (position) → dative “an der Wand”."
+      "explanation": "„hängen“ = Position → Dativ „an der Wand“."
     },
     {
       "id": "c3g-039",
       "type": "true_false",
       "difficulty": "hard",
-      "prompt": "Without an article (Typ III), the adjective “carries” the article ending: guter Kaffee, gutes Wetter, kalte Milch.",
+      "prompt": "Ohne Artikel (Typ III) trägt das Adjektiv die Endung des Artikels: guter Kaffee, gutes Wetter, kalte Milch.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Richtig",
-      "explanation": "No article → strong endings on the adjective (der/das/die-type endings)."
+      "explanation": "Kein Artikel → das Adjektiv bekommt die starke Endung."
     },
     {
       "id": "c3g-040",
       "type": "true_false",
       "difficulty": "hard",
-      "prompt": "“innerhalb” and “außerhalb” take the genitive.",
+      "prompt": "„innerhalb“ und „außerhalb“ stehen mit dem Genitiv.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Richtig",
-      "explanation": "innerhalb/außerhalb der Stadt."
+      "explanation": "innerhalb der Stadt, außerhalb der Stadt."
     },
     {
       "id": "c3g-041",
       "type": "true_false",
       "difficulty": "hard",
-      "prompt": "In the genitive singular (masc./neut.), the adjective before the noun ends in -en: des neuen Hauses.",
+      "prompt": "Im Genitiv Singular (maskulin/neutral) endet das Adjektiv vor dem Nomen auf -en: des neuen Hauses.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Richtig",
-      "explanation": "des/eines + adjective-en + noun-(e)s: des neuen Hauses."
+      "explanation": "des/eines + Adjektiv-en + Nomen-(e)s."
     },
     {
       "id": "c3g-042",
       "type": "multiple_choice",
       "difficulty": "hard",
-      "prompt": "Typ III (no article): „___ Wein“ (gut, masc. Nom.)",
+      "prompt": "Typ III (ohne Artikel): „___ Wein“ (gut, maskulin Nominativ)",
       "options": [
         "Guter",
         "Gutes",
         "Gute"
       ],
       "correctAnswer": "Guter",
-      "explanation": "No article → strong masculine ending -er: guter Wein."
+      "explanation": "Ohne Artikel → starke Endung -er: guter Wein."
     },
     {
       "id": "c3g-043",
       "type": "multiple_choice",
       "difficulty": "hard",
-      "prompt": "Typ III (no article): „___ Wetter“ (schön, neut. Nom.)",
+      "prompt": "Typ III (ohne Artikel): „___ Wetter“ (schön, neutral Nominativ)",
       "options": [
         "Schönes",
         "Schöner",
         "Schöne"
       ],
       "correctAnswer": "Schönes",
-      "explanation": "No article → strong neuter ending -es: schönes Wetter."
+      "explanation": "Ohne Artikel → starke Endung -es: schönes Wetter."
     },
     {
       "id": "c3g-044",
@@ -563,7 +563,7 @@
         "einen"
       ],
       "correctAnswer": "einer",
-      "explanation": "innerhalb + genitive; feminine “die Woche” → einer Woche."
+      "explanation": "„innerhalb“ + Genitiv; feminin „die Woche“ → einer Woche."
     },
     {
       "id": "c3g-045",
@@ -576,7 +576,7 @@
         "alter"
       ],
       "correctAnswer": "alten",
-      "explanation": "Genitive masc. sg.: des alten Vertrags."
+      "explanation": "Genitiv maskulin Singular: des alten Vertrags."
     },
     {
       "id": "c3g-046",
@@ -589,7 +589,7 @@
         "freundliches"
       ],
       "correctAnswer": "freundlichen",
-      "explanation": "Dative sg. → -en: mit einem freundlichen Vermieter."
+      "explanation": "Dativ Singular → -en: mit einem freundlichen Vermieter."
     },
     {
       "id": "c3g-047",
@@ -602,7 +602,7 @@
         "einen großen"
       ],
       "correctAnswer": "einem großen",
-      "explanation": "mit = dative; einem großen Balkon."
+      "explanation": "„mit“ steht mit dem Dativ: einem großen Balkon."
     },
     {
       "id": "c3g-048",
@@ -615,15 +615,15 @@
         "des Flusses entlang"
       ],
       "correctAnswer": "den Fluss entlang",
-      "explanation": "Post-positioned “entlang” → accusative: den Fluss entlang."
+      "explanation": "Nachgestelltes „entlang“ → Akkusativ."
     },
     {
       "id": "c3g-049",
       "type": "fill_blank",
       "difficulty": "hard",
-      "prompt": "Typ III (no article): ___ Milch (kalt, fem. Nom.)",
+      "prompt": "Typ III (ohne Artikel): ___ Milch (kalt, feminin Nominativ)",
       "correctAnswer": "kalte",
-      "explanation": "No article, feminine → -e: kalte Milch."
+      "explanation": "Ohne Artikel, feminin → Endung -e: kalte Milch."
     },
     {
       "id": "c3g-050",
@@ -631,7 +631,7 @@
       "difficulty": "hard",
       "prompt": "die Kündigung des ___ Vertrags (alt, Genitiv)",
       "correctAnswer": "alten",
-      "explanation": "Genitive masc.: des alten Vertrags."
+      "explanation": "Genitiv maskulin: des alten Vertrags."
     },
     {
       "id": "c3g-051",
@@ -639,7 +639,7 @@
       "difficulty": "hard",
       "prompt": "Wir wohnen in einem ___ Altbau. (schön, Dativ)",
       "correctAnswer": "schönen",
-      "explanation": "Dative sg. → -en: in einem schönen Altbau."
+      "explanation": "Dativ Singular → -en."
     },
     {
       "id": "c3g-052",
@@ -647,7 +647,7 @@
       "difficulty": "hard",
       "prompt": "Sie sucht ein Zimmer in einer ___ WG. (ruhig, Dativ)",
       "correctAnswer": "ruhigen",
-      "explanation": "Dative fem. sg. → -en: in einer ruhigen WG."
+      "explanation": "Dativ feminin Singular → -en."
     },
     {
       "id": "c3g-053",
@@ -655,13 +655,13 @@
       "difficulty": "hard",
       "prompt": "Genitiv-Präposition: außerhalb ___ Stadt (die Stadt)",
       "correctAnswer": "der",
-      "explanation": "außerhalb + genitive; die Stadt → der Stadt."
+      "explanation": "„außerhalb“ + Genitiv: außerhalb der Stadt."
     },
     {
       "id": "c3g-054",
       "type": "sentence_order",
       "difficulty": "hard",
-      "prompt": "Order: “I’m looking for a flat with a big balcony.”",
+      "prompt": "Bring die Wörter in die richtige Reihenfolge. (Suche: Wohnung mit großem Balkon)",
       "tokens": [
         "Ich",
         "suche",
@@ -682,13 +682,13 @@
         "großen",
         "Balkon"
       ],
-      "explanation": "mit = dative → “mit einem großen Balkon”."
+      "explanation": "„mit“ steht mit dem Dativ: mit einem großen Balkon."
     },
     {
       "id": "c3g-055",
       "type": "sentence_order",
       "difficulty": "hard",
-      "prompt": "Order (Typ III, no article): “Good coffee tastes great.”",
+      "prompt": "Bring die Wörter in die richtige Reihenfolge. (Typ III, ohne Artikel: guter Kaffee)",
       "tokens": [
         "Guter",
         "Kaffee",
@@ -701,7 +701,7 @@
         "schmeckt",
         "toll"
       ],
-      "explanation": "No article → strong ending: guter Kaffee (masc. nom. -er)."
+      "explanation": "Ohne Artikel bekommt das Adjektiv die starke Endung -er."
     }
   ]
 }
