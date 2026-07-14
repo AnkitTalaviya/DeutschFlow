@@ -42,59 +42,76 @@ Work through this file **top to bottom, one sub-section at a time**, ticking eac
 ### 2.2 Modal Verbs quiz — 78 Qs ✅ DONE — commit `213a2d4`
 - [x] `modal_verbs.json` → "Modalverben". Tagged A1·A2·B1 → converted in **easy B1 German** per R4.
 
-### 2.3 Chapter grammar quizzes — 462 Qs
+### 2.3 Chapter grammar quizzes — 462 Qs ✅ DONE
 
 | # | File | Qs | Topic | Status |
 |---|---|---|---|---|
-| 2.3.1 | `chapter_1_grammar.json` | 65 | Zeit | ✅ committed |
-| 2.3.2 | `chapter_2_grammar.json` | 54 | Lernen | ✅ committed |
-| 2.3.3 | `chapter_3_grammar.json` | 55 | Wohnen | ✅ committed |
-| 2.3.4 | `chapter_4_grammar.json` | 54 | Arbeit | ✅ committed |
-| 2.3.5 | `chapter_5_grammar.json` | 59 | Einkaufen — Passiv · Zeitpräpositionen | ⬜ |
-| 2.3.6 | `chapter_6_grammar.json` | 60 | Gesundheit | ⬜ |
-| 2.3.7 | `chapter_7_grammar.json` | 56 | Zusammenleben | ⬜ |
-| 2.3.8 | `chapter_8_grammar.json` | 59 | Natur & Umwelt | ⬜ |
+| 2.3.1 | `chapter_1_grammar.json` | 65 | Zeit | ✅ |
+| 2.3.2 | `chapter_2_grammar.json` | 54 | Lernen | ✅ |
+| 2.3.3 | `chapter_3_grammar.json` | 55 | Wohnen | ✅ |
+| 2.3.4 | `chapter_4_grammar.json` | 54 | Arbeit — Genitiv, Grund/Gegensatz/Folge | ✅ |
+| 2.3.5 | `chapter_5_grammar.json` | 59 | Einkaufen — Passiv · Zeitpräpositionen | ✅ |
+| 2.3.6 | `chapter_6_grammar.json` | 60 | Gesundheit — Finalsätze · Verben m. Präpositionen | ✅ |
+| 2.3.7 | `chapter_7_grammar.json` | 56 | Zusammenleben — Relativsätze · Temporalsätze | ✅ |
+| 2.3.8 | `chapter_8_grammar.json` | 59 | Natur & Umwelt — Konjunktiv II · was/wo | ✅ |
 
 All eight are tagged **B1** → **easy B1 German** (R4).
 
-**Per-chapter recipe:** `dump.py` the English source → write `de_chN.py` → generate → copy into `src/data/quizzes/` → `de_check.py` → commit.
+**§2 is complete: all 9 quizzes / 540 questions are German-only and pass `de_check.py`.**
 
 ---
 
-## 3. Grammar browser — B1 (67 topics / 202 questions)
+## 3. Grammar browser — how it is actually wired (read this before §3.1)
 
-Files: `src/data/grammar/b1/b1GrammarPart{1,2,3}.ts`, `b1GrammarExtras.ts`, `src/data/grammar/b1Grammar.ts`.
+The grammar browser renders `GrammarTopicDefinition`, **not** the raw `GrammarTopic` files:
 
-**Register: easy B1 German** — short main clauses, everyday vocabulary, one idea per sentence.
+```
+src/data/grammar/b1/b1GrammarPart{1,2,3}.ts   (GrammarTopic — the source of truth)
+        ↓ adaptBackendGrammarTopic()  [src/data/grammarTopics.ts:46]
+GRAMMAR_TOPICS_BY_LEVEL.B1            (GrammarTopicDefinition — what the UI shows)
+        ↓
+GrammarTopicPage / GrammarQuizScreen
+```
 
-**Fields to convert in every topic:** `title` · `shortDescription` · `whyItMatters` · `tags` · `category` · `lesson.overview` · `lesson.coreRule` · `lesson.detailedExplanation[]` · `lesson.structurePatterns[]` · `lesson.memoryTips[]` · `lesson.commonMistakes[].{mistake, whyWrong, correctForm}` · example translations/notes · `practice[].{question, options, explanation}` · `reviewCards[]`.
-**Fields NOT to touch:** `id`, `level`, `difficulty`, `estimatedMinutes`, `prerequisites`, correct answers, question `type`.
+Three facts that shape the work:
 
+- **A1 is inline** in `grammarTopics.ts` and **A2/B1 are adapted** from `src/data/grammar/`. A1+A2 stay English (R2), so anything shared between levels must be **level-conditional, not translated**.
+- **The adapter injects English glue** into every topic's `explanation` and `commonMistakes`: `"Pattern: "`, `"Summary: "`, `"Correct: "`. Translating the data files alone would still leave English on screen.
+- **`B1_CATEGORIES` and `b1GrammarExtras` (quick revision / common mistakes / survival grammar) are dead exports** — `src/data/grammar/index.ts` is imported by nothing. They never reach the UI, so they are the lowest priority.
+
+**Fields that reach the user** (these are what must become German):
+`title` · `shortDescription` (→ summary) · `whyItMatters` · `lesson.overview` · `lesson.coreRule` · `lesson.detailedExplanation[]` · `lesson.structurePatterns[]` · `lesson.quickSummary[]` · `lesson.memoryTips[0]` (→ quickTip) · `lesson.commonMistakes[]` · `lesson.examples[].{german, english}` · `practice.multipleChoice[0..1]` · `practice.fillInTheBlank[0..1]` · `practice.sentenceBuild[0]`.
+
+**Fields NOT to touch:** `id` · `level` · `difficulty` · `estimatedMinutes` · `prerequisites` · `relatedTopics` · `correctIndex` / `answer` / `correctAnswer` · question types.
+
+### Decision: the `english` slot on B1+ examples carries a **German gloss**
+
+The example type is `{ german, english }` and the UI renders `english` as the muted second line. For B1+ the app is monolingual (R1/R3), so that slot gets a short **easy-German** note instead of an English translation. No type change, no adapter change, A1/A2 untouched. *(Cheap to revert if you'd rather keep English translations under grammar examples — say so and it's one field.)*
+
+- [ ] **3.0** `adaptBackendGrammarTopic()` — make the glue level-conditional: A1/A2 keep `Pattern:/Summary:/Correct:`, B1+ get `Muster:/Kurz:/Richtig:`.
 - [ ] **3.1** `b1GrammarPart1.ts` — 26 topics
 - [ ] **3.2** `b1GrammarPart2.ts` — 22 topics
 - [ ] **3.3** `b1GrammarPart3.ts` — 19 topics
-- [ ] **3.4** `b1GrammarExtras.ts` — `b1GrammarQuickRevision`, `b1CommonMistakes`, `b1SurvivalGrammar`
-- [ ] **3.5** `b1Grammar.ts` — `B1_CATEGORIES` (13 category names shown as section headers)
+- [ ] **3.4** *(low priority — not rendered)* `b1GrammarExtras.ts` + `B1_CATEGORIES`
 
 ---
 
 ## 4. Grammar browser — B2 / C1 / C2 (53 topics / 232 questions)
 
-Same field list as §3. Register rises with the level (R3).
+Same field list as §3, same adapter. Register rises with the level (R3).
 
 ### 4.1 B2 — 16 topics / 64 Qs — *natural, connected German; longer sentences, some abstraction*
 - [ ] **4.1.1** `b2GrammarPart1.ts` — 6 topics
 - [ ] **4.1.2** `b2GrammarPart2.ts` — 4 topics
 - [ ] **4.1.3** `b2GrammarPart3.ts` — 6 topics
-- [ ] **4.1.4** `b2GrammarExtras.ts` — quick revision, common mistakes, survival grammar
-- [ ] **4.1.5** `b2/index.ts` — categories
+- [ ] **4.1.4** *(low priority — not rendered)* `b2GrammarExtras.ts`
 
-### 4.2 C1 — 17 topics / 68 Qs — *precise, formal register; metalanguage is fine*
+### 4.2 C1 — 17 topics / 68 Qs — *precise, formal register; grammatical metalanguage is fine*
 - [ ] **4.2.1** `c1GrammarPart1.ts` — 4 topics
 - [ ] **4.2.2** `c1GrammarPart2.ts` — 3 topics
 - [ ] **4.2.3** `c1GrammarPart3.ts` — 4 topics
 - [ ] **4.2.4** `c1GrammarPart4.ts` — 6 topics
-- [ ] **4.2.5** `c1GrammarExtras.ts` + `c1/index.ts`
+- [ ] **4.2.5** *(low priority — not rendered)* `c1GrammarExtras.ts`
 
 ### 4.3 C2 — 20 topics / 100 Qs — *near-native, stylistic nuance*
 - [ ] **4.3.1** `c2GrammarPart1.ts` — 4 topics
@@ -102,16 +119,16 @@ Same field list as §3. Register rises with the level (R3).
 - [ ] **4.3.3** `c2GrammarPart3.ts` — 4 topics
 - [ ] **4.3.4** `c2GrammarPart4.ts` — 4 topics
 - [ ] **4.3.5** `c2GrammarPart5.ts` — 4 topics
-- [ ] **4.3.6** `c2GrammarExtras.ts` — incl. `c2WritingTemplates`, `c2ReformulationDrills`, `c2FocusAreas` + `c2/index.ts`
+- [ ] **4.3.6** *(low priority — not rendered)* `c2GrammarExtras.ts`
 
 ---
 
 ## 5. Grammar browser UI chrome — level-conditional
 
-The grammar browser wraps **all six levels**, including A1/A2 which must stay English (R2). So chrome cannot simply be translated.
+`GrammarTopicPage` / `GrammarQuizScreen` wrap **all six levels**, including A1/A2 which must stay English (R2). So the chrome cannot simply be translated — it must switch on the topic's level.
 
-- [ ] **5.1** Add a `useGrammarLang(level)` helper: `level === 'A1' || level === 'A2' ? 'en' : 'de'`.
-- [ ] **5.2** Apply it to the grammar browser's static labels (section headers, buttons, practice/quiz chrome, difficulty badges) so B1+ reads German while A1/A2 is untouched.
+- [ ] **5.1** Add `grammarLang(level)` → `'en'` for A1/A2, `'de'` for B1+.
+- [ ] **5.2** Apply it to the static labels (section headings, buttons, quiz chrome) so B1+ reads German while A1/A2 is byte-for-byte unchanged.
 
 ---
 

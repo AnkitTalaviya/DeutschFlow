@@ -43,7 +43,20 @@ function createTopic(topic: GrammarTopicDefinition) {
   return topic;
 }
 
+// A1 and A2 grammar is taught in English; B1 and above is monolingual German.
+// The adapter stitches its own connective words into `explanation` and
+// `commonMistakes`, so those have to follow the same split.
+const ADAPTER_GLUE = {
+  en: { pattern: 'Pattern', summary: 'Summary', correct: 'Correct' },
+  de: { pattern: 'Muster', summary: 'Kurz', correct: 'Richtig' },
+} as const;
+
+function glueFor(level: CEFRLevel) {
+  return level === 'A1' || level === 'A2' ? ADAPTER_GLUE.en : ADAPTER_GLUE.de;
+}
+
 export function adaptBackendGrammarTopic(topic: GrammarTopic): GrammarTopicDefinition {
+  const glue = glueFor(topic.level);
   const multipleChoiceQuestions: GrammarQuizQuestionDefinition[] = (topic.practice.multipleChoice ?? [])
     .slice(0, 2)
     .map((question, index) => ({
@@ -93,14 +106,14 @@ export function adaptBackendGrammarTopic(topic: GrammarTopic): GrammarTopicDefin
       topic.lesson.overview,
       topic.lesson.coreRule,
       ...topic.lesson.detailedExplanation,
-      ...(topic.lesson.structurePatterns ?? []).map((pattern) => `Pattern: ${pattern}`),
-      ...topic.lesson.quickSummary.map((item) => `Summary: ${item}`),
+      ...(topic.lesson.structurePatterns ?? []).map((pattern) => `${glue.pattern}: ${pattern}`),
+      ...topic.lesson.quickSummary.map((item) => `${glue.summary}: ${item}`),
     ].join('\n\n'),
     whyItMatters: topic.whyItMatters,
     quickTip: topic.lesson.memoryTips?.[0] ?? topic.lesson.quickSummary[0] ?? topic.lesson.coreRule,
     commonMistakes:
       topic.lesson.commonMistakes?.map(
-        (mistake) => `${mistake.mistake} ${mistake.whyWrong} Correct: ${mistake.correctForm}`,
+        (mistake) => `${mistake.mistake} ${mistake.whyWrong} ${glue.correct}: ${mistake.correctForm}`,
       ) ?? [],
     examples: topic.lesson.examples.map(({ german, english }) => ({ german, english })),
     quiz: [...multipleChoiceQuestions, ...fillBlankQuestions, ...sentenceOrderQuestions],
