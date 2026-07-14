@@ -6,14 +6,22 @@ import type { QuizQuestion } from '../../data/quizzes/types';
 import { useGrammarQuiz } from '../../hooks/useGrammarQuiz';
 import { useBodyScrollLock } from '../../hooks/useBodyScrollLock';
 import { modalRegistry } from '../../lib/navigation/modalRegistry';
-import { RATING_COLORS, RATING_LABELS, normalizeAnswer } from '../../lib/grammar/quizScoring';
+import { RATING_COLORS, normalizeAnswer, type QuizRating } from '../../lib/grammar/quizScoring';
 import { cn } from '../../lib/utils';
 
 const TYPE_LABELS: Record<string, string> = {
-  multiple_choice: 'Multiple choice',
-  true_false: 'True / False',
-  fill_blank: 'Fill the blank',
-  sentence_order: 'Build the sentence',
+  multiple_choice: 'Multiple Choice',
+  true_false: 'Richtig / Falsch',
+  fill_blank: 'Lücke füllen',
+  sentence_order: 'Satz bauen',
+};
+
+// German labels for this section. The shared RATING_LABELS stay English because
+// the A1/A2 grammar quiz still uses them.
+const RATING_DE: Record<QuizRating, string> = {
+  excellent: 'Sehr gut',
+  good: 'Gut',
+  needs_practice: 'Üben!',
 };
 
 interface QuizRunnerProps {
@@ -117,23 +125,23 @@ export function QuizRunner({
               <div className="rounded-2xl bg-amber-50 p-3 text-amber-600 dark:bg-amber-950/40 dark:text-amber-300">
                 <AlertTriangle size={20} />
               </div>
-              <h3 className="text-xl font-black tracking-tight text-slate-950 dark:text-white">Leave quiz?</h3>
+              <h3 className="text-xl font-black tracking-tight text-slate-950 dark:text-white">Quiz verlassen?</h3>
             </div>
             <p className="mt-4 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-              Your progress in this run won’t be saved.
+              Dein Fortschritt in dieser Runde wird nicht gespeichert.
             </p>
             <div className="mt-6 grid grid-cols-2 gap-3">
               <button
                 onClick={() => setShowQuitConfirm(false)}
                 className="rounded-2xl border border-slate-200 bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
               >
-                Keep going
+                Weitermachen
               </button>
               <button
                 onClick={onExit}
                 className="rounded-2xl bg-rose-600 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white"
               >
-                Leave
+                Verlassen
               </button>
             </div>
           </div>
@@ -149,7 +157,7 @@ export function QuizRunner({
                 <button onClick={onExit} className="rounded-2xl bg-slate-100 p-3 text-slate-500 dark:bg-slate-800 dark:text-slate-400">
                   <ArrowLeft size={18} />
                 </button>
-                <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Results</p>
+                <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">Ergebnisse</p>
                 <div className="w-11" />
               </div>
 
@@ -171,7 +179,7 @@ export function QuizRunner({
                   </div>
                 </div>
                 <span className={cn('rounded-full px-4 py-1.5 text-sm font-black uppercase tracking-[0.18em]', RATING_COLORS[result.rating])}>
-                  {RATING_LABELS[result.rating]}
+                  {RATING_DE[result.rating]}
                 </span>
                 <p className="text-center text-sm font-medium text-slate-500 dark:text-slate-400">
                   {quizTitle} · {difficultyLabel}
@@ -181,28 +189,28 @@ export function QuizRunner({
               <div className="grid grid-cols-3 gap-3">
                 <div className="rounded-[1.6rem] border border-emerald-100 bg-emerald-50 p-4 text-center dark:border-emerald-900/40 dark:bg-emerald-950/20">
                   <p className="text-2xl font-black text-emerald-700 dark:text-emerald-300">{result.correctCount}</p>
-                  <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400">Correct</p>
+                  <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400">Richtig</p>
                 </div>
                 <div className="rounded-[1.6rem] border border-rose-100 bg-rose-50 p-4 text-center dark:border-rose-900/40 dark:bg-rose-950/20">
                   <p className="text-2xl font-black text-rose-700 dark:text-rose-300">{result.wrongCount}</p>
-                  <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-rose-600 dark:text-rose-400">Wrong</p>
+                  <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-rose-600 dark:text-rose-400">Falsch</p>
                 </div>
                 <div className="rounded-[1.6rem] border border-slate-100 bg-slate-50 p-4 text-center dark:border-slate-800 dark:bg-slate-900">
                   <p className="text-2xl font-black text-slate-700 dark:text-slate-300">{result.skippedCount}</p>
-                  <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-slate-500">Skipped</p>
+                  <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-slate-500">Übersprungen</p>
                 </div>
               </div>
 
               {wrongAnswers.length > 0 && (
                 <div className="space-y-3">
-                  <h3 className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">Review your mistakes</h3>
+                  <h3 className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">Deine Fehler ansehen</h3>
                   {wrongAnswers.map((answer) => (
                     <div key={answer.questionId} className="rounded-[1.6rem] border border-rose-100 bg-rose-50 p-4 dark:border-rose-900/30 dark:bg-rose-950/15">
                       <p className="text-sm font-black text-slate-950 dark:text-white">{answer.prompt}</p>
                       {answer.userAnswer && (
-                        <p className="mt-2 text-sm font-medium text-rose-700 dark:text-rose-300">Your answer: {answer.userAnswer}</p>
+                        <p className="mt-2 text-sm font-medium text-rose-700 dark:text-rose-300">Deine Antwort: {answer.userAnswer}</p>
                       )}
-                      <p className="mt-1 text-sm font-bold text-emerald-700 dark:text-emerald-300">Correct: {answer.correctAnswer}</p>
+                      <p className="mt-1 text-sm font-bold text-emerald-700 dark:text-emerald-300">Richtige Antwort: {answer.correctAnswer}</p>
                       <p className="mt-2 text-xs font-medium leading-relaxed text-slate-600 dark:text-slate-400">{answer.explanation}</p>
                     </div>
                   ))}
@@ -214,11 +222,11 @@ export function QuizRunner({
           <div className="border-t border-slate-100 bg-white/90 p-4 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
             <div className="mx-auto flex max-w-xl gap-3">
               <button onClick={onExit} className="flex-1 rounded-2xl border border-slate-200 bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200">
-                Back to quizzes
+                Zurück zur Übersicht
               </button>
               <button onClick={handleRetry} className="flex flex-1 items-center justify-center gap-2 rounded-2xl bg-indigo-600 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-indigo-700">
                 <RotateCcw size={14} />
-                New questions
+                Neue Fragen
               </button>
             </div>
           </div>
@@ -229,7 +237,7 @@ export function QuizRunner({
       {phase !== 'result' && currentQuestion && (
         <div className="flex flex-1 flex-col overflow-hidden">
           <div className="flex items-center gap-3 border-b border-slate-100 px-4 py-3 dark:border-slate-800">
-            <button onClick={handleClose} className="rounded-2xl bg-slate-100 p-2.5 text-slate-500 dark:bg-slate-800 dark:text-slate-400" aria-label="Close quiz">
+            <button onClick={handleClose} className="rounded-2xl bg-slate-100 p-2.5 text-slate-500 dark:bg-slate-800 dark:text-slate-400" aria-label="Quiz schließen">
               <X size={16} />
             </button>
             <div className="flex-1">
@@ -292,7 +300,7 @@ export function QuizRunner({
                   onChange={(e) => setCurrentUserAnswer(e.target.value)}
                   onKeyDown={(e) => { if (e.key === 'Enter' && currentUserAnswer && phase === 'question') submitAnswer(); }}
                   disabled={phase === 'feedback'}
-                  placeholder="Type your answer…"
+                  placeholder="Antwort eingeben…"
                   autoFocus
                   className={cn(
                     'w-full rounded-2xl border px-5 py-4 text-sm font-semibold outline-none transition-colors',
@@ -329,7 +337,7 @@ export function QuizRunner({
                         ))}
                       </div>
                     ) : (
-                      <p className="text-sm font-medium text-slate-400 dark:text-slate-500">Tap the words in the right order</p>
+                      <p className="text-sm font-medium text-slate-400 dark:text-slate-500">Tippe die Wörter in der richtigen Reihenfolge an</p>
                     )}
                   </div>
                   {phase === 'question' && (
@@ -361,23 +369,23 @@ export function QuizRunner({
                       : <XCircle size={18} className="shrink-0 text-rose-600 dark:text-rose-400" />}
                     <p className={cn('text-sm font-black uppercase tracking-[0.18em]',
                       currentAnswerRecord.isCorrect ? 'text-emerald-700 dark:text-emerald-300' : 'text-rose-700 dark:text-rose-300')}>
-                      {currentAnswerRecord.skipped ? 'Skipped' : currentAnswerRecord.isCorrect ? 'Correct' : 'Not quite'}
+                      {currentAnswerRecord.skipped ? 'Übersprungen' : currentAnswerRecord.isCorrect ? 'Richtig!' : 'Leider falsch'}
                     </p>
                   </div>
                   {!currentAnswerRecord.isCorrect && !currentAnswerRecord.skipped && (
                     <div className="space-y-1">
-                      <p className="text-xs font-black uppercase tracking-[0.18em] text-rose-600 dark:text-rose-400">Your answer</p>
+                      <p className="text-xs font-black uppercase tracking-[0.18em] text-rose-600 dark:text-rose-400">Deine Antwort</p>
                       <p className="text-sm font-medium text-rose-700 dark:text-rose-300">{normalizeAnswer(currentAnswerRecord.userAnswer) || '(empty)'}</p>
                     </div>
                   )}
                   {!currentAnswerRecord.isCorrect && (
                     <div className="space-y-1">
-                      <p className="text-xs font-black uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400">Correct answer</p>
+                      <p className="text-xs font-black uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400">Richtige Antwort</p>
                       <p className="text-sm font-bold text-emerald-700 dark:text-emerald-300">{currentAnswerRecord.correctAnswer}</p>
                     </div>
                   )}
                   <div className="border-t border-current/10 pt-3">
-                    <p className="text-xs font-black uppercase tracking-[0.18em] text-slate-500 dark:text-slate-400">Why</p>
+                    <p className="text-xs font-black uppercase tracking-[0.18em] text-slate-500 dark:text-slate-400">Erklärung</p>
                     <p className="mt-1 text-sm font-medium leading-relaxed text-slate-700 dark:text-slate-300">{currentAnswerRecord.explanation}</p>
                   </div>
                 </div>
@@ -391,16 +399,16 @@ export function QuizRunner({
                 <>
                   <button onClick={skipQuestion} className="flex items-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-slate-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300">
                     <SkipForward size={14} />
-                    Skip
+                    Überspringen
                   </button>
                   <button onClick={submitAnswer} disabled={!currentUserAnswer} className="flex-1 rounded-2xl bg-indigo-600 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white transition-colors hover:bg-indigo-700 disabled:bg-slate-300 dark:disabled:bg-slate-700">
-                    Check answer
+                    Antwort prüfen
                   </button>
                 </>
               )}
               {phase === 'feedback' && (
                 <button onClick={nextQuestion} className="flex-1 rounded-2xl bg-slate-950 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-slate-800 dark:bg-indigo-500 dark:hover:bg-indigo-400">
-                  {currentIndex === totalQuestions - 1 ? 'See results' : 'Next question'}
+                  {currentIndex === totalQuestions - 1 ? 'Ergebnisse ansehen' : 'Nächste Frage'}
                 </button>
               )}
             </div>

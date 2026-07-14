@@ -41,7 +41,7 @@ export interface QuizDefinition {
 export const DIFFICULTY_ORDER: QuizDifficulty[] = ['easy', 'medium', 'hard'];
 
 export const DIFFICULTY_LABELS: Record<QuizDifficulty, string> = {
-  easy: 'Easy',
-  medium: 'Medium',
-  hard: 'Hard',
+  easy: 'Leicht',
+  medium: 'Mittel',
+  hard: 'Schwer',
 };

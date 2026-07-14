@@ -47,7 +47,7 @@ export function QuizzesLibraryPage({ onBack }: { onBack: () => void }) {
 
   const startRun = (quiz: QuizDefinition, difficulty: QuizDifficulty | null) => {
     const bucket: QuizRunBucket = difficulty ?? 'mixed';
-    setActiveRun({ quiz, difficulty, bucket, label: difficulty ? DIFFICULTY_LABELS[difficulty] : 'Mixed' });
+    setActiveRun({ quiz, difficulty, bucket, label: difficulty ? DIFFICULTY_LABELS[difficulty] : 'Gemischt' });
     setRunNonce((n) => n + 1);
   };
 
@@ -77,14 +77,14 @@ export function QuizzesLibraryPage({ onBack }: { onBack: () => void }) {
         <button
           onClick={onBack}
           className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-slate-100 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400"
-          aria-label="Back"
+          aria-label="Zurück"
         >
           <ArrowLeft size={18} />
         </button>
         <div>
-          <h1 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">Quizzes</h1>
+          <h1 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">Quiz</h1>
           <p className="text-sm font-medium text-slate-500 dark:text-slate-400">
-            Practice grammar in different question styles. Pick a level to begin.
+            Übe Grammatik in verschiedenen Aufgabentypen. Wähle eine Stufe.
           </p>
         </div>
       </div>
@@ -131,7 +131,7 @@ export function QuizzesLibraryPage({ onBack }: { onBack: () => void }) {
                     >
                       <span className={cn('text-sm font-black', DIFF_CHIP[difficulty])}>{DIFFICULTY_LABELS[difficulty]}</span>
                       <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-slate-400 dark:text-slate-500">
-                        {counts[difficulty]} questions
+                        {counts[difficulty]} Fragen
                       </span>
                       {best !== null && (
                         <span className="mt-0.5 inline-flex items-center gap-1 text-[10px] font-black text-amber-600 dark:text-amber-400">
@@ -146,10 +146,10 @@ export function QuizzesLibraryPage({ onBack }: { onBack: () => void }) {
                   className="group col-span-2 flex flex-col gap-1 rounded-2xl border border-indigo-200 bg-indigo-50 p-3 text-left transition-all hover:border-indigo-400 active:scale-[0.98] dark:border-indigo-900/50 dark:bg-indigo-950/30 sm:col-span-4 sm:flex-row sm:items-center sm:justify-between"
                 >
                   <span className="flex items-center gap-2 text-sm font-black text-indigo-700 dark:text-indigo-300">
-                    <Shuffle size={14} /> Mixed challenge
+                    <Shuffle size={14} /> Gemischt
                   </span>
                   <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-indigo-500 dark:text-indigo-400">
-                    {quiz.questions.length} in the bank{mixedBest !== null ? ` · best ${mixedBest}%` : ''}
+                    {quiz.questions.length} Fragen insgesamt{mixedBest !== null ? ` · Bestwert ${mixedBest}%` : ''}
                   </span>
                 </button>
               </div>
@@ -159,7 +159,7 @@ export function QuizzesLibraryPage({ onBack }: { onBack: () => void }) {
       </div>
 
       <p className="pb-2 text-center text-xs font-medium text-slate-400 dark:text-slate-600">
-        More quizzes coming soon — verbs, cases, prepositions and more.
+        Weitere Quiz folgen bald — Verben, Fälle, Präpositionen und mehr.
       </p>
     </div>
   );

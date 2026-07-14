@@ -104,7 +104,7 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
               Grammatik-Quiz
             </div>
             <div style={{ fontFamily: fonts.body, fontSize: 11, color: colors.text.tertiary, marginTop: 1 }}>
-              Test yourself — modal verbs & more
+              Teste dich — Modalverben und mehr
             </div>
           </div>
         </div>
