@@ -1,31 +1,31 @@
 {
   "id": "chapter-4-grammar",
-  "title": "Chapter 4 · Work — Grammar",
-  "subtitle": "The genitive · causal, concessive & consecutive clauses",
+  "title": "Kapitel 4 · Arbeit — Grammatik",
+  "subtitle": "Der Genitiv · Grund, Gegensatz und Folge",
   "category": "grammar",
   "icon": "💼",
   "levels": [
     "B1"
   ],
-  "description": "Chapter 4's grammar: the genitive (possession, des/der + -(e)s, adjective endings, names, and the genitive prepositions wegen/trotz/während/aufgrund) and linking ideas — reasons (weil/da/denn), concessions (obwohl/trotzdem/trotz) and consequences (deshalb/daher/so…dass/sodass). Easy → hard, in all four question styles.",
+  "description": "Die Grammatik von Kapitel 4: der Genitiv (Besitz, des/der + -(e)s, Adjektivendungen, Namen und die Präpositionen wegen/trotz/während/aufgrund) und die Verbindung von Sätzen — Grund (weil/da/denn), Gegensatz (obwohl/trotzdem/trotz) und Folge (deshalb/daher/so … dass/sodass). Leicht, mittel und schwer — in vier Aufgabentypen.",
   "questions": [
     {
       "id": "c4g-001",
       "type": "true_false",
       "difficulty": "easy",
-      "prompt": "The genitive often shows possession: das Auto meines Vaters = my father’s car.",
+      "prompt": "Der Genitiv zeigt oft den Besitz: das Auto meines Vaters.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Richtig",
-      "explanation": "Genitive = “of / ’s”: die Farbe des Hauses = the colour of the house."
+      "explanation": "Der Genitiv antwortet auf die Frage „wessen?“."
     },
     {
       "id": "c4g-002",
       "type": "true_false",
       "difficulty": "easy",
-      "prompt": "In the genitive, masculine and neuter articles become “des”, and the noun usually adds -(e)s.",
+      "prompt": "Im Genitiv werden die Artikel maskulin und neutral zu „des“, und das Nomen bekommt meistens ein -(e)s.",
       "options": [
         "Richtig",
         "Falsch"
@@ -37,7 +37,7 @@
       "id": "c4g-003",
       "type": "true_false",
       "difficulty": "easy",
-      "prompt": "“weil” introduces a reason and sends the verb to the END of the clause.",
+      "prompt": "„weil“ nennt einen Grund und schickt das Verb ans ENDE des Satzes.",
       "options": [
         "Richtig",
         "Falsch"
@@ -49,19 +49,19 @@
       "id": "c4g-004",
       "type": "true_false",
       "difficulty": "easy",
-      "prompt": "After “deshalb” the verb comes in second position (inversion): Ich bin müde, deshalb gehe ich ins Bett.",
+      "prompt": "Nach „deshalb“ steht das Verb auf Position 2: Ich bin müde, deshalb gehe ich ins Bett.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Richtig",
-      "explanation": "deshalb is a main-clause connector → verb inversion."
+      "explanation": "„deshalb“ steht im Hauptsatz — danach kommt sofort das Verb."
     },
     {
       "id": "c4g-005",
       "type": "true_false",
       "difficulty": "easy",
-      "prompt": "“obwohl” expresses a concession / contrast (although).",
+      "prompt": "„obwohl“ nennt einen Gegensatz.",
       "options": [
         "Richtig",
         "Falsch"
@@ -73,129 +73,129 @@
       "id": "c4g-006",
       "type": "true_false",
       "difficulty": "easy",
-      "prompt": "Feminine and plural nouns in the genitive use the article “des”.",
+      "prompt": "Feminine Nomen und Nomen im Plural haben im Genitiv den Artikel „des“.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Falsch",
-      "explanation": "Feminine and plural use “der”: der Frau, der Kinder."
+      "explanation": "Sie haben „der“: der Frau, der Kinder."
     },
     {
       "id": "c4g-007",
       "type": "multiple_choice",
       "difficulty": "easy",
-      "prompt": "Genitive: „das Haus ___ Familie“ (die Familie)",
+      "prompt": "Genitiv: „das Haus ___ Familie“ (die Familie)",
       "options": [
         "der",
         "des",
         "die"
       ],
       "correctAnswer": "der",
-      "explanation": "Feminine → genitive article “der”: das Haus der Familie."
+      "explanation": "Feminin → Genitiv-Artikel „der“: das Haus der Familie."
     },
     {
       "id": "c4g-008",
       "type": "multiple_choice",
       "difficulty": "easy",
-      "prompt": "Genitive: „das Auto ___ Mannes“ (der Mann)",
+      "prompt": "Genitiv: „das Auto ___ Mannes“ (der Mann)",
       "options": [
         "des",
         "der",
         "dem"
       ],
       "correctAnswer": "des",
-      "explanation": "Masculine → “des” + noun -es: des Mannes."
+      "explanation": "Maskulin → „des“ + Nomen mit -es: des Mannes."
     },
     {
       "id": "c4g-009",
       "type": "multiple_choice",
       "difficulty": "easy",
-      "prompt": "Reason: „Ich lerne viel, ___ ich die Prüfung bestehen will.“",
+      "prompt": "Grund: „Ich lerne viel, ___ ich die Prüfung bestehen will.“",
       "options": [
         "weil",
         "obwohl",
         "deshalb"
       ],
       "correctAnswer": "weil",
-      "explanation": "weil = because (verb to the end)."
+      "explanation": "„weil“ nennt den Grund; das Verb steht am Ende."
     },
     {
       "id": "c4g-010",
       "type": "multiple_choice",
       "difficulty": "easy",
-      "prompt": "Concession: „___ es regnet, gehen wir spazieren.“",
+      "prompt": "Gegensatz: „___ es regnet, gehen wir spazieren.“",
       "options": [
         "Obwohl",
         "Weil",
         "Deshalb"
       ],
       "correctAnswer": "Obwohl",
-      "explanation": "obwohl = although."
+      "explanation": "„obwohl“ zeigt einen Gegensatz."
     },
     {
       "id": "c4g-011",
       "type": "multiple_choice",
       "difficulty": "easy",
-      "prompt": "Consequence: „Ich bin krank, ___ bleibe ich zu Hause.“",
+      "prompt": "Folge: „Ich bin krank, ___ bleibe ich zu Hause.“",
       "options": [
         "deshalb",
         "weil",
         "obwohl"
       ],
       "correctAnswer": "deshalb",
-      "explanation": "deshalb = therefore (verb inversion follows)."
+      "explanation": "„deshalb“ nennt die Folge; danach kommt das Verb."
     },
     {
       "id": "c4g-012",
       "type": "multiple_choice",
       "difficulty": "easy",
-      "prompt": "Which sends the verb to the END of the clause?",
+      "prompt": "Welches Wort schickt das Verb ans ENDE des Satzes?",
       "options": [
         "weil",
         "denn",
         "deshalb"
       ],
       "correctAnswer": "weil",
-      "explanation": "Subordinating “weil” → verb last. (denn & deshalb keep V2.)"
+      "explanation": "„weil“ ist ein Nebensatz-Konnektor. „denn“ und „deshalb“ nicht."
     },
     {
       "id": "c4g-013",
       "type": "fill_blank",
       "difficulty": "easy",
-      "prompt": "Reason (verb to the end): Ich komme nicht, ___ ich keine Zeit habe.",
+      "prompt": "Grund (Verb am Ende): Ich komme nicht, ___ ich keine Zeit habe.",
       "correctAnswer": "weil",
-      "explanation": "weil sends the verb to the end: … keine Zeit habe."
+      "explanation": "Nach „weil“ steht das Verb ganz am Ende."
     },
     {
       "id": "c4g-014",
       "type": "fill_blank",
       "difficulty": "easy",
-      "prompt": "Concession: ___ es kalt ist, schwimmt sie im See.",
+      "prompt": "Gegensatz: ___ es kalt ist, schwimmt sie im See.",
       "correctAnswer": "obwohl",
-      "explanation": "obwohl = although (verb to the end)."
+      "explanation": "„obwohl“ = Gegensatz; das Verb steht am Ende."
     },
     {
       "id": "c4g-015",
       "type": "fill_blank",
       "difficulty": "easy",
-      "prompt": "Genitive article: die Farbe ___ Autos (das Auto)",
+      "prompt": "Genitiv-Artikel: die Farbe ___ Autos (das Auto)",
       "correctAnswer": "des",
-      "explanation": "Neuter → des Autos."
+      "explanation": "Neutral → des Autos."
     },
     {
       "id": "c4g-016",
       "type": "fill_blank",
       "difficulty": "easy",
-      "prompt": "Genitive: das Fahrrad ___ Bruders (mein, der Bruder)",
+      "prompt": "Genitiv: das Fahrrad ___ Bruders (mein, der Bruder)",
       "correctAnswer": "meines",
-      "explanation": "Masculine genitive of “mein”: meines Bruders."
+      "explanation": "Maskulin Genitiv von „mein“: meines Bruders."
     },
     {
       "id": "c4g-017",
       "type": "sentence_order",
       "difficulty": "easy",
-      "prompt": "Order: “I stay at home because I’m ill.”",
+      "prompt": "Bring die Wörter in die richtige Reihenfolge. (Grund: krank sein)",
       "tokens": [
         "Ich",
         "bleibe",
@@ -216,13 +216,13 @@
         "krank",
         "bin"
       ],
-      "explanation": "weil-clause: the verb “bin” goes to the very end."
+      "explanation": "Im weil-Satz steht das Verb „bin“ ganz am Ende."
     },
     {
       "id": "c4g-018",
       "type": "sentence_order",
       "difficulty": "easy",
-      "prompt": "Order: “Although it’s raining, we go for a walk.”",
+      "prompt": "Bring die Wörter in die richtige Reihenfolge. (Gegensatz: es regnet)",
       "tokens": [
         "Obwohl",
         "es",
@@ -239,13 +239,13 @@
         "wir",
         "spazieren"
       ],
-      "explanation": "Fronted obwohl-clause; then the main clause starts with the verb (gehen)."
+      "explanation": "Der obwohl-Satz steht vorne; danach beginnt der Hauptsatz mit dem Verb."
     },
     {
       "id": "c4g-019",
       "type": "true_false",
       "difficulty": "medium",
-      "prompt": "“wegen”, “trotz”, “während” and “(an)statt” take the genitive.",
+      "prompt": "„wegen“, „trotz“, „während“ und „(an)statt“ stehen mit dem Genitiv.",
       "options": [
         "Richtig",
         "Falsch"
@@ -257,7 +257,7 @@
       "id": "c4g-020",
       "type": "true_false",
       "difficulty": "medium",
-      "prompt": "“denn” means “because”, but keeps the verb in second position (it’s a main-clause connector).",
+      "prompt": "„denn“ nennt auch einen Grund, aber das Verb bleibt auf Position 2.",
       "options": [
         "Richtig",
         "Falsch"
@@ -269,7 +269,7 @@
       "id": "c4g-021",
       "type": "true_false",
       "difficulty": "medium",
-      "prompt": "“trotzdem” means “nevertheless” and causes verb inversion in the main clause.",
+      "prompt": "„trotzdem“ zeigt einen Gegensatz; danach steht sofort das Verb.",
       "options": [
         "Richtig",
         "Falsch"
@@ -281,19 +281,19 @@
       "id": "c4g-022",
       "type": "true_false",
       "difficulty": "medium",
-      "prompt": "One-syllable masculine/neuter nouns usually add -es in the genitive: des Mannes, des Kindes.",
+      "prompt": "Einsilbige Nomen (maskulin/neutral) bekommen im Genitiv meistens -es: des Mannes, des Kindes.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Richtig",
-      "explanation": "Longer nouns just add -s: des Vaters, des Autos."
+      "explanation": "Längere Nomen bekommen nur -s: des Vaters, des Autos."
     },
     {
       "id": "c4g-023",
       "type": "true_false",
       "difficulty": "medium",
-      "prompt": "“so … dass …” expresses a consequence (so … that …).",
+      "prompt": "„so … dass …“ nennt eine Folge.",
       "options": [
         "Richtig",
         "Falsch"
@@ -305,125 +305,125 @@
       "id": "c4g-024",
       "type": "multiple_choice",
       "difficulty": "medium",
-      "prompt": "Choose: „___ des schlechten Wetters bleiben wir zu Hause.“ (because of)",
+      "prompt": "Wähle: „___ des schlechten Wetters bleiben wir zu Hause.“ (Grund)",
       "options": [
         "Wegen",
         "Trotz",
         "Während"
       ],
       "correctAnswer": "Wegen",
-      "explanation": "wegen + genitive = because of."
+      "explanation": "„wegen“ + Genitiv nennt den Grund."
     },
     {
       "id": "c4g-025",
       "type": "multiple_choice",
       "difficulty": "medium",
-      "prompt": "Concession prep: „___ des Regens gehen wir spazieren.“",
+      "prompt": "Gegensatz: „___ des Regens gehen wir spazieren.“",
       "options": [
         "Trotz",
         "Wegen",
         "Statt"
       ],
       "correctAnswer": "Trotz",
-      "explanation": "trotz + genitive = despite."
+      "explanation": "„trotz“ + Genitiv zeigt einen Gegensatz."
     },
     {
       "id": "c4g-026",
       "type": "multiple_choice",
       "difficulty": "medium",
-      "prompt": "During: „___ der Arbeit darf man nicht rauchen.“",
+      "prompt": "Zeit: „___ der Arbeit darf man nicht rauchen.“",
       "options": [
         "Während",
         "Wegen",
         "Trotz"
       ],
       "correctAnswer": "Während",
-      "explanation": "während + genitive = during."
+      "explanation": "„während“ + Genitiv nennt die Zeit."
     },
     {
       "id": "c4g-027",
       "type": "multiple_choice",
       "difficulty": "medium",
-      "prompt": "Consequence: „Es war ___ kalt, ___ wir drinnen blieben.“",
+      "prompt": "Folge: „Es war ___ kalt, ___ wir drinnen blieben.“",
       "options": [
         "so … dass",
         "so … weil",
         "sodass … dass"
       ],
       "correctAnswer": "so … dass",
-      "explanation": "so + adjective … dass … = so … that …"
+      "explanation": "so + Adjektiv … dass … nennt die Folge."
     },
     {
       "id": "c4g-028",
       "type": "multiple_choice",
       "difficulty": "medium",
-      "prompt": "Which needs the GENITIVE?",
+      "prompt": "Welche Präposition braucht den GENITIV?",
       "options": [
         "trotz",
         "mit",
         "bei"
       ],
       "correctAnswer": "trotz",
-      "explanation": "trotz + genitive. (mit/bei take the dative.)"
+      "explanation": "„trotz“ + Genitiv. „mit“ und „bei“ stehen mit dem Dativ."
     },
     {
       "id": "c4g-029",
       "type": "multiple_choice",
       "difficulty": "medium",
-      "prompt": "Genitive form: „der Titel des ___“ (das Buch)",
+      "prompt": "Genitiv-Form: „der Titel des ___“ (das Buch)",
       "options": [
         "Buches",
         "Buchs",
         "Buch"
       ],
       "correctAnswer": "Buches",
-      "explanation": "One-syllable neuter → -es: des Buches."
+      "explanation": "Einsilbig und neutral → -es: des Buches."
     },
     {
       "id": "c4g-030",
       "type": "fill_blank",
       "difficulty": "medium",
-      "prompt": "Because of: ___ des Streiks fahren heute keine Züge.",
+      "prompt": "Grund: ___ des Streiks fahren heute keine Züge.",
       "correctAnswer": "wegen",
-      "explanation": "wegen + genitive = because of."
+      "explanation": "„wegen“ + Genitiv nennt den Grund."
     },
     {
       "id": "c4g-031",
       "type": "fill_blank",
       "difficulty": "medium",
-      "prompt": "Despite: ___ des hohen Gehalts hat sie gekündigt.",
+      "prompt": "Gegensatz: ___ des hohen Gehalts hat sie gekündigt.",
       "correctAnswer": "trotz",
-      "explanation": "trotz + genitive = despite."
+      "explanation": "„trotz“ + Genitiv zeigt einen Gegensatz."
     },
     {
       "id": "c4g-032",
       "type": "fill_blank",
       "difficulty": "medium",
-      "prompt": "Consequence connector (inversion): Es hat geschneit, ___ blieb die Schule geschlossen.",
+      "prompt": "Folge (danach kommt das Verb): Es hat geschneit, ___ blieb die Schule geschlossen.",
       "correctAnswer": "deshalb",
-      "explanation": "deshalb = therefore; the verb (blieb) follows immediately."
+      "explanation": "„deshalb“ nennt die Folge; danach steht sofort das Verb."
     },
     {
       "id": "c4g-033",
       "type": "fill_blank",
       "difficulty": "medium",
-      "prompt": "Genitive article: der Chef ___ Firma (die Firma)",
+      "prompt": "Genitiv-Artikel: der Chef ___ Firma (die Firma)",
       "correctAnswer": "der",
-      "explanation": "Feminine genitive: der Firma."
+      "explanation": "Feminin Genitiv: der Firma."
     },
     {
       "id": "c4g-034",
       "type": "fill_blank",
       "difficulty": "medium",
-      "prompt": "One-syllable -es: das Ende des ___ (der Tag)",
+      "prompt": "Einsilbig mit -es: das Ende des ___ (der Tag)",
       "correctAnswer": "Tages",
-      "explanation": "One-syllable masculine → -es: des Tages."
+      "explanation": "Einsilbig und maskulin → -es: des Tages."
     },
     {
       "id": "c4g-035",
       "type": "sentence_order",
       "difficulty": "medium",
-      "prompt": "Order: “Because of the rain we stay at home.”",
+      "prompt": "Bring die Wörter in die richtige Reihenfolge. (Grund: der Regen)",
       "tokens": [
         "Wegen",
         "des",
@@ -442,13 +442,13 @@
         "zu",
         "Hause"
       ],
-      "explanation": "wegen + genitive (des Regens); the main clause then starts with the verb (bleiben)."
+      "explanation": "„wegen“ + Genitiv; danach beginnt der Hauptsatz mit dem Verb."
     },
     {
       "id": "c4g-036",
       "type": "sentence_order",
       "difficulty": "medium",
-      "prompt": "Order (so … dass): “It was so cold that we stayed inside.”",
+      "prompt": "Bring die Wörter in die richtige Reihenfolge. (Folge: so kalt … drinnen bleiben)",
       "tokens": [
         "Es",
         "war",
@@ -469,25 +469,25 @@
         "drinnen",
         "blieben"
       ],
-      "explanation": "so + adjective, then a dass-clause with the verb “blieben” at the end."
+      "explanation": "Nach „so + Adjektiv“ folgt ein dass-Satz; das Verb steht am Ende."
     },
     {
       "id": "c4g-037",
       "type": "true_false",
       "difficulty": "hard",
-      "prompt": "In the genitive, an adjective before the noun ends in -en: wegen des schlechten Wetters.",
+      "prompt": "Im Genitiv endet ein Adjektiv vor dem Nomen auf -en: wegen des schlechten Wetters.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Richtig",
-      "explanation": "des/eines + adjective-en + noun: des schlechten Wetters."
+      "explanation": "des/eines + Adjektiv-en + Nomen."
     },
     {
       "id": "c4g-038",
       "type": "true_false",
       "difficulty": "hard",
-      "prompt": "“da” (because) is often used when the reason is already known, and — like “weil” — sends the verb to the end.",
+      "prompt": "„da“ nennt auch einen Grund und schickt — wie „weil“ — das Verb ans Ende.",
       "options": [
         "Richtig",
         "Falsch"
@@ -499,19 +499,19 @@
       "id": "c4g-039",
       "type": "true_false",
       "difficulty": "hard",
-      "prompt": "“aufgrund” + genitive is a more formal way of saying “because of”.",
+      "prompt": "„aufgrund“ + Genitiv ist eine formellere Art, einen Grund zu nennen.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Richtig",
-      "explanation": "aufgrund der hohen Nachfrage = due to high demand."
+      "explanation": "aufgrund der hohen Nachfrage = wegen der hohen Nachfrage."
     },
     {
       "id": "c4g-040",
       "type": "true_false",
       "difficulty": "hard",
-      "prompt": "“sodass” (so that) introduces a consequence and sends the verb to the END of the clause.",
+      "prompt": "„sodass“ nennt eine Folge und schickt das Verb ans ENDE des Satzes.",
       "options": [
         "Richtig",
         "Falsch"
@@ -523,137 +523,137 @@
       "id": "c4g-041",
       "type": "true_false",
       "difficulty": "hard",
-      "prompt": "Proper names form the genitive with -s and usually stand BEFORE the noun: Annas Auto.",
+      "prompt": "Namen bilden den Genitiv mit -s und stehen meistens VOR dem Nomen: Annas Auto.",
       "options": [
         "Richtig",
         "Falsch"
       ],
       "correctAnswer": "Richtig",
-      "explanation": "No apostrophe in standard German: Annas Auto, Peters Buch."
+      "explanation": "Im Deutschen ohne Apostroph: Annas Auto, Peters Buch."
     },
     {
       "id": "c4g-042",
       "type": "multiple_choice",
       "difficulty": "hard",
-      "prompt": "Adjective in genitive: „trotz ___ Wetters“ (das schlechte Wetter)",
+      "prompt": "Adjektiv im Genitiv: „trotz ___ Wetters“ (das schlechte Wetter)",
       "options": [
         "des schlechten",
         "des schlechtes",
         "dem schlechten"
       ],
       "correctAnswer": "des schlechten",
-      "explanation": "Genitive: des + adjective-en → des schlechten Wetters."
+      "explanation": "Genitiv: des + Adjektiv-en → des schlechten Wetters."
     },
     {
       "id": "c4g-043",
       "type": "multiple_choice",
       "difficulty": "hard",
-      "prompt": "Formal “because of”: „___ der hohen Nachfrage stiegen die Preise.“",
+      "prompt": "Formeller Grund: „___ der hohen Nachfrage stiegen die Preise.“",
       "options": [
         "Aufgrund",
         "Trotzdem",
         "Obwohl"
       ],
       "correctAnswer": "Aufgrund",
-      "explanation": "aufgrund + genitive = due to."
+      "explanation": "„aufgrund“ + Genitiv ist die formelle Variante von „wegen“."
     },
     {
       "id": "c4g-044",
       "type": "multiple_choice",
       "difficulty": "hard",
-      "prompt": "Consequence with the verb at the END: „Er sprach leise, ___ ihn niemand verstand.“",
+      "prompt": "Folge mit dem Verb am ENDE: „Er sprach leise, ___ ihn niemand verstand.“",
       "options": [
         "sodass",
         "deshalb",
         "denn"
       ],
       "correctAnswer": "sodass",
-      "explanation": "sodass sends the verb to the end (verstand)."
+      "explanation": "„sodass“ schickt das Verb (verstand) ans Ende."
     },
     {
       "id": "c4g-045",
       "type": "multiple_choice",
       "difficulty": "hard",
-      "prompt": "Genitive of a name: „___ Auto ist neu.“ (Peter)",
+      "prompt": "Genitiv bei einem Namen: „___ Auto ist neu.“ (Peter)",
       "options": [
         "Peters",
         "Peter",
         "des Peters"
       ],
       "correctAnswer": "Peters",
-      "explanation": "Names take -s and precede the noun: Peters Auto."
+      "explanation": "Namen bekommen -s und stehen vor dem Nomen."
     },
     {
       "id": "c4g-046",
       "type": "multiple_choice",
       "difficulty": "hard",
-      "prompt": "Which is correct (formal)?",
+      "prompt": "Was ist formell richtig?",
       "options": [
         "während des Sommers",
         "während dem Sommer",
         "während den Sommer"
       ],
       "correctAnswer": "während des Sommers",
-      "explanation": "während + genitive: während des Sommers."
+      "explanation": "„während“ + Genitiv."
     },
     {
       "id": "c4g-047",
       "type": "multiple_choice",
       "difficulty": "hard",
-      "prompt": "Consequence (main-clause connector, inversion): „Ich hatte keine Zeit, ___ konnte ich nicht kommen.“",
+      "prompt": "Folge (danach kommt sofort das Verb): „Ich hatte keine Zeit, ___ konnte ich nicht kommen.“",
       "options": [
         "daher",
         "weil",
         "obwohl"
       ],
       "correctAnswer": "daher",
-      "explanation": "daher = therefore; the verb (konnte) follows immediately."
+      "explanation": "„daher“ nennt die Folge; danach steht das Verb (konnte)."
     },
     {
       "id": "c4g-048",
       "type": "fill_blank",
       "difficulty": "hard",
-      "prompt": "Adjective, genitive: wegen des ___ Verkehrs (stark)",
+      "prompt": "Adjektiv im Genitiv: wegen des ___ Verkehrs (stark)",
       "correctAnswer": "starken",
-      "explanation": "Genitive adjective ending -en: des starken Verkehrs."
+      "explanation": "Genitiv → Adjektiv-Endung -en: des starken Verkehrs."
     },
     {
       "id": "c4g-049",
       "type": "fill_blank",
       "difficulty": "hard",
-      "prompt": "Formal because-of: ___ der Krankheit fiel der Unterricht aus.",
+      "prompt": "Formeller Grund: ___ der Krankheit fiel der Unterricht aus.",
       "correctAnswer": "aufgrund",
-      "explanation": "aufgrund + genitive = due to."
+      "explanation": "„aufgrund“ + Genitiv."
     },
     {
       "id": "c4g-050",
       "type": "fill_blank",
       "difficulty": "hard",
-      "prompt": "Consequence, verb to the end: Es regnete stark, ___ die Straßen überflutet wurden.",
+      "prompt": "Folge, Verb am Ende: Es regnete stark, ___ die Straßen überflutet wurden.",
       "correctAnswer": "sodass",
-      "explanation": "sodass = so that (verb “wurden” at the end)."
+      "explanation": "„sodass“ schickt das Verb ans Ende."
     },
     {
       "id": "c4g-051",
       "type": "fill_blank",
       "difficulty": "hard",
-      "prompt": "Genitive of a name: Das ist ___ Fahrrad. (Anna)",
+      "prompt": "Genitiv bei einem Namen: Das ist ___ Fahrrad. (Anna)",
       "correctAnswer": "Annas",
-      "explanation": "Names take -s: Annas Fahrrad."
+      "explanation": "Namen bekommen -s: Annas Fahrrad."
     },
     {
       "id": "c4g-052",
       "type": "fill_blank",
       "difficulty": "hard",
-      "prompt": "Concession connector (inversion): Es war teuer. ___ haben wir es gekauft.",
+      "prompt": "Gegensatz (danach kommt das Verb): Es war teuer. ___ haben wir es gekauft.",
       "correctAnswer": "trotzdem",
-      "explanation": "trotzdem = nevertheless; the verb (haben) follows immediately."
+      "explanation": "„trotzdem“ zeigt den Gegensatz; danach steht das Verb."
     },
     {
       "id": "c4g-053",
       "type": "sentence_order",
       "difficulty": "hard",
-      "prompt": "Order: “Despite the bad weather we went out.”",
+      "prompt": "Bring die Wörter in die richtige Reihenfolge. (Gegensatz: schlechtes Wetter)",
       "tokens": [
         "Trotz",
         "des",
@@ -672,13 +672,13 @@
         "wir",
         "rausgegangen"
       ],
-      "explanation": "trotz + genitive (des schlechten Wetters); main clause starts with the verb (sind)."
+      "explanation": "„trotz“ + Genitiv; danach beginnt der Hauptsatz mit dem Verb."
     },
     {
       "id": "c4g-054",
       "type": "sentence_order",
       "difficulty": "hard",
-      "prompt": "Order (weil): “I’m tired because I worked a lot.”",
+      "prompt": "Bring die Wörter in die richtige Reihenfolge. (Grund: viel gearbeitet)",
       "tokens": [
         "Ich",
         "bin",
@@ -699,7 +699,7 @@
         "gearbeitet",
         "habe"
       ],
-      "explanation": "weil-clause: the finite verb “habe” goes to the very end."
+      "explanation": "Im weil-Satz steht das Verb „habe“ ganz am Ende."
     }
   ]
 }
