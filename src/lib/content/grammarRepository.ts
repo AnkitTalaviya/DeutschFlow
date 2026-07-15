@@ -43,8 +43,11 @@ class GrammarRepository implements IGrammarRepository {
 
   async getTopicsForLevel(level: CEFRLevel): Promise<GrammarTopicDefinition[]> {
     const topics = await staleWhileRevalidate(`grammar-topics:${level}`, async () => {
-      const { GRAMMAR_TOPICS_BY_LEVEL, adaptBackendGrammarTopic } = await loadGrammar();
-      const staticTopics = GRAMMAR_TOPICS_BY_LEVEL[level] ?? [];
+      const { loadGrammarTopicsForLevel, adaptBackendGrammarTopic } = await loadGrammar();
+      // Load the bundled topics for this level. A1/A2/B1 are eager; B2/C1/C2 are
+      // lazy-loaded chunks — reading GRAMMAR_TOPICS_BY_LEVEL directly would return
+      // an empty array before the chunk is fetched, so go through the loader.
+      const staticTopics = await loadGrammarTopicsForLevel(level);
       try {
         const backendRaw = await learningContentApi.grammar(level);
         const backendTopics = (backendRaw as GrammarTopic[]).map(adaptBackendGrammarTopic);
@@ -59,13 +62,10 @@ class GrammarRepository implements IGrammarRepository {
 
   async getTopicById(id: string): Promise<GrammarTopicDefinition | null> {
     return staleWhileRevalidate(`grammar-topic:${id}`, async () => {
-      const { GRAMMAR_TOPICS_BY_LEVEL, adaptBackendGrammarTopic } = await loadGrammar();
-      // Search all levels' cached lists first
-      for (const level of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as CEFRLevel[]) {
-        const staticTopics = GRAMMAR_TOPICS_BY_LEVEL[level] ?? [];
-        const found = staticTopics.find((t) => t.id === id);
-        if (found) return found;
-      }
+      const { getGrammarTopicByIdAsync, adaptBackendGrammarTopic } = await loadGrammar();
+      // Searches every level, lazily loading the B2/C1/C2 chunk when the id needs it.
+      const local = await getGrammarTopicByIdAsync(id);
+      if (local) return local;
       // Try backend directly
       try {
         const raw = await learningContentApi.grammarTopic(id);
