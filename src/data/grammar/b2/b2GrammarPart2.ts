@@ -5,91 +5,91 @@ export const b2GrammarPart2: GrammarTopic[] = [
   createB2Topic({
     id: 'b2-konjunktiv2-advanced',
     category: 'Konjunktiv II',
-    title: 'Konjunktiv II — Advanced Uses',
-    shortDescription: 'Use Konjunktiv II for hypothetical arguments, distancing, academic hedging, and complex conditionals.',
-    whyItMatters: 'At B2, Konjunktiv II is not just for polite requests. It is the mood of hypothetical reasoning, diplomatic speech, and academic writing.',
+    title: 'Konjunktiv II — anspruchsvolle Verwendung',
+    shortDescription: 'Konjunktiv II für hypothetische Argumente, Distanz, vorsichtige Aussagen und komplexe Bedingungen.',
+    whyItMatters: 'Auf B2 ist der Konjunktiv II mehr als nur eine höfliche Bitte. Er ist der Modus für hypothetisches Denken, diplomatische Rede und wissenschaftliches Schreiben.',
     difficulty: 'hard',
     estimatedMinutes: 30,
     prerequisites: ['b1-konjunktiv2-basics', 'b2-subordinate-clause-types'],
     tags: ['Konjunktiv II', 'hypothetical', 'academic', 'formal', 'conditionals'],
     lesson: {
-      overview: 'B2 Konjunktiv II extends far beyond "Ich würde gern …". It is used for unreal comparisons, academic hedging, formal requests, distancing from reported speech, and complex conditional chains.',
-      coreRule: 'Use Konjunktiv II whenever you want to signal that a situation is hypothetical, unreal, distanced, or softened. Form it from the Präteritum stem + subjunctive endings, or use würde + infinitive for most verbs.',
+      overview: 'Der B2-Konjunktiv II geht weit über „Ich würde gern …“ hinaus. Du brauchst ihn für irreale Vergleiche, vorsichtige Aussagen in der Wissenschaft, formelle Bitten, Distanz in der indirekten Rede und komplexe Bedingungsketten.',
+      coreRule: 'Nimm den Konjunktiv II immer dann, wenn du zeigen willst: Die Situation ist hypothetisch, irreal, distanziert oder abgemildert. Du bildest ihn aus dem Präteritum-Stamm + Endungen oder mit „würde“ + Infinitiv.',
       detailedExplanation: [
-        'Direct Konjunktiv II forms for common verbs (must be memorised): hätte, wäre, könnte, müsste, dürfte, sollte, wollte, wüsste, gäbe, käme, ginge, bliebe, stünde, läge, hieße, ließe.',
-        'Würde-Ersatz (würde + infinitive): preferred for regular verbs and many irregular verbs in spoken language when the Konjunktiv II form is identical to Präteritum: "er würde kaufen" (because er kaufte is ambiguous).',
-        'Past Konjunktiv II (hätte/wäre + Partizip II): expresses unreal past conditions, regrets, and counterfactuals. "Wenn er rechtzeitig gekommen wäre, hätten wir begonnen."',
-        'Unreal comparisons with als ob / als wenn + Konjunktiv II: "Er tut so, als ob er alles wüsste." (verb-final after als ob); "Er tut so, als wüsste er alles." (V2 after als without ob).',
-        'Academic hedging: könnte, dürfte, möchte, würde + vielleicht/möglicherweise to soften claims. "Diese Ergebnisse könnten darauf hinweisen, dass …"',
-        'Double Konjunktiv II chain: "Wenn ich Zeit gehabt hätte, wäre ich früher gekommen" — both clauses use past Konjunktiv II.',
-        'Konjunktiv II in reported speech (formal alternative to Konjunktiv I): when Konjunktiv I and indicative are identical, use Konjunktiv II instead. "Er sagte, er käme morgen" (käme = Konjunktiv II because komme is ambiguous).'
+        'Direkte Konjunktiv-II-Formen häufiger Verben (auswendig lernen): hätte, wäre, könnte, müsste, dürfte, sollte, wollte, wüsste, gäbe, käme, ginge, bliebe, stünde, läge, hieße, ließe.',
+        '„würde“ + Infinitiv: bevorzugt bei regelmäßigen Verben und in der gesprochenen Sprache, wenn die Konjunktiv-II-Form gleich wie das Präteritum aussieht: „er würde kaufen“ (weil „er kaufte“ mehrdeutig ist).',
+        'Konjunktiv II der Vergangenheit (hätte/wäre + Partizip II): drückt irreale Bedingungen in der Vergangenheit und Bedauern aus. „Wenn er rechtzeitig gekommen wäre, hätten wir begonnen.“',
+        'Irreale Vergleiche mit „als ob“ / „als wenn“ + Konjunktiv II: „Er tut so, als ob er alles wüsste“ (Verb am Ende nach „als ob“); „Er tut so, als wüsste er alles“ (Verb auf Position 2 nach „als“ ohne „ob“).',
+        'Vorsichtige Aussagen: könnte, dürfte, möchte, würde + vielleicht/möglicherweise, um eine Behauptung abzumildern. „Diese Ergebnisse könnten darauf hinweisen, dass …“',
+        'Doppelte Konjunktiv-II-Kette: „Wenn ich Zeit gehabt hätte, wäre ich früher gekommen“ — beide Sätze stehen im Konjunktiv II der Vergangenheit.',
+        'Konjunktiv II in der indirekten Rede (formelle Alternative zum Konjunktiv I): Wenn Konjunktiv I und Indikativ gleich aussehen, nimmst du den Konjunktiv II. „Er sagte, er käme morgen“ (käme, weil „komme“ mehrdeutig ist).'
       ],
       structurePatterns: [
-        'Wenn + Konjunktiv II, Konjunktiv II (present unreal)',
-        'Wenn + hätte/wäre + Partizip II, hätte/wäre + Partizip II (past unreal)',
-        'Als ob + Konjunktiv II + verb-final',
-        'Als + Konjunktiv II + V2 (no ob)',
-        'Verb + möglicherweise + Konjunktiv II (academic hedging)',
-        'Er sagte, er + Konjunktiv II (reported speech distancing)'
+        'Wenn + Konjunktiv II, Konjunktiv II (irreale Gegenwart)',
+        'Wenn + hätte/wäre + Partizip II, hätte/wäre + Partizip II (irreale Vergangenheit)',
+        'Als ob + Konjunktiv II + Verb am Ende',
+        'Als + Konjunktiv II + Verb auf Position 2 (ohne „ob“)',
+        'Verb + möglicherweise + Konjunktiv II (vorsichtige Aussage)',
+        'Er sagte, er + Konjunktiv II (Distanz in der indirekten Rede)'
       ],
       memoryTips: [
-        'Als ob → verb final; als alone → V2. Both use Konjunktiv II.',
-        'For academic hedging: dürfte is stronger than könnte ("may" vs. "might").',
-        'Hätte + Partizip II or wäre + Partizip II = unreal past. Choose hätte/wäre based on the verb\'s normal Perfekt auxiliary.'
+        '„als ob“ → Verb am Ende; „als“ allein → Verb auf Position 2. Beide brauchen den Konjunktiv II.',
+        'Bei vorsichtigen Aussagen: „dürfte“ ist stärker als „könnte“.',
+        'Konjunktiv II der Vergangenheit = hätte/wäre + Partizip II. Ob „hätte“ oder „wäre“, entscheidet das normale Perfekt-Hilfsverb des Verbs.'
       ],
       commonMistakes: [
-        { mistake: 'Using als ob with indicative instead of Konjunktiv II.', whyWrong: 'Als ob always requires Konjunktiv II — it signals an unreal or uncertain comparison.', correctForm: 'Er tut so, als ob er alles wüsste.' },
-        { mistake: 'Using würde + Partizip II for past Konjunktiv II.', whyWrong: 'Past Konjunktiv II uses hätte or wäre + Partizip II, not würde.', correctForm: 'Wenn er früher gekommen wäre, hätten wir begonnen.' },
-        { mistake: 'Forgetting to use Konjunktiv II when Konjunktiv I is ambiguous in reported speech.', whyWrong: 'If Konjunktiv I of a verb looks like the indicative, use Konjunktiv II to signal indirect speech.', correctForm: 'Sie sagten, sie kämen morgen. (nicht: sie kommen)' }
+        { mistake: '„als ob“ mit dem Indikativ statt mit dem Konjunktiv II benutzen.', whyWrong: '„als ob“ braucht immer den Konjunktiv II — es zeigt einen irrealen Vergleich.', correctForm: 'Er tut so, als ob er alles wüsste.' },
+        { mistake: '„würde“ + Partizip II für den Konjunktiv II der Vergangenheit benutzen.', whyWrong: 'Die Vergangenheit bildet man mit hätte oder wäre + Partizip II, nicht mit „würde“.', correctForm: 'Wenn er früher gekommen wäre, hätten wir begonnen.' },
+        { mistake: 'In der indirekten Rede den Konjunktiv II vergessen, wenn der Konjunktiv I mehrdeutig ist.', whyWrong: 'Wenn der Konjunktiv I wie der Indikativ aussieht, zeigt der Konjunktiv II die indirekte Rede.', correctForm: 'Sie sagten, sie kämen morgen. (nicht: sie kommen)' }
       ],
       examples: [
-        { german: 'Wenn ich mehr Zeit hätte, würde ich öfter reisen.', english: 'If I had more time, I would travel more often.', breakdown: 'Present unreal: hätte (Konj. II), würde + infinitive.' },
-        { german: 'Wenn wir früher angefangen hätten, wären wir jetzt fertig.', english: 'If we had started earlier, we would be done now.', breakdown: 'Past unreal: hätten + angefangen, wären (+ fertig).' },
-        { german: 'Er verhält sich so, als ob er der Chef wäre.', english: 'He behaves as if he were the boss.', breakdown: 'Als ob + Konjunktiv II wäre + verb-final.' },
-        { german: 'Er verhält sich, als wäre er der Chef.', english: 'He behaves as if he were the boss.', breakdown: 'Als without ob + V2 Konjunktiv II.' },
-        { german: 'Diese Befunde könnten auf einen Zusammenhang hinweisen.', english: 'These findings could indicate a connection.', breakdown: 'Könnten as academic hedging — Konjunktiv II of können.' },
-        { german: 'Er erklärte, er hätte die Unterlagen bereits abgeschickt.', english: 'He explained that he had already sent the documents.', breakdown: 'Konjunktiv II hätte in reported speech (distancing from claimed past).' },
-        { german: 'Ich wünschte, die Entscheidung wäre früher getroffen worden.', english: 'I wish the decision had been made earlier.', breakdown: 'Wish about unreal past with wäre + participle + worden.' },
-        { german: 'Das dürfte in der Praxis schwer umzusetzen sein.', english: 'That is likely to be difficult to implement in practice.', breakdown: 'Dürfte softens a probable assessment.' }
+        { german: 'Wenn ich mehr Zeit hätte, würde ich öfter reisen.', english: 'Irreale Gegenwart: hätte (Konjunktiv II), würde + Infinitiv.', breakdown: 'hätte + würde.' },
+        { german: 'Wenn wir früher angefangen hätten, wären wir jetzt fertig.', english: 'Irreale Vergangenheit: hätten + angefangen, wären (+ fertig).', breakdown: 'hätten + wären.' },
+        { german: 'Er verhält sich so, als ob er der Chef wäre.', english: '„als ob“ + Konjunktiv II „wäre“ + Verb am Ende.', breakdown: 'als ob + Verb am Ende.' },
+        { german: 'Er verhält sich, als wäre er der Chef.', english: '„als“ ohne „ob“ + Konjunktiv II auf Position 2.', breakdown: 'als + Verb auf Position 2.' },
+        { german: 'Diese Befunde könnten auf einen Zusammenhang hinweisen.', english: '„könnten“ als vorsichtige Aussage — Konjunktiv II von „können“.', breakdown: 'könnten (vorsichtig).' },
+        { german: 'Er erklärte, er hätte die Unterlagen bereits abgeschickt.', english: 'Konjunktiv II „hätte“ in der indirekten Rede (Distanz zur behaupteten Vergangenheit).', breakdown: 'hätte (indirekte Rede).' },
+        { german: 'Ich wünschte, die Entscheidung wäre früher getroffen worden.', english: 'Ein Wunsch über die irreale Vergangenheit: wäre + Partizip II + worden.', breakdown: 'wäre + Partizip II + worden.' },
+        { german: 'Das dürfte in der Praxis schwer umzusetzen sein.', english: '„dürfte“ mildert eine wahrscheinliche Einschätzung ab.', breakdown: 'dürfte (Wahrscheinlichkeit).' }
       ],
       comparisons: [
-        { concept: 'Als ob + Konj. II (verb-final) vs. Als + Konj. II (V2)', explanation: 'Both mean "as if"; als ob requires verb-final order; als alone allows V2 order in the comparison clause.' },
-        { concept: 'Konjunktiv I vs. Konjunktiv II in reported speech', explanation: 'Konjunktiv I is the standard for reported speech; use Konjunktiv II when Konjunktiv I is identical to the indicative.' }
+        { concept: '„als ob“ (Verb am Ende) oder „als“ (Verb auf Position 2)?', explanation: 'Beide heißen „als ob“; „als ob“ braucht das Verb am Ende; „als“ allein lässt das Verb auf Position 2 stehen.' },
+        { concept: 'Konjunktiv I oder Konjunktiv II in der indirekten Rede?', explanation: 'Der Konjunktiv I ist der Standard; den Konjunktiv II nimmst du, wenn der Konjunktiv I gleich wie der Indikativ aussieht.' }
       ],
       quickSummary: [
-        'Als ob → Konjunktiv II + verb-final. Als → Konjunktiv II + V2.',
-        'Past unreal: hätte/wäre + Partizip II in both clauses.',
-        'Academic hedging: könnte, dürfte, möchte soften claims.',
-        'Use Konjunktiv II in reported speech when Konjunktiv I is ambiguous.'
+        '„als ob“ → Konjunktiv II + Verb am Ende. „als“ → Konjunktiv II + Verb auf Position 2.',
+        'Irreale Vergangenheit: hätte/wäre + Partizip II in beiden Sätzen.',
+        'Vorsichtige Aussagen: könnte, dürfte, möchte mildern eine Behauptung ab.',
+        'Nimm in der indirekten Rede den Konjunktiv II, wenn der Konjunktiv I mehrdeutig ist.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'What tense/mood combination expresses an unreal past condition?', answer: 'Hätte or wäre + Partizip II in both the wenn-clause and the main clause.', explanation: 'This is called Konjunktiv II Vergangenheit — it describes what did not happen.' },
-        { question: 'What word order follows "als ob" in a Konjunktiv II comparison?', answer: 'Verb-final (subordinate clause order).', explanation: 'Als ob is a subordinating conjunction; als alone allows V2 order.' }
+        { question: 'Wie drückt man eine irreale Bedingung in der Vergangenheit aus?', answer: 'hätte oder wäre + Partizip II — im wenn-Satz und im Hauptsatz.', explanation: 'Das ist der Konjunktiv II der Vergangenheit — er beschreibt, was nicht passiert ist.' },
+        { question: 'Welche Wortstellung folgt auf „als ob“?', answer: 'Das Verb steht am Ende (Nebensatzstellung).', explanation: '„als ob“ ist ein Nebensatz-Konnektor; „als“ allein lässt das Verb auf Position 2.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Wenn er pünktlich ___ (kommen), hätten wir rechtzeitig begonnen.', answer: 'gekommen wäre', explanation: 'Past unreal: wäre + Partizip II in the wenn-clause.' },
-        { sentence: 'Sie tut so, als ___ sie die Antwort (wissen).', answer: 'ob sie die Antwort wüsste', explanation: 'Als ob + Konjunktiv II wüsste + verb-final.' }
+        { sentence: 'Wenn er pünktlich ___ (kommen), hätten wir rechtzeitig begonnen.', answer: 'gekommen wäre', explanation: 'Irreale Vergangenheit: wäre + Partizip II im wenn-Satz.' },
+        { sentence: 'Sie tut so, als ___ sie die Antwort (wissen).', answer: 'ob sie die Antwort wüsste', explanation: '„als ob“ + Konjunktiv II „wüsste“ + Verb am Ende.' }
       ],
       multipleChoice: [
         {
-          question: 'Which sentence correctly uses Konjunktiv II for academic hedging?',
+          question: 'Welcher Satz benutzt den Konjunktiv II richtig für eine vorsichtige Aussage?',
           options: [
             'Diese Ergebnisse weisen auf einen Fehler hin.',
             'Diese Ergebnisse könnten auf einen Fehler hinweisen.',
             'Diese Ergebnisse hätten auf einen Fehler hingewiesen.'
           ],
           correctIndex: 1,
-          explanation: 'Könnten + infinitive = present Konjunktiv II for hedged academic claim.' }
+          explanation: '„könnten“ + Infinitiv = Konjunktiv II der Gegenwart für eine vorsichtige Aussage.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: If we had known that, we would have decided differently.', correctAnswer: 'Wenn wir das gewusst hätten, hätten wir anders entschieden.', explanation: 'Past unreal: hätten + gewusst in wenn-clause; hätten + entschieden in main clause.' }
+        { prompt: 'Sag: Wir haben das nicht gewusst. Sonst hätten wir anders entschieden. (irreal, Vergangenheit)', correctAnswer: 'Wenn wir das gewusst hätten, hätten wir anders entschieden.', explanation: 'Irreale Vergangenheit: hätten + gewusst im wenn-Satz; hätten + entschieden im Hauptsatz.' }
       ]
     },
     reviewCards: [
-      { front: 'Als ob vs. als (Konjunktiv II)', back: 'Als ob → verb-final. Als alone → V2. Both require Konjunktiv II.' },
-      { front: 'Past Konjunktiv II structure', back: 'Hätte/wäre + Partizip II. Use in both the condition clause and the result clause.' }
+      { front: '„als ob“ oder „als“ (Konjunktiv II)', back: '„als ob“ → Verb am Ende. „als“ allein → Verb auf Position 2. Beide brauchen den Konjunktiv II.' },
+      { front: 'Konjunktiv II der Vergangenheit', back: 'hätte/wäre + Partizip II — im Bedingungssatz und im Hauptsatz.' }
     ],
     relatedTopics: ['b2-reported-speech', 'b2-passive-advanced', 'b2-subordinate-clause-types']
   }),
@@ -97,93 +97,93 @@ export const b2GrammarPart2: GrammarTopic[] = [
   createB2Topic({
     id: 'b2-passive-advanced',
     category: 'Passive Voice',
-    title: 'Advanced Passive — Zustandspassiv, Alternatives, and Stacking',
-    shortDescription: 'Master Zustandspassiv, passive alternatives (man, sein + zu, lassen, bekommen), and passive in complex tense combinations.',
-    whyItMatters: 'B2 texts — reports, academic papers, news — use passive constantly. Understanding all its forms and functional alternatives is essential for both reading and writing.',
+    title: 'Passiv — Zustandspassiv, Alternativen und komplexe Formen',
+    shortDescription: 'Zustandspassiv, Passiv-Ersatzformen (man, sein + zu, lassen, bekommen) und Passiv in komplexen Zeiten.',
+    whyItMatters: 'B2-Texte — Berichte, wissenschaftliche Arbeiten, Nachrichten — benutzen ständig das Passiv. Alle Formen und Ersatzformen zu kennen, ist für das Lesen und Schreiben wichtig.',
     difficulty: 'hard',
     estimatedMinutes: 32,
     prerequisites: ['b1-passive-voice', 'b2-konjunktiv2-advanced'],
     tags: ['passive', 'Zustandspassiv', 'Vorgangspassiv', 'advanced', 'formal'],
     lesson: {
-      overview: 'Beyond basic werden-passive (Vorgangspassiv), B2 introduces Zustandspassiv (sein + Partizip II), passive in complex tenses including Konjunktiv II, and functional alternatives.',
-      coreRule: 'Vorgangspassiv (werden + Partizip II) = the process. Zustandspassiv (sein + Partizip II) = the resulting state.',
+      overview: 'Über das einfache werden-Passiv (Vorgangspassiv) hinaus kommen auf B2 das Zustandspassiv (sein + Partizip II), das Passiv in komplexen Zeiten (auch im Konjunktiv II) und die Ersatzformen dazu.',
+      coreRule: 'Vorgangspassiv (werden + Partizip II) = der Vorgang. Zustandspassiv (sein + Partizip II) = der Zustand als Ergebnis.',
       detailedExplanation: [
-        'Vorgangspassiv tenses: Präsens (wird geprüft), Präteritum (wurde geprüft), Perfekt (ist geprüft worden), Plusquamperfekt (war geprüft worden), Futur I (wird geprüft werden), Konjunktiv II Präsens (würde geprüft werden), Konjunktiv II Vergangenheit (wäre geprüft worden).',
-        'Zustandspassiv (Sein-Passiv): describes the result of a completed process. "Die Tür ist geöffnet" (the door is [in the state of being] open). Do not use worden here.',
-        'The Zustandspassiv Perfekt would be "Die Tür ist geöffnet gewesen" (rarely used; usually replaced by Präteritum: "Die Tür war geöffnet.").',
-        'Passive with modals: modal + Partizip II + werden (or werden replaced by infinitive in subordinate clauses). "Der Antrag muss eingereicht werden."',
-        'Passive in double infinitive constructions: "Das hätte vermieden werden können" (hätte + infinitive vermieden werden + modal können in infinitive).',
-        'Functional alternatives: (1) man-construction (informal/neutral), (2) sein + zu + infinitive (modal passive: necessity/possibility), (3) sich lassen + infinitive (possibility), (4) bekommen/kriegen + Partizip II (beneficiary passive).',
-        'Bekommen-Passiv (Rezipientenpassiv): the person who receives/benefits is the grammatical subject. "Ich bekomme die Unterlagen zugeschickt." (I have the documents sent to me.)'
+        'Zeiten des Vorgangspassivs: Präsens (wird geprüft), Präteritum (wurde geprüft), Perfekt (ist geprüft worden), Plusquamperfekt (war geprüft worden), Futur I (wird geprüft werden), Konjunktiv II Gegenwart (würde geprüft werden), Konjunktiv II Vergangenheit (wäre geprüft worden).',
+        'Zustandspassiv (sein-Passiv): beschreibt das Ergebnis eines abgeschlossenen Vorgangs. „Die Tür ist geöffnet“ (die Tür ist offen). Hier steht kein „worden“.',
+        'Das Zustandspassiv im Perfekt („Die Tür ist geöffnet gewesen“) ist selten; man nimmt meistens das Präteritum: „Die Tür war geöffnet.“',
+        'Passiv mit Modalverb: Modalverb + Partizip II + werden (im Nebensatz kann „werden“ zum Infinitiv werden). „Der Antrag muss eingereicht werden.“',
+        'Passiv mit doppeltem Infinitiv: „Das hätte vermieden werden können“ (hätte + Partizip II + werden + Modalverb im Infinitiv).',
+        'Ersatzformen: (1) „man“ (neutral), (2) „sein + zu“ + Infinitiv (Notwendigkeit oder Möglichkeit), (3) „sich lassen“ + Infinitiv (Möglichkeit), (4) „bekommen/kriegen“ + Partizip II (der Empfänger als Subjekt).',
+        'Das bekommen-Passiv (Rezipientenpassiv): Die Person, die etwas bekommt, ist das grammatische Subjekt. „Ich bekomme die Unterlagen zugeschickt.“'
       ],
       structurePatterns: [
-        'Vorgangspassiv: werden (conj.) + Partizip II',
-        'Zustandspassiv: sein (conj.) + Partizip II (no worden)',
-        'Modal passive: modal + Partizip II + werden',
-        'Sein + zu + infinitive (necessity/possibility)',
-        'Sich lassen + infinitive (possibility)',
-        'Bekommen + Partizip II (recipient passive)'
+        'Vorgangspassiv: werden (konjugiert) + Partizip II',
+        'Zustandspassiv: sein (konjugiert) + Partizip II (kein „worden“)',
+        'Passiv mit Modalverb: Modalverb + Partizip II + werden',
+        'sein + zu + Infinitiv (Notwendigkeit/Möglichkeit)',
+        'sich lassen + Infinitiv (Möglichkeit)',
+        'bekommen + Partizip II (Empfänger als Subjekt)'
       ],
       memoryTips: [
-        'Vorgangspassiv = action happening. Zustandspassiv = result already there.',
-        'Worden (no ge-) is the Partizip II of werden used in passive Perfekt. Not geworden.',
-        'Sich lassen + infinitive = can be done / allows to be done: "Das lässt sich lösen" = That can be solved.'
+        'Vorgangspassiv = der Vorgang läuft. Zustandspassiv = das Ergebnis ist schon da.',
+        '„worden“ (ohne ge-) ist das Partizip II von „werden“ im Passiv Perfekt — nicht „geworden“.',
+        '„sich lassen“ + Infinitiv = kann gemacht werden: „Das lässt sich lösen“ = Das kann man lösen.'
       ],
       commonMistakes: [
-        { mistake: 'Adding worden to Zustandspassiv.', whyWrong: 'Zustandspassiv uses only sein + Partizip II without worden.', correctForm: 'Die Tür ist geschlossen. (not: ist geschlossen worden — that is Vorgangspassiv Perfekt)' },
-        { mistake: 'Forgetting the double infinitive in complex passive-modal combinations.', whyWrong: 'Both the lexical verb and the passive auxiliary werden appear as infinitives.', correctForm: 'Das hätte vermieden werden können.' },
-        { mistake: 'Using bekommen-Passiv with actions not involving a recipient.', whyWrong: 'Bekommen-Passiv requires a verb where someone receives something.', correctForm: 'Ich bekomme den Preis verliehen. (not with intransitive events)' }
+        { mistake: 'Beim Zustandspassiv „worden“ dazusetzen.', whyWrong: 'Das Zustandspassiv besteht nur aus sein + Partizip II, ohne „worden“.', correctForm: 'Die Tür ist geschlossen. (nicht: ist geschlossen worden — das ist Vorgangspassiv Perfekt)' },
+        { mistake: 'Bei komplexen Passiv-Modal-Formen den doppelten Infinitiv vergessen.', whyWrong: 'Das Vollverb und das Passiv-„werden“ stehen beide als Infinitiv.', correctForm: 'Das hätte vermieden werden können.' },
+        { mistake: 'Das bekommen-Passiv bei Handlungen ohne Empfänger benutzen.', whyWrong: 'Das bekommen-Passiv braucht ein Verb, bei dem jemand etwas bekommt.', correctForm: 'Ich bekomme den Preis verliehen. (nicht bei Ereignissen ohne Empfänger)' }
       ],
       examples: [
-        { german: 'Die Unterlagen werden morgen bearbeitet.', english: 'The documents will be processed tomorrow.', breakdown: 'Vorgangspassiv Präsens: werden + Partizip II.' },
-        { german: 'Die Unterlagen sind bereits bearbeitet.', english: 'The documents are already processed (state).', breakdown: 'Zustandspassiv: sein + Partizip II — the processing is done.' },
-        { german: 'Der Antrag war geprüft worden, bevor die Entscheidung fiel.', english: 'The application had been reviewed before the decision was made.', breakdown: 'Vorgangspassiv Plusquamperfekt: war + Partizip II + worden.' },
-        { german: 'Das Problem lässt sich nicht so einfach lösen.', english: 'The problem cannot be solved so easily.', breakdown: 'Sich lassen + infinitive — possibility passive.' },
-        { german: 'Sie bekam die Auszeichnung persönlich verliehen.', english: 'She had the award personally presented to her.', breakdown: 'Bekommen-Passiv: recipient (sie) as subject.' },
-        { german: 'Das hätte früher entschieden werden müssen.', english: 'That should have been decided earlier.', breakdown: 'Konjunktiv II Vergangenheit + passive + modal: hätte + Partizip II + werden + müssen.' },
-        { german: 'Die Tür ist seit gestern geschlossen.', english: 'The door has been closed since yesterday.', breakdown: 'Zustandspassiv describes the resulting state.' },
-        { german: 'Der Schaden wurde durch den Sturm verursacht.', english: 'The damage was caused by the storm.', breakdown: 'Durch marks cause or means, not a personal agent.' }
+        { german: 'Die Unterlagen werden morgen bearbeitet.', english: 'Vorgangspassiv Präsens: werden + Partizip II.', breakdown: 'wird/werden + Partizip II.' },
+        { german: 'Die Unterlagen sind bereits bearbeitet.', english: 'Zustandspassiv: sein + Partizip II — die Bearbeitung ist fertig.', breakdown: 'sein + Partizip II (Ergebnis).' },
+        { german: 'Der Antrag war geprüft worden, bevor die Entscheidung fiel.', english: 'Vorgangspassiv Plusquamperfekt: war + Partizip II + worden.', breakdown: 'war + geprüft + worden.' },
+        { german: 'Das Problem lässt sich nicht so einfach lösen.', english: '„sich lassen“ + Infinitiv — Passiv der Möglichkeit.', breakdown: 'sich lassen + Infinitiv.' },
+        { german: 'Sie bekam die Auszeichnung persönlich verliehen.', english: 'bekommen-Passiv: der Empfänger (sie) ist das Subjekt.', breakdown: 'bekommen + Partizip II.' },
+        { german: 'Das hätte früher entschieden werden müssen.', english: 'Konjunktiv II Vergangenheit + Passiv + Modalverb: hätte + Partizip II + werden + müssen.', breakdown: 'doppelter Infinitiv am Ende.' },
+        { german: 'Die Tür ist seit gestern geschlossen.', english: 'Das Zustandspassiv beschreibt den Zustand als Ergebnis.', breakdown: 'sein + Partizip II.' },
+        { german: 'Der Schaden wurde durch den Sturm verursacht.', english: '„durch“ nennt die Ursache, nicht eine handelnde Person.', breakdown: 'durch + Akkusativ (Ursache).' }
       ],
       comparisons: [
-        { concept: 'Vorgangspassiv vs. Zustandspassiv', explanation: 'Wird gereinigt = cleaning is in progress. Ist gereinigt = the result — it is clean now.' },
-        { concept: 'Sein + zu vs. sich lassen', explanation: 'Both express possibility/necessity. Sein + zu is more formal and often obligatory; sich lassen is somewhat colloquial.' }
+        { concept: 'Vorgangspassiv oder Zustandspassiv?', explanation: '„wird gereinigt“ = die Reinigung läuft gerade. „ist gereinigt“ = das Ergebnis — es ist jetzt sauber.' },
+        { concept: '„sein + zu“ oder „sich lassen“?', explanation: 'Beide drücken Möglichkeit oder Notwendigkeit aus. „sein + zu“ ist formeller und oft verpflichtend; „sich lassen“ ist etwas lockerer.' }
       ],
       quickSummary: [
-        'Zustandspassiv = sein + Partizip II (no worden) = the result/state.',
-        'Vorgangspassiv Perfekt = ist + Partizip II + worden (not geworden).',
-        'Sich lassen + infinitive = can be done.',
-        'Bekommen + Partizip II = recipient is subject (dative → nominative).'
+        'Zustandspassiv = sein + Partizip II (kein „worden“) = das Ergebnis.',
+        'Vorgangspassiv Perfekt = ist + Partizip II + worden (nicht „geworden“).',
+        '„sich lassen“ + Infinitiv = kann gemacht werden.',
+        '„bekommen“ + Partizip II = der Empfänger ist das Subjekt (Dativ → Nominativ).'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'What is the difference between "ist geöffnet" and "ist geöffnet worden"?', answer: '"Ist geöffnet" is Zustandspassiv (the state of being open). "Ist geöffnet worden" is Vorgangspassiv Perfekt (the process of opening occurred).', explanation: 'Zustandspassiv uses only sein + Partizip II; Vorgangspassiv Perfekt adds worden.' },
-        { question: 'How do you express "this can be solved" using sich lassen?', answer: 'Das lässt sich lösen.', explanation: 'Sich lassen + infinitive = possibility, can be done.' }
+        { question: 'Was ist der Unterschied zwischen „ist geöffnet“ und „ist geöffnet worden“?', answer: '„ist geöffnet“ ist Zustandspassiv (der Zustand: offen). „ist geöffnet worden“ ist Vorgangspassiv Perfekt (der Vorgang des Öffnens ist passiert).', explanation: 'Das Zustandspassiv hat nur sein + Partizip II; das Vorgangspassiv Perfekt hat zusätzlich „worden“.' },
+        { question: 'Wie sagt man „das kann man lösen“ mit „sich lassen“?', answer: 'Das lässt sich lösen.', explanation: '„sich lassen“ + Infinitiv = Möglichkeit, kann gemacht werden.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Das Gebäude ist seit letztem Jahr renoviert ___. (Zustandspassiv)', answer: '(nothing — just: Das Gebäude ist seit letztem Jahr renoviert.)', explanation: 'Zustandspassiv needs no worden; it describes the state.' },
-        { sentence: 'Die Kosten ___ durch Einsparungen reduziert werden. (können)', answer: 'können', explanation: 'Modal können + Partizip II + werden = modal passive.' }
+        { sentence: 'Das Gebäude ist seit letztem Jahr renoviert. Welche Passivform ist das?', answer: 'Zustandspassiv', explanation: 'Das Zustandspassiv braucht kein „worden“; es beschreibt den Zustand.' },
+        { sentence: 'Die Kosten ___ durch Einsparungen reduziert werden. (können)', answer: 'können', explanation: 'Modalverb „können“ + Partizip II + werden = Passiv mit Modalverb.' }
       ],
       multipleChoice: [
         {
-          question: 'Which sentence correctly uses Zustandspassiv?',
+          question: 'Welcher Satz benutzt das Zustandspassiv richtig?',
           options: [
             'Das Fenster wird geöffnet.',
             'Das Fenster ist geöffnet.',
             'Das Fenster ist geöffnet worden.'
           ],
           correctIndex: 1,
-          explanation: '"Ist geöffnet" = Zustandspassiv (the state). "Wird geöffnet" = Vorgangspassiv Präsens (the process). "Ist geöffnet worden" = Vorgangspassiv Perfekt.'
+          explanation: '„ist geöffnet“ = Zustandspassiv (der Zustand). „wird geöffnet“ = Vorgangspassiv Präsens (der Vorgang). „ist geöffnet worden“ = Vorgangspassiv Perfekt.'
         }
       ],
       sentenceBuild: [
-        { prompt: 'Say: That should have been clarified earlier. (Konjunktiv II past + passive + modal)', correctAnswer: 'Das hätte früher geklärt werden müssen.', explanation: 'Hätte (Konj. II past) + Partizip II + werden + müssen — double infinitive at the end.' }
+        { prompt: 'Sag: Das hätte man früher klären müssen. (Konjunktiv II Vergangenheit + Passiv + Modalverb)', correctAnswer: 'Das hätte früher geklärt werden müssen.', explanation: 'hätte (Konjunktiv II Vergangenheit) + Partizip II + werden + müssen — doppelter Infinitiv am Ende.' }
       ]
     },
     reviewCards: [
-      { front: 'Zustandspassiv', back: 'Sein + Partizip II. No "worden". Describes the result state.' },
-      { front: 'Sich lassen + infinitive', back: 'Possibility passive: "Das lässt sich machen" = That can be done.' },
-      { front: 'Bekommen-Passiv', back: 'Recipient becomes subject. "Ich bekomme den Brief zugeschickt."' }
+      { front: 'Zustandspassiv', back: 'sein + Partizip II. Kein „worden“. Beschreibt den Zustand als Ergebnis.' },
+      { front: '„sich lassen“ + Infinitiv', back: 'Passiv der Möglichkeit: „Das lässt sich machen“ = Das kann man machen.' },
+      { front: 'bekommen-Passiv', back: 'Der Empfänger wird zum Subjekt. „Ich bekomme den Brief zugeschickt.“' }
     ],
     relatedTopics: ['b2-konjunktiv2-advanced', 'b2-participial-attributes', 'b2-formal-german']
   }),
@@ -191,86 +191,86 @@ export const b2GrammarPart2: GrammarTopic[] = [
   createB2Topic({
     id: 'b2-reported-speech',
     category: 'Reported Speech',
-    title: 'Reported Speech — Konjunktiv I and II',
-    shortDescription: 'Use Konjunktiv I for formal reported speech, and Konjunktiv II as a fallback when forms are ambiguous.',
-    whyItMatters: 'Reported speech with Konjunktiv I appears in newspapers, academic writing, and official communication. Recognising and producing it correctly signals advanced proficiency.',
+    title: 'Indirekte Rede — Konjunktiv I und II',
+    shortDescription: 'Konjunktiv I für die formelle indirekte Rede, Konjunktiv II als Ausweichform bei mehrdeutigen Formen.',
+    whyItMatters: 'Die indirekte Rede mit Konjunktiv I steht in Zeitungen, in wissenschaftlichen Texten und in offiziellen Mitteilungen. Wer sie richtig erkennt und bildet, zeigt ein hohes Niveau.',
     difficulty: 'hard',
     estimatedMinutes: 28,
     prerequisites: ['b1-reported-speech', 'b2-konjunktiv2-advanced'],
     tags: ['reported speech', 'Konjunktiv I', 'indirect speech', 'news', 'academic'],
     lesson: {
-      overview: 'Konjunktiv I is the mood of reported speech in written German — primarily newspapers, reports, and literature. It distances the writer from the claim, signalling "this is what was said, not necessarily what is true."',
-      coreRule: 'Form Konjunktiv I from the infinitive stem + subjunctive I endings. If the Konjunktiv I form is identical to the indicative, use Konjunktiv II instead.',
+      overview: 'Der Konjunktiv I ist der Modus der indirekten Rede im geschriebenen Deutsch — vor allem in Zeitungen, Berichten und Literatur. Er schafft Distanz zur Aussage: „Das wurde gesagt, es muss aber nicht wahr sein.“',
+      coreRule: 'Bilde den Konjunktiv I aus dem Infinitiv-Stamm + den Endungen. Sieht die Form gleich wie der Indikativ aus, nimm stattdessen den Konjunktiv II.',
       detailedExplanation: [
-        'Konjunktiv I endings: -e, -est, -e, -en, -et, -en (same endings for all verbs, added to the infinitive stem without vowel change).',
-        'Key Konjunktiv I forms: sein (sei, seiest, sei, seien, seiet, seien — the most irregular); haben (habe, habest, habe, haben, habet, haben); kommen (komme, kommest, komme, kommen, kommet, kommen).',
-        'When to use Konjunktiv II as fallback: the 1st person singular (ich komme = indicative = Konjunktiv I, so use: ich käme). The 3rd person plural is also often identical: sie kommen (indicative) = sie kommen (Konjunktiv I), so use sie kämen.',
-        'Past reported speech: Konjunktiv I of haben or sein + Partizip II. "Er sagte, er habe den Brief erhalten."',
-        'Future reported speech: Konjunktiv I of werden + infinitive. "Sie sagte, sie werde morgen kommen."',
-        'Backshift of tenses: in German, the tense of reported speech is determined by the original statement, not the reporting verb. Present → Konjunktiv I Präsens; Past (Perfekt/Präteritum) → Konjunktiv I Perfekt.',
-        'Dass-clauses in reported speech: either "Er sagte, er komme morgen" (without dass) or "Er sagte, dass er morgen komme" (with dass, verb still final). Both are correct; omitting dass is more formal.',
+        'Endungen des Konjunktiv I: -e, -est, -e, -en, -et, -en (für alle Verben gleich, an den Infinitiv-Stamm angehängt, ohne Vokalwechsel).',
+        'Wichtige Konjunktiv-I-Formen: sein (sei, seiest, sei, seien, seiet, seien — am unregelmäßigsten); haben (habe, habest, habe, haben, habet, haben); kommen (komme, kommest, komme, kommen, kommet, kommen).',
+        'Wann der Konjunktiv II als Ausweichform: bei der 1. Person Singular (ich komme = Indikativ = Konjunktiv I, deshalb: ich käme). Auch die 3. Person Plural ist oft gleich: sie kommen (Indikativ) = sie kommen (Konjunktiv I), deshalb: sie kämen.',
+        'Indirekte Rede in der Vergangenheit: Konjunktiv I von haben oder sein + Partizip II. „Er sagte, er habe den Brief erhalten.“',
+        'Indirekte Rede in der Zukunft: Konjunktiv I von werden + Infinitiv. „Sie sagte, sie werde morgen kommen.“',
+        'Keine Zeitverschiebung: Im Deutschen richtet sich die Zeit der indirekten Rede nach der ursprünglichen Aussage, nicht nach dem Redeverb. Gegenwart → Konjunktiv I Gegenwart; Vergangenheit → Konjunktiv I der Vergangenheit.',
+        'dass-Sätze in der indirekten Rede: entweder „Er sagte, er komme morgen“ (ohne „dass“) oder „Er sagte, dass er morgen komme“ (mit „dass“, Verb weiter am Ende). Beides ist richtig; ohne „dass“ ist formeller.'
       ],
       structurePatterns: [
-        'Subject + reporting verb + , + Konjunktiv I Präsens (present reported speech)',
-        'Subject + reporting verb + , + Konjunktiv I Perfekt (past reported speech)',
-        'Subject + reporting verb + , dass + Konjunktiv I + verb-final',
-        'Fallback: replace Konjunktiv I with Konjunktiv II when forms are identical to indicative'
+        'Subjekt + Redeverb + , + Konjunktiv I Gegenwart',
+        'Subjekt + Redeverb + , + Konjunktiv I der Vergangenheit',
+        'Subjekt + Redeverb + , dass + Konjunktiv I + Verb am Ende',
+        'Ausweichform: Konjunktiv II statt Konjunktiv I, wenn die Form gleich wie der Indikativ ist'
       ],
       memoryTips: [
-        '"Sei" is the most important Konjunktiv I form to learn — it is unambiguously subjunctive.',
-        'Newspaper shortcut: if the 3rd person singular ends in -e (not the usual -t), it is Konjunktiv I.',
-        'Always check: is this form identical to the indicative? If yes → use Konjunktiv II.'
+        '„sei“ ist die wichtigste Konjunktiv-I-Form — sie ist eindeutig Konjunktiv.',
+        'Zeitungs-Trick: Endet die 3. Person Singular auf -e (statt auf -t), ist es Konjunktiv I.',
+        'Prüfe immer: Ist diese Form gleich wie der Indikativ? Wenn ja → Konjunktiv II.'
       ],
       commonMistakes: [
-        { mistake: 'Using indicative instead of Konjunktiv I in formal reported speech.', whyWrong: 'Indicative implies you endorse the statement; Konjunktiv I distances you from it.', correctForm: 'Der Sprecher erklärte, die Lage sei stabil. (not: ist)' },
-        { mistake: 'Using Konjunktiv I where it is identical to the indicative.', whyWrong: 'If reader cannot distinguish Konjunktiv I from indicative, use Konjunktiv II instead.', correctForm: 'Sie sagten, sie kämen morgen. (not: kommen — identical to indicative)' },
-        { mistake: 'Backshifting the tense unnecessarily (as in English).', whyWrong: 'German does not shift tenses in reported speech; use the logical Konjunktiv I tense based on the original.', correctForm: 'Er sagte, er habe das Dokument erhalten. (Konjunktiv I Perfekt, not Plusquamperfekt)' }
+        { mistake: 'In der formellen indirekten Rede den Indikativ statt des Konjunktiv I benutzen.', whyWrong: 'Der Indikativ zeigt, dass du der Aussage zustimmst; der Konjunktiv I schafft Distanz.', correctForm: 'Der Sprecher erklärte, die Lage sei stabil. (nicht: ist)' },
+        { mistake: 'Den Konjunktiv I benutzen, wo er gleich wie der Indikativ aussieht.', whyWrong: 'Wenn der Leser Konjunktiv I und Indikativ nicht unterscheiden kann, nimm den Konjunktiv II.', correctForm: 'Sie sagten, sie kämen morgen. (nicht: kommen — gleich wie der Indikativ)' },
+        { mistake: 'Die Zeit unnötig verschieben (wie in manchen Sprachen).', whyWrong: 'Im Deutschen verschiebt man die Zeit nicht; nimm die logische Konjunktiv-I-Zeit nach dem Original.', correctForm: 'Er sagte, er habe das Dokument erhalten. (Konjunktiv I der Vergangenheit, nicht Plusquamperfekt)' }
       ],
       examples: [
-        { german: 'Die Ministerin erklärte, die Lage sei unter Kontrolle.', english: 'The minister stated that the situation was under control.', breakdown: 'Sei = Konjunktiv I of sein (3rd person singular — unambiguous).' },
-        { german: 'Der Zeuge sagte aus, er habe den Täter nicht erkannt.', english: 'The witness stated that he had not recognised the perpetrator.', breakdown: 'Habe = Konjunktiv I of haben; + Partizip II = Konjunktiv I Perfekt (past reported speech).' },
-        { german: 'Er behauptete, er werde die Unterlagen morgen einreichen.', english: 'He claimed he would submit the documents tomorrow.', breakdown: 'Werde = Konjunktiv I of werden; + infinitive = future reported speech.' },
-        { german: 'Die Forscher gaben an, die Ergebnisse seien noch nicht abschließend.', english: 'The researchers indicated that the results were not yet conclusive.', breakdown: 'Seien = Konjunktiv I plural of sein.' },
-        { german: 'Sie teilte mit, dass sie an der Konferenz teilnehmen werde.', english: 'She communicated that she would attend the conference.', breakdown: 'Dass-clause with Konjunktiv I werde + infinitive (verb-final).' },
-        { german: 'Der Sprecher forderte, alle Beteiligten sollten Ruhe bewahren.', english: 'The spokesperson demanded that all participants should remain calm.', breakdown: 'Reported command/request often uses sollen.' },
-        { german: 'Die Zeitung berichtete, der Vertrag sei bereits unterschrieben worden.', english: 'The newspaper reported that the contract had already been signed.', breakdown: 'Konjunktiv I passive perfect in formal reporting.' },
-        { german: 'Sie fragte, ob die Frist verlängert werde.', english: 'She asked whether the deadline would be extended.', breakdown: 'Reported indirect question with ob and Konjunktiv I.' }
+        { german: 'Die Ministerin erklärte, die Lage sei unter Kontrolle.', english: '„sei“ = Konjunktiv I von „sein“ (3. Person Singular — eindeutig).', breakdown: 'sei (eindeutig Konjunktiv).' },
+        { german: 'Der Zeuge sagte aus, er habe den Täter nicht erkannt.', english: '„habe“ = Konjunktiv I von „haben“; + Partizip II = Vergangenheit.', breakdown: 'habe + Partizip II.' },
+        { german: 'Er behauptete, er werde die Unterlagen morgen einreichen.', english: '„werde“ = Konjunktiv I von „werden“; + Infinitiv = Zukunft.', breakdown: 'werde + Infinitiv.' },
+        { german: 'Die Forscher gaben an, die Ergebnisse seien noch nicht abschließend.', english: '„seien“ = Konjunktiv I Plural von „sein“.', breakdown: 'seien (Plural).' },
+        { german: 'Sie teilte mit, dass sie an der Konferenz teilnehmen werde.', english: 'dass-Satz mit Konjunktiv I „werde“ + Infinitiv (Verb am Ende).', breakdown: 'dass + Verb am Ende.' },
+        { german: 'Der Sprecher forderte, alle Beteiligten sollten Ruhe bewahren.', english: 'Eine weitergegebene Aufforderung steht oft mit „sollen“.', breakdown: 'sollten (Aufforderung).' },
+        { german: 'Die Zeitung berichtete, der Vertrag sei bereits unterschrieben worden.', english: 'Konjunktiv I im Passiv Perfekt — formelle Berichterstattung.', breakdown: 'sei + Partizip II + worden.' },
+        { german: 'Sie fragte, ob die Frist verlängert werde.', english: 'Eine weitergegebene indirekte Frage mit „ob“ und Konjunktiv I.', breakdown: 'ob + werde.' }
       ],
       comparisons: [
-        { concept: 'Konjunktiv I vs. Konjunktiv II in reported speech', explanation: 'Konjunktiv I is standard for reported speech; Konjunktiv II is used as fallback when Konjunktiv I would be identical to indicative.' },
-        { concept: 'With dass vs. without dass', explanation: 'Both are grammatically correct. Without dass is more formal and typical of news/academic German.' }
+        { concept: 'Konjunktiv I oder Konjunktiv II in der indirekten Rede?', explanation: 'Der Konjunktiv I ist der Standard; den Konjunktiv II nimmst du als Ausweichform, wenn der Konjunktiv I gleich wie der Indikativ wäre.' },
+        { concept: 'Mit „dass“ oder ohne?', explanation: 'Beides ist richtig. Ohne „dass“ ist formeller und typisch für Nachrichten und wissenschaftliches Deutsch.' }
       ],
       quickSummary: [
-        'Konjunktiv I is formed from infinitive stem + -e/-est/-e/-en/-et/-en.',
-        'Use Konjunktiv II as fallback when Konjunktiv I = indicative.',
-        'Past reported speech: Konjunktiv I of haben/sein + Partizip II.',
-        'No tense backshift needed in German — use logical tense based on original statement.'
+        'Der Konjunktiv I entsteht aus dem Infinitiv-Stamm + -e/-est/-e/-en/-et/-en.',
+        'Nimm den Konjunktiv II als Ausweichform, wenn Konjunktiv I = Indikativ.',
+        'Vergangenheit: Konjunktiv I von haben/sein + Partizip II.',
+        'Keine Zeitverschiebung — nimm die logische Zeit nach der ursprünglichen Aussage.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'What is the Konjunktiv I form of sein for 3rd person singular?', answer: 'Sei', explanation: '"Sei" is the most distinctive Konjunktiv I form and cannot be confused with indicative "ist".' },
-        { question: 'When do you use Konjunktiv II instead of Konjunktiv I in reported speech?', answer: 'When the Konjunktiv I form is identical to the indicative.', explanation: 'For example, "wir kommen" (indicative) = "wir kommen" (Konjunktiv I) → use "wir kämen" (Konjunktiv II).' }
+        { question: 'Wie heißt der Konjunktiv I von „sein“ in der 3. Person Singular?', answer: 'sei', explanation: '„sei“ ist die deutlichste Konjunktiv-I-Form und lässt sich nicht mit dem Indikativ „ist“ verwechseln.' },
+        { question: 'Wann nimmst du den Konjunktiv II statt des Konjunktiv I in der indirekten Rede?', answer: 'Wenn die Konjunktiv-I-Form gleich wie der Indikativ aussieht.', explanation: 'Zum Beispiel „wir kommen“ (Indikativ) = „wir kommen“ (Konjunktiv I) → nimm „wir kämen“ (Konjunktiv II).' }
       ],
       fillInTheBlank: [
-        { sentence: 'Der Arzt sagte, der Patient ___ sich erholt. (haben + erholen, Konjunktiv I Perfekt)', answer: 'habe sich erholt', explanation: 'Habe = Konjunktiv I of haben; sich erholt = Partizip II of sich erholen.' },
-        { sentence: 'Das Unternehmen teilte mit, es ___ neue Stellen schaffen. (werden + schaffen)', answer: 'werde neue Stellen schaffen', explanation: 'Werde = Konjunktiv I of werden; future reported speech.' }
+        { sentence: 'Der Arzt sagte, der Patient ___ sich erholt. (haben + erholen, Konjunktiv I der Vergangenheit)', answer: 'habe sich erholt', explanation: '„habe“ = Konjunktiv I von „haben“; „sich erholt“ = Partizip II von „sich erholen“.' },
+        { sentence: 'Das Unternehmen teilte mit, es ___ neue Stellen schaffen. (werden + schaffen)', answer: 'werde neue Stellen schaffen', explanation: '„werde“ = Konjunktiv I von „werden“; indirekte Rede in der Zukunft.' }
       ],
       multipleChoice: [
         {
-          question: 'Which is the correct Konjunktiv I reported speech form for "sie kommen morgen"?',
-          options: ['sie kommen morgen (Konjunktiv I)', 'sie kämen morgen (Konjunktiv II fallback)', 'sie sind morgen gekommen'],
+          question: 'Welche indirekte-Rede-Form ist für „sie kommen morgen“ richtig?',
+          options: ['sie kommen morgen (Konjunktiv I)', 'sie kämen morgen (Konjunktiv II als Ausweichform)', 'sie sind morgen gekommen'],
           correctIndex: 1,
-          explanation: '"Sie kommen" (Konjunktiv I) is identical to the indicative, so Konjunktiv II "sie kämen" is used as fallback.'
+          explanation: '„sie kommen“ (Konjunktiv I) ist gleich wie der Indikativ, deshalb nimmt man den Konjunktiv II „sie kämen“.'
         }
       ],
       sentenceBuild: [
-        { prompt: 'Report in formal written style: The spokesperson said, "The negotiations are still ongoing."', correctAnswer: 'Der Sprecher sagte, die Verhandlungen seien noch im Gange.', explanation: 'Seien = Konjunktiv I plural of sein — unambiguous and formal.' }
+        { prompt: 'Gib formell wieder: Der Sprecher sagte: „Die Verhandlungen sind noch im Gange.“', correctAnswer: 'Der Sprecher sagte, die Verhandlungen seien noch im Gange.', explanation: '„seien“ = Konjunktiv I Plural von „sein“ — eindeutig und formell.' }
       ]
     },
     reviewCards: [
-      { front: 'Konjunktiv I — when to use it', back: 'Formal reported/indirect speech in written German. Distances writer from claim.' },
-      { front: 'Konjunktiv I fallback rule', back: 'If Konjunktiv I = indicative → use Konjunktiv II instead.' }
+      { front: 'Konjunktiv I — wann?', back: 'Formelle indirekte Rede im geschriebenen Deutsch. Schafft Distanz zur Aussage.' },
+      { front: 'Ausweichregel für den Konjunktiv I', back: 'Wenn Konjunktiv I = Indikativ → nimm den Konjunktiv II.' }
     ],
     relatedTopics: ['b2-konjunktiv2-advanced', 'b2-formal-german', 'b2-connector-advanced']
   }),
@@ -278,86 +278,86 @@ export const b2GrammarPart2: GrammarTopic[] = [
   createB2Topic({
     id: 'b2-nominalization',
     category: 'Nominalization',
-    title: 'Nominalization and Noun-Heavy Style',
-    shortDescription: 'Convert verbs and adjectives into nouns to achieve the dense, formal register typical of B2+ German texts.',
-    whyItMatters: 'Academic writing, bureaucratic German, and formal reports rely heavily on nominalizations. Mastering them is essential for reading and writing at this level.',
+    title: 'Nominalisierung und Nominalstil',
+    shortDescription: 'Verben und Adjektive in Nomen umwandeln — für das dichte, formelle Register von B2-Texten.',
+    whyItMatters: 'Wissenschaftliche Texte, Amtsdeutsch und formelle Berichte leben von Nominalisierungen. Sie zu beherrschen, ist auf diesem Niveau entscheidend.',
     difficulty: 'hard',
     estimatedMinutes: 26,
     prerequisites: ['b1-nominalized-adjectives', 'b2-passive-advanced'],
     tags: ['nominalization', 'formal writing', 'nouns', 'academic', 'Nominalstil'],
     lesson: {
-      overview: 'Nominalization (Nominalisierung) converts verbs and adjectives into nouns. This "noun style" (Nominalstil) is a defining feature of formal German and allows highly compressed, information-dense sentences.',
-      coreRule: 'Verbs nominalized with -ung, -heit/-keit, -schaft, -ion, -ität, or by using the infinitive as a neuter noun (das + Infinitiv). Adjectives nominalized with the adjective plus appropriate endings and capitalised.',
+      overview: 'Die Nominalisierung wandelt Verben und Adjektive in Nomen um. Dieser „Nominalstil“ ist ein Kennzeichen des formellen Deutsch und erlaubt sehr dichte, informationsreiche Sätze.',
+      coreRule: 'Verben werden mit -ung, -heit/-keit, -schaft, -ion oder -ität zum Nomen — oder man nimmt den Infinitiv als neutrales Nomen (das + Infinitiv). Adjektive werden groß geschrieben und bekommen eine Endung.',
       detailedExplanation: [
-        'Verb → noun via suffixes: -ung (die Entscheidung from entscheiden), -nis (das Ergebnis), -ung/-tion (die Organisation).',
-        'Infinitive as noun: any infinitive can become a neuter noun: das Laufen, das Schreiben, das Entscheiden. These are very common in formal German.',
-        'Adjective → noun: adjectives take noun endings and are capitalised: der/die/das Neue, das Gute, das Wichtigste, ein Bekannter, viel Interessantes.',
-        'Verbal nouns from compound verbs: Vorbereitung (from vorbereiten), Durchführung (from durchführen), Überprüfung (from überprüfen).',
-        'Expansion of nominal groups: a nominal phrase can replace an entire clause. "Trotz der Schwierigkeiten" replaces "obwohl es Schwierigkeiten gab".',
-        'Genitive chains in Nominalstil: "die Durchführung der geplanten Überprüfung der vorliegenden Unterlagen" — several nominalizations linked by genitive.',
-        'When to use Nominalstil: formal writing, reports, official letters. When not to use it: spoken language, plain communication, B1-level texts.'
+        'Verb → Nomen mit Nachsilbe: -ung (die Entscheidung von „entscheiden“), -nis (das Ergebnis), -ion (die Organisation).',
+        'Infinitiv als Nomen: Jeder Infinitiv kann ein neutrales Nomen werden: das Laufen, das Schreiben, das Entscheiden. Das ist im formellen Deutsch sehr häufig.',
+        'Adjektiv → Nomen: Das Adjektiv bekommt eine Nomen-Endung und wird groß geschrieben: der/die/das Neue, das Gute, das Wichtigste, ein Bekannter, viel Interessantes.',
+        'Verbalnomen von zusammengesetzten Verben: Vorbereitung (von „vorbereiten“), Durchführung (von „durchführen“), Überprüfung (von „überprüfen“).',
+        'Nominalgruppen erweitern: Eine Nominalgruppe kann einen ganzen Satz ersetzen. „Trotz der Schwierigkeiten“ steht für „obwohl es Schwierigkeiten gab“.',
+        'Genitivketten im Nominalstil: „die Durchführung der geplanten Überprüfung der vorliegenden Unterlagen“ — mehrere Nominalisierungen mit Genitiv verbunden.',
+        'Wann der Nominalstil? In formellen Texten, Berichten und Amtsschreiben. Wann nicht? In der gesprochenen Sprache und in einfachen Texten.'
       ],
       structurePatterns: [
         'Verb + -ung → die [Verb]ung (die Lösung, die Entscheidung)',
-        'Das + Infinitive → das Lernen, das Reisen',
-      'Adjective + noun ending (capitalised) → der Alte, die Neue, das Gute',
-        'Preposition + nominalization replacing a subordinate clause',
-        'Genitive chain: die [Nominalization] + des/der + [Nominalization]'
+        'das + Infinitiv → das Lernen, das Reisen',
+        'Adjektiv + Nomen-Endung (groß) → der Alte, die Neue, das Gute',
+        'Präposition + Nominalisierung statt eines Nebensatzes',
+        'Genitivkette: die [Nominalisierung] + des/der + [Nominalisierung]'
       ],
       memoryTips: [
-        'Any German infinitive can be used as a neuter noun — just capitalise it.',
-        'Nominalstil compresses: "weil die Lage sich ändert" → "wegen der veränderten Lage".',
-        'Adjective nouns: after etwas, nichts, viel, wenig → use neuter: etwas Interessantes.'
+        'Jeder deutsche Infinitiv kann ein neutrales Nomen werden — einfach groß schreiben.',
+        'Der Nominalstil verdichtet: „weil sich die Lage ändert“ → „wegen der veränderten Lage“.',
+        'Nomen aus Adjektiven: Nach etwas, nichts, viel, wenig → neutral: etwas Interessantes.'
       ],
       commonMistakes: [
-        { mistake: 'Using nominalization in informal/spoken language.', whyWrong: 'Nominalstil sounds stiff and unnatural in conversation.', correctForm: 'Spoken: Ich muss die Lage überprüfen. Written: Die Überprüfung der Lage ist notwendig.' },
-        { mistake: 'Forgetting the article and gender of nominalized verbs.', whyWrong: 'Each -ung noun is feminine; each das + Infinitive is neuter.', correctForm: 'die Entscheidung (fem.), das Entscheiden (neuter)' },
-        { mistake: 'Misusing adjective nouns without correct endings.', whyWrong: 'Adjective nouns still follow adjective declension patterns.', correctForm: 'Ich habe einem Bekannten geholfen. (not: einem Bekannte)' }
+        { mistake: 'Nominalstil in der gesprochenen Sprache benutzen.', whyWrong: 'Der Nominalstil klingt im Gespräch steif und unnatürlich.', correctForm: 'Gesprochen: Ich muss die Lage überprüfen. Geschrieben: Die Überprüfung der Lage ist notwendig.' },
+        { mistake: 'Artikel und Genus des nominalisierten Verbs vergessen.', whyWrong: 'Jedes -ung-Nomen ist feminin; jedes „das + Infinitiv“ ist neutral.', correctForm: 'die Entscheidung (feminin), das Entscheiden (neutral)' },
+        { mistake: 'Nomen aus Adjektiven ohne richtige Endung benutzen.', whyWrong: 'Diese Nomen folgen weiter der Adjektiv-Deklination.', correctForm: 'Ich habe einem Bekannten geholfen. (nicht: einem Bekannte)' }
       ],
       examples: [
-        { german: 'Die Entscheidung über das weitere Vorgehen liegt beim Vorstand.', english: 'The decision on further procedure rests with the board.', breakdown: 'Entscheidung (from entscheiden) + genitive das weitere Vorgehen.' },
-        { german: 'Trotz der anhaltenden Schwierigkeiten konnte das Projekt fortgeführt werden.', english: 'Despite the ongoing difficulties, the project could be continued.', breakdown: 'Trotz + genitive nominalization replaces "obwohl es anhaltende Schwierigkeiten gab".' },
-        { german: 'Das Erkennen von Fehlerquellen ist ein wichtiger Schritt.', english: 'Recognising sources of error is an important step.', breakdown: 'Das + Infinitiv Erkennen as subject noun.' },
-        { german: 'Die Durchführung der Maßnahmen erfordert sorgfältige Planung.', english: 'The implementation of the measures requires careful planning.', breakdown: 'Durchführung + genitive die Maßnahmen; also Planung (nominalised).' },
-        { german: 'Sie hat etwas Bedeutsames geleistet.', english: 'She has achieved something significant.', breakdown: 'Etwas + adjective noun Bedeutsames (neuter because etwas).' },
-        { german: 'Wegen seiner Krankheit konnte er nicht an der Prüfung teilnehmen.', english: 'Because of his illness, he could not take part in the exam.', breakdown: 'Clause idea compressed into wegen + genitive noun phrase.' },
-        { german: 'Die Verbesserung der Kommunikation ist ein zentrales Ziel.', english: 'The improvement of communication is a central goal.', breakdown: 'Verb verbessern becomes noun Verbesserung.' },
-        { german: 'Beim Ausfüllen des Formulars sind mehrere Fehler passiert.', english: 'Several errors happened while filling out the form.', breakdown: 'Nominalized infinitive after beim.' }
+        { german: 'Die Entscheidung über das weitere Vorgehen liegt beim Vorstand.', english: '„Entscheidung“ (von „entscheiden“) + Genitiv „das weitere Vorgehen“.', breakdown: 'Verb → -ung-Nomen.' },
+        { german: 'Trotz der anhaltenden Schwierigkeiten konnte das Projekt fortgeführt werden.', english: '„Trotz“ + Genitiv ersetzt „obwohl es anhaltende Schwierigkeiten gab“.', breakdown: 'Nebensatz → Nominalgruppe.' },
+        { german: 'Das Erkennen von Fehlerquellen ist ein wichtiger Schritt.', english: '„das + Infinitiv“ (Erkennen) als Subjekt-Nomen.', breakdown: 'Infinitiv als Nomen.' },
+        { german: 'Die Durchführung der Maßnahmen erfordert sorgfältige Planung.', english: '„Durchführung“ + Genitiv „die Maßnahmen“; auch „Planung“ ist nominalisiert.', breakdown: 'zusammengesetztes Verb → -ung.' },
+        { german: 'Sie hat etwas Bedeutsames geleistet.', english: '„etwas“ + Nomen aus Adjektiv „Bedeutsames“ (neutral).', breakdown: 'etwas + Adjektiv-Nomen.' },
+        { german: 'Wegen seiner Krankheit konnte er nicht an der Prüfung teilnehmen.', english: 'Der Gedanke eines Satzes verdichtet zu „wegen“ + Genitiv-Nomen.', breakdown: 'Nebensatz → wegen + Nomen.' },
+        { german: 'Die Verbesserung der Kommunikation ist ein zentrales Ziel.', english: 'Das Verb „verbessern“ wird zum Nomen „Verbesserung“.', breakdown: 'Verb → -ung-Nomen.' },
+        { german: 'Beim Ausfüllen des Formulars sind mehrere Fehler passiert.', english: 'Nominalisierter Infinitiv nach „beim“.', breakdown: 'bei + dem + Infinitiv-Nomen.' }
       ],
       comparisons: [
-        { concept: 'Verbal style vs. Nominalstil', explanation: 'Verbal: "Nachdem man die Unterlagen geprüft hat, kann man entscheiden." Nominal: "Nach der Prüfung der Unterlagen ist eine Entscheidung möglich."' }
+        { concept: 'Verbalstil oder Nominalstil?', explanation: 'Verbal: „Nachdem man die Unterlagen geprüft hat, kann man entscheiden.“ Nominal: „Nach der Prüfung der Unterlagen ist eine Entscheidung möglich.“' }
       ],
       quickSummary: [
-        '-Ung nouns are always feminine; das + Infinitive are always neuter.',
-        'Nominal style replaces subordinate clauses with prepositional phrases + nouns.',
-        'Adjective nouns take adjective endings and are capitalised.',
-        'Nominalstil is for formal writing, not casual speech.'
+        '-ung-Nomen sind immer feminin; „das + Infinitiv“ ist immer neutral.',
+        'Der Nominalstil ersetzt Nebensätze durch Präpositionalphrasen + Nomen.',
+        'Nomen aus Adjektiven bekommen eine Adjektiv-Endung und werden groß geschrieben.',
+        'Der Nominalstil ist für formelle Texte, nicht für das Gespräch.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'What is the gender of any German -ung noun?', answer: 'Feminine (die)', explanation: 'All -ung nouns are feminine: die Entscheidung, die Lösung, die Vorbereitung.' },
-        { question: 'How do you nominalize the verb "durchführen"?', answer: 'Die Durchführung', explanation: 'Compound verb: remove the prefix, add -ung to the stem, reattach prefix as part of the new word.' }
+        { question: 'Welches Genus hat ein deutsches -ung-Nomen?', answer: 'feminin (die)', explanation: 'Alle -ung-Nomen sind feminin: die Entscheidung, die Lösung, die Vorbereitung.' },
+        { question: 'Wie nominalisierst du das Verb „durchführen“?', answer: 'die Durchführung', explanation: 'Zusammengesetztes Verb: an den Stamm ein -ung anhängen, die Vorsilbe bleibt Teil des neuen Worts.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Die ___ der Projekte liegt in der Verantwortung des Teams. (durchführen)', answer: 'Durchführung', explanation: 'Durchführen → die Durchführung (feminine, -ung suffix).' },
-        { sentence: 'Sie hat ___ Interessantes berichtet.', answer: 'etwas', explanation: 'Etwas + adjective noun (neuter): etwas Interessantes.' }
+        { sentence: 'Die ___ der Projekte liegt in der Verantwortung des Teams. (durchführen)', answer: 'Durchführung', explanation: '„durchführen“ → die Durchführung (feminin, Nachsilbe -ung).' },
+        { sentence: 'Sie hat ___ Interessantes berichtet.', answer: 'etwas', explanation: '„etwas“ + Nomen aus Adjektiv (neutral): etwas Interessantes.' }
       ],
       multipleChoice: [
         {
-          question: 'Which is the nominal equivalent of "obwohl es Probleme gab"?',
+          question: 'Was ist die nominale Entsprechung von „obwohl es Probleme gab“?',
           options: ['trotzdem der Probleme', 'trotz der Probleme', 'ohne dass Probleme da waren'],
           correctIndex: 1,
-          explanation: 'Trotz + genitive replaces the obwohl-clause in nominal style.'
+          explanation: '„trotz“ + Genitiv ersetzt den obwohl-Satz im Nominalstil.'
         }
       ],
       sentenceBuild: [
-        { prompt: 'Convert to Nominalstil: "Nachdem die Unterlagen geprüft worden sind, kann man entscheiden."', correctAnswer: 'Nach der Prüfung der Unterlagen ist eine Entscheidung möglich.', explanation: 'Nachdem-clause → nach + Prüfung (genitive). The main clause becomes nominal too.' }
+        { prompt: 'Formuliere im Nominalstil: „Nachdem die Unterlagen geprüft worden sind, kann man entscheiden.“', correctAnswer: 'Nach der Prüfung der Unterlagen ist eine Entscheidung möglich.', explanation: 'nachdem-Satz → „nach“ + Prüfung (Genitiv). Auch der Hauptsatz wird nominal.' }
       ]
     },
     reviewCards: [
-      { front: '-Ung nouns', back: 'Always feminine. Formed from verb stems: entscheiden → die Entscheidung.' },
-      { front: 'Das + Infinitiv', back: 'Any infinitive as neuter noun. Das Lernen, das Schreiben.' }
+      { front: '-ung-Nomen', back: 'Immer feminin. Aus dem Verbstamm: entscheiden → die Entscheidung.' },
+      { front: 'das + Infinitiv', back: 'Jeder Infinitiv als neutrales Nomen. Das Lernen, das Schreiben.' }
     ],
     relatedTopics: ['b2-formal-german', 'b2-participial-attributes', 'b2-word-order-advanced']
   }),

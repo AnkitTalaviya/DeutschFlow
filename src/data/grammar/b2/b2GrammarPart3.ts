@@ -5,91 +5,91 @@ export const b2GrammarPart3: GrammarTopic[] = [
   createB2Topic({
     id: 'b2-prepositions-advanced',
     category: 'Prepositions',
-    title: 'Advanced Prepositions — Genitive and Two-Way',
-    shortDescription: 'Master genitive prepositions, subtle two-way preposition choices, and preposition-verb combinations at B2 level.',
-    whyItMatters: 'Choosing the wrong preposition or case immediately marks you as below B2. Genitive prepositions appear everywhere in formal written German.',
+    title: 'Präpositionen — Genitiv und Wechselpräpositionen',
+    shortDescription: 'Genitivpräpositionen, feine Unterschiede bei den Wechselpräpositionen und feste Verb-Präposition-Verbindungen.',
+    whyItMatters: 'Die falsche Präposition oder der falsche Fall zeigt sofort ein Niveau unter B2. Genitivpräpositionen stehen überall im formellen geschriebenen Deutsch.',
     difficulty: 'hard',
     estimatedMinutes: 26,
     prerequisites: ['b1-prepositions-depth', 'b1-genitive-case'],
     tags: ['prepositions', 'genitive', 'two-way prepositions', 'verb patterns'],
     lesson: {
-      overview: 'B2 prepositions extend to genitive-case prepositions used in formal writing and to subtler distinctions in two-way prepositions (location vs. direction) with specific verbs.',
-      coreRule: 'Genitive prepositions: wegen, trotz, während, aufgrund, infolge, angesichts, hinsichtlich, bezüglich, mangels, mittels, anhand, zwecks — all take genitive. In spoken German, dative often replaces genitive after wegen and trotz.',
+      overview: 'Auf B2 kommen die Genitivpräpositionen aus dem formellen Schreiben dazu und feinere Unterschiede bei den Wechselpräpositionen (Ort oder Richtung) mit bestimmten Verben.',
+      coreRule: 'Genitivpräpositionen: wegen, trotz, während, aufgrund, infolge, angesichts, hinsichtlich, bezüglich, mangels, mittels, anhand, zwecks — alle mit dem Genitiv. Im Gespräch steht nach „wegen“ und „trotz“ oft der Dativ.',
       detailedExplanation: [
-        'Core genitive prepositions: wegen (because of), trotz (despite), während (during), aufgrund (on the basis of / due to), infolge (as a result of), angesichts (in view of / given), hinsichtlich (regarding / with regard to), bezüglich (regarding), mangels (for lack of), mittels (by means of), anhand (on the basis of / using), zwecks (for the purpose of — very formal).',
-        'Two-way prepositions (Wechselpräpositionen): an, auf, hinter, in, neben, über, unter, vor, zwischen. Rule: dative = location (Wo?), accusative = movement toward (Wohin?).',
-        'Subtle two-way cases: "Er hängt das Bild an die Wand" (accusative, direction) vs. "Das Bild hängt an der Wand" (dative, location). Verbs like hängen, stellen, legen, setzen, stecken, legen use accusative (directional). Verbs like liegen, stehen, sitzen, hängen (intransitive), stecken (intransitive) use dative (location).',
-        'Fixed verb-preposition combinations at B2: achten auf (acc), hinweisen auf (acc), verzichten auf (acc), beruhen auf (dat), bestehen aus (dat), bestehen auf (dat), Wert legen auf (acc), sich befassen mit (dat), sich beziehen auf (acc), eingehen auf (acc), verfügen über (acc), leiden unter (dat), klagen über (acc).',
-        'Prepositional adverbs (da-compounds) as object placeholders for things: darauf, darüber, darunter, darin, damit, dafür, dagegen, dabei — used where the preposition verb takes a non-human object.',
-        'Preposition + genitive alternative: "aufgrund der Tatsache, dass …" is common in formal writing as an extended phrase.'
+        'Wichtige Genitivpräpositionen: wegen (Grund), trotz (Gegensatz), während (Zeit), aufgrund (aus dem Grund), infolge (als Folge), angesichts (angesichts von), hinsichtlich (in Bezug auf), bezüglich (in Bezug auf), mangels (aus Mangel an), mittels (mit Hilfe von), anhand (mit Hilfe von), zwecks (zu dem Zweck — sehr formell).',
+        'Wechselpräpositionen: an, auf, hinter, in, neben, über, unter, vor, zwischen. Regel: Dativ = Ort (Wo?), Akkusativ = Richtung (Wohin?).',
+        'Feine Fälle: „Er hängt das Bild an die Wand“ (Akkusativ, Richtung) — aber „Das Bild hängt an der Wand“ (Dativ, Ort). Verben wie hängen, stellen, legen, setzen, stecken (transitiv) nehmen den Akkusativ. Verben wie liegen, stehen, sitzen, hängen, stecken (intransitiv) nehmen den Dativ.',
+        'Feste Verb-Präposition-Verbindungen auf B2: achten auf (Akk.), hinweisen auf (Akk.), verzichten auf (Akk.), beruhen auf (Dat.), bestehen aus (Dat.), bestehen auf (Dat.), Wert legen auf (Akk.), sich befassen mit (Dat.), sich beziehen auf (Akk.), eingehen auf (Akk.), verfügen über (Akk.), leiden unter (Dat.), klagen über (Akk.).',
+        'da-Formen als Platzhalter für Sachen: darauf, darüber, darunter, darin, damit, dafür, dagegen, dabei — dort, wo das Verb mit Präposition eine Sache (keine Person) meint.',
+        'Erweiterung: „aufgrund der Tatsache, dass …“ ist im formellen Schreiben ein häufiger längerer Ausdruck.'
       ],
       structurePatterns: [
-        'Wegen + genitive noun phrase',
-        'Trotz + genitive noun phrase',
-        'Aufgrund + genitive / aufgrund der Tatsache, dass …',
-        'Hinsichtlich / bezüglich + genitive (formal correspondence)',
-        'Two-way: Dative for location (Wo?), Accusative for direction (Wohin?)',
-        'Verb + auf/über/mit/aus + specific case (fixed combination)'
+        'Wegen + Nomengruppe im Genitiv',
+        'Trotz + Nomengruppe im Genitiv',
+        'Aufgrund + Genitiv / aufgrund der Tatsache, dass …',
+        'Hinsichtlich / bezüglich + Genitiv (formelle Korrespondenz)',
+        'Wechselpräposition: Dativ beim Ort (Wo?), Akkusativ bei der Richtung (Wohin?)',
+        'Verb + auf/über/mit/aus + fester Fall'
       ],
       memoryTips: [
-        'WÄTA: Wegen, Aufgrund, Trotz, Angesichts — four essential genitive prepositions.',
-        'Stellen/legen/hängen (transitive) → accusative. Stehen/liegen/hängen (intransitive) → dative.',
-        'Da-compounds replace preposition + article + thing: "Ich denke daran" not "Ich denke an es".'
+        'WÄTA: Wegen, Aufgrund, Trotz, Angesichts — vier wichtige Genitivpräpositionen.',
+        'stellen/legen/hängen (transitiv) → Akkusativ. stehen/liegen/hängen (intransitiv) → Dativ.',
+        'da-Formen ersetzen Präposition + Artikel + Sache: „Ich denke daran“, nicht „Ich denke an es“.'
       ],
       commonMistakes: [
-        { mistake: 'Using dative after aufgrund in formal writing.', whyWrong: 'Aufgrund requires genitive in formal/written German.', correctForm: 'aufgrund des schlechten Wetters (not: aufgrund dem schlechten Wetter)' },
-        { mistake: 'Confusing transitive hängen (accusative) and intransitive hängen (dative).', whyWrong: 'Two forms of hängen: hängen (transitive: hang something = accusative goal) and hängen (intransitive: be hanging = dative location).', correctForm: 'Ich hänge das Bild an die Wand. / Das Bild hängt an der Wand.' },
-        { mistake: 'Using auf ihn instead of da-compound for non-human reference.', whyWrong: 'Ihn/ihm are for people; da-compounds (darauf, dafür) are for things and ideas.', correctForm: 'Ich warte darauf, dass er kommt. (not: auf es)' }
+        { mistake: 'Nach „aufgrund“ im formellen Text den Dativ benutzen.', whyWrong: '„aufgrund“ verlangt im formellen Deutsch den Genitiv.', correctForm: 'aufgrund des schlechten Wetters (nicht: aufgrund dem schlechten Wetter)' },
+        { mistake: 'transitives „hängen“ (Akkusativ) und intransitives „hängen“ (Dativ) verwechseln.', whyWrong: 'Es gibt zwei Verben: hängen (transitiv: etwas hinhängen = Akkusativ) und hängen (intransitiv: irgendwo hängen = Dativ).', correctForm: 'Ich hänge das Bild an die Wand. / Das Bild hängt an der Wand.' },
+        { mistake: 'Für eine Sache „auf ihn“ statt einer da-Form benutzen.', whyWrong: 'ihn/ihm stehen für Personen; da-Formen (darauf, dafür) für Sachen und Ideen.', correctForm: 'Ich warte darauf, dass er kommt. (nicht: auf es)' }
       ],
       examples: [
-        { german: 'Aufgrund der anhaltenden Verzögerungen musste der Zeitplan angepasst werden.', english: 'Due to the ongoing delays, the schedule had to be adjusted.', breakdown: 'Aufgrund + genitive plural; passive.' },
-        { german: 'Trotz aller Widerstände hielt er an seinem Standpunkt fest.', english: 'Despite all resistance, he held firm to his position.', breakdown: 'Trotz + genitive plural Widerstände.' },
-        { german: 'Hinsichtlich Ihrer Anfrage teilen wir Ihnen mit, dass …', english: 'With regard to your enquiry, we inform you that …', breakdown: 'Hinsichtlich + genitive — very formal correspondence opener.' },
-        { german: 'Wir verfügen über umfangreiche Erfahrung in diesem Bereich.', english: 'We have extensive experience in this area.', breakdown: 'Verfügen über + accusative — fixed verb-preposition combination.' },
-        { german: 'Sie stellt die Unterlagen auf den Schreibtisch.', english: 'She places the documents on the desk.', breakdown: 'Stellen + auf + accusative (Wohin? direction).' },
-        { german: 'Die Unterlagen liegen auf dem Schreibtisch.', english: 'The documents are on the desk.', breakdown: 'Liegen + auf + dative (Wo? location).' },
-        { german: 'Im Vergleich zu früheren Angeboten ist dieser Vertrag flexibler.', english: 'Compared with earlier offers, this contract is more flexible.', breakdown: 'Im Vergleich zu + dative creates formal comparison.' },
-        { german: 'Mithilfe der neuen Software können die Anträge schneller bearbeitet werden.', english: 'With the help of the new software, the applications can be processed faster.', breakdown: 'Mithilfe often takes genitive in formal style.' }
+        { german: 'Aufgrund der anhaltenden Verzögerungen musste der Zeitplan angepasst werden.', english: '„aufgrund“ + Genitiv Plural; Passiv.', breakdown: 'aufgrund + Genitiv.' },
+        { german: 'Trotz aller Widerstände hielt er an seinem Standpunkt fest.', english: '„trotz“ + Genitiv Plural „Widerstände“.', breakdown: 'trotz + Genitiv.' },
+        { german: 'Hinsichtlich Ihrer Anfrage teilen wir Ihnen mit, dass …', english: '„hinsichtlich“ + Genitiv — ein sehr formeller Anfang.', breakdown: 'hinsichtlich + Genitiv.' },
+        { german: 'Wir verfügen über umfangreiche Erfahrung in diesem Bereich.', english: '„verfügen über“ + Akkusativ — feste Verbindung.', breakdown: 'verfügen über + Akkusativ.' },
+        { german: 'Sie stellt die Unterlagen auf den Schreibtisch.', english: '„stellen“ + auf + Akkusativ (Wohin? Richtung).', breakdown: 'auf + Akkusativ (Richtung).' },
+        { german: 'Die Unterlagen liegen auf dem Schreibtisch.', english: '„liegen“ + auf + Dativ (Wo? Ort).', breakdown: 'auf + Dativ (Ort).' },
+        { german: 'Im Vergleich zu früheren Angeboten ist dieser Vertrag flexibler.', english: '„im Vergleich zu“ + Dativ bildet einen formellen Vergleich.', breakdown: 'im Vergleich zu + Dativ.' },
+        { german: 'Mithilfe der neuen Software können die Anträge schneller bearbeitet werden.', english: '„mithilfe“ steht im formellen Stil oft mit dem Genitiv.', breakdown: 'mithilfe + Genitiv.' }
       ],
       comparisons: [
-        { concept: 'Wegen + genitive vs. wegen + dative', explanation: 'In formal writing use genitive; in colloquial speech dative is very common and widely accepted.' },
-        { concept: 'Bezüglich vs. hinsichtlich', explanation: 'Both mean "regarding" and take genitive. Bezüglich is common in business correspondence; hinsichtlich is slightly more formal/academic.' }
+        { concept: '„wegen“ + Genitiv oder + Dativ?', explanation: 'Im formellen Text steht der Genitiv; im Gespräch ist der Dativ sehr üblich und weit akzeptiert.' },
+        { concept: '„bezüglich“ oder „hinsichtlich“?', explanation: 'Beide heißen „in Bezug auf“ und stehen mit dem Genitiv. „bezüglich“ ist üblich in Geschäftsbriefen; „hinsichtlich“ ist etwas formeller.' }
       ],
       quickSummary: [
-        'WÄTA genitive prepositions: Wegen, Aufgrund, Trotz, Angesichts — formal = genitive.',
-        'Two-way prepositions: dative for location (Wo?), accusative for direction (Wohin?).',
-        'Stellen/legen = transitive directional (accusative). Stehen/liegen = intransitive location (dative).',
-        'Da-compounds for things after preposition verbs; preposition + person pronoun for people.'
+        'WÄTA-Genitivpräpositionen: Wegen, Aufgrund, Trotz, Angesichts — formell mit Genitiv.',
+        'Wechselpräpositionen: Dativ beim Ort (Wo?), Akkusativ bei der Richtung (Wohin?).',
+        'stellen/legen = transitiv, Richtung (Akkusativ). stehen/liegen = intransitiv, Ort (Dativ).',
+        'da-Formen für Sachen; Präposition + Pronomen für Personen.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'What case does "aufgrund" take?', answer: 'Genitive.', explanation: 'Aufgrund is a genitive preposition: aufgrund des Problems, aufgrund der Kosten.' },
-        { question: 'Why is "Ich hänge das Bild an die Wand" accusative?', answer: 'Because stellen/hängen (transitive) express direction (Wohin?), which requires accusative with two-way prepositions.', explanation: 'An + accusative = Wohin?; an + dative = Wo?' }
+        { question: 'Welchen Fall verlangt „aufgrund“?', answer: 'den Genitiv', explanation: '„aufgrund“ ist eine Genitivpräposition: aufgrund des Problems, aufgrund der Kosten.' },
+        { question: 'Warum steht in „Ich hänge das Bild an die Wand“ der Akkusativ?', answer: 'Weil „stellen“/„hängen“ (transitiv) eine Richtung ausdrücken (Wohin?), und das verlangt bei Wechselpräpositionen den Akkusativ.', explanation: 'an + Akkusativ = Wohin?; an + Dativ = Wo?' }
       ],
       fillInTheBlank: [
-        { sentence: '___ der schwierigen Lage blieb das Team ruhig. (trotz)', answer: 'Trotz', explanation: 'Trotz + genitive; the article in the genitive phrase must agree.' },
-        { sentence: 'Er beruht ___ jahrelanger Forschung. (auf)', answer: 'auf', explanation: 'Beruhen auf takes dative: auf + dative → jahrelanger Forschung.' }
+        { sentence: '___ der schwierigen Lage blieb das Team ruhig. (Gegensatz)', answer: 'Trotz', explanation: '„trotz“ + Genitiv; der Artikel im Genitiv muss passen.' },
+        { sentence: 'Es beruht ___ jahrelanger Forschung. (Präposition)', answer: 'auf', explanation: '„beruhen auf“ steht mit dem Dativ: auf jahrelanger Forschung.' }
       ],
       multipleChoice: [
         {
-          question: 'Which sentence correctly uses a genitive preposition?',
+          question: 'Welcher Satz benutzt eine Genitivpräposition richtig?',
           options: [
             'Wegen dem Regen blieben wir zu Hause.',
             'Wegen des Regens blieben wir zu Hause.',
             'Wegen dem Regen sind wir geblieben zu Hause.'
           ],
           correctIndex: 1,
-          explanation: 'Formal German: wegen + genitive → wegen des Regens.'
+          explanation: 'Formelles Deutsch: „wegen“ + Genitiv → wegen des Regens.'
         }
       ],
       sentenceBuild: [
-        { prompt: 'Say: Due to the lack of funding, the project had to be cancelled. (formal)', correctAnswer: 'Aufgrund des fehlenden Budgets musste das Projekt abgesagt werden.', explanation: 'Aufgrund + genitive; passive with musste.' }
+        { prompt: 'Sag: Das Geld fehlte. Deshalb musste das Projekt abgesagt werden. (formell, mit „aufgrund“)', correctAnswer: 'Aufgrund des fehlenden Budgets musste das Projekt abgesagt werden.', explanation: '„aufgrund“ + Genitiv; Passiv mit „musste“.' }
       ]
     },
     reviewCards: [
-      { front: 'Core genitive prepositions', back: 'Wegen, trotz, während, aufgrund, angesichts, hinsichtlich, bezüglich, mangels, mittels, anhand, infolge.' },
-      { front: 'Two-way prepositions — case rule', back: 'Wo? → dative (location). Wohin? → accusative (direction).' }
+      { front: 'Wichtige Genitivpräpositionen', back: 'wegen, trotz, während, aufgrund, angesichts, hinsichtlich, bezüglich, mangels, mittels, anhand, infolge.' },
+      { front: 'Wechselpräpositionen — die Fall-Regel', back: 'Wo? → Dativ (Ort). Wohin? → Akkusativ (Richtung).' }
     ],
     relatedTopics: ['b2-nominalization', 'b2-formal-german', 'b2-connector-advanced']
   }),
@@ -97,91 +97,91 @@ export const b2GrammarPart3: GrammarTopic[] = [
   createB2Topic({
     id: 'b2-verb-patterns-advanced',
     category: 'Verb Patterns',
-    title: 'Advanced Verb Patterns — Valency and Complex Frames',
-    shortDescription: 'Master two-object verbs, verbs with fixed prepositions, verbs with zu-infinitive frames, and factual vs. fictive object patterns.',
-    whyItMatters: 'Knowing not just the verb but its full argument frame — which objects it needs, in which cases, with which prepositions — is essential for grammatically precise B2 sentences.',
+    title: 'Verbmuster — Valenz und komplexe Ergänzungen',
+    shortDescription: 'Verben mit zwei Objekten, mit fester Präposition, mit zu-Infinitiv — und wann ein dass-Satz steht.',
+    whyItMatters: 'Nicht nur das Verb zählt, sondern sein ganzer Rahmen: welche Objekte, in welchem Fall, mit welcher Präposition. Das ist für präzise B2-Sätze entscheidend.',
     difficulty: 'hard',
     estimatedMinutes: 28,
     prerequisites: ['b1-verb-patterns', 'b2-prepositions-advanced'],
     tags: ['verb patterns', 'valency', 'fixed prepositions', 'zu-infinitive', 'advanced'],
     lesson: {
-      overview: 'Every German verb has a valency — a set of required or optional arguments. B2 verbs often require specific prepositions, case combinations, or infinitive frames that cannot be predicted from English translations.',
-      coreRule: 'Learn each B2 verb with its full frame: verb + preposition + case (+ optional da-compound placeholder) + optional dass-clause or zu-infinitive.',
+      overview: 'Jedes deutsche Verb hat eine Valenz — eine feste Reihe von Ergänzungen. B2-Verben verlangen oft eine bestimmte Präposition, eine Fall-Kombination oder einen Infinitivsatz, den man nicht aus der eigenen Sprache ableiten kann.',
+      coreRule: 'Lerne jedes B2-Verb mit dem ganzen Rahmen: Verb + Präposition + Fall (+ eventuell da-Form als Platzhalter) + eventuell dass-Satz oder zu-Infinitiv.',
       detailedExplanation: [
-        'Verbs with two accusative objects are rare; most two-object verbs take dative (person) + accusative (thing): geben, schicken, zeigen, erklären, empfehlen, beschreiben, vorstellen.',
-        'Verbs with genitive objects (mostly formal/literary): sich bedienen + gen, sich erinnern + gen (literary), bedürfen + gen, Erwähnung finden + gen.',
-        'Verbs with fixed prepositions at B2 — a selection: sich kümmern um (acc), sich bewerben um (acc), bitten um (acc), kämpfen für (acc), plädieren für (acc), kritisieren für/an (acc/dat), zweifeln an (dat), leiden unter (dat), profitieren von (dat), stammen aus (dat), hinweisen auf (acc), verzichten auf (acc), sich verlassen auf (acc), bestehen aus (dat), sich handeln um (acc), rechnen mit (dat), warnen vor (dat), schützen vor (dat), sich unterscheiden von (dat).',
-        'Zu-infinitive frames: verbs like versuchen, beschließen, beabsichtigen, sich weigern, versäumen, vergessen, drohen, anfangen/beginnen take zu + infinitive with a comma before the zu-phrase in complex sentences.',
-        'Dass-clause alternation: many zu-infinitive verbs can also introduce a dass-clause if the subject differs: "Ich bitte dich, dass du kommst" vs. "Ich bitte dich zu kommen" (same subject in the infinitive clause).',
-        'Factitive object: some verbs can have a clause as their object: wissen, glauben, denken, vermuten, annehmen, behaupten, zugeben, erwarten + dass-clause.',
-        'Verbs with clause as subject (impersonal): Es zeigt sich, dass … / Es gilt, dass … / Es kommt darauf an, ob …'
+        'Verben mit zwei Akkusativ-Objekten sind selten; die meisten haben Dativ (Person) + Akkusativ (Sache): geben, schicken, zeigen, erklären, empfehlen, beschreiben, vorstellen.',
+        'Verben mit Genitiv-Objekt (meist formell/literarisch): sich bedienen + Gen., sich erinnern + Gen. (gehoben), bedürfen + Gen., Erwähnung finden + Gen.',
+        'Verben mit fester Präposition auf B2 — eine Auswahl: sich kümmern um (Akk.), sich bewerben um (Akk.), bitten um (Akk.), kämpfen für (Akk.), plädieren für (Akk.), zweifeln an (Dat.), leiden unter (Dat.), profitieren von (Dat.), stammen aus (Dat.), hinweisen auf (Akk.), verzichten auf (Akk.), sich verlassen auf (Akk.), bestehen aus (Dat.), sich handeln um (Akk.), rechnen mit (Dat.), warnen vor (Dat.), schützen vor (Dat.), sich unterscheiden von (Dat.).',
+        'Verben mit zu-Infinitiv: versuchen, beschließen, beabsichtigen, sich weigern, versäumen, vergessen, drohen, anfangen/beginnen — mit „zu“ + Infinitiv und einem Komma vor dem zu-Satz.',
+        'dass-Satz statt zu-Infinitiv: Bei verschiedenen Subjekten steht der dass-Satz: „Ich bitte dich, dass du kommst“ — bei gleichem Subjekt der zu-Infinitiv: „Ich bitte dich zu kommen.“',
+        'Ein ganzer Satz als Objekt: wissen, glauben, denken, vermuten, annehmen, behaupten, zugeben, erwarten + dass-Satz.',
+        'Verben mit einem Satz als Subjekt (unpersönlich): Es zeigt sich, dass … / Es gilt, dass … / Es kommt darauf an, ob …'
       ],
       structurePatterns: [
-        'Verb + dative person + accusative thing (two-object)',
-        'Verb + preposition + accusative/dative (fixed frame)',
-        'Verb + zu + infinitive (same subject)',
-        'Verb + dass + full clause (different subject or emphasis)',
-        'Es + verb + auf + acc, ob/dass …'
+        'Verb + Person im Dativ + Sache im Akkusativ (zwei Objekte)',
+        'Verb + Präposition + Akkusativ/Dativ (fester Rahmen)',
+        'Verb + zu + Infinitiv (gleiches Subjekt)',
+        'Verb + dass + ganzer Satz (anderes Subjekt oder Betonung)',
+        'Es + Verb + auf + Akkusativ, ob/dass …'
       ],
       memoryTips: [
-        'Learn the preposition and case together as a chunk: sich kümmern_UM_acc, zweifeln_AN_dat.',
-        'If two verbs have the same subject, prefer zu-infinitive over dass-clause.',
-        'Es kommt darauf an, ob … — the ob-clause says what the outcome depends on.'
+        'Lerne Präposition und Fall zusammen als Einheit: sich kümmern_UM_Akk., zweifeln_AN_Dat.',
+        'Haben beide Verben dasselbe Subjekt, nimm lieber den zu-Infinitiv.',
+        'Es kommt darauf an, ob … — der ob-Satz sagt, wovon das Ergebnis abhängt.'
       ],
       commonMistakes: [
-        { mistake: 'Using um after bitten with a dat-phrase.', whyWrong: 'Bitten um always takes accusative after um.', correctForm: 'Ich bitte Sie um Ihre Unterstützung.' },
-        { mistake: 'Adding zu after a modal verb.', whyWrong: 'Modal verbs never take zu before the infinitive.', correctForm: 'Ich kann das nicht sagen. (not: zu sagen)' },
-        { mistake: 'Omitting the comma before a zu-infinitive phrase with its own subject extension.', whyWrong: 'Punctuation marks the boundary of the infinitive phrase in German.', correctForm: 'Ich habe beschlossen, morgen früh aufzustehen.' }
+        { mistake: 'Nach „bitten um“ einen Dativ setzen.', whyWrong: '„bitten um“ steht immer mit dem Akkusativ.', correctForm: 'Ich bitte Sie um Ihre Unterstützung.' },
+        { mistake: 'Nach einem Modalverb ein „zu“ setzen.', whyWrong: 'Modalverben stehen nie mit „zu“ vor dem Infinitiv.', correctForm: 'Ich kann das nicht sagen. (nicht: zu sagen)' },
+        { mistake: 'Das Komma vor einem zu-Infinitivsatz vergessen.', whyWrong: 'Das Komma markiert die Grenze des Infinitivsatzes.', correctForm: 'Ich habe beschlossen, morgen früh aufzustehen.' }
       ],
       examples: [
-        { german: 'Ich bitte Sie um eine kurze Rückmeldung bis Freitag.', english: 'I ask you for a brief reply by Friday.', breakdown: 'Bitten + um + accusative.' },
-        { german: 'Die Firma verzichtet auf weitere Nachforderungen.', english: 'The company waives further claims.', breakdown: 'Verzichten + auf + accusative.' },
-        { german: 'Er hat beschlossen, das Projekt zu beenden.', english: 'He has decided to end the project.', breakdown: 'Beschließen + zu-infinitive; same subject, comma before zu-phrase.' },
-        { german: 'Es kommt darauf an, ob die Finanzierung gesichert ist.', english: 'It depends on whether the financing is secured.', breakdown: 'Es kommt an + darauf (da-compound placeholder) + ob-clause.' },
-        { german: 'Wir haben uns geweigert, die Bedingungen zu akzeptieren.', english: 'We refused to accept the conditions.', breakdown: 'Sich weigern + zu-infinitive.' },
-        { german: 'Das Team setzt sich aus zehn Experten zusammen.', english: 'The team consists of ten experts.', breakdown: 'Sich zusammensetzen + aus + dative.' },
-        { german: 'Die Abteilung trifft nächste Woche eine endgültige Entscheidung.', english: 'The department will make a final decision next week.', breakdown: 'Fixed verb-noun combination: eine Entscheidung treffen.' },
-        { german: 'Der Bewerber übernimmt Verantwortung für die Planung.', english: 'The applicant takes responsibility for the planning.', breakdown: 'Fixed verb-noun combination: Verantwortung übernehmen.' }
+        { german: 'Ich bitte Sie um eine kurze Rückmeldung bis Freitag.', english: '„bitten“ + um + Akkusativ.', breakdown: 'bitten um + Akkusativ.' },
+        { german: 'Die Firma verzichtet auf weitere Nachforderungen.', english: '„verzichten“ + auf + Akkusativ.', breakdown: 'verzichten auf + Akkusativ.' },
+        { german: 'Er hat beschlossen, das Projekt zu beenden.', english: '„beschließen“ + zu-Infinitiv; gleiches Subjekt, Komma vor dem zu-Satz.', breakdown: 'beschließen + zu-Infinitiv.' },
+        { german: 'Es kommt darauf an, ob die Finanzierung gesichert ist.', english: '„es kommt an“ + darauf (da-Form als Platzhalter) + ob-Satz.', breakdown: 'ankommen auf + ob-Satz.' },
+        { german: 'Wir haben uns geweigert, die Bedingungen zu akzeptieren.', english: '„sich weigern“ + zu-Infinitiv.', breakdown: 'sich weigern + zu-Infinitiv.' },
+        { german: 'Das Team setzt sich aus zehn Experten zusammen.', english: '„sich zusammensetzen“ + aus + Dativ.', breakdown: 'sich zusammensetzen aus + Dativ.' },
+        { german: 'Die Abteilung trifft nächste Woche eine endgültige Entscheidung.', english: 'Feste Verb-Nomen-Verbindung: eine Entscheidung treffen.', breakdown: 'eine Entscheidung treffen.' },
+        { german: 'Der Bewerber übernimmt Verantwortung für die Planung.', english: 'Feste Verb-Nomen-Verbindung: Verantwortung übernehmen.', breakdown: 'Verantwortung übernehmen.' }
       ],
       comparisons: [
-        { concept: 'Zu-infinitive vs. dass-clause', explanation: 'Same subject → prefer zu-infinitive. Different subjects → use dass-clause. Some verbs require one or the other.' },
-        { concept: 'Bitten um vs. fragen nach', explanation: 'Bitten um (acc) = to ask for something (request). Fragen nach (dat) = to ask about something (inquiry).' }
+        { concept: 'zu-Infinitiv oder dass-Satz?', explanation: 'Gleiches Subjekt → lieber der zu-Infinitiv. Verschiedene Subjekte → der dass-Satz. Manche Verben verlangen die eine oder die andere Form.' },
+        { concept: '„bitten um“ oder „fragen nach“?', explanation: '„bitten um“ (Akk.) = um etwas bitten (eine Bitte). „fragen nach“ (Dat.) = sich nach etwas erkundigen (eine Frage).' }
       ],
       quickSummary: [
-        'Learn fixed preposition + case together as a unit for each B2 verb.',
-        'Zu-infinitive: same subject. Dass-clause: different subjects or emphasis.',
-        'Es kommt darauf an, ob … — essential impersonal frame.',
-        'Two-object verbs: dative (person) + accusative (thing).'
+        'Lerne feste Präposition + Fall zusammen für jedes B2-Verb.',
+        'zu-Infinitiv: gleiches Subjekt. dass-Satz: verschiedene Subjekte oder Betonung.',
+        'Es kommt darauf an, ob … — ein wichtiger unpersönlicher Rahmen.',
+        'Verben mit zwei Objekten: Dativ (Person) + Akkusativ (Sache).'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'What case follows "zweifeln an"?', answer: 'Dative.', explanation: 'Zweifeln an + dative: Ich zweifle an seiner Entscheidung.' },
-        { question: 'When do you use a zu-infinitive instead of a dass-clause?', answer: 'When the subject of the infinitive clause is the same as the main clause subject.', explanation: 'Ich versuche zu schlafen (same subject). Ich bitte dich, dass du kommst (different subjects).' }
+        { question: 'Welcher Fall folgt auf „zweifeln an“?', answer: 'der Dativ', explanation: '„zweifeln an“ + Dativ: Ich zweifle an seiner Entscheidung.' },
+        { question: 'Wann nimmst du den zu-Infinitiv statt eines dass-Satzes?', answer: 'Wenn das Subjekt des Infinitivsatzes gleich ist wie das des Hauptsatzes.', explanation: 'Ich versuche zu schlafen (gleiches Subjekt). Ich bitte dich, dass du kommst (verschiedene Subjekte).' }
       ],
       fillInTheBlank: [
-        { sentence: 'Das Unternehmen verzichtet ___ weitere Klagen.', answer: 'auf', explanation: 'Verzichten auf + accusative: auf weitere Klagen.' },
-        { sentence: 'Sie hat sich geweigert, die Unterlagen ___ unterschreiben.', answer: 'zu', explanation: 'Sich weigern + zu + infinitive.' }
+        { sentence: 'Das Unternehmen verzichtet ___ weitere Klagen.', answer: 'auf', explanation: '„verzichten auf“ + Akkusativ: auf weitere Klagen.' },
+        { sentence: 'Sie hat sich geweigert, die Unterlagen ___ unterschreiben.', answer: 'zu', explanation: '„sich weigern“ + zu + Infinitiv.' }
       ],
       multipleChoice: [
         {
-          question: 'Which sentence is correct?',
+          question: 'Welcher Satz ist richtig?',
           options: [
             'Ich kümmere mich um dem Problem.',
             'Ich kümmere mich um das Problem.',
             'Ich kümmere mich von dem Problem.'
           ],
           correctIndex: 1,
-          explanation: 'Sich kümmern um + accusative: um das Problem (accusative, neuter).'
+          explanation: '„sich kümmern um“ + Akkusativ: um das Problem (Akkusativ, neutral).'
         }
       ],
       sentenceBuild: [
-        { prompt: 'Say: The success of the project depends on whether all team members cooperate.', correctAnswer: 'Der Erfolg des Projekts kommt darauf an, ob alle Teammitglieder kooperieren.', explanation: 'Es kommt darauf an, ob — impersonal frame with ob-clause.' }
+        { prompt: 'Sag: Der Erfolg des Projekts hängt davon ab, ob alle Teammitglieder kooperieren. (mit „darauf ankommen“)', correctAnswer: 'Der Erfolg des Projekts kommt darauf an, ob alle Teammitglieder kooperieren.', explanation: '„es kommt darauf an, ob“ — unpersönlicher Rahmen mit ob-Satz.' }
       ]
     },
     reviewCards: [
-      { front: 'Sich kümmern um', back: 'Accusative. To take care of something/someone.' },
-      { front: 'Es kommt darauf an, ob …', back: 'It depends on whether … Impersonal frame with da-compound + ob-clause.' }
+      { front: '„sich kümmern um“', back: 'Akkusativ. Sich um etwas oder jemanden kümmern.' },
+      { front: '„Es kommt darauf an, ob …“', back: 'Es hängt davon ab, ob … Unpersönlicher Rahmen mit da-Form + ob-Satz.' }
     ],
     relatedTopics: ['b2-prepositions-advanced', 'b2-subordinate-clause-types', 'b2-nominalization']
   }),
@@ -189,90 +189,90 @@ export const b2GrammarPart3: GrammarTopic[] = [
   createB2Topic({
     id: 'b2-formal-german',
     category: 'Formal German',
-    title: 'Formal Written German — Register and Style',
-    shortDescription: 'Write professional emails, reports, and academic texts using the correct vocabulary, grammar, and tone for formal German.',
-    whyItMatters: 'At B2, you are expected to produce formal written German that is grammatically precise, stylistically appropriate, and clearly structured.',
+    title: 'Formelles geschriebenes Deutsch — Register und Stil',
+    shortDescription: 'Professionelle E-Mails, Berichte und wissenschaftliche Texte mit dem richtigen Wortschatz, der richtigen Grammatik und dem richtigen Ton schreiben.',
+    whyItMatters: 'Auf B2 sollst du formelles geschriebenes Deutsch produzieren: grammatisch genau, stilistisch passend und klar aufgebaut.',
     difficulty: 'hard',
     estimatedMinutes: 30,
     prerequisites: ['b2-nominalization', 'b2-connector-advanced', 'b2-reported-speech'],
     tags: ['formal writing', 'register', 'style', 'email', 'academic', 'professional'],
     lesson: {
-      overview: 'Formal German has its own grammar, vocabulary, and pragmatic conventions. B2 learners must be able to switch between formal and informal register and produce correct, polished formal texts.',
-      coreRule: 'Formal German favours: passive, Konjunktiv I (reported speech), Nominalstil, genitive prepositions, Konjunktiv II (polite requests), long complex sentences, formal vocabulary, and avoidance of contractions and colloquialisms.',
+      overview: 'Formelles Deutsch hat eine eigene Grammatik, einen eigenen Wortschatz und eigene Regeln. Auf B2 musst du zwischen formell und informell wechseln und saubere formelle Texte schreiben.',
+      coreRule: 'Formelles Deutsch bevorzugt: Passiv, Konjunktiv I (indirekte Rede), Nominalstil, Genitivpräpositionen, Konjunktiv II (höfliche Bitten), lange komplexe Sätze, formellen Wortschatz — und keine Umgangssprache.',
       detailedExplanation: [
-        'Salutations: Sehr geehrte Damen und Herren (no specific recipient), Sehr geehrte Frau [Name], Sehr geehrter Herr [Name]. Closing: Mit freundlichen Grüßen (standard), Mit freundlichem Gruß (slightly less formal).',
-        'Formal alternatives to common words: mitteilen instead of sagen, in Kenntnis setzen, sich erkundigen instead of fragen, zur Verfügung stellen instead of geben, in Anspruch nehmen instead of benutzen, überprüfen instead of anschauen.',
-        'Formal request structures: Ich wäre Ihnen dankbar, wenn Sie … könnten. / Wir bitten Sie, … zu + infinitive. / Ich erlauben mir, Sie darauf hinzuweisen, dass …',
-        'Distancing language: Es wurde darauf hingewiesen, dass … / Es ist zu beachten, dass … / Es gilt als erwiesen, dass …',
-        'Abbreviations common in formal German: i.A. (im Auftrag = on behalf of), z.K. (zur Kenntnis), m.E. (meines Erachtens = in my opinion), d.h. (das heißt), bzgl. (bezüglich), ggf. (gegebenenfalls = if applicable), u.a. (unter anderem = among others).',
-        'Academic writing features: hedging with könnte/dürfte, passive for objectivity, Nominalstil, formal transitions (darüber hinaus, infolgedessen, demzufolge, gleichwohl), avoidance of first person in many contexts.',
-        'Paragraph structure: formal texts use clear topic sentences, supporting evidence/argument, and a concluding summary sentence. Bullet points are common in business but not academic texts.'
+        'Anreden: Sehr geehrte Damen und Herren (ohne bestimmten Empfänger), Sehr geehrte Frau [Name], Sehr geehrter Herr [Name]. Schluss: Mit freundlichen Grüßen (Standard), Mit freundlichem Gruß (etwas weniger formell).',
+        'Formelle Wörter statt einfacher: „mitteilen“ statt „sagen“, „in Kenntnis setzen“, „sich erkundigen“ statt „fragen“, „zur Verfügung stellen“ statt „geben“, „in Anspruch nehmen“ statt „benutzen“, „überprüfen“ statt „anschauen“.',
+        'Formelle Bitten: „Ich wäre Ihnen dankbar, wenn Sie … könnten.“ / „Wir bitten Sie, … zu + Infinitiv.“ / „Ich erlaube mir, Sie darauf hinzuweisen, dass …“',
+        'Distanzsprache: „Es wurde darauf hingewiesen, dass …“ / „Es ist zu beachten, dass …“ / „Es gilt als erwiesen, dass …“',
+        'Häufige Abkürzungen: i. A. (im Auftrag), z. K. (zur Kenntnis), m. E. (meines Erachtens), d. h. (das heißt), bzgl. (bezüglich), ggf. (gegebenenfalls), u. a. (unter anderem).',
+        'Merkmale wissenschaftlicher Texte: vorsichtige Aussagen mit „könnte/dürfte“, Passiv für Objektivität, Nominalstil, formelle Übergänge (darüber hinaus, infolgedessen, demzufolge, gleichwohl), oft kein „ich“.',
+        'Aufbau: Formelle Texte haben einen klaren ersten Satz zum Thema, Argumente oder Belege und einen zusammenfassenden Schlusssatz. Aufzählungspunkte sind im Geschäftsdeutsch üblich, in wissenschaftlichen Texten seltener.'
       ],
       structurePatterns: [
-        'Sehr geehrte(r) [Title + Name], … Mit freundlichen Grüßen',
+        'Sehr geehrte(r) [Anrede + Name], … Mit freundlichen Grüßen',
         'Ich wäre Ihnen dankbar, wenn Sie … könnten.',
         'Wir erlauben uns, Sie darüber zu informieren, dass …',
-        'Es ist darauf hinzuweisen, dass … (formal passive construction)',
-        'Formal transition: Darüber hinaus / Zudem / Infolgedessen + V2'
+        'Es ist darauf hinzuweisen, dass … (formelle Passiv-Konstruktion)',
+        'Formeller Übergang: Darüber hinaus / Zudem / Infolgedessen + Verb auf Position 2'
       ],
       memoryTips: [
-        'Sehr geehrte Damen und Herren — always use this when you don\'t know the name.',
-        'Replace ordinary verbs with their formal synonyms: sagen → mitteilen, geben → zur Verfügung stellen.',
-        'Formal = longer, passive, nominal. Informal = shorter, active, verbal.'
+        'Sehr geehrte Damen und Herren — immer, wenn du den Namen nicht kennst.',
+        'Ersetze einfache Verben durch formelle: sagen → mitteilen, geben → zur Verfügung stellen.',
+        'Formell = länger, passiv, nominal. Informell = kürzer, aktiv, verbal.'
       ],
       commonMistakes: [
-        { mistake: 'Using "Hallo" or "Liebe/r" in formal emails.', whyWrong: '"Hallo" is informal; "Liebe/r" is for acquaintances and close colleagues only.', correctForm: 'Sehr geehrte Frau Müller,' },
-        { mistake: 'Using first-person active in academic writing.', whyWrong: 'Academic German traditionally avoids or limits ich; use passive or impersonal constructions.', correctForm: 'Es lässt sich zeigen, dass … / Die Analyse zeigt, dass …' },
-        { mistake: 'Writing contractions in formal German.', whyWrong: 'Contractions (rein, raus, gehst du → gehn, ne?) are entirely colloquial.', correctForm: 'Write out all words in full.' }
+        { mistake: 'In formellen E-Mails „Hallo“ oder „Liebe/r“ benutzen.', whyWrong: '„Hallo“ ist informell; „Liebe/r“ nur bei Bekannten und engen Kollegen.', correctForm: 'Sehr geehrte Frau Müller,' },
+        { mistake: 'In wissenschaftlichen Texten in der Ich-Form aktiv schreiben.', whyWrong: 'Wissenschaftliches Deutsch vermeidet das „ich“; nimm Passiv oder unpersönliche Formen.', correctForm: 'Es lässt sich zeigen, dass … / Die Analyse zeigt, dass …' },
+        { mistake: 'Umgangssprache im formellen Text benutzen.', whyWrong: 'Kurzformen und lockere Ausdrücke gehören nur ins Gespräch.', correctForm: 'Schreib alle Wörter vollständig aus.' }
       ],
       examples: [
-        { german: 'Sehr geehrte Damen und Herren, mit freundlichen Grüßen …', english: 'Dear Sir or Madam, … Yours sincerely,', breakdown: 'Standard formal salutation and closing.' },
-        { german: 'Ich wäre Ihnen sehr dankbar, wenn Sie mir die Unterlagen bis Freitag zukommen lassen könnten.', english: 'I would be very grateful if you could send me the documents by Friday.', breakdown: 'Polite Konjunktiv II request frame with dankbar + wenn-clause.' },
-        { german: 'Wir erlauben uns, Sie darüber zu informieren, dass die Frist verlängert wurde.', english: 'We take the liberty of informing you that the deadline has been extended.', breakdown: 'Formal frame: erlauben + sich + zu-infinitive. Passive dass-clause.' },
-        { german: 'Es ist zu beachten, dass alle Anträge vollständig ausgefüllt werden müssen.', english: 'It should be noted that all applications must be completed in full.', breakdown: 'Impersonal zu + Partizip I (modal passive) + dass-clause.' },
-        { german: 'Die vorliegenden Ergebnisse legen nahe, dass weitere Untersuchungen erforderlich sind.', english: 'The present results suggest that further investigations are necessary.', breakdown: 'Academic hedging; active but impersonal subject (die Ergebnisse).' },
-        { german: 'Hiermit lege ich Widerspruch gegen den Bescheid vom 12. Mai ein.', english: 'I hereby file an objection against the decision dated May 12.', breakdown: 'Bureaucratic verb-noun phrase with formal hiermit.' },
-        { german: 'Für Rückfragen stehe ich Ihnen jederzeit gern zur Verfügung.', english: 'I am gladly available to you at any time for questions.', breakdown: 'Standard formal closing sentence.' },
-        { german: 'Ich bitte um eine schriftliche Bestätigung des Eingangs meiner Unterlagen.', english: 'I request written confirmation of receipt of my documents.', breakdown: 'Formal nominal style for official correspondence.' }
+        { german: 'Sehr geehrte Damen und Herren, … Mit freundlichen Grüßen', english: 'Die Standard-Anrede und der Standard-Schluss.', breakdown: 'Anrede + Grußformel.' },
+        { german: 'Ich wäre Ihnen sehr dankbar, wenn Sie mir die Unterlagen bis Freitag zukommen lassen könnten.', english: 'Höfliche Bitte im Konjunktiv II mit „dankbar“ + wenn-Satz.', breakdown: 'wäre dankbar + könnten.' },
+        { german: 'Wir erlauben uns, Sie darüber zu informieren, dass die Frist verlängert wurde.', english: 'Formeller Rahmen: „erlauben“ + „sich“ + zu-Infinitiv. Passiv im dass-Satz.', breakdown: 'sich erlauben + zu-Infinitiv.' },
+        { german: 'Es ist zu beachten, dass alle Anträge vollständig ausgefüllt werden müssen.', english: 'Unpersönliches „ist zu“ + dass-Satz.', breakdown: 'ist zu beachten + dass-Satz.' },
+        { german: 'Die vorliegenden Ergebnisse legen nahe, dass weitere Untersuchungen erforderlich sind.', english: 'Vorsichtige Aussage; ein unpersönliches Subjekt (die Ergebnisse).', breakdown: 'nahelegen + dass-Satz.' },
+        { german: 'Hiermit lege ich Widerspruch gegen den Bescheid vom 12. Mai ein.', english: 'Amtssprache: Verb-Nomen-Verbindung mit formellem „hiermit“.', breakdown: 'Widerspruch einlegen.' },
+        { german: 'Für Rückfragen stehe ich Ihnen jederzeit gern zur Verfügung.', english: 'Ein üblicher formeller Schlusssatz.', breakdown: 'zur Verfügung stehen.' },
+        { german: 'Ich bitte um eine schriftliche Bestätigung des Eingangs meiner Unterlagen.', english: 'Formeller Nominalstil für offizielle Korrespondenz.', breakdown: 'bitten um + Nominalstil.' }
       ],
       comparisons: [
-        { concept: 'Formal vs. colloquial equivalents', explanation: '"Ich sag Ihnen, das ist gut" (colloquial) vs. "Ich möchte Ihnen mitteilen, dass dies positiv zu bewerten ist" (formal).' }
+        { concept: 'Formell oder umgangssprachlich?', explanation: '„Ich sag Ihnen, das ist gut“ (umgangssprachlich) im Vergleich zu „Ich möchte Ihnen mitteilen, dass dies positiv zu bewerten ist“ (formell).' }
       ],
       quickSummary: [
-        'Formal emails: Sehr geehrte(r) + title + name. Closing: Mit freundlichen Grüßen.',
-        'Formal vocabulary: mitteilen, überprüfen, zur Verfügung stellen, in Kenntnis setzen.',
-        'Polite request: Ich wäre dankbar, wenn Sie … könnten.',
-        'Academic writing: use passive, Nominalstil, hedging (könnte/dürfte), avoid first person.'
+        'Formelle E-Mails: Sehr geehrte(r) + Anrede + Name. Schluss: Mit freundlichen Grüßen.',
+        'Formeller Wortschatz: mitteilen, überprüfen, zur Verfügung stellen, in Kenntnis setzen.',
+        'Höfliche Bitte: Ich wäre dankbar, wenn Sie … könnten.',
+        'Wissenschaftliche Texte: Passiv, Nominalstil, vorsichtige Aussagen (könnte/dürfte), kein „ich“.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'What is the formal equivalent of "Ich sage Ihnen"?', answer: 'Ich möchte Ihnen mitteilen, dass … or Ich erlauben mir, Ihnen zu erläutern, dass …', explanation: 'Formal German replaces simple verbs with mehr formal lexical items and frames.' },
-        { question: 'How do you politely ask someone to send you a document in a formal email?', answer: 'Ich wäre Ihnen dankbar, wenn Sie mir die Unterlagen zukommen lassen könnten.', explanation: 'Konjunktiv II (wäre/könnten) signals polite, indirect request.' }
+        { question: 'Was ist die formelle Entsprechung von „Ich sage Ihnen“?', answer: 'Ich möchte Ihnen mitteilen, dass … oder Ich erlaube mir, Ihnen zu erläutern, dass …', explanation: 'Formelles Deutsch ersetzt einfache Verben durch formelle Ausdrücke.' },
+        { question: 'Wie bittest du in einer formellen E-Mail höflich um ein Dokument?', answer: 'Ich wäre Ihnen dankbar, wenn Sie mir die Unterlagen zukommen lassen könnten.', explanation: 'Der Konjunktiv II (wäre/könnten) zeigt eine höfliche, indirekte Bitte.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Sehr ___ Frau Hoffmann, …', answer: 'geehrte', explanation: 'Sehr geehrte (feminine) before a woman\'s title and name.' },
-        { sentence: 'Mit ___ Grüßen', answer: 'freundlichen', explanation: 'Mit freundlichen Grüßen = Yours sincerely / Kind regards.' }
+        { sentence: 'Sehr ___ Frau Hoffmann, …', answer: 'geehrte', explanation: '„Sehr geehrte“ (feminin) vor dem Namen einer Frau.' },
+        { sentence: 'Mit ___ Grüßen', answer: 'freundlichen', explanation: '„Mit freundlichen Grüßen“ ist die formelle Grußformel.' }
       ],
       multipleChoice: [
         {
-          question: 'Which phrase is appropriate for a formal business email?',
+          question: 'Welcher Ausdruck passt in eine formelle Geschäfts-E-Mail?',
           options: [
             'Hey, ich wollte mal fragen …',
-            'Ich erlauben mir, Sie auf Folgendes hinzuweisen …',
+            'Ich erlaube mir, Sie auf Folgendes hinzuweisen …',
             'Also, ich finde das echt wichtig …'
           ],
           correctIndex: 1,
-          explanation: '"Ich erlauben mir, Sie darauf hinzuweisen" is a classic formal opening for drawing attention to something.'
+          explanation: '„Ich erlaube mir, Sie darauf hinzuweisen“ ist ein klassischer formeller Anfang.'
         }
       ],
       sentenceBuild: [
-        { prompt: 'Write a formal request: "Could you please send us the report by next week?"', correctAnswer: 'Wir wären Ihnen dankbar, wenn Sie uns den Bericht bis nächste Woche zukommen lassen könnten.', explanation: 'Plural wären + dankbar + Konjunktiv II (könnten) + zukommen lassen (formal for schicken).' }
+        { prompt: 'Schreib eine formelle Bitte: „Könnten Sie uns den Bericht bis nächste Woche schicken?“ (mit „wir“ und „zukommen lassen“)', correctAnswer: 'Wir wären Ihnen dankbar, wenn Sie uns den Bericht bis nächste Woche zukommen lassen könnten.', explanation: 'wären + dankbar + Konjunktiv II (könnten) + „zukommen lassen“ (formell für „schicken“).' }
       ]
     },
     reviewCards: [
-      { front: 'Formal email salutation (unknown recipient)', back: 'Sehr geehrte Damen und Herren,' },
-      { front: 'Formal polite request frame', back: 'Ich/Wir wäre(n) Ihnen dankbar, wenn Sie … könnten.' }
+      { front: 'Formelle Anrede (Empfänger unbekannt)', back: 'Sehr geehrte Damen und Herren,' },
+      { front: 'Formeller Rahmen für eine höfliche Bitte', back: 'Ich/Wir wäre(n) Ihnen dankbar, wenn Sie … könnten.' }
     ],
     relatedTopics: ['b2-nominalization', 'b2-passive-advanced', 'b2-konjunktiv2-advanced']
   }),
@@ -280,248 +280,248 @@ export const b2GrammarPart3: GrammarTopic[] = [
   createB2Topic({
     id: 'b2-meaning-differences',
     category: 'Meaning Differences',
-    title: 'Confusable Pairs and Meaning Differences',
-    shortDescription: 'Distinguish between commonly confused B2 words and structures: seit/vor/nach, lassen uses, brauchen/müssen, kennen/wissen, liegen/legen and similar pairs.',
-    whyItMatters: 'These are among the most persistent errors in B2 learner writing and speaking. Getting them right consistently marks you as a near-native user.',
+    title: 'Verwechselbare Paare und Bedeutungsunterschiede',
+    shortDescription: 'Oft verwechselte B2-Wörter unterscheiden: seit/vor/nach, „lassen“, brauchen/müssen, kennen/wissen, liegen/legen.',
+    whyItMatters: 'Das sind die hartnäckigsten Fehler bei B2-Lernenden. Wer sie sicher richtig macht, klingt fast wie ein Muttersprachler.',
     difficulty: 'medium',
     estimatedMinutes: 24,
     prerequisites: ['b1-verb-patterns', 'b1-connector-families'],
     tags: ['confusable pairs', 'meaning differences', 'lassen', 'kennen wissen', 'seit vor'],
     lesson: {
-      overview: 'German has many pairs that translate to the same English word but differ in meaning, register, or grammatical frame. B2 learners must distinguish them reliably.',
-      coreRule: 'When in doubt: identify the underlying semantic difference (process vs. state, location vs. direction, known fact vs. known person, duration vs. point in time) before choosing the German word.',
+      overview: 'Im Deutschen gibt es viele Paare, die man leicht verwechselt. Sie unterscheiden sich in Bedeutung, Register oder Satzbau. Auf B2 musst du sie sicher trennen.',
+      coreRule: 'Bei Unsicherheit: Erkenne zuerst den Unterschied (Vorgang oder Zustand, Ort oder Richtung, bekannte Sache oder bekannte Person, Dauer oder Zeitpunkt), dann wähle das Wort.',
       detailedExplanation: [
-        'Seit vs. vor vs. nach: seit + dative = since/for (ongoing up to now, present tense in German); vor + dative = ago (point in past); nach + dative = after (sequence).',
-        'Lassen: (1) causal = have something done (Ich lasse das Paket liefern); (2) permissive = let/allow (Lass mich das erklären); (3) reflexive sich lassen = can be done (Das lässt sich lösen); (4) Lass uns = let\'s.',
-        'Kennen vs. wissen: kennen = to know (a person, place, or thing — familiarity/acquaintance); wissen = to know (a fact, information, answer — cognitive).',
-        'Liegen vs. legen, stehen vs. stellen, sitzen vs. setzen, hängen (intransitive) vs. hängen (transitive): intransitive = state/location; transitive = action/direction.',
-        'Nicht müssen vs. nicht dürfen: nicht müssen means there is no obligation; nicht dürfen means something is not allowed. Brauchen nicht zu is a useful alternative for "do not need to".',
-        'Als vs. wie: als = comparison with different degrees (mehr als, schneller als); wie = comparison of equality (genauso schnell wie, so groß wie); als = when (single past event — temporal).',
-        'Durch vs. von in passive: durch = by means of / via (instrument, cause); von = by (agent of action). "Das Haus wurde durch Feuer zerstört" (cause) vs. "Das Haus wurde von Feuerwehrleuten gerettet" (agent).'
+        'seit / vor / nach: „seit“ + Dativ = seit (dauert bis jetzt an, im Deutschen mit Präsens); „vor“ + Dativ = vor (ein Punkt in der Vergangenheit); „nach“ + Dativ = nach (die Reihenfolge).',
+        '„lassen“: (1) veranlassen = etwas machen lassen (Ich lasse das Paket liefern); (2) erlauben = zulassen (Lass mich das erklären); (3) „sich lassen“ = kann gemacht werden (Das lässt sich lösen); (4) „Lass uns …“ = ein Vorschlag.',
+        'kennen / wissen: „kennen“ = eine Person, einen Ort oder eine Sache kennen (Vertrautheit); „wissen“ = eine Tatsache, eine Information, eine Antwort wissen.',
+        'liegen/legen, stehen/stellen, sitzen/setzen, hängen (intransitiv)/hängen (transitiv): intransitiv = Zustand/Ort; transitiv = Handlung/Richtung.',
+        '„nicht müssen“ / „nicht dürfen“: „nicht müssen“ = keine Pflicht; „nicht dürfen“ = ein Verbot. „brauchen nicht zu“ ist eine gute Alternative für „nicht müssen“.',
+        '„als“ / „wie“: „als“ = Vergleich mit Unterschied (mehr als, schneller als); „wie“ = Vergleich mit Gleichheit (genauso schnell wie, so groß wie); „als“ = zeitlich für ein einmaliges Ereignis in der Vergangenheit.',
+        '„durch“ / „von“ im Passiv: „durch“ = das Mittel oder die Ursache; „von“ = die handelnde Person. „Das Haus wurde durch Feuer zerstört“ (Ursache) im Vergleich zu „Das Haus wurde von Feuerwehrleuten gerettet“ (handelnde Personen).'
       ],
       structurePatterns: [
-        'Seit + time expression (dative) + present tense',
-        'Vor + time expression (dative) = X ago',
-        'Kennen + person/thing; wissen + dass-clause or question',
-        'Nicht müssen / brauchen nicht zu = no obligation; nicht dürfen = prohibition',
-        'Als = comparison of unequals; wie = comparison of equals'
+        'seit + Zeitangabe (Dativ) + Präsens',
+        'vor + Zeitangabe (Dativ) = vor X',
+        'kennen + Person/Sache; wissen + dass-Satz oder Frage',
+        'nicht müssen / brauchen nicht zu = keine Pflicht; nicht dürfen = Verbot',
+        'als = Vergleich mit Unterschied; wie = Vergleich mit Gleichheit'
       ],
       memoryTips: [
-        'Seit → still going on now (use present tense in German). Vor → in the past, finished.',
-        'Kennen = you can picture it. Wissen = it\'s in your head as information.',
-        'Nicht müssen and brauchen nicht zu remove obligation. Nicht dürfen creates prohibition.'
+        '„seit“ → dauert bis jetzt an (im Deutschen Präsens). „vor“ → in der Vergangenheit, vorbei.',
+        '„kennen“ = du kannst es dir vorstellen. „wissen“ = es steckt als Information in deinem Kopf.',
+        '„nicht müssen“ und „brauchen nicht zu“ nehmen die Pflicht weg. „nicht dürfen“ schafft ein Verbot.'
       ],
       commonMistakes: [
-        { mistake: 'Ich weiß ihn seit drei Jahren.', whyWrong: 'Wissen is for facts; use kennen for people. Also, sein + Präsens for seit-construction.', correctForm: 'Ich kenne ihn seit drei Jahren.' },
-        { mistake: 'Du darfst das nicht machen = you do not need to do it.', whyWrong: 'Nicht dürfen is prohibition. No obligation is nicht müssen or brauchen nicht zu.', correctForm: 'Du musst das nicht machen / Du brauchst das nicht zu machen (= you do not need to do it). Du darfst das nicht machen (= you are not allowed to do it).' },
-        { mistake: 'Sie ist schneller als wie ich.', whyWrong: '"Als" and "wie" are not combined for comparisons; use only als for unequal comparison.', correctForm: 'Sie ist schneller als ich.' }
+        { mistake: '„Ich weiß ihn seit drei Jahren“ sagen.', whyWrong: '„wissen“ ist für Tatsachen; für Personen nimmt man „kennen“. Und „seit“ steht mit dem Präsens.', correctForm: 'Ich kenne ihn seit drei Jahren.' },
+        { mistake: '„Du darfst das nicht machen“ als „Du musst es nicht machen“ meinen.', whyWrong: '„nicht dürfen“ ist ein Verbot. Keine Pflicht ist „nicht müssen“ oder „brauchen nicht zu“.', correctForm: 'Du musst das nicht machen (= keine Pflicht). Du darfst das nicht machen (= es ist verboten).' },
+        { mistake: '„Sie ist schneller als wie ich“ sagen.', whyWrong: '„als“ und „wie“ mischt man beim Vergleich nicht; bei einem Unterschied steht nur „als“.', correctForm: 'Sie ist schneller als ich.' }
       ],
       examples: [
-        { german: 'Ich arbeite hier seit drei Jahren.', english: 'I have been working here for three years.', breakdown: 'Seit + dative + present tense in German (not Perfekt as in English).' },
-        { german: 'Das Gespräch fand vor zwei Wochen statt.', english: 'The conversation took place two weeks ago.', breakdown: 'Vor + dative = ago (completed past point).' },
-        { german: 'Kennen Sie Herrn Schmidt?', english: 'Do you know Mr Schmidt?', breakdown: 'Kennen = know a person (acquaintance).' },
-        { german: 'Wissen Sie, wann das Büro schließt?', english: 'Do you know when the office closes?', breakdown: 'Wissen + indirect question = know a fact.' },
-        { german: 'Du brauchst morgen nicht zu kommen.', english: 'You don\'t need to come tomorrow.', breakdown: 'Brauchen nicht zu = don\'t have to (permission not to).' },
-        { german: 'Du musst morgen nicht kommen.', english: 'You do not have to come tomorrow.', breakdown: 'Nicht müssen removes obligation.' },
-        { german: 'Du darfst morgen nicht kommen.', english: 'You are not allowed to come tomorrow.', breakdown: 'Nicht dürfen expresses prohibition.' },
-        { german: 'Er ist genauso kompetent wie seine Kollegin.', english: 'He is just as competent as his colleague.', breakdown: 'Genauso … wie = comparison of equality.' }
+        { german: 'Ich arbeite hier seit drei Jahren.', english: '„seit“ + Dativ + Präsens (im Deutschen kein Perfekt).', breakdown: 'seit + Dativ.' },
+        { german: 'Das Gespräch fand vor zwei Wochen statt.', english: '„vor“ + Dativ = vor (ein abgeschlossener Punkt in der Vergangenheit).', breakdown: 'vor + Dativ.' },
+        { german: 'Kennen Sie Herrn Schmidt?', english: '„kennen“ = eine Person kennen.', breakdown: 'kennen + Person.' },
+        { german: 'Wissen Sie, wann das Büro schließt?', english: '„wissen“ + indirekte Frage = eine Tatsache wissen.', breakdown: 'wissen + indirekte Frage.' },
+        { german: 'Du brauchst morgen nicht zu kommen.', english: '„brauchen nicht zu“ = keine Pflicht.', breakdown: 'brauchen nicht zu.' },
+        { german: 'Du musst morgen nicht kommen.', english: '„nicht müssen“ nimmt die Pflicht weg.', breakdown: 'nicht müssen (keine Pflicht).' },
+        { german: 'Du darfst morgen nicht kommen.', english: '„nicht dürfen“ drückt ein Verbot aus.', breakdown: 'nicht dürfen (Verbot).' },
+        { german: 'Er ist genauso kompetent wie seine Kollegin.', english: '„genauso … wie“ = Vergleich mit Gleichheit.', breakdown: 'genauso … wie.' }
       ],
       comparisons: [
-        { concept: 'Seit vs. vor', explanation: 'Seit = duration still ongoing (present tense). Vor = point in the past (Perfekt or Präteritum).' },
-        { concept: 'Kennen vs. wissen', explanation: 'Kennen = acquaintance with persons/things. Wissen = know facts, answers, information.' }
+        { concept: '„seit“ oder „vor“?', explanation: '„seit“ = eine Dauer, die noch andauert (Präsens). „vor“ = ein Punkt in der Vergangenheit (Perfekt oder Präteritum).' },
+        { concept: '„kennen“ oder „wissen“?', explanation: '„kennen“ = Vertrautheit mit Personen/Sachen. „wissen“ = Tatsachen, Antworten, Informationen wissen.' }
       ],
       quickSummary: [
-        'Seit = for/since (ongoing) + present tense. Vor = ago (past point) + Perfekt/Präteritum.',
-        'Kennen = know (person/place). Wissen = know (fact/information).',
-        'Nicht müssen / brauchen nicht zu = no obligation. Nicht dürfen = not allowed.',
-        'Als = unequal comparison (more than). Wie = equal comparison (as … as).'
+        '„seit“ = dauert an (Präsens). „vor“ = vorbei (Perfekt/Präteritum).',
+        '„kennen“ = Person/Ort. „wissen“ = Tatsache/Information.',
+        '„nicht müssen“ / „brauchen nicht zu“ = keine Pflicht. „nicht dürfen“ = verboten.',
+        '„als“ = Vergleich mit Unterschied. „wie“ = Vergleich mit Gleichheit.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'What is the difference between "nicht müssen" and "nicht dürfen"?', answer: '"Nicht müssen" = do not have to. "Nicht dürfen" = must not / not allowed to.', explanation: 'German uses dürfen for permission and prohibition.' },
-        { question: 'Which verb do you use: kennen or wissen — for knowing a fact?', answer: 'Wissen.', explanation: 'Wissen is for knowing information, facts, answers. Kennen is for knowing people, places, and things by familiarity.' }
+        { question: 'Was ist der Unterschied zwischen „nicht müssen“ und „nicht dürfen“?', answer: '„nicht müssen“ = keine Pflicht. „nicht dürfen“ = verboten / nicht erlaubt.', explanation: '„dürfen“ steht für Erlaubnis und Verbot.' },
+        { question: 'Welches Verb nimmst du für eine Tatsache: kennen oder wissen?', answer: 'wissen', explanation: '„wissen“ ist für Informationen, Tatsachen und Antworten. „kennen“ ist für Personen, Orte und Sachen.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Ich studiere hier ___ zwei Semestern.', answer: 'seit', explanation: 'Seit + dative for ongoing duration up to now, with present tense.' },
-        { sentence: 'Das Projekt begann ___ sechs Monaten.', answer: 'vor', explanation: 'Vor + dative = six months ago (completed past point).' }
+        { sentence: 'Ich studiere hier ___ zwei Semestern.', answer: 'seit', explanation: '„seit“ + Dativ für eine Dauer, die bis jetzt andauert (Präsens).' },
+        { sentence: 'Das Projekt begann ___ sechs Monaten.', answer: 'vor', explanation: '„vor“ + Dativ = vor sechs Monaten (ein abgeschlossener Punkt).' }
       ],
       multipleChoice: [
         {
-          question: 'Which sentence correctly uses "kennen" vs. "wissen"?',
+          question: 'Welcher Satz benutzt „kennen“ und „wissen“ richtig?',
           options: [
             'Ich kenne, dass er krank ist.',
-            'Ich weiß diesen Ort nicht.',
+            'Ich kenne diesen Ort nicht.',
             'Wissen Sie diese Stadt?'
           ],
           correctIndex: 1,
-          explanation: '"Ich weiß diesen Ort nicht" — although unusual, wissen can take direct objects for facts/information. Better: "Ich kenne diesen Ort nicht" (place → kennen). This is a tricky case; normally: kennen + person/place; wissen + dass-clause/indirect question.'
+          explanation: 'Für einen Ort nimmt man „kennen“: „Ich kenne diesen Ort nicht.“ Für eine Tatsache steht „wissen“ + dass-Satz.'
         }
       ],
       sentenceBuild: [
-        { prompt: 'Say: You don\'t need to bring anything.', correctAnswer: 'Du brauchst nichts mitzubringen. / Du brauchst nichts zu bringen.', explanation: 'Brauchen nicht zu = no obligation. Note: mit-prefix verbs: nichts mitzubringen.' }
+        { prompt: 'Sag: Du musst nichts mitbringen. (mit „brauchen“)', correctAnswer: 'Du brauchst nichts mitzubringen.', explanation: '„brauchen nicht zu“ = keine Pflicht. Bei „mitbringen“: nichts mitzubringen.' }
       ]
     },
     reviewCards: [
-      { front: 'Seit vs. vor', back: 'Seit = ongoing duration (present tense). Vor = ago (completed past).' },
-      { front: 'Nicht müssen vs. nicht dürfen', back: 'Nicht müssen = do not have to. Nicht dürfen = must not / not allowed.' }
+      { front: '„seit“ oder „vor“?', back: '„seit“ = Dauer, die andauert (Präsens). „vor“ = vor X (abgeschlossene Vergangenheit).' },
+      { front: '„nicht müssen“ oder „nicht dürfen“?', back: '„nicht müssen“ = keine Pflicht. „nicht dürfen“ = verboten.' }
     ],
     relatedTopics: ['b2-verb-patterns-advanced', 'b2-passive-advanced', 'b2-connector-advanced']
   }),
   createB2Topic({
     id: 'b2-adjective-declension-quantifiers',
     category: 'Adjectives',
-    title: 'Advanced Adjective Endings with Quantifiers',
-    shortDescription: 'Use adjective endings confidently after viele, einige, manche, mehrere, alle, beide, and no article.',
-    whyItMatters: 'B2 writing often contains dense noun phrases such as "mehrere wichtige Unterlagen" or "alle erforderlichen Nachweise".',
+    title: 'Adjektivendungen nach Mengenwörtern',
+    shortDescription: 'Adjektivendungen nach viele, einige, manche, mehrere, alle, beide und ohne Artikel.',
+    whyItMatters: 'B2-Texte haben oft dichte Nomengruppen wie „mehrere wichtige Unterlagen“ oder „alle erforderlichen Nachweise“.',
     difficulty: 'hard',
     estimatedMinutes: 32,
     prerequisites: ['b1-adjective-endings-all-patterns'],
     tags: ['adjectives', 'declension', 'quantifiers', 'formal German'],
     lesson: {
-      overview: 'At B2, adjective endings appear with quantifiers, comparative adjectives, nominalized adjectives, and formal noun phrases.',
-      coreRule: 'After many quantifiers, plural adjectives often take -e or -en depending on whether the quantifier behaves like an article signal.',
+      overview: 'Auf B2 stehen Adjektivendungen nach Mengenwörtern, bei Komparativen, bei Nomen aus Adjektiven und in formellen Nomengruppen.',
+      coreRule: 'Nach vielen Mengenwörtern endet das Adjektiv im Plural auf -e oder -en — je nachdem, ob das Mengenwort wie ein Artikel wirkt.',
       detailedExplanation: [
-        'Viele, einige, mehrere, manche, wenige often behave like no-article plural signals: viele wichtige Gründe, mehrere fehlende Unterlagen.',
-        'Alle and beide behave more like der-words and usually lead to weak adjective endings: alle wichtigen Gründe, beide neuen Verträge.',
-        'Comparative adjectives still take normal endings before nouns: ein besserer Vorschlag, die günstigere Lösung.',
-        'Nominalized adjectives keep endings and are capitalized: etwas Wichtiges, die Verantwortlichen, ein Neuer.',
-        'Formal writing often stacks several modifiers before the noun, so the final adjective ending must still match the noun phrase.'
+        'viele, einige, mehrere, manche, wenige wirken oft wie „kein Artikel“ im Plural: viele wichtige Gründe, mehrere fehlende Unterlagen.',
+        'alle und beide wirken eher wie der/die/das und führen meistens zur schwachen Endung -en: alle wichtigen Gründe, beide neuen Verträge.',
+        'Komparative bekommen vor dem Nomen die normale Endung: ein besserer Vorschlag, die günstigere Lösung.',
+        'Nomen aus Adjektiven behalten die Endung und werden groß geschrieben: etwas Wichtiges, die Verantwortlichen, ein Neuer.',
+        'Im formellen Schreiben stehen oft mehrere Wörter vor dem Nomen; die letzte Adjektivendung muss trotzdem zur Nomengruppe passen.'
       ],
       structurePatterns: [
-        'viele/einige/mehrere/manche + adjective + plural noun',
-        'alle/beide + adjective(-en) + plural noun',
-        'comparative adjective + normal adjective ending + noun',
-        'etwas/nichts/viel + nominalized adjective',
-        'die + nominalized adjective plural: die Verantwortlichen'
+        'viele/einige/mehrere/manche + Adjektiv + Nomen im Plural',
+        'alle/beide + Adjektiv (-en) + Nomen im Plural',
+        'Komparativ + normale Adjektivendung + Nomen',
+        'etwas/nichts/viel + Nomen aus Adjektiv',
+        'die + Nomen aus Adjektiv im Plural: die Verantwortlichen'
       ],
       memoryTips: [
-        'Quantifiers are not all the same: alle and beide are stronger article signals.',
-        'The adjective ending belongs to the noun phrase, not to the English translation.',
-        'Capitalized adjectives can be nouns.'
+        'Die Mengenwörter sind nicht gleich: alle und beide sind stärkere Artikel-Signale.',
+        'Die Adjektivendung gehört zur Nomengruppe, nicht zur eigenen Sprache.',
+        'Großgeschriebene Adjektive können Nomen sein.'
       ],
       commonMistakes: [
-        { mistake: 'alle wichtige Dokumente', whyWrong: 'After alle, plural adjectives usually take -en.', correctForm: 'alle wichtigen Dokumente' },
-        { mistake: 'mehrere wichtigen Gründe', whyWrong: 'Mehrere often behaves like no article in plural.', correctForm: 'mehrere wichtige Gründe' },
-        { mistake: 'etwas wichtig', whyWrong: 'Nominalized adjectives after etwas are capitalized and take -es.', correctForm: 'etwas Wichtiges' }
+        { mistake: '„alle wichtige Dokumente“ sagen.', whyWrong: 'Nach „alle“ endet das Adjektiv im Plural meistens auf -en.', correctForm: 'alle wichtigen Dokumente' },
+        { mistake: '„mehrere wichtigen Gründe“ sagen.', whyWrong: '„mehrere“ wirkt im Plural oft wie „kein Artikel“.', correctForm: 'mehrere wichtige Gründe' },
+        { mistake: '„etwas wichtig“ sagen.', whyWrong: 'Nach „etwas“ wird das Adjektiv zum Nomen, groß geschrieben und mit -es.', correctForm: 'etwas Wichtiges' }
       ],
       examples: [
-        { german: 'Mehrere wichtige Unterlagen fehlen noch.', english: 'Several important documents are still missing.', breakdown: 'Mehrere + adjective plural often uses -e.' },
-        { german: 'Alle erforderlichen Nachweise müssen hochgeladen werden.', english: 'All required proofs must be uploaded.', breakdown: 'Alle + plural adjective usually takes -en.' },
-        { german: 'Beide neuen Verträge liegen zur Unterschrift bereit.', english: 'Both new contracts are ready for signature.', breakdown: 'Beide behaves like a strong article signal.' },
-        { german: 'Einige offene Fragen sollten vor dem Termin geklärt werden.', english: 'Some open questions should be clarified before the appointment.', breakdown: 'Einige + adjective plural with -e.' },
-        { german: 'Manche formalen Fehler führen zu Verzögerungen.', english: 'Some formal errors lead to delays.', breakdown: 'Manche plus plural adjective.' },
-        { german: 'Wir brauchen eine bessere Lösung für das Problem.', english: 'We need a better solution for the problem.', breakdown: 'Comparative adjective with feminine accusative ending.' },
-        { german: 'Nichts Neues wurde besprochen.', english: 'Nothing new was discussed.', breakdown: 'Nominalized adjective after nichts.' },
-        { german: 'Die Verantwortlichen wurden bereits informiert.', english: 'The responsible people have already been informed.', breakdown: 'Nominalized adjective plural.' }
+        { german: 'Mehrere wichtige Unterlagen fehlen noch.', english: '„mehrere“ + Adjektiv im Plural steht oft mit -e.', breakdown: 'mehrere + -e.' },
+        { german: 'Alle erforderlichen Nachweise müssen hochgeladen werden.', english: '„alle“ + Adjektiv im Plural steht meistens mit -en.', breakdown: 'alle + -en.' },
+        { german: 'Beide neuen Verträge liegen zur Unterschrift bereit.', english: '„beide“ wirkt wie ein starkes Artikel-Signal.', breakdown: 'beide + -en.' },
+        { german: 'Einige offene Fragen sollten vor dem Termin geklärt werden.', english: '„einige“ + Adjektiv im Plural mit -e.', breakdown: 'einige + -e.' },
+        { german: 'Manche formalen Fehler führen zu Verzögerungen.', english: '„manche“ + Adjektiv im Plural.', breakdown: 'manche + -en.' },
+        { german: 'Wir brauchen eine bessere Lösung für das Problem.', english: 'Ein Komparativ mit der Endung für feminin Akkusativ.', breakdown: 'Komparativ + -e.' },
+        { german: 'Nichts Neues wurde besprochen.', english: 'Nomen aus Adjektiv nach „nichts“.', breakdown: 'nichts + Nomen aus Adjektiv.' },
+        { german: 'Die Verantwortlichen wurden bereits informiert.', english: 'Nomen aus Adjektiv im Plural.', breakdown: 'die + Nomen aus Adjektiv.' }
       ],
       comparisons: [
-        { concept: 'Mehrere wichtige vs. alle wichtigen', explanation: 'Mehrere often works like no article; alle carries a clearer article-like signal and leads to weak -en.' }
+        { concept: '„mehrere wichtige“ oder „alle wichtigen“?', explanation: '„mehrere“ wirkt oft wie „kein Artikel“; „alle“ trägt ein klareres Artikel-Signal und führt zur schwachen Endung -en.' }
       ],
       quickSummary: [
-        'Viele/einige/mehrere/manche often use stronger plural adjective endings.',
-        'Alle/beide usually lead to weak -en endings.',
-        'Comparatives and participles still need adjective endings.',
-        'Nominalized adjectives are capitalized and declined.'
+        'viele/einige/mehrere/manche: oft die stärkere Endung im Plural.',
+        'alle/beide: meistens die schwache Endung -en.',
+        'Komparative und Partizipien brauchen weiter eine Adjektivendung.',
+        'Nomen aus Adjektiven werden groß geschrieben und dekliniert.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Correct: "alle wichtige Dokumente"', answer: 'alle wichtigen Dokumente', explanation: 'After alle, plural adjectives usually take -en.' },
-        { question: 'Correct: "etwas wichtig"', answer: 'etwas Wichtiges', explanation: 'The adjective is nominalized after etwas.' }
+        { question: 'Korrigiere: „alle wichtige Dokumente“', answer: 'alle wichtigen Dokumente', explanation: 'Nach „alle“ endet das Adjektiv im Plural meistens auf -en.' },
+        { question: 'Korrigiere: „etwas wichtig“', answer: 'etwas Wichtiges', explanation: 'Nach „etwas“ wird das Adjektiv zum Nomen.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Mehrere wichtig___ Gründe sprechen dafür.', answer: 'e', explanation: 'Mehrere + plural adjective commonly takes -e.' },
-        { sentence: 'Alle erforderlich___ Nachweise fehlen noch.', answer: 'en', explanation: 'Alle leads to weak plural adjective ending -en.' }
+        { sentence: 'Mehrere wichtig___ Gründe sprechen dafür.', answer: 'e', explanation: '„mehrere“ + Adjektiv im Plural steht meistens mit -e.' },
+        { sentence: 'Alle erforderlich___ Nachweise fehlen noch.', answer: 'en', explanation: '„alle“ führt zur schwachen Endung -en.' }
       ],
       multipleChoice: [
-        { question: 'Which phrase is correct?', options: ['beide neue Verträge', 'beide neuen Verträge', 'beide neuer Verträge'], correctIndex: 1, explanation: 'Beide + plural adjective usually takes -en.' }
+        { question: 'Welcher Ausdruck ist richtig?', options: ['beide neue Verträge', 'beide neuen Verträge', 'beide neuer Verträge'], correctIndex: 1, explanation: '„beide“ + Adjektiv im Plural steht meistens mit -en.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: Several important questions remain open.', correctAnswer: 'Mehrere wichtige Fragen bleiben offen.', explanation: 'Mehrere wichtige Fragen uses plural adjective -e.' }
+        { prompt: 'Sag: Mehrere wichtige Fragen bleiben offen.', correctAnswer: 'Mehrere wichtige Fragen bleiben offen.', explanation: '„mehrere wichtige Fragen“ mit der Plural-Endung -e.' }
       ]
     },
     reviewCards: [
-      { front: 'all important documents', back: 'alle wichtigen Dokumente' },
-      { front: 'something important', back: 'etwas Wichtiges' }
+      { front: 'alle wichtigen Dokumente', back: 'Nach „alle“: Adjektiv im Plural auf -en.' },
+      { front: 'etwas Wichtiges', back: 'Nach „etwas“: Nomen aus Adjektiv, groß, mit -es.' }
     ],
     relatedTopics: ['b2-participle-constructions-formal', 'b2-nominalization']
   }),
   createB2Topic({
     id: 'b2-participle-constructions-formal',
     category: 'Participles',
-    title: 'Participle Constructions in Formal German',
-    shortDescription: 'Read and build reduced relative clauses such as "die gestern eingereichten Unterlagen".',
-    whyItMatters: 'B2 texts, contracts, news, and official letters often compress relative clauses into participial phrases.',
+    title: 'Partizipialkonstruktionen im formellen Deutsch',
+    shortDescription: 'Verkürzte Relativsätze lesen und bilden, zum Beispiel „die gestern eingereichten Unterlagen“.',
+    whyItMatters: 'B2-Texte, Verträge, Nachrichten und Amtsschreiben verdichten Relativsätze oft zu Partizipialphrasen.',
     difficulty: 'hard',
     estimatedMinutes: 34,
     prerequisites: ['b1-participles-as-adjectives', 'b2-adjective-declension-quantifiers'],
     tags: ['participles', 'formal German', 'relative clauses', 'adjectives'],
     lesson: {
-      overview: 'Participial constructions let German place a lot of information before the noun. They often replace relative clauses in formal writing.',
-      coreRule: 'Put modifiers before the participle, put the participle before the noun, and add the correct adjective ending.',
+      overview: 'Mit Partizipialkonstruktionen kann man viel Information vor das Nomen stellen. Sie ersetzen im formellen Schreiben oft einen Relativsatz.',
+      coreRule: 'Stell die Ergänzungen vor das Partizip, das Partizip vor das Nomen — und gib dem Partizip die richtige Adjektivendung.',
       detailedExplanation: [
-        'Partizip II attributes often describe completed actions or states: die eingereichten Unterlagen = the documents that were submitted.',
-        'Partizip I attributes often describe active or ongoing qualities: steigende Preise = prices that are rising.',
-        'Extended participial attributes can include time, agent, or prepositional information before the participle.',
-        'They are common in written German but can sound heavy in speech if overused.',
-        'A good B2 learner can recognize them and use short, clear ones in formal texts.'
+        'Das Partizip II beschreibt oft eine abgeschlossene Handlung oder einen Zustand: die eingereichten Unterlagen = die Unterlagen, die eingereicht wurden.',
+        'Das Partizip I beschreibt oft eine laufende Eigenschaft: steigende Preise = Preise, die steigen.',
+        'Erweiterte Partizipialattribute können Zeit, handelnde Person oder eine Präposition vor dem Partizip enthalten.',
+        'Sie sind im geschriebenen Deutsch häufig, klingen aber im Gespräch schwer, wenn man sie zu oft benutzt.',
+        'Ein guter B2-Lernender erkennt sie und benutzt kurze, klare in formellen Texten.'
       ],
       structurePatterns: [
-        'article + modifiers + Partizip II + adjective ending + noun',
-        'article + Partizip I + adjective ending + noun',
-        'relative clause -> participial attribute',
-        'die Unterlagen, die gestern eingereicht wurden -> die gestern eingereichten Unterlagen'
+        'Artikel + Ergänzungen + Partizip II + Endung + Nomen',
+        'Artikel + Partizip I + Endung + Nomen',
+        'Relativsatz → Partizipialattribut',
+        'die Unterlagen, die gestern eingereicht wurden → die gestern eingereichten Unterlagen'
       ],
       memoryTips: [
-        'The participle stands before the noun, not after it.',
-        'The whole phrase behaves like one big adjective.',
-        'If the phrase becomes too long, use a relative clause instead.'
+        'Das Partizip steht vor dem Nomen, nicht dahinter.',
+        'Die ganze Phrase wirkt wie ein großes Adjektiv.',
+        'Wird die Phrase zu lang, nimm lieber einen Relativsatz.'
       ],
       commonMistakes: [
-        { mistake: 'die Unterlagen gestern eingereichten', whyWrong: 'The participial phrase must stand before the noun.', correctForm: 'die gestern eingereichten Unterlagen' },
-        { mistake: 'der von mir geschrieben Brief', whyWrong: 'The participle needs an adjective ending.', correctForm: 'der von mir geschriebene Brief' },
-        { mistake: 'Using long participial phrases in casual speech.', whyWrong: 'They can sound stiff outside written/formal German.', correctForm: 'Use a relative clause when speaking: der Brief, den ich geschrieben habe.' }
+        { mistake: '„die Unterlagen gestern eingereichten“ sagen.', whyWrong: 'Die Partizipphrase muss vor dem Nomen stehen.', correctForm: 'die gestern eingereichten Unterlagen' },
+        { mistake: '„der von mir geschrieben Brief“ sagen.', whyWrong: 'Das Partizip braucht eine Adjektivendung.', correctForm: 'der von mir geschriebene Brief' },
+        { mistake: 'Lange Partizipialphrasen im Gespräch benutzen.', whyWrong: 'Außerhalb des formellen Deutsch klingen sie steif.', correctForm: 'Beim Sprechen lieber ein Relativsatz: der Brief, den ich geschrieben habe.' }
       ],
       examples: [
-        { german: 'Die gestern eingereichten Unterlagen werden noch geprüft.', english: 'The documents submitted yesterday are still being checked.', breakdown: 'Reduced relative clause before the noun.' },
-        { german: 'Der von mir geschriebene Bericht enthält alle wichtigen Punkte.', english: 'The report written by me contains all important points.', breakdown: 'Agent phrase before Partizip II.' },
-        { german: 'Die steigenden Preise belasten viele Haushalte.', english: 'The rising prices burden many households.', breakdown: 'Partizip I describes an ongoing process.' },
-        { german: 'Das bereits bezahlte Ticket kann nicht erstattet werden.', english: 'The already paid ticket cannot be refunded.', breakdown: 'Partizip II attribute in formal service language.' },
-        { german: 'Die im Vertrag genannten Bedingungen gelten ab sofort.', english: 'The conditions named in the contract apply immediately.', breakdown: 'Prepositional modifier before participle.' },
-        { german: 'Ein gut vorbereiteter Antrag wird schneller bearbeitet.', english: 'A well-prepared application is processed faster.', breakdown: 'Short participial attribute, practical formal style.' },
-        { german: 'Die von der Versicherung geforderten Nachweise fehlen noch.', english: 'The proofs required by the insurance company are still missing.', breakdown: 'Extended participial phrase with agent.' },
-        { german: 'Bei zu komplizierten Formulierungen ist eine relative clause oft verständlicher.', english: 'With overly complicated phrasings, a relative clause is often more understandable.', breakdown: 'Warning against overuse.' }
+        { german: 'Die gestern eingereichten Unterlagen werden noch geprüft.', english: 'Ein verkürzter Relativsatz vor dem Nomen.', breakdown: 'Zeit + Partizip II + Nomen.' },
+        { german: 'Der von mir geschriebene Bericht enthält alle wichtigen Punkte.', english: 'Die handelnde Person steht vor dem Partizip II.', breakdown: 'von mir + Partizip II.' },
+        { german: 'Die steigenden Preise belasten viele Haushalte.', english: 'Das Partizip I beschreibt einen laufenden Vorgang.', breakdown: 'Partizip I (laufend).' },
+        { german: 'Das bereits bezahlte Ticket kann nicht erstattet werden.', english: 'Ein Partizip-II-Attribut in der formellen Service-Sprache.', breakdown: 'Partizip II + Endung.' },
+        { german: 'Die im Vertrag genannten Bedingungen gelten ab sofort.', english: 'Eine Präposition steht vor dem Partizip.', breakdown: 'im Vertrag + Partizip II.' },
+        { german: 'Ein gut vorbereiteter Antrag wird schneller bearbeitet.', english: 'Ein kurzes Partizipialattribut, praktischer formeller Stil.', breakdown: 'kurzes Attribut.' },
+        { german: 'Die von der Versicherung geforderten Nachweise fehlen noch.', english: 'Eine erweiterte Partizipphrase mit handelnder Person.', breakdown: 'von der Versicherung + Partizip II.' },
+        { german: 'Bei zu komplizierten Formulierungen ist ein Relativsatz oft verständlicher.', english: 'Eine Warnung: nicht übertreiben.', breakdown: 'Hinweis gegen zu viel Dichte.' }
       ],
       comparisons: [
-        { concept: 'Relative clause vs participial phrase', explanation: 'Relative clauses are clearer in speech; participial phrases are compact and formal in writing.' }
+        { concept: 'Relativsatz oder Partizipialphrase?', explanation: 'Relativsätze sind im Gespräch klarer; Partizipialphrasen sind im Schreiben kompakt und formell.' }
       ],
       quickSummary: [
-        'Participial constructions compress relative clauses.',
-        'Partizip I is active/ongoing; Partizip II is completed/result-like.',
-        'The phrase stands before the noun and takes adjective endings.',
-        'Use them carefully; clarity matters more than density.'
+        'Partizipialkonstruktionen verdichten einen Relativsatz.',
+        'Partizip I = laufend; Partizip II = abgeschlossen oder Ergebnis.',
+        'Die Phrase steht vor dem Nomen und bekommt eine Adjektivendung.',
+        'Benutze sie mit Maß; Klarheit ist wichtiger als Dichte.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Turn into a phrase: "die Unterlagen, die gestern eingereicht wurden"', answer: 'die gestern eingereichten Unterlagen', explanation: 'Time phrase + Partizip II + adjective ending before noun.' },
-        { question: 'What does "steigende Preise" mean?', answer: 'rising prices', explanation: 'Partizip I describes an ongoing active process.' }
+        { question: 'Mach eine Phrase daraus: „die Unterlagen, die gestern eingereicht wurden“', answer: 'die gestern eingereichten Unterlagen', explanation: 'Zeitangabe + Partizip II + Adjektivendung vor dem Nomen.' },
+        { question: 'Was bedeutet „steigende Preise“?', answer: 'Preise, die steigen', explanation: 'Das Partizip I beschreibt einen laufenden Vorgang.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Der von mir geschrieben___ Bericht liegt vor.', answer: 'e', explanation: 'Masculine nominative after der takes -e.' },
-        { sentence: 'Die gestern eingereicht___ Unterlagen fehlen.', answer: 'en', explanation: 'Plural after die takes -en.' }
+        { sentence: 'Der von mir geschrieben___ Bericht liegt vor.', answer: 'e', explanation: 'Maskulin Nominativ nach „der“ → -e.' },
+        { sentence: 'Die gestern eingereicht___ Unterlagen fehlen.', answer: 'en', explanation: 'Plural nach „die“ → -en.' }
       ],
       multipleChoice: [
-        { question: 'Which phrase is correct?', options: ['die eingereichten gestern Unterlagen', 'die gestern eingereichten Unterlagen', 'die Unterlagen gestern eingereichten'], correctIndex: 1, explanation: 'Modifiers and participle stand before the noun.' }
+        { question: 'Welcher Ausdruck ist richtig?', options: ['die eingereichten gestern Unterlagen', 'die gestern eingereichten Unterlagen', 'die Unterlagen gestern eingereichten'], correctIndex: 1, explanation: 'Ergänzungen und Partizip stehen vor dem Nomen.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: The documents required by the office are missing.', correctAnswer: 'Die vom Amt geforderten Unterlagen fehlen.', explanation: 'Vom Amt + Partizip II + -en + plural noun.' }
+        { prompt: 'Sag: Die Unterlagen, die das Amt fordert, fehlen. (als Partizipialphrase)', correctAnswer: 'Die vom Amt geforderten Unterlagen fehlen.', explanation: 'vom Amt + Partizip II + -en + Nomen im Plural.' }
       ]
     },
     reviewCards: [
-      { front: 'documents submitted yesterday', back: 'die gestern eingereichten Unterlagen' },
-      { front: 'rising prices', back: 'steigende Preise' }
+      { front: 'die gestern eingereichten Unterlagen', back: 'Die Unterlagen, die gestern eingereicht wurden.' },
+      { front: 'steigende Preise', back: 'Preise, die steigen (Partizip I).' }
     ],
     relatedTopics: ['b2-relative-clauses-advanced', 'b2-formal-german', 'b2-adjective-declension-quantifiers']
   }),
