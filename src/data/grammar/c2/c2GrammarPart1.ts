@@ -5,272 +5,272 @@ export const c2GrammarPart1: GrammarTopic[] = [
   createC2Topic({
     id: 'c2-c1-c2-bridge',
     category: 'C1 Review',
-    title: 'C1 to C2: Grammar as Stylistic Choice',
-    shortDescription: 'Refine C1 grammar into natural, audience-aware, native-like usage.',
-    whyItMatters: 'At C2, grammar is judged not only by correctness but by whether it sounds appropriate, precise, and effortless in the situation.',
+    title: 'Von C1 zu C2: Grammatik als stilistische Wahl',
+    shortDescription: 'Die C1-Grammatik zu natürlichem, publikumsbewusstem, muttersprachlichem Gebrauch verfeinern.',
+    whyItMatters: 'Auf C2 zählt nicht nur die Korrektheit, sondern auch, ob die Grammatik in der Situation passend, genau und mühelos klingt.',
     difficulty: 'medium',
     estimatedMinutes: 36,
     prerequisites: ['c1-b2-c1-bridge', 'c1-register-style-control', 'c1-formal-written-german'],
     tags: ['C1 review', 'style', 'register', 'clarity', 'exam writing'],
-    overview: 'C2 grammar is controlled variation. You can use passive, nominal style, Konjunktiv, long clauses, and connectors, but you choose them according to register, reader, and purpose.',
-    coreRule: 'Use complex grammar only when it improves precision, cohesion, or tone; otherwise choose the clearer structure.',
+    overview: 'C2-Grammatik ist gesteuerte Variation. Du kannst Passiv, Nominalstil, Konjunktiv, lange Sätze und Konnektoren benutzen — aber du wählst sie nach Register, Leser und Zweck.',
+    coreRule: 'Nimm komplexe Grammatik nur, wenn sie Genauigkeit, Zusammenhang oder Ton verbessert; sonst wähle die klarere Struktur.',
     detailedExplanation: [
-      'C1 proves that you can handle advanced grammar. C2 proves that you can decide when not to use it.',
-      'A bureaucratic sentence may need passive and nominalization; a professional email may need the same idea in a clearer, more direct form.',
-      'Native-like German often alternates dense sentences with short clarifying sentences so the reader does not lose the argument.',
-      'Register is not decoration. It changes how respectful, objective, distant, urgent, or collaborative your text feels.',
-      'The strongest C2 writing is edited writing: remove unnecessary density, vary sentence openings, and choose exact verbs.'
+      'Auf C1 zeigst du, dass du anspruchsvolle Grammatik beherrschst. Auf C2 zeigst du, dass du weißt, wann du sie NICHT benutzt.',
+      'Ein amtlicher Satz braucht vielleicht Passiv und Nominalisierung; eine berufliche E-Mail braucht denselben Gedanken oft klarer und direkter.',
+      'Muttersprachliches Deutsch wechselt oft zwischen dichten Sätzen und kurzen klärenden Sätzen, damit der Leser das Argument nicht verliert.',
+      'Register ist keine Dekoration. Es verändert, wie respektvoll, sachlich, distanziert, dringend oder kooperativ dein Text wirkt.',
+      'Der stärkste C2-Text ist ein überarbeiteter Text: unnötige Dichte streichen, Satzanfänge variieren und genaue Verben wählen.'
     ],
     structurePatterns: [
-      'Spoken: Das Problem ist, dass die Frist zu kurz ist.',
-      'Formal: Problematisch erscheint vor allem die kurze Frist.',
-      'Academic: Die kurze Frist dürfte die Aussagekraft der Ergebnisse einschränken.',
-      'Bureaucratic: Eine Verlängerung der Frist ist zu prüfen.',
-      'C2 editing move: dense sentence -> shorter clarification -> nuanced conclusion'
+      'Gesprochen: Das Problem ist, dass die Frist zu kurz ist.',
+      'Formell: Problematisch erscheint vor allem die kurze Frist.',
+      'Wissenschaftlich: Die kurze Frist dürfte die Aussagekraft der Ergebnisse einschränken.',
+      'Amtlich: Eine Verlängerung der Frist ist zu prüfen.',
+      'C2-Überarbeitung: dichter Satz → kürzere Klärung → feiner Schluss'
     ],
     memoryTips: [
-      'C2 is not heavier German; it is better-tuned German.',
-      'Before writing, choose the register: spoken, neutral, formal, academic, journalistic, or bureaucratic.',
-      'If the sentence sounds impressive but unclear, it is not C2 yet.'
+      'C2 ist nicht schwereres Deutsch, sondern besser abgestimmtes Deutsch.',
+      'Wähle vor dem Schreiben das Register: gesprochen, neutral, formell, wissenschaftlich, journalistisch oder amtlich.',
+      'Klingt der Satz beeindruckend, aber unklar, ist er noch nicht C2.'
     ],
     commonMistakes: [
       {
         mistake: 'Aufgrund der Durchführung der Prüfung der Unterlagen erfolgt eine Bearbeitung.',
-        whyWrong: 'The sentence is overloaded with nouns and hides the action.',
+        whyWrong: 'Der Satz ist mit Nomen überladen und versteckt die Handlung.',
         correctForm: 'Da die Unterlagen geprüft werden müssen, dauert die Bearbeitung länger.'
       },
       {
         mistake: 'Ich möchte hiermit höflichst darauf hinweisen, dass ich vielleicht eventuell nicht ganz zufrieden bin.',
-        whyWrong: 'Too much softening weakens the message and sounds unnatural.',
+        whyWrong: 'Zu viel Abmilderung schwächt die Botschaft und klingt unnatürlich.',
         correctForm: 'Ich möchte darauf hinweisen, dass ich mit der Bearbeitung nicht zufrieden bin.'
       },
       {
-        mistake: 'The same connector and passive structure in every sentence.',
-        whyWrong: 'Repetition makes advanced writing mechanical.',
-        correctForm: 'Alternate active, passive, nominal, and verbal structures deliberately.'
+        mistake: 'In jedem Satz derselbe Konnektor und dieselbe Passiv-Struktur.',
+        whyWrong: 'Wiederholung macht anspruchsvolles Schreiben mechanisch.',
+        correctForm: 'Wechsle bewusst zwischen aktiven, passiven, nominalen und verbalen Strukturen.'
       }
     ],
     examples: [
-      { german: 'Die Formulierung ist korrekt, wirkt in diesem Kontext jedoch unnötig schwerfällig.', english: 'The phrasing is correct, but in this context it sounds unnecessarily heavy.' },
-      { german: 'Statt weitere Nominalisierungen einzubauen, sollte der zentrale Gedanke klarer herausgestellt werden.', english: 'Instead of adding more nominalizations, the central idea should be made clearer.' },
-      { german: 'Im Bewerbungsschreiben klingt eine präzise, aber nicht überladene Sprache überzeugender.', english: 'In a job application, precise but not overloaded language sounds more convincing.' },
-      { german: 'Für eine Beschwerde ist ein sachlicher Ton wirkungsvoller als ein emotionaler Vorwurf.', english: 'For a complaint, an objective tone is more effective than an emotional accusation.' },
-      { german: 'In einer wissenschaftlichen Zusammenfassung sollte die Aussage vorsichtig, aber nicht vage formuliert werden.', english: 'In an academic summary, the claim should be cautious but not vague.' },
-      { german: 'Die Behörde teilte mit, der Antrag sei eingegangen; über die Entscheidung werde gesondert informiert.', english: 'The authority stated that the application had been received; the decision would be communicated separately.' },
-      { german: 'Die Ursache liegt weniger in fehlender Motivation als in unklaren Zuständigkeiten.', english: 'The cause lies less in a lack of motivation than in unclear responsibilities.' },
-      { german: 'Eine einfache aktive Form wäre hier verständlicher als ein weiteres Passiv.', english: 'A simple active form would be clearer here than another passive.' },
-      { german: 'Die Aussage gewinnt an Schärfe, wenn das entscheidende Argument am Satzende steht.', english: 'The statement gains focus when the decisive argument stands at the end of the sentence.' },
-      { german: 'C2-Stil bedeutet, Komplexität zu beherrschen, ohne den Leser zu belasten.', english: 'C2 style means mastering complexity without burdening the reader.' }
+      { german: 'Die Formulierung ist korrekt, wirkt in diesem Kontext jedoch unnötig schwerfällig.', english: 'Richtig, aber im Kontext unnötig schwer.' },
+      { german: 'Statt weitere Nominalisierungen einzubauen, sollte der zentrale Gedanke klarer herausgestellt werden.', english: 'Weniger Nominalstil, mehr Klarheit für den Hauptgedanken.' },
+      { german: 'Im Bewerbungsschreiben klingt eine präzise, aber nicht überladene Sprache überzeugender.', english: 'In der Bewerbung überzeugt genaue, nicht überladene Sprache.' },
+      { german: 'Für eine Beschwerde ist ein sachlicher Ton wirkungsvoller als ein emotionaler Vorwurf.', english: 'Bei einer Beschwerde wirkt Sachlichkeit stärker als ein Vorwurf.' },
+      { german: 'In einer wissenschaftlichen Zusammenfassung sollte die Aussage vorsichtig, aber nicht vage formuliert werden.', english: 'Wissenschaftlich: vorsichtig, aber nicht vage.' },
+      { german: 'Die Behörde teilte mit, der Antrag sei eingegangen; über die Entscheidung werde gesondert informiert.', english: 'Indirekte Rede mit Konjunktiv I (sei, werde).' },
+      { german: 'Die Ursache liegt weniger in fehlender Motivation als in unklaren Zuständigkeiten.', english: '„weniger … als …“ gewichtet zwei Gründe.' },
+      { german: 'Eine einfache aktive Form wäre hier verständlicher als ein weiteres Passiv.', english: 'Manchmal ist das Aktiv klarer als noch ein Passiv.' },
+      { german: 'Die Aussage gewinnt an Schärfe, wenn das entscheidende Argument am Satzende steht.', english: 'Das wichtige Argument ans Satzende stellen.' },
+      { german: 'C2-Stil bedeutet, Komplexität zu beherrschen, ohne den Leser zu belasten.', english: 'Komplexität beherrschen, ohne den Leser zu belasten.' }
     ],
     quickSummary: [
-      'C2 grammar is a style and precision tool.',
-      'Complexity must serve clarity.',
-      'Register decides which structure sounds natural.',
-      'Strong writing is often the result of reformulation and editing.'
+      'C2-Grammatik ist ein Werkzeug für Stil und Genauigkeit.',
+      'Komplexität muss der Klarheit dienen.',
+      'Das Register entscheidet, welche Struktur natürlich klingt.',
+      'Ein starker Text entsteht oft durch Umformulieren und Überarbeiten.'
     ],
     relatedTopics: ['c2-register-control', 'c2-native-sentence-architecture', 'c2-reformulation-skills']
   }),
   createC2Topic({
     id: 'c2-native-sentence-architecture',
     category: 'Sentence Architecture',
-    title: 'Native-like Sentence Architecture',
-    shortDescription: 'Build long German sentences that remain readable, balanced, and persuasive.',
-    whyItMatters: 'Advanced German allows dense structures, but native-like writers control where the reader meets the topic, the contrast, and the new information.',
+    title: 'Muttersprachlicher Satzbau',
+    shortDescription: 'Lange deutsche Sätze bauen, die lesbar, ausgewogen und überzeugend bleiben.',
+    whyItMatters: 'Anspruchsvolles Deutsch erlaubt dichte Strukturen; muttersprachliche Schreiber steuern aber, wo der Leser dem Thema, dem Gegensatz und der neuen Information begegnet.',
     difficulty: 'hard',
     estimatedMinutes: 42,
     prerequisites: ['c1-sentence-architecture', 'c1-advanced-subordinate-clauses'],
     tags: ['sentence architecture', 'information flow', 'academic', 'professional', 'style'],
-    overview: 'A C2 sentence is planned around information flow: what is already known, what needs emphasis, and where the heaviest information should stand.',
-    coreRule: 'Put the frame early, keep the middle field orderly, and reserve the end for heavy or new information.',
+    overview: 'Ein C2-Satz ist um den Informationsfluss geplant: Was ist schon bekannt, was braucht Betonung, und wo soll die schwerste Information stehen?',
+    coreRule: 'Setze den Rahmen nach vorne, halte das Mittelfeld geordnet — und behalte das Ende für schwere oder neue Information.',
     detailedExplanation: [
-      'German sentences are flexible, but flexibility is not randomness. The first position frames the sentence and the final field often carries the important new information.',
-      'The middle field should not become a storage room for every detail. Pronouns, known information, time, cause, and manner need a readable order.',
-      'Nachfeld is useful when a subordinate clause or infinitive group would make the middle field too heavy.',
-      'C2 writing varies sentence length. Long analytical sentences need shorter follow-up sentences to stabilize the argument.',
-      'A sentence becomes native-like when its grammar guides the reader instead of asking the reader to decode it.'
+      'Deutsche Sätze sind flexibel, aber Flexibilität ist keine Zufälligkeit. Die erste Position rahmt den Satz, und das Satzende trägt oft die wichtige neue Information.',
+      'Das Mittelfeld darf keine Abstellkammer für jedes Detail werden. Pronomen, Bekanntes, Zeit, Grund und Art brauchen eine lesbare Reihenfolge.',
+      'Das Nachfeld ist nützlich, wenn ein Nebensatz oder eine Infinitivgruppe das Mittelfeld zu schwer machen würde.',
+      'C2-Texte variieren die Satzlänge. Lange analytische Sätze brauchen kürzere Folgesätze, um das Argument zu stabilisieren.',
+      'Ein Satz wird muttersprachlich, wenn seine Grammatik den Leser führt, statt ihn zum Entschlüsseln zu zwingen.'
     ],
     structurePatterns: [
-      'Prefield frame + finite verb + ordered middle field + final focus',
-      'Known topic early, new or contrastive information late',
-      'Long subordinate clause in Nachfeld when readability improves',
-      'Analytical sentence + short clarification',
-      'Contrastive prefield: Nicht die Kosten, sondern die Umsetzung bereitet Probleme.'
+      'Vorfeld-Rahmen + konjugiertes Verb + geordnetes Mittelfeld + Fokus am Ende',
+      'Bekanntes Thema vorne, neue oder gegensätzliche Information hinten',
+      'Langer Nebensatz im Nachfeld, wenn das die Lesbarkeit verbessert',
+      'Analytischer Satz + kurze Klärung',
+      'Gegensatz im Vorfeld: Nicht die Kosten, sondern die Umsetzung bereitet Probleme.'
     ],
     memoryTips: [
-      'Ask what the reader already knows before choosing word order.',
-      'Put only one main burden on a sentence.',
-      'A short sentence after a long one can sound very advanced.'
+      'Frag dich, was der Leser schon weiß, bevor du die Wortstellung wählst.',
+      'Lege nur eine Hauptlast auf einen Satz.',
+      'Ein kurzer Satz nach einem langen kann sehr anspruchsvoll klingen.'
     ],
     commonMistakes: [
       {
         mistake: 'Die Behörde hat aufgrund der seit Monaten von mehreren Stellen kritisierten unklaren Regelung gestern den Antrag erneut zurückgestellt.',
-        whyWrong: 'The middle field is overloaded and delays the main point too long.',
+        whyWrong: 'Das Mittelfeld ist überladen und verzögert den Hauptpunkt zu lange.',
         correctForm: 'Aufgrund der unklaren Regelung hat die Behörde den Antrag erneut zurückgestellt. Diese Regelung wird seit Monaten von mehreren Stellen kritisiert.'
       },
       {
         mistake: 'Heute die Universität hat die neuen Regeln vorgestellt.',
-        whyWrong: 'After a fronted element, the finite verb must be in second position.',
+        whyWrong: 'Nach einem Element im Vorfeld muss das konjugierte Verb auf Position 2 stehen.',
         correctForm: 'Heute hat die Universität die neuen Regeln vorgestellt.'
       },
       {
-        mistake: 'Every sentence starts with ich/man/es.',
-        whyWrong: 'Monotonous openings weaken rhythm and cohesion.',
-        correctForm: 'Vary the prefield with time, cause, contrast, topic, or evaluation.'
+        mistake: 'Jeder Satz beginnt mit ich/man/es.',
+        whyWrong: 'Eintönige Anfänge schwächen Rhythmus und Zusammenhang.',
+        correctForm: 'Variiere das Vorfeld mit Zeit, Grund, Gegensatz, Thema oder Bewertung.'
       }
     ],
     examples: [
-      { german: 'Vor dem Hintergrund steigender Mieten gewinnt die Frage nach sozialverträglichen Lösungen an Bedeutung.', english: 'Against the background of rising rents, the question of socially acceptable solutions becomes more important.' },
-      { german: 'Nicht die technische Machbarkeit, sondern die rechtliche Absicherung stellt derzeit die größte Hürde dar.', english: 'It is not technical feasibility but legal safeguarding that currently represents the biggest obstacle.' },
-      { german: 'Die Entscheidung wurde vertagt, weil mehrere Gutachten noch nicht vorlagen.', english: 'The decision was postponed because several expert reports were not yet available.' },
-      { german: 'Es bleibt offen, ob die vorgeschlagenen Maßnahmen langfristig finanzierbar sind.', english: 'It remains open whether the proposed measures are financially sustainable in the long term.' },
-      { german: 'Besonders problematisch ist, dass die Verantwortung zwischen mehreren Stellen aufgeteilt ist.', english: 'What is particularly problematic is that responsibility is divided among several offices.' },
-      { german: 'Die Studie zeigt nicht nur einen kurzfristigen Effekt, sondern deutet auch auf strukturelle Veränderungen hin.', english: 'The study shows not only a short-term effect but also points to structural changes.' },
-      { german: 'Der Vorschlag überzeugt inhaltlich, bleibt aber in der praktischen Umsetzung unklar.', english: 'The proposal is convincing in content, but remains unclear in practical implementation.' },
-      { german: 'Zu berücksichtigen ist außerdem, dass viele Betroffene keinen Zugang zu digitaler Beratung haben.', english: 'It should also be taken into account that many affected people have no access to digital counseling.' },
-      { german: 'Die Frage lässt sich nicht allein rechtlich beantworten; sie hat auch eine soziale Dimension.', english: 'The question cannot be answered only legally; it also has a social dimension.' },
-      { german: 'Je komplexer das Thema ist, desto wichtiger wird eine klare Satzführung.', english: 'The more complex the topic is, the more important clear sentence guidance becomes.' }
+      { german: 'Vor dem Hintergrund steigender Mieten gewinnt die Frage nach sozialverträglichen Lösungen an Bedeutung.', english: 'Ein Rahmen im Vorfeld: „Vor dem Hintergrund …“.' },
+      { german: 'Nicht die technische Machbarkeit, sondern die rechtliche Absicherung stellt derzeit die größte Hürde dar.', english: 'Gegensatzfokus mit „nicht … sondern“.' },
+      { german: 'Die Entscheidung wurde vertagt, weil mehrere Gutachten noch nicht vorlagen.', english: 'Hauptsatz + Grund im Nebensatz.' },
+      { german: 'Es bleibt offen, ob die vorgeschlagenen Maßnahmen langfristig finanzierbar sind.', english: '„es“ + ausgeklammerter ob-Satz.' },
+      { german: 'Besonders problematisch ist, dass die Verantwortung zwischen mehreren Stellen aufgeteilt ist.', english: 'Bewertung im Vorfeld + dass-Satz im Nachfeld.' },
+      { german: 'Die Studie zeigt nicht nur einen kurzfristigen Effekt, sondern deutet auch auf strukturelle Veränderungen hin.', english: '„nicht nur … sondern auch …“.' },
+      { german: 'Der Vorschlag überzeugt inhaltlich, bleibt aber in der praktischen Umsetzung unklar.', english: 'Lob und Einschränkung in einem Satz.' },
+      { german: 'Zu berücksichtigen ist außerdem, dass viele Betroffene keinen Zugang zu digitaler Beratung haben.', english: '„Zu berücksichtigen ist …“ im Vorfeld.' },
+      { german: 'Die Frage lässt sich nicht allein rechtlich beantworten; sie hat auch eine soziale Dimension.', english: 'Dichter Satz + kurze Klärung.' },
+      { german: 'Je komplexer das Thema ist, desto wichtiger wird eine klare Satzführung.', english: '„je … desto …“ als Merksatz.' }
     ],
     quickSummary: [
-      'The prefield frames the thought.',
-      'The middle field should be readable.',
-      'The end often carries the strongest focus.',
-      'Long sentences need rhythm and relief.'
+      'Das Vorfeld rahmt den Gedanken.',
+      'Das Mittelfeld soll lesbar bleiben.',
+      'Das Ende trägt oft den stärksten Fokus.',
+      'Lange Sätze brauchen Rhythmus und Entlastung.'
     ],
     relatedTopics: ['c2-word-order-emphasis', 'c2-connector-nuance', 'c2-exam-writing-patterns']
   }),
   createC2Topic({
     id: 'c2-word-order-emphasis',
     category: 'Word Order',
-    title: 'Advanced Word Order for Emphasis',
-    shortDescription: 'Use marked and unmarked word order to shift focus without sounding artificial.',
-    whyItMatters: 'At C2, word order can subtly change what sounds neutral, contrastive, defensive, surprising, or persuasive.',
+    title: 'Wortstellung zur Betonung',
+    shortDescription: 'Markierte und unmarkierte Wortstellung nutzen, um den Fokus zu verschieben, ohne künstlich zu klingen.',
+    whyItMatters: 'Auf C2 kann die Wortstellung fein verändern, was neutral, gegensätzlich, verteidigend, überraschend oder überzeugend klingt.',
     difficulty: 'hard',
     estimatedMinutes: 40,
     prerequisites: ['c1-sentence-architecture'],
     tags: ['word order', 'emphasis', 'speaking', 'writing', 'style'],
-    overview: 'German word order lets you highlight contrast, correction, topic continuity, or new information. C2 control means using this flexibility sparingly and intentionally.',
-    coreRule: 'Move an element forward only when it frames, contrasts, or links the sentence; otherwise keep the neutral order.',
+    overview: 'Die deutsche Wortstellung lässt dich Gegensatz, Korrektur, Themenkontinuität oder neue Information hervorheben. C2-Kontrolle heißt, diese Freiheit sparsam und bewusst zu nutzen.',
+    coreRule: 'Rück ein Element nur nach vorne, wenn es den Satz rahmt, gegenüberstellt oder verbindet; sonst behalte die neutrale Reihenfolge.',
     detailedExplanation: [
-      'Unmarked word order feels calm and neutral. Marked word order makes the reader or listener notice a contrast or focus.',
-      'A fronted object can be natural when it connects to the previous sentence: Den Punkt halte ich für entscheidend.',
-      'Particles and adverbs can change tone depending on position. In speech, doch, ja, eben, wohl, and schon often carry interpersonal meaning.',
-      'Final position is powerful because heavy or new information often lands there.',
-      'Too much topicalization sounds theatrical; C2 style uses emphasis where the discourse actually needs it.'
+      'Die unmarkierte Wortstellung wirkt ruhig und neutral. Die markierte Wortstellung lässt den Leser oder Hörer einen Gegensatz oder Fokus bemerken.',
+      'Ein vorangestelltes Objekt kann natürlich sein, wenn es an den vorherigen Satz anknüpft: Den Punkt halte ich für entscheidend.',
+      'Partikeln und Adverbien können den Ton je nach Position verändern. Im Gespräch tragen doch, ja, eben, wohl und schon oft eine zwischenmenschliche Bedeutung.',
+      'Die Endposition ist stark, weil dort oft schwere oder neue Information landet.',
+      'Zu viel Vorfeldbesetzung klingt theatralisch; der C2-Stil betont dort, wo der Text es wirklich braucht.'
     ],
     structurePatterns: [
       'Neutral: Die Kommission hat den Vorschlag abgelehnt.',
-      'Object focus: Den Vorschlag hat die Kommission abgelehnt.',
-      'Contrast: Nicht den Inhalt, sondern die Umsetzung kritisieren wir.',
-      'Evaluation first: Problematisch ist vor allem die fehlende Transparenz.',
-      'Final focus: Entscheidend ist die Frage der Finanzierung.'
+      'Objektfokus: Den Vorschlag hat die Kommission abgelehnt.',
+      'Gegensatz: Nicht den Inhalt, sondern die Umsetzung kritisieren wir.',
+      'Bewertung zuerst: Problematisch ist vor allem die fehlende Transparenz.',
+      'Fokus am Ende: Entscheidend ist die Frage der Finanzierung.'
     ],
     memoryTips: [
-      'Fronting is a spotlight; do not leave it on all the time.',
-      'Use marked order to answer an implied question.',
-      'If nothing is contrasted, neutral order is often stronger.'
+      'Die Vorfeldbesetzung ist ein Scheinwerfer; lass ihn nicht dauernd an.',
+      'Nimm die markierte Reihenfolge, um eine mitgedachte Frage zu beantworten.',
+      'Gibt es keinen Gegensatz, ist die neutrale Reihenfolge oft stärker.'
     ],
     commonMistakes: [
       {
         mistake: 'Den Antrag ich habe gestern eingereicht.',
-        whyWrong: 'The finite verb must stay in position 2 after topicalization.',
+        whyWrong: 'Nach der Vorfeldbesetzung bleibt das konjugierte Verb auf Position 2.',
         correctForm: 'Den Antrag habe ich gestern eingereicht.'
       },
       {
-        mistake: 'Fronting every adverbial because it sounds advanced.',
-        whyWrong: 'Overuse of topicalization creates artificial rhythm.',
-        correctForm: 'Use fronting for cohesion, contrast, or emphasis.'
+        mistake: 'Jedes Adverbial nach vorne stellen, weil es anspruchsvoll klingt.',
+        whyWrong: 'Zu viel Vorfeldbesetzung erzeugt einen künstlichen Rhythmus.',
+        correctForm: 'Nimm die Vorfeldbesetzung für Zusammenhang, Gegensatz oder Betonung.'
       },
       {
-        mistake: 'Putting new heavy information too early.',
-        whyWrong: 'Readers process complex new information better near the end.',
-        correctForm: 'Introduce the frame first, then deliver the new information.'
+        mistake: 'Schwere neue Information zu früh setzen.',
+        whyWrong: 'Der Leser verarbeitet komplexe neue Information besser am Satzende.',
+        correctForm: 'Setze zuerst den Rahmen, dann die neue Information.'
       }
     ],
     examples: [
-      { german: 'Diesen Einwand sollte man nicht vorschnell abtun.', english: 'This objection should not be dismissed too quickly.' },
-      { german: 'Gerade in Krisenzeiten zeigt sich, wie belastbar eine Institution wirklich ist.', english: 'Especially in times of crisis, it becomes clear how resilient an institution really is.' },
-      { german: 'Nicht die Digitalisierung an sich ist problematisch, sondern ihre ungleiche Verteilung.', english: 'It is not digitalization itself that is problematic, but its unequal distribution.' },
-      { german: 'Aus rechtlicher Sicht ist die Lage weniger eindeutig, als sie zunächst wirkt.', english: 'From a legal perspective, the situation is less clear than it initially appears.' },
-      { german: 'Den entscheidenden Unterschied macht hier die Art der Umsetzung.', english: 'The decisive difference here is made by the way it is implemented.' },
-      { german: 'Nur unter bestimmten Voraussetzungen lässt sich diese Lösung übertragen.', english: 'Only under certain conditions can this solution be transferred.' },
-      { german: 'Besonders deutlich wird das Problem im Bereich der Pflege.', english: 'The problem becomes particularly clear in the care sector.' },
-      { german: 'Was häufig übersehen wird, ist die soziale Dimension der Entscheidung.', english: 'What is often overlooked is the social dimension of the decision.' },
-      { german: 'Genau daran scheitern viele gut gemeinte Reformen.', english: 'That is exactly where many well-intentioned reforms fail.' },
-      { german: 'In dieser Hinsicht überzeugt der Vorschlag nur teilweise.', english: 'In this respect, the proposal is only partly convincing.' }
+      { german: 'Diesen Einwand sollte man nicht vorschnell abtun.', english: 'Objekt im Vorfeld: „Diesen Einwand …“.' },
+      { german: 'Gerade in Krisenzeiten zeigt sich, wie belastbar eine Institution wirklich ist.', english: '„Gerade …“ setzt den Fokus im Vorfeld.' },
+      { german: 'Nicht die Digitalisierung an sich ist problematisch, sondern ihre ungleiche Verteilung.', english: 'Gegensatzfokus mit „nicht … sondern“.' },
+      { german: 'Aus rechtlicher Sicht ist die Lage weniger eindeutig, als sie zunächst wirkt.', english: 'Perspektive im Vorfeld: „Aus rechtlicher Sicht …“.' },
+      { german: 'Den entscheidenden Unterschied macht hier die Art der Umsetzung.', english: 'Objekt im Vorfeld für Betonung.' },
+      { german: 'Nur unter bestimmten Voraussetzungen lässt sich diese Lösung übertragen.', english: '„Nur …“ schränkt gleich zu Beginn ein.' },
+      { german: 'Besonders deutlich wird das Problem im Bereich der Pflege.', english: 'Bewertung im Vorfeld: „Besonders deutlich …“.' },
+      { german: 'Was häufig übersehen wird, ist die soziale Dimension der Entscheidung.', english: 'Ein ganzer Nebensatz füllt das Vorfeld.' },
+      { german: 'Genau daran scheitern viele gut gemeinte Reformen.', english: '„Genau daran …“ mit da-Form im Vorfeld.' },
+      { german: 'In dieser Hinsicht überzeugt der Vorschlag nur teilweise.', english: 'Einschränkender Bezug im Vorfeld.' }
     ],
     quickSummary: [
-      'Marked word order creates focus.',
-      'Position 1 frames the whole clause.',
-      'Final position often carries new information.',
-      'Emphasis must be justified by context.'
+      'Die markierte Wortstellung schafft einen Fokus.',
+      'Position 1 rahmt den ganzen Satz.',
+      'Die Endposition trägt oft die neue Information.',
+      'Die Betonung muss der Kontext rechtfertigen.'
     ],
     relatedTopics: ['c2-native-sentence-architecture', 'c2-particles-tone', 'c2-argumentation-templates']
   }),
   createC2Topic({
     id: 'c2-native-like-precision',
     category: 'Precision',
-    title: 'Native-like Precision in Advanced German',
-    shortDescription: 'Replace vague verbs, broad claims, and literal translations with exact C2 wording.',
-    whyItMatters: 'C2 writing depends on precision: the right verb, the right degree of certainty, and the right amount of detail.',
+    title: 'Muttersprachliche Genauigkeit im Deutschen',
+    shortDescription: 'Vage Verben, pauschale Aussagen und wörtliche Übersetzungen durch genaue C2-Formulierungen ersetzen.',
+    whyItMatters: 'C2-Texte leben von Genauigkeit: das richtige Verb, der richtige Grad an Sicherheit und die richtige Menge an Detail.',
     difficulty: 'medium',
     estimatedMinutes: 38,
     prerequisites: ['c1-meaning-differences', 'c1-verb-noun-collocations'],
     tags: ['precision', 'vocabulary', 'style', 'academic', 'professional'],
-    overview: 'Native-like precision means choosing verbs and structures that match the exact relationship: cause, result, evaluation, limitation, evidence, responsibility, or probability.',
-    coreRule: 'Replace vague verbs such as machen, tun, sagen, geben with precise verbs that state the relationship directly.',
+    overview: 'Muttersprachliche Genauigkeit heißt, Verben und Strukturen zu wählen, die die genaue Beziehung treffen: Grund, Folge, Bewertung, Einschränkung, Beleg, Verantwortung oder Wahrscheinlichkeit.',
+    coreRule: 'Ersetze vage Verben wie machen, tun, sagen, geben durch genaue Verben, die die Beziehung direkt benennen.',
     detailedExplanation: [
-      'C2 precision often starts with verbs. Darlegen, erläutern, feststellen, behaupten, einräumen, bewerten, and einschätzen are not interchangeable.',
-      'Cause and consequence need exact wording: führen zu, beruhen auf, ergeben sich aus, tragen bei zu, verhindern, vorbeugen.',
-      'Advanced writers avoid sweeping claims unless the evidence supports them.',
-      'A precise noun can help, but a precise verb often keeps the sentence clearer.',
-      'Precision also means knowing when a simpler word is better than a formal one.'
+      'C2-Genauigkeit beginnt oft bei den Verben. darlegen, erläutern, feststellen, behaupten, einräumen, bewerten und einschätzen sind nicht austauschbar.',
+      'Grund und Folge brauchen genaue Wörter: führen zu, beruhen auf, sich ergeben aus, beitragen zu, verhindern, vorbeugen.',
+      'Anspruchsvolle Schreiber vermeiden pauschale Aussagen, wenn die Belege sie nicht stützen.',
+      'Ein genaues Nomen kann helfen, aber ein genaues Verb hält den Satz oft klarer.',
+      'Genauigkeit heißt auch, zu wissen, wann ein einfacheres Wort besser ist als ein formelles.'
     ],
     structurePatterns: [
-      'Vague: Das macht Probleme.',
-      'Precise: Das führt zu erheblichen Verzögerungen.',
-      'Vague: Die Studie sagt etwas über Migration.',
-      'Precise: Die Studie deutet auf einen Zusammenhang zwischen Mobilität und Arbeitsmarktintegration hin.',
-      'Cautious: Die Daten legen nahe, dass ...'
+      'Vage: Das macht Probleme.',
+      'Genau: Das führt zu erheblichen Verzögerungen.',
+      'Vage: Die Studie sagt etwas über Migration.',
+      'Genau: Die Studie deutet auf einen Zusammenhang zwischen Mobilität und Arbeitsmarktintegration hin.',
+      'Vorsichtig: Die Daten legen nahe, dass …'
     ],
     memoryTips: [
-      'Ask: What exact relationship do I mean?',
-      'Use sagen only for speech; use zeigen, nahelegen, behaupten, feststellen for claims.',
-      'Precision beats vocabulary display.'
+      'Frag dich: Welche genaue Beziehung meine ich?',
+      'Nimm „sagen“ nur für Gesprochenes; für Aussagen: zeigen, nahelegen, behaupten, feststellen.',
+      'Genauigkeit schlägt eine Vokabel-Schau.'
     ],
     commonMistakes: [
       {
         mistake: 'Die Statistik sagt, dass die Politik schlecht ist.',
-        whyWrong: 'Statistics do not speak or judge; the wording is vague and emotional.',
+        whyWrong: 'Eine Statistik spricht und urteilt nicht; die Formulierung ist vage und emotional.',
         correctForm: 'Die Daten deuten darauf hin, dass die Maßnahme nur begrenzt wirksam ist.'
       },
       {
         mistake: 'Die Reform macht viele Effekte.',
-        whyWrong: 'Machen is too vague and collocates poorly with Effekte.',
+        whyWrong: '„machen“ ist zu vage und passt nicht zu „Effekte“.',
         correctForm: 'Die Reform hat weitreichende Auswirkungen.'
       },
       {
-        mistake: 'Using behaupten for every reported claim.',
-        whyWrong: 'Behaupten can imply doubt or accusation.',
-        correctForm: 'Use erklären, mitteilen, feststellen, darlegen, or angeben depending on stance.'
+        mistake: 'Für jede weitergegebene Aussage „behaupten“ benutzen.',
+        whyWrong: '„behaupten“ kann Zweifel oder einen Vorwurf andeuten.',
+        correctForm: 'Nimm je nach Haltung erklären, mitteilen, feststellen, darlegen oder angeben.'
       }
     ],
     examples: [
-      { german: 'Die Ergebnisse legen nahe, dass finanzielle Unsicherheit die Wohnortwahl beeinflusst.', english: 'The results suggest that financial insecurity influences the choice of residence.' },
-      { german: 'Der Bericht stellt fest, dass die bisherigen Maßnahmen nicht ausreichen.', english: 'The report establishes that the measures taken so far are insufficient.' },
-      { german: 'Die Verzögerung beruht nicht auf technischem Versagen, sondern auf fehlender Abstimmung.', english: 'The delay is not due to technical failure, but to a lack of coordination.' },
-      { german: 'Diese Entwicklung dürfte langfristig erhebliche Folgen für den Arbeitsmarkt haben.', english: 'This development is likely to have significant long-term consequences for the labor market.' },
-      { german: 'Der Vorschlag trägt nur teilweise zur Lösung des Problems bei.', english: 'The proposal contributes only partly to solving the problem.' },
-      { german: 'Eine solche Formulierung würde die Verantwortung unnötig verschleiern.', english: 'Such wording would unnecessarily obscure responsibility.' },
-      { german: 'Die Maßnahme zielt darauf ab, Missbrauch vorzubeugen.', english: 'The measure aims to prevent misuse.' },
-      { german: 'Die Autorin räumt ein, dass die Datenlage begrenzt ist.', english: 'The author concedes that the data situation is limited.' },
-      { german: 'Aus den Zahlen lässt sich kein eindeutiger Trend ableiten.', english: 'No clear trend can be derived from the figures.' },
-      { german: 'Die Kritik richtet sich weniger gegen das Ziel als gegen die konkrete Ausgestaltung.', english: 'The criticism is directed less against the goal than against the concrete design.' }
+      { german: 'Die Ergebnisse legen nahe, dass finanzielle Unsicherheit die Wohnortwahl beeinflusst.', english: '„nahelegen“ statt „sagen“ — vorsichtig und genau.' },
+      { german: 'Der Bericht stellt fest, dass die bisherigen Maßnahmen nicht ausreichen.', english: '„feststellen“ statt „sagen“.' },
+      { german: 'Die Verzögerung beruht nicht auf technischem Versagen, sondern auf fehlender Abstimmung.', english: '„beruhen auf“ nennt den genauen Grund.' },
+      { german: 'Diese Entwicklung dürfte langfristig erhebliche Folgen für den Arbeitsmarkt haben.', english: '„dürfte“ zeigt eine vorsichtige Wahrscheinlichkeit.' },
+      { german: 'Der Vorschlag trägt nur teilweise zur Lösung des Problems bei.', english: '„beitragen zu“ statt „machen“.' },
+      { german: 'Eine solche Formulierung würde die Verantwortung unnötig verschleiern.', english: 'Genaues Verb: „verschleiern“.' },
+      { german: 'Die Maßnahme zielt darauf ab, Missbrauch vorzubeugen.', english: '„abzielen auf“ und „vorbeugen“ statt „machen“.' },
+      { german: 'Die Autorin räumt ein, dass die Datenlage begrenzt ist.', english: '„einräumen“ zeigt ein Zugeständnis.' },
+      { german: 'Aus den Zahlen lässt sich kein eindeutiger Trend ableiten.', english: '„ableiten“ statt „sehen“.' },
+      { german: 'Die Kritik richtet sich weniger gegen das Ziel als gegen die konkrete Ausgestaltung.', english: '„weniger … als …“ gewichtet genau.' }
     ],
     quickSummary: [
-      'Precise verbs make C2 writing sharper.',
-      'Evidence needs cautious claim language.',
-      'Avoid vague machen/tun/sagen patterns.',
-      'Exact wording reduces ambiguity and overstatement.'
+      'Genaue Verben machen einen C2-Text schärfer.',
+      'Belege brauchen vorsichtige Aussage-Sprache.',
+      'Vermeide vage Muster mit machen/tun/sagen.',
+      'Genaue Formulierung verringert Mehrdeutigkeit und Übertreibung.'
     ],
     relatedTopics: ['c2-meaning-differences', 'c2-idiomatic-collocations', 'c2-academic-german']
   })

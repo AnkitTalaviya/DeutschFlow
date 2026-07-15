@@ -5,21 +5,21 @@ export const c2GrammarPart5: GrammarTopic[] = [
   createC2Topic({
     id: 'c2-particles-tone',
     category: 'Particles',
-    title: 'Particles and Tone in Spoken German',
-    shortDescription: 'Understand ja, doch, eben, halt, wohl, schon, denn, and mal as tone tools.',
-    whyItMatters: 'Particles are small but powerful: they can make German sound warmer, impatient, obvious, skeptical, soft, or casual.',
+    title: 'Partikeln und Ton im gesprochenen Deutsch',
+    shortDescription: '„ja“, „doch“, „eben“, „halt“, „wohl“, „schon“, „denn“ und „mal“ als Werkzeuge für den Ton verstehen.',
+    whyItMatters: 'Partikeln sind klein, aber mächtig: Sie können Deutsch wärmer, ungeduldig, selbstverständlich, skeptisch, weich oder locker klingen lassen.',
     difficulty: 'hard',
     estimatedMinutes: 39,
     prerequisites: ['c2-register-control'],
     tags: ['particles', 'speaking', 'tone', 'register', 'idiomaticity'],
-    overview: 'German particles rarely translate directly. They shape interpersonal meaning and are mostly inappropriate in formal academic writing.',
-    coreRule: 'Use particles to manage tone in spoken or informal contexts, but avoid them in formal writing unless quoting speech.',
+    overview: 'Deutsche Partikeln lassen sich selten direkt übersetzen. Sie prägen die zwischenmenschliche Bedeutung und passen meist nicht in formelles, wissenschaftliches Schreiben.',
+    coreRule: 'Nutze Partikeln, um den Ton in gesprochenen oder informellen Zusammenhängen zu steuern, aber vermeide sie im formellen Schreiben, außer du zitierst Gesprochenes.',
     detailedExplanation: [
-      'Ja can signal shared knowledge: Das ist ja klar.',
-      'Doch can correct or encourage: Komm doch mit.',
-      'Eben and halt can present something as unavoidable, sometimes resigned.',
-      'Wohl can express assumption; schon can soften or reassure depending on context.',
-      'C2 use means recognizing tone without overusing particles.'
+      '„ja“ kann gemeinsames Wissen signalisieren: „Das ist ja klar.“',
+      '„doch“ kann korrigieren oder ermutigen: „Komm doch mit.“',
+      '„eben“ und „halt“ können etwas als unvermeidlich darstellen, manchmal resigniert.',
+      '„wohl“ kann eine Vermutung ausdrücken; „schon“ kann je nach Zusammenhang mildern oder beruhigen.',
+      'C2-Gebrauch heißt, den Ton zu erkennen, ohne Partikeln zu übertreiben.'
     ],
     structurePatterns: [
       'Das ist ja das Problem.',
@@ -29,248 +29,248 @@ export const c2GrammarPart5: GrammarTopic[] = [
       'Das wird schon funktionieren.'
     ],
     memoryTips: [
-      'Particles are tone, not information.',
-      'In formal writing, replace particles with explicit stance.',
-      'One particle can be natural; five can sound theatrical.'
+      'Partikeln sind Ton, nicht Information.',
+      'Ersetze Partikeln im formellen Schreiben durch eine ausdrückliche Haltung.',
+      'Eine Partikel kann natürlich sein; fünf können theatralisch klingen.'
     ],
     commonMistakes: [
       {
-        mistake: 'Die Maßnahme ist ja eben halt problematisch. (formal essay)',
-        whyWrong: 'Particle stacking is informal and imprecise.',
+        mistake: 'Die Maßnahme ist ja eben halt problematisch. (formeller Aufsatz)',
+        whyWrong: 'Das Stapeln von Partikeln ist informell und ungenau.',
         correctForm: 'Die Maßnahme ist aus mehreren Gründen problematisch.'
       },
       {
-        mistake: 'Using doch as a simple translation of but.',
-        whyWrong: 'Doch is often a particle or correction, not just a connector.',
-        correctForm: 'Use aber/jedoch for contrast and doch for correction or tone.'
+        mistake: '„doch“ als einfache Übersetzung von „aber“ benutzen.',
+        whyWrong: '„doch“ ist oft eine Partikel oder Korrektur, nicht nur ein Konnektor.',
+        correctForm: 'Nimm „aber/jedoch“ für den Gegensatz und „doch“ für Korrektur oder Ton.'
       },
       {
-        mistake: 'Ignoring particles in listening.',
-        whyWrong: 'You may miss attitude, irritation, reassurance, or shared knowledge.',
-        correctForm: 'Listen for the tone function, not an English word.'
+        mistake: 'Partikeln beim Hören überhören.',
+        whyWrong: 'Du kannst Haltung, Ärger, Beruhigung oder gemeinsames Wissen verpassen.',
+        correctForm: 'Höre auf die Ton-Funktion, nicht auf ein einzelnes Wort.'
       }
     ],
     examples: [
-      { german: 'Das ist ja genau der Punkt.', english: 'That is exactly the point, as we both know.' },
-      { german: 'Kommen Sie doch morgen noch einmal vorbei.', english: 'Why not come by again tomorrow?' },
-      { german: 'Das kann man eben nicht so einfach vergleichen.', english: 'You simply cannot compare that so easily.' },
-      { german: 'Er wird wohl noch im Termin sein.', english: 'He is probably still in the meeting.' },
-      { german: 'Das wird schon klappen.', english: 'It will work out, don’t worry.' },
-      { german: 'Was meinen Sie denn mit dieser Formulierung?', english: 'What exactly do you mean by this wording?' },
-      { german: 'Schicken Sie mir die Unterlagen mal kurz per E-Mail.', english: 'Just send me the documents by email quickly.' },
-      { german: 'Das ist halt die Schwierigkeit bei solchen Verfahren.', english: 'That is just the difficulty with procedures like this.' },
-      { german: 'Der Unterschied ist doch erheblich.', english: 'The difference is actually considerable.' },
-      { german: 'In einem Gutachten würde man diese Partikel normalerweise vermeiden.', english: 'In an expert report, one would normally avoid these particles.' }
+      { german: 'Das ist ja genau der Punkt.', english: '„ja“ = gemeinsames Wissen.' },
+      { german: 'Kommen Sie doch morgen noch einmal vorbei.', english: '„doch“ = freundliche Einladung.' },
+      { german: 'Das kann man eben nicht so einfach vergleichen.', english: '„eben“ = unvermeidlich.' },
+      { german: 'Er wird wohl noch im Termin sein.', english: '„wohl“ = Vermutung.' },
+      { german: 'Das wird schon klappen.', english: '„schon“ = beruhigend.' },
+      { german: 'Was meinen Sie denn mit dieser Formulierung?', english: '„denn“ = echtes Interesse.' },
+      { german: 'Schicken Sie mir die Unterlagen mal kurz per E-Mail.', english: '„mal“ = lockere Bitte.' },
+      { german: 'Das ist halt die Schwierigkeit bei solchen Verfahren.', english: '„halt“ = resigniert.' },
+      { german: 'Der Unterschied ist doch erheblich.', english: '„doch“ = betonter Widerspruch.' },
+      { german: 'In einem Gutachten würde man diese Partikel normalerweise vermeiden.', english: 'Partikeln passen nicht ins Gutachten.' }
     ],
     quickSummary: [
-      'Particles shape tone and relationship.',
-      'They are mostly spoken or informal.',
-      'Formal writing uses explicit stance instead.',
-      'C2 learners should understand them before using them heavily.'
+      'Partikeln prägen Ton und Beziehung.',
+      'Sie sind meist gesprochen oder informell.',
+      'Formelles Schreiben nutzt stattdessen eine ausdrückliche Haltung.',
+      'C2-Lernende sollten sie verstehen, bevor sie sie viel benutzen.'
     ],
     relatedTopics: ['c2-register-control', 'c2-idioms-figurative-language', 'c2-meaning-differences']
   }),
   createC2Topic({
     id: 'c2-idioms-figurative-language',
     category: 'Idioms',
-    title: 'Idioms and Figurative Language Safely Used',
-    shortDescription: 'Understand advanced idioms, paraphrase them neutrally, and avoid register mistakes.',
-    whyItMatters: 'Idioms can make German sound natural, but in essays and professional writing they can also sound too casual or imprecise.',
+    title: 'Redewendungen und Bildsprache sicher einsetzen',
+    shortDescription: 'Anspruchsvolle Redewendungen verstehen, sie neutral umschreiben und Register-Fehler vermeiden.',
+    whyItMatters: 'Redewendungen können Deutsch natürlich klingen lassen, aber in Aufsätzen und im Berufstext auch zu locker oder ungenau wirken.',
     difficulty: 'medium',
     estimatedMinutes: 38,
     prerequisites: ['c2-register-control', 'c2-idiomatic-collocations'],
     tags: ['idioms', 'figurative language', 'speaking', 'style', 'register'],
-    overview: 'C2 idiom control means understanding figurative language and deciding whether to use, soften, or paraphrase it.',
-    coreRule: 'Use idioms when they fit the register; in formal writing, paraphrase them into precise neutral German.',
+    overview: 'C2-Kontrolle über Redewendungen heißt, Bildsprache zu verstehen und zu entscheiden, ob man sie nutzt, mildert oder umschreibt.',
+    coreRule: 'Nutze Redewendungen, wenn sie zum Register passen; im formellen Schreiben schreibe sie in genaues, neutrales Deutsch um.',
     detailedExplanation: [
-      'Many idioms are common in speech and journalism but too informal for academic essays.',
-      'A safe C2 skill is neutral paraphrase: den Nagel auf den Kopf treffen -> den Kern des Problems genau benennen.',
-      'Figurative language can summarize attitude quickly, but it may reduce precision.',
-      'Some idioms are register-safe in journalistic commentary but not in official letters.',
-      'C2 learners should prefer fewer idioms used accurately over many idioms used approximately.'
+      'Viele Redewendungen sind in Gespräch und Journalismus üblich, aber für wissenschaftliche Aufsätze zu informell.',
+      'Eine sichere C2-Fähigkeit ist die neutrale Umschreibung: „den Nagel auf den Kopf treffen“ → „den Kern des Problems genau benennen“.',
+      'Bildsprache kann eine Haltung schnell zusammenfassen, kann aber die Genauigkeit verringern.',
+      'Manche Redewendungen passen ins journalistische Kommentar, aber nicht in amtliche Briefe.',
+      'C2-Lernende sollten wenige, genau genutzte Redewendungen vielen ungefähr genutzten vorziehen.'
     ],
     structurePatterns: [
-      'Idiomatic: Das trifft den Nagel auf den Kopf.',
+      'Bildhaft: Das trifft den Nagel auf den Kopf.',
       'Neutral: Das benennt den Kern des Problems sehr genau.',
-      'Idiomatic: Das geht nach hinten los.',
-      'Formal: Die Maßnahme erzielt den gegenteiligen Effekt.',
-      'Journalistic: Der Vorschlag stößt auf breite Kritik.'
+      'Bildhaft: Das geht nach hinten los.',
+      'Formell: Die Maßnahme erzielt den gegenteiligen Effekt.',
+      'Journalistisch: Der Vorschlag stößt auf breite Kritik.'
     ],
     memoryTips: [
-      'Ask whether the idiom belongs to speech, journalism, or formal writing.',
-      'If unsure in an exam essay, paraphrase neutrally.',
-      'Do not translate English idioms literally.'
+      'Frage, ob die Redewendung ins Gespräch, in den Journalismus oder ins formelle Schreiben gehört.',
+      'Bist du im Prüfungsaufsatz unsicher, schreibe neutral um.',
+      'Übersetze fremdsprachige Redewendungen nicht wörtlich.'
     ],
     commonMistakes: [
       {
         mistake: 'Das ist nicht meine Tasse Tee.',
-        whyWrong: 'This is a literal English idiom and not idiomatic German.',
+        whyWrong: 'Das ist eine wörtlich übertragene fremde Redewendung und kein idiomatisches Deutsch.',
         correctForm: 'Das ist nicht mein Fall.'
       },
       {
-        mistake: 'Using a casual idiom in a formal complaint.',
-        whyWrong: 'It can reduce seriousness and precision.',
-        correctForm: 'Use neutral wording such as Die Leistung entspricht nicht den vereinbarten Bedingungen.'
+        mistake: 'Eine lockere Redewendung in einer formellen Beschwerde benutzen.',
+        whyWrong: 'Sie kann die Ernsthaftigkeit und Genauigkeit verringern.',
+        correctForm: 'Nutze eine neutrale Formulierung wie „Die Leistung entspricht nicht den vereinbarten Bedingungen“.'
       },
       {
-        mistake: 'Overusing idioms to sound native.',
-        whyWrong: 'Too many idioms sound forced and distract from the argument.',
-        correctForm: 'Use idioms sparingly and register-consciously.'
+        mistake: 'Redewendungen übertreiben, um muttersprachlich zu klingen.',
+        whyWrong: 'Zu viele Redewendungen klingen gezwungen und lenken vom Argument ab.',
+        correctForm: 'Nutze Redewendungen sparsam und register-bewusst.'
       }
     ],
     examples: [
-      { german: 'Diese Kritik trifft den Kern des Problems.', english: 'This criticism gets to the heart of the problem.' },
-      { german: 'Der Vorschlag könnte nach hinten losgehen.', english: 'The proposal could backfire.' },
-      { german: 'Die Debatte gerät zunehmend aus dem Ruder.', english: 'The debate is increasingly getting out of hand.' },
-      { german: 'Das Thema wurde lange unter den Teppich gekehrt.', english: 'The issue was swept under the rug for a long time.' },
-      { german: 'In einem Gutachten wäre die neutrale Formulierung vorzuziehen.', english: 'In an expert report, the neutral formulation would be preferable.' },
-      { german: 'Der Plan steht auf wackeligen Beinen.', english: 'The plan rests on shaky foundations.' },
-      { german: 'Formal: Die Tragfähigkeit des Plans ist fraglich.', english: 'Formal: The viability of the plan is questionable.' },
-      { german: 'Die Reform stößt bei Verbänden auf breite Kritik.', english: 'The reform has met with broad criticism from associations.' },
-      { german: 'Die Entscheidung hat eine Lawine von Beschwerden ausgelöst.', english: 'The decision triggered an avalanche of complaints.' },
-      { german: 'Neutraler wäre: Die Entscheidung führte zu zahlreichen Beschwerden.', english: 'More neutral would be: The decision led to numerous complaints.' }
+      { german: 'Diese Kritik trifft den Kern des Problems.', english: 'Neutrale Fassung einer Redewendung.' },
+      { german: 'Der Vorschlag könnte nach hinten losgehen.', english: '„nach hinten losgehen“ = fehlschlagen.' },
+      { german: 'Die Debatte gerät zunehmend aus dem Ruder.', english: '„aus dem Ruder geraten“.' },
+      { german: 'Das Thema wurde lange unter den Teppich gekehrt.', english: '„unter den Teppich kehren“.' },
+      { german: 'In einem Gutachten wäre die neutrale Formulierung vorzuziehen.', english: 'Register-Hinweis.' },
+      { german: 'Der Plan steht auf wackeligen Beinen.', english: 'Bildhaft: unsicher.' },
+      { german: 'Formell: Die Tragfähigkeit des Plans ist fraglich.', english: 'Neutrale Fassung desselben Gedankens.' },
+      { german: 'Die Reform stößt bei Verbänden auf breite Kritik.', english: 'Journalistisch, register-sicher.' },
+      { german: 'Die Entscheidung hat eine Lawine von Beschwerden ausgelöst.', english: 'Bildhaft: „eine Lawine auslösen“.' },
+      { german: 'Neutraler wäre: Die Entscheidung führte zu zahlreichen Beschwerden.', english: 'Neutrale Umschreibung.' }
     ],
     quickSummary: [
-      'Idioms are register-sensitive.',
-      'Neutral paraphrase is a C2 skill.',
-      'Avoid literal English idioms.',
-      'Use figurative language sparingly in formal contexts.'
+      'Redewendungen sind register-empfindlich.',
+      'Die neutrale Umschreibung ist eine C2-Fähigkeit.',
+      'Vermeide wörtlich übertragene fremde Redewendungen.',
+      'Nutze Bildsprache in formellen Zusammenhängen sparsam.'
     ],
     relatedTopics: ['c2-register-control', 'c2-reformulation-skills', 'c2-idiomatic-collocations']
   }),
   createC2Topic({
     id: 'c2-reformulation-skills',
     category: 'Reformulation',
-    title: 'C2 Reformulation Skills',
-    shortDescription: 'Shift sentences between spoken, neutral, formal, academic, journalistic, and bureaucratic styles.',
-    whyItMatters: 'Reformulation is the practical heart of C2: exams, essays, emails, and editing all require changing style without changing meaning.',
+    title: 'C2-Umformulierung',
+    shortDescription: 'Sätze zwischen gesprochenem, neutralem, formellem, wissenschaftlichem, journalistischem und amtlichem Stil verschieben.',
+    whyItMatters: 'Umformulierung ist der praktische Kern von C2: Prüfungen, Aufsätze, E-Mails und Überarbeitung verlangen, den Stil zu ändern, ohne die Bedeutung zu ändern.',
     difficulty: 'hard',
     estimatedMinutes: 50,
     prerequisites: ['c2-c1-c2-bridge', 'c2-nominalization-verbal-style', 'c2-register-control'],
     tags: ['reformulation', 'editing', 'register-shift', 'nominalization', 'verbalization'],
-    overview: 'C2 reformulation includes compression, expansion, register shift, nominalization, verbalization, passive-active shift, and cohesion improvement.',
-    coreRule: 'Preserve meaning while changing register, density, focus, or argument function.',
+    overview: 'C2-Umformulierung umfasst Verdichtung, Ausweitung, Register-Wechsel, Nominalisierung, Verbalisierung, Passiv-Aktiv-Wechsel und die Verbesserung des Zusammenhalts.',
+    coreRule: 'Bewahre die Bedeutung, während du Register, Dichte, Fokus oder argumentative Funktion änderst.',
     detailedExplanation: [
-      'Compression removes repetition and turns clauses into noun phrases when appropriate.',
-      'Expansion makes hidden logic explicit for clarity or teaching.',
-      'Register shift changes vocabulary, grammar, and politeness level together.',
-      'Nominalization creates formal density; verbalization restores actions and responsibility.',
-      'A good reformulation improves fit, not just wording.'
+      'Verdichtung entfernt Wiederholung und macht aus Sätzen bei Bedarf Nominalphrasen.',
+      'Ausweitung macht versteckte Logik ausdrücklich, für Klarheit oder Vermittlung.',
+      'Der Register-Wechsel ändert Wortschatz, Grammatik und Höflichkeitsgrad zusammen.',
+      'Die Nominalisierung erzeugt formelle Dichte; die Verbalisierung stellt Handlungen und Verantwortung wieder her.',
+      'Eine gute Umformulierung verbessert die Passung, nicht nur die Wortwahl.'
     ],
     structurePatterns: [
-      'Spoken -> formal: Das klappt nicht. -> Diese Lösung erscheint nicht tragfähig.',
-      'Clause -> noun phrase: weil die Kosten steigen -> aufgrund steigender Kosten',
-      'Passive -> active: Es wurde entschieden -> Der Ausschuss entschied',
-      'Formal -> plain: Eine Nachreichung ist erforderlich -> Bitte reichen Sie die Unterlagen nach.',
-      'Neutral -> academic: Das zeigt -> Dies deutet darauf hin'
+      'Gesprochen → formell: Das klappt nicht. → Diese Lösung erscheint nicht tragfähig.',
+      'Satz → Nominalphrase: weil die Kosten steigen → aufgrund steigender Kosten',
+      'Passiv → Aktiv: Es wurde entschieden → Der Ausschuss entschied',
+      'Formell → einfach: Eine Nachreichung ist erforderlich → Bitte reichen Sie die Unterlagen nach.',
+      'Neutral → wissenschaftlich: Das zeigt → Dies deutet darauf hin'
     ],
     memoryTips: [
-      'Change one dimension at a time: register, density, focus, or stance.',
-      'Check that no meaning was added accidentally.',
-      'Read the new sentence aloud for rhythm.'
+      'Ändere eine Dimension nach der anderen: Register, Dichte, Fokus oder Haltung.',
+      'Prüfe, dass keine Bedeutung versehentlich hinzugefügt wurde.',
+      'Lies den neuen Satz laut, um den Rhythmus zu prüfen.'
     ],
     commonMistakes: [
       {
-        mistake: 'Only replacing words with longer synonyms.',
-        whyWrong: 'Reformulation also changes structure, focus, and register.',
-        correctForm: 'Adjust grammar and information flow, not just vocabulary.'
+        mistake: 'Nur Wörter durch längere Synonyme ersetzen.',
+        whyWrong: 'Umformulierung ändert auch Struktur, Fokus und Register.',
+        correctForm: 'Passe Grammatik und Informationsfluss an, nicht nur den Wortschatz.'
       },
       {
-        mistake: 'Turning every sentence into nominal style.',
-        whyWrong: 'It can reduce clarity and agency.',
-        correctForm: 'Use nominal style selectively and verbalize when action matters.'
+        mistake: 'Jeden Satz in den Nominalstil verwandeln.',
+        whyWrong: 'Das kann Klarheit und Handlungsbezug verringern.',
+        correctForm: 'Nutze den Nominalstil gezielt und verbalisiere, wenn die Handlung zählt.'
       },
       {
-        mistake: 'Changing the strength of the claim.',
-        whyWrong: 'A reformulation must preserve certainty and evidence level unless asked otherwise.',
-        correctForm: 'Keep cautious claims cautious and strong claims supported.'
+        mistake: 'Die Stärke der Aussage ändern.',
+        whyWrong: 'Eine Umformulierung muss Gewissheit und Belegniveau bewahren, außer es wird anders verlangt.',
+        correctForm: 'Halte vorsichtige Aussagen vorsichtig und starke Aussagen belegt.'
       }
     ],
     examples: [
-      { german: 'Spoken: Das klappt so nicht.', english: 'Spoken: This won’t work like this.' },
-      { german: 'Formal: Diese Vorgehensweise erscheint unter den gegebenen Umständen nicht tragfähig.', english: 'Formal: This approach does not appear viable under the given circumstances.' },
-      { german: 'Plain: Bitte schicken Sie die fehlenden Unterlagen bis Freitag.', english: 'Plain: Please send the missing documents by Friday.' },
-      { german: 'Bureaucratic: Die Nachreichung der fehlenden Unterlagen hat bis Freitag zu erfolgen.', english: 'Bureaucratic: Submission of the missing documents must take place by Friday.' },
-      { german: 'Academic: Die Ergebnisse legen nahe, dass die Maßnahme nur begrenzt wirksam ist.', english: 'Academic: The results suggest that the measure is only effective to a limited extent.' },
-      { german: 'Journalistic: Kritiker bezweifeln die Wirksamkeit der Maßnahme.', english: 'Journalistic: Critics doubt the effectiveness of the measure.' },
-      { german: 'Nominal: Aufgrund der Verzögerung kam es zu zusätzlichen Kosten.', english: 'Nominal: Due to the delay, additional costs occurred.' },
-      { german: 'Verbal: Weil sich das Verfahren verzögerte, entstanden zusätzliche Kosten.', english: 'Verbal: Because the procedure was delayed, additional costs arose.' },
-      { german: 'Active: Die Verwaltung informierte die Betroffenen zu spät.', english: 'Active: The administration informed those affected too late.' },
-      { german: 'Passive: Die Betroffenen wurden zu spät informiert.', english: 'Passive: Those affected were informed too late.' }
+      { german: 'Gesprochen: Das klappt so nicht.', english: 'Ausgangsfassung (locker).' },
+      { german: 'Formell: Diese Vorgehensweise erscheint unter den gegebenen Umständen nicht tragfähig.', english: 'Formeller Register-Wechsel.' },
+      { german: 'Einfach: Bitte schicken Sie die fehlenden Unterlagen bis Freitag.', english: 'Klare, einfache Bitte.' },
+      { german: 'Amtlich: Die Nachreichung der fehlenden Unterlagen hat bis Freitag zu erfolgen.', english: 'Amtliche Fassung derselben Bitte.' },
+      { german: 'Wissenschaftlich: Die Ergebnisse legen nahe, dass die Maßnahme nur begrenzt wirksam ist.', english: 'Vorsichtiger wissenschaftlicher Stil.' },
+      { german: 'Journalistisch: Kritiker bezweifeln die Wirksamkeit der Maßnahme.', english: 'Verdichtete journalistische Fassung.' },
+      { german: 'Nominal: Aufgrund der Verzögerung kam es zu zusätzlichen Kosten.', english: 'Nominalstil.' },
+      { german: 'Verbal: Weil sich das Verfahren verzögerte, entstanden zusätzliche Kosten.', english: 'Verbalstil derselben Idee.' },
+      { german: 'Aktiv: Die Verwaltung informierte die Betroffenen zu spät.', english: 'Aktiv, klarer Handlungsträger.' },
+      { german: 'Passiv: Die Betroffenen wurden zu spät informiert.', english: 'Passiv, Fokus auf den Betroffenen.' }
     ],
     quickSummary: [
-      'Reformulation preserves meaning while changing style.',
-      'C2 users shift register deliberately.',
-      'Compression and expansion are both advanced skills.',
-      'Always check claim strength and responsibility.'
+      'Umformulierung bewahrt die Bedeutung und ändert den Stil.',
+      'C2-Sprecher wechseln das Register bewusst.',
+      'Verdichtung und Ausweitung sind beide fortgeschrittene Fähigkeiten.',
+      'Prüfe immer die Stärke der Aussage und die Verantwortung.'
     ],
     relatedTopics: ['c2-nominalization-verbal-style', 'c2-register-control', 'c2-error-correction-patterns']
   }),
   createC2Topic({
     id: 'c2-error-correction-patterns',
     category: 'Error Correction',
-    title: 'C2 Error Correction and Stylistic Editing',
-    shortDescription: 'Find errors that remain after grammar is technically correct: register mismatch, unclear reference, weak cohesion, and unnatural collocation.',
-    whyItMatters: 'Advanced texts often fail not through basic errors but through unnatural phrasing, hidden ambiguity, or mismatched style.',
+    title: 'C2-Fehlerkorrektur und stilistische Überarbeitung',
+    shortDescription: 'Fehler finden, die bleiben, wenn die Grammatik technisch richtig ist: Register-Bruch, unklarer Bezug, schwacher Zusammenhalt und unnatürliche Kollokation.',
+    whyItMatters: 'Fortgeschrittene Texte scheitern oft nicht an einfachen Fehlern, sondern an unnatürlicher Formulierung, versteckter Mehrdeutigkeit oder unpassendem Stil.',
     difficulty: 'hard',
     estimatedMinutes: 48,
     prerequisites: ['c2-reformulation-skills', 'c2-native-like-precision'],
     tags: ['error correction', 'editing', 'style', 'collocations', 'exam writing'],
-    overview: 'C2 editing checks more than grammar: register, collocation, information flow, reference clarity, connector nuance, and sentence rhythm.',
-    coreRule: 'Edit in layers: meaning first, structure second, register third, details last.',
+    overview: 'C2-Überarbeitung prüft mehr als Grammatik: Register, Kollokation, Informationsfluss, Klarheit des Bezugs, Konnektor-Nuance und Satzrhythmus.',
+    coreRule: 'Überarbeite in Schichten: zuerst die Bedeutung, dann die Struktur, dann das Register, zuletzt die Details.',
     detailedExplanation: [
-      'A sentence can be grammatical and still sound translated, vague, or too heavy.',
-      'Check collocations before rare vocabulary; a wrong verb-noun pair is highly noticeable.',
-      'Reference chains must be clear: dieser, dabei, dadurch, damit, was, worauf all need a visible anchor.',
-      'Connector nuance should match logic; however-style connectors cannot all replace each other.',
-      'Final editing should reduce repetition and vary sentence openings.'
+      'Ein Satz kann grammatisch sein und trotzdem übersetzt, vage oder zu schwer klingen.',
+      'Prüfe Kollokationen vor seltenem Wortschatz; ein falsches Verb-Nomen-Paar fällt stark auf.',
+      'Bezugsketten müssen klar sein: „dieser“, „dabei“, „dadurch“, „damit“, „was“, „worauf“ brauchen alle einen sichtbaren Anker.',
+      'Die Konnektor-Nuance soll zur Logik passen; nicht alle Gegensatz-Konnektoren sind austauschbar.',
+      'Die letzte Überarbeitung soll Wiederholung verringern und die Satzanfänge variieren.'
     ],
     structurePatterns: [
-      'Layer 1: Does the sentence say the intended thing?',
-      'Layer 2: Is the information order readable?',
-      'Layer 3: Does the register fit the task?',
-      'Layer 4: Are collocations and prepositions natural?',
-      'Layer 5: Can one word be removed without loss?'
+      'Schicht 1: Sagt der Satz das Gemeinte?',
+      'Schicht 2: Ist die Reihenfolge der Information lesbar?',
+      'Schicht 3: Passt das Register zur Aufgabe?',
+      'Schicht 4: Sind Kollokationen und Präpositionen natürlich?',
+      'Schicht 5: Lässt sich ein Wort ohne Verlust streichen?'
     ],
     memoryTips: [
-      'Correctness is the floor; naturalness is the target.',
-      'Read for reader effort, not only for grammar rules.',
-      'The best edit often removes one unnecessary structure.'
+      'Korrektheit ist der Boden; Natürlichkeit ist das Ziel.',
+      'Lies mit Blick auf den Aufwand des Lesers, nicht nur auf Grammatikregeln.',
+      'Die beste Überarbeitung entfernt oft eine überflüssige Struktur.'
     ],
     commonMistakes: [
       {
-        mistake: 'The sentence is grammatically correct, so it must be good.',
-        whyWrong: 'C2 assessment also values cohesion, register, and idiomaticity.',
-        correctForm: 'Check whether the sentence sounds natural in its context.'
+        mistake: 'Der Satz ist grammatisch richtig, also muss er gut sein.',
+        whyWrong: 'Die C2-Bewertung schätzt auch Zusammenhalt, Register und Idiomatik.',
+        correctForm: 'Prüfe, ob der Satz in seinem Zusammenhang natürlich klingt.'
       },
       {
-        mistake: 'Using rare words to replace clear ones.',
-        whyWrong: 'Rare vocabulary can sound forced if the register does not require it.',
-        correctForm: 'Prefer precise natural wording over impressive wording.'
+        mistake: 'Seltene Wörter statt klarer Wörter benutzen.',
+        whyWrong: 'Seltener Wortschatz kann gezwungen klingen, wenn das Register ihn nicht verlangt.',
+        correctForm: 'Ziehe eine genaue, natürliche Formulierung einer beeindruckenden vor.'
       },
       {
-        mistake: 'Unclear pronoun reference in long sentences.',
-        whyWrong: 'The reader may not know what dies, dadurch, or damit refers to.',
-        correctForm: 'Repeat or clarify the noun when reference becomes ambiguous.'
+        mistake: 'Unklarer Pronomenbezug in langen Sätzen.',
+        whyWrong: 'Der Leser weiß vielleicht nicht, worauf sich „dies“, „dadurch“ oder „damit“ bezieht.',
+        correctForm: 'Wiederhole oder kläre das Nomen, wenn der Bezug mehrdeutig wird.'
       }
     ],
     examples: [
-      { german: 'Schwach: Die Politik macht viele Probleme.', english: 'Weak: The policy makes many problems.' },
-      { german: 'Besser: Die Maßnahme führt zu erheblichen Umsetzungsproblemen.', english: 'Better: The measure leads to significant implementation problems.' },
-      { german: 'Schwach: Dies ist schlecht für alle.', english: 'Weak: This is bad for everyone.' },
-      { german: 'Besser: Davon betroffen sind vor allem Haushalte mit geringem Einkommen.', english: 'Better: This primarily affects low-income households.' },
-      { german: 'Schwach: Jedoch ist es auch gut, jedoch gibt es Risiken.', english: 'Weak: However it is also good, however there are risks.' },
-      { german: 'Besser: Zwar bietet die Lösung Vorteile, sie ist jedoch mit erheblichen Risiken verbunden.', english: 'Better: Although the solution offers advantages, it is associated with considerable risks.' },
-      { german: 'Schwach: Ich schreibe Ihnen, weil ich mega unzufrieden bin.', english: 'Weak: I am writing because I am super dissatisfied.' },
-      { german: 'Besser: Ich wende mich an Sie, weil die vereinbarte Leistung nicht erbracht wurde.', english: 'Better: I am contacting you because the agreed service was not provided.' },
-      { german: 'Schwach: Die Durchführung der Umsetzung der Veränderung ist wichtig.', english: 'Weak: The carrying out of the implementation of the change is important.' },
-      { german: 'Besser: Entscheidend ist, dass die Änderung konsequent umgesetzt wird.', english: 'Better: What is decisive is that the change is implemented consistently.' }
+      { german: 'Schwach: Die Politik macht viele Probleme.', english: 'Vage: „machen“ + „Probleme“.' },
+      { german: 'Besser: Die Maßnahme führt zu erheblichen Umsetzungsproblemen.', english: 'Genau: klare Kollokation.' },
+      { german: 'Schwach: Dies ist schlecht für alle.', english: 'Vage: kein klarer Bezug.' },
+      { german: 'Besser: Davon betroffen sind vor allem Haushalte mit geringem Einkommen.', english: 'Konkret: benennt die Betroffenen.' },
+      { german: 'Schwach: Jedoch ist es auch gut, jedoch gibt es Risiken.', english: 'Konnektor-Wiederholung.' },
+      { german: 'Besser: Zwar bietet die Lösung Vorteile, sie ist jedoch mit erheblichen Risiken verbunden.', english: 'Klare „zwar … jedoch“-Struktur.' },
+      { german: 'Schwach: Ich schreibe Ihnen, weil ich mega unzufrieden bin.', english: 'Register-Bruch („mega“).' },
+      { german: 'Besser: Ich wende mich an Sie, weil die vereinbarte Leistung nicht erbracht wurde.', english: 'Passendes formelles Register.' },
+      { german: 'Schwach: Die Durchführung der Umsetzung der Veränderung ist wichtig.', english: 'Nomen-Stau.' },
+      { german: 'Besser: Entscheidend ist, dass die Änderung konsequent umgesetzt wird.', english: 'Verbalstil, klarer.' }
     ],
     quickSummary: [
-      'C2 editing checks naturalness and register.',
-      'Fix meaning before details.',
-      'Collocation and reference clarity matter greatly.',
-      'Remove needless density.'
+      'C2-Überarbeitung prüft Natürlichkeit und Register.',
+      'Kläre die Bedeutung vor den Details.',
+      'Kollokation und Klarheit des Bezugs zählen sehr.',
+      'Entferne überflüssige Dichte.'
     ],
     relatedTopics: ['c2-reformulation-skills', 'c2-native-like-precision', 'c2-connector-nuance']
   })

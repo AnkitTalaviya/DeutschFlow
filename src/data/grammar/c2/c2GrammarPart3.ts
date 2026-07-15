@@ -5,272 +5,272 @@ export const c2GrammarPart3: GrammarTopic[] = [
   createC2Topic({
     id: 'c2-connector-nuance',
     category: 'Connectors',
-    title: 'Advanced Connectors by Nuance and Register',
-    shortDescription: 'Choose connectors by logical function, strength, and register rather than by translation.',
-    whyItMatters: 'C2 essays and professional texts need connectors that guide argumentation without sounding repetitive or over-formal.',
+    title: 'Anspruchsvolle Konnektoren nach Nuance und Register',
+    shortDescription: 'Konnektoren nach logischer Funktion, Stärke und Register wählen, nicht nach Übersetzung.',
+    whyItMatters: 'C2-Aufsätze und Berufstexte brauchen Konnektoren, die die Argumentation lenken, ohne wiederholend oder überförmlich zu wirken.',
     difficulty: 'hard',
     estimatedMinutes: 44,
     prerequisites: ['c1-advanced-connectors-cohesion'],
     tags: ['connectors', 'argumentation', 'academic', 'exam writing', 'style'],
-    overview: 'Advanced connectors differ in register and nuance: jedoch, hingegen, gleichwohl, nichtsdestotrotz, mithin, folglich, insofern, insoweit, ferner, and ungeachtet dessen are not interchangeable.',
-    coreRule: 'Select the connector that expresses the exact relation: contrast, concession, consequence, limitation, addition, sequence, or conclusion.',
+    overview: 'Anspruchsvolle Konnektoren unterscheiden sich in Register und Nuance: „jedoch“, „hingegen“, „gleichwohl“, „nichtsdestotrotz“, „mithin“, „folglich“, „insofern“, „insoweit“, „ferner“ und „ungeachtet dessen“ sind nicht austauschbar.',
+    coreRule: 'Wähle den Konnektor, der die genaue Beziehung ausdrückt: Gegensatz, Einräumung, Folge, Einschränkung, Hinzufügung, Abfolge oder Schluss.',
     detailedExplanation: [
-      'Viele connectors translate as however, therefore, or furthermore, but they do different work in German.',
-      'Jedoch is a general formal contrast; hingegen compares two sides; gleichwohl and nichtsdestotrotz are stronger concessions.',
-      'Folglich, demnach, mithin, and infolgedessen express consequence with different degrees of formality.',
-      'Insofern and insoweit limit a statement to a specific respect.',
-      'Overusing advanced connectors sounds like a list; good cohesion also uses reference words and sentence rhythm.'
+      'Viele Konnektoren wirken auf den ersten Blick gleich, leisten im Deutschen aber Verschiedenes.',
+      '„jedoch“ ist ein allgemeiner formeller Gegensatz; „hingegen“ vergleicht zwei Seiten; „gleichwohl“ und „nichtsdestotrotz“ sind stärkere Einräumungen.',
+      '„folglich“, „demnach“, „mithin“ und „infolgedessen“ drücken eine Folge mit unterschiedlichem Grad an Förmlichkeit aus.',
+      '„insofern“ und „insoweit“ schränken eine Aussage auf einen bestimmten Aspekt ein.',
+      'Zu viele seltene Konnektoren klingen wie eine Aufzählung; guter Zusammenhalt nutzt auch Verweiswörter und den Satzrhythmus.'
     ],
     structurePatterns: [
-      'Contrast: ..., jedoch ... / ..., hingegen ...',
-      'Concession: ..., gleichwohl ... / Ungeachtet dessen ...',
-      'Consequence: ..., folglich ... / ..., mithin ...',
-      'Limitation: Insofern ist die Aussage richtig, als ...',
-      'Addition: Ferner ist zu berücksichtigen, dass ...'
+      'Gegensatz: …, jedoch … / …, hingegen …',
+      'Einräumung: …, gleichwohl … / Ungeachtet dessen …',
+      'Folge: …, folglich … / …, mithin …',
+      'Einschränkung: Insofern ist die Aussage richtig, als …',
+      'Hinzufügung: Ferner ist zu berücksichtigen, dass …'
     ],
     memoryTips: [
-      'Choose function before word.',
-      'Hingegen compares; jedoch contrasts; gleichwohl concedes.',
-      'Do not decorate every sentence with a rare connector.'
+      'Wähle die Funktion vor dem Wort.',
+      '„hingegen“ vergleicht; „jedoch“ setzt entgegen; „gleichwohl“ räumt ein.',
+      'Schmücke nicht jeden Satz mit einem seltenen Konnektor.'
     ],
     commonMistakes: [
       {
         mistake: 'Die Maßnahme ist teuer, demgegenüber sie hilft vielen Menschen.',
-        whyWrong: 'Demgegenüber is an adverbial connector and needs V2 order.',
+        whyWrong: '„demgegenüber“ ist ein Konnektoradverb und verlangt die V2-Stellung.',
         correctForm: 'Die Maßnahme ist teuer; demgegenüber hilft sie vielen Menschen.'
       },
       {
-        mistake: 'Using folglich for any next sentence.',
-        whyWrong: 'Folglich requires a real logical consequence.',
-        correctForm: 'Use zudem/außerdem for addition and folglich only for consequence.'
+        mistake: '„folglich“ für jeden nächsten Satz benutzen.',
+        whyWrong: '„folglich“ verlangt eine echte logische Folge.',
+        correctForm: 'Nimm „zudem/außerdem“ für die Hinzufügung und „folglich“ nur für die Folge.'
       },
       {
-        mistake: 'Jedoch, allerdings, trotzdem, dennoch all in one paragraph.',
-        whyWrong: 'Connector repetition creates artificial style.',
-        correctForm: 'Vary sentence structure and use reference words instead.'
+        mistake: '„jedoch“, „allerdings“, „trotzdem“, „dennoch“ alle in einem Absatz.',
+        whyWrong: 'Konnektor-Wiederholung erzeugt einen künstlichen Stil.',
+        correctForm: 'Variiere den Satzbau und nutze stattdessen Verweiswörter.'
       }
     ],
     examples: [
-      { german: 'Die Maßnahme ist kurzfristig wirksam; langfristig hingegen bleiben strukturelle Probleme bestehen.', english: 'The measure is effective in the short term; in the long term, however, structural problems remain.' },
-      { german: 'Die Daten sind begrenzt, gleichwohl lassen sie eine vorsichtige Einschätzung zu.', english: 'The data are limited; nevertheless, they allow a cautious assessment.' },
-      { german: 'Die Nachfrage steigt kontinuierlich; folglich müssen zusätzliche Kapazitäten geschaffen werden.', english: 'Demand is rising continuously; consequently, additional capacity must be created.' },
-      { german: 'Insofern ist der Vorschlag überzeugend, als er kurzfristig Entlastung schafft.', english: 'The proposal is convincing insofar as it creates short-term relief.' },
-      { german: 'Ferner ist zu berücksichtigen, dass die Umsetzung regionale Unterschiede aufweist.', english: 'Furthermore, it must be considered that implementation shows regional differences.' },
-      { german: 'Ungeachtet dessen bleibt die Finanzierung ungeklärt.', english: 'Despite this, financing remains unresolved.' },
-      { german: 'Mithin handelt es sich nicht nur um ein technisches, sondern auch um ein politisches Problem.', english: 'Thus, this is not only a technical problem but also a political one.' },
-      { german: 'Demgegenüber argumentieren Kritiker, dass die Kosten unterschätzt werden.', english: 'By contrast, critics argue that the costs are underestimated.' },
-      { german: 'Allerdings ist der Nutzen nur dann gegeben, wenn die Zielgruppe tatsächlich erreicht wird.', english: 'However, the benefit exists only if the target group is actually reached.' },
-      { german: 'Alles in allem überwiegen die Vorteile, sofern die Umsetzung transparent erfolgt.', english: 'All in all, the advantages outweigh the disadvantages, provided implementation is transparent.' }
+      { german: 'Die Maßnahme ist kurzfristig wirksam; langfristig hingegen bleiben strukturelle Probleme bestehen.', english: '„hingegen“ vergleicht zwei Zeithorizonte.' },
+      { german: 'Die Daten sind begrenzt, gleichwohl lassen sie eine vorsichtige Einschätzung zu.', english: '„gleichwohl“ als starke Einräumung.' },
+      { german: 'Die Nachfrage steigt kontinuierlich; folglich müssen zusätzliche Kapazitäten geschaffen werden.', english: '„folglich“ markiert eine echte Folge.' },
+      { german: 'Insofern ist der Vorschlag überzeugend, als er kurzfristig Entlastung schafft.', english: '„insofern … als“ schränkt ein.' },
+      { german: 'Ferner ist zu berücksichtigen, dass die Umsetzung regionale Unterschiede aufweist.', english: '„ferner“ fügt formell hinzu.' },
+      { german: 'Ungeachtet dessen bleibt die Finanzierung ungeklärt.', english: '„ungeachtet dessen“ als starke Konzession.' },
+      { german: 'Mithin handelt es sich nicht nur um ein technisches, sondern auch um ein politisches Problem.', english: '„mithin“ zieht formell einen Schluss.' },
+      { german: 'Demgegenüber argumentieren Kritiker, dass die Kosten unterschätzt werden.', english: '„demgegenüber“ mit V2-Stellung.' },
+      { german: 'Allerdings ist der Nutzen nur dann gegeben, wenn die Zielgruppe tatsächlich erreicht wird.', english: '„allerdings“ schränkt vorsichtig ein.' },
+      { german: 'Alles in allem überwiegen die Vorteile, sofern die Umsetzung transparent erfolgt.', english: '„alles in allem“ + Bedingung „sofern“.' }
     ],
     quickSummary: [
-      'Connectors carry logic and register.',
-      'Concession, contrast, and consequence are different.',
-      'Advanced connectors need V2 or verb-final order depending on type.',
-      'Good cohesion is more than connector variety.'
+      'Konnektoren tragen Logik und Register.',
+      'Einräumung, Gegensatz und Folge sind verschieden.',
+      'Anspruchsvolle Konnektoren verlangen je nach Typ V2- oder Endstellung.',
+      'Guter Zusammenhalt ist mehr als Konnektor-Vielfalt.'
     ],
     relatedTopics: ['c2-argumentation-templates', 'c2-exam-writing-patterns', 'c2-academic-german']
   }),
   createC2Topic({
     id: 'c2-argumentation-templates',
     category: 'Argumentation',
-    title: 'C2 Argumentation Templates',
-    shortDescription: 'Build persuasive, nuanced arguments for debates, essays, presentations, and professional decisions.',
-    whyItMatters: 'At C2, your grammar must support reasoning: thesis, evidence, concession, refutation, and conclusion.',
+    title: 'C2-Argumentationsmuster',
+    shortDescription: 'Überzeugende, differenzierte Argumente für Debatten, Aufsätze, Vorträge und berufliche Entscheidungen aufbauen.',
+    whyItMatters: 'Auf C2 muss deine Grammatik das Denken tragen: These, Beleg, Einräumung, Widerlegung und Schluss.',
     difficulty: 'medium',
     estimatedMinutes: 42,
     prerequisites: ['c2-connector-nuance', 'c2-academic-german'],
     tags: ['argumentation', 'exam writing', 'debate', 'presentation', 'professional'],
-    overview: 'C2 argumentation is not just opinion. It organizes claims, weighs perspectives, defines criteria, and makes limitations visible.',
-    coreRule: 'A strong C2 argument moves from claim to evidence to interpretation, then addresses a counterargument before reaching a qualified conclusion.',
+    overview: 'C2-Argumentation ist nicht nur Meinung. Sie ordnet Behauptungen, wägt Perspektiven ab, legt Kriterien fest und macht Grenzen sichtbar.',
+    coreRule: 'Ein starkes C2-Argument geht von der Behauptung zum Beleg zur Deutung, greift dann einen Gegeneinwand auf und kommt erst danach zu einem abgewogenen Schluss.',
     detailedExplanation: [
-      'Start with a clear thesis, but leave room for nuance if the evidence is mixed.',
-      'Use concession to show fairness: Zwar ist ...; dennoch ...',
-      'Refutation should be respectful and criteria-based, not dismissive.',
-      'Problem-solution structures need a precise problem definition before proposing measures.',
-      'C2 conclusions often avoid absolute language and state conditions under which the claim holds.'
+      'Beginne mit einer klaren These, lasse aber Raum für Nuancen, wenn die Belege gemischt sind.',
+      'Nutze die Einräumung, um Fairness zu zeigen: „Zwar ist …; dennoch …“',
+      'Die Widerlegung soll respektvoll und kriterienbasiert sein, nicht abwertend.',
+      'Problem-Lösungs-Strukturen brauchen eine genaue Problemdefinition, bevor Maßnahmen vorgeschlagen werden.',
+      'C2-Schlüsse vermeiden oft absolute Sprache und nennen die Bedingungen, unter denen die Behauptung gilt.'
     ],
     structurePatterns: [
-      'These: Es spricht viel dafür, dass ...',
-      'Evidence: Dies zeigt sich insbesondere daran, dass ...',
-      'Concession: Zwar ist einzuräumen, dass ...',
-      'Refutation: Dem lässt sich jedoch entgegenhalten, dass ...',
-      'Conclusion: Unter diesen Voraussetzungen erscheint ... plausibel.'
+      'These: Es spricht viel dafür, dass …',
+      'Beleg: Dies zeigt sich insbesondere daran, dass …',
+      'Einräumung: Zwar ist einzuräumen, dass …',
+      'Widerlegung: Dem lässt sich jedoch entgegenhalten, dass …',
+      'Schluss: Unter diesen Voraussetzungen erscheint … plausibel.'
     ],
     memoryTips: [
-      'Use one paragraph for one argumentative function.',
-      'Acknowledge the strongest counterargument, not the weakest one.',
-      'End with a condition, not a slogan.'
+      'Nutze einen Absatz für eine argumentative Funktion.',
+      'Greife den stärksten Gegeneinwand auf, nicht den schwächsten.',
+      'Ende mit einer Bedingung, nicht mit einer Parole.'
     ],
     commonMistakes: [
       {
         mistake: 'Ich finde das gut, weil es gut ist.',
-        whyWrong: 'The argument is circular and lacks criteria.',
+        whyWrong: 'Das Argument ist zirkulär und hat keine Kriterien.',
         correctForm: 'Die Maßnahme überzeugt, weil sie Kosten senkt, ohne den Zugang zu erschweren.'
       },
       {
-        mistake: 'Opposing arguments are ignored.',
-        whyWrong: 'C2 argumentation should show awareness of complexity.',
-        correctForm: 'Concede a real objection and explain why your conclusion still holds.'
+        mistake: 'Gegenargumente werden ignoriert.',
+        whyWrong: 'C2-Argumentation soll ein Bewusstsein für Komplexität zeigen.',
+        correctForm: 'Räume einen echten Einwand ein und erkläre, warum dein Schluss trotzdem gilt.'
       },
       {
-        mistake: 'Using emotional labels instead of analysis.',
-        whyWrong: 'Terms like unfair or terrible need explanation.',
-        correctForm: 'Define the standard: legal, social, financial, ethical, or practical.'
+        mistake: 'Emotionale Etiketten statt Analyse benutzen.',
+        whyWrong: 'Wörter wie „unfair“ oder „schrecklich“ brauchen eine Erklärung.',
+        correctForm: 'Lege den Maßstab fest: rechtlich, sozial, finanziell, ethisch oder praktisch.'
       }
     ],
     examples: [
-      { german: 'Es spricht viel dafür, digitale Verwaltungsangebote auszubauen, sofern analoge Alternativen erhalten bleiben.', english: 'There is much to be said for expanding digital administrative services, provided analogue alternatives remain available.' },
-      { german: 'Der zentrale Vorteil liegt darin, dass Wartezeiten reduziert und Ressourcen effizienter eingesetzt werden können.', english: 'The central advantage lies in the fact that waiting times can be reduced and resources used more efficiently.' },
-      { german: 'Zwar verursacht die Umstellung zunächst Kosten, langfristig dürfte sie jedoch Verwaltungsaufwand verringern.', english: 'Although the transition initially causes costs, it is likely to reduce administrative effort in the long term.' },
-      { german: 'Dem Einwand, ältere Menschen würden ausgeschlossen, lässt sich nur teilweise widersprechen.', english: 'The objection that older people would be excluded can only be partly refuted.' },
-      { german: 'Entscheidend ist daher nicht die Digitalisierung an sich, sondern ihre sozialverträgliche Ausgestaltung.', english: 'What is decisive is therefore not digitalization itself, but its socially acceptable design.' },
-      { german: 'Eine pauschale Ablehnung greift zu kurz, weil sie mögliche Entlastungseffekte außer Acht lässt.', english: 'A blanket rejection falls short because it ignores possible relief effects.' },
-      { german: 'Gleichzeitig wäre es problematisch, die Risiken lediglich als Übergangsproblem abzutun.', english: 'At the same time, it would be problematic to dismiss the risks merely as a transition problem.' },
-      { german: 'Die stärkere Position ist aus meiner Sicht diejenige, die Effizienz und Teilhabe zusammendenkt.', english: 'The stronger position, in my view, is the one that considers efficiency and participation together.' },
-      { german: 'Unter diesen Bedingungen erscheint der Vorschlag nicht nur praktikabel, sondern auch gesellschaftlich vertretbar.', english: 'Under these conditions, the proposal appears not only practical but also socially defensible.' },
-      { german: 'Letztlich hängt die Bewertung davon ab, welche Kriterien man höher gewichtet.', english: 'Ultimately, the evaluation depends on which criteria one weights more highly.' }
+      { german: 'Es spricht viel dafür, digitale Verwaltungsangebote auszubauen, sofern analoge Alternativen erhalten bleiben.', english: 'These + Bedingung „sofern“.' },
+      { german: 'Der zentrale Vorteil liegt darin, dass Wartezeiten reduziert und Ressourcen effizienter eingesetzt werden können.', english: 'Beleg mit „darin, dass …“.' },
+      { german: 'Zwar verursacht die Umstellung zunächst Kosten, langfristig dürfte sie jedoch Verwaltungsaufwand verringern.', english: '„zwar … jedoch“ als Einräumung.' },
+      { german: 'Dem Einwand, ältere Menschen würden ausgeschlossen, lässt sich nur teilweise widersprechen.', english: 'Vorsichtige Widerlegung.' },
+      { german: 'Entscheidend ist daher nicht die Digitalisierung an sich, sondern ihre sozialverträgliche Ausgestaltung.', english: '„nicht … sondern“ verschiebt den Fokus.' },
+      { german: 'Eine pauschale Ablehnung greift zu kurz, weil sie mögliche Entlastungseffekte außer Acht lässt.', english: 'Widerlegung mit Begründung.' },
+      { german: 'Gleichzeitig wäre es problematisch, die Risiken lediglich als Übergangsproblem abzutun.', english: 'Ausgewogenheit durch Konjunktiv II.' },
+      { german: 'Die stärkere Position ist aus meiner Sicht diejenige, die Effizienz und Teilhabe zusammendenkt.', english: 'Abgewogene Wertung.' },
+      { german: 'Unter diesen Bedingungen erscheint der Vorschlag nicht nur praktikabel, sondern auch gesellschaftlich vertretbar.', english: 'Bedingter Schluss.' },
+      { german: 'Letztlich hängt die Bewertung davon ab, welche Kriterien man höher gewichtet.', english: 'Schluss mit Kriterienbezug.' }
     ],
     quickSummary: [
-      'Argumentation needs structure.',
-      'Concession increases credibility.',
-      'Refutation should be respectful and criterion-based.',
-      'C2 conclusions are nuanced and conditional.'
+      'Argumentation braucht Struktur.',
+      'Die Einräumung erhöht die Glaubwürdigkeit.',
+      'Die Widerlegung soll respektvoll und kriterienbasiert sein.',
+      'C2-Schlüsse sind differenziert und bedingt.'
     ],
     relatedTopics: ['c2-exam-writing-patterns', 'c2-connector-nuance', 'c2-native-like-precision']
   }),
   createC2Topic({
     id: 'c2-exam-writing-patterns',
     category: 'Exam Writing',
-    title: 'C2 Exam Writing Patterns',
-    shortDescription: 'Use reliable structures for essays, summaries, data descriptions, formal letters, and conclusions.',
-    whyItMatters: 'C2 exams reward clarity under time pressure. Reusable patterns help you write precisely without sounding memorized.',
+    title: 'C2-Schreibmuster für die Prüfung',
+    shortDescription: 'Verlässliche Strukturen für Aufsätze, Zusammenfassungen, Datenbeschreibungen, formelle Briefe und Schlüsse nutzen.',
+    whyItMatters: 'C2-Prüfungen belohnen Klarheit unter Zeitdruck. Wiederverwendbare Muster helfen dir, genau zu schreiben, ohne auswendig gelernt zu klingen.',
     difficulty: 'medium',
     estimatedMinutes: 43,
     prerequisites: ['c2-argumentation-templates', 'c2-register-control'],
     tags: ['exam writing', 'templates', 'essay', 'formal letter', 'summary'],
-    overview: 'Exam writing requires controlled openings, transitions, evidence language, paragraph structure, and conclusions that answer the task exactly.',
-    coreRule: 'Use templates as flexible scaffolds: adapt them to the task, then vary wording to avoid formulaic repetition.',
+    overview: 'Prüfungstexte brauchen kontrollierte Einleitungen, Übergänge, Beleg-Sprache, Absatzstruktur und Schlüsse, die die Aufgabe genau beantworten.',
+    coreRule: 'Nutze Muster als flexible Gerüste: Passe sie an die Aufgabe an und variiere dann die Wortwahl, um formelhafte Wiederholung zu vermeiden.',
     detailedExplanation: [
-      'Introductions should define the issue and signal your line of argument without giving away every detail.',
-      'Body paragraphs need topic sentence, support, analysis, and mini-conclusion.',
-      'Data descriptions should report trends before interpreting them.',
-      'Formal letters require a clear request, reason, documentation, and desired next step.',
-      'Conclusions should synthesize, not merely repeat.'
+      'Einleitungen sollen das Thema festlegen und deine Argumentationslinie andeuten, ohne jedes Detail zu verraten.',
+      'Hauptabsätze brauchen einen Kernsatz, eine Stütze, eine Analyse und einen Mini-Schluss.',
+      'Datenbeschreibungen sollen die Tendenzen nennen, bevor sie gedeutet werden.',
+      'Formelle Briefe brauchen eine klare Bitte, einen Grund, Belege und einen gewünschten nächsten Schritt.',
+      'Schlüsse sollen zusammenführen, nicht bloß wiederholen.'
     ],
     structurePatterns: [
-      'Einleitung: Vor dem Hintergrund ... stellt sich die Frage, ob ...',
-      'Absatz: Zunächst ist zu berücksichtigen, dass ...',
-      'Daten: Auffällig ist vor allem, dass ...',
-      'Beschwerde: Ich bitte Sie daher, ...',
-      'Schluss: Insgesamt zeigt sich, dass ...'
+      'Einleitung: Vor dem Hintergrund … stellt sich die Frage, ob …',
+      'Absatz: Zunächst ist zu berücksichtigen, dass …',
+      'Daten: Auffällig ist vor allem, dass …',
+      'Beschwerde: Ich bitte Sie daher, …',
+      'Schluss: Insgesamt zeigt sich, dass …'
     ],
     memoryTips: [
-      'One paragraph, one function.',
-      'Use task keywords in your introduction and conclusion.',
-      'Templates help only if they remain flexible.'
+      'Ein Absatz, eine Funktion.',
+      'Nutze die Schlüsselwörter der Aufgabe in Einleitung und Schluss.',
+      'Muster helfen nur, wenn sie flexibel bleiben.'
     ],
     commonMistakes: [
       {
-        mistake: 'Starting with Seit vielen Jahren ist das Thema sehr wichtig.',
-        whyWrong: 'The opening is generic and could fit any topic.',
-        correctForm: 'Name the specific tension in the task from the first paragraph.'
+        mistake: 'Mit „Seit vielen Jahren ist das Thema sehr wichtig“ beginnen.',
+        whyWrong: 'Der Einstieg ist allgemein und würde zu jedem Thema passen.',
+        correctForm: 'Benenne die konkrete Spannung der Aufgabe schon im ersten Absatz.'
       },
       {
-        mistake: 'Repeating the same connector in every paragraph.',
-        whyWrong: 'It sounds memorized and weakens cohesion.',
-        correctForm: 'Use varied transitions and reference words.'
+        mistake: 'In jedem Absatz denselben Konnektor wiederholen.',
+        whyWrong: 'Es klingt auswendig gelernt und schwächt den Zusammenhalt.',
+        correctForm: 'Nutze abwechslungsreiche Übergänge und Verweiswörter.'
       },
       {
-        mistake: 'Conclusion adds a completely new argument.',
-        whyWrong: 'The conclusion should synthesize, not surprise.',
-        correctForm: 'Reserve new arguments for body paragraphs.'
+        mistake: 'Der Schluss fügt ein völlig neues Argument hinzu.',
+        whyWrong: 'Der Schluss soll zusammenführen, nicht überraschen.',
+        correctForm: 'Hebe dir neue Argumente für die Hauptabsätze auf.'
       }
     ],
     examples: [
-      { german: 'Vor dem Hintergrund steigender Lebenshaltungskosten stellt sich die Frage, wie soziale Entlastung zielgerichtet gestaltet werden kann.', english: 'Against the background of rising living costs, the question arises how social relief can be designed in a targeted way.' },
-      { german: 'Zunächst ist zu klären, welche Gruppen von der Maßnahme tatsächlich profitieren.', english: 'First, it must be clarified which groups actually benefit from the measure.' },
-      { german: 'Ein weiteres Argument betrifft die langfristige Finanzierbarkeit.', english: 'Another argument concerns long-term financial viability.' },
-      { german: 'Auffällig ist, dass der Anteil jüngerer Befragter deutlich stärker gestiegen ist als der älterer Gruppen.', english: 'It is striking that the share of younger respondents increased much more strongly than that of older groups.' },
-      { german: 'Die Grafik zeigt keinen kontinuierlichen Anstieg, sondern eine deutliche Schwankung zwischen den Jahren.', english: 'The graph does not show a continuous increase, but a clear fluctuation between the years.' },
-      { german: 'Ich wende mich an Sie, weil die zugesagte Leistung bislang nicht erbracht wurde.', english: 'I am contacting you because the promised service has not yet been provided.' },
-      { german: 'Ich bitte um eine schriftliche Stellungnahme sowie um eine nachvollziehbare Begründung.', english: 'I ask for a written statement and a comprehensible explanation.' },
-      { german: 'Zusammenfassend lässt sich sagen, dass die Vorteile nur unter bestimmten Bedingungen überwiegen.', english: 'In summary, it can be said that the advantages outweigh the disadvantages only under certain conditions.' },
-      { german: 'Damit wird deutlich, dass eine rein technische Lösung dem Problem nicht gerecht wird.', english: 'This makes it clear that a purely technical solution does not do justice to the problem.' },
-      { german: 'Aus den genannten Gründen erscheint eine schrittweise Umsetzung am überzeugendsten.', english: 'For the reasons mentioned, gradual implementation appears most convincing.' }
+      { german: 'Vor dem Hintergrund steigender Lebenshaltungskosten stellt sich die Frage, wie soziale Entlastung zielgerichtet gestaltet werden kann.', english: 'Themenbezogene Einleitung.' },
+      { german: 'Zunächst ist zu klären, welche Gruppen von der Maßnahme tatsächlich profitieren.', english: '„zunächst“ öffnet den ersten Absatz.' },
+      { german: 'Ein weiteres Argument betrifft die langfristige Finanzierbarkeit.', english: '„ein weiteres Argument“ als Übergang.' },
+      { german: 'Auffällig ist, dass der Anteil jüngerer Befragter deutlich stärker gestiegen ist als der älterer Gruppen.', english: 'Datenbeschreibung mit „auffällig ist“.' },
+      { german: 'Die Grafik zeigt keinen kontinuierlichen Anstieg, sondern eine deutliche Schwankung zwischen den Jahren.', english: 'Tendenz statt Deutung.' },
+      { german: 'Ich wende mich an Sie, weil die zugesagte Leistung bislang nicht erbracht wurde.', english: 'Klarer Grund im formellen Brief.' },
+      { german: 'Ich bitte um eine schriftliche Stellungnahme sowie um eine nachvollziehbare Begründung.', english: 'Konkreter nächster Schritt.' },
+      { german: 'Zusammenfassend lässt sich sagen, dass die Vorteile nur unter bestimmten Bedingungen überwiegen.', english: 'Zusammenführender Schluss.' },
+      { german: 'Damit wird deutlich, dass eine rein technische Lösung dem Problem nicht gerecht wird.', english: '„damit wird deutlich“ als Folgerung.' },
+      { german: 'Aus den genannten Gründen erscheint eine schrittweise Umsetzung am überzeugendsten.', english: 'Begründeter Schluss.' }
     ],
     quickSummary: [
-      'Exam writing needs reusable but flexible patterns.',
-      'Paragraphs should have clear functions.',
-      'Data first, interpretation second.',
-      'Conclusions synthesize the argument.'
+      'Prüfungstexte brauchen wiederverwendbare, aber flexible Muster.',
+      'Absätze sollen klare Funktionen haben.',
+      'Erst die Daten, dann die Deutung.',
+      'Schlüsse führen das Argument zusammen.'
     ],
     relatedTopics: ['c2-argumentation-templates', 'c2-connector-nuance', 'c2-writing-templates']
   }),
   createC2Topic({
     id: 'c2-konjunktiv-nuance',
     category: 'Konjunktiv',
-    title: 'Advanced Konjunktiv I and II Nuance',
-    shortDescription: 'Use Konjunktiv for reported speech, distance, diplomacy, regret, and careful speculation.',
-    whyItMatters: 'C2-level German uses Konjunktiv not only for grammar accuracy but also for stance, politeness, and credibility.',
+    title: 'Feine Nuancen von Konjunktiv I und II',
+    shortDescription: 'Den Konjunktiv für indirekte Rede, Distanz, Diplomatie, Bedauern und vorsichtige Spekulation nutzen.',
+    whyItMatters: 'Deutsch auf C2-Niveau nutzt den Konjunktiv nicht nur für grammatische Genauigkeit, sondern auch für Haltung, Höflichkeit und Glaubwürdigkeit.',
     difficulty: 'hard',
     estimatedMinutes: 45,
     prerequisites: ['c1-konjunktiv-i-advanced', 'c1-konjunktiv-ii-advanced'],
     tags: ['Konjunktiv', 'reported speech', 'diplomacy', 'academic', 'journalistic'],
-    overview: 'Konjunktiv I reports claims with distance; Konjunktiv II softens, hypothesizes, evaluates alternatives, and expresses regret or unreal conditions.',
-    coreRule: 'Use Konjunktiv I for reported distance and Konjunktiv II for hypothetical, diplomatic, or counterfactual distance.',
+    overview: 'Der Konjunktiv I gibt Aussagen mit Distanz wieder; der Konjunktiv II mildert, stellt Hypothesen auf, wägt Alternativen ab und drückt Bedauern oder unwirkliche Bedingungen aus.',
+    coreRule: 'Nutze den Konjunktiv I für die Distanz der Wiedergabe und den Konjunktiv II für hypothetische, diplomatische oder gegenfaktische Distanz.',
     detailedExplanation: [
-      'Konjunktiv I is central in journalism and formal reporting, especially with sei, habe, werde, könne, müsse.',
-      'When Konjunktiv I is identical to indicative, Konjunktiv II often preserves distance.',
-      'Konjunktiv II can soften criticism: Es wäre wünschenswert, wenn ...',
-      'Past unreal forms often express regret or missed opportunity: hätte ... sollen/können/müssen.',
-      'C2 nuance means knowing when Konjunktiv sounds natural and when it sounds theatrical.'
+      'Der Konjunktiv I ist zentral im Journalismus und in der formellen Berichterstattung, besonders mit „sei“, „habe“, „werde“, „könne“, „müsse“.',
+      'Wenn der Konjunktiv I mit dem Indikativ übereinstimmt, bewahrt oft der Konjunktiv II die Distanz.',
+      'Der Konjunktiv II kann Kritik mildern: „Es wäre wünschenswert, wenn …“',
+      'Unwirkliche Vergangenheitsformen drücken oft Bedauern oder eine verpasste Gelegenheit aus: „hätte … sollen/können/müssen“.',
+      'C2-Nuance heißt zu wissen, wann der Konjunktiv natürlich klingt und wann theatralisch.'
     ],
     structurePatterns: [
       'Er erklärte, die Lage sei stabil.',
       'Sie teilten mit, sie hätten keine weiteren Informationen.',
-      'Es wäre zu prüfen, ob ...',
+      'Es wäre zu prüfen, ob …',
       'Das hätte früher berücksichtigt werden müssen.',
-      'Man könnte argumentieren, dass ...'
+      'Man könnte argumentieren, dass …'
     ],
     memoryTips: [
-      'Konjunktiv I distances a report.',
-      'Konjunktiv II distances reality, tone, or certainty.',
-      'Do not force Konjunktiv into casual speech.'
+      'Der Konjunktiv I schafft Distanz zu einer Wiedergabe.',
+      'Der Konjunktiv II schafft Distanz zu Realität, Ton oder Gewissheit.',
+      'Zwinge den Konjunktiv nicht in die lockere Umgangssprache.'
     ],
     commonMistakes: [
       {
         mistake: 'Die Ministerin sagte, die Reform ist nötig.',
-        whyWrong: 'Indicative can sound as if the writer confirms the statement.',
+        whyWrong: 'Der Indikativ kann klingen, als bestätige der Schreiber die Aussage.',
         correctForm: 'Die Ministerin sagte, die Reform sei nötig.'
       },
       {
         mistake: 'Wenn ich das gewusst würde, hätte ich reagiert.',
-        whyWrong: 'Unreal past uses hätte/wäre + Partizip II.',
+        whyWrong: 'Die unwirkliche Vergangenheit nutzt „hätte/wäre“ + Partizip II.',
         correctForm: 'Wenn ich das gewusst hätte, hätte ich reagiert.'
       },
       {
-        mistake: 'Using Konjunktiv I in every formal sentence.',
-        whyWrong: 'Konjunktiv I is mainly for reported speech, not general formality.',
-        correctForm: 'Use it when the source and distance matter.'
+        mistake: 'Den Konjunktiv I in jedem formellen Satz benutzen.',
+        whyWrong: 'Der Konjunktiv I ist vor allem für die indirekte Rede da, nicht für allgemeine Förmlichkeit.',
+        correctForm: 'Nutze ihn, wenn die Quelle und die Distanz wichtig sind.'
       }
     ],
     examples: [
-      { german: 'Der Sprecher betonte, die Sicherheit der Nutzer habe oberste Priorität.', english: 'The spokesperson emphasized that user safety had top priority.' },
-      { german: 'Die Behörde erklärte, der Antrag werde erneut geprüft.', english: 'The authority stated that the application would be reviewed again.' },
-      { german: 'Kritiker wenden ein, die Kosten seien bislang unterschätzt worden.', english: 'Critics object that the costs have so far been underestimated.' },
-      { german: 'Es wäre sinnvoll, die Betroffenen früher einzubeziehen.', english: 'It would be sensible to involve those affected earlier.' },
-      { german: 'Das hätte im Vorfeld klarer kommuniziert werden müssen.', english: 'That should have been communicated more clearly beforehand.' },
-      { german: 'Man könnte einwenden, dass die Datenlage noch zu unsicher ist.', english: 'One could object that the data situation is still too uncertain.' },
-      { german: 'Wäre die Frist verlängert worden, hätten mehr Menschen teilnehmen können.', english: 'If the deadline had been extended, more people could have participated.' },
-      { german: 'Die Autorin vermutet, die Entwicklung könne sich weiter beschleunigen.', english: 'The author suspects that the development could accelerate further.' },
-      { german: 'Es klänge überzeugender, wenn die These stärker belegt würde.', english: 'It would sound more convincing if the thesis were supported more strongly.' },
-      { german: 'Als wäre das Problem allein durch Technik zu lösen, wird Digitalisierung häufig überschätzt.', english: 'As if the problem could be solved by technology alone, digitalization is often overestimated.' }
+      { german: 'Der Sprecher betonte, die Sicherheit der Nutzer habe oberste Priorität.', english: 'Konjunktiv I (habe) für die Wiedergabe.' },
+      { german: 'Die Behörde erklärte, der Antrag werde erneut geprüft.', english: 'Konjunktiv I (werde) für die Zukunft.' },
+      { german: 'Kritiker wenden ein, die Kosten seien bislang unterschätzt worden.', english: 'Konjunktiv I + Passiv Perfekt.' },
+      { german: 'Es wäre sinnvoll, die Betroffenen früher einzubeziehen.', english: 'Konjunktiv II als Vorschlag.' },
+      { german: 'Das hätte im Vorfeld klarer kommuniziert werden müssen.', english: 'Bedauern: „hätte … müssen“.' },
+      { german: 'Man könnte einwenden, dass die Datenlage noch zu unsicher ist.', english: '„könnte“ als vorsichtiger Einwand.' },
+      { german: 'Wäre die Frist verlängert worden, hätten mehr Menschen teilnehmen können.', english: 'Gegenfaktische Bedingung.' },
+      { german: 'Die Autorin vermutet, die Entwicklung könne sich weiter beschleunigen.', english: 'Konjunktiv I (könne) für Vermutung.' },
+      { german: 'Es klänge überzeugender, wenn die These stärker belegt würde.', english: 'Diplomatischer Konjunktiv II.' },
+      { german: 'Als wäre das Problem allein durch Technik zu lösen, wird Digitalisierung häufig überschätzt.', english: '„als wäre“ als irreale Vergleichsform.' }
     ],
     quickSummary: [
-      'Konjunktiv I marks reported distance.',
-      'Konjunktiv II marks hypothetical or diplomatic distance.',
-      'Past Konjunktiv II expresses regret and missed alternatives.',
-      'Use Konjunktiv where stance matters.'
+      'Der Konjunktiv I markiert die Distanz der Wiedergabe.',
+      'Der Konjunktiv II markiert hypothetische oder diplomatische Distanz.',
+      'Der Konjunktiv II der Vergangenheit drückt Bedauern und verpasste Alternativen aus.',
+      'Nutze den Konjunktiv, wo die Haltung wichtig ist.'
     ],
     relatedTopics: ['c2-journalistic-german', 'c2-academic-german', 'c2-register-control']
   })

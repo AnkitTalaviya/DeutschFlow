@@ -72,14 +72,14 @@ export function createC2Topic(seed: C2GrammarTopicSeed): GrammarTopic {
       examples: seed.examples,
       comparisons: [
         {
-          concept: 'Correctness vs. stylistic fit',
+          concept: 'Korrektheit oder stilistische Passung?',
           explanation:
-            'At C2, several forms may be grammatically correct. The advanced choice is the one that fits register, reader expectation, and information flow.'
+            'Auf C2 können mehrere Formen grammatisch richtig sein. Die anspruchsvolle Wahl ist die, die zu Register, Lesererwartung und Informationsfluss passt.'
         },
         {
-          concept: 'Complexity vs. clarity',
+          concept: 'Komplexität oder Klarheit?',
           explanation:
-            'Dense grammar should make meaning more precise. If complexity hides the point, a simpler structure is more native-like.'
+            'Dichte Grammatik soll die Bedeutung genauer machen. Versteckt die Komplexität den Punkt, ist eine einfachere Struktur muttersprachlicher.'
         }
       ],
       quickSummary: seed.quickSummary
@@ -87,71 +87,71 @@ export function createC2Topic(seed: C2GrammarTopicSeed): GrammarTopic {
     practice: {
       quickChecks: [
         {
-          question: `What is the main C2 decision in "${seed.title}"?`,
+          question: `Was ist die zentrale C2-Entscheidung bei „${seed.title}“?`,
           answer: seed.coreRule,
-          explanation: 'The C2 move is choosing the structure for its stylistic and communicative effect.'
+          explanation: 'Der C2-Schritt ist, die Struktur nach ihrer stilistischen und kommunikativen Wirkung zu wählen.'
         },
         {
-          question: `Which risk should you avoid when using ${seed.title.toLowerCase()}?`,
+          question: `Welches Risiko solltest du bei „${seed.title}“ vermeiden?`,
           answer: firstMistake.mistake,
           explanation: firstMistake.whyWrong
         },
         {
-          question: 'What should advanced grammar protect above all?',
-          answer: 'Clarity, precision, and register fit.',
-          explanation: 'C2 grammar is not decoration; it is controlled meaning.'
+          question: 'Was soll anspruchsvolle Grammatik vor allem schützen?',
+          answer: 'Klarheit, Genauigkeit und die Passung des Registers.',
+          explanation: 'C2-Grammatik ist keine Dekoration, sondern gesteuerte Bedeutung.'
         }
       ],
       fillInTheBlank: [
         {
           sentence: createBlankSentence(firstExample.german),
           answer: firstExample.german,
-          explanation: 'Compare your version with the model sentence and check connector, case, and word order.'
+          explanation: 'Vergleiche deine Fassung mit dem Modellsatz und prüfe Konnektor, Fall und Wortstellung.'
         },
         {
           sentence: createBlankSentence(secondExample.german),
           answer: secondExample.german,
-          explanation: 'The missing form carries register or stance; do not replace it mechanically.'
+          explanation: 'Die fehlende Form trägt Register oder Haltung; ersetze sie nicht mechanisch.'
         }
       ],
       multipleChoice: [
         {
-          question: 'Which sentence is the more polished C2 model?',
+          question: 'Welcher Satz ist das ausgefeiltere C2-Modell?',
           options: [firstExample.german, firstMistake.mistake, secondMistake.mistake],
           correctIndex: 0,
-          explanation: 'The model sentence combines grammatical accuracy with a clear register choice.'
+          explanation: 'Der Modellsatz verbindet grammatische Genauigkeit mit einer klaren Register-Entscheidung.'
         },
         {
-          question: 'What is the best editing principle for C2 writing?',
-          options: ['Use the longest possible sentence', 'Choose the structure that makes the point precise', 'Avoid all simple verbs'],
+          question: 'Was ist das beste Prinzip beim Überarbeiten eines C2-Textes?',
+          options: ['Den längstmöglichen Satz benutzen', 'Die Struktur wählen, die den Punkt genau macht', 'Alle einfachen Verben vermeiden'],
           correctIndex: 1,
-          explanation: 'Native-like writing alternates density and clarity.'
+          explanation: 'Muttersprachliches Schreiben wechselt zwischen Dichte und Klarheit.'
         }
       ],
       sentenceBuild: [
         {
-          prompt: 'Reformulate the idea in a precise, register-appropriate way.',
+          prompt: 'Formuliere den Gedanken genau und passend zum Register.',
           correctAnswer: secondExample.german,
-          explanation: 'Use the model as a reference for structure, not as a phrase to memorize blindly.'
+          explanation: 'Nimm das Modell als Vorbild für die Struktur, nicht als Satz zum blinden Auswendiglernen.'
         },
         {
-          prompt: 'Create a concise C2 sentence using this topic.',
+          prompt: 'Bilde einen knappen C2-Satz zu diesem Thema.',
           correctAnswer: firstExample.german,
-          explanation: 'Notice how the sentence foregrounds the important information.'
+          explanation: 'Achte darauf, wie der Satz die wichtige Information nach vorne stellt.'
         }
       ]
     },
     reviewCards: [
       {
-        front: `C2 principle: ${seed.title}`,
+        front: `C2-Prinzip: ${seed.title}`,
         back: seed.coreRule
       },
       {
-        front: `Style risk in ${seed.title}`,
+        front: `Stil-Risiko bei ${seed.title}`,
         back: firstMistake.whyWrong
       },
       {
-        front: `Model phrase for ${seed.title}`,
+        front: `Modellsatz für ${seed.title}`,
         back: firstExample.german
       }
     ],
