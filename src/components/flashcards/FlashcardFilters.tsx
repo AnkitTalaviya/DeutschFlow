@@ -17,7 +17,10 @@ const PARTS_OF_SPEECH: Array<'all' | FlashcardPartOfSpeech> = [
   'phrase',
   'other',
 ];
-const LIMIT_OPTIONS = [5, 10, 15, 20] as const;
+// "All" is a large sentinel so filterDeck's slice(0, limit) returns every match
+// (decks never approach this size); it serialises safely into saved presets.
+export const ALL_SESSION_LIMIT = 9999;
+const LIMIT_OPTIONS = [10, 20, 50, ALL_SESSION_LIMIT] as const;
 
 interface FlashcardFiltersProps {
   open: boolean;
@@ -185,7 +188,7 @@ export function FlashcardFilters({
                 <FilterChip
                   key={limit}
                   active={filters.limit === limit}
-                  label={`${limit}`}
+                  label={limit === ALL_SESSION_LIMIT ? t('srs.filterAll') : `${limit}`}
                   onClick={() => onChange({ limit })}
                 />
               ))}

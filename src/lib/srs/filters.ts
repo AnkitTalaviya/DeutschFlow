@@ -17,7 +17,7 @@ export const DEFAULT_DECK_FILTERS: DeckFiltersState = {
   theme: '',
   partOfSpeech: 'all',
   level: 'all',
-  limit: 10,
+  limit: 20,
 };
 
 export function isCardDue(item: SRSItem, now = new Date()) {

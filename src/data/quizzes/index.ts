@@ -62,19 +62,21 @@ function shuffle<T>(arr: T[]): T[] {
 }
 
 /**
- * Build one quiz run: sample up to `limit` questions of the chosen difficulty
- * (or all difficulties when Mixed), shuffle their order, and shuffle the answer
+ * Build one quiz run: by default include ALL questions of the chosen difficulty
+ * (or every question when Mixed), shuffle their order, and shuffle the answer
  * options / tokens within each question so retakes stay fresh. `true_false`
- * options keep their fixed order (Richtig, Falsch).
+ * options keep their fixed order (Richtig, Falsch). Pass `limit` only if you
+ * deliberately want a shorter sampled run.
  */
 export function buildQuizRun(
   quiz: QuizDefinition,
   difficulty: QuizDifficulty | null,
-  limit = 12,
+  limit?: number,
 ): QuizQuestion[] {
   const pool = questionsForDifficulty(quiz, difficulty);
+  const count = typeof limit === 'number' ? Math.min(limit, pool.length) : pool.length;
   return shuffle(pool)
-    .slice(0, Math.min(limit, pool.length))
+    .slice(0, count)
     .map((q) => {
       if (q.type === 'multiple_choice' && q.options) {
         return { ...q, options: shuffle(q.options) };

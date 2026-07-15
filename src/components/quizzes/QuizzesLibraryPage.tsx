@@ -13,13 +13,6 @@ import { getBestScore, recordBestScore, type QuizRunBucket } from '../../lib/qui
 import { cn } from '../../lib/utils';
 import { QuizRunner } from './QuizRunner';
 
-const RUN_LIMIT: Record<QuizRunBucket, number> = {
-  easy: 12,
-  medium: 12,
-  hard: 12,
-  mixed: 15,
-};
-
 const DIFF_CHIP: Record<QuizDifficulty, string> = {
   easy: 'text-emerald-700 dark:text-emerald-300',
   medium: 'text-amber-700 dark:text-amber-300',
@@ -39,8 +32,10 @@ export function QuizzesLibraryPage({ onBack }: { onBack: () => void }) {
   const [bestsVersion, setBestsVersion] = useState(0);
 
   const runQuestions = useMemo(
-    () => (activeRun ? buildQuizRun(activeRun.quiz, activeRun.difficulty, RUN_LIMIT[activeRun.bucket]) : []),
-    // runNonce forces a fresh re-sample on retry
+    // Include the full question set (of the chosen difficulty, or all for Mixed);
+    // buildQuizRun only shuffles order/options for freshness, it no longer caps.
+    () => (activeRun ? buildQuizRun(activeRun.quiz, activeRun.difficulty) : []),
+    // runNonce forces a fresh re-shuffle on retry
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [activeRun, runNonce],
   );
