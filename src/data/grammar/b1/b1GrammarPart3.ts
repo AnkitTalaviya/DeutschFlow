@@ -5,1371 +5,1371 @@ export const b1GrammarPart3: GrammarTopic[] = [
   createB1Topic({
     id: 'b1-connectors-consequence-contrast',
     category: 'Connectors',
-    title: 'Consequence and Contrast Connectors',
-    shortDescription: 'Use deshalb, deswegen, daher, trotzdem, dennoch, allerdings, and jedoch to connect ideas smoothly.',
-    whyItMatters: 'B1 speakers need to explain problems, reasons, and surprises without sounding like every sentence is separate.',
+    title: 'Konnektoren für Folge und Gegensatz',
+    shortDescription: 'deshalb, deswegen, daher, trotzdem, dennoch, allerdings und jedoch.',
+    whyItMatters: 'Auf B1 erklärst du Probleme und Gründe. Ohne Konnektoren klingt jeder Satz einzeln und abgehackt.',
     difficulty: 'medium',
     estimatedMinutes: 24,
     prerequisites: ['b1-connector-effects'],
     tags: ['connectors', 'writing', 'word order'],
     lesson: {
-      overview: 'These connectors help you build clear text flow: reasons lead to consequences, and expected results can be contrasted with reality.',
-      coreRule: 'Adverbial connectors such as deshalb, deswegen, daher, trotzdem, dennoch, allerdings, and jedoch usually take position 1 and cause inversion.',
+      overview: 'Mit diesen Konnektoren fließt dein Text: Aus einem Grund folgt eine Folge — oder es kommt anders, als man denkt.',
+      coreRule: 'deshalb, deswegen, daher, trotzdem, dennoch, allerdings und jedoch stehen auf Position 1. Danach kommt sofort das Verb.',
       detailedExplanation: [
-        'Deshalb, deswegen, and daher mean therefore or for that reason. They point back to a reason that was already mentioned.',
-        'Trotzdem and dennoch mean nevertheless. They show that the second action happens even though the first fact would suggest something else.',
-        'Allerdings and jedoch often mean however. They are common in written B1 emails, complaints, and short reports.',
-        'When these connectors begin a clause, the conjugated verb comes immediately after them.',
-        'You can often replace a long weil-clause with a shorter connector sentence to make writing clearer.'
+        'deshalb, deswegen und daher nennen die FOLGE. Sie zeigen zurück auf einen Grund, den du schon genannt hast.',
+        'trotzdem und dennoch zeigen einen GEGENSATZ. Etwas passiert, obwohl man etwas anderes erwartet.',
+        'allerdings und jedoch nennen eine Einschränkung. Sie stehen oft in E-Mails, Beschwerden und Berichten.',
+        'Steht der Konnektor am Anfang, kommt das konjugierte Verb sofort danach.',
+        'Oft kannst du einen langen weil-Satz durch einen kurzen Satz mit „deshalb“ ersetzen. Das liest sich besser.'
       ],
       structurePatterns: [
-        'Reason. Deshalb + verb + subject + ...',
-        'Problem. Trotzdem + verb + subject + ...',
-        'Statement. Allerdings/Jedoch + verb + subject + ...',
-        'Main clause, deshalb/deswegen/daher + verb + subject + ...'
+        'Grund. Deshalb + Verb + Subjekt …',
+        'Problem. Trotzdem + Verb + Subjekt …',
+        'Aussage. Allerdings/Jedoch + Verb + Subjekt …',
+        'Hauptsatz, deshalb/deswegen/daher + Verb + Subjekt …'
       ],
       memoryTips: [
-        'Deshalb gives a result; trotzdem gives a surprise.',
-        'Connector first means verb second.',
-        'Daher sounds a little more written/formal than deshalb.'
+        'deshalb = die Folge. trotzdem = die Überraschung.',
+        'Konnektor auf Position 1 → Verb auf Position 2.',
+        '„daher“ klingt etwas formeller als „deshalb“.'
       ],
       commonMistakes: [
-        { mistake: 'Deshalb ich komme später.', whyWrong: 'Deshalb takes position 1, so the verb must be position 2.', correctForm: 'Deshalb komme ich später.' },
-        { mistake: 'Trotzdem ich gehe zur Arbeit.', whyWrong: 'Trotzdem is not obwohl; it causes inversion in a main clause.', correctForm: 'Trotzdem gehe ich zur Arbeit.' },
-        { mistake: 'Using deshalb for contrast.', whyWrong: 'Deshalb shows consequence, not surprise.', correctForm: 'Ich bin krank. Trotzdem gehe ich.' }
+        { mistake: '„Deshalb ich komme später“ sagen.', whyWrong: '„Deshalb“ ist Position 1, deshalb muss das Verb auf Position 2 stehen.', correctForm: 'Deshalb komme ich später.' },
+        { mistake: '„Trotzdem ich gehe zur Arbeit“ sagen.', whyWrong: '„trotzdem“ ist nicht „obwohl“. Danach kommt sofort das Verb.', correctForm: 'Trotzdem gehe ich zur Arbeit.' },
+        { mistake: '„deshalb“ für einen Gegensatz benutzen.', whyWrong: '„deshalb“ nennt die Folge, nicht die Überraschung.', correctForm: 'Ich bin krank. Trotzdem gehe ich.' }
       ],
       examples: [
-        { german: 'Der Zug ist ausgefallen. Deshalb komme ich später.', english: 'The train was canceled. That is why I am coming later.', breakdown: 'Deshalb introduces the consequence.' },
-        { german: 'Ich habe die E-Mail nicht bekommen, deswegen konnte ich nicht antworten.', english: 'I did not receive the email, so I could not reply.', breakdown: 'Deswegen takes position 1 in the second clause.' },
-        { german: 'Der Antrag war unvollständig. Daher wurde er zurückgeschickt.', english: 'The application was incomplete. Therefore it was sent back.', breakdown: 'Daher sounds suitable for written German.' },
-        { german: 'Ich bin erkältet. Trotzdem gehe ich kurz einkaufen.', english: 'I have a cold. Nevertheless, I am going shopping briefly.', breakdown: 'Trotzdem creates contrast.' },
-        { german: 'Die Wohnung ist klein. Dennoch gefällt sie mir sehr.', english: 'The apartment is small. Nevertheless, I like it very much.', breakdown: 'Dennoch is a more written contrast connector.' },
-        { german: 'Der Preis ist gut. Allerdings liegt die Wohnung weit außerhalb.', english: 'The price is good. However, the apartment is far outside the city.', breakdown: 'Allerdings adds an important limitation.' }
+        { german: 'Der Zug ist ausgefallen. Deshalb komme ich später.', english: 'Der Grund steht im ersten Satz, die Folge im zweiten.', breakdown: 'Deshalb + Verb auf Position 2.' },
+        { german: 'Ich habe die E-Mail nicht bekommen, deswegen konnte ich nicht antworten.', english: '„deswegen“ ist Position 1 im zweiten Satz.', breakdown: 'deswegen + Verb.' },
+        { german: 'Der Antrag war unvollständig. Daher wurde er zurückgeschickt.', english: '„daher“ klingt formell — gut für geschriebene Texte.', breakdown: 'daher + Verb.' },
+        { german: 'Ich bin erkältet. Trotzdem gehe ich kurz einkaufen.', english: 'Man erwartet: Er bleibt zu Hause. Aber es kommt anders.', breakdown: 'trotzdem + Verb.' },
+        { german: 'Die Wohnung ist klein. Dennoch gefällt sie mir sehr.', english: '„dennoch“ ist wie „trotzdem“, aber formeller.', breakdown: 'dennoch + Verb.' },
+        { german: 'Der Preis ist gut. Allerdings liegt die Wohnung weit außerhalb.', english: '„allerdings“ nennt eine wichtige Einschränkung.', breakdown: 'allerdings + Verb.' }
       ],
       comparisons: [
-        { concept: 'Weil vs deshalb', explanation: 'Weil introduces a reason clause; deshalb introduces the result in a main clause.' },
-        { concept: 'Obwohl vs trotzdem', explanation: 'Obwohl sends the verb to the end; trotzdem causes inversion in a main clause.' }
+        { concept: '„weil“ oder „deshalb“?', explanation: '„weil“ leitet den Grund ein (Nebensatz). „deshalb“ leitet die Folge ein (Hauptsatz).' },
+        { concept: '„obwohl“ oder „trotzdem“?', explanation: 'Nach „obwohl“ steht das Verb am Ende. Nach „trotzdem“ steht es sofort.' }
       ],
       quickSummary: [
-        'Deshalb/deswegen/daher show consequence.',
-        'Trotzdem/dennoch show contrast.',
-        'Allerdings/jedoch add a limitation or correction.',
-        'Most of these connectors cause inversion.'
+        'deshalb/deswegen/daher = die Folge.',
+        'trotzdem/dennoch = der Gegensatz.',
+        'allerdings/jedoch = die Einschränkung.',
+        'Nach allen kommt sofort das Verb.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Correct: "Deshalb ich rufe später an."', answer: 'Deshalb rufe ich später an.', explanation: 'Deshalb is position 1, so the verb comes next.' },
-        { question: 'Which connector shows contrast: deshalb or trotzdem?', answer: 'trotzdem', explanation: 'Trotzdem means nevertheless.' }
+        { question: 'Korrigiere: „Deshalb ich rufe später an.“', answer: 'Deshalb rufe ich später an.', explanation: '„Deshalb“ ist Position 1, danach kommt das Verb.' },
+        { question: 'Welcher Konnektor zeigt einen Gegensatz: deshalb oder trotzdem?', answer: 'trotzdem', explanation: '„trotzdem“ zeigt: Es kommt anders als erwartet.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Der Termin wurde abgesagt. ___ brauche ich einen neuen Termin. (therefore)', answer: 'Deshalb', explanation: 'Deshalb introduces the result.' },
-        { sentence: 'Ich war müde. ___ habe ich den Brief noch geschrieben. (nevertheless)', answer: 'Trotzdem', explanation: 'Trotzdem introduces a surprising contrast.' }
+        { sentence: 'Der Termin wurde abgesagt. ___ brauche ich einen neuen Termin. (Folge)', answer: 'Deshalb', explanation: '„Deshalb“ nennt die Folge.' },
+        { sentence: 'Ich war müde. ___ habe ich den Brief noch geschrieben. (Gegensatz)', answer: 'Trotzdem', explanation: '„Trotzdem“ zeigt den Gegensatz.' }
       ],
       multipleChoice: [
-        { question: 'Which sentence is correct?', options: ['Trotzdem ich gehe zum Arzt.', 'Trotzdem gehe ich zum Arzt.', 'Trotzdem zum Arzt gehe ich.'], correctIndex: 1, explanation: 'Trotzdem causes inversion.' }
+        { question: 'Welcher Satz ist richtig?', options: ['Trotzdem ich gehe zum Arzt.', 'Trotzdem gehe ich zum Arzt.', 'Trotzdem zum Arzt gehe ich.'], correctIndex: 1, explanation: 'Nach „Trotzdem“ kommt sofort das Verb.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: The train was late, therefore I missed the appointment.', correctAnswer: 'Der Zug hatte Verspätung, deshalb habe ich den Termin verpasst.', explanation: 'Use deshalb with inverted word order.' }
+        { prompt: 'Sag: Der Zug hatte Verspätung. Die Folge: Du hast den Termin verpasst. (mit „deshalb“)', correctAnswer: 'Der Zug hatte Verspätung, deshalb habe ich den Termin verpasst.', explanation: 'Nach „deshalb“ kommt sofort das Verb.' }
       ]
     },
     reviewCards: [
-      { front: 'deshalb/deswegen/daher', back: 'Consequence: Deshalb komme ich später.' },
-      { front: 'trotzdem/dennoch', back: 'Contrast: Trotzdem komme ich.' }
+      { front: 'deshalb/deswegen/daher', back: 'Die Folge: Deshalb komme ich später.' },
+      { front: 'trotzdem/dennoch', back: 'Der Gegensatz: Trotzdem komme ich.' }
     ],
     relatedTopics: ['b1-connector-effects', 'b1-obwohl-damit-sodass']
   }),
   createB1Topic({
     id: 'b1-connectors-addition-limitation',
     category: 'Connectors',
-    title: 'Addition and Limitation Connectors',
-    shortDescription: 'Use außerdem, zusätzlich, allerdings, jedoch, and zwar ... aber to add or limit information.',
-    whyItMatters: 'Emails, complaints, and opinions sound more mature when you can add details and then limit them clearly.',
+    title: 'Konnektoren für Ergänzung und Einschränkung',
+    shortDescription: 'außerdem, zusätzlich, allerdings, jedoch und „zwar … aber“.',
+    whyItMatters: 'In E-Mails, Beschwerden und Meinungen klingst du erwachsener, wenn du etwas ergänzt und dann klar einschränkst.',
     difficulty: 'medium',
     estimatedMinutes: 22,
     prerequisites: ['b1-connector-effects'],
     tags: ['connectors', 'text flow', 'formal writing'],
     lesson: {
-      overview: 'B1 German often asks you to explain more than one side of a situation. Addition connectors add supporting details; limitation connectors soften or correct the point.',
-      coreRule: 'Außerdem and zusätzlich add information; allerdings and jedoch limit or contrast it. Adverbial connectors normally cause inversion when they start the clause.',
+      overview: 'Auf B1 musst du oft zwei Seiten einer Sache zeigen. Manche Konnektoren ergänzen, andere schränken ein.',
+      coreRule: 'außerdem und zusätzlich ergänzen. allerdings und jedoch schränken ein. Am Satzanfang kommt danach sofort das Verb.',
       detailedExplanation: [
-        'Außerdem means besides or also. It is common in spoken and written German.',
-        'Zusätzlich means additionally and often appears in formal contexts, such as fees, documents, or requirements.',
-        'Allerdings and jedoch introduce a limitation, exception, or contrast.',
-        'Zwar ... aber means it is true that ... but. Zwar often stands near the beginning of the first clause, and aber introduces the real contrast.',
-        'These connectors help you avoid repeating und and aber too often.'
+        '„außerdem“ ergänzt einen zweiten Punkt. Man benutzt es beim Sprechen und beim Schreiben.',
+        '„zusätzlich“ heißt: Es kommt noch etwas dazu. Es steht oft in formellen Texten — bei Kosten, Dokumenten oder Bedingungen.',
+        '„allerdings“ und „jedoch“ nennen eine Einschränkung oder eine Ausnahme.',
+        '„zwar … aber“ zeigt beide Seiten: Der erste Teil stimmt, aber der zweite ist wichtiger.',
+        'Mit diesen Konnektoren musst du nicht immer nur „und“ und „aber“ benutzen.'
       ],
       structurePatterns: [
-        'Außerdem + verb + subject + ...',
-        'Zusätzlich + verb + subject + ...',
-        'Allerdings/Jedoch + verb + subject + ...',
-        'Zwar + verb + subject + ..., aber + subject + verb + ...'
+        'Außerdem + Verb + Subjekt …',
+        'Zusätzlich + Verb + Subjekt …',
+        'Allerdings/Jedoch + Verb + Subjekt …',
+        'Zwar + Verb + Subjekt …, aber + Subjekt + Verb …'
       ],
       memoryTips: [
-        'Außerdem adds; allerdings limits.',
-        'Zwar prepares a contrast; aber delivers it.',
-        'Use zusätzlich when you mean an extra requirement, cost, or step.'
+        '„außerdem“ ergänzt, „allerdings“ schränkt ein.',
+        '„zwar“ bereitet den Gegensatz vor, „aber“ bringt ihn.',
+        'Nimm „zusätzlich“, wenn eine Bedingung, eine Gebühr oder ein Schritt DAZUkommt.'
       ],
       commonMistakes: [
-        { mistake: 'Außerdem ich brauche eine Kopie.', whyWrong: 'Außerdem causes inversion.', correctForm: 'Außerdem brauche ich eine Kopie.' },
-        { mistake: 'Zwar die Wohnung ist teuer, aber sie ist zentral.', whyWrong: 'With zwar at the front, the verb must be second.', correctForm: 'Zwar ist die Wohnung teuer, aber sie ist zentral.' },
-        { mistake: 'Using jedoch with und word order after it starts the clause.', whyWrong: 'Jedoch often behaves like an adverbial connector.', correctForm: 'Jedoch ist der Termin ungünstig.' }
+        { mistake: '„Außerdem ich brauche eine Kopie“ sagen.', whyWrong: 'Nach „Außerdem“ kommt sofort das Verb.', correctForm: 'Außerdem brauche ich eine Kopie.' },
+        { mistake: '„Zwar die Wohnung ist teuer“ sagen.', whyWrong: 'Steht „zwar“ vorne, muss das Verb auf Position 2 stehen.', correctForm: 'Zwar ist die Wohnung teuer, aber sie ist zentral.' },
+        { mistake: 'Nach „jedoch“ am Satzanfang das Subjekt zuerst stellen.', whyWrong: '„jedoch“ funktioniert wie „trotzdem“ — danach kommt das Verb.', correctForm: 'Jedoch ist der Termin ungünstig.' }
       ],
       examples: [
-        { german: 'Ich brauche einen Termin. Außerdem brauche ich eine neue Bescheinigung.', english: 'I need an appointment. Besides that, I need a new certificate.', breakdown: 'Außerdem adds a second point.' },
-        { german: 'Zusätzlich müssen Sie den Mietvertrag mitbringen.', english: 'Additionally, you must bring the rental contract.', breakdown: 'Zusätzlich fits official instructions.' },
-        { german: 'Der Kurs gefällt mir. Allerdings ist er ziemlich teuer.', english: 'I like the course. However, it is quite expensive.', breakdown: 'Allerdings limits the positive point.' },
-        { german: 'Die Antwort war freundlich. Jedoch war sie nicht hilfreich.', english: 'The reply was friendly. However, it was not helpful.', breakdown: 'Jedoch sounds written and formal.' },
-        { german: 'Zwar habe ich schon angerufen, aber ich habe niemanden erreicht.', english: 'It is true that I already called, but I reached no one.', breakdown: 'Zwar ... aber sets up contrast.' },
-        { german: 'Der Job ist interessant, aber die Arbeitszeiten sind schwierig.', english: 'The job is interesting, but the working hours are difficult.', breakdown: 'Aber keeps normal main-clause word order.' }
+        { german: 'Ich brauche einen Termin. Außerdem brauche ich eine neue Bescheinigung.', english: '„Außerdem“ ergänzt einen zweiten Punkt.', breakdown: 'Außerdem + Verb.' },
+        { german: 'Zusätzlich müssen Sie den Mietvertrag mitbringen.', english: 'So klingt eine offizielle Anweisung.', breakdown: 'Zusätzlich + Verb.' },
+        { german: 'Der Kurs gefällt mir. Allerdings ist er ziemlich teuer.', english: '„Allerdings“ schränkt das Positive ein.', breakdown: 'Allerdings + Verb.' },
+        { german: 'Die Antwort war freundlich. Jedoch war sie nicht hilfreich.', english: '„Jedoch“ klingt formell und geschrieben.', breakdown: 'Jedoch + Verb.' },
+        { german: 'Zwar habe ich schon angerufen, aber ich habe niemanden erreicht.', english: 'Beide Seiten: Ich habe angerufen — aber ohne Erfolg.', breakdown: 'zwar … aber.' },
+        { german: 'Der Job ist interessant, aber die Arbeitszeiten sind schwierig.', english: 'Nach „aber“ bleibt die normale Wortstellung.', breakdown: 'aber + Subjekt + Verb.' }
       ],
       comparisons: [
-        { concept: 'Außerdem vs zusätzlich', explanation: 'Außerdem is general addition; zusätzlich often means extra or in addition to what already exists.' },
-        { concept: 'Aber vs jedoch', explanation: 'Aber is neutral and common; jedoch often sounds more written.' }
+        { concept: '„außerdem“ oder „zusätzlich“?', explanation: '„außerdem“ ergänzt allgemein. „zusätzlich“ heißt: Es kommt noch etwas dazu.' },
+        { concept: '„aber“ oder „jedoch“?', explanation: '„aber“ ist normal und häufig. „jedoch“ klingt formeller und geschrieben.' }
       ],
       quickSummary: [
-        'Außerdem and zusätzlich add information.',
-        'Allerdings and jedoch limit information.',
-        'Zwar ... aber highlights two sides.',
-        'Adverbial connectors usually cause inversion.'
+        'außerdem und zusätzlich ergänzen.',
+        'allerdings und jedoch schränken ein.',
+        '„zwar … aber“ zeigt beide Seiten.',
+        'Am Satzanfang kommt danach sofort das Verb.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Correct: "Außerdem ich habe eine Frage."', answer: 'Außerdem habe ich eine Frage.', explanation: 'The verb follows außerdem.' }
+        { question: 'Korrigiere: „Außerdem ich habe eine Frage.“', answer: 'Außerdem habe ich eine Frage.', explanation: 'Nach „Außerdem“ kommt das Verb.' }
       ],
       fillInTheBlank: [
-        { sentence: '___ ist die Wohnung klein, aber sie ist sehr hell.', answer: 'Zwar', explanation: 'Zwar prepares the contrast with aber.' }
+        { sentence: '___ ist die Wohnung klein, aber sie ist sehr hell.', answer: 'Zwar', explanation: '„Zwar“ bereitet den Gegensatz mit „aber“ vor.' }
       ],
       multipleChoice: [
-        { question: 'Which connector means "additionally"?', options: ['jedoch', 'zusätzlich', 'trotzdem'], correctIndex: 1, explanation: 'Zusätzlich means additionally.' }
+        { question: 'Welcher Konnektor sagt: Es kommt noch etwas dazu?', options: ['jedoch', 'zusätzlich', 'trotzdem'], correctIndex: 1, explanation: '„zusätzlich“ ergänzt etwas Neues.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: The answer was fast, however it was not clear.', correctAnswer: 'Die Antwort war schnell, jedoch war sie nicht klar.', explanation: 'Jedoch introduces the limitation.' }
+        { prompt: 'Sag: Die Antwort war schnell. Die Einschränkung: Sie war nicht klar. (mit „jedoch“)', correctAnswer: 'Die Antwort war schnell, jedoch war sie nicht klar.', explanation: 'Nach „jedoch“ kommt sofort das Verb.' }
       ]
     },
     reviewCards: [
-      { front: 'Außerdem word order', back: 'Außerdem brauche ich...' },
-      { front: 'Zwar ... aber', back: 'Zwar ist es teuer, aber es ist wichtig.' }
+      { front: 'Wortstellung nach „außerdem“', back: 'Außerdem brauche ich …' },
+      { front: '„zwar … aber“', back: 'Zwar ist es teuer, aber es ist wichtig.' }
     ],
     relatedTopics: ['b1-paired-connectors', 'b1-formal-emails-complaints']
   }),
   createB1Topic({
     id: 'b1-paired-connectors',
     category: 'Connectors',
-    title: 'Paired Connectors',
-    shortDescription: 'Use entweder ... oder, weder ... noch, sowohl ... als auch, and nicht nur ... sondern auch.',
-    whyItMatters: 'Paired connectors help you compare options, reject options, and present balanced opinions in B1 speaking and writing.',
+    title: 'Doppel-Konnektoren',
+    shortDescription: 'entweder … oder, weder … noch, sowohl … als auch und nicht nur … sondern auch.',
+    whyItMatters: 'Mit diesen Paaren vergleichst du Möglichkeiten, lehnst beide ab oder zeigst eine ausgewogene Meinung.',
     difficulty: 'hard',
     estimatedMinutes: 28,
     prerequisites: ['b1-connector-effects'],
     tags: ['connectors', 'comparison', 'text flow'],
     lesson: {
-      overview: 'Paired connectors connect two parallel ideas. They are useful for choices, lists, and stronger arguments.',
-      coreRule: 'Keep the two connected parts grammatically parallel: noun with noun, verb phrase with verb phrase, or clause with clause.',
+      overview: 'Doppel-Konnektoren verbinden zwei gleichwertige Ideen. Du brauchst sie für Auswahl, für Listen und für stärkere Argumente.',
+      coreRule: 'Beide Teile müssen grammatisch gleich sein: Nomen mit Nomen, Verb mit Verb, Satz mit Satz.',
       detailedExplanation: [
-        'Entweder ... oder means either ... or. It presents a choice between two possibilities.',
-        'Weder ... noch means neither ... nor. It negates both options, so do not add another nicht.',
-        'Sowohl ... als auch means both ... and. It is common in formal descriptions.',
-        'Nicht nur ... sondern auch means not only ... but also. The second part adds something stronger or extra.',
-        'These connectors often sound more advanced than repeating und, oder, and nicht.'
+        '„entweder … oder“ zeigt eine Auswahl zwischen zwei Möglichkeiten.',
+        '„weder … noch“ verneint BEIDE Möglichkeiten. Deshalb darf kein zusätzliches „nicht“ dazu.',
+        '„sowohl … als auch“ nennt zwei positive Dinge. Es steht oft in formellen Beschreibungen.',
+        '„nicht nur … sondern auch“ nennt zwei Dinge — und der zweite Teil ist stärker oder wichtiger.',
+        'Diese Paare klingen erwachsener, als immer nur „und“, „oder“ und „nicht“ zu benutzen.'
       ],
       structurePatterns: [
-        'Entweder + option A + oder + option B',
-        'Weder + option A + noch + option B',
-        'Sowohl + option A + als auch + option B',
-        'Nicht nur + option A + sondern auch + option B'
+        'Entweder + A + oder + B',
+        'Weder + A + noch + B',
+        'Sowohl + A + als auch + B',
+        'Nicht nur + A + sondern auch + B'
       ],
       memoryTips: [
-        'Weder already means not; do not add nicht.',
-        'Sowohl is positive; weder is negative.',
-        'Keep both sides grammatically similar.'
+        '„weder“ heißt schon „nicht“ — setz kein zweites „nicht“ dazu.',
+        '„sowohl“ ist positiv, „weder“ ist negativ.',
+        'Beide Seiten müssen grammatisch gleich aussehen.'
       ],
       commonMistakes: [
-        { mistake: 'Ich habe weder Zeit noch nicht Geld.', whyWrong: 'Weder ... noch already negates both parts.', correctForm: 'Ich habe weder Zeit noch Geld.' },
-        { mistake: 'Sowohl der Chef und die Kollegin kommen.', whyWrong: 'Sowohl pairs with als auch, not und.', correctForm: 'Sowohl der Chef als auch die Kollegin kommen.' },
-        { mistake: 'Nicht nur ich brauche Hilfe, sondern auch Dokumente.', whyWrong: 'The two parts are not parallel.', correctForm: 'Ich brauche nicht nur Hilfe, sondern auch Dokumente.' }
+        { mistake: '„Ich habe weder Zeit noch nicht Geld“ sagen.', whyWrong: '„weder … noch“ verneint schon beide Teile.', correctForm: 'Ich habe weder Zeit noch Geld.' },
+        { mistake: '„Sowohl der Chef und die Kollegin“ sagen.', whyWrong: '„sowohl“ gehört zu „als auch“, nicht zu „und“.', correctForm: 'Sowohl der Chef als auch die Kollegin kommen.' },
+        { mistake: '„Nicht nur ich brauche Hilfe, sondern auch Dokumente“ sagen.', whyWrong: 'Die zwei Teile passen grammatisch nicht zusammen.', correctForm: 'Ich brauche nicht nur Hilfe, sondern auch Dokumente.' }
       ],
       examples: [
-        { german: 'Entweder rufe ich heute an oder ich schreibe morgen eine E-Mail.', english: 'Either I will call today or I will write an email tomorrow.', breakdown: 'Two action choices.' },
-        { german: 'Wir können entweder den früheren Zug nehmen oder später fahren.', english: 'We can either take the earlier train or travel later.', breakdown: 'Entweder ... oder connects two options.' },
-        { german: 'Ich habe weder eine Antwort noch eine Bestätigung bekommen.', english: 'I received neither an answer nor a confirmation.', breakdown: 'Weder ... noch negates both nouns.' },
-        { german: 'Der Kurs ist sowohl praktisch als auch gut organisiert.', english: 'The course is both practical and well organized.', breakdown: 'Two positive qualities.' },
-        { german: 'Sie spricht sowohl mit dem Vermieter als auch mit der Hausverwaltung.', english: 'She speaks both with the landlord and with the property management.', breakdown: 'Parallel prepositional phrases.' },
-        { german: 'Ich muss nicht nur das Formular ausfüllen, sondern auch einen Nachweis hochladen.', english: 'I must not only fill out the form, but also upload proof.', breakdown: 'The second part adds another requirement.' }
+        { german: 'Entweder rufe ich heute an oder ich schreibe morgen eine E-Mail.', english: 'Zwei Möglichkeiten zur Auswahl.', breakdown: 'entweder … oder.' },
+        { german: 'Wir können entweder den früheren Zug nehmen oder später fahren.', english: 'Auch hier: eine Auswahl.', breakdown: 'entweder … oder.' },
+        { german: 'Ich habe weder eine Antwort noch eine Bestätigung bekommen.', english: 'Beides fehlt — und kein zusätzliches „nicht“.', breakdown: 'weder … noch verneint beides.' },
+        { german: 'Der Kurs ist sowohl praktisch als auch gut organisiert.', english: 'Zwei positive Eigenschaften.', breakdown: 'sowohl … als auch.' },
+        { german: 'Sie spricht sowohl mit dem Vermieter als auch mit der Hausverwaltung.', english: 'Beide Teile sind grammatisch gleich gebaut.', breakdown: 'sowohl … als auch (mit Präposition).' },
+        { german: 'Ich muss nicht nur das Formular ausfüllen, sondern auch einen Nachweis hochladen.', english: 'Der zweite Teil bringt eine zusätzliche Pflicht.', breakdown: 'nicht nur … sondern auch.' }
       ],
       comparisons: [
-        { concept: 'Sowohl ... als auch vs nicht nur ... sondern auch', explanation: 'Both add two positive ideas; nicht nur ... sondern auch often emphasizes the second idea more strongly.' }
+        { concept: '„sowohl … als auch“ oder „nicht nur … sondern auch“?', explanation: 'Beide nennen zwei Dinge. Bei „nicht nur … sondern auch“ ist der zweite Teil wichtiger.' }
       ],
       quickSummary: [
-        'Entweder ... oder gives choices.',
-        'Weder ... noch negates both options.',
-        'Sowohl ... als auch adds two positives.',
-        'Parallel grammar makes paired connectors sound natural.'
+        'entweder … oder = eine Auswahl.',
+        'weder … noch = beides nicht.',
+        'sowohl … als auch = beides ja.',
+        'Beide Seiten müssen grammatisch gleich sein.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Correct: "weder Zeit noch nicht Geld"', answer: 'weder Zeit noch Geld', explanation: 'No extra nicht after weder.' }
+        { question: 'Korrigiere: „weder Zeit noch nicht Geld“', answer: 'weder Zeit noch Geld', explanation: 'Nach „weder“ kommt kein zusätzliches „nicht“.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Sowohl meine Kollegin ___ auch mein Chef kommen zur Besprechung.', answer: 'als', explanation: 'The pair is sowohl ... als auch.' }
+        { sentence: 'Sowohl meine Kollegin ___ auch mein Chef kommen zur Besprechung.', answer: 'als', explanation: 'Das Paar heißt „sowohl … als auch“.' }
       ],
       multipleChoice: [
-        { question: 'Which pair means "neither ... nor"?', options: ['entweder ... oder', 'weder ... noch', 'nicht nur ... sondern auch'], correctIndex: 1, explanation: 'Weder ... noch negates both parts.' }
+        { question: 'Welches Paar verneint BEIDE Möglichkeiten?', options: ['entweder … oder', 'weder … noch', 'nicht nur … sondern auch'], correctIndex: 1, explanation: '„weder … noch“ verneint beide Teile.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: I need not only an appointment, but also a confirmation.', correctAnswer: 'Ich brauche nicht nur einen Termin, sondern auch eine Bestätigung.', explanation: 'Use parallel noun phrases.' }
+        { prompt: 'Sag: Du brauchst einen Termin — und zusätzlich eine Bestätigung. (mit „nicht nur … sondern auch“)', correctAnswer: 'Ich brauche nicht nur einen Termin, sondern auch eine Bestätigung.', explanation: 'Beide Teile sind Nomen im Akkusativ.' }
       ]
     },
     reviewCards: [
-      { front: 'weder ... noch', back: 'neither ... nor, no extra nicht' },
-      { front: 'sowohl ... als auch', back: 'both ... and' }
+      { front: 'weder … noch', back: 'Beides nicht — und kein zusätzliches „nicht“.' },
+      { front: 'sowohl … als auch', back: 'Beides ja.' }
     ],
     relatedTopics: ['b1-einerseits-text-flow', 'b1-everyday-opinions-agreement']
   }),
   createB1Topic({
     id: 'b1-einerseits-text-flow',
     category: 'Connectors',
-    title: 'Einerseits ... Andererseits',
-    shortDescription: 'Build balanced arguments with einerseits ... andererseits and related text-flow phrases.',
-    whyItMatters: 'B1 exams and real emails often ask you to explain advantages and disadvantages clearly.',
+    title: 'Einerseits … andererseits',
+    shortDescription: 'Beide Seiten zeigen — und deine Meinung gut begründen.',
+    whyItMatters: 'In der B1-Prüfung und in echten E-Mails musst du oft Vorteile UND Nachteile nennen.',
     difficulty: 'medium',
     estimatedMinutes: 22,
     prerequisites: ['b1-connectors-addition-limitation'],
     tags: ['opinion', 'writing', 'connectors'],
     lesson: {
-      overview: 'Einerseits ... andererseits means on the one hand ... on the other hand. It helps you present both sides of a situation.',
-      coreRule: 'Use einerseits for the first side and andererseits for the second side; both often cause inversion when they begin a clause.',
+      overview: '„einerseits … andererseits“ zeigt die zwei Seiten einer Situation.',
+      coreRule: '„einerseits“ nennt die erste Seite, „andererseits“ die zweite. Nach beiden kommt sofort das Verb.',
       detailedExplanation: [
-        'Einerseits introduces one argument, advantage, or fact.',
-        'Andererseits introduces the opposing or balancing point.',
-        'In written German, this pair helps your text feel organized and fair.',
-        'You can combine it with opinion phrases such as meiner Meinung nach, ich finde, and ich halte das für.',
-        'Do not overuse it in very short answers; use it when there are genuinely two sides.'
+        '„einerseits“ nennt ein Argument, einen Vorteil oder eine Tatsache.',
+        '„andererseits“ nennt den Gegenpunkt.',
+        'In geschriebenen Texten wirkt dein Argument dadurch geordnet und fair.',
+        'Du kannst es mit Meinungsausdrücken kombinieren: meiner Meinung nach, ich finde, ich halte das für …',
+        'Benutze es nicht in jeder kurzen Antwort — nur, wenn es wirklich zwei Seiten gibt.'
       ],
       structurePatterns: [
-        'Einerseits + verb + subject + ..., andererseits + verb + subject + ...',
-        'Einerseits ist ..., andererseits ist ...',
-        'Auf der einen Seite ..., auf der anderen Seite ...',
-        'Meiner Meinung nach + verb + subject + ...'
+        'Einerseits + Verb + Subjekt …, andererseits + Verb + Subjekt …',
+        'Einerseits ist …, andererseits ist …',
+        'Auf der einen Seite …, auf der anderen Seite …',
+        'Meiner Meinung nach + Verb + Subjekt …'
       ],
       memoryTips: [
-        'Einerseits opens the first hand; andererseits opens the second hand.',
-        'Use it for balanced thinking, not for random lists.',
-        'Position 1 connector means verb second.'
+        '„einerseits“ = die eine Hand, „andererseits“ = die andere Hand.',
+        'Nimm es für echte Gegensätze, nicht für eine Liste.',
+        'Konnektor auf Position 1 → Verb auf Position 2.'
       ],
       commonMistakes: [
-        { mistake: 'Einerseits die Wohnung ist zentral.', whyWrong: 'The verb should come second after einerseits.', correctForm: 'Einerseits ist die Wohnung zentral.' },
-        { mistake: 'Using andererseits without a real contrast.', whyWrong: 'Andererseits should balance or contrast the first point.', correctForm: 'Einerseits ist sie teuer, andererseits liegt sie zentral.' },
-        { mistake: 'Repeating aber after andererseits unnecessarily.', whyWrong: 'Andererseits already shows contrast.', correctForm: 'Andererseits sind die Nebenkosten niedrig.' }
+        { mistake: '„Einerseits die Wohnung ist zentral“ sagen.', whyWrong: 'Nach „einerseits“ kommt sofort das Verb.', correctForm: 'Einerseits ist die Wohnung zentral.' },
+        { mistake: '„andererseits“ ohne echten Gegensatz benutzen.', whyWrong: '„andererseits“ muss den ersten Punkt wirklich ausgleichen.', correctForm: 'Einerseits ist sie teuer, andererseits liegt sie zentral.' },
+        { mistake: 'Nach „andererseits“ noch ein „aber“ setzen.', whyWrong: '„andererseits“ zeigt den Gegensatz schon selbst.', correctForm: 'Andererseits sind die Nebenkosten niedrig.' }
       ],
       examples: [
-        { german: 'Einerseits ist die Wohnung teuer, andererseits liegt sie sehr zentral.', english: 'On the one hand the apartment is expensive, on the other hand it is very central.', breakdown: 'Balanced housing opinion.' },
-        { german: 'Einerseits möchte ich den Job, andererseits sind die Arbeitszeiten schwierig.', english: 'On the one hand I want the job, on the other hand the working hours are difficult.', breakdown: 'Two sides of a work decision.' },
-        { german: 'Auf der einen Seite ist Online-Lernen flexibel, auf der anderen Seite fehlt mir der direkte Kontakt.', english: 'On one side online learning is flexible, on the other side I miss direct contact.', breakdown: 'Alternative phrase with the same function.' },
-        { german: 'Meiner Meinung nach sollte die Stadt mehr Radwege bauen.', english: 'In my opinion, the city should build more bike lanes.', breakdown: 'Opinion phrase with inversion.' },
-        { german: 'Ich halte den Vorschlag für sinnvoll, weil er Kosten spart.', english: 'I consider the suggestion sensible because it saves costs.', breakdown: 'B1 opinion pattern.' },
-        { german: 'Trotz der Nachteile finde ich die Lösung praktisch.', english: 'Despite the disadvantages, I find the solution practical.', breakdown: 'Short balanced conclusion.' }
+        { german: 'Einerseits ist die Wohnung teuer, andererseits liegt sie sehr zentral.', english: 'Ein Nachteil und ein Vorteil — schön ausgeglichen.', breakdown: 'Nach beiden Konnektoren kommt das Verb.' },
+        { german: 'Einerseits möchte ich den Job, andererseits sind die Arbeitszeiten schwierig.', english: 'Zwei Seiten einer Entscheidung.', breakdown: 'einerseits … andererseits.' },
+        { german: 'Auf der einen Seite ist Online-Lernen flexibel, auf der anderen Seite fehlt mir der direkte Kontakt.', english: 'Der gleiche Gedanke mit anderen Worten.', breakdown: 'Alternative Formulierung.' },
+        { german: 'Meiner Meinung nach sollte die Stadt mehr Radwege bauen.', english: 'Nach „Meiner Meinung nach“ kommt sofort das Verb.', breakdown: 'Meinungsausdruck + Verb.' },
+        { german: 'Ich halte den Vorschlag für sinnvoll, weil er Kosten spart.', english: 'Eine Meinung mit einem Grund — genau das erwartet die Prüfung.', breakdown: 'Meinung + weil-Satz.' },
+        { german: 'Trotz der Nachteile finde ich die Lösung praktisch.', english: 'Ein kurzer, ausgewogener Schluss.', breakdown: 'trotz + Genitiv, dann das Verb.' }
       ],
       comparisons: [
-        { concept: 'Einerseits vs zwar', explanation: 'Einerseits presents two sides evenly; zwar ... aber often makes the second point more important.' }
+        { concept: '„einerseits“ oder „zwar“?', explanation: '„einerseits … andererseits“ zeigt beide Seiten gleich stark. Bei „zwar … aber“ ist der zweite Punkt wichtiger.' }
       ],
       quickSummary: [
-        'Use einerseits ... andererseits for two sides.',
-        'Both words can cause inversion.',
-        'Good B1 opinions need reasons and balance.',
-        'Avoid using the pair when there is no real contrast.'
+        '„einerseits … andererseits“ zeigt zwei Seiten.',
+        'Nach beiden kommt sofort das Verb.',
+        'Eine gute B1-Meinung hat einen Grund.',
+        'Nimm es nur bei einem echten Gegensatz.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Correct: "Einerseits die Miete ist hoch."', answer: 'Einerseits ist die Miete hoch.', explanation: 'Verb second after einerseits.' }
+        { question: 'Korrigiere: „Einerseits die Miete ist hoch.“', answer: 'Einerseits ist die Miete hoch.', explanation: 'Nach „einerseits“ kommt das Verb.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Einerseits ist der Kurs teuer, ___ ist er sehr gut.', answer: 'andererseits', explanation: 'Andererseits balances the first point.' }
+        { sentence: 'Einerseits ist der Kurs teuer, ___ ist er sehr gut.', answer: 'andererseits', explanation: '„andererseits“ nennt die zweite Seite.' }
       ],
       multipleChoice: [
-        { question: 'Which phrase gives a balanced two-sided argument?', options: ['einerseits ... andererseits', 'weder ... noch', 'seitdem ... nachdem'], correctIndex: 0, explanation: 'Einerseits ... andererseits means on the one hand ... on the other hand.' }
+        { question: 'Welches Paar zeigt zwei Seiten einer Sache?', options: ['einerseits … andererseits', 'weder … noch', 'seitdem … nachdem'], correctIndex: 0, explanation: '„einerseits … andererseits“ stellt beide Seiten dar.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: On the one hand the job is interesting, on the other hand it is far away.', correctAnswer: 'Einerseits ist der Job interessant, andererseits ist er weit weg.', explanation: 'Use inversion after both connectors.' }
+        { prompt: 'Sag: Der Job ist interessant. Aber er ist weit weg. (mit „einerseits … andererseits“)', correctAnswer: 'Einerseits ist der Job interessant, andererseits ist er weit weg.', explanation: 'Nach beiden Konnektoren kommt sofort das Verb.' }
       ]
     },
     reviewCards: [
-      { front: 'einerseits ... andererseits', back: 'on the one hand ... on the other hand' },
-      { front: 'Opinion phrase', back: 'Meiner Meinung nach sollte...' }
+      { front: '„einerseits … andererseits“', back: 'Zeigt beide Seiten einer Sache.' },
+      { front: 'Meinung ausdrücken', back: 'Meiner Meinung nach sollte …' }
     ],
     relatedTopics: ['b1-paired-connectors', 'b1-everyday-opinions-agreement']
   }),
   createB1Topic({
     id: 'b1-adjective-comparison-review',
     category: 'Adjectives',
-    title: 'Comparison Review for B1',
-    shortDescription: 'Use comparatives and superlatives accurately in opinions and descriptions.',
-    whyItMatters: 'You often compare apartments, courses, jobs, products, and cities at B1.',
+    title: 'Der Vergleich — Wiederholung für B1',
+    shortDescription: 'Komparativ und Superlativ sicher benutzen — in Meinungen und Beschreibungen.',
+    whyItMatters: 'Auf B1 vergleichst du ständig: Wohnungen, Kurse, Jobs, Produkte und Städte.',
     difficulty: 'medium',
     estimatedMinutes: 22,
     prerequisites: ['a2-comparative-superlative-irregular'],
     tags: ['adjectives', 'comparison', 'opinions'],
     lesson: {
-      overview: 'B1 comparison is not just bigger/smaller. You compare options and justify decisions.',
-      coreRule: 'Use comparative + als for unequal comparison, so ... wie for equal comparison, and am + -sten for superlative predicate forms.',
+      overview: 'Auf B1 sagst du nicht nur „größer“ oder „kleiner“. Du vergleichst Möglichkeiten und begründest deine Entscheidung.',
+      coreRule: 'Ungleich: Komparativ + „als“. Gleich: „so … wie“. Superlativ ohne Nomen: „am … -sten“.',
       detailedExplanation: [
-        'Most comparatives add -er: schneller, billiger, wichtiger.',
-        'Many one-syllable adjectives add an umlaut: alt -> älter, groß -> größer, jung -> jünger.',
-        'Use als for than: größer als, besser als, teurer als.',
-        'Use so ... wie for as ... as: so teuer wie, so gut wie.',
-        'Use am besten, am liebsten, am wichtigsten when the adjective is not directly before a noun.'
+        'Die meisten Adjektive bekommen im Komparativ ein -er: schneller, billiger, wichtiger.',
+        'Viele kurze Adjektive bekommen zusätzlich einen Umlaut: alt → älter, groß → größer, jung → jünger.',
+        'Für einen Unterschied nimmst du „als“: größer als, besser als, teurer als.',
+        'Für Gleichheit nimmst du „so … wie“: so teuer wie, so gut wie.',
+        'Steht kein Nomen dahinter, nimmst du den Superlativ mit „am“: am besten, am liebsten, am wichtigsten.'
       ],
       structurePatterns: [
-        'Adjective + -er + als',
-        'so + adjective + wie',
-        'am + adjective + -sten',
-        'der/die/das + adjective ending + noun'
+        'Adjektiv + -er + als',
+        'so + Adjektiv + wie',
+        'am + Adjektiv + -sten',
+        'der/die/das + Adjektiv mit Endung + Nomen'
       ],
       memoryTips: [
-        'Unequal uses als; equal uses wie.',
-        'Am besten is usually easier than der beste when no noun follows.',
-        'Gern compares as lieber and am liebsten.'
+        'Unterschied → „als“. Gleichheit → „wie“.',
+        'Ohne Nomen ist „am besten“ einfacher als „der beste“.',
+        '„gern“ wird zu „lieber“ und „am liebsten“.'
       ],
       commonMistakes: [
-        { mistake: 'größer wie', whyWrong: 'Unequal comparison uses als.', correctForm: 'größer als' },
-        { mistake: 'mehr gut', whyWrong: 'Gut has an irregular comparative.', correctForm: 'besser' },
-        { mistake: 'am gutesten', whyWrong: 'Gut has an irregular superlative.', correctForm: 'am besten' }
+        { mistake: '„größer wie“ sagen.', whyWrong: 'Bei einem Unterschied steht „als“.', correctForm: 'größer als' },
+        { mistake: '„mehr gut“ sagen.', whyWrong: '„gut“ hat einen unregelmäßigen Komparativ.', correctForm: 'besser' },
+        { mistake: '„am gutesten“ sagen.', whyWrong: '„gut“ hat auch einen unregelmäßigen Superlativ.', correctForm: 'am besten' }
       ],
       examples: [
-        { german: 'Diese Wohnung ist größer als meine alte Wohnung.', english: 'This apartment is bigger than my old apartment.', breakdown: 'Unequal comparison with als.' },
-        { german: 'Der neue Kurs ist genauso teuer wie der alte.', english: 'The new course is just as expensive as the old one.', breakdown: 'Equal comparison with so/genauso ... wie.' },
-        { german: 'Ich finde den zweiten Termin besser.', english: 'I find the second appointment better.', breakdown: 'Irregular comparative of gut.' },
-        { german: 'Am wichtigsten ist die Krankenversicherung.', english: 'The most important thing is health insurance.', breakdown: 'Superlative predicate form.' },
-        { german: 'Ich arbeite lieber vormittags als abends.', english: 'I prefer working in the morning rather than in the evening.', breakdown: 'Gern -> lieber.' },
-        { german: 'Der schnellste Weg ist die U-Bahn.', english: 'The fastest way is the subway.', breakdown: 'Superlative before a noun needs adjective ending.' }
+        { german: 'Diese Wohnung ist größer als meine alte Wohnung.', english: 'Ein Unterschied → „als“.', breakdown: 'Komparativ + als.' },
+        { german: 'Der neue Kurs ist genauso teuer wie der alte.', english: 'Gleichheit → „genauso … wie“.', breakdown: 'so/genauso … wie.' },
+        { german: 'Ich finde den zweiten Termin besser.', english: 'gut → besser (unregelmäßig).', breakdown: 'unregelmäßiger Komparativ.' },
+        { german: 'Am wichtigsten ist die Krankenversicherung.', english: 'Hier steht kein Nomen dahinter → „am wichtigsten“.', breakdown: 'Superlativ mit „am“.' },
+        { german: 'Ich arbeite lieber vormittags als abends.', english: 'gern → lieber.', breakdown: 'gern → lieber → am liebsten.' },
+        { german: 'Der schnellste Weg ist die U-Bahn.', english: 'Hier steht ein Nomen dahinter → das Adjektiv braucht eine Endung.', breakdown: 'Superlativ vor dem Nomen.' }
       ],
       quickSummary: [
-        'Use als for unequal comparisons.',
-        'Use so/genauso ... wie for equality.',
-        'Gut/besser/am besten and gern/lieber/am liebsten are essential.',
-        'Superlatives before nouns need endings.'
+        'Unterschied → „als“.',
+        'Gleichheit → „so/genauso … wie“.',
+        'gut/besser/am besten und gern/lieber/am liebsten musst du können.',
+        'Vor einem Nomen braucht der Superlativ eine Endung.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Correct: "besser wie"', answer: 'besser als', explanation: 'Unequal comparisons use als.' }
+        { question: 'Korrigiere: „besser wie“', answer: 'besser als', explanation: 'Bei einem Unterschied steht „als“.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Der neue Job ist interessanter ___ der alte.', answer: 'als', explanation: 'Use als for than.' }
+        { sentence: 'Der neue Job ist interessanter ___ der alte.', answer: 'als', explanation: 'Ein Unterschied → „als“.' }
       ],
       multipleChoice: [
-        { question: 'What is the superlative of gut?', options: ['am gutesten', 'am besten', 'mehr gut'], correctIndex: 1, explanation: 'Gut is irregular.' }
+        { question: 'Wie heißt der Superlativ von „gut“?', options: ['am gutesten', 'am besten', 'mehr gut'], correctIndex: 1, explanation: '„gut“ ist unregelmäßig.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: The train is faster than the bus.', correctAnswer: 'Der Zug ist schneller als der Bus.', explanation: 'Comparative + als.' }
+        { prompt: 'Sag: Der Zug ist schnell. Der Bus ist langsamer. (mit Komparativ)', correctAnswer: 'Der Zug ist schneller als der Bus.', explanation: 'Komparativ + als.' }
       ]
     },
     reviewCards: [
-      { front: 'than in comparisons', back: 'als' },
-      { front: 'as ... as', back: 'so/genauso ... wie' }
+      { front: 'Wort für den Unterschied', back: 'als' },
+      { front: 'Wort für die Gleichheit', back: 'so/genauso … wie' }
     ],
     relatedTopics: ['b1-adjective-endings-all-patterns']
   }),
   createB1Topic({
     id: 'b1-adjective-endings-all-patterns',
     category: 'Adjectives',
-    title: 'Adjective Endings Across Article Patterns',
-    shortDescription: 'Strengthen adjective endings after definite, indefinite, and no article patterns.',
-    whyItMatters: 'Correct endings make written B1 German much clearer, especially in formal emails and descriptions.',
+    title: 'Adjektivendungen in allen drei Mustern',
+    shortDescription: 'Die Endungen nach der/die/das, nach ein/eine und ganz ohne Artikel.',
+    whyItMatters: 'Mit den richtigen Endungen wird dein geschriebenes Deutsch viel klarer — besonders in formellen E-Mails.',
     difficulty: 'hard',
     estimatedMinutes: 34,
     prerequisites: ['b1-adjective-endings-deeper-review'],
     tags: ['adjectives', 'cases', 'declension'],
     lesson: {
-      overview: 'At B1, adjective endings appear in longer noun phrases: der neue Mietvertrag, einen wichtigen Nachweis, mit gutem Grund.',
-      coreRule: 'If the article clearly shows gender/case, the adjective often takes -e or -en. If no article shows the signal, the adjective carries more information.',
+      overview: 'Auf B1 stehen die Adjektive in längeren Ausdrücken: der neue Mietvertrag, einen wichtigen Nachweis, mit gutem Grund.',
+      coreRule: 'Zeigt der Artikel Genus und Fall klar, endet das Adjektiv meistens auf -e oder -en. Zeigt der Artikel nichts, trägt das Adjektiv das Signal.',
       detailedExplanation: [
-        'After der-words, the article carries most of the grammar signal, so adjectives are often weak: der neue Vertrag, mit dem neuen Vertrag.',
-        'After ein-words, some forms do not show the full signal, so the adjective must help: ein neuer Vertrag, ein neues Formular.',
-        'Without an article, the adjective carries the case/gender signal more strongly: mit gutem Grund, frische Luft, kaltes Wasser.',
-        'Dative plural is very stable: mit den neuen Kollegen, mit neuen Kollegen.',
-        'At B1, focus on high-frequency patterns instead of memorizing every table at once.'
+        'Nach der/die/das trägt der Artikel das Signal. Das Adjektiv ist dann schwach: der neue Vertrag, mit dem neuen Vertrag.',
+        'Nach „ein“ fehlt manchmal das Signal. Dann muss das Adjektiv helfen: ein neuer Vertrag, ein neues Formular.',
+        'Ohne Artikel trägt das Adjektiv das Signal ganz allein: mit gutem Grund, frische Luft, kaltes Wasser.',
+        'Der Dativ Plural ist einfach: mit den neuen Kollegen, mit neuen Kollegen.',
+        'Lerne auf B1 die häufigen Muster — nicht die ganze Tabelle auf einmal.'
       ],
       structurePatterns: [
-        'der/die/das + adjective + -e/-en + noun',
-        'ein/eine/ein + adjective signal + noun',
-        'no article + stronger adjective ending + noun',
-        'dative often uses -en after an article'
+        'der/die/das + Adjektiv auf -e/-en + Nomen',
+        'ein/eine/ein + Adjektiv mit Signal + Nomen',
+        'ohne Artikel + starke Adjektivendung + Nomen',
+        'Im Dativ endet das Adjektiv nach einem Artikel fast immer auf -en'
       ],
       memoryTips: [
-        'Ask: who carries the grammar signal, the article or the adjective?',
-        'Dative is an -en-friendly zone.',
-        'Practice noun phrases from real life: wichtiger Termin, neue Adresse, mit gutem Grund.'
+        'Frag dich: Wer trägt das Signal — der Artikel oder das Adjektiv?',
+        'Der Dativ liebt die Endung -en.',
+        'Übe echte Ausdrücke: wichtiger Termin, neue Adresse, mit gutem Grund.'
       ],
       commonMistakes: [
-        { mistake: 'ein neue Vertrag', whyWrong: 'Masculine nominative after ein needs adjective -er.', correctForm: 'ein neuer Vertrag' },
-        { mistake: 'mit gut Grund', whyWrong: 'Dative masculine without article needs -em.', correctForm: 'mit gutem Grund' },
-        { mistake: 'die alten Wohnung', whyWrong: 'Feminine nominative with die needs -e.', correctForm: 'die alte Wohnung' }
+        { mistake: '„ein neue Vertrag“ sagen.', whyWrong: '„ein“ zeigt hier nichts. Das Adjektiv braucht das -er.', correctForm: 'ein neuer Vertrag' },
+        { mistake: '„mit gut Grund“ sagen.', whyWrong: 'Ohne Artikel braucht der Dativ maskulin die Endung -em.', correctForm: 'mit gutem Grund' },
+        { mistake: '„die alten Wohnung“ sagen.', whyWrong: 'Nach „die“ im Nominativ feminin endet das Adjektiv auf -e.', correctForm: 'die alte Wohnung' }
       ],
       examples: [
-        { german: 'Der neue Mietvertrag liegt auf dem Tisch.', english: 'The new rental contract is on the table.', breakdown: 'Definite article, adjective -e.' },
-        { german: 'Ich habe einen wichtigen Nachweis vergessen.', english: 'I forgot an important proof/document.', breakdown: 'Masculine accusative after einen, adjective -en.' },
-        { german: 'Wir suchen eine helle Wohnung mit niedrigen Nebenkosten.', english: 'We are looking for a bright apartment with low additional costs.', breakdown: 'Eine helle; dative plural after mit: niedrigen.' },
-        { german: 'Mit gutem Grund habe ich den Termin verschoben.', english: 'I postponed the appointment for good reason.', breakdown: 'No article, dative masculine: gutem.' },
-        { german: 'Frische Luft hilft mir bei Kopfschmerzen.', english: 'Fresh air helps me with headaches.', breakdown: 'No article feminine nominative: frische.' },
-        { german: 'Das ausgefüllte Formular muss unterschrieben werden.', english: 'The completed form must be signed.', breakdown: 'Participial adjective with ending.' }
+        { german: 'Der neue Mietvertrag liegt auf dem Tisch.', english: 'Der Artikel zeigt alles → das Adjektiv endet auf -e.', breakdown: 'der + neue.' },
+        { german: 'Ich habe einen wichtigen Nachweis vergessen.', english: 'Nach „einen“ im Akkusativ endet das Adjektiv auf -en.', breakdown: 'einen + wichtigen.' },
+        { german: 'Wir suchen eine helle Wohnung mit niedrigen Nebenkosten.', english: 'Zwei Muster in einem Satz: eine helle + Dativ Plural mit -en.', breakdown: 'eine helle; mit niedrigen.' },
+        { german: 'Mit gutem Grund habe ich den Termin verschoben.', english: 'Ohne Artikel trägt das Adjektiv das Signal: -em für den Dativ.', breakdown: 'ohne Artikel, Dativ maskulin → gutem.' },
+        { german: 'Frische Luft hilft mir bei Kopfschmerzen.', english: 'Ohne Artikel, feminin Nominativ → frische.', breakdown: 'ohne Artikel, feminin.' },
+        { german: 'Das ausgefüllte Formular muss unterschrieben werden.', english: 'Auch ein Partizip bekommt vor dem Nomen eine Endung.', breakdown: 'das + ausgefüllte.' }
       ],
       quickSummary: [
-        'Der-words usually make adjectives weak.',
-        'Ein-words sometimes make adjectives carry the missing signal.',
-        'No article means stronger adjective endings.',
-        'Dative often pushes adjectives toward -en or strong dative endings.'
+        'Nach der/die/das ist das Adjektiv schwach.',
+        'Nach „ein“ muss das Adjektiv manchmal das Signal tragen.',
+        'Ohne Artikel trägt das Adjektiv das Signal allein.',
+        'Der Dativ endet fast immer auf -en oder -em.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Correct: "ein wichtig Termin"', answer: 'ein wichtiger Termin', explanation: 'Masculine nominative needs -er after ein.' }
+        { question: 'Korrigiere: „ein wichtig Termin“', answer: 'ein wichtiger Termin', explanation: '„ein“ zeigt nichts → das Adjektiv braucht -er.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Ich brauche einen neu___ Ausweis.', answer: 'en', explanation: 'Masculine accusative after einen takes -en.' }
+        { sentence: 'Ich brauche einen neu___ Ausweis.', answer: 'en', explanation: 'Nach „einen“ im Akkusativ endet das Adjektiv auf -en.' }
       ],
       multipleChoice: [
-        { question: 'Which phrase is correct?', options: ['mit gutem Grund', 'mit guter Grund', 'mit guten Grund'], correctIndex: 0, explanation: 'Dative masculine without article: gutem Grund.' }
+        { question: 'Welcher Ausdruck ist richtig?', options: ['mit gutem Grund', 'mit guter Grund', 'mit guten Grund'], correctIndex: 0, explanation: 'Ohne Artikel, Dativ maskulin → gutem Grund.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: I need a new certificate.', correctAnswer: 'Ich brauche eine neue Bescheinigung.', explanation: 'Feminine accusative with eine uses neue.' }
+        { prompt: 'Sag: Du brauchst eine neue Bescheinigung.', correctAnswer: 'Ich brauche eine neue Bescheinigung.', explanation: 'Feminin im Akkusativ: eine neue.' }
       ]
     },
     reviewCards: [
-      { front: 'ein + masculine nominative adjective', back: 'ein neuer Vertrag' },
-      { front: 'dative masculine no article', back: 'mit gutem Grund' }
+      { front: '„ein“ + Adjektiv, maskulin Nominativ', back: 'ein neuer Vertrag' },
+      { front: 'Dativ maskulin ohne Artikel', back: 'mit gutem Grund' }
     ],
     relatedTopics: ['b1-adjective-nominalization', 'b1-genitive-intro-articles']
   }),
   createB1Topic({
     id: 'b1-participles-as-adjectives',
     category: 'Adjectives',
-    title: 'Participles as Adjectives',
-    shortDescription: 'Use Partizip II and present participles before nouns: das geöffnete Fenster, ein passender Termin.',
-    whyItMatters: 'Official German uses participial adjectives everywhere: signed forms, closed counters, attached documents.',
+    title: 'Partizipien als Adjektive',
+    shortDescription: 'Partizip II und Partizip I vor dem Nomen: das geöffnete Fenster, ein passender Termin.',
+    whyItMatters: 'In offiziellen Texten stehen sie überall: unterschriebene Formulare, geschlossene Schalter, fehlende Unterlagen.',
     difficulty: 'hard',
     estimatedMinutes: 28,
     prerequisites: ['b1-adjective-endings-all-patterns', 'b1-perfekt-vs-praeteritum'],
     tags: ['adjectives', 'participles', 'formal German'],
     lesson: {
-      overview: 'Participles can behave like adjectives before nouns. They describe a state, result, or ongoing quality.',
-      coreRule: 'Partizip II often describes a completed result; Partizip I often describes an active or ongoing quality. Both take adjective endings before nouns.',
+      overview: 'Ein Partizip kann vor einem Nomen wie ein Adjektiv stehen. Es beschreibt ein Ergebnis oder eine Eigenschaft.',
+      coreRule: 'Das Partizip II zeigt ein fertiges Ergebnis. Das Partizip I zeigt etwas Aktives. Beide bekommen vor dem Nomen eine Adjektivendung.',
       detailedExplanation: [
-        'Partizip II examples: geöffnet, gekauft, unterschrieben, ausgefüllt. They often mean opened, bought, signed, filled out.',
-        'Partizip I is formed with verb + -d: passend, fehlend, dringend. It often means doing or suitable.',
-        'Before a noun, these forms take normal adjective endings: das geöffnete Fenster, die fehlenden Unterlagen.',
-        'This structure is common in official letters because it compresses information.',
-        'You do not need to use it constantly in speech, but recognizing it is important.'
+        'Partizip II: geöffnet, gekauft, unterschrieben, ausgefüllt. Die Handlung ist fertig.',
+        'Partizip I bildest du mit Verb + -d: passend, fehlend, dringend. Es beschreibt etwas Aktives.',
+        'Vor einem Nomen bekommen beide die normale Adjektivendung: das geöffnete Fenster, die fehlenden Unterlagen.',
+        'Diese Struktur steht oft in offiziellen Briefen, weil sie viel Information kurz zusammenfasst.',
+        'Du musst sie nicht ständig selbst benutzen — aber du musst sie erkennen.'
       ],
       structurePatterns: [
-        'der/die/das + Partizip II + adjective ending + noun',
-        'ein/eine/ein + Partizip II + adjective ending + noun',
-        'Partizip I: verb stem + -end + adjective ending',
-        'plural: die fehlenden Unterlagen'
+        'der/die/das + Partizip II + Endung + Nomen',
+        'ein/eine/ein + Partizip II + Endung + Nomen',
+        'Partizip I: Verbstamm + -end + Endung',
+        'Plural: die fehlenden Unterlagen'
       ],
       memoryTips: [
-        'Partizip II often feels finished.',
-        'Partizip I often feels active or ongoing.',
-        'After the participle, still apply adjective endings.'
+        'Das Partizip II fühlt sich fertig an.',
+        'Das Partizip I fühlt sich aktiv an.',
+        'Auch nach dem Partizip gelten die normalen Adjektivendungen.'
       ],
       commonMistakes: [
-        { mistake: 'das geöffnet Fenster', whyWrong: 'The participle needs an adjective ending before the noun.', correctForm: 'das geöffnete Fenster' },
-        { mistake: 'die fehlende Unterlagen', whyWrong: 'Plural with die needs -en.', correctForm: 'die fehlenden Unterlagen' },
-        { mistake: 'ein passen Termin', whyWrong: 'Present participle needs -d plus ending.', correctForm: 'ein passender Termin' }
+        { mistake: '„das geöffnet Fenster“ sagen.', whyWrong: 'Vor dem Nomen braucht das Partizip eine Endung.', correctForm: 'das geöffnete Fenster' },
+        { mistake: '„die fehlende Unterlagen“ sagen.', whyWrong: 'Nach „die“ im Plural endet es auf -en.', correctForm: 'die fehlenden Unterlagen' },
+        { mistake: '„ein passen Termin“ sagen.', whyWrong: 'Das Partizip I braucht ein -d und dann die Endung.', correctForm: 'ein passender Termin' }
       ],
       examples: [
-        { german: 'Das ausgefüllte Formular liegt im Umschlag.', english: 'The filled-out form is in the envelope.', breakdown: 'Partizip II used as adjective.' },
-        { german: 'Bitte bringen Sie den unterschriebenen Vertrag mit.', english: 'Please bring the signed contract.', breakdown: 'Masculine accusative after den: unterschriebenen.' },
-        { german: 'Die fehlenden Unterlagen müssen nachgereicht werden.', english: 'The missing documents must be submitted later.', breakdown: 'Partizip I adjective in plural.' },
-        { german: 'Ich suche einen passenden Termin.', english: 'I am looking for a suitable appointment.', breakdown: 'Passend is present participle from passen.' },
-        { german: 'Der geschlossene Schalter öffnet erst morgen.', english: 'The closed counter opens only tomorrow.', breakdown: 'Completed state.' },
-        { german: 'Das gekaufte Ticket kann nicht erstattet werden.', english: 'The purchased ticket cannot be refunded.', breakdown: 'Official style with participial adjective.' }
+        { german: 'Das ausgefüllte Formular liegt im Umschlag.', english: 'Das Formular ist schon fertig ausgefüllt.', breakdown: 'Partizip II + Endung -e.' },
+        { german: 'Bitte bringen Sie den unterschriebenen Vertrag mit.', english: 'Nach „den“ im Akkusativ endet es auf -en.', breakdown: 'den + unterschriebenen.' },
+        { german: 'Die fehlenden Unterlagen müssen nachgereicht werden.', english: 'Partizip I: Die Unterlagen fehlen gerade.', breakdown: 'fehlend + Endung -en (Plural).' },
+        { german: 'Ich suche einen passenden Termin.', english: '„passend“ kommt vom Verb „passen“.', breakdown: 'passend + Endung -en.' },
+        { german: 'Der geschlossene Schalter öffnet erst morgen.', english: 'Der Schalter ist zu — ein fertiger Zustand.', breakdown: 'Partizip II + Endung -e.' },
+        { german: 'Das gekaufte Ticket kann nicht erstattet werden.', english: 'So klingt ein offizieller Text.', breakdown: 'Partizip II + Endung -e.' }
       ],
       quickSummary: [
-        'Partizip II as adjective often describes a result.',
-        'Partizip I as adjective often describes active quality.',
-        'Both need adjective endings before nouns.',
-        'This pattern is common in formal German.'
+        'Partizip II als Adjektiv = ein fertiges Ergebnis.',
+        'Partizip I als Adjektiv = etwas Aktives.',
+        'Beide brauchen vor dem Nomen eine Endung.',
+        'Sehr häufig im formellen Deutsch.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Correct: "die fehlende Unterlagen"', answer: 'die fehlenden Unterlagen', explanation: 'Plural with die takes -en.' }
+        { question: 'Korrigiere: „die fehlende Unterlagen“', answer: 'die fehlenden Unterlagen', explanation: 'Nach „die“ im Plural endet es auf -en.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Bitte bringen Sie den unterschrieben___ Vertrag mit.', answer: 'en', explanation: 'Masculine accusative after den takes -en.' }
+        { sentence: 'Bitte bringen Sie den unterschrieben___ Vertrag mit.', answer: 'en', explanation: 'Nach „den“ im Akkusativ endet es auf -en.' }
       ],
       multipleChoice: [
-        { question: 'Which means "the completed form"?', options: ['das ausgefüllte Formular', 'das ausfüllen Formular', 'das Formular ausgefüllt'], correctIndex: 0, explanation: 'Partizip II before noun needs adjective ending.' }
+        { question: 'Welcher Ausdruck ist richtig?', options: ['das ausgefüllte Formular', 'das ausfüllen Formular', 'das Formular ausgefüllt'], correctIndex: 0, explanation: 'Das Partizip II braucht vor dem Nomen eine Endung.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: I am looking for a suitable appointment.', correctAnswer: 'Ich suche einen passenden Termin.', explanation: 'Passend takes -en after masculine accusative einen.' }
+        { prompt: 'Sag: Du suchst einen Termin, der passt. (mit „passend“)', correctAnswer: 'Ich suche einen passenden Termin.', explanation: 'Nach „einen“ im Akkusativ endet „passend“ auf -en.' }
       ]
     },
     reviewCards: [
-      { front: 'signed contract', back: 'der unterschriebene Vertrag / den unterschriebenen Vertrag' },
-      { front: 'missing documents', back: 'die fehlenden Unterlagen' }
+      { front: 'Der Vertrag ist unterschrieben', back: 'der unterschriebene Vertrag / den unterschriebenen Vertrag' },
+      { front: 'Die Unterlagen fehlen', back: 'die fehlenden Unterlagen' }
     ],
     relatedTopics: ['b1-passive-present-praeteritum', 'b1-adjective-endings-all-patterns']
   }),
   createB1Topic({
     id: 'b1-adjective-preposition-patterns',
     category: 'Adjectives',
-    title: 'Adjectives with Prepositions',
-    shortDescription: 'Learn useful patterns like stolz auf, interessiert an, zufrieden mit, and verantwortlich für.',
-    whyItMatters: 'These patterns help you talk about feelings, opinions, responsibility, and satisfaction naturally.',
+    title: 'Adjektive mit Präposition',
+    shortDescription: 'Feste Ausdrücke wie stolz auf, interessiert an, zufrieden mit und verantwortlich für.',
+    whyItMatters: 'Damit sprichst du über Gefühle, Meinungen, Verantwortung und Zufriedenheit.',
     difficulty: 'medium',
     estimatedMinutes: 24,
     prerequisites: ['b1-verbs-with-prepositions-depth'],
     tags: ['adjectives', 'prepositions', 'cases'],
     lesson: {
-      overview: 'Some adjectives are tied to fixed prepositions, just like many verbs. The preposition often decides the case.',
-      coreRule: 'Learn adjective + preposition + case as one unit: stolz auf + accusative, interessiert an + dative, zufrieden mit + dative, verantwortlich für + accusative.',
+      overview: 'Manche Adjektive haben eine feste Präposition — genau wie viele Verben. Die Präposition bestimmt den Fall.',
+      coreRule: 'Lerne Adjektiv + Präposition + Fall zusammen: stolz auf + Akkusativ, interessiert an + Dativ, zufrieden mit + Dativ, verantwortlich für + Akkusativ.',
       detailedExplanation: [
-        'Stolz auf takes accusative when you are proud of something or someone.',
-        'Interessiert an takes dative when you are interested in a topic, job, or apartment.',
-        'Zufrieden mit takes dative when you are satisfied with a service, result, or situation.',
-        'Verantwortlich für takes accusative when someone is responsible for a task or area.',
-        'These patterns often appear in job interviews, customer service, and complaints.'
+        'stolz auf + Akkusativ: Du freust dich über etwas, das du geschafft hast.',
+        'interessiert an + Dativ: Ein Thema, eine Stelle oder eine Wohnung findest du interessant.',
+        'zufrieden mit + Dativ: Ein Service, ein Ergebnis oder eine Situation ist gut für dich.',
+        'verantwortlich für + Akkusativ: Eine Person kümmert sich um eine Aufgabe oder einen Bereich.',
+        'Diese Ausdrücke brauchst du im Vorstellungsgespräch, beim Kundenservice und in Beschwerden.'
       ],
       structurePatterns: [
-        'stolz auf + accusative',
-        'interessiert an + dative',
-        'zufrieden mit + dative',
-        'verantwortlich für + accusative'
+        'stolz auf + Akkusativ',
+        'interessiert an + Dativ',
+        'zufrieden mit + Dativ',
+        'verantwortlich für + Akkusativ'
       ],
       memoryTips: [
-        'Do not translate the preposition from English.',
-        'Store the case with the phrase.',
-        'Für is accusative; mit and an location-like interest often use dative here.'
+        'Übersetze die Präposition nicht aus deiner Sprache.',
+        'Lerne den Fall immer gleich mit.',
+        '„für“ steht mit dem Akkusativ. „mit“ und „an“ stehen hier mit dem Dativ.'
       ],
       commonMistakes: [
-        { mistake: 'interessiert für Deutsch', whyWrong: 'The adjective interessiert uses an + dative.', correctForm: 'interessiert an Deutsch / an der Stelle' },
-        { mistake: 'zufrieden über den Service', whyWrong: 'Zufrieden normally uses mit + dative.', correctForm: 'zufrieden mit dem Service' },
-        { mistake: 'verantwortlich für dem Bereich', whyWrong: 'Für takes accusative.', correctForm: 'verantwortlich für den Bereich' }
+        { mistake: '„interessiert für Deutsch“ sagen.', whyWrong: 'Das Adjektiv „interessiert“ steht mit „an“ + Dativ.', correctForm: 'interessiert an Deutsch / an der Stelle' },
+        { mistake: '„zufrieden über den Service“ sagen.', whyWrong: '„zufrieden“ steht mit „mit“ + Dativ.', correctForm: 'zufrieden mit dem Service' },
+        { mistake: '„verantwortlich für dem Bereich“ sagen.', whyWrong: '„für“ steht mit dem Akkusativ.', correctForm: 'verantwortlich für den Bereich' }
       ],
       examples: [
-        { german: 'Ich bin stolz auf meine Fortschritte.', english: 'I am proud of my progress.', breakdown: 'Stolz auf + accusative plural.' },
-        { german: 'Sie ist an der Stelle interessiert.', english: 'She is interested in the position.', breakdown: 'Interessiert an + dative.' },
-        { german: 'Wir sind mit dem Service zufrieden.', english: 'We are satisfied with the service.', breakdown: 'Mit + dative.' },
-        { german: 'Wer ist für die Anmeldung verantwortlich?', english: 'Who is responsible for the registration?', breakdown: 'Für + accusative.' },
-        { german: 'Ich bin dankbar für Ihre Hilfe.', english: 'I am grateful for your help.', breakdown: 'Dankbar für + accusative.' },
-        { german: 'Der Vermieter ist mit der Reparatur einverstanden.', english: 'The landlord agrees with the repair.', breakdown: 'Einverstanden mit + dative.' }
+        { german: 'Ich bin stolz auf meine Fortschritte.', english: 'stolz auf + Akkusativ.', breakdown: 'auf + Akkusativ.' },
+        { german: 'Sie ist an der Stelle interessiert.', english: 'interessiert an + Dativ.', breakdown: 'an + Dativ.' },
+        { german: 'Wir sind mit dem Service zufrieden.', english: 'zufrieden mit + Dativ.', breakdown: 'mit + Dativ.' },
+        { german: 'Wer ist für die Anmeldung verantwortlich?', english: 'verantwortlich für + Akkusativ.', breakdown: 'für + Akkusativ.' },
+        { german: 'Ich bin dankbar für Ihre Hilfe.', english: 'dankbar für + Akkusativ.', breakdown: 'für + Akkusativ.' },
+        { german: 'Der Vermieter ist mit der Reparatur einverstanden.', english: 'einverstanden mit + Dativ.', breakdown: 'mit + Dativ.' }
       ],
       quickSummary: [
-        'Many adjectives have fixed prepositions.',
-        'The preposition decides the case.',
-        'Learn useful patterns as chunks.',
-        'These phrases are common in formal B1 situations.'
+        'Viele Adjektive haben eine feste Präposition.',
+        'Die Präposition bestimmt den Fall.',
+        'Lerne den ganzen Ausdruck auswendig.',
+        'Sehr häufig in formellen Situationen.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Which preposition: zufrieden ___ dem Service?', answer: 'mit', explanation: 'Zufrieden mit + dative.' }
+        { question: 'Welche Präposition: zufrieden ___ dem Service?', answer: 'mit', explanation: 'zufrieden mit + Dativ.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Ich bin interessiert ___ der Wohnung.', answer: 'an', explanation: 'Interessiert an + dative.' }
+        { sentence: 'Ich bin interessiert ___ der Wohnung.', answer: 'an', explanation: 'interessiert an + Dativ.' }
       ],
       multipleChoice: [
-        { question: 'Which phrase is correct?', options: ['stolz mit meine Arbeit', 'stolz auf meine Arbeit', 'stolz an meiner Arbeit'], correctIndex: 1, explanation: 'Stolz auf + accusative.' }
+        { question: 'Welcher Ausdruck ist richtig?', options: ['stolz mit meine Arbeit', 'stolz auf meine Arbeit', 'stolz an meiner Arbeit'], correctIndex: 1, explanation: 'stolz auf + Akkusativ.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: I am satisfied with the result.', correctAnswer: 'Ich bin mit dem Ergebnis zufrieden.', explanation: 'Zufrieden mit + dative.' }
+        { prompt: 'Sag: Das Ergebnis ist gut für dich. (mit „zufrieden mit“)', correctAnswer: 'Ich bin mit dem Ergebnis zufrieden.', explanation: 'zufrieden mit + Dativ.' }
       ]
     },
     reviewCards: [
-      { front: 'interested in', back: 'interessiert an + dative' },
-      { front: 'responsible for', back: 'verantwortlich für + accusative' }
+      { front: 'interessiert', back: 'interessiert an + Dativ' },
+      { front: 'verantwortlich', back: 'verantwortlich für + Akkusativ' }
     ],
     relatedTopics: ['b1-da-wo-compounds', 'b1-verbs-with-prepositions-depth']
   }),
   createB1Topic({
     id: 'b1-relative-pronouns-overview',
     category: 'Pronouns',
-    title: 'Relative Pronouns Overview',
-    shortDescription: 'Use der, die, das, den, dem, der, denen to add information about a noun.',
-    whyItMatters: 'Relative clauses let you combine ideas smoothly: the doctor who helped me, the form that I filled out.',
+    title: 'Die Relativpronomen im Überblick',
+    shortDescription: 'der, die, das, den, dem, der, denen — alle Formen auf einen Blick.',
+    whyItMatters: 'Mit Relativsätzen verbindest du zwei Ideen: der Arzt, der mir geholfen hat; das Formular, das ich ausgefüllt habe.',
     difficulty: 'hard',
     estimatedMinutes: 30,
     prerequisites: ['b1-relative-clauses-core'],
     tags: ['relative clauses', 'pronouns', 'subordinate clauses'],
     lesson: {
-      overview: 'Relative pronouns look similar to definite articles, but their case comes from their job inside the relative clause.',
-      coreRule: 'Choose the relative pronoun by gender/number of the noun it refers to and by case inside the relative clause.',
+      overview: 'Die Relativpronomen sehen fast aus wie die Artikel. Aber ihren Fall bekommen sie aus ihrer Rolle IM Relativsatz.',
+      coreRule: 'Genus und Numerus kommen vom Nomen. Der Fall kommt aus der Rolle im Relativsatz.',
       detailedExplanation: [
-        'Gender and number come from the noun before the comma: der Mann, die Frau, das Formular, die Dokumente.',
-        'Case comes from the role inside the relative clause. If the relative pronoun is the direct object, use accusative.',
-        'Dative relative pronouns are dem for masculine/neuter, der for feminine, and denen for plural.',
-        'The conjugated verb goes to the end of the relative clause.',
-        'At B1, relative clauses are one of the best ways to make your German sound connected and clear.'
+        'Genus und Numerus kommen vom Nomen vor dem Komma: der Mann, die Frau, das Formular, die Dokumente.',
+        'Der Fall kommt aus der Rolle im Relativsatz. Ist das Pronomen das direkte Objekt, steht es im Akkusativ.',
+        'Im Dativ heißen die Formen: dem (maskulin/neutral), der (feminin), denen (Plural).',
+        'Das konjugierte Verb steht am Ende des Relativsatzes.',
+        'Auf B1 sind Relativsätze der beste Weg, damit dein Deutsch verbunden und klar klingt.'
       ],
       structurePatterns: [
-        'noun, der/die/das + ... + verb',
-        'noun, den/die/das + subject + ... + verb',
-        'noun, dem/der/dem/denen + subject + ... + verb',
-        'preposition + relative pronoun + ... + verb'
+        'Nomen, der/die/das + … + Verb',
+        'Nomen, den/die/das + Subjekt + … + Verb',
+        'Nomen, dem/der/denen + Subjekt + … + Verb',
+        'Präposition + Relativpronomen + … + Verb'
       ],
       memoryTips: [
-        'First identify the noun; then identify the pronoun job in the clause.',
-        'Plural dative relative pronoun is denen.',
-        'Relative clauses are verb-final.'
+        'Erst das Nomen suchen, dann die Rolle im Relativsatz.',
+        'Im Dativ Plural heißt es „denen“.',
+        'Im Relativsatz steht das Verb immer am Ende.'
       ],
       commonMistakes: [
-        { mistake: 'Der Mann, der ich gesehen habe', whyWrong: 'The man is the direct object in the relative clause.', correctForm: 'Der Mann, den ich gesehen habe' },
-        { mistake: 'Die Frau, die ich geholfen habe', whyWrong: 'Helfen takes dative.', correctForm: 'Die Frau, der ich geholfen habe' },
-        { mistake: 'Die Kollegen, denen ich kenne', whyWrong: 'Kennen takes accusative plural die.', correctForm: 'Die Kollegen, die ich kenne' }
+        { mistake: '„Der Mann, der ich gesehen habe“ sagen.', whyWrong: 'Im Relativsatz ist der Mann das direkte Objekt.', correctForm: 'Der Mann, den ich gesehen habe' },
+        { mistake: '„Die Frau, die ich geholfen habe“ sagen.', whyWrong: '„helfen“ steht mit dem Dativ.', correctForm: 'Die Frau, der ich geholfen habe' },
+        { mistake: '„Die Kollegen, denen ich kenne“ sagen.', whyWrong: '„kennen“ steht mit dem Akkusativ — im Plural also „die“.', correctForm: 'Die Kollegen, die ich kenne' }
       ],
       examples: [
-        { german: 'Das ist der Arzt, der mir geholfen hat.', english: 'That is the doctor who helped me.', breakdown: 'Der is subject of the relative clause.' },
-        { german: 'Das ist der Arzt, den ich gestern gesehen habe.', english: 'That is the doctor whom I saw yesterday.', breakdown: 'Den is masculine accusative.' },
-        { german: 'Die Sachbearbeiterin, der ich geschrieben habe, ist heute nicht da.', english: 'The clerk whom I wrote to is not there today.', breakdown: 'Schreiben to a person uses dative.' },
-        { german: 'Das Formular, das ich ausgefüllt habe, war falsch.', english: 'The form that I filled out was wrong.', breakdown: 'Das is neuter accusative.' },
-        { german: 'Die Kollegen, denen ich geholfen habe, bedanken sich.', english: 'The colleagues whom I helped thank me.', breakdown: 'Dative plural relative pronoun: denen.' },
-        { german: 'Die Wohnung, in der wir wohnen, ist ruhig.', english: 'The apartment in which we live is quiet.', breakdown: 'Preposition + dative relative pronoun.' }
+        { german: 'Das ist der Arzt, der mir geholfen hat.', english: 'Der Arzt hilft — er ist das Subjekt im Relativsatz.', breakdown: 'Nominativ maskulin → der.' },
+        { german: 'Das ist der Arzt, den ich gestern gesehen habe.', english: 'Ich habe ihn gesehen — er ist das Objekt.', breakdown: 'Akkusativ maskulin → den.' },
+        { german: 'Die Sachbearbeiterin, der ich geschrieben habe, ist heute nicht da.', english: 'Man schreibt jemandem — also Dativ.', breakdown: 'Dativ feminin → der.' },
+        { german: 'Das Formular, das ich ausgefüllt habe, war falsch.', english: 'Ich habe es ausgefüllt — Akkusativ neutral.', breakdown: 'Akkusativ neutral → das.' },
+        { german: 'Die Kollegen, denen ich geholfen habe, bedanken sich.', english: '„helfen“ + Dativ Plural → denen.', breakdown: 'Dativ Plural → denen.' },
+        { german: 'Die Wohnung, in der wir wohnen, ist ruhig.', english: 'Die Präposition steht vor dem Relativpronomen.', breakdown: 'in + Dativ feminin → in der.' }
       ],
       quickSummary: [
-        'Relative pronouns refer back to a noun.',
-        'Gender/number come from the noun.',
-        'Case comes from the pronoun job in the relative clause.',
-        'The relative clause verb goes to the end.'
+        'Das Relativpronomen zeigt zurück auf ein Nomen.',
+        'Genus und Numerus kommen vom Nomen.',
+        'Der Fall kommt aus der Rolle im Relativsatz.',
+        'Das Verb steht am Ende.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Correct: "Der Mann, der ich gesehen habe"', answer: 'Der Mann, den ich gesehen habe', explanation: 'Masculine accusative is den.' }
+        { question: 'Korrigiere: „Der Mann, der ich gesehen habe“', answer: 'Der Mann, den ich gesehen habe', explanation: 'Akkusativ maskulin → den.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Die Kollegin, ___ ich geholfen habe, ist freundlich.', answer: 'der', explanation: 'Helfen takes dative; feminine dative relative pronoun is der.' }
+        { sentence: 'Die Kollegin, ___ ich geholfen habe, ist freundlich.', answer: 'der', explanation: '„helfen“ + Dativ; feminin Dativ → der.' }
       ],
       multipleChoice: [
-        { question: 'Which is dative plural relative pronoun?', options: ['die', 'denen', 'dessen'], correctIndex: 1, explanation: 'Denen is dative plural.' }
+        { question: 'Wie heißt das Relativpronomen im Dativ Plural?', options: ['die', 'denen', 'dessen'], correctIndex: 1, explanation: 'Im Dativ Plural heißt es „denen“.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: The form that I filled out was long.', correctAnswer: 'Das Formular, das ich ausgefüllt habe, war lang.', explanation: 'Neuter accusative relative pronoun is das.' }
+        { prompt: 'Sag: Das Formular war lang. Du hast es ausgefüllt. (als Relativsatz)', correctAnswer: 'Das Formular, das ich ausgefüllt habe, war lang.', explanation: 'Akkusativ neutral → das.' }
       ]
     },
     reviewCards: [
-      { front: 'dative plural relative pronoun', back: 'denen' },
-      { front: 'Masculine accusative relative pronoun', back: 'den' }
+      { front: 'Relativpronomen im Dativ Plural', back: 'denen' },
+      { front: 'Relativpronomen maskulin, Akkusativ', back: 'den' }
     ],
     relatedTopics: ['b1-relative-clauses-core', 'b1-relative-dative-plural']
   }),
   createB1Topic({
     id: 'b1-indefinite-quantifier-pronouns',
     category: 'Pronouns',
-    title: 'Indefinite and Quantity Pronouns',
-    shortDescription: 'Use manche, einige, mehrere, viele, wenige, jemand, niemand, etwas, and nichts.',
-    whyItMatters: 'These words help you speak generally without naming every person or thing.',
+    title: 'Indefinitpronomen und Mengenwörter',
+    shortDescription: 'manche, einige, mehrere, viele, wenige, jemand, niemand, etwas und nichts.',
+    whyItMatters: 'Mit diesen Wörtern sprichst du allgemein — du musst nicht jede Person und jede Sache nennen.',
     difficulty: 'medium',
     estimatedMinutes: 24,
     prerequisites: ['a2-indefinite-pronouns'],
     tags: ['pronouns', 'quantity', 'general statements'],
     lesson: {
-      overview: 'B1 German needs more precise vague language: some people, several documents, few options, someone, nobody, something, nothing.',
-      coreRule: 'Use indefinite and quantity pronouns to refer to unclear, unknown, or general people and things; many of them can also behave like determiners before nouns.',
+      overview: 'Auf B1 brauchst du genauere Wörter für unbestimmte Mengen: einige Leute, mehrere Dokumente, wenige Möglichkeiten.',
+      coreRule: 'Diese Wörter stehen für unbekannte oder allgemeine Personen und Sachen. Viele können auch vor einem Nomen stehen.',
       detailedExplanation: [
-        'Manche means some in the sense of certain people or things. Einige means some/a few.',
-        'Mehrere means several. Viele means many. Wenige means few.',
-        'Jemand and niemand refer to people; etwas and nichts refer to things or ideas.',
-        'These words can replace nouns or stand before nouns: Viele kommen später. Viele Kollegen kommen später.',
-        'With negative words like niemand and nichts, do not add another nicht in standard German.'
+        '„manche“ = bestimmte Leute oder Dinge. „einige“ = ein paar.',
+        '„mehrere“ = mehr als zwei. „viele“ = eine große Menge. „wenige“ = eine kleine Menge.',
+        '„jemand“ und „niemand“ stehen für PERSONEN. „etwas“ und „nichts“ stehen für SACHEN.',
+        'Sie können ein Nomen ersetzen oder davor stehen: Viele kommen später. / Viele Kollegen kommen später.',
+        'Bei „niemand“ und „nichts“ darfst du KEIN zusätzliches „nicht“ benutzen.'
       ],
       structurePatterns: [
-        'Manche/Einige/Mehrere/Viele/Wenige + plural noun',
-        'Jemand/Niemand + singular verb',
-        'Etwas/Nichts + adjective or noun idea',
-        'Viele/Wenige + verb plural when used as subject'
+        'Manche/Einige/Mehrere/Viele/Wenige + Nomen im Plural',
+        'Jemand/Niemand + Verb im Singular',
+        'Etwas/Nichts + Adjektiv mit -es',
+        'Viele/Wenige als Subjekt + Verb im Plural'
       ],
       memoryTips: [
-        'Jemand and niemand are people words.',
-        'Etwas and nichts are thing/idea words.',
-        'Mehrere is more than einige, less exact than viele.'
+        '„jemand“ und „niemand“ sind Personen-Wörter.',
+        '„etwas“ und „nichts“ sind Sachen-Wörter.',
+        '„mehrere“ ist mehr als „einige“, aber weniger genau als „viele“.'
       ],
       commonMistakes: [
-        { mistake: 'Niemand hat nicht angerufen.', whyWrong: 'Niemand is already negative.', correctForm: 'Niemand hat angerufen.' },
-        { mistake: 'Viele kommt später.', whyWrong: 'Viele is plural.', correctForm: 'Viele kommen später.' },
-        { mistake: 'Jemand haben gefragt.', whyWrong: 'Jemand uses singular verb agreement.', correctForm: 'Jemand hat gefragt.' }
+        { mistake: '„Niemand hat nicht angerufen“ sagen.', whyWrong: '„niemand“ ist schon verneint.', correctForm: 'Niemand hat angerufen.' },
+        { mistake: '„Viele kommt später“ sagen.', whyWrong: '„viele“ ist Plural — das Verb auch.', correctForm: 'Viele kommen später.' },
+        { mistake: '„Jemand haben gefragt“ sagen.', whyWrong: '„jemand“ steht mit dem Verb im Singular.', correctForm: 'Jemand hat gefragt.' }
       ],
       examples: [
-        { german: 'Einige Kollegen arbeiten heute im Homeoffice.', english: 'Some colleagues are working from home today.', breakdown: 'Einige before plural noun.' },
-        { german: 'Mehrere Dokumente fehlen noch.', english: 'Several documents are still missing.', breakdown: 'Mehrere means several.' },
-        { german: 'Viele finden die neue Regel praktisch.', english: 'Many people find the new rule practical.', breakdown: 'Viele used as pronoun.' },
-        { german: 'Wenige Bewerber haben Erfahrung in diesem Bereich.', english: 'Few applicants have experience in this area.', breakdown: 'Wenige before plural noun.' },
-        { german: 'Hat jemand beim Bürgeramt angerufen?', english: 'Did someone call the citizens office?', breakdown: 'Jemand is singular.' },
-        { german: 'Niemand konnte mir genau erklären, was passiert ist.', english: 'Nobody could explain exactly what happened to me.', breakdown: 'Niemand already negates the sentence.' }
+        { german: 'Einige Kollegen arbeiten heute im Homeoffice.', english: '„einige“ = ein paar.', breakdown: 'einige + Nomen im Plural.' },
+        { german: 'Mehrere Dokumente fehlen noch.', english: '„mehrere“ = mehr als zwei.', breakdown: 'mehrere + Nomen im Plural.' },
+        { german: 'Viele finden die neue Regel praktisch.', english: 'Hier steht „viele“ allein — ohne Nomen.', breakdown: 'viele als Pronomen, Verb im Plural.' },
+        { german: 'Wenige Bewerber haben Erfahrung in diesem Bereich.', english: '„wenige“ = nur ein paar.', breakdown: 'wenige + Nomen im Plural.' },
+        { german: 'Hat jemand beim Bürgeramt angerufen?', english: '„jemand“ steht mit dem Verb im Singular.', breakdown: 'jemand + hat.' },
+        { german: 'Niemand konnte mir genau erklären, was passiert ist.', english: '„niemand“ verneint den Satz schon allein.', breakdown: 'kein zusätzliches „nicht“.' }
       ],
       quickSummary: [
-        'Manche/einige/mehrere/viele/wenige describe quantities.',
-        'Jemand/niemand refer to people.',
-        'Etwas/nichts refer to things or ideas.',
-        'Avoid double negatives with niemand/nichts.'
+        'manche/einige/mehrere/viele/wenige nennen eine Menge.',
+        'jemand und niemand stehen für Personen.',
+        'etwas und nichts stehen für Sachen.',
+        'Bei niemand und nichts kommt kein zweites „nicht“ dazu.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Correct: "Niemand hat nicht geholfen."', answer: 'Niemand hat geholfen.', explanation: 'Niemand already makes the sentence negative.' }
+        { question: 'Korrigiere: „Niemand hat nicht geholfen.“', answer: 'Niemand hat geholfen.', explanation: '„niemand“ ist schon verneint.' }
       ],
       fillInTheBlank: [
-        { sentence: '___ Dokumente fehlen noch. (several)', answer: 'Mehrere', explanation: 'Mehrere means several.' }
+        { sentence: '___ Dokumente fehlen noch. (mehr als zwei)', answer: 'Mehrere', explanation: '„mehrere“ heißt: mehr als zwei.' }
       ],
       multipleChoice: [
-        { question: 'Which word refers to people?', options: ['etwas', 'jemand', 'nichts'], correctIndex: 1, explanation: 'Jemand means someone.' }
+        { question: 'Welches Wort steht für eine Person?', options: ['etwas', 'jemand', 'nichts'], correctIndex: 1, explanation: '„jemand“ steht für eine Person.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: Some colleagues are coming later.', correctAnswer: 'Einige Kollegen kommen später.', explanation: 'Einige before plural noun.' }
+        { prompt: 'Sag: Ein paar Kollegen kommen später. (mit „einige“)', correctAnswer: 'Einige Kollegen kommen später.', explanation: '„einige“ + Nomen im Plural.' }
       ]
     },
     reviewCards: [
-      { front: 'several documents', back: 'mehrere Dokumente' },
-      { front: 'Nobody called.', back: 'Niemand hat angerufen.' }
+      { front: 'mehr als zwei Dokumente', back: 'mehrere Dokumente' },
+      { front: 'Keine Person hat angerufen.', back: 'Niemand hat angerufen.' }
     ],
     relatedTopics: ['b1-pronoun-reference-clarity']
   }),
   createB1Topic({
     id: 'b1-irgend-derselbe-einander',
     category: 'Pronouns',
-    title: 'Irgend-, Derselbe, and Einander',
-    shortDescription: 'Use irgendjemand, irgendetwas, irgendwo, derselbe/dieselbe/dasselbe, and einander carefully.',
-    whyItMatters: 'These words help you talk naturally about unknown people, same things, and reciprocal actions.',
+    title: 'irgend-, derselbe und einander',
+    shortDescription: 'irgendjemand, irgendetwas, irgendwo, derselbe/dieselbe/dasselbe und einander.',
+    whyItMatters: 'Damit sprichst du über unbekannte Personen, über genau dieselbe Sache und über gegenseitige Handlungen.',
     difficulty: 'hard',
     estimatedMinutes: 24,
     prerequisites: ['b1-indefinite-quantifier-pronouns'],
     tags: ['pronouns', 'precision', 'spoken German'],
     lesson: {
-      overview: 'These B1 pronouns are small but useful. They make your German more flexible when information is unknown or shared.',
-      coreRule: 'Irgend- makes a word indefinite or unknown; derselbe means the same one; einander means each other.',
+      overview: 'Diese Wörter sind klein, aber sehr nützlich. Sie helfen dir, wenn du etwas nicht genau weißt.',
+      coreRule: '„irgend-“ heißt: Ich weiß es nicht genau. „derselbe“ heißt: genau der gleiche. „einander“ heißt: gegenseitig.',
       detailedExplanation: [
-        'Irgendjemand means somebody/anybody when you do not know who.',
-        'Irgendetwas means something/anything when you do not know what.',
-        'Irgendwo means somewhere/anywhere when the place is not clear.',
-        'Derselbe/dieselbe/dasselbe means the very same person or thing, not just similar.',
-        'Einander is a formal or compact way to say each other: Wir helfen einander.'
+        '„irgendjemand“ = eine Person, aber du weißt nicht, wer.',
+        '„irgendetwas“ = eine Sache, aber du weißt nicht, was.',
+        '„irgendwo“ = ein Ort, aber du weißt nicht, wo.',
+        '„derselbe/dieselbe/dasselbe“ = genau die gleiche Person oder Sache — nicht nur eine ähnliche.',
+        '„einander“ heißt „gegenseitig“: Wir helfen einander.'
       ],
       structurePatterns: [
-        'irgendjemand/irgendetwas/irgendwo + verb',
-        'derselbe/dieselbe/dasselbe + noun',
-        'subject plural + verb + einander',
-        'miteinander/füreinander/aneinander as common related forms'
+        'irgendjemand/irgendetwas/irgendwo + Verb',
+        'derselbe/dieselbe/dasselbe + Nomen',
+        'Subjekt im Plural + Verb + einander',
+        'Auch üblich: miteinander, füreinander, aneinander'
       ],
       memoryTips: [
-        'Irgend- means the detail is open or unknown.',
-        'Derselbe means identical, not only similar.',
-        'Einander needs more than one person.'
+        '„irgend-“ heißt: Das Detail ist offen.',
+        '„derselbe“ heißt: identisch — nicht nur ähnlich.',
+        '„einander“ braucht mindestens zwei Personen.'
       ],
       commonMistakes: [
-        { mistake: 'Ich habe die selbe Formular.', whyWrong: 'Formular is neuter and derselbe/dasselbe changes.', correctForm: 'Ich habe dasselbe Formular.' },
-        { mistake: 'Wir treffen einander uns.', whyWrong: 'Do not use both einander and a reflexive pronoun.', correctForm: 'Wir treffen einander.' },
-        { mistake: 'Irgendjemand haben angerufen.', whyWrong: 'Irgendjemand uses singular verb agreement.', correctForm: 'Irgendjemand hat angerufen.' }
+        { mistake: '„Ich habe die selbe Formular“ sagen.', whyWrong: '„Formular“ ist neutral, und das Wort wird zusammengeschrieben.', correctForm: 'Ich habe dasselbe Formular.' },
+        { mistake: '„Wir treffen einander uns“ sagen.', whyWrong: 'Du brauchst nicht beides — „einander“ oder ein Reflexivpronomen.', correctForm: 'Wir treffen einander.' },
+        { mistake: '„Irgendjemand haben angerufen“ sagen.', whyWrong: '„irgendjemand“ steht mit dem Verb im Singular.', correctForm: 'Irgendjemand hat angerufen.' }
       ],
       examples: [
-        { german: 'Hat irgendjemand meine Tasche gesehen?', english: 'Has anyone seen my bag?', breakdown: 'Unknown person.' },
-        { german: 'Ich muss irgendetwas falsch verstanden haben.', english: 'I must have misunderstood something.', breakdown: 'Unknown thing or idea.' },
-        { german: 'Der Schlüssel muss irgendwo im Büro sein.', english: 'The key must be somewhere in the office.', breakdown: 'Unknown place.' },
-        { german: 'Wir haben denselben Kurs besucht.', english: 'We attended the same course.', breakdown: 'Masculine accusative: denselben.' },
-        { german: 'Sie hat dieselbe Frage gestellt.', english: 'She asked the same question.', breakdown: 'Feminine accusative: dieselbe.' },
-        { german: 'Die Nachbarn helfen einander oft.', english: 'The neighbors often help each other.', breakdown: 'Reciprocal action.' }
+        { german: 'Hat irgendjemand meine Tasche gesehen?', english: 'Ich weiß nicht, wer.', breakdown: 'unbekannte Person; Verb im Singular.' },
+        { german: 'Ich muss irgendetwas falsch verstanden haben.', english: 'Ich weiß nicht, was.', breakdown: 'unbekannte Sache.' },
+        { german: 'Der Schlüssel muss irgendwo im Büro sein.', english: 'Ich weiß nicht, wo genau.', breakdown: 'unbekannter Ort.' },
+        { german: 'Wir haben denselben Kurs besucht.', english: 'Genau derselbe Kurs — nicht nur ein ähnlicher.', breakdown: 'maskulin Akkusativ → denselben.' },
+        { german: 'Sie hat dieselbe Frage gestellt.', english: 'Genau die gleiche Frage.', breakdown: 'feminin Akkusativ → dieselbe.' },
+        { german: 'Die Nachbarn helfen einander oft.', english: 'Sie helfen sich gegenseitig.', breakdown: 'einander = gegenseitig.' }
       ],
       quickSummary: [
-        'Irgend- marks unknown or open information.',
-        'Derselbe/dieselbe/dasselbe means the exact same.',
-        'Einander means each other.',
-        'These words still follow gender, case, and verb agreement.'
+        '„irgend-“ zeigt: Ich weiß es nicht genau.',
+        '„derselbe/dieselbe/dasselbe“ = genau der/die/das gleiche.',
+        '„einander“ = gegenseitig.',
+        'Alle folgen weiter den Regeln für Genus und Fall.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'What does irgendjemand mean?', answer: 'someone/anyone', explanation: 'It refers to an unknown person.' }
+        { question: 'Was bedeutet „irgendjemand“?', answer: 'eine Person, aber man weiß nicht, wer', explanation: 'Es steht für eine unbekannte Person.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Wir haben ___ Kurs besucht. (the same)', answer: 'denselben', explanation: 'Kurs is masculine accusative.' }
+        { sentence: 'Wir haben ___ Kurs besucht. (genau den gleichen)', answer: 'denselben', explanation: '„Kurs“ ist maskulin im Akkusativ.' }
       ],
       multipleChoice: [
-        { question: 'Which means "each other"?', options: ['irgendwo', 'einander', 'dasselbe'], correctIndex: 1, explanation: 'Einander means each other.' }
+        { question: 'Welches Wort heißt „gegenseitig“?', options: ['irgendwo', 'einander', 'dasselbe'], correctIndex: 1, explanation: '„einander“ heißt gegenseitig.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: Has anyone called?', correctAnswer: 'Hat irgendjemand angerufen?', explanation: 'Irgendjemand with singular verb form.' }
+        { prompt: 'Frag: Hat eine Person angerufen? Du weißt nicht, wer. (mit „irgendjemand“)', correctAnswer: 'Hat irgendjemand angerufen?', explanation: '„irgendjemand“ steht mit dem Verb im Singular.' }
       ]
     },
     reviewCards: [
-      { front: 'somewhere/anywhere', back: 'irgendwo' },
-      { front: 'each other', back: 'einander' }
+      { front: 'An einem Ort — aber wo?', back: 'irgendwo' },
+      { front: 'gegenseitig', back: 'einander' }
     ],
     relatedTopics: ['b1-indefinite-quantifier-pronouns']
   }),
   createB1Topic({
     id: 'b1-pronoun-reference-clarity',
     category: 'Pronouns',
-    title: 'Pronoun Reference in Longer Sentences',
-    shortDescription: 'Keep pronouns clear when sentences mention several people, forms, or objects.',
-    whyItMatters: 'At B1, unclear pronouns can make stories, emails, and explanations confusing.',
+    title: 'Klare Pronomen in langen Sätzen',
+    shortDescription: 'Der Leser muss immer wissen, wofür er, sie, es und das stehen.',
+    whyItMatters: 'Auf B1 werden Geschichten, E-Mails und Erklärungen unklar, wenn die Pronomen nicht eindeutig sind.',
     difficulty: 'medium',
     estimatedMinutes: 22,
     prerequisites: ['b1-pronoun-position-multiple-objects'],
     tags: ['pronouns', 'clarity', 'writing'],
     lesson: {
-      overview: 'Pronouns are useful, but if a sentence has many nouns, readers must know what er, sie, es, ihnen, and das refer to.',
-      coreRule: 'Use a pronoun only when the reference is clear; repeat the noun or use a more specific phrase when two possible references exist.',
+      overview: 'Pronomen sind praktisch. Aber wenn ein Satz viele Nomen hat, muss klar sein, wofür er, sie, es und das stehen.',
+      coreRule: 'Nimm ein Pronomen nur, wenn der Bezug klar ist. Wiederhole sonst lieber das Nomen.',
       detailedExplanation: [
-        'German pronouns agree with grammatical gender, not natural English logic. Der Antrag becomes er; die Rechnung becomes sie; das Formular becomes es.',
-        'When two nouns have the same gender, a pronoun can become unclear.',
-        'In formal writing, repeating the noun is often better than being vague.',
-        'Das can refer to a whole situation: Das war ein Problem.',
-        'Clear reference helps especially in complaints and official emails.'
+        'Das Pronomen richtet sich nach dem GRAMMATISCHEN Genus: der Antrag → er; die Rechnung → sie; das Formular → es.',
+        'Haben zwei Nomen dasselbe Genus, wird das Pronomen unklar.',
+        'In formellen Texten ist es oft besser, das Nomen zu wiederholen.',
+        '„das“ kann sich auf die ganze Situation beziehen: Das war ein Problem.',
+        'Klare Pronomen helfen besonders in Beschwerden und offiziellen E-Mails.'
       ],
       structurePatterns: [
-        'noun -> matching pronoun by German gender',
-        'unclear pronoun -> repeat noun',
-        'Das + verb = whole situation/comment',
-        'Use dieser/diese/dieses for closer reference when helpful'
+        'Nomen → Pronomen nach dem Genus',
+        'Unklares Pronomen → das Nomen wiederholen',
+        'Das + Verb = die ganze Situation',
+        'dieser/diese/dieses macht den Bezug genauer'
       ],
       memoryTips: [
-        'Pronouns follow German noun gender.',
-        'If two nouns could fit, repeat the noun.',
-        'Das can summarize an entire previous idea.'
+        'Das Pronomen folgt dem deutschen Genus — nicht der Logik deiner Sprache.',
+        'Passen zwei Nomen? Dann wiederhole das Nomen.',
+        '„das“ kann eine ganze Idee zusammenfassen.'
       ],
       commonMistakes: [
-        { mistake: 'Der Antrag war falsch. Sie wurde zurückgeschickt.', whyWrong: 'Antrag is masculine, so use er.', correctForm: 'Der Antrag war falsch. Er wurde zurückgeschickt.' },
-        { mistake: 'Die Rechnung und die Mahnung kamen gestern. Sie war falsch.', whyWrong: 'Sie could refer to either feminine noun.', correctForm: 'Die Rechnung war falsch.' },
-        { mistake: 'Using English natural gender for objects.', whyWrong: 'German uses grammatical gender.', correctForm: 'Das Ticket ist teuer. Es ist nur heute gültig.' }
+        { mistake: '„Der Antrag war falsch. Sie wurde zurückgeschickt.“', whyWrong: '„Antrag“ ist maskulin — also „er“.', correctForm: 'Der Antrag war falsch. Er wurde zurückgeschickt.' },
+        { mistake: '„Die Rechnung und die Mahnung kamen gestern. Sie war falsch.“', whyWrong: '„sie“ kann beides sein — das ist unklar.', correctForm: 'Die Rechnung war falsch.' },
+        { mistake: 'Das Genus aus der eigenen Sprache übernehmen.', whyWrong: 'Im Deutschen entscheidet das grammatische Genus.', correctForm: 'Das Ticket ist teuer. Es ist nur heute gültig.' }
       ],
       examples: [
-        { german: 'Der Antrag ist unvollständig. Er muss noch einmal geprüft werden.', english: 'The application is incomplete. It must be checked again.', breakdown: 'Antrag is masculine: er.' },
-        { german: 'Die Rechnung ist falsch. Sie enthält eine alte Adresse.', english: 'The invoice is wrong. It contains an old address.', breakdown: 'Rechnung is feminine: sie.' },
-        { german: 'Das Formular liegt im Büro. Es muss unterschrieben werden.', english: 'The form is in the office. It must be signed.', breakdown: 'Formular is neuter: es.' },
-        { german: 'Die Rechnung und die Mahnung kamen gleichzeitig. Die Rechnung war falsch.', english: 'The invoice and the reminder arrived at the same time. The invoice was wrong.', breakdown: 'Repeating avoids unclear sie.' },
-        { german: 'Der Termin wurde verschoben. Das war für mich schwierig.', english: 'The appointment was postponed. That was difficult for me.', breakdown: 'Das refers to the whole situation.' },
-        { german: 'Ich habe diesen Vertrag gelesen, aber den anderen noch nicht.', english: 'I read this contract, but not the other one yet.', breakdown: 'Dieser/den anderen clarify reference.' }
+        { german: 'Der Antrag ist unvollständig. Er muss noch einmal geprüft werden.', english: '„Antrag“ ist maskulin → er.', breakdown: 'der Antrag → er.' },
+        { german: 'Die Rechnung ist falsch. Sie enthält eine alte Adresse.', english: '„Rechnung“ ist feminin → sie.', breakdown: 'die Rechnung → sie.' },
+        { german: 'Das Formular liegt im Büro. Es muss unterschrieben werden.', english: '„Formular“ ist neutral → es.', breakdown: 'das Formular → es.' },
+        { german: 'Die Rechnung und die Mahnung kamen gleichzeitig. Die Rechnung war falsch.', english: 'Beide sind feminin — deshalb wiederholen wir das Nomen.', breakdown: 'Nomen wiederholen statt „sie“.' },
+        { german: 'Der Termin wurde verschoben. Das war für mich schwierig.', english: '„das“ steht hier für die ganze Situation.', breakdown: 'das = die ganze Situation.' },
+        { german: 'Ich habe diesen Vertrag gelesen, aber den anderen noch nicht.', english: '„diesen“ und „den anderen“ machen den Bezug klar.', breakdown: 'dieser + der andere.' }
       ],
       quickSummary: [
-        'Pronouns follow German gender.',
-        'Repeat nouns when pronouns are unclear.',
-        'Das can refer to a whole situation.',
-        'Clear pronouns make formal writing stronger.'
+        'Das Pronomen folgt dem deutschen Genus.',
+        'Bei Unklarheit: das Nomen wiederholen.',
+        '„das“ kann für die ganze Situation stehen.',
+        'Klare Pronomen machen formelle Texte stark.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Which pronoun for der Vertrag?', answer: 'er', explanation: 'Vertrag is masculine.' }
+        { question: 'Welches Pronomen passt zu „der Vertrag“?', answer: 'er', explanation: '„Vertrag“ ist maskulin.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Das Formular ist fertig. ___ liegt auf dem Tisch.', answer: 'Es', explanation: 'Formular is neuter.' }
+        { sentence: 'Das Formular ist fertig. ___ liegt auf dem Tisch.', answer: 'Es', explanation: '„Formular“ ist neutral.' }
       ],
       multipleChoice: [
-        { question: 'Which sentence is clearest after "Die Rechnung und die Mahnung kamen gestern"?', options: ['Sie war falsch.', 'Die Rechnung war falsch.', 'Es war falsch.'], correctIndex: 1, explanation: 'Repeating the noun avoids ambiguity.' }
+        { question: 'Was ist am klarsten nach „Die Rechnung und die Mahnung kamen gestern“?', options: ['Sie war falsch.', 'Die Rechnung war falsch.', 'Es war falsch.'], correctIndex: 1, explanation: 'Das Nomen zu wiederholen ist hier eindeutig.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: The application is complete. It can be sent.', correctAnswer: 'Der Antrag ist vollständig. Er kann abgeschickt werden.', explanation: 'Antrag is masculine: er.' }
+        { prompt: 'Sag: Der Antrag ist vollständig. Man kann ihn abschicken. (im Passiv, mit Pronomen)', correctAnswer: 'Der Antrag ist vollständig. Er kann abgeschickt werden.', explanation: '„Antrag“ ist maskulin → er.' }
       ]
     },
     reviewCards: [
-      { front: 'der Antrag pronoun', back: 'er' },
-      { front: 'das Formular pronoun', back: 'es' }
+      { front: 'Pronomen für „der Antrag“', back: 'er' },
+      { front: 'Pronomen für „das Formular“', back: 'es' }
     ],
     relatedTopics: ['b1-relative-pronouns-overview', 'b1-da-wo-compounds']
   }),
   createB1Topic({
     id: 'b1-reported-speech-dass',
     category: 'Everyday Structures',
-    title: 'Reported Speech with Dass',
-    shortDescription: 'Report what someone says using dass clauses without going deep into Konjunktiv I.',
-    whyItMatters: 'You need this for phone calls, messages, complaints, and telling someone what an office or doctor said.',
+    title: 'Etwas weitergeben mit „dass“',
+    shortDescription: 'Sagen, was jemand anders gesagt hat — mit einem dass-Satz.',
+    whyItMatters: 'Du brauchst das für Telefonate, Nachrichten, Beschwerden und immer, wenn du weitergibst, was das Amt oder der Arzt gesagt hat.',
     difficulty: 'medium',
     estimatedMinutes: 22,
     prerequisites: ['b1-a2-subordinate-clause-review'],
     tags: ['reported speech', 'dass', 'communication'],
     lesson: {
-      overview: 'At B1, you can report speech naturally with sagen, erklären, antworten, schreiben, and dass.',
-      coreRule: 'Use a reporting verb plus dass, then put the conjugated verb at the end of the reported clause.',
+      overview: 'Auf B1 gibst du eine Aussage einfach mit sagen, erklären, antworten oder schreiben + „dass“ weiter.',
+      coreRule: 'Verb des Sagens + „dass“ — und das konjugierte Verb steht am Ende des dass-Satzes.',
       detailedExplanation: [
-        'You can report spoken or written information: Er sagt, dass ...; Sie schreibt, dass ...',
-        'Dass is a subordinating connector, so the reported clause is verb-final.',
-        'Pronouns and time words may need to change depending on perspective: ich -> er/sie, morgen -> am nächsten Tag.',
-        'Konjunktiv I exists for formal reported speech, but B1 everyday German often uses dass with normal indicative forms.',
-        'This is especially useful when explaining what an office, landlord, doctor, or colleague told you.'
+        'Du kannst Gesprochenes und Geschriebenes weitergeben: Er sagt, dass … / Sie schreibt, dass …',
+        '„dass“ ist ein Nebensatz-Konnektor. Deshalb steht das Verb am Ende.',
+        'Pronomen und Zeitwörter musst du oft anpassen: ich → er/sie, morgen → am nächsten Tag.',
+        'Für sehr formelle Texte gibt es den Konjunktiv I. Im Alltag reicht auf B1 aber ein dass-Satz.',
+        'Du brauchst das ständig: Was hat das Amt gesagt? Was hat der Vermieter erklärt?'
       ],
       structurePatterns: [
-        'Person + sagt/erklärt/schreibt, dass + ... + verb',
-        'Ich habe gehört, dass + ... + verb',
-        'Mir wurde gesagt, dass + ... + verb',
-        'Reported clause with modal: dass ich ... machen muss'
+        'Person + sagt/erklärt/schreibt, dass + … + Verb',
+        'Ich habe gehört, dass + … + Verb',
+        'Mir wurde gesagt, dass + … + Verb',
+        'Mit Modalverb: dass ich … machen muss'
       ],
       memoryTips: [
-        'Dass reports information; das points to a thing or idea.',
-        'After dass, send the conjugated verb to the end.',
-        'Check pronouns from the speaker perspective.'
+        '„dass“ (mit zwei s) leitet einen Satz ein. „das“ (mit einem s) ist Artikel oder Pronomen.',
+        'Nach „dass“ steht das Verb ganz am Ende.',
+        'Prüfe immer die Pronomen aus deiner Perspektive.'
       ],
       commonMistakes: [
-        { mistake: 'Er sagt, dass er ist krank.', whyWrong: 'Dass sends the verb to the end.', correctForm: 'Er sagt, dass er krank ist.' },
-        { mistake: 'Sie schreibt, das sie später kommt.', whyWrong: 'The reporting connector is dass, not das.', correctForm: 'Sie schreibt, dass sie später kommt.' },
-        { mistake: 'Forgetting perspective changes.', whyWrong: 'Reported speech may need pronoun changes.', correctForm: 'Maria sagt: "Ich komme." -> Maria sagt, dass sie kommt.' }
+        { mistake: '„Er sagt, dass er ist krank“ sagen.', whyWrong: 'Nach „dass“ steht das Verb am Ende.', correctForm: 'Er sagt, dass er krank ist.' },
+        { mistake: '„Sie schreibt, das sie später kommt“ schreiben.', whyWrong: 'Der Konnektor heißt „dass“ — mit zwei s.', correctForm: 'Sie schreibt, dass sie später kommt.' },
+        { mistake: 'Die Pronomen nicht anpassen.', whyWrong: 'Wenn du weitergibst, ändert sich die Perspektive.', correctForm: 'Maria sagt: „Ich komme.“ → Maria sagt, dass sie kommt.' }
       ],
       examples: [
-        { german: 'Der Arzt sagt, dass ich mich ausruhen soll.', english: 'The doctor says that I should rest.', breakdown: 'Reported advice with modal at the end.' },
-        { german: 'Die Sachbearbeiterin schreibt, dass ein Dokument fehlt.', english: 'The clerk writes that one document is missing.', breakdown: 'Dass clause reports written information.' },
-        { german: 'Mein Vermieter erklärt, dass die Reparatur morgen beginnt.', english: 'My landlord explains that the repair starts tomorrow.', breakdown: 'Verb begins at the end of the dass clause.' },
-        { german: 'Ich habe gehört, dass der Zug heute nicht fährt.', english: 'I heard that the train is not running today.', breakdown: 'Reported information.' },
-        { german: 'Mir wurde gesagt, dass ich den Antrag online stellen muss.', english: 'I was told that I have to submit the application online.', breakdown: 'Passive reporting phrase plus dass.' },
-        { german: 'Sie hat geantwortet, dass sie keinen freien Termin hat.', english: 'She replied that she has no free appointment.', breakdown: 'Reported answer.' }
+        { german: 'Der Arzt sagt, dass ich mich ausruhen soll.', english: 'Das Modalverb „soll“ steht ganz am Ende.', breakdown: 'dass + … + Modalverb.' },
+        { german: 'Die Sachbearbeiterin schreibt, dass ein Dokument fehlt.', english: 'Auch eine geschriebene Information gibst du mit „dass“ weiter.', breakdown: 'dass + Verb am Ende.' },
+        { german: 'Mein Vermieter erklärt, dass die Reparatur morgen beginnt.', english: '„beginnt“ steht am Ende des dass-Satzes.', breakdown: 'dass + Verb am Ende.' },
+        { german: 'Ich habe gehört, dass der Zug heute nicht fährt.', english: 'Auch nach „Ich habe gehört“ folgt ein dass-Satz.', breakdown: 'dass + Verb am Ende.' },
+        { german: 'Mir wurde gesagt, dass ich den Antrag online stellen muss.', english: 'Ein Passiv-Ausdruck plus dass-Satz.', breakdown: 'Passiv + dass-Satz.' },
+        { german: 'Sie hat geantwortet, dass sie keinen freien Termin hat.', english: 'Auch eine Antwort gibst du so weiter.', breakdown: 'dass + Verb am Ende.' }
       ],
       comparisons: [
-        { concept: 'Dass vs das', explanation: 'Dass introduces a clause; das is an article or pronoun.' },
-        { concept: 'B1 reported speech vs Konjunktiv I', explanation: 'B1 usually focuses on dass clauses; Konjunktiv I is a later advanced topic.' }
+        { concept: '„dass“ oder „das“?', explanation: '„dass“ leitet einen Nebensatz ein. „das“ ist ein Artikel oder ein Pronomen.' },
+        { concept: 'dass-Satz oder Konjunktiv I?', explanation: 'Auf B1 reicht der dass-Satz. Der Konjunktiv I kommt erst später.' }
       ],
       quickSummary: [
-        'Report statements with dass.',
-        'Dass clauses are verb-final.',
-        'Adjust pronouns to the new speaker perspective.',
-        'Konjunktiv I is not required for everyday B1 reporting.'
+        'Aussagen gibst du mit „dass“ weiter.',
+        'Im dass-Satz steht das Verb am Ende.',
+        'Pass die Pronomen an die neue Perspektive an.',
+        'Den Konjunktiv I brauchst du auf B1 noch nicht.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Correct: "Er sagt, dass er kommt morgen."', answer: 'Er sagt, dass er morgen kommt.', explanation: 'Dass sends the verb to the end.' }
+        { question: 'Korrigiere: „Er sagt, dass er kommt morgen.“', answer: 'Er sagt, dass er morgen kommt.', explanation: 'Nach „dass“ steht das Verb am Ende.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Sie schreibt, ___ der Termin ausfällt.', answer: 'dass', explanation: 'Use dass to report information.' }
+        { sentence: 'Sie schreibt, ___ der Termin ausfällt.', answer: 'dass', explanation: 'Mit „dass“ gibst du die Information weiter.' }
       ],
       multipleChoice: [
-        { question: 'Which sentence is correct?', options: ['Sie sagt, dass sie müde ist.', 'Sie sagt, dass ist sie müde.', 'Sie sagt, das sie müde ist.'], correctIndex: 0, explanation: 'Dass plus verb-final order.' }
+        { question: 'Welcher Satz ist richtig?', options: ['Sie sagt, dass sie müde ist.', 'Sie sagt, dass ist sie müde.', 'Sie sagt, das sie müde ist.'], correctIndex: 0, explanation: '„dass“ mit zwei s — und das Verb am Ende.' }
       ],
       sentenceBuild: [
-        { prompt: 'Report: The doctor says: I should drink water.', correctAnswer: 'Der Arzt sagt, dass ich Wasser trinken soll.', explanation: 'Modal verb soll closes the dass clause.' }
+        { prompt: 'Gib weiter: Der Arzt sagt: „Sie sollen Wasser trinken.“ (mit „dass“)', correctAnswer: 'Der Arzt sagt, dass ich Wasser trinken soll.', explanation: 'Das Modalverb „soll“ schließt den dass-Satz.' }
       ]
     },
     reviewCards: [
-      { front: 'Reported statement connector', back: 'dass' },
-      { front: 'He says that he is sick.', back: 'Er sagt, dass er krank ist.' }
+      { front: 'Konnektor zum Weitergeben', back: 'dass' },
+      { front: 'Er ist krank. (weitergeben)', back: 'Er sagt, dass er krank ist.' }
     ],
     relatedTopics: ['b1-reported-questions', 'b1-a2-subordinate-clause-review']
   }),
   createB1Topic({
     id: 'b1-reported-questions',
     category: 'Everyday Structures',
-    title: 'Reported Questions',
-    shortDescription: 'Report yes/no and w-questions with ob and question words.',
-    whyItMatters: 'This is essential for phone calls, customer service, and asking someone to pass on information.',
+    title: 'Fragen weitergeben',
+    shortDescription: 'Ja/Nein-Fragen mit „ob“ und W-Fragen mit dem W-Wort weitergeben.',
+    whyItMatters: 'Du brauchst das beim Telefonieren, beim Kundenservice und immer, wenn du eine Frage weitergibst.',
     difficulty: 'medium',
     estimatedMinutes: 22,
     prerequisites: ['b1-indirect-questions-review', 'b1-reported-speech-dass'],
     tags: ['reported speech', 'questions', 'subordinate clauses'],
     lesson: {
-      overview: 'Reported questions are indirect questions used after fragen, wissen wollen, and similar expressions.',
-      coreRule: 'Use ob for yes/no questions and keep the original w-word for w-questions; put the conjugated verb at the end.',
+      overview: 'Eine weitergegebene Frage ist eine indirekte Frage — nach fragen, wissen wollen und ähnlichen Ausdrücken.',
+      coreRule: '„ob“ bei Ja/Nein-Fragen. Das W-Wort bleibt bei W-Fragen. Das Verb steht am Ende.',
       detailedExplanation: [
-        'Direct yes/no question: Kommt er? Reported: Sie fragt, ob er kommt.',
-        'Direct w-question: Wann beginnt der Kurs? Reported: Er fragt, wann der Kurs beginnt.',
-        'The reported question is a subordinate clause, so the verb goes to the end.',
-        'Reported questions are polite and useful in formal emails: Ich möchte wissen, ob ...',
-        'When reporting someone else, change pronouns if needed.'
+        'Direkte Ja/Nein-Frage: Kommt er? → Sie fragt, ob er kommt.',
+        'Direkte W-Frage: Wann beginnt der Kurs? → Er fragt, wann der Kurs beginnt.',
+        'Die weitergegebene Frage ist ein Nebensatz. Deshalb steht das Verb am Ende.',
+        'In formellen E-Mails klingt das höflich: Ich möchte wissen, ob …',
+        'Wenn du die Frage einer anderen Person weitergibst, musst du die Pronomen anpassen.'
       ],
       structurePatterns: [
-        'Person + fragt, ob + ... + verb',
-        'Person + fragt, wann/wo/warum/wie + ... + verb',
-        'Ich möchte wissen, ob + ... + verb',
-        'Können Sie mir sagen, wann + ... + verb?'
+        'Person + fragt, ob + … + Verb',
+        'Person + fragt, wann/wo/warum/wie + … + Verb',
+        'Ich möchte wissen, ob + … + Verb',
+        'Können Sie mir sagen, wann + … + Verb?'
       ],
       memoryTips: [
-        'Ob means whether for yes/no questions.',
-        'W-questions keep the w-word.',
-        'Reported question equals verb-final.'
+        '„ob“ steht nur bei Ja/Nein-Fragen.',
+        'Bei W-Fragen bleibt das W-Wort.',
+        'In jeder weitergegebenen Frage steht das Verb am Ende.'
       ],
       commonMistakes: [
-        { mistake: 'Sie fragt, kommt er morgen.', whyWrong: 'Reported yes/no questions use ob.', correctForm: 'Sie fragt, ob er morgen kommt.' },
-        { mistake: 'Ich weiß nicht, wann beginnt der Kurs.', whyWrong: 'Indirect questions are verb-final.', correctForm: 'Ich weiß nicht, wann der Kurs beginnt.' },
-        { mistake: 'Using ob with a w-question.', whyWrong: 'W-questions keep their w-word.', correctForm: 'Er fragt, warum der Zug ausfällt.' }
+        { mistake: '„Sie fragt, kommt er morgen“ sagen.', whyWrong: 'Eine weitergegebene Ja/Nein-Frage braucht „ob“.', correctForm: 'Sie fragt, ob er morgen kommt.' },
+        { mistake: '„Ich weiß nicht, wann beginnt der Kurs“ sagen.', whyWrong: 'In der indirekten Frage steht das Verb am Ende.', correctForm: 'Ich weiß nicht, wann der Kurs beginnt.' },
+        { mistake: '„ob“ bei einer W-Frage benutzen.', whyWrong: 'Bei einer W-Frage bleibt das W-Wort.', correctForm: 'Er fragt, warum der Zug ausfällt.' }
       ],
       examples: [
-        { german: 'Sie fragt, ob der Termin noch frei ist.', english: 'She asks whether the appointment is still available.', breakdown: 'Yes/no question with ob.' },
-        { german: 'Ich möchte wissen, ob ich eine Kopie brauche.', english: 'I would like to know whether I need a copy.', breakdown: 'Polite reported question.' },
-        { german: 'Er fragt, wann die Sprechstunde beginnt.', english: 'He asks when office hours begin.', breakdown: 'W-question with wann.' },
-        { german: 'Können Sie mir sagen, wo ich unterschreiben muss?', english: 'Can you tell me where I have to sign?', breakdown: 'Polite indirect question.' },
-        { german: 'Die Kundin fragt, warum die Rechnung höher ist.', english: 'The customer asks why the bill is higher.', breakdown: 'Warum clause with verb-final order.' },
-        { german: 'Ich weiß nicht, mit wem ich sprechen soll.', english: 'I do not know whom I should speak with.', breakdown: 'Preposition + question word with modal at the end.' }
+        { german: 'Sie fragt, ob der Termin noch frei ist.', english: 'Eine Ja/Nein-Frage → „ob“.', breakdown: 'ob + Verb am Ende.' },
+        { german: 'Ich möchte wissen, ob ich eine Kopie brauche.', english: 'So klingt es höflich in einer E-Mail.', breakdown: 'ob + Verb am Ende.' },
+        { german: 'Er fragt, wann die Sprechstunde beginnt.', english: 'Eine W-Frage → das W-Wort bleibt.', breakdown: 'wann + Verb am Ende.' },
+        { german: 'Können Sie mir sagen, wo ich unterschreiben muss?', english: 'Das Modalverb steht ganz am Ende.', breakdown: 'wo + … + Modalverb.' },
+        { german: 'Die Kundin fragt, warum die Rechnung höher ist.', english: 'Auch nach „warum“ steht das Verb am Ende.', breakdown: 'warum + Verb am Ende.' },
+        { german: 'Ich weiß nicht, mit wem ich sprechen soll.', english: 'Bei einer Person: Präposition + wem.', breakdown: 'mit wem + Modalverb am Ende.' }
       ],
       quickSummary: [
-        'Use ob for yes/no reported questions.',
-        'Use the original w-word for w-questions.',
-        'The verb goes to the end.',
-        'Reported questions sound polite and useful.'
+        '„ob“ bei Ja/Nein-Fragen.',
+        'Das W-Wort bleibt bei W-Fragen.',
+        'Das Verb steht am Ende.',
+        'Weitergegebene Fragen klingen höflich.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Report: "Kommt er?"', answer: 'Sie fragt, ob er kommt.', explanation: 'Yes/no question becomes ob clause.' }
+        { question: 'Gib weiter: „Kommt er?“ (Sie fragt …)', answer: 'Sie fragt, ob er kommt.', explanation: 'Aus einer Ja/Nein-Frage wird ein ob-Satz.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Ich weiß nicht, ___ der Kurs beginnt. (when)', answer: 'wann', explanation: 'Keep the w-question word.' }
+        { sentence: 'Ich weiß nicht, ___ der Kurs beginnt. (Frage nach der Zeit)', answer: 'wann', explanation: 'Das W-Wort bleibt.' }
       ],
       multipleChoice: [
-        { question: 'Which reported question is correct?', options: ['Ich frage, ob der Termin frei ist.', 'Ich frage, ist der Termin frei.', 'Ich frage, wann ist der Termin frei.'], correctIndex: 0, explanation: 'Ob plus verb-final order.' }
+        { question: 'Welche weitergegebene Frage ist richtig?', options: ['Ich frage, ob der Termin frei ist.', 'Ich frage, ist der Termin frei.', 'Ich frage, wann ist der Termin frei.'], correctIndex: 0, explanation: '„ob“ und das Verb am Ende.' }
       ],
       sentenceBuild: [
-        { prompt: 'Ask politely: Can you tell me whether the office is open?', correctAnswer: 'Können Sie mir sagen, ob das Büro geöffnet ist?', explanation: 'Polite question with ob clause.' }
+        { prompt: 'Frag höflich: Ist das Büro geöffnet? (mit „Können Sie mir sagen“)', correctAnswer: 'Können Sie mir sagen, ob das Büro geöffnet ist?', explanation: 'Eine Ja/Nein-Frage → „ob“, das Verb am Ende.' }
       ]
     },
     reviewCards: [
-      { front: 'Reported yes/no question', back: 'ob + verb at end' },
-      { front: 'I do not know when it starts.', back: 'Ich weiß nicht, wann es beginnt.' }
+      { front: 'Ja/Nein-Frage weitergeben', back: 'ob + Verb am Ende' },
+      { front: 'Wann beginnt es? (weitergeben)', back: 'Ich weiß nicht, wann es beginnt.' }
     ],
     relatedTopics: ['b1-indirect-questions-review', 'b1-reported-speech-dass']
   }),
   createB1Topic({
     id: 'b1-everyday-opinions-agreement',
     category: 'Everyday Structures',
-    title: 'Expressing Opinions and Agreement',
-    shortDescription: 'Use opinion phrases, agreement, polite disagreement, and reasons in B1 conversations.',
-    whyItMatters: 'B1 learners must explain what they think, react politely, and support opinions with reasons.',
+    title: 'Die eigene Meinung sagen — und zustimmen',
+    shortDescription: 'Meinung, Zustimmung, höflicher Widerspruch — und immer mit einem Grund.',
+    whyItMatters: 'Auf B1 musst du sagen, was du denkst, höflich reagieren und deine Meinung begründen.',
     difficulty: 'medium',
     estimatedMinutes: 26,
     prerequisites: ['b1-einerseits-text-flow', 'b1-konjunktiv-ii-polite'],
     tags: ['opinions', 'speaking', 'politeness'],
     lesson: {
-      overview: 'B1 speaking is not only grammar accuracy. You need phrases that help you agree, disagree, and explain your point respectfully.',
-      coreRule: 'Use opinion frames plus reasons: Ich finde, dass ...; Meiner Meinung nach ...; Ich stimme zu, weil ...; Ich sehe das anders, denn ...',
+      overview: 'Beim Sprechen zählt nicht nur die Grammatik. Du brauchst feste Ausdrücke, um höflich zuzustimmen oder zu widersprechen.',
+      coreRule: 'Meinung + Grund: Ich finde, dass … / Meiner Meinung nach … / Ich stimme zu, weil … / Ich sehe das anders, denn …',
       detailedExplanation: [
-        'Ich finde/glaube/denke, dass ... introduces your opinion with a verb-final dass clause.',
-        'Meiner Meinung nach starts the sentence and causes inversion.',
-        'Ich stimme dir/Ihnen zu means I agree with you.',
-        'Ich sehe das anders is a polite way to disagree.',
-        'At B1, always connect opinions with a reason using weil, denn, deshalb, or aus diesem Grund.'
+        '„Ich finde/glaube/denke, dass …“ — danach steht ein dass-Satz mit dem Verb am Ende.',
+        '„Meiner Meinung nach“ steht auf Position 1 — danach kommt sofort das Verb.',
+        '„Ich stimme dir/Ihnen zu“ heißt: Ich habe die gleiche Meinung.',
+        '„Ich sehe das anders“ ist die höfliche Art zu widersprechen.',
+        'Nenne auf B1 IMMER einen Grund: mit weil, denn, deshalb oder aus diesem Grund.'
       ],
       structurePatterns: [
-        'Ich finde/glaube/denke, dass + ... + verb',
-        'Meiner Meinung nach + verb + subject + ...',
-        'Ich stimme dir/Ihnen zu, weil + ... + verb',
-        'Ich sehe das anders, denn + subject + verb + ...'
+        'Ich finde/glaube/denke, dass + … + Verb',
+        'Meiner Meinung nach + Verb + Subjekt …',
+        'Ich stimme dir/Ihnen zu, weil + … + Verb',
+        'Ich sehe das anders, denn + Subjekt + Verb …'
       ],
       memoryTips: [
-        'Opinion plus reason sounds B1.',
-        'Nach in meiner Meinung nach triggers inversion.',
-        'Disagree with the idea, not the person.'
+        'Meinung ohne Grund ist auf B1 zu wenig.',
+        'Nach „Meiner Meinung nach“ kommt sofort das Verb.',
+        'Widersprich der Idee — nicht der Person.'
       ],
       commonMistakes: [
-        { mistake: 'Ich bin agree.', whyWrong: 'Do not translate English agree directly.', correctForm: 'Ich stimme zu.' },
-        { mistake: 'Meiner Meinung nach die Miete ist zu hoch.', whyWrong: 'This phrase takes position 1, so verb comes next.', correctForm: 'Meiner Meinung nach ist die Miete zu hoch.' },
-        { mistake: 'Ich finde, dass ist gut.', whyWrong: 'Dass clause needs subject and verb-final order.', correctForm: 'Ich finde, dass das gut ist.' }
+        { mistake: '„Ich bin einverstanden“ mit falschem Verb mischen.', whyWrong: 'Das Verb heißt „zustimmen“ und ist trennbar.', correctForm: 'Ich stimme zu.' },
+        { mistake: '„Meiner Meinung nach die Miete ist zu hoch“ sagen.', whyWrong: 'Der Ausdruck steht auf Position 1 — danach kommt das Verb.', correctForm: 'Meiner Meinung nach ist die Miete zu hoch.' },
+        { mistake: '„Ich finde, dass ist gut“ sagen.', whyWrong: 'Der dass-Satz braucht ein Subjekt, und das Verb steht am Ende.', correctForm: 'Ich finde, dass das gut ist.' }
       ],
       examples: [
-        { german: 'Ich finde, dass der Kurs sehr praktisch ist.', english: 'I think that the course is very practical.', breakdown: 'Opinion with dass clause.' },
-        { german: 'Meiner Meinung nach sollte die Stadt mehr Wohnungen bauen.', english: 'In my opinion, the city should build more apartments.', breakdown: 'Opinion phrase with inversion.' },
-        { german: 'Ich stimme Ihnen zu, weil die Lösung fair ist.', english: 'I agree with you because the solution is fair.', breakdown: 'Formal agreement with dative Ihnen.' },
-        { german: 'Ich sehe das anders, denn die Kosten sind zu hoch.', english: 'I see it differently because the costs are too high.', breakdown: 'Polite disagreement.' },
-        { german: 'Das ist ein guter Punkt. Trotzdem habe ich eine andere Meinung.', english: 'That is a good point. Nevertheless, I have a different opinion.', breakdown: 'Soft disagreement.' },
-        { german: 'Ich bin davon überzeugt, dass Deutsch im Alltag wichtig ist.', english: 'I am convinced that German is important in everyday life.', breakdown: 'Stronger opinion phrase.' }
+        { german: 'Ich finde, dass der Kurs sehr praktisch ist.', english: 'Nach „dass“ steht „ist“ am Ende.', breakdown: 'Meinung + dass-Satz.' },
+        { german: 'Meiner Meinung nach sollte die Stadt mehr Wohnungen bauen.', english: 'Nach dem Ausdruck kommt sofort das Verb.', breakdown: 'Position 1 + Verb.' },
+        { german: 'Ich stimme Ihnen zu, weil die Lösung fair ist.', english: '„zustimmen“ ist trennbar — und der Grund folgt mit „weil“.', breakdown: 'zustimmen + weil-Satz.' },
+        { german: 'Ich sehe das anders, denn die Kosten sind zu hoch.', english: 'Höflicher Widerspruch mit einem Grund.', breakdown: 'Widerspruch + denn.' },
+        { german: 'Das ist ein guter Punkt. Trotzdem habe ich eine andere Meinung.', english: 'Erst loben, dann widersprechen — das klingt sehr höflich.', breakdown: 'trotzdem + Verb.' },
+        { german: 'Ich bin davon überzeugt, dass Deutsch im Alltag wichtig ist.', english: 'Das ist eine starke Meinung.', breakdown: 'überzeugt sein + dass-Satz.' }
       ],
       quickSummary: [
-        'Use frames for opinions and reactions.',
-        'Dass clauses are verb-final.',
-        'Meiner Meinung nach causes inversion.',
-        'Support every opinion with a reason.'
+        'Benutze feste Ausdrücke für deine Meinung.',
+        'Im dass-Satz steht das Verb am Ende.',
+        'Nach „Meiner Meinung nach“ kommt das Verb.',
+        'Nenne immer einen Grund.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Correct: "Meiner Meinung nach die Idee ist gut."', answer: 'Meiner Meinung nach ist die Idee gut.', explanation: 'Verb second after fronted phrase.' }
+        { question: 'Korrigiere: „Meiner Meinung nach die Idee ist gut.“', answer: 'Meiner Meinung nach ist die Idee gut.', explanation: 'Nach dem Ausdruck auf Position 1 kommt das Verb.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Ich stimme Ihnen ___, weil Sie recht haben.', answer: 'zu', explanation: 'The verb is zustimmen.' }
+        { sentence: 'Ich stimme Ihnen ___, weil Sie recht haben.', answer: 'zu', explanation: 'Das Verb heißt „zustimmen“ — die Vorsilbe steht am Ende.' }
       ],
       multipleChoice: [
-        { question: 'Which is polite disagreement?', options: ['Du bist falsch.', 'Ich sehe das anders.', 'Das ist schlecht.'], correctIndex: 1, explanation: 'Ich sehe das anders is polite.' }
+        { question: 'Wie widersprichst du höflich?', options: ['Du bist falsch.', 'Ich sehe das anders.', 'Das ist schlecht.'], correctIndex: 1, explanation: '„Ich sehe das anders“ ist freundlich und respektvoll.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: I think that the solution is fair.', correctAnswer: 'Ich finde, dass die Lösung fair ist.', explanation: 'Dass sends ist to the end.' }
+        { prompt: 'Sag deine Meinung: Die Lösung ist fair. (mit „Ich finde, dass …“)', correctAnswer: 'Ich finde, dass die Lösung fair ist.', explanation: '„dass“ schickt „ist“ ans Ende.' }
       ]
     },
     reviewCards: [
-      { front: 'I agree with you, formal', back: 'Ich stimme Ihnen zu.' },
-      { front: 'In my opinion...', back: 'Meiner Meinung nach...' }
+      { front: 'Höflich zustimmen (formell)', back: 'Ich stimme Ihnen zu.' },
+      { front: 'Meine Meinung ist …', back: 'Meiner Meinung nach …' }
     ],
     relatedTopics: ['b1-einerseits-text-flow', 'b1-reported-speech-dass']
   }),
   createB1Topic({
     id: 'b1-formal-emails-complaints',
     category: 'Everyday Structures',
-    title: 'Formal Emails and Complaints',
-    shortDescription: 'Use polite structures for formal requests, complaints, and official messages.',
-    whyItMatters: 'In Germany, you often need written German for landlords, offices, banks, insurance, and customer service.',
+    title: 'Formelle E-Mails und Beschwerden',
+    shortDescription: 'Höflich schreiben — an den Vermieter, ans Amt, an die Bank und an den Kundenservice.',
+    whyItMatters: 'In Deutschland brauchst du geschriebenes Deutsch für Vermieter, Ämter, Banken, Versicherungen und den Kundenservice.',
     difficulty: 'hard',
     estimatedMinutes: 32,
     prerequisites: ['b1-konjunktiv-ii-polite', 'b1-passive-present-praeteritum', 'b1-connectors-addition-limitation'],
     tags: ['formal writing', 'complaints', 'email'],
     lesson: {
-      overview: 'Formal B1 writing uses polite openings, clear problem descriptions, requests with Konjunktiv II, and organized connectors.',
-      coreRule: 'State the reason, describe the problem clearly, request action politely, and close with a formal phrase.',
+      overview: 'Eine formelle E-Mail hat immer den gleichen Bauplan: höfliche Anrede, klares Problem, höfliche Bitte, formeller Schluss.',
+      coreRule: 'Nenne den Grund, beschreibe das Problem ruhig, bitte höflich um etwas — und schließe mit einer festen Grußformel.',
       detailedExplanation: [
-        'Begin formal emails with Sehr geehrte Damen und Herren or Sehr geehrte Frau/Sehr geehrter Herr plus name.',
-        'Use hiermit, bezüglich, leider, and daher to organize official information.',
-        'Polite requests often use könnten, würden, ich bitte Sie, or ich wäre Ihnen dankbar.',
-        'Complaints should describe facts calmly: Die Heizung funktioniert seit Montag nicht.',
-        'Close with Mit freundlichen Grüßen in formal writing.'
+        'Beginne mit „Sehr geehrte Damen und Herren“ — oder mit „Sehr geehrte Frau …“ / „Sehr geehrter Herr …“, wenn du den Namen kennst.',
+        'Ordne deine Information mit hiermit, bezüglich, leider und daher.',
+        'Bitte höflich mit könnten, würden, „ich bitte Sie“ oder „ich wäre Ihnen dankbar“.',
+        'Beschreibe eine Beschwerde ruhig und sachlich: Die Heizung funktioniert seit Montag nicht.',
+        'Schließe mit „Mit freundlichen Grüßen“.'
       ],
       structurePatterns: [
-        'Sehr geehrte/r ...',
-        'Hiermit möchte ich ...',
-        'Leider + verb + subject + ...',
-        'Ich wäre Ihnen dankbar, wenn + ... + verb',
+        'Sehr geehrte Damen und Herren,',
+        'Hiermit möchte ich …',
+        'Leider + Verb + Subjekt …',
+        'Ich wäre Ihnen dankbar, wenn + … + Verb',
         'Mit freundlichen Grüßen'
       ],
       memoryTips: [
-        'Formal email: reason, facts, request, closing.',
-        'Leider is strong enough; no need to sound angry.',
-        'Konjunktiv II makes requests polite.'
+        'Der Bauplan: Grund — Fakten — Bitte — Gruß.',
+        '„Leider“ reicht völlig. Du musst nicht wütend klingen.',
+        'Der Konjunktiv II macht jede Bitte höflich.'
       ],
       commonMistakes: [
-        { mistake: 'Hallo Amt', whyWrong: 'Use a formal greeting for offices.', correctForm: 'Sehr geehrte Damen und Herren,' },
-        { mistake: 'Ich will, dass Sie sofort antworten.', whyWrong: 'Too direct for formal requests.', correctForm: 'Ich wäre Ihnen dankbar, wenn Sie mir bald antworten könnten.' },
-        { mistake: 'Mit freundliche Grüße', whyWrong: 'Fixed closing uses dative plural ending.', correctForm: 'Mit freundlichen Grüßen' }
+        { mistake: '„Hallo Amt“ schreiben.', whyWrong: 'An eine Behörde schreibst du mit einer formellen Anrede.', correctForm: 'Sehr geehrte Damen und Herren,' },
+        { mistake: '„Ich will, dass Sie sofort antworten“ schreiben.', whyWrong: 'Das ist für eine formelle Bitte viel zu direkt.', correctForm: 'Ich wäre Ihnen dankbar, wenn Sie mir bald antworten könnten.' },
+        { mistake: '„Mit freundliche Grüße“ schreiben.', whyWrong: 'Die feste Formel steht im Dativ Plural.', correctForm: 'Mit freundlichen Grüßen' }
       ],
       examples: [
-        { german: 'Sehr geehrte Damen und Herren, hiermit möchte ich einen Termin vereinbaren.', english: 'Dear Sir or Madam, I would hereby like to make an appointment.', breakdown: 'Formal opening plus purpose.' },
-        { german: 'Leider funktioniert die Heizung seit Montag nicht.', english: 'Unfortunately, the heating has not worked since Monday.', breakdown: 'Calm complaint with seit.' },
-        { german: 'Ich wäre Ihnen dankbar, wenn Sie mir eine Bestätigung schicken könnten.', english: 'I would be grateful if you could send me a confirmation.', breakdown: 'Polite Konjunktiv II request.' },
-        { german: 'Bezüglich meiner Rechnung habe ich eine Frage.', english: 'Regarding my invoice, I have a question.', breakdown: 'Formal topic introduction.' },
-        { german: 'Daher bitte ich Sie um eine schnelle Rückmeldung.', english: 'Therefore I ask you for a quick reply.', breakdown: 'Daher connects reason and request.' },
-        { german: 'Mit freundlichen Grüßen', english: 'Kind regards', breakdown: 'Standard formal closing.' }
+        { german: 'Sehr geehrte Damen und Herren, hiermit möchte ich einen Termin vereinbaren.', english: 'Die formelle Anrede und gleich der Grund.', breakdown: 'Anrede + Zweck.' },
+        { german: 'Leider funktioniert die Heizung seit Montag nicht.', english: 'Ruhig und sachlich — mit „seit“ für den Zeitraum.', breakdown: 'Leider + Verb auf Position 2.' },
+        { german: 'Ich wäre Ihnen dankbar, wenn Sie mir eine Bestätigung schicken könnten.', english: 'Der Konjunktiv II macht die Bitte sehr höflich.', breakdown: 'wäre + wenn-Satz mit könnten.' },
+        { german: 'Bezüglich meiner Rechnung habe ich eine Frage.', english: '„Bezüglich“ nennt das Thema — sehr formell.', breakdown: 'bezüglich + Genitiv.' },
+        { german: 'Daher bitte ich Sie um eine schnelle Rückmeldung.', english: '„Daher“ verbindet den Grund mit der Bitte.', breakdown: 'daher + Verb auf Position 2.' },
+        { german: 'Mit freundlichen Grüßen', english: 'Die normale formelle Grußformel am Schluss.', breakdown: 'feste Formel im Dativ Plural.' }
       ],
       quickSummary: [
-        'Formal emails need formal greetings and closings.',
-        'Describe facts clearly and calmly.',
-        'Use Konjunktiv II for polite requests.',
-        'Connect reason and request with daher/deshalb.'
+        'Formelle E-Mails brauchen eine formelle Anrede und einen formellen Gruß.',
+        'Beschreibe die Fakten ruhig und klar.',
+        'Bitte höflich mit dem Konjunktiv II.',
+        'Verbinde Grund und Bitte mit „daher“ oder „deshalb“.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'What is the standard formal closing?', answer: 'Mit freundlichen Grüßen', explanation: 'This is the normal formal closing.' }
+        { question: 'Wie lautet die normale formelle Grußformel am Schluss?', answer: 'Mit freundlichen Grüßen', explanation: 'Das ist die Standardformel.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Ich wäre Ihnen dankbar, wenn Sie mir antworten ___.', answer: 'könnten', explanation: 'Könnten makes the request polite.' }
+        { sentence: 'Ich wäre Ihnen dankbar, wenn Sie mir antworten ___.', answer: 'könnten', explanation: '„könnten“ macht die Bitte höflich.' }
       ],
       multipleChoice: [
-        { question: 'Which greeting is formal?', options: ['Hey Leute,', 'Sehr geehrte Damen und Herren,', 'Hallo Amt,'], correctIndex: 1, explanation: 'This is the standard formal greeting when no name is known.' }
+        { question: 'Welche Anrede ist formell?', options: ['Hey Leute,', 'Sehr geehrte Damen und Herren,', 'Hallo Amt,'], correctIndex: 1, explanation: 'So schreibst du, wenn du den Namen nicht kennst.' }
       ],
       sentenceBuild: [
-        { prompt: 'Write: Unfortunately, the heating has not worked since Monday.', correctAnswer: 'Leider funktioniert die Heizung seit Montag nicht.', explanation: 'Leider starts the sentence and causes inversion.' }
+        { prompt: 'Schreib: Die Heizung funktioniert seit Montag nicht. (mit „leider“ am Anfang)', correctAnswer: 'Leider funktioniert die Heizung seit Montag nicht.', explanation: 'Nach „Leider“ kommt sofort das Verb.' }
       ]
     },
     reviewCards: [
-      { front: 'Formal unknown greeting', back: 'Sehr geehrte Damen und Herren,' },
-      { front: 'Polite request frame', back: 'Ich wäre Ihnen dankbar, wenn Sie ... könnten.' }
+      { front: 'Formelle Anrede ohne Namen', back: 'Sehr geehrte Damen und Herren,' },
+      { front: 'Höfliche Bitte', back: 'Ich wäre Ihnen dankbar, wenn Sie … könnten.' }
     ],
     relatedTopics: ['b1-konjunktiv-ii-polite', 'b1-connectors-consequence-contrast']
   }),
   createB1Topic({
     id: 'b1-experiences-plans-problems',
     category: 'Everyday Structures',
-    title: 'Describing Experiences, Plans, and Problems',
-    shortDescription: 'Combine tenses, connectors, and reasons to describe what happened and what you plan to do.',
-    whyItMatters: 'B1 conversations often ask you to explain experiences, difficulties, next steps, and personal plans.',
+    title: 'Erlebnisse, Pläne und Probleme beschreiben',
+    shortDescription: 'Zeitformen, Konnektoren und Gründe verbinden — was war und was du planst.',
+    whyItMatters: 'Im Gespräch auf B1 erzählst du ständig von Erlebnissen, Problemen, nächsten Schritten und Plänen.',
     difficulty: 'medium',
     estimatedMinutes: 28,
     prerequisites: ['b1-perfekt-vs-praeteritum', 'b1-narration-time-connectors', 'b1-connectors-consequence-contrast'],
     tags: ['speaking', 'past tense', 'plans'],
     lesson: {
-      overview: 'To speak at B1, you need grammar chains: past event, reason, consequence, and future plan.',
-      coreRule: 'Use Perfekt/Präteritum for experiences, connectors for sequence and reason, and present/future forms for plans.',
+      overview: 'Zum Sprechen auf B1 brauchst du eine Kette: Was ist passiert? Warum? Was war die Folge? Was planst du jetzt?',
+      coreRule: 'Perfekt und Präteritum für Erlebnisse. Konnektoren für die Reihenfolge und den Grund. Präsens oder „werden“ für Pläne.',
       detailedExplanation: [
-        'Use Perfekt for most spoken experiences: Ich habe ein Praktikum gemacht.',
-        'Use Präteritum for war, hatte, musste, konnte, wollte and in written stories.',
-        'Connect events with zuerst, dann, danach, später, schließlich.',
-        'Explain problems with weil, deshalb, trotzdem, and deshalb musste ich ...',
-        'Talk about plans with present tense plus time word or werden + infinitive when you want to emphasize future.'
+        'Für Erlebnisse im Gespräch nimmst du das Perfekt: Ich habe ein Praktikum gemacht.',
+        'Für war, hatte, musste, konnte und wollte nimmst du das Präteritum.',
+        'Verbinde die Ereignisse mit zuerst, dann, danach, später und schließlich.',
+        'Erkläre Probleme mit weil, deshalb und trotzdem.',
+        'Für Pläne reicht das Präsens mit einer Zeitangabe. Willst du die Zukunft betonen, nimm „werden“ + Infinitiv.'
       ],
       structurePatterns: [
-        'Zuerst ..., dann ..., danach ..., schließlich ...',
-        'Ich habe ..., aber dann musste ich ...',
-        'Weil + ... + verb, musste/konnte/wollte + subject + ...',
-        'Morgen/Nächste Woche + verb + subject + ...'
+        'Zuerst …, dann …, danach …, schließlich …',
+        'Ich habe …, aber dann musste ich …',
+        'Weil + … + Verb, musste/konnte/wollte + Subjekt …',
+        'Morgen/Nächste Woche + Verb + Subjekt …'
       ],
       memoryTips: [
-        'B1 story = when, what happened, problem, result.',
-        'Use time connectors to make your story easy to follow.',
-        'Plans often use present tense with future time words.'
+        'Eine B1-Geschichte hat: wann, was passiert ist, welches Problem, welches Ergebnis.',
+        'Mit Zeit-Konnektoren kann der Zuhörer dir leicht folgen.',
+        'Für Pläne reicht meistens das Präsens mit einer Zeitangabe.'
       ],
       commonMistakes: [
-        { mistake: 'Dann ich habe angerufen.', whyWrong: 'Dann takes position 1, so the verb comes second.', correctForm: 'Dann habe ich angerufen.' },
-        { mistake: 'Ich war gemacht ein Praktikum.', whyWrong: 'Machen uses haben in Perfekt.', correctForm: 'Ich habe ein Praktikum gemacht.' },
-        { mistake: 'Morgen werde ich gehen zum Amt.', whyWrong: 'Infinitive goes to the end with werden.', correctForm: 'Morgen werde ich zum Amt gehen.' }
+        { mistake: '„Dann ich habe angerufen“ sagen.', whyWrong: '„Dann“ steht auf Position 1 — das Verb kommt auf Position 2.', correctForm: 'Dann habe ich angerufen.' },
+        { mistake: '„Ich war gemacht ein Praktikum“ sagen.', whyWrong: '„machen“ bildet das Perfekt mit „haben“.', correctForm: 'Ich habe ein Praktikum gemacht.' },
+        { mistake: '„Morgen werde ich gehen zum Amt“ sagen.', whyWrong: 'Nach „werden“ steht der Infinitiv am ENDE.', correctForm: 'Morgen werde ich zum Amt gehen.' }
       ],
       examples: [
-        { german: 'Letztes Jahr habe ich ein Praktikum in einer Praxis gemacht.', english: 'Last year I did an internship in a medical practice.', breakdown: 'Spoken experience with Perfekt.' },
-        { german: 'Zuerst war alles neu, aber später konnte ich selbstständig arbeiten.', english: 'At first everything was new, but later I could work independently.', breakdown: 'Präteritum of sein and können.' },
-        { german: 'Weil mein Zug Verspätung hatte, habe ich den Termin verpasst.', english: 'Because my train was delayed, I missed the appointment.', breakdown: 'Reason clause plus result.' },
-        { german: 'Trotzdem habe ich sofort angerufen und einen neuen Termin bekommen.', english: 'Nevertheless, I called immediately and got a new appointment.', breakdown: 'Contrast plus continuation.' },
-        { german: 'Nächste Woche bewerbe ich mich für eine neue Stelle.', english: 'Next week I am applying for a new position.', breakdown: 'Present tense with future meaning.' },
-        { german: 'Wenn ich die Zusage bekomme, werde ich im Sommer umziehen.', english: 'If I get the acceptance, I will move in summer.', breakdown: 'Wenn clause plus werden future.' }
+        { german: 'Letztes Jahr habe ich ein Praktikum in einer Praxis gemacht.', english: 'Ein Erlebnis im Gespräch → Perfekt.', breakdown: 'Perfekt: habe … gemacht.' },
+        { german: 'Zuerst war alles neu, aber später konnte ich selbstständig arbeiten.', english: 'war und konnte stehen im Präteritum.', breakdown: 'sein → war; können → konnte.' },
+        { german: 'Weil mein Zug Verspätung hatte, habe ich den Termin verpasst.', english: 'Erst der Grund, dann die Folge.', breakdown: 'weil-Satz auf Position 1.' },
+        { german: 'Trotzdem habe ich sofort angerufen und einen neuen Termin bekommen.', english: 'Nach „Trotzdem“ kommt sofort das Verb.', breakdown: 'trotzdem + Verb.' },
+        { german: 'Nächste Woche bewerbe ich mich für eine neue Stelle.', english: 'Für einen Plan reicht das Präsens mit einer Zeitangabe.', breakdown: 'Präsens mit Zukunftsbedeutung.' },
+        { german: 'Wenn ich die Zusage bekomme, werde ich im Sommer umziehen.', english: 'Nach „werden“ steht der Infinitiv am Ende.', breakdown: 'wenn-Satz + werden + Infinitiv.' }
       ],
       quickSummary: [
-        'Use Perfekt for spoken experiences.',
-        'Use war/hatte/modals in Präteritum often.',
-        'Time connectors organize events.',
-        'Future plans often use present tense plus time words.'
+        'Erlebnisse im Gespräch → Perfekt.',
+        'war, hatte und die Modalverben → Präteritum.',
+        'Zeit-Konnektoren ordnen die Ereignisse.',
+        'Pläne → Präsens mit Zeitangabe.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Correct: "Dann ich habe angerufen."', answer: 'Dann habe ich angerufen.', explanation: 'Dann causes inversion.' }
+        { question: 'Korrigiere: „Dann ich habe angerufen.“', answer: 'Dann habe ich angerufen.', explanation: 'Nach „Dann“ kommt sofort das Verb.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Letzte Woche ___ ich ein Gespräch gehabt.', answer: 'habe', explanation: 'Perfekt of haben gehabt uses habe.' }
+        { sentence: 'Letzte Woche ___ ich ein Gespräch gehabt.', answer: 'habe', explanation: 'Perfekt mit „haben“: habe … gehabt.' }
       ],
       multipleChoice: [
-        { question: 'Which connector is good for sequence?', options: ['trotzdem', 'danach', 'obwohl'], correctIndex: 1, explanation: 'Danach means after that.' }
+        { question: 'Welcher Konnektor zeigt die Reihenfolge?', options: ['trotzdem', 'danach', 'obwohl'], correctIndex: 1, explanation: '„danach“ nennt den nächsten Schritt.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: Because the train was late, I called.', correctAnswer: 'Weil der Zug Verspätung hatte, habe ich angerufen.', explanation: 'Fronted weil-clause takes position 1.' }
+        { prompt: 'Sag: Der Zug hatte Verspätung. Deshalb hast du angerufen. (mit „weil“ am Anfang)', correctAnswer: 'Weil der Zug Verspätung hatte, habe ich angerufen.', explanation: 'Der weil-Satz steht auf Position 1; danach kommt das Verb.' }
       ]
     },
     reviewCards: [
-      { front: 'After that I called.', back: 'Danach habe ich angerufen.' },
-      { front: 'Next week I apply.', back: 'Nächste Woche bewerbe ich mich.' }
+      { front: 'Danach hast du angerufen.', back: 'Danach habe ich angerufen.' },
+      { front: 'Ein Plan für nächste Woche', back: 'Nächste Woche bewerbe ich mich.' }
     ],
     relatedTopics: ['b1-narration-time-connectors', 'b1-plusquamperfekt-intro']
   }),
   createB1Topic({
     id: 'b1-everyday-advice',
     category: 'Everyday Structures',
-    title: 'Giving Advice and Suggestions',
-    shortDescription: 'Use solltest, ich würde, an deiner Stelle, and polite suggestion structures.',
-    whyItMatters: 'Advice appears in friendships, work, doctor visits, and service situations.',
+    title: 'Ratschläge und Vorschläge geben',
+    shortDescription: 'solltest, ich würde, an deiner Stelle — freundlich raten statt befehlen.',
+    whyItMatters: 'Du gibst Ratschläge unter Freunden, bei der Arbeit, beim Arzt und im Service.',
     difficulty: 'medium',
     estimatedMinutes: 24,
     prerequisites: ['b1-wishes-advice-unreal', 'b1-konjunktiv-ii-polite'],
     tags: ['advice', 'Konjunktiv II', 'speaking'],
     lesson: {
-      overview: 'B1 advice should sound helpful, not commanding. Konjunktiv II forms soften your tone.',
-      coreRule: 'Use solltest/sollten, ich würde, and an deiner/Ihrer Stelle to give advice politely.',
+      overview: 'Ein Rat soll helfen, nicht befehlen. Mit dem Konjunktiv II klingt dein Ton freundlich.',
+      coreRule: 'Nimm „du solltest / Sie sollten“, „ich würde“ oder „an deiner/Ihrer Stelle“.',
       detailedExplanation: [
-        'Du solltest means you should. It is direct but still normal advice.',
-        'Ich würde ... means I would. It sounds softer because you describe your own choice.',
-        'An deiner Stelle means in your place; formal: an Ihrer Stelle.',
-        'Vielleicht solltest du ... makes advice even softer.',
-        'In medical or official contexts, use the formal Sie form.'
+        '„Du solltest …“ ist direkt, aber trotzdem ein normaler Rat.',
+        '„Ich würde …“ klingt weicher, weil du nur von DIR sprichst.',
+        '„An deiner Stelle“ heißt: Wenn ich du wäre. Formell: „An Ihrer Stelle“.',
+        '„Vielleicht solltest du …“ macht den Rat noch vorsichtiger.',
+        'Beim Arzt und auf dem Amt nimmst du immer die Sie-Form.'
       ],
       structurePatterns: [
-        'Du solltest + infinitive',
-        'Sie sollten + infinitive',
-        'Ich würde + object/phrase + infinitive',
-        'An deiner/Ihrer Stelle würde ich + ... + infinitive'
+        'Du solltest + Infinitiv',
+        'Sie sollten + Infinitiv',
+        'Ich würde + … + Infinitiv',
+        'An deiner/Ihrer Stelle würde ich + … + Infinitiv'
       ],
       memoryTips: [
-        'Solltest gives advice; musst gives pressure.',
-        'Ich würde is softer than du musst.',
-        'An Ihrer Stelle is useful in formal situations.'
+        '„solltest“ ist ein Rat, „musst“ ist Druck.',
+        '„Ich würde …“ klingt weicher als „Du musst …“.',
+        '„An Ihrer Stelle“ ist perfekt für formelle Situationen.'
       ],
       commonMistakes: [
-        { mistake: 'Du musst sofort kündigen.', whyWrong: 'This can sound too strong if you mean advice.', correctForm: 'An deiner Stelle würde ich zuerst mit dem Chef sprechen.' },
-        { mistake: 'Ich würde gehe zum Arzt.', whyWrong: 'Würde takes an infinitive at the end.', correctForm: 'Ich würde zum Arzt gehen.' },
-        { mistake: 'An Sie Stelle', whyWrong: 'Formal possessive needs Ihrer.', correctForm: 'An Ihrer Stelle' }
+        { mistake: '„Du musst sofort kündigen“ als Rat sagen.', whyWrong: 'Das klingt viel zu stark für einen Rat.', correctForm: 'An deiner Stelle würde ich zuerst mit dem Chef sprechen.' },
+        { mistake: '„Ich würde gehe zum Arzt“ sagen.', whyWrong: 'Nach „würde“ steht der Infinitiv am Ende.', correctForm: 'Ich würde zum Arzt gehen.' },
+        { mistake: '„An Sie Stelle“ sagen.', whyWrong: 'Die formelle Form heißt „an Ihrer Stelle“.', correctForm: 'An Ihrer Stelle' }
       ],
       examples: [
-        { german: 'Du solltest früher einen Termin buchen.', english: 'You should book an appointment earlier.', breakdown: 'Solltest plus infinitive.' },
-        { german: 'Sie sollten die Unterlagen noch einmal prüfen.', english: 'You should check the documents again.', breakdown: 'Formal advice.' },
-        { german: 'Ich würde zuerst beim Vermieter anrufen.', english: 'I would first call the landlord.', breakdown: 'Würde plus infinitive at the end.' },
-        { german: 'An deiner Stelle würde ich eine schriftliche Bestätigung verlangen.', english: 'In your place, I would ask for written confirmation.', breakdown: 'Advice phrase with würde.' },
-        { german: 'Vielleicht solltest du heute zu Hause bleiben.', english: 'Maybe you should stay home today.', breakdown: 'Softer advice.' },
-        { german: 'An Ihrer Stelle würde ich die Versicherung kontaktieren.', english: 'In your place, I would contact the insurance company.', breakdown: 'Formal advice.' }
+        { german: 'Du solltest früher einen Termin buchen.', english: 'Ein direkter, aber freundlicher Rat.', breakdown: 'solltest + Infinitiv am Ende.' },
+        { german: 'Sie sollten die Unterlagen noch einmal prüfen.', english: 'Der gleiche Rat in der Sie-Form.', breakdown: 'sollten + Infinitiv.' },
+        { german: 'Ich würde zuerst beim Vermieter anrufen.', english: 'Weicher: Du sagst nur, was DU machen würdest.', breakdown: 'würde + Infinitiv am Ende.' },
+        { german: 'An deiner Stelle würde ich eine schriftliche Bestätigung verlangen.', english: '„An deiner Stelle“ ist der freundlichste Rat.', breakdown: 'An deiner Stelle + würde + Infinitiv.' },
+        { german: 'Vielleicht solltest du heute zu Hause bleiben.', english: '„Vielleicht“ macht den Rat noch vorsichtiger.', breakdown: 'vielleicht + solltest.' },
+        { german: 'An Ihrer Stelle würde ich die Versicherung kontaktieren.', english: 'Die formelle Variante.', breakdown: 'An Ihrer Stelle + würde.' }
       ],
       quickSummary: [
-        'Use solltest/sollten for should.',
-        'Use ich würde for softer advice.',
-        'An deiner/Ihrer Stelle means in your place.',
-        'The main infinitive goes to the end after würde.'
+        '„du solltest / Sie sollten“ = ein direkter Rat.',
+        '„ich würde“ = ein weicher Rat.',
+        '„an deiner/Ihrer Stelle“ = wenn ich du wäre.',
+        'Nach „würde“ steht der Infinitiv am Ende.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Correct: "Ich würde zum Arzt gehe."', answer: 'Ich würde zum Arzt gehen.', explanation: 'Würde takes infinitive at the end.' }
+        { question: 'Korrigiere: „Ich würde zum Arzt gehe.“', answer: 'Ich würde zum Arzt gehen.', explanation: 'Nach „würde“ steht der Infinitiv am Ende.' }
       ],
       fillInTheBlank: [
-        { sentence: 'An ___ Stelle würde ich noch einmal anrufen. (formal)', answer: 'Ihrer', explanation: 'Formal phrase: an Ihrer Stelle.' }
+        { sentence: 'An ___ Stelle würde ich noch einmal anrufen. (formell)', answer: 'Ihrer', explanation: 'Die formelle Form: an Ihrer Stelle.' }
       ],
       multipleChoice: [
-        { question: 'Which sounds like advice, not a command?', options: ['Du musst das machen.', 'Du solltest das prüfen.', 'Mach das sofort!'], correctIndex: 1, explanation: 'Solltest gives advice.' }
+        { question: 'Welcher Satz ist ein Rat und kein Befehl?', options: ['Du musst das machen.', 'Du solltest das prüfen.', 'Mach das sofort!'], correctIndex: 1, explanation: '„solltest“ gibt einen Rat.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: In your place, I would write an email.', correctAnswer: 'An deiner Stelle würde ich eine E-Mail schreiben.', explanation: 'Würde plus infinitive at the end.' }
+        { prompt: 'Gib einen Rat: Die Person soll eine E-Mail schreiben. (mit „an deiner Stelle“)', correctAnswer: 'An deiner Stelle würde ich eine E-Mail schreiben.', explanation: 'Nach „würde“ steht der Infinitiv am Ende.' }
       ]
     },
     reviewCards: [
-      { front: 'You should...', back: 'Du solltest... / Sie sollten...' },
-      { front: 'In your place, formal', back: 'An Ihrer Stelle...' }
+      { front: 'Ein direkter Rat', back: 'Du solltest … / Sie sollten …' },
+      { front: 'Ein Rat (formell)', back: 'An Ihrer Stelle würde ich …' }
     ],
     relatedTopics: ['b1-wishes-advice-unreal', 'b1-konjunktiv-ii-polite']
   }),
   createB1Topic({
     id: 'b1-appointments-symptoms-bureaucracy',
     category: 'Everyday Structures',
-    title: 'Appointments, Symptoms, and Bureaucracy',
-    shortDescription: 'Use B1 grammar to book appointments, describe symptoms, and explain official problems.',
-    whyItMatters: 'These situations are high-value for living in Germany: doctor, office, insurance, landlord, and paperwork.',
+    title: 'Termine, Symptome und Behörden',
+    shortDescription: 'Einen Termin machen, Beschwerden beschreiben und Probleme mit dem Amt erklären.',
+    whyItMatters: 'Genau das brauchst du im Alltag in Deutschland: beim Arzt, auf dem Amt, bei der Versicherung und beim Vermieter.',
     difficulty: 'medium',
     estimatedMinutes: 30,
     prerequisites: ['b1-reported-questions', 'b1-formal-emails-complaints', 'b1-everyday-advice'],
     tags: ['daily life', 'doctor', 'bureaucracy'],
     lesson: {
-      overview: 'This topic combines many B1 structures in practical situations: polite requests, since/for time, passive, indirect questions, and problem explanations.',
-      coreRule: 'Use polite questions for appointments, seit + dative/time for symptoms, and clear passive or man-structures for official procedures.',
+      overview: 'Hier kommen viele B1-Strukturen zusammen: höfliche Bitten, „seit“ für die Zeit, das Passiv und die indirekte Frage.',
+      coreRule: 'Termine: höflich fragen. Symptome: „seit“ + Dativ. Behörden: Passiv oder „man“.',
       detailedExplanation: [
-        'For appointments, use ich möchte, ich hätte gern, könnten Sie, and wäre es möglich.',
-        'For symptoms, use seit plus time: seit drei Tagen, seit letzter Woche.',
-        'For documents, use brauchen, fehlen, einreichen, ausfüllen, unterschreiben, and prüfen.',
-        'Passive is useful for official steps: Der Antrag wird geprüft. Das Formular muss unterschrieben werden.',
-        'Indirect questions make official communication polite: Können Sie mir sagen, ob ...?'
+        'Für einen Termin: ich möchte, ich hätte gern, könnten Sie, wäre es möglich.',
+        'Für Symptome: „seit“ + Zeitangabe. seit drei Tagen, seit letzter Woche.',
+        'Für Dokumente: brauchen, fehlen, einreichen, ausfüllen, unterschreiben, prüfen.',
+        'Das Passiv passt gut zu offiziellen Abläufen: Der Antrag wird geprüft. Das Formular muss unterschrieben werden.',
+        'Die indirekte Frage macht dich höflich: Können Sie mir sagen, ob …?'
       ],
       structurePatterns: [
-        'Ich hätte gern einen Termin bei ...',
-        'Ich habe seit + dative/time + symptom',
-        'Könnten Sie mir sagen, ob/wann/wo + ... + verb?',
-        'Das Formular muss + participle + werden',
-        'Mir wurde gesagt, dass + ... + verb'
+        'Ich hätte gern einen Termin bei …',
+        'Ich habe seit + Dativ + Symptom',
+        'Könnten Sie mir sagen, ob/wann/wo + … + Verb?',
+        'Das Formular muss + Partizip II + werden',
+        'Mir wurde gesagt, dass + … + Verb'
       ],
       memoryTips: [
-        'Appointments need polite forms.',
-        'Symptoms often use seit.',
-        'Bureaucracy loves passive and documents.'
+        'Für einen Termin brauchst du eine höfliche Form.',
+        'Symptome beschreibst du fast immer mit „seit“.',
+        'Auf dem Amt regiert das Passiv.'
       ],
       commonMistakes: [
-        { mistake: 'Ich habe Kopfschmerzen seit drei Tage.', whyWrong: 'Seit takes dative and plural dative adds -n when possible.', correctForm: 'Ich habe seit drei Tagen Kopfschmerzen.' },
-        { mistake: 'Kann ich Termin?', whyWrong: 'You need a verb phrase and article.', correctForm: 'Könnte ich bitte einen Termin bekommen?' },
-        { mistake: 'Das Formular muss unterschreiben.', whyWrong: 'Passive with modal needs participle + werden.', correctForm: 'Das Formular muss unterschrieben werden.' }
+        { mistake: '„Ich habe Kopfschmerzen seit drei Tage“ sagen.', whyWrong: '„seit“ steht mit dem Dativ — im Plural also mit -n.', correctForm: 'Ich habe seit drei Tagen Kopfschmerzen.' },
+        { mistake: '„Kann ich Termin?“ sagen.', whyWrong: 'Der Satz braucht ein volles Verb und einen Artikel.', correctForm: 'Könnte ich bitte einen Termin bekommen?' },
+        { mistake: '„Das Formular muss unterschreiben“ sagen.', whyWrong: 'Das Passiv mit Modalverb braucht Partizip II + werden.', correctForm: 'Das Formular muss unterschrieben werden.' }
       ],
       examples: [
-        { german: 'Ich hätte gern einen Termin beim Hausarzt.', english: 'I would like an appointment with the family doctor.', breakdown: 'Polite appointment request.' },
-        { german: 'Könnten Sie mir sagen, ob diese Woche noch ein Termin frei ist?', english: 'Could you tell me whether an appointment is still available this week?', breakdown: 'Indirect question with ob.' },
-        { german: 'Ich habe seit drei Tagen starke Halsschmerzen.', english: 'I have had a strong sore throat for three days.', breakdown: 'Seit plus dative plural.' },
-        { german: 'Mir wurde gesagt, dass ein Nachweis fehlt.', english: 'I was told that one proof document is missing.', breakdown: 'Reported information.' },
-        { german: 'Der Antrag wird gerade geprüft.', english: 'The application is currently being checked.', breakdown: 'Present passive.' },
-        { german: 'Das Formular muss bis Freitag unterschrieben werden.', english: 'The form must be signed by Friday.', breakdown: 'Passive with modal.' }
+        { german: 'Ich hätte gern einen Termin beim Hausarzt.', english: 'Die höfliche Bitte um einen Termin.', breakdown: 'hätte gern + Nomen.' },
+        { german: 'Könnten Sie mir sagen, ob diese Woche noch ein Termin frei ist?', english: 'Eine höfliche indirekte Frage mit „ob“.', breakdown: 'ob + Verb am Ende.' },
+        { german: 'Ich habe seit drei Tagen starke Halsschmerzen.', english: '„seit“ + Dativ Plural (drei Tagen).', breakdown: 'seit + Dativ.' },
+        { german: 'Mir wurde gesagt, dass ein Nachweis fehlt.', english: 'So gibst du weiter, was das Amt gesagt hat.', breakdown: 'Passiv + dass-Satz.' },
+        { german: 'Der Antrag wird gerade geprüft.', english: 'Wer prüft, ist nicht wichtig → Passiv.', breakdown: 'wird + Partizip II.' },
+        { german: 'Das Formular muss bis Freitag unterschrieben werden.', english: 'Passiv mit Modalverb — typisch für eine Frist.', breakdown: 'muss + Partizip II + werden.' }
       ],
       quickSummary: [
-        'Use polite Konjunktiv II for appointments.',
-        'Use seit for ongoing symptoms.',
-        'Use indirect questions in offices.',
-        'Use passive for official procedures.'
+        'Termine: höflich mit dem Konjunktiv II.',
+        'Symptome: „seit“ + Dativ.',
+        'Auf dem Amt: indirekte Fragen.',
+        'Offizielle Abläufe: Passiv.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Correct: "seit drei Tage"', answer: 'seit drei Tagen', explanation: 'Seit takes dative plural.' }
+        { question: 'Korrigiere: „seit drei Tage“', answer: 'seit drei Tagen', explanation: '„seit“ steht mit dem Dativ Plural.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Das Formular muss unterschrieben ___.', answer: 'werden', explanation: 'Passive with modal: participle + werden.' }
+        { sentence: 'Das Formular muss unterschrieben ___.', answer: 'werden', explanation: 'Passiv mit Modalverb: Partizip II + werden.' }
       ],
       multipleChoice: [
-        { question: 'Which is the most polite appointment request?', options: ['Termin jetzt.', 'Ich hätte gern einen Termin.', 'Gib mir Termin.'], correctIndex: 1, explanation: 'Ich hätte gern is polite and complete.' }
+        { question: 'Wie fragst du am höflichsten nach einem Termin?', options: ['Termin jetzt.', 'Ich hätte gern einen Termin.', 'Gib mir Termin.'], correctIndex: 1, explanation: '„Ich hätte gern …“ ist höflich und vollständig.' }
       ],
       sentenceBuild: [
-        { prompt: 'Ask: Could you tell me whether the application is complete?', correctAnswer: 'Könnten Sie mir sagen, ob der Antrag vollständig ist?', explanation: 'Polite indirect question with ob.' }
+        { prompt: 'Frag höflich: Ist der Antrag vollständig? (mit „Könnten Sie mir sagen“)', correctAnswer: 'Könnten Sie mir sagen, ob der Antrag vollständig ist?', explanation: 'Eine Ja/Nein-Frage → „ob“, das Verb am Ende.' }
       ]
     },
     reviewCards: [
-      { front: 'I have had pain for three days.', back: 'Ich habe seit drei Tagen Schmerzen.' },
-      { front: 'The form must be signed.', back: 'Das Formular muss unterschrieben werden.' }
+      { front: 'Seit drei Tagen Schmerzen', back: 'Ich habe seit drei Tagen Schmerzen.' },
+      { front: 'Das Formular unterschreiben (Passiv)', back: 'Das Formular muss unterschrieben werden.' }
     ],
     relatedTopics: ['b1-passive-with-modals', 'b1-reported-questions']
   })
