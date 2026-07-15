@@ -18,7 +18,28 @@ export interface UnitProgress {
   overallPct: number;
 }
 
+/**
+ * Open navigation (product decision): every chapter/unit is always accessible.
+ * Learners may start any topic in any order; progress is still tracked normally
+ * (completion %, quiz best score, activity completion, streaks). The suggested
+ * order is surfaced softly via `getNextRecommendedChapter`, not enforced.
+ *
+ * `chapter.unlockRequirement` data is intentionally kept so a sequential gate can
+ * be reinstated later via {@link meetsUnlockRequirement}; nothing hard-locks today.
+ */
 export function isChapterUnlocked(
+  _chapter: LearningChapter,
+  _progressMap: Map<string, LearningChapterProgress>,
+): boolean {
+  return true;
+}
+
+/**
+ * Whether a chapter's original sequential unlock requirement is met. No longer
+ * gates access (see {@link isChapterUnlocked}) — retained so a future "suggested
+ * path" or optional strict mode can read it without re-deriving the rule.
+ */
+export function meetsUnlockRequirement(
   chapter: LearningChapter,
   progressMap: Map<string, LearningChapterProgress>,
 ): boolean {
