@@ -179,7 +179,9 @@ export function AIStoryGenerator() {
       if (intentTopic) {
         setTopic(intentTopic);
       }
-      setLength('short');
+      // Stories launched from a Learn Path chapter auto-generate a long, richer
+      // narrative (the user can still shorten it manually before regenerating).
+      setLength('long');
       setAutoGenerateFromIntent(Boolean(intentTopic));
     } catch {
       setTopic('');

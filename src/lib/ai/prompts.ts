@@ -225,7 +225,7 @@ export function buildStoryPrompt({
   const lengthContext = {
     short: 'roughly 50-80 words',
     medium: 'roughly 150-220 words',
-    long: 'up to 400 words with a richer narrative arc',
+    long: 'roughly 350-500 words across several paragraphs, with a fuller, developed narrative arc (a clear beginning, middle, and end)',
   }[length];
 
   const focusContext =

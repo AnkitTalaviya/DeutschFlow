@@ -29,28 +29,56 @@ function normalizeReading(raw: Record<string, unknown>): StaticReading {
   };
 }
 
+// The bundled A1–C2 readings are the offline-safe base; the backend is an
+// enhancement layered on top. Loaded lazily so the story chunk stays small.
+type BundledReadings = typeof import('./bundledReadings');
+let bundledPromise: Promise<BundledReadings> | null = null;
+function loadBundled(): Promise<BundledReadings> {
+  bundledPromise ??= import('./bundledReadings');
+  return bundledPromise;
+}
+
 class StoryRepository implements IStoryRepository {
   async getReadingById(id: string): Promise<StaticReading | null> {
     return staleWhileRevalidate(`story:${id}`, async () => {
-      const doc = await getPublishedById(COLLECTIONS.storyReadings, id);
-      return doc ? normalizeReading(doc) : null;
+      try {
+        const doc = await getPublishedById(COLLECTIONS.storyReadings, id);
+        if (doc) return normalizeReading(doc);
+      } catch {
+        // fall through to the bundled reading
+      }
+      return (await loadBundled()).getBundledReading(id);
     });
   }
 
   async getReadingForChapter(chapterId: string): Promise<StaticReading | null> {
     return staleWhileRevalidate(`story-chapter:${chapterId}`, async () => {
-      const docs = await listPublished(COLLECTIONS.storyReadings, [
-        Query.equal('chapterId', chapterId),
-        Query.limit(1),
-      ]);
-      return docs[0] ? normalizeReading(docs[0]) : null;
+      try {
+        const docs = await listPublished(COLLECTIONS.storyReadings, [
+          Query.equal('chapterId', chapterId),
+          Query.limit(1),
+        ]);
+        if (docs[0]) return normalizeReading(docs[0]);
+      } catch {
+        // fall through to the bundled reading
+      }
+      return (await loadBundled()).getBundledReadingForChapter(chapterId);
     });
   }
 
   async getAllReadings(): Promise<StaticReading[]> {
     return staleWhileRevalidate('stories:all', async () => {
-      const docs = await listPublished(COLLECTIONS.storyReadings);
-      return docs.map(normalizeReading);
+      const bundled = (await loadBundled()).getAllBundledReadings();
+      let backend: StaticReading[] = [];
+      try {
+        backend = (await listPublished(COLLECTIONS.storyReadings)).map(normalizeReading);
+      } catch {
+        // offline: bundled readings are enough
+      }
+      // Backend entries win on id collision; bundled fills every gap.
+      const byId = new Map<string, StaticReading>(bundled.map((r) => [r.id, r]));
+      for (const r of backend) byId.set(r.id, r);
+      return [...byId.values()];
     });
   }
 }
