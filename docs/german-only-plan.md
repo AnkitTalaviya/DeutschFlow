@@ -113,32 +113,41 @@ Same field list as §3, same adapter. Register rises with the level (R3).
 - [ ] **4.2.4** `c1GrammarPart4.ts` — 6 topics
 - [ ] **4.2.5** *(low priority — not rendered)* `c1GrammarExtras.ts`
 
-### 4.3 C2 — 20 topics / 100 Qs — *near-native, stylistic nuance*
-- [ ] **4.3.1** `c2GrammarPart1.ts` — 4 topics
-- [ ] **4.3.2** `c2GrammarPart2.ts` — 4 topics
-- [ ] **4.3.3** `c2GrammarPart3.ts` — 4 topics
-- [ ] **4.3.4** `c2GrammarPart4.ts` — 4 topics
-- [ ] **4.3.5** `c2GrammarPart5.ts` — 4 topics
+### 4.3 C2 — 20 topics / 100 Qs — *near-native, stylistic nuance* ✅ DONE — commit `b8aa7f1`
+- [x] **4.3.1** `c2GrammarPart1.ts` — 4 topics
+- [x] **4.3.2** `c2GrammarPart2.ts` — 4 topics
+- [x] **4.3.3** `c2GrammarPart3.ts` — 4 topics
+- [x] **4.3.4** `c2GrammarPart4.ts` — 4 topics
+- [x] **4.3.5** `c2GrammarPart5.ts` — 4 topics
+- [x] **4.3.7** `c2GrammarHelpers.ts` — templated chrome (comparisons, quickChecks, fill/MC/build prompts, reviewCards) translated once → covers all 20 topics.
 - [ ] **4.3.6** *(low priority — not rendered)* `c2GrammarExtras.ts`
 
 ---
 
-## 5. Grammar browser UI chrome — level-conditional
+## 5. Grammar browser UI chrome — level-conditional ✅ RESOLVED — no code change
 
-`GrammarTopicPage` / `GrammarQuizScreen` wrap **all six levels**, including A1/A2 which must stay English (R2). So the chrome cannot simply be translated — it must switch on the topic's level.
+`GrammarTopicPage` / `GrammarQuizScreen` already route **all** chrome through i18n
+(`t('grammarTopic.*')` / `t('grammarQuiz.*')`), and the German translations are
+complete (43/43 grammarTopic, 51/51 grammarQuiz keys). So the chrome already follows
+the app's UI language: a German-UI learner sees a fully German experience today.
 
-- [ ] **5.1** Add `grammarLang(level)` → `'en'` for A1/A2, `'de'` for B1+.
-- [ ] **5.2** Apply it to the static labels (section headings, buttons, quiz chrome) so B1+ reads German while A1/A2 is byte-for-byte unchanged.
+**Decision (user, this session): leave the chrome tied to the app UI language.**
+Do *not* force German chrome onto B1+ topics when the app UI is English. The teaching
+*content* is German for B1+ regardless; the surrounding labels honour the user's own
+app-language choice. Nothing to change in the components — zero regression risk.
+
+- [x] **5.1** ~~`grammarLang(level)`~~ — not needed; chrome is already i18n-driven.
+- [x] **5.2** Decision recorded: chrome stays UI-language-driven (not level-forced).
 
 ---
 
-## 6. Verification & close-out
+## 6. Verification & close-out ✅ DONE
 
-- [ ] **6.1** `de_check.py` clean on all 9 quiz files.
-- [ ] **6.2** `npm run build` + `npx vitest run` clean.
-- [ ] **6.3** `npm run content:build` — content DB rebuilds with 0 integrity errors.
-- [ ] **6.4** Spot-check in the running app: Quizzes tab, Grammar B1, Grammar A1 (must still be English), a flashcard deck (English translation must still be there).
-- [ ] **6.5** Final summary to the user.
+- [x] **6.1** `de_check.py` clean on all 9 quiz files; `de_scan_ts.py` clean on all B1/B2/C1/C2 grammar files + C2 helper.
+- [x] **6.2** `npm run build` clean (only pre-existing chunk-size warnings) + `npx vitest run` — 123/123 pass.
+- [x] **6.3** `npm run content:build` — *"built and validated — the database agrees with the app, card for card."* 9 quizzes → 540 Qs, 230 grammar topics → 716 Qs. 0 integrity errors.
+- [x] **6.4** Static spot-check: `tsc --noEmit` clean; A1/A2 grammar files byte-for-byte unchanged (git); flashcard `translation` fields untouched (out of scope). *(Live in-app spot-check left to the user's device run.)*
+- [x] **6.5** Final summary delivered.
 
 ---
 
