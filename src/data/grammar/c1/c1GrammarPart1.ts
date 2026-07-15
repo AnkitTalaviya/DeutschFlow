@@ -5,376 +5,376 @@ export const c1GrammarPart1: GrammarTopic[] = [
   createC1Topic({
     id: 'c1-b2-c1-bridge',
     category: 'B2 Review',
-    title: 'B2 to C1 Grammar Bridge',
-    shortDescription: 'Turn strong B2 structures into C1-level control of register, density, and argument flow.',
-    whyItMatters: 'C1 grammar is less about new forms and more about choosing the right structure for the text type, audience, and level of precision.',
+    title: 'Die Brücke von B2 zu C1',
+    shortDescription: 'Starke B2-Strukturen zu einer C1-sicheren Kontrolle von Register, Dichte und Argumentation ausbauen.',
+    whyItMatters: 'C1-Grammatik bringt kaum neue Formen. Es geht darum, die passende Struktur für Textsorte, Publikum und Genauigkeit zu wählen.',
     difficulty: 'medium',
     estimatedMinutes: 34,
     prerequisites: ['b2-b1-review-bridge', 'b2-formal-german', 'b2-connector-advanced'],
     tags: ['b2 review', 'register', 'formal German', 'C1 bridge'],
     lesson: {
-      overview: 'At C1, you combine B2 tools deliberately: subordinate clauses, passive alternatives, Konjunktiv I/II, nominal style, connectors, and register-aware word order.',
-      coreRule: 'C1 grammar means structural choice: use the form that best fits the purpose, not simply the most complicated form.',
+      overview: 'Auf C1 setzt du die B2-Mittel bewusst ein: Nebensätze, Passiv-Ersatzformen, Konjunktiv I/II, Nominalstil, Konnektoren und eine registerbewusste Wortstellung.',
+      coreRule: 'C1-Grammatik heißt strukturelle Wahl: Nimm die Form, die dem Zweck am besten dient — nicht einfach die komplizierteste.',
       detailedExplanation: [
-        'A C1 speaker can switch between spoken, neutral, formal, bureaucratic, and academic structures without sounding unnatural.',
-        'Subordinate clauses must be reliable even when they contain passive, modals, infinitive groups, or another clause.',
-        'Passive and nominalization are useful in formal texts, but overusing them makes writing heavy and evasive.',
-        'Konjunktiv I marks reported claims in news and formal writing; Konjunktiv II marks distance, diplomacy, unreal situations, and caution.',
-        'The strongest C1 writing often alternates dense formal structures with clear active sentences to protect readability.'
+        'Auf C1 wechselst du zwischen gesprochenen, neutralen, formellen, amtlichen und wissenschaftlichen Strukturen, ohne unnatürlich zu klingen.',
+        'Nebensätze müssen sicher sitzen — auch wenn sie Passiv, Modalverben, Infinitivgruppen oder einen weiteren Satz enthalten.',
+        'Passiv und Nominalisierung sind in formellen Texten nützlich; zu viel davon macht den Text schwer und ausweichend.',
+        'Der Konjunktiv I kennzeichnet weitergegebene Aussagen in Nachrichten und formellen Texten; der Konjunktiv II markiert Distanz, Diplomatie, irreale Situationen und Vorsicht.',
+        'Die stärksten C1-Texte wechseln zwischen dichten formellen Strukturen und klaren Aktivsätzen, damit sie lesbar bleiben.'
       ],
       structurePatterns: [
         'Neutral: Weil die Frist kurz ist, brauchen wir eine schnelle Entscheidung.',
-        'Formal: Aufgrund der kurzen Frist ist eine schnelle Entscheidung erforderlich.',
-        'Reported: Die Behörde erklärte, der Antrag sei unvollständig.',
-        'Diplomatic: Aus unserer Sicht wäre eine erneute Prüfung sinnvoll.',
-        'Readable C1: dense sentence + clarifying sentence'
+        'Formell: Aufgrund der kurzen Frist ist eine schnelle Entscheidung erforderlich.',
+        'Weitergegeben: Die Behörde erklärte, der Antrag sei unvollständig.',
+        'Diplomatisch: Aus unserer Sicht wäre eine erneute Prüfung sinnvoll.',
+        'Lesbares C1: dichter Satz + klärender Satz'
       ],
       memoryTips: [
-        'C1 is control, not decoration.',
-        'Ask: spoken, neutral, formal, academic, or bureaucratic?',
-        'If a sentence becomes hard to read, split it before adding another clause.'
+        'C1 ist Kontrolle, keine Dekoration.',
+        'Frag dich: gesprochen, neutral, formell, wissenschaftlich oder amtlich?',
+        'Wird ein Satz schwer lesbar, teile ihn — bevor du noch einen Nebensatz anhängst.'
       ],
       commonMistakes: [
         {
-          mistake: 'Using nominalization in every sentence.',
-          whyWrong: 'Excessive noun-heavy style can obscure responsibility and meaning.',
-          correctForm: 'Use nominal style for compression, then use active verbs for clarity.'
+          mistake: 'In jedem Satz nominalisieren.',
+          whyWrong: 'Zu viel Nominalstil verdeckt die Verantwortung und die Bedeutung.',
+          correctForm: 'Nimm den Nominalstil zum Verdichten und danach Aktivverben für die Klarheit.'
         },
         {
-          mistake: 'Using Konjunktiv I in casual conversation.',
-          whyWrong: 'It can sound journalistic or distant in everyday speech.',
-          correctForm: 'Use dass + indicative in normal conversation: Er sagt, dass er kommt.'
+          mistake: 'Den Konjunktiv I im lockeren Gespräch benutzen.',
+          whyWrong: 'Er klingt dort journalistisch und distanziert.',
+          correctForm: 'Im Gespräch: dass + Indikativ — Er sagt, dass er kommt.'
         },
         {
-          mistake: 'Choosing a formal connector without matching word order.',
-          whyWrong: 'Register and syntax belong together.',
+          mistake: 'Einen formellen Konnektor ohne die passende Wortstellung wählen.',
+          whyWrong: 'Register und Satzbau gehören zusammen.',
           correctForm: 'Folglich musste der Plan geändert werden.'
         }
       ],
       examples: [
-        { german: 'Aufgrund der kurzen Frist ist eine schnelle Entscheidung erforderlich.', english: 'Due to the short deadline, a quick decision is required.', breakdown: 'Formal nominal style replacing a weil-clause.' },
-        { german: 'Weil die Frist kurz ist, müssen wir schnell entscheiden.', english: 'Because the deadline is short, we have to decide quickly.', breakdown: 'Neutral spoken alternative.' },
-        { german: 'Die Behörde erklärte, der Antrag sei unvollständig.', english: 'The authority stated that the application was incomplete.', breakdown: 'Konjunktiv I distances the reported claim.' },
-        { german: 'Der Antrag ist unvollständig; deshalb kann er derzeit nicht bearbeitet werden.', english: 'The application is incomplete; therefore it cannot currently be processed.', breakdown: 'Clear consequence with passive.' },
-        { german: 'Eine erneute Prüfung wäre aus unserer Sicht sinnvoll.', english: 'In our view, another review would be sensible.', breakdown: 'Diplomatic Konjunktiv II.' },
-        { german: 'Das Problem lässt sich nur lösen, wenn alle Beteiligten rechtzeitig informiert werden.', english: 'The problem can only be solved if all parties are informed in time.', breakdown: 'Passive alternative plus subordinate clause.' },
-        { german: 'Im Unterschied zur ersten Lösung ist die zweite zwar teurer, jedoch langfristig stabiler.', english: 'Unlike the first solution, the second is more expensive but more stable long term.', breakdown: 'Formal comparison with zwar/jedoch.' },
-        { german: 'Die Durchführung der Maßnahme erfordert eine sorgfältige Abstimmung mit allen Abteilungen.', english: 'The implementation of the measure requires careful coordination with all departments.', breakdown: 'C1 nominal style for formal writing.' }
+        { german: 'Aufgrund der kurzen Frist ist eine schnelle Entscheidung erforderlich.', english: 'Formeller Nominalstil ersetzt einen weil-Satz.', breakdown: 'aufgrund + Nominalgruppe.' },
+        { german: 'Weil die Frist kurz ist, müssen wir schnell entscheiden.', english: 'Die neutrale, gesprochene Variante.', breakdown: 'weil-Satz.' },
+        { german: 'Die Behörde erklärte, der Antrag sei unvollständig.', english: 'Der Konjunktiv I schafft Distanz zur weitergegebenen Aussage.', breakdown: 'Konjunktiv I (indirekte Rede).' },
+        { german: 'Der Antrag ist unvollständig; deshalb kann er derzeit nicht bearbeitet werden.', english: 'Eine klare Folge mit Passiv.', breakdown: 'deshalb + Passiv.' },
+        { german: 'Eine erneute Prüfung wäre aus unserer Sicht sinnvoll.', english: 'Ein diplomatischer Konjunktiv II.', breakdown: 'wäre (diplomatisch).' },
+        { german: 'Das Problem lässt sich nur lösen, wenn alle Beteiligten rechtzeitig informiert werden.', english: 'Eine Passiv-Ersatzform plus Nebensatz.', breakdown: 'sich lassen + wenn-Satz.' },
+        { german: 'Im Unterschied zur ersten Lösung ist die zweite zwar teurer, jedoch langfristig stabiler.', english: 'Ein formeller Vergleich mit „zwar … jedoch“.', breakdown: 'zwar … jedoch.' },
+        { german: 'Die Durchführung der Maßnahme erfordert eine sorgfältige Abstimmung mit allen Abteilungen.', english: 'C1-Nominalstil für formelle Texte.', breakdown: 'Nominalstil.' }
       ],
       comparisons: [
-        { concept: 'B2 accuracy vs C1 control', explanation: 'B2 proves that you can form structures; C1 proves that you can choose, combine, and limit them appropriately.' },
-        { concept: 'Formal vs bureaucratic', explanation: 'Formal is precise and polite. Bureaucratic becomes heavy when nouns and passive hide the actor unnecessarily.' }
+        { concept: 'B2-Genauigkeit oder C1-Kontrolle?', explanation: 'Auf B2 zeigst du, dass du Strukturen bilden kannst; auf C1, dass du sie passend wählst, kombinierst und begrenzt.' },
+        { concept: 'Formell oder amtlich?', explanation: 'Formell ist genau und höflich. Amtlich wird schwer, wenn Nomen und Passiv die handelnde Person unnötig verstecken.' }
       ],
       quickSummary: [
-        'C1 grammar is register-aware grammar.',
-        'Use complex structures for precision, not for decoration.',
-        'Balance nominal style with readable active sentences.',
-        'Match connector, word order, and text type.'
+        'C1-Grammatik ist registerbewusste Grammatik.',
+        'Nimm komplexe Strukturen für die Genauigkeit, nicht zur Dekoration.',
+        'Halte den Nominalstil und lesbare Aktivsätze im Gleichgewicht.',
+        'Konnektor, Wortstellung und Textsorte müssen zusammenpassen.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'What is the main difference between B2 and C1 grammar control?', answer: 'C1 focuses on choosing structures by register, clarity, and purpose.', explanation: 'C1 is about controlled selection, not just knowing more forms.' },
-        { question: 'Which is more formal: "weil die Frist kurz ist" or "aufgrund der kurzen Frist"?', answer: 'Aufgrund der kurzen Frist.', explanation: 'It compresses the reason into a formal prepositional phrase.' }
+        { question: 'Was ist der Hauptunterschied zwischen B2- und C1-Kontrolle?', answer: 'C1 wählt die Struktur nach Register, Klarheit und Zweck.', explanation: 'C1 ist die kontrollierte Auswahl, nicht nur das Wissen um mehr Formen.' },
+        { question: 'Was ist formeller: „weil die Frist kurz ist“ oder „aufgrund der kurzen Frist“?', answer: 'aufgrund der kurzen Frist', explanation: 'Es verdichtet den Grund zu einer formellen Präpositionalphrase.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Die Behörde erklärte, der Antrag ___ unvollständig.', answer: 'sei', explanation: 'Formal reported speech uses Konjunktiv I.' },
-        { sentence: 'Aus unserer Sicht ___ eine erneute Prüfung sinnvoll.', answer: 'wäre', explanation: 'Konjunktiv II softens the recommendation.' }
+        { sentence: 'Die Behörde erklärte, der Antrag ___ unvollständig.', answer: 'sei', explanation: 'Formelle indirekte Rede nimmt den Konjunktiv I.' },
+        { sentence: 'Aus unserer Sicht ___ eine erneute Prüfung sinnvoll.', answer: 'wäre', explanation: 'Der Konjunktiv II mildert die Empfehlung ab.' }
       ],
       multipleChoice: [
-        { question: 'Which sentence best balances formal tone and clarity?', options: ['Die Durchführung der Überprüfung der Bearbeitung der Unterlagen erfolgt.', 'Wir prüfen die Unterlagen erneut und informieren Sie danach.', 'Unterlagen Prüfung wir machen.'], correctIndex: 1, explanation: 'Clear active wording is often stronger than excessive nominalization.' }
+        { question: 'Welcher Satz hält formellen Ton und Klarheit am besten im Gleichgewicht?', options: ['Die Durchführung der Überprüfung der Bearbeitung der Unterlagen erfolgt.', 'Wir prüfen die Unterlagen erneut und informieren Sie danach.', 'Unterlagen Prüfung wir machen.'], correctIndex: 1, explanation: 'Klare Aktivsätze sind oft stärker als zu viel Nominalstil.' }
       ],
       sentenceBuild: [
-        { prompt: 'Make this formal: Because the deadline is short, a quick answer is necessary.', correctAnswer: 'Aufgrund der kurzen Frist ist eine schnelle Antwort erforderlich.', explanation: 'Use aufgrund + genitive/nominal phrase.' }
+        { prompt: 'Formuliere formell: Weil die Frist kurz ist, ist eine schnelle Antwort nötig. (mit „aufgrund“)', correctAnswer: 'Aufgrund der kurzen Frist ist eine schnelle Antwort erforderlich.', explanation: '„aufgrund“ + Genitiv/Nominalgruppe.' }
       ]
     },
     reviewCards: [
-      { front: 'C1 grammar goal', back: 'Choose structures by register, purpose, and clarity.' },
-      { front: 'Neutral -> formal', back: 'weil die Frist kurz ist -> aufgrund der kurzen Frist' }
+      { front: 'Das Ziel der C1-Grammatik', back: 'Strukturen nach Register, Zweck und Klarheit wählen.' },
+      { front: 'Neutral → formell', back: 'weil die Frist kurz ist → aufgrund der kurzen Frist' }
     ],
     relatedTopics: ['c1-sentence-architecture', 'c1-register-style-control', 'c1-nominal-style']
   }),
   createC1Topic({
     id: 'c1-sentence-architecture',
     category: 'Sentence Architecture',
-    title: 'Advanced Sentence Architecture',
-    shortDescription: 'Build long German sentences with clear prefield strategy, middle-field order, Nachfeld, and sentence brackets.',
-    whyItMatters: 'C1 writing often needs long sentences, but long is only impressive when the reader can still follow the logic.',
+    title: 'Der Satzbau auf hohem Niveau',
+    shortDescription: 'Lange Sätze bauen — mit klarer Strategie für Vorfeld, Mittelfeld, Nachfeld und Satzklammer.',
+    whyItMatters: 'C1-Texte brauchen oft lange Sätze. Aber lang ist nur dann beeindruckend, wenn der Leser der Logik noch folgen kann.',
     difficulty: 'hard',
     estimatedMinutes: 42,
     prerequisites: ['b2-word-order-advanced', 'b2-subordinate-clause-types'],
     tags: ['word order', 'sentence architecture', 'cohesion', 'Nachfeld'],
     lesson: {
-      overview: 'Advanced German sentences are organized around information flow. The prefield frames the sentence, the finite verb anchors it, the middle field arranges known and new details, and the final field closes the bracket.',
-      coreRule: 'Use the prefield for topic or contrast, the middle field for ordered details, the final bracket for verb information, and the Nachfeld for heavy clauses that would overload the middle.',
+      overview: 'Anspruchsvolle deutsche Sätze sind nach dem Informationsfluss geordnet. Das Vorfeld rahmt den Satz, das konjugierte Verb verankert ihn, das Mittelfeld ordnet Bekanntes und Neues, und der letzte Teil schließt die Klammer.',
+      coreRule: 'Nimm das Vorfeld für Thema oder Gegensatz, das Mittelfeld für geordnete Details, die Satzklammer für die Verbinformation — und das Nachfeld für schwere Sätze, die das Mittelfeld überladen würden.',
       detailedExplanation: [
-        'The prefield is not just the first word; it is the first sentence element. It can be a time phrase, object, reason phrase, adjective phrase, or whole clause.',
-        'The middle field usually prefers pronouns before nouns, known information before new information, and shorter elements before heavier elements.',
-        'The sentence bracket can become dense with modal, passive, perfect, and infinitive structures; readers need clear signals before the final verb cluster arrives.',
-        'The Nachfeld is useful for heavy dass-clauses, infinitive clauses, or clarifying additions placed after the final bracket.',
-        'At C1, you should also know when not to build a giant sentence. A short second sentence can make an argument stronger.'
+        'Das Vorfeld ist nicht nur das erste Wort, sondern das erste Satzglied. Es kann eine Zeitangabe, ein Objekt, eine Grundangabe, eine Adjektivphrase oder ein ganzer Satz sein.',
+        'Das Mittelfeld ordnet meistens: Pronomen vor Nomen, Bekanntes vor Neuem, Kürzeres vor Längerem.',
+        'Die Satzklammer wird mit Modalverb, Passiv, Perfekt und Infinitiv dicht; der Leser braucht klare Signale, bevor die Verbgruppe am Ende kommt.',
+        'Das Nachfeld ist nützlich für schwere dass-Sätze, Infinitivsätze oder klärende Zusätze hinter der Satzklammer.',
+        'Auf C1 musst du auch wissen, wann du KEINEN Riesensatz baust. Ein kurzer zweiter Satz kann ein Argument stärker machen.'
       ],
       structurePatterns: [
-        'Prefield + finite verb + subject + middle field + final verb element',
-        'Reason phrase in prefield: Aufgrund ... + verb + subject ...',
-        'Heavy clause in Nachfeld: Es ist wichtig, dass ...',
-        'Multiple bracket: hat ... geprüft werden müssen',
-        'Clarifying split: complex sentence. Short conclusion.'
+        'Vorfeld + konjugiertes Verb + Subjekt + Mittelfeld + letzter Verbteil',
+        'Grundangabe im Vorfeld: Aufgrund … + Verb + Subjekt …',
+        'Schwerer Satz im Nachfeld: Es ist wichtig, dass …',
+        'Mehrfache Klammer: hat … geprüft werden müssen',
+        'Klärende Teilung: komplexer Satz. Kurzer Schluss.'
       ],
       memoryTips: [
-        'One sentence should have one clear main job.',
-        'Put the orientation early and the main new point late.',
-        'Use the Nachfeld to rescue readability.'
+        'Ein Satz sollte eine klare Hauptaufgabe haben.',
+        'Setze die Orientierung nach vorne und den neuen Hauptpunkt nach hinten.',
+        'Nutze das Nachfeld, um die Lesbarkeit zu retten.'
       ],
       commonMistakes: [
         {
-          mistake: 'Putting every detail before the final verb.',
-          whyWrong: 'The reader waits too long for the grammar to close.',
-          correctForm: 'Move heavy dass-clauses or infinitive groups to the Nachfeld.'
+          mistake: 'Alle Details vor den letzten Verbteil stellen.',
+          whyWrong: 'Der Leser wartet zu lange, bis die Grammatik schließt.',
+          correctForm: 'Verschiebe schwere dass-Sätze oder Infinitivgruppen ins Nachfeld.'
         },
         {
-          mistake: 'Starting every sentence with ich/wir/die Firma.',
-          whyWrong: 'It creates monotonous information flow.',
-          correctForm: 'Vary the prefield: Aus diesem Grund ..., Besonders wichtig ..., In der Praxis ...'
+          mistake: 'Jeden Satz mit ich/wir/die Firma beginnen.',
+          whyWrong: 'Das ergibt einen eintönigen Informationsfluss.',
+          correctForm: 'Variiere das Vorfeld: Aus diesem Grund …, Besonders wichtig …, In der Praxis …'
         },
         {
-          mistake: 'Using English order after a long prefield.',
-          whyWrong: 'German still requires V2 in main clauses.',
+          mistake: 'Nach einem langen Vorfeld die Verbstellung der eigenen Sprache übernehmen.',
+          whyWrong: 'Im Hauptsatz steht das Verb weiter auf Position 2.',
           correctForm: 'Wegen der Verzögerung wurde der Termin verschoben.'
         }
       ],
       examples: [
-        { german: 'Wegen der kurzfristigen Änderung musste die gesamte Planung noch einmal überarbeitet werden.', english: 'Because of the last-minute change, the entire planning had to be revised again.', breakdown: 'Reason phrase in prefield; passive-modal bracket.' },
-        { german: 'Besonders problematisch ist, dass die Entscheidung erst nach Ablauf der Frist getroffen wurde.', english: 'What is especially problematic is that the decision was made only after the deadline had expired.', breakdown: 'Adjective phrase in prefield; heavy dass-clause in Nachfeld.' },
-        { german: 'Den Vorschlag hat die Kommission nach langer Diskussion schließlich angenommen.', english: 'The commission finally accepted the proposal after a long discussion.', breakdown: 'Object in prefield creates contrast/focus.' },
-        { german: 'Es lässt sich kaum vermeiden, dass bei einem so komplexen Verfahren Rückfragen entstehen.', english: 'It can hardly be avoided that questions arise in such a complex procedure.', breakdown: 'Sich lassen and heavy dass-clause after the bracket.' },
-        { german: 'Obwohl die Maßnahme teuer ist, spricht langfristig vieles für ihre Umsetzung.', english: 'Although the measure is expensive, much speaks in favor of implementing it long term.', breakdown: 'Fronted subordinate clause as sentence topic.' },
-        { german: 'Die Unterlagen hätten nach Angaben der Behörde bereits vor zwei Wochen eingereicht werden müssen.', english: 'According to the authority, the documents should have been submitted two weeks ago.', breakdown: 'Dense modal-passive-perfect-like cluster.' },
-        { german: 'In der Praxis zeigt sich jedoch, dass einfache Lösungen selten alle Beteiligten überzeugen.', english: 'In practice, however, it becomes clear that simple solutions rarely convince all parties.', breakdown: 'Prefield + jedoch + heavy dass-clause.' },
-        { german: 'Die Studie kommt zu dem Ergebnis, dass flexible Arbeitszeiten die Zufriedenheit erhöhen können.', english: 'The study concludes that flexible working hours can increase satisfaction.', breakdown: 'Academic reporting with a Nachfeld clause.' },
-        { german: 'Was zunächst wie ein technisches Problem wirkte, erwies sich später als organisatorischer Fehler.', english: 'What initially seemed like a technical problem later turned out to be an organizational error.', breakdown: 'Whole subordinate structure fills the prefield.' }
+        { german: 'Wegen der kurzfristigen Änderung musste die gesamte Planung noch einmal überarbeitet werden.', english: 'Grundangabe im Vorfeld; Passiv-Modal-Klammer.', breakdown: 'Vorfeld + „werden“ am Ende.' },
+        { german: 'Besonders problematisch ist, dass die Entscheidung erst nach Ablauf der Frist getroffen wurde.', english: 'Adjektivphrase im Vorfeld; schwerer dass-Satz im Nachfeld.', breakdown: 'Vorfeld + dass-Satz.' },
+        { german: 'Den Vorschlag hat die Kommission nach langer Diskussion schließlich angenommen.', english: 'Das Objekt im Vorfeld schafft Fokus.', breakdown: 'Objekt im Vorfeld.' },
+        { german: 'Es lässt sich kaum vermeiden, dass bei einem so komplexen Verfahren Rückfragen entstehen.', english: '„sich lassen“ und schwerer dass-Satz hinter der Klammer.', breakdown: 'sich lassen + Nachfeld.' },
+        { german: 'Obwohl die Maßnahme teuer ist, spricht langfristig vieles für ihre Umsetzung.', english: 'Der vorangestellte Nebensatz ist das Satzthema.', breakdown: 'Nebensatz im Vorfeld.' },
+        { german: 'Die Unterlagen hätten nach Angaben der Behörde bereits vor zwei Wochen eingereicht werden müssen.', english: 'Eine dichte Modal-Passiv-Perfekt-Gruppe.', breakdown: 'komplexe Verbgruppe.' },
+        { german: 'In der Praxis zeigt sich jedoch, dass einfache Lösungen selten alle Beteiligten überzeugen.', english: 'Vorfeld + „jedoch“ + schwerer dass-Satz.', breakdown: 'Vorfeld + Nachfeld.' },
+        { german: 'Die Studie kommt zu dem Ergebnis, dass flexible Arbeitszeiten die Zufriedenheit erhöhen können.', english: 'Wissenschaftliche Wiedergabe mit einem Satz im Nachfeld.', breakdown: 'Ergebnis + Nachfeld.' },
+        { german: 'Was zunächst wie ein technisches Problem wirkte, erwies sich später als organisatorischer Fehler.', english: 'Ein ganzer Nebensatz füllt das Vorfeld.', breakdown: 'Nebensatz als Vorfeld.' }
       ],
       comparisons: [
-        { concept: 'Long vs overloaded', explanation: 'A long sentence is acceptable when each section has a clear function. An overloaded sentence contains too many competing ideas.' },
-        { concept: 'Prefield vs Nachfeld', explanation: 'The prefield frames the sentence; the Nachfeld moves heavy information out of the middle for readability.' }
+        { concept: 'Lang oder überladen?', explanation: 'Ein langer Satz ist in Ordnung, wenn jeder Teil eine klare Aufgabe hat. Ein überladener Satz enthält zu viele konkurrierende Gedanken.' },
+        { concept: 'Vorfeld oder Nachfeld?', explanation: 'Das Vorfeld rahmt den Satz; das Nachfeld schiebt schwere Information aus dem Mittelfeld heraus — für die Lesbarkeit.' }
       ],
       quickSummary: [
-        'Use the prefield strategically for topic, contrast, or frame.',
-        'Order the middle field by pronoun/noun, known/new, short/long.',
-        'Move heavy clauses to the Nachfeld when needed.',
-        'C1 clarity often means splitting overloaded sentences.'
+        'Nutze das Vorfeld gezielt für Thema, Gegensatz oder Rahmen.',
+        'Ordne das Mittelfeld: Pronomen/Nomen, Bekanntes/Neues, Kurzes/Langes.',
+        'Verschiebe schwere Sätze bei Bedarf ins Nachfeld.',
+        'C1-Klarheit heißt oft: überladene Sätze teilen.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'What happens to the verb after a long prefield?', answer: 'The finite verb still comes in position 2.', explanation: 'German V2 applies to sentence elements, not word count.' },
-        { question: 'What is the Nachfeld useful for?', answer: 'Heavy clauses or additions that would overload the middle field.', explanation: 'It protects readability.' }
+        { question: 'Was passiert mit dem Verb nach einem langen Vorfeld?', answer: 'Das konjugierte Verb steht weiter auf Position 2.', explanation: 'Position 2 gilt für Satzglieder, nicht für die Wortzahl.' },
+        { question: 'Wofür ist das Nachfeld gut?', answer: 'Für schwere Sätze oder Zusätze, die das Mittelfeld überladen würden.', explanation: 'Es schützt die Lesbarkeit.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Wegen der Verzögerung ___ der Termin verschoben. (werden, Präteritum)', answer: 'wurde', explanation: 'Reason phrase in prefield, finite verb in position 2.' },
-        { sentence: 'Es ist wichtig, ___ alle Beteiligten informiert werden.', answer: 'dass', explanation: 'The heavy content clause is placed after the main clause.' }
+        { sentence: 'Wegen der Verzögerung ___ der Termin verschoben. (werden, Präteritum)', answer: 'wurde', explanation: 'Grundangabe im Vorfeld, konjugiertes Verb auf Position 2.' },
+        { sentence: 'Es ist wichtig, ___ alle Beteiligten informiert werden.', answer: 'dass', explanation: 'Der schwere Inhaltssatz steht hinter dem Hauptsatz.' }
       ],
       multipleChoice: [
-        { question: 'Which sentence has correct V2 order?', options: ['Wegen der Änderung der Termin wurde verschoben.', 'Wegen der Änderung wurde der Termin verschoben.', 'Wegen der Änderung der Termin verschoben wurde.'], correctIndex: 1, explanation: 'The finite verb wurde follows the prefield.' }
+        { question: 'Welcher Satz hat das Verb richtig auf Position 2?', options: ['Wegen der Änderung der Termin wurde verschoben.', 'Wegen der Änderung wurde der Termin verschoben.', 'Wegen der Änderung der Termin verschoben wurde.'], correctIndex: 1, explanation: 'Das konjugierte Verb „wurde“ folgt dem Vorfeld.' }
       ],
       sentenceBuild: [
-        { prompt: 'Start with "Besonders wichtig": It is especially important that everyone is informed.', correctAnswer: 'Besonders wichtig ist, dass alle informiert werden.', explanation: 'Adjective phrase in prefield, ist in V2, dass-clause after.' }
+        { prompt: 'Beginn mit „Besonders wichtig“: Es ist besonders wichtig, dass alle informiert werden.', correctAnswer: 'Besonders wichtig ist, dass alle informiert werden.', explanation: 'Adjektivphrase im Vorfeld, „ist“ auf Position 2, danach der dass-Satz.' }
       ]
     },
     reviewCards: [
-      { front: 'Prefield rule', back: 'One sentence element before the finite verb; then V2.' },
-      { front: 'Nachfeld use', back: 'Move heavy dass/zu clauses after the final bracket.' }
+      { front: 'Die Vorfeld-Regel', back: 'Ein Satzglied vor dem konjugierten Verb; dann Position 2.' },
+      { front: 'Das Nachfeld nutzen', back: 'Schwere dass-/zu-Sätze hinter die Satzklammer schieben.' }
     ],
     relatedTopics: ['c1-advanced-connectors-cohesion', 'c1-advanced-subordinate-clauses']
   }),
   createC1Topic({
     id: 'c1-advanced-subordinate-clauses',
     category: 'Subordinate Clauses',
-    title: 'Advanced Subordinate Clauses',
-    shortDescription: 'Use concessive, causal, conditional, final, consecutive, comparative, and restrictive clauses with C1 precision.',
-    whyItMatters: 'C1 argumentation depends on expressing exact logical relations: concession, cause, restriction, condition, purpose, and result.',
+    title: 'Anspruchsvolle Nebensätze',
+    shortDescription: 'Konzessive, kausale, konditionale, finale, konsekutive und einschränkende Sätze mit C1-Genauigkeit.',
+    whyItMatters: 'C1-Argumentation lebt von genauen logischen Beziehungen: Einräumung, Grund, Einschränkung, Bedingung, Zweck und Folge.',
     difficulty: 'hard',
     estimatedMinutes: 46,
     prerequisites: ['b2-subordinate-clause-types', 'b2-connector-advanced'],
     tags: ['subordinate clauses', 'logic', 'argumentation', 'formal German'],
     lesson: {
-      overview: 'Advanced subordinate clauses allow fine logical distinctions. Many connectors overlap in English, but German register and word order differ sharply.',
-      coreRule: 'Choose the subordinator by logical function and register, then keep verb-final order inside the subordinate clause.',
+      overview: 'Anspruchsvolle Nebensätze erlauben feine logische Unterschiede. Viele Konnektoren klingen ähnlich, aber Register und Wortstellung sind im Deutschen sehr verschieden.',
+      coreRule: 'Wähle den Konnektor nach der logischen Funktion und dem Register — und halte im Nebensatz das Verb am Ende.',
       detailedExplanation: [
-        'Concessive clauses include obwohl, obgleich, and wenngleich. Obgleich and wenngleich sound more formal or written.',
-        'Causal clauses include weil, da, and zumal. Da often gives shared background; zumal adds an especially relevant reason.',
-        'Conditional clauses include falls, sofern, and vorausgesetzt, dass. Sofern and vorausgesetzt sound more formal and restrictive.',
-        'Consecutive clauses include sodass and so/derart ... dass. They express result, not purpose.',
-        'Restrictive connectors like insofern als limit the validity of a statement and are common in academic or careful argumentation.'
+        'Konzessivsätze (Einräumung): obwohl, obgleich, wenngleich. „obgleich“ und „wenngleich“ klingen formeller oder geschrieben.',
+        'Kausalsätze (Grund): weil, da, zumal. „da“ nennt oft einen bekannten Hintergrund; „zumal“ fügt einen besonders wichtigen Grund hinzu.',
+        'Konditionalsätze (Bedingung): falls, sofern, vorausgesetzt, dass. „sofern“ und „vorausgesetzt“ klingen formeller und einschränkender.',
+        'Konsekutivsätze (Folge): sodass und so/derart … dass. Sie drücken eine Folge aus, keinen Zweck.',
+        'Einschränkende Konnektoren wie „insofern als“ begrenzen die Gültigkeit einer Aussage und sind in wissenschaftlicher oder sorgfältiger Argumentation häufig.'
       ],
       structurePatterns: [
-        'obwohl/obgleich/wenngleich + ... + verb',
-        'da/zumal + ... + verb',
-        'sofern/vorausgesetzt, dass + ... + verb',
-        'so/derart + adjective/adverb + dass + ... + verb',
-        'insofern als + ... + verb',
-        'ohne dass / anstatt dass + ... + verb'
+        'obwohl/obgleich/wenngleich + … + Verb',
+        'da/zumal + … + Verb',
+        'sofern/vorausgesetzt, dass + … + Verb',
+        'so/derart + Adjektiv/Adverb + dass + … + Verb',
+        'insofern als + … + Verb',
+        'ohne dass / anstatt dass + … + Verb'
       ],
       memoryTips: [
-        'Trotzdem is not a subordinator; obwohl is.',
-        'Zumal gives an additional strong reason.',
-        'Sofern is more conditional/restrictive than wenn.'
+        '„trotzdem“ ist kein Nebensatz-Konnektor, „obwohl“ schon.',
+        '„zumal“ nennt einen zusätzlichen starken Grund.',
+        '„sofern“ ist bedingter und einschränkender als „wenn“.'
       ],
       commonMistakes: [
         {
-          mistake: 'Using trotzdem with verb-final subordinate order.',
-          whyWrong: 'Trotzdem is an adverbial connector, not a subordinator.',
+          mistake: 'Nach „trotzdem“ das Verb ans Ende stellen.',
+          whyWrong: '„trotzdem“ ist ein Adverb, kein Nebensatz-Konnektor.',
           correctForm: 'Obwohl die Kosten hoch sind, ist die Lösung sinnvoll. / Die Kosten sind hoch; trotzdem ist die Lösung sinnvoll.'
         },
         {
-          mistake: 'Using sodass for purpose.',
-          whyWrong: 'Sodass expresses result; damit expresses purpose.',
+          mistake: '„sodass“ für einen Zweck benutzen.',
+          whyWrong: '„sodass“ drückt eine Folge aus; „damit“ einen Zweck.',
           correctForm: 'Ich erkläre es, damit alle es verstehen. / Es war klar, sodass alle es verstanden.'
         },
         {
-          mistake: 'Using wenn where sofern/vorausgesetzt dass is needed in formal restrictions.',
-          whyWrong: 'Wenn can sound too general for contractual or academic conditions.',
+          mistake: 'In formellen Bedingungen „wenn“ statt „sofern/vorausgesetzt, dass“ benutzen.',
+          whyWrong: '„wenn“ klingt für vertragliche oder wissenschaftliche Bedingungen zu allgemein.',
           correctForm: 'Sofern alle Unterlagen vorliegen, kann der Antrag bearbeitet werden.'
         }
       ],
       examples: [
-        { german: 'Obgleich die Daten noch unvollständig sind, lässt sich bereits ein Trend erkennen.', english: 'Although the data is still incomplete, a trend can already be recognized.', breakdown: 'Formal concessive clause.' },
-        { german: 'Wenngleich der Vorschlag überzeugend wirkt, bleiben praktische Fragen offen.', english: 'Although the proposal seems convincing, practical questions remain open.', breakdown: 'Written concession with balanced main clause.' },
-        { german: 'Da die Frist bereits abgelaufen ist, kann der Antrag nur in Ausnahmefällen berücksichtigt werden.', english: 'Since the deadline has already expired, the application can only be considered in exceptional cases.', breakdown: 'Da gives background reason.' },
-        { german: 'Zumal mehrere Beschwerden eingegangen sind, sollte der Vorgang erneut geprüft werden.', english: 'Especially since several complaints have been received, the matter should be reviewed again.', breakdown: 'Zumal strengthens the reason.' },
-        { german: 'Sofern alle Nachweise vorliegen, wird die Versicherung den Fall abschließend prüfen.', english: 'Provided that all proofs are available, the insurance company will complete its review of the case.', breakdown: 'Formal condition.' },
-        { german: 'Vorausgesetzt, dass die Finanzierung gesichert ist, kann das Projekt im Herbst starten.', english: 'Provided that the financing is secured, the project can start in autumn.', breakdown: 'Explicit formal condition.' },
-        { german: 'Die Kritik war derart deutlich, dass die Leitung sofort reagieren musste.', english: 'The criticism was so clear that management had to react immediately.', breakdown: 'Derart ... dass expresses result.' },
-        { german: 'Die Regelung ist insofern problematisch, als sie kleine Betriebe stärker belastet.', english: 'The regulation is problematic insofar as it burdens small businesses more strongly.', breakdown: 'Restrictive academic relation.' },
-        { german: 'Er reichte die Unterlagen ein, ohne dass die Angaben vollständig überprüft worden waren.', english: 'He submitted the documents without the information having been fully checked.', breakdown: 'Ohne dass with different subject and passive perfect.' },
-        { german: 'Anstatt dass die Beteiligten informiert wurden, entschied man intern über das weitere Vorgehen.', english: 'Instead of informing the participants, the next steps were decided internally.', breakdown: 'Anstatt dass highlights an omitted expected action.' }
+        { german: 'Obgleich die Daten noch unvollständig sind, lässt sich bereits ein Trend erkennen.', english: 'Ein formeller Konzessivsatz.', breakdown: 'obgleich (formell).' },
+        { german: 'Wenngleich der Vorschlag überzeugend wirkt, bleiben praktische Fragen offen.', english: 'Eine geschriebene Einräumung mit ausgewogenem Hauptsatz.', breakdown: 'wenngleich (geschrieben).' },
+        { german: 'Da die Frist bereits abgelaufen ist, kann der Antrag nur in Ausnahmefällen berücksichtigt werden.', english: '„da“ nennt einen bekannten Grund.', breakdown: 'da (Hintergrund).' },
+        { german: 'Zumal mehrere Beschwerden eingegangen sind, sollte der Vorgang erneut geprüft werden.', english: '„zumal“ verstärkt den Grund.', breakdown: 'zumal (verstärkend).' },
+        { german: 'Sofern alle Nachweise vorliegen, wird die Versicherung den Fall abschließend prüfen.', english: 'Eine formelle Bedingung.', breakdown: 'sofern (Bedingung).' },
+        { german: 'Vorausgesetzt, dass die Finanzierung gesichert ist, kann das Projekt im Herbst starten.', english: 'Eine ausdrückliche formelle Bedingung.', breakdown: 'vorausgesetzt, dass.' },
+        { german: 'Die Kritik war derart deutlich, dass die Leitung sofort reagieren musste.', english: '„derart … dass“ drückt eine Folge aus.', breakdown: 'derart … dass (Folge).' },
+        { german: 'Die Regelung ist insofern problematisch, als sie kleine Betriebe stärker belastet.', english: 'Eine einschränkende, wissenschaftliche Beziehung.', breakdown: 'insofern … als.' },
+        { german: 'Er reichte die Unterlagen ein, ohne dass die Angaben vollständig überprüft worden waren.', english: '„ohne dass“ mit anderem Subjekt und Passiv Plusquamperfekt.', breakdown: 'ohne dass + Passiv.' },
+        { german: 'Anstatt dass die Beteiligten informiert wurden, entschied man intern über das weitere Vorgehen.', english: '„anstatt dass“ hebt eine erwartete, aber ausgelassene Handlung hervor.', breakdown: 'anstatt dass.' }
       ],
       comparisons: [
-        { concept: 'Obwohl vs trotzdem', explanation: 'Obwohl introduces a verb-final subordinate clause; trotzdem introduces a V2 main clause.' },
-        { concept: 'Damit vs sodass', explanation: 'Damit expresses purpose; sodass expresses result.' },
-        { concept: 'Wenn vs sofern', explanation: 'Wenn is broad and neutral; sofern is more restrictive and formal.' }
+        { concept: '„obwohl“ oder „trotzdem“?', explanation: '„obwohl“ leitet einen Nebensatz ein (Verb am Ende); „trotzdem“ leitet einen Hauptsatz ein (Verb auf Position 2).' },
+        { concept: '„damit“ oder „sodass“?', explanation: '„damit“ drückt einen Zweck aus; „sodass“ eine Folge.' },
+        { concept: '„wenn“ oder „sofern“?', explanation: '„wenn“ ist breit und neutral; „sofern“ ist einschränkender und formeller.' }
       ],
       quickSummary: [
-        'Advanced subordinators express precise logic.',
-        'Formal connectors often narrow or qualify claims.',
-        'All subordinate clauses stay verb-final.',
-        'Choose connector by function first, register second.'
+        'Anspruchsvolle Konnektoren drücken genaue Logik aus.',
+        'Formelle Konnektoren schränken eine Aussage oft ein.',
+        'In allen Nebensätzen steht das Verb am Ende.',
+        'Wähle den Konnektor zuerst nach der Funktion, dann nach dem Register.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Which connector is concessive and verb-final: obwohl or trotzdem?', answer: 'Obwohl.', explanation: 'Trotzdem is adverbial and triggers V2.' },
-        { question: 'Does sodass express purpose or result?', answer: 'Result.', explanation: 'Damit expresses purpose.' }
+        { question: 'Welcher Konnektor ist konzessiv und steht mit dem Verb am Ende: obwohl oder trotzdem?', answer: 'obwohl', explanation: '„trotzdem“ ist ein Adverb und stellt um.' },
+        { question: 'Drückt „sodass“ einen Zweck oder eine Folge aus?', answer: 'eine Folge', explanation: '„damit“ drückt den Zweck aus.' }
       ],
       fillInTheBlank: [
-        { sentence: '___ alle Unterlagen vorliegen, kann der Antrag bearbeitet werden. (provided that)', answer: 'Sofern', explanation: 'Sofern is formal and conditional.' },
-        { sentence: 'Die Regelung ist insofern problematisch, ___ sie kleine Betriebe belastet.', answer: 'als', explanation: 'The fixed structure is insofern ..., als ...' }
+        { sentence: '___ alle Unterlagen vorliegen, kann der Antrag bearbeitet werden. (formelle Bedingung)', answer: 'Sofern', explanation: '„sofern“ ist formell und bedingend.' },
+        { sentence: 'Die Regelung ist insofern problematisch, ___ sie kleine Betriebe belastet.', answer: 'als', explanation: 'Die feste Struktur ist „insofern …, als …“.' }
       ],
       multipleChoice: [
-        { question: 'Which sentence is correct?', options: ['Trotzdem die Kosten hoch sind, machen wir weiter.', 'Obwohl die Kosten hoch sind, machen wir weiter.', 'Obwohl sind die Kosten hoch, machen wir weiter.'], correctIndex: 1, explanation: 'Obwohl sends sind to the end.' }
+        { question: 'Welcher Satz ist richtig?', options: ['Trotzdem die Kosten hoch sind, machen wir weiter.', 'Obwohl die Kosten hoch sind, machen wir weiter.', 'Obwohl sind die Kosten hoch, machen wir weiter.'], correctIndex: 1, explanation: '„obwohl“ schickt „sind“ ans Ende.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say formally: Provided that all documents are complete, the application can be reviewed.', correctAnswer: 'Sofern alle Unterlagen vollständig sind, kann der Antrag geprüft werden.', explanation: 'Sofern clause first, then V2 in main clause.' }
+        { prompt: 'Sag formell: Der Antrag kann geprüft werden, wenn alle Unterlagen vollständig sind. (mit „sofern“ am Anfang)', correctAnswer: 'Sofern alle Unterlagen vollständig sind, kann der Antrag geprüft werden.', explanation: 'Der sofern-Satz zuerst, dann das Verb auf Position 2 im Hauptsatz.' }
       ]
     },
     reviewCards: [
-      { front: 'Zumal', back: 'especially since; adds a strong reason' },
-      { front: 'Insofern als', back: 'insofar as; restricts or qualifies a claim' }
+      { front: '„zumal“', back: 'besonders weil; nennt einen starken zusätzlichen Grund' },
+      { front: '„insofern als“', back: 'insofern; schränkt eine Aussage ein' }
     ],
     relatedTopics: ['c1-advanced-connectors-cohesion', 'c1-sentence-architecture']
   }),
   createC1Topic({
     id: 'c1-advanced-connectors-cohesion',
     category: 'Connectors',
-    title: 'Advanced Connectors and Text Cohesion',
-    shortDescription: 'Use C1 connectors by function, register, and rhythm to make arguments coherent.',
-    whyItMatters: 'Advanced German writing is judged by how clearly ideas are connected, not by how many rare connectors you know.',
+    title: 'Anspruchsvolle Konnektoren und Textzusammenhang',
+    shortDescription: 'C1-Konnektoren nach Funktion, Register und Rhythmus einsetzen, damit ein Argument zusammenhält.',
+    whyItMatters: 'Anspruchsvolles Deutsch bewertet man danach, wie klar die Gedanken verbunden sind — nicht danach, wie viele seltene Konnektoren du kennst.',
     difficulty: 'hard',
     estimatedMinutes: 44,
     prerequisites: ['b2-connector-advanced', 'b2-einerseits-text-flow'],
     tags: ['connectors', 'cohesion', 'argumentation', 'register'],
     lesson: {
-      overview: 'C1 connectors organize texts: consequence, contrast, addition, restriction, reference, summary, and shift of perspective.',
-      coreRule: 'Use connectors as signposts for the reader; match the connector family to the correct word order and register.',
+      overview: 'C1-Konnektoren ordnen den Text: Folge, Gegensatz, Ergänzung, Einschränkung, Bezug, Zusammenfassung und Perspektivenwechsel.',
+      coreRule: 'Nutze Konnektoren als Wegweiser für den Leser; verbinde die Konnektorgruppe mit der richtigen Wortstellung und dem richtigen Register.',
       detailedExplanation: [
-        'Consequence connectors include folglich, infolgedessen, demzufolge, dementsprechend, daher, and somit. They usually trigger V2 when sentence-initial.',
-        'Contrast connectors include hingegen, demgegenüber, gleichwohl, nichtsdestotrotz, allerdings, jedoch, and vielmehr.',
-        'Addition connectors include zudem, ferner, darüber hinaus, außerdem, and nicht zuletzt. Ferner sounds formal and written.',
-        'Reference connectors include diesbezüglich, in dieser Hinsicht, in Bezug darauf, and insofern.',
-        'Summary connectors include zusammenfassend, abschließend, insgesamt, and unter dem Strich. Register varies strongly.'
+        'Folge-Konnektoren: folglich, infolgedessen, demzufolge, dementsprechend, daher, somit. Am Satzanfang stellen sie meistens um (Verb auf Position 2).',
+        'Gegensatz-Konnektoren: hingegen, demgegenüber, gleichwohl, nichtsdestotrotz, allerdings, jedoch, vielmehr.',
+        'Ergänzungs-Konnektoren: zudem, ferner, darüber hinaus, außerdem, nicht zuletzt. „ferner“ klingt formell und geschrieben.',
+        'Bezugs-Konnektoren: diesbezüglich, in dieser Hinsicht, in Bezug darauf, insofern.',
+        'Zusammenfassungs-Konnektoren: zusammenfassend, abschließend, insgesamt, unter dem Strich. Das Register ist sehr unterschiedlich.'
       ],
       structurePatterns: [
-        'Folglich/Demzufolge/Dementsprechend + finite verb + subject',
-        'Im Gegensatz dazu / Demgegenüber + finite verb + subject',
-        'Zwar + V2 ..., jedoch/allerdings + V2 ...',
-        'Darüber hinaus / Ferner + finite verb + subject',
-        'Diesbezüglich / In dieser Hinsicht + finite verb + subject'
+        'Folglich/Demzufolge/Dementsprechend + konjugiertes Verb + Subjekt',
+        'Im Gegensatz dazu / Demgegenüber + konjugiertes Verb + Subjekt',
+        'Zwar + Verb auf Position 2 …, jedoch/allerdings + Verb auf Position 2 …',
+        'Darüber hinaus / Ferner + konjugiertes Verb + Subjekt',
+        'Diesbezüglich / In dieser Hinsicht + konjugiertes Verb + Subjekt'
       ],
       memoryTips: [
-        'A connector is a promise: cause, contrast, addition, reference, or summary.',
-        'Do not decorate every sentence; too many connectors feel mechanical.',
-        'Formal connectors need formal syntax.'
+        'Ein Konnektor ist ein Versprechen: Grund, Gegensatz, Ergänzung, Bezug oder Zusammenfassung.',
+        'Schmücke nicht jeden Satz; zu viele Konnektoren wirken mechanisch.',
+        'Formelle Konnektoren brauchen einen formellen Satzbau.'
       ],
       commonMistakes: [
         {
-          mistake: 'Using rare connectors without clear logical function.',
-          whyWrong: 'The reader expects each connector to signal a real relation.',
-          correctForm: 'Choose the simplest connector that expresses the exact relation.'
+          mistake: 'Seltene Konnektoren ohne klare logische Funktion benutzen.',
+          whyWrong: 'Der Leser erwartet, dass jeder Konnektor eine echte Beziehung anzeigt.',
+          correctForm: 'Nimm den einfachsten Konnektor, der die genaue Beziehung ausdrückt.'
         },
         {
-          mistake: 'Writing "Folglich die Kosten steigen".',
-          whyWrong: 'Folglich in position 1 triggers V2.',
+          mistake: '„Folglich die Kosten steigen“ schreiben.',
+          whyWrong: '„folglich“ auf Position 1 stellt um.',
           correctForm: 'Folglich steigen die Kosten.'
         },
         {
-          mistake: 'Using vielmehr as a simple synonym for außerdem.',
-          whyWrong: 'Vielmehr corrects or replaces a previous idea.',
+          mistake: '„vielmehr“ als einfaches Synonym für „außerdem“ benutzen.',
+          whyWrong: '„vielmehr“ verbessert oder ersetzt einen vorherigen Gedanken.',
           correctForm: 'Es handelt sich nicht um ein technisches, vielmehr um ein organisatorisches Problem.'
         }
       ],
       examples: [
-        { german: 'Die Nachfrage ist deutlich gestiegen; folglich müssen die Kapazitäten erweitert werden.', english: 'Demand has increased significantly; consequently, capacities must be expanded.', breakdown: 'Consequence with folglich.' },
-        { german: 'Infolgedessen wurde der Zeitplan vollständig überarbeitet.', english: 'As a result, the schedule was completely revised.', breakdown: 'Formal consequence connector with V2.' },
-        { german: 'Demzufolge ist eine erneute Prüfung erforderlich.', english: 'Accordingly, another review is required.', breakdown: 'Formal inference.' },
-        { german: 'Die erste Lösung ist kostengünstig; demgegenüber bietet die zweite mehr langfristige Sicherheit.', english: 'The first solution is inexpensive; by contrast, the second offers more long-term security.', breakdown: 'Formal contrast.' },
-        { german: 'Die Maßnahme ist teuer; gleichwohl erscheint sie angesichts der Risiken notwendig.', english: 'The measure is expensive; nevertheless, it appears necessary in view of the risks.', breakdown: 'Formal concession.' },
-        { german: 'Das Problem liegt nicht in der Software, vielmehr fehlt ein klarer Prozess.', english: 'The problem is not in the software; rather, a clear process is missing.', breakdown: 'Vielmehr corrects the previous assumption.' },
-        { german: 'Darüber hinaus sollten die Betroffenen frühzeitig informiert werden.', english: 'Furthermore, those affected should be informed early.', breakdown: 'Formal addition.' },
-        { german: 'Diesbezüglich liegen uns derzeit keine weiteren Informationen vor.', english: 'In this regard, we currently have no further information.', breakdown: 'Formal reference connector.' },
-        { german: 'In dieser Hinsicht unterscheidet sich der neue Vorschlag deutlich vom alten Modell.', english: 'In this respect, the new proposal differs clearly from the old model.', breakdown: 'Perspective-limiting connector.' },
-        { german: 'Zusammenfassend lässt sich festhalten, dass die Vorteile überwiegen.', english: 'In summary, it can be stated that the advantages outweigh the disadvantages.', breakdown: 'Formal summary formula.' }
+        { german: 'Die Nachfrage ist deutlich gestiegen; folglich müssen die Kapazitäten erweitert werden.', english: 'Eine Folge mit „folglich“.', breakdown: 'folglich + Umstellung.' },
+        { german: 'Infolgedessen wurde der Zeitplan vollständig überarbeitet.', english: 'Formeller Folge-Konnektor mit Umstellung.', breakdown: 'infolgedessen + Umstellung.' },
+        { german: 'Demzufolge ist eine erneute Prüfung erforderlich.', english: 'Eine formelle Schlussfolgerung.', breakdown: 'demzufolge (formell).' },
+        { german: 'Die erste Lösung ist kostengünstig; demgegenüber bietet die zweite mehr langfristige Sicherheit.', english: 'Ein formeller Gegensatz.', breakdown: 'demgegenüber (Gegensatz).' },
+        { german: 'Die Maßnahme ist teuer; gleichwohl erscheint sie angesichts der Risiken notwendig.', english: 'Eine formelle Einräumung.', breakdown: 'gleichwohl (Einräumung).' },
+        { german: 'Das Problem liegt nicht in der Software, vielmehr fehlt ein klarer Prozess.', english: '„vielmehr“ verbessert die vorherige Annahme.', breakdown: 'vielmehr (verbessernd).' },
+        { german: 'Darüber hinaus sollten die Betroffenen frühzeitig informiert werden.', english: 'Eine formelle Ergänzung.', breakdown: 'darüber hinaus (Ergänzung).' },
+        { german: 'Diesbezüglich liegen uns derzeit keine weiteren Informationen vor.', english: 'Ein formeller Bezugs-Konnektor.', breakdown: 'diesbezüglich (Bezug).' },
+        { german: 'In dieser Hinsicht unterscheidet sich der neue Vorschlag deutlich vom alten Modell.', english: 'Ein Konnektor, der die Perspektive einschränkt.', breakdown: 'in dieser Hinsicht.' },
+        { german: 'Zusammenfassend lässt sich festhalten, dass die Vorteile überwiegen.', english: 'Eine formelle Zusammenfassungsformel.', breakdown: 'zusammenfassend (Zusammenfassung).' }
       ],
       comparisons: [
-        { concept: 'Jedoch vs vielmehr', explanation: 'Jedoch contrasts; vielmehr corrects or replaces a previous idea.' },
-        { concept: 'Außerdem vs ferner', explanation: 'Außerdem is neutral; ferner is formal and written.' },
-        { concept: 'Dennoch vs gleichwohl', explanation: 'Both signal concession; gleichwohl is more formal.' }
+        { concept: '„jedoch“ oder „vielmehr“?', explanation: '„jedoch“ stellt einen Gegensatz her; „vielmehr“ verbessert oder ersetzt einen vorherigen Gedanken.' },
+        { concept: '„außerdem“ oder „ferner“?', explanation: '„außerdem“ ist neutral; „ferner“ ist formell und geschrieben.' },
+        { concept: '„dennoch“ oder „gleichwohl“?', explanation: 'Beide zeigen eine Einräumung; „gleichwohl“ ist formeller.' }
       ],
       quickSummary: [
-        'Group connectors by function before memorizing them.',
-        'Most adverbial connectors trigger V2.',
-        'Vielmehr corrects, it does not merely add.',
-        'Good cohesion uses enough signposts, not too many.'
+        'Ordne die Konnektoren zuerst nach der Funktion, dann lerne sie.',
+        'Die meisten Adverb-Konnektoren stellen um (Verb auf Position 2).',
+        '„vielmehr“ verbessert, es ergänzt nicht nur.',
+        'Guter Zusammenhang nutzt genug Wegweiser, aber nicht zu viele.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Which connector corrects a previous idea: vielmehr or zudem?', answer: 'Vielmehr.', explanation: 'Vielmehr means rather/instead, not additionally.' },
-        { question: 'What word order follows "Folglich" at the start?', answer: 'V2 word order.', explanation: 'Folglich is an adverbial connector.' }
+        { question: 'Welcher Konnektor verbessert einen vorherigen Gedanken: vielmehr oder zudem?', answer: 'vielmehr', explanation: '„vielmehr“ heißt „eher/stattdessen“, nicht „außerdem“.' },
+        { question: 'Welche Wortstellung folgt am Satzanfang auf „Folglich“?', answer: 'Das Verb steht auf Position 2.', explanation: '„folglich“ ist ein Adverb-Konnektor.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Die Nachfrage steigt. ___ müssen die Kapazitäten erweitert werden. (consequently)', answer: 'Folglich', explanation: 'Folglich signals consequence.' },
-        { sentence: 'Es ist kein technisches, ___ ein organisatorisches Problem.', answer: 'vielmehr', explanation: 'Vielmehr corrects the previous category.' }
+        { sentence: 'Die Nachfrage steigt. ___ müssen die Kapazitäten erweitert werden. (Folge)', answer: 'Folglich', explanation: '„folglich“ zeigt eine Folge.' },
+        { sentence: 'Es ist kein technisches, ___ ein organisatorisches Problem.', answer: 'vielmehr', explanation: '„vielmehr“ verbessert die vorherige Einordnung.' }
       ],
       multipleChoice: [
-        { question: 'Which sentence is correct?', options: ['Folglich die Kosten steigen.', 'Folglich steigen die Kosten.', 'Folglich steigen die Kosten sind.'], correctIndex: 1, explanation: 'Folglich triggers V2.' }
+        { question: 'Welcher Satz ist richtig?', options: ['Folglich die Kosten steigen.', 'Folglich steigen die Kosten.', 'Folglich steigen die Kosten sind.'], correctIndex: 1, explanation: '„folglich“ stellt um.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say formally: In this regard, we currently have no information.', correctAnswer: 'Diesbezüglich liegen uns derzeit keine Informationen vor.', explanation: 'Diesbezüglich in prefield; verb in position 2.' }
+        { prompt: 'Sag formell: Dazu haben wir derzeit keine Informationen. (mit „diesbezüglich“)', correctAnswer: 'Diesbezüglich liegen uns derzeit keine Informationen vor.', explanation: '„diesbezüglich“ im Vorfeld; das Verb auf Position 2.' }
       ]
     },
     reviewCards: [
-      { front: 'Vielmehr', back: 'rather; corrects/replaces a previous idea' },
-      { front: 'Demgegenüber', back: 'by contrast; formal comparison/contrast' }
+      { front: '„vielmehr“', back: 'eher/stattdessen; verbessert oder ersetzt einen vorherigen Gedanken' },
+      { front: '„demgegenüber“', back: 'im Gegensatz dazu; formeller Vergleich/Gegensatz' }
     ],
     relatedTopics: ['c1-advanced-subordinate-clauses', 'c1-formal-written-german', 'c1-register-style-control']
   })

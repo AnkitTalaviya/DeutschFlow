@@ -5,377 +5,377 @@ export const c1GrammarPart3: GrammarTopic[] = [
   createC1Topic({
     id: 'c1-passive-advanced',
     category: 'Passive Voice',
-    title: 'Advanced Passive and Passive Alternatives',
-    shortDescription: 'Control Vorgangspassiv, Zustandspassiv, impersonal passive, modal passive, and alternatives such as sich lassen and sein + zu.',
-    whyItMatters: 'C1 texts use passive to focus on processes, regulations, and results, but strong writers also know when active wording is clearer.',
+    title: 'Passiv und Passiv-Ersatzformen auf hohem Niveau',
+    shortDescription: 'Vorgangspassiv, Zustandspassiv, unpersönliches Passiv, Passiv mit Modalverb und Ersatzformen wie „sich lassen“ und „sein + zu“.',
+    whyItMatters: 'C1-Texte nutzen das Passiv, um Vorgänge, Regeln und Ergebnisse in den Mittelpunkt zu stellen — gute Schreiber wissen aber auch, wann das Aktiv klarer ist.',
     difficulty: 'hard',
     estimatedMinutes: 46,
     prerequisites: ['b2-passive-advanced'],
     tags: ['passive', 'formal German', 'bureaucracy', 'legal German'],
     lesson: {
-      overview: 'Advanced passive is a toolkit, not one form. It includes process passive, state passive, impersonal passive, modal passive, recipient passive, and alternatives that express possibility or necessity.',
-      coreRule: 'Choose passive when the process or result matters more than the actor; choose an alternative when you need possibility, obligation, recipient focus, or clearer responsibility.',
+      overview: 'Das Passiv auf hohem Niveau ist ein ganzer Werkzeugkasten, keine einzige Form: Vorgangspassiv, Zustandspassiv, unpersönliches Passiv, Passiv mit Modalverb, Rezipientenpassiv und Ersatzformen für Möglichkeit oder Notwendigkeit.',
+      coreRule: 'Nimm das Passiv, wenn der Vorgang oder das Ergebnis wichtiger ist als die handelnde Person; nimm eine Ersatzform, wenn du Möglichkeit, Pflicht, den Empfänger oder klare Verantwortung brauchst.',
       detailedExplanation: [
-        'Vorgangspassiv uses werden + Partizip II and highlights a process: Der Antrag wird geprüft.',
-        'Zustandspassiv uses sein + Partizip II and highlights a state: Der Antrag ist genehmigt.',
-        'Impersonal passive uses es or no real subject: Es wird diskutiert; Hier wird nicht geraucht.',
-        'Passive with modals can create long final clusters: Das hätte früher entschieden werden müssen.',
-        'Alternatives include man, sich lassen, sein + zu + infinitive, and bekommen/erhalten + Partizip II.'
+        'Das Vorgangspassiv nimmt werden + Partizip II und betont den Vorgang: Der Antrag wird geprüft.',
+        'Das Zustandspassiv nimmt sein + Partizip II und betont den Zustand: Der Antrag ist genehmigt.',
+        'Das unpersönliche Passiv nimmt „es“ oder gar kein echtes Subjekt: Es wird diskutiert; Hier wird nicht geraucht.',
+        'Das Passiv mit Modalverb kann lange Verbgruppen am Ende bilden: Das hätte früher entschieden werden müssen.',
+        'Ersatzformen: man, „sich lassen“, „sein + zu“ + Infinitiv und bekommen/erhalten + Partizip II.'
       ],
       structurePatterns: [
         'werden + Partizip II',
         'sein + Partizip II',
         'Es wird + Partizip II',
-        'Modal + Partizip II + werden',
+        'Modalverb + Partizip II + werden',
         'sein + zu + Infinitiv',
         'sich lassen + Infinitiv',
         'bekommen/erhalten + Partizip II'
       ],
       memoryTips: [
-        'Werden is process; sein is state.',
-        'Sich lassen means can be done.',
-        'Sein + zu often means must/can be done in formal style.'
+        '„werden“ = Vorgang; „sein“ = Zustand.',
+        '„sich lassen“ heißt: kann gemacht werden.',
+        '„sein + zu“ heißt im formellen Stil oft: muss/kann gemacht werden.'
       ],
       commonMistakes: [
         {
-          mistake: 'Using Zustandspassiv for a process.',
-          whyWrong: 'Sein + participle describes a state, not the action of getting there.',
-          correctForm: 'Der Antrag wird geprüft. (process) / Der Antrag ist geprüft. (state)'
+          mistake: 'Das Zustandspassiv für einen Vorgang benutzen.',
+          whyWrong: '„sein“ + Partizip beschreibt einen Zustand, nicht den Weg dorthin.',
+          correctForm: 'Der Antrag wird geprüft. (Vorgang) / Der Antrag ist geprüft. (Zustand)'
         },
         {
-          mistake: 'Adding geworden in passive perfect.',
-          whyWrong: 'Vorgangspassiv perfect uses worden, not geworden.',
+          mistake: 'Im Passiv Perfekt „geworden“ dazusetzen.',
+          whyWrong: 'Das Vorgangspassiv Perfekt nimmt „worden“, nicht „geworden“.',
           correctForm: 'Der Antrag ist geprüft worden.'
         },
         {
-          mistake: 'Using passive to hide responsibility when the actor matters.',
-          whyWrong: 'C1 writing values clarity and accountability.',
+          mistake: 'Das Passiv benutzen, um Verantwortung zu verstecken, obwohl die handelnde Person wichtig ist.',
+          whyWrong: 'C1-Texte schätzen Klarheit und Verantwortung.',
           correctForm: 'Die Abteilung hat den Fehler korrigiert.'
         }
       ],
       examples: [
-        { german: 'Der Antrag wird derzeit von der zuständigen Stelle geprüft.', english: 'The application is currently being reviewed by the responsible office.', breakdown: 'Process passive with agent.' },
-        { german: 'Der Antrag ist bereits genehmigt.', english: 'The application is already approved.', breakdown: 'State passive.' },
-        { german: 'In der Sitzung wurde lange über die Finanzierung diskutiert.', english: 'The financing was discussed at length in the meeting.', breakdown: 'Impersonal/passive focus on discussion.' },
-        { german: 'Es wird erwartet, dass alle Unterlagen vollständig eingereicht werden.', english: 'It is expected that all documents are submitted completely.', breakdown: 'Impersonal passive plus dass-clause.' },
-        { german: 'Die Entscheidung hätte transparenter begründet werden müssen.', english: 'The decision should have been justified more transparently.', breakdown: 'Konjunktiv II past with modal passive.' },
-        { german: 'Das Problem lässt sich ohne zusätzliche Daten kaum beurteilen.', english: 'The problem can hardly be assessed without additional data.', breakdown: 'Sich lassen for possibility.' },
-        { german: 'Die Rechnung ist innerhalb von zwei Wochen zu bezahlen.', english: 'The invoice is to be paid within two weeks.', breakdown: 'Sein + zu + infinitive, formal obligation.' },
-        { german: 'Die Teilnehmer bekamen die Unterlagen erst am Morgen ausgehändigt.', english: 'The participants received the documents only in the morning.', breakdown: 'Recipient passive with bekommen.' },
-        { german: 'Hier wird nicht geparkt.', english: 'No parking here.', breakdown: 'Impersonal passive rule/sign style.' },
-        { german: 'Durch die neue Regelung werden kleine Betriebe stärker belastet.', english: 'Small businesses are more strongly burdened by the new regulation.', breakdown: 'Passive with durch marking cause/means.' }
+        { german: 'Der Antrag wird derzeit von der zuständigen Stelle geprüft.', english: 'Vorgangspassiv mit handelnder Person.', breakdown: 'werden + Partizip II + von.' },
+        { german: 'Der Antrag ist bereits genehmigt.', english: 'Zustandspassiv.', breakdown: 'sein + Partizip II.' },
+        { german: 'In der Sitzung wurde lange über die Finanzierung diskutiert.', english: 'Unpersönliches Passiv — der Fokus liegt auf der Diskussion.', breakdown: 'unpersönliches Passiv.' },
+        { german: 'Es wird erwartet, dass alle Unterlagen vollständig eingereicht werden.', english: 'Unpersönliches Passiv plus dass-Satz.', breakdown: 'Es wird + dass-Satz.' },
+        { german: 'Die Entscheidung hätte transparenter begründet werden müssen.', english: 'Konjunktiv II Vergangenheit mit Passiv und Modalverb.', breakdown: 'hätte … werden müssen.' },
+        { german: 'Das Problem lässt sich ohne zusätzliche Daten kaum beurteilen.', english: '„sich lassen“ für die Möglichkeit.', breakdown: 'sich lassen (Möglichkeit).' },
+        { german: 'Die Rechnung ist innerhalb von zwei Wochen zu bezahlen.', english: '„sein + zu“ + Infinitiv, formelle Pflicht.', breakdown: 'sein + zu + Infinitiv.' },
+        { german: 'Die Teilnehmer bekamen die Unterlagen erst am Morgen ausgehändigt.', english: 'Rezipientenpassiv mit „bekommen“.', breakdown: 'bekommen + Partizip II.' },
+        { german: 'Hier wird nicht geparkt.', english: 'Unpersönliches Passiv im Stil einer Regel/eines Schilds.', breakdown: 'unpersönliches Passiv (Regel).' },
+        { german: 'Durch die neue Regelung werden kleine Betriebe stärker belastet.', english: 'Passiv mit „durch“ als Ursache/Mittel.', breakdown: 'durch (Ursache).' }
       ],
       comparisons: [
-        { concept: 'Vorgangspassiv vs Zustandspassiv', explanation: 'Vorgangspassiv shows the action/process; Zustandspassiv shows the resulting state.' },
-        { concept: 'Passive vs man', explanation: 'Passive sounds more formal/process-focused; man sounds more general and often more spoken.' },
-        { concept: 'Sich lassen vs sein + zu', explanation: 'Sich lassen often expresses possibility; sein + zu often expresses obligation or possibility in formal style.' }
+        { concept: 'Vorgangspassiv oder Zustandspassiv?', explanation: 'Das Vorgangspassiv zeigt die Handlung/den Vorgang; das Zustandspassiv den Zustand als Ergebnis.' },
+        { concept: 'Passiv oder „man“?', explanation: 'Das Passiv klingt formeller und vorgangsbezogen; „man“ klingt allgemeiner und oft gesprochener.' },
+        { concept: '„sich lassen“ oder „sein + zu“?', explanation: '„sich lassen“ drückt oft eine Möglichkeit aus; „sein + zu“ im formellen Stil oft eine Pflicht oder Möglichkeit.' }
       ],
       quickSummary: [
-        'Werden-passive = process; sein-passive = state.',
-        'Impersonal passive is common in rules and reports.',
-        'Modal passive clusters require careful final order.',
-        'Use passive alternatives for possibility, obligation, or clarity.'
+        'werden-Passiv = Vorgang; sein-Passiv = Zustand.',
+        'Das unpersönliche Passiv ist in Regeln und Berichten häufig.',
+        'Passiv-Modal-Gruppen brauchen eine sorgfältige Endstellung.',
+        'Nimm Ersatzformen für Möglichkeit, Pflicht oder Klarheit.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Which passive describes a state: werden-passive or sein-passive?', answer: 'Sein-passive.', explanation: 'Zustandspassiv uses sein.' },
-        { question: 'What does "Das lässt sich lösen" mean?', answer: 'It can be solved.', explanation: 'Sich lassen expresses passive-like possibility.' }
+        { question: 'Welches Passiv beschreibt einen Zustand: werden-Passiv oder sein-Passiv?', answer: 'das sein-Passiv', explanation: 'Das Zustandspassiv nimmt „sein“.' },
+        { question: 'Was bedeutet „Das lässt sich lösen“?', answer: 'Das kann man lösen.', explanation: '„sich lassen“ drückt eine passivartige Möglichkeit aus.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Der Antrag ist geprüft ___. (Vorgangspassiv Perfekt)', answer: 'worden', explanation: 'Use worden, not geworden.' },
-        { sentence: 'Die Rechnung ist bis Freitag zu ___.', answer: 'bezahlen', explanation: 'Sein + zu + infinitive expresses formal obligation.' }
+        { sentence: 'Der Antrag ist geprüft ___. (Vorgangspassiv Perfekt)', answer: 'worden', explanation: '„worden“, nicht „geworden“.' },
+        { sentence: 'Die Rechnung ist bis Freitag zu ___.', answer: 'bezahlen', explanation: '„sein + zu“ + Infinitiv drückt eine formelle Pflicht aus.' }
       ],
       multipleChoice: [
-        { question: 'Which sentence describes a state?', options: ['Die Tür wird geschlossen.', 'Die Tür ist geschlossen.', 'Die Tür wurde geschlossen.'], correctIndex: 1, explanation: 'Ist geschlossen is Zustandspassiv/state.' }
+        { question: 'Welcher Satz beschreibt einen Zustand?', options: ['Die Tür wird geschlossen.', 'Die Tür ist geschlossen.', 'Die Tür wurde geschlossen.'], correctIndex: 1, explanation: '„ist geschlossen“ ist Zustandspassiv.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: The decision should have been explained more transparently.', correctAnswer: 'Die Entscheidung hätte transparenter begründet werden müssen.', explanation: 'Konjunktiv II + passive + modal.' }
+        { prompt: 'Sag: Man hätte die Entscheidung transparenter begründen müssen. (im Passiv)', correctAnswer: 'Die Entscheidung hätte transparenter begründet werden müssen.', explanation: 'Konjunktiv II + Passiv + Modalverb.' }
       ]
     },
     reviewCards: [
-      { front: 'Vorgangspassiv perfect', back: 'ist geprüft worden' },
-      { front: 'Formal obligation', back: 'Die Rechnung ist zu bezahlen.' }
+      { front: 'Vorgangspassiv Perfekt', back: 'ist geprüft worden' },
+      { front: 'Formelle Pflicht', back: 'Die Rechnung ist zu bezahlen.' }
     ],
     relatedTopics: ['c1-formal-written-german', 'c1-nominal-style']
   }),
   createC1Topic({
     id: 'c1-nominal-style',
     category: 'Nominalization',
-    title: 'Nominal Style and Clause Compression',
-    shortDescription: 'Convert clauses into noun phrases while keeping formal writing readable.',
-    whyItMatters: 'C1 formal and academic German uses nominal style heavily, especially in reports, applications, legal texts, and essays.',
+    title: 'Nominalstil und Satzverdichtung',
+    shortDescription: 'Nebensätze in Nomengruppen umwandeln — und den formellen Text trotzdem lesbar halten.',
+    whyItMatters: 'Formelles und wissenschaftliches C1-Deutsch nutzt den Nominalstil stark — in Berichten, Bewerbungen, Rechtstexten und Aufsätzen.',
     difficulty: 'hard',
     estimatedMinutes: 44,
     prerequisites: ['b2-nominalization', 'b2-prepositions-advanced'],
     tags: ['nominalization', 'formal German', 'academic writing', 'genitive'],
     lesson: {
-      overview: 'Nominal style compresses actions and reasons into nouns: weil er krank war -> wegen seiner Krankheit; nachdem man geprüft hatte -> nach der Prüfung.',
-      coreRule: 'Use nominalization to make formal writing compact, but avoid chains that hide the actor or make the sentence difficult to process.',
+      overview: 'Der Nominalstil verdichtet Handlungen und Gründe zu Nomen: „weil er krank war“ → „wegen seiner Krankheit“; „nachdem man geprüft hatte“ → „nach der Prüfung“.',
+      coreRule: 'Nimm die Nominalisierung, um formelle Texte kompakt zu machen — aber vermeide Ketten, die die handelnde Person verstecken oder den Satz schwer verständlich machen.',
       detailedExplanation: [
-        'Verbs become nouns through endings such as -ung, -tion, -keit, -heit, or through das + infinitive.',
-        'Adjectives can become nouns: das Wesentliche, die Verantwortlichen, etwas Entscheidendes.',
-        'Prepositions such as aufgrund, infolge, angesichts, im Rahmen, unter Berücksichtigung often introduce nominalized information.',
-        'Genitive chains are common but risky: die Durchführung der Prüfung der Unterlagen. Too many genitives reduce clarity.',
-        'C1 writing should balance nominal style with verbal style depending on audience and purpose.'
+        'Verben werden zu Nomen durch Endungen wie -ung, -tion, -keit, -heit oder durch „das“ + Infinitiv.',
+        'Adjektive können zu Nomen werden: das Wesentliche, die Verantwortlichen, etwas Entscheidendes.',
+        'Präpositionen wie aufgrund, infolge, angesichts, im Rahmen, unter Berücksichtigung leiten oft nominalisierte Information ein.',
+        'Genitivketten sind häufig, aber riskant: die Durchführung der Prüfung der Unterlagen. Zu viele Genitive verringern die Klarheit.',
+        'C1-Texte sollten Nominalstil und Verbalstil je nach Publikum und Zweck im Gleichgewicht halten.'
       ],
       structurePatterns: [
-        'weil + clause -> aufgrund/wegen + noun phrase',
-        'nachdem + clause -> nach + nominalized noun',
-        'wenn + clause -> bei/im Falle + noun phrase',
-        'unter Berücksichtigung + genitive',
-        'die Durchführung/Prüfung/Umsetzung + genitive'
+        'weil + Satz → aufgrund/wegen + Nomengruppe',
+        'nachdem + Satz → nach + nominalisiertem Nomen',
+        'wenn + Satz → bei/im Falle + Nomengruppe',
+        'unter Berücksichtigung + Genitiv',
+        'die Durchführung/Prüfung/Umsetzung + Genitiv'
       ],
       memoryTips: [
-        'Nominal style is a compression tool, not a hiding place.',
-        'If you have more than two genitives in a row, rewrite.',
-        'Ask whether the actor is still clear.'
+        'Der Nominalstil ist ein Werkzeug zum Verdichten, kein Versteck.',
+        'Bei mehr als zwei Genitiven hintereinander: neu formulieren.',
+        'Frag dich, ob die handelnde Person noch klar ist.'
       ],
       commonMistakes: [
         {
-          mistake: 'Creating long noun chains without verbs.',
-          whyWrong: 'The text becomes dense and hard to follow.',
-          correctForm: 'Use one nominal phrase, then a clear verb.'
+          mistake: 'Lange Nomenketten ohne Verben bilden.',
+          whyWrong: 'Der Text wird dicht und schwer zu verstehen.',
+          correctForm: 'Nimm eine Nominalgruppe, dann ein klares Verb.'
         },
         {
-          mistake: 'Forgetting noun gender after nominalization.',
-          whyWrong: 'Nominalized forms need articles and endings.',
+          mistake: 'Nach der Nominalisierung das Genus vergessen.',
+          whyWrong: 'Nominalisierte Formen brauchen Artikel und Endungen.',
           correctForm: 'die Entscheidung, die Durchführung, das Lernen, etwas Wichtiges'
         },
         {
-          mistake: 'Using nominal style in casual speech.',
-          whyWrong: 'It can sound stiff or bureaucratic.',
-          correctForm: 'Use clauses when speaking: weil ich krank war.'
+          mistake: 'Den Nominalstil im Gespräch benutzen.',
+          whyWrong: 'Er klingt steif oder amtlich.',
+          correctForm: 'Beim Sprechen Nebensätze: weil ich krank war.'
         }
       ],
       examples: [
-        { german: 'Aufgrund seiner Erkrankung konnte er an der Prüfung nicht teilnehmen.', english: 'Due to his illness, he could not take part in the exam.', breakdown: 'Weil er krank war compressed into aufgrund + noun.' },
-        { german: 'Nach Abschluss der Untersuchung werden die Ergebnisse veröffentlicht.', english: 'After completion of the investigation, the results will be published.', breakdown: 'Nachdem die Untersuchung abgeschlossen ist -> nach Abschluss.' },
-        { german: 'Die Umsetzung der Maßnahme erfordert eine enge Abstimmung mit den Beteiligten.', english: 'The implementation of the measure requires close coordination with those involved.', breakdown: 'Formal noun phrase with genitive.' },
-        { german: 'Unter Berücksichtigung der aktuellen Daten erscheint die Prognose realistisch.', english: 'Taking the current data into account, the forecast appears realistic.', breakdown: 'Formal prepositional nominal structure.' },
-        { german: 'Die wiederholte Verschiebung des Termins führte zu erheblicher Kritik.', english: 'The repeated postponement of the appointment led to considerable criticism.', breakdown: 'Nominalized event as subject.' },
-        { german: 'Das regelmäßige Überprüfen der Angaben verhindert spätere Fehler.', english: 'Regularly checking the information prevents later errors.', breakdown: 'Das + infinitive as noun.' },
-        { german: 'Die Verantwortlichen wurden über die Änderung informiert.', english: 'Those responsible were informed about the change.', breakdown: 'Nominalized adjective as person group.' },
-        { german: 'Im Falle einer Ablehnung kann innerhalb eines Monats Widerspruch eingelegt werden.', english: 'In the event of a rejection, an objection can be filed within one month.', breakdown: 'Conditional clause compressed into im Falle.' },
-        { german: 'Die Klärung offener Fragen sollte vor Vertragsabschluss erfolgen.', english: 'The clarification of open questions should take place before the contract is concluded.', breakdown: 'Formal nominal phrase with temporal phrase.' }
+        { german: 'Aufgrund seiner Erkrankung konnte er an der Prüfung nicht teilnehmen.', english: '„weil er krank war“ verdichtet zu „aufgrund“ + Nomen.', breakdown: 'Nebensatz → aufgrund + Nomen.' },
+        { german: 'Nach Abschluss der Untersuchung werden die Ergebnisse veröffentlicht.', english: '„nachdem die Untersuchung abgeschlossen ist“ → „nach Abschluss“.', breakdown: 'nachdem → nach + Nomen.' },
+        { german: 'Die Umsetzung der Maßnahme erfordert eine enge Abstimmung mit den Beteiligten.', english: 'Eine formelle Nomengruppe mit Genitiv.', breakdown: 'Nomen + Genitiv.' },
+        { german: 'Unter Berücksichtigung der aktuellen Daten erscheint die Prognose realistisch.', english: 'Eine formelle nominale Präpositionalstruktur.', breakdown: 'unter Berücksichtigung + Genitiv.' },
+        { german: 'Die wiederholte Verschiebung des Termins führte zu erheblicher Kritik.', english: 'Ein nominalisiertes Ereignis als Subjekt.', breakdown: 'Nominalisierung als Subjekt.' },
+        { german: 'Das regelmäßige Überprüfen der Angaben verhindert spätere Fehler.', english: '„das“ + Infinitiv als Nomen.', breakdown: 'das + Infinitiv.' },
+        { german: 'Die Verantwortlichen wurden über die Änderung informiert.', english: 'Ein nominalisiertes Adjektiv als Personengruppe.', breakdown: 'Adjektiv → Nomen.' },
+        { german: 'Im Falle einer Ablehnung kann innerhalb eines Monats Widerspruch eingelegt werden.', english: 'Ein Bedingungssatz verdichtet zu „im Falle“.', breakdown: 'wenn → im Falle + Genitiv.' },
+        { german: 'Die Klärung offener Fragen sollte vor Vertragsabschluss erfolgen.', english: 'Eine formelle Nomengruppe mit Zeitangabe.', breakdown: 'Nominalgruppe + Zeitangabe.' }
       ],
       comparisons: [
-        { concept: 'Verbal style vs nominal style', explanation: 'Verbal style is clearer and more direct; nominal style is compact and formal.' },
-        { concept: 'Formal vs bureaucratic', explanation: 'Formal nominalization helps precision; bureaucratic overuse hides actors and actions.' }
+        { concept: 'Verbalstil oder Nominalstil?', explanation: 'Der Verbalstil ist klarer und direkter; der Nominalstil ist kompakt und formell.' },
+        { concept: 'Formell oder amtlich?', explanation: 'Formelle Nominalisierung hilft der Genauigkeit; zu viel davon versteckt Personen und Handlungen.' }
       ],
       quickSummary: [
-        'Nominalization compresses clauses into noun phrases.',
-        'It is central in formal and academic German.',
-        'Too many noun chains reduce clarity.',
-        'Balance nominal and verbal style.'
+        'Die Nominalisierung verdichtet Nebensätze zu Nomengruppen.',
+        'Sie ist im formellen und wissenschaftlichen Deutsch zentral.',
+        'Zu viele Nomenketten verringern die Klarheit.',
+        'Halte Nominalstil und Verbalstil im Gleichgewicht.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Turn "weil er krank war" into a formal nominal phrase.', answer: 'wegen/aufgrund seiner Krankheit', explanation: 'Use preposition + noun phrase.' },
-        { question: 'What is the danger of too much nominal style?', answer: 'It becomes dense and unclear.', explanation: 'C1 style values readability.' }
+        { question: 'Mach aus „weil er krank war“ eine formelle Nomengruppe.', answer: 'wegen/aufgrund seiner Krankheit', explanation: 'Präposition + Nomengruppe.' },
+        { question: 'Was ist die Gefahr bei zu viel Nominalstil?', answer: 'Der Text wird dicht und unklar.', explanation: 'Der C1-Stil schätzt die Lesbarkeit.' }
       ],
       fillInTheBlank: [
-        { sentence: '___ der aktuellen Daten erscheint die Prognose realistisch. (taking into account)', answer: 'Unter Berücksichtigung', explanation: 'Formal nominal prepositional structure.' },
-        { sentence: 'Nach ___ der Untersuchung werden die Ergebnisse veröffentlicht.', answer: 'Abschluss', explanation: 'Nach Abschluss compresses a temporal clause.' }
+        { sentence: '___ der aktuellen Daten erscheint die Prognose realistisch. (Wenn man sie berücksichtigt)', answer: 'Unter Berücksichtigung', explanation: 'Eine formelle nominale Präpositionalstruktur.' },
+        { sentence: 'Nach ___ der Untersuchung werden die Ergebnisse veröffentlicht.', answer: 'Abschluss', explanation: '„nach Abschluss“ verdichtet einen Temporalsatz.' }
       ],
       multipleChoice: [
-        { question: 'Which is the clearest formal sentence?', options: ['Die Durchführung der Umsetzung der Prüfung erfolgt.', 'Nach der Prüfung werden die Maßnahmen umgesetzt.', 'Maßnahmen Prüfung Durchführung Umsetzung.'], correctIndex: 1, explanation: 'It uses nominal style but keeps the verb clear.' }
+        { question: 'Welcher formelle Satz ist am klarsten?', options: ['Die Durchführung der Umsetzung der Prüfung erfolgt.', 'Nach der Prüfung werden die Maßnahmen umgesetzt.', 'Maßnahmen Prüfung Durchführung Umsetzung.'], correctIndex: 1, explanation: 'Er nutzt den Nominalstil, hält aber das Verb klar.' }
       ],
       sentenceBuild: [
-        { prompt: 'Make formal: If the application is rejected, an objection is possible.', correctAnswer: 'Im Falle einer Ablehnung ist ein Widerspruch möglich.', explanation: 'Use im Falle + genitive-like noun phrase.' }
+        { prompt: 'Formuliere formell: Wenn der Antrag abgelehnt wird, ist ein Widerspruch möglich. (mit „im Falle“)', correctAnswer: 'Im Falle einer Ablehnung ist ein Widerspruch möglich.', explanation: '„im Falle“ + Nomengruppe im Genitiv.' }
       ]
     },
     reviewCards: [
-      { front: 'weil er krank war -> formal', back: 'wegen/aufgrund seiner Krankheit' },
-      { front: 'Nominal style danger', back: 'Too many noun chains hide action and actor.' }
+      { front: '„weil er krank war“ → formell', back: 'wegen/aufgrund seiner Krankheit' },
+      { front: 'Gefahr des Nominalstils', back: 'Zu viele Nomenketten verstecken Handlung und Person.' }
     ],
     relatedTopics: ['c1-advanced-prepositions', 'c1-formal-written-german']
   }),
   createC1Topic({
     id: 'c1-participle-constructions',
     category: 'Participles',
-    title: 'Advanced Participle Constructions',
-    shortDescription: 'Read and write expanded participle phrases without making German unnaturally heavy.',
-    whyItMatters: 'C1 texts often compress relative clauses with participles, especially in academic, legal, and official writing.',
+    title: 'Partizipialkonstruktionen auf hohem Niveau',
+    shortDescription: 'Erweiterte Partizipphrasen lesen und bilden, ohne das Deutsch unnatürlich schwer zu machen.',
+    whyItMatters: 'C1-Texte verdichten Relativsätze oft mit Partizipien — besonders in wissenschaftlichen, juristischen und offiziellen Texten.',
     difficulty: 'hard',
     estimatedMinutes: 42,
     prerequisites: ['b2-participle-constructions-formal'],
     tags: ['participles', 'relative clauses', 'formal German', 'adjectives'],
     lesson: {
-      overview: 'Participle constructions allow dense pre-noun information: die von der Kommission vorgeschlagenen Änderungen.',
-      coreRule: 'Use Partizip I for active/ongoing meaning, Partizip II for completed/passive meaning, and keep the whole phrase before the noun with adjective endings.',
+      overview: 'Partizipialkonstruktionen erlauben viel Information vor dem Nomen: die von der Kommission vorgeschlagenen Änderungen.',
+      coreRule: 'Nimm das Partizip I für eine aktive/laufende Bedeutung, das Partizip II für eine abgeschlossene/passive Bedeutung — und halte die ganze Phrase vor dem Nomen, mit Adjektivendungen.',
       detailedExplanation: [
-        'Expanded participle phrases can include agents, time phrases, adverbs, and prepositional phrases before the participle.',
-        'Partizip I often means who/which is doing something: die steigenden Kosten, die entscheidende Frage.',
-        'Partizip II often means which has been done: die eingereichten Unterlagen, der abgelehnte Antrag.',
-        'Zu + Partizip I expresses necessity or possibility: die zu klärenden Fragen.',
-        'Overusing participial phrases makes speech unnatural; relative clauses are often clearer.'
+        'Erweiterte Partizipphrasen können handelnde Personen, Zeitangaben, Adverbien und Präpositionalphrasen vor dem Partizip enthalten.',
+        'Das Partizip I heißt oft: wer/was gerade etwas tut: die steigenden Kosten, die entscheidende Frage.',
+        'Das Partizip II heißt oft: was gemacht wurde: die eingereichten Unterlagen, der abgelehnte Antrag.',
+        '„zu“ + Partizip I drückt Notwendigkeit oder Möglichkeit aus: die zu klärenden Fragen.',
+        'Zu viele Partizipphrasen klingen im Gespräch unnatürlich; Relativsätze sind oft klarer.'
       ],
       structurePatterns: [
-        'article + modifiers + Partizip II + adjective ending + noun',
-        'article + Partizip I + adjective ending + noun',
-        'article + zu + Partizip I + adjective ending + noun',
-        'relative clause -> participial attribute',
-        'participle phrase before noun, not after noun'
+        'Artikel + Ergänzungen + Partizip II + Endung + Nomen',
+        'Artikel + Partizip I + Endung + Nomen',
+        'Artikel + zu + Partizip I + Endung + Nomen',
+        'Relativsatz → Partizipialattribut',
+        'Partizipphrase vor dem Nomen, nicht dahinter'
       ],
       memoryTips: [
-        'Partizip I feels active; Partizip II feels completed/passive.',
-        'The phrase behaves like a long adjective.',
-        'If the phrase is too long to understand, use a relative clause.'
+        'Das Partizip I wirkt aktiv; das Partizip II abgeschlossen/passiv.',
+        'Die Phrase verhält sich wie ein langes Adjektiv.',
+        'Ist die Phrase zu lang, nimm einen Relativsatz.'
       ],
       commonMistakes: [
         {
-          mistake: 'Placing the participle phrase after the noun.',
-          whyWrong: 'German participial attributes normally stand before the noun.',
+          mistake: 'Die Partizipphrase hinter das Nomen stellen.',
+          whyWrong: 'Deutsche Partizipialattribute stehen normalerweise vor dem Nomen.',
           correctForm: 'die gestern eingereichten Unterlagen'
         },
         {
-          mistake: 'Forgetting adjective endings.',
-          whyWrong: 'Participles used before nouns decline like adjectives.',
+          mistake: 'Die Adjektivendung vergessen.',
+          whyWrong: 'Partizipien vor dem Nomen werden wie Adjektive dekliniert.',
           correctForm: 'der von mir geschriebene Bericht'
         },
         {
-          mistake: 'Using participle constructions in every spoken sentence.',
-          whyWrong: 'They are mostly written/formal; speech often prefers relative clauses.',
+          mistake: 'Partizipialkonstruktionen in jedem gesprochenen Satz benutzen.',
+          whyWrong: 'Sie gehören meistens ins Geschriebene/Formelle; im Gespräch nimmt man oft Relativsätze.',
           correctForm: 'der Bericht, den ich gestern geschrieben habe'
         }
       ],
       examples: [
-        { german: 'Die gestern bei der Behörde eingereichten Unterlagen sind vollständig.', english: 'The documents submitted to the authority yesterday are complete.', breakdown: 'Extended Partizip II attribute.' },
-        { german: 'Die von mehreren Expertinnen geäußerte Kritik wurde ernst genommen.', english: 'The criticism expressed by several experts was taken seriously.', breakdown: 'Agent phrase with Partizip II.' },
-        { german: 'Die steigenden Energiekosten belasten besonders kleine Betriebe.', english: 'Rising energy costs burden small businesses in particular.', breakdown: 'Partizip I active/ongoing meaning.' },
-        { german: 'Die zu klärenden Fragen sollten vor der Sitzung gesammelt werden.', english: 'The questions to be clarified should be collected before the meeting.', breakdown: 'Zu + Partizip I for necessity.' },
-        { german: 'Der im Vertrag festgelegte Zeitraum kann nicht ohne Weiteres verlängert werden.', english: 'The period specified in the contract cannot simply be extended.', breakdown: 'Prepositional phrase inside participial attribute.' },
-        { german: 'Die seit Monaten diskutierte Reform soll im Herbst verabschiedet werden.', english: 'The reform discussed for months is to be passed in autumn.', breakdown: 'Time phrase before Partizip II.' },
-        { german: 'Ein gut strukturierter Vortrag erleichtert dem Publikum das Verständnis.', english: 'A well-structured presentation makes understanding easier for the audience.', breakdown: 'Short useful participial adjective.' },
-        { german: 'Die alle Beteiligten betreffenden Änderungen treten sofort in Kraft.', english: 'The changes affecting all parties take effect immediately.', breakdown: 'Partizip I with object before noun.' },
-        { german: 'Die bereits gezahlten Beiträge werden automatisch verrechnet.', english: 'The contributions already paid will be offset automatically.', breakdown: 'Partizip II as completed result.' }
+        { german: 'Die gestern bei der Behörde eingereichten Unterlagen sind vollständig.', english: 'Ein erweitertes Partizip-II-Attribut.', breakdown: 'Zeit + Ort + Partizip II.' },
+        { german: 'Die von mehreren Expertinnen geäußerte Kritik wurde ernst genommen.', english: 'Eine handelnde Person vor dem Partizip II.', breakdown: 'von + Partizip II.' },
+        { german: 'Die steigenden Energiekosten belasten besonders kleine Betriebe.', english: 'Das Partizip I mit aktiver/laufender Bedeutung.', breakdown: 'Partizip I (laufend).' },
+        { german: 'Die zu klärenden Fragen sollten vor der Sitzung gesammelt werden.', english: '„zu“ + Partizip I für Notwendigkeit.', breakdown: 'zu + Partizip I.' },
+        { german: 'Der im Vertrag festgelegte Zeitraum kann nicht ohne Weiteres verlängert werden.', english: 'Eine Präpositionalphrase im Partizipialattribut.', breakdown: 'im Vertrag + Partizip II.' },
+        { german: 'Die seit Monaten diskutierte Reform soll im Herbst verabschiedet werden.', english: 'Eine Zeitangabe vor dem Partizip II.', breakdown: 'seit Monaten + Partizip II.' },
+        { german: 'Ein gut strukturierter Vortrag erleichtert dem Publikum das Verständnis.', english: 'Ein kurzes, nützliches Partizipialadjektiv.', breakdown: 'kurzes Attribut.' },
+        { german: 'Die alle Beteiligten betreffenden Änderungen treten sofort in Kraft.', english: 'Ein Partizip I mit Objekt vor dem Nomen.', breakdown: 'Partizip I + Objekt.' },
+        { german: 'Die bereits gezahlten Beiträge werden automatisch verrechnet.', english: 'Das Partizip II als abgeschlossenes Ergebnis.', breakdown: 'Partizip II (Ergebnis).' }
       ],
       comparisons: [
-        { concept: 'Participle phrase vs relative clause', explanation: 'Participle phrases are compact and written; relative clauses are often clearer and more natural in speech.' },
-        { concept: 'Partizip I vs Partizip II', explanation: 'Partizip I is active/ongoing; Partizip II is completed/passive/result-like.' }
+        { concept: 'Partizipphrase oder Relativsatz?', explanation: 'Partizipphrasen sind kompakt und geschrieben; Relativsätze sind im Gespräch oft klarer und natürlicher.' },
+        { concept: 'Partizip I oder Partizip II?', explanation: 'Das Partizip I ist aktiv/laufend; das Partizip II abgeschlossen/passiv/ergebnishaft.' }
       ],
       quickSummary: [
-        'Expanded participle phrases compress relative clauses.',
-        'They stand before nouns and take adjective endings.',
-        'Partizip I is active; Partizip II is completed/passive.',
-        'Use them when they improve precision, not when they obscure meaning.'
+        'Erweiterte Partizipphrasen verdichten Relativsätze.',
+        'Sie stehen vor dem Nomen und bekommen Adjektivendungen.',
+        'Das Partizip I ist aktiv; das Partizip II abgeschlossen/passiv.',
+        'Nimm sie, wenn sie die Genauigkeit erhöhen — nicht, wenn sie die Bedeutung verdunkeln.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'What does "die zu klärenden Fragen" mean?', answer: 'the questions to be clarified', explanation: 'Zu + Partizip I expresses necessity.' },
-        { question: 'Where does the participle phrase stand?', answer: 'Before the noun.', explanation: 'It behaves like an adjective phrase.' }
+        { question: 'Was bedeutet „die zu klärenden Fragen“?', answer: 'die Fragen, die geklärt werden müssen', explanation: '„zu“ + Partizip I drückt eine Notwendigkeit aus.' },
+        { question: 'Wo steht die Partizipphrase?', answer: 'Vor dem Nomen.', explanation: 'Sie verhält sich wie eine Adjektivphrase.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Die gestern eingereicht___ Unterlagen sind vollständig.', answer: 'en', explanation: 'Plural after die takes -en.' },
-        { sentence: 'Der von mir geschrieben___ Bericht liegt vor.', answer: 'e', explanation: 'Masculine nominative after der takes -e.' }
+        { sentence: 'Die gestern eingereicht___ Unterlagen sind vollständig.', answer: 'en', explanation: 'Plural nach „die“ → -en.' },
+        { sentence: 'Der von mir geschrieben___ Bericht liegt vor.', answer: 'e', explanation: 'Maskulin Nominativ nach „der“ → -e.' }
       ],
       multipleChoice: [
-        { question: 'Which phrase is correct?', options: ['die Unterlagen gestern eingereichten', 'die gestern eingereichten Unterlagen', 'die eingereicht gestern Unterlagen'], correctIndex: 1, explanation: 'Modifiers and participle stand before the noun.' }
+        { question: 'Welcher Ausdruck ist richtig?', options: ['die Unterlagen gestern eingereichten', 'die gestern eingereichten Unterlagen', 'die eingereicht gestern Unterlagen'], correctIndex: 1, explanation: 'Ergänzungen und Partizip stehen vor dem Nomen.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: The questions to be clarified are important.', correctAnswer: 'Die zu klärenden Fragen sind wichtig.', explanation: 'Zu + Partizip I + adjective ending before noun.' }
+        { prompt: 'Sag: Die Fragen, die geklärt werden müssen, sind wichtig. (als Partizipphrase)', correctAnswer: 'Die zu klärenden Fragen sind wichtig.', explanation: '„zu“ + Partizip I + Adjektivendung vor dem Nomen.' }
       ]
     },
     reviewCards: [
-      { front: 'Partizip I meaning', back: 'active/ongoing: steigende Kosten' },
-      { front: 'Zu + Partizip I', back: 'necessity: die zu klärenden Fragen' }
+      { front: 'Bedeutung des Partizip I', back: 'aktiv/laufend: steigende Kosten' },
+      { front: '„zu“ + Partizip I', back: 'Notwendigkeit: die zu klärenden Fragen' }
     ],
     relatedTopics: ['c1-advanced-relative-clauses', 'c1-formal-written-german']
   }),
   createC1Topic({
     id: 'c1-formal-written-german',
     category: 'Formal German',
-    title: 'Formal Written German',
-    shortDescription: 'Write formal emails, complaints, applications, reports, summaries, and arguments with C1-level grammar control.',
-    whyItMatters: 'C1 German is often tested and used through formal writing: essays, applications, complaints, reports, and official correspondence.',
+    title: 'Formelles geschriebenes Deutsch',
+    shortDescription: 'Formelle E-Mails, Beschwerden, Bewerbungen, Berichte, Zusammenfassungen und Argumente mit C1-Grammatik schreiben.',
+    whyItMatters: 'C1-Deutsch wird oft über formelles Schreiben geprüft und benutzt: Aufsätze, Bewerbungen, Beschwerden, Berichte und offizielle Korrespondenz.',
     difficulty: 'hard',
     estimatedMinutes: 46,
     prerequisites: ['b2-formal-german', 'c1-advanced-connectors-cohesion'],
     tags: ['formal writing', 'reports', 'complaints', 'academic German', 'applications'],
     lesson: {
-      overview: 'Formal written German combines polite framing, precise connectors, passive/nominal style, clear paragraph logic, and register-appropriate criticism.',
-      coreRule: 'State purpose clearly, organize arguments with connectors, soften demands with Konjunktiv II, and keep dense formal structures readable.',
+      overview: 'Formelles geschriebenes Deutsch verbindet höfliche Rahmung, genaue Konnektoren, Passiv- und Nominalstil, eine klare Absatzlogik und eine angemessene Kritik.',
+      coreRule: 'Nenne den Zweck klar, ordne die Argumente mit Konnektoren, mildere Forderungen mit dem Konjunktiv II ab — und halte dichte formelle Strukturen lesbar.',
       detailedExplanation: [
-        'Formal emails need clear reference: Bezug nehmend auf ..., hinsichtlich ..., in Bezug auf Ihre Nachricht ...',
-        'Complaints should separate facts, impact, request, and deadline without emotional overstatement.',
-        'Reports and summaries use source phrases, passive, nominalization, and cautious claims.',
-        'Argumentation benefits from einerseits/andererseits, zwar/jedoch, folglich, demgegenüber, and zusammenfassend.',
-        'C1 style avoids English directness. It can be firm while remaining polite.'
+        'Formelle E-Mails brauchen einen klaren Bezug: Bezug nehmend auf …, hinsichtlich …, in Bezug auf Ihre Nachricht …',
+        'Beschwerden sollten Fakten, Auswirkung, Bitte und Frist trennen — ohne emotionale Übertreibung.',
+        'Berichte und Zusammenfassungen nutzen Quellen-Ausdrücke, Passiv, Nominalisierung und vorsichtige Aussagen.',
+        'Der Argumentation helfen einerseits/andererseits, zwar/jedoch, folglich, demgegenüber und zusammenfassend.',
+        'Der C1-Stil vermeidet zu direkte Formulierungen. Er kann bestimmt sein und trotzdem höflich bleiben.'
       ],
       structurePatterns: [
-        'Bezug nehmend auf ... möchte ich ...',
-        'Ich wäre Ihnen dankbar, wenn Sie ... könnten.',
-        'Hiermit lege ich Widerspruch gegen ... ein.',
-        'Zusammenfassend lässt sich festhalten, dass ...',
-        'Aus den vorliegenden Daten geht hervor, dass ...',
-        'Es ist zu beachten, dass ...'
+        'Bezug nehmend auf … möchte ich …',
+        'Ich wäre Ihnen dankbar, wenn Sie … könnten.',
+        'Hiermit lege ich Widerspruch gegen … ein.',
+        'Zusammenfassend lässt sich festhalten, dass …',
+        'Aus den vorliegenden Daten geht hervor, dass …',
+        'Es ist zu beachten, dass …'
       ],
       memoryTips: [
-        'Formal writing needs structure: reference, facts, request, closing.',
-        'Firm does not mean rude.',
-        'Use passive and nominal style when they make the text more objective.'
+        'Formelles Schreiben braucht Struktur: Bezug, Fakten, Bitte, Schluss.',
+        'Bestimmt heißt nicht unhöflich.',
+        'Nimm Passiv- und Nominalstil, wenn sie den Text sachlicher machen.'
       ],
       commonMistakes: [
         {
-          mistake: 'Starting formal complaints with emotional accusations.',
-          whyWrong: 'German formal complaints are stronger when factual and structured.',
+          mistake: 'Eine formelle Beschwerde mit emotionalen Vorwürfen beginnen.',
+          whyWrong: 'Deutsche formelle Beschwerden sind stärker, wenn sie sachlich und gegliedert sind.',
           correctForm: 'Leider wurde die vereinbarte Leistung bislang nicht erbracht.'
         },
         {
-          mistake: 'Using casual closings in official letters.',
-          whyWrong: 'Register mismatch weakens the text.',
+          mistake: 'In offiziellen Briefen einen lockeren Schluss benutzen.',
+          whyWrong: 'Ein falsches Register schwächt den Text.',
           correctForm: 'Mit freundlichen Grüßen'
         },
         {
-          mistake: 'Translating English direct requests too literally.',
-          whyWrong: 'German formal style often uses indirect, conditional wording.',
+          mistake: 'Direkte Bitten zu wörtlich aus der eigenen Sprache übernehmen.',
+          whyWrong: 'Der formelle deutsche Stil nutzt oft indirekte, konditionale Formulierungen.',
           correctForm: 'Ich wäre Ihnen dankbar, wenn Sie mir zeitnah antworten könnten.'
         }
       ],
       examples: [
-        { german: 'Bezug nehmend auf Ihr Schreiben vom 12. Mai bitte ich um eine kurze Rückmeldung.', english: 'Referring to your letter of May 12, I ask for a brief response.', breakdown: 'Formal reference opening.' },
-        { german: 'Leider wurde die vereinbarte Leistung bislang nicht vollständig erbracht.', english: 'Unfortunately, the agreed service has not yet been fully provided.', breakdown: 'Factual complaint with passive.' },
-        { german: 'Ich wäre Ihnen dankbar, wenn Sie mir den Eingang der Unterlagen schriftlich bestätigen könnten.', english: 'I would be grateful if you could confirm receipt of the documents in writing.', breakdown: 'Polite formal request.' },
-        { german: 'Hiermit lege ich Widerspruch gegen den Bescheid vom 12. Mai ein.', english: 'I hereby file an objection against the decision dated May 12.', breakdown: 'Official formula.' },
-        { german: 'Aus den vorliegenden Daten geht hervor, dass die Nachfrage deutlich gestiegen ist.', english: 'The available data shows that demand has increased significantly.', breakdown: 'Report/statistics formula.' },
-        { german: 'Die Grafik veranschaulicht, wie sich die Kosten im Laufe des Jahres entwickelt haben.', english: 'The graph illustrates how costs developed over the course of the year.', breakdown: 'Describing data.' },
-        { german: 'Einerseits spricht die Flexibilität für das Modell, andererseits bleiben die langfristigen Kosten unklar.', english: 'On the one hand, flexibility speaks in favor of the model; on the other hand, the long-term costs remain unclear.', breakdown: 'Balanced argument.' },
-        { german: 'Zusammenfassend lässt sich festhalten, dass weitere Maßnahmen erforderlich sind.', english: 'In summary, it can be stated that further measures are necessary.', breakdown: 'Formal conclusion formula.' },
-        { german: 'Für Rückfragen stehe ich Ihnen jederzeit gern zur Verfügung.', english: 'I am gladly available at any time for questions.', breakdown: 'Formal closing sentence.' }
+        { german: 'Bezug nehmend auf Ihr Schreiben vom 12. Mai bitte ich um eine kurze Rückmeldung.', english: 'Ein formeller Bezugs-Anfang.', breakdown: 'Bezug nehmend auf …' },
+        { german: 'Leider wurde die vereinbarte Leistung bislang nicht vollständig erbracht.', english: 'Eine sachliche Beschwerde mit Passiv.', breakdown: 'Passiv (sachlich).' },
+        { german: 'Ich wäre Ihnen dankbar, wenn Sie mir den Eingang der Unterlagen schriftlich bestätigen könnten.', english: 'Eine höfliche formelle Bitte.', breakdown: 'wäre dankbar + könnten.' },
+        { german: 'Hiermit lege ich Widerspruch gegen den Bescheid vom 12. Mai ein.', english: 'Eine offizielle Formel.', breakdown: 'Widerspruch einlegen.' },
+        { german: 'Aus den vorliegenden Daten geht hervor, dass die Nachfrage deutlich gestiegen ist.', english: 'Eine Bericht-/Statistik-Formel.', breakdown: 'aus … geht hervor, dass …' },
+        { german: 'Die Grafik veranschaulicht, wie sich die Kosten im Laufe des Jahres entwickelt haben.', english: 'Daten beschreiben.', breakdown: 'veranschaulichen, wie …' },
+        { german: 'Einerseits spricht die Flexibilität für das Modell, andererseits bleiben die langfristigen Kosten unklar.', english: 'Ein ausgewogenes Argument.', breakdown: 'einerseits … andererseits.' },
+        { german: 'Zusammenfassend lässt sich festhalten, dass weitere Maßnahmen erforderlich sind.', english: 'Eine formelle Schlussformel.', breakdown: 'zusammenfassend + dass-Satz.' },
+        { german: 'Für Rückfragen stehe ich Ihnen jederzeit gern zur Verfügung.', english: 'Ein formeller Schlusssatz.', breakdown: 'zur Verfügung stehen.' }
       ],
       comparisons: [
-        { concept: 'Complaint vs accusation', explanation: 'A complaint states facts, consequences, and requested action; an accusation sounds personal and less professional.' },
-        { concept: 'Academic summary vs opinion', explanation: 'A summary attributes and condenses; an opinion evaluates and argues.' }
+        { concept: 'Beschwerde oder Vorwurf?', explanation: 'Eine Beschwerde nennt Fakten, Folgen und die gewünschte Handlung; ein Vorwurf klingt persönlich und weniger professionell.' },
+        { concept: 'Wissenschaftliche Zusammenfassung oder Meinung?', explanation: 'Eine Zusammenfassung ordnet zu und verdichtet; eine Meinung bewertet und argumentiert.' }
       ],
       quickSummary: [
-        'Formal writing needs clear structure and register.',
-        'Konjunktiv II makes requests polite but firm.',
-        'Passive and nominalization create objectivity when used carefully.',
-        'C1 argumentation balances evidence, contrast, and conclusion.'
+        'Formelles Schreiben braucht klare Struktur und ein klares Register.',
+        'Der Konjunktiv II macht Bitten höflich, aber bestimmt.',
+        'Passiv und Nominalisierung schaffen Sachlichkeit, wenn man sie sorgfältig nutzt.',
+        'C1-Argumentation hält Beleg, Gegensatz und Schluss im Gleichgewicht.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'What are four parts of a formal complaint?', answer: 'Reference, facts/problem, request, closing.', explanation: 'This structure keeps the tone professional.' },
-        { question: 'What phrase can politely request a written confirmation?', answer: 'Ich wäre Ihnen dankbar, wenn Sie ... schriftlich bestätigen könnten.', explanation: 'Konjunktiv II softens the request.' }
+        { question: 'Aus welchen vier Teilen besteht eine formelle Beschwerde?', answer: 'Bezug, Fakten/Problem, Bitte, Schluss.', explanation: 'Diese Struktur hält den Ton professionell.' },
+        { question: 'Mit welchem Satz bittest du höflich um eine schriftliche Bestätigung?', answer: 'Ich wäre Ihnen dankbar, wenn Sie … schriftlich bestätigen könnten.', explanation: 'Der Konjunktiv II mildert die Bitte ab.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Hiermit lege ich Widerspruch ___ den Bescheid ein.', answer: 'gegen', explanation: 'Widerspruch gegen + accusative.' },
-        { sentence: 'Zusammenfassend lässt sich ___, dass weitere Maßnahmen nötig sind.', answer: 'festhalten', explanation: 'Fixed formal summary phrase.' }
+        { sentence: 'Hiermit lege ich Widerspruch ___ den Bescheid ein.', answer: 'gegen', explanation: '„Widerspruch gegen“ + Akkusativ.' },
+        { sentence: 'Zusammenfassend lässt sich ___, dass weitere Maßnahmen nötig sind.', answer: 'festhalten', explanation: 'Eine feste formelle Schlussformel.' }
       ],
       multipleChoice: [
-        { question: 'Which complaint sentence is most formal?', options: ['Ihr habt alles falsch gemacht.', 'Leider wurde die vereinbarte Leistung bislang nicht vollständig erbracht.', 'Das ist total schlecht.'], correctIndex: 1, explanation: 'It is factual, passive, and formal.' }
+        { question: 'Welcher Beschwerde-Satz ist am formellsten?', options: ['Ihr habt alles falsch gemacht.', 'Leider wurde die vereinbarte Leistung bislang nicht vollständig erbracht.', 'Das ist total schlecht.'], correctIndex: 1, explanation: 'Er ist sachlich, passiv und formell.' }
       ],
       sentenceBuild: [
-        { prompt: 'Write: I would be grateful if you could confirm receipt.', correctAnswer: 'Ich wäre Ihnen dankbar, wenn Sie den Eingang bestätigen könnten.', explanation: 'Polite Konjunktiv II request.' }
+        { prompt: 'Schreib: Bitte bestätigen Sie den Eingang. (höflich, mit Konjunktiv II)', correctAnswer: 'Ich wäre Ihnen dankbar, wenn Sie den Eingang bestätigen könnten.', explanation: 'Eine höfliche Bitte im Konjunktiv II.' }
       ]
     },
     reviewCards: [
-      { front: 'Formal objection', back: 'Hiermit lege ich Widerspruch gegen ... ein.' },
-      { front: 'Formal conclusion', back: 'Zusammenfassend lässt sich festhalten, dass ...' }
+      { front: 'Formeller Widerspruch', back: 'Hiermit lege ich Widerspruch gegen … ein.' },
+      { front: 'Formeller Schluss', back: 'Zusammenfassend lässt sich festhalten, dass …' }
     ],
     relatedTopics: ['c1-nominal-style', 'c1-register-style-control', 'c1-advanced-connectors-cohesion']
   })

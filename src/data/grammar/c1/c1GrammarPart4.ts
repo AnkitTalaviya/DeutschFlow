@@ -5,566 +5,566 @@ export const c1GrammarPart4: GrammarTopic[] = [
   createC1Topic({
     id: 'c1-advanced-relative-clauses',
     category: 'Relative Clauses',
-    title: 'Advanced Relative Clauses',
-    shortDescription: 'Use complex relative references, prepositions, was/wo/worüber, and whole-clause references elegantly.',
-    whyItMatters: 'C1 writing often needs to avoid repetition while keeping references precise across long sentences.',
+    title: 'Anspruchsvolle Relativsätze',
+    shortDescription: 'Komplexe Bezüge, Präpositionen, was/wo/worüber und Bezüge auf einen ganzen Satz elegant benutzen.',
+    whyItMatters: 'C1-Texte müssen Wiederholungen vermeiden und den Bezug über lange Sätze hinweg genau halten.',
     difficulty: 'hard',
     estimatedMinutes: 40,
     prerequisites: ['b2-relative-clauses-advanced'],
     tags: ['relative clauses', 'reference', 'cohesion', 'formal German'],
     lesson: {
-      overview: 'Advanced relative clauses connect complex ideas. They can refer to nouns, indefinite pronouns, places, abstract topics, or an entire previous clause.',
-      coreRule: 'Choose the relative connector by reference type: der/die/das for nouns, was after indefinite or whole ideas, wo for places/context, and preposition + pronoun or wo-compounds for prepositional references.',
+      overview: 'Anspruchsvolle Relativsätze verbinden komplexe Gedanken. Sie beziehen sich auf Nomen, auf unbestimmte Pronomen, auf Orte, auf abstrakte Themen oder auf einen ganzen vorherigen Satz.',
+      coreRule: 'Wähle das Relativwort nach der Art des Bezugs: der/die/das für Nomen, „was“ nach unbestimmten Wörtern oder ganzen Ideen, „wo“ für Orte/Kontext, und Präposition + Pronomen oder wo-Formen für präpositionale Bezüge.',
       detailedExplanation: [
-        'Relative clauses with prepositions are common in formal German: die Frage, mit der wir uns beschäftigen.',
-        'Was refers to indefinite antecedents such as alles, nichts, etwas, vieles, or to a whole previous idea.',
-        'Wo can refer to places or abstract domains, but formal writing often prefers in dem/in der or in diesem Zusammenhang.',
-        'Worüber, wofür, wodurch, womit refer to things and ideas, not people.',
-        'Non-restrictive relative clauses add extra information and are set off by commas.'
+        'Relativsätze mit Präposition sind im formellen Deutsch häufig: die Frage, mit der wir uns beschäftigen.',
+        '„was“ bezieht sich auf unbestimmte Bezugswörter wie alles, nichts, etwas, vieles — oder auf einen ganzen vorherigen Gedanken.',
+        '„wo“ kann sich auf Orte oder abstrakte Bereiche beziehen; formelle Texte nehmen aber oft „in dem/in der“ oder „in diesem Zusammenhang“.',
+        'worüber, wofür, wodurch, womit beziehen sich auf Sachen und Ideen, nicht auf Personen.',
+        'Nicht einschränkende Relativsätze fügen eine Zusatzinformation hinzu und stehen zwischen Kommas.'
       ],
       structurePatterns: [
-        'noun + comma + relative pronoun + ... + verb',
-        'preposition + der/die/das/dem/denen + ... + verb',
-        'alles/nichts/etwas/vieles + was + ... + verb',
-        'whole clause, was + ... + verb',
-        'topic/idea + worüber/wofür/wodurch + ... + verb'
+        'Nomen + Komma + Relativpronomen + … + Verb',
+        'Präposition + der/die/das/dem/denen + … + Verb',
+        'alles/nichts/etwas/vieles + was + … + Verb',
+        'ganzer Satz, was + … + Verb',
+        'Thema/Idee + worüber/wofür/wodurch + … + Verb'
       ],
       memoryTips: [
-        'Was is for whole ideas and indefinite references.',
-        'Use preposition + relative pronoun for people.',
-        'Wo-compounds are for things and ideas.'
+        '„was“ steht für ganze Ideen und unbestimmte Bezüge.',
+        'Bei Personen: Präposition + Relativpronomen.',
+        'wo-Formen sind für Sachen und Ideen.'
       ],
       commonMistakes: [
         {
-          mistake: 'Using worüber for a person.',
-          whyWrong: 'Wo-compounds refer to things/ideas, not people.',
-          correctForm: 'Der Kollege, über den wir gesprochen haben, ...'
+          mistake: '„worüber“ für eine Person benutzen.',
+          whyWrong: 'wo-Formen beziehen sich auf Sachen/Ideen, nicht auf Personen.',
+          correctForm: 'Der Kollege, über den wir gesprochen haben, …'
         },
         {
-          mistake: 'Using das after alles/nichts/etwas.',
-          whyWrong: 'These indefinite references take was.',
-          correctForm: 'Alles, was wir wissen, ...'
+          mistake: 'Nach alles/nichts/etwas „das“ benutzen.',
+          whyWrong: 'Diese unbestimmten Bezüge nehmen „was“.',
+          correctForm: 'Alles, was wir wissen, …'
         },
         {
-          mistake: 'Creating unclear chains of relative clauses.',
-          whyWrong: 'Too many nested references overload the reader.',
-          correctForm: 'Split the sentence or repeat a key noun.'
+          mistake: 'Unklare Ketten von Relativsätzen bilden.',
+          whyWrong: 'Zu viele verschachtelte Bezüge überladen den Leser.',
+          correctForm: 'Teile den Satz oder wiederhole ein Schlüsselnomen.'
         }
       ],
       examples: [
-        { german: 'Die Frage, mit der wir uns heute beschäftigen, betrifft mehrere Abteilungen.', english: 'The question we are dealing with today concerns several departments.', breakdown: 'Preposition + relative pronoun.' },
-        { german: 'Der Kollege, auf dessen Einschätzung wir uns verlassen haben, war nicht anwesend.', english: 'The colleague whose assessment we relied on was not present.', breakdown: 'Genitive relative pronoun dessen.' },
-        { german: 'Alles, was bisher bekannt ist, spricht für eine technische Ursache.', english: 'Everything known so far points to a technical cause.', breakdown: 'Was after alles.' },
-        { german: 'Der Vertrag wurde kurzfristig geändert, was zu erheblichen Verzögerungen führte.', english: 'The contract was changed at short notice, which led to considerable delays.', breakdown: 'Was refers to the whole clause.' },
-        { german: 'Das Thema, worüber gestern diskutiert wurde, bleibt weiterhin umstritten.', english: 'The topic that was discussed yesterday remains controversial.', breakdown: 'Worüber for abstract topic.' },
-        { german: 'Die Stadt, in der die Studie durchgeführt wurde, weist besondere soziale Strukturen auf.', english: 'The city in which the study was conducted has special social structures.', breakdown: 'Place with in der.' },
-        { german: 'Wer Verantwortung übernimmt, der muss auch Kritik akzeptieren.', english: 'Whoever takes responsibility must also accept criticism.', breakdown: 'Headless relative clause with wer ... der.' },
-        { german: 'Es gibt vieles, worüber in der öffentlichen Debatte kaum gesprochen wird.', english: 'There is much that is hardly discussed in public debate.', breakdown: 'Vieles + worüber.' },
-        { german: 'Die Entscheidung, deren Folgen noch nicht absehbar sind, wurde heftig kritisiert.', english: 'The decision, whose consequences are not yet foreseeable, was heavily criticized.', breakdown: 'Deren for feminine genitive.' }
+        { german: 'Die Frage, mit der wir uns heute beschäftigen, betrifft mehrere Abteilungen.', english: 'Präposition + Relativpronomen.', breakdown: 'mit + der.' },
+        { german: 'Der Kollege, auf dessen Einschätzung wir uns verlassen haben, war nicht anwesend.', english: 'Relativpronomen im Genitiv: dessen.', breakdown: 'auf + dessen.' },
+        { german: 'Alles, was bisher bekannt ist, spricht für eine technische Ursache.', english: '„was“ nach „alles“.', breakdown: 'was (nach alles).' },
+        { german: 'Der Vertrag wurde kurzfristig geändert, was zu erheblichen Verzögerungen führte.', english: '„was“ bezieht sich auf den ganzen Satz.', breakdown: 'was (ganzer Satz).' },
+        { german: 'Das Thema, worüber gestern diskutiert wurde, bleibt weiterhin umstritten.', english: '„worüber“ für ein abstraktes Thema.', breakdown: 'worüber (Thema).' },
+        { german: 'Die Stadt, in der die Studie durchgeführt wurde, weist besondere soziale Strukturen auf.', english: 'Ein Ort mit „in der“.', breakdown: 'in + der (Ort).' },
+        { german: 'Wer Verantwortung übernimmt, der muss auch Kritik akzeptieren.', english: 'Ein freier Relativsatz mit „wer … der“.', breakdown: 'wer … der.' },
+        { german: 'Es gibt vieles, worüber in der öffentlichen Debatte kaum gesprochen wird.', english: '„vieles“ + „worüber“.', breakdown: 'vieles + worüber.' },
+        { german: 'Die Entscheidung, deren Folgen noch nicht absehbar sind, wurde heftig kritisiert.', english: '„deren“ für den femininen Genitiv.', breakdown: 'deren (Genitiv).' }
       ],
       comparisons: [
-        { concept: 'Was vs das', explanation: 'Das refers to a specific neuter noun; was refers to indefinite words or whole ideas.' },
-        { concept: 'Worüber vs über den', explanation: 'Worüber refers to things or topics; über den/die refers to people or specific nouns.' }
+        { concept: '„was“ oder „das“?', explanation: '„das“ bezieht sich auf ein bestimmtes neutrales Nomen; „was“ auf unbestimmte Wörter oder ganze Ideen.' },
+        { concept: '„worüber“ oder „über den“?', explanation: '„worüber“ bezieht sich auf Sachen oder Themen; „über den/die“ auf Personen oder bestimmte Nomen.' }
       ],
       quickSummary: [
-        'Advanced relative clauses manage reference and cohesion.',
-        'Was can refer to whole ideas.',
-        'Wo-compounds are for things and abstractions.',
-        'Avoid nesting so much that reference becomes unclear.'
+        'Anspruchsvolle Relativsätze steuern Bezug und Zusammenhang.',
+        '„was“ kann sich auf ganze Ideen beziehen.',
+        'wo-Formen sind für Sachen und Abstraktes.',
+        'Verschachtle nicht so stark, dass der Bezug unklar wird.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Which relative pronoun after "alles"?', answer: 'was', explanation: 'Alles, was ...' },
-        { question: 'Do wo-compounds refer to people?', answer: 'No.', explanation: 'Use preposition + relative pronoun for people.' }
+        { question: 'Welches Relativpronomen steht nach „alles“?', answer: 'was', explanation: 'Alles, was …' },
+        { question: 'Beziehen sich wo-Formen auf Personen?', answer: 'Nein.', explanation: 'Bei Personen: Präposition + Relativpronomen.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Alles, ___ wir wissen, wurde dokumentiert.', answer: 'was', explanation: 'Was after alles.' },
-        { sentence: 'Der Kollege, über ___ wir gesprochen haben, kommt später.', answer: 'den', explanation: 'Person with preposition + relative pronoun.' }
+        { sentence: 'Alles, ___ wir wissen, wurde dokumentiert.', answer: 'was', explanation: '„was“ nach „alles“.' },
+        { sentence: 'Der Kollege, über ___ wir gesprochen haben, kommt später.', answer: 'den', explanation: 'Bei einer Person: Präposition + Relativpronomen.' }
       ],
       multipleChoice: [
-        { question: 'Which sentence is correct?', options: ['Die Frau, worüber wir sprechen', 'Die Frau, über die wir sprechen', 'Die Frau, was wir sprechen'], correctIndex: 1, explanation: 'For people use preposition + relative pronoun.' }
+        { question: 'Welcher Satz ist richtig?', options: ['Die Frau, worüber wir sprechen', 'Die Frau, über die wir sprechen', 'Die Frau, was wir sprechen'], correctIndex: 1, explanation: 'Bei Personen: Präposition + Relativpronomen.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: The decision was postponed, which surprised us.', correctAnswer: 'Die Entscheidung wurde verschoben, was uns überrascht hat.', explanation: 'Was refers to the whole previous clause.' }
+        { prompt: 'Sag: Die Entscheidung wurde verschoben. Das hat uns überrascht. (mit „was“ als Bezug auf den ganzen Satz)', correctAnswer: 'Die Entscheidung wurde verschoben, was uns überrascht hat.', explanation: '„was“ bezieht sich auf den ganzen vorherigen Satz.' }
       ]
     },
     reviewCards: [
-      { front: 'Everything that...', back: 'Alles, was ...' },
-      { front: 'Person + about whom', back: 'die Person, über die ...' }
+      { front: 'Alles, das/was …?', back: 'Alles, was …' },
+      { front: 'Person + über die/den', back: 'die Person, über die …' }
     ],
     relatedTopics: ['c1-sentence-architecture', 'c1-participle-constructions']
   }),
   createC1Topic({
     id: 'c1-advanced-infinitive-clauses',
     category: 'Infinitive Clauses',
-    title: 'Advanced Infinitive Clauses',
-    shortDescription: 'Use complex zu-infinitive clauses, um/ohne/anstatt zu, haben/sein zu, and drohen/pflegen/scheinen zu.',
-    whyItMatters: 'C1 texts use infinitive clauses to compress purpose, omission, contrast, obligation, and subject/object clauses.',
+    title: 'Anspruchsvolle Infinitivsätze',
+    shortDescription: 'Komplexe zu-Infinitivsätze, um/ohne/anstatt zu, haben/sein zu und drohen/pflegen/scheinen zu.',
+    whyItMatters: 'C1-Texte nutzen Infinitivsätze, um Zweck, Auslassung, Gegensatz, Pflicht und Subjekt-/Objektsätze zu verdichten.',
     difficulty: 'hard',
     estimatedMinutes: 40,
     prerequisites: ['b1-zu-infinitive-expanded', 'b2-verb-patterns-advanced'],
     tags: ['infinitive clauses', 'zu infinitive', 'formal German', 'verb patterns'],
     lesson: {
-      overview: 'Advanced infinitive clauses can act as subjects, objects, purpose clauses, contrast clauses, and formal modal structures.',
-      coreRule: 'Use zu-infinitive clauses when the subject is shared or the structure requires an infinitive; use full subordinate clauses when subjects differ or ambiguity would arise.',
+      overview: 'Anspruchsvolle Infinitivsätze können als Subjekt, Objekt, Zielsatz, Gegensatzsatz und formelle Modalstruktur dienen.',
+      coreRule: 'Nimm den zu-Infinitivsatz, wenn das Subjekt gleich ist oder die Struktur einen Infinitiv verlangt; nimm einen ganzen Nebensatz, wenn die Subjekte verschieden sind oder es sonst mehrdeutig würde.',
       detailedExplanation: [
-        'Um ... zu expresses purpose with the same subject; damit is safer when subjects differ.',
-        'Ohne ... zu and anstatt ... zu usually require the same subject; different subjects need ohne dass or anstatt dass.',
-        'Haben/sein + zu + infinitive expresses obligation or possibility in formal style.',
-        'Scheinen zu, drohen zu, pflegen zu, and versuchen zu create advanced verb patterns.',
-        'Infinitive clauses can be extraposed with es: Es ist wichtig, die Frist einzuhalten.'
+        '„um … zu“ drückt einen Zweck bei gleichem Subjekt aus; „damit“ ist sicherer, wenn die Subjekte verschieden sind.',
+        '„ohne … zu“ und „anstatt … zu“ verlangen meistens dasselbe Subjekt; verschiedene Subjekte brauchen „ohne dass“ oder „anstatt dass“.',
+        '„haben/sein + zu“ + Infinitiv drückt im formellen Stil Pflicht oder Möglichkeit aus.',
+        'scheinen zu, drohen zu, pflegen zu und versuchen zu bilden anspruchsvolle Verbmuster.',
+        'Infinitivsätze kann man mit „es“ ausklammern: Es ist wichtig, die Frist einzuhalten.'
       ],
       structurePatterns: [
-        'Es ist + adjective, ... zu + infinitive',
-        'um ... zu + infinitive',
-        'ohne/anstatt ... zu + infinitive',
-        'haben + zu + infinitive',
-        'sein + zu + infinitive',
-        'scheinen/drohen/pflegen + zu + infinitive'
+        'Es ist + Adjektiv, … zu + Infinitiv',
+        'um … zu + Infinitiv',
+        'ohne/anstatt … zu + Infinitiv',
+        'haben + zu + Infinitiv',
+        'sein + zu + Infinitiv',
+        'scheinen/drohen/pflegen + zu + Infinitiv'
       ],
       memoryTips: [
-        'Same subject favors zu-infinitive.',
-        'Different subjects need damit/ohne dass/anstatt dass.',
-        'Sein + zu often sounds formal and passive-like.'
+        'Gleiches Subjekt spricht für den zu-Infinitiv.',
+        'Verschiedene Subjekte brauchen damit/ohne dass/anstatt dass.',
+        '„sein + zu“ klingt formell und passivartig.'
       ],
       commonMistakes: [
         {
-          mistake: 'Using um ... zu with different subjects.',
-          whyWrong: 'Um ... zu normally requires the same subject.',
+          mistake: '„um … zu“ bei verschiedenen Subjekten benutzen.',
+          whyWrong: '„um … zu“ verlangt normalerweise dasselbe Subjekt.',
           correctForm: 'Ich erkläre es, damit alle es verstehen.'
         },
         {
-          mistake: 'Dropping zu after versuchen or scheinen.',
-          whyWrong: 'These verbs require zu-infinitive.',
+          mistake: 'Nach „versuchen“ oder „scheinen“ das „zu“ weglassen.',
+          whyWrong: 'Diese Verben verlangen den zu-Infinitiv.',
           correctForm: 'Er versucht, die Frist einzuhalten.'
         },
         {
-          mistake: 'Misreading sein + zu as simple location.',
-          whyWrong: 'In formal grammar it often means must/can be done.',
+          mistake: '„sein + zu“ als einfache Ortsangabe missverstehen.',
+          whyWrong: 'In der formellen Grammatik heißt es oft: muss/kann gemacht werden.',
           correctForm: 'Die Rechnung ist zu bezahlen.'
         }
       ],
       examples: [
-        { german: 'Es ist notwendig, die Frist unbedingt einzuhalten.', english: 'It is necessary to meet the deadline without fail.', breakdown: 'Infinitive clause as extraposed subject.' },
-        { german: 'Die Universität plant, das Verfahren im kommenden Semester zu ändern.', english: 'The university plans to change the procedure in the coming semester.', breakdown: 'Object infinitive after planen.' },
-        { german: 'Um Missverständnisse zu vermeiden, sollten alle Schritte dokumentiert werden.', english: 'To avoid misunderstandings, all steps should be documented.', breakdown: 'Purpose clause with same implied subject.' },
-        { german: 'Er unterschrieb den Vertrag, ohne ihn vorher gründlich gelesen zu haben.', english: 'He signed the contract without having read it carefully beforehand.', breakdown: 'Ohne zu with perfect infinitive.' },
-        { german: 'Anstatt die Kritik zu ignorieren, sollte die Leitung transparent reagieren.', english: 'Instead of ignoring the criticism, management should respond transparently.', breakdown: 'Contrast infinitive clause.' },
-        { german: 'Die Rechnung ist innerhalb von vierzehn Tagen zu begleichen.', english: 'The invoice is to be settled within fourteen days.', breakdown: 'Sein + zu as formal obligation.' },
-        { german: 'Die Bewerber haben die Nachweise vollständig einzureichen.', english: 'Applicants have to submit the proofs completely.', breakdown: 'Haben + zu as formal obligation.' },
-        { german: 'Die Situation droht sich weiter zu verschärfen.', english: 'The situation threatens to worsen further.', breakdown: 'Drohen zu + infinitive.' },
-        { german: 'Er scheint die Tragweite der Entscheidung unterschätzt zu haben.', english: 'He seems to have underestimated the significance of the decision.', breakdown: 'Scheinen + perfect infinitive.' }
+        { german: 'Es ist notwendig, die Frist unbedingt einzuhalten.', english: 'Ein Infinitivsatz als ausgeklammertes Subjekt.', breakdown: 'es + zu-Satz.' },
+        { german: 'Die Universität plant, das Verfahren im kommenden Semester zu ändern.', english: 'Ein Objekt-Infinitivsatz nach „planen“.', breakdown: 'planen + zu-Satz.' },
+        { german: 'Um Missverständnisse zu vermeiden, sollten alle Schritte dokumentiert werden.', english: 'Ein Zielsatz mit gleichem (mitgedachtem) Subjekt.', breakdown: 'um … zu (Ziel).' },
+        { german: 'Er unterschrieb den Vertrag, ohne ihn vorher gründlich gelesen zu haben.', english: '„ohne … zu“ mit einem Infinitiv Perfekt.', breakdown: 'ohne … zu (Perfekt).' },
+        { german: 'Anstatt die Kritik zu ignorieren, sollte die Leitung transparent reagieren.', english: 'Ein Gegensatz-Infinitivsatz.', breakdown: 'anstatt … zu (Gegensatz).' },
+        { german: 'Die Rechnung ist innerhalb von vierzehn Tagen zu begleichen.', english: '„sein + zu“ als formelle Pflicht.', breakdown: 'sein + zu (Pflicht).' },
+        { german: 'Die Bewerber haben die Nachweise vollständig einzureichen.', english: '„haben + zu“ als formelle Pflicht.', breakdown: 'haben + zu (Pflicht).' },
+        { german: 'Die Situation droht sich weiter zu verschärfen.', english: '„drohen zu“ + Infinitiv.', breakdown: 'drohen zu.' },
+        { german: 'Er scheint die Tragweite der Entscheidung unterschätzt zu haben.', english: '„scheinen“ + Infinitiv Perfekt.', breakdown: 'scheinen + Infinitiv Perfekt.' }
       ],
       comparisons: [
-        { concept: 'Um ... zu vs damit', explanation: 'Um ... zu requires same subject; damit allows a different subject.' },
-        { concept: 'Sein + zu vs müssen', explanation: 'Sein + zu is formal/passive-like; müssen is direct and common.' }
+        { concept: '„um … zu“ oder „damit“?', explanation: '„um … zu“ verlangt dasselbe Subjekt; „damit“ erlaubt ein anderes Subjekt.' },
+        { concept: '„sein + zu“ oder „müssen“?', explanation: '„sein + zu“ ist formell/passivartig; „müssen“ ist direkt und häufig.' }
       ],
       quickSummary: [
-        'Zu-infinitives compress actions and purposes.',
-        'Same subject matters for um/ohne/anstatt zu.',
-        'Haben/sein + zu are formal modal structures.',
-        'Complex infinitives can include perfect forms.'
+        'zu-Infinitive verdichten Handlungen und Ziele.',
+        'Bei um/ohne/anstatt zu zählt das gleiche Subjekt.',
+        '„haben/sein + zu“ sind formelle Modalstrukturen.',
+        'Komplexe Infinitive können Perfektformen enthalten.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Which connector when subjects differ: um ... zu or damit?', answer: 'Damit.', explanation: 'Damit allows a full clause with its own subject.' },
-        { question: 'What does "Die Rechnung ist zu bezahlen" mean?', answer: 'The invoice must/is to be paid.', explanation: 'Sein + zu expresses formal obligation.' }
+        { question: 'Welcher Konnektor bei verschiedenen Subjekten: „um … zu“ oder „damit“?', answer: 'damit', explanation: '„damit“ erlaubt einen ganzen Satz mit eigenem Subjekt.' },
+        { question: 'Was bedeutet „Die Rechnung ist zu bezahlen“?', answer: 'Die Rechnung muss bezahlt werden.', explanation: '„sein + zu“ drückt eine formelle Pflicht aus.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Er versucht, die Frist einzuhalten. Is "zu" needed?', answer: 'yes', explanation: 'Versuchen takes zu-infinitive.' },
-        { sentence: 'Die Situation droht sich zu ___.', answer: 'verschärfen', explanation: 'Drohen zu + infinitive.' }
+        { sentence: 'Er versucht, die Frist ___. (einhalten)', answer: 'einzuhalten', explanation: '„versuchen“ nimmt den zu-Infinitiv; bei „einhalten“ steht das „zu“ in der Mitte.' },
+        { sentence: 'Die Situation droht sich zu ___.', answer: 'verschärfen', explanation: '„drohen zu“ + Infinitiv.' }
       ],
       multipleChoice: [
-        { question: 'Which sentence is correct for different subjects?', options: ['Ich spreche langsam, um Sie mich verstehen.', 'Ich spreche langsam, damit Sie mich verstehen.', 'Ich spreche langsam, zu Sie verstehen.'], correctIndex: 1, explanation: 'Different subjects require damit.' }
+        { question: 'Welcher Satz ist bei verschiedenen Subjekten richtig?', options: ['Ich spreche langsam, um Sie mich verstehen.', 'Ich spreche langsam, damit Sie mich verstehen.', 'Ich spreche langsam, zu Sie verstehen.'], correctIndex: 1, explanation: 'Verschiedene Subjekte verlangen „damit“.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say formally: The documents must be submitted completely.', correctAnswer: 'Die Unterlagen sind vollständig einzureichen.', explanation: 'Sein + zu + infinitive in formal style.' }
+        { prompt: 'Sag formell: Man muss die Unterlagen vollständig einreichen. (mit „sein + zu“)', correctAnswer: 'Die Unterlagen sind vollständig einzureichen.', explanation: '„sein + zu“ + Infinitiv im formellen Stil.' }
       ]
     },
     reviewCards: [
-      { front: 'Same subject purpose', back: 'um ... zu' },
-      { front: 'Formal obligation', back: 'sein/haben + zu + Infinitiv' }
+      { front: 'Ziel bei gleichem Subjekt', back: 'um … zu' },
+      { front: 'Formelle Pflicht', back: 'sein/haben + zu + Infinitiv' }
     ],
     relatedTopics: ['c1-passive-advanced', 'c1-nominal-style']
   }),
   createC1Topic({
     id: 'c1-advanced-prepositions',
     category: 'Prepositions',
-    title: 'Advanced Prepositions and Formal Prepositional Phrases',
-    shortDescription: 'Use genitive prepositions and formal phrases such as im Hinblick auf, im Rahmen, and unter Berücksichtigung.',
-    whyItMatters: 'C1 formal German relies heavily on prepositional phrases to express cause, scope, reference, restriction, and context.',
+    title: 'Präpositionen und formelle Präpositionalphrasen',
+    shortDescription: 'Genitivpräpositionen und formelle Phrasen wie „im Hinblick auf“, „im Rahmen“ und „unter Berücksichtigung“.',
+    whyItMatters: 'Formelles C1-Deutsch stützt sich stark auf Präpositionalphrasen — für Grund, Umfang, Bezug, Einschränkung und Kontext.',
     difficulty: 'hard',
     estimatedMinutes: 44,
     prerequisites: ['b2-prepositions-advanced', 'c1-nominal-style'],
     tags: ['prepositions', 'genitive', 'formal German', 'nominalization'],
     lesson: {
-      overview: 'Advanced prepositions create compact formal relations: angesichts der Lage, im Hinblick auf die Kosten, unter Berücksichtigung der Daten.',
-      coreRule: 'Learn formal prepositions and their case as fixed chunks, then decide whether a simpler spoken alternative would be clearer.',
+      overview: 'Anspruchsvolle Präpositionen schaffen kompakte formelle Beziehungen: angesichts der Lage, im Hinblick auf die Kosten, unter Berücksichtigung der Daten.',
+      coreRule: 'Lerne die formellen Präpositionen und ihren Fall als feste Einheit — und entscheide dann, ob eine einfachere gesprochene Variante klarer wäre.',
       detailedExplanation: [
-        'Genitive prepositions include aufgrund, infolge, zugunsten, zulasten, angesichts, hinsichtlich, bezüglich, mittels, seitens, während, and trotz.',
-        'Formal phrases include im Hinblick auf, in Bezug auf, im Rahmen, im Zuge, unter Berücksichtigung, and vor dem Hintergrund.',
-        'Many formal prepositional phrases combine with nominalization, allowing whole clauses to be compressed.',
-        'Spoken German often chooses simpler alternatives: wegen, bei, über, zu, wenn, weil.',
-        'C1 control means knowing both the formal option and the clearer everyday option.'
+        'Genitivpräpositionen: aufgrund, infolge, zugunsten, zulasten, angesichts, hinsichtlich, bezüglich, mittels, seitens, während und trotz.',
+        'Formelle Phrasen: im Hinblick auf, in Bezug auf, im Rahmen, im Zuge, unter Berücksichtigung und vor dem Hintergrund.',
+        'Viele formelle Präpositionalphrasen verbinden sich mit einer Nominalisierung und verdichten so ganze Nebensätze.',
+        'Das gesprochene Deutsch wählt oft einfachere Varianten: wegen, bei, über, zu, wenn, weil.',
+        'C1-Kontrolle heißt: Du kennst die formelle Option UND die klarere Alltagsoption.'
       ],
       structurePatterns: [
-        'aufgrund/infolge/angesichts + genitive',
-        'zugunsten/zulasten + genitive',
-        'hinsichtlich/bezüglich + genitive',
-        'im Hinblick auf + accusative',
-        'in Bezug auf + accusative',
-        'unter Berücksichtigung + genitive',
-        'vor dem Hintergrund + genitive'
+        'aufgrund/infolge/angesichts + Genitiv',
+        'zugunsten/zulasten + Genitiv',
+        'hinsichtlich/bezüglich + Genitiv',
+        'im Hinblick auf + Akkusativ',
+        'in Bezug auf + Akkusativ',
+        'unter Berücksichtigung + Genitiv',
+        'vor dem Hintergrund + Genitiv'
       ],
       memoryTips: [
-        'Genitive prepositions often sound written.',
-        'Im Hinblick auf and in Bezug auf take accusative after auf.',
-        'Do not stack too many formal phrases in one sentence.'
+        'Genitivpräpositionen klingen oft geschrieben.',
+        '„im Hinblick auf“ und „in Bezug auf“ stehen nach „auf“ mit dem Akkusativ.',
+        'Häufe nicht zu viele formelle Phrasen in einem Satz.'
       ],
       commonMistakes: [
         {
-          mistake: 'Using dative after aufgrund in formal writing.',
-          whyWrong: 'Aufgrund takes genitive.',
+          mistake: 'Nach „aufgrund“ im formellen Text den Dativ benutzen.',
+          whyWrong: '„aufgrund“ verlangt den Genitiv.',
           correctForm: 'aufgrund der aktuellen Daten'
         },
         {
-          mistake: 'Mixing im Hinblick auf with dative.',
-          whyWrong: 'Auf takes accusative in this fixed phrase.',
+          mistake: '„im Hinblick auf“ mit dem Dativ mischen.',
+          whyWrong: 'In dieser festen Phrase steht „auf“ mit dem Akkusativ.',
           correctForm: 'im Hinblick auf den Zeitplan'
         },
         {
-          mistake: 'Using formal prepositional phrases in casual messages.',
-          whyWrong: 'They can sound stiff or unnatural.',
-          correctForm: 'Use wegen/bei/zu in everyday speech when appropriate.'
+          mistake: 'Formelle Präpositionalphrasen in lockeren Nachrichten benutzen.',
+          whyWrong: 'Sie klingen steif oder unnatürlich.',
+          correctForm: 'Nimm im Alltag wegen/bei/zu, wenn es passt.'
         }
       ],
       examples: [
-        { german: 'Angesichts der aktuellen Lage erscheint eine Verschiebung sinnvoll.', english: 'In view of the current situation, a postponement seems sensible.', breakdown: 'Angesichts + genitive.' },
-        { german: 'Infolge der Verzögerungen musste der Zeitplan angepasst werden.', english: 'As a result of the delays, the schedule had to be adjusted.', breakdown: 'Infolge + genitive.' },
-        { german: 'Zugunsten kleiner Betriebe wurde eine Übergangsregelung eingeführt.', english: 'In favor of small businesses, a transitional regulation was introduced.', breakdown: 'Zugunsten + genitive.' },
-        { german: 'Zulasten der Qualität sollte nicht an Personal gespart werden.', english: 'Staff should not be cut at the expense of quality.', breakdown: 'Zulasten + genitive.' },
-        { german: 'Hinsichtlich der Kosten bestehen weiterhin erhebliche Unsicherheiten.', english: 'Regarding the costs, considerable uncertainties remain.', breakdown: 'Hinsichtlich + genitive.' },
-        { german: 'Im Hinblick auf den Zeitplan müssen Prioritäten gesetzt werden.', english: 'With regard to the schedule, priorities must be set.', breakdown: 'Im Hinblick auf + accusative.' },
-        { german: 'Im Rahmen des Projekts wurden mehrere Interviews durchgeführt.', english: 'Several interviews were conducted within the framework of the project.', breakdown: 'Im Rahmen + genitive.' },
-        { german: 'Unter Berücksichtigung der neuen Daten wurde die Prognose angepasst.', english: 'Taking the new data into account, the forecast was adjusted.', breakdown: 'Formal prepositional nominal structure.' },
-        { german: 'Vor dem Hintergrund steigender Kosten ist die Entscheidung nachvollziehbar.', english: 'Against the background of rising costs, the decision is understandable.', breakdown: 'Formal context phrase.' }
+        { german: 'Angesichts der aktuellen Lage erscheint eine Verschiebung sinnvoll.', english: '„angesichts“ + Genitiv.', breakdown: 'angesichts + Genitiv.' },
+        { german: 'Infolge der Verzögerungen musste der Zeitplan angepasst werden.', english: '„infolge“ + Genitiv.', breakdown: 'infolge + Genitiv.' },
+        { german: 'Zugunsten kleiner Betriebe wurde eine Übergangsregelung eingeführt.', english: '„zugunsten“ + Genitiv.', breakdown: 'zugunsten + Genitiv.' },
+        { german: 'Zulasten der Qualität sollte nicht an Personal gespart werden.', english: '„zulasten“ + Genitiv.', breakdown: 'zulasten + Genitiv.' },
+        { german: 'Hinsichtlich der Kosten bestehen weiterhin erhebliche Unsicherheiten.', english: '„hinsichtlich“ + Genitiv.', breakdown: 'hinsichtlich + Genitiv.' },
+        { german: 'Im Hinblick auf den Zeitplan müssen Prioritäten gesetzt werden.', english: '„im Hinblick auf“ + Akkusativ.', breakdown: 'im Hinblick auf + Akkusativ.' },
+        { german: 'Im Rahmen des Projekts wurden mehrere Interviews durchgeführt.', english: '„im Rahmen“ + Genitiv.', breakdown: 'im Rahmen + Genitiv.' },
+        { german: 'Unter Berücksichtigung der neuen Daten wurde die Prognose angepasst.', english: 'Eine formelle nominale Präpositionalstruktur.', breakdown: 'unter Berücksichtigung + Genitiv.' },
+        { german: 'Vor dem Hintergrund steigender Kosten ist die Entscheidung nachvollziehbar.', english: 'Eine formelle Kontext-Phrase.', breakdown: 'vor dem Hintergrund + Genitiv.' }
       ],
       comparisons: [
-        { concept: 'Aufgrund vs wegen', explanation: 'Both express cause; aufgrund is more formal and strongly genitive.' },
-        { concept: 'In Bezug auf vs über', explanation: 'In Bezug auf is formal/reference-focused; über is simpler and often spoken.' }
+        { concept: '„aufgrund“ oder „wegen“?', explanation: 'Beide nennen einen Grund; „aufgrund“ ist formeller und steht klar mit dem Genitiv.' },
+        { concept: '„in Bezug auf“ oder „über“?', explanation: '„in Bezug auf“ ist formell und bezugsorientiert; „über“ ist einfacher und oft gesprochen.' }
       ],
       quickSummary: [
-        'Advanced prepositions compress logical relations.',
-        'Many formal prepositions take genitive.',
-        'Fixed phrases have fixed case patterns.',
-        'Use formal phrases when the text type calls for them.'
+        'Anspruchsvolle Präpositionen verdichten logische Beziehungen.',
+        'Viele formelle Präpositionen stehen mit dem Genitiv.',
+        'Feste Phrasen haben feste Fall-Muster.',
+        'Nimm formelle Phrasen, wenn die Textsorte sie verlangt.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Which case after aufgrund?', answer: 'Genitive.', explanation: 'Aufgrund der Daten.' },
-        { question: 'Which case after im Hinblick auf?', answer: 'Accusative.', explanation: 'Auf governs accusative in this phrase.' }
+        { question: 'Welchen Fall verlangt „aufgrund“?', answer: 'den Genitiv', explanation: 'aufgrund der Daten.' },
+        { question: 'Welchen Fall verlangt „im Hinblick auf“?', answer: 'den Akkusativ', explanation: '„auf“ regiert in dieser Phrase den Akkusativ.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Aufgrund ___ Ergebnisse wurde der Plan geändert. (die Ergebnisse)', answer: 'der', explanation: 'Plural genitive article is der.' },
-        { sentence: 'Im Hinblick ___ den Zeitplan müssen wir priorisieren.', answer: 'auf', explanation: 'Fixed phrase: im Hinblick auf.' }
+        { sentence: 'Aufgrund ___ Ergebnisse wurde der Plan geändert. (die Ergebnisse)', answer: 'der', explanation: 'Der Genitiv-Artikel im Plural ist „der“.' },
+        { sentence: 'Im Hinblick ___ den Zeitplan müssen wir priorisieren.', answer: 'auf', explanation: 'Feste Phrase: im Hinblick auf.' }
       ],
       multipleChoice: [
-        { question: 'Which phrase is formal and correct?', options: ['wegen dem Daten', 'aufgrund der Daten', 'aufgrund den Daten'], correctIndex: 1, explanation: 'Aufgrund + genitive plural der Daten.' }
+        { question: 'Welche Phrase ist formell und richtig?', options: ['wegen dem Daten', 'aufgrund der Daten', 'aufgrund den Daten'], correctIndex: 1, explanation: '„aufgrund“ + Genitiv Plural „der Daten“.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: Taking the results into account, the forecast was changed.', correctAnswer: 'Unter Berücksichtigung der Ergebnisse wurde die Prognose geändert.', explanation: 'Use unter Berücksichtigung + genitive.' }
+        { prompt: 'Sag: Man hat die Ergebnisse berücksichtigt und die Prognose geändert. (mit „unter Berücksichtigung“)', correctAnswer: 'Unter Berücksichtigung der Ergebnisse wurde die Prognose geändert.', explanation: '„unter Berücksichtigung“ + Genitiv.' }
       ]
     },
     reviewCards: [
-      { front: 'In view of the situation', back: 'angesichts der Lage' },
-      { front: 'with regard to the schedule', back: 'im Hinblick auf den Zeitplan' }
+      { front: 'Angesichts der Lage', back: 'angesichts + Genitiv' },
+      { front: 'Im Hinblick auf den Zeitplan', back: 'im Hinblick auf + Akkusativ' }
     ],
     relatedTopics: ['c1-nominal-style', 'c1-formal-written-german']
   }),
   createC1Topic({
     id: 'c1-verb-noun-collocations',
     category: 'Collocations',
-    title: 'Verb-Noun Collocations',
-    shortDescription: 'Use high-value C1 collocations such as Maßnahmen ergreifen, Stellung nehmen, and in Anspruch nehmen.',
-    whyItMatters: 'Advanced German fluency depends on natural chunks. Collocations often sound more native than literal verb translations.',
+    title: 'Nomen-Verb-Verbindungen',
+    shortDescription: 'Wichtige C1-Verbindungen wie „Maßnahmen ergreifen“, „Stellung nehmen“ und „in Anspruch nehmen“.',
+    whyItMatters: 'Flüssiges Deutsch lebt von festen Verbindungen. Sie klingen oft muttersprachlicher als eine wörtliche Übersetzung des Verbs.',
     difficulty: 'medium',
     estimatedMinutes: 38,
     prerequisites: ['b2-verb-patterns-advanced'],
     tags: ['collocations', 'formal German', 'vocabulary grammar', 'style'],
     lesson: {
-      overview: 'Verb-noun collocations are fixed or semi-fixed combinations that carry formal meaning: eine Entscheidung treffen, Kritik üben, Einfluss nehmen auf.',
-      coreRule: 'Learn collocations as grammar chunks, including article, case, preposition, and register.',
+      overview: 'Nomen-Verb-Verbindungen sind feste oder halbfeste Kombinationen mit formeller Bedeutung: eine Entscheidung treffen, Kritik üben, Einfluss nehmen auf.',
+      coreRule: 'Lerne diese Verbindungen als Einheit — mit Artikel, Fall, Präposition und Register.',
       detailedExplanation: [
-        'Many formal German actions use a light verb plus noun: eine Entscheidung treffen, Maßnahmen ergreifen, Kritik üben.',
-        'Some collocations include prepositions: Einfluss nehmen auf, Rücksicht nehmen auf, Stellung nehmen zu.',
-        'Collocations often decide register. Einen Antrag stellen is standard formal German; einen Antrag machen sounds non-native.',
-        'The noun often carries the core meaning while the verb supports grammar and tense.',
-        'C1 writers vary collocations to avoid repetition and increase precision.'
+        'Viele formelle Handlungen nutzen ein „leichtes“ Verb plus Nomen: eine Entscheidung treffen, Maßnahmen ergreifen, Kritik üben.',
+        'Manche Verbindungen enthalten eine Präposition: Einfluss nehmen auf, Rücksicht nehmen auf, Stellung nehmen zu.',
+        'Die Verbindung entscheidet oft über das Register. „einen Antrag stellen“ ist normales formelles Deutsch; „einen Antrag machen“ klingt falsch.',
+        'Das Nomen trägt oft die Hauptbedeutung, das Verb liefert Grammatik und Zeit.',
+        'C1-Schreiber variieren die Verbindungen, um Wiederholungen zu vermeiden und genauer zu sein.'
       ],
       structurePatterns: [
         'eine Entscheidung treffen',
         'Maßnahmen ergreifen',
         'Verantwortung übernehmen',
-        'Kritik üben an + dative',
-        'Einfluss nehmen auf + accusative',
-        'Stellung nehmen zu + dative',
-        'in Anspruch nehmen + accusative'
+        'Kritik üben an + Dativ',
+        'Einfluss nehmen auf + Akkusativ',
+        'Stellung nehmen zu + Dativ',
+        'in Anspruch nehmen + Akkusativ'
       ],
       memoryTips: [
-        'Do not translate make/take literally.',
-        'Store the preposition with the collocation.',
-        'The noun often determines the register.'
+        'Übersetze „machen“ und „nehmen“ nicht wörtlich.',
+        'Merk dir die Präposition zusammen mit der Verbindung.',
+        'Das Nomen bestimmt oft das Register.'
       ],
       commonMistakes: [
         {
-          mistake: 'Einen Antrag machen.',
-          whyWrong: 'The natural collocation is einen Antrag stellen.',
+          mistake: '„einen Antrag machen“ sagen.',
+          whyWrong: 'Die natürliche Verbindung ist „einen Antrag stellen“.',
           correctForm: 'einen Antrag stellen'
         },
         {
-          mistake: 'Einfluss machen auf.',
-          whyWrong: 'The fixed expression is Einfluss nehmen auf.',
+          mistake: '„Einfluss machen auf“ sagen.',
+          whyWrong: 'Der feste Ausdruck ist „Einfluss nehmen auf“.',
           correctForm: 'Einfluss auf die Entscheidung nehmen'
         },
         {
-          mistake: 'Stellung nehmen über.',
-          whyWrong: 'The fixed preposition is zu + dative.',
+          mistake: '„Stellung nehmen über“ sagen.',
+          whyWrong: 'Die feste Präposition ist „zu“ + Dativ.',
           correctForm: 'zu dem Vorschlag Stellung nehmen'
         }
       ],
       examples: [
-        { german: 'Die Kommission trifft nächste Woche eine endgültige Entscheidung.', english: 'The commission will make a final decision next week.', breakdown: 'Eine Entscheidung treffen.' },
-        { german: 'Angesichts der Lage müssen sofort Maßnahmen ergriffen werden.', english: 'In view of the situation, measures must be taken immediately.', breakdown: 'Maßnahmen ergreifen in passive.' },
-        { german: 'Die Leitung übernimmt die Verantwortung für die Verzögerung.', english: 'Management accepts responsibility for the delay.', breakdown: 'Verantwortung übernehmen.' },
-        { german: 'Mehrere Verbände übten Kritik an der neuen Regelung.', english: 'Several associations criticized the new regulation.', breakdown: 'Kritik üben an + dative.' },
-        { german: 'Die Entscheidung nimmt erheblichen Einfluss auf kleinere Betriebe.', english: 'The decision has a considerable influence on small businesses.', breakdown: 'Einfluss nehmen auf + accusative.' },
-        { german: 'Bitte nehmen Sie zu dem Vorschlag schriftlich Stellung.', english: 'Please comment on the proposal in writing.', breakdown: 'Stellung nehmen zu + dative.' },
-        { german: 'Viele Studierende nehmen die Beratung der Universität in Anspruch.', english: 'Many students make use of the university’s advising service.', breakdown: 'In Anspruch nehmen.' },
-        { german: 'Bei der Planung sollte Rücksicht auf familiäre Verpflichtungen genommen werden.', english: 'Family obligations should be taken into consideration during planning.', breakdown: 'Rücksicht nehmen auf in passive.' },
-        { german: 'Die Ergebnisse spielen in der weiteren Diskussion eine zentrale Rolle.', english: 'The results play a central role in the further discussion.', breakdown: 'Eine Rolle spielen.' }
+        { german: 'Die Kommission trifft nächste Woche eine endgültige Entscheidung.', english: '„eine Entscheidung treffen“.', breakdown: 'eine Entscheidung treffen.' },
+        { german: 'Angesichts der Lage müssen sofort Maßnahmen ergriffen werden.', english: '„Maßnahmen ergreifen“ im Passiv.', breakdown: 'Maßnahmen ergreifen.' },
+        { german: 'Die Leitung übernimmt die Verantwortung für die Verzögerung.', english: '„Verantwortung übernehmen“.', breakdown: 'Verantwortung übernehmen.' },
+        { german: 'Mehrere Verbände übten Kritik an der neuen Regelung.', english: '„Kritik üben an“ + Dativ.', breakdown: 'Kritik üben an + Dativ.' },
+        { german: 'Die Entscheidung nimmt erheblichen Einfluss auf kleinere Betriebe.', english: '„Einfluss nehmen auf“ + Akkusativ.', breakdown: 'Einfluss nehmen auf + Akkusativ.' },
+        { german: 'Bitte nehmen Sie zu dem Vorschlag schriftlich Stellung.', english: '„Stellung nehmen zu“ + Dativ.', breakdown: 'Stellung nehmen zu + Dativ.' },
+        { german: 'Viele Studierende nehmen die Beratung der Universität in Anspruch.', english: '„in Anspruch nehmen“.', breakdown: 'in Anspruch nehmen.' },
+        { german: 'Bei der Planung sollte Rücksicht auf familiäre Verpflichtungen genommen werden.', english: '„Rücksicht nehmen auf“ im Passiv.', breakdown: 'Rücksicht nehmen auf.' },
+        { german: 'Die Ergebnisse spielen in der weiteren Diskussion eine zentrale Rolle.', english: '„eine Rolle spielen“.', breakdown: 'eine Rolle spielen.' }
       ],
       comparisons: [
-        { concept: 'Antrag stellen vs Antrag machen', explanation: 'Stellen is the natural formal collocation; machen sounds literal.' },
-        { concept: 'Kritik üben vs kritisieren', explanation: 'Both mean criticize; Kritik üben is more formal and noun-based.' }
+        { concept: '„Antrag stellen“ oder „Antrag machen“?', explanation: '„stellen“ ist die natürliche formelle Verbindung; „machen“ klingt wörtlich übersetzt.' },
+        { concept: '„Kritik üben“ oder „kritisieren“?', explanation: 'Beide heißen „kritisieren“; „Kritik üben“ ist formeller und nomenbasiert.' }
       ],
       quickSummary: [
-        'Collocations are grammar-vocabulary chunks.',
-        'Learn article, verb, preposition, and case together.',
-        'They are essential for natural formal German.',
-        'Avoid literal translations from English.'
+        'Feste Verbindungen sind Grammatik-Wortschatz-Einheiten.',
+        'Lerne Artikel, Verb, Präposition und Fall zusammen.',
+        'Sie sind für natürliches formelles Deutsch wichtig.',
+        'Vermeide wörtliche Übersetzungen aus der eigenen Sprache.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Do you say "einen Antrag machen" or "einen Antrag stellen"?', answer: 'Einen Antrag stellen.', explanation: 'That is the natural collocation.' },
-        { question: 'Which preposition follows Stellung nehmen?', answer: 'zu + dative', explanation: 'Zu dem Vorschlag Stellung nehmen.' }
+        { question: 'Sagt man „einen Antrag machen“ oder „einen Antrag stellen“?', answer: 'einen Antrag stellen', explanation: 'Das ist die natürliche Verbindung.' },
+        { question: 'Welche Präposition folgt auf „Stellung nehmen“?', answer: 'zu + Dativ', explanation: 'zu dem Vorschlag Stellung nehmen.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Die Kommission ___ eine Entscheidung.', answer: 'trifft', explanation: 'Eine Entscheidung treffen.' },
-        { sentence: 'Wir nehmen die Beratung in ___ .', answer: 'Anspruch', explanation: 'In Anspruch nehmen.' }
+        { sentence: 'Die Kommission ___ eine Entscheidung.', answer: 'trifft', explanation: '„eine Entscheidung treffen“.' },
+        { sentence: 'Wir nehmen die Beratung in ___ .', answer: 'Anspruch', explanation: '„in Anspruch nehmen“.' }
       ],
       multipleChoice: [
-        { question: 'Which collocation is correct?', options: ['Einfluss machen auf', 'Einfluss nehmen auf', 'Einfluss tun auf'], correctIndex: 1, explanation: 'The fixed expression is Einfluss nehmen auf.' }
+        { question: 'Welche Verbindung ist richtig?', options: ['Einfluss machen auf', 'Einfluss nehmen auf', 'Einfluss tun auf'], correctIndex: 1, explanation: 'Der feste Ausdruck ist „Einfluss nehmen auf“.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: Several associations criticized the rule.', correctAnswer: 'Mehrere Verbände übten Kritik an der Regelung.', explanation: 'Kritik üben an + dative.' }
+        { prompt: 'Sag: Mehrere Verbände kritisierten die Regelung. (mit „Kritik üben an“)', correctAnswer: 'Mehrere Verbände übten Kritik an der Regelung.', explanation: '„Kritik üben an“ + Dativ.' }
       ]
     },
     reviewCards: [
-      { front: 'submit an application', back: 'einen Antrag stellen' },
-      { front: 'take a position on', back: 'Stellung nehmen zu + dative' }
+      { front: 'einen Antrag …', back: 'einen Antrag stellen' },
+      { front: 'sich zu etwas äußern', back: 'Stellung nehmen zu + Dativ' }
     ],
     relatedTopics: ['c1-register-style-control', 'c1-formal-written-german']
   }),
   createC1Topic({
     id: 'c1-meaning-differences',
     category: 'Meaning Differences',
-    title: 'Fine-Grained Meaning Differences',
-    shortDescription: 'Distinguish advanced near-synonyms such as anscheinend/scheinbar, offenbar/offensichtlich, and dennoch/trotzdem/jedoch.',
-    whyItMatters: 'At C1, small word choices change certainty, register, stance, and logic.',
+    title: 'Feine Bedeutungsunterschiede',
+    shortDescription: 'Anspruchsvolle Fast-Synonyme unterscheiden: anscheinend/scheinbar, offenbar/offensichtlich, dennoch/trotzdem/jedoch.',
+    whyItMatters: 'Auf C1 verändern kleine Wortwahlen die Sicherheit, das Register, die Haltung und die Logik.',
     difficulty: 'hard',
     estimatedMinutes: 42,
     prerequisites: ['b2-meaning-differences'],
     tags: ['nuance', 'meaning', 'register', 'precision'],
     lesson: {
-      overview: 'C1 precision often depends on choosing between words that share an English translation but differ in stance, evidence, or register.',
-      coreRule: 'Before choosing a near-synonym, ask what kind of meaning it carries: evidence, appearance, certainty, contrast, restriction, formality, or evaluation.',
+      overview: 'C1-Genauigkeit hängt oft davon ab, zwischen Wörtern zu wählen, die in der Übersetzung gleich sind, aber sich in Haltung, Beleg oder Register unterscheiden.',
+      coreRule: 'Frag vor der Wahl eines Fast-Synonyms, welche Bedeutung es trägt: Beleg, Anschein, Sicherheit, Gegensatz, Einschränkung, Formalität oder Bewertung.',
       detailedExplanation: [
-        'Anscheinend means apparently based on evidence; scheinbar can mean only apparently, possibly not truly.',
-        'Offenbar suggests something is evident from available signs; offensichtlich is stronger and closer to obvious.',
-        'Dadurch points to means/cause; damit can point to means, purpose, or reference depending on context.',
-        'Während can mean while or whereas; wohingegen clearly marks contrast.',
-        'Lediglich is more formal and restrictive than nur; insbesondere is more precise than besonders in formal examples.'
+        '„anscheinend“ heißt: dem Anschein nach, aufgrund von Hinweisen; „scheinbar“ kann heißen: nur dem Schein nach, vielleicht nicht wirklich.',
+        '„offenbar“ deutet an: etwas ist an den Anzeichen erkennbar; „offensichtlich“ ist stärker und näher an „ganz klar“.',
+        '„dadurch“ deutet auf Mittel/Ursache; „damit“ kann je nach Kontext Mittel, Zweck oder Bezug meinen.',
+        '„während“ kann „gleichzeitig“ oder „wohingegen“ heißen; „wohingegen“ markiert klar einen Gegensatz.',
+        '„lediglich“ ist formeller und einschränkender als „nur“; „insbesondere“ ist in formellen Beispielen genauer als „besonders“.'
       ],
       structurePatterns: [
-        'anscheinend/offenbar + V2 or mid-field',
-        'scheinbar = apparently but maybe not really',
-        'dadurch, dass + clause',
-        'während/wohingegen + contrast clause',
-        'lediglich + focused limitation',
-        'insbesondere + highlighted example/group'
+        'anscheinend/offenbar + Verb auf Position 2 oder im Mittelfeld',
+        'scheinbar = dem Schein nach, vielleicht nicht wirklich',
+        'dadurch, dass + Satz',
+        'während/wohingegen + Gegensatzsatz',
+        'lediglich + gezielte Einschränkung',
+        'insbesondere + hervorgehobenes Beispiel/Gruppe'
       ],
       memoryTips: [
-        'Scheinbar can suggest false appearance.',
-        'Offensichtlich is stronger than offenbar.',
-        'Lediglich sounds more formal than nur.'
+        '„scheinbar“ kann einen falschen Anschein andeuten.',
+        '„offensichtlich“ ist stärker als „offenbar“.',
+        '„lediglich“ klingt formeller als „nur“.'
       ],
       commonMistakes: [
         {
-          mistake: 'Using scheinbar when you simply mean apparently.',
-          whyWrong: 'Scheinbar can imply that the appearance is false.',
+          mistake: '„scheinbar“ benutzen, wenn du einfach „dem Anschein nach“ meinst.',
+          whyWrong: '„scheinbar“ kann andeuten, dass der Anschein falsch ist.',
           correctForm: 'Anscheinend gab es ein Missverständnis.'
         },
         {
-          mistake: 'Using während for contrast where the time meaning is ambiguous.',
-          whyWrong: 'Während can mean while; wohingegen is clearer for contrast.',
+          mistake: '„während“ für einen Gegensatz benutzen, wenn die Zeit-Bedeutung mehrdeutig ist.',
+          whyWrong: '„während“ kann „gleichzeitig“ heißen; „wohingegen“ ist für den Gegensatz klarer.',
           correctForm: 'Das erste Modell ist günstig, wohingegen das zweite flexibler ist.'
         },
         {
-          mistake: 'Using endlich when you mean finally in a neutral sequence.',
-          whyWrong: 'Endlich carries relief or impatience; schließlich is often neutral argumentative finally.',
-          correctForm: 'Schließlich ist zu berücksichtigen, dass ...'
+          mistake: '„endlich“ benutzen, wenn du in einer neutralen Reihe „schließlich“ meinst.',
+          whyWrong: '„endlich“ trägt Erleichterung oder Ungeduld; „schließlich“ ist oft das neutrale „zuletzt“ im Argument.',
+          correctForm: 'Schließlich ist zu berücksichtigen, dass …'
         }
       ],
       examples: [
-        { german: 'Anscheinend gab es bei der Übermittlung der Daten ein Problem.', english: 'Apparently there was a problem transmitting the data.', breakdown: 'Neutral evidence-based apparently.' },
-        { german: 'Die scheinbar einfache Lösung erwies sich als problematisch.', english: 'The seemingly simple solution turned out to be problematic.', breakdown: 'Scheinbar suggests appearance may be misleading.' },
-        { german: 'Offenbar wurde die Frist mehrfach verlängert.', english: 'Apparently, the deadline was extended several times.', breakdown: 'Inference from available signs.' },
-        { german: 'Offensichtlich besteht hier weiterer Klärungsbedarf.', english: 'Obviously, further clarification is needed here.', breakdown: 'Stronger certainty.' },
-        { german: 'Dadurch, dass die Daten anonymisiert wurden, konnten sie sicher ausgewertet werden.', english: 'By anonymizing the data, they could be evaluated safely.', breakdown: 'Dadurch, dass marks means/cause.' },
-        { german: 'Das erste Modell ist kostengünstig, wohingegen das zweite mehr Flexibilität bietet.', english: 'The first model is inexpensive, whereas the second offers more flexibility.', breakdown: 'Clear contrast.' },
-        { german: 'Es wurden lediglich kleinere Änderungen vorgenommen.', english: 'Only minor changes were made.', breakdown: 'Formal restriction.' },
-        { german: 'Insbesondere kleinere Betriebe sind von der Regelung betroffen.', english: 'Smaller businesses in particular are affected by the regulation.', breakdown: 'Formal highlighting.' },
-        { german: 'Schließlich muss auch die langfristige Wirkung berücksichtigt werden.', english: 'Finally, the long-term effect must also be taken into account.', breakdown: 'Argumentative final point, not emotional relief.' }
+        { german: 'Anscheinend gab es bei der Übermittlung der Daten ein Problem.', english: 'Ein neutrales „dem Anschein nach“, auf Hinweisen beruhend.', breakdown: 'anscheinend (neutral).' },
+        { german: 'Die scheinbar einfache Lösung erwies sich als problematisch.', english: '„scheinbar“ deutet an: der Anschein täuscht vielleicht.', breakdown: 'scheinbar (falscher Anschein).' },
+        { german: 'Offenbar wurde die Frist mehrfach verlängert.', english: 'Ein Schluss aus den vorhandenen Anzeichen.', breakdown: 'offenbar (Schluss).' },
+        { german: 'Offensichtlich besteht hier weiterer Klärungsbedarf.', english: 'Eine stärkere Sicherheit.', breakdown: 'offensichtlich (stark).' },
+        { german: 'Dadurch, dass die Daten anonymisiert wurden, konnten sie sicher ausgewertet werden.', english: '„dadurch, dass“ nennt Mittel/Ursache.', breakdown: 'dadurch, dass (Mittel).' },
+        { german: 'Das erste Modell ist kostengünstig, wohingegen das zweite mehr Flexibilität bietet.', english: 'Ein klarer Gegensatz.', breakdown: 'wohingegen (Gegensatz).' },
+        { german: 'Es wurden lediglich kleinere Änderungen vorgenommen.', english: 'Eine formelle Einschränkung.', breakdown: 'lediglich (Einschränkung).' },
+        { german: 'Insbesondere kleinere Betriebe sind von der Regelung betroffen.', english: 'Eine formelle Hervorhebung.', breakdown: 'insbesondere (Hervorhebung).' },
+        { german: 'Schließlich muss auch die langfristige Wirkung berücksichtigt werden.', english: 'Ein letzter Punkt im Argument, keine Erleichterung.', breakdown: 'schließlich (Argument).' }
       ],
       comparisons: [
-        { concept: 'Anscheinend vs scheinbar', explanation: 'Anscheinend is neutral apparent evidence; scheinbar can imply false appearance.' },
-        { concept: 'Offenbar vs offensichtlich', explanation: 'Offensichtlich is stronger and more obvious than offenbar.' },
-        { concept: 'Nur vs lediglich', explanation: 'Lediglich is more formal and often more restrictive.' }
+        { concept: '„anscheinend“ oder „scheinbar“?', explanation: '„anscheinend“ ist ein neutraler Anschein mit Beleg; „scheinbar“ kann einen falschen Anschein andeuten.' },
+        { concept: '„offenbar“ oder „offensichtlich“?', explanation: '„offensichtlich“ ist stärker und klarer als „offenbar“.' },
+        { concept: '„nur“ oder „lediglich“?', explanation: '„lediglich“ ist formeller und oft einschränkender.' }
       ],
       quickSummary: [
-        'Near-synonyms differ by certainty, stance, and register.',
-        'Scheinbar can mean only seemingly.',
-        'Wohingegen is clearer than während for contrast.',
-        'C1 precision comes from small choices.'
+        'Fast-Synonyme unterscheiden sich in Sicherheit, Haltung und Register.',
+        '„scheinbar“ kann „nur dem Schein nach“ heißen.',
+        '„wohingegen“ ist für den Gegensatz klarer als „während“.',
+        'C1-Genauigkeit entsteht aus kleinen Entscheidungen.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Which word can imply false appearance: anscheinend or scheinbar?', answer: 'Scheinbar.', explanation: 'It can mean only seemingly.' },
-        { question: 'Which is more formal: nur or lediglich?', answer: 'Lediglich.', explanation: 'It is a formal restriction word.' }
+        { question: 'Welches Wort kann einen falschen Anschein andeuten: anscheinend oder scheinbar?', answer: 'scheinbar', explanation: 'Es kann „nur dem Schein nach“ heißen.' },
+        { question: 'Was ist formeller: nur oder lediglich?', answer: 'lediglich', explanation: 'Es ist ein formelles Einschränkungswort.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Die ___ einfache Lösung erwies sich als schwierig. (seemingly)', answer: 'scheinbar', explanation: 'The appearance was misleading.' },
-        { sentence: '___ kleinere Betriebe sind betroffen. (in particular)', answer: 'Insbesondere', explanation: 'Insbesondere highlights a specific group.' }
+        { sentence: 'Die ___ einfache Lösung erwies sich als schwierig. (der Anschein täuschte)', answer: 'scheinbar', explanation: 'Der Anschein war falsch.' },
+        { sentence: '___ kleinere Betriebe sind betroffen. (vor allem)', answer: 'Insbesondere', explanation: '„insbesondere“ hebt eine bestimmte Gruppe hervor.' }
       ],
       multipleChoice: [
-        { question: 'Which connector clearly means whereas?', options: ['während', 'wohingegen', 'endlich'], correctIndex: 1, explanation: 'Wohingegen clearly marks contrast.' }
+        { question: 'Welcher Konnektor bedeutet klar „wohingegen“?', options: ['während', 'wohingegen', 'endlich'], correctIndex: 1, explanation: '„wohingegen“ markiert klar einen Gegensatz.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say: Apparently there was a misunderstanding.', correctAnswer: 'Anscheinend gab es ein Missverständnis.', explanation: 'Anscheinend is neutral apparent evidence.' }
+        { prompt: 'Sag: Dem Anschein nach gab es ein Missverständnis. (mit „anscheinend“)', correctAnswer: 'Anscheinend gab es ein Missverständnis.', explanation: '„anscheinend“ ist ein neutraler Anschein mit Beleg.' }
       ]
     },
     reviewCards: [
-      { front: 'anscheinend vs scheinbar', back: 'anscheinend = apparently; scheinbar = seemingly, possibly not truly' },
-      { front: 'schließlich vs endlich', back: 'schließlich = finally in argument; endlich = finally with relief/impatience' }
+      { front: '„anscheinend“ oder „scheinbar“?', back: 'anscheinend = dem Anschein nach; scheinbar = nur dem Schein nach, vielleicht nicht wirklich' },
+      { front: '„schließlich“ oder „endlich“?', back: 'schließlich = zuletzt (im Argument); endlich = endlich, mit Erleichterung/Ungeduld' }
     ],
     relatedTopics: ['c1-register-style-control', 'c1-advanced-connectors-cohesion']
   }),
   createC1Topic({
     id: 'c1-register-style-control',
     category: 'Register & Style',
-    title: 'Register and Style Control',
-    shortDescription: 'Switch between spoken, neutral, formal, bureaucratic, academic, and diplomatic German.',
-    whyItMatters: 'C1 language must fit the situation. A grammatically correct sentence can still sound too direct, too stiff, or too vague.',
+    title: 'Register und Stil steuern',
+    shortDescription: 'Zwischen gesprochenem, neutralem, formellem, amtlichem, wissenschaftlichem und diplomatischem Deutsch wechseln.',
+    whyItMatters: 'C1-Sprache muss zur Situation passen. Ein grammatisch richtiger Satz kann trotzdem zu direkt, zu steif oder zu vage klingen.',
     difficulty: 'hard',
     estimatedMinutes: 44,
     prerequisites: ['c1-b2-c1-bridge', 'c1-formal-written-german'],
     tags: ['register', 'style', 'politeness', 'academic German'],
     lesson: {
-      overview: 'Register control means choosing grammar and vocabulary that match the social setting, text type, and relationship between speakers.',
-      coreRule: 'Match grammar density, directness, politeness, and vocabulary to the context: spoken, neutral, formal, bureaucratic, academic, or diplomatic.',
+      overview: 'Register-Kontrolle heißt: Grammatik und Wortschatz zur sozialen Situation, zur Textsorte und zur Beziehung der Sprecher passend wählen.',
+      coreRule: 'Passe Grammatikdichte, Direktheit, Höflichkeit und Wortschatz an den Kontext an: gesprochen, neutral, formell, amtlich, wissenschaftlich oder diplomatisch.',
       detailedExplanation: [
-        'Spoken German prefers shorter clauses, active verbs, and direct connectors.',
-        'Formal German uses polite requests, passive, nominalization, and precise reference phrases.',
-        'Academic German uses hedging, source attribution, cautious claims, and structured argumentation.',
-        'Bureaucratic German uses fixed formulas and passive/nominal style, but can become unnecessarily obscure.',
-        'Diplomatic criticism softens disagreement while keeping the message clear.'
+        'Das gesprochene Deutsch bevorzugt kürzere Sätze, Aktivverben und direkte Konnektoren.',
+        'Das formelle Deutsch nutzt höfliche Bitten, Passiv, Nominalisierung und genaue Bezugs-Ausdrücke.',
+        'Das wissenschaftliche Deutsch nutzt vorsichtige Aussagen, Quellenangaben und eine gegliederte Argumentation.',
+        'Das amtliche Deutsch nutzt feste Formeln und Passiv-/Nominalstil, kann aber unnötig undurchsichtig werden.',
+        'Diplomatische Kritik mildert den Widerspruch ab und hält die Botschaft trotzdem klar.'
       ],
       structurePatterns: [
-        'Spoken: Ich finde, das passt nicht ganz.',
-        'Formal: Aus unserer Sicht besteht hier noch Klärungsbedarf.',
-        'Diplomatic: Es wäre hilfreich, wenn ...',
-        'Academic: Man könnte argumentieren, dass ...',
-        'Bureaucratic: Der Antrag ist vollständig einzureichen.'
+        'Gesprochen: Ich finde, das passt nicht ganz.',
+        'Formell: Aus unserer Sicht besteht hier noch Klärungsbedarf.',
+        'Diplomatisch: Es wäre hilfreich, wenn …',
+        'Wissenschaftlich: Man könnte argumentieren, dass …',
+        'Amtlich: Der Antrag ist vollständig einzureichen.'
       ],
       memoryTips: [
-        'Correct is not always appropriate.',
-        'The more formal the context, the more indirect the request often becomes.',
-        'C1 style is flexible, not always formal.'
+        'Richtig ist nicht immer passend.',
+        'Je formeller der Kontext, desto indirekter wird die Bitte oft.',
+        'Der C1-Stil ist flexibel, nicht immer formell.'
       ],
       commonMistakes: [
         {
-          mistake: 'Sounding formal in a casual situation.',
-          whyWrong: 'It creates distance or sounds artificial.',
-          correctForm: 'Use shorter active sentences in conversation.'
+          mistake: 'In einer lockeren Situation formell klingen.',
+          whyWrong: 'Das schafft Distanz oder klingt künstlich.',
+          correctForm: 'Im Gespräch kürzere Aktivsätze nehmen.'
         },
         {
-          mistake: 'Being too direct in formal complaints.',
-          whyWrong: 'Directness can sound rude or unprofessional.',
+          mistake: 'In formellen Beschwerden zu direkt sein.',
+          whyWrong: 'Direktheit kann unhöflich oder unprofessionell klingen.',
           correctForm: 'Ich wäre Ihnen dankbar, wenn Sie den Vorgang erneut prüfen könnten.'
         },
         {
-          mistake: 'Using hedging so much that the point disappears.',
-          whyWrong: 'Diplomacy should not remove clarity.',
+          mistake: 'So vorsichtig formulieren, dass die Aussage verschwindet.',
+          whyWrong: 'Diplomatie soll die Klarheit nicht wegnehmen.',
           correctForm: 'Aus unserer Sicht ist eine erneute Prüfung erforderlich.'
         }
       ],
       examples: [
-        { german: 'Spoken: Das passt für mich leider nicht.', english: 'Spoken: Unfortunately, that does not work for me.', breakdown: 'Natural, direct, polite enough.' },
-        { german: 'Formal: Der vorgeschlagene Termin ist für mich leider nicht möglich.', english: 'Formal: Unfortunately, the proposed appointment is not possible for me.', breakdown: 'More formal noun phrase.' },
-        { german: 'Diplomatic: Aus unserer Sicht wäre eine Anpassung des Zeitplans sinnvoll.', english: 'Diplomatic: From our point of view, an adjustment of the schedule would be sensible.', breakdown: 'Soft recommendation.' },
-        { german: 'Academic: Die Ergebnisse deuten darauf hin, dass weitere Faktoren berücksichtigt werden müssen.', english: 'Academic: The results indicate that further factors must be taken into account.', breakdown: 'Cautious evidence-based claim.' },
-        { german: 'Bureaucratic: Die Unterlagen sind vollständig und fristgerecht einzureichen.', english: 'Bureaucratic: The documents are to be submitted completely and on time.', breakdown: 'Sein + zu formal obligation.' },
-        { german: 'Neutral: Wir brauchen noch ein paar Informationen.', english: 'Neutral: We still need a few pieces of information.', breakdown: 'Simple active style.' },
-        { german: 'Formal: Zur abschließenden Bearbeitung benötigen wir weitere Angaben.', english: 'Formal: For final processing, we require further information.', breakdown: 'Nominal and formal vocabulary.' },
-        { german: 'Too direct: Sie haben das falsch gemacht. Better: Hier scheint ein Missverständnis vorzuliegen.', english: 'Too direct: You did that wrong. Better: There appears to be a misunderstanding here.', breakdown: 'Diplomatic softening.' },
-        { german: 'Cautious: Diese Entwicklung könnte langfristig zu höheren Kosten führen.', english: 'Cautious: This development could lead to higher costs in the long term.', breakdown: 'Könnte hedges prediction.' }
+        { german: 'Das passt für mich leider nicht.', english: 'Gesprochen: natürlich, direkt, höflich genug.', breakdown: 'gesprochener Stil.' },
+        { german: 'Der vorgeschlagene Termin ist für mich leider nicht möglich.', english: 'Formell: eine formellere Nomengruppe.', breakdown: 'formeller Stil.' },
+        { german: 'Aus unserer Sicht wäre eine Anpassung des Zeitplans sinnvoll.', english: 'Diplomatisch: eine sanfte Empfehlung.', breakdown: 'diplomatischer Stil.' },
+        { german: 'Die Ergebnisse deuten darauf hin, dass weitere Faktoren berücksichtigt werden müssen.', english: 'Wissenschaftlich: eine vorsichtige, belegbasierte Aussage.', breakdown: 'wissenschaftlicher Stil.' },
+        { german: 'Die Unterlagen sind vollständig und fristgerecht einzureichen.', english: 'Amtlich: „sein + zu“ als formelle Pflicht.', breakdown: 'amtlicher Stil.' },
+        { german: 'Wir brauchen noch ein paar Informationen.', english: 'Neutral: ein einfacher Aktivstil.', breakdown: 'neutraler Stil.' },
+        { german: 'Zur abschließenden Bearbeitung benötigen wir weitere Angaben.', english: 'Formell: nominaler und formeller Wortschatz.', breakdown: 'formeller Stil.' },
+        { german: 'Zu direkt: „Sie haben das falsch gemacht.“ Besser: „Hier scheint ein Missverständnis vorzuliegen.“', english: 'Diplomatische Abmilderung.', breakdown: 'diplomatische Abmilderung.' },
+        { german: 'Diese Entwicklung könnte langfristig zu höheren Kosten führen.', english: 'Vorsichtig: „könnte“ mildert die Vorhersage ab.', breakdown: 'könnte (vorsichtig).' }
       ],
       comparisons: [
-        { concept: 'Formal vs stiff', explanation: 'Formal is appropriate and clear; stiff is unnecessarily heavy.' },
-        { concept: 'Diplomatic vs vague', explanation: 'Diplomatic softens tone; vague hides the message.' },
-        { concept: 'Academic vs bureaucratic', explanation: 'Academic argues from evidence; bureaucratic often follows administrative formulas.' }
+        { concept: 'Formell oder steif?', explanation: 'Formell ist passend und klar; steif ist unnötig schwer.' },
+        { concept: 'Diplomatisch oder vage?', explanation: 'Diplomatisch mildert den Ton ab; vage versteckt die Botschaft.' },
+        { concept: 'Wissenschaftlich oder amtlich?', explanation: 'Wissenschaftlich argumentiert aus Belegen; amtlich folgt oft Verwaltungsformeln.' }
       ],
       quickSummary: [
-        'C1 style means matching language to context.',
-        'Formal contexts often need indirectness and structure.',
-        'Spoken contexts need clarity and natural rhythm.',
-        'Good style is flexible, precise, and readable.'
+        'C1-Stil heißt: die Sprache dem Kontext anpassen.',
+        'Formelle Kontexte brauchen oft Indirektheit und Struktur.',
+        'Gesprochene Kontexte brauchen Klarheit und einen natürlichen Rhythmus.',
+        'Guter Stil ist flexibel, genau und lesbar.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'What is the danger of using formal German everywhere?', answer: 'It can sound stiff or artificial.', explanation: 'Register must match context.' },
-        { question: 'How can you soften criticism formally?', answer: 'Use phrases like "Aus unserer Sicht..." or "Es wäre hilfreich, wenn...".', explanation: 'They keep the message clear but less harsh.' }
+        { question: 'Was ist die Gefahr, überall formelles Deutsch zu benutzen?', answer: 'Es kann steif oder künstlich klingen.', explanation: 'Das Register muss zum Kontext passen.' },
+        { question: 'Wie milderst du Kritik formell ab?', answer: 'Mit Ausdrücken wie „Aus unserer Sicht …“ oder „Es wäre hilfreich, wenn …“.', explanation: 'Sie halten die Botschaft klar, aber weniger hart.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Aus unserer Sicht ___ eine Anpassung sinnvoll.', answer: 'wäre', explanation: 'Konjunktiv II softens the recommendation.' },
-        { sentence: 'Hier scheint ein Missverständnis ___ .', answer: 'vorzuliegen', explanation: 'Fixed diplomatic phrase: scheint ... vorzuliegen.' }
+        { sentence: 'Aus unserer Sicht ___ eine Anpassung sinnvoll.', answer: 'wäre', explanation: 'Der Konjunktiv II mildert die Empfehlung ab.' },
+        { sentence: 'Hier scheint ein Missverständnis ___ .', answer: 'vorzuliegen', explanation: 'Feste diplomatische Wendung: scheint … vorzuliegen.' }
       ],
       multipleChoice: [
-        { question: 'Which sentence is most diplomatic?', options: ['Sie liegen falsch.', 'Das ist Unsinn.', 'Hier scheint ein Missverständnis vorzuliegen.'], correctIndex: 2, explanation: 'It softens criticism while keeping meaning.' }
+        { question: 'Welcher Satz ist am diplomatischsten?', options: ['Sie liegen falsch.', 'Das ist Unsinn.', 'Hier scheint ein Missverständnis vorzuliegen.'], correctIndex: 2, explanation: 'Er mildert die Kritik ab und hält die Bedeutung.' }
       ],
       sentenceBuild: [
-        { prompt: 'Make this formal: We need more information.', correctAnswer: 'Zur abschließenden Bearbeitung benötigen wir weitere Angaben.', explanation: 'Formal phrase with nominal purpose.' }
+        { prompt: 'Formuliere formell: Wir brauchen mehr Informationen. (mit „benötigen“)', correctAnswer: 'Zur abschließenden Bearbeitung benötigen wir weitere Angaben.', explanation: 'Eine formelle Wendung mit nominalem Zweck.' }
       ]
     },
     reviewCards: [
-      { front: 'Diplomatic criticism', back: 'Hier scheint ein Missverständnis vorzuliegen.' },
-      { front: 'Formal need more info', back: 'Wir benötigen weitere Angaben.' }
+      { front: 'Diplomatische Kritik', back: 'Hier scheint ein Missverständnis vorzuliegen.' },
+      { front: 'Formell: mehr Informationen', back: 'Wir benötigen weitere Angaben.' }
     ],
     relatedTopics: ['c1-formal-written-german', 'c1-meaning-differences', 'c1-verb-noun-collocations']
   })

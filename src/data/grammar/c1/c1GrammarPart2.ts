@@ -5,279 +5,279 @@ export const c1GrammarPart2: GrammarTopic[] = [
   createC1Topic({
     id: 'c1-konjunktiv-i-advanced',
     category: 'Konjunktiv I',
-    title: 'Konjunktiv I in Formal Reported Speech',
-    shortDescription: 'Use Konjunktiv I to report claims in news, academic writing, minutes, and formal communication.',
-    whyItMatters: 'C1 readers must know whether a text states a fact or merely reports what someone claims.',
+    title: 'Konjunktiv I in der formellen indirekten Rede',
+    shortDescription: 'Mit dem Konjunktiv I Aussagen in Nachrichten, wissenschaftlichen Texten, Protokollen und offiziellen Mitteilungen wiedergeben.',
+    whyItMatters: 'Auf C1 musst du erkennen, ob ein Text eine Tatsache nennt oder nur wiedergibt, was jemand behauptet.',
     difficulty: 'hard',
     estimatedMinutes: 44,
     prerequisites: ['b2-reported-speech'],
     tags: ['Konjunktiv I', 'reported speech', 'news German', 'formal style'],
     lesson: {
-      overview: 'Konjunktiv I marks reported speech without fully endorsing the statement. It is common in journalism, meeting minutes, academic summaries, and official reports.',
-      coreRule: 'Use Konjunktiv I for reported claims; if the Konjunktiv I form is identical to the indicative and ambiguity matters, use Konjunktiv II as a replacement.',
+      overview: 'Der Konjunktiv I kennzeichnet die indirekte Rede, ohne die Aussage voll zu übernehmen. Er ist häufig im Journalismus, in Protokollen, in wissenschaftlichen Zusammenfassungen und in offiziellen Berichten.',
+      coreRule: 'Nimm den Konjunktiv I für weitergegebene Aussagen; ist die Form gleich wie der Indikativ und ist die Eindeutigkeit wichtig, nimm den Konjunktiv II als Ersatz.',
       detailedExplanation: [
-        'The most recognizable forms are sei, habe, werde, könne, müsse, solle, wolle, and dürfe.',
-        'Third-person singular forms are especially common: er sei, sie habe, die Regierung werde.',
-        'When plural forms look identical to indicative, formal German often uses Konjunktiv II: sie kämen instead of sie kommen.',
-        'Konjunktiv I can appear with or without dass. Without dass, it sounds more compact and journalistic.',
-        'Daily speech usually prefers dass + indicative. Using Konjunktiv I casually can sound distant or artificial.'
+        'Die deutlichsten Formen sind sei, habe, werde, könne, müsse, solle, wolle und dürfe.',
+        'Besonders häufig sind die Formen der 3. Person Singular: er sei, sie habe, die Regierung werde.',
+        'Wenn die Plural-Formen gleich wie der Indikativ aussehen, nimmt formelles Deutsch oft den Konjunktiv II: „sie kämen“ statt „sie kommen“.',
+        'Der Konjunktiv I steht mit oder ohne „dass“. Ohne „dass“ klingt er kompakter und journalistischer.',
+        'Im Alltag nimmt man meistens „dass“ + Indikativ. Ein lockerer Konjunktiv I klingt distanziert oder künstlich.'
       ],
       structurePatterns: [
         'Er sagt, er sei informiert.',
         'Sie erklärte, sie habe die Unterlagen erhalten.',
         'Die Regierung teilte mit, die Lage werde geprüft.',
-        'Sie sagten, sie kämen später. (replacement when Konjunktiv I is ambiguous)',
+        'Sie sagten, sie kämen später. (Ersatz, wenn der Konjunktiv I mehrdeutig ist)',
         'Er behauptet, dass er nichts gewusst habe.'
       ],
       memoryTips: [
-        'Sei is the C1 signal form.',
-        'Use Konjunktiv I to report, not to guarantee.',
-        'If Konjunktiv I equals indicative, switch to Konjunktiv II for clarity.'
+        '„sei“ ist die deutlichste C1-Signalform.',
+        'Nimm den Konjunktiv I zum Wiedergeben, nicht zum Garantieren.',
+        'Ist der Konjunktiv I gleich wie der Indikativ, wechsle zum Konjunktiv II.'
       ],
       commonMistakes: [
         {
-          mistake: 'Using indicative in formal reporting when distance is needed.',
-          whyWrong: 'Indicative can imply that the writer accepts the claim as fact.',
+          mistake: 'In formellen Berichten den Indikativ benutzen, obwohl Distanz nötig ist.',
+          whyWrong: 'Der Indikativ kann bedeuten, dass der Schreiber die Aussage als Tatsache akzeptiert.',
           correctForm: 'Der Zeuge erklärte, er habe nichts gesehen.'
         },
         {
-          mistake: 'Using Konjunktiv I everywhere in spoken conversation.',
-          whyWrong: 'It sounds journalistic and unnatural in many casual contexts.',
+          mistake: 'Den Konjunktiv I überall im Gespräch benutzen.',
+          whyWrong: 'Er klingt journalistisch und in vielen lockeren Situationen unnatürlich.',
           correctForm: 'Er sagt, dass er morgen kommt.'
         },
         {
-          mistake: 'Using ambiguous plural forms in formal reporting.',
-          whyWrong: 'Sie kommen can be indicative or Konjunktiv I.',
+          mistake: 'In formellen Berichten mehrdeutige Plural-Formen benutzen.',
+          whyWrong: '„sie kommen“ kann Indikativ oder Konjunktiv I sein.',
           correctForm: 'Sie sagten, sie kämen morgen.'
         }
       ],
       examples: [
-        { german: 'Der Sprecher erklärte, die Regierung sei zu weiteren Gesprächen bereit.', english: 'The spokesperson stated that the government was ready for further talks.', breakdown: 'Sei marks reported claim.' },
-        { german: 'Die Behörde teilte mit, der Antrag werde derzeit geprüft.', english: 'The authority announced that the application was currently being reviewed.', breakdown: 'Werde + participle in reported passive.' },
-        { german: 'Der Zeuge gab an, er habe den Vorfall nicht beobachtet.', english: 'The witness stated that he had not observed the incident.', breakdown: 'Habe + participle reports past claim.' },
-        { german: 'Die Expertin betonte, die Daten ließen keine eindeutige Schlussfolgerung zu.', english: 'The expert emphasized that the data did not allow a clear conclusion.', breakdown: 'Konjunktiv II replacement/form for distance and formal style.' },
-        { german: 'Der Minister sagte, man müsse die Ergebnisse sorgfältig prüfen.', english: 'The minister said that the results had to be examined carefully.', breakdown: 'Reported modal verb.' },
-        { german: 'Die Firma erklärte, sie werde die Beschwerden intern untersuchen.', english: 'The company stated that it would investigate the complaints internally.', breakdown: 'Werden in Konjunktiv I for future/report.' },
-        { german: 'Mehrere Beteiligte sagten, sie kämen mit der Entscheidung nicht zurecht.', english: 'Several participants said they could not cope with the decision.', breakdown: 'Kämen avoids ambiguous kommen.' },
-        { german: 'Der Bericht kommt zu dem Schluss, die Maßnahme habe nur begrenzte Wirkung gezeigt.', english: 'The report concludes that the measure had shown only limited effect.', breakdown: 'Academic reported conclusion.' },
-        { german: 'Die Universität gab bekannt, alle Prüfungen fänden wie geplant statt.', english: 'The university announced that all exams would take place as planned.', breakdown: 'Fänden replaces ambiguous finden.' }
+        { german: 'Der Sprecher erklärte, die Regierung sei zu weiteren Gesprächen bereit.', english: '„sei“ kennzeichnet die weitergegebene Aussage.', breakdown: 'sei (indirekte Rede).' },
+        { german: 'Die Behörde teilte mit, der Antrag werde derzeit geprüft.', english: '„werde“ + Partizip im weitergegebenen Passiv.', breakdown: 'werde + Partizip.' },
+        { german: 'Der Zeuge gab an, er habe den Vorfall nicht beobachtet.', english: '„habe“ + Partizip gibt eine Aussage über die Vergangenheit wieder.', breakdown: 'habe + Partizip.' },
+        { german: 'Die Expertin betonte, die Daten ließen keine eindeutige Schlussfolgerung zu.', english: 'Der Konjunktiv II als Ersatzform — für Distanz und formellen Stil.', breakdown: 'ließen (Ersatzform).' },
+        { german: 'Der Minister sagte, man müsse die Ergebnisse sorgfältig prüfen.', english: 'Ein weitergegebenes Modalverb.', breakdown: 'müsse (Modalverb).' },
+        { german: 'Die Firma erklärte, sie werde die Beschwerden intern untersuchen.', english: '„werde“ im Konjunktiv I für Zukunft/Bericht.', breakdown: 'werde (Zukunft).' },
+        { german: 'Mehrere Beteiligte sagten, sie kämen mit der Entscheidung nicht zurecht.', english: '„kämen“ vermeidet das mehrdeutige „kommen“.', breakdown: 'kämen (Ersatzform).' },
+        { german: 'Der Bericht kommt zu dem Schluss, die Maßnahme habe nur begrenzte Wirkung gezeigt.', english: 'Eine wissenschaftliche, weitergegebene Schlussfolgerung.', breakdown: 'habe … gezeigt.' },
+        { german: 'Die Universität gab bekannt, alle Prüfungen fänden wie geplant statt.', english: '„fänden“ ersetzt das mehrdeutige „finden“.', breakdown: 'fänden (Ersatzform).' }
       ],
       comparisons: [
-        { concept: 'Er sagt, er sei krank vs Er sagt, dass er krank ist', explanation: 'The first is formal and distancing; the second is normal everyday reported speech.' },
-        { concept: 'Konjunktiv I vs Konjunktiv II replacement', explanation: 'Konjunktiv II is used when Konjunktiv I is identical to indicative or when stronger distance is needed.' }
+        { concept: '„Er sagt, er sei krank“ oder „Er sagt, dass er krank ist“?', explanation: 'Das Erste ist formell und distanziert; das Zweite ist normale, alltägliche indirekte Rede.' },
+        { concept: 'Konjunktiv I oder Konjunktiv II als Ersatz?', explanation: 'Den Konjunktiv II nimmt man, wenn der Konjunktiv I gleich wie der Indikativ ist oder mehr Distanz nötig ist.' }
       ],
       quickSummary: [
-        'Konjunktiv I reports claims without endorsing them.',
-        'Sei, habe, werde and modal forms are central.',
-        'Use Konjunktiv II when Konjunktiv I is ambiguous.',
-        'Avoid Konjunktiv I overuse in casual speech.'
+        'Der Konjunktiv I gibt Aussagen wieder, ohne sie zu übernehmen.',
+        'sei, habe, werde und die Modalformen sind zentral.',
+        'Nimm den Konjunktiv II, wenn der Konjunktiv I mehrdeutig ist.',
+        'Benutze den Konjunktiv I im Gespräch nicht zu viel.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Why use Konjunktiv I in news German?', answer: 'To report a claim without fully endorsing it.', explanation: 'It creates journalistic distance.' },
-        { question: 'What is the Konjunktiv I of sein, 3rd person singular?', answer: 'sei', explanation: 'Sei is the most recognizable form.' }
+        { question: 'Warum nimmt man den Konjunktiv I im Nachrichtendeutsch?', answer: 'Um eine Aussage wiederzugeben, ohne sie voll zu übernehmen.', explanation: 'Er schafft journalistische Distanz.' },
+        { question: 'Wie heißt der Konjunktiv I von „sein“ in der 3. Person Singular?', answer: 'sei', explanation: '„sei“ ist die deutlichste Form.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Der Sprecher erklärte, die Lage ___ stabil.', answer: 'sei', explanation: 'Reported speech with sein uses sei.' },
-        { sentence: 'Sie sagten, sie ___ später. (kommen, replacement form)', answer: 'kämen', explanation: 'Kämen avoids ambiguity with indicative kommen.' }
+        { sentence: 'Der Sprecher erklärte, die Lage ___ stabil.', answer: 'sei', explanation: 'Indirekte Rede mit „sein“ nimmt „sei“.' },
+        { sentence: 'Sie sagten, sie ___ später. (kommen, Ersatzform)', answer: 'kämen', explanation: '„kämen“ vermeidet die Mehrdeutigkeit mit dem Indikativ „kommen“.' }
       ],
       multipleChoice: [
-        { question: 'Which sentence is formal reported speech?', options: ['Er sagt, dass er kommt.', 'Er sagte, er komme morgen.', 'Er kommt morgen, sagt er.'], correctIndex: 1, explanation: 'Er komme is Konjunktiv I.' }
+        { question: 'Welcher Satz ist formelle indirekte Rede?', options: ['Er sagt, dass er kommt.', 'Er sagte, er komme morgen.', 'Er kommt morgen, sagt er.'], correctIndex: 1, explanation: '„er komme“ ist Konjunktiv I.' }
       ],
       sentenceBuild: [
-        { prompt: 'Report formally: The company says it will review the complaint.', correctAnswer: 'Die Firma erklärt, sie werde die Beschwerde prüfen.', explanation: 'Use werde for reported future/intention.' }
+        { prompt: 'Gib formell wieder: Die Firma sagt: „Wir werden die Beschwerde prüfen.“', correctAnswer: 'Die Firma erklärt, sie werde die Beschwerde prüfen.', explanation: '„werde“ für die weitergegebene Absicht/Zukunft.' }
       ]
     },
     reviewCards: [
-      { front: 'Konjunktiv I of sein', back: 'er/sie/es sei' },
-      { front: 'Ambiguous plural fallback', back: 'sie kommen -> sie kämen' }
+      { front: 'Konjunktiv I von „sein“', back: 'er/sie/es sei' },
+      { front: 'Ersatz bei mehrdeutigem Plural', back: 'sie kommen → sie kämen' }
     ],
     relatedTopics: ['c1-indirect-style-news-academic', 'c1-formal-written-german']
   }),
   createC1Topic({
     id: 'c1-konjunktiv-ii-advanced',
     category: 'Konjunktiv II',
-    title: 'Advanced Konjunktiv II',
-    shortDescription: 'Use Konjunktiv II for unreal past, regret, diplomatic criticism, cautious claims, and alternative forms.',
-    whyItMatters: 'C1 German uses Konjunktiv II not only for politeness but also for nuanced evaluation, criticism, and hypothetical reasoning.',
+    title: 'Konjunktiv II auf hohem Niveau',
+    shortDescription: 'Konjunktiv II für die irreale Vergangenheit, Bedauern, diplomatische Kritik, vorsichtige Aussagen und elegante Formen.',
+    whyItMatters: 'Auf C1 dient der Konjunktiv II nicht nur der Höflichkeit, sondern auch der feinen Bewertung, der Kritik und dem hypothetischen Denken.',
     difficulty: 'hard',
     estimatedMinutes: 46,
     prerequisites: ['b2-konjunktiv2-advanced'],
     tags: ['Konjunktiv II', 'hypotheticals', 'diplomacy', 'academic hedging'],
     lesson: {
-      overview: 'Advanced Konjunktiv II lets you discuss unreal scenarios, missed possibilities, polite disagreement, regret, and cautious academic claims.',
-      coreRule: 'Use würde + infinitive for many present hypotheticals, hätte/wäre + Partizip II for unreal past, and modal-perfect structures for regret or criticism.',
+      overview: 'Der anspruchsvolle Konjunktiv II lässt dich über irreale Situationen, verpasste Möglichkeiten, höflichen Widerspruch, Bedauern und vorsichtige wissenschaftliche Aussagen sprechen.',
+      coreRule: '„würde“ + Infinitiv für viele Hypothesen der Gegenwart, hätte/wäre + Partizip II für die irreale Vergangenheit, und Modal-Perfekt-Formen für Bedauern oder Kritik.',
       detailedExplanation: [
-        'Unreal present: Wenn ich mehr Zeit hätte, würde ich ...',
-        'Unreal past: Wenn ich das gewusst hätte, hätte ich ...',
-        'Regret and criticism often use hätte ... sollen/können/müssen: Das hätte früher geprüft werden müssen.',
-        'Original forms like käme, ginge, nähme, ließe, bliebe can sound elegant in formal German, but würde is safer when forms sound old-fashioned.',
-        'Cautious claims use könnte, dürfte, ließe sich, wäre denkbar, and man könnte argumentieren.'
+        'Irreale Gegenwart: Wenn ich mehr Zeit hätte, würde ich …',
+        'Irreale Vergangenheit: Wenn ich das gewusst hätte, hätte ich …',
+        'Bedauern und Kritik stehen oft mit „hätte … sollen/können/müssen“: Das hätte früher geprüft werden müssen.',
+        'Ursprüngliche Formen wie käme, ginge, nähme, ließe, bliebe klingen im formellen Deutsch elegant; „würde“ ist sicherer, wenn die Form altmodisch klingt.',
+        'Vorsichtige Aussagen nehmen könnte, dürfte, „ließe sich“, „wäre denkbar“ und „man könnte argumentieren“.'
       ],
       structurePatterns: [
-        'Wenn + subject + ... + hätte/wäre, hätte/wäre/würde + subject + ...',
-        'hätte + infinitive + sollen/können/müssen',
-        'Das hätte ... werden müssen.',
-        'Man könnte argumentieren, dass ...',
-        'Es wäre denkbar, dass ...'
+        'Wenn + Subjekt + … + hätte/wäre, hätte/wäre/würde + Subjekt + …',
+        'hätte + Infinitiv + sollen/können/müssen',
+        'Das hätte … werden müssen.',
+        'Man könnte argumentieren, dass …',
+        'Es wäre denkbar, dass …'
       ],
       memoryTips: [
-        'Past unreal uses hätte/wäre, not würde.',
-        'Hätte ... sollen often criticizes a missed duty.',
-        'Könnte is cautious; müsste is stronger.'
+        'Die irreale Vergangenheit nimmt hätte/wäre, nicht „würde“.',
+        '„hätte … sollen“ kritisiert oft eine verpasste Pflicht.',
+        '„könnte“ ist vorsichtig; „müsste“ ist stärker.'
       ],
       commonMistakes: [
         {
-          mistake: 'Using würde for unreal past.',
-          whyWrong: 'Unreal past needs hätte/wäre + participle.',
+          mistake: '„würde“ für die irreale Vergangenheit benutzen.',
+          whyWrong: 'Die irreale Vergangenheit braucht hätte/wäre + Partizip.',
           correctForm: 'Wenn ich das gewusst hätte, hätte ich anders entschieden.'
         },
         {
-          mistake: 'Putting the modal participle in regret structures.',
-          whyWrong: 'Modal regret uses double infinitive.',
+          mistake: 'In Bedauern-Formen das Modalverb als Partizip setzen.',
+          whyWrong: 'Modales Bedauern nimmt den doppelten Infinitiv.',
           correctForm: 'Das hätte früher geprüft werden müssen.'
         },
         {
-          mistake: 'Using too-direct criticism in formal contexts.',
-          whyWrong: 'C1 diplomacy often softens criticism without removing meaning.',
+          mistake: 'In formellen Situationen zu direkte Kritik benutzen.',
+          whyWrong: 'C1-Diplomatie mildert die Kritik ab, ohne die Bedeutung zu verlieren.',
           correctForm: 'Aus unserer Sicht hätte die Entscheidung transparenter begründet werden sollen.'
         }
       ],
       examples: [
-        { german: 'Wenn ich die Folgen gekannt hätte, hätte ich anders entschieden.', english: 'If I had known the consequences, I would have decided differently.', breakdown: 'Unreal past condition and result.' },
-        { german: 'Das hätte vor Vertragsabschluss genauer geprüft werden müssen.', english: 'That should have been checked more carefully before the contract was signed.', breakdown: 'Regret/criticism with passive modal.' },
-        { german: 'Man könnte argumentieren, dass die Maßnahme sozial unausgewogen ist.', english: 'One could argue that the measure is socially unbalanced.', breakdown: 'Academic hedging.' },
-        { german: 'Eine frühere Information wäre aus unserer Sicht hilfreich gewesen.', english: 'Earlier information would have been helpful from our point of view.', breakdown: 'Diplomatic criticism.' },
-        { german: 'Ohne die Unterstützung der Kolleginnen wäre das Projekt kaum gelungen.', english: 'Without the support of the colleagues, the project would hardly have succeeded.', breakdown: 'Unreal condition without wenn.' },
-        { german: 'Es ließe sich einwenden, dass die Stichprobe zu klein ist.', english: 'One could object that the sample is too small.', breakdown: 'Elegant formal alternative to würde sich einwenden lassen.' },
-        { german: 'Würde man nur die Kosten betrachten, käme man zu einem anderen Ergebnis.', english: 'If one considered only the costs, one would arrive at a different result.', breakdown: 'Mixed würde and original form käme.' },
-        { german: 'Die Entscheidung dürfte vor allem politisch motiviert gewesen sein.', english: 'The decision was probably primarily politically motivated.', breakdown: 'Dürfte expresses cautious probability.' },
-        { german: 'Ich wünschte, die Diskussion wäre sachlicher geführt worden.', english: 'I wish the discussion had been conducted more objectively.', breakdown: 'Wish about unreal past passive.' }
+        { german: 'Wenn ich die Folgen gekannt hätte, hätte ich anders entschieden.', english: 'Irreale Bedingung und Folge in der Vergangenheit.', breakdown: 'hätte … + hätte …' },
+        { german: 'Das hätte vor Vertragsabschluss genauer geprüft werden müssen.', english: 'Bedauern/Kritik mit Passiv und Modalverb.', breakdown: 'hätte … werden müssen.' },
+        { german: 'Man könnte argumentieren, dass die Maßnahme sozial unausgewogen ist.', english: 'Eine vorsichtige wissenschaftliche Aussage.', breakdown: 'man könnte argumentieren.' },
+        { german: 'Eine frühere Information wäre aus unserer Sicht hilfreich gewesen.', english: 'Diplomatische Kritik.', breakdown: 'wäre … gewesen (diplomatisch).' },
+        { german: 'Ohne die Unterstützung der Kolleginnen wäre das Projekt kaum gelungen.', english: 'Eine irreale Bedingung ohne „wenn“.', breakdown: 'irreale Bedingung ohne „wenn“.' },
+        { german: 'Es ließe sich einwenden, dass die Stichprobe zu klein ist.', english: 'Eine elegante formelle Alternative zu „würde sich einwenden lassen“.', breakdown: 'ließe sich (elegant).' },
+        { german: 'Würde man nur die Kosten betrachten, käme man zu einem anderen Ergebnis.', english: '„würde“ und die ursprüngliche Form „käme“ gemischt.', breakdown: 'würde + käme.' },
+        { german: 'Die Entscheidung dürfte vor allem politisch motiviert gewesen sein.', english: '„dürfte“ drückt eine vorsichtige Wahrscheinlichkeit aus.', breakdown: 'dürfte (Wahrscheinlichkeit).' },
+        { german: 'Ich wünschte, die Diskussion wäre sachlicher geführt worden.', english: 'Ein Wunsch über die irreale Vergangenheit im Passiv.', breakdown: 'wäre … worden.' }
       ],
       comparisons: [
-        { concept: 'Könnte vs dürfte', explanation: 'Könnte expresses possibility; dürfte often expresses cautious probability.' },
-        { concept: 'Würde vs original forms', explanation: 'Würde is neutral and safe; käme/ginge/nähme can sound elegant or formal when used naturally.' }
+        { concept: '„könnte“ oder „dürfte“?', explanation: '„könnte“ drückt eine Möglichkeit aus; „dürfte“ oft eine vorsichtige Wahrscheinlichkeit.' },
+        { concept: '„würde“ oder ursprüngliche Formen?', explanation: '„würde“ ist neutral und sicher; käme/ginge/nähme klingen elegant und formell, wenn man sie natürlich benutzt.' }
       ],
       quickSummary: [
-        'Unreal past uses hätte/wäre + participle.',
-        'Regret/criticism often uses hätte ... sollen/können/müssen.',
-        'C1 diplomacy softens criticism with conditional wording.',
-        'Cautious claims use könnte, dürfte, ließe sich, wäre denkbar.'
+        'Die irreale Vergangenheit nimmt hätte/wäre + Partizip.',
+        'Bedauern/Kritik nimmt oft „hätte … sollen/können/müssen“.',
+        'C1-Diplomatie mildert Kritik durch konditionale Formulierung ab.',
+        'Vorsichtige Aussagen nehmen könnte, dürfte, „ließe sich“, „wäre denkbar“.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'How do you form unreal past?', answer: 'hätte/wäre + Partizip II.', explanation: 'Würde is not the normal form for unreal past.' },
-        { question: 'What does "Das hätte geprüft werden müssen" express?', answer: 'A missed necessity or criticism.', explanation: 'It says it should have been checked.' }
+        { question: 'Wie bildest du die irreale Vergangenheit?', answer: 'hätte/wäre + Partizip II.', explanation: '„würde“ ist nicht die übliche Form für die irreale Vergangenheit.' },
+        { question: 'Was drückt „Das hätte geprüft werden müssen“ aus?', answer: 'Eine verpasste Notwendigkeit oder Kritik.', explanation: 'Es sagt: Es hätte geprüft werden sollen.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Wenn ich das gewusst ___, hätte ich anders reagiert.', answer: 'hätte', explanation: 'Unreal past condition uses hätte.' },
-        { sentence: 'Das hätte früher entschieden werden ___.', answer: 'müssen', explanation: 'Passive modal regret ends with werden müssen.' }
+        { sentence: 'Wenn ich das gewusst ___, hätte ich anders reagiert.', answer: 'hätte', explanation: 'Die irreale Bedingung in der Vergangenheit nimmt „hätte“.' },
+        { sentence: 'Das hätte früher entschieden werden ___.', answer: 'müssen', explanation: 'Das Passiv mit Bedauern endet auf „werden müssen“.' }
       ],
       multipleChoice: [
-        { question: 'Which sentence expresses cautious academic possibility?', options: ['Das ist sicher falsch.', 'Man könnte argumentieren, dass die Daten begrenzt sind.', 'Du hast keine Ahnung.'], correctIndex: 1, explanation: 'Man könnte argumentieren hedges the claim.' }
+        { question: 'Welcher Satz drückt eine vorsichtige wissenschaftliche Möglichkeit aus?', options: ['Das ist sicher falsch.', 'Man könnte argumentieren, dass die Daten begrenzt sind.', 'Du hast keine Ahnung.'], correctIndex: 1, explanation: '„man könnte argumentieren“ mildert die Aussage ab.' }
       ],
       sentenceBuild: [
-        { prompt: 'Say diplomatically: The decision should have been explained more clearly.', correctAnswer: 'Die Entscheidung hätte klarer erklärt werden sollen.', explanation: 'Use hätte + participle + werden + sollen.' }
+        { prompt: 'Sag diplomatisch: Man hätte die Entscheidung klarer erklären sollen.', correctAnswer: 'Die Entscheidung hätte klarer erklärt werden sollen.', explanation: 'hätte + Partizip + werden + sollen.' }
       ]
     },
     reviewCards: [
-      { front: 'Unreal past', back: 'Wenn ich das gewusst hätte, hätte ich...' },
-      { front: 'Diplomatic criticism', back: 'Das hätte früher geprüft werden müssen.' }
+      { front: 'Irreale Vergangenheit', back: 'Wenn ich das gewusst hätte, hätte ich …' },
+      { front: 'Diplomatische Kritik', back: 'Das hätte früher geprüft werden müssen.' }
     ],
     relatedTopics: ['c1-register-style-control', 'c1-passive-advanced']
   }),
   createC1Topic({
     id: 'c1-indirect-style-news-academic',
     category: 'Formal German',
-    title: 'Indirect Style in News and Academic German',
-    shortDescription: 'Recognize and produce indirect style in reports, minutes, research summaries, and formal statements.',
-    whyItMatters: 'C1 texts often summarize positions without saying whether the writer agrees. This is a core reading skill for news and academic German.',
+    title: 'Der indirekte Stil in Nachrichten und wissenschaftlichen Texten',
+    shortDescription: 'Den indirekten Stil in Berichten, Protokollen, Forschungszusammenfassungen und offiziellen Aussagen erkennen und bilden.',
+    whyItMatters: 'C1-Texte fassen oft Positionen zusammen, ohne zu sagen, ob der Schreiber zustimmt. Das ist eine zentrale Lesefähigkeit für Nachrichten und wissenschaftliches Deutsch.',
     difficulty: 'hard',
     estimatedMinutes: 40,
     prerequisites: ['c1-konjunktiv-i-advanced'],
     tags: ['reported speech', 'news', 'academic German', 'indirect style'],
     lesson: {
-      overview: 'Indirect style combines reporting verbs, Konjunktiv I, nominal phrases, passive, and cautious connectors to summarize claims precisely.',
-      coreRule: 'Use indirect style to attribute claims clearly: name the source, mark reported information, and avoid mixing your evaluation with the reported position.',
+      overview: 'Der indirekte Stil verbindet Redeverben, Konjunktiv I, Nominalphrasen, Passiv und vorsichtige Konnektoren, um Aussagen genau zusammenzufassen.',
+      coreRule: 'Nutze den indirekten Stil, um Aussagen klar zuzuordnen: Nenne die Quelle, kennzeichne die weitergegebene Information und vermische deine Bewertung nicht mit der wiedergegebenen Position.',
       detailedExplanation: [
-        'Reporting verbs include erklären, betonen, angeben, mitteilen, behaupten, einräumen, fordern, warnen, and darauf hinweisen.',
-        'The choice of reporting verb adds stance. Behaupten is more skeptical than erklären; einräumen signals concession.',
-        'Indirect questions use ob/w-words and can combine with Konjunktiv I in formal writing.',
-        'Reported commands or recommendations often use sollen.',
-        'Academic summaries often use formulas like Die Studie kommt zu dem Schluss, dass ... or Die Autorin weist darauf hin, dass ...'
+        'Redeverben: erklären, betonen, angeben, mitteilen, behaupten, einräumen, fordern, warnen und darauf hinweisen.',
+        'Die Wahl des Redeverbs zeigt eine Haltung. „behaupten“ ist skeptischer als „erklären“; „einräumen“ zeigt ein Zugeständnis.',
+        'Indirekte Fragen nehmen „ob“ oder ein W-Wort und lassen sich im formellen Schreiben mit dem Konjunktiv I verbinden.',
+        'Weitergegebene Aufforderungen oder Empfehlungen stehen oft mit „sollen“.',
+        'Wissenschaftliche Zusammenfassungen nehmen oft Formeln wie „Die Studie kommt zu dem Schluss, dass …“ oder „Die Autorin weist darauf hin, dass …“.'
       ],
       structurePatterns: [
         'Quelle + erklärt/betont/gibt an, + Konjunktiv I',
-        'Quelle + weist darauf hin, dass ...',
-        'Quelle + fordert, + subject + solle/sollten ...',
-        'Die Studie kommt zu dem Ergebnis, dass ...',
-        'Dem Bericht zufolge + V2'
+        'Quelle + weist darauf hin, dass …',
+        'Quelle + fordert, + Subjekt + solle/sollten …',
+        'Die Studie kommt zu dem Ergebnis, dass …',
+        'Dem Bericht zufolge + Verb auf Position 2'
       ],
       memoryTips: [
-        'Reporting verbs carry attitude.',
-        'Behaupten creates more distance than sagen.',
-        'Sollen is the workhorse for reported demands.'
+        'Redeverben tragen eine Haltung.',
+        '„behaupten“ schafft mehr Distanz als „sagen“.',
+        '„sollen“ ist das Standardverb für weitergegebene Forderungen.'
       ],
       commonMistakes: [
         {
-          mistake: 'Using one reporting verb for every source.',
-          whyWrong: 'Sagen is often too vague for C1 writing.',
-          correctForm: 'Use betonen, einräumen, fordern, warnen, angeben, darlegen, darauf hinweisen.'
+          mistake: 'Für jede Quelle nur ein Redeverb benutzen.',
+          whyWrong: '„sagen“ ist für C1-Texte oft zu vage.',
+          correctForm: 'Nimm betonen, einräumen, fordern, warnen, angeben, darlegen, darauf hinweisen.'
         },
         {
-          mistake: 'Blending your own opinion with reported claims.',
-          whyWrong: 'Academic summaries must separate source position and evaluation.',
-          correctForm: 'Die Autorin argumentiert, dass ...; kritisch bleibt jedoch ...'
+          mistake: 'Die eigene Meinung mit den wiedergegebenen Aussagen vermischen.',
+          whyWrong: 'Wissenschaftliche Zusammenfassungen müssen Position und Bewertung trennen.',
+          correctForm: 'Die Autorin argumentiert, dass …; kritisch bleibt jedoch …'
         },
         {
-          mistake: 'Forgetting sollen in reported commands.',
-          whyWrong: 'Reported demands often use sollen.',
+          mistake: 'In weitergegebenen Forderungen „sollen“ vergessen.',
+          whyWrong: 'Weitergegebene Forderungen stehen oft mit „sollen“.',
           correctForm: 'Die Behörde forderte, die Unterlagen sollten nachgereicht werden.'
         }
       ],
       examples: [
-        { german: 'Die Studie kommt zu dem Ergebnis, flexible Arbeitszeiten erhöhten die Zufriedenheit.', english: 'The study concludes that flexible working hours increase satisfaction.', breakdown: 'Academic summary with Konjunktiv I replacement-style form.' },
-        { german: 'Der Autor weist darauf hin, dass die Daten nur begrenzt aussagekräftig seien.', english: 'The author points out that the data is only of limited significance.', breakdown: 'Reporting formula plus reported evaluation.' },
-        { german: 'Die Ministerin räumte ein, es habe Fehler in der Kommunikation gegeben.', english: 'The minister conceded that there had been errors in communication.', breakdown: 'Einräumen signals concession.' },
-        { german: 'Der Verband fordert, die Kosten sollten gerechter verteilt werden.', english: 'The association demands that the costs should be distributed more fairly.', breakdown: 'Reported demand with sollen and passive.' },
-        { german: 'Dem Bericht zufolge ist die Zahl der Beschwerden deutlich gestiegen.', english: 'According to the report, the number of complaints has increased significantly.', breakdown: 'Source phrase without Konjunktiv I, still attributed.' },
-        { german: 'Mehrere Expertinnen warnten, die Maßnahme könne unbeabsichtigte Folgen haben.', english: 'Several experts warned that the measure could have unintended consequences.', breakdown: 'Reported warning with modal Konjunktiv.' },
-        { german: 'Die Verwaltung teilte mit, ob weitere Nachweise erforderlich seien, werde im Einzelfall geprüft.', english: 'The administration announced that whether further evidence was required would be checked case by case.', breakdown: 'Reported indirect question with Konjunktiv I.' },
-        { german: 'Der Zeuge behauptete, er sei zum Zeitpunkt des Vorfalls nicht vor Ort gewesen.', english: 'The witness claimed he had not been on site at the time of the incident.', breakdown: 'Behauptete creates distance.' },
-        { german: 'Die Autorin argumentiert, der Begriff müsse enger definiert werden.', english: 'The author argues that the term must be defined more narrowly.', breakdown: 'Reported academic argument with modal passive.' }
+        { german: 'Die Studie kommt zu dem Ergebnis, flexible Arbeitszeiten erhöhten die Zufriedenheit.', english: 'Eine wissenschaftliche Zusammenfassung mit einer Konjunktiv-I-Ersatzform.', breakdown: 'erhöhten (Ersatzform).' },
+        { german: 'Der Autor weist darauf hin, dass die Daten nur begrenzt aussagekräftig seien.', english: 'Eine Redeformel plus eine wiedergegebene Bewertung.', breakdown: 'weist darauf hin + seien.' },
+        { german: 'Die Ministerin räumte ein, es habe Fehler in der Kommunikation gegeben.', english: '„einräumen“ zeigt ein Zugeständnis.', breakdown: 'einräumen (Zugeständnis).' },
+        { german: 'Der Verband fordert, die Kosten sollten gerechter verteilt werden.', english: 'Eine weitergegebene Forderung mit „sollen“ und Passiv.', breakdown: 'fordern + sollten.' },
+        { german: 'Dem Bericht zufolge ist die Zahl der Beschwerden deutlich gestiegen.', english: 'Ein Quellen-Ausdruck ohne Konjunktiv I, aber trotzdem zugeordnet.', breakdown: 'Dem Bericht zufolge.' },
+        { german: 'Mehrere Expertinnen warnten, die Maßnahme könne unbeabsichtigte Folgen haben.', english: 'Eine weitergegebene Warnung mit modalem Konjunktiv.', breakdown: 'warnen + könne.' },
+        { german: 'Die Verwaltung teilte mit, ob weitere Nachweise erforderlich seien, werde im Einzelfall geprüft.', english: 'Eine weitergegebene indirekte Frage mit Konjunktiv I.', breakdown: 'ob … seien, werde geprüft.' },
+        { german: 'Der Zeuge behauptete, er sei zum Zeitpunkt des Vorfalls nicht vor Ort gewesen.', english: '„behaupten“ schafft Distanz.', breakdown: 'behaupten (Distanz).' },
+        { german: 'Die Autorin argumentiert, der Begriff müsse enger definiert werden.', english: 'Ein weitergegebenes wissenschaftliches Argument mit modalem Passiv.', breakdown: 'argumentieren + müsse.' }
       ],
       comparisons: [
-        { concept: 'Betonen vs einräumen', explanation: 'Betonen highlights what the source stresses; einräumen reports a concession or admission.' },
-        { concept: 'Dem Bericht zufolge vs Der Bericht sagt', explanation: 'Dem Bericht zufolge is more concise and formal.' }
+        { concept: '„betonen“ oder „einräumen“?', explanation: '„betonen“ hebt hervor, was die Quelle betont; „einräumen“ gibt ein Zugeständnis wieder.' },
+        { concept: '„Dem Bericht zufolge“ oder „Der Bericht sagt“?', explanation: '„Dem Bericht zufolge“ ist knapper und formeller.' }
       ],
       quickSummary: [
-        'Indirect style attributes claims to sources.',
-        'Reporting verbs express stance and function.',
-        'Konjunktiv I marks distance in formal reports.',
-        'Academic summaries separate source claim from your evaluation.'
+        'Der indirekte Stil ordnet Aussagen einer Quelle zu.',
+        'Redeverben drücken Haltung und Funktion aus.',
+        'Der Konjunktiv I schafft Distanz in formellen Berichten.',
+        'Wissenschaftliche Zusammenfassungen trennen die Quelle von der eigenen Bewertung.'
       ]
     },
     practice: {
       quickChecks: [
-        { question: 'Which verb is more skeptical: erklären or behaupten?', answer: 'Behaupten.', explanation: 'It suggests the claim may be disputed.' },
-        { question: 'What modal is common in reported demands?', answer: 'Sollen.', explanation: 'Reported commands/recommendations often use sollen.' }
+        { question: 'Welches Verb ist skeptischer: erklären oder behaupten?', answer: 'behaupten', explanation: 'Es deutet an, dass die Aussage strittig sein könnte.' },
+        { question: 'Welches Modalverb ist in weitergegebenen Forderungen üblich?', answer: 'sollen', explanation: 'Weitergegebene Forderungen und Empfehlungen stehen oft mit „sollen“.' }
       ],
       fillInTheBlank: [
-        { sentence: 'Der Verband forderte, die Kosten ___ gerechter verteilt werden.', answer: 'sollten', explanation: 'Reported demand with sollen.' },
-        { sentence: 'Die Ministerin räumte ein, es ___ Fehler gegeben.', answer: 'habe', explanation: 'Konjunktiv I perfect with habe.' }
+        { sentence: 'Der Verband forderte, die Kosten ___ gerechter verteilt werden.', answer: 'sollten', explanation: 'Weitergegebene Forderung mit „sollen“.' },
+        { sentence: 'Die Ministerin räumte ein, es ___ Fehler gegeben.', answer: 'habe', explanation: 'Konjunktiv I der Vergangenheit mit „habe“.' }
       ],
       multipleChoice: [
-        { question: 'Which source phrase is most formal?', options: ['Der Bericht sagt', 'Dem Bericht zufolge', 'Der Bericht redet davon'], correctIndex: 1, explanation: 'Dem Bericht zufolge is a formal source phrase.' }
+        { question: 'Welcher Quellen-Ausdruck ist am formellsten?', options: ['Der Bericht sagt', 'Dem Bericht zufolge', 'Der Bericht redet davon'], correctIndex: 1, explanation: '„Dem Bericht zufolge“ ist ein formeller Quellen-Ausdruck.' }
       ],
       sentenceBuild: [
-        { prompt: 'Report formally: The expert warns that the measure could have consequences.', correctAnswer: 'Die Expertin warnt, die Maßnahme könne Folgen haben.', explanation: 'Use könne for reported modal possibility.' }
+        { prompt: 'Gib formell wieder: Die Expertin warnt: „Die Maßnahme kann Folgen haben.“', correctAnswer: 'Die Expertin warnt, die Maßnahme könne Folgen haben.', explanation: '„könne“ für die weitergegebene modale Möglichkeit.' }
       ]
     },
     reviewCards: [
-      { front: 'Reported demand', back: 'fordern, ... solle/sollten ...' },
-      { front: 'Formal source phrase', back: 'Dem Bericht zufolge ...' }
+      { front: 'Weitergegebene Forderung', back: 'fordern, … solle/sollten …' },
+      { front: 'Formeller Quellen-Ausdruck', back: 'Dem Bericht zufolge …' }
     ],
     relatedTopics: ['c1-konjunktiv-i-advanced', 'c1-formal-written-german']
   })
