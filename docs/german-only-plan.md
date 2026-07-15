@@ -22,6 +22,37 @@ Work through this file **top to bottom, one sub-section at a time**, ticking eac
 
 ---
 
+## 0a. Level-calibration rubric (explanation register) — the standard
+
+The German that *teaches* a topic must be **easier than the grammar it teaches**, so the
+learner spends effort on the new structure, not on decoding the prose. The rule is
+**explain each level in the language of the level just below it (target − 1).**
+
+| Topic level | Explanation prose | Example sentences | English? |
+|---|---|---|---|
+| A1 / A2 | — | — | **English** (explicit exception — do not translate) |
+| B1 | easy **A2–B1** German | B1 | none |
+| B2 | **B1** German | B2 | none |
+| C1 | **B2** German | C1 | none |
+| C2 | **C1** German | C2 | none |
+
+**Which text this applies to** (the *explanation* prose): `whyItMatters` · `shortDescription` (→ summary) ·
+`overview` · `coreRule` · `detailedExplanation[]` · `commonMistakes[].whyWrong` · `quickSummary[]` · `memoryTips[]`.
+**NOT** the model material: `examples[].german`, `structurePatterns[]`, `commonMistakes[].mistake`/`.correctForm`
+stay at the topic's real level (they are what the learner is aiming at). The `examples[].english` slot is the short easy-German gloss.
+
+**Rules that matter more than any vocab whitelist:**
+1. **Never explain a structure using that same structure.** Teach B1 Konjunktiv II in plain indicative, not in Konjunktiv II. This is the #1 lever for "reads easy."
+2. **Keep grammar terms** (*Akkusativ, Nebensatz, Konjunktiv II, Partizip*). They are required labels at that level — use them **consistently**, don't treat them as "hard vocab" to avoid.
+3. **One idea per sentence; short sentences; high-frequency words.** Sentence length carries more load than individual words. Rough ceilings for the *explanation* prose: B1 avg ≤ 12 / max ≤ 18 words, B2 ≤ 14 / ≤ 22, C1 ≤ 16 / ≤ 26, C2 ≤ 18 / ≤ 30.
+4. **A small controlled phrase bank per level** so every explanation at a level "sounds the same" (e.g. *"Man benutzt … , wenn …"*, *"Achtung:"*, *"Kurz gesagt:"*).
+
+Why not a strict "A1/A2-only for B1" whitelist: it forces clumsy circumlocution, makes prose *longer* (harder), and sometimes can't name the concept. "Target − 1 + short sentences + rule 1" gets the same readability without the stiffness.
+
+*(Audit helper: `de_readability.py` reports avg/max sentence length per topic so outliers surface for a manual fix. It prioritises; it does not auto-rewrite.)*
+
+---
+
 ## 1. Foundation — tooling ✅ DONE
 
 - [x] **1.1** `dump.py` — dumps a quiz to a plain-text file (the Windows console cannot print German/Unicode).

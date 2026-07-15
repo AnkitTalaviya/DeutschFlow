@@ -204,7 +204,7 @@ export const c1GrammarPart3: GrammarTopic[] = [
     tags: ['participles', 'relative clauses', 'formal German', 'adjectives'],
     lesson: {
       overview: 'Partizipialkonstruktionen erlauben viel Information vor dem Nomen: die von der Kommission vorgeschlagenen Änderungen.',
-      coreRule: 'Nimm das Partizip I für eine aktive/laufende Bedeutung, das Partizip II für eine abgeschlossene/passive Bedeutung — und halte die ganze Phrase vor dem Nomen, mit Adjektivendungen.',
+      coreRule: 'Nimm das Partizip I für eine aktive/laufende Bedeutung, das Partizip II für eine abgeschlossene/passive Bedeutung. Halte die ganze Phrase vor dem Nomen, mit Adjektivendungen.',
       detailedExplanation: [
         'Erweiterte Partizipphrasen können handelnde Personen, Zeitangaben, Adverbien und Präpositionalphrasen vor dem Partizip enthalten.',
         'Das Partizip I heißt oft: wer/was gerade etwas tut: die steigenden Kosten, die entscheidende Frage.',

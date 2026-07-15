@@ -322,18 +322,18 @@ export const b1GrammarPart1: GrammarTopic[] = [
     category: 'A2 Review',
     title: 'Adjektive, Wechselpräpositionen und Verben mit Präposition',
     shortDescription: 'Drei Systeme aus A2, die in B1-Texten viel wichtiger werden.',
-    whyItMatters: 'In einem B1-Satz kommen oft alle drei zusammen: Adjektivendungen, Ort oder Richtung und ein Verb mit fester Präposition.',
+    whyItMatters: 'In einem B1-Satz kommen oft alle drei zusammen. Das heißt: Adjektivendungen, Ort oder Richtung und ein Verb mit fester Präposition.',
     difficulty: 'hard',
     estimatedMinutes: 26,
     prerequisites: ['a2-adjective-endings-cases-intro', 'a2-two-way-prepositions-depth', 'a2-verbs-with-prepositions'],
     tags: ['a2 review', 'adjectives', 'prepositions', 'verb patterns'],
     lesson: {
-      overview: 'Bevor die B1-Grammatik schwerer wird, verbinden wir drei Systeme aus A2: die Adjektivendungen, die Wechselpräpositionen und die Verben mit fester Präposition.',
+      overview: 'Bevor die B1-Grammatik schwerer wird, verbinden wir drei Systeme aus A2. Das sind die Adjektivendungen, die Wechselpräpositionen und die Verben mit fester Präposition.',
       coreRule: 'Das Adjektiv passt sich dem Nomen an. Die Wechselpräposition wählt den Fall nach Ort oder Richtung. Verb + Präposition lernst du als festen Ausdruck.',
       detailedExplanation: [
         'In formellen E-Mails siehst du die Adjektivendungen überall: den neuen Vertrag, mit der zuständigen Mitarbeiterin.',
         'Die Wechselpräpositionen brauchst du weiter für Wohnungen, Büros und dafür, wo etwas liegt oder wohin du etwas legst.',
-        'Feste Ausdrücke wie warten auf, sprechen mit/über, sich kümmern um und sich freuen auf/über sind auf B1 sehr wichtig.',
+        'Feste Ausdrücke sind auf B1 sehr wichtig: warten auf, sprechen mit/über, sich kümmern um und sich freuen auf/über.',
         'Die Präposition bestimmt den Fall — auch dann, wenn das Verb in deiner Sprache anders funktioniert.',
         'Auf B1 kommen dazu die Formen mit da(r)- und wo(r)-. Sie bauen genau auf diesen festen Präpositionen auf.'
       ],
@@ -1282,7 +1282,7 @@ export const b1GrammarPart1: GrammarTopic[] = [
         'Nach „bevor“ steht das Ereignis, das SPÄTER kommt: Bevor ich ging, bezahlte ich. (Erst bezahlen, dann gehen.)',
         'Nach „nachdem“ steht das Ereignis, das FRÜHER war — sehr oft im Plusquamperfekt: Nachdem ich bezahlt hatte, ging ich.',
         '„während“ zeigt: Zwei Dinge passieren gleichzeitig. Während ich wartete, las ich die E-Mail.',
-        '„seitdem“ zeigt einen Startpunkt in der Vergangenheit, der bis heute wirkt: Seitdem ich umgezogen bin, fahre ich länger zur Arbeit.',
+        '„seitdem“ zeigt einen Startpunkt in der Vergangenheit, der bis heute wirkt. Beispiel: Seitdem ich umgezogen bin, fahre ich länger zur Arbeit.',
         'In allen vier Nebensätzen steht das Verb ganz am Ende.'
       ],
       structurePatterns: [

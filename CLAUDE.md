@@ -71,6 +71,8 @@ This is an **existing, shipping German-learning app with real users and real dat
 
 **FSRS upgrade (Phase 5):** SM2 → FSRS v4.5 math must be **backward-compatible** — migrate existing stability/difficulty/reviewHistory, never reset schedules.
 
+**German-only quizzes & grammar (B1+):** all quizzes and all B1–C2 grammar explanations are taught **in German only** (A1/A2 grammar stays English — explicit exception). The *explanation* prose is calibrated to **target − 1** (B1 explained in A2–B1, B2 in B1, C1 in B2, C2 in C1); example sentences stay at the topic's real level. Never name the source book/publisher anywhere. Full rubric + rules: `docs/german-only-plan.md` §0/§0a.
+
 ---
 
 ## Design system (source of truth: `deutschflow-tokens.json`)

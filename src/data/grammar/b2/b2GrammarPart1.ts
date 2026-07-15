@@ -20,7 +20,7 @@ export const b2GrammarPart1: GrammarTopic[] = [
         'Das Passiv wird häufiger — in Behördentexten, in offiziellen Briefen, in Nachrichten und im Beruf.',
         'Relativsätze geben nicht mehr nur eine Zusatzinformation. Sie fassen wiederholte Gedanken zusammen und verhindern einen abgehackten Stil.',
         'Der Konjunktiv II ist nicht mehr nur höflich. Er drückt jetzt auch hypothetische Überlegungen, vorsichtige Kritik und formelle Bitten aus.',
-        'Die Wortstellung wird zum Mittel der Betonung: Die erste Position zeigt das Thema oder einen Gegensatz, das Satzende trägt oft die wichtige neue Information.'
+        'Die Wortstellung wird zum Mittel der Betonung. Die erste Position zeigt das Thema oder einen Gegensatz. Das Satzende trägt oft die wichtige neue Information.'
       ],
       structurePatterns: [
         'Hauptsatz + Nebensatz + Relativsatz',
@@ -108,7 +108,7 @@ export const b2GrammarPart1: GrammarTopic[] = [
       coreRule: 'Stell Bekanntes nach vorne. Stell Neues oder Betontes ans Ende — oder zum Gegensatz an den Satzanfang.',
       detailedExplanation: [
         'Die normale Wortstellung im Hauptsatz ist: Subjekt + konjugiertes Verb + Mittelfeld + letzter Verbteil. Jedes Element kann auf Position 1 rücken (Vorfeldbesetzung).',
-        'Vorfeldbesetzung: Steht ein Adverb, ein Objekt oder eine Partizipialphrase auf Position 1, folgt das Subjekt hinter dem Verb — und dieses Element wird zum Thema des Satzes.',
+        'Vorfeldbesetzung: Steht ein Adverb, ein Objekt oder eine Partizipialphrase auf Position 1, folgt das Subjekt hinter dem Verb. Dieses Element wird dann zum Thema des Satzes.',
         'Das Mittelfeld hat eine eigene Ordnung: Pronomen vor Nomen, Kurzes vor Langem, Bekanntes vor Neuem, „nicht“ eher am Ende.',
         'Die Satzklammer ist mächtig: Schwere Teile wie erweiterte Infinitive oder Partizipphrasen können hinter die Klammer wandern — das nennt man Ausklammerung.',
         'Kontrastfokus: Man wiederholt eine Struktur und tauscht ein Element aus. „Nicht Hans, sondern Klaus hat das getan.“',
@@ -389,14 +389,14 @@ export const b2GrammarPart1: GrammarTopic[] = [
     prerequisites: ['b1-relative-clauses', 'b2-word-order-advanced'],
     tags: ['relative clauses', 'was', 'wer', 'advanced grammar'],
     lesson: {
-      overview: 'B2-Relativsätze gehen über das einfache Muster „der/die/das + Verb am Ende“ hinaus: „was“ (für ganze Sätze oder unbestimmte Bezugswörter), „wer“ (wer auch immer) und Präposition + Relativpronomen.',
+      overview: 'B2-Relativsätze gehen über das einfache Muster „der/die/das + Verb am Ende“ hinaus. Dazu kommen: „was“ (für ganze Sätze oder unbestimmte Bezugswörter), „wer“ (wer auch immer) und Präposition + Relativpronomen.',
       coreRule: 'Das Relativpronomen richtet sich in Genus und Numerus nach dem Bezugswort. Seinen Fall bekommt es aus seiner Rolle IM Relativsatz.',
       detailedExplanation: [
         'Die normalen Relativpronomen sehen aus wie der Artikel, aber im Genitiv und im Dativ Plural anders: der/die/das (Nom.), den/die/das (Akk.), dem/der/dem (Dat.), dessen/deren/dessen (Gen.); denen (Dativ Plural).',
         '„was“ als Relativpronomen: nach neutralen unbestimmten Wörtern (alles, nichts, etwas, vieles, manches, das Beste) und nach einem ganzen Hauptsatz.',
         '„wer“ leitet einen freien Relativsatz ein (ohne Bezugswort): „Wer früh aufsteht, hat mehr vom Tag.“',
         'Präposition + Relativpronomen: Ist das Bezugswort eine Person, nimm Präposition + dem/der/denen. Ist es eine Sache, nimm Präposition + dem/der oder eine wo-Form.',
-        'wo-Formen im Relativsatz: „Das ist das Buch, worüber wir gesprochen haben“ (Sache) — aber „Das ist der Kollege, über den wir gesprochen haben“ (Person).',
+        'wo-Formen im Relativsatz: „Das ist das Buch, worüber wir gesprochen haben“ (Sache). Bei Personen dagegen: „Das ist der Kollege, über den wir gesprochen haben“.',
         'Das erweiterte Partizipialattribut ist die geschriebene Alternative zum Relativsatz: „der auf dem Tisch liegende Bericht“ = „der Bericht, der auf dem Tisch liegt“.',
         'Verschachtelte Relativsätze kommen in formellen Texten vor: Der innere Satz endet erst ganz mit dem Verb, bevor der äußere weitergeht.'
       ],

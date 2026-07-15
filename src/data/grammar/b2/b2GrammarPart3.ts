@@ -112,7 +112,7 @@ export const b2GrammarPart3: GrammarTopic[] = [
         'Verben mit Genitiv-Objekt (meist formell/literarisch): sich bedienen + Gen., sich erinnern + Gen. (gehoben), bedürfen + Gen., Erwähnung finden + Gen.',
         'Verben mit fester Präposition auf B2 — eine Auswahl: sich kümmern um (Akk.), sich bewerben um (Akk.), bitten um (Akk.), kämpfen für (Akk.), plädieren für (Akk.), zweifeln an (Dat.), leiden unter (Dat.), profitieren von (Dat.), stammen aus (Dat.), hinweisen auf (Akk.), verzichten auf (Akk.), sich verlassen auf (Akk.), bestehen aus (Dat.), sich handeln um (Akk.), rechnen mit (Dat.), warnen vor (Dat.), schützen vor (Dat.), sich unterscheiden von (Dat.).',
         'Verben mit zu-Infinitiv: versuchen, beschließen, beabsichtigen, sich weigern, versäumen, vergessen, drohen, anfangen/beginnen — mit „zu“ + Infinitiv und einem Komma vor dem zu-Satz.',
-        'dass-Satz statt zu-Infinitiv: Bei verschiedenen Subjekten steht der dass-Satz: „Ich bitte dich, dass du kommst“ — bei gleichem Subjekt der zu-Infinitiv: „Ich bitte dich zu kommen.“',
+        'dass-Satz statt zu-Infinitiv: Bei verschiedenen Subjekten steht der dass-Satz: „Ich bitte dich, dass du kommst“. Bei gleichem Subjekt steht der zu-Infinitiv: „Ich bitte dich zu kommen.“',
         'Ein ganzer Satz als Objekt: wissen, glauben, denken, vermuten, annehmen, behaupten, zugeben, erwarten + dass-Satz.',
         'Verben mit einem Satz als Subjekt (unpersönlich): Es zeigt sich, dass … / Es gilt, dass … / Es kommt darauf an, ob …'
       ],

@@ -144,7 +144,7 @@ export const b1GrammarPart2: GrammarTopic[] = [
     prerequisites: ['a2-dative-prepositions'],
     tags: ['dative', 'plural', 'noun endings'],
     lesson: {
-      overview: 'Im Dativ Plural bekommen viele Nomen ein extra -n — aber nur, wenn der Plural nicht schon auf -n oder -s endet.',
+      overview: 'Im Dativ Plural bekommen viele Nomen ein extra -n. Aber nur dann, wenn der Plural nicht schon auf -n oder -s endet.',
       coreRule: 'Dativ Plural: den + Nomen im Plural + oft -n. mit den Kindern, bei den Freunden, von den Kollegen.',
       detailedExplanation: [
         'Der Artikel im Dativ Plural ist immer „den“.',
@@ -269,7 +269,7 @@ export const b1GrammarPart2: GrammarTopic[] = [
     category: 'Cases',
     title: 'Adjektivendungen — die große Wiederholung',
     shortDescription: 'Die Endungen nach dem bestimmten Artikel, nach „ein“ und ganz ohne Artikel.',
-    whyItMatters: 'Auf B1 schreibst du Ausdrücke wie „mit dem neuen Vertrag“ und „wegen eines wichtigen Termins“ — da muss die Endung sitzen.',
+    whyItMatters: 'Auf B1 schreibst du Ausdrücke wie „mit dem neuen Vertrag“ und „wegen eines wichtigen Termins“. Da muss die Endung sitzen.',
     difficulty: 'hard',
     estimatedMinutes: 30,
     prerequisites: ['a2-adjective-endings-definite', 'a2-adjective-endings-indefinite', 'a2-adjective-endings-no-article'],
@@ -341,7 +341,7 @@ export const b1GrammarPart2: GrammarTopic[] = [
     tags: ['adjectives', 'nominalization', 'nouns'],
     lesson: {
       overview: 'Im Deutschen kann ein Adjektiv zu einem Nomen werden. Dann schreibt man es groß — die Adjektivendung bleibt.',
-      coreRule: 'Ein Adjektiv als Nomen schreibt man groß und dekliniert es wie ein Adjektiv: der Alte, die Neue, etwas Wichtiges.',
+      coreRule: 'Ein Adjektiv als Nomen schreibt man groß und dekliniert es wie ein Adjektiv. Beispiele: der Alte, die Neue, etwas Wichtiges.',
       detailedExplanation: [
         'Für Menschen: der Alte, die Neue, die Kranken.',
         'Für abstrakte Dinge nimmst du etwas/nichts/viel/wenig + Adjektiv mit -es: etwas Schönes, nichts Neues.',
@@ -466,7 +466,7 @@ export const b1GrammarPart2: GrammarTopic[] = [
     category: 'Verb Patterns',
     title: 'Die Formen mit da(r)- und wo(r)-',
     shortDescription: 'darauf, daran, damit, worauf, woran und womit — für Sachen und Ideen.',
-    whyItMatters: 'Mit diesen Formen klingt dein Deutsch viel natürlicher, wenn du auf ein Thema, ein Problem oder einen Plan zurückkommst.',
+    whyItMatters: 'Mit diesen Formen klingt dein Deutsch viel natürlicher. Das gilt, wenn du auf ein Thema, ein Problem oder einen Plan zurückkommst.',
     difficulty: 'hard',
     estimatedMinutes: 28,
     prerequisites: ['a2-preposition-question-words', 'b1-verbs-with-prepositions-depth'],
@@ -732,7 +732,7 @@ export const b1GrammarPart2: GrammarTopic[] = [
     prerequisites: ['a2-zu-infinitive-common', 'b1-scheinen-anfangen-aufhoeren-versuchen'],
     tags: ['infinitive clauses', 'zu infinitive'],
     lesson: {
-      overview: 'Auf B1 steht der Infinitiv mit „zu“ nicht mehr nur in ein paar festen Sätzen — du brauchst ihn überall.',
+      overview: 'Auf B1 steht der Infinitiv mit „zu“ nicht mehr nur in ein paar festen Sätzen. Du brauchst ihn jetzt überall.',
       coreRule: '„zu“ + Infinitiv steht nach vielen Verben, Adjektiven und Nomen. Nach einem Modalverb steht NIE „zu“.',
       detailedExplanation: [
         'Häufige Verben: versuchen, vergessen, anfangen, aufhören, planen, hoffen.',
@@ -1320,7 +1320,7 @@ export const b1GrammarPart2: GrammarTopic[] = [
     tags: ['subordinate clauses', 'word order', 'verb-final'],
     lesson: {
       overview: 'Im Nebensatz steht das konjugierte Verb am Ende. Wenn mehrere Verbteile zusammenkommen, musst du die Reihenfolge genau kennen.',
-      coreRule: 'Im Nebensatz steht das konjugierte Verb (das Hilfsverb oder das Modalverb) ganz am Ende — hinter dem Partizip oder dem Infinitiv.',
+      coreRule: 'Im Nebensatz steht das konjugierte Verb (das Hilfsverb oder das Modalverb) ganz am Ende. Es steht hinter dem Partizip oder dem Infinitiv.',
       detailedExplanation: [
         'Einfach: …, weil ich krank bin.',
         'Perfekt: …, weil ich den Termin verpasst habe. (Erst das Partizip, dann „habe“.)',

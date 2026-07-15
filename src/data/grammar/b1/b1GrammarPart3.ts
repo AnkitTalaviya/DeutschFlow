@@ -13,7 +13,7 @@ export const b1GrammarPart3: GrammarTopic[] = [
     prerequisites: ['b1-connector-effects'],
     tags: ['connectors', 'writing', 'word order'],
     lesson: {
-      overview: 'Mit diesen Konnektoren fließt dein Text: Aus einem Grund folgt eine Folge — oder es kommt anders, als man denkt.',
+      overview: 'Mit diesen Konnektoren fließt dein Text. Aus einem Grund folgt eine Folge — oder es kommt anders, als man denkt.',
       coreRule: 'deshalb, deswegen, daher, trotzdem, dennoch, allerdings und jedoch stehen auf Position 1. Danach kommt sofort das Verb.',
       detailedExplanation: [
         'deshalb, deswegen und daher nennen die FOLGE. Sie zeigen zurück auf einen Grund, den du schon genannt hast.',
@@ -1101,7 +1101,7 @@ export const b1GrammarPart3: GrammarTopic[] = [
       overview: 'Eine formelle E-Mail hat immer den gleichen Bauplan: höfliche Anrede, klares Problem, höfliche Bitte, formeller Schluss.',
       coreRule: 'Nenne den Grund, beschreibe das Problem ruhig, bitte höflich um etwas — und schließe mit einer festen Grußformel.',
       detailedExplanation: [
-        'Beginne mit „Sehr geehrte Damen und Herren“ — oder mit „Sehr geehrte Frau …“ / „Sehr geehrter Herr …“, wenn du den Namen kennst.',
+        'Beginne mit „Sehr geehrte Damen und Herren“. Kennst du den Namen, schreibe „Sehr geehrte Frau …“ / „Sehr geehrter Herr …“.',
         'Ordne deine Information mit hiermit, bezüglich, leider und daher.',
         'Bitte höflich mit könnten, würden, „ich bitte Sie“ oder „ich wäre Ihnen dankbar“.',
         'Beschreibe eine Beschwerde ruhig und sachlich: Die Heizung funktioniert seit Montag nicht.',
@@ -1306,7 +1306,7 @@ export const b1GrammarPart3: GrammarTopic[] = [
     category: 'Everyday Structures',
     title: 'Termine, Symptome und Behörden',
     shortDescription: 'Einen Termin machen, Beschwerden beschreiben und Probleme mit dem Amt erklären.',
-    whyItMatters: 'Genau das brauchst du im Alltag in Deutschland: beim Arzt, auf dem Amt, bei der Versicherung und beim Vermieter.',
+    whyItMatters: 'Genau das brauchst du im Alltag in Deutschland. Zum Beispiel beim Arzt, auf dem Amt, bei der Versicherung und beim Vermieter.',
     difficulty: 'medium',
     estimatedMinutes: 30,
     prerequisites: ['b1-reported-questions', 'b1-formal-emails-complaints', 'b1-everyday-advice'],

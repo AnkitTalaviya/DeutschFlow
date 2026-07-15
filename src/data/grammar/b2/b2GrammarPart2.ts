@@ -17,12 +17,12 @@ export const b2GrammarPart2: GrammarTopic[] = [
       coreRule: 'Nimm den Konjunktiv II immer dann, wenn du zeigen willst: Die Situation ist hypothetisch, irreal, distanziert oder abgemildert. Du bildest ihn aus dem Präteritum-Stamm + Endungen oder mit „würde“ + Infinitiv.',
       detailedExplanation: [
         'Direkte Konjunktiv-II-Formen häufiger Verben (auswendig lernen): hätte, wäre, könnte, müsste, dürfte, sollte, wollte, wüsste, gäbe, käme, ginge, bliebe, stünde, läge, hieße, ließe.',
-        '„würde“ + Infinitiv: bevorzugt bei regelmäßigen Verben und in der gesprochenen Sprache, wenn die Konjunktiv-II-Form gleich wie das Präteritum aussieht: „er würde kaufen“ (weil „er kaufte“ mehrdeutig ist).',
+        '„würde“ + Infinitiv: bevorzugt bei regelmäßigen Verben und in der gesprochenen Sprache. Man nimmt es, wenn die Konjunktiv-II-Form gleich wie das Präteritum aussieht: „er würde kaufen“ (weil „er kaufte“ mehrdeutig ist).',
         'Konjunktiv II der Vergangenheit (hätte/wäre + Partizip II): drückt irreale Bedingungen in der Vergangenheit und Bedauern aus. „Wenn er rechtzeitig gekommen wäre, hätten wir begonnen.“',
         'Irreale Vergleiche mit „als ob“ / „als wenn“ + Konjunktiv II: „Er tut so, als ob er alles wüsste“ (Verb am Ende nach „als ob“); „Er tut so, als wüsste er alles“ (Verb auf Position 2 nach „als“ ohne „ob“).',
         'Vorsichtige Aussagen: könnte, dürfte, möchte, würde + vielleicht/möglicherweise, um eine Behauptung abzumildern. „Diese Ergebnisse könnten darauf hinweisen, dass …“',
         'Doppelte Konjunktiv-II-Kette: „Wenn ich Zeit gehabt hätte, wäre ich früher gekommen“ — beide Sätze stehen im Konjunktiv II der Vergangenheit.',
-        'Konjunktiv II in der indirekten Rede (formelle Alternative zum Konjunktiv I): Wenn Konjunktiv I und Indikativ gleich aussehen, nimmst du den Konjunktiv II. „Er sagte, er käme morgen“ (käme, weil „komme“ mehrdeutig ist).'
+        'Konjunktiv II in der indirekten Rede ist die formelle Alternative zum Konjunktiv I. Wenn Konjunktiv I und Indikativ gleich aussehen, nimmst du den Konjunktiv II. „Er sagte, er käme morgen“ (käme, weil „komme“ mehrdeutig ist).'
       ],
       structurePatterns: [
         'Wenn + Konjunktiv II, Konjunktiv II (irreale Gegenwart)',
@@ -105,7 +105,7 @@ export const b2GrammarPart2: GrammarTopic[] = [
     prerequisites: ['b1-passive-voice', 'b2-konjunktiv2-advanced'],
     tags: ['passive', 'Zustandspassiv', 'Vorgangspassiv', 'advanced', 'formal'],
     lesson: {
-      overview: 'Über das einfache werden-Passiv (Vorgangspassiv) hinaus kommen auf B2 das Zustandspassiv (sein + Partizip II), das Passiv in komplexen Zeiten (auch im Konjunktiv II) und die Ersatzformen dazu.',
+      overview: 'Das einfache werden-Passiv (Vorgangspassiv) kennst du schon. Auf B2 kommen dazu: das Zustandspassiv (sein + Partizip II), das Passiv in komplexen Zeiten (auch im Konjunktiv II) und die Ersatzformen.',
       coreRule: 'Vorgangspassiv (werden + Partizip II) = der Vorgang. Zustandspassiv (sein + Partizip II) = der Zustand als Ergebnis.',
       detailedExplanation: [
         'Zeiten des Vorgangspassivs: Präsens (wird geprüft), Präteritum (wurde geprüft), Perfekt (ist geprüft worden), Plusquamperfekt (war geprüft worden), Futur I (wird geprüft werden), Konjunktiv II Gegenwart (würde geprüft werden), Konjunktiv II Vergangenheit (wäre geprüft worden).',
