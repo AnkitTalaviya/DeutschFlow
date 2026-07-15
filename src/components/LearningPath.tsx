@@ -2,8 +2,9 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   ArrowLeft,
-  BookCheck,
+  BookOpen,
   CheckCircle2,
+  ChevronRight,
   GraduationCap,
   Loader2,
   Search,
@@ -20,75 +21,274 @@ import { useContentSearch } from '../hooks/useContentSearch';
 import { useGrammarProgress } from '../hooks/useGrammarProgress';
 import { useGrammarTopics } from '../hooks/useGrammarTopics';
 import { normalizeGrammarTopic } from '../lib/content/appwriteContent';
-import { cn } from '../lib/utils';
+import { colors, fonts, radius, transition } from '../lib/theme/tokens';
 import type { AppView, CEFRLevel } from '../types';
+import { CEFRBadge } from './ui/Badge';
 import { GRAMMAR_TOPIC_ID_KEY } from './grammar/GrammarTopicPage';
 
+type GrammarProgressRecord =
+  ReturnType<typeof useGrammarProgress>['recordMap'] extends Map<string, infer R> ? R : never;
+
+// ── Per-level accent — colour-codes the CEFR band across the browser ──────────
+// A1/A2 mint · B1/B2 amber · C1/C2 indigo (mirrors CEFRBadge).
+const LEVEL_ACCENT: Record<CEFRLevel, { c: string; tint: string; ring: string }> = {
+  A1: { c: '#6BE2B5', tint: 'rgba(107,226,181,0.12)', ring: 'rgba(107,226,181,0.30)' },
+  A2: { c: '#6BE2B5', tint: 'rgba(107,226,181,0.12)', ring: 'rgba(107,226,181,0.30)' },
+  B1: { c: '#FFB23E', tint: 'rgba(255,178,62,0.12)',  ring: 'rgba(255,178,62,0.30)' },
+  B2: { c: '#FFB23E', tint: 'rgba(255,178,62,0.12)',  ring: 'rgba(255,178,62,0.30)' },
+  C1: { c: '#7B8CFF', tint: 'rgba(123,140,255,0.12)', ring: 'rgba(123,140,255,0.30)' },
+  C2: { c: '#7B8CFF', tint: 'rgba(123,140,255,0.12)', ring: 'rgba(123,140,255,0.30)' },
+};
+
+const eyebrow = {
+  fontFamily: fonts.mono,
+  fontSize: 10,
+  fontWeight: 700,
+  letterSpacing: '0.22em',
+  textTransform: 'uppercase' as const,
+  color: colors.text.tertiary,
+  margin: 0,
+};
+
+function quizScoreColor(score: number): string {
+  if (score >= 85) return colors.semantic.success;
+  if (score >= 65) return colors.semantic.attention;
+  return colors.semantic.error;
+}
+
+// ── Topic card ────────────────────────────────────────────────────────────────
 function TopicCard({
   topic,
   progress,
   onOpen,
 }: {
   topic: GrammarTopicDefinition;
-  progress: ReturnType<typeof useGrammarProgress>['recordMap'] extends Map<string, infer R> ? R | undefined : never;
+  progress: GrammarProgressRecord | undefined;
   onOpen: (topic: GrammarTopicDefinition) => void;
 }) {
   const { t } = useTranslation();
+  const [hover, setHover] = useState(false);
+  const accent = LEVEL_ACCENT[topic.level as CEFRLevel] ?? LEVEL_ACCENT.A1;
   const hasQuizScore = typeof progress?.quizBestScore === 'number';
+  const done = progress?.completed;
 
   return (
     <button
       onClick={() => onOpen(topic)}
-      className="rounded-[1.8rem] border border-slate-200 bg-white p-5 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-indigo-200 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-900/50"
+      onMouseEnter={() => setHover(true)}
+      onMouseLeave={() => setHover(false)}
+      style={{
+        display: 'flex',
+        gap: 14,
+        width: '100%',
+        textAlign: 'left',
+        padding: 16,
+        borderRadius: radius['2xl'],
+        background: colors.surface.s1,
+        border: `1px solid ${hover ? accent.ring : colors.line.default}`,
+        cursor: 'pointer',
+        transform: hover ? 'translateY(-2px)' : 'none',
+        boxShadow: hover ? `0 10px 24px -14px ${accent.c}` : 'none',
+        transition: `${transition('transform')}, ${transition('border-color')}, ${transition('box-shadow')}`,
+      }}
     >
-      <div className="flex items-start justify-between gap-3">
-        <div className="min-w-0">
-          <div className="flex flex-wrap items-center gap-2">
-            <h3 className="text-lg font-black tracking-tight text-slate-950 dark:text-white">
-              {topic.title}
-            </h3>
-            {progress?.completed && <CheckCircle2 size={16} className="shrink-0 text-emerald-500" />}
-            {progress?.difficult && <Star size={16} className="shrink-0 text-amber-500" fill="currentColor" />}
-          </div>
-          <p className="mt-2 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-            {topic.summary || t('learningPath.backendTopic')}
-          </p>
+      {/* Level accent rail */}
+      <span
+        aria-hidden
+        style={{
+          flexShrink: 0,
+          width: 4,
+          alignSelf: 'stretch',
+          borderRadius: radius.full,
+          background: accent.c,
+          opacity: done ? 1 : 0.55,
+        }}
+      />
+
+      <div style={{ minWidth: 0, flex: 1 }}>
+        <div style={{ display: 'flex', alignItems: 'flex-start', gap: 8 }}>
+          <h3
+            className="wrap-anywhere"
+            style={{
+              flex: 1,
+              minWidth: 0,
+              fontFamily: fonts.body,
+              fontSize: 16,
+              fontWeight: 700,
+              letterSpacing: '-0.01em',
+              lineHeight: 1.25,
+              color: colors.text.primary,
+              margin: 0,
+            }}
+          >
+            {topic.title}
+          </h3>
+          {/* Status glyph */}
+          <span style={{ flexShrink: 0, display: 'inline-flex', gap: 6, marginTop: 1 }}>
+            {progress?.completedQuiz && <Trophy size={16} color={colors.brand.coral} />}
+            {progress?.difficult && <Star size={16} color={colors.semantic.attention} fill={colors.semantic.attention} />}
+            {done && <CheckCircle2 size={16} color={colors.semantic.success} />}
+          </span>
         </div>
-        <div className="shrink-0 rounded-2xl bg-slate-100 p-3 text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-          {progress?.completedQuiz ? (
-            <Trophy size={18} className="text-indigo-500" />
-          ) : progress?.completed ? (
-            <BookCheck size={18} />
-          ) : (
-            <Sparkles size={18} />
+
+        <p
+          className="wrap-anywhere"
+          style={{
+            marginTop: 6,
+            fontFamily: fonts.body,
+            fontSize: 13,
+            fontWeight: 500,
+            lineHeight: 1.5,
+            color: colors.text.secondary,
+            display: '-webkit-box',
+            WebkitLineClamp: 2,
+            WebkitBoxOrient: 'vertical',
+            overflow: 'hidden',
+          }}
+        >
+          {topic.summary || t('learningPath.backendTopic')}
+        </p>
+
+        <div style={{ marginTop: 12, display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 6 }}>
+          <CEFRBadge level={topic.level} />
+          {topic.quiz.length > 0 && (
+            <span
+              style={{
+                fontFamily: fonts.mono, fontSize: 10, fontWeight: 600, letterSpacing: '0.04em',
+                padding: '3px 8px', borderRadius: radius.sm,
+                background: colors.surface.s3, color: colors.text.tertiary,
+              }}
+            >
+              {t('grammarTopic.questions', { count: topic.quiz.length })}
+            </span>
+          )}
+          {hasQuizScore && (
+            <span
+              style={{
+                fontFamily: fonts.mono, fontSize: 10, fontWeight: 700, letterSpacing: '0.04em',
+                padding: '3px 8px', borderRadius: radius.sm,
+                background: `${quizScoreColor(progress!.quizBestScore ?? 0)}22`,
+                color: quizScoreColor(progress!.quizBestScore ?? 0),
+              }}
+            >
+              Quiz {progress!.quizBestScore}%
+            </span>
           )}
         </div>
       </div>
 
-      <div className="mt-4 flex flex-wrap gap-2">
-        <span className="rounded-full bg-slate-100 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-          {topic.level}
-        </span>
-        {hasQuizScore && (
+      <ChevronRight
+        size={18}
+        color={hover ? accent.c : colors.text.quaternary}
+        style={{ flexShrink: 0, alignSelf: 'center', transition: transition('color') }}
+      />
+    </button>
+  );
+}
+
+// ── Level chip in the horizontal selector ─────────────────────────────────────
+function LevelChip({
+  level,
+  isActive,
+  isCurrent,
+  completed,
+  total,
+  chipRef,
+  onSelect,
+}: {
+  level: CEFRLevel;
+  isActive: boolean;
+  isCurrent: boolean;
+  completed: number;
+  total: number;
+  chipRef: (node: HTMLButtonElement | null) => void;
+  onSelect: (level: CEFRLevel) => void;
+}) {
+  const { t } = useTranslation();
+  const [hover, setHover] = useState(false);
+  const accent = LEVEL_ACCENT[level];
+  const pct = isActive && total > 0 ? Math.round((completed / total) * 100) : 0;
+
+  return (
+    <button
+      ref={chipRef}
+      onClick={() => onSelect(level)}
+      onMouseEnter={() => setHover(true)}
+      onMouseLeave={() => setHover(false)}
+      style={{
+        position: 'relative',
+        flexShrink: 0,
+        minWidth: 140,
+        scrollSnapAlign: 'center',
+        textAlign: 'left',
+        padding: 16,
+        borderRadius: radius['2xl'],
+        cursor: 'pointer',
+        background: isActive ? accent.tint : colors.surface.s1,
+        border: `1px solid ${isActive ? accent.ring : hover ? colors.line.default : colors.line.soft}`,
+        boxShadow: isActive ? `0 0 0 3px ${accent.tint}` : 'none',
+        transform: !isActive && hover ? 'translateY(-2px)' : 'none',
+        transition: `${transition('transform')}, ${transition('border-color')}, ${transition('background')}`,
+      }}
+    >
+      <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: 8 }}>
+        <p
+          style={{
+            fontFamily: fonts.display,
+            fontSize: 30,
+            fontWeight: 500,
+            letterSpacing: '-0.03em',
+            lineHeight: 1,
+            color: isActive ? accent.c : colors.text.primary,
+            margin: 0,
+          }}
+        >
+          {level}
+        </p>
+        {isCurrent && (
           <span
-            className={cn(
-              'rounded-full px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em]',
-              (progress.quizBestScore ?? 0) >= 85
-                ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/30 dark:text-emerald-300'
-                : (progress.quizBestScore ?? 0) >= 65
-                  ? 'bg-amber-50 text-amber-700 dark:bg-amber-950/30 dark:text-amber-300'
-                  : 'bg-rose-50 text-rose-700 dark:bg-rose-950/30 dark:text-rose-300',
-            )}
+            style={{
+              flexShrink: 0,
+              fontFamily: fonts.mono, fontSize: 8, fontWeight: 700,
+              letterSpacing: '0.14em', textTransform: 'uppercase',
+              padding: '3px 7px', borderRadius: radius.full,
+              background: colors.brand.coral, color: '#fff',
+            }}
           >
-            Quiz {progress.quizBestScore}%
-          </span>
-        )}
-        {topic.quiz.length > 0 && (
-          <span className="rounded-full bg-slate-100 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-slate-500 dark:bg-slate-800 dark:text-slate-400">
-            {t('grammarTopic.questions', { count: topic.quiz.length })}
+            {t('learningPath.current')}
           </span>
         )}
       </div>
+      <p
+        style={{
+          marginTop: 4, fontFamily: fonts.mono, fontSize: 9, fontWeight: 700,
+          letterSpacing: '0.14em', textTransform: 'uppercase', color: colors.text.tertiary,
+        }}
+      >
+        {CEFR_LEVEL_DETAILS[level].label}
+      </p>
+      <div style={{ marginTop: 12, height: 4, borderRadius: radius.full, background: colors.surface.s3, overflow: 'hidden' }}>
+        <div
+          style={{
+            height: '100%',
+            width: `${pct}%`,
+            borderRadius: radius.full,
+            background: isActive ? accent.c : colors.text.quaternary,
+            transition: transition('width', 'transition'),
+          }}
+        />
+      </div>
+      <p
+        style={{
+          marginTop: 8, fontFamily: fonts.mono, fontSize: 9, fontWeight: 700,
+          letterSpacing: '0.1em', textTransform: 'uppercase',
+          color: isActive ? accent.c : colors.text.quaternary,
+        }}
+      >
+        {isActive && total > 0
+          ? t('learningPath.completeProgress', { done: completed, total })
+          : CEFR_LEVEL_DETAILS[level].label}
+      </p>
     </button>
   );
 }
@@ -99,13 +299,11 @@ export function LearningPath({ setView, onBack }: { setView: (view: AppView) => 
   const { recordMap } = useGrammarProgress();
   const [browsingLevel, setBrowsingLevel] = useState<CEFRLevel>(profile?.level ?? 'A1');
   const [searchQuery, setSearchQuery] = useState('');
+  const [searchFocus, setSearchFocus] = useState(false);
   const detailRef = useRef<HTMLDivElement>(null);
   const levelButtonRefs = useRef<Partial<Record<CEFRLevel, HTMLButtonElement | null>>>({});
   const { topics, loading, error: topicsError } = useGrammarTopics(browsingLevel);
-  const {
-    results: searchResults,
-    loading: searchLoading,
-  } = useContentSearch(searchQuery);
+  const { results: searchResults, loading: searchLoading } = useContentSearch(searchQuery);
 
   useEffect(() => {
     levelButtonRefs.current[browsingLevel]?.scrollIntoView({
@@ -118,6 +316,7 @@ export function LearningPath({ setView, onBack }: { setView: (view: AppView) => 
   const completedCount = topics.filter((topic) => recordMap.get(topic.id)?.completed).length;
   const difficultCount = topics.filter((topic) => recordMap.get(topic.id)?.difficult).length;
   const isSearching = searchQuery.trim().length > 0;
+  const accent = LEVEL_ACCENT[browsingLevel];
   const grammarSearchResults = useMemo(
     () =>
       searchResults
@@ -140,238 +339,272 @@ export function LearningPath({ setView, onBack }: { setView: (view: AppView) => 
     setView('grammar-topic');
   };
 
+  const cardBase = {
+    borderRadius: radius.sheet,
+    background: colors.surface.s1,
+    border: `1px solid ${colors.line.default}`,
+  } as const;
+
   return (
-    <div className="mx-auto max-w-3xl space-y-6 p-4 sm:p-6">
-      <header className="space-y-4">
-        <div className="flex items-center justify-between">
-          <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
-              {t('learningPath.title')}
-            </p>
-            <h1 className="mt-1 text-3xl font-black tracking-tight text-slate-950 dark:text-white">
-              {t('learningPath.subtitle')}
-            </h1>
+    <div style={{ maxWidth: 760, margin: '0 auto', padding: 16, display: 'flex', flexDirection: 'column', gap: 22 }}>
+      {/* ── Hero header ─────────────────────────────────────────────────────── */}
+      <header style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+        <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: 12 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 12, minWidth: 0 }}>
+            <div
+              style={{
+                flexShrink: 0, width: 48, height: 48,
+                display: 'flex', alignItems: 'center', justifyContent: 'center',
+                borderRadius: radius.xl, background: colors.brand.coralGlow, color: colors.brand.coral,
+              }}
+            >
+              <BookOpen size={22} />
+            </div>
+            <div style={{ minWidth: 0 }}>
+              <p style={{ ...eyebrow, color: colors.brand.coral }}>{t('learningPath.title')}</p>
+              <h1
+                style={{
+                  marginTop: 2, fontFamily: fonts.display, fontSize: 30, fontWeight: 600,
+                  letterSpacing: '-0.03em', lineHeight: 1.05, color: colors.text.primary,
+                }}
+              >
+                {t('learningPath.subtitle')}
+              </h1>
+            </div>
           </div>
           <button
             onClick={() => (onBack ? onBack() : setView('learn'))}
-            className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
-            aria-label="Back to course"
+            style={{
+              flexShrink: 0, width: 40, height: 40,
+              display: 'flex', alignItems: 'center', justifyContent: 'center',
+              borderRadius: radius.lg, background: colors.surface.s2,
+              border: `1px solid ${colors.line.default}`, color: colors.text.secondary, cursor: 'pointer',
+            }}
+            aria-label={t('learningPath.backToCourse')}
           >
             <ArrowLeft size={18} />
           </button>
         </div>
-        <p className="max-w-2xl text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-          Browse grammar topics from Appwrite. Lessons and quizzes load when you open a topic.
-        </p>
+
+        {/* Search */}
+        <div style={{ position: 'relative' }}>
+          <Search
+            size={16}
+            color={searchFocus ? colors.brand.coral : colors.text.tertiary}
+            style={{ position: 'absolute', left: 14, top: '50%', transform: 'translateY(-50%)', pointerEvents: 'none', transition: transition('color') }}
+          />
+          <input
+            value={searchQuery}
+            onChange={(event) => setSearchQuery(event.target.value)}
+            onFocus={() => setSearchFocus(true)}
+            onBlur={() => setSearchFocus(false)}
+            placeholder={t('learningPath.searchPlaceholder')}
+            style={{
+              width: '100%', boxSizing: 'border-box',
+              padding: '13px 40px 13px 40px',
+              borderRadius: radius.xl,
+              background: colors.surface.s1,
+              border: `1px solid ${searchFocus ? colors.brand.coral : colors.line.default}`,
+              boxShadow: searchFocus ? `0 0 0 3px ${colors.brand.coralGlow}` : 'none',
+              fontFamily: fonts.body, fontSize: 14, fontWeight: 500, color: colors.text.primary,
+              outline: 'none', transition: `${transition('border-color')}, ${transition('box-shadow')}`,
+            }}
+          />
+          {isSearching && (
+            <button
+              onClick={() => setSearchQuery('')}
+              style={{
+                position: 'absolute', right: 10, top: '50%', transform: 'translateY(-50%)',
+                display: 'flex', padding: 4, borderRadius: radius.sm,
+                background: 'none', border: 'none', color: colors.text.tertiary, cursor: 'pointer',
+              }}
+              aria-label="Clear search"
+            >
+              <X size={14} />
+            </button>
+          )}
+        </div>
       </header>
 
-      <div className="relative">
-        <Search
-          size={16}
-          className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 dark:text-slate-500"
-        />
-        <input
-          value={searchQuery}
-          onChange={(event) => setSearchQuery(event.target.value)}
-          placeholder={t('learningPath.searchPlaceholder')}
-          className="w-full rounded-2xl border border-slate-200 bg-white py-3 pl-10 pr-10 text-sm font-medium text-slate-900 placeholder:text-slate-400 focus:border-indigo-400 focus:outline-none dark:border-slate-800 dark:bg-slate-900 dark:text-white dark:placeholder:text-slate-500 dark:focus:border-indigo-500"
-        />
-        {isSearching && (
-          <button
-            onClick={() => setSearchQuery('')}
-            className="absolute right-3 top-1/2 -translate-y-1/2 rounded-lg p-1 text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300"
-            aria-label="Clear search"
-          >
-            <X size={14} />
-          </button>
-        )}
-      </div>
-
       {isSearching ? (
-        <section className="space-y-4">
-          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+        /* ── Search results ─────────────────────────────────────────────────── */
+        <section style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+          <p style={{ ...eyebrow, paddingInline: 4 }}>
             {searchLoading
               ? t('learningPath.searching')
               : grammarSearchResults.length === 0
                 ? t('learningPath.noResults')
                 : t('learningPath.results', { count: grammarSearchResults.length })}
           </p>
-          <div className="grid gap-3">
-            {searchLoading ? (
-              <div className="flex items-center justify-center gap-3 rounded-[1.8rem] border border-slate-200 bg-white p-6 text-sm font-bold text-slate-500 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
-                <Loader2 size={18} className="animate-spin" />
-                {t('learningPath.searchingContent')}
-              </div>
-            ) : grammarSearchResults.length > 0 ? (
-              grammarSearchResults.map((topic) => (
-                <TopicCard
-                  key={topic.id}
-                  topic={topic}
-                  progress={recordMap.get(topic.id)}
-                  onOpen={handleTopicOpen}
-                />
-              ))
-            ) : (
-              <div className="rounded-[1.8rem] border border-dashed border-slate-200 bg-white p-6 text-center text-sm font-bold text-slate-400 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-500">
-                This activity is coming soon.
-              </div>
-            )}
-          </div>
+          {searchLoading ? (
+            <LoadingCard label={t('learningPath.searchingContent')} />
+          ) : grammarSearchResults.length > 0 ? (
+            grammarSearchResults.map((topic) => (
+              <TopicCard key={topic.id} topic={topic} progress={recordMap.get(topic.id)} onOpen={handleTopicOpen} />
+            ))
+          ) : (
+            <EmptyCard label={t('learningPath.noResults')} />
+          )}
         </section>
       ) : (
         <>
+          {/* ── Level selector ───────────────────────────────────────────────── */}
           <section
-            className="-mx-4 overflow-x-auto scroll-smooth snap-x snap-mandatory scroll-px-4 px-4 pb-2 sm:-mx-6 sm:px-6"
-            style={{ isolation: 'isolate' }}
+            style={{
+              marginInline: -16, paddingInline: 16, paddingBottom: 4,
+              overflowX: 'auto', scrollSnapType: 'x mandatory', scrollPaddingInline: 16, isolation: 'isolate',
+            }}
           >
-            <div className="flex w-max gap-3 sm:w-auto sm:flex-wrap">
-              {CEFR_LEVELS.map((level) => {
-                const isActive = browsingLevel === level;
-                const isCurrent = profile.level === level;
-                const pct = isActive && topics.length > 0 ? Math.round((completedCount / topics.length) * 100) : 0;
-
-                return (
-                  <button
-                    key={level}
-                    ref={(node) => {
-                      levelButtonRefs.current[level] = node;
-                    }}
-                    onClick={() => handleLevelSelect(level)}
-                    className={cn(
-                      'relative min-w-[148px] snap-center rounded-[1.8rem] border p-4 text-left transition-all duration-200',
-                      isActive
-                        ? 'border-indigo-400 bg-indigo-50 shadow-md ring-2 ring-indigo-300/50 dark:border-indigo-500 dark:bg-indigo-950/40 dark:ring-indigo-700/50'
-                        : 'border-slate-200 bg-white hover:border-indigo-200 hover:shadow-sm dark:border-slate-800 dark:bg-slate-900',
-                    )}
-                  >
-                    <div className="flex items-start justify-between gap-2">
-                      <div>
-                        <p
-                          className={cn(
-                            'text-2xl font-black tracking-tight',
-                            isActive ? 'text-indigo-700 dark:text-indigo-300' : 'text-slate-950 dark:text-white',
-                          )}
-                        >
-                          {level}
-                        </p>
-                        <p className="text-xs font-bold uppercase tracking-[0.18em] text-slate-400 dark:text-slate-500">
-                          {CEFR_LEVEL_DETAILS[level].label}
-                        </p>
-                      </div>
-                      {isCurrent && (
-                        <span
-                          className={cn(
-                            'shrink-0 rounded-full px-2.5 py-1 text-[9px] font-black uppercase tracking-[0.18em]',
-                            isActive ? 'bg-indigo-600 text-white' : 'bg-slate-950 text-white dark:bg-indigo-500',
-                          )}
-                        >
-                          {t('learningPath.current')}
-                        </span>
-                      )}
-                    </div>
-                    <div className="mt-3 h-1 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
-                      <div
-                        className={cn('h-full rounded-full transition-all duration-300', isActive ? 'bg-indigo-500' : 'bg-slate-300 dark:bg-slate-600')}
-                        style={{ width: `${pct}%` }}
-                      />
-                    </div>
-                    <p
-                      className={cn(
-                        'mt-2 text-[10px] font-black uppercase tracking-[0.2em]',
-                        isActive ? 'text-indigo-600 dark:text-indigo-300' : 'text-slate-400 dark:text-slate-500',
-                      )}
-                    >
-                      {isActive && topics.length > 0 ? t('learningPath.completeProgress', { done: completedCount, total: topics.length }) : t('learningPath.tapToLoad')}
-                    </p>
-                  </button>
-                );
-              })}
+            <div style={{ display: 'flex', gap: 12, width: 'max-content' }}>
+              {CEFR_LEVELS.map((level) => (
+                <LevelChip
+                  key={level}
+                  level={level}
+                  isActive={browsingLevel === level}
+                  isCurrent={profile.level === level}
+                  completed={browsingLevel === level ? completedCount : 0}
+                  total={browsingLevel === level ? topics.length : 0}
+                  chipRef={(node) => { levelButtonRefs.current[level] = node; }}
+                  onSelect={handleLevelSelect}
+                />
+              ))}
             </div>
           </section>
 
-          <div ref={detailRef} className="space-y-6">
-            <section className="grid gap-3 sm:grid-cols-[1fr_auto]">
-              <div className="rounded-[2rem] border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-                <div className="flex items-center gap-3">
-                  <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
-                    <GraduationCap size={18} />
-                  </div>
-                  <div>
-                    <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
-                      {t('learningPath.levelFocus', { level: browsingLevel })}
-                    </p>
-                    <h2 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">
-                      {CEFR_LEVEL_DETAILS[browsingLevel].learnerFocus}
-                    </h2>
-                  </div>
+          <div ref={detailRef} style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+            {/* ── Level focus hero ───────────────────────────────────────────── */}
+            <section
+              style={{
+                ...cardBase,
+                padding: 20,
+                background: `linear-gradient(135deg, ${accent.tint}, ${colors.surface.s1} 62%)`,
+                borderColor: accent.ring,
+              }}
+            >
+              <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+                <div
+                  style={{
+                    flexShrink: 0, width: 44, height: 44,
+                    display: 'flex', alignItems: 'center', justifyContent: 'center',
+                    borderRadius: radius.lg, background: accent.tint, color: accent.c,
+                  }}
+                >
+                  <GraduationCap size={20} />
                 </div>
-                <p className="mt-4 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
-                  {CEFR_LEVEL_DETAILS[browsingLevel].summary}
-                </p>
-              </div>
-
-              <div className="flex gap-3 sm:flex-col">
-                <div className="min-w-[96px] flex-1 rounded-[1.8rem] border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:flex-none">
-                  <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-                    {t('learningPath.done')}
-                  </p>
-                  <p className="mt-2 text-3xl font-black tracking-tight text-slate-950 dark:text-white">
-                    {completedCount}
-                  </p>
-                </div>
-                <div className="min-w-[96px] flex-1 rounded-[1.8rem] border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:flex-none">
-                  <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
-                    {t('srs.hard')}
-                  </p>
-                  <p className="mt-2 text-3xl font-black tracking-tight text-slate-950 dark:text-white">
-                    {difficultCount}
-                  </p>
-                </div>
-              </div>
-            </section>
-
-            <section className="space-y-4">
-              <div className="flex items-center justify-between px-1">
-                <div>
-                  <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
-                    {t('learningPath.topics')}
-                  </p>
-                  <h2 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">
-                    {t('learningPath.loadOneLessonAtATime')}
+                <div style={{ minWidth: 0 }}>
+                  <p style={{ ...eyebrow, color: accent.c }}>{t('learningPath.levelFocus', { level: browsingLevel })}</p>
+                  <h2
+                    style={{
+                      marginTop: 3, fontFamily: fonts.display, fontSize: 20, fontWeight: 600,
+                      letterSpacing: '-0.02em', lineHeight: 1.15, color: colors.text.primary,
+                    }}
+                  >
+                    {CEFR_LEVEL_DETAILS[browsingLevel].learnerFocus}
                   </h2>
                 </div>
               </div>
+              <p style={{ marginTop: 14, fontFamily: fonts.body, fontSize: 14, fontWeight: 500, lineHeight: 1.5, color: colors.text.secondary }}>
+                {CEFR_LEVEL_DETAILS[browsingLevel].summary}
+              </p>
 
-              <div className="grid gap-3">
-                {loading ? (
-                  <div className="flex items-center justify-center gap-3 rounded-[1.8rem] border border-slate-200 bg-white p-6 text-sm font-bold text-slate-500 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
-                    <Loader2 size={18} className="animate-spin" />
-                    {t('learningPath.loadingTopics', { level: browsingLevel })}
-                  </div>
-                ) : topicsError ? (
-                  <div className="rounded-[1.8rem] border border-rose-200 bg-rose-50 p-6 text-center dark:border-rose-900/40 dark:bg-rose-950/20">
-                    <p className="text-sm font-black text-rose-600 dark:text-rose-400">{t('learningPath.failedToLoad')}</p>
-                    <p className="mt-1 text-xs font-medium text-rose-500 dark:text-rose-500">{topicsError}</p>
-                  </div>
-                ) : topics.length > 0 ? (
-                  topics.map((topic) => (
-                    <TopicCard
-                      key={topic.id}
-                      topic={topic}
-                      progress={recordMap.get(topic.id)}
-                      onOpen={handleTopicOpen}
-                    />
-                  ))
-                ) : (
-                  <div className="rounded-[1.8rem] border border-dashed border-slate-200 bg-white p-6 text-center text-sm font-bold text-slate-400 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-500">
-                    {t('learningPath.noTopicsFound', { level: browsingLevel })}
-                  </div>
+              {/* Stat row */}
+              <div style={{ marginTop: 16, display: 'flex', gap: 10 }}>
+                <StatTile label={t('learningPath.done')} value={completedCount} accent={colors.semantic.success} />
+                <StatTile label={t('srs.hard')} value={difficultCount} accent={colors.semantic.attention} />
+                <StatTile label={t('learningPath.topics')} value={topics.length} accent={accent.c} />
+              </div>
+            </section>
+
+            {/* ── Topics list ─────────────────────────────────────────────────── */}
+            <section style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+              <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', paddingInline: 4 }}>
+                <p style={eyebrow}>{t('learningPath.topics')}</p>
+                {!loading && topics.length > 0 && (
+                  <p style={{ fontFamily: fonts.mono, fontSize: 10, fontWeight: 700, letterSpacing: '0.1em', color: colors.text.quaternary }}>
+                    {t('learningPath.completeProgress', { done: completedCount, total: topics.length })}
+                  </p>
                 )}
               </div>
+
+              {loading ? (
+                <LoadingCard label={t('learningPath.loadingTopics', { level: browsingLevel })} />
+              ) : topicsError ? (
+                <div
+                  style={{
+                    borderRadius: radius['2xl'], padding: 20, textAlign: 'center',
+                    background: 'rgba(255,122,138,0.08)', border: '1px solid rgba(255,122,138,0.22)',
+                  }}
+                >
+                  <p style={{ fontFamily: fonts.body, fontSize: 14, fontWeight: 700, color: colors.semantic.error, margin: 0 }}>
+                    {t('learningPath.failedToLoad')}
+                  </p>
+                  <p style={{ marginTop: 4, fontFamily: fonts.body, fontSize: 12, fontWeight: 500, color: colors.text.tertiary }}>
+                    {topicsError}
+                  </p>
+                </div>
+              ) : topics.length > 0 ? (
+                topics.map((topic) => (
+                  <TopicCard key={topic.id} topic={topic} progress={recordMap.get(topic.id)} onOpen={handleTopicOpen} />
+                ))
+              ) : (
+                <EmptyCard label={t('learningPath.noTopicsFound', { level: browsingLevel })} />
+              )}
             </section>
           </div>
         </>
       )}
+    </div>
+  );
+}
+
+// ── Small building blocks ─────────────────────────────────────────────────────
+function StatTile({ label, value, accent }: { label: string; value: number; accent: string }) {
+  return (
+    <div
+      style={{
+        flex: 1, borderRadius: radius.xl, padding: '12px 14px',
+        background: colors.surface.s2, border: `1px solid ${colors.line.soft}`,
+      }}
+    >
+      <p style={{ fontFamily: fonts.mono, fontSize: 9, fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', color: colors.text.tertiary, margin: 0 }}>
+        {label}
+      </p>
+      <p style={{ marginTop: 4, fontFamily: fonts.mono, fontSize: 26, fontWeight: 700, letterSpacing: '-0.02em', color: accent, lineHeight: 1 }}>
+        {value}
+      </p>
+    </div>
+  );
+}
+
+function LoadingCard({ label }: { label: string }) {
+  return (
+    <div
+      style={{
+        display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12,
+        borderRadius: radius['2xl'], padding: 24,
+        background: colors.surface.s1, border: `1px solid ${colors.line.default}`,
+        fontFamily: fonts.body, fontSize: 14, fontWeight: 600, color: colors.text.secondary,
+      }}
+    >
+      <Loader2 size={18} className="animate-spin" color={colors.brand.coral} />
+      {label}
+    </div>
+  );
+}
+
+function EmptyCard({ label }: { label: string }) {
+  return (
+    <div
+      style={{
+        display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8,
+        borderRadius: radius['2xl'], padding: 28, textAlign: 'center',
+        background: colors.surface.s1, border: `1px dashed ${colors.line.default}`,
+      }}
+    >
+      <Sparkles size={20} color={colors.text.quaternary} />
+      <p style={{ fontFamily: fonts.body, fontSize: 13, fontWeight: 600, color: colors.text.tertiary, margin: 0 }}>
+        {label}
+      </p>
     </div>
   );
 }
