@@ -72,6 +72,35 @@ const COLD_FALLBACK: Partial<Record<AppView, AppView>> = {
   'payment-result': 'dashboard',
 };
 
+// Logical parent for each sub-view. Used by goBack() when the in-app history
+// stack is empty (cold load, deep link, page refresh, or a drained stack) so the
+// back button always lands somewhere sensible instead of doing nothing. Ordered
+// deepest → shallowest; walking it repeatedly always terminates at 'dashboard'
+// (which has no parent, letting the native hardware-back exit the app).
+export const BACK_PARENT: Partial<Record<AppView, AppView>> = {
+  'grammar-topic': 'grammar-browser',
+  'grammar-quiz': 'grammar-browser',
+  'grammar-browser': 'learn',
+  quizzes: 'learn',
+  srs: 'learn',
+  dictionary: 'learn',
+  starred: 'learn',
+  phrasebook: 'learn',
+  billing: 'profile',
+  credits: 'profile',
+  'privacy-policy': 'profile',
+  'terms-of-service': 'profile',
+  games: 'dashboard',
+  'daily-tips': 'dashboard',
+  story: 'dashboard',
+  quiz: 'dashboard',
+  'qr-scanner': 'dashboard',
+  'payment-result': 'dashboard',
+  sprechen: 'dashboard',
+  profile: 'dashboard',
+  learn: 'dashboard',
+};
+
 function normalize(pathname: string): string {
   if (pathname.length > 1 && pathname.endsWith('/')) return pathname.slice(0, -1);
   return pathname;

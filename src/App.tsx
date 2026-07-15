@@ -27,7 +27,7 @@ import { XpToast } from './components/xp/XpToast';
 import { StreakBadge } from './components/xp/StreakBadge';
 import { useLearningSession } from './hooks/useLearningSession';
 import { modalRegistry } from './lib/navigation/modalRegistry';
-import { pathForView, resolveViewFromPath } from './lib/navigation/routes';
+import { BACK_PARENT, pathForView, resolveViewFromPath } from './lib/navigation/routes';
 import { AppView } from './types';
 import { cn } from './lib/utils';
 import { applyThemePreference, getStoredThemePreference } from './lib/preferences';
@@ -266,6 +266,15 @@ function AuthenticatedApp() {
       viewRef.current = prev;
       setViewRaw(prev);
       replaceUrl(prev);
+      return true;
+    }
+    // Empty stack (cold load / deep link / refresh / drained history): fall back
+    // to the view's logical parent so the back button always does something.
+    const parent = BACK_PARENT[viewRef.current];
+    if (parent && parent !== viewRef.current) {
+      viewRef.current = parent;
+      setViewRaw(parent);
+      replaceUrl(parent);
       return true;
     }
     return false;
