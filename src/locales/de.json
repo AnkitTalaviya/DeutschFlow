@@ -44,7 +44,8 @@
     "tagline": "Fortgeschrittenes Deutschlernen, vereinfacht.",
     "getStarted": "Loslegen",
     "entering": "Wird geladen…",
-    "signInHint": "Mit Google anmelden, um Fortschritte zu synchronisieren"
+    "signInHint": "Mit Google anmelden, um Fortschritte zu synchronisieren",
+    "signInFailed": "Anmeldung fehlgeschlagen. Bitte versuche es erneut."
   },
   "dashboard": {
     "greeting": "Hallo, {{name}}",

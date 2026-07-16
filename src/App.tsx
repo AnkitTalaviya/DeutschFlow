@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback, useRef, lazy, Suspense } from 'react';
 import './lib/i18n'; // initialise i18next before anything renders
+import { useTranslation } from 'react-i18next';
 import { Capacitor } from '@capacitor/core';
 import { App as CapacitorApp } from '@capacitor/app';
 import { Browser } from '@capacitor/browser';
@@ -89,6 +90,7 @@ function SystemStatusBarBackdrop() {
 }
 
 function Landing() {
+  const { t } = useTranslation();
   const { signInWithGoogle, authError, clearAuthError } = useAuth();
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -101,7 +103,7 @@ function Landing() {
       await signInWithGoogle();
     } catch (e: any) {
       setLoading(false);
-      setError(e.message || 'Sign-in failed. Please try again.');
+      setError(e.message || t('landing.signInFailed'));
     }
   };
 
@@ -117,10 +119,10 @@ function Landing() {
         </motion.div>
         <div className="space-y-2">
           <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-df-tx leading-tight">
-            Sprako <span className="text-[#C9A24E]">AI</span>
+            Sprako <span className="text-df-coral">AI</span>
           </h1>
           <p className="text-lg sm:text-xl font-medium text-df-tx3">
-            Advanced German learning, simplified.
+            {t('landing.tagline')}
           </p>
         </div>
       </div>
@@ -137,12 +139,12 @@ function Landing() {
           className="w-full bg-df-tx text-df-bg hover:opacity-90 disabled:bg-df-s3 disabled:text-df-tx4 p-5 rounded-3xl font-black text-lg flex items-center justify-center space-x-3 transition-all active:scale-95 shadow-xl"
         >
           <LogIn size={24} />
-          <span>{loading ? 'Entering...' : 'Get Started'}</span>
+          <span>{loading ? t('landing.entering') : t('landing.getStarted')}</span>
         </button>
-        {(error || authError) && <p className="text-[#FF7A8A] text-sm font-medium text-center">{error || authError}</p>}
+        {(error || authError) && <p className="text-df-rose text-sm font-medium text-center">{error || authError}</p>}
         <InstallAppButton variant="landing" />
         <p className="text-xs font-bold text-df-tx4 uppercase tracking-[0.2em]">
-          Sign in with Google to sync progress
+          {t('landing.signInHint')}
         </p>
       </motion.div>
 

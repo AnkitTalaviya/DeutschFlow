@@ -44,7 +44,8 @@
     "tagline": "Advanced German learning, simplified.",
     "getStarted": "Get Started",
     "entering": "Entering…",
-    "signInHint": "Sign in with Google to sync progress"
+    "signInHint": "Sign in with Google to sync progress",
+    "signInFailed": "Sign-in failed. Please try again."
   },
   "dashboard": {
     "greeting": "Hallo, {{name}}",

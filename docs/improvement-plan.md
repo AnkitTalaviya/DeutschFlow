@@ -18,14 +18,21 @@ Status key: `[ ]` todo · `[x]` done · `[~]` needs a decision from Ankit · `[$
   model. Since the loader fix (`2c2e954`) every level loads reliably, so the copy is
   now wrong/confusing. Retire or reword (en + de).
 
-- [ ] **1.2 `Refresh` / `Cached · no credits used` hardcoded in English.**
-  `GrammarTopicPage.tsx` — two user-facing strings bypass i18n. Move to `t()` (en + de).
+- [x] **1.2 `Refresh` / `Cached · no credits used` hardcoded in English.**
+  `GrammarTopicPage.tsx` — plus the `Back` / `Reading settings` aria-labels, which
+  left screen-reader users on English regardless of app language. All now `t()`.
 
-- [ ] **1.3 Landing screen is legacy + has a contrast bug.** `Landing` (in `App.tsx`)
-  is the very first thing a new user sees and is the only top-level screen still on
-  raw slate/indigo — it also renders poorly on the **obsidian** theme (tracked in
-  memory as a Phase 7 item). Migrate to design tokens. High symbolic value: it's the
-  first impression.
+- [x] **1.3 Landing screen.** Investigated the memory note "needs df- migration
+  (obsidian contrast bug)" — **that note was stale**: Landing already uses `df-`
+  variables, and obsidian gets the `.dark` class (`isDark = dark || obsidian` in
+  `preferences.ts`), so the logo inversion and button contrast are fine. The *real*
+  problems were different:
+  - **Landing was English-only** — `landing.tagline/getStarted/entering/signInHint`
+    existed in en+de but were never used (App.tsx didn't even import i18n). A German
+    user's first screen was English.
+  - **`text-[#C9A24E]`** — the retired **gold** from the old Navy/Gold palette, which
+    `CLAUDE.md` says migrates to coral. Now `text-df-coral`.
+  - `text-[#FF7A8A]` hardcoded → `text-df-rose` (same value, now a token).
 
 ---
 
