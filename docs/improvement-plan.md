@@ -7,6 +7,13 @@ one item per commit, tick the box, keep the notes.
 features and user data · one slice per commit · verify (`tsc` + tests + build) before
 committing · stop and ask before anything that costs money or deletes data.
 
+> ### 💰 Budget constraint — hard rule
+> Ankit is on a **student allowance of 13 credits**. Production spend today is
+> **$12/month** (Heroku Postgres essential-0 $5 + web Basic dyno $7) and **must not
+> grow**. **Do not propose or provision any paid resource** — no Redis, no worker dyno,
+> no addon, no dyno upsize. Every remaining item in this plan is code-only and costs
+> **$0**. Deploys, config vars, and the release dyno are free.
+
 Status key: `[ ]` todo · `[x]` done · `[~]` needs a decision from Ankit · `[$]` costs money
 
 ---
@@ -73,14 +80,22 @@ Ordered by how often a learner sees the screen:
 
 ## 4. Infrastructure / correctness
 
-- [$] **4.1 Redis was never provisioned in production.** No Redis addon, no worker dyno
-  (`heroku addons` shows only Postgres). Consequences, verified in the logs
-  (`redis:not-configured — rate limiting and caching will use in-memory fallbacks`):
-  - **Daily Tips (BullMQ) background jobs cannot run at all.**
-  - Rate limiting / idempotency / caching are in-memory — fine on one web dyno, but
-    they break the moment you scale to two.
-  - Project memory wrongly claims Redis+BullMQ+worker are deployed. **Costs money →
-    needs Ankit's go-ahead.**
+- [x] **4.1 Redis stays unprovisioned — DECIDED 2026-07-16: won't do (budget).**
+  No Redis addon, no worker dyno (`heroku addons` shows only Postgres). Adding them
+  would cost **+$3/mo (Redis mini) +$7/mo (worker dyno) = $22/mo total**, against a
+  **13-credit student allowance**. Current spend is **$12/mo** (Postgres essential-0
+  $5 + web Basic dyno $7), which fits. **Do not re-propose this** unless the budget
+  changes.
+  Accepted consequences, verified in the logs (`redis:not-configured — rate limiting
+  and caching will use in-memory fallbacks`):
+  - **Daily Tips (BullMQ) background jobs cannot run.** The feature is effectively dormant.
+  - Rate limiting / idempotency / caching are in-memory. **Correct on one web dyno**
+    (which is what runs) — only breaks if scaled to two, which the budget precludes anyway.
+  - The code degrades gracefully; nothing crashes. This is a safe state to sit in.
+  - Project memory wrongly claimed Redis+BullMQ+worker were deployed — corrected.
+
+  **Free alternative if Daily Tips is ever wanted:** run the tip generation inline on a
+  request/cron path instead of a BullMQ worker — no Redis, no extra dyno, $0.
 - [ ] **4.2 `android/` has no `google-services.json`.** Native Google sign-in needs it.
   Web login is unaffected. Blocks the Android build.
 - [ ] **4.3 Social list privacy is not enforced server-side.** `GET /api/social/:userId/followers`
