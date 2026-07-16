@@ -25,7 +25,7 @@ export const b2Chapter09: LearningChapter = {
   grammarTopicIds: [
     'b2-konjunktiv2-advanced',
   ],
-  vocabThemes: ['Hypothetical Language', 'Wishes & Regrets'],
+  vocabThemes: ['Emotions & Psychology', 'Ethics & Society'],
   pronunciationFocus: ['würde vs wurde distinction', 'conditional clause intonation', 'hätte/wäre unstressed rhythm'],
   storyPrompt: {
     title: 'Wenn das Leben anders verlaufen wäre',
@@ -79,7 +79,7 @@ export const b2Chapter10: LearningChapter = {
   grammarTopicIds: [
     'b2-reported-speech',
   ],
-  vocabThemes: ['News & Media', 'Reporting Verbs'],
+  vocabThemes: ['Politics & International Relations', 'Social Media & Internet'],
   pronunciationFocus: ['Konjunktiv I ending stress (-e, -est, -e)', 'reporting verb choice rhythm', 'news-reading intonation'],
   storyPrompt: {
     title: 'Was der Minister sagte',
@@ -133,7 +133,7 @@ export const b2Chapter11: LearningChapter = {
   grammarTopicIds: [
     'b2-nominalization',
   ],
-  vocabThemes: ['Academic Language', 'Official Documents'],
+  vocabThemes: ['Academic & Higher Education', 'Law & Justice'],
   pronunciationFocus: ['compound noun stress (main stress = first element)', 'bureaucratic sentence cadence', 'abstract noun endings'],
   storyPrompt: {
     title: 'Die Genehmigung',
@@ -189,7 +189,7 @@ export const b2Chapter12: LearningChapter = {
     'b2-passive-advanced',
     'b2-meaning-differences',
   ],
-  vocabThemes: ['Academic Vocabulary', 'Abstract Concepts'],
+  vocabThemes: ['Academic & Higher Education', 'Science & Technology'],
   pronunciationFocus: ['academic lecture pacing', 'abstract noun stress patterns', 'impersonal construction rhythm'],
   storyPrompt: {
     title: 'Der Forschungsbericht',

@@ -25,7 +25,7 @@ export const b2Chapter05: LearningChapter = {
   grammarTopicIds: [
     'b2-relative-clauses-advanced',
   ],
-  vocabThemes: ['Descriptions', 'People & Personalities'],
+  vocabThemes: ['Emotions & Psychology', 'Culture, Arts & Entertainment'],
   pronunciationFocus: ['relative clause subordination drop', 'dessen/deren disambiguation', 'nested clause pacing'],
   storyPrompt: {
     title: 'Die Person, die alles verändert hat',
@@ -79,7 +79,7 @@ export const b2Chapter06: LearningChapter = {
   grammarTopicIds: [
     'b2-verb-patterns-advanced',
   ],
-  vocabThemes: ['Workplace Obligations', 'Permissions & Rules'],
+  vocabThemes: ['Workplace & Business', 'Law & Justice'],
   pronunciationFocus: ['modal stress for epistemic vs deontic meaning', 'modal + haben/sein rhythm', 'sollen vs soll\'n contraction'],
   storyPrompt: {
     title: 'Er soll es gewusst haben',
@@ -134,7 +134,7 @@ export const b2Chapter07: LearningChapter = {
     'b2-formal-german',
     'b2-konjunktiv2-advanced',
   ],
-  vocabThemes: ['Professional Communication', 'Office Language'],
+  vocabThemes: ['Professional Communication', 'Formal & Informal Address'],
   pronunciationFocus: ['formal telephone phrases', 'polite rising intonation', 'Konjunktiv II politeness markers'],
   storyPrompt: {
     title: 'Die wichtige E-Mail',
@@ -189,7 +189,7 @@ export const b2Chapter08: LearningChapter = {
     'b2-formal-german',
     'b2-connector-advanced',
   ],
-  vocabThemes: ['Argumentation', 'Discussion Phrases'],
+  vocabThemes: ['Rhetoric & Argumentation', 'Ethics & Society'],
   pronunciationFocus: ['emphasis on contrast words (einerseits, zwar, jedoch)', 'rising tone for open points', 'measured debate pacing'],
   storyPrompt: {
     title: 'Das Streitgespräch',

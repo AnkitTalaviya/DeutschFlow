@@ -22,7 +22,7 @@ export const b2Chapter01: LearningChapter = {
     'b2-connector-advanced',
     'b2-word-order-advanced',
   ],
-  vocabThemes: ['Opinions & Views', 'Abstract Ideas'],
+  vocabThemes: ['Rhetoric & Argumentation', 'Ethics & Society'],
   pronunciationFocus: ['clause boundary pausing', 'sentence stress in complex sentences', 'connector intonation'],
   storyPrompt: {
     title: 'Der erste Tag auf dem neuen Niveau',
@@ -76,7 +76,7 @@ export const b2Chapter02: LearningChapter = {
   grammarTopicIds: [
     'b2-b1-review-bridge',
   ],
-  vocabThemes: ['Storytelling', 'Life Events'],
+  vocabThemes: ['Culture, Arts & Entertainment', 'Emotions & Psychology'],
   pronunciationFocus: ['Präteritum endings (-te, -te, -ten)', 'narrative tempo and pacing', 'war/hatte natural stress'],
   storyPrompt: {
     title: 'Eine Reise, die alles veränderte',
@@ -131,7 +131,7 @@ export const b2Chapter03: LearningChapter = {
     'b2-connector-advanced',
     'b2-subordinate-clause-types',
   ],
-  vocabThemes: ['Formal Communication', 'Argumentation'],
+  vocabThemes: ['Rhetoric & Argumentation', 'Professional Communication'],
   pronunciationFocus: ['multi-clause breath control', 'indem vs in dem disambiguation', 'formal connector tone'],
   storyPrompt: {
     title: 'Während die Stadt schläft',
@@ -185,7 +185,7 @@ export const b2Chapter04: LearningChapter = {
   grammarTopicIds: [
     'b2-passive-advanced',
   ],
-  vocabThemes: ['Official Language', 'Instructions & Rules'],
+  vocabThemes: ['Government & Politics', 'Law & Justice'],
   pronunciationFocus: ['werden stress in passive constructions', 'participial phrase rhythm', 'bureaucratic sentence cadence'],
   storyPrompt: {
     title: 'Das Formular',

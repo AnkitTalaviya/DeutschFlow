@@ -25,7 +25,7 @@ export const b2Chapter13: LearningChapter = {
   grammarTopicIds: [
     'b2-formal-german',
   ],
-  vocabThemes: ['Workplace Language', 'Professional Communication'],
+  vocabThemes: ['Workplace & Business', 'Professional Communication'],
   pronunciationFocus: ['meeting register tone', 'confident presentation pacing', 'polite interruption intonation'],
   storyPrompt: {
     title: 'Die Teambesprechung',
@@ -80,7 +80,7 @@ export const b2Chapter14: LearningChapter = {
     'b2-meaning-differences',
     'b2-formal-german',
   ],
-  vocabThemes: ['Society & Politics', 'Culture & Values'],
+  vocabThemes: ['Government & Politics', 'Culture, Arts & Entertainment', 'Ethics & Society'],
   pronunciationFocus: ['political speech patterns', 'emphasis in opinion statements', 'formal vs media register'],
   storyPrompt: {
     title: 'Eine Frage der Gerechtigkeit',
@@ -135,7 +135,7 @@ export const b2Chapter15: LearningChapter = {
     'b2-meaning-differences',
     'b2-formal-german',
   ],
-  vocabThemes: ['Technology & Digital Life', 'Media & News'],
+  vocabThemes: ['Science & Technology', 'Social Media & Internet'],
   pronunciationFocus: ['English loanword pronunciation in German', 'hedging tone', 'analytical sentence rhythm'],
   storyPrompt: {
     title: 'Die KI und der Journalist',
@@ -196,7 +196,7 @@ export const b2Chapter16: LearningChapter = {
     'b2-relative-clauses-advanced',
     'b2-verb-patterns-advanced',
   ],
-  vocabThemes: ['Mixed B2 Vocabulary', 'All Themes Reviewed'],
+  vocabThemes: ['Idiomatic Expressions', 'Rhetoric & Argumentation', 'Global Issues & Sustainability', 'Academic & Higher Education'],
   pronunciationFocus: ['full B2 speech sample', 'natural sentence linking', 'near-native rhythm review'],
   storyPrompt: {
     title: 'Am Ende des Weges',
