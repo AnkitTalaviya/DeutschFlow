@@ -1,0 +1,121 @@
+# Improvement Plan — outstanding work & UX upgrades
+
+Living backlog. Ordered by **user impact ÷ effort**, not by area. Work top to bottom,
+one item per commit, tick the box, keep the notes.
+
+**Ground rules** (same as `CLAUDE.md`): additive over destructive · preserve working
+features and user data · one slice per commit · verify (`tsc` + tests + build) before
+committing · stop and ask before anything that costs money or deletes data.
+
+Status key: `[ ]` todo · `[x]` done · `[~]` needs a decision from Ankit · `[$]` costs money
+
+---
+
+## 1. Quick wins (cheap, visible)
+
+- [x] **1.1 Stale UI copy in the grammar library.** `tapToLoad` ("Tap to load") and
+  `loadOneLessonAtATime` ("Load one lesson at a time") describe the old lazy-loading
+  model. Since the loader fix (`2c2e954`) every level loads reliably, so the copy is
+  now wrong/confusing. Retire or reword (en + de).
+
+- [ ] **1.2 `Refresh` / `Cached · no credits used` hardcoded in English.**
+  `GrammarTopicPage.tsx` — two user-facing strings bypass i18n. Move to `t()` (en + de).
+
+- [ ] **1.3 Landing screen is legacy + has a contrast bug.** `Landing` (in `App.tsx`)
+  is the very first thing a new user sees and is the only top-level screen still on
+  raw slate/indigo — it also renders poorly on the **obsidian** theme (tracked in
+  memory as a Phase 7 item). Migrate to design tokens. High symbolic value: it's the
+  first impression.
+
+---
+
+## 2. Design-system migration — the big UX win
+
+**22 components use the tokens; 83 are still legacy slate/indigo.** This is *why the app
+feels inconsistent* ("the grammar section is too boring" was exactly this). The fix is
+not a rewrite — it's the same treatment `LearningPath.tsx` got in `292d703`: swap raw
+Tailwind colours for `colors/fonts/radius` tokens, Fraunces headings, coral accents,
+hover states. Behaviour untouched.
+
+Ordered by how often a learner sees the screen:
+
+- [ ] **2.1 `OnboardingFlow.tsx`** (626 ln) — every new user's first real interaction.
+- [ ] **2.2 `SRSStudy.tsx`** (1075 ln) — the daily core loop (flashcards).
+- [ ] **2.3 `GrammarQuizScreen.tsx`** (542 ln) + `QuizRunner.tsx` — quiz chrome.
+- [ ] **2.4 `Profile.tsx`** (812 ln) — the "Du" tab.
+- [ ] **2.5 `DictionarySearch.tsx`** (1303 ln) — persistent search surface.
+- [ ] **2.6 `AIStoryGenerator.tsx`** (797 ln).
+- [ ] **2.7 `PronunciationPractice.tsx`** (472 ln).
+- [ ] **2.8 The long tail** (~75 files: flashcard modals, settings, social, legal).
+
+> Do **not** touch the games surfaces (`GamesHub`, `WordDuel`, `WordScramble`,
+> `SpellingBee`, challenge modals, game icons in `NotificationsPanel`) — `#0E2547` is a
+> deliberate, documented exception in `CLAUDE.md`.
+
+---
+
+## 3. Performance — first load
+
+- [ ] **3.1 `staticDecks` chunk is 3.5 MB (771 kB gzip).** Already lazy, but it loads as
+  one blob the first time flashcards are opened. Split per level/deck so a learner
+  downloads A1 vocabulary, not all 8k cards across every level.
+- [ ] **3.2 Entry chunk 1.13 MB (324 kB gzip)** and `grammarTopics` 607 kB. Worth a pass
+  once 3.1 lands; check what's dragged into the entry graph.
+
+---
+
+## 4. Infrastructure / correctness
+
+- [$] **4.1 Redis was never provisioned in production.** No Redis addon, no worker dyno
+  (`heroku addons` shows only Postgres). Consequences, verified in the logs
+  (`redis:not-configured — rate limiting and caching will use in-memory fallbacks`):
+  - **Daily Tips (BullMQ) background jobs cannot run at all.**
+  - Rate limiting / idempotency / caching are in-memory — fine on one web dyno, but
+    they break the moment you scale to two.
+  - Project memory wrongly claims Redis+BullMQ+worker are deployed. **Costs money →
+    needs Ankit's go-ahead.**
+- [ ] **4.2 `android/` has no `google-services.json`.** Native Google sign-in needs it.
+  Web login is unaffected. Blocks the Android build.
+- [ ] **4.3 Social list privacy is not enforced server-side.** `GET /api/social/:userId/followers`
+  and `/following` are auth-gated but ignore `canViewFollowersList` /
+  `canViewFollowingList`; only the frontend enforces it, so the API leaks the lists to
+  anyone authenticated. Tracked in `CLAUDE.md`. **Security-relevant — do this before
+  any social growth.**
+
+---
+
+## 5. Product decisions already settled but not yet built
+
+- [ ] **5.1 Leaderboard → friends-only + opt-in.** `GET /api/user/leaderboard` still
+  returns "top users by XP" globally, which contradicts the settled decision (and the
+  ❌ no-public-leaderboard product principle). The `showOnLeaderboard` opt-in flag
+  already exists in the schema — wire it up and scope the query to people you follow.
+  Keep the feature; remove only the global ranking.
+
+---
+
+## 6. Content depth
+
+- [~] **6.1 C1/C2 vocabulary is recycled B2.** `d06c3aa` pointed all 32 C1/C2 chapters at
+  the rich B2 topical decks (your call, and it beats empty). It's real curated vocab and
+  pedagogically normal recycling — but it is **B2 vocabulary**, not new C1/C2 words.
+  Authoring genuine C1/C2 decks (~960 cards) is the eventual upgrade.
+- [ ] **6.2 Listening / Writing / Speaking.** Every chapter has real prompts, but
+  *listening* just re-displays the chapter reading — there is no audio. This is the
+  biggest honest content gap in the Learn Path.
+
+---
+
+## Done this session (for context)
+
+| Commit | What |
+|---|---|
+| `2c2e954` | grammar browser loads bundled B2/C1/C2 offline (was backend-only) |
+| `4388c28` | chapter readings resolve offline; Learn stories generate long |
+| `4b3003d` | B2 chapters resolve flashcards (2/16 → 16/16) |
+| `d06c3aa` | C1/C2 chapters resolve flashcards (0/32 → 32/32) |
+| `0eaf4d4` | open navigation — no chapter locks, progress preserved |
+| `292d703` | grammar browser redesigned on the token system |
+| `55ef89e` | quiz/flashcards no longer truncate content |
+| `98382f3` | back button always works (parent fallback) |
+| `41d8988` + v162/v163 | new-user login: stale Google secret + consent dead-end |

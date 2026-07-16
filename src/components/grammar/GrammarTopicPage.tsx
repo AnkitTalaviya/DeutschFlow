@@ -330,7 +330,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
             border: `1px solid ${colors.line.default}`,
             color: colors.text.secondary, cursor: 'pointer',
           }}
-          aria-label="Back"
+          aria-label={t('common.back')}
         >
           <ArrowLeft size={18} />
         </button>
@@ -381,7 +381,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
             border: `1px solid ${showControls ? 'rgba(123,140,255,0.3)' : colors.line.default}`,
             color: showControls ? colors.semantic.ai : colors.text.secondary,
           }}
-          aria-label="Reading settings"
+          aria-label={t('grammarTopic.readingSettings')}
         >
           <Type size={18} />
         </button>
@@ -638,7 +638,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
                   }}
                 >
                   <RefreshCw size={12} />
-                  Refresh
+                  {t('grammarTopic.refresh')}
                 </button>
               )}
             </div>
@@ -664,7 +664,7 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
               }}>
                 {aiFromCache && (
                   <p style={{ fontFamily: fonts.mono, fontSize: 10, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: colors.text.quaternary, margin: 0 }}>
-                    Cached · no credits used
+                    {t('grammarTopic.cachedNoCredits')}
                   </p>
                 )}
                 <p
