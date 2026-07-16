@@ -86,16 +86,24 @@ Ordered by how often a learner sees the screen:
   **13-credit student allowance**. Current spend is **$12/mo** (Postgres essential-0
   $5 + web Basic dyno $7), which fits. **Do not re-propose this** unless the budget
   changes.
-  Accepted consequences, verified in the logs (`redis:not-configured — rate limiting
-  and caching will use in-memory fallbacks`):
-  - **Daily Tips (BullMQ) background jobs cannot run.** The feature is effectively dormant.
-  - Rate limiting / idempotency / caching are in-memory. **Correct on one web dyno**
-    (which is what runs) — only breaks if scaled to two, which the budget precludes anyway.
-  - The code degrades gracefully; nothing crashes. This is a safe state to sit in.
-  - Project memory wrongly claimed Redis+BullMQ+worker were deployed — corrected.
+  **Actual impact: essentially none.** Traced every consumer (2026-07-16) — each has a
+  deliberate, working fallback, so the app runs on the *designed* no-Redis path rather
+  than in a degraded one:
 
-  **Free alternative if Daily Tips is ever wanted:** run the tip generation inline on a
-  request/cron path instead of a BullMQ worker — no Redis, no extra dyno, $0.
+  | Job | Without Redis / worker | Status |
+  |---|---|---|
+  | Notifications (follow, challenges) | direct DB insert — `social.ts:246` | ✅ works |
+  | Conversation review (mistakes → SRS) | same processor run inline — `conversations.ts:477` | ✅ works |
+  | Streak cleanup (daily 00:05 UTC) | doesn't run, but `effectiveStreak()` recomputes on read **and** auto-corrects the DB (`user.ts:46`) | ✅ self-heals |
+  | Daily Tips | **does not use the queue at all** — `routes/tips.ts` only *saves* a client-generated tip | ✅ unaffected |
+
+  What the $10/mo would actually buy: conversation review moves off the request (the one
+  genuine cost — that request is slower today); shared rate-limit counters across dynos
+  (meaningless at 1 dyno); some caching (marginal at this scale).
+
+  > **Correction:** an earlier version of this file claimed "Daily Tips (BullMQ) jobs
+  > cannot run — the feature is dormant." That was **false** — Daily Tips never touched
+  > BullMQ. Verify before repeating impact claims.
 - [ ] **4.2 `android/` has no `google-services.json`.** Native Google sign-in needs it.
   Web login is unaffected. Blocks the Android build.
 - [ ] **4.3 Social list privacy is not enforced server-side.** `GET /api/social/:userId/followers`
