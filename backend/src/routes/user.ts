@@ -30,12 +30,18 @@ router.get('/me', requireAuth, async (req, res) => {
     const totalPurchased = creditRow[0]?.totalPurchased  ?? 0;
 
     if (!p[0]) {
-      // First time — seed profile from Google session data
-      const [created] = await db.insert(profile).values({
+      // First time — seed profile from Google session data.
+      // onConflictDoNothing + re-select: the client can fire two concurrent /me
+      // requests on first load (React StrictMode double-invokes effects in dev),
+      // and a bare insert would then fail the primary key and 500 the very first
+      // request a new user ever makes.
+      await db.insert(profile).values({
         id:          req.userId,
         displayName: req.user.name || null,
         photoURL:    req.user.image || null,
-      }).returning();
+      }).onConflictDoNothing();
+
+      const [created] = await db.select().from(profile).where(eq(profile.id, req.userId)).limit(1);
       res.json({ ...created, creditBalance, totalPurchased });
       return;
     }
@@ -89,6 +95,13 @@ router.patch('/me', requireAuth, async (req, res) => {
       .where(eq(profile.id, req.userId))
       .returning();
 
+    // No row means the profile was never seeded (GET /me creates it). Say so
+    // instead of replying with an empty body, which the client can't act on.
+    if (!updated) {
+      res.status(404).json({ error: 'Profile not found.' });
+      return;
+    }
+
     // Invalidate cached public profile so followers see updated data promptly
     void cacheDel(CacheKeys.publicProfile(req.userId), CacheKeys.leaderboard());
 
@@ -115,9 +128,24 @@ router.post('/accept-tos', requireAuth, async (req, res) => {
       return;
     }
 
-    const [updated] = await db.update(profile)
-      .set({ tosAcceptedAt: new Date(), tosVersion: version, updatedAt: new Date() })
-      .where(eq(profile.id, req.userId))
+    // Upsert, don't update: a brand-new user's profile row is created lazily by
+    // GET /me, so if that call hasn't landed (or failed) there is no row yet. A
+    // plain update would match zero rows and then throw on `updated.tosAcceptedAt`,
+    // 500-ing consent — which dead-ends the new user on the consent gate forever,
+    // since the gate only clears once tosVersion matches.
+    const now = new Date();
+    const [updated] = await db.insert(profile)
+      .values({
+        id:            req.userId,
+        displayName:   req.user.name || null,
+        photoURL:      req.user.image || null,
+        tosAcceptedAt: now,
+        tosVersion:    version,
+      })
+      .onConflictDoUpdate({
+        target: profile.id,
+        set: { tosAcceptedAt: now, tosVersion: version, updatedAt: now },
+      })
       .returning({ tosAcceptedAt: profile.tosAcceptedAt, tosVersion: profile.tosVersion });
 
     res.json({ ok: true, tosAcceptedAt: updated.tosAcceptedAt, tosVersion: updated.tosVersion });
