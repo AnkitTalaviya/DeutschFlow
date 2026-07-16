@@ -66,8 +66,8 @@ const warn = (kind: string, detail: string) => warnings.push({ kind, detail });
 // This is what the app actually serves. Every raw card must appear here.
 const placement = new Map<string, { level: string; theme: string }>();
 for (const level of LEVELS) {
-  for (const theme of getStaticThemesForLevel(level)) {
-    for (const card of getStaticFlashcardsForTheme(theme, level)) {
+  for (const theme of await getStaticThemesForLevel(level)) {
+    for (const card of await getStaticFlashcardsForTheme(theme, level)) {
       placement.set(card.id, { level, theme });
     }
   }

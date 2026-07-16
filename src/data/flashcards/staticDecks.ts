@@ -4,8 +4,48 @@ import type { FlashcardPartOfSpeech, FlashcardArticle, FlashcardGender } from '.
 import a1Raw from './a1_flashcards/a1Flashcards.json';
 import a2Raw from './a2_flashcards/a2Flashcards.json';
 import b1Raw from './b1_flashcards/b1Flashcards.json';
-import { TOPICWISE_DECKS } from './topicwise';
-import { LETTERWISE_DECKS } from './letterwise';
+import { TOPICWISE_DECKS, type TopicwiseDeck } from './topicwise';
+
+// ─── Letter-wise decks are loaded on demand ──────────────────────────────────
+//
+// The A–Z decks are 1.6 MB — ~46% of this module — but they only matter to the
+// alphabetical browsing feature. Importing them statically meant every learner
+// who opened a flashcard paid for all 2,744 letter cards, even when studying a
+// chapter deck. They now live in their own chunk, fetched only when a letter
+// deck is actually needed.
+//
+// Their shape is uniform and verified: 26 decks, themes "German Words: A".."Z",
+// every deck (and card) at A2. That lets us answer "what themes exist at A2?"
+// from the names alone — no card data required — so the dropdown stays instant.
+
+const LETTERWISE_LEVEL = 'A2';
+const LETTERWISE_THEMES: string[] = Array.from({ length: 26 }, (_, i) =>
+  `German Words: ${String.fromCharCode(65 + i)}`,
+);
+const LETTERWISE_THEME_SET = new Set(LETTERWISE_THEMES);
+
+let letterwiseLoaded = false;
+let letterwisePromise: Promise<void> | null = null;
+
+/** Merge the letter decks into the index. Idempotent; safe to await repeatedly. */
+function ensureLetterwise(): Promise<void> {
+  if (letterwiseLoaded) return Promise.resolve();
+  letterwisePromise ??= import('./letterwise').then(({ LETTERWISE_DECKS }) => {
+    for (const deck of LETTERWISE_DECKS) addDeck(deck);
+    letterwiseLoaded = true;
+  });
+  return letterwisePromise;
+}
+
+/**
+ * Whether a query can be answered without the letter decks. A themed lookup only
+ * needs them for a "German Words: X" theme; a level-wide lookup needs them when
+ * it would sweep up A2 (or every level).
+ */
+function needsLetterwise(level?: string, theme?: string): boolean {
+  if (theme) return LETTERWISE_THEME_SET.has(theme);
+  return !level || level.toUpperCase() === LETTERWISE_LEVEL;
+}
 
 // ─── JSON card shape (shared across all three files) ─────────────────────────
 
@@ -133,15 +173,29 @@ function toStaticFlashcard(
 
 type DeckIndex = Map<string, Map<string, StaticFlashcard[]>>;
 
-function buildIndex(): DeckIndex {
-  const index: DeckIndex = new Map();
+// Module-level so the lazy letter decks can be merged in after the initial build.
+const DECK_INDEX: DeckIndex = new Map();
 
-  function add(card: StaticFlashcard) {
-    if (!index.has(card.level)) index.set(card.level, new Map());
-    const lvl = index.get(card.level)!;
-    if (!lvl.has(card.theme)) lvl.set(card.theme, []);
-    lvl.get(card.theme)!.push(card);
+function add(card: StaticFlashcard) {
+  if (!DECK_INDEX.has(card.level)) DECK_INDEX.set(card.level, new Map());
+  const lvl = DECK_INDEX.get(card.level)!;
+  if (!lvl.has(card.theme)) lvl.set(card.theme, []);
+  lvl.get(card.theme)!.push(card);
+}
+
+/** Add one topic/letter-shaped deck to the index (theme = the deck's label). */
+function addDeck(deck: TopicwiseDeck) {
+  const deckLevel = deck.level.toUpperCase() as StaticFlashcard['level'];
+  const theme = deck.theme || deck.topicTitle;
+  for (const raw of deck.flashcards) {
+    // A card may declare its own level (a mixed-level theme); otherwise it
+    // inherits the deck's level. Keeps single-level decks working unchanged.
+    const level = (raw.level ? raw.level.toUpperCase() : deckLevel) as StaticFlashcard['level'];
+    add(toStaticFlashcard(raw, level, theme));
   }
+}
+
+function buildIndex(): void {
 
   // A1: { chapters: [...] }
   const a1Chapters = (a1Raw as unknown as { chapters: RawChapter[] }).chapters;
@@ -166,52 +220,49 @@ function buildIndex(): DeckIndex {
     add(toStaticFlashcard(raw, 'B1', b1ChapterFromId(raw.id)));
   }
 
-  // Topic-wise + letter-wise decks: theme = the deck's `theme` label (matches
-  // the dropdown), level = the deck's declared CEFR level. See the respective
-  // ./topicwise/index.ts and ./letterwise/index.ts manifests.
-  for (const deck of [...TOPICWISE_DECKS, ...LETTERWISE_DECKS]) {
-    const deckLevel = deck.level.toUpperCase() as StaticFlashcard['level'];
-    const theme = deck.theme || deck.topicTitle;
-    for (const raw of deck.flashcards) {
-      // A card may declare its own level (a mixed-level theme); otherwise it
-      // inherits the deck's level. Keeps single-level decks working unchanged.
-      const level = (raw.level ? raw.level.toUpperCase() : deckLevel) as StaticFlashcard['level'];
-      add(toStaticFlashcard(raw, level, theme));
-    }
-  }
-
-  return index;
+  // Topic-wise decks: theme = the deck's `theme` label (matches the dropdown),
+  // level = the deck's declared CEFR level. See ./topicwise/index.ts.
+  // Letter-wise decks are merged later by ensureLetterwise() — see above.
+  for (const deck of TOPICWISE_DECKS) addDeck(deck);
 }
 
-const DECK_INDEX: DeckIndex = buildIndex();
+buildIndex();
 
 // ─── Public API ───────────────────────────────────────────────────────────────
 
-export function getStaticFlashcards(
+export async function getStaticFlashcards(
   level: string,
   chapterId?: string,
-): StaticFlashcard[] {
+): Promise<StaticFlashcard[]> {
+  if (needsLetterwise(level, chapterId)) await ensureLetterwise();
   const lvl = DECK_INDEX.get(level.toUpperCase());
   if (!lvl) return [];
   if (!chapterId) return [...lvl.values()].flat();
   return lvl.get(chapterId) ?? [];
 }
 
-export function getStaticThemesForLevel(level: string): string[] {
-  const lvl = DECK_INDEX.get(level.toUpperCase());
-  if (!lvl) return [];
-  return [...lvl.keys()];
+/**
+ * Theme names for a level. Answered from the eager index plus the statically
+ * known letter theme names, so listing themes never downloads the letter decks.
+ */
+export async function getStaticThemesForLevel(level: string): Promise<string[]> {
+  const upper = level.toUpperCase();
+  const lvl = DECK_INDEX.get(upper);
+  const themes = new Set(lvl ? lvl.keys() : []);
+  if (upper === LETTERWISE_LEVEL) for (const t of LETTERWISE_THEMES) themes.add(t);
+  return [...themes];
 }
 
 // Every card for a theme. With `level` it scopes to that CEFR level; without it
 // (the "any / random level" case) it gathers the whole theme across all levels.
 // Unlike a level-less getStaticFlashcards() it never falls back to a catch-all —
 // an unknown theme returns [], not the entire library.
-export function getStaticFlashcardsForTheme(
+export async function getStaticFlashcardsForTheme(
   theme: string,
   level?: string,
-): StaticFlashcard[] {
+): Promise<StaticFlashcard[]> {
   if (level) return getStaticFlashcards(level, theme);
+  if (LETTERWISE_THEME_SET.has(theme)) await ensureLetterwise();
   const out: StaticFlashcard[] = [];
   for (const themes of DECK_INDEX.values()) {
     const cards = themes.get(theme);

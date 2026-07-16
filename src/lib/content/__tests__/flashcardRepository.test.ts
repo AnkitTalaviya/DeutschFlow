@@ -8,14 +8,15 @@ import {
 } from '../../../data/flashcards/staticDecks';
 
 /**
- * The static decks are ~3.5 MB, so the repository loads them with a dynamic
- * import instead of pulling them into the entry chunk. These tests pin the
- * behaviour: going through the repository must return exactly what the decks
- * themselves return — the laziness must be invisible to callers.
+ * The static decks are large, so the repository loads them with a dynamic import
+ * instead of pulling them into the entry chunk, and the A-Z letter decks (~1.6 MB)
+ * are a further chunk fetched only when a letter deck is actually needed. These
+ * tests pin the behaviour: going through the repository must return exactly what
+ * the decks themselves return — the laziness must be invisible to callers.
  */
 describe('flashcardRepository (lazily loads the static decks)', () => {
   it('returns the same cards as the decks for a level', async () => {
-    const direct = getStaticFlashcards('B1');
+    const direct = await getStaticFlashcards('B1');
     const viaRepo = await flashcardRepository.getFlashcards({ level: 'B1' });
 
     expect(viaRepo.length).toBe(direct.length);
@@ -24,8 +25,8 @@ describe('flashcardRepository (lazily loads the static decks)', () => {
   });
 
   it('returns the same cards for a level + theme', async () => {
-    const theme = getStaticThemesForLevel('B1')[0];
-    const direct = getStaticFlashcards('B1', theme);
+    const theme = (await getStaticThemesForLevel('B1'))[0];
+    const direct = await getStaticFlashcards('B1', theme);
     const viaRepo = await flashcardRepository.getFlashcards({ level: 'B1', theme });
 
     expect(viaRepo.map((c) => c.id)).toEqual(direct.map((c) => c.id));
@@ -34,7 +35,7 @@ describe('flashcardRepository (lazily loads the static decks)', () => {
   it('gathers a theme across every level ("any level")', async () => {
     // A chapter deck deliberately spans A1→C2.
     const theme = 'Chapter 3 · Living & Homes';
-    const direct = getStaticFlashcardsForTheme(theme);
+    const direct = await getStaticFlashcardsForTheme(theme);
     const viaRepo = await flashcardRepository.getFlashcardsForTheme(theme);
 
     expect(viaRepo.length).toBe(direct.length);
@@ -42,8 +43,22 @@ describe('flashcardRepository (lazily loads the static decks)', () => {
     expect(new Set(viaRepo.map((c) => c.level)).size).toBeGreaterThan(1);
   });
 
+  it('lists letter themes at A2 without needing the letter decks loaded', async () => {
+    // The A–Z themes are known by name, so the dropdown must list them even
+    // though their 1.6 MB of cards live in a separate on-demand chunk.
+    const themes = await getStaticThemesForLevel('A2');
+    expect(themes).toContain('German Words: A');
+    expect(themes).toContain('German Words: Z');
+  });
+
+  it('fetches a letter deck on demand and returns its cards', async () => {
+    const cards = await flashcardRepository.getFlashcards({ level: 'A2', theme: 'German Words: A' });
+    expect(cards.length).toBeGreaterThan(0);
+    expect(cards.every((c) => c.theme === 'German Words: A')).toBe(true);
+  });
+
   it('lists the themes for a level', async () => {
-    const direct = getStaticThemesForLevel('A1');
+    const direct = await getStaticThemesForLevel('A1');
     const viaRepo = await flashcardRepository.getThemesForLevel('A1');
 
     expect(viaRepo).toEqual(direct);
@@ -60,7 +75,7 @@ describe('flashcardRepository (lazily loads the static decks)', () => {
   });
 
   it('finds a card by id', async () => {
-    const first = getStaticFlashcards('A1')[0];
+    const first = (await getStaticFlashcards('A1'))[0];
     const found = await flashcardRepository.getFlashcardById(first.id);
     expect(found?.id).toBe(first.id);
   });

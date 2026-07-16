@@ -70,9 +70,18 @@ Ordered by how often a learner sees the screen:
 
 ## 3. Performance — first load
 
-- [ ] **3.1 `staticDecks` chunk is 3.5 MB (771 kB gzip).** Already lazy, but it loads as
-  one blob the first time flashcards are opened. Split per level/deck so a learner
-  downloads A1 vocabulary, not all 8k cards across every level.
+- [x] **3.1 `staticDecks` chunk 3.5 MB → 2.5 MB (771 → 529 kB gzip, −31%).** Split the
+  A–Z letter decks (1.6 MB of source, 2,744 cards) into their own on-demand chunk. They
+  only serve the alphabetical-browsing feature, yet every learner opening *any* flashcard
+  paid for them. Their shape is uniform and verified (26 decks, themes
+  `German Words: A..Z`, all A2, no per-card level overrides), so the theme **names** are
+  known statically — the dropdown still lists them instantly without fetching a single
+  card. The deck is fetched only when a letter theme is actually studied (or an A2
+  level-wide sweep needs it).
+  The public API became async; `flashcardRepository` is the only consumer and was already
+  async, so nothing else changed. Content DB still validates card-for-card.
+  - **Remaining:** topic-wise decks are 2.1 MB of the leftover 2.5 MB. Splitting them the
+    same way needs a theme→deck index (their names aren't patterned like the letters).
 - [ ] **3.2 Entry chunk 1.13 MB (324 kB gzip)** and `grammarTopics` 607 kB. Worth a pass
   once 3.1 lands; check what's dragged into the entry graph.
 

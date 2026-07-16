@@ -49,13 +49,13 @@ function toStaticFlashcard(card: BackendFlashcard): StaticFlashcard {
 class FlashcardRepository implements IFlashcardRepository {
   async getFlashcardsForTheme(theme: string): Promise<StaticFlashcard[]> {
     const { getStaticFlashcardsForTheme } = await loadStaticDecks();
-    return getStaticFlashcardsForTheme(theme);
+    return await getStaticFlashcardsForTheme(theme);
   }
 
   async getThemesForLevel(level: CEFRLevel): Promise<string[]> {
     // Local data is authoritative; no need to hit the API
     const { getStaticThemesForLevel } = await loadStaticDecks();
-    const local = getStaticThemesForLevel(level);
+    const local = await getStaticThemesForLevel(level);
     if (local.length > 0) return local;
 
     return staleWhileRevalidate(`flashcard-themes:${level}`, async () => {
@@ -83,14 +83,15 @@ class FlashcardRepository implements IFlashcardRepository {
 
     // Serve from bundled JSON data first
     const { getStaticFlashcards } = await loadStaticDecks();
-    const local = getStaticFlashcards(query.level ?? '', query.theme);
+    const local = await getStaticFlashcards(query.level ?? '', query.theme);
     if (local.length > 0) return local;
 
     // If no level specified, return all local cards across levels
     if (!query.level) {
-      return ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].flatMap((lvl) =>
-        getStaticFlashcards(lvl),
+      const perLevel = await Promise.all(
+        ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map((lvl) => getStaticFlashcards(lvl)),
       );
+      return perLevel.flat();
     }
 
     // Fall back to API (B2, C1, C2 which have no bundled data yet)
