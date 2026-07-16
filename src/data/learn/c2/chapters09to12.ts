@@ -27,7 +27,7 @@ export const c2Chapter09: LearningChapter = {
     'c2-argumentation-templates',
     'c2-error-correction-patterns',
   ],
-  vocabThemes: ['Academic Research Language', 'Citation & Synthesis Phrases'],
+  vocabThemes: ['Academic & Higher Education', 'Science & Technology'],
   pronunciationFocus: ['academic lecture fluency', 'citation formula delivery', 'formal conference register'],
   storyPrompt: {
     title: 'Die Forschungslücke',
@@ -83,7 +83,7 @@ export const c2Chapter10: LearningChapter = {
     'c2-connector-nuance',
     'c2-academic-german',
   ],
-  vocabThemes: ['Critical Analysis Language', 'Inference & Interpretation Vocabulary'],
+  vocabThemes: ['Ethics & Society', 'Culture, Arts & Entertainment'],
   pronunciationFocus: ['critical commentary delivery', 'stance and certainty intonation', 'question-raising prosody'],
   storyPrompt: {
     title: 'Der implizite Text',
@@ -138,7 +138,7 @@ export const c2Chapter11: LearningChapter = {
   grammarTopicIds: [
     'c2-particles-tone',
   ],
-  vocabThemes: ['Spoken Register Vocabulary', 'Listening Strategy Language'],
+  vocabThemes: ['Idiomatic Expressions', 'Social Media & Internet'],
   pronunciationFocus: ['connected speech recognition', 'elision and assimilation patterns', 'regional feature identification'],
   storyPrompt: {
     title: 'Die Stimme',
@@ -194,7 +194,7 @@ export const c2Chapter12: LearningChapter = {
     'c2-argumentation-templates',
     'c2-error-correction-patterns',
   ],
-  vocabThemes: ['Debate & Public Speaking Language', 'Fluency Maintenance Strategies'],
+  vocabThemes: ['Rhetoric & Argumentation', 'Politics & International Relations'],
   pronunciationFocus: ['presentation intonation arc', 'debate challenge prosody', 'self-repair and pause strategies'],
   storyPrompt: {
     title: 'Das Podium',

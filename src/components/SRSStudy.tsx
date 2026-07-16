@@ -295,14 +295,18 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
     const themes = Array.isArray(intent.themes) ? intent.themes.filter(Boolean) : [];
     const title = intent.chapterTitle ? `${intent.chapterTitle} Flashcards` : 'Learning Path Flashcards';
     const currentItems = itemsRef.current;
+    // Match a chapter's decks by theme, not by level: C1/C2 chapters deliberately
+    // recycle the rich B2 topical decks (Rhetoric & Argumentation, Academic &
+    // Higher Education, …), which live at B2. Deck theme names are unique, so a
+    // theme-only match can't pull in an unrelated level's cards.
     const existingDeck = sortDeckForStudy(currentItems)
-      .filter((item) => item.level === level && themes.includes(item.theme ?? ''))
+      .filter((item) => themes.includes(item.theme ?? ''))
       .slice(0, 20);
 
     let cancelled = false;
 
     void Promise.all(
-      themes.map((theme) => flashcardRepository.getFlashcards({ level, theme })),
+      themes.map((theme) => flashcardRepository.getFlashcardsForTheme(theme)),
     )
       .then(async (packs) => {
         const existingWords = new Set(currentItems.map((item) => item.word.toLowerCase()));

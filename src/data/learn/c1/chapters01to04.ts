@@ -23,7 +23,7 @@ export const c1Chapter01: LearningChapter = {
     'c1-advanced-subordinate-clauses',
     'c1-meaning-differences',
   ],
-  vocabThemes: ['C1 Bridge Vocabulary', 'Register & Style'],
+  vocabThemes: ['Formal & Informal Address', 'Idiomatic Expressions'],
   pronunciationFocus: ['natural sentence rhythm at C1', 'register-appropriate intonation', 'filler word reduction'],
   storyPrompt: {
     title: 'Das erste Gespräch auf C1-Niveau',
@@ -79,7 +79,7 @@ export const c1Chapter02: LearningChapter = {
     'c1-meaning-differences',
     'c1-advanced-subordinate-clauses',
   ],
-  vocabThemes: ['Precision Vocabulary', 'Synonyms & Connotations'],
+  vocabThemes: ['Rhetoric & Argumentation', 'Emotions & Psychology'],
   pronunciationFocus: ['emphasis through fronting', 'contrastive stress for precision', 'formal sentence cadence'],
   storyPrompt: {
     title: 'Nicht die Frage, sondern die Antwort',
@@ -133,7 +133,7 @@ export const c1Chapter03: LearningChapter = {
   grammarTopicIds: [
     'c1-advanced-connectors-cohesion',
   ],
-  vocabThemes: ['Academic Discourse', 'Formal Connectors'],
+  vocabThemes: ['Academic & Higher Education', 'Rhetoric & Argumentation'],
   pronunciationFocus: ['connector prominence in academic speech', 'multi-sentence paragraph pacing', 'formal spoken discourse rhythm'],
   storyPrompt: {
     title: 'Der Zusammenhang',
@@ -188,7 +188,7 @@ export const c1Chapter04: LearningChapter = {
     'c1-konjunktiv-i-advanced',
     'c1-indirect-style-news-academic',
   ],
-  vocabThemes: ['Reporting Verbs Advanced', 'News & Academic Citations'],
+  vocabThemes: ['Politics & International Relations', 'Social Media & Internet'],
   pronunciationFocus: ['journalistic reading intonation', 'Konjunktiv I distinctive endings in speech', 'citation vs direct speech contrast'],
   storyPrompt: {
     title: 'Der Bericht',

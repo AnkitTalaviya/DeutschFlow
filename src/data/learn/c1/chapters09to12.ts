@@ -27,7 +27,7 @@ export const c1Chapter09: LearningChapter = {
     'c1-advanced-relative-clauses',
     'c1-nominal-style',
   ],
-  vocabThemes: ['Academic & Literary German', 'Complex Description'],
+  vocabThemes: ['Culture, Arts & Entertainment', 'Academic & Higher Education'],
   pronunciationFocus: ['extended noun phrase reading strategies', 'participial attribute stress', 'left-branching clause pacing'],
   storyPrompt: {
     title: 'Der unvermutete Befund',
@@ -81,7 +81,7 @@ export const c1Chapter10: LearningChapter = {
   grammarTopicIds: [
     'c1-konjunktiv-ii-advanced',
   ],
-  vocabThemes: ['Hypothetical Language', 'Sophisticated Politeness'],
+  vocabThemes: ['Formal & Informal Address', 'Emotions & Psychology'],
   pronunciationFocus: ['Konjunktiv II intonation for politeness', 'counterfactual sentence melody', 'modal + Konjunktiv combinations in natural speech'],
   storyPrompt: {
     title: 'Wenn es anders gewesen wäre',
@@ -138,7 +138,7 @@ export const c1Chapter11: LearningChapter = {
     'c1-meaning-differences',
     'c1-advanced-connectors-cohesion',
   ],
-  vocabThemes: ['Text Analysis', 'Academic Meta-Language'],
+  vocabThemes: ['Academic & Higher Education', 'Culture, Arts & Entertainment'],
   pronunciationFocus: ['analytical language delivery', 'citation reading aloud', 'quotation integration in speech'],
   storyPrompt: {
     title: 'Der Leitartikel',
@@ -194,7 +194,7 @@ export const c1Chapter12: LearningChapter = {
     'c1-advanced-connectors-cohesion',
     'c1-formal-written-german',
   ],
-  vocabThemes: ['Science & Technology', 'Academic Data Language'],
+  vocabThemes: ['Science & Technology', 'Academic & Higher Education'],
   pronunciationFocus: ['scientific vocabulary pronunciation', 'reading technical text fluently', 'compound noun stress patterns'],
   storyPrompt: {
     title: 'Der Forschungsbericht',

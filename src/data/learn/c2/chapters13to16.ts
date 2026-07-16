@@ -27,7 +27,7 @@ export const c2Chapter13: LearningChapter = {
     'c2-journalistic-german',
     'c2-idioms-figurative-language',
   ],
-  vocabThemes: ['Cultural References', 'Pragmatic & Politeness Language'],
+  vocabThemes: ['Culture, Arts & Entertainment', 'Formal & Informal Address'],
   pronunciationFocus: ['irony and sarcasm intonation', 'politeness prosody', 'understatement delivery'],
   storyPrompt: {
     title: 'Was man so sagt',
@@ -83,7 +83,7 @@ export const c2Chapter14: LearningChapter = {
     'c2-bureaucratic-german',
     'c2-journalistic-german',
   ],
-  vocabThemes: ['Legal German', 'Technical & Business Language', 'Policy Discourse'],
+  vocabThemes: ['Law & Justice', 'Science & Technology', 'Economics & Finance'],
   pronunciationFocus: ['legal reading register', 'professional presentation tone', 'technical term pronunciation'],
   storyPrompt: {
     title: 'Der Vertrag',
@@ -138,7 +138,7 @@ export const c2Chapter15: LearningChapter = {
   grammarTopicIds: [
     'c2-error-correction-patterns',
   ],
-  vocabThemes: ['Error Analysis Language', 'Self-Correction & Monitoring Vocabulary'],
+  vocabThemes: ['Academic & Higher Education', 'Professional Communication'],
   pronunciationFocus: ['real-time self-repair in speech', 'natural correction prosody', 'fluency despite correction'],
   storyPrompt: {
     title: 'Die Fehleranalyse',
@@ -201,7 +201,7 @@ export const c2Chapter16: LearningChapter = {
     'c2-error-correction-patterns',
     'c2-idioms-figurative-language',
   ],
-  vocabThemes: ['Mixed C2 Vocabulary', 'All Themes Reviewed'],
+  vocabThemes: ['Idiomatic Expressions', 'Rhetoric & Argumentation', 'Global Issues & Sustainability', 'Ethics & Society'],
   pronunciationFocus: ['full near-native speech sample', 'spontaneous fluency without preparation', 'zero learner markers'],
   storyPrompt: {
     title: 'Am Ende — und weiter',

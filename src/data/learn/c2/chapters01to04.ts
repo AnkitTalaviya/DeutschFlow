@@ -22,7 +22,7 @@ export const c2Chapter01: LearningChapter = {
     'c2-native-sentence-architecture',
     'c2-particles-tone',
   ],
-  vocabThemes: ['C2 Bridge Vocabulary', 'Register & Spontaneous Expression'],
+  vocabThemes: ['Idiomatic Expressions', 'Formal & Informal Address'],
   pronunciationFocus: ['natural native prosody', 'register-appropriate rhythm', 'spontaneous speech fluency markers'],
   storyPrompt: {
     title: 'Der Übergang',
@@ -78,7 +78,7 @@ export const c2Chapter02: LearningChapter = {
     'c2-register-control',
     'c2-reformulation-skills',
   ],
-  vocabThemes: ['Register-Specific Vocabulary', 'Style Markers & Tone Words'],
+  vocabThemes: ['Formal & Informal Address', 'Professional Communication'],
   pronunciationFocus: ['colloquial reduction patterns', 'formal speech precision', 'code-switching prosody'],
   storyPrompt: {
     title: 'Vier Stimmen',
@@ -134,7 +134,7 @@ export const c2Chapter03: LearningChapter = {
     'c2-word-order-emphasis',
     'c2-native-sentence-architecture',
   ],
-  vocabThemes: ['Syntactic Connectors', 'Structural Variation Markers'],
+  vocabThemes: ['Rhetoric & Argumentation', 'Academic & Higher Education'],
   pronunciationFocus: ['parenthetical intonation drop', 'inversion emphasis patterns', 'sentence-length rhythm contrast'],
   storyPrompt: {
     title: 'Die Architektur des Satzes',
@@ -191,7 +191,7 @@ export const c2Chapter04: LearningChapter = {
     'c2-idiomatic-collocations',
     'c2-academic-german',
   ],
-  vocabThemes: ['Modal Particles', 'Near-Synonyms & Semantic Nuance'],
+  vocabThemes: ['Emotions & Psychology', 'Idiomatic Expressions'],
   pronunciationFocus: ['modal particle stress and de-stress', 'implication through intonation', 'presupposition marking in spoken German'],
   storyPrompt: {
     title: 'Das richtige Wort',

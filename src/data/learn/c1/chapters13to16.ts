@@ -26,7 +26,7 @@ export const c1Chapter13: LearningChapter = {
     'c1-register-style-control',
     'c1-formal-written-german',
   ],
-  vocabThemes: ['Literary Language', 'Culture & Arts'],
+  vocabThemes: ['Culture, Arts & Entertainment', 'Ethics & Society'],
   pronunciationFocus: ['literary reading aloud', 'expressive intonation for narrative', 'ironic and emphatic tone markers'],
   storyPrompt: {
     title: 'Zwischen den Zeilen',
@@ -82,7 +82,7 @@ export const c1Chapter14: LearningChapter = {
     'c1-meaning-differences',
     'c1-register-style-control',
   ],
-  vocabThemes: ['Idioms & Collocations', 'Register & Style'],
+  vocabThemes: ['Idiomatic Expressions', 'Formal & Informal Address'],
   pronunciationFocus: ['idiomatic rhythm and stress', 'colloquial vs formal pronunciation differences', 'natural speech reduction in colloquial German'],
   storyPrompt: {
     title: 'Zwischen Amt und Stammtisch',
@@ -138,7 +138,7 @@ export const c1Chapter15: LearningChapter = {
     'c1-formal-written-german',
     'c1-advanced-connectors-cohesion',
   ],
-  vocabThemes: ['Rhetoric & Persuasion', 'Debate Language'],
+  vocabThemes: ['Rhetoric & Argumentation', 'Politics & International Relations'],
   pronunciationFocus: ['rhetorical pause and emphasis', 'persuasive intonation arc', 'debate challenge and response prosody'],
   storyPrompt: {
     title: 'Die Rede',
@@ -200,7 +200,7 @@ export const c1Chapter16: LearningChapter = {
     'c1-konjunktiv-ii-advanced',
     'c1-register-style-control',
   ],
-  vocabThemes: ['Mixed C1 Vocabulary', 'All Themes Reviewed'],
+  vocabThemes: ['Academic & Higher Education', 'Rhetoric & Argumentation', 'Idiomatic Expressions', 'Global Issues & Sustainability'],
   pronunciationFocus: ['full C1 speech fluency', 'near-native rhythm and register', 'spontaneous speech without hesitation markers'],
   storyPrompt: {
     title: 'Am Wendepunkt',

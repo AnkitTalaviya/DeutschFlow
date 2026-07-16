@@ -26,7 +26,7 @@ export const c1Chapter05: LearningChapter = {
     'c1-passive-advanced',
     'c1-participle-constructions',
   ],
-  vocabThemes: ['Technical & Scientific Language', 'Academic Register'],
+  vocabThemes: ['Science & Technology', 'Academic & Higher Education'],
   pronunciationFocus: ['Zustandspassiv vs Vorgangspassiv stress', '-bar/-lich adjective endings', 'academic sentence rhythm'],
   storyPrompt: {
     title: 'Das Experiment',
@@ -82,7 +82,7 @@ export const c1Chapter06: LearningChapter = {
     'c1-participle-constructions',
     'c1-verb-noun-collocations',
   ],
-  vocabThemes: ['Academic Writing', 'Abstract Nouns & Nominalizations'],
+  vocabThemes: ['Academic & Higher Education', 'Professional Communication'],
   pronunciationFocus: ['noun phrase stress in academic speech', 'reading dense Nominalstil aloud', 'abstract noun article reduction in spoken German'],
   storyPrompt: {
     title: 'Die Abhandlung',
@@ -137,7 +137,7 @@ export const c1Chapter07: LearningChapter = {
     'c1-formal-written-german',
     'c1-advanced-connectors-cohesion',
   ],
-  vocabThemes: ['Argumentation', 'Academic Essay Phrases'],
+  vocabThemes: ['Rhetoric & Argumentation', 'Academic & Higher Education'],
   pronunciationFocus: ['essay structure signal phrases aloud', 'hedging and modal intonation', 'argument-conclusion prosody'],
   storyPrompt: {
     title: 'Für und wider den Fortschritt',
@@ -192,7 +192,7 @@ export const c1Chapter08: LearningChapter = {
     'c1-formal-written-german',
     'c1-meaning-differences',
   ],
-  vocabThemes: ['Formal Documents', 'Business & Institutional Language'],
+  vocabThemes: ['Professional Communication', 'Law & Justice'],
   pronunciationFocus: ['formal telephone register', 'professional voicemail tone', 'dictation-style formal phrasing'],
   storyPrompt: {
     title: 'Die Bewerbung',

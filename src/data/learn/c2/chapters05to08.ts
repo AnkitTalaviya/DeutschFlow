@@ -25,7 +25,7 @@ export const c2Chapter05: LearningChapter = {
   grammarTopicIds: [
     'c2-idioms-figurative-language',
   ],
-  vocabThemes: ['Idioms & Fixed Expressions', 'Figurative Language & Metaphor'],
+  vocabThemes: ['Idiomatic Expressions', 'Culture, Arts & Entertainment'],
   pronunciationFocus: ['idiom stress patterns', 'proverbial language rhythm', 'figurative expression delivery'],
   storyPrompt: {
     title: 'Im übertragenen Sinne',
@@ -82,7 +82,7 @@ export const c2Chapter06: LearningChapter = {
     'c2-argumentation-templates',
     'c2-connector-nuance',
   ],
-  vocabThemes: ['Rhetoric & Persuasion', 'Advanced Argumentation Language'],
+  vocabThemes: ['Rhetoric & Argumentation', 'Ethics & Society'],
   pronunciationFocus: ['rhetorical pause and build', 'anaphora rhythm', 'concession vs conviction intonation'],
   storyPrompt: {
     title: 'Das Argument',
@@ -139,7 +139,7 @@ export const c2Chapter07: LearningChapter = {
     'c2-journalistic-german',
     'c2-bureaucratic-german',
   ],
-  vocabThemes: ['Academic & Publication Language', 'Genre-Specific Vocabulary'],
+  vocabThemes: ['Academic & Higher Education', 'Professional Communication'],
   pronunciationFocus: ['reading academic prose aloud', 'formal writing delivery', 'Feuilleton tone and pace'],
   storyPrompt: {
     title: 'Das Feuilleton',
@@ -195,7 +195,7 @@ export const c2Chapter08: LearningChapter = {
     'c2-reformulation-skills',
     'c2-nominalization-verbal-style',
   ],
-  vocabThemes: ['Reformulation Phrases', 'Synonym Networks & Paraphrase Tools'],
+  vocabThemes: ['Rhetoric & Argumentation', 'Emotions & Psychology'],
   pronunciationFocus: ['reformulation hedges in spoken German', 'paraphrase signal phrases', 'real-time rephrase fluency'],
   storyPrompt: {
     title: 'Dieselbe Sache, anders gesagt',
