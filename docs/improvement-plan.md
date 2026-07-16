@@ -106,21 +106,35 @@ Ordered by how often a learner sees the screen:
   > BullMQ. Verify before repeating impact claims.
 - [ ] **4.2 `android/` has no `google-services.json`.** Native Google sign-in needs it.
   Web login is unaffected. Blocks the Android build.
-- [ ] **4.3 Social list privacy is not enforced server-side.** `GET /api/social/:userId/followers`
-  and `/following` are auth-gated but ignore `canViewFollowersList` /
-  `canViewFollowingList`; only the frontend enforces it, so the API leaks the lists to
-  anyone authenticated. Tracked in `CLAUDE.md`. **Security-relevant — do this before
-  any social growth.**
+- [~] **4.3 Social list privacy — NOT a leak; it's an unbuilt feature.** Investigated
+  2026-07-16: **there are no privacy settings at all.** Nothing in the schema, and the
+  frontend "enforcement" (`src/lib/social/privacy.ts`) is a permissive stub —
+  `canViewFollowersList()` / `canViewFollowingList()` just `return Boolean(profile)`,
+  i.e. always true. So the backend isn't bypassing anything; follower lists are simply
+  public-to-authenticated-users by current design, like most social products.
+  `CLAUDE.md` is accurate: add server-side enforcement **when** privacy settings are
+  built. **This is a product decision (do we want private follow lists?), not a bug.**
+  > Correction: this file previously called it a leak "only the frontend enforces".
+  > False — the frontend enforces nothing.
 
 ---
 
 ## 5. Product decisions already settled but not yet built
 
-- [ ] **5.1 Leaderboard → friends-only + opt-in.** `GET /api/user/leaderboard` still
-  returns "top users by XP" globally, which contradicts the settled decision (and the
-  ❌ no-public-leaderboard product principle). The `showOnLeaderboard` opt-in flag
-  already exists in the schema — wire it up and scope the query to people you follow.
-  Keep the feature; remove only the global ranking.
+- [x] **5.1 Leaderboard → friends-only.** Done. `GET /api/user/leaderboard` ranked the
+  **global top 50 by XP**, so every learner was publicly ranked against strangers —
+  contradicting the settled decision and the ❌ no-public-leaderboard principle. The UI
+  already called it "Friends League", so the frontend was promising something the
+  backend didn't honour. Now scoped to people the viewer follows (+ themselves; friends
+  must still have `showOnLeaderboard`). Also fixed a leak this *would* have introduced:
+  the cache key was global (`leaderboard:top50`), which would have served one user's
+  friend list to another — now per-viewer. Added a solo hint for users following nobody.
+
+- [ ] **5.2 Make the leaderboard opt-*in* (currently opt-out).** `showOnLeaderboard`
+  defaults to `true`, so users are ranked (now only to friends) without ever choosing to
+  be. Flipping the default is a schema migration; existing rows must keep their current
+  value to stay backward-compatible, so new users default off. Lower urgency now that
+  the ranking is friends-only rather than public.
 
 ---
 

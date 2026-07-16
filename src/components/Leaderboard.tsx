@@ -111,6 +111,17 @@ export function Leaderboard() {
         </div>
       </div>
 
+      {/* Friends-only league: a lone entry means the user follows nobody yet (they
+          always see their own row), so explain rather than show an empty podium. */}
+      {topUsers.length === 1 && !loading && (
+        <div className="text-center py-10 px-6 bg-white dark:bg-slate-900 rounded-[3rem] border border-indigo-50 dark:border-slate-800 border-dashed">
+          <Users size={40} className="mx-auto text-indigo-200 dark:text-slate-700 mb-3" />
+          <p className="text-slate-500 dark:text-slate-400 font-medium text-sm max-w-xs mx-auto">
+            {t('leaderboard.soloHint')}
+          </p>
+        </div>
+      )}
+
       {topUsers.length === 0 && !loading && (
         <div className="text-center py-20 animate-pulse bg-white dark:bg-slate-900 rounded-[3rem] border border-indigo-50 dark:border-slate-800 border-dashed">
            <Users size={64} className="mx-auto text-indigo-50 dark:text-slate-800 mb-4" />

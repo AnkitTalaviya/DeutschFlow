@@ -793,7 +793,8 @@
     "title": "Freundesliga",
     "subtitle": "Erklimme die Rangliste und meistere Deutsch!",
     "loading": "Liga wird geladen…",
-    "noEntries": "Noch keine Einträge"
+    "noEntries": "Noch keine Einträge",
+    "soloHint": "Folge Freunden, um euren Fortschritt zu vergleichen — deine Liga sehen nur Leute, denen du folgst."
   },
   "onboarding": {
     "step": "Schritt {{current}} von {{total}}",

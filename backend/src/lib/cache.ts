@@ -47,7 +47,9 @@ export async function cacheDel(...keys: string[]): Promise<void> {
 // ── Convenience wrappers ──────────────────────────────────────────────────────
 
 export const CacheKeys = {
-  leaderboard:   ()                => 'leaderboard:top50',
+  // Per-viewer: the leaderboard is friends-only, so its contents differ by viewer.
+  // A shared key would serve one user's friend list to another.
+  leaderboard:   (userId: string)  => `leaderboard:friends:${userId}`,
   publicProfile: (userId: string)  => `profile:public:${userId}`,
   userStats:     (userId: string)  => `user:stats:${userId}`,
 } as const;

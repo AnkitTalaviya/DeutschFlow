@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { and, count, desc, eq, ilike, ne, or } from 'drizzle-orm';
+import { and, count, desc, eq, ilike, inArray, ne, or } from 'drizzle-orm';
 import { z } from 'zod';
 import { db } from '../db/client.js';
 import { auditLog, profile, session, srsItem, studySession, credits, user, userFollowing, grammarProgress, userStreak } from '../db/schema.js';
@@ -102,8 +102,10 @@ router.patch('/me', requireAuth, async (req, res) => {
       return;
     }
 
-    // Invalidate cached public profile so followers see updated data promptly
-    void cacheDel(CacheKeys.publicProfile(req.userId), CacheKeys.leaderboard());
+    // Invalidate cached public profile so followers see updated data promptly.
+    // Only this viewer's own leaderboard is dropped — followers' cached views age
+    // out on their own 60 s TTL, which is well inside the tolerance for XP lag.
+    void cacheDel(CacheKeys.publicProfile(req.userId), CacheKeys.leaderboard(req.userId));
 
     res.json(updated);
   } catch (err: unknown) {
@@ -200,17 +202,28 @@ router.get('/stats', requireAuth, async (req, res) => {
   }
 });
 
-// ── GET /api/user/leaderboard — top users by XP ───────────────────────────────
+// ── GET /api/user/leaderboard — friends-only ranking ─────────────────────────
+// Scoped to people the viewer follows, plus the viewer. There is deliberately no
+// global/public ranking (settled product decision + the "no public leaderboard"
+// principle): being ranked in front of strangers is not something a learner opted
+// into. Friends must also have showOnLeaderboard enabled to appear; the viewer
+// always sees their own row, since it is their own screen.
 
 router.get('/leaderboard', requireAuth, async (req, res) => {
   try {
-    const cacheKey = CacheKeys.leaderboard();
+    // Per-viewer key — contents differ by viewer, so a shared key would leak.
+    const cacheKey = CacheKeys.leaderboard(req.userId);
     const cached   = await cacheGet<unknown[]>(cacheKey);
     if (cached) {
       res.setHeader('X-Cache', 'HIT');
       res.json(cached);
       return;
     }
+
+    const followingIds = db
+      .select({ id: userFollowing.followingId })
+      .from(userFollowing)
+      .where(eq(userFollowing.followerId, req.userId));
 
     const rows = await db.select({
       id:            profile.id,
@@ -224,7 +237,10 @@ router.get('/leaderboard', requireAuth, async (req, res) => {
     })
       .from(profile)
       .leftJoin(userStreak, eq(userStreak.userId, profile.id))
-      .where(eq(profile.showOnLeaderboard, true))
+      .where(or(
+        eq(profile.id, req.userId),
+        and(eq(profile.showOnLeaderboard, true), inArray(profile.id, followingIds)),
+      ))
       .orderBy(desc(profile.xp))
       .limit(50);
 

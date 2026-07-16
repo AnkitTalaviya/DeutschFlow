@@ -793,7 +793,8 @@
     "title": "Friends League",
     "subtitle": "Climb the ranks and master German!",
     "loading": "Loading League…",
-    "noEntries": "No entries yet"
+    "noEntries": "No entries yet",
+    "soloHint": "Follow friends to compare progress — your league is private to people you follow."
   },
   "onboarding": {
     "step": "Step {{current}} of {{total}}",
