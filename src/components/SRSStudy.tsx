@@ -3,12 +3,13 @@ import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
 import confetti from 'canvas-confetti';
 import { motion } from 'motion/react';
-import { Brain, CheckCircle2, Filter, Loader2, PlusCircle, RefreshCw, RotateCcw, Sparkles, Star } from 'lucide-react';
+import { Brain, CheckCircle2, Download, Filter, Loader2, PlusCircle, RefreshCw, RotateCcw, Sparkles, Star } from 'lucide-react';
 
 import { GERMAN_LEVELS } from '../constants';
 import { useAIClient } from '../hooks/useAIClient';
 import { useAIProvider } from '../hooks/useAIProvider';
 import { useAuth } from '../hooks/useAuth';
+import { useDeckPdfExport } from '../hooks/useDeckPdfExport';
 import { useFlashcardSession } from '../hooks/useFlashcardSession';
 import { useLearningSession } from '../hooks/useLearningSession';
 import { useSpeechSynthesis } from '../hooks/useSpeechSynthesis';
@@ -28,6 +29,7 @@ import { flashcardRepository } from '../lib/content/flashcardRepository';
 import { learningPathRepository } from '../lib/content/learningPathRepository';
 import { mapAIFlashcardToDraft } from '../lib/ai/flashcards';
 import { convertContentFlashcardToSRSItem } from '../lib/flashcards/contentDeck';
+import { srsItemToExportCard } from '../lib/flashcards/pdfExport';
 import { FRIEND_WORDS_INTENT_KEY, LEARN_DECK_INTENT_KEY, type FriendWordsIntent, type LearnDeckIntent } from '../lib/learn/activityIntents';
 import { recordLearningActivityProgress } from '../lib/learn/progressService';
 import type { AppView, FlashcardDraft, SRSItem, SRSRating } from '../types';
@@ -145,6 +147,29 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   const themes = useMemo(() => collectDeckThemes(items), [items]);
   const filteredDeck = useMemo(() => filterDeck(items, filters), [items, filters]);
   const fullFilteredDeck = useMemo(() => getMatchingDeck(items, filters), [items, filters]);
+
+  const { exporting: pdfExporting, error: pdfError, clearError: clearPdfError, exportPdf } = useDeckPdfExport();
+
+  // Exports the full filtered set, not `filteredDeck` — that one is capped to a
+  // session's worth of cards, and a PDF should contain the whole deck.
+  const handleExportPdf = useCallback(() => {
+    const facts: string[] = [];
+    if (filters.dueOnly) facts.push(t('srs.preset.due'));
+    if (filters.starredOnly) facts.push(t('srs.preset.starred'));
+    if (filters.status !== 'all') facts.push(t(`srs.status_${filters.status}`, { defaultValue: filters.status }));
+    if (filters.level !== 'all') facts.push(filters.level);
+    if (filters.partOfSpeech !== 'all') {
+      facts.push(t(`srs.pos_${filters.partOfSpeech}`, { defaultValue: filters.partOfSpeech }));
+    }
+    if (filters.theme) facts.push(filters.theme);
+
+    void exportPdf({
+      title: t('srs.pdf.myDeckTitle'),
+      subtitle: facts.length > 0 ? facts.join(' · ') : undefined,
+      facts,
+      cards: fullFilteredDeck.map(srsItemToExportCard),
+    });
+  }, [exportPdf, filters, fullFilteredDeck, t]);
 
   const stats = useMemo(() => {
     return {
@@ -734,6 +759,16 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
         <div className="flex items-center gap-2">
           <button
             type="button"
+            onClick={handleExportPdf}
+            disabled={pdfExporting || fullFilteredDeck.length === 0}
+            className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 disabled:opacity-40 dark:bg-slate-800 dark:text-slate-400"
+            aria-label={t('srs.pdf.downloadDeck')}
+            title={t('srs.pdf.downloadDeck')}
+          >
+            {pdfExporting ? <Loader2 size={18} className="animate-spin" /> : <Download size={18} />}
+          </button>
+          <button
+            type="button"
             onClick={() => setFiltersOpen(true)}
             className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400"
             aria-label="Filters"
@@ -852,6 +887,16 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
         <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
           {sessionError}
         </div>
+      )}
+
+      {pdfError && (
+        <button
+          type="button"
+          onClick={clearPdfError}
+          className="w-full rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-left text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300"
+        >
+          {pdfError}
+        </button>
       )}
 
       {/* ── Loading skeleton ───────────────────────────────────────── */}

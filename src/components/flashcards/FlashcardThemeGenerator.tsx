@@ -1,15 +1,17 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { ChevronDown, Database, Loader2, Sparkles, WandSparkles, ArrowLeft } from 'lucide-react';
+import { ChevronDown, Database, Download, Loader2, Sparkles, WandSparkles, ArrowLeft } from 'lucide-react';
 
 import { GERMAN_LEVELS } from '../../constants';
 import { useAIClient } from '../../hooks/useAIClient';
 import { useAIProvider } from '../../hooks/useAIProvider';
 import { useFeatureToggle } from '../../hooks/useAIFeatureToggles';
+import { useDeckPdfExport } from '../../hooks/useDeckPdfExport';
 import { FeatureOffBanner } from '../billing/FeatureOffBanner';
 import { FLASHCARD_CARD_COUNTS, FLASHCARD_THEME_OPTIONS, mapAIFlashcardToDraft } from '../../lib/ai/flashcards';
 import { flashcardRepository } from '../../lib/content/flashcardRepository';
 import { convertContentFlashcardToSRSItem } from '../../lib/flashcards/contentDeck';
+import { draftToExportCard } from '../../lib/flashcards/pdfExport';
 import { buildDuplicateKey, buildNormalizedWord } from '../../lib/srs/defaults';
 import type { CEFRLevel, FlashcardDraft, SRSItem } from '../../types';
 import { FLASHCARD_THEMES } from '../../data/themes';
@@ -54,6 +56,19 @@ export function FlashcardThemeGenerator({
   const [message, setMessage] = useState<string | null>(null);
 
   const [previewCards, setPreviewCards] = useState<FlashcardDraft[] | null>(null);
+
+  const { exporting: pdfExporting, error: pdfError, exportPdf } = useDeckPdfExport();
+
+  const handleExportPdf = () => {
+    if (!previewCards) return;
+    const levelLabel = level === ANY_LEVEL ? t('srs.anyLevel') : level;
+    void exportPdf({
+      title: theme,
+      subtitle: levelLabel,
+      facts: [levelLabel, source === 'static' ? t('srs.themePicker.deck') : t('srs.pdf.aiDeck')],
+      cards: previewCards.map(draftToExportCard),
+    });
+  };
 
   useEffect(() => {
     setLevel(defaultLevel);
@@ -205,6 +220,16 @@ export function FlashcardThemeGenerator({
           </button>
           <div className="flex gap-2">
             <button
+              onClick={handleExportPdf}
+              disabled={pdfExporting}
+              aria-label={t('srs.pdf.downloadDeck')}
+              title={t('srs.pdf.downloadDeck')}
+              className="flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-bold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 disabled:opacity-50"
+            >
+              {pdfExporting ? <Loader2 size={14} className="animate-spin" /> : <Download size={14} />}
+              <span className="hidden sm:inline">{t('srs.pdf.download')}</span>
+            </button>
+            <button
               onClick={() => void handleSave(false)}
               disabled={saving}
               className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 disabled:opacity-50"
@@ -222,9 +247,9 @@ export function FlashcardThemeGenerator({
           </div>
         </div>
 
-        {error && (
+        {(error || pdfError) && (
           <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
-            {error}
+            {error ?? pdfError}
           </div>
         )}
 
