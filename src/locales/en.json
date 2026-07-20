@@ -245,6 +245,7 @@
       "aiDeck": "AI generated",
       "labels": {
         "cards": "cards",
+        "cardOne": "card",
         "generated": "Generated",
         "contents": "In this deck",
         "byLevel": "By level",
@@ -266,7 +267,8 @@
         "index": "Word index",
         "page": "Page",
         "starred": "Starred",
-        "noArticle": "no article"
+        "noArticle": "no article",
+        "noLevel": "Unlevelled"
       }
     },
     "generatingChapterCards": "Generating flashcards with AI…",

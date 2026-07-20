@@ -39,6 +39,7 @@ export function useDeckPdfExport(): UseDeckPdfExportResult {
 
       const labels: ExportLabels = {
         cards: t('srs.pdf.labels.cards'),
+        cardOne: t('srs.pdf.labels.cardOne'),
         generated: t('srs.pdf.labels.generated'),
         contents: t('srs.pdf.labels.contents'),
         byLevel: t('srs.pdf.labels.byLevel'),
@@ -61,6 +62,7 @@ export function useDeckPdfExport(): UseDeckPdfExportResult {
         page: t('srs.pdf.labels.page'),
         starred: t('srs.pdf.labels.starred'),
         noArticle: t('srs.pdf.labels.noArticle'),
+        noLevel: t('srs.pdf.labels.noLevel'),
       };
 
       try {

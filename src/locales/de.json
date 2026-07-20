@@ -245,6 +245,7 @@
       "aiDeck": "KI-generiert",
       "labels": {
         "cards": "Karten",
+        "cardOne": "Karte",
         "generated": "Erstellt am",
         "contents": "In diesem Stapel",
         "byLevel": "Nach Niveau",
@@ -266,7 +267,8 @@
         "index": "Wortregister",
         "page": "Seite",
         "starred": "Markiert",
-        "noArticle": "ohne Artikel"
+        "noArticle": "ohne Artikel",
+        "noLevel": "Ohne Niveau"
       }
     },
     "generatingChapterCards": "Lernkarten werden mit KI erstellt…",

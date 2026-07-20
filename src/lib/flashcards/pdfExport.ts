@@ -60,6 +60,8 @@ export interface DeckExportMeta {
 
 export interface ExportLabels {
   cards: string;
+  /** Singular form, for the "1 card" case. */
+  cardOne: string;
   generated: string;
   contents: string;
   byLevel: string;
@@ -82,6 +84,7 @@ export interface ExportLabels {
   page: string;
   starred: string;
   noArticle: string;
+  noLevel: string;
 }
 
 // ─── Print palette ───────────────────────────────────────────────────────────
@@ -221,6 +224,75 @@ function compileCard(doc: jsPDF, card: ExportCard, index: number, labels: Export
 function formatDate(value: string): string {
   const d = new Date(value);
   return Number.isNaN(d.getTime()) ? value : d.toISOString().slice(0, 10);
+}
+
+// ─── Sectioning ──────────────────────────────────────────────────────────────
+//
+// Full card detail is printed once, grouped level → part of speech. The other
+// dimensions (article, type) become compact reference lists at the back, so a
+// reader still gets a "der" section and a "Verbs" section without the deck
+// being reprinted once per dimension.
+
+function cardCount(n: number, labels: ExportLabels): string {
+  return `${n} ${n === 1 ? labels.cardOne : labels.cards}`;
+}
+
+const LEVEL_ORDER = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+
+const POS_ORDER: FlashcardPartOfSpeech[] = [
+  'noun', 'verb', 'adjective', 'adverb', 'phrase', 'preposition', 'question', 'number', 'other',
+];
+
+/** Sort key that puts known values in curated order and unknowns last, A–Z. */
+function orderIndex(order: readonly string[], value: string): number {
+  const i = order.indexOf(value);
+  return i === -1 ? order.length : i;
+}
+
+function byGermanWord(a: ExportCard, b: ExportCard): number {
+  return a.word.localeCompare(b.word, 'de-DE');
+}
+
+interface PosGroup {
+  pos: string;
+  cards: ExportCard[];
+}
+
+interface LevelSection {
+  level: string;
+  groups: PosGroup[];
+  count: number;
+}
+
+function groupCards(cards: ExportCard[], labels: ExportLabels): LevelSection[] {
+  const byLevel = new Map<string, ExportCard[]>();
+  for (const card of cards) {
+    const key = card.level ?? labels.noLevel;
+    const bucket = byLevel.get(key);
+    if (bucket) bucket.push(card);
+    else byLevel.set(key, [card]);
+  }
+
+  const sections: LevelSection[] = [];
+  for (const [level, levelCards] of byLevel) {
+    const byPos = new Map<string, ExportCard[]>();
+    for (const card of levelCards) {
+      const key = card.partOfSpeech ?? 'other';
+      const bucket = byPos.get(key);
+      if (bucket) bucket.push(card);
+      else byPos.set(key, [card]);
+    }
+
+    const groups = [...byPos.entries()]
+      .map(([pos, group]) => ({ pos, cards: group.sort(byGermanWord) }))
+      .sort((a, b) => orderIndex(POS_ORDER, a.pos) - orderIndex(POS_ORDER, b.pos) || a.pos.localeCompare(b.pos));
+
+    sections.push({ level, groups, count: levelCards.length });
+  }
+
+  return sections.sort(
+    (a, b) => orderIndex(LEVEL_ORDER, a.level) - orderIndex(LEVEL_ORDER, b.level) || a.level.localeCompare(b.level),
+  );
 }
 
 // ─── Encoding safety ─────────────────────────────────────────────────────────
@@ -371,6 +443,103 @@ function drawCard(doc: jsPDF, card: CardBlock, top: number, labels: ExportLabels
   doc.line(MARGIN_X + 4, top + 1, MARGIN_X + 4, top + card.height - 6);
 }
 
+/** Big level banner — each level starts its own page. */
+function drawLevelHeader(doc: jsPDF, level: string, count: number, labels: ExportLabels, y: number): number {
+  doc.setFillColor(CORAL[0], CORAL[1], CORAL[2]);
+  doc.rect(MARGIN_X, y, 3, 11, 'F');
+
+  setFont(doc, 'bold', 20, INK);
+  doc.text(level, MARGIN_X + 7, y + 9);
+  const w = doc.getTextWidth(level);
+
+  setFont(doc, 'normal', 9, FAINT);
+  doc.text(cardCount(count, labels), MARGIN_X + 11 + w, y + 9);
+
+  return y + 16;
+}
+
+/** Part-of-speech subheading within a level. */
+function drawPosHeader(doc: jsPDF, pos: string, count: number, y: number): number {
+  setFont(doc, 'bold', 8, CORAL);
+  const label = `${titleCase(pos)}  (${count})`;
+  doc.text(label.toUpperCase(), MARGIN_X, y + 3);
+
+  const w = doc.getTextWidth(label.toUpperCase());
+  doc.setDrawColor(RULE[0], RULE[1], RULE[2]);
+  doc.setLineWidth(0.3);
+  doc.line(MARGIN_X + w + 4, y + 2, PAGE_W - MARGIN_X, y + 2);
+
+  return y + 8;
+}
+
+interface RefGroup {
+  label: string;
+  color?: RGB;
+  /** `sortKey` lets "die Bäckerei" display with its article but sort under B. */
+  entries: { word: string; page: number; sortKey?: string }[];
+}
+
+/**
+ * Compact "der / die / das" and "Verbs / Adjectives" lookup sections — word plus
+ * the page its full card is on, so these are navigable without reprinting cards.
+ */
+function drawReferenceSection(doc: jsPDF, title: string, groups: RefGroup[]) {
+  const usable = groups.filter((g) => g.entries.length > 0);
+  if (usable.length === 0) return;
+
+  doc.addPage();
+  let y = MARGIN_TOP + 6;
+
+  setFont(doc, 'bold', 14, INK);
+  doc.text(title, MARGIN_X, y);
+  y += 10;
+
+  for (const group of usable) {
+    if (y > BODY_BOTTOM - 16) {
+      doc.addPage();
+      y = MARGIN_TOP + 6;
+    }
+
+    const color = group.color ?? INK;
+    setFont(doc, 'bold', 10, color);
+    doc.text(group.label, MARGIN_X, y);
+    setFont(doc, 'normal', 8, FAINT);
+    doc.text(String(group.entries.length), MARGIN_X + CONTENT_W, y, { align: 'right' });
+    y += 5;
+
+    doc.setDrawColor(RULE[0], RULE[1], RULE[2]);
+    doc.setLineWidth(0.3);
+    doc.line(MARGIN_X, y - 2, PAGE_W - MARGIN_X, y - 2);
+    y += 2;
+
+    // Three columns of "word 12"
+    const cols = 3;
+    const colW = CONTENT_W / cols;
+    const sorted = [...group.entries].sort((a, b) =>
+      (a.sortKey ?? a.word).localeCompare(b.sortKey ?? b.word, 'de-DE'),
+    );
+    const rows = Math.ceil(sorted.length / cols);
+
+    for (let row = 0; row < rows; row += 1) {
+      if (y > BODY_BOTTOM - 4) {
+        doc.addPage();
+        y = MARGIN_TOP + 6;
+      }
+      for (let col = 0; col < cols; col += 1) {
+        const entry = sorted[row + col * rows];
+        if (!entry) continue;
+        const cx = MARGIN_X + col * colW;
+        setFont(doc, 'normal', 8.5, INK);
+        doc.text(doc.splitTextToSize(entry.word, colW - 12)[0] as string, cx, y);
+        setFont(doc, 'normal', 8.5, FAINT);
+        doc.text(String(entry.page), cx + colW - 6, y, { align: 'right' });
+      }
+      y += 4.4;
+    }
+    y += 6;
+  }
+}
+
 function drawFooter(doc: jsPDF, meta: DeckExportMeta, pageNumber: number, totalPages: number) {
   doc.setDrawColor(RULE[0], RULE[1], RULE[2]);
   doc.setLineWidth(0.3);
@@ -410,7 +579,7 @@ function drawCover(doc: jsPDF, meta: DeckExportMeta, cards: ExportCard[]) {
   }
 
   setFont(doc, 'bold', 11, CORAL);
-  doc.text(`${cards.length} ${labels.cards}`, MARGIN_X, y + 4);
+  doc.text(cardCount(cards.length, labels), MARGIN_X, y + 4);
   y += 12;
 
   if (meta.facts && meta.facts.length > 0) {
@@ -553,28 +722,83 @@ export async function buildDeckPdf(
 
   drawCover(doc, meta, cards);
 
-  const compiled = cards.map((card, i) => compileCard(doc, card, i + 1, meta.labels));
+  const sections = groupCards(cards, labels);
+  const usable = BODY_BOTTOM - MARGIN_TOP;
 
-  doc.addPage();
-  let y = MARGIN_TOP;
+  // Page each card landed on, so every reference list can point at it.
+  const pageOf = new Map<ExportCard, number>();
+  const ordered: ExportCard[] = [];
+  let cardNumber = 0;
 
-  // Page each card landed on, so the index can point at it.
-  const pageOf: number[] = [];
+  for (const section of sections) {
+    // Each level starts its own page — that's what makes them browsable.
+    doc.addPage();
+    let y = drawLevelHeader(doc, section.level, section.count, labels, MARGIN_TOP);
 
-  for (const card of compiled) {
-    // A card taller than a full page can't be kept whole — let it start fresh
-    // and overflow rather than looping forever.
-    const usable = BODY_BOTTOM - MARGIN_TOP;
-    if (y + card.height > BODY_BOTTOM && card.height <= usable) {
-      doc.addPage();
-      y = MARGIN_TOP;
+    for (const group of section.groups) {
+      // Never strand a subheading at the foot of a page.
+      if (y + 8 > BODY_BOTTOM - 12) {
+        doc.addPage();
+        y = MARGIN_TOP;
+      }
+      y = drawPosHeader(doc, group.pos, group.cards.length, y);
+
+      for (const card of group.cards) {
+        cardNumber += 1;
+        const compiled = compileCard(doc, card, cardNumber, labels);
+
+        // A card taller than a full page can't be kept whole — let it start
+        // fresh and overflow rather than looping forever.
+        if (y + compiled.height > BODY_BOTTOM && compiled.height <= usable) {
+          doc.addPage();
+          y = MARGIN_TOP;
+        }
+
+        pageOf.set(card, doc.getCurrentPageInfo().pageNumber);
+        ordered.push(card);
+        drawCard(doc, compiled, y, labels);
+        y += compiled.height;
+      }
     }
-    pageOf.push(doc.getCurrentPageInfo().pageNumber);
-    drawCard(doc, card, y, meta.labels);
-    y += card.height;
   }
 
-  if (cards.length > 1) drawIndex(doc, cards, meta.labels, pageOf);
+  const pageFor = (card: ExportCard) => pageOf.get(card) ?? 0;
+
+  // ── Reference sections: the dimensions we did NOT group by ──
+  const articleGroups: RefGroup[] = ['der', 'die', 'das'].map((article) => ({
+    label: article,
+    color: ARTICLE_COLORS[article],
+    entries: ordered
+      .filter((c) => c.article === article)
+      .map((c) => ({ word: c.word, page: pageFor(c) })),
+  }));
+  articleGroups.push({
+    label: labels.noArticle,
+    entries: ordered
+      .filter((c) => c.partOfSpeech === 'noun' && !c.article)
+      .map((c) => ({ word: c.word, page: pageFor(c) })),
+  });
+  drawReferenceSection(doc, labels.byArticle, articleGroups);
+
+  const posPresent = [...new Set(ordered.map((c) => c.partOfSpeech ?? 'other'))].sort(
+    (a, b) => orderIndex(POS_ORDER, a) - orderIndex(POS_ORDER, b) || a.localeCompare(b),
+  );
+  drawReferenceSection(
+    doc,
+    labels.byType,
+    posPresent.map((pos) => ({
+      label: titleCase(pos),
+      entries: ordered
+        .filter((c) => (c.partOfSpeech ?? 'other') === pos)
+        .map((c) => ({
+          word: `${c.article ? `${c.article} ` : ''}${c.word}`,
+          page: pageFor(c),
+          sortKey: c.word,
+        })),
+    })),
+  );
+
+  if (cards.length > 1) drawIndex(doc, ordered, labels, ordered.map(pageFor));
 
   // Footers last, once the total page count is known. Page 1 (cover) stays clean.
   const total = doc.getNumberOfPages();
