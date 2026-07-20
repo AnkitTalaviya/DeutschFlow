@@ -124,23 +124,35 @@ export function FlashcardThemeGenerator({
         const contentCards = level === ANY_LEVEL
           ? await flashcardRepository.getFlashcardsForTheme(theme)
           : await flashcardRepository.getFlashcards({ level, theme });
-        const normalizedExclude = existingWords.map((word) => buildNormalizedWord(word, ''));
-        const availableCards = contentCards.filter(
-          (card) => !normalizedExclude.includes(buildNormalizedWord(card.word, card.article ?? '')),
-        );
-        const shuffled = [...availableCards].sort(() => Math.random() - 0.5);
-        // 'All cards' keeps the complete theme; otherwise cap at the chosen count.
-        const staticCards = count === ALL_CARDS ? shuffled : shuffled.slice(0, count);
-
-        if (staticCards.length === 0) {
+        // Only a genuinely empty theme/level is a dead end.
+        if (contentCards.length === 0) {
           setMessage(t('srs.noThemeCards', { theme, level: level === ANY_LEVEL ? t('srs.anyLevel') : level }));
           return;
         }
 
+        const normalizedExclude = existingWords.map((word) => buildNormalizedWord(word, ''));
+        const unseenCards = contentCards.filter(
+          (card) => !normalizedExclude.includes(buildNormalizedWord(card.word, card.article ?? '')),
+        );
+
+        // Prefer cards the user doesn't have yet — but once a deck has been
+        // saved, every card is "seen", and filtering them all out used to leave
+        // nothing and bail with an error. Reopening a saved deck must still open
+        // it, so fall back to the full theme and just say nothing is new.
+        // Re-saving is safe: bulkAddCards dedupes against the existing deck.
+        const alreadySavedWholeDeck = unseenCards.length === 0;
+        const pool = alreadySavedWholeDeck ? contentCards : unseenCards;
+
+        const shuffled = [...pool].sort(() => Math.random() - 0.5);
+        // 'All cards' keeps the complete theme; otherwise cap at the chosen count.
+        const staticCards = count === ALL_CARDS ? shuffled : shuffled.slice(0, count);
+
         const mapped = staticCards.map((card) => convertContentFlashcardToSRSItem(card) as FlashcardDraft);
         setPreviewCards(mapped);
 
-        if (count !== ALL_CARDS && staticCards.length < count) {
+        if (alreadySavedWholeDeck) {
+          setMessage(t('srs.themeAlreadySaved'));
+        } else if (count !== ALL_CARDS && staticCards.length < count) {
           setMessage(t('srs.foundCards', { found: staticCards.length, requested: count }));
         }
       } else {
@@ -250,6 +262,12 @@ export function FlashcardThemeGenerator({
         {(error || pdfError) && (
           <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
             {error ?? pdfError}
+          </div>
+        )}
+
+        {message && (
+          <div className="rounded-2xl border border-indigo-200 bg-indigo-50 px-4 py-3 text-sm font-medium text-indigo-700 dark:border-indigo-900/40 dark:bg-indigo-950/30 dark:text-indigo-300">
+            {message}
           </div>
         )}
 
