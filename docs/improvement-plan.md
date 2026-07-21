@@ -53,7 +53,12 @@ hover states. Behaviour untouched.
 
 Ordered by how often a learner sees the screen:
 
-- [ ] **2.1 `OnboardingFlow.tsx`** (626 ln) — every new user's first real interaction.
+- [x] **2.1 `OnboardingFlow.tsx`** (626 ln) — every new user's first real interaction.
+  Done. All 5 steps migrated: indigo accents → **coral**, success/error → **mint/rose**
+  tokens, step headings → **Fraunces** (`font-display`), hardcoded `#FF7A8A` tints →
+  `bg-df-rose/10`. Zero legacy colour classes and zero hardcoded hex remain in the file.
+  The shell already used `df-` background/text variables — it was the *accents* that were
+  off-system. Purely visual: no logic, copy, or step flow touched.
 - [ ] **2.2 `SRSStudy.tsx`** (1075 ln) — the daily core loop (flashcards).
 - [ ] **2.3 `GrammarQuizScreen.tsx`** (542 ln) + `QuizRunner.tsx` — quiz chrome.
 - [ ] **2.4 `Profile.tsx`** (812 ln) — the "Du" tab.

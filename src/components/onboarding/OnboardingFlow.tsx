@@ -87,10 +87,10 @@ function UsernameStep({ onNext }: { onNext: () => void }) {
   return (
     <div className="space-y-8">
       <div className="space-y-2">
-        <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-400">
+        <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral">
           {t('onboarding.step', { current: 1, total: 5 })}
         </p>
-        <h2 className="text-3xl font-black tracking-tight text-df-tx">
+        <h2 className="font-display text-3xl font-semibold tracking-tight text-df-tx">
           {t('onboarding.chooseUsername')}
         </h2>
         <p className="text-sm font-medium leading-relaxed text-df-tx3">
@@ -99,7 +99,7 @@ function UsernameStep({ onNext }: { onNext: () => void }) {
       </div>
 
       <div className="space-y-3">
-        <div className="flex items-center overflow-hidden rounded-2xl border border-df-line bg-df-s2 shadow-sm focus-within:border-indigo-500">
+        <div className="flex items-center overflow-hidden rounded-2xl border border-df-line bg-df-s2 shadow-sm focus-within:border-df-coral">
           <span className="pl-5 text-df-tx4 font-bold text-sm select-none">@</span>
           <input
             ref={inputRef}
@@ -118,13 +118,13 @@ function UsernameStep({ onNext }: { onNext: () => void }) {
         </div>
 
         {username && !validationError && (
-          <p className="flex items-center gap-1.5 text-xs font-medium text-emerald-600 dark:text-emerald-400">
+          <p className="flex items-center gap-1.5 text-xs font-medium text-df-mint">
             <CheckCircle2 size={13} />
             {t('onboarding.usernameLooksGood', { username: normalized })}
           </p>
         )}
         {(validationError || error) && (
-          <p className="text-xs font-medium text-[#FF7A8A]">
+          <p className="text-xs font-medium text-df-rose">
             {validationError ?? error}
           </p>
         )}
@@ -137,7 +137,7 @@ function UsernameStep({ onNext }: { onNext: () => void }) {
       <button
         onClick={() => void handleSubmit()}
         disabled={saving || Boolean(validationError) || !username.trim()}
-        className="flex w-full items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-df-s3 disabled:text-df-tx4"
+        className="flex w-full items-center justify-center gap-2 rounded-2xl bg-df-coral px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-df-coral-dim disabled:cursor-not-allowed disabled:bg-df-s3 disabled:text-df-tx4"
       >
         {saving ? <Loader2 size={16} className="animate-spin" /> : <ArrowRight size={16} />}
         {saving ? t('common.saving') : canContinueWithSavedUsername ? t('onboarding.continueWith', { username: savedUsername }) : t('onboarding.saveUsername')}
@@ -189,10 +189,10 @@ function AvatarStep({ onNext }: { onNext: () => void }) {
     <>
       <div className="space-y-8">
         <div className="space-y-2">
-          <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-400">
+          <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral">
             {t('onboarding.step', { current: 2, total: 5 })}
           </p>
-          <h2 className="text-3xl font-black tracking-tight text-df-tx">
+          <h2 className="font-display text-3xl font-semibold tracking-tight text-df-tx">
             {t('onboarding.setAvatar')}
           </h2>
           <p className="text-sm font-medium leading-relaxed text-df-tx3">
@@ -207,7 +207,7 @@ function AvatarStep({ onNext }: { onNext: () => void }) {
               alt={t('onboarding.selectedAvatar')}
               className="h-32 w-32 rounded-[2rem] border-4 border-df-s1 object-cover shadow-xl"
             />
-            <div className="absolute -bottom-2 -right-2 rounded-2xl bg-indigo-600 p-3 text-white shadow-lg ring-4 ring-df-s1">
+            <div className="absolute -bottom-2 -right-2 rounded-2xl bg-df-coral p-3 text-white shadow-lg ring-4 ring-df-s1">
               <Palette size={18} />
             </div>
           </div>
@@ -232,7 +232,7 @@ function AvatarStep({ onNext }: { onNext: () => void }) {
         </div>
 
         {error && (
-          <p className="rounded-2xl bg-[#FF7A8A]/10 px-4 py-3 text-sm font-bold text-rose-600 dark:text-[#FF7A8A]">
+          <p className="rounded-2xl bg-df-rose/10 px-4 py-3 text-sm font-bold text-df-rose">
             {error}
           </p>
         )}
@@ -240,7 +240,7 @@ function AvatarStep({ onNext }: { onNext: () => void }) {
         <button
           onClick={() => void handleContinue()}
           disabled={saving || !selectedAvatar}
-          className="flex w-full items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-df-s3 disabled:text-df-tx4"
+          className="flex w-full items-center justify-center gap-2 rounded-2xl bg-df-coral px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-df-coral-dim disabled:cursor-not-allowed disabled:bg-df-s3 disabled:text-df-tx4"
         >
           {saving ? <Loader2 size={16} className="animate-spin" /> : <ArrowRight size={16} />}
           {saving ? t('common.saving') : t('onboarding.saveAvatar')}
@@ -281,10 +281,10 @@ function LevelStep({ onNext }: { onNext: () => void }) {
   return (
     <div className="space-y-8">
       <div className="space-y-2">
-        <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-400">
+        <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral">
           {t('onboarding.step', { current: 3, total: 5 })}
         </p>
-        <h2 className="text-3xl font-black tracking-tight text-df-tx">
+        <h2 className="font-display text-3xl font-semibold tracking-tight text-df-tx">
           {t('onboarding.whatsYourLevel')}
         </h2>
         <p className="text-sm font-medium leading-relaxed text-df-tx3">
@@ -303,14 +303,14 @@ function LevelStep({ onNext }: { onNext: () => void }) {
               className={cn(
                 'flex flex-col items-start gap-1 rounded-2xl border-2 p-4 text-left transition-all',
                 isSelected
-                  ? 'border-indigo-600 bg-indigo-50 dark:border-indigo-500 dark:bg-indigo-950/30'
+                  ? 'border-df-coral bg-df-coral/10'
                   : 'border-df-line bg-df-s1 hover:bg-df-s2',
               )}
             >
-              <span className={cn('text-lg font-black', isSelected ? 'text-indigo-600 dark:text-indigo-400' : 'text-df-tx')}>
+              <span className={cn('text-lg font-black', isSelected ? 'text-df-coral dark:text-df-coral' : 'text-df-tx')}>
                 {level}
               </span>
-              <span className={cn('text-[11px] font-bold', isSelected ? 'text-indigo-500 dark:text-indigo-400' : 'text-df-tx3')}>
+              <span className={cn('text-[11px] font-bold', isSelected ? 'text-df-coral' : 'text-df-tx3')}>
                 {detail.label}
               </span>
             </button>
@@ -327,7 +327,7 @@ function LevelStep({ onNext }: { onNext: () => void }) {
       <button
         onClick={() => void handleNext()}
         disabled={saving}
-        className="flex w-full items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-indigo-700 disabled:opacity-70"
+        className="flex w-full items-center justify-center gap-2 rounded-2xl bg-df-coral px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-df-coral-dim disabled:opacity-70"
       >
         {saving ? <Loader2 size={16} className="animate-spin" /> : <ArrowRight size={16} />}
         {saving ? t('common.saving') : t('onboarding.continueAsLevel', { level: selected })}
@@ -375,10 +375,10 @@ function KeysStep({ onNext }: { onNext: () => void }) {
   return (
     <div className="space-y-6">
       <div className="space-y-2">
-        <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-400">
+        <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral">
           {t('onboarding.step', { current: 4, total: 5 })}
         </p>
-        <h2 className="text-3xl font-black tracking-tight text-df-tx">
+        <h2 className="font-display text-3xl font-semibold tracking-tight text-df-tx">
           {t('onboarding.addGeminiKeys')}
         </h2>
         <p className="text-sm font-medium leading-relaxed text-df-tx3">
@@ -391,13 +391,13 @@ function KeysStep({ onNext }: { onNext: () => void }) {
           {geminiKeys.map((key) => (
             <div key={key.id} className="flex items-center justify-between gap-3 rounded-2xl border border-df-line-soft bg-df-s1 px-4 py-3">
               <div className="flex min-w-0 items-center gap-2">
-                <CheckCircle2 size={15} className="shrink-0 text-emerald-500" />
+                <CheckCircle2 size={15} className="shrink-0 text-df-mint" />
                 <span className="truncate text-sm font-bold text-df-tx">{key.label}</span>
                 <span className="shrink-0 text-xs text-df-tx4">{key.maskedKey}</span>
               </div>
               <button
                 onClick={() => void removeGeminiKey(key.id)}
-                className="shrink-0 text-xs font-bold text-rose-400 transition-colors hover:text-rose-600"
+                className="shrink-0 text-xs font-bold text-df-rose transition-colors hover:text-df-rose"
               >
                 {t('common.remove')}
               </button>
@@ -415,10 +415,10 @@ function KeysStep({ onNext }: { onNext: () => void }) {
           value={keyLabel}
           onChange={(e) => setKeyLabel(e.target.value)}
           placeholder={geminiKeys.length === 0 ? t('onboarding.mainKey') : t('onboarding.backupKey', { n: geminiKeys.length })}
-          className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 text-sm font-bold text-df-tx outline-none placeholder:text-df-tx4 focus:border-indigo-500"
+          className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 text-sm font-bold text-df-tx outline-none placeholder:text-df-tx4 focus:border-df-coral"
         />
 
-        <div className="flex items-center overflow-hidden rounded-2xl border border-df-line bg-df-s2 shadow-sm focus-within:border-indigo-500">
+        <div className="flex items-center overflow-hidden rounded-2xl border border-df-line bg-df-s2 shadow-sm focus-within:border-df-coral">
           <div className="pl-4 text-df-tx4">
             <KeyRound size={16} />
           </div>
@@ -439,7 +439,7 @@ function KeysStep({ onNext }: { onNext: () => void }) {
         </div>
 
         {feedback && (
-          <p className={cn('text-xs font-medium', feedback.ok ? 'text-emerald-600 dark:text-emerald-400' : 'text-[#FF7A8A]')}>
+          <p className={cn('text-xs font-medium', feedback.ok ? 'text-df-mint' : 'text-df-rose')}>
             {feedback.text}
           </p>
         )}
@@ -458,7 +458,7 @@ function KeysStep({ onNext }: { onNext: () => void }) {
         <button
           onClick={onNext}
           disabled={geminiKeys.length === 0}
-          className="flex w-full items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-df-s3 disabled:text-df-tx4"
+          className="flex w-full items-center justify-center gap-2 rounded-2xl bg-df-coral px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-df-coral-dim disabled:cursor-not-allowed disabled:bg-df-s3 disabled:text-df-tx4"
         >
           <ArrowRight size={16} />
           {geminiKeys.length > 0 ? t('onboarding.continueWithKeys', { count: geminiKeys.length }) : t('common.continue')}
@@ -484,10 +484,10 @@ function FriendsStep({ onComplete }: { onComplete: () => void }) {
   return (
     <div className="space-y-6">
       <div className="space-y-2">
-        <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-400">
+        <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral">
           {t('onboarding.step', { current: 5, total: 5 })}
         </p>
-        <h2 className="text-3xl font-black tracking-tight text-df-tx">
+        <h2 className="font-display text-3xl font-semibold tracking-tight text-df-tx">
           {t('onboarding.findYourPeople')}
         </h2>
         <p className="text-sm font-medium leading-relaxed text-df-tx3">
@@ -497,10 +497,10 @@ function FriendsStep({ onComplete }: { onComplete: () => void }) {
 
       {loading ? (
         <div className="flex justify-center py-8">
-          <Loader2 size={24} className="animate-spin text-indigo-400" />
+          <Loader2 size={24} className="animate-spin text-df-coral" />
         </div>
       ) : error ? (
-        <div className="rounded-2xl bg-[#FF7A8A]/10 px-4 py-3 text-sm font-bold text-rose-600 dark:text-[#FF7A8A]">
+        <div className="rounded-2xl bg-df-rose/10 px-4 py-3 text-sm font-bold text-df-rose">
           {t('common.loadError')}
         </div>
       ) : users.length === 0 ? (
@@ -525,8 +525,8 @@ function FriendsStep({ onComplete }: { onComplete: () => void }) {
                     className="h-9 w-9 shrink-0 rounded-full object-cover"
                   />
                 ) : (
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-indigo-100 dark:bg-indigo-900/40">
-                    <UserCheck size={16} className="text-indigo-500" />
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-df-coral/15">
+                    <UserCheck size={16} className="text-df-coral" />
                   </div>
                 )}
                 <div className="min-w-0">
@@ -544,7 +544,7 @@ function FriendsStep({ onComplete }: { onComplete: () => void }) {
 
       <button
         onClick={onComplete}
-        className="flex w-full items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-indigo-700"
+        className="flex w-full items-center justify-center gap-2 rounded-2xl bg-df-coral px-6 py-4 text-sm font-black uppercase tracking-widest text-white transition-all hover:bg-df-coral-dim"
       >
         <Sparkles size={16} />
         {t('onboarding.startLearning')}
@@ -591,9 +591,9 @@ export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
               className={cn(
                 'h-2 rounded-full transition-all duration-300',
                 i + 1 === step
-                  ? 'w-6 bg-indigo-600'
+                  ? 'w-6 bg-df-coral'
                   : i + 1 < step
-                    ? 'w-2 bg-indigo-300 dark:bg-indigo-700'
+                    ? 'w-2 bg-df-coral/40'
                     : 'w-2 bg-df-s3',
               )}
             />
