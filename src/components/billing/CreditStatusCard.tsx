@@ -16,11 +16,11 @@ export function CreditStatusCard({ onBuyCredits }: CreditStatusCardProps) {
   if (loading) {
     return (
       <section className="space-y-3">
-        <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+        <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">
           AI Credits
         </p>
-        <div className="animate-pulse rounded-[2rem] border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
-          <div className="h-4 w-32 rounded-full bg-slate-100 dark:bg-slate-800" />
+        <div className="animate-pulse rounded-[2rem] border border-df-line p-6 bg-df-s1">
+          <div className="h-4 w-32 rounded-full bg-df-s2" />
         </div>
       </section>
     );
@@ -28,31 +28,31 @@ export function CreditStatusCard({ onBuyCredits }: CreditStatusCardProps) {
 
   return (
     <section className="space-y-3">
-      <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+      <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">
         AI Credits
       </p>
 
-      <div className="space-y-4 rounded-[2rem] border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+      <div className="space-y-4 rounded-[2rem] border border-df-line p-6 shadow-sm bg-df-s1">
         <div className="flex items-start gap-3">
           <div
             className={cn(
               'rounded-2xl p-3',
               isOut
-                ? 'bg-rose-50 text-rose-500 dark:bg-rose-950/30 dark:text-rose-400'
+                ? 'bg-df-rose/10 text-df-rose dark:text-df-rose'
                 : isLow
-                  ? 'bg-amber-50 text-amber-500 dark:bg-amber-950/30 dark:text-amber-400'
-                  : 'bg-indigo-50 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-400',
+                  ? 'bg-df-amber/10 text-df-amber dark:text-df-amber'
+                  : 'bg-df-coral/10 text-df-coral dark:text-df-coral',
             )}
           >
             <Zap size={18} fill="currentColor" />
           </div>
           <div className="flex-1">
-            <h3 className="text-sm font-black text-slate-900 dark:text-white">
+            <h3 className="text-sm font-black text-df-tx">
               {isOut
                 ? 'No Credits'
                 : `${formatCredits(balance)} Credits`}
             </h3>
-            <p className="mt-0.5 text-xs font-medium text-slate-500 dark:text-slate-400">
+            <p className="mt-0.5 text-xs font-medium text-df-tx3">
               {isOut
                 ? 'Buy a credit pack to unlock all AI features.'
                 : isLow
@@ -65,7 +65,7 @@ export function CreditStatusCard({ onBuyCredits }: CreditStatusCardProps) {
         <button
           type="button"
           onClick={onBuyCredits}
-          className="flex w-full items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-4 py-3 text-[11px] font-black uppercase tracking-widest text-white shadow-sm transition-colors hover:bg-indigo-700"
+          className="flex w-full items-center justify-center gap-2 rounded-2xl bg-df-coral px-4 py-3 text-[11px] font-black uppercase tracking-widest text-white shadow-sm transition-colors hover:bg-df-coral-dim"
         >
           <ShoppingCart size={13} />
           Buy Credits

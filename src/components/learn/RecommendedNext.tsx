@@ -13,11 +13,11 @@ export function RecommendedNext({ chapter, onOpen }: RecommendedNextProps) {
 
   if (!chapter) {
     return (
-      <section className="rounded-3xl border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
+      <section className="rounded-3xl border border-df-line p-5 shadow-sm bg-df-s1">
+        <p className="text-[10px] font-black uppercase tracking-widest text-df-tx4">
           {t('learnPath.recommendedNext')}
         </p>
-        <p className="mt-2 text-sm font-bold text-slate-600 dark:text-slate-300">
+        <p className="mt-2 text-sm font-bold text-df-tx2">
           {t('learnPath.levelClear')}
         </p>
       </section>
@@ -28,23 +28,23 @@ export function RecommendedNext({ chapter, onOpen }: RecommendedNextProps) {
     <button
       type="button"
       onClick={() => onOpen(chapter)}
-      className="flex w-full items-center gap-4 rounded-3xl border border-emerald-100 bg-emerald-50 p-5 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md active:scale-[0.99] dark:border-emerald-900/40 dark:bg-emerald-950/20"
+      className="flex w-full items-center gap-4 rounded-3xl border border-df-mint/25 bg-df-mint/10 p-5 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md active:scale-[0.99]"
     >
-      <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-2xl bg-white text-emerald-600 dark:bg-emerald-950 dark:text-emerald-300">
+      <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-2xl text-df-mint bg-df-mint/10 dark:text-df-mint">
         <Sparkles size={18} />
       </span>
       <span className="min-w-0 flex-1">
-        <span className="block text-[10px] font-black uppercase tracking-widest text-emerald-700 dark:text-emerald-300">
+        <span className="block text-[10px] font-black uppercase tracking-widest text-df-mint">
           {t('learnPath.recommendedNext')}
         </span>
-        <span className="mt-1 block text-sm font-black text-slate-900 dark:text-white">
+        <span className="mt-1 block text-sm font-black text-df-tx">
           {t('learnPath.chapter', { order: chapter.order })}: {chapter.title}
         </span>
-        <span className="mt-0.5 block text-xs font-medium text-slate-600 dark:text-slate-400">
+        <span className="mt-0.5 block text-xs font-medium text-df-tx3">
           {chapter.realLifeGoal}
         </span>
       </span>
-      <ArrowRight size={18} className="flex-shrink-0 text-emerald-600 dark:text-emerald-300" />
+      <ArrowRight size={18} className="flex-shrink-0 text-df-mint dark:text-df-mint" />
     </button>
   );
 }

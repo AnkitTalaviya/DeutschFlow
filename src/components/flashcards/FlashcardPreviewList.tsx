@@ -23,25 +23,25 @@ export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = fal
       {cards.map((card, index) => (
         <div
           key={`${card.word}-${index}`}
-          className="rounded-3xl border border-slate-100 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900"
+          className="rounded-3xl border border-df-line p-4 shadow-sm bg-df-s1"
         >
           <div className="flex items-start justify-between gap-3">
             <div className="flex items-center gap-2">
-              <div className="rounded-xl bg-slate-100 p-2 text-slate-400 dark:bg-slate-800 dark:text-slate-500">
+              <div className="rounded-xl bg-df-s2 p-2 text-df-tx4">
                 <GripVertical size={14} />
               </div>
               <div>
-                <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+                <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">
                   {t('srs.preview', { n: index + 1 })}
                 </p>
-                <p className="text-sm font-medium text-slate-500 dark:text-slate-400">
+                <p className="text-sm font-medium text-df-tx3">
                   {t('srs.previewHint')}
                 </p>
               </div>
             </div>
             <button
               onClick={() => onRemove(index)}
-              className="rounded-xl bg-rose-50 p-2 text-rose-500 transition-colors hover:bg-rose-100 dark:bg-rose-950/30 dark:text-rose-300"
+              className="rounded-xl bg-df-rose/10 p-2 text-df-rose transition-colors hover:bg-df-rose/10 dark:text-df-rose"
               aria-label={`Remove generated card ${card.word}`}
             >
               <Trash2 size={16} />
@@ -50,38 +50,38 @@ export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = fal
 
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">
                 {t('common.german')}
               </span>
               <input
                 disabled={readOnly}
                 value={card.word}
                 onChange={(event) => onChange(index, { word: event.target.value })}
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 font-semibold text-df-tx focus:border-df-coral focus:outline-none"
               />
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">
                 {t('common.english')}
               </span>
               <input
                 disabled={readOnly}
                 value={card.translation}
                 onChange={(event) => onChange(index, { translation: event.target.value })}
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 font-semibold text-df-tx focus:border-df-coral focus:outline-none"
               />
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">
                 {t('srs.article')}
               </span>
               <select
                 disabled={readOnly}
                 value={card.article ?? ''}
                 onChange={(event) => onChange(index, { article: event.target.value as FlashcardDraft['article'] })}
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 font-semibold text-df-tx focus:border-df-coral focus:outline-none"
               >
                 <option value="">{t('srs.none')}</option>
                 <option value="der">der</option>
@@ -91,7 +91,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = fal
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">
                 {t('srs.filterPartOfSpeech')}
               </span>
               <select
@@ -100,7 +100,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = fal
                 onChange={(event) =>
                   onChange(index, { partOfSpeech: event.target.value as FlashcardPartOfSpeech })
                 }
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 font-semibold text-df-tx focus:border-df-coral focus:outline-none"
               >
                 {PARTS_OF_SPEECH.map((entry) => (
                   <option key={entry} value={entry}>
@@ -111,21 +111,21 @@ export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = fal
             </label>
 
             <label className="space-y-1 sm:col-span-2">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">
                 {t('srs.pronunciation')}
               </span>
               <input
                 disabled={readOnly}
                 value={card.pronunciation ?? ''}
                 onChange={(event) => onChange(index, { pronunciation: event.target.value })}
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 font-semibold text-df-tx focus:border-df-coral focus:outline-none"
               />
             </label>
 
             {[0, 1].map((exampleIndex) => (
               <div key={exampleIndex} className="grid gap-3 sm:col-span-2 sm:grid-cols-2">
                 <label className="space-y-1">
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">
                     {t('srs.exampleDE', { n: exampleIndex + 1 })}
                   </span>
                   <textarea
@@ -140,12 +140,12 @@ export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = fal
                       onChange(index, { examples: nextExamples });
                     }}
                     rows={2}
-                    className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                    className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 text-sm font-medium text-df-tx focus:border-df-coral focus:outline-none"
                   />
                 </label>
 
                 <label className="space-y-1">
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">
                     {t('srs.exampleEN', { n: exampleIndex + 1 })}
                   </span>
                   <textarea
@@ -160,7 +160,7 @@ export function FlashcardPreviewList({ cards, onChange, onRemove, readOnly = fal
                       onChange(index, { examples: nextExamples });
                     }}
                     rows={2}
-                    className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                    className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 text-sm font-medium text-df-tx focus:border-df-coral focus:outline-none"
                   />
                 </label>
               </div>

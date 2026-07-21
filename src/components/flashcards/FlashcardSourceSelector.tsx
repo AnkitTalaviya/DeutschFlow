@@ -19,18 +19,18 @@ export function FlashcardSourceSelector({ source, onSourceChange, aiConnected, o
         className={clsx(
           "flex flex-col items-start gap-2 rounded-2xl border p-4 text-left transition-all",
           source === 'static'
-            ? "border-indigo-600 bg-indigo-50 ring-1 ring-indigo-600 dark:border-indigo-500 dark:bg-indigo-950/30 dark:ring-indigo-500"
-            : "border-slate-200 bg-white hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-slate-700"
+            ? "border-df-coral bg-df-coral/10 ring-1 ring-indigo-600 dark:border-df-coral dark:ring-indigo-500"
+            : "border-df-line hover:border-df-line bg-df-s1 dark:hover:border-df-line"
         )}
       >
-        <div className={clsx("rounded-lg p-2", source === 'static' ? "bg-indigo-100 text-indigo-600 dark:bg-indigo-900/50 dark:text-indigo-400" : "bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400")}>
+        <div className={clsx("rounded-lg p-2", source === 'static' ? "bg-df-coral/10 text-df-coral dark:text-df-coral" : "bg-df-s2 text-df-tx3")}>
           <Database size={18} />
         </div>
         <div>
-          <h4 className={clsx("text-sm font-bold", source === 'static' ? "text-indigo-900 dark:text-indigo-100" : "text-slate-900 dark:text-white")}>
+          <h4 className={clsx("text-sm font-bold", source === 'static' ? "text-df-coral" : "text-df-tx")}>
             {t('srs.preGenDeck')}
           </h4>
-          <p className={clsx("mt-1 text-xs", source === 'static' ? "text-indigo-700 dark:text-indigo-300" : "text-slate-500 dark:text-slate-400")}>
+          <p className={clsx("mt-1 text-xs", source === 'static' ? "text-df-coral dark:text-df-coral" : "text-df-tx3")}>
             {t('srs.preGenDesc')}
           </p>
         </div>
@@ -47,24 +47,24 @@ export function FlashcardSourceSelector({ source, onSourceChange, aiConnected, o
         className={clsx(
           "relative flex flex-col items-start gap-2 rounded-2xl border p-4 text-left transition-all overflow-hidden",
           source === 'ai'
-            ? "border-indigo-600 bg-indigo-50 ring-1 ring-indigo-600 dark:border-indigo-500 dark:bg-indigo-950/30 dark:ring-indigo-500"
-            : "border-slate-200 bg-white hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-slate-700"
+            ? "border-df-coral bg-df-coral/10 ring-1 ring-indigo-600 dark:border-df-coral dark:ring-indigo-500"
+            : "border-df-line hover:border-df-line bg-df-s1 dark:hover:border-df-line"
         )}
       >
         {!aiConnected && (
-          <div className="absolute inset-0 bg-slate-50/50 backdrop-blur-[1px] dark:bg-slate-950/50 z-10 flex flex-col items-center justify-center p-4 text-center">
-             <p className="text-xs font-bold text-slate-600 dark:text-slate-300 mb-1">{t('srs.aiLocked')}</p>
-             <p className="text-[10px] text-slate-500 dark:text-slate-400">{t('srs.clickToAddGeminiKey')}</p>
+          <div className="absolute inset-0 bg-df-s2/50 backdrop-blur-[1px] bg-df-bg/50 z-10 flex flex-col items-center justify-center p-4 text-center">
+             <p className="text-xs font-bold text-df-tx2 mb-1">{t('srs.aiLocked')}</p>
+             <p className="text-[10px] text-df-tx3">{t('srs.clickToAddGeminiKey')}</p>
           </div>
         )}
-        <div className={clsx("rounded-lg p-2", source === 'ai' ? "bg-indigo-100 text-indigo-600 dark:bg-indigo-900/50 dark:text-indigo-400" : "bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400")}>
+        <div className={clsx("rounded-lg p-2", source === 'ai' ? "bg-df-coral/10 text-df-coral dark:text-df-coral" : "bg-df-s2 text-df-tx3")}>
           <Sparkles size={18} />
         </div>
         <div>
-          <h4 className={clsx("text-sm font-bold", source === 'ai' ? "text-indigo-900 dark:text-indigo-100" : "text-slate-900 dark:text-white")}>
+          <h4 className={clsx("text-sm font-bold", source === 'ai' ? "text-df-coral" : "text-df-tx")}>
             {t('srs.generateWithAI')}
           </h4>
-          <p className={clsx("mt-1 text-xs", source === 'ai' ? "text-indigo-700 dark:text-indigo-300" : "text-slate-500 dark:text-slate-400")}>
+          <p className={clsx("mt-1 text-xs", source === 'ai' ? "text-df-coral dark:text-df-coral" : "text-df-tx3")}>
             {t('srs.aiGenDesc')}
           </p>
         </div>

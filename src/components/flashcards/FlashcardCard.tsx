@@ -97,24 +97,24 @@ const CARD_SURFACE: Record<CardColorKey, string> = {
   masculine: 'border-blue-200/70 bg-blue-50 dark:border-blue-900/50 dark:bg-blue-950/40',
   feminine:  'border-pink-200/70 bg-pink-50 dark:border-pink-900/50 dark:bg-pink-950/40',
   // Product choice: neuter = grey. (Design token das = mint #6BE2B5 — swap here to switch.)
-  neuter:    'border-slate-300/70 bg-slate-100 dark:border-slate-600/50 dark:bg-slate-800/70',
-  plural:    'border-emerald-200/70 bg-emerald-50 dark:border-emerald-900/50 dark:bg-emerald-950/40',
-  verb:      'border-amber-200/70 bg-amber-50 dark:border-amber-900/50 dark:bg-amber-950/40',
+  neuter:    'border-df-line/70 bg-df-s2 dark:border-slate-600/50 bg-df-s2/70',
+  plural:    'border-df-mint/25 bg-df-mint/10',
+  verb:      'border-df-amber/25 bg-df-amber/10',
   adjective: 'border-violet-200/70 bg-violet-50 dark:border-violet-900/50 dark:bg-violet-950/40',
   adverb:    'border-sky-200/70 bg-sky-50 dark:border-sky-900/50 dark:bg-sky-950/40',
-  other:     'border-slate-200/70 bg-white dark:border-slate-700/50 dark:bg-slate-900',
+  other:     'border-df-line/70 border-df-line/50 bg-df-s1',
 };
 
 // Headword colour matching the surface — readable on the tinted background.
 const CARD_TEXT: Record<CardColorKey, string> = {
   masculine: 'text-blue-700 dark:text-blue-200',
   feminine:  'text-pink-700 dark:text-pink-200',
-  neuter:    'text-slate-800 dark:text-slate-200',
-  plural:    'text-emerald-700 dark:text-emerald-200',
-  verb:      'text-amber-700 dark:text-amber-200',
+  neuter:    'text-df-tx text-df-tx2',
+  plural:    'text-df-mint',
+  verb:      'text-df-amber',
   adjective: 'text-violet-700 dark:text-violet-200',
   adverb:    'text-sky-700 dark:text-sky-200',
-  other:     'text-slate-950 dark:text-white',
+  other:     'text-df-tx',
 };
 
 // Soft top accent matching the surface (replaces the default indigo wash).
@@ -210,7 +210,7 @@ export function FlashcardCard({
       </motion.div>
       <motion.div
         style={{ opacity: rightOpacity, scale: rightScale }}
-        className="pointer-events-none absolute right-4 top-4 z-20 rounded-full border-2 border-emerald-400 bg-emerald-500 px-4 py-2 text-[11px] font-black uppercase tracking-[0.22em] text-white shadow-xl shadow-emerald-500/30"
+        className="pointer-events-none absolute right-4 top-4 z-20 rounded-full border-2 border-df-mint bg-df-mint px-4 py-2 text-[11px] font-black uppercase tracking-[0.22em] text-white shadow-xl shadow-emerald-500/30"
       >
         {t('srs.known')}
       </motion.div>
@@ -272,12 +272,12 @@ export function FlashcardCard({
             <div className="relative flex shrink-0 items-center justify-between gap-2 px-5 pt-5">
               <div className="flex flex-wrap gap-1.5">
                 {item.partOfSpeech && (
-                  <span className="rounded-full border border-indigo-100 bg-indigo-50 px-2.5 py-1 text-[9px] font-black uppercase tracking-[0.2em] text-indigo-600 dark:border-indigo-900/50 dark:bg-indigo-950/40 dark:text-indigo-300">
+                  <span className="rounded-full border border-df-coral/25 bg-df-coral/10 px-2.5 py-1 text-[9px] font-black uppercase tracking-[0.2em] text-df-coral dark:text-df-coral">
                     {item.partOfSpeech}
                   </span>
                 )}
                 {item.level && (
-                  <span className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 text-[9px] font-black uppercase tracking-[0.2em] text-slate-500 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-400">
+                  <span className="rounded-full border border-df-line bg-df-s2 px-2.5 py-1 text-[9px] font-black uppercase tracking-[0.2em] text-df-tx3">
                     {item.level}
                   </span>
                 )}
@@ -289,8 +289,8 @@ export function FlashcardCard({
                 className={cn(
                   'shrink-0 rounded-xl border p-2 transition-all active:scale-90',
                   item.isStarred
-                    ? 'border-amber-200 bg-amber-50 text-amber-500 dark:border-amber-800/50 dark:bg-amber-900/25 dark:text-amber-300'
-                    : 'border-slate-200 bg-white text-slate-300 hover:text-amber-400 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-600',
+                    ? 'border-df-amber/25 bg-df-amber/10 text-df-amber dark:text-df-amber'
+                    : 'border-df-line text-df-tx4 hover:text-df-amber bg-df-s2',
                 )}
               >
                 <Star size={17} fill={item.isStarred ? 'currentColor' : 'none'} />
@@ -313,39 +313,39 @@ export function FlashcardCard({
                 </h2>
               </div>
               {item.pronunciation && (
-                <p className="text-sm font-medium text-slate-400 dark:text-slate-500">
+                <p className="text-sm font-medium text-df-tx4">
                   /{item.pronunciation}/
                 </p>
               )}
 
               {/* Verb tenses / noun plural — shown on the front with the word */}
               {showFormsBlock && (
-                <div className="w-full max-w-[16rem] rounded-xl border border-slate-200 bg-slate-50/80 px-3 py-2 dark:border-slate-700 dark:bg-slate-800/60">
+                <div className="w-full max-w-[16rem] rounded-xl border border-df-line bg-df-s2/80 px-3 py-2 bg-df-s2/60">
                   {hasVerbForms ? (
                     <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-0.5 text-left">
                       {verbForms?.present && (
                         <>
-                          <dt className="text-[8px] font-black uppercase tracking-[0.14em] text-indigo-500/80 self-center dark:text-indigo-300/80">Präsens</dt>
-                          <dd className="text-[13px] font-bold text-slate-800 dark:text-slate-100">{verbForms.present}</dd>
+                          <dt className="text-[8px] font-black uppercase tracking-[0.14em] text-df-coral/80 self-center dark:text-df-coral/80">Präsens</dt>
+                          <dd className="text-[13px] font-bold text-df-tx">{verbForms.present}</dd>
                         </>
                       )}
                       {verbForms?.preterite && (
                         <>
-                          <dt className="text-[8px] font-black uppercase tracking-[0.14em] text-indigo-500/80 self-center dark:text-indigo-300/80">Präteritum</dt>
-                          <dd className="text-[13px] font-bold text-slate-800 dark:text-slate-100">{verbForms.preterite}</dd>
+                          <dt className="text-[8px] font-black uppercase tracking-[0.14em] text-df-coral/80 self-center dark:text-df-coral/80">Präteritum</dt>
+                          <dd className="text-[13px] font-bold text-df-tx">{verbForms.preterite}</dd>
                         </>
                       )}
                       {verbForms?.perfect && (
                         <>
-                          <dt className="text-[8px] font-black uppercase tracking-[0.14em] text-indigo-500/80 self-center dark:text-indigo-300/80">Perfekt</dt>
-                          <dd className="text-[13px] font-bold text-slate-800 dark:text-slate-100">{verbForms.perfect}</dd>
+                          <dt className="text-[8px] font-black uppercase tracking-[0.14em] text-df-coral/80 self-center dark:text-df-coral/80">Perfekt</dt>
+                          <dd className="text-[13px] font-bold text-df-tx">{verbForms.perfect}</dd>
                         </>
                       )}
                     </dl>
                   ) : (
                     <div className="flex items-baseline justify-center gap-2">
-                      <span className="text-[8px] font-black uppercase tracking-[0.14em] text-indigo-500/80 dark:text-indigo-300/80">Plural</span>
-                      <span className="text-[13px] font-bold text-slate-800 dark:text-slate-100">{pluralForm}</span>
+                      <span className="text-[8px] font-black uppercase tracking-[0.14em] text-df-coral/80 dark:text-df-coral/80">Plural</span>
+                      <span className="text-[13px] font-bold text-df-tx">{pluralForm}</span>
                     </div>
                   )}
                 </div>
@@ -359,11 +359,11 @@ export function FlashcardCard({
                 type="button"
                 onClick={(e) => { e.stopPropagation(); onSpeakWord(); }}
                 aria-label={`Play German audio for ${item.word}`}
-                className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-indigo-600 transition-all hover:border-indigo-200 hover:bg-indigo-50 active:scale-90 dark:border-slate-700 dark:bg-slate-800 dark:text-indigo-400"
+                className="flex h-10 w-10 items-center justify-center rounded-xl border border-df-line bg-df-s2 text-df-coral transition-all hover:border-df-coral/25 hover:bg-df-coral/10 active:scale-90 dark:text-df-coral"
               >
                 <Volume2 size={18} />
               </button>
-              <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-slate-400 dark:text-slate-600">
+              <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-df-tx4">
                 {t('srs.tapToFlip')}
               </p>
             </div>
@@ -388,7 +388,7 @@ export function FlashcardCard({
             {/* ── Row 1: translation + star ── */}
             <div className="flex shrink-0 items-start justify-between gap-3 px-5 pt-5">
               <div className="min-w-0 flex-1">
-                <p className="mb-1 text-[9px] font-black uppercase tracking-[0.3em] text-indigo-200/70">
+                <p className="mb-1 text-[9px] font-black uppercase tracking-[0.3em] text-df-coral">
                   {t('common.english', { defaultValue: 'English' })}
                 </p>
                 <h3
@@ -407,7 +407,7 @@ export function FlashcardCard({
                 className={cn(
                   'shrink-0 rounded-xl border p-2 transition-all active:scale-90',
                   item.isStarred
-                    ? 'border-amber-300/50 bg-white/20 text-amber-300'
+                    ? 'border-df-amber/25 bg-white/20 text-df-amber'
                     : 'border-white/15 bg-white/8 text-white/40 hover:text-white/70',
                 )}
               >
@@ -431,7 +431,7 @@ export function FlashcardCard({
                         {example.de}
                       </p>
                       {example.en && (
-                        <p className="wrap-anywhere mt-1 text-xs leading-relaxed text-indigo-100/75">
+                        <p className="wrap-anywhere mt-1 text-xs leading-relaxed text-df-coral">
                           {example.en}
                         </p>
                       )}
@@ -448,7 +448,7 @@ export function FlashcardCard({
                 </div>
               ))}
               {examples.length === 0 && (
-                <div className="rounded-2xl border border-white/10 bg-white/8 p-4 text-center text-sm font-medium text-indigo-100/60">
+                <div className="rounded-2xl border border-white/10 bg-white/8 p-4 text-center text-sm font-medium text-df-coral">
                   {t('srs.noExamples')}
                 </div>
               )}
@@ -468,7 +468,7 @@ export function FlashcardCard({
               ) : (
                 <div />
               )}
-              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-indigo-200/60">
+              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-df-coral">
                 {t('srs.swipeToRate')}
               </p>
             </div>

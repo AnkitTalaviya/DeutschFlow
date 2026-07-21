@@ -14,9 +14,9 @@ import { cn } from '../../lib/utils';
 import { QuizRunner } from './QuizRunner';
 
 const DIFF_CHIP: Record<QuizDifficulty, string> = {
-  easy: 'text-emerald-700 dark:text-emerald-300',
-  medium: 'text-amber-700 dark:text-amber-300',
-  hard: 'text-rose-700 dark:text-rose-300',
+  easy: 'text-df-mint',
+  medium: 'text-df-amber',
+  hard: 'text-df-rose',
 };
 
 interface ActiveRun {
@@ -71,14 +71,14 @@ export function QuizzesLibraryPage({ onBack }: { onBack: () => void }) {
       <div className="flex items-center gap-3">
         <button
           onClick={onBack}
-          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-slate-100 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400"
+          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-df-s2 text-df-tx3 transition-colors hover:bg-df-s3"
           aria-label="Zurück"
         >
           <ArrowLeft size={18} />
         </button>
         <div>
-          <h1 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">Quiz</h1>
-          <p className="text-sm font-medium text-slate-500 dark:text-slate-400">
+          <h1 className="text-2xl font-black tracking-tight text-df-tx">Quiz</h1>
+          <p className="text-sm font-medium text-df-tx3">
             Übe Grammatik in verschiedenen Aufgabentypen. Wähle eine Stufe.
           </p>
         </div>
@@ -92,25 +92,25 @@ export function QuizzesLibraryPage({ onBack }: { onBack: () => void }) {
           return (
             <div
               key={quiz.id}
-              className="rounded-[1.8rem] border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900"
+              className="rounded-[1.8rem] border border-df-line p-5 shadow-sm bg-df-s1"
             >
               <div className="flex items-start gap-4">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-indigo-50 text-2xl dark:bg-indigo-950/40">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-df-coral/10 text-2xl">
                   {quiz.icon}
                 </div>
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center gap-2">
-                    <h2 className="text-lg font-black tracking-tight text-slate-950 dark:text-white">{quiz.title}</h2>
+                    <h2 className="text-lg font-black tracking-tight text-df-tx">{quiz.title}</h2>
                     {quiz.levels.map((lvl) => (
-                      <span key={lvl} className="rounded-full bg-slate-100 px-2 py-0.5 text-[9px] font-black uppercase tracking-[0.16em] text-slate-500 dark:bg-slate-800 dark:text-slate-400">
+                      <span key={lvl} className="rounded-full bg-df-s2 px-2 py-0.5 text-[9px] font-black uppercase tracking-[0.16em] text-df-tx3">
                         {lvl}
                       </span>
                     ))}
                   </div>
                   {quiz.subtitle && (
-                    <p className="mt-0.5 text-xs font-bold text-indigo-600 dark:text-indigo-300">{quiz.subtitle}</p>
+                    <p className="mt-0.5 text-xs font-bold text-df-coral">{quiz.subtitle}</p>
                   )}
-                  <p className="mt-2 text-sm font-medium leading-relaxed text-slate-600 dark:text-slate-400">{quiz.description}</p>
+                  <p className="mt-2 text-sm font-medium leading-relaxed text-df-tx3">{quiz.description}</p>
                 </div>
               </div>
 
@@ -122,14 +122,14 @@ export function QuizzesLibraryPage({ onBack }: { onBack: () => void }) {
                     <button
                       key={difficulty}
                       onClick={() => startRun(quiz, difficulty)}
-                      className="group flex flex-col gap-1 rounded-2xl border border-slate-200 bg-slate-50 p-3 text-left transition-all hover:border-indigo-300 hover:bg-white active:scale-[0.98] dark:border-slate-700 dark:bg-slate-950/40 dark:hover:border-indigo-500"
+                      className="group flex flex-col gap-1 rounded-2xl border border-df-line bg-df-s2 p-3 text-left transition-all hover:border-df-coral hover:bg-white active:scale-[0.98] bg-df-bg/40 dark:hover:border-df-coral"
                     >
                       <span className={cn('text-sm font-black', DIFF_CHIP[difficulty])}>{DIFFICULTY_LABELS[difficulty]}</span>
-                      <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-slate-400 dark:text-slate-500">
+                      <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-df-tx4">
                         {counts[difficulty]} Fragen
                       </span>
                       {best !== null && (
-                        <span className="mt-0.5 inline-flex items-center gap-1 text-[10px] font-black text-amber-600 dark:text-amber-400">
+                        <span className="mt-0.5 inline-flex items-center gap-1 text-[10px] font-black text-df-amber">
                           <Trophy size={11} /> {best}%
                         </span>
                       )}
@@ -138,12 +138,12 @@ export function QuizzesLibraryPage({ onBack }: { onBack: () => void }) {
                 })}
                 <button
                   onClick={() => startRun(quiz, null)}
-                  className="group col-span-2 flex flex-col gap-1 rounded-2xl border border-indigo-200 bg-indigo-50 p-3 text-left transition-all hover:border-indigo-400 active:scale-[0.98] dark:border-indigo-900/50 dark:bg-indigo-950/30 sm:col-span-4 sm:flex-row sm:items-center sm:justify-between"
+                  className="group col-span-2 flex flex-col gap-1 rounded-2xl border border-df-coral/25 bg-df-coral/10 p-3 text-left transition-all hover:border-df-coral active:scale-[0.98] sm:col-span-4 sm:flex-row sm:items-center sm:justify-between"
                 >
-                  <span className="flex items-center gap-2 text-sm font-black text-indigo-700 dark:text-indigo-300">
+                  <span className="flex items-center gap-2 text-sm font-black text-df-coral dark:text-df-coral">
                     <Shuffle size={14} /> Gemischt
                   </span>
-                  <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-indigo-500 dark:text-indigo-400">
+                  <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-df-coral dark:text-df-coral">
                     {quiz.questions.length} Fragen insgesamt{mixedBest !== null ? ` · Bestwert ${mixedBest}%` : ''}
                   </span>
                 </button>
@@ -153,7 +153,7 @@ export function QuizzesLibraryPage({ onBack }: { onBack: () => void }) {
         })}
       </div>
 
-      <p className="pb-2 text-center text-xs font-medium text-slate-400 dark:text-slate-600">
+      <p className="pb-2 text-center text-xs font-medium text-df-tx4">
         Weitere Quiz folgen bald — Verben, Fälle, Präpositionen und mehr.
       </p>
     </div>

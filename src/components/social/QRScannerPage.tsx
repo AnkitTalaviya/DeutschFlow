@@ -156,53 +156,53 @@ export function QRScannerPage({
         <button
           type="button"
           onClick={onBack}
-          className="flex h-11 w-11 items-center justify-center rounded-2xl border border-slate-200 bg-white text-slate-600 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
+          className="flex h-11 w-11 items-center justify-center rounded-2xl border border-df-line text-df-tx2 shadow-sm bg-df-s1"
           aria-label={t('common.back')}
         >
           <ArrowLeft size={19} />
         </button>
         <div>
-          <p className="text-xs font-black uppercase tracking-[0.2em] text-indigo-600 dark:text-indigo-300">{t('social.qrCode')}</p>
-          <h1 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">{t('social.scanToAdd')}</h1>
+          <p className="text-xs font-black uppercase tracking-[0.2em] text-df-coral">{t('social.qrCode')}</p>
+          <h1 className="text-2xl font-black tracking-tight text-df-tx">{t('social.scanToAdd')}</h1>
         </div>
       </header>
 
-      <section className="overflow-hidden rounded-[2rem] border border-slate-100 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <div className="aspect-square bg-slate-950">
+      <section className="overflow-hidden rounded-[2rem] border border-df-line shadow-sm bg-df-s1">
+        <div className="aspect-square bg-df-bg">
           {scanning && permissionGranted ? (
             <video ref={videoRef} className="h-full w-full object-cover" muted playsInline />
           ) : (
-            <div className="flex h-full flex-col items-center justify-center gap-3 text-slate-500">
+            <div className="flex h-full flex-col items-center justify-center gap-3 text-df-tx3">
               <Camera size={42} />
               <p className="text-sm font-bold">{permissionGranted === false ? t('social.cameraPermissionDenied') : t('social.cameraPaused')}</p>
             </div>
           )}
         </div>
         <div className="space-y-4 p-5">
-          <p className="text-sm font-bold text-slate-500 dark:text-slate-400">{status}</p>
+          <p className="text-sm font-bold text-df-tx3">{status}</p>
           {permissionGranted === false && (
             <button
               type="button"
               onClick={() => void requestCameraPermission()}
-              className="w-full rounded-2xl bg-indigo-600 px-4 py-2 text-xs font-black uppercase tracking-widest text-white hover:bg-indigo-700"
+              className="w-full rounded-2xl bg-df-coral px-4 py-2 text-xs font-black uppercase tracking-widest text-white hover:bg-df-coral-dim"
             >
               {t('social.requestCameraPermission')}
             </button>
           )}
           <div className="flex gap-2">
             <div className="relative flex-1">
-              <Keyboard size={16} className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-300" />
+              <Keyboard size={16} className="absolute left-4 top-1/2 -translate-y-1/2 text-df-tx4" />
               <input
                 value={manualValue}
                 onChange={(event) => setManualValue(event.target.value)}
                 placeholder={t('social.usernamePlaceholder')}
-                className="h-12 w-full rounded-2xl border border-slate-100 bg-slate-50 pl-11 pr-3 text-sm font-bold outline-none focus:border-indigo-500 dark:border-slate-800 dark:bg-slate-950"
+                className="h-12 w-full rounded-2xl border border-df-line bg-df-s2 pl-11 pr-3 text-sm font-bold outline-none focus:border-df-coral bg-df-bg"
               />
             </div>
             <button
               type="button"
               onClick={() => void openScannedValue(manualValue)}
-              className="rounded-2xl bg-indigo-600 px-4 text-xs font-black uppercase tracking-widest text-white"
+              className="rounded-2xl bg-df-coral px-4 text-xs font-black uppercase tracking-widest text-white"
             >
               {t('social.open')}
             </button>

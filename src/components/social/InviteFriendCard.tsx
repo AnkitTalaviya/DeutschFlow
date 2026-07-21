@@ -31,18 +31,18 @@ export function InviteFriendCard({ profile }: { profile: SocialUserSummary }) {
   };
 
   return (
-    <section className="rounded-3xl border border-slate-100 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+    <section className="rounded-3xl border border-df-line p-4 shadow-sm bg-df-s1">
       <div className="flex items-center justify-between gap-3">
         <div>
-          <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400">{t('social.inviteFriends')}</p>
-          <p className="mt-1 text-lg font-black tracking-tight text-slate-950 dark:text-white">{profile.inviteCode || 'DFLOW-0000'}</p>
+          <p className="text-[10px] font-black uppercase tracking-[0.22em] text-df-tx4">{t('social.inviteFriends')}</p>
+          <p className="mt-1 text-lg font-black tracking-tight text-df-tx">{profile.inviteCode || 'DFLOW-0000'}</p>
         </div>
-        <div className="rounded-2xl bg-indigo-50 px-3 py-2 text-[10px] font-black uppercase tracking-widest text-indigo-600 dark:bg-indigo-900/20 dark:text-indigo-300">
+        <div className="rounded-2xl bg-df-coral/10 px-3 py-2 text-[10px] font-black uppercase tracking-widest text-df-coral dark:text-df-coral">
           {t('social.inviteCode')}
         </div>
       </div>
 
-      <p className="mt-3 truncate rounded-2xl bg-slate-50 px-3 py-2 text-xs font-bold text-slate-500 dark:bg-slate-950 dark:text-slate-400">
+      <p className="mt-3 truncate rounded-2xl bg-df-s2 px-3 py-2 text-xs font-bold text-df-tx3 bg-df-bg">
         {inviteLink}
       </p>
 
@@ -50,7 +50,7 @@ export function InviteFriendCard({ profile }: { profile: SocialUserSummary }) {
         <button
           type="button"
           onClick={() => void copyInvite()}
-          className="flex min-h-11 items-center justify-center gap-1.5 rounded-2xl bg-slate-100 text-[10px] font-black uppercase tracking-widest text-slate-700 dark:bg-slate-800 dark:text-slate-200"
+          className="flex min-h-11 items-center justify-center gap-1.5 rounded-2xl bg-df-s2 text-[10px] font-black uppercase tracking-widest text-df-tx2"
         >
           {copied ? <Check size={14} /> : <Copy size={14} />}
           {copied ? t('social.copied') : t('social.copy')}
@@ -58,7 +58,7 @@ export function InviteFriendCard({ profile }: { profile: SocialUserSummary }) {
         <button
           type="button"
           onClick={() => void shareInvite()}
-          className="flex min-h-11 items-center justify-center gap-1.5 rounded-2xl bg-indigo-600 text-[10px] font-black uppercase tracking-widest text-white"
+          className="flex min-h-11 items-center justify-center gap-1.5 rounded-2xl bg-df-coral text-[10px] font-black uppercase tracking-widest text-white"
         >
           <Share2 size={14} />
           {t('social.share')}
@@ -67,7 +67,7 @@ export function InviteFriendCard({ profile }: { profile: SocialUserSummary }) {
           href={buildWhatsAppShareUrl({ ...profile, inviteLink })}
           target="_blank"
           rel="noreferrer"
-          className="flex min-h-11 items-center justify-center gap-1.5 rounded-2xl bg-emerald-600 text-[10px] font-black uppercase tracking-widest text-white"
+          className="flex min-h-11 items-center justify-center gap-1.5 rounded-2xl bg-df-mint text-[10px] font-black uppercase tracking-widest text-white"
         >
           <MessageCircle size={14} />
           {t('social.whatsapp')}

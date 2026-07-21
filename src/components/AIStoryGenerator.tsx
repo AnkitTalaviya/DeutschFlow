@@ -369,26 +369,26 @@ export function AIStoryGenerator() {
   return (
     <div className="mx-auto max-w-2xl space-y-8 p-6 pb-24">
       <header className="space-y-2 text-center sm:text-left">
-        <div className="mb-1 inline-flex items-center space-x-2 rounded-full border border-indigo-100 bg-indigo-50 px-3 py-1 dark:border-slate-800 dark:bg-indigo-900/30">
-          <Sparkles size={14} className="text-indigo-600 dark:text-indigo-400" />
-          <span className="text-[10px] font-bold uppercase tracking-widest leading-none text-indigo-700 dark:text-indigo-300">
+        <div className="mb-1 inline-flex items-center space-x-2 rounded-full border border-df-coral/25 bg-df-coral/10 px-3 py-1 border-df-line">
+          <Sparkles size={14} className="text-df-coral" />
+          <span className="text-[10px] font-bold uppercase tracking-widest leading-none text-df-coral dark:text-df-coral">
             {storyFeature.enabled ? t('aiStory.aiPowered') : t('aiStory.bringYourOwnAI')}
           </span>
         </div>
-        <h1 className="text-3xl font-black leading-none tracking-tight text-slate-900 dark:text-white sm:text-4xl">
+        <h1 className="text-3xl font-black leading-none tracking-tight text-df-tx sm:text-4xl">
           {t('aiStory.germanStories')}
         </h1>
-        <p className="text-sm font-medium text-slate-500 dark:text-slate-400">
+        <p className="text-sm font-medium text-df-tx3">
           {t('aiStory.readingPractice', { level: profile?.level })}
         </p>
       </header>
 
       {!story && (
         <AIProviderGate feature="story_generation" mode="overlay">
-          <div className="space-y-6 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm transition-colors duration-300 dark:border-slate-800 dark:bg-slate-900">
+          <div className="space-y-6 rounded-3xl border border-df-line p-6 shadow-sm transition-colors duration-300 bg-df-s1">
             <div className="space-y-6">
               <div className="space-y-2">
-                <label className="px-4 text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                <label className="px-4 text-[10px] font-bold uppercase tracking-widest text-df-tx4">
                   {t('aiStory.storyTopicOptional')}
                 </label>
                 <div className="relative">
@@ -397,9 +397,9 @@ export function AIStoryGenerator() {
                     value={topic}
                     onChange={(e) => setTopic(e.target.value)}
                     placeholder={t('aiStory.storyTopicPlaceholder')}
-                    className="w-full rounded-2xl border border-slate-100 bg-slate-50 p-4 pr-12 text-lg font-bold text-slate-900 placeholder:text-slate-300 transition-all focus:border-indigo-500 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white dark:placeholder:text-slate-600 dark:focus:bg-slate-900"
+                    className="w-full rounded-2xl border border-df-line bg-df-s2 p-4 pr-12 text-lg font-bold text-df-tx placeholder:text-df-tx4 transition-all focus:border-df-coral focus:bg-white focus:outline-none dark:placeholder:text-df-tx2 dark:focus:bg-df-s1"
                   />
-                  <div className="absolute right-4 top-1/2 -translate-y-1/2 text-indigo-300 dark:text-indigo-800">
+                  <div className="absolute right-4 top-1/2 -translate-y-1/2 text-df-coral">
                     <Wand2 size={20} />
                   </div>
                 </div>
@@ -408,7 +408,7 @@ export function AIStoryGenerator() {
                     <button
                       key={seedTopic}
                       onClick={() => setTopic(seedTopic)}
-                      className="rounded-xl border border-slate-100 bg-white py-3 text-[9px] font-bold uppercase tracking-widest text-slate-400 transition-all hover:border-indigo-200 hover:text-indigo-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-500 dark:hover:text-indigo-400"
+                      className="rounded-xl border border-df-line py-3 text-[9px] font-bold uppercase tracking-widest text-df-tx4 transition-all hover:border-df-coral/25 hover:text-df-coral bg-df-s2 dark:hover:text-df-coral"
                     >
                       {seedTopic}
                     </button>
@@ -416,25 +416,25 @@ export function AIStoryGenerator() {
                 </div>
               </div>
 
-              <section className="space-y-3 rounded-2xl border border-indigo-100 bg-indigo-50/60 p-4 dark:border-indigo-900/40 dark:bg-indigo-950/20">
+              <section className="space-y-3 rounded-2xl border border-df-coral/25 bg-df-coral/10 p-4">
                 <div className="flex items-center justify-between gap-3">
                   <div>
-                    <p className="text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:text-indigo-300">
+                    <p className="text-[10px] font-black uppercase tracking-[0.22em] text-df-coral">
                       {t('aiStory.focusWords')}
                     </p>
-                    <p className="mt-1 text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+                    <p className="mt-1 text-xs font-medium leading-relaxed text-df-tx3">
                       {t('aiStory.focusWordsDesc')}
                     </p>
                   </div>
                   {reviewCards.length > 0 && (
-                    <span className="shrink-0 rounded-full bg-white px-3 py-1 text-[10px] font-black text-indigo-600 dark:bg-slate-900 dark:text-indigo-300">
+                    <span className="shrink-0 rounded-full px-3 py-1 text-[10px] font-black text-df-coral bg-df-s1 dark:text-df-coral">
                       {reviewCards.length}
                     </span>
                   )}
                 </div>
 
                 {srsLoading ? (
-                  <div className="h-10 animate-pulse rounded-xl bg-white/70 dark:bg-slate-900/60" />
+                  <div className="h-10 animate-pulse rounded-xl bg-white/70 bg-df-s1/60" />
                 ) : reviewCards.length > 0 ? (
                   <div className="flex flex-wrap gap-2">
                     {reviewCards.map((item) => {
@@ -443,16 +443,16 @@ export function AIStoryGenerator() {
                       return (
                         <span
                           key={item.id}
-                          className="inline-flex max-w-full items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-[10px] font-bold text-slate-600 shadow-sm dark:bg-slate-900 dark:text-slate-300"
+                          className="inline-flex max-w-full items-center gap-1.5 rounded-full px-3 py-1.5 text-[10px] font-bold text-df-tx2 shadow-sm bg-df-s1"
                         >
-                          <Icon size={12} className={reason === 'starred' ? 'text-amber-500' : 'text-rose-500'} />
+                          <Icon size={12} className={reason === 'starred' ? 'text-df-amber' : 'text-df-rose'} />
                           <span className="wrap-anywhere">{buildDisplayWord(item.word, item.article)}</span>
                         </span>
                       );
                     })}
                   </div>
                 ) : (
-                  <p className="rounded-xl bg-white/80 px-3 py-2 text-xs font-medium text-slate-500 dark:bg-slate-900/70 dark:text-slate-400">
+                  <p className="rounded-xl bg-white/80 px-3 py-2 text-xs font-medium text-df-tx3 bg-df-s1/70">
                     {t('aiStory.noFocusWords')}
                   </p>
                 )}
@@ -466,8 +466,8 @@ export function AIStoryGenerator() {
                     className={cn(
                       'rounded-xl border p-3 text-[10px] font-bold uppercase tracking-widest transition-all',
                       length === nextLength
-                        ? 'border-indigo-600 bg-indigo-600 text-white shadow-md shadow-indigo-100 dark:shadow-none'
-                        : 'border-slate-100 bg-white text-slate-400 hover:border-indigo-200 dark:border-slate-700 dark:bg-slate-800',
+                        ? 'border-df-coral bg-df-coral text-white shadow-md shadow-indigo-100 dark:shadow-none'
+                        : 'border-df-line text-df-tx4 hover:border-df-coral/25 bg-df-s2',
                     )}
                   >
                     {nextLength === 'short' && t('aiStory.lengthShort')}
@@ -481,7 +481,7 @@ export function AIStoryGenerator() {
             <button
               onClick={() => void generateStory()}
               disabled={generationDisabled}
-              className="flex w-full items-center justify-center space-x-3 rounded-xl bg-indigo-600 p-4 font-bold text-white transition-all active:scale-[0.98] hover:bg-indigo-700 disabled:bg-slate-100 disabled:text-slate-300 dark:disabled:bg-slate-800"
+              className="flex w-full items-center justify-center space-x-3 rounded-xl bg-df-coral p-4 font-bold text-white transition-all active:scale-[0.98] hover:bg-df-coral-dim disabled:bg-df-s2 disabled:text-df-tx4 dark:disabled:bg-df-s2"
             >
               {loading ? (
                 <div className="flex items-center gap-2">
@@ -502,28 +502,28 @@ export function AIStoryGenerator() {
       {savedStories.length > 0 && !story && (
         <section className="space-y-4">
           <div className="flex items-center gap-4 px-1">
-            <h3 className="shrink-0 text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+            <h3 className="shrink-0 text-[10px] font-bold uppercase tracking-widest text-df-tx4">
               {t('aiStory.archivedStories')}
             </h3>
-            <div className="h-px flex-1 bg-slate-100 dark:bg-slate-800" />
+            <div className="h-px flex-1 bg-df-s2" />
           </div>
           <div className="grid grid-cols-1 gap-3">
             {savedStories.map((savedStory, index) => (
               <button
                 key={`${savedStory.title}-${index}`}
                 onClick={() => setStory(savedStory)}
-                className="group flex items-center justify-between rounded-2xl border border-slate-100 bg-white p-5 text-left shadow-sm transition-all hover:border-indigo-600 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-400"
+                className="group flex items-center justify-between rounded-2xl border border-df-line p-5 text-left shadow-sm transition-all hover:border-df-coral bg-df-s1 dark:hover:border-df-coral"
               >
                 <div className="flex items-center gap-4">
-                  <Bookmark size={16} className="text-slate-200 group-hover:text-amber-500 dark:text-slate-700" />
+                  <Bookmark size={16} className="text-df-tx2 group-hover:text-df-amber text-df-tx4" />
                   <div>
-                    <h4 className="wrap-anywhere leading-tight font-bold text-slate-800 dark:text-white">{savedStory.title}</h4>
-                    <p className="text-[9px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                    <h4 className="wrap-anywhere leading-tight font-bold text-df-tx">{savedStory.title}</h4>
+                    <p className="text-[9px] font-bold uppercase tracking-widest text-df-tx4">
                       {t('aiStory.savedReading')}
                     </p>
                   </div>
                 </div>
-                <ChevronDown size={16} className="-rotate-90 text-slate-200" />
+                <ChevronDown size={16} className="-rotate-90 text-df-tx2" />
               </button>
             ))}
           </div>
@@ -537,23 +537,23 @@ export function AIStoryGenerator() {
             animate={{ y: 0, opacity: 1 }}
             className="space-y-8"
           >
-            <article className="overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-xl transition-colors duration-300 dark:border-slate-800 dark:bg-slate-900">
-              <header className="relative overflow-hidden border-b border-slate-100 bg-slate-50 p-8 text-center dark:border-slate-800 dark:bg-slate-800/50 md:p-12">
-                <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl border border-slate-100 bg-white text-xl font-black text-indigo-600 shadow-sm dark:border-slate-700 dark:bg-slate-900 dark:text-indigo-400">
+            <article className="overflow-hidden rounded-3xl border border-df-line shadow-xl transition-colors duration-300 bg-df-s1">
+              <header className="relative overflow-hidden border-b border-df-line bg-df-s2 p-8 text-center bg-df-s2/50 md:p-12">
+                <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl border border-df-line text-xl font-black text-df-coral shadow-sm bg-df-s1 dark:text-df-coral">
                   {story.title.charAt(0)}
                 </div>
-                <h2 className="wrap-anywhere mx-auto max-w-md text-3xl font-black leading-tight tracking-normal text-slate-900 dark:text-white sm:text-4xl">
+                <h2 className="wrap-anywhere mx-auto max-w-md text-3xl font-black leading-tight tracking-normal text-df-tx sm:text-4xl">
                   {story.title}
                 </h2>
                 <div className="mt-6 flex flex-wrap justify-center gap-2">
-                  <span className="rounded-full bg-slate-900 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-white dark:bg-indigo-600">
+                  <span className="rounded-full bg-df-s1 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-white dark:bg-df-coral">
                     {profile?.level}
                   </span>
-                  <span className="rounded-full bg-indigo-100 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-300">
+                  <span className="rounded-full bg-df-coral/10 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-df-coral dark:text-df-coral">
                     {t('aiStory.lengthFormat', { length })}
                   </span>
                   {activeFocusWords.length > 0 && (
-                    <span className="rounded-full bg-rose-100 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-rose-700 dark:bg-rose-900/30 dark:text-rose-300">
+                    <span className="rounded-full bg-df-rose/10 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-df-rose dark:text-df-rose">
                       {t('aiStory.reviewWords', { count: activeFocusWords.length })}
                     </span>
                   )}
@@ -561,15 +561,15 @@ export function AIStoryGenerator() {
               </header>
 
               <div className="space-y-12 p-6 sm:p-8 md:p-12" onMouseUp={handleTextSelection}>
-                <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-100 bg-slate-50 p-3 dark:border-slate-700 dark:bg-slate-800">
+                <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-df-line bg-df-s2 p-3">
                   <div className="flex gap-2">
                     <button
                       onClick={isReading ? stopAudio : playStoryAudio}
                       className={cn(
                         'flex h-10 w-10 items-center justify-center rounded-xl transition-all',
                         isReading
-                          ? 'bg-rose-500 text-white'
-                          : 'bg-indigo-600 text-white shadow-md shadow-indigo-100 dark:shadow-none',
+                          ? 'bg-df-rose/10 text-white'
+                          : 'bg-df-coral text-white shadow-md shadow-indigo-100 dark:shadow-none',
                       )}
                     >
                       {isReading ? <X size={18} /> : <Volume2 size={18} />}
@@ -579,8 +579,8 @@ export function AIStoryGenerator() {
                       className={cn(
                         'flex h-10 w-10 items-center justify-center rounded-xl border transition-all',
                         savedStories.some((saved) => saved.title === story.title)
-                          ? 'border-amber-100 bg-amber-50 text-amber-500 dark:border-amber-800 dark:bg-amber-900/30'
-                          : 'border-slate-100 bg-white text-slate-400 hover:text-amber-500 dark:border-slate-600 dark:bg-slate-700',
+                          ? 'border-df-amber/25 bg-df-amber/10 text-df-amber border-df-amber'
+                          : 'border-df-line text-df-tx4 hover:text-df-amber dark:border-slate-600 bg-df-s3',
                       )}
                     >
                       {savedStories.some((saved) => saved.title === story.title) ? (
@@ -592,8 +592,8 @@ export function AIStoryGenerator() {
                   </div>
 
                   <div className="flex flex-wrap justify-end gap-2">
-                    <div className="flex items-center gap-1 rounded-xl bg-white p-1 dark:bg-slate-700">
-                      <TypeIcon size={14} className="ml-1 text-slate-400 dark:text-slate-500" />
+                    <div className="flex items-center gap-1 rounded-xl p-1 bg-df-s3">
+                      <TypeIcon size={14} className="ml-1 text-df-tx4" />
                       {STORY_TEXT_SIZE_OPTIONS.map(({ label, value }) => (
                         <button
                           key={value}
@@ -602,8 +602,8 @@ export function AIStoryGenerator() {
                           className={cn(
                             'flex h-8 min-w-8 items-center justify-center rounded-lg px-2 text-[10px] font-black transition-all',
                             fontSize === value
-                              ? 'bg-indigo-600 text-white'
-                              : 'text-slate-400 hover:bg-slate-100 dark:text-slate-500 dark:hover:bg-slate-600',
+                              ? 'bg-df-coral text-white'
+                              : 'text-df-tx4 hover:bg-df-s2 dark:hover:bg-slate-600',
                           )}
                         >
                           {label}
@@ -611,7 +611,7 @@ export function AIStoryGenerator() {
                       ))}
                     </div>
 
-                    <div className="flex items-center gap-1 rounded-xl bg-white p-1 dark:bg-slate-700">
+                    <div className="flex items-center gap-1 rounded-xl p-1 bg-df-s3">
                       {STORY_TEXT_ALIGN_OPTIONS.map(({ icon: Icon, label, value }) => (
                         <button
                           key={value}
@@ -620,8 +620,8 @@ export function AIStoryGenerator() {
                           className={cn(
                             'flex h-8 w-8 items-center justify-center rounded-lg transition-all',
                             textAlign === value
-                              ? 'bg-indigo-600 text-white'
-                              : 'text-slate-400 hover:bg-slate-100 dark:text-slate-500 dark:hover:bg-slate-600',
+                              ? 'bg-df-coral text-white'
+                              : 'text-df-tx4 hover:bg-df-s2 dark:hover:bg-slate-600',
                           )}
                         >
                           <Icon size={14} />
@@ -632,10 +632,10 @@ export function AIStoryGenerator() {
                 </div>
 
                 {activeFocusWords.length > 0 && (
-                  <section className="space-y-3 rounded-2xl border border-rose-100 bg-rose-50/70 p-4 dark:border-rose-900/40 dark:bg-rose-950/20">
+                  <section className="space-y-3 rounded-2xl border border-df-rose/25 bg-df-rose/10 p-4">
                     <div className="flex items-center gap-2">
-                      <RotateCcw size={16} className="text-rose-500" />
-                      <p className="text-[10px] font-black uppercase tracking-[0.2em] text-rose-600 dark:text-rose-300">
+                      <RotateCcw size={16} className="text-df-rose" />
+                      <p className="text-[10px] font-black uppercase tracking-[0.2em] text-df-rose dark:text-df-rose">
                         {t('aiStory.repeatedReview')}
                       </p>
                     </div>
@@ -643,7 +643,7 @@ export function AIStoryGenerator() {
                       {activeFocusWords.map((entry) => (
                         <span
                           key={`${entry.reason}-${entry.word}`}
-                          className="wrap-anywhere rounded-full bg-white px-3 py-1.5 text-[10px] font-bold text-slate-600 shadow-sm dark:bg-slate-900 dark:text-slate-300"
+                          className="wrap-anywhere rounded-full px-3 py-1.5 text-[10px] font-bold text-df-tx2 shadow-sm bg-df-s1"
                         >
                           {entry.word}
                         </span>
@@ -652,16 +652,16 @@ export function AIStoryGenerator() {
                   </section>
                 )}
 
-                <section className="space-y-6 text-slate-800 dark:text-slate-200">
+                <section className="space-y-6 text-df-tx text-df-tx2">
                   <div className="flex items-center gap-4">
-                    <p className="shrink-0 text-[10px] font-bold uppercase tracking-[0.2em] text-indigo-300 dark:text-indigo-800">
+                    <p className="shrink-0 text-[10px] font-bold uppercase tracking-[0.2em] text-df-coral">
                       {t('aiStory.germanText')}
                     </p>
-                    <div className="h-px flex-1 bg-indigo-50 dark:bg-slate-800" />
+                    <div className="h-px flex-1 bg-df-coral/10 bg-df-s2" />
                   </div>
                   <p
                     className={cn(
-                      'wrap-anywhere select-text hyphens-auto font-semibold leading-relaxed transition-all selection:bg-indigo-100 dark:selection:bg-indigo-900',
+                      'wrap-anywhere select-text hyphens-auto font-semibold leading-relaxed transition-all selection:bg-df-coral/10 dark:selection:bg-df-coral/10',
                       fontSize,
                       STORY_TEXT_ALIGN_CLASS[textAlign],
                     )}
@@ -670,15 +670,15 @@ export function AIStoryGenerator() {
                   </p>
                 </section>
 
-                <section className="space-y-6 border-t border-slate-50 pt-8 dark:border-slate-800">
+                <section className="space-y-6 border-t border-slate-50 pt-8 border-df-line">
                   <div className="flex items-center gap-4">
-                    <p className="shrink-0 text-[10px] font-bold uppercase tracking-[0.2em] text-slate-300 dark:text-slate-600">
+                    <p className="shrink-0 text-[10px] font-bold uppercase tracking-[0.2em] text-df-tx4">
                       {t('aiStory.storyTranslation')}
                     </p>
-                    <div className="h-px flex-1 bg-slate-50 dark:bg-slate-800" />
+                    <div className="h-px flex-1 bg-df-s2" />
                   </div>
                   <p className={cn(
-                    'wrap-anywhere hyphens-auto font-medium leading-relaxed text-slate-500 selection:bg-indigo-100 dark:text-slate-400 dark:selection:bg-indigo-900',
+                    'wrap-anywhere hyphens-auto font-medium leading-relaxed text-df-tx3 selection:bg-df-coral/10 dark:selection:bg-df-coral/10',
                     fontSize,
                     STORY_TEXT_ALIGN_CLASS[textAlign],
                   )}>
@@ -703,7 +703,7 @@ export function AIStoryGenerator() {
                       zIndex: 50,
                       transform: 'translateX(-50%)',
                     }}
-                    className="flex items-center gap-2 rounded-full bg-indigo-600 px-4 py-2 text-xs font-bold text-white shadow-2xl ring-4 ring-white dark:ring-slate-900"
+                    className="flex items-center gap-2 rounded-full bg-df-coral px-4 py-2 text-xs font-bold text-white shadow-2xl ring-4 ring-white dark:ring-slate-900"
                   >
                     {savingWord ? <Loader2 size={14} className="animate-spin" /> : <PlusCircle size={14} />}
                     <span>{t('aiStory.addToSRS')}</span>
@@ -711,11 +711,11 @@ export function AIStoryGenerator() {
                 )}
               </AnimatePresence>
 
-              <div className="space-y-12 border-t border-slate-100 bg-slate-50 p-6 dark:border-slate-800 dark:bg-slate-800/50 sm:p-8 md:p-12">
+              <div className="space-y-12 border-t border-df-line bg-df-s2 p-6 bg-df-s2/50 sm:p-8 md:p-12">
                 <section className="space-y-8">
                   <div className="flex items-center gap-2">
-                    <ListChecks size={18} className="text-indigo-600 dark:text-indigo-400" />
-                    <h3 className="text-[10px] font-bold uppercase tracking-[0.1em] text-slate-600 dark:text-slate-400">
+                    <ListChecks size={18} className="text-df-coral" />
+                    <h3 className="text-[10px] font-bold uppercase tracking-[0.1em] text-df-tx3">
                       {t('aiStory.vocabularyExtraction')}
                     </h3>
                   </div>
@@ -723,18 +723,18 @@ export function AIStoryGenerator() {
                     {story.vocabulary.map((entry, index) => (
                       <div
                         key={`${entry.word}-${index}`}
-                        className="rounded-2xl border border-slate-100 bg-white p-5 shadow-sm transition-colors duration-300 dark:border-slate-800 dark:bg-slate-900"
+                        className="rounded-2xl border border-df-line p-5 shadow-sm transition-colors duration-300 bg-df-s1"
                       >
                         <div className="mb-1 flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between">
-                          <p className="wrap-anywhere min-w-0 text-lg leading-tight font-bold text-slate-900 dark:text-white">{entry.word}</p>
-                          <span className="wrap-anywhere text-[9px] font-bold uppercase tracking-widest text-slate-400 italic dark:text-slate-500">
+                          <p className="wrap-anywhere min-w-0 text-lg leading-tight font-bold text-df-tx">{entry.word}</p>
+                          <span className="wrap-anywhere text-[9px] font-bold uppercase tracking-widest text-df-tx4 italic">
                             {entry.pronunciation}
                           </span>
                         </div>
-                        <p className="wrap-anywhere mb-3 text-[10px] font-bold uppercase tracking-[0.05em] text-indigo-600 dark:text-indigo-400">
+                        <p className="wrap-anywhere mb-3 text-[10px] font-bold uppercase tracking-[0.05em] text-df-coral">
                           {entry.translation}
                         </p>
-                        <p className="wrap-anywhere text-xs leading-relaxed text-slate-500 dark:text-slate-400">"{entry.example}"</p>
+                        <p className="wrap-anywhere text-xs leading-relaxed text-df-tx3">"{entry.example}"</p>
                       </div>
                     ))}
                   </div>
@@ -742,8 +742,8 @@ export function AIStoryGenerator() {
 
                 <section className="space-y-8">
                   <div className="flex items-center gap-2">
-                    <GraduationCap size={18} className="text-rose-600 dark:text-rose-400" />
-                    <h3 className="text-[10px] font-bold uppercase tracking-[0.1em] text-slate-600 dark:text-slate-400">
+                    <GraduationCap size={18} className="text-df-rose" />
+                    <h3 className="text-[10px] font-bold uppercase tracking-[0.1em] text-df-tx3">
                       {t('aiStory.grammarBreakdown')}
                     </h3>
                   </div>
@@ -751,17 +751,17 @@ export function AIStoryGenerator() {
                     {story.grammar.map((entry, index) => (
                       <div
                         key={`${entry.point}-${index}`}
-                        className="flex gap-4 rounded-2xl border border-slate-100 bg-white p-5 shadow-sm transition-colors duration-300 dark:border-slate-800 dark:bg-slate-900"
+                        className="flex gap-4 rounded-2xl border border-df-line p-5 shadow-sm transition-colors duration-300 bg-df-s1"
                       >
-                        <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-slate-50 text-xs font-bold text-slate-400 dark:bg-slate-800 dark:text-slate-500">
+                        <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-df-s2 text-xs font-bold text-df-tx4">
                           {index + 1}
                         </div>
                         <div className="min-w-0 space-y-1">
-                          <p className="wrap-anywhere text-base font-bold text-slate-900 dark:text-white">{entry.point}</p>
-                          <p className="wrap-anywhere text-xs leading-relaxed text-slate-500 dark:text-slate-400">
+                          <p className="wrap-anywhere text-base font-bold text-df-tx">{entry.point}</p>
+                          <p className="wrap-anywhere text-xs leading-relaxed text-df-tx3">
                             {entry.explanation}
                           </p>
-                          <p className="wrap-anywhere mt-2 inline-block rounded-lg bg-indigo-50 px-3 py-1.5 text-[10px] font-bold text-indigo-700 dark:bg-indigo-900/30 dark:text-indigo-300">
+                          <p className="wrap-anywhere mt-2 inline-block rounded-lg bg-df-coral/10 px-3 py-1.5 text-[10px] font-bold text-df-coral dark:text-df-coral">
                             {entry.usage_in_story}
                           </p>
                         </div>
@@ -774,7 +774,7 @@ export function AIStoryGenerator() {
 
             <button
               onClick={() => setStory(null)}
-              className="flex w-full items-center justify-center space-x-2 rounded-2xl bg-slate-900 p-5 text-sm font-bold text-white shadow-lg shadow-indigo-500/10 transition-all hover:bg-slate-800 dark:bg-indigo-600 dark:hover:bg-indigo-700"
+              className="flex w-full items-center justify-center space-x-2 rounded-2xl bg-df-s1 p-5 text-sm font-bold text-white shadow-lg shadow-indigo-500/10 transition-all hover:bg-df-s2 dark:bg-df-coral dark:hover:bg-df-coral-dim"
             >
               <span>{t('aiStory.composeNew')}</span>
               <Wand2 size={16} />
@@ -788,7 +788,7 @@ export function AIStoryGenerator() {
       )}
 
       {error && (
-        <div className="rounded-2xl border border-rose-100 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-900/20 dark:text-rose-200">
+        <div className="rounded-2xl border border-df-rose/25 bg-df-rose/10 px-4 py-3 text-sm font-medium text-df-rose">
           {error}
         </div>
       )}

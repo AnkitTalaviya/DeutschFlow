@@ -38,16 +38,16 @@ export function SocialListPage({
           <button
             type="button"
             onClick={onBack}
-            className="flex h-11 w-11 items-center justify-center rounded-2xl border border-slate-200 bg-white text-slate-600 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
+            className="flex h-11 w-11 items-center justify-center rounded-2xl border border-df-line text-df-tx2 shadow-sm bg-df-s1"
             aria-label={t('common.back')}
           >
             <ArrowLeft size={19} />
           </button>
-          <h1 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">{title}</h1>
+          <h1 className="text-2xl font-black tracking-tight text-df-tx">{title}</h1>
         </header>
-        <div className="rounded-[2rem] border border-dashed border-slate-200 bg-white p-8 text-center dark:border-slate-800 dark:bg-slate-900">
-          <Users size={36} className="mx-auto text-slate-300 dark:text-slate-700" />
-          <p className="mt-3 text-sm font-bold text-slate-500 dark:text-slate-400">{t('social.listPrivate')}</p>
+        <div className="rounded-[2rem] border border-dashed border-df-line p-8 text-center bg-df-s1">
+          <Users size={36} className="mx-auto text-df-tx4" />
+          <p className="mt-3 text-sm font-bold text-df-tx3">{t('social.listPrivate')}</p>
         </div>
       </div>
     );
@@ -59,33 +59,33 @@ export function SocialListPage({
         <button
           type="button"
           onClick={onBack}
-          className="flex h-11 w-11 items-center justify-center rounded-2xl border border-slate-200 bg-white text-slate-600 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
+          className="flex h-11 w-11 items-center justify-center rounded-2xl border border-df-line text-df-tx2 shadow-sm bg-df-s1"
           aria-label={t('common.back')}
         >
           <ArrowLeft size={19} />
         </button>
         <div className="min-w-0">
-          <p className="truncate text-xs font-black uppercase tracking-[0.2em] text-indigo-600 dark:text-indigo-300">
+          <p className="truncate text-xs font-black uppercase tracking-[0.2em] text-df-coral">
             {profile.displayName}
           </p>
-          <h1 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">{title}</h1>
+          <h1 className="text-2xl font-black tracking-tight text-df-tx">{title}</h1>
         </div>
       </header>
 
       {active.loading ? (
         <div className="space-y-3">
           {[0, 1, 2, 3].map((index) => (
-            <div key={index} className="h-20 animate-pulse rounded-2xl bg-white dark:bg-slate-900" />
+            <div key={index} className="h-20 animate-pulse rounded-2xl bg-df-s1" />
           ))}
         </div>
       ) : active.error ? (
-        <div className="rounded-[2rem] border border-rose-100 bg-rose-50 p-6 text-sm font-bold text-rose-600 dark:border-rose-900/40 dark:bg-rose-950/20 dark:text-rose-300">
+        <div className="rounded-[2rem] border border-df-rose/25 bg-df-rose/10 p-6 text-sm font-bold text-df-rose dark:text-df-rose">
           {active.error}
         </div>
       ) : active.users.length === 0 ? (
-        <div className="rounded-[2rem] border border-dashed border-slate-200 bg-white p-8 text-center dark:border-slate-800 dark:bg-slate-900">
-          <Users size={36} className="mx-auto text-slate-300 dark:text-slate-700" />
-          <p className="mt-3 text-sm font-bold text-slate-500 dark:text-slate-400">{empty}</p>
+        <div className="rounded-[2rem] border border-dashed border-df-line p-8 text-center bg-df-s1">
+          <Users size={36} className="mx-auto text-df-tx4" />
+          <p className="mt-3 text-sm font-bold text-df-tx3">{empty}</p>
         </div>
       ) : (
         <section className="space-y-3">

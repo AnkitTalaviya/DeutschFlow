@@ -38,18 +38,18 @@ export function WeeklyLearningChart({
   const isCurrentWeek = weekOffset === 0;
 
   return (
-    <section className="space-y-4 rounded-[2rem] border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+    <section className="space-y-4 rounded-[2rem] border border-df-line p-5 shadow-sm bg-df-s1">
       {/* Header row */}
       <div className="flex items-start justify-between gap-3">
         <div>
-          <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+          <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">
             {t('weeklyChart.title')}
           </p>
-          <h2 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">
+          <h2 className="mt-1 text-xl font-black tracking-tight text-df-tx">
             {isCurrentWeek ? t('weeklyChart.thisWeek') : dateRange}
           </h2>
           {isCurrentWeek && (
-            <p className="mt-0.5 text-xs font-medium text-slate-400 dark:text-slate-500">
+            <p className="mt-0.5 text-xs font-medium text-df-tx4">
               {dateRange}
             </p>
           )}
@@ -61,7 +61,7 @@ export function WeeklyLearningChart({
             type="button"
             onClick={() => setWeekOffset((w) => Math.min(w + 1, MAX_WEEKS_BACK))}
             disabled={weekOffset >= MAX_WEEKS_BACK}
-            className="rounded-xl bg-slate-100 p-2 text-slate-500 transition-colors hover:bg-slate-200 disabled:opacity-25 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
+            className="rounded-xl bg-df-s2 p-2 text-df-tx3 transition-colors hover:bg-df-s3 disabled:opacity-25 dark:hover:bg-slate-700"
             aria-label={t('weeklyChart.previousWeek')}
           >
             <ChevronLeft size={16} />
@@ -70,7 +70,7 @@ export function WeeklyLearningChart({
             type="button"
             onClick={() => setWeekOffset((w) => Math.max(w - 1, 0))}
             disabled={isCurrentWeek}
-            className="rounded-xl bg-slate-100 p-2 text-slate-500 transition-colors hover:bg-slate-200 disabled:opacity-25 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
+            className="rounded-xl bg-df-s2 p-2 text-df-tx3 transition-colors hover:bg-df-s3 disabled:opacity-25 dark:hover:bg-slate-700"
             aria-label={t('weeklyChart.nextWeek')}
           >
             <ChevronRight size={16} />
@@ -82,13 +82,13 @@ export function WeeklyLearningChart({
       <div className="flex items-center gap-4 text-xs font-bold">
         <span className="flex items-center gap-1.5">
           <span className="h-2.5 w-2.5 rounded-full bg-[#0E2547]" />
-          <span className="text-slate-500 dark:text-slate-400">
+          <span className="text-df-tx3">
             {t('weeklyChart.reviewedCount', { count: totalReviewed })}
           </span>
         </span>
         <span className="flex items-center gap-1.5">
-          <span className="h-2.5 w-2.5 rounded-full bg-emerald-500" />
-          <span className="text-slate-500 dark:text-slate-400">
+          <span className="h-2.5 w-2.5 rounded-full bg-df-mint" />
+          <span className="text-df-tx3">
             {t('weeklyChart.retainedCount', { count: totalRetained })}
           </span>
         </span>

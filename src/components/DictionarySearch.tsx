@@ -914,11 +914,11 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
     <div className="mx-auto max-w-lg space-y-8 p-4 pb-24 transition-colors duration-300 sm:p-6">
       <header className="space-y-3">
         <div className="flex items-center justify-between">
-          <h1 className="text-3xl font-black leading-none tracking-tight text-slate-900 dark:text-white">{t('dictionary.title')}</h1>
+          <h1 className="text-3xl font-black leading-none tracking-tight text-df-tx">{t('dictionary.title')}</h1>
           {setView && (
             <button
               onClick={() => setView('starred')}
-              className="flex items-center gap-1.5 rounded-full bg-slate-900 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-white shadow-sm transition-colors hover:bg-slate-700 dark:bg-indigo-600 dark:hover:bg-indigo-700"
+              className="flex items-center gap-1.5 rounded-full bg-df-s1 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-white shadow-sm transition-colors hover:bg-slate-700 dark:bg-df-coral dark:hover:bg-df-coral-dim"
             >
               <Star size={10} fill="currentColor" /> {t('dictionary.starredBadge', { count: starredWords.size })}
             </button>
@@ -926,14 +926,14 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
         </div>
 
         <div className="flex gap-2">
-          <div className="flex items-center gap-1.5 rounded-full bg-indigo-600 px-4 py-2 text-[10px] font-black uppercase tracking-widest text-white">
+          <div className="flex items-center gap-1.5 rounded-full bg-df-coral px-4 py-2 text-[10px] font-black uppercase tracking-widest text-white">
             <SearchIcon size={11} />
             {t('dictionary.dictionary')}
           </div>
           {setView && (
             <button
               onClick={() => setView('phrasebook')}
-              className="flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-[10px] font-black uppercase tracking-widest text-slate-500 transition-colors hover:border-indigo-300 hover:text-indigo-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400 dark:hover:border-indigo-600 dark:hover:text-indigo-400"
+              className="flex items-center gap-1.5 rounded-full border border-df-line px-4 py-2 text-[10px] font-black uppercase tracking-widest text-df-tx3 transition-colors hover:border-df-coral hover:text-df-coral bg-df-s1 dark:hover:border-df-coral dark:hover:text-df-coral"
             >
               <MessageSquareText size={11} />
               {t('dictionary.realLifeScenarios')}
@@ -949,7 +949,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
         }}
         className="group relative z-20"
       >
-        <div className="flex overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-sm transition-all group-focus-within:border-indigo-600 group-focus-within:bg-white dark:border-slate-700 dark:bg-slate-800 dark:group-focus-within:border-indigo-400 dark:group-focus-within:bg-slate-900">
+        <div className="flex overflow-hidden rounded-2xl border border-df-line bg-df-s2 shadow-sm transition-all group-focus-within:border-df-coral group-focus-within:bg-white dark:group-focus-within:border-df-coral dark:group-focus-within:bg-df-s1">
           <input
             type="text"
             value={queryStr}
@@ -959,14 +959,14 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
             }}
             onFocus={() => queryStr.trim().length > 1 && suggestions.length > 0 && setShowSuggestions(true)}
             placeholder={t('dictionary.searchPlaceholder')}
-            className="flex-1 bg-transparent p-4 text-lg font-bold text-slate-900 placeholder:text-slate-300 focus:outline-none dark:text-white dark:placeholder:text-slate-600"
+            className="flex-1 bg-transparent p-4 text-lg font-bold text-df-tx placeholder:text-df-tx4 focus:outline-none dark:placeholder:text-df-tx2"
           />
           <button
             type="submit"
             disabled={loading}
-            className="flex items-center justify-center bg-slate-900 px-6 text-white transition-colors hover:bg-black disabled:bg-slate-200 dark:bg-indigo-600 dark:hover:bg-indigo-700 dark:disabled:bg-slate-800"
+            className="flex items-center justify-center bg-df-s1 px-6 text-white transition-colors hover:bg-black disabled:bg-df-s3 dark:bg-df-coral dark:hover:bg-df-coral-dim dark:disabled:bg-df-s2"
           >
-            {loading ? <Loader2 size={20} className="animate-spin text-slate-400" /> : <SearchIcon size={20} />}
+            {loading ? <Loader2 size={20} className="animate-spin text-df-tx4" /> : <SearchIcon size={20} />}
           </button>
         </div>
 
@@ -976,7 +976,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
               initial={{ opacity: 0, y: -5 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -5 }}
-              className="absolute left-0 right-0 top-full z-50 mt-2 overflow-hidden rounded-xl border border-slate-200 bg-white p-1 shadow-xl dark:border-slate-700 dark:bg-slate-900"
+              className="absolute left-0 right-0 top-full z-50 mt-2 overflow-hidden rounded-xl border border-df-line p-1 shadow-xl bg-df-s1"
             >
               {suggestions.map((suggestion, index) => (
                 <button
@@ -985,10 +985,10 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
                   onClick={() => {
                     void handleSearch(suggestion);
                   }}
-                  className="flex w-full items-center gap-3 rounded-lg p-3 text-left transition-colors hover:bg-slate-50 dark:hover:bg-slate-800"
+                  className="flex w-full items-center gap-3 rounded-lg p-3 text-left transition-colors hover:bg-df-s2 dark:hover:bg-df-s2"
                 >
-                  <Sparkles size={12} className="text-indigo-400 dark:text-indigo-500" />
-                  <span className="text-sm font-bold text-slate-700 dark:text-slate-300">{suggestion}</span>
+                  <Sparkles size={12} className="text-df-coral dark:text-df-coral" />
+                  <span className="text-sm font-bold text-df-tx2">{suggestion}</span>
                 </button>
               ))}
             </motion.div>
@@ -1012,21 +1012,21 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
             initial={{ y: 20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: -20, opacity: 0 }}
-            className="group space-y-4 rounded-2xl border border-slate-100 bg-white p-5 shadow-sm transition-all dark:border-slate-800 dark:bg-slate-900"
+            className="group space-y-4 rounded-2xl border border-df-line p-5 shadow-sm transition-all bg-df-s1"
           >
             <div className="flex items-start justify-between gap-3">
               <div className="space-y-2">
-                <h4 className="text-xl font-black tracking-tight text-slate-800 dark:text-white">
+                <h4 className="text-xl font-black tracking-tight text-df-tx">
                   {searchedQuery}
                 </h4>
                 <aside className="flex flex-wrap items-center gap-3">
                   {result.pronunciation && (
-                    <p className="font-mono text-sm text-indigo-600 dark:text-indigo-400">
+                    <p className="font-mono text-sm text-df-coral">
                       {result.pronunciation}
                     </p>
                   )}
                   {result.word !== (searchedQuery || result.word) && (
-                    <p className="text-sm font-semibold text-slate-600 dark:text-slate-300">
+                    <p className="text-sm font-semibold text-df-tx2">
                       {result.word}
                     </p>
                   )}
@@ -1039,17 +1039,17 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
                   }}
                   disabled={adding}
                   className={cn(
-                    'rounded-lg p-2 transition-all hover:bg-slate-50 dark:hover:bg-slate-800',
+                    'rounded-lg p-2 transition-all hover:bg-df-s2 dark:hover:bg-df-s2',
                     starredWords.has(result.word)
-                      ? 'text-amber-500'
-                      : 'text-slate-200 hover:text-amber-500 dark:text-slate-700',
+                      ? 'text-df-amber'
+                      : 'text-df-tx2 hover:text-df-amber text-df-tx4',
                   )}
                 >
                   <Star size={18} fill={starredWords.has(result.word) ? 'currentColor' : 'none'} />
                 </button>
                 <button
                   onClick={playPronunciation}
-                  className="rounded-lg p-2 text-indigo-600 transition-all hover:bg-slate-50 dark:text-indigo-400 dark:hover:bg-slate-800"
+                  className="rounded-lg p-2 text-df-coral transition-all hover:bg-df-s2 dark:text-df-coral dark:hover:bg-df-s2"
                 >
                   <Volume2 size={18} />
                 </button>
@@ -1057,33 +1057,33 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
             </div>
 
             {speechTip && (
-              <p className="text-xs font-medium text-amber-600 dark:text-amber-400">
+              <p className="text-xs font-medium text-df-amber">
                 {speechTip}
               </p>
             )}
 
-            <div className="space-y-4 border-t border-slate-50 pt-3 dark:border-slate-800/50">
+            <div className="space-y-4 border-t border-slate-50 pt-3 border-df-line/50">
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
-                  <p className="text-sm font-bold text-slate-500 dark:text-slate-400 sm:text-base">
+                  <p className="text-sm font-bold text-df-tx3 sm:text-base">
                     {result.translation}
                   </p>
-                  <span className="rounded bg-slate-50 px-1.5 py-0.5 text-[9px] font-bold tracking-widest text-slate-400 dark:bg-slate-800 dark:text-slate-600">
+                  <span className="rounded bg-df-s2 px-1.5 py-0.5 text-[9px] font-bold tracking-widest text-df-tx4">
                     {result.grammar}
                   </span>
                 </div>
               </div>
 
               {displaySynonyms.length > 0 && (
-                <div className="space-y-2 border-t border-slate-50 pt-3 dark:border-slate-800/50">
-                  <p className="text-[8px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                <div className="space-y-2 border-t border-slate-50 pt-3 border-df-line/50">
+                  <p className="text-[8px] font-black uppercase tracking-widest text-df-tx4">
                     {t('dictionary.synonyms')}
                   </p>
                   <div className="flex flex-wrap gap-2">
                     {displaySynonyms.map((synonym) => (
                       <span
                         key={synonym}
-                        className="rounded-full bg-slate-50 px-2 py-0.5 text-[10px] font-bold text-slate-500 dark:bg-slate-800 dark:text-slate-400"
+                        className="rounded-full bg-df-s2 px-2 py-0.5 text-[10px] font-bold text-df-tx3"
                       >
                         {synonym}
                       </span>
@@ -1093,15 +1093,15 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
               )}
 
               {displayAntonyms.length > 0 && (
-                <div className="space-y-2 border-t border-slate-50 pt-3 dark:border-slate-800/50">
-                  <p className="text-[8px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                <div className="space-y-2 border-t border-slate-50 pt-3 border-df-line/50">
+                  <p className="text-[8px] font-black uppercase tracking-widest text-df-tx4">
                     {t('dictionary.antonyms')}
                   </p>
                   <div className="flex flex-wrap gap-2">
                     {displayAntonyms.map((antonym) => (
                       <span
                         key={antonym}
-                        className="rounded-full bg-slate-50 px-2 py-0.5 text-[10px] font-bold text-slate-500 dark:bg-slate-800 dark:text-slate-400"
+                        className="rounded-full bg-df-s2 px-2 py-0.5 text-[10px] font-bold text-df-tx3"
                       >
                         {antonym}
                       </span>
@@ -1111,18 +1111,18 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
               )}
 
               {displayExamples.length > 0 && (
-                <div className="space-y-2 border-t border-slate-50 pt-3 dark:border-slate-800/50">
-                  <p className="text-[8px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                <div className="space-y-2 border-t border-slate-50 pt-3 border-df-line/50">
+                  <p className="text-[8px] font-black uppercase tracking-widest text-df-tx4">
                     {t('dictionary.examples')}
                   </p>
                   <div className="space-y-2">
                     {displayExamples.map((example, index) => (
                       <div key={`${example.german}-${index}`} className="space-y-0.5">
-                        <p className="text-sm font-semibold text-slate-800 dark:text-slate-100">
+                        <p className="text-sm font-semibold text-df-tx">
                           {index + 1}. {example.german}
                         </p>
                         {example.english && (
-                          <p className="text-xs text-slate-500 dark:text-slate-400">
+                          <p className="text-xs text-df-tx3">
                             [{example.english}]
                           </p>
                         )}
@@ -1138,10 +1138,10 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
 
       <section className="space-y-6">
         <div className="flex items-center gap-4 px-1">
-          <h3 className="text-[10px] font-bold uppercase tracking-widest leading-none text-slate-400 dark:text-slate-500">
+          <h3 className="text-[10px] font-bold uppercase tracking-widest leading-none text-df-tx4">
             {t('dictionary.dailySelection')}
           </h3>
-          <div className="h-px flex-1 bg-slate-100 dark:bg-slate-800" />
+          <div className="h-px flex-1 bg-df-s2" />
         </div>
 
         {!vocabToggled && (
@@ -1161,21 +1161,21 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
               </p>
             </div>
           ) : currentDailyWord ? (
-            <div className="group space-y-4 rounded-2xl border border-slate-100 bg-white p-5 shadow-sm transition-all dark:border-slate-800 dark:bg-slate-900">
+            <div className="group space-y-4 rounded-2xl border border-df-line p-5 shadow-sm transition-all bg-df-s1">
               <div className="flex items-center justify-between gap-3">
                 <div className="flex items-center gap-2">
-                  <p className="text-[8px] font-black uppercase tracking-widest text-indigo-500 dark:text-indigo-400">
+                  <p className="text-[8px] font-black uppercase tracking-widest text-df-coral dark:text-df-coral">
                     {t('dictionary.levelVocab', { level: profile?.level })}
                   </p>
                   {dailyPrefetching && (
-                    <Loader2 size={12} className="animate-spin text-indigo-500 dark:text-indigo-400" />
+                    <Loader2 size={12} className="animate-spin text-df-coral dark:text-df-coral" />
                   )}
                 </div>
                 <div className="flex items-center gap-2">
                   <button
                     onClick={handlePreviousDailyWord}
                     disabled={!canGoPrevious}
-                    className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 text-slate-500 transition-all hover:border-slate-300 hover:text-slate-900 disabled:cursor-not-allowed disabled:opacity-40 dark:border-slate-700 dark:text-slate-400 dark:hover:text-white"
+                    className="flex h-9 w-9 items-center justify-center rounded-xl border border-df-line text-df-tx3 transition-all hover:border-df-line hover:text-df-tx disabled:cursor-not-allowed disabled:opacity-40 dark:hover:text-white"
                   >
                     <ChevronLeft size={16} />
                   </button>
@@ -1184,7 +1184,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
                       void handleNextDailyWord();
                     }}
                     disabled={!canGoNext || dailyLoading}
-                    className="flex h-9 w-9 items-center justify-center rounded-xl bg-slate-900 text-white transition-all hover:bg-black disabled:cursor-not-allowed disabled:bg-slate-200 dark:bg-indigo-600 dark:hover:bg-indigo-700 dark:disabled:bg-slate-700"
+                    className="flex h-9 w-9 items-center justify-center rounded-xl bg-df-s1 text-white transition-all hover:bg-black disabled:cursor-not-allowed disabled:bg-df-s3 dark:bg-df-coral dark:hover:bg-df-coral-dim dark:disabled:bg-slate-700"
                   >
                     {dailyPrefetching && dailyWordIndex >= dailyWords.length - 1 ? (
                       <Loader2 size={16} className="animate-spin" />
@@ -1202,13 +1202,13 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
                       onClick={() => {
                         void handleSearch(currentDailyWord.word);
                       }}
-                      className="cursor-pointer text-xl font-black uppercase tracking-tight text-slate-800 transition-colors hover:text-indigo-600 dark:text-white dark:hover:text-indigo-400"
+                      className="cursor-pointer text-xl font-black uppercase tracking-tight text-df-tx transition-colors hover:text-df-coral dark:hover:text-df-coral"
                     >
                       {currentDailyWord.word}
                     </h4>
                     <div className="flex items-center gap-2">
-                      <p className="text-xs font-bold text-slate-400 dark:text-slate-500">{currentDailyWord.translation}</p>
-                      <span className="rounded bg-slate-50 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-widest text-slate-400 dark:bg-slate-800 dark:text-slate-600">
+                      <p className="text-xs font-bold text-df-tx4">{currentDailyWord.translation}</p>
+                      <span className="rounded bg-df-s2 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-widest text-df-tx4">
                         {currentDailyWord.pos}
                       </span>
                     </div>
@@ -1220,20 +1220,20 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
                     void handleSearch(currentDailyWord.word);
                   }}
                   className={cn(
-                    'rounded-lg p-2 transition-all hover:bg-slate-50 dark:hover:bg-slate-800',
+                    'rounded-lg p-2 transition-all hover:bg-df-s2 dark:hover:bg-df-s2',
                     starredWords.has(currentDailyWord.word)
-                      ? 'text-amber-500'
-                      : 'text-slate-200 hover:text-amber-500 dark:text-slate-700',
+                      ? 'text-df-amber'
+                      : 'text-df-tx2 hover:text-df-amber text-df-tx4',
                   )}
                 >
                   <Star size={16} fill={starredWords.has(currentDailyWord.word) ? 'currentColor' : 'none'} />
                 </button>
               </div>
 
-              <div className="flex flex-wrap gap-x-6 gap-y-2 border-t border-slate-50 pt-2 dark:border-slate-800/50">
+              <div className="flex flex-wrap gap-x-6 gap-y-2 border-t border-slate-50 pt-2 border-df-line/50">
                 {currentDailyWord.synonyms?.length > 0 && (
                   <div className="space-y-1">
-                    <p className="text-[8px] font-black uppercase tracking-widest text-emerald-600/50 dark:text-emerald-500/30">
+                    <p className="text-[8px] font-black uppercase tracking-widest text-df-mint/50 dark:text-df-mint/30">
                       {t('dictionary.synonyms')}
                     </p>
                     <div className="flex gap-2">
@@ -1241,7 +1241,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
                         <button
                           key={synonym}
                           onClick={() => void handleSearch(synonym)}
-                          className="rounded-full bg-emerald-50/50 px-2 py-0.5 text-[10px] font-bold text-slate-500 transition-colors hover:bg-emerald-100 hover:text-emerald-700 dark:bg-emerald-900/10 dark:text-slate-400 dark:hover:bg-emerald-900/30 dark:hover:text-emerald-300"
+                          className="rounded-full bg-df-mint/10 px-2 py-0.5 text-[10px] font-bold text-df-tx3 transition-colors hover:bg-df-mint/10 hover:text-df-mint dark:hover:bg-df-mint/10 dark:hover:text-df-mint"
                         >
                           {synonym}
                         </button>
@@ -1252,7 +1252,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
 
                 {currentDailyWord.antonyms?.length > 0 && (
                   <div className="space-y-1">
-                    <p className="text-[8px] font-black uppercase tracking-widest text-rose-600/50 dark:text-rose-500/30">
+                    <p className="text-[8px] font-black uppercase tracking-widest text-df-rose/50 dark:text-df-rose/30">
                       {t('dictionary.antonyms')}
                     </p>
                     <div className="flex gap-2">
@@ -1260,7 +1260,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
                         <button
                           key={antonym}
                           onClick={() => void handleSearch(antonym)}
-                          className="rounded-full bg-rose-50/50 px-2 py-0.5 text-[10px] font-bold text-slate-500 transition-colors hover:bg-rose-100 hover:text-rose-700 dark:bg-rose-900/10 dark:text-slate-400 dark:hover:bg-rose-900/30 dark:hover:text-rose-300"
+                          className="rounded-full bg-df-rose/10 px-2 py-0.5 text-[10px] font-bold text-df-tx3 transition-colors hover:bg-df-rose/10 hover:text-df-rose dark:hover:bg-df-rose/10 dark:hover:text-df-rose"
                         >
                           {antonym}
                         </button>
@@ -1273,26 +1273,26 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
           ) : !dailyFeature.enabled ? (
             <AIProviderGate feature="daily_vocabulary" />
           ) : (
-            <div className="rounded-3xl border border-dashed border-slate-200 p-10 text-center text-sm font-medium text-slate-500 dark:border-slate-700 dark:text-slate-400">
+            <div className="rounded-3xl border border-dashed border-df-line p-10 text-center text-sm font-medium text-df-tx3">
               {t('dictionary.noVocabYet')}
             </div>
           )}
         </div>
       </section>
 
-      <div className="grid grid-cols-2 gap-3 border-t border-slate-100 pt-8 dark:border-slate-800">
+      <div className="grid grid-cols-2 gap-3 border-t border-df-line pt-8">
         {DAILY_SUGGESTIONS.map((word) => (
           <button
             key={word}
             onClick={() => {
               void handleSearch(word);
             }}
-            className="group rounded-2xl border border-slate-100 bg-white p-4 text-left shadow-sm transition-all hover:border-indigo-600 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-400"
+            className="group rounded-2xl border border-df-line p-4 text-left shadow-sm transition-all hover:border-df-coral bg-df-s1 dark:hover:border-df-coral"
           >
-            <p className="mb-1 text-[9px] font-bold uppercase tracking-widest leading-none text-slate-300 dark:text-slate-600">
+            <p className="mb-1 text-[9px] font-bold uppercase tracking-widest leading-none text-df-tx4">
               {t('dictionary.suggestion')}
             </p>
-            <p className="text-sm font-bold tracking-tight text-slate-700 group-hover:text-slate-950 dark:text-slate-200 dark:group-hover:text-white">
+            <p className="text-sm font-bold tracking-tight text-df-tx2 group-hover:text-df-tx dark:group-hover:text-white">
               {word}
             </p>
           </button>

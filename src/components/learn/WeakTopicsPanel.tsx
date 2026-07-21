@@ -12,11 +12,11 @@ export function WeakTopicsPanel({ topics }: WeakTopicsPanelProps) {
 
   if (topics.length === 0) {
     return (
-      <section className="rounded-3xl border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
+      <section className="rounded-3xl border border-df-line p-5 shadow-sm bg-df-s1">
+        <p className="text-[10px] font-black uppercase tracking-widest text-df-tx4">
           {t('learnPath.weakTopics')}
         </p>
-        <p className="mt-2 text-sm font-bold text-slate-600 dark:text-slate-300">
+        <p className="mt-2 text-sm font-bold text-df-tx2">
           {t('learnPath.weakTopicsEmpty')}
         </p>
       </section>
@@ -24,10 +24,10 @@ export function WeakTopicsPanel({ topics }: WeakTopicsPanelProps) {
   }
 
   return (
-    <section className="rounded-3xl border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+    <section className="rounded-3xl border border-df-line p-5 shadow-sm bg-df-s1">
       <div className="flex items-center gap-2">
-        <AlertCircle size={16} className="text-amber-500" />
-        <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-600">
+        <AlertCircle size={16} className="text-df-amber" />
+        <p className="text-[10px] font-black uppercase tracking-widest text-df-tx4">
           {t('learnPath.weakTopics')}
         </p>
       </div>
@@ -35,10 +35,10 @@ export function WeakTopicsPanel({ topics }: WeakTopicsPanelProps) {
         {topics.map((topic) => (
           <div
             key={topic.id}
-            className="flex items-center justify-between gap-3 rounded-2xl bg-slate-50 px-3 py-2.5 dark:bg-slate-800/70"
+            className="flex items-center justify-between gap-3 rounded-2xl bg-df-s2 px-3 py-2.5 bg-df-s2/70"
           >
-            <span className="text-xs font-black text-slate-700 dark:text-slate-200">{topic.title}</span>
-            <span className="text-[10px] font-bold text-slate-400 dark:text-slate-500">{topic.reason}</span>
+            <span className="text-xs font-black text-df-tx2">{topic.title}</span>
+            <span className="text-[10px] font-bold text-df-tx4">{topic.reason}</span>
           </div>
         ))}
       </div>

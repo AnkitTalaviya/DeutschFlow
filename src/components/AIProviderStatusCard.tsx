@@ -60,34 +60,34 @@ export function AIProviderStatusCard() {
 
   return (
     <section className="space-y-3">
-      <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+      <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">
         {t('aiSetup.googleGemini')}
       </p>
 
-      <div className="rounded-3xl border border-slate-100 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+      <div className="rounded-3xl border border-df-line p-4 shadow-sm bg-df-s1">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-600 dark:bg-indigo-900/30 dark:text-indigo-300">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-df-coral/10 text-df-coral dark:text-df-coral">
               <KeyRound size={18} />
             </div>
             <div>
               <div className="flex flex-wrap items-center gap-2">
-                <h3 className="text-sm font-black text-slate-900 dark:text-white">{t('aiSetup.googleGeminiAPIKeys')}</h3>
+                <h3 className="text-sm font-black text-df-tx">{t('aiSetup.googleGeminiAPIKeys')}</h3>
                 <span
                   className={cn(
                     'rounded-full px-2 py-1 text-[9px] font-black uppercase tracking-widest',
                     status.tone === 'success' &&
-                      'bg-emerald-50 text-emerald-600 dark:bg-emerald-900/20 dark:text-emerald-300',
+                      'bg-df-mint/10 text-df-mint dark:text-df-mint',
                     status.tone === 'warning' &&
-                      'bg-amber-50 text-amber-600 dark:bg-amber-900/20 dark:text-amber-300',
+                      'bg-df-amber/10 text-df-amber dark:text-df-amber',
                     status.tone === 'neutral' &&
-                      'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-300',
+                      'bg-df-s2 text-df-tx3 text-df-tx2',
                   )}
                 >
                   {loading ? t('aiSetup.statusLoading') : status.label}
                 </span>
               </div>
-              <p className="mt-1 text-xs font-bold text-slate-400 dark:text-slate-500">
+              <p className="mt-1 text-xs font-bold text-df-tx4">
                 {selectedModel ?? t('aiSetup.notSelected')} · {t('aiSetup.keysStat', { count: geminiKeys.length })}
               </p>
             </div>
@@ -97,7 +97,7 @@ export function AIProviderStatusCard() {
             <button
               type="button"
               onClick={openGeminiSetup}
-              className="inline-flex min-h-10 items-center gap-2 rounded-2xl bg-slate-950 px-3 text-[10px] font-black uppercase tracking-widest text-white transition-colors hover:bg-black dark:bg-white dark:text-slate-950 dark:hover:bg-slate-100"
+              className="inline-flex min-h-10 items-center gap-2 rounded-2xl bg-df-bg px-3 text-[10px] font-black uppercase tracking-widest text-white transition-colors hover:bg-black dark:bg-white dark:text-df-tx dark:hover:bg-df-s2"
             >
               <Link2 size={13} />
               {geminiKeys.length > 0 ? t('aiSetup.manageKeys') : t('aiSetup.addGeminiKey')}
@@ -106,7 +106,7 @@ export function AIProviderStatusCard() {
             <button
               type="button"
               onClick={openGeminiSetup}
-              className="inline-flex min-h-10 items-center gap-2 rounded-2xl border border-slate-200 px-3 text-[10px] font-black uppercase tracking-widest text-slate-600 transition-colors hover:border-slate-300 hover:text-slate-900 dark:border-slate-700 dark:text-slate-300 dark:hover:text-white"
+              className="inline-flex min-h-10 items-center gap-2 rounded-2xl border border-df-line px-3 text-[10px] font-black uppercase tracking-widest text-df-tx2 transition-colors hover:border-df-line hover:text-df-tx dark:hover:text-white"
             >
               <Settings2 size={13} />
               {t('aiSetup.changeModel')}
@@ -115,37 +115,37 @@ export function AIProviderStatusCard() {
         </div>
 
         <div className="mt-4 grid gap-2 sm:grid-cols-3">
-          <div className="rounded-2xl bg-slate-50 px-3 py-2 dark:bg-slate-950">
-            <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">{t('aiSetup.validation')}</p>
-            <div className="mt-1 flex items-center gap-1.5 text-sm font-black text-slate-800 dark:text-slate-100">
+          <div className="rounded-2xl bg-df-s2 px-3 py-2 bg-df-bg">
+            <p className="text-[10px] font-black uppercase tracking-widest text-df-tx4">{t('aiSetup.validation')}</p>
+            <div className="mt-1 flex items-center gap-1.5 text-sm font-black text-df-tx">
               {validationState === 'success' ? (
-                <CheckCircle2 size={15} className="text-emerald-500" />
+                <CheckCircle2 size={15} className="text-df-mint" />
               ) : validationState === 'warning' ? (
-                <ShieldCheck size={15} className="text-amber-500" />
+                <ShieldCheck size={15} className="text-df-amber" />
               ) : validationState === 'failed' ? (
-                <AlertTriangle size={15} className="text-rose-500" />
+                <AlertTriangle size={15} className="text-df-rose" />
               ) : (
-                <Sparkles size={15} className="text-slate-400" />
+                <Sparkles size={15} className="text-df-tx4" />
               )}
               <span className="truncate">{validationLabel}</span>
             </div>
           </div>
 
-          <div className="rounded-2xl bg-slate-50 px-3 py-2 dark:bg-slate-950">
-            <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">{t('aiSetup.fallbackLabel')}</p>
-            <p className="mt-1 text-sm font-black text-slate-800 dark:text-slate-100">
+          <div className="rounded-2xl bg-df-s2 px-3 py-2 bg-df-bg">
+            <p className="text-[10px] font-black uppercase tracking-widest text-df-tx4">{t('aiSetup.fallbackLabel')}</p>
+            <p className="mt-1 text-sm font-black text-df-tx">
               {fallbackEnabled ? t('aiSetup.fallbackStatusEnabled') : t('aiSetup.fallbackStatusDisabled')}
             </p>
           </div>
 
-          <div className="rounded-2xl bg-slate-50 px-3 py-2 dark:bg-slate-950">
-            <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">{t('aiSetup.localKeys')}</p>
-            <p className="mt-1 text-sm font-black text-slate-800 dark:text-slate-100">{geminiKeys.length}</p>
+          <div className="rounded-2xl bg-df-s2 px-3 py-2 bg-df-bg">
+            <p className="text-[10px] font-black uppercase tracking-widest text-df-tx4">{t('aiSetup.localKeys')}</p>
+            <p className="mt-1 text-sm font-black text-df-tx">{geminiKeys.length}</p>
           </div>
         </div>
 
         {validationMessage && (
-          <p className="mt-3 truncate rounded-2xl bg-slate-50 px-3 py-2 text-xs font-medium text-slate-500 dark:bg-slate-950 dark:text-slate-400">
+          <p className="mt-3 truncate rounded-2xl bg-df-s2 px-3 py-2 text-xs font-medium text-df-tx3 bg-df-bg">
             {validationMessage}
           </p>
         )}
@@ -155,7 +155,7 @@ export function AIProviderStatusCard() {
             <button
               type="button"
               onClick={openGeminiSetup}
-              className="inline-flex min-h-10 items-center gap-2 rounded-2xl border border-amber-100 bg-amber-50 px-3 text-[10px] font-black uppercase tracking-widest text-amber-700 transition-colors hover:bg-amber-100 dark:border-amber-900/40 dark:bg-amber-900/20 dark:text-amber-300"
+              className="inline-flex min-h-10 items-center gap-2 rounded-2xl border border-df-amber/25 bg-df-amber/10 px-3 text-[10px] font-black uppercase tracking-widest text-df-amber transition-colors hover:bg-df-amber/10 dark:text-df-amber"
             >
               <RefreshCcw size={13} />
               {t('aiSetup.validateKeys')}
@@ -166,7 +166,7 @@ export function AIProviderStatusCard() {
             <button
               type="button"
               onClick={() => void removeProvider()}
-              className="inline-flex min-h-10 items-center gap-2 rounded-2xl border border-rose-100 bg-rose-50 px-3 text-[10px] font-black uppercase tracking-widest text-rose-600 transition-colors hover:bg-rose-100 dark:border-rose-900/40 dark:bg-rose-900/20 dark:text-rose-300"
+              className="inline-flex min-h-10 items-center gap-2 rounded-2xl border border-df-rose/25 bg-df-rose/10 px-3 text-[10px] font-black uppercase tracking-widest text-df-rose transition-colors hover:bg-df-rose/10 dark:text-df-rose"
             >
               <Trash2 size={13} />
               {t('aiSetup.removeAllKeys')}
@@ -177,7 +177,7 @@ export function AIProviderStatusCard() {
             <button
               type="button"
               onClick={() => void skipAISetup()}
-              className="inline-flex min-h-10 items-center gap-2 rounded-2xl border border-slate-200 px-3 text-[10px] font-black uppercase tracking-widest text-slate-500 transition-colors hover:border-slate-300 hover:text-slate-900 dark:border-slate-700 dark:text-slate-300 dark:hover:text-white"
+              className="inline-flex min-h-10 items-center gap-2 rounded-2xl border border-df-line px-3 text-[10px] font-black uppercase tracking-widest text-df-tx3 transition-colors hover:border-df-line hover:text-df-tx text-df-tx2 dark:hover:text-white"
             >
               {t('aiSetup.continueWithoutAI')}
             </button>

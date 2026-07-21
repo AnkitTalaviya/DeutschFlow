@@ -31,16 +31,16 @@ export function ApiAccessChoice({ onAddKey, onViewPricing, className }: ApiAcces
         className={cn(
           'flex items-start gap-3 rounded-2xl border p-4 text-left transition-colors',
           hasBYOKey
-            ? 'border-indigo-500 bg-indigo-50 dark:bg-indigo-950/30'
-            : 'border-slate-200 bg-slate-50 hover:border-indigo-300 hover:bg-indigo-50/50 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700',
+            ? 'border-df-coral bg-df-coral/10'
+            : 'border-df-line bg-df-s2 hover:border-df-coral hover:bg-df-coral/10 bg-df-s1 dark:hover:border-df-coral',
         )}
       >
         <div
           className={cn(
             'rounded-xl p-2',
             hasBYOKey
-              ? 'bg-indigo-600 text-white'
-              : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300',
+              ? 'bg-df-coral text-white'
+              : 'bg-df-s2 text-df-tx2',
           )}
         >
           <Key size={15} />
@@ -49,13 +49,13 @@ export function ApiAccessChoice({ onAddKey, onViewPricing, className }: ApiAcces
           <p
             className={cn(
               'text-xs font-black',
-              hasBYOKey ? 'text-indigo-700 dark:text-indigo-300' : 'text-slate-900 dark:text-white',
+              hasBYOKey ? 'text-df-coral dark:text-df-coral' : 'text-df-tx',
             )}
           >
             {t('billing.byoKey')}
-            {hasBYOKey && <span className="ml-2 text-indigo-500">{t('billing.byoKeyActive')}</span>}
+            {hasBYOKey && <span className="ml-2 text-df-coral">{t('billing.byoKeyActive')}</span>}
           </p>
-          <p className="mt-0.5 text-[10px] font-medium leading-relaxed text-slate-400 dark:text-slate-500">
+          <p className="mt-0.5 text-[10px] font-medium leading-relaxed text-df-tx4">
             {t('billing.byoKeyDesc')}
           </p>
         </div>
@@ -67,16 +67,16 @@ export function ApiAccessChoice({ onAddKey, onViewPricing, className }: ApiAcces
         className={cn(
           'flex items-start gap-3 rounded-2xl border p-4 text-left transition-colors',
           hasCredits
-            ? 'border-indigo-500 bg-indigo-50 dark:bg-indigo-950/30'
-            : 'border-slate-200 bg-slate-50 hover:border-indigo-300 hover:bg-indigo-50/50 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700',
+            ? 'border-df-coral bg-df-coral/10'
+            : 'border-df-line bg-df-s2 hover:border-df-coral hover:bg-df-coral/10 bg-df-s1 dark:hover:border-df-coral',
         )}
       >
         <div
           className={cn(
             'rounded-xl p-2',
             hasCredits
-              ? 'bg-indigo-600 text-white'
-              : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300',
+              ? 'bg-df-coral text-white'
+              : 'bg-df-s2 text-df-tx2',
           )}
         >
           <Sparkles size={15} />
@@ -85,13 +85,13 @@ export function ApiAccessChoice({ onAddKey, onViewPricing, className }: ApiAcces
           <p
             className={cn(
               'text-xs font-black',
-              hasCredits ? 'text-indigo-700 dark:text-indigo-300' : 'text-slate-900 dark:text-white',
+              hasCredits ? 'text-df-coral dark:text-df-coral' : 'text-df-tx',
             )}
           >
             {t('billing.sprakoPro')}
-            {hasCredits && <span className="ml-2 text-indigo-500">{t('billing.byoKeyActive')}</span>}
+            {hasCredits && <span className="ml-2 text-df-coral">{t('billing.byoKeyActive')}</span>}
           </p>
-          <p className="mt-0.5 text-[10px] font-medium leading-relaxed text-slate-400 dark:text-slate-500">
+          <p className="mt-0.5 text-[10px] font-medium leading-relaxed text-df-tx4">
             {t('billing.proDesc')}
           </p>
         </div>

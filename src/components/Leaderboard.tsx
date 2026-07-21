@@ -27,8 +27,8 @@ export function Leaderboard() {
   if (loading) {
     return (
       <div className="p-6 flex flex-col items-center justify-center min-h-[400px] space-y-4">
-        <Trophy size={48} className="text-indigo-100 animate-bounce" />
-        <p className="text-indigo-300 font-black uppercase tracking-[0.3em] text-[10px]">{t('leaderboard.loading')}</p>
+        <Trophy size={48} className="text-df-coral animate-bounce" />
+        <p className="text-df-coral font-black uppercase tracking-[0.3em] text-[10px]">{t('leaderboard.loading')}</p>
       </div>
     );
   }
@@ -38,12 +38,12 @@ export function Leaderboard() {
       <header className="space-y-1">
         <div className="flex items-center space-x-2">
            <Trophy size={28} className="text-yellow-500 shadow-sm" />
-           <h1 className="text-3xl sm:text-4xl font-black text-slate-800 dark:text-white tracking-tighter italic">{t('leaderboard.title')}</h1>
+           <h1 className="text-3xl sm:text-4xl font-black text-df-tx tracking-tighter italic">{t('leaderboard.title')}</h1>
         </div>
-        <p className="text-slate-500 dark:text-slate-400 font-medium">{t('leaderboard.subtitle')}</p>
+        <p className="text-df-tx3 font-medium">{t('leaderboard.subtitle')}</p>
       </header>
 
-      <div className="bg-white dark:bg-slate-900 rounded-[2.5rem] border border-white dark:border-slate-800 shadow-xl overflow-hidden p-1 sm:p-2">
+      <div className="bg-df-s1 rounded-[2.5rem] border border-white border-df-line shadow-xl overflow-hidden p-1 sm:p-2">
         <div className="space-y-1">
           {topUsers.map((user, index) => (
             <motion.div
@@ -54,16 +54,16 @@ export function Leaderboard() {
               className={cn(
                 "flex items-center gap-3 sm:gap-4 p-4 sm:p-5 rounded-[2rem] transition-all",
                 user.id === currentUser?.uid 
-                  ? "bg-indigo-600 text-white shadow-lg shadow-indigo-100 dark:shadow-none scale-[1.02]" 
-                  : "hover:bg-slate-50 dark:hover:bg-slate-800"
+                  ? "bg-df-coral text-white shadow-lg shadow-indigo-100 dark:shadow-none scale-[1.02]" 
+                  : "hover:bg-df-s2 dark:hover:bg-df-s2"
               )}
             >
               <div className={cn(
                 "w-10 h-10 rounded-2xl flex items-center justify-center font-black text-sm shadow-sm shrink-0",
                 index === 0 ? "bg-yellow-400 text-yellow-900 ring-4 ring-yellow-50 dark:ring-yellow-900/20" :
-                index === 1 ? "bg-slate-200 text-slate-600 ring-4 ring-slate-50 dark:ring-slate-700/20" :
+                index === 1 ? "bg-df-s3 text-df-tx2 ring-4 ring-slate-50 dark:ring-slate-700/20" :
                 index === 2 ? "bg-orange-200 text-orange-800 ring-4 ring-orange-50 dark:ring-orange-900/20" :
-                user.id === currentUser?.uid ? "bg-indigo-500/50 text-white" : "bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500"
+                user.id === currentUser?.uid ? "bg-df-coral/10 text-white" : "bg-df-s2 text-df-tx4"
               )}>
                 {index + 1}
               </div>
@@ -71,14 +71,14 @@ export function Leaderboard() {
               <div className="flex-1 min-w-0">
                 <p className={cn(
                   "font-black text-base sm:text-lg truncate tracking-tight italic uppercase",
-                  user.id === currentUser?.uid ? "text-white" : "text-slate-800 dark:text-slate-200"
+                  user.id === currentUser?.uid ? "text-white" : "text-df-tx text-df-tx2"
                 )}>
                   {user.displayName}
                 </p>
                 <div className="flex items-center gap-2">
                   <span className={cn(
                     "text-[10px] font-black uppercase tracking-widest",
-                    user.id === currentUser?.uid ? "text-indigo-200" : "text-indigo-600 dark:text-indigo-400"
+                    user.id === currentUser?.uid ? "text-df-coral" : "text-df-coral"
                   )}>
                     {t('dashboard.level')} {user.level}
                   </span>
@@ -97,13 +97,13 @@ export function Leaderboard() {
               <div className="text-right shrink-0">
                 <p className={cn(
                   "text-xl sm:text-2xl font-black tracking-tighter leading-none",
-                  user.id === currentUser?.uid ? "text-white" : "text-indigo-600 dark:text-indigo-400"
+                  user.id === currentUser?.uid ? "text-white" : "text-df-coral"
                 )}>
                   {user.xp.toLocaleString()}
                 </p>
                 <p className={cn(
                   "text-[9px] font-black uppercase tracking-widest",
-                  user.id === currentUser?.uid ? "text-indigo-300" : "text-slate-300 dark:text-slate-600"
+                  user.id === currentUser?.uid ? "text-df-coral" : "text-df-tx4"
                 )}>{t('common.xp')}</p>
               </div>
             </motion.div>
@@ -114,18 +114,18 @@ export function Leaderboard() {
       {/* Friends-only league: a lone entry means the user follows nobody yet (they
           always see their own row), so explain rather than show an empty podium. */}
       {topUsers.length === 1 && !loading && (
-        <div className="text-center py-10 px-6 bg-white dark:bg-slate-900 rounded-[3rem] border border-indigo-50 dark:border-slate-800 border-dashed">
-          <Users size={40} className="mx-auto text-indigo-200 dark:text-slate-700 mb-3" />
-          <p className="text-slate-500 dark:text-slate-400 font-medium text-sm max-w-xs mx-auto">
+        <div className="text-center py-10 px-6 bg-df-s1 rounded-[3rem] border border-df-coral/25 border-df-line border-dashed">
+          <Users size={40} className="mx-auto text-df-coral text-df-tx4 mb-3" />
+          <p className="text-df-tx3 font-medium text-sm max-w-xs mx-auto">
             {t('leaderboard.soloHint')}
           </p>
         </div>
       )}
 
       {topUsers.length === 0 && !loading && (
-        <div className="text-center py-20 animate-pulse bg-white dark:bg-slate-900 rounded-[3rem] border border-indigo-50 dark:border-slate-800 border-dashed">
-           <Users size={64} className="mx-auto text-indigo-50 dark:text-slate-800 mb-4" />
-           <p className="text-indigo-200 dark:text-slate-700 font-black uppercase tracking-[0.2em] text-[10px]">{t('leaderboard.noEntries')}</p>
+        <div className="text-center py-20 animate-pulse bg-df-s1 rounded-[3rem] border border-df-coral/25 border-df-line border-dashed">
+           <Users size={64} className="mx-auto text-df-coral dark:text-df-tx mb-4" />
+           <p className="text-df-coral text-df-tx4 font-black uppercase tracking-[0.2em] text-[10px]">{t('leaderboard.noEntries')}</p>
         </div>
       )}
     </div>

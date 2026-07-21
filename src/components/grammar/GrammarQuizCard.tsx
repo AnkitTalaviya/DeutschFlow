@@ -79,10 +79,10 @@ export function GrammarQuizCard({
   };
 
   return (
-    <div className="space-y-4 rounded-[1.6rem] border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950">
+    <div className="space-y-4 rounded-[1.6rem] border border-df-line bg-df-s2 p-4 bg-df-bg">
       <div>
-        <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">{t(`grammarQuiz.type_${question.type}`, { defaultValue: question.type.replace('_', ' ') })}</p>
-        <p className="wrap-anywhere mt-2 text-sm font-black leading-relaxed text-slate-950 dark:text-white">{question.prompt}</p>
+        <p className="text-[10px] font-black uppercase tracking-[0.22em] text-df-tx4">{t(`grammarQuiz.type_${question.type}`, { defaultValue: question.type.replace('_', ' ') })}</p>
+        <p className="wrap-anywhere mt-2 text-sm font-black leading-relaxed text-df-tx">{question.prompt}</p>
       </div>
 
       {question.type === 'multiple_choice' && (
@@ -94,8 +94,8 @@ export function GrammarQuizCard({
               className={cn(
                 'wrap-anywhere rounded-2xl border px-4 py-3 text-left text-sm font-bold transition-colors',
                 selectedOption === option
-                  ? 'border-indigo-500 bg-indigo-50 text-indigo-700 dark:border-indigo-400 dark:bg-indigo-950/40 dark:text-indigo-200'
-                  : 'border-slate-200 bg-white text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300',
+                  ? 'border-df-coral bg-df-coral/10 text-df-coral'
+                  : 'border-df-line text-df-tx2 bg-df-s1',
               )}
             >
               {option}
@@ -109,13 +109,13 @@ export function GrammarQuizCard({
           value={typedAnswer}
           onChange={(event) => setTypedAnswer(event.target.value)}
           placeholder={t('grammarQuiz.typeAnswer')}
-          className="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-900 outline-none focus:border-indigo-500 dark:border-slate-800 dark:bg-slate-900 dark:text-white"
+          className="w-full rounded-2xl border border-df-line px-4 py-3 text-sm font-medium text-df-tx outline-none focus:border-df-coral bg-df-s1"
         />
       )}
 
       {question.type === 'sentence_order' && (
         <div className="space-y-3">
-          <div className="min-h-14 rounded-2xl border border-dashed border-slate-300 bg-white px-4 py-3 dark:border-slate-700 dark:bg-slate-900">
+          <div className="min-h-14 rounded-2xl border border-dashed border-df-line px-4 py-3 bg-df-s1">
             {orderedTokens.length > 0 ? (
               <div className="flex flex-wrap gap-2">
                 {orderedTokens.map((token, index) => (
@@ -124,14 +124,14 @@ export function GrammarQuizCard({
                     onClick={() =>
                       setOrderedTokens((current) => current.filter((_, currentIndex) => currentIndex !== index))
                     }
-                    className="wrap-anywhere rounded-full bg-indigo-600 px-3 py-1.5 text-xs font-black text-white"
+                    className="wrap-anywhere rounded-full bg-df-coral px-3 py-1.5 text-xs font-black text-white"
                   >
                     {token}
                   </button>
                 ))}
               </div>
             ) : (
-              <p className="text-sm font-medium text-slate-400 dark:text-slate-500">{t('grammarQuiz.tapWords')}</p>
+              <p className="text-sm font-medium text-df-tx4">{t('grammarQuiz.tapWords')}</p>
             )}
           </div>
 
@@ -140,7 +140,7 @@ export function GrammarQuizCard({
               <button
                 key={`${token}-${index}`}
                 onClick={() => setOrderedTokens((current) => [...current, token])}
-                className="wrap-anywhere rounded-full bg-white px-3 py-1.5 text-xs font-black text-slate-700 shadow-sm dark:bg-slate-900 dark:text-slate-200"
+                className="wrap-anywhere rounded-full px-3 py-1.5 text-xs font-black text-df-tx2 shadow-sm bg-df-s1"
               >
                 {token}
               </button>
@@ -153,13 +153,13 @@ export function GrammarQuizCard({
         <button
           onClick={submitAnswer}
           disabled={!resolvedAnswer}
-          className="rounded-full bg-slate-950 px-4 py-2 text-[10px] font-black uppercase tracking-[0.22em] text-white disabled:bg-slate-300 dark:bg-indigo-500 dark:disabled:bg-slate-700"
+          className="rounded-full bg-df-bg px-4 py-2 text-[10px] font-black uppercase tracking-[0.22em] text-white disabled:bg-slate-300 bg-df-coral/10 dark:disabled:bg-slate-700"
         >
           {t('grammarQuiz.checkAnswer')}
         </button>
         <button
           onClick={reset}
-          className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-[10px] font-black uppercase tracking-[0.22em] text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
+          className="inline-flex items-center gap-2 rounded-full border border-df-line px-4 py-2 text-[10px] font-black uppercase tracking-[0.22em] text-df-tx2 bg-df-s1"
         >
           <RotateCcw size={12} />
           {t('srs.resetFilters')}
@@ -171,8 +171,8 @@ export function GrammarQuizCard({
           className={cn(
             'rounded-2xl border px-4 py-3 text-sm font-medium',
             isCorrect
-              ? 'border-emerald-200 bg-emerald-50 text-emerald-700 dark:border-emerald-900/40 dark:bg-emerald-950/30 dark:text-emerald-300'
-              : 'border-rose-200 bg-rose-50 text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300',
+              ? 'border-df-mint/25 bg-df-mint/10 text-df-mint dark:text-df-mint'
+              : 'border-df-rose/25 bg-df-rose/10 text-df-rose dark:text-df-rose',
           )}
         >
           <div className="flex items-center gap-2 font-black">

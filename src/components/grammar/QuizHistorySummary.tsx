@@ -19,47 +19,47 @@ export function QuizHistorySummary({ progress, questionCount, onStartQuiz }: Qui
   const attempts = progress?.quizAttemptsCount ?? 0;
 
   return (
-    <div className="rounded-[1.8rem] border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-950">
+    <div className="rounded-[1.8rem] border border-df-line p-5 bg-df-bg">
       <div className="flex items-start justify-between gap-3">
         <div>
-          <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+          <p className="text-[10px] font-black uppercase tracking-[0.22em] text-df-tx4">
             {t('grammarTopic.quizLabel')}
           </p>
-          <h3 className="mt-1 text-xl font-black tracking-tight text-slate-950 dark:text-white">
+          <h3 className="mt-1 text-xl font-black tracking-tight text-df-tx">
             {t('grammarTopic.testKnowledge')}
           </h3>
-          <p className="mt-1 text-sm font-medium text-slate-500 dark:text-slate-400">
+          <p className="mt-1 text-sm font-medium text-df-tx3">
             {t('grammarTopic.questionsFull', { count: questionCount })}
           </p>
         </div>
-        <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+        <div className="rounded-2xl bg-df-coral/10 p-3 text-df-coral dark:text-df-coral">
           <Trophy size={18} />
         </div>
       </div>
 
       {hasAttempts && (
         <div className="mt-4 grid grid-cols-3 gap-2">
-          <div className="rounded-2xl bg-slate-50 px-3 py-2.5 text-center dark:bg-slate-900">
-            <p className="text-xl font-black tracking-tight text-slate-950 dark:text-white">
+          <div className="rounded-2xl bg-df-s2 px-3 py-2.5 text-center bg-df-s1">
+            <p className="text-xl font-black tracking-tight text-df-tx">
               {bestScore !== null ? `${bestScore}%` : '—'}
             </p>
-            <p className="mt-0.5 text-[10px] font-black uppercase tracking-[0.18em] text-slate-400 dark:text-slate-500">
+            <p className="mt-0.5 text-[10px] font-black uppercase tracking-[0.18em] text-df-tx4">
               {t('grammarTopic.best')}
             </p>
           </div>
-          <div className="rounded-2xl bg-slate-50 px-3 py-2.5 text-center dark:bg-slate-900">
-            <p className="text-xl font-black tracking-tight text-slate-950 dark:text-white">
+          <div className="rounded-2xl bg-df-s2 px-3 py-2.5 text-center bg-df-s1">
+            <p className="text-xl font-black tracking-tight text-df-tx">
               {lastScore !== null ? `${lastScore}%` : '—'}
             </p>
-            <p className="mt-0.5 text-[10px] font-black uppercase tracking-[0.18em] text-slate-400 dark:text-slate-500">
+            <p className="mt-0.5 text-[10px] font-black uppercase tracking-[0.18em] text-df-tx4">
               {t('grammarTopic.last')}
             </p>
           </div>
-          <div className="rounded-2xl bg-slate-50 px-3 py-2.5 text-center dark:bg-slate-900">
-            <p className="text-xl font-black tracking-tight text-slate-950 dark:text-white">
+          <div className="rounded-2xl bg-df-s2 px-3 py-2.5 text-center bg-df-s1">
+            <p className="text-xl font-black tracking-tight text-df-tx">
               {attempts}
             </p>
-            <p className="mt-0.5 text-[10px] font-black uppercase tracking-[0.18em] text-slate-400 dark:text-slate-500">
+            <p className="mt-0.5 text-[10px] font-black uppercase tracking-[0.18em] text-df-tx4">
               {t('grammarTopic.tries')}
             </p>
           </div>
@@ -81,7 +81,7 @@ export function QuizHistorySummary({ progress, questionCount, onStartQuiz }: Qui
 
       <button
         onClick={onStartQuiz}
-        className="mt-4 w-full rounded-2xl bg-indigo-600 py-3 text-[10px] font-black uppercase tracking-[0.22em] text-white transition-colors hover:bg-indigo-700 dark:hover:bg-indigo-500"
+        className="mt-4 w-full rounded-2xl bg-df-coral py-3 text-[10px] font-black uppercase tracking-[0.22em] text-white transition-colors hover:bg-df-coral-dim dark:hover:bg-df-coral/10"
       >
         {hasAttempts ? t('grammarQuiz.retakeQuiz') : t('grammarTopic.startQuiz')}
       </button>

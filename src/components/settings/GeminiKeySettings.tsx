@@ -115,7 +115,7 @@ export function GeminiKeySettings() {
           <button
             onClick={handleSave}
             disabled={saving || !keyInput.trim()}
-            className="rounded-md bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700 disabled:opacity-50"
+            className="rounded-md bg-df-coral px-4 py-2 text-sm font-medium text-white hover:bg-df-coral-dim disabled:opacity-50"
           >
             {saving ? 'Saving…' : 'Save'}
           </button>

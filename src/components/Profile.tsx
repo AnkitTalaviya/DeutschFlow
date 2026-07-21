@@ -80,10 +80,10 @@ function SettingBlock({
   className?: string;
 }) {
   return (
-    <div className={cn('rounded-2xl border border-slate-100 bg-slate-50/80 p-4 dark:border-slate-800 dark:bg-slate-950/60', className)}>
+    <div className={cn('rounded-2xl border border-df-line bg-df-s2/80 p-4 bg-df-bg/60', className)}>
       <div className="mb-3 flex items-center gap-2">
-        <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-white text-slate-700 shadow-sm dark:bg-slate-900 dark:text-slate-200">{icon}</div>
-        <h3 className="text-sm font-black text-slate-900 dark:text-white">{title}</h3>
+        <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl text-df-tx2 shadow-sm bg-df-s1">{icon}</div>
+        <h3 className="text-sm font-black text-df-tx">{title}</h3>
       </div>
       {children}
     </div>
@@ -106,7 +106,7 @@ function LeagueList({
     return (
       <div className="space-y-2">
         {[0, 1, 2, 3].map((i) => (
-          <div key={i} className="h-16 animate-pulse rounded-2xl bg-slate-100 dark:bg-slate-800" />
+          <div key={i} className="h-16 animate-pulse rounded-2xl bg-df-s2" />
         ))}
       </div>
     );
@@ -114,15 +114,15 @@ function LeagueList({
 
   if (users.length === 0) {
     return (
-      <div className="rounded-[2rem] border border-dashed border-slate-200 bg-white p-8 text-center dark:border-slate-800 dark:bg-slate-900">
-        <Trophy size={32} className="mx-auto text-slate-300 dark:text-slate-700" />
-        <p className="mt-3 text-sm font-bold text-slate-500">{t('profile.noEntriesYet')}</p>
+      <div className="rounded-[2rem] border border-dashed border-df-line p-8 text-center bg-df-s1">
+        <Trophy size={32} className="mx-auto text-df-tx4" />
+        <p className="mt-3 text-sm font-bold text-df-tx3">{t('profile.noEntriesYet')}</p>
       </div>
     );
   }
 
   return (
-    <div className="overflow-hidden rounded-[2rem] border border-slate-100 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
+    <div className="overflow-hidden rounded-[2rem] border border-df-line shadow-sm bg-df-s1">
       {users.map((entry, index) => (
         <button
           key={entry.uid}
@@ -130,20 +130,20 @@ function LeagueList({
           onClick={() => onOpenProfile(entry.uid)}
           className={cn(
             'flex w-full items-center gap-3 px-4 py-3 text-left transition-colors',
-            index < users.length - 1 && 'border-b border-slate-50 dark:border-slate-800/60',
+            index < users.length - 1 && 'border-b border-slate-50 border-df-line/60',
             entry.uid === currentUid
               ? 'bg-[#FF6B47] text-white'
-              : 'hover:bg-slate-50 dark:hover:bg-slate-800',
+              : 'hover:bg-df-s2 dark:hover:bg-df-s2',
           )}
         >
           <div className={cn(
             'flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-sm font-black',
-            entry.uid === currentUid ? 'bg-white/15' : 'bg-slate-100 text-slate-500 dark:bg-slate-800',
+            entry.uid === currentUid ? 'bg-white/15' : 'bg-df-s2 text-df-tx3',
           )}>
             {index + 1}
           </div>
           <div className="min-w-0 flex-1">
-            <p className={cn('truncate text-sm font-black', entry.uid === currentUid ? 'text-white' : 'text-slate-900 dark:text-white')}>
+            <p className={cn('truncate text-sm font-black', entry.uid === currentUid ? 'text-white' : 'text-df-tx')}>
               {entry.displayName}
             </p>
             <p className={cn('text-[10px] font-black uppercase tracking-widest', entry.uid === currentUid ? 'text-[#C9A24E]' : 'text-[#FF6B47]')}>
@@ -368,13 +368,13 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                 <span className="rounded-full bg-white/10 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-white">
                   {(profile.xp ?? 0).toLocaleString()} XP
                 </span>
-                <span className="rounded-full bg-amber-400/20 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-amber-300">
+                <span className="rounded-full bg-df-amber/10 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-df-amber">
                   {t('profile.dayStreak', { count: profile.streak ?? 0 })}
                 </span>
                 <button
                   type="button"
                   onClick={() => setView?.('credits')}
-                  className="flex items-center gap-1 rounded-full bg-indigo-500/20 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-indigo-300 transition-colors hover:bg-indigo-500/30"
+                  className="flex items-center gap-1 rounded-full bg-df-coral/10 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-df-coral transition-colors hover:bg-df-coral/10"
                 >
                   <Zap size={10} fill="currentColor" />
                   {creditsLoading ? '…' : formatCredits(creditBalance)}
@@ -404,8 +404,8 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
 
         {/* ── Community (search + suggested) ── */}
         <section className="space-y-3">
-          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('profile.community')}</p>
-          <div className="space-y-3 rounded-3xl border border-slate-200 bg-white p-3 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">{t('profile.community')}</p>
+          <div className="space-y-3 rounded-3xl border border-df-line p-3 shadow-sm bg-df-s1">
             <UserSearchBar value={query} onChange={setQuery} loading={searchLoading} />
             {recentSearches.length > 0 && !query && (
               <div className="flex flex-wrap gap-2">
@@ -414,7 +414,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                     key={entry}
                     type="button"
                     onClick={() => setQuery(entry)}
-                    className="rounded-full bg-slate-100 px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-slate-500 dark:bg-slate-800 dark:text-slate-300"
+                    className="rounded-full bg-df-s2 px-3 py-1.5 text-[10px] font-black uppercase tracking-widest text-df-tx3 text-df-tx2"
                   >
                     {entry}
                   </button>
@@ -440,7 +440,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
         {/* ── League ── */}
         <section className="space-y-3">
           <div className="flex items-center justify-between px-1">
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('profile.league')}</p>
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">{t('profile.league')}</p>
             <div className="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-widest text-[#C9A24E]">
               <Trophy size={12} />
               {t('profile.top10')}
@@ -448,8 +448,8 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
           </div>
           <LeagueList currentUid={user.uid} users={leagueUsers} loading={loadingLeague} onOpenProfile={setOpenProfileUid} />
           {!showOnLeaderboard && (
-            <div className="flex items-center justify-between rounded-2xl border border-dashed border-slate-200 bg-slate-50/80 px-4 py-3 dark:border-slate-800 dark:bg-slate-900/50">
-              <p className="text-xs font-bold text-slate-500 dark:text-slate-400">{t('profile.leaderboardHiddenNote')}</p>
+            <div className="flex items-center justify-between rounded-2xl border border-dashed border-df-line bg-df-s2/80 px-4 py-3 bg-df-s1/50">
+              <p className="text-xs font-bold text-df-tx3">{t('profile.leaderboardHiddenNote')}</p>
               <button
                 type="button"
                 onClick={() => void toggleLeaderboard()}
@@ -463,7 +463,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
 
         {/* ── Connect ── */}
         <section className="space-y-3">
-          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('profile.connect')}</p>
+          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">{t('profile.connect')}</p>
           <div className="grid gap-3 lg:grid-cols-[1fr_0.85fr]">
             <div>
               <SettingBlock
@@ -476,19 +476,19 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                     value={usernameDraft}
                     onChange={(e) => setUsernameDraft(e.target.value)}
                     placeholder={usernamePlaceholder}
-                    className="h-12 min-w-0 flex-1 rounded-2xl border border-slate-200 bg-slate-50 px-4 text-sm font-bold text-slate-950 outline-none focus:border-[#FF6B47] dark:border-slate-800 dark:bg-slate-950 dark:text-white"
+                    className="h-12 min-w-0 flex-1 rounded-2xl border border-df-line bg-df-s2 px-4 text-sm font-bold text-df-tx outline-none focus:border-[#FF6B47] bg-df-bg"
                   />
                   <button
                     type="button"
                     onClick={() => void updateUsername()}
                     disabled={!usernameDraft.trim()}
-                    className="rounded-2xl bg-[#FF6B47] px-4 text-[10px] font-black uppercase tracking-widest text-white disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-800"
+                    className="rounded-2xl bg-[#FF6B47] px-4 text-[10px] font-black uppercase tracking-widest text-white disabled:bg-df-s3 disabled:text-df-tx4 dark:disabled:bg-df-s2"
                   >
                     {t('common.save')}
                   </button>
                 </div>
                 {usernameDraft && (
-                  <p className="text-xs font-bold text-slate-400 dark:text-slate-500">
+                  <p className="text-xs font-bold text-df-tx4">
                     {t('profile.usernamePreview', { username: cleanUsernameDraft || 'username' })}
                   </p>
                 )}
@@ -502,7 +502,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
               <button
                 type="button"
                 onClick={() => setView?.('qr-scanner')}
-                className="flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl bg-slate-950 text-[10px] font-black uppercase tracking-widest text-white dark:bg-white dark:text-slate-950"
+                className="flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl bg-df-bg text-[10px] font-black uppercase tracking-widest text-white dark:bg-white dark:text-df-tx"
               >
                 <QrCode size={15} />
                 {t('profile.scanFriendQR')}
@@ -513,7 +513,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
 
         {/* ── Learning settings ── */}
         <section className="space-y-3">
-          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('profile.learningSettings')}</p>
+          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">{t('profile.learningSettings')}</p>
           <div className="grid gap-3 md:grid-cols-2">
             <SettingBlock
               icon={<GraduationCap size={18} />}
@@ -529,7 +529,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                       'rounded-2xl border px-3 py-3 text-sm font-black transition-colors',
                       selectedLevel === level
                         ? 'border-[#FF6B47] bg-[#FF6B47] text-white'
-                        : 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300',
+                        : 'border-df-line bg-df-s2 text-df-tx2 bg-df-bg',
                     )}
                   >
                     {level}
@@ -552,7 +552,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                       'rounded-2xl border px-3 py-3 text-sm font-black transition-colors',
                       selectedGoal === minutes
                         ? 'border-[#FF6B47] bg-[#FF6B47] text-white'
-                        : 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300',
+                        : 'border-df-line bg-df-s2 text-df-tx2 bg-df-bg',
                     )}
                   >
                     {minutes}m
@@ -576,7 +576,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                   onChange={(e) => setAudioRate(Number(e.target.value))}
                   className="w-full accent-[#FF6B47]"
                 />
-                <div className="flex items-center justify-between text-xs font-bold uppercase tracking-[0.18em] text-slate-400 dark:text-slate-500">
+                <div className="flex items-center justify-between text-xs font-bold uppercase tracking-[0.18em] text-df-tx4">
                   <span>{t('profile.slower')}</span>
                   <span>{audioRate.toFixed(2)}x</span>
                   <span>{t('profile.faster')}</span>
@@ -596,7 +596,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                 onClick={() => setTipsEnabled(!tipsEnabled)}
                 className={cn(
                   'relative inline-flex h-7 w-12 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200',
-                  tipsEnabled ? 'bg-[#FF6B47]' : 'bg-slate-200 dark:bg-slate-700',
+                  tipsEnabled ? 'bg-[#FF6B47]' : 'bg-df-s3',
                 )}
               >
                 <span
@@ -620,7 +620,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                 onClick={() => void toggleLeaderboard()}
                 className={cn(
                   'relative inline-flex h-7 w-12 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200',
-                  showOnLeaderboard ? 'bg-[#FF6B47]' : 'bg-slate-200 dark:bg-slate-700',
+                  showOnLeaderboard ? 'bg-[#FF6B47]' : 'bg-df-s3',
                 )}
               >
                 <span
@@ -640,11 +640,11 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
             >
               <div className="grid grid-cols-5 gap-1.5">
                 {([
-                  { id: 'light',    label: t('profile.themes.light'),   preview: 'bg-white border-slate-200' },
+                  { id: 'light',    label: t('profile.themes.light'),   preview: 'bg-white border-df-line' },
                   { id: 'paper',    label: t('profile.themes.paper'),   preview: 'bg-[#F5F0E8] border-[#DDD4C2]' },
-                  { id: 'dark',     label: t('profile.themes.dark'),    preview: 'bg-slate-900 border-slate-700' },
-                  { id: 'obsidian', label: t('profile.themes.void'),    preview: 'bg-[#06080F] border-slate-800' },
-                  { id: 'system',   label: t('profile.themes.auto'),    preview: 'bg-gradient-to-br from-white to-slate-900 border-slate-300' },
+                  { id: 'dark',     label: t('profile.themes.dark'),    preview: 'bg-df-s1 border-df-line' },
+                  { id: 'obsidian', label: t('profile.themes.void'),    preview: 'bg-[#06080F] border-df-line' },
+                  { id: 'system',   label: t('profile.themes.auto'),    preview: 'bg-gradient-to-br from-white to-slate-900 border-df-line' },
                 ] as { id: ThemePreference; label: string; preview: string }[]).map(({ id, label, preview }) => (
                   <button
                     key={id}
@@ -660,7 +660,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                     )} />
                     <span className={cn(
                       'text-[10px] font-black uppercase tracking-wider transition-colors',
-                      themePreference === id ? 'text-[#FF6B47]' : 'text-slate-400 dark:text-slate-500',
+                      themePreference === id ? 'text-[#FF6B47]' : 'text-df-tx4',
                     )}>
                       {label}
                     </span>
@@ -669,7 +669,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
               </div>
 
               <div className="space-y-2 pt-1">
-                <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">{t('profile.accentColour')}</p>
+                <p className="text-[10px] font-black uppercase tracking-[0.2em] text-df-tx4">{t('profile.accentColour')}</p>
                 <div className="flex gap-3">
                   {([
                     { id: 'indigo',  label: t('profile.accents.indigo'),  hex: '#6366F1' },
@@ -709,7 +709,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                       'rounded-2xl border px-3 py-3 text-sm font-black transition-colors',
                       appLanguage === lang
                         ? 'border-[#FF6B47] bg-[#FF6B47] text-white'
-                        : 'border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300',
+                        : 'border-df-line bg-df-s2 text-df-tx2 bg-df-bg',
                     )}
                   >
                     {t(`profile.languages.${lang}`)}
@@ -726,57 +726,57 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
 
         {/* ── Legal ── */}
         <section className="space-y-3">
-          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('profile.legal')}</p>
+          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">{t('profile.legal')}</p>
           <div className="flex flex-col gap-2">
             <button
               onClick={() => setView?.('privacy-policy')}
-              className="flex w-full items-center justify-between rounded-3xl border border-slate-200 bg-white p-4 shadow-sm transition-colors hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:hover:bg-slate-800/60"
+              className="flex w-full items-center justify-between rounded-3xl border border-df-line p-4 shadow-sm transition-colors hover:bg-df-s2 bg-df-s1 dark:hover:bg-df-s2/60"
             >
               <div className="flex items-center gap-3">
-                <div className="rounded-2xl bg-indigo-50 p-3 dark:bg-indigo-950/40">
-                  <Shield size={18} className="text-indigo-500 dark:text-indigo-400" />
+                <div className="rounded-2xl bg-df-coral/10 p-3">
+                  <Shield size={18} className="text-df-coral dark:text-df-coral" />
                 </div>
                 <div className="text-left">
-                  <p className="text-sm font-black text-slate-800 dark:text-slate-100">{t('profile.privacyPolicy')}</p>
-                  <p className="text-xs font-medium text-slate-400 dark:text-slate-500">{t('profile.privacyPolicyDesc')}</p>
+                  <p className="text-sm font-black text-df-tx">{t('profile.privacyPolicy')}</p>
+                  <p className="text-xs font-medium text-df-tx4">{t('profile.privacyPolicyDesc')}</p>
                 </div>
               </div>
-              <ChevronRight size={16} className="text-slate-400 dark:text-slate-600" />
+              <ChevronRight size={16} className="text-df-tx4" />
             </button>
             <button
               onClick={() => setView?.('terms-of-service')}
-              className="flex w-full items-center justify-between rounded-3xl border border-slate-200 bg-white p-4 shadow-sm transition-colors hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:hover:bg-slate-800/60"
+              className="flex w-full items-center justify-between rounded-3xl border border-df-line p-4 shadow-sm transition-colors hover:bg-df-s2 bg-df-s1 dark:hover:bg-df-s2/60"
             >
               <div className="flex items-center gap-3">
-                <div className="rounded-2xl bg-slate-100 p-3 dark:bg-slate-800">
-                  <FileText size={18} className="text-slate-500 dark:text-slate-400" />
+                <div className="rounded-2xl bg-df-s2 p-3">
+                  <FileText size={18} className="text-df-tx3" />
                 </div>
                 <div className="text-left">
-                  <p className="text-sm font-black text-slate-800 dark:text-slate-100">{t('profile.termsOfService')}</p>
-                  <p className="text-xs font-medium text-slate-400 dark:text-slate-500">{t('profile.termsOfServiceDesc')}</p>
+                  <p className="text-sm font-black text-df-tx">{t('profile.termsOfService')}</p>
+                  <p className="text-xs font-medium text-df-tx4">{t('profile.termsOfServiceDesc')}</p>
                 </div>
               </div>
-              <ChevronRight size={16} className="text-slate-400 dark:text-slate-600" />
+              <ChevronRight size={16} className="text-df-tx4" />
             </button>
           </div>
         </section>
 
         {/* ── Account ── */}
         <section className="space-y-3">
-          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('profile.account')}</p>
+          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">{t('profile.account')}</p>
           <div className="flex flex-col gap-3">
             <InstallAppButton variant="settings" />
             <button
               onClick={() => signOut()}
-              className="flex w-full items-center justify-between rounded-3xl border border-slate-200 bg-white p-4 text-rose-600 shadow-sm transition-colors hover:bg-rose-50 dark:border-slate-800 dark:bg-slate-900 dark:hover:bg-rose-950/20"
+              className="flex w-full items-center justify-between rounded-3xl border border-df-line p-4 text-df-rose shadow-sm transition-colors hover:bg-df-rose/10 bg-df-s1 dark:hover:bg-df-rose/10"
             >
               <div className="flex items-center gap-3">
-                <div className="rounded-2xl bg-rose-50 p-3 dark:bg-rose-950/40">
+                <div className="rounded-2xl bg-df-rose/10 p-3">
                   <LogOut size={18} />
                 </div>
                 <div className="text-left">
                   <p className="text-sm font-black">{t('profile.signOut')}</p>
-                  <p className="text-xs font-medium text-slate-400 dark:text-slate-500">{profile.email}</p>
+                  <p className="text-xs font-medium text-df-tx4">{profile.email}</p>
                 </div>
               </div>
             </button>

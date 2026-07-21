@@ -211,28 +211,28 @@ export function FlashcardCreateModal({
     <div
       className={cn(
         'fixed inset-0 z-50 transition-all',
-        open ? 'pointer-events-auto bg-slate-950/45' : 'pointer-events-none bg-transparent',
+        open ? 'pointer-events-auto bg-df-bg/45' : 'pointer-events-none bg-transparent',
       )}
       aria-hidden={!open}
     >
       <div className="absolute inset-0" onClick={onClose} />
       <div
         className={cn(
-          'absolute bottom-0 left-0 right-0 max-h-[92vh] overflow-y-auto rounded-t-[2rem] border border-slate-200 bg-white p-5 shadow-2xl transition-transform dark:border-slate-800 dark:bg-slate-950',
+          'absolute bottom-0 left-0 right-0 max-h-[92vh] overflow-y-auto rounded-t-[2rem] border border-df-line p-5 shadow-2xl transition-transform bg-df-bg',
           open ? 'translate-y-0' : 'translate-y-full',
         )}
       >
         <div className="flex items-start justify-between gap-4">
           <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-500 dark:text-indigo-300">{t('srs.flashcardStudio')}</p>
-            <h2 className="mt-1 text-2xl font-black tracking-tight text-slate-900 dark:text-white">{title}</h2>
-            <p className="mt-2 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-coral dark:text-df-coral">{t('srs.flashcardStudio')}</p>
+            <h2 className="mt-1 text-2xl font-black tracking-tight text-df-tx">{title}</h2>
+            <p className="mt-2 text-sm font-medium leading-relaxed text-df-tx3">
               {t('srs.flashcardStudioDesc')}
             </p>
           </div>
           <button
             onClick={onClose}
-            className="rounded-2xl bg-slate-100 p-3 text-slate-500 dark:bg-slate-800 dark:text-slate-400"
+            className="rounded-2xl bg-df-s2 p-3 text-df-tx3"
             aria-label="Close flashcard modal"
           >
             <X size={18} />
@@ -240,17 +240,17 @@ export function FlashcardCreateModal({
         </div>
 
         <div className="mt-5 space-y-4">
-          <div className="rounded-3xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-900">
+          <div className="rounded-3xl border border-df-line bg-df-s2 p-4 bg-df-s1">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-3">
-                <div className="rounded-2xl bg-white p-3 text-indigo-600 shadow-sm dark:bg-slate-800 dark:text-indigo-300">
+                <div className="rounded-2xl p-3 text-df-coral shadow-sm bg-df-s2 dark:text-df-coral">
                   {autofillFeature.enabled ? <Sparkles size={18} /> : <Bot size={18} />}
                 </div>
                 <div>
-                  <p className="text-sm font-bold text-slate-900 dark:text-white">
+                  <p className="text-sm font-bold text-df-tx">
                     {autofillFeature.enabled ? t('srs.aiReady') : t('srs.manualMode')}
                   </p>
-                  <p className="text-xs text-slate-500 dark:text-slate-400">
+                  <p className="text-xs text-df-tx3">
                     {autofillFeature.enabled ? t('srs.aiReadyDesc') : t('srs.manualModeDesc')}
                   </p>
                 </div>
@@ -258,7 +258,7 @@ export function FlashcardCreateModal({
               {!autofillFeature.enabled && (
                 <button
                   onClick={() => openSetup(autofillFeature.setupMode)}
-                  className="rounded-2xl bg-slate-900 px-4 py-3 text-[10px] font-black uppercase tracking-widest text-white dark:bg-white dark:text-slate-900"
+                  className="rounded-2xl bg-df-s1 px-4 py-3 text-[10px] font-black uppercase tracking-widest text-white dark:bg-white dark:text-df-tx"
                 >
                   {t('srs.connectAI')}
                 </button>
@@ -268,13 +268,13 @@ export function FlashcardCreateModal({
 
           <div className="grid gap-3 sm:grid-cols-2">
             <label className="space-y-1 sm:col-span-2">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.germanWord')}</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">{t('srs.germanWord')}</span>
               <div className="flex gap-2">
                 <input
                   value={form.word}
                   onChange={(event) => setForm((current) => ({ ...current, word: event.target.value }))}
                   placeholder="e.g. der Termin verschieben"
-                  className="flex-1 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                  className="flex-1 rounded-2xl border border-df-line bg-df-s2 px-4 py-3 font-semibold text-df-tx focus:border-df-coral focus:outline-none bg-df-s1"
                 />
               </div>
             </label>
@@ -282,7 +282,7 @@ export function FlashcardCreateModal({
               <button
                 onClick={() => void handleAIGenerate()}
                 disabled={autofilling || !form.word.trim()}
-                className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-4 py-3 text-[10px] font-black uppercase tracking-widest text-white shadow-lg shadow-indigo-200 transition-transform hover:-translate-y-0.5 disabled:bg-slate-300 disabled:shadow-none dark:shadow-none dark:disabled:bg-slate-700"
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl bg-df-coral px-4 py-3 text-[10px] font-black uppercase tracking-widest text-white shadow-lg shadow-indigo-200 transition-transform hover:-translate-y-0.5 disabled:bg-slate-300 disabled:shadow-none dark:shadow-none dark:disabled:bg-slate-700"
               >
                 {autofilling ? <Loader2 size={16} className="animate-spin" /> : <Wand2 size={16} />}
                 {t('srs.generateWithAI')}
@@ -290,7 +290,7 @@ export function FlashcardCreateModal({
               <button
                 onClick={() => void handleDictionaryFill()}
                 disabled={autofilling || !form.word.trim()}
-                className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-[10px] font-black uppercase tracking-widest text-slate-700 transition-colors hover:bg-slate-50 disabled:border-slate-200 disabled:text-slate-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800 dark:disabled:text-slate-500"
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl border border-df-line px-4 py-3 text-[10px] font-black uppercase tracking-widest text-df-tx2 transition-colors hover:bg-df-s2 disabled:border-df-line disabled:text-df-tx4 bg-df-s1 dark:hover:bg-df-s2 dark:disabled:text-df-tx3"
               >
                 <Search size={16} />
                 {t('srs.useFreeSources')}
@@ -298,30 +298,30 @@ export function FlashcardCreateModal({
             </div>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.translation')}</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">{t('srs.translation')}</span>
               <input
                 value={form.translation}
                 onChange={(event) => setForm((current) => ({ ...current, translation: event.target.value }))}
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 font-semibold text-df-tx focus:border-df-coral focus:outline-none bg-df-s1"
               />
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.pronunciation')}</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">{t('srs.pronunciation')}</span>
               <input
                 value={form.pronunciation ?? ''}
                 onChange={(event) => setForm((current) => ({ ...current, pronunciation: event.target.value }))}
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 font-semibold text-df-tx focus:border-df-coral focus:outline-none bg-df-s1"
               />
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.articleGender')}</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">{t('srs.articleGender')}</span>
               <div className="grid grid-cols-2 gap-2">
                 <select
                   value={form.article ?? ''}
                   onChange={(event) => setForm((current) => ({ ...current, article: event.target.value as FlashcardDraft['article'] }))}
-                  className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                  className="rounded-2xl border border-df-line bg-df-s2 px-4 py-3 font-semibold text-df-tx focus:border-df-coral focus:outline-none bg-df-s1"
                 >
                   <option value="">{t('srs.none')}</option>
                   <option value="der">der</option>
@@ -331,7 +331,7 @@ export function FlashcardCreateModal({
                 <select
                   value={form.gender ?? ''}
                   onChange={(event) => setForm((current) => ({ ...current, gender: event.target.value as FlashcardDraft['gender'] }))}
-                  className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                  className="rounded-2xl border border-df-line bg-df-s2 px-4 py-3 font-semibold text-df-tx focus:border-df-coral focus:outline-none bg-df-s1"
                 >
                   <option value="">{t('srs.none')}</option>
                   <option value="masculine">masculine</option>
@@ -342,11 +342,11 @@ export function FlashcardCreateModal({
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.partOfSpeech')}</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">{t('srs.partOfSpeech')}</span>
               <select
                 value={form.partOfSpeech ?? 'other'}
                 onChange={(event) => setForm((current) => ({ ...current, partOfSpeech: event.target.value as FlashcardPartOfSpeech }))}
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 font-semibold text-df-tx focus:border-df-coral focus:outline-none bg-df-s1"
               >
                 {PARTS_OF_SPEECH.map((entry) => (
                   <option key={entry} value={entry}>
@@ -357,20 +357,20 @@ export function FlashcardCreateModal({
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.theme')}</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">{t('srs.theme')}</span>
               <input
                 value={form.theme ?? ''}
                 onChange={(event) => setForm((current) => ({ ...current, theme: event.target.value }))}
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 font-semibold text-df-tx focus:border-df-coral focus:outline-none bg-df-s1"
               />
             </label>
 
             <label className="space-y-1">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.level')}</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">{t('srs.level')}</span>
               <select
                 value={form.level ?? initialDraft.level ?? 'A1'}
                 onChange={(event) => setForm((current) => ({ ...current, level: event.target.value as FlashcardDraft['level'] }))}
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 font-semibold text-df-tx focus:border-df-coral focus:outline-none bg-df-s1"
               >
                 {GERMAN_LEVELS.map((entry) => (
                   <option key={entry} value={entry}>
@@ -381,7 +381,7 @@ export function FlashcardCreateModal({
             </label>
 
             <label className="space-y-1 sm:col-span-2">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.tags')}</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">{t('srs.tags')}</span>
               <input
                 value={Array.isArray(form.tags) ? form.tags.join(', ') : ''}
                 onChange={(event) =>
@@ -391,14 +391,14 @@ export function FlashcardCreateModal({
                   }))
                 }
                 placeholder="travel, exam, work"
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 font-semibold text-df-tx focus:border-df-coral focus:outline-none bg-df-s1"
               />
             </label>
 
             {[0, 1].map((exampleIndex) => (
               <div key={exampleIndex} className="grid gap-3 sm:col-span-2 sm:grid-cols-2">
                 <label className="space-y-1">
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.exampleDE', { n: exampleIndex + 1 })}</span>
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">{t('srs.exampleDE', { n: exampleIndex + 1 })}</span>
                   <textarea
                     rows={2}
                     value={form.examples?.[exampleIndex]?.de ?? ''}
@@ -410,12 +410,12 @@ export function FlashcardCreateModal({
                       };
                       setForm((current) => ({ ...current, examples: nextExamples }));
                     }}
-                    className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                    className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 text-sm font-medium text-df-tx focus:border-df-coral focus:outline-none bg-df-s1"
                   />
                 </label>
 
                 <label className="space-y-1">
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.exampleEN', { n: exampleIndex + 1 })}</span>
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">{t('srs.exampleEN', { n: exampleIndex + 1 })}</span>
                   <textarea
                     rows={2}
                     value={form.examples?.[exampleIndex]?.en ?? ''}
@@ -427,20 +427,20 @@ export function FlashcardCreateModal({
                       };
                       setForm((current) => ({ ...current, examples: nextExamples }));
                     }}
-                    className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                    className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 text-sm font-medium text-df-tx focus:border-df-coral focus:outline-none bg-df-s1"
                   />
                 </label>
               </div>
             ))}
 
             <label className="space-y-1 sm:col-span-2">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">{t('srs.noteLabel')}</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">{t('srs.noteLabel')}</span>
               <textarea
                 rows={2}
                 value={form.notes ?? ''}
                 onChange={(event) => setForm((current) => ({ ...current, notes: event.target.value }))}
                 placeholder={t('srs.notePlaceholder')}
-                className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+                className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 text-sm font-medium text-df-tx focus:border-df-coral focus:outline-none bg-df-s1"
               />
             </label>
           </div>
@@ -450,8 +450,8 @@ export function FlashcardCreateModal({
             className={cn(
               'inline-flex items-center gap-2 rounded-2xl px-4 py-3 text-[10px] font-black uppercase tracking-widest transition-colors',
               form.isStarred
-                ? 'bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-300'
-                : 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400',
+                ? 'bg-df-amber/10 text-df-amber dark:text-df-amber'
+                : 'bg-df-s2 text-df-tx3',
             )}
           >
             <Star size={16} fill={form.isStarred ? 'currentColor' : 'none'} />
@@ -459,7 +459,7 @@ export function FlashcardCreateModal({
           </button>
 
           {feedback && (
-            <div className="rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-700 dark:border-emerald-900/40 dark:bg-emerald-950/30 dark:text-emerald-300">
+            <div className="rounded-2xl border border-df-mint/25 bg-df-mint/10 px-4 py-3 text-sm font-medium text-df-mint dark:text-df-mint">
               {feedback}
             </div>
           )}
@@ -469,7 +469,7 @@ export function FlashcardCreateModal({
           )}
 
           {error && (
-            <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
+            <div className="rounded-2xl border border-df-rose/25 bg-df-rose/10 px-4 py-3 text-sm font-medium text-df-rose dark:text-df-rose">
               {error}
             </div>
           )}
@@ -477,14 +477,14 @@ export function FlashcardCreateModal({
           <div className="flex gap-3">
             <button
               onClick={onClose}
-              className="flex-1 rounded-2xl border border-slate-200 bg-white px-4 py-4 text-[10px] font-black uppercase tracking-widest text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+              className="flex-1 rounded-2xl border border-df-line px-4 py-4 text-[10px] font-black uppercase tracking-widest text-df-tx2 bg-df-s1"
             >
               {t('srs.cancel')}
             </button>
             <button
               onClick={() => void handleSave()}
               disabled={saving || !form.word.trim() || !form.translation.trim()}
-              className="flex-1 rounded-2xl bg-indigo-600 px-4 py-4 text-[10px] font-black uppercase tracking-widest text-white disabled:bg-slate-300 dark:disabled:bg-slate-700"
+              className="flex-1 rounded-2xl bg-df-coral px-4 py-4 text-[10px] font-black uppercase tracking-widest text-white disabled:bg-df-s3"
             >
               {saving ? 'Saving...' : submitLabel}
             </button>

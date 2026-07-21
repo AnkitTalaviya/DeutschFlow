@@ -25,7 +25,7 @@ export function OpenInPWABanner() {
 
   return (
     <div className="fixed bottom-0 inset-x-0 z-40 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
-      <div className="flex items-center gap-3 rounded-2xl bg-indigo-600 px-4 py-3 shadow-xl shadow-indigo-900/20 text-white max-w-lg mx-auto">
+      <div className="flex items-center gap-3 rounded-2xl bg-df-coral px-4 py-3 shadow-xl shadow-indigo-900/20 text-white max-w-lg mx-auto">
         <Smartphone size={18} className="flex-shrink-0 opacity-80" />
         <p className="text-sm font-semibold flex-1 leading-snug">
           {t('install.openFromHome')}

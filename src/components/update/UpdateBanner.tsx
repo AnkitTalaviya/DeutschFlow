@@ -51,7 +51,7 @@ export function UpdateBanner() {
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: -48, opacity: 0 }}
           transition={{ type: 'spring', stiffness: 300, damping: 28 }}
-          className="fixed top-[env(safe-area-inset-top)] inset-x-0 z-50 flex items-center gap-3 px-4 py-2.5 bg-indigo-600 text-white shadow-lg"
+          className="fixed top-[env(safe-area-inset-top)] inset-x-0 z-50 flex items-center gap-3 px-4 py-2.5 bg-df-coral text-white shadow-lg"
         >
           <ArrowUpCircle size={15} className="shrink-0 opacity-90" />
           <span className="flex-1 text-xs font-bold truncate">

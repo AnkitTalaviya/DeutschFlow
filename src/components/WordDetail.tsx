@@ -38,7 +38,7 @@ const SOURCE_LABEL: Record<string, string> = {
 
 function SourceBadge({ source }: { source: string }) {
   return (
-    <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[9px] font-bold uppercase tracking-widest text-slate-500 dark:bg-slate-800 dark:text-slate-400">
+    <span className="rounded-full bg-df-s2 px-2 py-0.5 text-[9px] font-bold uppercase tracking-widest text-df-tx3">
       {SOURCE_LABEL[source] ?? source}
     </span>
   );
@@ -48,7 +48,7 @@ function SourceBadge({ source }: { source: string }) {
 
 function LineSkeleton({ w = 'w-48' }: { w?: string }) {
   return (
-    <div className={cn('h-4 animate-pulse rounded bg-slate-200 dark:bg-slate-700', w)} />
+    <div className={cn('h-4 animate-pulse rounded bg-df-s3', w)} />
   );
 }
 
@@ -66,7 +66,7 @@ function SkeletonBlock() {
 
 function EmptyState({ message }: { message: string }) {
   return (
-    <p className="py-6 text-center text-sm font-medium text-slate-400 dark:text-slate-600">
+    <p className="py-6 text-center text-sm font-medium text-df-tx4">
       {message}
     </p>
   );
@@ -81,16 +81,16 @@ function MeaningPanel({ data }: { data: WordLookupResult }) {
     <ul className="divide-y divide-slate-50 dark:divide-slate-800">
       {data.definitions.slice(0, 6).map((def, i) => (
         <li key={i} className="flex items-start gap-3 py-3">
-          <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-indigo-100 text-[9px] font-black text-indigo-600 dark:bg-indigo-900/40 dark:text-indigo-400">
+          <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-df-coral/10 text-[9px] font-black text-df-coral dark:text-df-coral">
             {i + 1}
           </span>
           <div className="space-y-1">
-            <p className="text-sm font-medium leading-snug text-slate-800 dark:text-slate-100">
+            <p className="text-sm font-medium leading-snug text-df-tx">
               {def.text}
             </p>
             <div className="flex flex-wrap gap-1">
               {def.partOfSpeech && (
-                <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-widest text-slate-500 dark:bg-slate-800 dark:text-slate-400">
+                <span className="rounded bg-df-s2 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-widest text-df-tx3">
                   {def.partOfSpeech}
                 </span>
               )}
@@ -115,7 +115,7 @@ function ChipList({
     <div className="flex flex-wrap gap-2 py-2">
       {items.map((item, i) => (
         <div key={i} className="group flex items-center gap-1.5">
-          <span className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-sm font-semibold text-slate-700 transition-colors group-hover:border-indigo-300 group-hover:bg-indigo-50 group-hover:text-indigo-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300">
+          <span className="rounded-lg border border-df-line bg-df-s2 px-3 py-1.5 text-sm font-semibold text-df-tx2 transition-colors group-hover:border-df-coral group-hover:bg-df-coral/10 group-hover:text-df-coral">
             {item.text}
           </span>
         </div>
@@ -132,11 +132,11 @@ function ExamplesPanel({ data }: { data: WordLookupResult }) {
       {data.examples.map((ex, i) => (
         <li
           key={i}
-          className="rounded-xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-800/50"
+          className="rounded-xl border border-df-line bg-df-s2 p-4 bg-df-s2/50"
         >
-          <p className="font-bold text-slate-800 dark:text-slate-100">{ex.de}</p>
+          <p className="font-bold text-df-tx">{ex.de}</p>
           {ex.en && (
-            <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{ex.en}</p>
+            <p className="mt-1 text-sm text-df-tx3">{ex.en}</p>
           )}
           <div className="mt-2">
             <SourceBadge source={ex.source} />
@@ -174,7 +174,7 @@ function ConjugationPanel({ data }: { data: WordLookupResult }) {
     <div className="space-y-4">
       {tenseEntries.map(([tense, formsOrStr]) => (
         <div key={tense}>
-          <h4 className="mb-2 text-[9px] font-black uppercase tracking-widest text-indigo-500 dark:text-indigo-400">
+          <h4 className="mb-2 text-[9px] font-black uppercase tracking-widest text-df-coral dark:text-df-coral">
             {TENSE_LABELS[tense] ?? tense}
           </h4>
           {typeof formsOrStr === 'object' ? (
@@ -182,15 +182,15 @@ function ConjugationPanel({ data }: { data: WordLookupResult }) {
               {Object.entries(formsOrStr as Record<string, string>).map(([pronoun, form]) => (
                 <div
                   key={pronoun}
-                  className="flex items-baseline justify-between rounded-lg bg-slate-50 px-3 py-2 dark:bg-slate-800"
+                  className="flex items-baseline justify-between rounded-lg bg-df-s2 px-3 py-2"
                 >
-                  <span className="mr-2 text-xs text-slate-400 dark:text-slate-500">{pronoun}</span>
-                  <span className="font-bold text-slate-800 dark:text-slate-100">{form}</span>
+                  <span className="mr-2 text-xs text-df-tx4">{pronoun}</span>
+                  <span className="font-bold text-df-tx">{form}</span>
                 </div>
               ))}
             </div>
           ) : (
-            <p className="text-sm font-medium text-slate-700 dark:text-slate-300">{formsOrStr as string}</p>
+            <p className="text-sm font-medium text-df-tx2">{formsOrStr as string}</p>
           )}
         </div>
       ))}
@@ -216,14 +216,14 @@ function RelatedPanel({ data }: { data: WordLookupResult }) {
     <div className="space-y-4">
       {Object.entries(byRelation).map(([relation, words]) => (
         <div key={relation}>
-          <h4 className="mb-2 text-[9px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500">
+          <h4 className="mb-2 text-[9px] font-black uppercase tracking-widest text-df-tx4">
             {relation}
           </h4>
           <div className="flex flex-wrap gap-2">
             {words.map((rw, i) => (
               <span
                 key={i}
-                className="rounded-lg border border-slate-200 bg-white px-3 py-1 text-sm font-medium text-slate-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300"
+                className="rounded-lg border border-df-line px-3 py-1 text-sm font-medium text-df-tx2 bg-df-s2"
               >
                 {rw.text}
               </span>
@@ -251,13 +251,13 @@ function SourcesPanel({ data }: { data: WordLookupResult }) {
       {sources.map((src) => (
         <div
           key={src}
-          className="flex items-start gap-3 rounded-xl border border-slate-100 p-3 dark:border-slate-800"
+          className="flex items-start gap-3 rounded-xl border border-df-line p-3"
         >
           <SourceBadge source={src} />
-          <p className="text-xs text-slate-500 dark:text-slate-400">{descriptions[src] ?? src}</p>
+          <p className="text-xs text-df-tx3">{descriptions[src] ?? src}</p>
         </div>
       ))}
-      <p className="pt-2 text-[10px] text-slate-300 dark:text-slate-600">
+      <p className="pt-2 text-[10px] text-df-tx4">
         {t('wordDetail.cacheHit', { hit: data.metadata.cacheHit ? 'Yes' : 'No', time: new Date(data.metadata.fetchedAt).toLocaleTimeString() })}
       </p>
     </div>
@@ -304,7 +304,7 @@ export function WordDetail({ word }: WordDetailProps) {
     if (loading) return <SkeletonBlock />;
     if (error) {
       return (
-        <p className="py-6 text-center text-xs font-medium text-rose-500">
+        <p className="py-6 text-center text-xs font-medium text-df-rose">
           {t('wordDetail.couldNotLoad', { error })}
         </p>
       );
@@ -323,11 +323,11 @@ export function WordDetail({ word }: WordDetailProps) {
   };
 
   return (
-    <div className="overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
+    <div className="overflow-hidden rounded-3xl border border-df-line shadow-sm bg-df-s1">
       {/* Tab bar — horizontally scrollable on mobile */}
       <div
         ref={tabBarRef}
-        className="flex overflow-x-auto border-b border-slate-100 scrollbar-none dark:border-slate-800"
+        className="flex overflow-x-auto border-b border-df-line scrollbar-none"
       >
         {visibleTabs.map((tab) => {
           const Icon = tab.icon;
@@ -339,8 +339,8 @@ export function WordDetail({ word }: WordDetailProps) {
               className={cn(
                 'flex shrink-0 items-center gap-1.5 border-b-2 px-4 py-3 text-[10px] font-bold uppercase tracking-widest transition-colors',
                 active
-                  ? 'border-indigo-600 text-indigo-600 dark:border-indigo-400 dark:text-indigo-400'
-                  : 'border-transparent text-slate-400 hover:text-slate-700 dark:text-slate-500 dark:hover:text-slate-300',
+                  ? 'border-df-coral text-df-coral dark:border-df-coral dark:text-df-coral'
+                  : 'border-transparent text-df-tx4 hover:text-df-tx2 dark:hover:text-df-tx4',
               )}
             >
               <Icon size={12} />

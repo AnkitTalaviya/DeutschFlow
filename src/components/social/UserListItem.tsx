@@ -18,7 +18,7 @@ export function UserAvatar({ user, size = 'md' }: { user: Pick<SocialUserSummary
     <img
       src={user.photoURL || `https://api.dicebear.com/7.x/avataaars/svg?seed=${user.uid}`}
       alt={user.displayName}
-      className={cn(sizes[size], 'shrink-0 object-cover bg-slate-100 dark:bg-slate-800')}
+      className={cn(sizes[size], 'shrink-0 object-cover bg-df-s2')}
     />
   );
 }
@@ -37,7 +37,7 @@ export function UserListItem({
   const statsVisible = canViewStats(user, currentUid === user.uid);
 
   return (
-    <div className="flex items-center gap-3 rounded-2xl border border-slate-100 bg-white p-3 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+    <div className="flex items-center gap-3 rounded-2xl border border-df-line p-3 shadow-sm bg-df-s1">
       <button
         type="button"
         onClick={() => onOpenProfile?.(user.uid)}
@@ -46,25 +46,25 @@ export function UserListItem({
         <UserAvatar user={user} />
         <div className="min-w-0 flex-1">
           <div className="flex min-w-0 items-center gap-2">
-            <p className="truncate text-sm font-black text-slate-900 dark:text-white">{user.displayName}</p>
+            <p className="truncate text-sm font-black text-df-tx">{user.displayName}</p>
             {followState.isMutual && (
-              <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-emerald-50 px-2 py-0.5 text-[9px] font-black uppercase tracking-widest text-emerald-600 dark:bg-emerald-950/30 dark:text-emerald-300">
+              <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-df-mint/10 px-2 py-0.5 text-[9px] font-black uppercase tracking-widest text-df-mint dark:text-df-mint">
                 <UserRoundCheck size={10} />
                 {t('social.mutual')}
               </span>
             )}
             {!followState.isFollowing && followState.followsMe && (
-              <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-amber-50 px-2 py-0.5 text-[9px] font-black uppercase tracking-widest text-amber-600 dark:bg-amber-950/30 dark:text-amber-300">
+              <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-df-amber/10 px-2 py-0.5 text-[9px] font-black uppercase tracking-widest text-df-amber dark:text-df-amber">
                 <Star size={10} />
                 {t('social.followsYou')}
               </span>
             )}
           </div>
-          <p className="mt-0.5 truncate text-xs font-bold text-indigo-600 dark:text-indigo-300">
+          <p className="mt-0.5 truncate text-xs font-bold text-df-coral">
             @{user.username || user.uid.slice(0, 8)}
           </p>
-          <div className="mt-1 flex flex-wrap items-center gap-2 text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-            <span className="text-indigo-600 dark:text-indigo-300">{user.level}</span>
+          <div className="mt-1 flex flex-wrap items-center gap-2 text-[10px] font-bold uppercase tracking-widest text-df-tx4">
+            <span className="text-df-coral">{user.level}</span>
             {statsVisible && (
               <>
                 <span>{(user.xp ?? 0).toLocaleString()} {t('common.xp')}</span>

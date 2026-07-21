@@ -39,7 +39,7 @@ export function DeleteAccountConfirm({ loading, error, onConfirm, onCancel }: Pr
         >
           <div className="flex items-center justify-between p-6 pb-4">
             <div className="flex items-center gap-3">
-              <div className="rounded-2xl bg-[#FF7A8A]/10 p-3 text-rose-600">
+              <div className="rounded-2xl bg-[#FF7A8A]/10 p-3 text-df-rose">
                 <AlertTriangle size={20} />
               </div>
               <h2 className="text-lg font-black text-df-tx">{t('settings.deleteAccount')}</h2>
@@ -55,9 +55,9 @@ export function DeleteAccountConfirm({ loading, error, onConfirm, onCancel }: Pr
           </div>
 
           <div className="space-y-4 px-6 pb-6">
-            <div className="rounded-2xl bg-[#FF7A8A]/10 p-4 text-sm text-rose-700 dark:text-[#FF7A8A]">
+            <div className="rounded-2xl bg-[#FF7A8A]/10 p-4 text-sm text-df-rose dark:text-[#FF7A8A]">
               <p className="font-black">{t('settings.deletePermanent')}</p>
-              <ul className="mt-2 space-y-1 font-medium text-rose-700 dark:text-[#FF7A8A]">
+              <ul className="mt-2 space-y-1 font-medium text-df-rose dark:text-[#FF7A8A]">
                 <li>• {t('settings.deleteDataFlashcards')}</li>
                 <li>• {t('settings.deleteDataGrammar')}</li>
                 <li>• {t('settings.deleteDataStories')}</li>
@@ -68,7 +68,7 @@ export function DeleteAccountConfirm({ loading, error, onConfirm, onCancel }: Pr
 
             <div className="space-y-2">
               <label className="text-xs font-black uppercase tracking-[0.18em] text-df-tx3">
-                {t('settings.deleteTypeWord')} <span className="text-rose-600">{CONFIRM_WORD}</span> {t('settings.deleteToConfirm')}
+                {t('settings.deleteTypeWord')} <span className="text-df-rose">{CONFIRM_WORD}</span> {t('settings.deleteToConfirm')}
               </label>
               <input
                 value={input}
@@ -77,12 +77,12 @@ export function DeleteAccountConfirm({ loading, error, onConfirm, onCancel }: Pr
                 placeholder={CONFIRM_WORD}
                 autoComplete="off"
                 spellCheck={false}
-                className="h-12 w-full rounded-2xl border border-df-line bg-df-s2 px-4 text-sm font-bold text-df-tx outline-none focus:border-rose-500 disabled:opacity-50"
+                className="h-12 w-full rounded-2xl border border-df-line bg-df-s2 px-4 text-sm font-bold text-df-tx outline-none focus:border-df-rose disabled:opacity-50"
               />
             </div>
 
             {error && (
-              <p className="rounded-xl bg-[#FF7A8A]/10 px-4 py-3 text-sm font-bold text-rose-600 dark:text-[#FF7A8A]">
+              <p className="rounded-xl bg-[#FF7A8A]/10 px-4 py-3 text-sm font-bold text-df-rose dark:text-[#FF7A8A]">
                 {error}
               </p>
             )}
@@ -101,7 +101,7 @@ export function DeleteAccountConfirm({ loading, error, onConfirm, onCancel }: Pr
                 className={cn(
                   'flex-1 rounded-2xl px-4 py-3 text-sm font-black text-white transition-all',
                   confirmed && !loading
-                    ? 'bg-rose-600 hover:bg-rose-700 active:scale-95'
+                    ? 'bg-df-rose hover:bg-df-rose/80 active:scale-95'
                     : 'cursor-not-allowed bg-df-s3 text-df-tx4',
                 )}
               >

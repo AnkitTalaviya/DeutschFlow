@@ -14,8 +14,8 @@ export function UnitList({ chapters, progressMap, recommendedChapterId, onSelect
 
   if (chapters.length === 0) {
     return (
-      <div className="rounded-3xl border border-dashed border-slate-200 bg-white p-6 text-center dark:border-slate-800 dark:bg-slate-900">
-        <p className="text-sm font-bold text-slate-500 dark:text-slate-400">{t('learnPath.noChaptersYet')}</p>
+      <div className="rounded-3xl border border-dashed border-df-line p-6 text-center bg-df-s1">
+        <p className="text-sm font-bold text-df-tx3">{t('learnPath.noChaptersYet')}</p>
       </div>
     );
   }

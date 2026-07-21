@@ -28,22 +28,22 @@ export function UserProfileCard({
   const mutualCount = (profile.followers ?? []).filter((uid) => currentFollowing.has(uid)).length;
 
   return (
-    <section className="rounded-[2rem] border border-slate-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+    <section className="rounded-[2rem] border border-df-line p-5 shadow-sm bg-df-s1">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
         <UserAvatar user={profile} size="lg" />
         <div className="min-w-0 flex-1">
-          <h2 className="wrap-anywhere text-2xl font-black tracking-tight text-slate-950 dark:text-white">{profile.displayName}</h2>
-          <p className="mt-1 text-sm font-bold text-indigo-600 dark:text-indigo-300">@{profile.username || profile.uid.slice(0, 8)}</p>
+          <h2 className="wrap-anywhere text-2xl font-black tracking-tight text-df-tx">{profile.displayName}</h2>
+          <p className="mt-1 text-sm font-bold text-df-coral">@{profile.username || profile.uid.slice(0, 8)}</p>
           <div className="mt-2 flex flex-wrap items-center gap-2">
-            <span className="rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+            <span className="rounded-full bg-df-coral/10 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-df-coral dark:text-df-coral">
               {profile.level}
             </span>
             {statsVisible && (
               <>
-                <span className="rounded-full bg-slate-100 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                <span className="rounded-full bg-df-s2 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-df-tx2">
                   {(profile.xp ?? 0).toLocaleString()} {t('common.xp')}
                 </span>
-                <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-amber-600 dark:bg-amber-950/40 dark:text-amber-300">
+                <span className="inline-flex items-center gap-1 rounded-full bg-df-amber/10 px-3 py-1 text-[10px] font-black uppercase tracking-[0.22em] text-df-amber dark:text-df-amber">
                   <Flame size={11} fill="currentColor" />
                   {profile.streak ?? 0}
                 </span>
@@ -59,31 +59,31 @@ export function UserProfileCard({
           type="button"
           onClick={onFollowers}
           disabled={!followersVisible}
-          className="rounded-2xl bg-slate-50 px-3 py-3 text-center dark:bg-slate-800"
+          className="rounded-2xl bg-df-s2 px-3 py-3 text-center"
         >
-          <p className="flex items-center justify-center gap-1 text-lg font-black text-slate-950 dark:text-white">
+          <p className="flex items-center justify-center gap-1 text-lg font-black text-df-tx">
             {followersVisible ? followersCount : <Lock size={16} />}
           </p>
-          <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">{t('social.followers')}</p>
+          <p className="text-[10px] font-black uppercase tracking-widest text-df-tx4">{t('social.followers')}</p>
         </button>
         <button
           type="button"
           onClick={onFollowing}
           disabled={!followingVisible}
-          className="rounded-2xl bg-slate-50 px-3 py-3 text-center dark:bg-slate-800"
+          className="rounded-2xl bg-df-s2 px-3 py-3 text-center"
         >
-          <p className="flex items-center justify-center gap-1 text-lg font-black text-slate-950 dark:text-white">
+          <p className="flex items-center justify-center gap-1 text-lg font-black text-df-tx">
             {followingVisible ? followingCount : <Lock size={16} />}
           </p>
-          <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">{t('social.following')}</p>
+          <p className="text-[10px] font-black uppercase tracking-widest text-df-tx4">{t('social.following')}</p>
         </button>
         {!isSelf && (
-          <div className="rounded-2xl bg-emerald-50 px-3 py-3 text-center dark:bg-emerald-950/20">
-            <p className="inline-flex items-center justify-center gap-1 text-lg font-black text-emerald-700 dark:text-emerald-300">
+          <div className="rounded-2xl bg-df-mint/10 px-3 py-3 text-center">
+            <p className="inline-flex items-center justify-center gap-1 text-lg font-black text-df-mint">
               <Users size={16} />
               {mutualCount}
             </p>
-            <p className="text-[10px] font-black uppercase tracking-widest text-emerald-600/70 dark:text-emerald-300/70">{t('social.mutual')}</p>
+            <p className="text-[10px] font-black uppercase tracking-widest text-df-mint/70 dark:text-df-mint/70">{t('social.mutual')}</p>
           </div>
         )}
       </div>

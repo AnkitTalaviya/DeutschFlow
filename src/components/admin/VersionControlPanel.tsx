@@ -113,8 +113,8 @@ export function VersionControlPanel() {
   if (!isAdmin(user?.email)) {
     return (
       <div className="flex flex-col items-center justify-center py-16 gap-4 text-center">
-        <Shield className="text-slate-300 dark:text-slate-700" size={48} />
-        <p className="text-slate-500 dark:text-slate-400 font-semibold text-sm">
+        <Shield className="text-df-tx4" size={48} />
+        <p className="text-df-tx3 font-semibold text-sm">
           Admin access required.
         </p>
       </div>
@@ -124,7 +124,7 @@ export function VersionControlPanel() {
   if (loading) {
     return (
       <div className="flex items-center justify-center py-16">
-        <div className="w-8 h-8 border-4 border-indigo-100 dark:border-slate-800 border-t-indigo-600 rounded-full animate-spin" />
+        <div className="w-8 h-8 border-4 border-df-coral/25 border-df-line border-t-indigo-600 rounded-full animate-spin" />
       </div>
     );
   }
@@ -134,14 +134,14 @@ export function VersionControlPanel() {
       {/* Header */}
       <div className="flex items-center justify-between">
         <div>
-          <h2 className="text-xl font-black text-slate-900 dark:text-white">Version Control</h2>
-          <p className="text-xs text-slate-400 font-semibold mt-0.5">
+          <h2 className="text-xl font-black text-df-tx">Version Control</h2>
+          <p className="text-xs text-df-tx4 font-semibold mt-0.5">
             Changes take effect immediately for all clients
           </p>
         </div>
         <button
           onClick={loadConfig}
-          className="flex items-center gap-1.5 text-xs font-bold text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
+          className="flex items-center gap-1.5 text-xs font-bold text-df-tx4 hover:text-df-coral dark:hover:text-df-coral transition-colors"
         >
           <RefreshCw size={14} />
           Refresh
@@ -150,9 +150,9 @@ export function VersionControlPanel() {
 
       {/* Error banner */}
       {errorMsg && (
-        <div className="flex items-start gap-2 rounded-2xl bg-rose-50 dark:bg-rose-900/20 border border-rose-200 dark:border-rose-800 p-3">
-          <AlertTriangle size={16} className="text-rose-500 mt-0.5 shrink-0" />
-          <p className="text-sm text-rose-700 dark:text-rose-300 font-medium">{errorMsg}</p>
+        <div className="flex items-start gap-2 rounded-2xl bg-df-rose/10 border border-df-rose/25 border-df-rose p-3">
+          <AlertTriangle size={16} className="text-df-rose mt-0.5 shrink-0" />
+          <p className="text-sm text-df-rose font-medium">{errorMsg}</p>
         </div>
       )}
 
@@ -192,10 +192,10 @@ export function VersionControlPanel() {
       <Section title="Update Policy" icon="🔒">
         <div className="flex items-center justify-between py-2">
           <div>
-            <p className="text-sm font-bold text-slate-800 dark:text-slate-100">
+            <p className="text-sm font-bold text-df-tx">
               Force update enabled
             </p>
-            <p className="text-xs text-slate-400 font-medium mt-0.5">
+            <p className="text-xs text-df-tx4 font-medium mt-0.5">
               When off, only soft prompts are shown — app is never blocked
             </p>
           </div>
@@ -203,8 +203,8 @@ export function VersionControlPanel() {
             onClick={() => set('forceUpdateEnabled', !config.forceUpdateEnabled)}
             className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors ${
               config.forceUpdateEnabled
-                ? 'bg-indigo-600'
-                : 'bg-slate-200 dark:bg-slate-700'
+                ? 'bg-df-coral'
+                : 'bg-df-s3'
             }`}
           >
             <span
@@ -246,7 +246,7 @@ export function VersionControlPanel() {
 
       {/* Last updated */}
       {config.updatedAt && (
-        <p className="text-xs text-slate-400 font-medium text-center">
+        <p className="text-xs text-df-tx4 font-medium text-center">
           Last saved: {new Date(config.updatedAt).toLocaleString()}
         </p>
       )}
@@ -255,7 +255,7 @@ export function VersionControlPanel() {
       <button
         onClick={handleSave}
         disabled={saveStatus === 'saving'}
-        className="w-full flex items-center justify-center gap-2 rounded-2xl bg-indigo-600 hover:bg-indigo-500 disabled:bg-indigo-300 dark:disabled:bg-indigo-900 text-white font-black py-4 text-sm transition-all active:scale-[0.98] shadow-lg shadow-indigo-600/25"
+        className="w-full flex items-center justify-center gap-2 rounded-2xl bg-df-coral hover:bg-df-coral/10 disabled:bg-df-coral/10 dark:disabled:bg-df-coral/10 text-white font-black py-4 text-sm transition-all active:scale-[0.98] shadow-lg shadow-indigo-600/25"
       >
         {saveStatus === 'saving' ? (
           <>
@@ -290,9 +290,9 @@ function Section({
   children: React.ReactNode;
 }) {
   return (
-    <div className="rounded-2xl bg-white dark:bg-slate-900 ring-1 ring-black/5 dark:ring-white/10 overflow-hidden">
-      <div className="px-4 py-3 bg-slate-50 dark:bg-slate-800/60 border-b border-slate-100 dark:border-slate-800">
-        <h3 className="text-xs font-black text-slate-600 dark:text-slate-300 uppercase tracking-wider">
+    <div className="rounded-2xl bg-df-s1 ring-1 ring-black/5 dark:ring-white/10 overflow-hidden">
+      <div className="px-4 py-3 bg-df-s2/60 border-b border-df-line">
+        <h3 className="text-xs font-black text-df-tx2 uppercase tracking-wider">
           {icon} {title}
         </h3>
       </div>
@@ -314,10 +314,10 @@ function Field({
 }) {
   return (
     <div className="space-y-1">
-      <label className="text-xs font-bold text-slate-500 dark:text-slate-400">
+      <label className="text-xs font-bold text-df-tx3">
         {label}
         {hint && (
-          <span className="ml-1.5 font-medium text-slate-400 dark:text-slate-600">
+          <span className="ml-1.5 font-medium text-df-tx4">
             — {hint}
           </span>
         )}
@@ -326,7 +326,7 @@ function Field({
         type="text"
         value={value}
         onChange={e => onChange(e.target.value)}
-        className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2.5 text-sm font-mono font-semibold text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all"
+        className="w-full rounded-xl border border-df-line bg-df-s2 px-3 py-2.5 text-sm font-mono font-semibold text-df-tx focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all"
       />
     </div>
   );
@@ -343,12 +343,12 @@ function TextareaField({
 }) {
   return (
     <div className="space-y-1">
-      <label className="text-xs font-bold text-slate-500 dark:text-slate-400">{label}</label>
+      <label className="text-xs font-bold text-df-tx3">{label}</label>
       <textarea
         value={value}
         onChange={e => onChange(e.target.value)}
         rows={3}
-        className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2.5 text-sm font-medium text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all resize-none"
+        className="w-full rounded-xl border border-df-line bg-df-s2 px-3 py-2.5 text-sm font-medium text-df-tx focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all resize-none"
       />
     </div>
   );

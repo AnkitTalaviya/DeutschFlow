@@ -133,14 +133,14 @@ export function Social({
     <div className={embedded ? 'space-y-5' : 'mx-auto max-w-2xl space-y-6 p-4 pb-28 sm:p-6 sm:pb-32'}>
       {!embedded && !onBack && (
         <header className="space-y-2">
-          <div className="inline-flex items-center gap-2 rounded-full border border-indigo-100 bg-indigo-50 px-3 py-1 dark:border-indigo-900/40 dark:bg-indigo-950/30">
-            <Users size={14} className="text-indigo-600 dark:text-indigo-300" />
-            <span className="text-[10px] font-black uppercase tracking-[0.22em] text-indigo-700 dark:text-indigo-300">
+          <div className="inline-flex items-center gap-2 rounded-full border border-df-coral/25 bg-df-coral/10 px-3 py-1">
+            <Users size={14} className="text-df-coral" />
+            <span className="text-[10px] font-black uppercase tracking-[0.22em] text-df-coral dark:text-df-coral">
               {t('social.socialLearning')}
             </span>
           </div>
-          <h1 className="text-3xl font-black tracking-tight text-slate-950 dark:text-white">{t('social.friends')}</h1>
-          <p className="text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+          <h1 className="text-3xl font-black tracking-tight text-df-tx">{t('social.friends')}</h1>
+          <p className="text-sm font-medium leading-relaxed text-df-tx3">
             {t('social.subtitle')}
           </p>
         </header>
@@ -151,14 +151,14 @@ export function Social({
           <button
             type="button"
             onClick={onBack}
-            className="flex h-11 w-11 items-center justify-center rounded-2xl border border-slate-200 bg-white text-slate-600 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
+            className="flex h-11 w-11 items-center justify-center rounded-2xl border border-df-line text-df-tx2 shadow-sm bg-df-s1"
             aria-label={t('common.back')}
           >
             <ArrowLeft size={19} />
           </button>
           <div>
-            <p className="text-xs font-black uppercase tracking-[0.2em] text-indigo-600 dark:text-indigo-300">{t('social.friends')}</p>
-            <h1 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">
+            <p className="text-xs font-black uppercase tracking-[0.2em] text-df-coral">{t('social.friends')}</p>
+            <h1 className="text-2xl font-black tracking-tight text-df-tx">
               {tab === 'people' ? t('social.peopleSearch') : t('social.league')}
             </h1>
           </div>
@@ -174,7 +174,7 @@ export function Social({
       )}
 
       {!lockedTab && (
-        <div className="grid grid-cols-2 gap-2 rounded-2xl bg-slate-100 p-1 dark:bg-slate-800">
+        <div className="grid grid-cols-2 gap-2 rounded-2xl bg-df-s2 p-1">
           {[
             { id: 'people' as const, label: t('social.people'), icon: UserSearch },
             { id: 'league' as const, label: t('social.league'), icon: Trophy },
@@ -186,8 +186,8 @@ export function Social({
               className={cn(
                 'flex min-h-11 items-center justify-center gap-2 rounded-xl text-[10px] font-black uppercase tracking-widest transition-all',
                 tab === id
-                  ? 'bg-white text-slate-950 shadow-sm dark:bg-slate-900 dark:text-white'
-                  : 'text-slate-400 hover:text-slate-700 dark:text-slate-500 dark:hover:text-slate-300',
+                  ? 'text-df-tx shadow-sm bg-df-s1'
+                  : 'text-df-tx4 hover:text-df-tx2 dark:hover:text-df-tx4',
               )}
             >
               <Icon size={15} />
@@ -201,25 +201,25 @@ export function Social({
         <section className="space-y-5">
           <form onSubmit={handleSearch} className="flex gap-2">
             <div className="relative flex-1">
-              <Search size={16} className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-300 dark:text-slate-600" />
+              <Search size={16} className="absolute left-4 top-1/2 -translate-y-1/2 text-df-tx4" />
               <input
                 value={searchQuery}
                 onChange={(event) => setSearchQuery(event.target.value)}
                 placeholder={t('social.searchNamePlaceholder')}
-                className="w-full rounded-2xl border border-slate-100 bg-white py-3 pl-11 pr-4 text-sm font-semibold text-slate-900 outline-none transition-colors focus:border-indigo-500 dark:border-slate-800 dark:bg-slate-900 dark:text-white"
+                className="w-full rounded-2xl border border-df-line py-3 pl-11 pr-4 text-sm font-semibold text-df-tx outline-none transition-colors focus:border-df-coral bg-df-s1"
               />
             </div>
             <button
               type="submit"
               disabled={searching || !searchQuery.trim()}
-              className="rounded-2xl bg-indigo-600 px-4 text-sm font-black text-white disabled:bg-slate-200 disabled:text-slate-400 dark:disabled:bg-slate-800"
+              className="rounded-2xl bg-df-coral px-4 text-sm font-black text-white disabled:bg-df-s3 disabled:text-df-tx4 dark:disabled:bg-df-s2"
             >
               {searching ? '...' : t('social.findBtn')}
             </button>
           </form>
 
           {searchError && (
-            <div className="rounded-2xl border border-rose-100 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-600 dark:border-rose-900/40 dark:bg-rose-950/20 dark:text-rose-300">
+            <div className="rounded-2xl border border-df-rose/25 bg-df-rose/10 px-4 py-3 text-sm font-medium text-df-rose dark:text-df-rose">
               {searchError}
             </div>
           )}
@@ -227,7 +227,7 @@ export function Social({
           <AnimatePresence>
             {searchResults.length > 0 && (
               <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} className="space-y-3">
-                <p className="px-1 text-[10px] font-black uppercase tracking-[0.22em] text-slate-400">{t('social.searchResults')}</p>
+                <p className="px-1 text-[10px] font-black uppercase tracking-[0.22em] text-df-tx4">{t('social.searchResults')}</p>
                 {searchResults.map((result) => (
                   <UserListItem key={result.uid} user={result} currentUid={user.uid} onOpenProfile={setOpenProfileUid} />
                 ))}
@@ -236,7 +236,7 @@ export function Social({
           </AnimatePresence>
 
           {searchResults.length === 0 && searchQuery.trim() && !searching && !searchError && (
-            <div className="rounded-[2rem] border border-dashed border-slate-200 bg-white p-6 text-center text-sm font-bold text-slate-400 dark:border-slate-800 dark:bg-slate-900">
+            <div className="rounded-[2rem] border border-dashed border-df-line p-6 text-center text-sm font-bold text-df-tx4 bg-df-s1">
               {t('social.noLearnersFound')}
             </div>
           )}
@@ -276,7 +276,7 @@ function LeagueTab({
     return (
       <div className="space-y-3">
         {[0, 1, 2, 3].map((index) => (
-          <div key={index} className="h-20 animate-pulse rounded-2xl bg-white dark:bg-slate-900" />
+          <div key={index} className="h-20 animate-pulse rounded-2xl bg-df-s1" />
         ))}
       </div>
     );
@@ -284,15 +284,15 @@ function LeagueTab({
 
   if (users.length === 0) {
     return (
-      <div className="rounded-[2rem] border border-dashed border-slate-200 bg-white p-8 text-center dark:border-slate-800 dark:bg-slate-900">
-        <Trophy size={36} className="mx-auto text-slate-300 dark:text-slate-700" />
-        <p className="mt-3 text-sm font-bold text-slate-500">{t('social.noLeagueEntries')}</p>
+      <div className="rounded-[2rem] border border-dashed border-df-line p-8 text-center bg-df-s1">
+        <Trophy size={36} className="mx-auto text-df-tx4" />
+        <p className="mt-3 text-sm font-bold text-df-tx3">{t('social.noLeagueEntries')}</p>
       </div>
     );
   }
 
   return (
-    <section className="overflow-hidden rounded-[2rem] border border-slate-100 bg-white p-2 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+    <section className="overflow-hidden rounded-[2rem] border border-df-line p-2 shadow-sm bg-df-s1">
       {users.map((entry, index) => (
         <button
           key={entry.uid}
@@ -300,20 +300,20 @@ function LeagueTab({
           onClick={() => onOpenProfile(entry.uid)}
           className={cn(
             'flex w-full items-center gap-3 rounded-[1.5rem] p-3 text-left transition-colors',
-            entry.uid === currentUid ? 'bg-indigo-600 text-white' : 'hover:bg-slate-50 dark:hover:bg-slate-800',
+            entry.uid === currentUid ? 'bg-df-coral text-white' : 'hover:bg-df-s2 dark:hover:bg-df-s2',
           )}
         >
-          <div className={cn('flex h-9 w-9 items-center justify-center rounded-xl text-sm font-black', entry.uid === currentUid ? 'bg-white/20' : 'bg-slate-100 text-slate-500 dark:bg-slate-800')}>
+          <div className={cn('flex h-9 w-9 items-center justify-center rounded-xl text-sm font-black', entry.uid === currentUid ? 'bg-white/20' : 'bg-df-s2 text-df-tx3')}>
             {index + 1}
           </div>
           <div className="min-w-0 flex-1">
-            <p className={cn('truncate font-black', entry.uid === currentUid ? 'text-white' : 'text-slate-900 dark:text-white')}>{entry.displayName}</p>
-            <p className={cn('text-[10px] font-black uppercase tracking-widest', entry.uid === currentUid ? 'text-indigo-100' : 'text-indigo-600 dark:text-indigo-300')}>
+            <p className={cn('truncate font-black', entry.uid === currentUid ? 'text-white' : 'text-df-tx')}>{entry.displayName}</p>
+            <p className={cn('text-[10px] font-black uppercase tracking-widest', entry.uid === currentUid ? 'text-df-coral' : 'text-df-coral')}>
               {entry.level}
             </p>
           </div>
           <div className="text-right">
-            <p className={cn('text-lg font-black leading-none', entry.uid === currentUid ? 'text-white' : 'text-indigo-600 dark:text-indigo-300')}>{(entry.xp ?? 0).toLocaleString()}</p>
+            <p className={cn('text-lg font-black leading-none', entry.uid === currentUid ? 'text-white' : 'text-df-coral')}>{(entry.xp ?? 0).toLocaleString()}</p>
             <p className={cn('inline-flex items-center gap-1 text-[10px] font-bold', entry.uid === currentUid ? 'text-orange-100' : 'text-orange-500')}>
               <Flame size={10} fill="currentColor" />
               {entry.streak ?? 0}

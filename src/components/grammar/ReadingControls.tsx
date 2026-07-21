@@ -13,15 +13,15 @@ interface ReadingControlsProps {
 export function ReadingControls({ prefs, onChange, onClose }: ReadingControlsProps) {
   const { t } = useTranslation();
   return (
-    <div className="rounded-[1.8rem] border border-slate-200 bg-white p-5 shadow-lg dark:border-slate-800 dark:bg-slate-900">
+    <div className="rounded-[1.8rem] border border-df-line p-5 shadow-lg bg-df-s1">
       <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2 text-slate-700 dark:text-slate-200">
+        <div className="flex items-center gap-2 text-df-tx2">
           <Type size={15} />
           <p className="text-sm font-black uppercase tracking-[0.2em]">{t('grammarTopic.readingSettings')}</p>
         </div>
         <button
           onClick={onClose}
-          className="rounded-xl bg-slate-100 p-2 text-slate-500 dark:bg-slate-800 dark:text-slate-300"
+          className="rounded-xl bg-df-s2 p-2 text-df-tx3 text-df-tx2"
           aria-label="Close reading settings"
         >
           <X size={14} />
@@ -31,7 +31,7 @@ export function ReadingControls({ prefs, onChange, onClose }: ReadingControlsPro
       <div className="mt-4 space-y-4">
         {/* Text size */}
         <div>
-          <p className="mb-2 text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
+          <p className="mb-2 text-[10px] font-black uppercase tracking-[0.2em] text-df-tx4">
             {t('grammarTopic.textSize')}
           </p>
           <div className="flex gap-2">
@@ -44,8 +44,8 @@ export function ReadingControls({ prefs, onChange, onClose }: ReadingControlsPro
                   className={cn(
                     'flex-1 rounded-xl py-2 text-sm font-black transition-colors',
                     prefs.textSize === size
-                      ? 'bg-indigo-600 text-white'
-                      : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300',
+                      ? 'bg-df-coral text-white'
+                      : 'bg-df-s2 text-df-tx2',
                   )}
                 >
                   {label}
@@ -57,7 +57,7 @@ export function ReadingControls({ prefs, onChange, onClose }: ReadingControlsPro
 
         {/* Line spacing */}
         <div>
-          <p className="mb-2 text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
+          <p className="mb-2 text-[10px] font-black uppercase tracking-[0.2em] text-df-tx4">
             {t('grammarTopic.lineSpacing')}
           </p>
           <div className="flex gap-2">
@@ -70,8 +70,8 @@ export function ReadingControls({ prefs, onChange, onClose }: ReadingControlsPro
                   className={cn(
                     'flex-1 rounded-xl py-2 text-[10px] font-black uppercase tracking-[0.12em] transition-colors',
                     prefs.lineSpacing === spacing
-                      ? 'bg-indigo-600 text-white'
-                      : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300',
+                      ? 'bg-df-coral text-white'
+                      : 'bg-df-s2 text-df-tx2',
                   )}
                 >
                   {label}
@@ -92,13 +92,13 @@ export function ReadingControls({ prefs, onChange, onClose }: ReadingControlsPro
             <button
               key={key}
               onClick={() => onChange({ [key]: !prefs[key] })}
-              className="flex w-full items-center justify-between rounded-xl bg-slate-50 px-4 py-2.5 dark:bg-slate-800"
+              className="flex w-full items-center justify-between rounded-xl bg-df-s2 px-4 py-2.5"
             >
-              <span className="text-sm font-bold text-slate-700 dark:text-slate-200">{label}</span>
+              <span className="text-sm font-bold text-df-tx2">{label}</span>
               <div
                 className={cn(
                   'relative h-5 w-9 rounded-full transition-colors',
-                  prefs[key] ? 'bg-indigo-600' : 'bg-slate-300 dark:bg-slate-600',
+                  prefs[key] ? 'bg-df-coral' : 'bg-slate-300 dark:bg-slate-600',
                 )}
               >
                 <div

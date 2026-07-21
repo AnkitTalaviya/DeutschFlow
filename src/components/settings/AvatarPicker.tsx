@@ -425,7 +425,7 @@ function VisualOptionPicker({
             className={cn(
               'relative aspect-square overflow-hidden rounded-2xl border-2 bg-df-s2 transition-all hover:-translate-y-0.5',
               value === option.value
-                ? 'border-indigo-600 shadow-lg shadow-indigo-600/25'
+                ? 'border-df-coral shadow-lg shadow-indigo-600/25'
                 : 'border-df-line hover:border-df-tx3',
             )}
           >
@@ -437,7 +437,7 @@ function VisualOptionPicker({
             />
             <span className="sr-only">{option.label}</span>
             {value === option.value && (
-              <span className="absolute right-1.5 top-1.5 flex h-5 w-5 items-center justify-center rounded-full bg-indigo-600 text-white shadow-sm">
+              <span className="absolute right-1.5 top-1.5 flex h-5 w-5 items-center justify-center rounded-full bg-df-coral text-white shadow-sm">
                 <Check size={12} />
               </span>
             )}
@@ -472,7 +472,7 @@ function ColorPicker({
             className={cn(
               'h-8 w-8 rounded-xl border-2 shadow-sm transition-transform hover:scale-105',
               value === option.value
-                ? 'border-indigo-600 ring-2 ring-indigo-600/30'
+                ? 'border-df-coral ring-2 ring-indigo-600/30'
                 : 'border-df-s1',
             )}
             style={{ backgroundColor: `#${option.value}` }}
@@ -587,7 +587,7 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
               className={cn(
                 'flex min-h-11 items-center justify-center gap-2 rounded-xl px-3 text-[10px] font-black uppercase tracking-widest transition-colors disabled:opacity-60',
                 mode === 'presets'
-                  ? 'bg-df-s1 text-indigo-500 shadow-sm'
+                  ? 'bg-df-s1 text-df-coral shadow-sm'
                   : 'text-df-tx3 hover:bg-df-s1/70',
               )}
             >
@@ -601,7 +601,7 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
               className={cn(
                 'flex min-h-11 items-center justify-center gap-2 rounded-xl px-3 text-[10px] font-black uppercase tracking-widest transition-colors disabled:opacity-60',
                 mode === 'studio'
-                  ? 'bg-df-s1 text-indigo-500 shadow-sm'
+                  ? 'bg-df-s1 text-df-coral shadow-sm'
                   : 'text-df-tx3 hover:bg-df-s1/70',
               )}
             >
@@ -623,7 +623,7 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
                       className={cn(
                         'min-h-10 rounded-xl px-2 text-[10px] font-black uppercase tracking-widest transition-colors disabled:opacity-60',
                         activeSection === section.id
-                          ? 'bg-df-s1 text-indigo-500 shadow-sm'
+                          ? 'bg-df-s1 text-df-coral shadow-sm'
                           : 'text-df-tx3 hover:bg-df-s1/70',
                       )}
                     >
@@ -643,14 +643,14 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
                       className={cn(
                         'relative aspect-square overflow-hidden rounded-2xl border-2 transition-all',
                         selected === url
-                          ? 'border-indigo-600 shadow-lg shadow-indigo-600/25'
+                          ? 'border-df-coral shadow-lg shadow-indigo-600/25'
                           : 'border-df-line hover:border-df-tx3',
                       )}
                     >
                       <img src={url} alt="" className="h-full w-full object-cover" />
                       {selected === url && (
-                        <span className="absolute inset-0 flex items-center justify-center bg-indigo-600/20">
-                          <Check size={16} className="text-indigo-600 drop-shadow-sm" />
+                        <span className="absolute inset-0 flex items-center justify-center bg-df-coral/20">
+                          <Check size={16} className="text-df-coral drop-shadow-sm" />
                         </span>
                       )}
                     </button>
@@ -683,7 +683,7 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
                         className={cn(
                           'min-h-11 rounded-2xl border px-2 text-[10px] font-black uppercase tracking-widest transition-colors',
                           studioConfig.presentation === option.id
-                            ? 'border-indigo-600 bg-indigo-600 text-white'
+                            ? 'border-df-coral bg-df-coral text-white'
                             : 'border-df-line bg-df-s2 text-df-tx3 hover:border-df-tx4',
                         )}
                       >
@@ -761,7 +761,7 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
               type="button"
               onClick={() => void handleConfirm()}
               disabled={saving || !urlToSave}
-              className="flex-1 rounded-2xl bg-indigo-600 py-3 text-sm font-black text-white transition-colors hover:bg-indigo-700 disabled:opacity-70 active:scale-95"
+              className="flex-1 rounded-2xl bg-df-coral py-3 text-sm font-black text-white transition-colors hover:bg-df-coral-dim disabled:opacity-70 active:scale-95"
             >
               {saving ? t('avatar.saving') : t('common.save')}
             </button>

@@ -37,7 +37,7 @@ export function ConsentGate({ onAccept }: ConsentGateProps) {
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-slate-950 px-5">
+    <div className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-df-bg px-5">
       {/* Logo */}
       <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-[1.4rem] bg-[#FF6B47] shadow-[0_4px_32px_rgba(255,107,71,0.5)]">
         <span className="text-2xl font-black text-white" style={{ fontFamily: "'Fraunces', Georgia, serif" }}>S</span>
@@ -47,15 +47,15 @@ export function ConsentGate({ onAccept }: ConsentGateProps) {
       <h1 className="text-center text-2xl font-black tracking-tight text-white">
         Before you continue
       </h1>
-      <p className="mt-2 max-w-xs text-center text-sm font-medium text-slate-400">
+      <p className="mt-2 max-w-xs text-center text-sm font-medium text-df-tx4">
         Please review and accept our policies to use Sprako AI.
       </p>
 
       {/* Consent rows */}
       <div className="mt-8 w-full max-w-sm space-y-3">
         <ConsentRow
-          icon={<Shield size={18} className="text-indigo-400" />}
-          iconBg="bg-indigo-950/60"
+          icon={<Shield size={18} className="text-df-coral" />}
+          iconBg="bg-df-coral/10"
           label="Privacy Policy"
           description="How we collect and protect your data"
           checked={privacyChecked}
@@ -63,8 +63,8 @@ export function ConsentGate({ onAccept }: ConsentGateProps) {
           onViewDoc={() => setViewing('privacy')}
         />
         <ConsentRow
-          icon={<FileText size={18} className="text-slate-400" />}
-          iconBg="bg-slate-800"
+          icon={<FileText size={18} className="text-df-tx4" />}
+          iconBg="bg-df-s2"
           label="Terms of Service"
           description="Rules and rights for using the app"
           checked={tosChecked}
@@ -82,7 +82,7 @@ export function ConsentGate({ onAccept }: ConsentGateProps) {
           'mt-8 flex w-full max-w-sm items-center justify-center gap-2 rounded-2xl py-4 text-sm font-black tracking-wide transition-all duration-200',
           canAccept && !loading
             ? 'bg-[#FF6B47] text-white shadow-[0_4px_20px_rgba(255,107,71,0.4)] active:scale-[0.97]'
-            : 'cursor-not-allowed bg-slate-800 text-slate-500',
+            : 'cursor-not-allowed bg-df-s2 text-df-tx3',
         )}
       >
         {loading ? (
@@ -96,7 +96,7 @@ export function ConsentGate({ onAccept }: ConsentGateProps) {
       </button>
 
       {/* Fine print */}
-      <p className="mt-4 max-w-xs text-center text-[11px] font-medium leading-relaxed text-slate-600">
+      <p className="mt-4 max-w-xs text-center text-[11px] font-medium leading-relaxed text-df-tx2">
         You must accept both policies to use Sprako AI. You can review them again
         anytime from Du → Legal.
       </p>
@@ -121,7 +121,7 @@ function ConsentRow({ icon, iconBg, label, description, checked, onToggle, onVie
         'flex items-center gap-3 rounded-2xl border p-4 transition-colors duration-150',
         checked
           ? 'border-[#FF6B47]/40 bg-[rgba(255,107,71,0.07)]'
-          : 'border-slate-800 bg-slate-900',
+          : 'border-df-line bg-df-s1',
       )}
     >
       {/* Checkbox */}
@@ -154,7 +154,7 @@ function ConsentRow({ icon, iconBg, label, description, checked, onToggle, onVie
           <p className="text-sm font-black text-white">
             I accept the {label}
           </p>
-          <p className="text-xs font-medium text-slate-500">{description}</p>
+          <p className="text-xs font-medium text-df-tx3">{description}</p>
         </div>
       </button>
 

@@ -14,7 +14,7 @@ export function DeleteAccountSection() {
       <button
         type="button"
         onClick={() => setShowConfirm(true)}
-        className="flex w-full items-center justify-between rounded-3xl border border-[#FF7A8A]/30 bg-df-s1 p-4 text-rose-600 shadow-sm transition-colors hover:bg-[#FF7A8A]/8"
+        className="flex w-full items-center justify-between rounded-3xl border border-[#FF7A8A]/30 bg-df-s1 p-4 text-df-rose shadow-sm transition-colors hover:bg-[#FF7A8A]/8"
       >
         <div className="flex items-center gap-3">
           <div className="rounded-2xl bg-[#FF7A8A]/10 p-3">

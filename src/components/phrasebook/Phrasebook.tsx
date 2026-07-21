@@ -147,24 +147,24 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
   return (
     <div className="mx-auto max-w-3xl space-y-6 p-4 pb-28 sm:p-6 sm:pb-32">
       <header className="flex items-center justify-between">
-        <h1 className="text-3xl font-black tracking-tight text-slate-950 dark:text-white">{t('phrasebook.title')}</h1>
+        <h1 className="text-3xl font-black tracking-tight text-df-tx">{t('phrasebook.title')}</h1>
         <button
           onClick={() => (onBack ? onBack() : setView('dashboard'))}
-          className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700"
+          className="rounded-2xl bg-df-s2 p-3 text-df-tx3 transition-colors hover:bg-df-s3 dark:hover:bg-slate-700"
           aria-label="Go back"
         >
           <ArrowLeft size={18} />
         </button>
       </header>
 
-      <section className="rounded-[2rem] border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <div className="flex items-center gap-3 rounded-[1.4rem] border border-slate-200 bg-slate-50 px-4 py-3 dark:border-slate-800 dark:bg-slate-950">
-          <Search size={16} className="text-slate-400" />
+      <section className="rounded-[2rem] border border-df-line p-5 shadow-sm bg-df-s1">
+        <div className="flex items-center gap-3 rounded-[1.4rem] border border-df-line bg-df-s2 px-4 py-3 bg-df-bg">
+          <Search size={16} className="text-df-tx4" />
           <input
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder={t('phrasebook.searchPlaceholder')}
-            className="w-full bg-transparent text-sm font-medium text-slate-900 outline-none placeholder:text-slate-400 dark:text-white"
+            className="w-full bg-transparent text-sm font-medium text-df-tx outline-none placeholder:text-df-tx4"
           />
         </div>
 
@@ -176,8 +176,8 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
               className={cn(
                 'shrink-0 rounded-full px-4 py-2 text-[10px] font-black uppercase tracking-[0.22em] transition-colors',
                 activeScenarioId === scenario.id
-                  ? 'bg-slate-950 text-white dark:bg-indigo-500'
-                  : 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-300',
+                  ? 'bg-df-bg text-white bg-df-coral/10'
+                  : 'bg-df-s2 text-df-tx3 text-df-tx2',
               )}
             >
               {t(`phrasebook.categories.${scenario.id}`, { defaultValue: scenario.label })}
@@ -186,12 +186,12 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
         </div>
       </section>
 
-      <section className="space-y-4 rounded-[2rem] border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <h2 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white">{t(`phrasebook.categories.${activeScenario.id}`, { defaultValue: activeScenario.label })}</h2>
+      <section className="space-y-4 rounded-[2rem] border border-df-line p-5 shadow-sm bg-df-s1">
+        <h2 className="text-2xl font-black tracking-tight text-df-tx">{t(`phrasebook.categories.${activeScenario.id}`, { defaultValue: activeScenario.label })}</h2>
 
         <div className="space-y-3">
           {loading ? (
-            <div className="flex items-center justify-center gap-3 rounded-[1.6rem] border border-slate-100 bg-slate-50 p-8 text-sm font-bold text-slate-500 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-400">
+            <div className="flex items-center justify-center gap-3 rounded-[1.6rem] border border-df-line bg-df-s2 p-8 text-sm font-bold text-df-tx3 bg-df-bg">
               <Loader2 size={18} className="animate-spin" />
               {t('phrasebook.loading')}
             </div>
@@ -202,30 +202,30 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
               return (
                 <div
                   key={phrase.id}
-                  className="rounded-[1.6rem] border border-slate-100 bg-slate-50 p-4 shadow-sm dark:border-slate-800 dark:bg-slate-950"
+                  className="rounded-[1.6rem] border border-df-line bg-df-s2 p-4 shadow-sm bg-df-bg"
                 >
                   <div className="flex items-start justify-between gap-3">
                     <div className="space-y-2">
                       <div className="flex flex-wrap items-center gap-2">
-                        <h3 className="text-xl font-black tracking-tight text-slate-950 dark:text-white">
+                        <h3 className="text-xl font-black tracking-tight text-df-tx">
                           {phrase.german}
                         </h3>
-                        <span className="rounded-full bg-white px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-slate-500 dark:bg-slate-900 dark:text-slate-300">
+                        <span className="rounded-full px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-df-tx3 bg-df-s1 text-df-tx2">
                           {phrase.level}
                         </span>
                       </div>
-                      <p className="text-sm font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+                      <p className="text-sm font-bold uppercase tracking-wide text-df-tx3">
                         {phrase.english}
                       </p>
                       {phrase.pronunciation && (
-                        <p className="text-xs font-medium text-slate-500 dark:text-slate-400">/{phrase.pronunciation}/</p>
+                        <p className="text-xs font-medium text-df-tx3">/{phrase.pronunciation}/</p>
                       )}
                     </div>
 
                     <div className="flex flex-col gap-2">
                       <button
                         onClick={() => speak(phrase.german, { lang: 'de-DE' })}
-                        className="rounded-2xl bg-white p-3 text-slate-600 shadow-sm transition-colors hover:text-indigo-600 dark:bg-slate-900 dark:text-slate-300 dark:hover:text-indigo-300"
+                        className="rounded-2xl p-3 text-df-tx2 shadow-sm transition-colors hover:text-df-coral bg-df-s1 dark:hover:text-df-coral"
                         aria-label={`Play pronunciation for ${phrase.german}`}
                       >
                         <Volume2 size={16} />
@@ -242,8 +242,8 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
                         className={cn(
                           'rounded-2xl p-3 shadow-sm transition-colors',
                           starred
-                            ? 'bg-amber-100 text-amber-600 dark:bg-amber-950/40 dark:text-amber-300'
-                            : 'bg-white text-slate-400 hover:text-amber-500 dark:bg-slate-900 dark:text-slate-400',
+                            ? 'bg-df-amber/10 text-df-amber dark:text-df-amber'
+                            : 'text-df-tx4 hover:text-df-amber bg-df-s1 text-df-tx3',
                         )}
                         aria-label={starred ? `Remove ${phrase.german} from phrasebook stars` : `Star ${phrase.german}`}
                       >
@@ -252,7 +252,7 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
                       <button
                         onClick={() => void handleSavePhrase(phrase.id)}
                         disabled={savingPhraseId === phrase.id}
-                        className="rounded-2xl bg-slate-950 p-3 text-white transition-colors hover:bg-slate-800 disabled:bg-slate-300 dark:bg-indigo-500 dark:hover:bg-indigo-400 dark:disabled:bg-slate-700"
+                        className="rounded-2xl bg-df-bg p-3 text-white transition-colors hover:bg-df-s2 disabled:bg-slate-300 hover:bg-df-coral-dim dark:disabled:bg-slate-700"
                         aria-label={`Add ${phrase.german} to flashcards`}
                       >
                         {savingPhraseId === phrase.id ? <Check size={16} /> : <Plus size={16} />}
@@ -266,7 +266,7 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
         </div>
 
         {!loading && filteredPhrases.length === 0 && (
-          <div className="rounded-[1.6rem] border border-dashed border-slate-200 px-4 py-8 text-center text-sm font-medium text-slate-500 dark:border-slate-700 dark:text-slate-400">
+          <div className="rounded-[1.6rem] border border-dashed border-df-line px-4 py-8 text-center text-sm font-medium text-df-tx3">
             {t('phrasebook.comingSoon')}
           </div>
         )}

@@ -46,7 +46,7 @@ function parseTipText(text: string, onSpeak: (w: string) => void) {
         type="button"
         onClick={() => onSpeak(seg)}
         title={`Hear: ${seg}`}
-        className="inline-flex items-center gap-0.5 mx-0.5 rounded-md bg-slate-100 px-1.5 py-0.5 font-mono text-xs font-bold text-slate-800 dark:bg-slate-700 dark:text-slate-200 hover:bg-indigo-50 hover:text-indigo-700 dark:hover:bg-indigo-950/40 dark:hover:text-indigo-300 transition-colors"
+        className="inline-flex items-center gap-0.5 mx-0.5 rounded-md bg-df-s2 px-1.5 py-0.5 font-mono text-xs font-bold text-df-tx bg-df-s3 text-df-tx2 hover:bg-df-coral/10 hover:text-df-coral dark:hover:bg-df-coral/10 dark:hover:text-df-coral transition-colors"
       >
         {seg} <Volume2 size={9} className="opacity-50" />
       </button>
@@ -58,18 +58,18 @@ function parseTipText(text: string, onSpeak: (w: string) => void) {
 
 function Skeleton() {
   return (
-    <div className="rounded-[2rem] border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 space-y-4 animate-pulse">
+    <div className="rounded-[2rem] border border-df-line p-5 shadow-sm bg-df-s1 space-y-4 animate-pulse">
       <div className="flex items-center gap-3">
-        <div className="h-9 w-9 rounded-2xl bg-slate-100 dark:bg-slate-800" />
+        <div className="h-9 w-9 rounded-2xl bg-df-s2" />
         <div className="space-y-1.5 flex-1">
-          <div className="h-3 w-24 rounded bg-slate-100 dark:bg-slate-800" />
-          <div className="h-5 w-48 rounded bg-slate-100 dark:bg-slate-800" />
+          <div className="h-3 w-24 rounded bg-df-s2" />
+          <div className="h-5 w-48 rounded bg-df-s2" />
         </div>
       </div>
       <div className="space-y-2">
-        <div className="h-3 w-full rounded bg-slate-100 dark:bg-slate-800" />
-        <div className="h-3 w-5/6 rounded bg-slate-100 dark:bg-slate-800" />
-        <div className="h-3 w-4/6 rounded bg-slate-100 dark:bg-slate-800" />
+        <div className="h-3 w-full rounded bg-df-s2" />
+        <div className="h-3 w-5/6 rounded bg-df-s2" />
+        <div className="h-3 w-4/6 rounded bg-df-s2" />
       </div>
     </div>
   );
@@ -89,14 +89,14 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
 
   if (state === 'no-ai') {
     return (
-      <div className="rounded-[2rem] border border-dashed border-slate-200 bg-white p-5 dark:border-slate-700 dark:bg-slate-900">
+      <div className="rounded-[2rem] border border-dashed border-df-line p-5 bg-df-s1">
         <div className="flex items-center gap-3">
-          <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+          <div className="rounded-2xl bg-df-coral/10 p-3 text-df-coral dark:text-df-coral">
             <Sparkles size={18} />
           </div>
           <div>
-            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('tips.dailyTipLabel')}</p>
-            <p className="text-sm font-black text-slate-900 dark:text-white">{t('tips.setupAiKey')}</p>
+            <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">{t('tips.dailyTipLabel')}</p>
+            <p className="text-sm font-black text-df-tx">{t('tips.setupAiKey')}</p>
           </div>
         </div>
       </div>
@@ -133,21 +133,21 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
         initial={{ opacity: 0, y: 8 }}
         animate={{ opacity: 1, y: 0 }}
         exit={{ opacity: 0, y: -8 }}
-        className="rounded-[2rem] border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900 overflow-hidden"
+        className="rounded-[2rem] border border-df-line shadow-sm bg-df-s1 overflow-hidden"
       >
         {/* Header */}
         <div className="flex items-center justify-between gap-3 p-5 pb-4">
           <div className="flex items-center gap-3 min-w-0">
-            <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300 shrink-0">
+            <div className="rounded-2xl bg-df-coral/10 p-3 text-df-coral dark:text-df-coral shrink-0">
               <Sparkles size={18} />
             </div>
             <div className="min-w-0">
-              <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('tips.dailyTip')}</p>
+              <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">{t('tips.dailyTip')}</p>
               <div className="mt-0.5 flex items-center gap-2 flex-wrap">
-                <span className="inline-flex items-center gap-1 rounded-full bg-indigo-50 px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+                <span className="inline-flex items-center gap-1 rounded-full bg-df-coral/10 px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-df-coral dark:text-df-coral">
                   {tip.level}
                 </span>
-                <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                <span className="inline-flex items-center gap-1 rounded-full bg-df-s2 px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-df-tx2">
                   {meta.emoji} {meta.label}
                 </span>
               </div>
@@ -155,7 +155,7 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
           </div>
           <button
             onClick={() => setView('daily-tips')}
-            className="shrink-0 rounded-2xl border border-slate-200 p-2 text-slate-400 hover:text-indigo-600 dark:border-slate-700 dark:text-slate-500 dark:hover:text-indigo-300 transition-colors"
+            className="shrink-0 rounded-2xl border border-df-line p-2 text-df-tx4 hover:text-df-coral dark:hover:text-df-coral transition-colors"
             title={t('tips.viewTipHistory')}
           >
             <History size={16} />
@@ -165,13 +165,13 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
         {/* Tip body */}
         <div className="px-5 space-y-4">
           <div className="flex items-start gap-2">
-            <h3 className="text-xl font-black tracking-tight text-slate-950 dark:text-white leading-snug flex-1">
+            <h3 className="text-xl font-black tracking-tight text-df-tx leading-snug flex-1">
               {tip.title}
             </h3>
             {isAudioCategory && (
               <button
                 onClick={() => speak(tip.title)}
-                className="shrink-0 mt-0.5 rounded-xl p-1.5 text-slate-400 hover:text-rose-500 dark:text-slate-500 dark:hover:text-rose-400 transition-colors"
+                className="shrink-0 mt-0.5 rounded-xl p-1.5 text-df-tx4 hover:text-df-rose dark:hover:text-df-rose transition-colors"
                 title="Hear pronunciation"
               >
                 <Volume2 size={16} />
@@ -179,7 +179,7 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
             )}
           </div>
 
-          <p className="text-sm font-medium leading-relaxed text-slate-600 dark:text-slate-300">
+          <p className="text-sm font-medium leading-relaxed text-df-tx2">
             {parseTipText(tip.tip, speak)}
           </p>
 
@@ -187,20 +187,20 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
           {tip.examples.length > 0 && (
             <div className="space-y-2">
               {tip.examples.map((ex, i) => (
-                <div key={i} className="rounded-2xl bg-slate-50 px-4 py-3 dark:bg-slate-800">
+                <div key={i} className="rounded-2xl bg-df-s2 px-4 py-3">
                   <div className="flex items-center justify-between gap-2">
-                    <p className="font-black text-slate-900 dark:text-white text-sm">{ex.german}</p>
+                    <p className="font-black text-df-tx text-sm">{ex.german}</p>
                     <button
                       onClick={() => speak(ex.german)}
-                      className="shrink-0 rounded-xl p-1.5 text-slate-400 hover:text-indigo-600 dark:text-slate-500 dark:hover:text-indigo-300 transition-colors"
+                      className="shrink-0 rounded-xl p-1.5 text-df-tx4 hover:text-df-coral dark:hover:text-df-coral transition-colors"
                       title="Hear pronunciation"
                     >
                       <Volume2 size={14} />
                     </button>
                   </div>
-                  <p className="text-xs font-medium text-slate-500 dark:text-slate-400 mt-0.5">{ex.english}</p>
+                  <p className="text-xs font-medium text-df-tx3 mt-0.5">{ex.english}</p>
                   {ex.note && (
-                    <p className="text-[11px] font-bold text-indigo-500 dark:text-indigo-300 mt-1">{ex.note}</p>
+                    <p className="text-[11px] font-bold text-df-coral dark:text-df-coral mt-1">{ex.note}</p>
                   )}
                 </div>
               ))}
@@ -209,37 +209,37 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
 
           {/* Memory trick */}
           {tip.memoryTrick && (
-            <div className="flex gap-3 rounded-2xl bg-amber-50 px-4 py-3 dark:bg-amber-950/20">
-              <Lightbulb size={16} className="text-amber-500 dark:text-amber-400 shrink-0 mt-0.5" />
+            <div className="flex gap-3 rounded-2xl bg-df-amber/10 px-4 py-3">
+              <Lightbulb size={16} className="text-df-amber dark:text-df-amber shrink-0 mt-0.5" />
               <div>
-                <p className="text-[10px] font-black uppercase tracking-wider text-amber-600 dark:text-amber-400">{t('tips.memoryTrick')}</p>
-                <p className="text-xs font-medium text-amber-800 dark:text-amber-200 mt-1 leading-relaxed">{parseTipText(tip.memoryTrick, speak)}</p>
+                <p className="text-[10px] font-black uppercase tracking-wider text-df-amber">{t('tips.memoryTrick')}</p>
+                <p className="text-xs font-medium text-df-amber mt-1 leading-relaxed">{parseTipText(tip.memoryTrick, speak)}</p>
               </div>
             </div>
           )}
 
           {/* Pro tip */}
           {tip.proTip && (
-            <div className="flex gap-3 rounded-2xl bg-indigo-50 px-4 py-3 dark:bg-indigo-950/20">
-              <Zap size={16} className="text-indigo-500 dark:text-indigo-400 shrink-0 mt-0.5" />
+            <div className="flex gap-3 rounded-2xl bg-df-coral/10 px-4 py-3">
+              <Zap size={16} className="text-df-coral dark:text-df-coral shrink-0 mt-0.5" />
               <div>
-                <p className="text-[10px] font-black uppercase tracking-wider text-indigo-600 dark:text-indigo-400">{t('tips.proTip')}</p>
-                <p className="text-xs font-medium text-indigo-800 dark:text-indigo-200 mt-1 leading-relaxed">{parseTipText(tip.proTip, speak)}</p>
+                <p className="text-[10px] font-black uppercase tracking-wider text-df-coral">{t('tips.proTip')}</p>
+                <p className="text-xs font-medium text-df-coral mt-1 leading-relaxed">{parseTipText(tip.proTip, speak)}</p>
               </div>
             </div>
           )}
         </div>
 
         {/* Footer actions */}
-        <div className="flex items-center gap-2 p-5 pt-4 border-t border-slate-100 dark:border-slate-800 mt-4">
+        <div className="flex items-center gap-2 p-5 pt-4 border-t border-df-line mt-4">
           {/* Helpful */}
           <button
             onClick={() => handleRate(true)}
             className={cn(
               'flex items-center gap-1.5 rounded-2xl px-3 py-2 text-xs font-black transition-colors',
               rateState === 'helpful'
-                ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300'
-                : 'bg-slate-100 text-slate-500 hover:bg-emerald-50 hover:text-emerald-600 dark:bg-slate-800 dark:text-slate-400',
+                ? 'bg-df-mint/10 text-df-mint dark:text-df-mint'
+                : 'bg-df-s2 text-df-tx3 hover:bg-df-mint/10 hover:text-df-mint',
             )}
           >
             <ThumbsUp size={13} />
@@ -250,8 +250,8 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
             className={cn(
               'flex items-center gap-1.5 rounded-2xl px-3 py-2 text-xs font-black transition-colors',
               rateState === 'not-helpful'
-                ? 'bg-rose-100 text-rose-700 dark:bg-rose-950/40 dark:text-rose-300'
-                : 'bg-slate-100 text-slate-500 hover:bg-rose-50 hover:text-rose-600 dark:bg-slate-800 dark:text-slate-400',
+                ? 'bg-df-rose/10 text-df-rose dark:text-df-rose'
+                : 'bg-df-s2 text-df-tx3 hover:bg-df-rose/10 hover:text-df-rose',
             )}
           >
             <ThumbsDown size={13} />
@@ -265,8 +265,8 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
             className={cn(
               'rounded-2xl p-2 transition-colors',
               tip.saved
-                ? 'text-indigo-600 dark:text-indigo-300'
-                : 'text-slate-400 hover:text-indigo-600 dark:text-slate-500 dark:hover:text-indigo-300',
+                ? 'text-df-coral'
+                : 'text-df-tx4 hover:text-df-coral dark:hover:text-df-coral',
             )}
             title={tip.saved ? t('tips.removeBookmark') : t('tips.bookmark')}
           >
@@ -276,12 +276,12 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
           {/* Share */}
           <button
             onClick={handleShare}
-            className="rounded-2xl p-2 text-slate-400 hover:text-indigo-600 dark:text-slate-500 dark:hover:text-indigo-300 transition-colors relative"
+            className="rounded-2xl p-2 text-df-tx4 hover:text-df-coral dark:hover:text-df-coral transition-colors relative"
             title={t('tips.share')}
           >
             <Share2 size={18} />
             {sharing && (
-              <span className="absolute -top-7 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-lg bg-slate-900 px-2 py-1 text-[10px] font-bold text-white dark:bg-white dark:text-slate-900">
+              <span className="absolute -top-7 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-lg bg-df-s1 px-2 py-1 text-[10px] font-bold text-white dark:bg-white dark:text-df-tx">
                 {t('tips.copied')}
               </span>
             )}
@@ -290,7 +290,7 @@ export function DailyTipCard({ setView }: { setView: (v: AppView) => void }) {
           {/* Regenerate */}
           <button
             onClick={regenerate}
-            className="rounded-2xl p-2 text-slate-400 hover:text-indigo-600 dark:text-slate-500 dark:hover:text-indigo-300 transition-colors"
+            className="rounded-2xl p-2 text-df-tx4 hover:text-df-coral dark:hover:text-df-coral transition-colors"
             title={t('tips.newTip')}
           >
             <RefreshCw size={18} />

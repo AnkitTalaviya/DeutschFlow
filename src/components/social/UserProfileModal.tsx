@@ -70,21 +70,21 @@ export function UserProfileModal({
 
   return (
     <>
-      <div className="fixed inset-0 z-[85] flex items-end justify-center bg-slate-950/45 p-3 backdrop-blur-sm sm:items-center">
+      <div className="fixed inset-0 z-[85] flex items-end justify-center bg-df-bg/45 p-3 backdrop-blur-sm sm:items-center">
         <motion.section
           initial={{ y: 40, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: 40, opacity: 0 }}
-          className="max-h-[86dvh] w-full max-w-xl overflow-y-auto rounded-[2rem] border border-slate-100 bg-slate-50 p-4 shadow-2xl dark:border-slate-800 dark:bg-slate-950"
+          className="max-h-[86dvh] w-full max-w-xl overflow-y-auto rounded-[2rem] border border-df-line bg-df-s2 p-4 shadow-2xl bg-df-bg"
         >
           <div className="mb-3 flex justify-end">
-            <button type="button" onClick={onClose} className="rounded-2xl bg-white p-2.5 text-slate-500 shadow-sm dark:bg-slate-900 dark:text-slate-300">
+            <button type="button" onClick={onClose} className="rounded-2xl p-2.5 text-df-tx3 shadow-sm bg-df-s1 text-df-tx2">
               <X size={18} />
             </button>
           </div>
 
           {loading ? (
-            <div className="h-56 animate-pulse rounded-[2rem] bg-white dark:bg-slate-900" />
+            <div className="h-56 animate-pulse rounded-[2rem] bg-df-s1" />
           ) : profile ? (
             <div className="space-y-4">
               <UserProfileCard
@@ -94,9 +94,9 @@ export function UserProfileModal({
               />
 
               {canSeeWords && (
-                <section className="rounded-[2rem] border border-slate-100 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+                <section className="rounded-[2rem] border border-df-line p-5 bg-df-s1">
                   <div className="flex items-center justify-between gap-3">
-                    <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400">{t('social.learnedToday')}</p>
+                    <p className="text-[10px] font-black uppercase tracking-[0.22em] text-df-tx4">{t('social.learnedToday')}</p>
                     {todayWords.length > 0 && onLearnWords && (
                       <button
                         type="button"
@@ -109,7 +109,7 @@ export function UserProfileModal({
                           onClose();
                           onLearnWords();
                         }}
-                        className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-50 px-3 py-1.5 text-[10px] font-black uppercase tracking-wider text-indigo-600 transition-colors hover:bg-indigo-100 dark:bg-indigo-950/40 dark:text-indigo-300 dark:hover:bg-indigo-950/60"
+                        className="inline-flex items-center gap-1.5 rounded-xl bg-df-coral/10 px-3 py-1.5 text-[10px] font-black uppercase tracking-wider text-df-coral transition-colors hover:bg-df-coral/10 dark:text-df-coral dark:hover:bg-df-coral/10"
                       >
                         <GraduationCap size={12} />
                         {t('social.learnTheseWords')}
@@ -125,7 +125,7 @@ export function UserProfileModal({
                       ))}
                     </div>
                   ) : (
-                    <p className="mt-3 rounded-2xl border border-dashed border-slate-200 bg-slate-50 px-4 py-3 text-xs font-bold text-slate-400 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-500">
+                    <p className="mt-3 rounded-2xl border border-dashed border-df-line bg-df-s2 px-4 py-3 text-xs font-bold text-df-tx4 bg-df-bg">
                       {t('social.noWordsSharedToday')}
                     </p>
                   )}
@@ -133,16 +133,16 @@ export function UserProfileModal({
               )}
 
               {canSeeWords && completedGrammarTopics.length > 0 && (
-                <section className="rounded-[2rem] border border-slate-100 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+                <section className="rounded-[2rem] border border-df-line p-5 bg-df-s1">
                   <div className="flex items-center gap-2">
-                    <BookOpen size={13} className="text-slate-400" />
-                    <p className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400">{t('social.grammarCompleted')}</p>
+                    <BookOpen size={13} className="text-df-tx4" />
+                    <p className="text-[10px] font-black uppercase tracking-[0.22em] text-df-tx4">{t('social.grammarCompleted')}</p>
                   </div>
                   <div className="mt-3 flex flex-wrap gap-2">
                     {completedGrammarTopics.slice(0, 10).map((title) => (
                       <span
                         key={title}
-                        className="rounded-full bg-amber-50 px-3 py-1.5 text-xs font-bold text-amber-700 dark:bg-amber-950/30 dark:text-amber-300"
+                        className="rounded-full bg-df-amber/10 px-3 py-1.5 text-xs font-bold text-df-amber dark:text-df-amber"
                       >
                         {title}
                       </span>
@@ -152,15 +152,15 @@ export function UserProfileModal({
               )}
             </div>
           ) : (
-            <div className="rounded-[2rem] bg-white p-8 text-center dark:bg-slate-900">
-              <p className="text-sm font-bold text-slate-500">{t('social.profileNotFound')}</p>
+            <div className="rounded-[2rem] p-8 text-center bg-df-s1">
+              <p className="text-sm font-bold text-df-tx3">{t('social.profileNotFound')}</p>
             </div>
           )}
         </motion.section>
       </div>
 
       {profile && activeList && (
-        <div className="fixed inset-0 z-[90] overflow-y-auto bg-slate-50 dark:bg-slate-950">
+        <div className="fixed inset-0 z-[90] overflow-y-auto bg-df-s2 bg-df-bg">
           <SocialListPage
             profile={profile}
             type={activeList}

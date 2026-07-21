@@ -28,10 +28,10 @@ export function SRSDifficultyButtons({
           onClick={onFlip}
           disabled={disabled}
           className={cn(
-            'flex w-full items-center justify-center rounded-2xl border border-slate-200 bg-white py-4 text-[11px] font-black uppercase tracking-[0.22em] text-slate-600 shadow-sm transition-all',
-            'hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-md active:scale-[0.98]',
+            'flex w-full items-center justify-center rounded-2xl border border-df-line bg-white py-4 text-[11px] font-black uppercase tracking-[0.22em] text-df-tx2 shadow-sm transition-all',
+            'hover:-translate-y-0.5 hover:border-df-line hover:shadow-md active:scale-[0.98]',
             'disabled:opacity-50 disabled:shadow-none',
-            'dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300',
+            'border-df-line bg-df-s1 text-df-tx2',
           )}
           aria-label="Flip card to see answer"
         >
@@ -48,8 +48,8 @@ export function SRSDifficultyButtons({
             disabled={disabled}
             className={cn(
               'flex flex-col items-center justify-center gap-1 rounded-2xl py-4 shadow-lg transition-all active:scale-[0.97]',
-              'bg-amber-400 text-amber-900 shadow-amber-400/30',
-              'hover:-translate-y-0.5 hover:bg-amber-500 hover:shadow-amber-500/35',
+              'bg-df-amber/10 text-df-amber shadow-amber-400/30',
+              'hover:-translate-y-0.5 hover:bg-df-amber hover:shadow-amber-500/35',
               'disabled:opacity-50 disabled:shadow-none disabled:translate-y-0',
             )}
             aria-label={`Mark ${item.word} as Hard — save and review in a future session`}
@@ -63,8 +63,8 @@ export function SRSDifficultyButtons({
             disabled={disabled}
             className={cn(
               'flex items-center justify-center rounded-2xl py-4 shadow-lg transition-all active:scale-[0.97]',
-              'bg-emerald-500 text-white shadow-emerald-500/30',
-              'hover:-translate-y-0.5 hover:bg-emerald-600 hover:shadow-emerald-600/35',
+              'bg-df-mint text-white shadow-emerald-500/30',
+              'hover:-translate-y-0.5 hover:bg-df-mint hover:shadow-emerald-600/35',
               'disabled:opacity-50 disabled:shadow-none disabled:translate-y-0',
             )}
             aria-label={`Mark ${item.word} as Known — skip without saving`}

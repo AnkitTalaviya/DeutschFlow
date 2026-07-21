@@ -57,11 +57,11 @@ export function XpToast({ award }: XpToastProps) {
             animate={{ opacity: 1, y: 0,   scale: 1    }}
             exit={{    opacity: 0, y: -10,  scale: 0.92 }}
             transition={{ type: 'spring', stiffness: 420, damping: 30 }}
-            className="flex items-center gap-2 rounded-full bg-slate-900/90 px-4 py-2.5 shadow-2xl shadow-black/25 backdrop-blur-md dark:bg-white/10 dark:shadow-black/50"
+            className="flex items-center gap-2 rounded-full bg-df-s1/90 px-4 py-2.5 shadow-2xl shadow-black/25 backdrop-blur-md dark:bg-white/10 dark:shadow-black/50"
           >
             <Zap
               size={15}
-              className="shrink-0 fill-amber-400 text-amber-400"
+              className="shrink-0 fill-amber-400 text-df-amber"
             />
             <span className="text-sm font-bold leading-none text-white">
               {t('xp.plusXp', { xp: current.award.finalXp })}

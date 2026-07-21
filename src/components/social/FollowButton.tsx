@@ -47,15 +47,15 @@ export function FollowButton({ targetUid, compact = false }: { targetUid: string
           'inline-flex items-center justify-center gap-2 rounded-2xl font-black uppercase tracking-[0.16em] transition-all disabled:cursor-not-allowed disabled:opacity-60',
           compact ? 'px-3 py-2 text-[9px]' : 'px-4 py-3 text-[10px]',
           isActive
-            ? 'border border-slate-200 bg-white text-slate-700 hover:border-rose-200 hover:bg-rose-50 hover:text-rose-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-rose-900/60 dark:hover:bg-rose-950/30 dark:hover:text-rose-300'
-            : 'bg-indigo-600 text-white shadow-lg shadow-indigo-500/20 hover:bg-indigo-700 dark:shadow-none',
+            ? 'border border-df-line text-df-tx2 hover:border-df-rose/25 hover:bg-df-rose/10 hover:text-df-rose bg-df-s1 dark:hover:border-df-rose/25 dark:hover:bg-df-rose/10 dark:hover:text-df-rose'
+            : 'bg-df-coral text-white shadow-lg shadow-indigo-500/20 hover:bg-df-coral-dim dark:shadow-none',
         )}
       >
         <Icon size={compact ? 13 : 15} className={followState.pending ? 'animate-spin' : undefined} />
         <span className="group-hover:hidden">{label}</span>
         {isActive && <X size={compact ? 12 : 14} className="hidden" />}
       </button>
-      {followState.error && <p className="text-[10px] font-medium text-rose-500">{followState.error}</p>}
+      {followState.error && <p className="text-[10px] font-medium text-df-rose">{followState.error}</p>}
     </div>
   );
 }
