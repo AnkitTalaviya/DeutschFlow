@@ -1,4 +1,8 @@
-import { GoogleGenAI } from '@google/genai';
+// Loaded on first use — see the note in geminiClient.ts. Only BYOK users ever
+// reach key validation, so the SDK stays out of the entry chunk.
+async function loadGenAI() {
+  return import('@google/genai');
+}
 
 import { classifyGeminiConnectionError } from './geminiErrors';
 import type { AIConnectionCheckResult, AIKeyValidationResult, AIValidationState } from './types';
@@ -24,6 +28,7 @@ export async function validateGeminiApiKey({
   apiKey: string;
   model: string;
 }): Promise<AIConnectionCheckResult> {
+  const { GoogleGenAI } = await loadGenAI();
   const ai = new GoogleGenAI({ apiKey });
 
   try {

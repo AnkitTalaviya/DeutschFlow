@@ -1,4 +1,17 @@
-import { GoogleGenAI, type GenerateContentResponse } from '@google/genai';
+import type { GenerateContentResponse } from '@google/genai';
+
+// The Gemini SDK is ~280 kB of the entry chunk, but it is only ever used by
+// BYOK users (everyone else goes through the server-side proxy client, which
+// never touches it). AIProviderProvider wraps the whole app, so a static import
+// made every learner download it before the first screen. It is pulled in on
+// first use instead — a type-only import above keeps the types free.
+type GenAIModule = typeof import('@google/genai');
+let genAIPromise: Promise<GenAIModule> | null = null;
+
+function loadGenAI(): Promise<GenAIModule> {
+  genAIPromise ??= import('@google/genai');
+  return genAIPromise;
+}
 
 import { getProviderDefinition } from './capabilities';
 import {
@@ -148,6 +161,7 @@ export class GeminiAIClient implements AIClient {
     input: AIGenerateTextInput | AIGenerateJsonInput;
     json?: boolean;
   }) {
+    const { GoogleGenAI } = await loadGenAI();
     const ai = new GoogleGenAI({ apiKey: key.apiKey });
     const response = await ai.models.generateContent({
       model: input.model ?? this.selectedModel,

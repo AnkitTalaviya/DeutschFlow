@@ -120,8 +120,21 @@ Ordered by how often a learner sees the screen:
   A stale manifest would fail *silently* (themes vanish from the dropdown, or a deck never
   loads), so `topicwiseManifest.test.ts` re-derives it from the JSON on disk and fails if
   it drifts. Content DB still validates all 8,181 cards card-for-card.
-- [ ] **3.2 Entry chunk 1.13 MB (324 kB gzip)** and `grammarTopics` 607 kB. Worth a pass
-  once 3.1 lands; check what's dragged into the entry graph.
+- [x] **3.2 Entry chunk 1,106 kB → 827 kB (−279 kB, −25%).** The Gemini SDK
+  (`@google/genai`) was statically reachable from the entry: `App.tsx` →
+  `AIProviderProvider` (wraps the whole app) → `clientFactory` → `geminiClient`. So
+  **every** learner downloaded it before the first screen — despite it being used only by
+  BYOK users, since everyone else goes through the server-side proxy client, which never
+  touches it.
+  Both call sites (`generateContent`, `validateGeminiApiKey`) were already inside `async`
+  functions, so deferring to `await import('@google/genai')` needed **no API change** —
+  the type-only import keeps typing free. It is now a separate 285 kB chunk, fetched on
+  first AI use.
+  Measured empirically both ways (stub-and-rebuild predicted −279 kB; the real change
+  delivered exactly that), and the built entry contains only the two `loadGenAI()` call
+  sites — zero SDK internals.
+  - **Remaining:** entry is still 827 kB; `grammarTopics` 593 kB is next-largest but is
+    already its own lazily-loaded chunk.
 
 ---
 
