@@ -4,7 +4,47 @@ import type { FlashcardPartOfSpeech, FlashcardArticle, FlashcardGender } from '.
 import a1Raw from './a1_flashcards/a1Flashcards.json';
 import a2Raw from './a2_flashcards/a2Flashcards.json';
 import b1Raw from './b1_flashcards/b1Flashcards.json';
-import { TOPICWISE_DECKS, type TopicwiseDeck } from './topicwise';
+import type { TopicwiseDeck } from './topicwise';
+import { TOPICWISE_MANIFEST } from './topicwise/manifest.generated';
+
+// ─── Topic-wise decks are loaded per deck, on demand ─────────────────────────
+//
+// 40 decks / 4,120 cards / ~2.1 MB — the biggest thing left in this module. A
+// learner studying one theme has no use for the other 39, so each deck is its
+// own chunk now (manifest.generated.ts holds a literal dynamic import per deck).
+//
+// The manifest also records which CEFR levels each deck has cards for, so
+// theme/level questions are answered from metadata alone. That index can't be
+// derived from a deck's declared `level`: 20 of the 40 decks carry per-card
+// overrides, and the 8 chapter decks span all six levels.
+
+const loadedTopicFiles = new Set<string>();
+const topicLoadPromises = new Map<string, Promise<void>>();
+
+function loadTopicDeck(entry: (typeof TOPICWISE_MANIFEST)[number]): Promise<void> {
+  if (loadedTopicFiles.has(entry.file)) return Promise.resolve();
+  let promise = topicLoadPromises.get(entry.file);
+  if (!promise) {
+    promise = entry.load().then((mod) => {
+      const deck = ((mod as { default?: unknown }).default ?? mod) as TopicwiseDeck;
+      addDeck(deck);
+      loadedTopicFiles.add(entry.file);
+    });
+    topicLoadPromises.set(entry.file, promise);
+  }
+  return promise;
+}
+
+/** Load exactly the topic decks a (level, theme) query could draw cards from. */
+function ensureTopicDecks(level?: string, theme?: string): Promise<void> {
+  const upper = level?.toUpperCase();
+  const needed = TOPICWISE_MANIFEST.filter((entry) => {
+    if (theme && entry.theme !== theme) return false;
+    if (upper && !entry.levels.includes(upper)) return false;
+    return true;
+  });
+  return Promise.all(needed.map(loadTopicDeck)).then(() => undefined);
+}
 
 // ─── Letter-wise decks are loaded on demand ──────────────────────────────────
 //
@@ -220,10 +260,8 @@ function buildIndex(): void {
     add(toStaticFlashcard(raw, 'B1', b1ChapterFromId(raw.id)));
   }
 
-  // Topic-wise decks: theme = the deck's `theme` label (matches the dropdown),
-  // level = the deck's declared CEFR level. See ./topicwise/index.ts.
-  // Letter-wise decks are merged later by ensureLetterwise() — see above.
-  for (const deck of TOPICWISE_DECKS) addDeck(deck);
+  // Topic-wise and letter-wise decks are merged in on demand by
+  // ensureTopicDecks() / ensureLetterwise() — see the notes at the top.
 }
 
 buildIndex();
@@ -235,6 +273,7 @@ export async function getStaticFlashcards(
   chapterId?: string,
 ): Promise<StaticFlashcard[]> {
   if (needsLetterwise(level, chapterId)) await ensureLetterwise();
+  await ensureTopicDecks(level, chapterId);
   const lvl = DECK_INDEX.get(level.toUpperCase());
   if (!lvl) return [];
   if (!chapterId) return [...lvl.values()].flat();
@@ -249,7 +288,11 @@ export async function getStaticThemesForLevel(level: string): Promise<string[]> 
   const upper = level.toUpperCase();
   const lvl = DECK_INDEX.get(upper);
   const themes = new Set(lvl ? lvl.keys() : []);
+  // Both lazy deck families answer from metadata — no card data downloaded.
   if (upper === LETTERWISE_LEVEL) for (const t of LETTERWISE_THEMES) themes.add(t);
+  for (const entry of TOPICWISE_MANIFEST) {
+    if (entry.levels.includes(upper)) themes.add(entry.theme);
+  }
   return [...themes];
 }
 
@@ -263,6 +306,7 @@ export async function getStaticFlashcardsForTheme(
 ): Promise<StaticFlashcard[]> {
   if (level) return getStaticFlashcards(level, theme);
   if (LETTERWISE_THEME_SET.has(theme)) await ensureLetterwise();
+  await ensureTopicDecks(undefined, theme);
   const out: StaticFlashcard[] = [];
   for (const themes of DECK_INDEX.values()) {
     const cards = themes.get(theme);

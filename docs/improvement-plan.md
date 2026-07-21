@@ -107,8 +107,19 @@ Ordered by how often a learner sees the screen:
   level-wide sweep needs it).
   The public API became async; `flashcardRepository` is the only consumer and was already
   async, so nothing else changed. Content DB still validates card-for-card.
-  - **Remaining:** topic-wise decks are 2.1 MB of the leftover 2.5 MB. Splitting them the
-    same way needs a theme→deck index (their names aren't patterned like the letters).
+- [x] **3.1b Topic-wise decks split per deck — 2.5 MB → 1.19 MB (529 → 255 kB gzip).**
+  40 decks / 4,120 cards, each now its own chunk, fetched only when that theme is
+  studied. Combined with 3.1 the flashcard payload is **3.5 MB → 1.19 MB (771 → 255 kB
+  gzip, −67%)**.
+  Unlike the letters, these needed a **generated manifest**
+  (`scripts/content/build-deck-manifest.ts` → `topicwise/manifest.generated.ts`): the
+  theme→level index can't come from a deck's declared `level`, because 20 of the 40 decks
+  carry per-card overrides and the 8 chapter decks span all six levels. The manifest holds
+  theme + levels + count + a literal dynamic import per deck, so theme/level queries are
+  answered from metadata with no card data downloaded.
+  A stale manifest would fail *silently* (themes vanish from the dropdown, or a deck never
+  loads), so `topicwiseManifest.test.ts` re-derives it from the JSON on disk and fails if
+  it drifts. Content DB still validates all 8,181 cards card-for-card.
 - [ ] **3.2 Entry chunk 1.13 MB (324 kB gzip)** and `grammarTopics` 607 kB. Worth a pass
   once 3.1 lands; check what's dragged into the entry graph.
 
