@@ -127,32 +127,32 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
   const wrongAnswers = answers.filter((a) => !a.isCorrect && !a.skipped);
 
   return createPortal(
-    <div className="fixed inset-0 z-[80] flex flex-col bg-white dark:bg-slate-950">
+    <div className="fixed inset-0 z-[80] flex flex-col bg-df-bg">
       {/* Quit confirmation overlay */}
       {showQuitConfirm && (
-        <div className="absolute inset-0 z-10 flex items-center justify-center bg-slate-950/80 backdrop-blur-sm p-6">
-          <div className="w-full max-w-sm rounded-[2rem] bg-white p-6 shadow-2xl dark:bg-slate-900">
+        <div className="absolute inset-0 z-10 flex items-center justify-center bg-df-bg/80 backdrop-blur-sm p-6">
+          <div className="w-full max-w-sm rounded-[2rem] p-6 shadow-2xl bg-df-s1">
             <div className="flex items-center gap-3">
-              <div className="rounded-2xl bg-amber-50 p-3 text-amber-600 dark:bg-amber-950/40 dark:text-amber-300">
+              <div className="rounded-2xl bg-df-amber/10 p-3 text-df-amber dark:text-df-amber">
                 <AlertTriangle size={20} />
               </div>
-              <h3 className="text-xl font-black tracking-tight text-slate-950 dark:text-white">
+              <h3 className="text-xl font-black tracking-tight text-df-tx">
                 {t('grammarQuiz.leaveQuiz')}
               </h3>
             </div>
-            <p className="mt-4 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+            <p className="mt-4 text-sm font-medium leading-relaxed text-df-tx3">
               {t('grammarQuiz.leaveDesc')}
             </p>
             <div className="mt-6 grid grid-cols-2 gap-3">
               <button
                 onClick={() => setShowQuitConfirm(false)}
-                className="rounded-2xl border border-slate-200 bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+                className="rounded-2xl border border-df-line py-3 text-[10px] font-black uppercase tracking-[0.2em] text-df-tx2 bg-df-s1"
               >
                 {t('grammarQuiz.keepGoing')}
               </button>
               <button
                 onClick={onBack}
-                className="rounded-2xl bg-rose-600 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white"
+                className="rounded-2xl bg-df-rose py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white"
               >
                 {t('grammarQuiz.leave')}
               </button>
@@ -170,11 +170,11 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
             <div className="flex items-center justify-between">
               <button
                 onClick={onBack}
-                className="rounded-2xl bg-slate-100 p-3 text-slate-500 dark:bg-slate-800 dark:text-slate-400"
+                className="rounded-2xl bg-df-s2 p-3 text-df-tx3"
               >
                 <ArrowLeft size={18} />
               </button>
-              <p className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+              <p className="text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">
                 {t('grammarQuiz.results')}
               </p>
               <div className="w-11" />
@@ -185,9 +185,9 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
               <div className="relative flex items-center justify-center">
                 <svg className="h-36 w-36 -rotate-90" viewBox="0 0 100 100">
                   <circle cx="50" cy="50" r="42" fill="none" stroke="currentColor"
-                    className="text-slate-100 dark:text-slate-800" strokeWidth="8" />
+                    className="text-df-tx dark:text-df-tx" strokeWidth="8" />
                   <circle cx="50" cy="50" r="42" fill="none" stroke="currentColor"
-                    className={result.score >= 85 ? 'text-emerald-500' : result.score >= 65 ? 'text-amber-500' : 'text-rose-500'}
+                    className={result.score >= 85 ? 'text-df-mint' : result.score >= 65 ? 'text-df-amber' : 'text-df-rose'}
                     strokeWidth="8"
                     strokeDasharray={`${2 * Math.PI * 42}`}
                     strokeDashoffset={`${2 * Math.PI * 42 * (1 - result.score / 100)}`}
@@ -195,7 +195,7 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
                   />
                 </svg>
                 <div className="absolute text-center">
-                  <p className="text-4xl font-black tracking-tight text-slate-950 dark:text-white">
+                  <p className="text-4xl font-black tracking-tight text-df-tx">
                     {result.score}%
                   </p>
                 </div>
@@ -208,48 +208,48 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
                 {t(`grammarTopic.rating_${result.rating}`, { defaultValue: RATING_LABELS[result.rating] })}
               </span>
 
-              <p className="text-center text-sm font-medium text-slate-500 dark:text-slate-400">
+              <p className="text-center text-sm font-medium text-df-tx3">
                 {topic.title}
               </p>
             </div>
 
             {/* Stats grid */}
             <div className="grid grid-cols-3 gap-3">
-              <div className="rounded-[1.6rem] border border-emerald-100 bg-emerald-50 p-4 text-center dark:border-emerald-900/40 dark:bg-emerald-950/20">
-                <p className="text-2xl font-black text-emerald-700 dark:text-emerald-300">{result.correctCount}</p>
-                <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400">{t('grammarQuiz.correctCount')}</p>
+              <div className="rounded-[1.6rem] border border-df-mint/25 bg-df-mint/10 p-4 text-center">
+                <p className="text-2xl font-black text-df-mint">{result.correctCount}</p>
+                <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-df-mint">{t('grammarQuiz.correctCount')}</p>
               </div>
-              <div className="rounded-[1.6rem] border border-rose-100 bg-rose-50 p-4 text-center dark:border-rose-900/40 dark:bg-rose-950/20">
-                <p className="text-2xl font-black text-rose-700 dark:text-rose-300">{result.wrongCount}</p>
-                <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-rose-600 dark:text-rose-400">{t('grammarQuiz.wrongCount')}</p>
+              <div className="rounded-[1.6rem] border border-df-rose/25 bg-df-rose/10 p-4 text-center">
+                <p className="text-2xl font-black text-df-rose">{result.wrongCount}</p>
+                <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-df-rose">{t('grammarQuiz.wrongCount')}</p>
               </div>
-              <div className="rounded-[1.6rem] border border-slate-100 bg-slate-50 p-4 text-center dark:border-slate-800 dark:bg-slate-900">
-                <p className="text-2xl font-black text-slate-700 dark:text-slate-300">{result.skippedCount}</p>
-                <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-slate-500">{t('grammarQuiz.skippedCount')}</p>
+              <div className="rounded-[1.6rem] border border-df-line bg-df-s2 p-4 text-center bg-df-s1">
+                <p className="text-2xl font-black text-df-tx2">{result.skippedCount}</p>
+                <p className="mt-1 text-[10px] font-black uppercase tracking-[0.18em] text-df-tx3">{t('grammarQuiz.skippedCount')}</p>
               </div>
             </div>
 
             {/* Wrong answers review */}
             {wrongAnswers.length > 0 && (
               <div className="space-y-3">
-                <h3 className="text-[10px] font-black uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">
+                <h3 className="text-[10px] font-black uppercase tracking-[0.22em] text-df-tx4">
                   {t('grammarQuiz.reviewWrongAnswers')}
                 </h3>
                 {wrongAnswers.map((answer) => (
                   <div
                     key={answer.questionId}
-                    className="rounded-[1.6rem] border border-rose-100 bg-rose-50 p-4 dark:border-rose-900/30 dark:bg-rose-950/15"
+                    className="rounded-[1.6rem] border border-df-rose/25 bg-df-rose/10 p-4"
                   >
-                    <p className="text-sm font-black text-slate-950 dark:text-white">{answer.prompt}</p>
+                    <p className="text-sm font-black text-df-tx">{answer.prompt}</p>
                     {answer.userAnswer && (
-                      <p className="mt-2 text-sm font-medium text-rose-700 dark:text-rose-300">
+                      <p className="mt-2 text-sm font-medium text-df-rose">
                         {t('grammarQuiz.yourAnswer')}: {answer.userAnswer}
                       </p>
                     )}
-                    <p className="mt-1 text-sm font-bold text-emerald-700 dark:text-emerald-300">
+                    <p className="mt-1 text-sm font-bold text-df-mint">
                       {t('grammarQuiz.correctAnswer')}: {answer.correctAnswer}
                     </p>
-                    <p className="mt-2 text-xs font-medium leading-relaxed text-slate-600 dark:text-slate-400">
+                    <p className="mt-2 text-xs font-medium leading-relaxed text-df-tx3">
                       {answer.explanation}
                     </p>
                   </div>
@@ -260,17 +260,17 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
           </div>
 
           {/* Bottom action bar */}
-          <div className="border-t border-slate-100 bg-white/90 p-4 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
+          <div className="border-t border-df-line bg-white/90 p-4 backdrop-blur bg-df-bg/90">
             <div className="mx-auto flex max-w-xl gap-3">
               <button
                 onClick={onBack}
-                className="flex-1 rounded-2xl border border-slate-200 bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+                className="flex-1 rounded-2xl border border-df-line py-3 text-[10px] font-black uppercase tracking-[0.2em] text-df-tx2 bg-df-s1"
               >
                 {t('grammarQuiz.backToLesson')}
               </button>
               <button
                 onClick={handleRetry}
-                className="flex-1 flex items-center justify-center gap-2 rounded-2xl bg-indigo-600 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-indigo-700"
+                className="flex-1 flex items-center justify-center gap-2 rounded-2xl bg-df-coral py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-df-coral-dim"
               >
                 <RotateCcw size={14} />
                 {t('grammarQuiz.retakeQuiz')}
@@ -284,10 +284,10 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
       {phase !== 'result' && currentQuestion && (
         <div className="flex flex-1 flex-col overflow-hidden">
           {/* Top bar */}
-          <div className="flex items-center gap-3 border-b border-slate-100 px-4 py-3 dark:border-slate-800">
+          <div className="flex items-center gap-3 border-b border-df-line px-4 py-3">
             <button
               onClick={handleClose}
-              className="rounded-2xl bg-slate-100 p-2.5 text-slate-500 dark:bg-slate-800 dark:text-slate-400"
+              className="rounded-2xl bg-df-s2 p-2.5 text-df-tx3"
               aria-label="Close quiz"
             >
               <X size={16} />
@@ -295,15 +295,15 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
 
             {/* Progress bar */}
             <div className="flex-1">
-              <div className="h-2 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
+              <div className="h-2 overflow-hidden rounded-full bg-df-s2">
                 <div
-                  className="h-full rounded-full bg-indigo-600 transition-all duration-300"
+                  className="h-full rounded-full bg-df-coral transition-all duration-300"
                   style={{ width: `${progressPercent}%` }}
                 />
               </div>
             </div>
 
-            <p className="shrink-0 text-sm font-black text-slate-500 dark:text-slate-400">
+            <p className="shrink-0 text-sm font-black text-df-tx3">
               {currentIndex + 1}/{totalQuestions}
             </p>
           </div>
@@ -313,17 +313,17 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
             <div className="mx-auto max-w-xl space-y-6 p-4 pb-36">
               {/* Topic + type badge */}
               <div className="flex flex-wrap items-center gap-2">
-                <span className="rounded-full bg-indigo-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+                <span className="rounded-full bg-df-coral/10 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-df-coral dark:text-df-coral">
                   {topic.level}
                 </span>
-                <span className="rounded-full bg-slate-100 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                <span className="rounded-full bg-df-s2 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-df-tx2">
                   {t(`grammarQuiz.type_${currentQuestion.type}`, { defaultValue: currentQuestion.type })}
                 </span>
               </div>
 
               {/* Question card */}
-              <div className="rounded-[1.8rem] border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-                <p className="text-lg font-black leading-snug text-slate-950 dark:text-white">
+              <div className="rounded-[1.8rem] border border-df-line p-6 shadow-sm bg-df-s1">
+                <p className="text-lg font-black leading-snug text-df-tx">
                   {currentQuestion.prompt}
                 </p>
               </div>
@@ -346,12 +346,12 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
                         className={cn(
                           'w-full rounded-2xl border px-5 py-4 text-left text-sm font-bold transition-all',
                           phase === 'feedback' && isAnswer
-                            ? 'border-emerald-400 bg-emerald-50 text-emerald-700 dark:border-emerald-600 dark:bg-emerald-950/30 dark:text-emerald-300'
+                            ? 'border-df-mint bg-df-mint/10 text-df-mint'
                             : phase === 'feedback' && isWrong
-                            ? 'border-rose-400 bg-rose-50 text-rose-700 dark:border-rose-600 dark:bg-rose-950/30 dark:text-rose-300'
+                            ? 'border-df-rose bg-df-rose/10 text-df-rose'
                             : isSelected
-                            ? 'border-indigo-500 bg-indigo-50 text-indigo-700 dark:border-indigo-400 dark:bg-indigo-950/40 dark:text-indigo-200'
-                            : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300',
+                            ? 'border-df-coral bg-df-coral/10 text-df-coral'
+                            : 'border-df-line text-df-tx2 hover:border-df-line bg-df-s1',
                         )}
                       >
                         {option}
@@ -377,9 +377,9 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
                       'w-full rounded-2xl border px-5 py-4 text-sm font-semibold outline-none transition-colors',
                       phase === 'feedback'
                         ? currentAnswerRecord?.isCorrect
-                          ? 'border-emerald-400 bg-emerald-50 text-emerald-700 dark:border-emerald-600 dark:bg-emerald-950/30 dark:text-emerald-300'
-                          : 'border-rose-400 bg-rose-50 text-rose-700 dark:border-rose-600 dark:bg-rose-950/30 dark:text-rose-300'
-                        : 'border-slate-200 bg-white text-slate-900 focus:border-indigo-500 dark:border-slate-700 dark:bg-slate-900 dark:text-white',
+                          ? 'border-df-mint bg-df-mint/10 text-df-mint'
+                          : 'border-df-rose bg-df-rose/10 text-df-rose'
+                        : 'border-df-line text-df-tx focus:border-df-coral bg-df-s1',
                     )}
                   />
                 </div>
@@ -394,9 +394,9 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
                       'min-h-16 rounded-2xl border-2 border-dashed px-4 py-3',
                       phase === 'feedback'
                         ? currentAnswerRecord?.isCorrect
-                          ? 'border-emerald-400 bg-emerald-50 dark:border-emerald-600 dark:bg-emerald-950/20'
-                          : 'border-rose-400 bg-rose-50 dark:border-rose-600 dark:bg-rose-950/20'
-                        : 'border-slate-300 bg-slate-50 dark:border-slate-700 dark:bg-slate-900',
+                          ? 'border-df-mint bg-df-mint/10'
+                          : 'border-df-rose bg-df-rose/10'
+                        : 'border-df-line bg-df-s2 bg-df-s1',
                     )}
                   >
                     {orderedTokens.length > 0 ? (
@@ -408,14 +408,14 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
                             onClick={() =>
                               setOrderedTokens((prev) => prev.filter((_, i) => i !== index))
                             }
-                            className="rounded-full bg-indigo-600 px-3 py-1.5 text-xs font-black text-white disabled:opacity-70"
+                            className="rounded-full bg-df-coral px-3 py-1.5 text-xs font-black text-white disabled:opacity-70"
                           >
                             {token}
                           </button>
                         ))}
                       </div>
                     ) : (
-                      <p className="text-sm font-medium text-slate-400 dark:text-slate-500">
+                      <p className="text-sm font-medium text-df-tx4">
                         {t('grammarQuiz.tapWords')}
                       </p>
                     )}
@@ -428,7 +428,7 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
                         <button
                           key={`avail-${token}-${index}`}
                           onClick={() => setOrderedTokens((prev) => [...prev, token])}
-                          className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-black text-slate-700 shadow-sm dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+                          className="rounded-full border border-df-line px-3 py-1.5 text-xs font-black text-df-tx2 shadow-sm bg-df-s2"
                         >
                           {token}
                         </button>
@@ -444,21 +444,21 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
                   className={cn(
                     'rounded-[1.6rem] border p-5 space-y-3',
                     currentAnswerRecord.isCorrect
-                      ? 'border-emerald-200 bg-emerald-50 dark:border-emerald-900/40 dark:bg-emerald-950/20'
-                      : 'border-rose-200 bg-rose-50 dark:border-rose-900/40 dark:bg-rose-950/20',
+                      ? 'border-df-mint/25 bg-df-mint/10'
+                      : 'border-df-rose/25 bg-df-rose/10',
                   )}
                 >
                   <div className="flex items-center gap-2">
                     {currentAnswerRecord.isCorrect ? (
-                      <CheckCircle2 size={18} className="text-emerald-600 dark:text-emerald-400 shrink-0" />
+                      <CheckCircle2 size={18} className="text-df-mint shrink-0" />
                     ) : (
-                      <XCircle size={18} className="text-rose-600 dark:text-rose-400 shrink-0" />
+                      <XCircle size={18} className="text-df-rose shrink-0" />
                     )}
                     <p className={cn(
                       'font-black text-sm uppercase tracking-[0.18em]',
                       currentAnswerRecord.isCorrect
-                        ? 'text-emerald-700 dark:text-emerald-300'
-                        : 'text-rose-700 dark:text-rose-300',
+                        ? 'text-df-mint'
+                        : 'text-df-rose',
                     )}>
                       {currentAnswerRecord.skipped
                         ? t('grammarQuiz.skippedLabel')
@@ -470,10 +470,10 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
 
                   {!currentAnswerRecord.isCorrect && !currentAnswerRecord.skipped && (
                     <div className="space-y-1">
-                      <p className="text-xs font-black uppercase tracking-[0.18em] text-rose-600 dark:text-rose-400">
+                      <p className="text-xs font-black uppercase tracking-[0.18em] text-df-rose">
                         {t('grammarQuiz.yourAnswer')}
                       </p>
-                      <p className="text-sm font-medium text-rose-700 dark:text-rose-300">
+                      <p className="text-sm font-medium text-df-rose">
                         {normalizeAnswer(currentAnswerRecord.userAnswer) || t('grammarQuiz.empty')}
                       </p>
                     </div>
@@ -481,20 +481,20 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
 
                   {!currentAnswerRecord.isCorrect && (
                     <div className="space-y-1">
-                      <p className="text-xs font-black uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400">
+                      <p className="text-xs font-black uppercase tracking-[0.18em] text-df-mint">
                         {t('grammarQuiz.correctAnswer')}
                       </p>
-                      <p className="text-sm font-bold text-emerald-700 dark:text-emerald-300">
+                      <p className="text-sm font-bold text-df-mint">
                         {currentAnswerRecord.correctAnswer}
                       </p>
                     </div>
                   )}
 
                   <div className="border-t border-current/10 pt-3">
-                    <p className="text-xs font-black uppercase tracking-[0.18em] text-slate-500 dark:text-slate-400">
+                    <p className="text-xs font-black uppercase tracking-[0.18em] text-df-tx3">
                       {t('grammarQuiz.explanation')}
                     </p>
-                    <p className="mt-1 text-sm font-medium leading-relaxed text-slate-700 dark:text-slate-300">
+                    <p className="mt-1 text-sm font-medium leading-relaxed text-df-tx2">
                       {currentAnswerRecord.explanation}
                     </p>
                   </div>
@@ -504,13 +504,13 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
           </div>
 
           {/* ─── Bottom action bar ─── */}
-          <div className="border-t border-slate-100 bg-white/90 p-4 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
+          <div className="border-t border-df-line bg-white/90 p-4 backdrop-blur bg-df-bg/90">
             <div className="mx-auto flex max-w-xl gap-3">
               {phase === 'question' && (
                 <>
                   <button
                     onClick={skipQuestion}
-                    className="flex items-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-slate-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300"
+                    className="flex items-center gap-2 rounded-2xl border border-df-line px-4 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-df-tx2 bg-df-s1"
                   >
                     <SkipForward size={14} />
                     {t('grammarQuiz.skip')}
@@ -518,7 +518,7 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
                   <button
                     onClick={submitAnswer}
                     disabled={!currentUserAnswer}
-                    className="flex-1 rounded-2xl bg-indigo-600 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white transition-colors hover:bg-indigo-700 disabled:bg-slate-300 dark:disabled:bg-slate-700"
+                    className="flex-1 rounded-2xl bg-df-coral py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white transition-colors hover:bg-df-coral-dim disabled:bg-df-s3"
                   >
                     {t('grammarQuiz.checkAnswer')}
                   </button>
@@ -527,7 +527,7 @@ export function GrammarQuizScreen({ topic, progress, uid, onBack }: GrammarQuizS
               {phase === 'feedback' && (
                 <button
                   onClick={nextQuestion}
-                  className="flex-1 rounded-2xl bg-slate-950 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-slate-800 dark:bg-indigo-500 dark:hover:bg-indigo-400"
+                  className="flex-1 rounded-2xl bg-df-bg py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-df-s2 hover:bg-df-coral-dim"
                 >
                   {currentIndex === totalQuestions - 1 ? t('grammarQuiz.seeResults') : t('grammarQuiz.nextQuestion')}
                 </button>
