@@ -59,7 +59,15 @@ Ordered by how often a learner sees the screen:
   `bg-df-rose/10`. Zero legacy colour classes and zero hardcoded hex remain in the file.
   The shell already used `df-` background/text variables — it was the *accents* that were
   off-system. Purely visual: no logic, copy, or step flow touched.
-- [ ] **2.2 `SRSStudy.tsx`** (1075 ln) — the daily core loop (flashcards).
+- [x] **2.2 `SRSStudy.tsx`** (1075 ln) — the daily core loop (flashcards). Done.
+  81 legacy classes → tokens: slate surfaces/text/borders → `df-s*`/`df-tx*`/`df-line`,
+  and the *semantic* colours kept their meaning (due/danger → `df-rose`, starred →
+  `df-amber`, success → `df-mint`, primary → `df-coral`). Light/dark pairs collapse to
+  one theme-aware token. Diff is cosmetic only.
+  > **Gotcha for the remaining files:** a naive "collapse repeated classes" regex ate the
+  > standalone `border` in `border border-rose-200` — Tailwind's `border` sets the *width*,
+  > so the border silently disappears while `border-df-line` only sets colour. Always
+  > assert the count of bare `border` is unchanged before/after.
 - [ ] **2.3 `GrammarQuizScreen.tsx`** (542 ln) + `QuizRunner.tsx` — quiz chrome.
 - [ ] **2.4 `Profile.tsx`** (812 ln) — the "Du" tab.
 - [ ] **2.5 `DictionarySearch.tsx`** (1303 ln) — persistent search surface.

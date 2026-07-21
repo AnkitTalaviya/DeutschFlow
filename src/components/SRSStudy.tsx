@@ -744,9 +744,9 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
   const allCaughtUp = !loading && items.length > 0 && stats.due === 0 && stats.newCards === 0;
 
   const PRESETS = [
-    { preset: 'due' as const,         label: t('srs.preset.due'),         count: stats.due,        color: 'text-rose-600 bg-rose-50 dark:text-rose-300 dark:bg-rose-950/40' },
+    { preset: 'due' as const,         label: t('srs.preset.due'),         count: stats.due,        color: 'text-df-rose bg-df-rose/10' },
     { preset: 'new' as const,         label: t('srs.preset.new'),         count: stats.newCards,   color: 'text-[#0E2547] bg-[#0E2547]/8 dark:text-[#C9A24E] dark:bg-[#C9A24E]/10' },
-    { preset: 'starred' as const,     label: t('srs.preset.starred'),     count: stats.starred,    color: 'text-amber-600 bg-amber-50 dark:text-amber-300 dark:bg-amber-950/40' },
+    { preset: 'starred' as const,     label: t('srs.preset.starred'),     count: stats.starred,    color: 'text-df-amber bg-df-amber/10' },
     { preset: 'learn_again' as const, label: t('srs.preset.learnAgain'), count: stats.learnAgain, color: 'text-orange-600 bg-orange-50 dark:text-orange-300 dark:bg-orange-950/40' },
   ];
 
@@ -755,13 +755,13 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
 
       {/* ── Header ─────────────────────────────────────────────────── */}
       <header className="flex items-center justify-between">
-        <h1 className="text-3xl font-black tracking-tight text-slate-950 dark:text-white">{t('srs.title')}</h1>
+        <h1 className="text-3xl font-black tracking-tight text-df-tx">{t('srs.title')}</h1>
         <div className="flex items-center gap-2">
           <button
             type="button"
             onClick={handleExportPdf}
             disabled={pdfExporting || fullFilteredDeck.length === 0}
-            className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 disabled:opacity-40 dark:bg-slate-800 dark:text-slate-400"
+            className="rounded-2xl bg-df-s2 p-3 text-df-tx3 transition-colors hover:bg-df-s3 disabled:opacity-40"
             aria-label={t('srs.pdf.downloadDeck')}
             title={t('srs.pdf.downloadDeck')}
           >
@@ -770,7 +770,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
           <button
             type="button"
             onClick={() => setFiltersOpen(true)}
-            className="rounded-2xl bg-slate-100 p-3 text-slate-500 transition-colors hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400"
+            className="rounded-2xl bg-df-s2 p-3 text-df-tx3 transition-colors hover:bg-df-s3"
             aria-label="Filters"
           >
             <Filter size={18} />
@@ -794,19 +794,19 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
       >
         <div className="flex items-center justify-between mb-4">
           <div className="flex items-center gap-2">
-            <div className="rounded-xl bg-white/15 p-2">
+            <div className="rounded-xl bg-df-s1/15 p-2">
               <Brain size={16} />
             </div>
             <span className="text-[10px] font-black uppercase tracking-[0.22em] text-white/70">{t('srs.deckLabel')}</span>
           </div>
-          <span className="rounded-xl bg-white/15 px-3 py-1 text-sm font-black">
+          <span className="rounded-xl bg-df-s1/15 px-3 py-1 text-sm font-black">
             {t('srs.cardsCount', { count: items.length })}
           </span>
         </div>
 
         {allCaughtUp ? (
           <div className="flex items-center gap-3 mb-4">
-            <CheckCircle2 size={28} className="text-emerald-300 shrink-0" />
+            <CheckCircle2 size={28} className="text-df-mint shrink-0" />
             <div>
               <p className="text-xl font-black leading-tight">{t('srs.allCaughtUp')}</p>
               <p className="text-sm font-medium text-white/70 mt-0.5">{t('srs.allCaughtUpStudy')}</p>
@@ -825,9 +825,9 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
 
         {/* Mastery progress bar */}
         <div className="mb-4 space-y-1">
-          <div className="h-1.5 overflow-hidden rounded-full bg-white/20">
+          <div className="h-1.5 overflow-hidden rounded-full bg-df-s1/20">
             <div
-              className="h-full rounded-full bg-white/80 transition-all duration-700"
+              className="h-full rounded-full bg-df-s1/80 transition-all duration-700"
               style={{ width: `${masteryPercent}%` }}
             />
           </div>
@@ -840,7 +840,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
               <button
                 type="button"
                 onClick={() => applyQuickPracticePreset('due')}
-                className="flex-1 rounded-2xl bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-[#0E2547] transition-colors hover:bg-[#FAF6EC] active:scale-[0.98]"
+                className="flex-1 rounded-2xl bg-df-s1 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-[#0E2547] transition-colors hover:bg-[#FAF6EC] active:scale-[0.98]"
               >
                 {t('srs.reviewDue', { count: stats.due })}
               </button>
@@ -849,7 +849,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
                 type="button"
                 onClick={startStudy}
                 disabled={filteredDeck.length === 0}
-                className="flex-1 rounded-2xl bg-white py-3 text-[10px] font-black uppercase tracking-[0.2em] text-[#0E2547] disabled:opacity-50"
+                className="flex-1 rounded-2xl bg-df-s1 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-[#0E2547] disabled:opacity-50"
               >
                 {t('srs.studyAll', { count: items.length })}
               </button>
@@ -858,7 +858,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
               <button
                 type="button"
                 onClick={startStudy}
-                className="rounded-2xl bg-white/15 px-4 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-white/25 active:scale-[0.98]"
+                className="rounded-2xl bg-df-s1/15 px-4 py-3 text-[10px] font-black uppercase tracking-[0.2em] text-white hover:bg-df-s1/25 active:scale-[0.98]"
               >
                 {t('srs.all')}
               </button>
@@ -884,7 +884,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
 
       {/* ── Error ──────────────────────────────────────────────────── */}
       {!aiGenerating && sessionError && (
-        <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
+        <div className="rounded-2xl border border-df-rose/25 bg-df-rose/10 px-4 py-3 text-sm font-medium text-df-rose">
           {sessionError}
         </div>
       )}
@@ -893,7 +893,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
         <button
           type="button"
           onClick={clearPdfError}
-          className="w-full rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-left text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300"
+          className="w-full rounded-2xl border border-df-rose/25 bg-df-rose/10 px-4 py-3 text-left text-sm font-medium text-df-rose"
         >
           {pdfError}
         </button>
@@ -903,7 +903,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
       {loading && (
         <div className="space-y-3">
           {[0, 1, 2].map((i) => (
-            <div key={i} className="h-16 animate-pulse rounded-[1.75rem] bg-slate-100 dark:bg-slate-800" />
+            <div key={i} className="h-16 animate-pulse rounded-[1.75rem] bg-df-s2" />
           ))}
         </div>
       )}
@@ -929,7 +929,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
           transition={{ delay: 0.05 }}
           className="space-y-2"
         >
-          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+          <p className="px-1 text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">
             {t('srs.quickPractice')}
           </p>
           <div className="grid grid-cols-2 gap-2.5">
@@ -947,17 +947,17 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
                       'flex w-full items-center justify-between rounded-[1.6rem] border px-4 py-3.5 text-left transition-all',
                       isActive
                         ? 'border-[#C9A24E]/30 bg-[#0E2547]/5 dark:border-[#C9A24E]/30 dark:bg-[#C9A24E]/5'
-                        : 'border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900',
+                        : 'border-df-line bg-df-s1',
                       count === 0
                         ? 'cursor-not-allowed opacity-40'
                         : 'hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98]',
                     ].join(' ')}
                   >
                     <div>
-                      <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">
+                      <p className="text-[10px] font-black uppercase tracking-[0.2em] text-df-tx4">
                         {label}
                       </p>
-                      <p className="mt-0.5 text-2xl font-black text-slate-950 dark:text-white">{count}</p>
+                      <p className="mt-0.5 text-2xl font-black text-df-tx">{count}</p>
                     </div>
                     <div className={`self-end rounded-xl p-2 ${color}`}>
                       {preset === 'due'         && <RefreshCw size={15} />}
@@ -972,7 +972,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
                       onClick={() => setResetScope(preset as ResettableBucket)}
                       aria-label={t('srs.reset.aria', { label })}
                       title={t('srs.reset.aria', { label })}
-                      className="absolute right-2 top-2 rounded-full border border-slate-200 bg-white/90 p-1.5 text-slate-400 shadow-sm backdrop-blur transition-colors hover:border-rose-300 hover:text-rose-500 dark:border-slate-700 dark:bg-slate-900/90 dark:text-slate-500 dark:hover:border-rose-500/50 dark:hover:text-rose-300"
+                      className="absolute right-2 top-2 rounded-full border border-df-line bg-df-s1/90 p-1.5 text-df-tx4 shadow-sm backdrop-blur transition-colors hover:border-df-rose/50 hover:text-df-rose"
                     >
                       <RotateCcw size={12} />
                     </button>
@@ -983,7 +983,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
           </div>
 
           {resetMessage && (
-            <p className="px-1 text-xs font-semibold text-emerald-600 dark:text-emerald-400">{resetMessage}</p>
+            <p className="px-1 text-xs font-semibold text-df-mint">{resetMessage}</p>
           )}
         </motion.section>
       )}
@@ -1009,20 +1009,20 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
               onClick={() => { if (!resetting) setResetScope(null); }}
             >
               <div
-                className="w-full max-w-sm rounded-3xl border border-slate-200 bg-white p-6 shadow-2xl dark:border-slate-800 dark:bg-slate-900"
+                className="w-full max-w-sm rounded-3xl border border-df-line bg-df-s1 p-6 shadow-2xl"
                 onClick={(e) => e.stopPropagation()}
               >
-                <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-2xl bg-rose-50 text-rose-600 dark:bg-rose-950/40 dark:text-rose-300">
+                <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-2xl bg-df-rose/10 text-df-rose">
                   <RotateCcw size={20} />
                 </div>
-                <h3 className="text-lg font-black text-slate-900 dark:text-white">{t('srs.reset.confirmTitle', { label: resetLabel })}</h3>
-                <p className="mt-2 text-sm font-medium text-slate-500 dark:text-slate-400">{resetBody}</p>
+                <h3 className="text-lg font-black text-df-tx">{t('srs.reset.confirmTitle', { label: resetLabel })}</h3>
+                <p className="mt-2 text-sm font-medium text-df-tx3">{resetBody}</p>
                 <div className="mt-5 flex gap-2">
                   <button
                     type="button"
                     onClick={() => setResetScope(null)}
                     disabled={resetting}
-                    className="flex-1 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 hover:bg-slate-50 disabled:opacity-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+                    className="flex-1 rounded-xl border border-df-line bg-df-s1 px-4 py-2.5 text-sm font-bold text-df-tx2 hover:bg-df-s2 disabled:opacity-50 bg-df-s2 hover:bg-df-s3"
                   >
                     {t('srs.reset.cancel')}
                   </button>
@@ -1030,7 +1030,7 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
                     type="button"
                     onClick={() => void handleReset(resetScope)}
                     disabled={resetting}
-                    className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-rose-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-rose-700 disabled:bg-rose-400"
+                    className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-df-rose px-4 py-2.5 text-sm font-bold text-white hover:bg-df-rose/80 disabled:bg-df-rose/50"
                   >
                     {resetting ? <Loader2 size={15} className="animate-spin" /> : <RotateCcw size={15} />}
                     {t('srs.reset.confirmButton')}
@@ -1056,16 +1056,16 @@ export function SRSStudy({ setView }: { setView: (view: AppView) => void }) {
             }
             setView('story');
           }}
-          className="flex w-full items-center justify-between gap-4 rounded-[2rem] border border-slate-200 bg-white px-5 py-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#C9A24E]/30 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
+          className="flex w-full items-center justify-between gap-4 rounded-[2rem] border border-df-line bg-df-s1 px-5 py-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#C9A24E]/30 hover:shadow-md"
         >
           <div className="flex items-center gap-3 min-w-0">
             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#0E2547] text-white">
               <Sparkles size={18} />
             </div>
             <div className="min-w-0">
-              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500">{t('srs.aiReview')}</p>
-              <p className="font-black text-slate-950 dark:text-white">{t('srs.generateReviewStory')}</p>
-              <p className="text-xs font-medium text-slate-500 dark:text-slate-400 mt-0.5">
+              <p className="text-[10px] font-black uppercase tracking-[0.2em] text-df-tx4">{t('srs.aiReview')}</p>
+              <p className="font-black text-df-tx">{t('srs.generateReviewStory')}</p>
+              <p className="text-xs font-medium text-df-tx3 mt-0.5">
                 {t('srs.reinforceWeakWords')}
               </p>
             </div>
