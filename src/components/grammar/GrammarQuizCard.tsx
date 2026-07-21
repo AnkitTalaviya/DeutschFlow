@@ -153,7 +153,7 @@ export function GrammarQuizCard({
         <button
           onClick={submitAnswer}
           disabled={!resolvedAnswer}
-          className="rounded-full bg-df-bg px-4 py-2 text-[10px] font-black uppercase tracking-[0.22em] text-white disabled:bg-slate-300 bg-df-coral/10 dark:disabled:bg-slate-700"
+          className="rounded-full bg-df-bg px-4 py-2 text-[10px] font-black uppercase tracking-[0.22em] text-white disabled:bg-df-s3 bg-df-coral/10 dark:disabled:bg-df-s3"
         >
           {t('grammarQuiz.checkAnswer')}
         </button>

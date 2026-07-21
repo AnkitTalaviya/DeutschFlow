@@ -106,7 +106,7 @@ export function StarredVocab({ setView, onBack }: { setView: (view: AppView) => 
           </div>
           <button 
             onClick={() => setView('srs')}
-            className="bg-df-coral text-white px-8 py-3 rounded-2xl font-black text-[10px] uppercase tracking-[0.2em] shadow-xl shadow-indigo-100 dark:shadow-none hover:scale-105 active:scale-95 transition-all"
+            className="bg-df-coral text-white px-8 py-3 rounded-2xl font-black text-[10px] uppercase tracking-[0.2em] shadow-xl shadow-df-coral dark:shadow-none hover:scale-105 active:scale-95 transition-all"
           >
             {t('starred.startStudying')}
           </button>

@@ -19,7 +19,7 @@ export function FlashcardSourceSelector({ source, onSourceChange, aiConnected, o
         className={clsx(
           "flex flex-col items-start gap-2 rounded-2xl border p-4 text-left transition-all",
           source === 'static'
-            ? "border-df-coral bg-df-coral/10 ring-1 ring-indigo-600 dark:border-df-coral dark:ring-indigo-500"
+            ? "border-df-coral bg-df-coral/10 ring-1 ring-df-coral dark:border-df-coral"
             : "border-df-line hover:border-df-line bg-df-s1 dark:hover:border-df-line"
         )}
       >
@@ -47,7 +47,7 @@ export function FlashcardSourceSelector({ source, onSourceChange, aiConnected, o
         className={clsx(
           "relative flex flex-col items-start gap-2 rounded-2xl border p-4 text-left transition-all overflow-hidden",
           source === 'ai'
-            ? "border-df-coral bg-df-coral/10 ring-1 ring-indigo-600 dark:border-df-coral dark:ring-indigo-500"
+            ? "border-df-coral bg-df-coral/10 ring-1 ring-df-coral dark:border-df-coral"
             : "border-df-line hover:border-df-line bg-df-s1 dark:hover:border-df-line"
         )}
       >

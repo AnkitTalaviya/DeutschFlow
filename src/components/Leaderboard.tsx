@@ -54,14 +54,14 @@ export function Leaderboard() {
               className={cn(
                 "flex items-center gap-3 sm:gap-4 p-4 sm:p-5 rounded-[2rem] transition-all",
                 user.id === currentUser?.uid 
-                  ? "bg-df-coral text-white shadow-lg shadow-indigo-100 dark:shadow-none scale-[1.02]" 
+                  ? "bg-df-coral text-white shadow-lg shadow-df-coral dark:shadow-none scale-[1.02]" 
                   : "hover:bg-df-s2 dark:hover:bg-df-s2"
               )}
             >
               <div className={cn(
                 "w-10 h-10 rounded-2xl flex items-center justify-center font-black text-sm shadow-sm shrink-0",
                 index === 0 ? "bg-yellow-400 text-yellow-900 ring-4 ring-yellow-50 dark:ring-yellow-900/20" :
-                index === 1 ? "bg-df-s3 text-df-tx2 ring-4 ring-slate-50 dark:ring-slate-700/20" :
+                index === 1 ? "bg-df-s3 text-df-tx2 ring-4 ring-df-line" :
                 index === 2 ? "bg-orange-200 text-orange-800 ring-4 ring-orange-50 dark:ring-orange-900/20" :
                 user.id === currentUser?.uid ? "bg-df-coral/10 text-white" : "bg-df-s2 text-df-tx4"
               )}>

@@ -98,7 +98,7 @@ export function ReadingControls({ prefs, onChange, onClose }: ReadingControlsPro
               <div
                 className={cn(
                   'relative h-5 w-9 rounded-full transition-colors',
-                  prefs[key] ? 'bg-df-coral' : 'bg-slate-300 dark:bg-slate-600',
+                  prefs[key] ? 'bg-df-coral' : 'bg-df-s3',
                 )}
               >
                 <div

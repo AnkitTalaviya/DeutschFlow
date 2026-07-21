@@ -349,7 +349,7 @@ export function DailyTipBubble({ setView }: { setView: (v: AppView) => void }) {
           // Colours
           'bg-df-coral text-white bg-df-coral/10',
           // Lift on hover
-          'hover:-translate-y-0.5 hover:shadow-xl hover:shadow-indigo-500/25',
+          'hover:-translate-y-0.5 hover:shadow-xl hover:shadow-df-coral/25',
         )}
       >
         <Lightbulb size={20} />
@@ -368,7 +368,7 @@ export function DailyTipBubble({ setView }: { setView: (v: AppView) => void }) {
 
         {/* Green dot when tip is saved */}
         {isReady && tip?.saved && (
-          <span className="absolute -right-1 -top-1 h-3 w-3 rounded-full bg-df-mint/10 ring-2 ring-white dark:ring-slate-900" />
+          <span className="absolute -right-1 -top-1 h-3 w-3 rounded-full bg-df-mint/10 ring-2 ring-white ring-df-line" />
         )}
       </button>
 

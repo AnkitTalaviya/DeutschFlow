@@ -15,7 +15,7 @@ export function ProfileQRCode({ profile }: { profile: SocialUserSummary }) {
         <QrCode size={16} className="text-df-tx4" />
         {t('social.scanQRToAdd')}
       </div>
-      <div className="mx-auto mt-3 w-fit rounded-2xl bg-white p-2 shadow-inner ring-1 ring-slate-100 dark:ring-slate-800">
+      <div className="mx-auto mt-3 w-fit rounded-2xl bg-white p-2 shadow-inner ring-1 ring-df-line">
         <QRCodeSVG value={value} size={132} level="M" includeMargin />
       </div>
     </section>

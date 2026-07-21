@@ -82,7 +82,7 @@ export function UpdateModal() {
           >
             <div className="max-w-lg mx-auto bg-df-s1 rounded-3xl shadow-2xl ring-1 ring-black/5 dark:ring-white/10 overflow-hidden">
               {/* Accent strip */}
-              <div className="h-1.5 w-full bg-gradient-to-r from-indigo-500 via-violet-500 to-indigo-400" />
+              <div className="h-1.5 w-full bg-gradient-to-r from-df-coral via-violet-500 to-df-coral" />
 
               <div className="p-5 space-y-5">
                 {/* Header row */}
@@ -135,7 +135,7 @@ export function UpdateModal() {
                   </button>
                   <button
                     onClick={handleUpdate}
-                    className="flex flex-[2] items-center justify-center rounded-2xl bg-df-coral hover:bg-df-coral/10 text-white font-black text-sm py-3 transition-all active:scale-[0.97] shadow-lg shadow-indigo-600/25"
+                    className="flex flex-[2] items-center justify-center rounded-2xl bg-df-coral hover:bg-df-coral/10 text-white font-black text-sm py-3 transition-all active:scale-[0.97] shadow-lg shadow-df-coral/25"
                   >
                     {t('update.updateNow')}
                   </button>

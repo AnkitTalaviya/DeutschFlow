@@ -18,8 +18,8 @@ export function LowCreditsPrompt({ feature, className, onBuyCredits }: LowCredit
       className={cn(
         'rounded-[1.5rem] border p-5',
         isOut
-          ? 'border-df-rose/25 bg-gradient-to-br from-rose-50 to-pink-50 dark:from-rose-950/20 dark:to-pink-950/20'
-          : 'border-df-amber/25 bg-gradient-to-br from-amber-50 to-orange-50 dark:from-amber-950/20 dark:to-orange-950/20',
+          ? 'border-df-rose/25 bg-gradient-to-br from-df-rose/10 to-pink-50 from-df-rose dark:to-pink-950/20'
+          : 'border-df-amber/25 bg-gradient-to-br from-df-amber/10 to-orange-50 from-df-amber dark:to-orange-950/20',
         className,
       )}
     >

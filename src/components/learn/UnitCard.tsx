@@ -28,7 +28,7 @@ export function UnitCard({ chapter, progress, isRecommended, onClick }: UnitCard
         locked
           ? 'cursor-not-allowed border-df-line bg-df-s2 opacity-70 bg-df-s1/50'
           : 'border-df-line hover:-translate-y-0.5 hover:shadow-md active:scale-[0.99] bg-df-s1',
-        isRecommended && !locked && 'ring-2 ring-emerald-400 ring-offset-2 ring-offset-slate-50 dark:ring-offset-slate-950',
+        isRecommended && !locked && 'ring-2 ring-df-mint ring-offset-2 ring-offset-slate-50 dark:ring-offset-slate-950',
       )}
     >
       <div className="flex gap-4">

@@ -69,11 +69,25 @@ Ordered by how often a learner sees the screen:
   > so the border silently disappears while `border-df-line` only sets colour. Always
   > assert the count of bare `border` is unchanged before/after.
 - [ ] **2.3 `GrammarQuizScreen.tsx`** (542 ln) + `QuizRunner.tsx` — quiz chrome.
-- [ ] **2.4 `Profile.tsx`** (812 ln) — the "Du" tab.
-- [ ] **2.5 `DictionarySearch.tsx`** (1303 ln) — persistent search surface.
-- [ ] **2.6 `AIStoryGenerator.tsx`** (797 ln).
-- [ ] **2.7 `PronunciationPractice.tsx`** (472 ln).
-- [ ] **2.8 The long tail** (~75 files: flashcard modals, settings, social, legal).
+- [x] **2.4–2.8 Everything else — done.** All 75 remaining components migrated
+  (Profile, DictionarySearch, AIStoryGenerator, PronunciationPractice, flashcard
+  modals, settings, social, tips, billing, dashboard, learn, legal, update).
+  **The whole app is now on the design tokens** — the only legacy class left in
+  `src/` is a single `shadow-slate-900/10` in `NotificationBell`, a neutral drop
+  shadow rather than a palette colour, deliberately kept.
+
+  Done with an assertion-guarded script (`scratchpad/migrate_tokens.py`) that
+  refuses to write a file unless three invariants hold — each a way this breaks
+  with **no type or test failure**:
+  1. the count of bare `border` (the WIDTH utility) is unchanged;
+  2. no duplicated `df-` utilities — while correctly *not* flagging
+     `bg-df-coral bg-df-coral/10`, which is a solid colour plus a 10% tint;
+  3. no competing declarations (`bg-white … bg-df-s1`), whose winner depends on
+     CSS output order rather than class order.
+
+  Semantics preserved throughout: emerald→`df-mint` (success), rose→`df-rose`
+  (error/due), amber→`df-amber` (attention), indigo→`df-coral` (primary),
+  slate→surface/text/line tokens.
 
 > Do **not** touch the games surfaces (`GamesHub`, `WordDuel`, `WordScramble`,
 > `SpellingBee`, challenge modals, game icons in `NotificationsPanel`) — `#0E2547` is a

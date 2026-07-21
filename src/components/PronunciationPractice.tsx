@@ -363,7 +363,7 @@ export function PronunciationPractice() {
 
           <button
             onClick={() => void playAudio()}
-            className="flex items-center gap-2 rounded-2xl border border-df-line bg-df-s2 px-5 py-2.5 text-sm font-bold text-df-coral transition-colors hover:bg-df-coral/10 dark:text-df-coral dark:hover:bg-slate-700"
+            className="flex items-center gap-2 rounded-2xl border border-df-line bg-df-s2 px-5 py-2.5 text-sm font-bold text-df-coral transition-colors hover:bg-df-coral/10 dark:text-df-coral hover:bg-df-s3"
           >
             <Volume2 size={18} />
             {t('pronunciation.playAudio')}
@@ -389,7 +389,7 @@ export function PronunciationPractice() {
               className={cn(
                 'relative flex h-24 w-24 items-center justify-center rounded-full shadow-lg transition-all',
                 !recognitionSupported
-                  ? 'cursor-not-allowed bg-slate-300 bg-df-s3'
+                  ? 'cursor-not-allowed bg-df-s3'
                   : isListening
                   ? 'bg-red-500'
                   : result === 'success'

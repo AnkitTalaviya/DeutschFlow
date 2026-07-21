@@ -150,7 +150,7 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
         <h1 className="text-3xl font-black tracking-tight text-df-tx">{t('phrasebook.title')}</h1>
         <button
           onClick={() => (onBack ? onBack() : setView('dashboard'))}
-          className="rounded-2xl bg-df-s2 p-3 text-df-tx3 transition-colors hover:bg-df-s3 dark:hover:bg-slate-700"
+          className="rounded-2xl bg-df-s2 p-3 text-df-tx3 transition-colors hover:bg-df-s3"
           aria-label="Go back"
         >
           <ArrowLeft size={18} />
@@ -252,7 +252,7 @@ export function Phrasebook({ setView, onBack }: { setView: (view: AppView) => vo
                       <button
                         onClick={() => void handleSavePhrase(phrase.id)}
                         disabled={savingPhraseId === phrase.id}
-                        className="rounded-2xl bg-df-bg p-3 text-white transition-colors hover:bg-df-s2 disabled:bg-slate-300 hover:bg-df-coral-dim dark:disabled:bg-slate-700"
+                        className="rounded-2xl bg-df-bg p-3 text-white transition-colors hover:bg-df-s2 disabled:bg-df-s3 hover:bg-df-coral-dim dark:disabled:bg-df-s3"
                         aria-label={`Add ${phrase.german} to flashcards`}
                       >
                         {savingPhraseId === phrase.id ? <Check size={16} /> : <Plus size={16} />}

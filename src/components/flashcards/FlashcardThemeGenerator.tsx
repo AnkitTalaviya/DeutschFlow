@@ -225,7 +225,7 @@ export function FlashcardThemeGenerator({
         <div className="flex items-center justify-between">
           <button
             onClick={() => setPreviewCards(null)}
-            className="flex items-center gap-2 text-sm font-semibold text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-colors"
+            className="flex items-center gap-2 text-sm font-semibold text-df-tx3 hover:text-df-tx dark:hover:text-white transition-colors"
           >
             <ArrowLeft size={16} />
             {t('srs.backToOptions')}
@@ -236,7 +236,7 @@ export function FlashcardThemeGenerator({
               disabled={pdfExporting}
               aria-label={t('srs.pdf.downloadDeck')}
               title={t('srs.pdf.downloadDeck')}
-              className="flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-bold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 disabled:opacity-50"
+              className="flex items-center gap-2 rounded-xl border border-df-line px-3 py-2 text-xs font-bold text-df-tx2 hover:bg-df-s2 hover:bg-df-s3 disabled:opacity-50"
             >
               {pdfExporting ? <Loader2 size={14} className="animate-spin" /> : <Download size={14} />}
               <span className="hidden sm:inline">{t('srs.pdf.download')}</span>
@@ -244,14 +244,14 @@ export function FlashcardThemeGenerator({
             <button
               onClick={() => void handleSave(false)}
               disabled={saving}
-              className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 disabled:opacity-50"
+              className="rounded-xl border border-df-line px-4 py-2 text-xs font-bold text-df-tx2 hover:bg-df-s2 hover:bg-df-s3 disabled:opacity-50"
             >
               {saving ? t('srs.saving') : t('srs.saveDeck')}
             </button>
             <button
               onClick={() => void handleSave(true)}
               disabled={saving}
-              className="flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-bold text-white hover:bg-indigo-700 disabled:bg-indigo-400 dark:disabled:bg-indigo-800"
+              className="flex items-center gap-2 rounded-xl bg-df-coral px-4 py-2 text-xs font-bold text-white hover:bg-df-coral-dim disabled:bg-df-coral/10 dark:disabled:bg-df-coral/10"
             >
               {saving ? <Loader2 size={14} className="animate-spin" /> : <Sparkles size={14} />}
               {t('srs.saveAndStudyNow')}
@@ -260,13 +260,13 @@ export function FlashcardThemeGenerator({
         </div>
 
         {(error || pdfError) && (
-          <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
+          <div className="rounded-2xl border border-df-rose/25 bg-df-rose/10 px-4 py-3 text-sm font-medium text-df-rose dark:text-df-rose">
             {error ?? pdfError}
           </div>
         )}
 
         {message && (
-          <div className="rounded-2xl border border-indigo-200 bg-indigo-50 px-4 py-3 text-sm font-medium text-indigo-700 dark:border-indigo-900/40 dark:bg-indigo-950/30 dark:text-indigo-300">
+          <div className="rounded-2xl border border-df-coral/25 bg-df-coral/10 px-4 py-3 text-sm font-medium text-df-coral dark:text-df-coral">
             {message}
           </div>
         )}
@@ -284,39 +284,39 @@ export function FlashcardThemeGenerator({
   return (
     <section className="space-y-4">
       <div className="flex items-center gap-4 px-1">
-        <h3 className="shrink-0 text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+        <h3 className="shrink-0 text-[10px] font-bold uppercase tracking-widest text-df-tx4">
           {t('srs.themeDecks')}
         </h3>
-        <div className="h-px flex-1 bg-slate-100 dark:bg-slate-800" />
+        <div className="h-px flex-1 bg-df-s2" />
       </div>
 
-      <div className="space-y-4 rounded-[2rem] border border-slate-100 bg-white/90 p-5 shadow-[0_20px_60px_-30px_rgba(15,23,42,0.45)] backdrop-blur dark:border-slate-800 dark:bg-slate-900/95 dark:shadow-none">
+      <div className="space-y-4 rounded-[2rem] border border-df-line bg-white/90 p-5 shadow-[0_20px_60px_-30px_rgba(15,23,42,0.45)] backdrop-blur bg-df-s1/95 dark:shadow-none">
         <div className="flex items-center justify-between gap-3">
-          <h3 className="text-xl font-black tracking-tight text-slate-900 dark:text-white">{t('srs.buildFreshDeck')}</h3>
-          <div className="rounded-2xl bg-indigo-50 p-3 text-indigo-600 dark:bg-indigo-950/40 dark:text-indigo-300">
+          <h3 className="text-xl font-black tracking-tight text-df-tx">{t('srs.buildFreshDeck')}</h3>
+          <div className="rounded-2xl bg-df-coral/10 p-3 text-df-coral dark:text-df-coral">
             <WandSparkles size={18} />
           </div>
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2">
           <div className="space-y-2 sm:col-span-2">
-            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">
+            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">
               {t('srs.filterTheme')}
             </span>
             <button
               type="button"
               onClick={() => setPickerOpen(true)}
-              className="flex w-full items-center justify-between gap-2 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-left text-sm font-semibold text-slate-900 transition-colors hover:border-indigo-300 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white dark:hover:border-indigo-500/50"
+              className="flex w-full items-center justify-between gap-2 rounded-2xl border border-df-line bg-df-s2 px-4 py-3 text-left text-sm font-semibold text-df-tx transition-colors hover:border-df-coral focus:border-df-coral focus:outline-none dark:hover:border-df-coral/50"
             >
               <span className="flex min-w-0 items-center gap-2">
                 <span className="truncate">{theme}</span>
                 {FLASHCARD_THEMES.find((th) => th.label === theme)?.curated && (
-                  <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-emerald-50 px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wide text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300">
+                  <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-df-mint/10 px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wide text-df-mint dark:text-df-mint">
                     <Database size={9} /> {t('srs.themePicker.deck')}
                   </span>
                 )}
               </span>
-              <ChevronDown size={16} className="shrink-0 text-slate-400" />
+              <ChevronDown size={16} className="shrink-0 text-df-tx4" />
             </button>
           </div>
           <FlashcardThemePicker
@@ -327,12 +327,12 @@ export function FlashcardThemeGenerator({
           />
 
           <label className="space-y-2">
-            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('srs.filterLevel')}</span>
+            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">{t('srs.filterLevel')}</span>
             <div className="relative">
               <select
                 value={level}
                 onChange={(event) => setLevel(event.target.value as LevelChoice)}
-                className="w-full appearance-none rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 pr-10 text-sm font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                className="w-full appearance-none rounded-2xl border border-df-line bg-df-s2 px-4 py-3 pr-10 text-sm font-semibold text-df-tx focus:border-df-coral focus:outline-none"
               >
                 <option value={ANY_LEVEL}>{t('srs.anyLevel')}</option>
                 {GERMAN_LEVELS.map((entry) => (
@@ -341,12 +341,12 @@ export function FlashcardThemeGenerator({
                   </option>
                 ))}
               </select>
-              <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400" />
+              <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-df-tx4" />
             </div>
           </label>
 
           <label className="space-y-2">
-            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-slate-400 dark:text-slate-500">{t('srs.cardCount')}</span>
+            <span className="text-[10px] font-black uppercase tracking-[0.25em] text-df-tx4">{t('srs.cardCount')}</span>
             <div className="relative">
               <select
                 value={count}
@@ -354,7 +354,7 @@ export function FlashcardThemeGenerator({
                   const value = event.target.value;
                   setCount(value === ALL_CARDS ? ALL_CARDS : (Number(value) as (typeof FLASHCARD_CARD_COUNTS)[number]));
                 }}
-                className="w-full appearance-none rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 pr-10 text-sm font-semibold text-slate-900 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                className="w-full appearance-none rounded-2xl border border-df-line bg-df-s2 px-4 py-3 pr-10 text-sm font-semibold text-df-tx focus:border-df-coral focus:outline-none"
               >
                 {FLASHCARD_CARD_COUNTS.map((entry) => (
                   <option key={entry} value={entry}>
@@ -363,7 +363,7 @@ export function FlashcardThemeGenerator({
                 ))}
                 <option value={ALL_CARDS}>{t('srs.allCards')}</option>
               </select>
-              <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400" />
+              <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-df-tx4" />
             </div>
           </label>
         </div>
@@ -372,7 +372,7 @@ export function FlashcardThemeGenerator({
           <button
             onClick={() => void handleGenerate('static')}
             disabled={loading || saving}
-            className="flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-[10px] font-black uppercase tracking-widest text-slate-700 transition-colors hover:bg-slate-50 disabled:opacity-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+            className="flex items-center justify-center gap-2 rounded-2xl border border-df-line px-4 py-3 text-[10px] font-black uppercase tracking-widest text-df-tx2 transition-colors hover:bg-df-s2 disabled:opacity-50 bg-df-s1"
           >
             {loading && source === 'static' ? (
               <Loader2 size={14} className="animate-spin" />
@@ -385,7 +385,7 @@ export function FlashcardThemeGenerator({
           <button
             onClick={() => void handleGenerate('ai')}
             disabled={loading || saving}
-            className="flex items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-4 py-3 text-[10px] font-black uppercase tracking-widest text-white transition-colors hover:bg-indigo-700 disabled:opacity-50 dark:disabled:bg-indigo-800"
+            className="flex items-center justify-center gap-2 rounded-2xl bg-df-coral px-4 py-3 text-[10px] font-black uppercase tracking-widest text-white transition-colors hover:bg-df-coral-dim disabled:opacity-50 dark:disabled:bg-df-coral/10"
           >
             {loading && source === 'ai' ? (
               <Loader2 size={14} className="animate-spin" />
@@ -397,7 +397,7 @@ export function FlashcardThemeGenerator({
         </div>
 
         {message && (
-          <div className="rounded-2xl border border-indigo-200 bg-indigo-50 px-4 py-3 text-sm font-medium text-indigo-700 dark:border-indigo-900/40 dark:bg-indigo-950/30 dark:text-indigo-300">
+          <div className="rounded-2xl border border-df-coral/25 bg-df-coral/10 px-4 py-3 text-sm font-medium text-df-coral dark:text-df-coral">
             {message}
           </div>
         )}
@@ -407,7 +407,7 @@ export function FlashcardThemeGenerator({
         )}
 
         {error && (
-          <div className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700 dark:border-rose-900/40 dark:bg-rose-950/30 dark:text-rose-300">
+          <div className="rounded-2xl border border-df-rose/25 bg-df-rose/10 px-4 py-3 text-sm font-medium text-df-rose dark:text-df-rose">
             {error}
           </div>
         )}

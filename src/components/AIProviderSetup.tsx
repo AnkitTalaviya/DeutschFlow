@@ -34,15 +34,15 @@ const GEMINI_API_KEY_SHORT_URL = 'https://www.youtube.com/watch?v=Wl_LL-jAf3k';
 function getStatusTone(status: string) {
   switch (status) {
     case 'valid':
-      return 'bg-emerald-50 text-emerald-700 dark:bg-emerald-900/20 dark:text-emerald-300';
+      return 'bg-df-mint/10 text-df-mint dark:text-df-mint';
     case 'rate_limited':
     case 'quota_exceeded':
-      return 'bg-amber-50 text-amber-700 dark:bg-amber-900/20 dark:text-amber-300';
+      return 'bg-df-amber/10 text-df-amber dark:text-df-amber';
     case 'invalid':
     case 'error':
-      return 'bg-rose-50 text-rose-700 dark:bg-rose-900/20 dark:text-rose-300';
+      return 'bg-df-rose/10 text-df-rose dark:text-df-rose';
     default:
-      return 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300';
+      return 'bg-df-s2 text-df-tx2';
   }
 }
 
@@ -199,17 +199,17 @@ export function AIProviderSetup() {
   return (
     <AnimatePresence>
       {isOpen && (
-        <div className="fixed inset-0 z-[70] flex items-end justify-center bg-slate-950/75 p-0 backdrop-blur-md sm:items-center sm:p-4">
+        <div className="fixed inset-0 z-[70] flex items-end justify-center bg-df-bg/75 p-0 backdrop-blur-md sm:items-center sm:p-4">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 24 }}
-            className="relative flex max-h-[92vh] w-full max-w-3xl flex-col overflow-hidden rounded-t-[2rem] bg-white shadow-2xl dark:bg-slate-900 sm:rounded-[2rem]"
+            className="relative flex max-h-[92vh] w-full max-w-3xl flex-col overflow-hidden rounded-t-[2rem] shadow-2xl bg-df-s1 sm:rounded-[2rem]"
           >
             {canClose && (
               <button
                 onClick={closeSetup}
-                className="absolute right-5 top-5 z-10 flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-100 text-slate-500 transition-colors hover:text-slate-900 dark:bg-slate-800 dark:text-slate-400 dark:hover:text-white"
+                className="absolute right-5 top-5 z-10 flex h-10 w-10 items-center justify-center rounded-2xl bg-df-s2 text-df-tx3 transition-colors hover:text-df-tx dark:hover:text-white"
                 aria-label={t('aiSetup.closeGeminiSettings')}
               >
                 <X size={18} />
@@ -219,30 +219,30 @@ export function AIProviderSetup() {
             <div className="overflow-y-auto p-5 sm:p-8">
               <div className="space-y-6">
                 <div className="space-y-3 pr-12">
-                  <div className="inline-flex items-center gap-2 rounded-full border border-indigo-100 bg-indigo-50 px-3 py-1 dark:border-indigo-900/40 dark:bg-indigo-900/20">
-                    <Sparkles size={14} className="text-indigo-600 dark:text-indigo-400" />
-                    <span className="text-[10px] font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-300">
+                  <div className="inline-flex items-center gap-2 rounded-full border border-df-coral/25 bg-df-coral/10 px-3 py-1">
+                    <Sparkles size={14} className="text-df-coral" />
+                    <span className="text-[10px] font-bold uppercase tracking-widest text-df-coral">
                       {t('aiSetup.googleGenAI')}
                     </span>
                   </div>
-                  <h2 className="text-3xl font-black tracking-tight text-slate-900 dark:text-white">{title}</h2>
-                  <p className="text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+                  <h2 className="text-3xl font-black tracking-tight text-df-tx">{title}</h2>
+                  <p className="text-sm font-medium leading-relaxed text-df-tx3">
                     {t('aiSetup.setupDesc')}
                   </p>
                 </div>
 
-                <section className="rounded-3xl border border-indigo-100 bg-indigo-50/70 p-4 dark:border-indigo-900/40 dark:bg-indigo-950/20">
+                <section className="rounded-3xl border border-df-coral/25 bg-df-coral/10 p-4">
                   <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
                     <div className="flex items-start gap-3">
-                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white text-indigo-600 shadow-sm dark:bg-slate-900 dark:text-indigo-300">
+                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl text-df-coral shadow-sm bg-df-s1 dark:text-df-coral">
                         <WandSparkles size={19} />
                       </div>
                       <div>
-                        <p className="text-[10px] font-black uppercase tracking-widest text-indigo-500 dark:text-indigo-300">
+                        <p className="text-[10px] font-black uppercase tracking-widest text-df-coral dark:text-df-coral">
                           {t('aiSetup.keyHelpEyebrow')}
                         </p>
-                        <h3 className="mt-1 text-base font-black text-slate-950 dark:text-white">{t('aiSetup.keyHelpTitle')}</h3>
-                        <p className="mt-1 max-w-xl text-xs font-medium leading-relaxed text-slate-600 dark:text-slate-300">
+                        <h3 className="mt-1 text-base font-black text-df-tx">{t('aiSetup.keyHelpTitle')}</h3>
+                        <p className="mt-1 max-w-xl text-xs font-medium leading-relaxed text-df-tx2">
                           {t('aiSetup.keyHelpDesc')}
                         </p>
                       </div>
@@ -253,7 +253,7 @@ export function AIProviderSetup() {
                         href={GOOGLE_AI_STUDIO_API_KEYS_URL}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center gap-2 rounded-2xl bg-slate-950 px-4 py-3 text-[10px] font-black uppercase tracking-widest text-white transition-colors hover:bg-black dark:bg-white dark:text-slate-950 dark:hover:bg-slate-100"
+                        className="inline-flex items-center gap-2 rounded-2xl bg-df-bg px-4 py-3 text-[10px] font-black uppercase tracking-widest text-white transition-colors hover:bg-black dark:bg-white dark:text-df-tx dark:hover:bg-df-s2"
                       >
                         <ExternalLink size={14} />
                         {t('aiSetup.openAIStudio')}
@@ -261,7 +261,7 @@ export function AIProviderSetup() {
                       <button
                         type="button"
                         onClick={() => void handlePasteFromClipboard()}
-                        className="inline-flex items-center gap-2 rounded-2xl border border-indigo-200 bg-white px-4 py-3 text-[10px] font-black uppercase tracking-widest text-indigo-700 transition-colors hover:border-indigo-300 dark:border-indigo-800 dark:bg-slate-900 dark:text-indigo-200"
+                        className="inline-flex items-center gap-2 rounded-2xl border border-df-coral/25 px-4 py-3 text-[10px] font-black uppercase tracking-widest text-df-coral transition-colors hover:border-df-coral bg-df-s1"
                       >
                         <ClipboardPaste size={14} />
                         {t('aiSetup.pasteCopiedKey')}
@@ -269,7 +269,7 @@ export function AIProviderSetup() {
                       <button
                         type="button"
                         onClick={() => setShowKeyHelp(true)}
-                        className="inline-flex items-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-[10px] font-black uppercase tracking-widest text-slate-600 transition-colors hover:border-slate-300 hover:text-slate-900 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:text-white"
+                        className="inline-flex items-center gap-2 rounded-2xl border border-df-line px-4 py-3 text-[10px] font-black uppercase tracking-widest text-df-tx2 transition-colors hover:border-df-line hover:text-df-tx bg-df-s1 dark:hover:text-white"
                       >
                         <CirclePlay size={14} />
                         {t('aiSetup.showSteps')}
@@ -280,7 +280,7 @@ export function AIProviderSetup() {
 
                 <section className="grid gap-4 md:grid-cols-[1fr_auto]">
                   <label className="block space-y-2">
-                    <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                    <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">
                       {t('aiSetup.geminiModel')}
                     </span>
                     <select
@@ -288,7 +288,7 @@ export function AIProviderSetup() {
                       onChange={(event) => {
                         void handleModelChange(event.target.value);
                       }}
-                      className="w-full rounded-2xl border border-slate-200 bg-white px-4 py-4 text-sm font-bold text-slate-900 outline-none transition-colors focus:border-indigo-500 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                      className="w-full rounded-2xl border border-df-line px-4 py-4 text-sm font-bold text-df-tx outline-none transition-colors focus:border-df-coral bg-df-bg"
                     >
                       {models.map((model) => (
                         <option key={model.id} value={model.id}>
@@ -296,7 +296,7 @@ export function AIProviderSetup() {
                         </option>
                       ))}
                     </select>
-                    <p className="text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+                    <p className="text-xs font-medium leading-relaxed text-df-tx3">
                       {models.find((model) => model.id === selectedModel)?.description}
                     </p>
                   </label>
@@ -305,18 +305,18 @@ export function AIProviderSetup() {
                     className={cn(
                       'flex flex-col gap-4 rounded-2xl border p-4 transition-colors sm:flex-row sm:items-center sm:justify-between',
                       fallbackEnabled
-                        ? 'border-indigo-200 bg-indigo-50 dark:border-indigo-900/50 dark:bg-indigo-950/30'
-                        : 'border-slate-100 bg-slate-50 dark:border-slate-800 dark:bg-slate-950',
+                        ? 'border-df-coral/25 bg-df-coral/10'
+                        : 'border-df-line bg-df-s2 bg-df-bg',
                     )}
                   >
                     <div className="min-w-0">
-                      <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                      <p className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">
                         {t('aiSetup.fallbackLabel')}
                       </p>
-                      <p className="mt-1 text-sm font-bold text-slate-900 dark:text-white">
+                      <p className="mt-1 text-sm font-bold text-df-tx">
                         {t('aiSetup.autoKeyRotation')}
                       </p>
-                      <p className="mt-1 text-xs font-medium text-slate-500 dark:text-slate-400">
+                      <p className="mt-1 text-xs font-medium text-df-tx3">
                         {fallbackEnabled ? t('aiSetup.fallbackEnabledDesc') : t('aiSetup.fallbackDisabledDesc')}
                       </p>
                     </div>
@@ -328,8 +328,8 @@ export function AIProviderSetup() {
                       className={cn(
                         'inline-flex w-fit items-center gap-3 rounded-full border px-3 py-2 transition-colors',
                         fallbackEnabled
-                          ? 'border-indigo-300 bg-white text-indigo-700 shadow-sm dark:border-indigo-700 dark:bg-slate-900 dark:text-indigo-300'
-                          : 'border-slate-200 bg-white text-slate-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300',
+                          ? 'border-df-coral text-df-coral shadow-sm bg-df-s1 dark:text-df-coral'
+                          : 'border-df-line text-df-tx3 bg-df-s1 text-df-tx2',
                       )}
                       role="switch"
                       aria-pressed={fallbackEnabled}
@@ -341,7 +341,7 @@ export function AIProviderSetup() {
                       <span
                         className={cn(
                           'relative h-7 w-12 rounded-full transition-colors',
-                          fallbackEnabled ? 'bg-indigo-600' : 'bg-slate-300 dark:bg-slate-700',
+                          fallbackEnabled ? 'bg-df-coral' : 'bg-df-s3',
                         )}
                       >
                         <span
@@ -355,13 +355,13 @@ export function AIProviderSetup() {
                   </div>
                 </section>
 
-                <section className="space-y-4 rounded-3xl border border-slate-100 bg-slate-50/80 p-4 dark:border-slate-800 dark:bg-slate-950/70">
+                <section className="space-y-4 rounded-3xl border border-df-line bg-df-s2/80 p-4 bg-df-bg/70">
                   <div className="flex flex-wrap items-center justify-between gap-3">
                     <div>
-                      <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                      <p className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">
                         {t('aiSetup.savedKeys')}
                       </p>
-                      <h3 className="mt-1 text-lg font-black tracking-tight text-slate-900 dark:text-white">
+                      <h3 className="mt-1 text-lg font-black tracking-tight text-df-tx">
                         {t('aiSetup.keysTitle')}
                       </h3>
                     </div>
@@ -369,7 +369,7 @@ export function AIProviderSetup() {
                       type="button"
                       onClick={() => void handleValidateAll()}
                       disabled={validatingAll || geminiKeys.length === 0}
-                      className="inline-flex items-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-xs font-bold uppercase tracking-widest text-slate-600 transition-colors hover:border-slate-300 hover:text-slate-900 disabled:cursor-not-allowed disabled:text-slate-300 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:text-white dark:disabled:text-slate-600"
+                      className="inline-flex items-center gap-2 rounded-2xl border border-df-line px-4 py-3 text-xs font-bold uppercase tracking-widest text-df-tx2 transition-colors hover:border-df-line hover:text-df-tx disabled:cursor-not-allowed disabled:text-df-tx4 bg-df-s1 dark:hover:text-white dark:disabled:text-df-tx2"
                     >
                       {validatingAll ? <Loader2 size={14} className="animate-spin" /> : <RefreshCcw size={14} />}
                       <span>{t('aiSetup.validateAll')}</span>
@@ -377,7 +377,7 @@ export function AIProviderSetup() {
                   </div>
 
                   {geminiKeys.length === 0 ? (
-                    <div className="rounded-2xl border border-dashed border-slate-200 bg-white p-5 text-sm font-medium text-slate-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400">
+                    <div className="rounded-2xl border border-dashed border-df-line p-5 text-sm font-medium text-df-tx3 bg-df-s1">
                       {t('aiSetup.noKeysSaved')}
                     </div>
                   ) : (
@@ -389,7 +389,7 @@ export function AIProviderSetup() {
                         return (
                           <div
                             key={key.id}
-                            className="rounded-2xl border border-slate-100 bg-white p-4 dark:border-slate-800 dark:bg-slate-900"
+                            className="rounded-2xl border border-df-line p-4 bg-df-s1"
                           >
                             <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
                               <div className="min-w-0 flex-1 space-y-3">
@@ -403,19 +403,19 @@ export function AIProviderSetup() {
                                     {getGeminiPublicStatusLabel(key.status)}
                                   </span>
                                   {key.isDefault && (
-                                    <span className="rounded-full bg-indigo-50 px-2.5 py-1 text-[9px] font-black uppercase tracking-widest text-indigo-600 dark:bg-indigo-900/20 dark:text-indigo-300">
+                                    <span className="rounded-full bg-df-coral/10 px-2.5 py-1 text-[9px] font-black uppercase tracking-widest text-df-coral dark:text-df-coral">
                                       {t('aiSetup.defaultBadge')}
                                     </span>
                                   )}
                                   {isActive && (
-                                    <span className="rounded-full bg-emerald-50 px-2.5 py-1 text-[9px] font-black uppercase tracking-widest text-emerald-600 dark:bg-emerald-900/20 dark:text-emerald-300">
+                                    <span className="rounded-full bg-df-mint/10 px-2.5 py-1 text-[9px] font-black uppercase tracking-widest text-df-mint dark:text-df-mint">
                                       {t('aiSetup.activeBadge')}
                                     </span>
                                   )}
                                 </div>
 
                                 <label className="block space-y-1">
-                                  <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                                  <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">
                                     {t('aiSetup.labelField')}
                                   </span>
                                   <input
@@ -425,15 +425,15 @@ export function AIProviderSetup() {
                                         void updateGeminiKey({ keyId: key.id, label: event.target.value });
                                       }
                                     }}
-                                    className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-bold text-slate-900 outline-none focus:border-indigo-500 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                                    className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-3 text-sm font-bold text-df-tx outline-none focus:border-df-coral bg-df-bg"
                                   />
                                 </label>
 
-                                <div className="flex flex-wrap items-center gap-2 text-sm font-bold text-slate-700 dark:text-slate-200">
-                                  <KeyRound size={15} className="text-slate-400" />
+                                <div className="flex flex-wrap items-center gap-2 text-sm font-bold text-df-tx2">
+                                  <KeyRound size={15} className="text-df-tx4" />
                                   <span>{key.maskedKey}</span>
                                   {key.cooldownUntil && (
-                                    <span className="text-xs font-medium text-amber-600 dark:text-amber-300">
+                                    <span className="text-xs font-medium text-df-amber dark:text-df-amber">
                                       {t('aiSetup.cooldownUntil', { time: new Date(key.cooldownUntil).toLocaleTimeString() })}
                                     </span>
                                   )}
@@ -445,7 +445,7 @@ export function AIProviderSetup() {
                                   <button
                                     type="button"
                                     onClick={() => void setDefaultGeminiKey(key.id)}
-                                    className="inline-flex items-center gap-2 rounded-2xl border border-slate-200 px-3 py-2 text-[10px] font-black uppercase tracking-widest text-slate-600 dark:border-slate-700 dark:text-slate-300"
+                                    className="inline-flex items-center gap-2 rounded-2xl border border-df-line px-3 py-2 text-[10px] font-black uppercase tracking-widest text-df-tx2"
                                   >
                                     <Star size={13} />
                                     {t('aiSetup.makeDefault')}
@@ -455,7 +455,7 @@ export function AIProviderSetup() {
                                   type="button"
                                   onClick={() => void handleValidateKey(key.id)}
                                   disabled={isValidating}
-                                  className="inline-flex items-center gap-2 rounded-2xl border border-emerald-100 bg-emerald-50 px-3 py-2 text-[10px] font-black uppercase tracking-widest text-emerald-700 disabled:text-emerald-300 dark:border-emerald-900/40 dark:bg-emerald-900/20 dark:text-emerald-300"
+                                  className="inline-flex items-center gap-2 rounded-2xl border border-df-mint/25 bg-df-mint/10 px-3 py-2 text-[10px] font-black uppercase tracking-widest text-df-mint disabled:text-df-mint dark:text-df-mint"
                                 >
                                   {isValidating ? <Loader2 size={13} className="animate-spin" /> : <CheckCircle2 size={13} />}
                                   {t('aiSetup.validate')}
@@ -463,7 +463,7 @@ export function AIProviderSetup() {
                                 <button
                                   type="button"
                                   onClick={() => void removeGeminiKey(key.id)}
-                                  className="inline-flex items-center gap-2 rounded-2xl border border-rose-100 bg-rose-50 px-3 py-2 text-[10px] font-black uppercase tracking-widest text-rose-600 dark:border-rose-900/40 dark:bg-rose-900/20 dark:text-rose-300"
+                                  className="inline-flex items-center gap-2 rounded-2xl border border-df-rose/25 bg-df-rose/10 px-3 py-2 text-[10px] font-black uppercase tracking-widest text-df-rose dark:text-df-rose"
                                 >
                                   <Trash2 size={13} />
                                   {t('aiSetup.remove')}
@@ -477,19 +477,19 @@ export function AIProviderSetup() {
                   )}
                 </section>
 
-                <section className="space-y-4 rounded-3xl border border-slate-100 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+                <section className="space-y-4 rounded-3xl border border-df-line p-4 bg-df-s1">
                   <div>
-                    <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                    <p className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">
                       {t('aiSetup.addKey')}
                     </p>
-                    <h3 className="mt-1 text-lg font-black tracking-tight text-slate-900 dark:text-white">
+                    <h3 className="mt-1 text-lg font-black tracking-tight text-df-tx">
                       {t('aiSetup.saveAKey')}
                     </h3>
                   </div>
 
                   <div className="grid gap-3 sm:grid-cols-[0.8fr_1.2fr]">
                     <label className="block space-y-2">
-                      <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                      <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">
                         {t('aiSetup.labelField')}
                       </span>
                       <input
@@ -499,26 +499,26 @@ export function AIProviderSetup() {
                           setFeedback(null);
                         }}
                         placeholder={geminiKeys.length === 0 ? t('aiSetup.mainKeyLabel') : t('aiSetup.backupKeyLabel', { n: geminiKeys.length })}
-                        className="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-sm font-bold text-slate-900 outline-none focus:border-indigo-500 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                        className="w-full rounded-2xl border border-df-line bg-df-s2 px-4 py-4 text-sm font-bold text-df-tx outline-none focus:border-df-coral bg-df-bg"
                       />
                     </label>
 
                     <label className="block space-y-2">
                       <div className="flex items-center justify-between gap-3">
-                        <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                        <span className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">
                           {t('aiSetup.geminiAPIKeyField')}
                         </span>
                         <button
                           type="button"
                           onClick={() => void handlePasteFromClipboard()}
-                          className="inline-flex items-center gap-1.5 text-[10px] font-black uppercase tracking-widest text-indigo-600 transition-colors hover:text-indigo-800 dark:text-indigo-300 dark:hover:text-indigo-200"
+                          className="inline-flex items-center gap-1.5 text-[10px] font-black uppercase tracking-widest text-df-coral transition-colors hover:text-df-coral dark:text-df-coral dark:hover:text-df-coral"
                         >
                           <ClipboardPaste size={12} />
                           {t('aiSetup.paste')}
                         </button>
                       </div>
-                      <div className="flex items-center overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-sm focus-within:border-indigo-500 dark:border-slate-700 dark:bg-slate-950">
-                        <div className="pl-4 text-slate-400 dark:text-slate-500">
+                      <div className="flex items-center overflow-hidden rounded-2xl border border-df-line bg-df-s2 shadow-sm focus-within:border-df-coral bg-df-bg">
+                        <div className="pl-4 text-df-tx4">
                           <KeyRound size={16} />
                         </div>
                         <input
@@ -529,12 +529,12 @@ export function AIProviderSetup() {
                             setFeedback(null);
                           }}
                           placeholder="Paste your Gemini API key"
-                          className="min-w-0 flex-1 bg-transparent px-3 py-4 text-sm font-bold text-slate-900 outline-none placeholder:text-slate-300 dark:text-white dark:placeholder:text-slate-600"
+                          className="min-w-0 flex-1 bg-transparent px-3 py-4 text-sm font-bold text-df-tx outline-none placeholder:text-df-tx4 dark:placeholder:text-df-tx2"
                         />
                         <button
                           type="button"
                           onClick={() => setShowKey((current) => !current)}
-                          className="pr-4 text-slate-400 transition-colors hover:text-slate-700 dark:text-slate-500 dark:hover:text-slate-200"
+                          className="pr-4 text-df-tx4 transition-colors hover:text-df-tx2 dark:hover:text-df-tx2"
                           aria-label={showKey ? t('aiSetup.hideKey') : t('aiSetup.showKey')}
                         >
                           {showKey ? <EyeOff size={16} /> : <Eye size={16} />}
@@ -544,9 +544,9 @@ export function AIProviderSetup() {
                         <p
                           className={cn(
                             'text-xs font-medium',
-                            keyValidation.state === 'valid' && 'text-emerald-600 dark:text-emerald-400',
-                            keyValidation.state === 'warning' && 'text-amber-600 dark:text-amber-400',
-                            keyValidation.state === 'invalid' && 'text-rose-500 dark:text-rose-400',
+                            keyValidation.state === 'valid' && 'text-df-mint',
+                            keyValidation.state === 'warning' && 'text-df-amber',
+                            keyValidation.state === 'invalid' && 'text-df-rose dark:text-df-rose',
                           )}
                         >
                           {keyValidation.message ?? t('aiSetup.keyFormatGood')}
@@ -560,13 +560,13 @@ export function AIProviderSetup() {
                       className={cn(
                         'rounded-2xl px-4 py-3 text-sm font-medium',
                         feedback.tone === 'success' &&
-                          'bg-emerald-50 text-emerald-700 dark:bg-emerald-900/20 dark:text-emerald-200',
+                          'bg-df-mint/10 text-df-mint',
                         feedback.tone === 'warning' &&
-                          'bg-amber-50 text-amber-700 dark:bg-amber-900/20 dark:text-amber-200',
+                          'bg-df-amber/10 text-df-amber',
                         feedback.tone === 'error' &&
-                          'bg-rose-50 text-rose-700 dark:bg-rose-900/20 dark:text-rose-200',
+                          'bg-df-rose/10 text-df-rose',
                         feedback.tone === 'neutral' &&
-                          'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200',
+                          'bg-df-s2 text-df-tx2',
                       )}
                     >
                       {feedback.text}
@@ -581,8 +581,8 @@ export function AIProviderSetup() {
                     className={cn(
                       'inline-flex w-full items-center justify-center gap-2 rounded-2xl px-4 py-4 text-sm font-black uppercase tracking-widest transition-all focus:outline-none focus:ring-4',
                       keyValidation.state === 'valid'
-                        ? 'bg-[#0E2547] text-white shadow-lg shadow-[#0E2547]/20 hover:bg-[#091a33] focus:ring-[#0E2547]/25 dark:bg-[#C9A24E] dark:text-slate-950 dark:hover:bg-[#d7b75f] dark:focus:ring-[#C9A24E]/25'
-                        : 'bg-slate-200 text-slate-400 dark:bg-slate-700 dark:text-slate-400',
+                        ? 'bg-[#0E2547] text-white shadow-lg shadow-[#0E2547]/20 hover:bg-[#091a33] focus:ring-[#0E2547]/25 dark:bg-[#C9A24E] dark:text-df-tx dark:hover:bg-[#d7b75f] dark:focus:ring-[#C9A24E]/25'
+                        : 'bg-df-s3 text-df-tx4 text-df-tx3',
                       (saving || keyValidation.state !== 'valid') && 'cursor-not-allowed shadow-none',
                     )}
                   >
@@ -592,22 +592,22 @@ export function AIProviderSetup() {
                 </section>
 
                 <section className="grid gap-3 sm:grid-cols-2">
-                  <div className="rounded-2xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950">
-                    <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                  <div className="rounded-2xl border border-df-line bg-df-s2 p-4 bg-df-bg">
+                    <p className="text-[10px] font-bold uppercase tracking-widest text-df-tx4">
                       {t('aiSetup.storage')}
                     </p>
-                    <p className="mt-2 text-sm font-bold text-slate-800 dark:text-slate-100">{storageLocationLabel}</p>
-                    <p className="mt-2 text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+                    <p className="mt-2 text-sm font-bold text-df-tx">{storageLocationLabel}</p>
+                    <p className="mt-2 text-xs font-medium leading-relaxed text-df-tx3">
                       {t('aiSetup.storageDesc')}
                     </p>
                   </div>
 
-                  <div className="rounded-2xl border border-indigo-100 bg-indigo-50 p-4 dark:border-indigo-900/40 dark:bg-indigo-950/20">
-                    <div className="flex items-center gap-2 text-indigo-600 dark:text-indigo-300">
+                  <div className="rounded-2xl border border-df-coral/25 bg-df-coral/10 p-4">
+                    <div className="flex items-center gap-2 text-df-coral">
                       <ShieldCheck size={16} />
                       <p className="text-[10px] font-bold uppercase tracking-widest">{t('aiSetup.responsibleUsage')}</p>
                     </div>
-                    <p className="mt-2 text-xs font-medium leading-relaxed text-indigo-700 dark:text-indigo-200">
+                    <p className="mt-2 text-xs font-medium leading-relaxed text-df-coral">
                       {t('aiSetup.responsibleUsageNote')}
                     </p>
                   </div>
@@ -615,9 +615,9 @@ export function AIProviderSetup() {
               </div>
             </div>
 
-            <div className="border-t border-slate-100 bg-slate-50 px-5 py-4 dark:border-slate-800 dark:bg-slate-950/60 sm:px-8">
+            <div className="border-t border-df-line bg-df-s2 px-5 py-4 bg-df-bg/60 sm:px-8">
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-                <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
+                <p className="text-xs font-medium text-df-tx3">
                   {t('aiSetup.staticModeNote')}
                 </p>
                 <div className="flex gap-3">
@@ -625,7 +625,7 @@ export function AIProviderSetup() {
                     <button
                       type="button"
                       onClick={closeSetup}
-                      className="rounded-2xl border border-slate-200 px-4 py-3 text-xs font-bold uppercase tracking-widest text-slate-500 transition-all hover:border-slate-300 hover:text-slate-900 dark:border-slate-700 dark:text-slate-400 dark:hover:text-white"
+                      className="rounded-2xl border border-df-line px-4 py-3 text-xs font-bold uppercase tracking-widest text-df-tx3 transition-all hover:border-df-line hover:text-df-tx dark:hover:text-white"
                     >
                       {t('common.close')}
                     </button>
@@ -635,7 +635,7 @@ export function AIProviderSetup() {
                     onClick={() => {
                       void skipAISetup();
                     }}
-                    className="rounded-2xl border border-slate-200 px-4 py-3 text-xs font-bold uppercase tracking-widest text-slate-600 transition-all hover:border-slate-300 hover:text-slate-900 dark:border-slate-700 dark:text-slate-300 dark:hover:text-white"
+                    className="rounded-2xl border border-df-line px-4 py-3 text-xs font-bold uppercase tracking-widest text-df-tx2 transition-all hover:border-df-line hover:text-df-tx dark:hover:text-white"
                   >
                     {t('aiSetup.continueWithoutAI')}
                   </button>
@@ -646,7 +646,7 @@ export function AIProviderSetup() {
 
           <AnimatePresence>
             {showKeyHelp && (
-              <div className="fixed inset-0 z-[80] flex items-end justify-center bg-slate-950/70 p-0 backdrop-blur-sm sm:items-center sm:p-4">
+              <div className="fixed inset-0 z-[80] flex items-end justify-center bg-df-bg/70 p-0 backdrop-blur-sm sm:items-center sm:p-4">
                 <motion.div
                   initial={{ opacity: 0, y: 18, scale: 0.98 }}
                   animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -654,12 +654,12 @@ export function AIProviderSetup() {
                   role="dialog"
                   aria-modal="true"
                   aria-labelledby="gemini-key-help-title"
-                  className="relative w-full max-w-xl overflow-hidden rounded-t-[2rem] bg-white shadow-2xl dark:bg-slate-900 sm:rounded-[2rem]"
+                  className="relative w-full max-w-xl overflow-hidden rounded-t-[2rem] shadow-2xl bg-df-s1 sm:rounded-[2rem]"
                 >
                   <button
                     type="button"
                     onClick={() => setShowKeyHelp(false)}
-                    className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-100 text-slate-500 transition-colors hover:text-slate-900 dark:bg-slate-800 dark:text-slate-400 dark:hover:text-white"
+                    className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-2xl bg-df-s2 text-df-tx3 transition-colors hover:text-df-tx dark:hover:text-white"
                     aria-label={t('aiSetup.closeKeyHelp')}
                   >
                     <X size={18} />
@@ -667,13 +667,13 @@ export function AIProviderSetup() {
 
                   <div className="space-y-5 p-5 sm:p-6">
                     <div className="pr-12">
-                      <p className="text-[10px] font-black uppercase tracking-widest text-indigo-500 dark:text-indigo-300">
+                      <p className="text-[10px] font-black uppercase tracking-widest text-df-coral dark:text-df-coral">
                         {t('aiSetup.keyHelpEyebrow')}
                       </p>
-                      <h3 id="gemini-key-help-title" className="mt-2 text-2xl font-black tracking-tight text-slate-950 dark:text-white">
+                      <h3 id="gemini-key-help-title" className="mt-2 text-2xl font-black tracking-tight text-df-tx">
                         {t('aiSetup.keyHelpDialogTitle')}
                       </h3>
-                      <p className="mt-2 text-sm font-medium leading-relaxed text-slate-500 dark:text-slate-400">
+                      <p className="mt-2 text-sm font-medium leading-relaxed text-df-tx3">
                         {t('aiSetup.keyHelpDialogDesc')}
                       </p>
                     </div>
@@ -698,14 +698,14 @@ export function AIProviderSetup() {
                       ].map((item) => (
                         <div
                           key={item.step}
-                          className="grid grid-cols-[2.5rem_1fr] gap-3 rounded-2xl border border-slate-100 bg-slate-50 p-3 dark:border-slate-800 dark:bg-slate-950"
+                          className="grid grid-cols-[2.5rem_1fr] gap-3 rounded-2xl border border-df-line bg-df-s2 p-3 bg-df-bg"
                         >
-                          <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-white text-sm font-black text-indigo-600 shadow-sm dark:bg-slate-900 dark:text-indigo-300">
+                          <div className="flex h-10 w-10 items-center justify-center rounded-2xl text-sm font-black text-df-coral shadow-sm bg-df-s1 dark:text-df-coral">
                             {item.step}
                           </div>
                           <div>
-                            <p className="text-sm font-black text-slate-900 dark:text-white">{item.title}</p>
-                            <p className="mt-1 text-xs font-medium leading-relaxed text-slate-500 dark:text-slate-400">{item.desc}</p>
+                            <p className="text-sm font-black text-df-tx">{item.title}</p>
+                            <p className="mt-1 text-xs font-medium leading-relaxed text-df-tx3">{item.desc}</p>
                           </div>
                         </div>
                       ))}
@@ -716,7 +716,7 @@ export function AIProviderSetup() {
                         href={GOOGLE_AI_STUDIO_API_KEYS_URL}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center justify-center gap-2 rounded-2xl bg-slate-950 px-4 py-3 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-black dark:bg-white dark:text-slate-950 dark:hover:bg-slate-100"
+                        className="inline-flex items-center justify-center gap-2 rounded-2xl bg-df-bg px-4 py-3 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-black dark:bg-white dark:text-df-tx dark:hover:bg-df-s2"
                       >
                         <ExternalLink size={14} />
                         {t('aiSetup.openAIStudio')}
@@ -725,7 +725,7 @@ export function AIProviderSetup() {
                         href={GEMINI_API_KEY_SHORT_URL}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-200 px-4 py-3 text-xs font-black uppercase tracking-widest text-slate-600 transition-colors hover:border-slate-300 hover:text-slate-900 dark:border-slate-700 dark:text-slate-300 dark:hover:text-white"
+                        className="inline-flex items-center justify-center gap-2 rounded-2xl border border-df-line px-4 py-3 text-xs font-black uppercase tracking-widest text-df-tx2 transition-colors hover:border-df-line hover:text-df-tx dark:hover:text-white"
                       >
                         <CirclePlay size={14} />
                         {t('aiSetup.watchShortGuide')}
@@ -733,7 +733,7 @@ export function AIProviderSetup() {
                       <button
                         type="button"
                         onClick={() => void handlePasteFromClipboard()}
-                        className="inline-flex items-center justify-center gap-2 rounded-2xl border border-indigo-200 bg-indigo-50 px-4 py-3 text-xs font-black uppercase tracking-widest text-indigo-700 transition-colors hover:border-indigo-300 dark:border-indigo-800 dark:bg-indigo-950/30 dark:text-indigo-200"
+                        className="inline-flex items-center justify-center gap-2 rounded-2xl border border-df-coral/25 bg-df-coral/10 px-4 py-3 text-xs font-black uppercase tracking-widest text-df-coral transition-colors hover:border-df-coral"
                       >
                         <ClipboardPaste size={14} />
                         {t('aiSetup.pasteCopiedKey')}
@@ -742,7 +742,7 @@ export function AIProviderSetup() {
                         href={GEMINI_API_KEY_DOCS_URL}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-200 px-4 py-3 text-xs font-black uppercase tracking-widest text-slate-600 transition-colors hover:border-slate-300 hover:text-slate-900 dark:border-slate-700 dark:text-slate-300 dark:hover:text-white"
+                        className="inline-flex items-center justify-center gap-2 rounded-2xl border border-df-line px-4 py-3 text-xs font-black uppercase tracking-widest text-df-tx2 transition-colors hover:border-df-line hover:text-df-tx dark:hover:text-white"
                       >
                         <ExternalLink size={14} />
                         {t('aiSetup.googleHelp')}

@@ -466,7 +466,7 @@ export function AIStoryGenerator() {
                     className={cn(
                       'rounded-xl border p-3 text-[10px] font-bold uppercase tracking-widest transition-all',
                       length === nextLength
-                        ? 'border-df-coral bg-df-coral text-white shadow-md shadow-indigo-100 dark:shadow-none'
+                        ? 'border-df-coral bg-df-coral text-white shadow-md shadow-df-coral dark:shadow-none'
                         : 'border-df-line text-df-tx4 hover:border-df-coral/25 bg-df-s2',
                     )}
                   >
@@ -569,7 +569,7 @@ export function AIStoryGenerator() {
                         'flex h-10 w-10 items-center justify-center rounded-xl transition-all',
                         isReading
                           ? 'bg-df-rose/10 text-white'
-                          : 'bg-df-coral text-white shadow-md shadow-indigo-100 dark:shadow-none',
+                          : 'bg-df-coral text-white shadow-md shadow-df-coral dark:shadow-none',
                       )}
                     >
                       {isReading ? <X size={18} /> : <Volume2 size={18} />}
@@ -580,7 +580,7 @@ export function AIStoryGenerator() {
                         'flex h-10 w-10 items-center justify-center rounded-xl border transition-all',
                         savedStories.some((saved) => saved.title === story.title)
                           ? 'border-df-amber/25 bg-df-amber/10 text-df-amber border-df-amber'
-                          : 'border-df-line text-df-tx4 hover:text-df-amber dark:border-slate-600 bg-df-s3',
+                          : 'border-df-line text-df-tx4 hover:text-df-amber bg-df-s3',
                       )}
                     >
                       {savedStories.some((saved) => saved.title === story.title) ? (
@@ -603,7 +603,7 @@ export function AIStoryGenerator() {
                             'flex h-8 min-w-8 items-center justify-center rounded-lg px-2 text-[10px] font-black transition-all',
                             fontSize === value
                               ? 'bg-df-coral text-white'
-                              : 'text-df-tx4 hover:bg-df-s2 dark:hover:bg-slate-600',
+                              : 'text-df-tx4 hover:bg-df-s2 dark:hover:bg-df-s3',
                           )}
                         >
                           {label}
@@ -621,7 +621,7 @@ export function AIStoryGenerator() {
                             'flex h-8 w-8 items-center justify-center rounded-lg transition-all',
                             textAlign === value
                               ? 'bg-df-coral text-white'
-                              : 'text-df-tx4 hover:bg-df-s2 dark:hover:bg-slate-600',
+                              : 'text-df-tx4 hover:bg-df-s2 dark:hover:bg-df-s3',
                           )}
                         >
                           <Icon size={14} />
@@ -670,7 +670,7 @@ export function AIStoryGenerator() {
                   </p>
                 </section>
 
-                <section className="space-y-6 border-t border-slate-50 pt-8 border-df-line">
+                <section className="space-y-6 border-t border-df-line pt-8">
                   <div className="flex items-center gap-4">
                     <p className="shrink-0 text-[10px] font-bold uppercase tracking-[0.2em] text-df-tx4">
                       {t('aiStory.storyTranslation')}
@@ -703,7 +703,7 @@ export function AIStoryGenerator() {
                       zIndex: 50,
                       transform: 'translateX(-50%)',
                     }}
-                    className="flex items-center gap-2 rounded-full bg-df-coral px-4 py-2 text-xs font-bold text-white shadow-2xl ring-4 ring-white dark:ring-slate-900"
+                    className="flex items-center gap-2 rounded-full bg-df-coral px-4 py-2 text-xs font-bold text-white shadow-2xl ring-4 ring-white ring-df-line"
                   >
                     {savingWord ? <Loader2 size={14} className="animate-spin" /> : <PlusCircle size={14} />}
                     <span>{t('aiStory.addToSRS')}</span>
@@ -774,7 +774,7 @@ export function AIStoryGenerator() {
 
             <button
               onClick={() => setStory(null)}
-              className="flex w-full items-center justify-center space-x-2 rounded-2xl bg-df-s1 p-5 text-sm font-bold text-white shadow-lg shadow-indigo-500/10 transition-all hover:bg-df-s2 dark:bg-df-coral dark:hover:bg-df-coral-dim"
+              className="flex w-full items-center justify-center space-x-2 rounded-2xl bg-df-s1 p-5 text-sm font-bold text-white shadow-lg shadow-df-coral/10 transition-all hover:bg-df-s2 dark:bg-df-coral dark:hover:bg-df-coral-dim"
             >
               <span>{t('aiStory.composeNew')}</span>
               <Wand2 size={16} />

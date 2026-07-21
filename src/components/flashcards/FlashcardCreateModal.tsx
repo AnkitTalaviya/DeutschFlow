@@ -282,7 +282,7 @@ export function FlashcardCreateModal({
               <button
                 onClick={() => void handleAIGenerate()}
                 disabled={autofilling || !form.word.trim()}
-                className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl bg-df-coral px-4 py-3 text-[10px] font-black uppercase tracking-widest text-white shadow-lg shadow-indigo-200 transition-transform hover:-translate-y-0.5 disabled:bg-slate-300 disabled:shadow-none dark:shadow-none dark:disabled:bg-slate-700"
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl bg-df-coral px-4 py-3 text-[10px] font-black uppercase tracking-widest text-white shadow-lg shadow-df-coral transition-transform hover:-translate-y-0.5 disabled:bg-df-s3 disabled:shadow-none dark:shadow-none dark:disabled:bg-df-s3"
               >
                 {autofilling ? <Loader2 size={16} className="animate-spin" /> : <Wand2 size={16} />}
                 {t('srs.generateWithAI')}

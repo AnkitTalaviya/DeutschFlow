@@ -130,7 +130,7 @@ function LeagueList({
           onClick={() => onOpenProfile(entry.uid)}
           className={cn(
             'flex w-full items-center gap-3 px-4 py-3 text-left transition-colors',
-            index < users.length - 1 && 'border-b border-slate-50 border-df-line/60',
+            index < users.length - 1 && 'border-b border-df-line border-df-line/60',
             entry.uid === currentUid
               ? 'bg-[#FF6B47] text-white'
               : 'hover:bg-df-s2 dark:hover:bg-df-s2',
@@ -644,7 +644,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                   { id: 'paper',    label: t('profile.themes.paper'),   preview: 'bg-[#F5F0E8] border-[#DDD4C2]' },
                   { id: 'dark',     label: t('profile.themes.dark'),    preview: 'bg-df-s1 border-df-line' },
                   { id: 'obsidian', label: t('profile.themes.void'),    preview: 'bg-[#06080F] border-df-line' },
-                  { id: 'system',   label: t('profile.themes.auto'),    preview: 'bg-gradient-to-br from-white to-slate-900 border-df-line' },
+                  { id: 'system',   label: t('profile.themes.auto'),    preview: 'bg-gradient-to-br from-white to-df-s2 border-df-line' },
                 ] as { id: ThemePreference; label: string; preview: string }[]).map(({ id, label, preview }) => (
                   <button
                     key={id}
@@ -684,7 +684,7 @@ export function Profile({ setView }: { setView?: (view: AppView) => void } = {})
                       className={cn(
                         'relative flex h-9 w-9 items-center justify-center rounded-full border-2 transition-all',
                         themeAccent === id
-                          ? 'border-slate-900 dark:border-white scale-110 ring-2 ring-offset-2 ring-slate-300 dark:ring-slate-700'
+                          ? 'border-df-line dark:border-white scale-110 ring-2 ring-offset-2 ring-df-line'
                           : 'border-transparent hover:scale-105',
                       )}
                       style={{ backgroundColor: hex }}

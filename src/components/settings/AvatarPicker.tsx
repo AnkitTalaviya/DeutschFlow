@@ -425,7 +425,7 @@ function VisualOptionPicker({
             className={cn(
               'relative aspect-square overflow-hidden rounded-2xl border-2 bg-df-s2 transition-all hover:-translate-y-0.5',
               value === option.value
-                ? 'border-df-coral shadow-lg shadow-indigo-600/25'
+                ? 'border-df-coral shadow-lg shadow-df-coral/25'
                 : 'border-df-line hover:border-df-tx3',
             )}
           >
@@ -472,7 +472,7 @@ function ColorPicker({
             className={cn(
               'h-8 w-8 rounded-xl border-2 shadow-sm transition-transform hover:scale-105',
               value === option.value
-                ? 'border-df-coral ring-2 ring-indigo-600/30'
+                ? 'border-df-coral ring-2 ring-df-coral/30'
                 : 'border-df-s1',
             )}
             style={{ backgroundColor: `#${option.value}` }}
@@ -643,7 +643,7 @@ export function AvatarPicker({ uid, currentPhotoURL, onSelect, onClose }: Props)
                       className={cn(
                         'relative aspect-square overflow-hidden rounded-2xl border-2 transition-all',
                         selected === url
-                          ? 'border-df-coral shadow-lg shadow-indigo-600/25'
+                          ? 'border-df-coral shadow-lg shadow-df-coral/25'
                           : 'border-df-line hover:border-df-tx3',
                       )}
                     >

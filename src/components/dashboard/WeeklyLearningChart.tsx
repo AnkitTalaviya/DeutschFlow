@@ -61,7 +61,7 @@ export function WeeklyLearningChart({
             type="button"
             onClick={() => setWeekOffset((w) => Math.min(w + 1, MAX_WEEKS_BACK))}
             disabled={weekOffset >= MAX_WEEKS_BACK}
-            className="rounded-xl bg-df-s2 p-2 text-df-tx3 transition-colors hover:bg-df-s3 disabled:opacity-25 dark:hover:bg-slate-700"
+            className="rounded-xl bg-df-s2 p-2 text-df-tx3 transition-colors hover:bg-df-s3 disabled:opacity-25"
             aria-label={t('weeklyChart.previousWeek')}
           >
             <ChevronLeft size={16} />
@@ -70,7 +70,7 @@ export function WeeklyLearningChart({
             type="button"
             onClick={() => setWeekOffset((w) => Math.max(w - 1, 0))}
             disabled={isCurrentWeek}
-            className="rounded-xl bg-df-s2 p-2 text-df-tx3 transition-colors hover:bg-df-s3 disabled:opacity-25 dark:hover:bg-slate-700"
+            className="rounded-xl bg-df-s2 p-2 text-df-tx3 transition-colors hover:bg-df-s3 disabled:opacity-25"
             aria-label={t('weeklyChart.nextWeek')}
           >
             <ChevronRight size={16} />

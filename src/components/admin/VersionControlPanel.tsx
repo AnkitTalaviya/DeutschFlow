@@ -255,7 +255,7 @@ export function VersionControlPanel() {
       <button
         onClick={handleSave}
         disabled={saveStatus === 'saving'}
-        className="w-full flex items-center justify-center gap-2 rounded-2xl bg-df-coral hover:bg-df-coral/10 disabled:bg-df-coral/10 dark:disabled:bg-df-coral/10 text-white font-black py-4 text-sm transition-all active:scale-[0.98] shadow-lg shadow-indigo-600/25"
+        className="w-full flex items-center justify-center gap-2 rounded-2xl bg-df-coral hover:bg-df-coral/10 disabled:bg-df-coral/10 dark:disabled:bg-df-coral/10 text-white font-black py-4 text-sm transition-all active:scale-[0.98] shadow-lg shadow-df-coral/25"
       >
         {saveStatus === 'saving' ? (
           <>
@@ -326,7 +326,7 @@ function Field({
         type="text"
         value={value}
         onChange={e => onChange(e.target.value)}
-        className="w-full rounded-xl border border-df-line bg-df-s2 px-3 py-2.5 text-sm font-mono font-semibold text-df-tx focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all"
+        className="w-full rounded-xl border border-df-line bg-df-s2 px-3 py-2.5 text-sm font-mono font-semibold text-df-tx focus:outline-none focus:ring-2 focus:ring-df-coral focus:border-transparent transition-all"
       />
     </div>
   );
@@ -348,7 +348,7 @@ function TextareaField({
         value={value}
         onChange={e => onChange(e.target.value)}
         rows={3}
-        className="w-full rounded-xl border border-df-line bg-df-s2 px-3 py-2.5 text-sm font-medium text-df-tx focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all resize-none"
+        className="w-full rounded-xl border border-df-line bg-df-s2 px-3 py-2.5 text-sm font-medium text-df-tx focus:outline-none focus:ring-2 focus:ring-df-coral focus:border-transparent transition-all resize-none"
       />
     </div>
   );

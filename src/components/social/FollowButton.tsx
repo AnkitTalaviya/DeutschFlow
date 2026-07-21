@@ -48,7 +48,7 @@ export function FollowButton({ targetUid, compact = false }: { targetUid: string
           compact ? 'px-3 py-2 text-[9px]' : 'px-4 py-3 text-[10px]',
           isActive
             ? 'border border-df-line text-df-tx2 hover:border-df-rose/25 hover:bg-df-rose/10 hover:text-df-rose bg-df-s1 dark:hover:border-df-rose/25 dark:hover:bg-df-rose/10 dark:hover:text-df-rose'
-            : 'bg-df-coral text-white shadow-lg shadow-indigo-500/20 hover:bg-df-coral-dim dark:shadow-none',
+            : 'bg-df-coral text-white shadow-lg shadow-df-coral/20 hover:bg-df-coral-dim dark:shadow-none',
         )}
       >
         <Icon size={compact ? 13 : 15} className={followState.pending ? 'animate-spin' : undefined} />

@@ -110,7 +110,7 @@ export function GeminiKeySettings() {
             placeholder="Paste your Gemini API key"
             value={keyInput}
             onChange={(e) => setKeyInput(e.target.value)}
-            className="flex-1 rounded-md border border-df-line bg-df-s2 px-3 py-2 text-sm text-df-tx placeholder:text-df-tx4 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            className="flex-1 rounded-md border border-df-line bg-df-s2 px-3 py-2 text-sm text-df-tx placeholder:text-df-tx4 focus:outline-none focus:ring-2 focus:ring-df-coral"
           />
           <button
             onClick={handleSave}

@@ -918,7 +918,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
           {setView && (
             <button
               onClick={() => setView('starred')}
-              className="flex items-center gap-1.5 rounded-full bg-df-s1 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-white shadow-sm transition-colors hover:bg-slate-700 dark:bg-df-coral dark:hover:bg-df-coral-dim"
+              className="flex items-center gap-1.5 rounded-full bg-df-s1 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-white shadow-sm transition-colors hover:bg-df-s3 dark:bg-df-coral dark:hover:bg-df-coral-dim"
             >
               <Star size={10} fill="currentColor" /> {t('dictionary.starredBadge', { count: starredWords.size })}
             </button>
@@ -1062,7 +1062,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
               </p>
             )}
 
-            <div className="space-y-4 border-t border-slate-50 pt-3 border-df-line/50">
+            <div className="space-y-4 border-t border-df-line pt-3 border-df-line/50">
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
                   <p className="text-sm font-bold text-df-tx3 sm:text-base">
@@ -1075,7 +1075,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
               </div>
 
               {displaySynonyms.length > 0 && (
-                <div className="space-y-2 border-t border-slate-50 pt-3 border-df-line/50">
+                <div className="space-y-2 border-t border-df-line pt-3 border-df-line/50">
                   <p className="text-[8px] font-black uppercase tracking-widest text-df-tx4">
                     {t('dictionary.synonyms')}
                   </p>
@@ -1093,7 +1093,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
               )}
 
               {displayAntonyms.length > 0 && (
-                <div className="space-y-2 border-t border-slate-50 pt-3 border-df-line/50">
+                <div className="space-y-2 border-t border-df-line pt-3 border-df-line/50">
                   <p className="text-[8px] font-black uppercase tracking-widest text-df-tx4">
                     {t('dictionary.antonyms')}
                   </p>
@@ -1111,7 +1111,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
               )}
 
               {displayExamples.length > 0 && (
-                <div className="space-y-2 border-t border-slate-50 pt-3 border-df-line/50">
+                <div className="space-y-2 border-t border-df-line pt-3 border-df-line/50">
                   <p className="text-[8px] font-black uppercase tracking-widest text-df-tx4">
                     {t('dictionary.examples')}
                   </p>
@@ -1184,7 +1184,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
                       void handleNextDailyWord();
                     }}
                     disabled={!canGoNext || dailyLoading}
-                    className="flex h-9 w-9 items-center justify-center rounded-xl bg-df-s1 text-white transition-all hover:bg-black disabled:cursor-not-allowed disabled:bg-df-s3 dark:bg-df-coral dark:hover:bg-df-coral-dim dark:disabled:bg-slate-700"
+                    className="flex h-9 w-9 items-center justify-center rounded-xl bg-df-s1 text-white transition-all hover:bg-black disabled:cursor-not-allowed disabled:bg-df-s3 dark:bg-df-coral dark:hover:bg-df-coral-dim dark:disabled:bg-df-s3"
                   >
                     {dailyPrefetching && dailyWordIndex >= dailyWords.length - 1 ? (
                       <Loader2 size={16} className="animate-spin" />
@@ -1230,7 +1230,7 @@ export function DictionarySearch({ setView }: { setView?: (view: AppView) => voi
                 </button>
               </div>
 
-              <div className="flex flex-wrap gap-x-6 gap-y-2 border-t border-slate-50 pt-2 border-df-line/50">
+              <div className="flex flex-wrap gap-x-6 gap-y-2 border-t border-df-line pt-2 border-df-line/50">
                 {currentDailyWord.synonyms?.length > 0 && (
                   <div className="space-y-1">
                     <p className="text-[8px] font-black uppercase tracking-widest text-df-mint/50 dark:text-df-mint/30">

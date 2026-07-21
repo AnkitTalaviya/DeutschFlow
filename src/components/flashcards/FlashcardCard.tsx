@@ -97,7 +97,7 @@ const CARD_SURFACE: Record<CardColorKey, string> = {
   masculine: 'border-blue-200/70 bg-blue-50 dark:border-blue-900/50 dark:bg-blue-950/40',
   feminine:  'border-pink-200/70 bg-pink-50 dark:border-pink-900/50 dark:bg-pink-950/40',
   // Product choice: neuter = grey. (Design token das = mint #6BE2B5 — swap here to switch.)
-  neuter:    'border-df-line/70 bg-df-s2 dark:border-slate-600/50 bg-df-s2/70',
+  neuter:    'border-df-line/70 bg-df-s2 border-df-line bg-df-s2/70',
   plural:    'border-df-mint/25 bg-df-mint/10',
   verb:      'border-df-amber/25 bg-df-amber/10',
   adjective: 'border-violet-200/70 bg-violet-50 dark:border-violet-900/50 dark:bg-violet-950/40',
@@ -121,12 +121,12 @@ const CARD_TEXT: Record<CardColorKey, string> = {
 const CARD_ACCENT: Record<CardColorKey, string> = {
   masculine: 'from-blue-100/80 dark:from-blue-950/40',
   feminine:  'from-pink-100/80 dark:from-pink-950/40',
-  neuter:    'from-slate-200/80 dark:from-slate-800/50',
-  plural:    'from-emerald-100/80 dark:from-emerald-950/40',
-  verb:      'from-amber-100/80 dark:from-amber-950/40',
+  neuter:    'from-df-s2',
+  plural:    'from-df-mint/10 from-df-mint',
+  verb:      'from-df-amber/10 from-df-amber',
   adjective: 'from-violet-100/80 dark:from-violet-950/40',
   adverb:    'from-sky-100/80 dark:from-sky-950/40',
-  other:     'from-indigo-50/80 dark:from-indigo-950/25',
+  other:     'from-df-coral/10 from-df-coral',
 };
 
 function isPluralOnly(item: SRSItem): boolean {
@@ -210,7 +210,7 @@ export function FlashcardCard({
       </motion.div>
       <motion.div
         style={{ opacity: rightOpacity, scale: rightScale }}
-        className="pointer-events-none absolute right-4 top-4 z-20 rounded-full border-2 border-df-mint bg-df-mint px-4 py-2 text-[11px] font-black uppercase tracking-[0.22em] text-white shadow-xl shadow-emerald-500/30"
+        className="pointer-events-none absolute right-4 top-4 z-20 rounded-full border-2 border-df-mint bg-df-mint px-4 py-2 text-[11px] font-black uppercase tracking-[0.22em] text-white shadow-xl shadow-df-mint/30"
       >
         {t('srs.known')}
       </motion.div>

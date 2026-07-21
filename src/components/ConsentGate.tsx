@@ -132,7 +132,7 @@ function ConsentRow({ icon, iconBg, label, description, checked, onToggle, onVie
           'flex h-6 w-6 shrink-0 items-center justify-center rounded-lg border-2 transition-colors duration-150',
           checked
             ? 'border-[#FF6B47] bg-[#FF6B47]'
-            : 'border-slate-600 bg-transparent',
+            : 'border-df-line bg-transparent',
         )}
         aria-checked={checked}
         role="checkbox"

@@ -143,7 +143,7 @@ export function StreakCalendarModal({ open, onClose, streak, studySessions }: Pr
               <button
                 type="button"
                 onClick={onClose}
-                className="rounded-full bg-df-s2 p-2 text-df-tx3 transition-colors hover:bg-df-s3 dark:hover:bg-slate-700"
+                className="rounded-full bg-df-s2 p-2 text-df-tx3 transition-colors hover:bg-df-s3"
               >
                 <X size={18} />
               </button>
@@ -219,7 +219,7 @@ export function StreakCalendarModal({ open, onClose, streak, studySessions }: Pr
                     <div
                       className={cn(
                         'flex h-9 w-9 items-center justify-center rounded-xl text-sm font-bold transition-colors',
-                        hasStudy && 'bg-df-amber/10 text-white shadow-sm shadow-amber-400/30',
+                        hasStudy && 'bg-df-amber/10 text-white shadow-sm shadow-df-amber/30',
                         !hasStudy && isToday && 'ring-2 ring-[#0E2547] text-[#0E2547] dark:ring-[#C9A24E] dark:text-[#C9A24E]',
                         !hasStudy && !isToday && !isFuture && 'text-df-tx3',
                         isFuture && 'text-df-tx2 text-df-tx4',

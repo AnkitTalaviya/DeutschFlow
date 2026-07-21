@@ -158,7 +158,7 @@ export function FlashcardThemePicker({ open, value, onSelect, onClose }: Flashca
                               className={cn(
                                 'flex aspect-square items-center justify-center rounded-xl text-sm font-black transition-all',
                                 selected
-                                  ? 'bg-df-coral text-white shadow-md shadow-indigo-600/25'
+                                  ? 'bg-df-coral text-white shadow-md shadow-df-coral/25'
                                   : th
                                     ? 'bg-df-s2 text-df-tx2 hover:bg-df-coral/10 hover:text-df-coral active:scale-95 dark:hover:bg-df-coral/10 dark:hover:text-df-coral'
                                     : 'cursor-not-allowed bg-df-s2 text-df-tx4 bg-df-s2/40',
@@ -181,7 +181,7 @@ export function FlashcardThemePicker({ open, value, onSelect, onClose }: Flashca
                               className={cn(
                                 'flex w-full items-start gap-3 rounded-2xl border p-3 text-left transition-all',
                                 selected
-                                  ? 'border-df-coral bg-df-coral/10 ring-1 ring-indigo-500 dark:border-df-coral'
+                                  ? 'border-df-coral bg-df-coral/10 ring-1 ring-df-coral dark:border-df-coral'
                                   : 'border-df-line hover:border-df-line hover:bg-df-s2 bg-df-s1 dark:hover:border-df-line dark:hover:bg-df-s2/60',
                               )}
                             >

@@ -74,7 +74,7 @@ const TermsOfServicePage = lazy(() => import('./components/legal/TermsOfServiceP
 function ViewFallback() {
   return (
     <div className="flex min-h-[50dvh] items-center justify-center" role="status" aria-live="polite">
-      <div className="h-8 w-8 animate-spin rounded-full border-2 border-slate-200 border-t-indigo-600 dark:border-slate-700 dark:border-t-indigo-400" />
+      <div className="h-8 w-8 animate-spin rounded-full border-2 border-df-line border-t-indigo-600 dark:border-t-indigo-400" />
     </div>
   );
 }
@@ -380,12 +380,12 @@ function AuthenticatedApp() {
         return (
           <div className="max-w-lg mx-auto space-y-4 pt-2 px-1">
             <header className="text-center space-y-1.5">
-              <h1 className="text-3xl font-black text-slate-800 dark:text-white tracking-tighter italic">Speak Native</h1>
-              <p className="text-slate-400 dark:text-slate-500 font-medium text-sm">Perfect your German accent with AI analysis.</p>
+              <h1 className="text-3xl font-black text-df-tx tracking-tighter italic">Speak Native</h1>
+              <p className="text-df-tx4 font-medium text-sm">Perfect your German accent with AI analysis.</p>
             </header>
             <PronunciationPractice />
             <div className="flex justify-center pb-2">
-              <button onClick={() => goBack()} className="flex items-center space-x-2 text-slate-400 dark:text-slate-600 font-black uppercase tracking-widest text-[10px] hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
+              <button onClick={() => goBack()} className="flex items-center space-x-2 text-df-tx4 font-black uppercase tracking-widest text-[10px] hover:text-df-coral dark:hover:text-df-coral transition-colors">
                 <ArrowLeft size={14} /><span>EXIT SESSION</span>
               </button>
             </div>
@@ -398,14 +398,14 @@ function AuthenticatedApp() {
   };
 
   return (
-    <div className="bg-slate-50 dark:bg-slate-950 min-h-dvh overflow-x-hidden relative text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
+    <div className="bg-df-s2 bg-df-bg min-h-dvh overflow-x-hidden relative text-df-tx font-sans transition-colors duration-300">
       <AnimatePresence>
         {isOffline && (
           <motion.div
             key="offline-banner"
             initial={{ y: -48, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: -48, opacity: 0 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-x-0 top-0 z-[210] flex items-center justify-center gap-2 bg-[#FFB23E] px-4 py-2 text-[11px] font-black uppercase tracking-widest text-slate-950"
+            className="fixed inset-x-0 top-0 z-[210] flex items-center justify-center gap-2 bg-[#FFB23E] px-4 py-2 text-[11px] font-black uppercase tracking-widest text-df-tx"
             style={{ paddingTop: 'calc(env(safe-area-inset-top) + 0.5rem)' }}
             aria-live="polite"
           >
@@ -486,8 +486,8 @@ function MainLayout() {
   // ── Gate 1: session + profile loading ────────────────────────────────────
   if (loading) {
     return (
-      <div className="min-h-dvh bg-white dark:bg-slate-950 flex flex-col items-center justify-center transition-colors duration-300">
-        <div className="w-12 h-12 border-4 border-blue-100 dark:border-slate-800 border-t-blue-600 rounded-full animate-spin" />
+      <div className="min-h-dvh bg-df-bg flex flex-col items-center justify-center transition-colors duration-300">
+        <div className="w-12 h-12 border-4 border-blue-100 border-df-line border-t-blue-600 rounded-full animate-spin" />
       </div>
     );
   }
