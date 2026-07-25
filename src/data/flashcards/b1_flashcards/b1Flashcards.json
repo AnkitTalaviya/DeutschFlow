@@ -13215,5 +13215,906 @@
     "formality": "neutral",
     "chapterRelevance": "Review: the word of achievement and triumph.",
     "memoryHook": "'Ich habe es geschafft!' — the cry of every B1 learner who just finished their exam."
+  },
+  {
+    "id": "b1-ch01-026",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Geschichte erzählen",
+    "english": "to tell a story",
+    "phonetics": "EYE-neh geh-SHIKH-teh air-TSEH-len",
+    "audioText": "eine Geschichte erzählen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Meine Oma erzählt jeden Abend eine Geschichte.",
+      "english": "My grandma tells a story every evening."
+    },
+    "example2": {
+      "german": "Er hat uns eine lustige Geschichte von früher erzählt.",
+      "english": "He told us a funny story from the past."
+    },
+    "synonyms": [
+      "berichten",
+      "schildern"
+    ],
+    "antonyms": [],
+    "grammarTip": "Stories are always erzählt. Pattern: jemandem (dative) etwas (accusative) erzählen.",
+    "commonMistake": "Not eine Geschichte sagen — sagen is for facts, erzählen for stories.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "storytelling",
+      "past"
+    ],
+    "frequencyRank": 80,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "An ER-zaehler is a story-teller; the verb IS the noun's partner."
+  },
+  {
+    "id": "b1-ch01-027",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "die Grammatik erklären",
+    "english": "to explain the grammar",
+    "phonetics": "dee grah-MAH-tik air-KLEH-ren",
+    "audioText": "die Grammatik erklären",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Kannst du mir die Grammatik noch einmal erklären?",
+      "english": "Can you explain the grammar to me again?"
+    },
+    "example2": {
+      "german": "Die Lehrerin erklärt die Grammatik mit vielen Beispielen.",
+      "english": "The teacher explains the grammar with many examples."
+    },
+    "synonyms": [
+      "erläutern",
+      "verständlich machen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Pattern: jemandem (dative) etwas (accusative) erklären.",
+    "commonMistake": "It is erklären, not explizieren. Use dative for the person: mir, dir, ihm.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "learning",
+      "classroom"
+    ],
+    "frequencyRank": 75,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "To make something KLAR (clear) = er-KLAER-en."
+  },
+  {
+    "id": "b1-ch01-028",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Namen erwähnen",
+    "english": "to mention a name",
+    "phonetics": "EYE-nen NAH-men air-VEH-nen",
+    "audioText": "einen Namen erwähnen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Sie hat deinen Namen im Gespräch erwähnt.",
+      "english": "She mentioned your name in the conversation."
+    },
+    "example2": {
+      "german": "Ich möchte nur kurz einen wichtigen Punkt erwähnen.",
+      "english": "I would just like to briefly mention an important point."
+    },
+    "synonyms": [
+      "nennen",
+      "ansprechen"
+    ],
+    "antonyms": [],
+    "grammarTip": "erwähnen = to mention in passing; takes an accusative object.",
+    "commonMistake": "Do not confuse erwähnen (mention) with erwarten (expect).",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "conversation"
+    ],
+    "frequencyRank": 70,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "You drop a name briefly into a talk — erwähnen."
+  },
+  {
+    "id": "b1-ch01-029",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "umfangreiche Erfahrungen sammeln",
+    "english": "to gain extensive experience",
+    "phonetics": "OOM-fang-rye-kheh air-FAH-roong-en ZAM-eln",
+    "audioText": "umfangreiche Erfahrungen sammeln",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "In diesem Job kann man umfangreiche Erfahrungen sammeln.",
+      "english": "In this job you can gain extensive experience."
+    },
+    "example2": {
+      "german": "Sie hat umfangreiche Erfahrungen im Ausland gesammelt.",
+      "english": "She gained extensive experience abroad."
+    },
+    "synonyms": [
+      "viel Erfahrung sammeln",
+      "Erfahrungen machen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Adjective umfangreich before plural Erfahrungen takes -e; the chunk pairs with sammeln.",
+    "commonMistake": "Experience you sammeln (collect) or machen — you do not nehmen it.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "work",
+      "past"
+    ],
+    "frequencyRank": 72,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "UMFANG = scope; big scope = umfang-REICHE."
+  },
+  {
+    "id": "b1-ch01-030",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Termin vereinbaren",
+    "english": "to arrange an appointment",
+    "phonetics": "EYE-nen tair-MEEN fair-INE-bah-ren",
+    "audioText": "einen Termin vereinbaren",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich möchte einen Termin beim Arzt vereinbaren.",
+      "english": "I would like to arrange an appointment at the doctor's."
+    },
+    "example2": {
+      "german": "Wir haben für Montag einen Termin vereinbart.",
+      "english": "We arranged an appointment for Monday."
+    },
+    "synonyms": [
+      "ausmachen",
+      "abstimmen"
+    ],
+    "antonyms": [],
+    "grammarTip": "vereinbaren is the neutral/formal verb for setting up a Termin.",
+    "commonMistake": "einen Termin machen is colloquial; in emails and offices use vereinbaren.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "appointments",
+      "work"
+    ],
+    "frequencyRank": 88,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "You reach an agreement (Vereinbarung) about the time."
+  },
+  {
+    "id": "b1-ch01-031",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Termin verschieben",
+    "english": "to postpone an appointment",
+    "phonetics": "EYE-nen tair-MEEN fair-SHEE-ben",
+    "audioText": "einen Termin verschieben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Können wir den Termin auf nächste Woche verschieben?",
+      "english": "Can we postpone the appointment to next week?"
+    },
+    "example2": {
+      "german": "Leider muss ich unseren Termin verschieben.",
+      "english": "Unfortunately I have to postpone our appointment."
+    },
+    "synonyms": [
+      "verlegen",
+      "aufschieben"
+    ],
+    "antonyms": [],
+    "grammarTip": "verschieben auf + accusative time. Perfekt: hat verschoben.",
+    "commonMistake": "To postpone is verschieben, not verspäten (which means to be late).",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "appointments"
+    ],
+    "frequencyRank": 84,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "You SHOVE (schieben) it to another day."
+  },
+  {
+    "id": "b1-ch01-032",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Termin absagen",
+    "english": "to cancel an appointment",
+    "phonetics": "EYE-nen tair-MEEN AHP-zah-gen",
+    "audioText": "einen Termin absagen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich muss den Termin leider absagen.",
+      "english": "Unfortunately I have to cancel the appointment."
+    },
+    "example2": {
+      "german": "Sie hat den Termin kurzfristig abgesagt.",
+      "english": "She cancelled the appointment at short notice."
+    },
+    "synonyms": [
+      "stornieren",
+      "annullieren"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable verb: sagt ... ab / hat abgesagt.",
+    "commonMistake": "absagen cancels an event; kündigen cancels a contract — do not mix them.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "appointments"
+    ],
+    "frequencyRank": 83,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "You say (sagen) it OFF (ab)."
+  },
+  {
+    "id": "b1-ch01-033",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Zeit verbringen",
+    "english": "to spend time",
+    "phonetics": "tsyt fair-BRING-en",
+    "audioText": "Zeit verbringen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Am Wochenende verbringe ich viel Zeit mit meiner Familie.",
+      "english": "On weekends I spend a lot of time with my family."
+    },
+    "example2": {
+      "german": "Wir haben einen schönen Abend zusammen verbracht.",
+      "english": "We spent a lovely evening together."
+    },
+    "synonyms": [
+      "Zeit nutzen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Perfekt: hat verbracht. Time is verbracht, money is ausgegeben.",
+    "commonMistake": "Both mean to spend: time = verbringen, money = ausgeben. Never Zeit ausgeben.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "time",
+      "daily-life"
+    ],
+    "frequencyRank": 90,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "You BRING time somewhere = verbringen."
+  },
+  {
+    "id": "b1-ch01-034",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "unter Zeitdruck stehen",
+    "english": "to be under time pressure",
+    "phonetics": "OON-ter TSYT-drook SHTEH-en",
+    "audioText": "unter Zeitdruck stehen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich stehe diese Woche stark unter Zeitdruck.",
+      "english": "I am under a lot of time pressure this week."
+    },
+    "example2": {
+      "german": "Unter Zeitdruck mache ich mehr Fehler.",
+      "english": "Under time pressure I make more mistakes."
+    },
+    "synonyms": [
+      "in Eile sein",
+      "gestresst sein"
+    ],
+    "antonyms": [],
+    "grammarTip": "Fixed phrase with stehen (to stand) + unter + dative.",
+    "commonMistake": "You stehen unter Druck (stand under it); you do not sein in it.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "time",
+      "stress"
+    ],
+    "frequencyRank": 76,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "Pressure stands ON you; you stand UNDER it."
+  },
+  {
+    "id": "b1-ch01-035",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Entscheidung treffen",
+    "english": "to make a decision",
+    "phonetics": "EYE-neh ent-SHY-doong TREF-en",
+    "audioText": "eine Entscheidung treffen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Wir müssen bald eine Entscheidung treffen.",
+      "english": "We have to make a decision soon."
+    },
+    "example2": {
+      "german": "Er hat eine wichtige Entscheidung getroffen.",
+      "english": "He made an important decision."
+    },
+    "synonyms": [
+      "sich entscheiden",
+      "beschließen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Decisions are getroffen (from treffen). Perfekt: hat getroffen.",
+    "commonMistake": "eine Entscheidung machen is WRONG — it is always treffen.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "decisions"
+    ],
+    "frequencyRank": 92,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "You TREFFEN (meet) a decision; you do not make it."
+  },
+  {
+    "id": "b1-ch01-036",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Fehler machen",
+    "english": "to make a mistake",
+    "phonetics": "EYE-nen FEH-ler MAKH-en",
+    "audioText": "einen Fehler machen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Jeder macht mal einen Fehler.",
+      "english": "Everyone makes a mistake sometimes."
+    },
+    "example2": {
+      "german": "Ich habe bei der Prüfung einen kleinen Fehler gemacht.",
+      "english": "I made a small mistake in the exam."
+    },
+    "synonyms": [
+      "sich irren",
+      "danebenliegen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Fehler is masculine, so accusative einen Fehler.",
+    "commonMistake": "Mistakes you machen; a decision you treffen — different partner verbs.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "learning"
+    ],
+    "frequencyRank": 89,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "A mistake is one thing you really do machen."
+  },
+  {
+    "id": "b1-ch01-037",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Frage stellen",
+    "english": "to ask a question",
+    "phonetics": "EYE-neh FRAH-geh SHTEL-en",
+    "audioText": "eine Frage stellen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Darf ich Ihnen eine Frage stellen?",
+      "english": "May I ask you a question?"
+    },
+    "example2": {
+      "german": "Die Schüler stellten viele Fragen.",
+      "english": "The students asked many questions."
+    },
+    "synonyms": [
+      "nachfragen",
+      "sich erkundigen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Questions are gestellt (from stellen); the person goes in dative.",
+    "commonMistake": "eine Frage fragen is WRONG — questions are gestellt, not gefragt.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "conversation"
+    ],
+    "frequencyRank": 91,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "You PLACE (stellen) a question in front of someone."
+  },
+  {
+    "id": "b1-ch01-038",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Rolle spielen",
+    "english": "to play a role / to matter",
+    "phonetics": "EYE-neh ROL-eh SHPEE-len",
+    "audioText": "eine Rolle spielen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Geld spielt für mich keine große Rolle.",
+      "english": "Money does not matter much to me."
+    },
+    "example2": {
+      "german": "Erfahrung spielt in diesem Beruf eine wichtige Rolle.",
+      "english": "Experience plays an important role in this job."
+    },
+    "synonyms": [
+      "wichtig sein",
+      "von Bedeutung sein"
+    ],
+    "antonyms": [],
+    "grammarTip": "Figurative: eine Rolle spielen = to matter / be important.",
+    "commonMistake": "keine Rolle spielen = to not matter; learn the negative form too, it is very common.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "opinion"
+    ],
+    "frequencyRank": 85,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "Like on stage, importance plays a role."
+  },
+  {
+    "id": "b1-ch01-039",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Rücksicht nehmen auf",
+    "english": "to be considerate of",
+    "phonetics": "RÜK-zikht NAY-men owf",
+    "audioText": "Rücksicht nehmen auf",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Bitte nimm Rücksicht auf die anderen.",
+      "english": "Please be considerate of the others."
+    },
+    "example2": {
+      "german": "Man muss auf ältere Menschen Rücksicht nehmen.",
+      "english": "One must be considerate of older people."
+    },
+    "synonyms": [
+      "berücksichtigen",
+      "achten auf"
+    ],
+    "antonyms": [],
+    "grammarTip": "Fixed: Rücksicht nehmen auf + accusative.",
+    "commonMistake": "It is auf + accusative and always nehmen — not haben or machen.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "daily-life",
+      "social"
+    ],
+    "frequencyRank": 68,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "You TAKE (nehmen) a backward look (Rueck-sicht) at others."
+  },
+  {
+    "id": "b1-ch01-040",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen guten Eindruck machen",
+    "english": "to make a good impression",
+    "phonetics": "EYE-nen GOO-ten INE-drook MAKH-en",
+    "audioText": "einen guten Eindruck machen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Im Vorstellungsgespräch hat er einen guten Eindruck gemacht.",
+      "english": "He made a good impression in the interview."
+    },
+    "example2": {
+      "german": "Die neue Kollegin macht einen sehr netten Eindruck.",
+      "english": "The new colleague makes a very nice impression."
+    },
+    "synonyms": [
+      "wirken",
+      "auftreten"
+    ],
+    "antonyms": [],
+    "grammarTip": "einen Eindruck machen — the adjective (guten/netten) declines after einen.",
+    "commonMistake": "Impressions you machen; do not say einen Eindruck geben about yourself.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "work",
+      "social"
+    ],
+    "frequencyRank": 78,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "You press an IN-druck INTO someone's mind."
+  },
+  {
+    "id": "b1-ch01-041",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Pause machen",
+    "english": "to take a break",
+    "phonetics": "EYE-neh POW-zeh MAKH-en",
+    "audioText": "eine Pause machen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Lass uns eine kurze Pause machen.",
+      "english": "Let us take a short break."
+    },
+    "example2": {
+      "german": "Nach zwei Stunden haben wir eine Pause gemacht.",
+      "english": "After two hours we took a break."
+    },
+    "synonyms": [
+      "Pause einlegen",
+      "rasten"
+    ],
+    "antonyms": [],
+    "grammarTip": "Breaks are gemacht. English take, German machen.",
+    "commonMistake": "English take a break becomes eine Pause MACHEN, not nehmen.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "daily-life",
+      "time"
+    ],
+    "frequencyRank": 82,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "You MAKE a pause in German; you do not take it."
+  },
+  {
+    "id": "b1-ch01-042",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "die Zeit vergeht",
+    "english": "time passes / flies",
+    "phonetics": "dee tsyt fair-GATE",
+    "audioText": "die Zeit vergeht",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Im Urlaub vergeht die Zeit viel zu schnell.",
+      "english": "On holiday, time passes far too quickly."
+    },
+    "example2": {
+      "german": "Wie die Zeit vergeht — schon wieder Freitag!",
+      "english": "How time flies — it is Friday again already!"
+    },
+    "synonyms": [
+      "die Zeit läuft",
+      "die Zeit verstreicht"
+    ],
+    "antonyms": [],
+    "grammarTip": "vergehen is inseparable; Perfekt with sein: die Zeit ist vergangen.",
+    "commonMistake": "Perfekt uses sein, not haben: die Zeit ist vergangen.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "time"
+    ],
+    "frequencyRank": 74,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "Time GOES-AWAY (ver-gehen) whether you like it or not."
+  },
+  {
+    "id": "b1-ch01-043",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Erfahrungen machen",
+    "english": "to have / gain experiences",
+    "phonetics": "air-FAH-roong-en MAKH-en",
+    "audioText": "Erfahrungen machen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Im Ausland macht man viele neue Erfahrungen.",
+      "english": "Abroad you gain many new experiences."
+    },
+    "example2": {
+      "german": "Ich habe damit gute Erfahrungen gemacht.",
+      "english": "I have had good experiences with that."
+    },
+    "synonyms": [
+      "Erfahrungen sammeln",
+      "erleben"
+    ],
+    "antonyms": [],
+    "grammarTip": "Erfahrungen machen mit + dative = to have experiences with something.",
+    "commonMistake": "Experiences you machen or sammeln — not haben in this idiom.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "past",
+      "work"
+    ],
+    "frequencyRank": 81,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "Experience is something you actively DO (machen)."
+  },
+  {
+    "id": "b1-ch01-044",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Verantwortung übernehmen",
+    "english": "to take responsibility",
+    "phonetics": "fair-ANT-vor-toong ü-ber-NAY-men",
+    "audioText": "Verantwortung übernehmen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Sie übernimmt gern Verantwortung im Team.",
+      "english": "She likes to take responsibility in the team."
+    },
+    "example2": {
+      "german": "Für diesen Fehler übernehme ich die Verantwortung.",
+      "english": "I take responsibility for this mistake."
+    },
+    "synonyms": [
+      "haften für",
+      "einstehen für"
+    ],
+    "antonyms": [],
+    "grammarTip": "übernehmen is inseparable: übernimmt / hat übernommen.",
+    "commonMistake": "You übernehmen responsibility (take it over), not simply nehmen it.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "work",
+      "social"
+    ],
+    "frequencyRank": 73,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "You take it OVER (ueber) onto yourself."
+  },
+  {
+    "id": "b1-ch01-045",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Vortrag halten",
+    "english": "to give a presentation",
+    "phonetics": "EYE-nen FOR-trahk HAL-ten",
+    "audioText": "einen Vortrag halten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Morgen halte ich einen Vortrag über Zeitmanagement.",
+      "english": "Tomorrow I am giving a talk about time management."
+    },
+    "example2": {
+      "german": "Sie hat einen interessanten Vortrag gehalten.",
+      "english": "She gave an interesting talk."
+    },
+    "synonyms": [
+      "referieren",
+      "präsentieren"
+    ],
+    "antonyms": [],
+    "grammarTip": "Talks are gehalten (from halten). Perfekt: hat gehalten.",
+    "commonMistake": "You halten (hold) a talk in German; you do not machen or geben it.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "work",
+      "speaking"
+    ],
+    "frequencyRank": 69,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "You HOLD the room's attention — einen Vortrag halten."
+  },
+  {
+    "id": "b1-ch01-046",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Aufmerksamkeit schenken",
+    "english": "to pay attention to",
+    "phonetics": "OWF-mairk-zam-kite SHENK-en",
+    "audioText": "Aufmerksamkeit schenken",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Bitte schenken Sie den Details mehr Aufmerksamkeit.",
+      "english": "Please pay more attention to the details."
+    },
+    "example2": {
+      "german": "Er schenkt seinen Kindern viel Aufmerksamkeit.",
+      "english": "He gives his children a lot of attention."
+    },
+    "synonyms": [
+      "beachten",
+      "sich kümmern um"
+    ],
+    "antonyms": [],
+    "grammarTip": "jemandem/etwas (dative) Aufmerksamkeit schenken.",
+    "commonMistake": "Attention is geschenkt (given as a gift) in German — a fixed image.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "social"
+    ],
+    "frequencyRank": 64,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "You GIFT (schenken) your attention to someone."
+  },
+  {
+    "id": "b1-ch01-047",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "den Alltag bewältigen",
+    "english": "to manage everyday life",
+    "phonetics": "dane AL-tahk beh-VELT-ig-en",
+    "audioText": "den Alltag bewältigen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Mit zwei kleinen Kindern den Alltag zu bewältigen, ist anstrengend.",
+      "english": "Managing everyday life with two small children is exhausting."
+    },
+    "example2": {
+      "german": "Sie bewältigt ihren Alltag trotz Vollzeitjob sehr gut.",
+      "english": "She manages her everyday life very well despite a full-time job."
+    },
+    "synonyms": [
+      "meistern",
+      "schaffen"
+    ],
+    "antonyms": [],
+    "grammarTip": "bewältigen = to cope with / handle; takes an accusative object.",
+    "commonMistake": "Alltag (everyday routine) is different from jeden Tag (every single day).",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "daily-life"
+    ],
+    "frequencyRank": 66,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "You get the upper hand over the day = be-WAELT-igen."
+  },
+  {
+    "id": "b1-ch01-048",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "ein voller Terminkalender",
+    "english": "a full schedule",
+    "phonetics": "ine FOL-er tair-MEEN-kah-len-der",
+    "audioText": "ein voller Terminkalender",
+    "partOfSpeech": "noun",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Diese Woche habe ich einen vollen Terminkalender.",
+      "english": "This week I have a full schedule."
+    },
+    "example2": {
+      "german": "Ihr Terminkalender ist immer voll.",
+      "english": "Her schedule is always full."
+    },
+    "synonyms": [
+      "ein straffer Zeitplan",
+      "ausgebucht sein"
+    ],
+    "antonyms": [],
+    "grammarTip": "Adjective + noun: voll declines — ein voller / einen vollen Terminkalender.",
+    "commonMistake": "Terminkalender is the diary/schedule; a single slot is a Termin.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "appointments",
+      "time"
+    ],
+    "frequencyRank": 62,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "A calendar VOLL of Termine — no room left."
+  },
+  {
+    "id": "b1-ch01-049",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Stress abbauen",
+    "english": "to reduce / relieve stress",
+    "phonetics": "shtres AHP-bow-en",
+    "audioText": "Stress abbauen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Sport hilft mir, Stress abzubauen.",
+      "english": "Sport helps me relieve stress."
+    },
+    "example2": {
+      "german": "Nach der Arbeit muss ich erst mal Stress abbauen.",
+      "english": "After work I first need to unwind."
+    },
+    "synonyms": [
+      "sich entspannen",
+      "runterkommen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable: baut ... ab / hat abgebaut. abbauen = to break down / reduce.",
+    "commonMistake": "abbauen reduces stress; aufbauen builds something up — opposite prefixes.",
+    "tags": [
+      "B1",
+      "Chapter 1",
+      "collocation",
+      "stress",
+      "daily-life"
+    ],
+    "frequencyRank": 71,
+    "formality": "neutral",
+    "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
+    "memoryHook": "You break stress DOWN (ab-bauen), like taking apart a wall."
   }
 ]
