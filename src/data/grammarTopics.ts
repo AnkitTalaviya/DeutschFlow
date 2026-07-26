@@ -29,6 +29,12 @@ export interface GrammarQuizQuestionDefinition {
 export interface GrammarTopicDefinition {
   id: string;
   level: CEFRLevel;
+  /**
+   * Grouping label for the topic browser ('Past Tenses', 'Cases', …). Optional
+   * because the inline A1 topics below predate it — those render as one
+   * ungrouped list.
+   */
+  category?: string;
   title: string;
   summary: string;
   explanation: string;
@@ -55,10 +61,34 @@ function glueFor(level: CEFRLevel) {
   return level === 'A1' || level === 'A2' ? ADAPTER_GLUE.en : ADAPTER_GLUE.de;
 }
 
+// How many practice items of each type may become quiz questions. Most topics
+// ship one item per type, so these caps never bind there — they only exist so a
+// content-expanded topic cannot produce an endless quiz.
+const MAX_MULTIPLE_CHOICE = 20;
+const MAX_FILL_BLANK = 20;
+const MAX_SENTENCE_BUILD = 10;
+
+/**
+ * Round-robin merge, so a long quiz alternates question types instead of running
+ * every multiple-choice question first. For the usual one-item-per-type topic
+ * this yields exactly the previous order (multiple choice → fill blank → build).
+ */
+function interleave<T>(...pools: T[][]): T[] {
+  const longest = pools.reduce((max, pool) => Math.max(max, pool.length), 0);
+  const merged: T[] = [];
+  for (let i = 0; i < longest; i += 1) {
+    for (const pool of pools) {
+      const item = pool[i];
+      if (item !== undefined) merged.push(item);
+    }
+  }
+  return merged;
+}
+
 export function adaptBackendGrammarTopic(topic: GrammarTopic): GrammarTopicDefinition {
   const glue = glueFor(topic.level);
   const multipleChoiceQuestions: GrammarQuizQuestionDefinition[] = (topic.practice.multipleChoice ?? [])
-    .slice(0, 2)
+    .slice(0, MAX_MULTIPLE_CHOICE)
     .map((question, index) => ({
       id: `${topic.id}-mc-${index + 1}`,
       type: 'multiple_choice',
@@ -69,7 +99,7 @@ export function adaptBackendGrammarTopic(topic: GrammarTopic): GrammarTopicDefin
     }));
 
   const fillBlankQuestions: GrammarQuizQuestionDefinition[] = (topic.practice.fillInTheBlank ?? [])
-    .slice(0, 2)
+    .slice(0, MAX_FILL_BLANK)
     .map((question, index) => ({
       id: `${topic.id}-fb-${index + 1}`,
       type: 'fill_blank',
@@ -79,7 +109,7 @@ export function adaptBackendGrammarTopic(topic: GrammarTopic): GrammarTopicDefin
     }));
 
   const sentenceOrderQuestions: GrammarQuizQuestionDefinition[] = (topic.practice.sentenceBuild ?? [])
-    .slice(0, 1)
+    .slice(0, MAX_SENTENCE_BUILD)
     .map((question, index) => {
       const answerTokens = question.correctAnswer.split(/\s+/);
       const tokens =
@@ -100,6 +130,7 @@ export function adaptBackendGrammarTopic(topic: GrammarTopic): GrammarTopicDefin
   return createTopic({
     id: topic.id,
     level: topic.level,
+    category: topic.category,
     title: topic.title,
     summary: topic.shortDescription,
     explanation: [
@@ -116,7 +147,7 @@ export function adaptBackendGrammarTopic(topic: GrammarTopic): GrammarTopicDefin
         (mistake) => `${mistake.mistake} ${mistake.whyWrong} ${glue.correct}: ${mistake.correctForm}`,
       ) ?? [],
     examples: topic.lesson.examples.map(({ german, english }) => ({ german, english })),
-    quiz: [...multipleChoiceQuestions, ...fillBlankQuestions, ...sentenceOrderQuestions],
+    quiz: interleave(multipleChoiceQuestions, fillBlankQuestions, sentenceOrderQuestions),
   });
 }
 

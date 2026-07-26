@@ -4,6 +4,7 @@ import {
   ArrowLeft,
   BookOpen,
   CheckCircle2,
+  ChevronDown,
   ChevronRight,
   GraduationCap,
   Loader2,
@@ -21,6 +22,7 @@ import { useContentSearch } from '../hooks/useContentSearch';
 import { useGrammarProgress } from '../hooks/useGrammarProgress';
 import { useGrammarTopics } from '../hooks/useGrammarTopics';
 import { normalizeGrammarTopic } from '../lib/content/appwriteContent';
+import { groupTopicsByCategory } from '../lib/grammar/categoryLabels';
 import { colors, fonts, radius, transition } from '../lib/theme/tokens';
 import type { AppView, CEFRLevel } from '../types';
 import { CEFRBadge } from './ui/Badge';
@@ -54,6 +56,101 @@ function quizScoreColor(score: number): string {
   if (score >= 85) return colors.semantic.success;
   if (score >= 65) return colors.semantic.attention;
   return colors.semantic.error;
+}
+
+// ── Category section ──────────────────────────────────────────────────────────
+// Groups the topic list under its authored categories ("A2 Review", "Past
+// Tenses", …). Expanded by default so nothing is hidden; collapsing is there for
+// levels with 60+ topics.
+function CategorySection({
+  label,
+  accent,
+  doneCount,
+  total,
+  collapsed,
+  onToggle,
+  children,
+}: {
+  label: string;
+  accent: string;
+  doneCount: number;
+  total: number;
+  collapsed: boolean;
+  onToggle: () => void;
+  children: React.ReactNode;
+}) {
+  const allDone = total > 0 && doneCount === total;
+
+  return (
+    <section style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+      <button
+        onClick={onToggle}
+        aria-expanded={!collapsed}
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          gap: 10,
+          width: '100%',
+          padding: '10px 14px',
+          borderRadius: radius.xl,
+          background: colors.surface.s2,
+          border: `1px solid ${colors.line.soft}`,
+          cursor: 'pointer',
+          textAlign: 'left',
+          transition: transition('border-color'),
+        }}
+      >
+        <span
+          aria-hidden
+          style={{
+            flexShrink: 0,
+            width: 3,
+            height: 16,
+            borderRadius: radius.full,
+            background: accent,
+            opacity: allDone ? 1 : 0.6,
+          }}
+        />
+        <span
+          className="wrap-anywhere"
+          style={{
+            flex: 1,
+            minWidth: 0,
+            fontFamily: fonts.mono,
+            fontSize: 11,
+            fontWeight: 700,
+            letterSpacing: '0.14em',
+            textTransform: 'uppercase',
+            color: colors.text.secondary,
+          }}
+        >
+          {label}
+        </span>
+        <span
+          style={{
+            flexShrink: 0,
+            fontFamily: fonts.mono,
+            fontSize: 10,
+            fontWeight: 700,
+            letterSpacing: '0.08em',
+            color: allDone ? colors.semantic.success : colors.text.quaternary,
+          }}
+        >
+          {doneCount}/{total}
+        </span>
+        <ChevronDown
+          size={15}
+          color={colors.text.tertiary}
+          style={{
+            flexShrink: 0,
+            transform: collapsed ? 'rotate(-90deg)' : 'none',
+            transition: transition('transform'),
+          }}
+        />
+      </button>
+      {!collapsed && <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>{children}</div>}
+    </section>
+  );
 }
 
 // ── Topic card ────────────────────────────────────────────────────────────────
@@ -300,6 +397,7 @@ export function LearningPath({ setView, onBack }: { setView: (view: AppView) => 
   const [browsingLevel, setBrowsingLevel] = useState<CEFRLevel>(profile?.level ?? 'A1');
   const [searchQuery, setSearchQuery] = useState('');
   const [searchFocus, setSearchFocus] = useState(false);
+  const [collapsedCategories, setCollapsedCategories] = useState<Set<string>>(new Set());
   const detailRef = useRef<HTMLDivElement>(null);
   const levelButtonRefs = useRef<Partial<Record<CEFRLevel, HTMLButtonElement | null>>>({});
   const { topics, loading, error: topicsError } = useGrammarTopics(browsingLevel);
@@ -311,6 +409,8 @@ export function LearningPath({ setView, onBack }: { setView: (view: AppView) => 
       block: 'nearest',
       inline: 'center',
     });
+    // Categories repeat across levels (Cases, Word Order, …); start each level open.
+    setCollapsedCategories(new Set());
   }, [browsingLevel]);
 
   const completedCount = topics.filter((topic) => recordMap.get(topic.id)?.completed).length;
@@ -324,6 +424,21 @@ export function LearningPath({ setView, onBack }: { setView: (view: AppView) => 
         .map((result) => normalizeGrammarTopic(result.item)),
     [searchResults],
   );
+  const topicGroups = useMemo(
+    () => groupTopicsByCategory(topics, browsingLevel),
+    [topics, browsingLevel],
+  );
+  // A1 topics carry no category — one nameless group means render the flat list.
+  const isGrouped = topicGroups.length > 1 || Boolean(topicGroups[0]?.category);
+
+  const toggleCategory = (category: string) => {
+    setCollapsedCategories((prev) => {
+      const next = new Set(prev);
+      if (next.has(category)) next.delete(category);
+      else next.add(category);
+      return next;
+    });
+  };
 
   if (!profile) return null;
 
@@ -543,9 +658,27 @@ export function LearningPath({ setView, onBack }: { setView: (view: AppView) => 
                   </p>
                 </div>
               ) : topics.length > 0 ? (
-                topics.map((topic) => (
-                  <TopicCard key={topic.id} topic={topic} progress={recordMap.get(topic.id)} onOpen={handleTopicOpen} />
-                ))
+                isGrouped ? (
+                  topicGroups.map((group) => (
+                    <CategorySection
+                      key={group.category}
+                      label={group.label || t('learningPath.topics')}
+                      accent={accent.c}
+                      doneCount={group.topics.filter((topic) => recordMap.get(topic.id)?.completed).length}
+                      total={group.topics.length}
+                      collapsed={collapsedCategories.has(group.category)}
+                      onToggle={() => toggleCategory(group.category)}
+                    >
+                      {group.topics.map((topic) => (
+                        <TopicCard key={topic.id} topic={topic} progress={recordMap.get(topic.id)} onOpen={handleTopicOpen} />
+                      ))}
+                    </CategorySection>
+                  ))
+                ) : (
+                  topics.map((topic) => (
+                    <TopicCard key={topic.id} topic={topic} progress={recordMap.get(topic.id)} onOpen={handleTopicOpen} />
+                  ))
+                )
               ) : (
                 <EmptyCard label={t('learningPath.noTopicsFound', { level: browsingLevel })} />
               )}
