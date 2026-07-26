@@ -3352,9 +3352,9 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'konnte, musste, wollte, durfte, sollte und mochte in echten Erklärungen benutzen.',
     whyItMatters: 'Mit den Modalverben in der Vergangenheit erklärst du, warum etwas passiert ist: Entschuldigungen, Pflichten, Erlaubnis und Ratschläge.',
     difficulty: 'medium',
-    estimatedMinutes: 22,
+    estimatedMinutes: 38,
     prerequisites: ['a2-praeteritum-sein-haben-modals'],
-    tags: ['modal verbs', 'präteritum', 'past tense'],
+    tags: ['modal verbs', 'präteritum', 'past tense', 'entschuldigung'],
     lesson: {
       overview: 'Die Modalverben stehen sehr oft im Präteritum — beim Sprechen und beim Schreiben.',
       coreRule: 'Das Modalverb im Präteritum steht auf Position 2. Das Hauptverb steht als Infinitiv am Ende.',
@@ -3363,18 +3363,40 @@ export const b1GrammarPart1: GrammarTopic[] = [
         'müssen → musste: Es war notwendig.',
         'wollen → wollte: Das war dein Plan.',
         'dürfen → durfte: Du hattest die Erlaubnis.',
-        'sollen → sollte: Ein Rat, eine Erwartung oder eine Anweisung.'
+        'sollen → sollte: Ein Rat, eine Erwartung oder eine Anweisung.',
+        'mögen → mochte: Du fandest etwas gut. Hier steht oft kein zweites Verb.',
+        'Achtung: Im Präteritum verlieren alle Modalverben den Umlaut. müssen → musste, können → konnte, dürfen → durfte, mögen → mochte.',
+        'Nur wollen und sollen haben nie einen Umlaut. Ihre Formen sind deshalb leicht: wollte, sollte.',
+        'Die Endungen sind bei allen gleich: konnte, konntest, konnte, konnten, konntet, konnten.',
+        'Wie bei jedem Präteritum sind die Formen für ich und er/sie/es gleich.',
+        'Im Hauptsatz steht das Modalverb auf Position 2 und der Infinitiv ganz am Ende: Ich musste gestern länger arbeiten.',
+        'Im Nebensatz rutscht das Modalverb ans Ende, hinter den Infinitiv: ..., weil ich gestern länger arbeiten musste.',
+        'Bei einem trennbaren Verb bleibt der Infinitiv am Ende zusammen: Ich musste den Termin absagen.',
+        'Man kann Modalverben auch im Perfekt bilden: Ich habe arbeiten müssen. Das ist richtig, aber lang und selten.',
+        'Nimm auf B1 fast immer das Präteritum. Es ist kürzer und klingt völlig normal.',
+        'Vorsicht: konnte und könnte sehen ähnlich aus. konnte ist Vergangenheit, könnte ist höflich oder unsicher.',
+        'Das Gleiche gilt für musste und müsste, wollte und wollte (gleich), durfte und dürfte.',
+        'Sehr häufig sind Entschuldigungen: Ich konnte leider nicht kommen. Ich musste zum Arzt.',
+        'Mit sollte erzählst du oft von einer Erwartung: Ich sollte den Antrag bis Freitag schicken.'
       ],
       structurePatterns: [
         'Ich konnte nicht kommen.',
         'Wir mussten lange warten.',
         'Sie wollte einen Termin machen.',
         'Er durfte früher gehen.',
-        'Du solltest die Versicherung anrufen.'
+        'Du solltest die Versicherung anrufen.',
+        'Hauptsatz: Subjekt + Modalverb (Position 2) + Rest + Infinitiv (Ende)',
+        'Nebensatz: ..., weil ich länger arbeiten musste.',
+        'Trennbares Verb: Ich musste den Termin absagen.',
+        'Entschuldigung: Ich konnte leider nicht kommen, weil ich zum Arzt musste.'
       ],
       memoryTips: [
         'Modalverb im Präteritum + Infinitiv am Ende — das ist die einfachste Lösung auf B1.',
-        'konnte und musste brauchst du jeden Tag.'
+        'konnte und musste brauchst du jeden Tag.',
+        'Im Präteritum gibt es nie einen Umlaut: musste, konnte, durfte, mochte.',
+        'Ein Umlaut bedeutet Konjunktiv II: könnte, müsste, dürfte — also höflich, nicht Vergangenheit.',
+        'Im Nebensatz steht das Modalverb ganz hinten, hinter dem Infinitiv.',
+        'Nimm das Präteritum, nicht das Perfekt. „Ich musste“ statt „Ich habe müssen“.'
       ],
       commonMistakes: [
         {
@@ -3391,6 +3413,36 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: 'durfte und konnte verwechseln.',
           whyWrong: 'durfte = die Erlaubnis haben. konnte = die Möglichkeit haben.',
           correctForm: 'Ich durfte gehen. Ich konnte gehen.'
+        },
+        {
+          mistake: 'Ich müsste gestern länger arbeiten.',
+          whyWrong: 'Mit Umlaut ist es Konjunktiv II. Die Vergangenheit hat keinen Umlaut.',
+          correctForm: 'Ich musste gestern länger arbeiten.'
+        },
+        {
+          mistake: 'Ich könnte leider nicht kommen.',
+          whyWrong: '„könnte“ ist höflich oder unsicher. Für die Vergangenheit brauchst du „konnte“.',
+          correctForm: 'Ich konnte leider nicht kommen.'
+        },
+        {
+          mistake: '..., weil ich gestern musste länger arbeiten.',
+          whyWrong: 'Im Nebensatz steht das Modalverb ganz am Ende, hinter dem Infinitiv.',
+          correctForm: '..., weil ich gestern länger arbeiten musste.'
+        },
+        {
+          mistake: 'Ich musste den Termin ab sagen.',
+          whyWrong: 'Der Infinitiv am Satzende bleibt ein Wort.',
+          correctForm: 'Ich musste den Termin absagen.'
+        },
+        {
+          mistake: 'Ich habe gestern länger arbeiten gemusst.',
+          whyWrong: 'Im Perfekt steht der Infinitiv „müssen“, nicht das Partizip. Besser ist aber sowieso das Präteritum.',
+          correctForm: 'Ich musste gestern länger arbeiten.'
+        },
+        {
+          mistake: 'Ich mögte den alten Kurs sehr.',
+          whyWrong: 'mögen wird im Präteritum zu „mochte“.',
+          correctForm: 'Ich mochte den alten Kurs sehr.'
         }
       ],
       examples: [
@@ -3399,19 +3451,48 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Sie wollte den Termin verschieben.', english: 'Das war ihr Plan.', breakdown: 'wollte + Infinitiv.' },
         { german: 'Er durfte wegen der Krankheit zu Hause bleiben.', english: 'Er hatte die Erlaubnis.', breakdown: 'durfte + Infinitiv.' },
         { german: 'Du solltest die Rechnung sofort bezahlen.', english: '„solltest“ gibt einen Rat oder eine Anweisung.', breakdown: 'solltest + Infinitiv.' },
-        { german: 'Ich mochte den alten Kurs sehr.', english: 'mögen → mochte. Hier steht kein zweites Verb.', breakdown: 'mögen → mochte.' }
+        { german: 'Ich mochte den alten Kurs sehr.', english: 'mögen → mochte. Hier steht kein zweites Verb.', breakdown: 'mögen → mochte.' },
+        { german: 'Du konntest damals schon ziemlich gut Deutsch.', english: 'Bei „du“ kommt die Endung -st dazu.', breakdown: 'können → konntest.' },
+        { german: 'Ihr durftet im alten Büro nicht telefonieren.', english: 'Bei „ihr“ kommt die Endung -t dazu.', breakdown: 'dürfen → durftet.' },
+        { german: 'Ich musste den Termin leider absagen.', english: 'Das trennbare Verb bleibt am Ende ein Wort.', breakdown: 'musste + absagen (Infinitiv).' },
+        { german: 'Ich konnte nicht kommen, weil ich zum Arzt musste.', english: 'Im Nebensatz steht das Modalverb ganz hinten.', breakdown: 'Hauptsatz: konnte; Nebensatz: musste am Ende.' },
+        { german: 'Es tut mir leid, dass ich gestern nicht helfen konnte.', english: 'Auch im dass-Satz rutscht „konnte“ ans Ende.', breakdown: 'helfen konnte = Infinitiv + Modalverb.' },
+        { german: 'Ich sollte den Antrag bis Freitag schicken.', english: '„sollte“ zeigt eine Erwartung oder eine Anweisung von außen.', breakdown: 'sollte + Infinitiv.' },
+        { german: 'Wir wollten eigentlich früher fahren.', english: '„wollten“ zeigt einen Plan, der nicht geklappt hat.', breakdown: 'wollen → wollten.' },
+        { german: 'Als Kind durfte ich abends nicht lange fernsehen.', english: 'Erlaubnis in der Vergangenheit, hier mit einem als-Satz.', breakdown: 'durfte + fernsehen (trennbar, am Ende).' },
+        { german: 'Ich konnte den Brief nicht lesen, weil er auf Französisch war.', english: 'konnte = es war nicht möglich.', breakdown: 'konnte + Infinitiv; war = Präteritum von sein.' },
+        { german: 'Sie musste das Formular noch einmal ausfüllen.', english: 'Notwendigkeit plus trennbares Verb am Ende.', breakdown: 'musste + ausfüllen.' },
+        { german: 'Wir konnten die Wohnung leider nicht besichtigen.', english: 'Bei „wir“ kommt die Endung -en dazu.', breakdown: 'können → konnten.' },
+        { german: 'Ich wollte dich anrufen, aber ich hatte keine Zeit.', english: 'Modalverb und „haben“ stehen beide im Präteritum.', breakdown: 'wollte + anrufen; hatte = Präteritum.' }
       ],
       comparisons: [
         {
           concept: 'Modalverb im Perfekt oder im Präteritum?',
           explanation: '„Ich habe arbeiten müssen“ ist richtig. Aber „Ich musste arbeiten“ ist kürzer und viel üblicher.'
+        },
+        {
+          concept: 'konnte oder könnte?',
+          explanation: 'konnte = Vergangenheit: Ich konnte gestern nicht kommen. könnte = höflich oder unsicher: Könnten Sie mir helfen? Der Umlaut ist das Signal.'
+        },
+        {
+          concept: 'konnte oder durfte?',
+          explanation: 'konnte = es war möglich. durfte = es war erlaubt. Ich konnte nicht schwimmen (ich hatte es nicht gelernt). Ich durfte nicht schwimmen (es war verboten).'
+        },
+        {
+          concept: 'Hauptsatz oder Nebensatz?',
+          explanation: 'Hauptsatz: Modalverb auf Position 2, Infinitiv am Ende. Nebensatz: erst der Infinitiv, dann das Modalverb ganz am Ende.'
         }
       ],
       quickSummary: [
         'Modalverben stehen in der Vergangenheit meistens im Präteritum.',
         'Modalverb auf Position 2, Infinitiv am Ende.',
         'konnte = es war möglich.',
-        'durfte = es war erlaubt.'
+        'durfte = es war erlaubt.',
+        'Im Präteritum gibt es nie einen Umlaut.',
+        'Ein Umlaut heißt Konjunktiv II: könnte, müsste, dürfte.',
+        'Die Endungen: -e, -est, -e, -en, -et, -en.',
+        'Im Nebensatz steht das Modalverb ganz hinten.',
+        'mögen → mochte, sollen → sollte, wollen → wollte.'
       ]
     },
     practice: {
@@ -3420,6 +3501,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Wie heißt das Präteritum von „müssen“ bei „ich“?',
           answer: 'musste',
           explanation: 'Ich musste.'
+        },
+        {
+          question: 'Wie lautet die ganze Reihe von „können“ im Präteritum?',
+          answer: 'konnte, konntest, konnte, konnten, konntet, konnten',
+          explanation: 'ich und er/sie/es sind gleich.'
+        },
+        {
+          question: 'Haben die Modalverben im Präteritum einen Umlaut?',
+          answer: 'Nein, nie.',
+          explanation: 'musste, konnte, durfte, mochte — alle ohne Umlaut.'
+        },
+        {
+          question: 'Was bedeutet ein Umlaut bei einem Modalverb?',
+          answer: 'Konjunktiv II — höflich oder unsicher.',
+          explanation: 'könnte, müsste, dürfte. Das ist keine Vergangenheit.'
+        },
+        {
+          question: 'Wo steht der Infinitiv im Hauptsatz?',
+          answer: 'Ganz am Ende.',
+          explanation: 'Ich musste gestern länger arbeiten.'
+        },
+        {
+          question: 'Wo steht das Modalverb im Nebensatz?',
+          answer: 'Ganz am Ende, hinter dem Infinitiv.',
+          explanation: '..., weil ich länger arbeiten musste.'
+        },
+        {
+          question: 'Was ist der Unterschied zwischen konnte und durfte?',
+          answer: 'konnte = es war möglich. durfte = es war erlaubt.',
+          explanation: 'Ich konnte nicht schwimmen. Ich durfte nicht schwimmen.'
+        },
+        {
+          question: 'Wie heißt „mögen“ im Präteritum?',
+          answer: 'mochte',
+          explanation: 'Ich mochte den alten Kurs sehr.'
+        },
+        {
+          question: 'Wofür benutzt man „sollte“?',
+          answer: 'Für einen Rat oder eine Erwartung von außen.',
+          explanation: 'Ich sollte den Antrag bis Freitag schicken.'
+        },
+        {
+          question: 'Was passiert mit einem trennbaren Verb nach einem Modalverb?',
+          answer: 'Es bleibt am Ende ein Wort: absagen.',
+          explanation: 'Ich musste den Termin absagen.'
+        },
+        {
+          question: 'Perfekt oder Präteritum bei Modalverben?',
+          answer: 'Fast immer das Präteritum.',
+          explanation: '„Ich musste arbeiten“ statt „Ich habe arbeiten müssen“.'
+        },
+        {
+          question: 'Welche zwei Modalverben haben nie einen Umlaut?',
+          answer: 'wollen und sollen.',
+          explanation: 'wollte und sollte sind deshalb besonders einfach.'
         }
       ],
       fillInTheBlank: [
@@ -3427,6 +3563,81 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: 'Ich ___ gestern nicht kommen. (können)',
           answer: 'konnte',
           explanation: 'können → konnte.'
+        },
+        {
+          sentence: 'Wir ___ beim Amt lange warten. (müssen, Präteritum)',
+          answer: 'mussten',
+          explanation: 'müssen → musste, bei „wir“ mit der Endung -n.'
+        },
+        {
+          sentence: 'Sie ___ den Termin verschieben. (wollen, Präteritum)',
+          answer: 'wollte',
+          explanation: 'wollen → wollte. Das war ihr Plan.'
+        },
+        {
+          sentence: 'Er ___ wegen der Krankheit zu Hause bleiben. (dürfen, Präteritum)',
+          answer: 'durfte',
+          explanation: 'dürfen → durfte, ohne Umlaut.'
+        },
+        {
+          sentence: 'Du ___ die Rechnung sofort bezahlen. (sollen, Präteritum)',
+          answer: 'solltest',
+          explanation: 'Bei „du“ kommt die Endung -st dazu.'
+        },
+        {
+          sentence: 'Ich ___ den alten Kurs sehr. (mögen, Präteritum)',
+          answer: 'mochte',
+          explanation: 'mögen → mochte, ohne Umlaut.'
+        },
+        {
+          sentence: 'Du ___ damals schon gut Deutsch. (können, Präteritum)',
+          answer: 'konntest',
+          explanation: 'können → konnte, bei „du“ mit -st.'
+        },
+        {
+          sentence: 'Ihr ___ im alten Büro nicht telefonieren. (dürfen, Präteritum)',
+          answer: 'durftet',
+          explanation: 'Bei „ihr“ kommt die Endung -t dazu.'
+        },
+        {
+          sentence: 'Ich konnte nicht kommen, weil ich zum Arzt ___. (müssen)',
+          answer: 'musste',
+          explanation: 'Im Nebensatz steht das Modalverb ganz am Ende.'
+        },
+        {
+          sentence: 'Es tut mir leid, dass ich gestern nicht helfen ___. (können)',
+          answer: 'konnte',
+          explanation: 'Auch im dass-Satz steht das Modalverb hinter dem Infinitiv.'
+        },
+        {
+          sentence: 'Wir ___ eigentlich früher fahren. (wollen, Präteritum)',
+          answer: 'wollten',
+          explanation: 'Ein Plan, der nicht geklappt hat.'
+        },
+        {
+          sentence: 'Als Kind ___ ich abends nicht lange fernsehen. (dürfen)',
+          answer: 'durfte',
+          explanation: 'Erlaubnis in der Vergangenheit: durfte.'
+        },
+        {
+          sentence: 'Sie ___ das Formular noch einmal ausfüllen. (müssen, Präteritum)',
+          answer: 'musste',
+          explanation: 'Notwendigkeit; das trennbare Verb bleibt am Ende zusammen.'
+        },
+        {
+          sentence: 'Wir ___ die Wohnung leider nicht besichtigen. (können, Präteritum)',
+          answer: 'konnten',
+          explanation: 'Bei „wir“ kommt die Endung -en dazu.'
+        },
+        {
+          sentence: 'Ich ___ dich anrufen, aber ich hatte keine Zeit. (wollen, Präteritum)',
+          answer: 'wollte',
+          explanation: 'wollen → wollte, ohne Umlaut.'
+        },
+        {
+          sentence: 'Ich ___ den Antrag bis Freitag schicken. (sollen, Präteritum)',
+          answer: 'sollte',
+          explanation: '„sollte“ zeigt eine Erwartung von außen.'
         }
       ],
       multipleChoice: [
@@ -3435,6 +3646,102 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['Ich konnte früher gehen.', 'Ich durfte früher gehen.', 'Ich wollte früher gehen.'],
           correctIndex: 1,
           explanation: '„durfte“ zeigt die Erlaubnis.'
+        },
+        {
+          question: 'Welche Form ist die Vergangenheit von „müssen“?',
+          options: ['müsste', 'musste', 'gemusst'],
+          correctIndex: 1,
+          explanation: '„müsste“ ist Konjunktiv II. Die Vergangenheit hat keinen Umlaut.'
+        },
+        {
+          question: 'Welcher Satz ist eine Entschuldigung in der Vergangenheit?',
+          options: ['Ich könnte leider nicht kommen.', 'Ich konnte leider nicht kommen.', 'Ich kann leider nicht kommen.'],
+          correctIndex: 1,
+          explanation: 'Ohne Umlaut: konnte. Mit Umlaut wäre es höflich oder unsicher.'
+        },
+        {
+          question: 'Welcher Nebensatz ist richtig?',
+          options: [
+            '..., weil ich gestern musste länger arbeiten.',
+            '..., weil ich gestern länger arbeiten musste.',
+            '..., weil ich gestern länger musste arbeiten.'
+          ],
+          correctIndex: 1,
+          explanation: 'Im Nebensatz steht das Modalverb ganz am Ende, hinter dem Infinitiv.'
+        },
+        {
+          question: 'Welcher Satz mit einem trennbaren Verb ist richtig?',
+          options: ['Ich musste den Termin ab sagen.', 'Ich musste den Termin absagen.', 'Ich musste ab den Termin sagen.'],
+          correctIndex: 1,
+          explanation: 'Der Infinitiv am Satzende bleibt ein Wort.'
+        },
+        {
+          question: 'Welche Reihe von „können“ ist richtig?',
+          options: [
+            'ich konnte, du konnte, er konntest',
+            'ich konnte, du konntest, er konnte',
+            'ich konnte, du konntet, er konnten'
+          ],
+          correctIndex: 1,
+          explanation: 'ich und er/sie/es haben im Präteritum die gleiche Form.'
+        },
+        {
+          question: 'Ich ___ nicht schwimmen — es war verboten. Welches Modalverb passt?',
+          options: ['konnte', 'durfte', 'wollte'],
+          correctIndex: 1,
+          explanation: 'Verboten heißt: keine Erlaubnis. Also „durfte nicht“.'
+        },
+        {
+          question: 'Ich ___ nicht schwimmen — ich hatte es nie gelernt. Welches Modalverb passt?',
+          options: ['konnte', 'durfte', 'sollte'],
+          correctIndex: 0,
+          explanation: 'Keine Fähigkeit heißt: es war nicht möglich. Also „konnte nicht“.'
+        },
+        {
+          question: 'Welche Form von „mögen“ ist richtig?',
+          options: ['mögte', 'mochte', 'möchte'],
+          correctIndex: 1,
+          explanation: '„möchte“ ist höflich für die Gegenwart. Die Vergangenheit ist „mochte“.'
+        },
+        {
+          question: 'Welcher Satz zeigt einen Plan, der nicht geklappt hat?',
+          options: ['Wir mussten früher fahren.', 'Wir wollten eigentlich früher fahren.', 'Wir durften früher fahren.'],
+          correctIndex: 1,
+          explanation: '„wollten“ zeigt die Absicht, „eigentlich“ zeigt: es kam anders.'
+        },
+        {
+          question: 'Welche Form passt für „ihr“? (dürfen)',
+          options: ['ihr durftet', 'ihr durfte', 'ihr durftest'],
+          correctIndex: 0,
+          explanation: 'Bei „ihr“ kommt die Endung -t dazu.'
+        },
+        {
+          question: 'Was ist auf B1 die bessere Wahl?',
+          options: [
+            'Ich habe gestern arbeiten müssen.',
+            'Ich musste gestern arbeiten.',
+            'Ich bin gestern arbeiten gemusst.'
+          ],
+          correctIndex: 1,
+          explanation: 'Das Präteritum ist kürzer und viel üblicher.'
+        },
+        {
+          question: 'Welches Modalverb passt? Ich ___ den Antrag bis Freitag schicken — so stand es in der E-Mail.',
+          options: ['wollte', 'sollte', 'mochte'],
+          correctIndex: 1,
+          explanation: '„sollte“ zeigt eine Anweisung oder Erwartung von außen.'
+        },
+        {
+          question: 'Welche zwei Modalverben haben nie einen Umlaut?',
+          options: ['können und müssen', 'wollen und sollen', 'dürfen und mögen'],
+          correctIndex: 1,
+          explanation: 'wollte und sollte sehen im Präsens und Präteritum sehr ähnlich aus.'
+        },
+        {
+          question: 'Wo steht der Infinitiv im Hauptsatz?',
+          options: ['auf Position 2', 'direkt nach dem Modalverb', 'ganz am Ende'],
+          correctIndex: 2,
+          explanation: 'Das Modalverb steht auf Position 2, der Infinitiv schließt den Satz.'
         }
       ],
       sentenceBuild: [
@@ -3442,14 +3749,69 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Sag: Ihr musstet lange warten. (mit „wir“)',
           correctAnswer: 'Wir mussten lange warten.',
           explanation: '„mussten“ ist das Modalverb im Präteritum; „warten“ bleibt Infinitiv.'
+        },
+        {
+          prompt: 'Sag als Entschuldigung: Du konntest gestern nicht kommen.',
+          correctAnswer: 'Ich konnte gestern nicht kommen.',
+          explanation: 'konnte + Infinitiv am Ende.'
+        },
+        {
+          prompt: 'Sag: Du musstest den Termin absagen.',
+          correctAnswer: 'Ich musste den Termin absagen.',
+          explanation: 'Das trennbare Verb bleibt am Ende ein Wort.'
+        },
+        {
+          prompt: 'Bau den Nebensatz mit „weil“: ich / zum Arzt / müssen.',
+          correctAnswer: 'weil ich zum Arzt musste',
+          explanation: 'Im Nebensatz steht das Modalverb ganz am Ende.'
+        },
+        {
+          prompt: 'Bau den Nebensatz mit „weil“: ich / länger arbeiten / müssen.',
+          correctAnswer: 'weil ich länger arbeiten musste',
+          explanation: 'Erst der Infinitiv, dann das Modalverb.'
+        },
+        {
+          prompt: 'Sag: Du wolltest eigentlich früher fahren.',
+          correctAnswer: 'Ich wollte eigentlich früher fahren.',
+          explanation: 'wollte zeigt einen Plan, der nicht geklappt hat.'
+        },
+        {
+          prompt: 'Sag: Du durftest als Kind abends nicht lange fernsehen.',
+          correctAnswer: 'Ich durfte als Kind abends nicht lange fernsehen.',
+          explanation: 'durfte = Erlaubnis; fernsehen bleibt am Ende zusammen.'
+        },
+        {
+          prompt: 'Sag: Du solltest den Antrag bis Freitag schicken.',
+          correctAnswer: 'Ich sollte den Antrag bis Freitag schicken.',
+          explanation: 'sollte zeigt eine Erwartung von außen.'
+        },
+        {
+          prompt: 'Sag: Ihr konntet die Wohnung leider nicht besichtigen. (mit „wir“)',
+          correctAnswer: 'Wir konnten die Wohnung leider nicht besichtigen.',
+          explanation: 'Bei „wir“ kommt die Endung -en dazu.'
         }
       ]
     },
     reviewCards: [
       { front: 'können/müssen/wollen/dürfen in der Vergangenheit', back: 'konnte, musste, wollte, durfte' },
-      { front: 'Satzbau mit Modalverb im Präteritum', back: 'Ich musste lange warten.' }
+      { front: 'Satzbau mit Modalverb im Präteritum', back: 'Ich musste lange warten.' },
+      { front: 'Die sechs Formen', back: 'konnte, musste, wollte, durfte, sollte, mochte' },
+      { front: 'Kein Umlaut', back: 'Im Präteritum nie: musste, konnte, durfte, mochte.' },
+      { front: 'Umlaut = Konjunktiv II', back: 'könnte, müsste, dürfte — höflich oder unsicher, nicht Vergangenheit.' },
+      { front: 'Die Endungen', back: '-e, -est, -e, -en, -et, -en — ich und er sind gleich.' },
+      { front: 'Hauptsatz', back: 'Modalverb Position 2, Infinitiv am Ende: Ich musste lange warten.' },
+      { front: 'Nebensatz', back: '..., weil ich länger arbeiten musste. — Modalverb ganz hinten.' },
+      { front: 'konnte oder durfte?', back: 'konnte = es war möglich. durfte = es war erlaubt.' },
+      { front: 'sollte', back: 'Rat oder Erwartung von außen: Ich sollte den Antrag schicken.' },
+      { front: 'Trennbares Verb', back: 'Ich musste den Termin absagen. — am Ende ein Wort.' },
+      { front: 'Perfekt oder Präteritum?', back: 'Nimm das Präteritum: Ich musste arbeiten.' }
     ],
-    relatedTopics: ['b1-double-infinitive-basics', 'b1-advice-sollte']
+    relatedTopics: [
+      'b1-double-infinitive-basics',
+      'b1-advice-sollte',
+      'b1-konjunktiv-ii-polite',
+      'b1-perfekt-vs-praeteritum'
+    ]
   }),
   createB1Topic({
     id: 'b1-narrative-past-written',
@@ -3458,9 +3820,9 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'Mit dem Präteritum kurze Berichte, Geschichten und formelle Beschreibungen schreiben.',
     whyItMatters: 'In der B1-Prüfung und im Alltag schreibst du kurze Berichte, beschreibst Probleme und erzählst, was passiert ist.',
     difficulty: 'medium',
-    estimatedMinutes: 24,
+    estimatedMinutes: 38,
     prerequisites: ['b1-regular-praeteritum', 'b1-irregular-praeteritum'],
-    tags: ['writing', 'narration', 'präteritum'],
+    tags: ['writing', 'narration', 'präteritum', 'bericht', 'prüfung'],
     lesson: {
       overview: 'Im geschriebenen Deutsch erzählt man die Ereignisse meistens im Präteritum — eines nach dem anderen.',
       coreRule: 'Nimm das Präteritum für eine Kette von Ereignissen in einem Text, besonders in Berichten und formellen Beschreibungen.',
@@ -3469,17 +3831,40 @@ export const b1GrammarPart1: GrammarTopic[] = [
         'Zeit-Konnektoren bringen Ordnung: zuerst, dann, danach, später, schließlich.',
         'Man braucht es für Berichte über Verspätungen, Unfälle, Probleme mit dem Service und offizielle Abläufe.',
         'Wenn der Text persönlicher ist, darfst du auch Perfekt dazwischen benutzen.',
-        'Das Ziel ist Klarheit, nicht schöner Stil.'
+        'Das Ziel ist Klarheit, nicht schöner Stil.',
+        'Ein guter Bericht hat drei Teile: die Situation am Anfang, die Ereignisse in der Mitte, das Ergebnis am Schluss.',
+        'Am Anfang beschreibst du den Rahmen. Dafür passen war, hatte und es gab: Am Montag war ich im Büro.',
+        'In der Mitte kommen die Ereignisse. Jedes Ereignis bekommt einen kurzen Satz im Präteritum.',
+        'Am Schluss steht das Ergebnis oder deine Bitte: Schließlich bekam ich eine Bestätigung.',
+        'Achtung bei den Konnektoren: zuerst, dann, danach und schließlich stehen auf Position 1. Danach kommt sofort das Verb.',
+        'Also heißt es: Dann rief ich an. Nicht: Dann ich rief an.',
+        'Nicht jeder Satz braucht einen Konnektor. Zu viele „dann“ hintereinander wirken monoton.',
+        'Für einen Grund nimmst du weil oder da: Ich rief an, weil die Rechnung falsch war.',
+        'Für einen Gegensatz nimmst du aber oder obwohl: Ich wartete lange, aber niemand antwortete.',
+        'In offiziellen Berichten steht oft das Passiv im Präteritum: Der Fehler wurde korrigiert.',
+        'Das Passiv ist praktisch, wenn die handelnde Person nicht wichtig ist.',
+        'Mit dem Plusquamperfekt zeigst du, dass etwas noch früher passiert war: Ich hatte schon bezahlt, als die Mahnung kam.',
+        'Schreib kurze Sätze. Zwei kurze Sätze sind fast immer besser als ein langer Satz mit vielen Kommas.',
+        'Für die B1-Prüfung gilt: klare Reihenfolge, passende Konnektoren, eine Zeitform durchhalten.'
       ],
       structurePatterns: [
         'Zuerst + Präteritum.',
         'Dann + Präteritum.',
         'Später + Präteritum.',
-        'Schließlich + Präteritum.'
+        'Schließlich + Präteritum.',
+        'Rahmen am Anfang: Am Montag war ich im Büro.',
+        'Konnektor auf Position 1 + Verb + Subjekt: Danach schrieb ich eine E-Mail.',
+        'Grund: ..., weil die Rechnung falsch war.',
+        'Passiv im Bericht: Der Fehler wurde sofort korrigiert.',
+        'Noch früher: Ich hatte schon bezahlt, als die Mahnung kam.'
       ],
       memoryTips: [
         'Denk beim Schreiben an eine Zeitleiste: Was war zuerst, was danach?',
-        'Schreib kurze, klare Sätze — nicht einen langen Satz mit allem drin.'
+        'Schreib kurze, klare Sätze — nicht einen langen Satz mit allem drin.',
+        'Struktur: Rahmen — Ereignisse — Ergebnis.',
+        'Nach einem Konnektor auf Position 1 kommt sofort das Verb.',
+        'Benutze nicht in jedem Satz einen Konnektor. Das wirkt sonst monoton.',
+        'Halte eine Zeitform durch. Wechsle nur mit Grund.'
       ],
       commonMistakes: [
         {
@@ -3496,6 +3881,36 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: 'Die Konnektoren weglassen.',
           whyWrong: 'Ohne Konnektoren versteht der Leser die Reihenfolge schlechter.',
           correctForm: 'Zuerst …, danach …, schließlich …'
+        },
+        {
+          mistake: 'Dann ich rief den Kundenservice an.',
+          whyWrong: '„Dann“ steht auf Position 1. Danach kommt sofort das Verb.',
+          correctForm: 'Dann rief ich den Kundenservice an.'
+        },
+        {
+          mistake: 'Zuerst … Dann … Dann … Dann …',
+          whyWrong: 'Immer der gleiche Konnektor wirkt monoton.',
+          correctForm: 'Zuerst … Danach … Später … Schließlich …'
+        },
+        {
+          mistake: 'Ich rief an, weil die Rechnung falsch gewesen ist.',
+          whyWrong: 'Im Bericht passt „war“ besser als das Perfekt von sein.',
+          correctForm: 'Ich rief an, weil die Rechnung falsch war.'
+        },
+        {
+          mistake: 'Schließlich man korrigierte den Fehler.',
+          whyWrong: 'Auch nach „schließlich“ steht das Verb direkt auf Position 2.',
+          correctForm: 'Schließlich wurde der Fehler korrigiert.'
+        },
+        {
+          mistake: 'Einen Bericht in einem einzigen langen Satz schreiben.',
+          whyWrong: 'Der Leser verliert die Reihenfolge, und Fehler fallen mehr auf.',
+          correctForm: 'Zuerst prüfte ich die Rechnung. Dann rief ich an.'
+        },
+        {
+          mistake: 'Am Anfang eines Berichts sofort mit dem ersten Ereignis starten.',
+          whyWrong: 'Ohne Rahmen weiß der Leser nicht, wann und wo alles passierte.',
+          correctForm: 'Am Montag war ich im Büro. Zuerst prüfte ich die Rechnung.'
         }
       ],
       examples: [
@@ -3504,19 +3919,48 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Danach erklärte ich das Problem.', english: 'Regelmäßiges Präteritum: erklär + te.', breakdown: 'erklären → erklärte.' },
         { german: 'Später bekam ich eine Bestätigung per E-Mail.', english: 'Unregelmäßig: bekommen → bekam.', breakdown: 'bekommen → bekam.' },
         { german: 'Schließlich wurde der Fehler korrigiert.', english: 'Hier steht das Passiv — wer den Fehler korrigiert hat, ist nicht wichtig.', breakdown: 'wurde + Partizip II = Passiv im Präteritum.' },
-        { german: 'Am Ende war alles geklärt.', english: '„war“ beschreibt am Schluss den Zustand.', breakdown: 'sein → war.' }
+        { german: 'Am Ende war alles geklärt.', english: '„war“ beschreibt am Schluss den Zustand.', breakdown: 'sein → war.' },
+        { german: 'Am Montag war ich im Büro und hatte viel zu tun.', english: 'So setzt man am Anfang den Rahmen: wann und wie die Lage war.', breakdown: 'war, hatte = Präteritum für den Rahmen.' },
+        { german: 'An diesem Tag gab es ein Problem mit dem Drucker.', english: '„es gab“ passt sehr gut in die Einleitung.', breakdown: 'geben → es gab.' },
+        { german: 'Ich rief an, weil die Rechnung falsch war.', english: 'Mit „weil“ nennst du den Grund im Bericht.', breakdown: 'weil-Satz mit „war“ am Ende.' },
+        { german: 'Ich wartete lange, aber niemand antwortete.', english: '„aber“ zeigt den Gegensatz und verbindet zwei Hauptsätze.', breakdown: 'warten → wartete; antworten → antwortete.' },
+        { german: 'Obwohl ich dreimal schrieb, bekam ich keine Antwort.', english: '„obwohl“ ist der stärkere Gegensatz und schickt das Verb ans Ende.', breakdown: 'obwohl-Satz auf Position 1.' },
+        { german: 'Der Mitarbeiter versprach mir eine schnelle Lösung.', english: 'Ein Ereignis in der Mitte des Berichts.', breakdown: 'versprechen → versprach.' },
+        { german: 'Ich hatte schon bezahlt, als die Mahnung kam.', english: 'Das Plusquamperfekt zeigt: Das war noch früher.', breakdown: 'hatte bezahlt = Plusquamperfekt; kam = Präteritum.' },
+        { german: 'Der Antrag wurde am selben Tag bearbeitet.', english: 'Passiv im Präteritum — typisch für offizielle Berichte.', breakdown: 'wurde + bearbeitet.' },
+        { german: 'Nach einer Woche schrieb ich noch einmal.', english: 'Auch eine Zeitangabe kann auf Position 1 stehen.', breakdown: 'Zeitangabe + Verb + Subjekt.' },
+        { german: 'Leider änderte sich nichts an der Situation.', english: 'Ein Reflexivverb im Präteritum.', breakdown: 'sich ändern → änderte sich.' },
+        { german: 'Ich bitte Sie deshalb um eine schriftliche Bestätigung.', english: 'Am Schluss steht oft eine Bitte — hier im Präsens.', breakdown: 'Der Schlusssatz wechselt bewusst in die Gegenwart.' },
+        { german: 'Zuerst prüfte ich die Rechnung. Dann rief ich an. Schließlich bekam ich mein Geld zurück.', english: 'Drei kurze Sätze sind klarer als ein langer Satz.', breakdown: 'Rahmen — Ereignisse — Ergebnis.' }
       ],
       comparisons: [
         {
           concept: 'Die Zeitleiste',
           explanation: 'Präteritum plus Konnektoren ergibt eine klare Zeitleiste — perfekt für E-Mails, Berichte und Prüfungsaufgaben.'
+        },
+        {
+          concept: 'Der Aufbau eines Berichts',
+          explanation: 'Rahmen (war, hatte, es gab) — Ereignisse (Präteritum plus Konnektoren) — Ergebnis oder Bitte am Schluss.'
+        },
+        {
+          concept: 'aber oder obwohl?',
+          explanation: 'aber verbindet zwei Hauptsätze: Ich wartete, aber niemand kam. obwohl macht einen Nebensatz: Obwohl ich wartete, kam niemand.'
+        },
+        {
+          concept: 'Aktiv oder Passiv im Bericht?',
+          explanation: 'Aktiv, wenn du selbst handelst: Ich schrieb eine E-Mail. Passiv, wenn die Person egal ist: Der Fehler wurde korrigiert.'
         }
       ],
       quickSummary: [
         'In geschriebenen Erzählungen steht meistens das Präteritum.',
         'Konnektoren geben dem Text Ordnung.',
         'Bleib bei einer Zeitform.',
-        'Klar ist besser als kompliziert.'
+        'Klar ist besser als kompliziert.',
+        'Aufbau: Rahmen — Ereignisse — Ergebnis.',
+        'Konnektor auf Position 1 → das Verb kommt sofort danach.',
+        'Nicht jeder Satz braucht einen Konnektor.',
+        'Passiv im Präteritum passt gut in offizielle Berichte.',
+        'Plusquamperfekt zeigt: Das war noch früher.'
       ]
     },
     practice: {
@@ -3525,6 +3969,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Nenne drei Konnektoren zum Erzählen.',
           answer: 'zuerst, dann, danach',
           explanation: 'Auch „später“ und „schließlich“ sind sehr nützlich.'
+        },
+        {
+          question: 'Aus welchen drei Teilen besteht ein guter Bericht?',
+          answer: 'Rahmen, Ereignisse, Ergebnis.',
+          explanation: 'Am Montag war ich im Büro. — Zuerst … Dann … — Schließlich bekam ich eine Antwort.'
+        },
+        {
+          question: 'Welche Verben passen gut in den Rahmen am Anfang?',
+          answer: 'war, hatte und es gab.',
+          explanation: 'Sie beschreiben die Situation, nicht die Ereignisse.'
+        },
+        {
+          question: 'Was kommt direkt nach „Dann“ am Satzanfang?',
+          answer: 'Das Verb.',
+          explanation: 'Dann rief ich an. Nicht: Dann ich rief an.'
+        },
+        {
+          question: 'Braucht jeder Satz einen Konnektor?',
+          answer: 'Nein. Zu viele wirken monoton.',
+          explanation: 'Wechsle ab: zuerst, danach, später, schließlich.'
+        },
+        {
+          question: 'Mit welchem Wort nennst du im Bericht einen Grund?',
+          answer: 'Mit „weil“ oder „da“.',
+          explanation: 'Ich rief an, weil die Rechnung falsch war.'
+        },
+        {
+          question: 'Was ist der Unterschied zwischen „aber“ und „obwohl“?',
+          answer: '„aber“ verbindet Hauptsätze, „obwohl“ macht einen Nebensatz.',
+          explanation: 'Ich wartete, aber niemand kam. — Obwohl ich wartete, kam niemand.'
+        },
+        {
+          question: 'Wann nimmst du im Bericht das Passiv?',
+          answer: 'Wenn die handelnde Person nicht wichtig ist.',
+          explanation: 'Der Fehler wurde korrigiert.'
+        },
+        {
+          question: 'Wie bildet man das Passiv im Präteritum?',
+          answer: 'wurde + Partizip II.',
+          explanation: 'Der Antrag wurde am selben Tag bearbeitet.'
+        },
+        {
+          question: 'Wofür brauchst du im Bericht das Plusquamperfekt?',
+          answer: 'Für etwas, das noch früher passiert war.',
+          explanation: 'Ich hatte schon bezahlt, als die Mahnung kam.'
+        },
+        {
+          question: 'Lange Sätze oder kurze Sätze im Bericht?',
+          answer: 'Kurze Sätze.',
+          explanation: 'Sie sind klarer, und du machst weniger Fehler.'
+        },
+        {
+          question: 'Worauf achtet man in der B1-Prüfung beim Schreiben?',
+          answer: 'Klare Reihenfolge, passende Konnektoren, eine Zeitform durchhalten.',
+          explanation: 'Klarheit zählt mehr als komplizierte Sätze.'
         }
       ],
       fillInTheBlank: [
@@ -3532,6 +4031,76 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: 'Dann ___ ich den Kundenservice an. (anrufen, Präteritum)',
           answer: 'rief',
           explanation: 'anrufen → rief … an; die Vorsilbe steht am Ende.'
+        },
+        {
+          sentence: 'Zuerst ___ ich die Kundennummer. (suchen, Präteritum)',
+          answer: 'suchte',
+          explanation: 'Nach „Zuerst“ kommt sofort das Verb.'
+        },
+        {
+          sentence: 'Danach ___ ich das Problem genau. (erklären, Präteritum)',
+          answer: 'erklärte',
+          explanation: 'Regelmäßig und untrennbar: erklärte, ohne „ge-“.'
+        },
+        {
+          sentence: 'Später ___ ich eine Bestätigung per E-Mail. (bekommen, Präteritum)',
+          answer: 'bekam',
+          explanation: 'Unregelmäßig: bekommen → bekam.'
+        },
+        {
+          sentence: 'Am Montag ___ ich im Büro. (sein, Präteritum)',
+          answer: 'war',
+          explanation: 'Mit „war“ setzt du am Anfang den Rahmen.'
+        },
+        {
+          sentence: 'An diesem Tag ___ es ein Problem mit dem Drucker. (geben, Präteritum)',
+          answer: 'gab',
+          explanation: '„es gab“ passt sehr gut in die Einleitung.'
+        },
+        {
+          sentence: 'Ich rief an, ___ die Rechnung falsch war. (Grund)',
+          answer: 'weil',
+          explanation: '„weil“ nennt den Grund und schickt das Verb ans Ende.'
+        },
+        {
+          sentence: 'Ich wartete lange, ___ niemand antwortete. (Gegensatz, Hauptsatz)',
+          answer: 'aber',
+          explanation: '„aber“ verbindet zwei Hauptsätze.'
+        },
+        {
+          sentence: '___ ich dreimal schrieb, bekam ich keine Antwort. (starker Gegensatz)',
+          answer: 'Obwohl',
+          explanation: '„obwohl“ macht einen Nebensatz mit dem Verb am Ende.'
+        },
+        {
+          sentence: 'Schließlich ___ der Fehler korrigiert. (Passiv Präteritum)',
+          answer: 'wurde',
+          explanation: 'Passiv im Präteritum: wurde + Partizip II.'
+        },
+        {
+          sentence: 'Der Antrag ___ am selben Tag bearbeitet. (Passiv Präteritum)',
+          answer: 'wurde',
+          explanation: 'Die handelnde Person ist hier nicht wichtig.'
+        },
+        {
+          sentence: 'Ich ___ schon bezahlt, als die Mahnung kam. (Plusquamperfekt)',
+          answer: 'hatte',
+          explanation: 'Das Plusquamperfekt zeigt: Das war noch früher.'
+        },
+        {
+          sentence: 'Der Mitarbeiter ___ mir eine schnelle Lösung. (versprechen, Präteritum)',
+          answer: 'versprach',
+          explanation: 'Gruppe e → a: versprechen → versprach.'
+        },
+        {
+          sentence: 'Nach einer Woche ___ ich noch einmal. (schreiben, Präteritum)',
+          answer: 'schrieb',
+          explanation: 'Auch nach einer Zeitangabe steht das Verb sofort.'
+        },
+        {
+          sentence: 'Am Ende ___ alles geklärt. (sein, Präteritum)',
+          answer: 'war',
+          explanation: '„war“ beschreibt am Schluss den Zustand.'
         }
       ],
       multipleChoice: [
@@ -3540,6 +4109,108 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['zuerst', 'schließlich', 'während'],
           correctIndex: 1,
           explanation: '„schließlich“ nennt das letzte Ereignis.'
+        },
+        {
+          question: 'Welcher Satz ist richtig?',
+          options: ['Dann ich rief den Kundenservice an.', 'Dann rief ich den Kundenservice an.', 'Dann ich den Kundenservice anrief.'],
+          correctIndex: 1,
+          explanation: '„Dann“ steht auf Position 1, danach kommt sofort das Verb.'
+        },
+        {
+          question: 'Womit beginnt ein guter Bericht?',
+          options: ['mit dem Ergebnis', 'mit dem Rahmen', 'mit einer Bitte'],
+          correctIndex: 1,
+          explanation: 'Erst wann und wo, dann die Ereignisse, dann das Ergebnis.'
+        },
+        {
+          question: 'Welcher Satz passt in den Rahmen am Anfang?',
+          options: ['Am Montag war ich im Büro.', 'Dann rief ich an.', 'Schließlich bekam ich mein Geld.'],
+          correctIndex: 0,
+          explanation: 'Der Rahmen beschreibt die Situation, nicht ein Ereignis.'
+        },
+        {
+          question: 'Welche Konnektoren-Kette ist am besten?',
+          options: [
+            'Zuerst … Dann … Dann … Dann …',
+            'Zuerst … Danach … Später … Schließlich …',
+            'Dann … Zuerst … Schließlich … Danach …'
+          ],
+          correctIndex: 1,
+          explanation: 'Abwechslung wirkt besser, und die Reihenfolge muss stimmen.'
+        },
+        {
+          question: 'Welches Wort nennt einen Grund?',
+          options: ['aber', 'weil', 'danach'],
+          correctIndex: 1,
+          explanation: 'Ich rief an, weil die Rechnung falsch war.'
+        },
+        {
+          question: 'Welcher Satz mit „obwohl“ ist richtig?',
+          options: [
+            'Obwohl ich dreimal schrieb, bekam ich keine Antwort.',
+            'Obwohl ich schrieb dreimal, bekam ich keine Antwort.',
+            'Obwohl ich dreimal schrieb, ich bekam keine Antwort.'
+          ],
+          correctIndex: 0,
+          explanation: 'Verb am Ende im Nebensatz, danach sofort das Verb im Hauptsatz.'
+        },
+        {
+          question: 'Wie heißt das Passiv im Präteritum?',
+          options: ['ist + Partizip II', 'wurde + Partizip II', 'hatte + Partizip II'],
+          correctIndex: 1,
+          explanation: 'Der Fehler wurde korrigiert.'
+        },
+        {
+          question: 'Wann nimmst du im Bericht das Passiv?',
+          options: [
+            'wenn du selbst handelst',
+            'wenn die handelnde Person nicht wichtig ist',
+            'wenn du höflich sein willst'
+          ],
+          correctIndex: 1,
+          explanation: 'Der Antrag wurde bearbeitet — wer, ist egal.'
+        },
+        {
+          question: 'Welcher Satz zeigt, dass etwas noch früher passiert war?',
+          options: [
+            'Ich bezahlte, als die Mahnung kam.',
+            'Ich hatte schon bezahlt, als die Mahnung kam.',
+            'Ich habe bezahlt, als die Mahnung kam.'
+          ],
+          correctIndex: 1,
+          explanation: 'Das Plusquamperfekt: hatte + Partizip II.'
+        },
+        {
+          question: 'Was ist im Bericht besser?',
+          options: [
+            'ein langer Satz mit vielen Kommas',
+            'zwei bis drei kurze, klare Sätze',
+            'nur Stichwörter'
+          ],
+          correctIndex: 1,
+          explanation: 'Kurze Sätze sind klarer, und du machst weniger Fehler.'
+        },
+        {
+          question: 'Welcher Satz mit „schließlich“ ist richtig?',
+          options: ['Schließlich man korrigierte den Fehler.', 'Schließlich wurde der Fehler korrigiert.', 'Schließlich der Fehler wurde korrigiert.'],
+          correctIndex: 1,
+          explanation: 'Nach „Schließlich“ steht das Verb direkt auf Position 2.'
+        },
+        {
+          question: 'Welche Zeitform nimmst du für die Ereignisse im Bericht?',
+          options: ['Präsens', 'Präteritum', 'Plusquamperfekt'],
+          correctIndex: 1,
+          explanation: 'Das Plusquamperfekt brauchst du nur für das noch Frühere.'
+        },
+        {
+          question: 'Was gehört an den Schluss einer Beschwerde?',
+          options: [
+            'der Rahmen',
+            'das Ergebnis oder eine Bitte',
+            'das erste Ereignis'
+          ],
+          correctIndex: 1,
+          explanation: 'Ich bitte Sie deshalb um eine schriftliche Bestätigung.'
         }
       ],
       sentenceBuild: [
@@ -3547,14 +4218,69 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Schreib: Als Erstes hast du die Rechnung geprüft. (mit „zuerst“, im Präteritum)',
           correctAnswer: 'Zuerst prüfte ich die Rechnung.',
           explanation: '„prüfen“ ist regelmäßig: prüfte. Nach „Zuerst“ kommt sofort das Verb.'
+        },
+        {
+          prompt: 'Schreib im Präteritum mit „dann“: Du rufst den Kundenservice an.',
+          correctAnswer: 'Dann rief ich den Kundenservice an.',
+          explanation: 'Konnektor auf Position 1, Verb auf Position 2, Vorsilbe am Ende.'
+        },
+        {
+          prompt: 'Schreib den Rahmen: Du warst am Montag im Büro.',
+          correctAnswer: 'Am Montag war ich im Büro.',
+          explanation: 'Zeitangabe auf Position 1, danach sofort das Verb.'
+        },
+        {
+          prompt: 'Schreib mit „weil“: Du riefst an. Die Rechnung war falsch.',
+          correctAnswer: 'Ich rief an, weil die Rechnung falsch war.',
+          explanation: 'Im weil-Satz steht „war“ ganz am Ende.'
+        },
+        {
+          prompt: 'Schreib mit „aber“: Du wartetest lange. Niemand antwortete.',
+          correctAnswer: 'Ich wartete lange, aber niemand antwortete.',
+          explanation: '„aber“ verbindet zwei Hauptsätze; das Verb bleibt auf Position 2.'
+        },
+        {
+          prompt: 'Schreib im Passiv Präteritum mit „schließlich“: Jemand korrigierte den Fehler.',
+          correctAnswer: 'Schließlich wurde der Fehler korrigiert.',
+          explanation: 'wurde + Partizip II; die handelnde Person fällt weg.'
+        },
+        {
+          prompt: 'Schreib im Plusquamperfekt: Du hattest schon bezahlt. Dann kam die Mahnung.',
+          correctAnswer: 'Ich hatte schon bezahlt, als die Mahnung kam.',
+          explanation: 'Das Frühere im Plusquamperfekt, das Spätere im Präteritum.'
+        },
+        {
+          prompt: 'Schreib im Präteritum mit „später“: Du bekommst eine Bestätigung.',
+          correctAnswer: 'Später bekam ich eine Bestätigung.',
+          explanation: 'bekommen → bekam; nach „Später“ kommt sofort das Verb.'
+        },
+        {
+          prompt: 'Schreib den Schlusssatz: Du bittest deshalb um eine schriftliche Bestätigung.',
+          correctAnswer: 'Ich bitte Sie deshalb um eine schriftliche Bestätigung.',
+          explanation: 'Der Schlusssatz einer Beschwerde steht oft im Präsens.'
         }
       ]
     },
     reviewCards: [
       { front: 'Konnektoren für die Zeitleiste', back: 'zuerst, dann, danach, später, schließlich' },
-      { front: 'Zeitform beim Erzählen im Text', back: 'Präteritum' }
+      { front: 'Zeitform beim Erzählen im Text', back: 'Präteritum' },
+      { front: 'Aufbau eines Berichts', back: 'Rahmen — Ereignisse — Ergebnis' },
+      { front: 'Verben für den Rahmen', back: 'war, hatte, es gab' },
+      { front: 'Konnektor auf Position 1', back: 'Dann rief ich an. — Verb direkt danach.' },
+      { front: 'Grund nennen', back: 'weil oder da: Ich rief an, weil die Rechnung falsch war.' },
+      { front: 'aber oder obwohl?', back: 'aber = zwei Hauptsätze. obwohl = Nebensatz mit Verb am Ende.' },
+      { front: 'Passiv im Präteritum', back: 'wurde + Partizip II: Der Fehler wurde korrigiert.' },
+      { front: 'Wann Passiv?', back: 'Wenn die handelnde Person nicht wichtig ist.' },
+      { front: 'Noch früher', back: 'Plusquamperfekt: Ich hatte schon bezahlt, als die Mahnung kam.' },
+      { front: 'Satzlänge', back: 'Kurze Sätze. Zwei kurze schlagen einen langen.' },
+      { front: 'Schluss einer Beschwerde', back: 'Ergebnis oder Bitte: Ich bitte Sie um eine Bestätigung.' }
     ],
-    relatedTopics: ['b1-narration-time-connectors', 'b1-passive-present-praeteritum']
+    relatedTopics: [
+      'b1-narration-time-connectors',
+      'b1-passive-present-praeteritum',
+      'b1-plusquamperfekt-intro',
+      'b1-formal-emails-complaints'
+    ]
   }),
   createB1Topic({
     id: 'b1-plusquamperfekt-intro',
@@ -3563,9 +4289,9 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'hatte/war + Partizip II: die Vergangenheit vor der Vergangenheit.',
     whyItMatters: 'Mit dem Plusquamperfekt erklärst du, warum etwas passiert ist — du zeigst, was vorher schon passiert war.',
     difficulty: 'hard',
-    estimatedMinutes: 24,
+    estimatedMinutes: 38,
     prerequisites: ['b1-perfekt-vs-praeteritum', 'a2-perfekt-haben-vs-sein'],
-    tags: ['plusquamperfekt', 'past tense', 'narration'],
+    tags: ['plusquamperfekt', 'past tense', 'narration', 'nachdem'],
     lesson: {
       overview: 'Das Plusquamperfekt beschreibt ein Ereignis, das VOR einem anderen Ereignis in der Vergangenheit passiert ist.',
       coreRule: 'Nimm „hatte“ oder „war“ + Partizip II: Ich hatte bezahlt. Ich war gegangen.',
@@ -3573,18 +4299,38 @@ export const b1GrammarPart1: GrammarTopic[] = [
         'Das Perfekt sagt: Ich habe bezahlt. Das Plusquamperfekt sagt: Ich hatte bezahlt — also noch früher.',
         'Verben mit „haben“ im Perfekt nehmen „hatte“: Ich hatte bezahlt.',
         'Verben mit „sein“ im Perfekt nehmen „war“: Ich war angekommen.',
+        'Die Regel ist also einfach: Du kennst das Perfekt schon. Setze nur das Hilfsverb ins Präteritum.',
+        'habe → hatte, bin → war. Das Partizip II bleibt genau gleich.',
+        'Die Formen lauten: hatte, hattest, hatte, hatten, hattet, hatten — und war, warst, war, waren, wart, waren.',
+        'Im Hauptsatz steht das Hilfsverb auf Position 2 und das Partizip II ganz am Ende.',
+        'Im Nebensatz steht das Hilfsverb ganz am Ende, hinter dem Partizip: ..., weil ich schon bezahlt hatte.',
         'Sehr oft steht das Plusquamperfekt mit „nachdem“: Nachdem ich bezahlt hatte, bekam ich eine Quittung.',
+        'Bei „nachdem“ gilt eine feste Kombination: Nebensatz im Plusquamperfekt, Hauptsatz im Präteritum oder Perfekt.',
+        'Achtung: „nachdem“ heißt nicht „danach“. nachdem ist ein Nebensatz-Konnektor, danach steht auf Position 1 im Hauptsatz.',
+        'Auch mit „als“ ist das Plusquamperfekt häufig: Als ich ankam, war der Kurs schon angefangen.',
+        'Und mit „weil“ erklärst du einen Grund, der noch weiter zurückliegt: Ich kam zu spät, weil der Zug ausgefallen war.',
+        'Wörter wie schon, bereits und vorher passen sehr gut dazu. Sie machen die Reihenfolge noch deutlicher.',
+        'Wichtig: Das Plusquamperfekt braucht immer einen zweiten Zeitpunkt. Allein steht es fast nie.',
+        'Wenn zwei Ereignisse einfach nacheinander passieren, reicht das Präteritum: Ich stand auf und ging zur Arbeit.',
         'Du brauchst es in Geschichten, in formellen Erklärungen und in Beschwerde-E-Mails.'
       ],
       structurePatterns: [
         'hatte + Partizip II',
         'war + Partizip II',
         'Nachdem + Subjekt + Objekt + Partizip II + hatte/war, Hauptsatz im Präteritum',
-        'Hauptsatz im Präteritum, weil + früheres Ereignis im Plusquamperfekt'
+        'Hauptsatz im Präteritum, weil + früheres Ereignis im Plusquamperfekt',
+        'Hauptsatz: Subjekt + hatte/war (Position 2) + Rest + Partizip II (Ende)',
+        'Nebensatz: ..., weil ich die Karte vergessen hatte.',
+        'Als + Präteritum, Hauptsatz im Plusquamperfekt: Als ich ankam, war der Kurs schon angefangen.',
+        'Mit Signalwort: Ich hatte schon bezahlt, als die Mahnung kam.'
       ],
       memoryTips: [
         'Das Plusquamperfekt ist einen Schritt weiter zurück als die normale Vergangenheit.',
-        'Das Hilfsverb wählst du wie im Perfekt — nur im Präteritum: hatte / war.'
+        'Das Hilfsverb wählst du wie im Perfekt — nur im Präteritum: hatte / war.',
+        'Kurz: habe → hatte, bin → war. Das Partizip bleibt gleich.',
+        'Es braucht immer einen zweiten Zeitpunkt. Ohne Vergleich benutzt man es nicht.',
+        'nachdem = Nebensatz. danach = Position 1 im Hauptsatz. Nicht verwechseln.',
+        'schon, bereits und vorher sind gute Signalwörter.'
       ],
       commonMistakes: [
         {
@@ -3601,6 +4347,36 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: 'Das Plusquamperfekt für jedes Ereignis in der Vergangenheit benutzen.',
           whyWrong: 'Es steht nur für das Ereignis, das VOR einem anderen passiert ist.',
           correctForm: 'Ich kam zu spät, weil der Zug ausgefallen war.'
+        },
+        {
+          mistake: 'Nachdem ich bezahlt habe, bekam ich eine Quittung.',
+          whyWrong: 'Nach „nachdem“ steht die frühere Handlung im Plusquamperfekt.',
+          correctForm: 'Nachdem ich bezahlt hatte, bekam ich eine Quittung.'
+        },
+        {
+          mistake: 'Nachdem rief ich den Kundenservice an.',
+          whyWrong: '„nachdem“ ist ein Nebensatz-Konnektor. Hier braucht man „danach“.',
+          correctForm: 'Danach rief ich den Kundenservice an.'
+        },
+        {
+          mistake: '..., weil ich hatte die Karte vergessen.',
+          whyWrong: 'Im Nebensatz steht das Hilfsverb ganz am Ende, hinter dem Partizip.',
+          correctForm: '..., weil ich die Karte vergessen hatte.'
+        },
+        {
+          mistake: 'Ich hatte gestern lange gearbeitet.',
+          whyWrong: 'Ohne ein zweites Ereignis fehlt der Vergleich. Dann reicht das Perfekt.',
+          correctForm: 'Ich habe gestern lange gearbeitet.'
+        },
+        {
+          mistake: 'Ich war die Rechnung bezahlt.',
+          whyWrong: 'bezahlen nimmt im Perfekt „haben“, also im Plusquamperfekt „hatte“.',
+          correctForm: 'Ich hatte die Rechnung bezahlt.'
+        },
+        {
+          mistake: 'Ich stand auf und war zur Arbeit gegangen.',
+          whyWrong: 'Zwei Ereignisse nacheinander brauchen kein Plusquamperfekt.',
+          correctForm: 'Ich stand auf und ging zur Arbeit.'
         }
       ],
       examples: [
@@ -3609,19 +4385,48 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Nachdem ich den Antrag abgeschickt hatte, bekam ich eine Bestätigung.', english: 'Zuerst abschicken, dann die Bestätigung.', breakdown: 'nachdem + Plusquamperfekt; Hauptsatz im Präteritum.' },
         { german: 'Der Zug kam zu spät, weil ein Signal ausgefallen war.', english: 'Der Grund liegt noch weiter zurück.', breakdown: 'war ausgefallen = früheres Ereignis.' },
         { german: 'Sie konnte nicht zahlen, weil sie ihre Karte vergessen hatte.', english: 'Sie hat die Karte vorher vergessen — deshalb Plusquamperfekt.', breakdown: 'hatte vergessen.' },
-        { german: 'Wir waren schon gegangen, als die Nachricht kam.', english: 'gehen nimmt „sein“, deshalb hier „waren“.', breakdown: 'waren + gegangen.' }
+        { german: 'Wir waren schon gegangen, als die Nachricht kam.', english: 'gehen nimmt „sein“, deshalb hier „waren“.', breakdown: 'waren + gegangen.' },
+        { german: 'Du hattest den Termin schon abgesagt, als ich anrief.', english: 'Bei „du“ heißt das Hilfsverb „hattest“.', breakdown: 'hattest + abgesagt.' },
+        { german: 'Wir hatten den Vertrag bereits unterschrieben.', english: '„bereits“ macht die Reihenfolge noch deutlicher.', breakdown: 'hatten + unterschrieben.' },
+        { german: 'Nachdem wir gegessen hatten, gingen wir spazieren.', english: 'nachdem-Satz im Plusquamperfekt, Hauptsatz im Präteritum.', breakdown: 'hatten gegessen; gingen.' },
+        { german: 'Nachdem der Bus abgefahren war, kam mein Kollege an.', english: 'abfahren nimmt „sein“, deshalb „war abgefahren“.', breakdown: 'war + abgefahren.' },
+        { german: 'Ich fand den Brief erst, nachdem ich das ganze Büro durchsucht hatte.', english: 'Der nachdem-Satz kann auch hinten stehen.', breakdown: 'hatte durchsucht am Satzende.' },
+        { german: 'Sie war schon nach Hause gegangen, als der Chef zurückkam.', english: 'Das Frühere im Plusquamperfekt, das Spätere im Präteritum.', breakdown: 'war gegangen; kam zurück.' },
+        { german: 'Ich konnte nicht bezahlen, weil ich mein Portemonnaie vergessen hatte.', english: 'Im Nebensatz steht „hatte“ ganz am Ende.', breakdown: 'vergessen hatte.' },
+        { german: 'Er war noch nie in Deutschland gewesen.', english: 'sein selbst nimmt „sein“: war gewesen.', breakdown: 'war + gewesen.' },
+        { german: 'Nachdem ich mich beschwert hatte, wurde das Problem sofort gelöst.', english: 'Hier folgt im Hauptsatz ein Passiv im Präteritum.', breakdown: 'hatte beschwert; wurde gelöst.' },
+        { german: 'Als ich das Formular abgeben wollte, hatte das Amt schon geschlossen.', english: 'Das Amt schloss vorher — deshalb Plusquamperfekt.', breakdown: 'hatte geschlossen.' },
+        { german: 'Wir hatten uns vorher nie gesehen.', english: '„vorher“ ist ein typisches Signalwort.', breakdown: 'hatten + gesehen (reflexiv).' },
+        { german: 'Ich stand auf und ging zur Arbeit.', english: 'Zwei Ereignisse nacheinander — hier reicht das Präteritum.', breakdown: 'Kein Plusquamperfekt nötig.' }
       ],
       comparisons: [
         {
           concept: 'Perfekt oder Plusquamperfekt?',
           explanation: 'Das Perfekt erzählt ein Ereignis in der Vergangenheit. Das Plusquamperfekt erzählt ein Ereignis, das davor schon fertig war.'
+        },
+        {
+          concept: 'hatte oder war?',
+          explanation: 'Genau wie im Perfekt. Nimmt das Verb „haben“, dann „hatte“ (hatte bezahlt). Nimmt es „sein“, dann „war“ (war angekommen).'
+        },
+        {
+          concept: 'nachdem oder danach?',
+          explanation: 'nachdem macht einen Nebensatz mit dem Verb am Ende: Nachdem ich bezahlt hatte, … danach steht auf Position 1 im Hauptsatz: Danach bezahlte ich.'
+        },
+        {
+          concept: 'Wann brauchst du es NICHT?',
+          explanation: 'Wenn zwei Ereignisse einfach nacheinander passieren. Ich stand auf und ging zur Arbeit — hier reicht das Präteritum.'
         }
       ],
       quickSummary: [
         'Plusquamperfekt = die Vergangenheit vor der Vergangenheit.',
         'hatte/war + Partizip II.',
         'Das Hilfsverb wählst du wie im Perfekt.',
-        'Sehr oft mit „nachdem“ oder „weil“.'
+        'Sehr oft mit „nachdem“ oder „weil“.',
+        'Kurz: habe → hatte, bin → war.',
+        'Im Nebensatz steht das Hilfsverb ganz am Ende.',
+        'nachdem + Plusquamperfekt, Hauptsatz im Präteritum.',
+        'Signalwörter: schon, bereits, vorher.',
+        'Ohne zweiten Zeitpunkt brauchst du es nicht.'
       ]
     },
     practice: {
@@ -3630,6 +4435,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Welches Hilfsverb braucht „bezahlen“ im Plusquamperfekt?',
           answer: 'hatte',
           explanation: 'bezahlen nimmt im Perfekt „haben“, also im Plusquamperfekt „hatte“.'
+        },
+        {
+          question: 'Wie kommst du vom Perfekt zum Plusquamperfekt?',
+          answer: 'Setze nur das Hilfsverb ins Präteritum: habe → hatte, bin → war.',
+          explanation: 'Das Partizip II bleibt genau gleich.'
+        },
+        {
+          question: 'Welches Hilfsverb braucht „ankommen“?',
+          answer: 'war',
+          explanation: 'ankommen ist eine Bewegung und nimmt „sein“.'
+        },
+        {
+          question: 'Wo steht das Partizip II im Hauptsatz?',
+          answer: 'Ganz am Ende.',
+          explanation: 'Ich hatte die Rechnung schon bezahlt.'
+        },
+        {
+          question: 'Wo steht „hatte“ im Nebensatz?',
+          answer: 'Ganz am Ende, hinter dem Partizip.',
+          explanation: '..., weil ich die Karte vergessen hatte.'
+        },
+        {
+          question: 'Welche Zeitform folgt nach einem „nachdem“-Satz im Hauptsatz?',
+          answer: 'Das Präteritum oder das Perfekt.',
+          explanation: 'Nachdem ich bezahlt hatte, bekam ich eine Quittung.'
+        },
+        {
+          question: 'Was ist der Unterschied zwischen „nachdem“ und „danach“?',
+          answer: 'nachdem macht einen Nebensatz, danach steht auf Position 1 im Hauptsatz.',
+          explanation: 'Nachdem ich bezahlt hatte, … / Danach bezahlte ich.'
+        },
+        {
+          question: 'Nenne drei Signalwörter für das Plusquamperfekt.',
+          answer: 'schon, bereits, vorher',
+          explanation: 'Sie machen die Reihenfolge noch deutlicher.'
+        },
+        {
+          question: 'Braucht das Plusquamperfekt immer ein zweites Ereignis?',
+          answer: 'Ja, fast immer.',
+          explanation: 'Ohne Vergleich reicht das Perfekt oder das Präteritum.'
+        },
+        {
+          question: 'Wie heißt „sein“ selbst im Plusquamperfekt?',
+          answer: 'war gewesen',
+          explanation: 'Er war noch nie in Deutschland gewesen.'
+        },
+        {
+          question: 'Wie lautet das Hilfsverb bei „du“?',
+          answer: 'hattest oder warst',
+          explanation: 'Du hattest den Termin schon abgesagt.'
+        },
+        {
+          question: 'Ich stand auf und ging zur Arbeit. Brauchst du hier das Plusquamperfekt?',
+          answer: 'Nein.',
+          explanation: 'Zwei Ereignisse nacheinander brauchen nur das Präteritum.'
         }
       ],
       fillInTheBlank: [
@@ -3637,6 +4497,76 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: 'Ich ___ die Rechnung schon bezahlt.',
           answer: 'hatte',
           explanation: 'hatte + Partizip II = Plusquamperfekt.'
+        },
+        {
+          sentence: 'Als ich ankam, ___ der Kurs schon angefangen. (Plusquamperfekt)',
+          answer: 'war',
+          explanation: 'anfangen steht hier mit „sein“: war angefangen.'
+        },
+        {
+          sentence: 'Nachdem ich den Antrag abgeschickt ___, bekam ich eine Bestätigung.',
+          answer: 'hatte',
+          explanation: 'Im nachdem-Satz steht das Hilfsverb ganz am Ende.'
+        },
+        {
+          sentence: 'Der Zug kam zu spät, weil ein Signal ausgefallen ___. (Plusquamperfekt)',
+          answer: 'war',
+          explanation: 'ausfallen nimmt „sein“, und im Nebensatz steht es am Ende.'
+        },
+        {
+          sentence: 'Sie konnte nicht zahlen, weil sie ihre Karte vergessen ___.',
+          answer: 'hatte',
+          explanation: 'vergessen nimmt „haben“ → hatte.'
+        },
+        {
+          sentence: 'Wir ___ schon gegangen, als die Nachricht kam. (Plusquamperfekt)',
+          answer: 'waren',
+          explanation: 'gehen nimmt „sein“, bei „wir“ heißt es „waren“.'
+        },
+        {
+          sentence: 'Du ___ den Termin schon abgesagt, als ich anrief. (Plusquamperfekt)',
+          answer: 'hattest',
+          explanation: 'Bei „du“ heißt das Hilfsverb „hattest“.'
+        },
+        {
+          sentence: 'Wir ___ den Vertrag bereits unterschrieben. (Plusquamperfekt)',
+          answer: 'hatten',
+          explanation: '„bereits“ ist ein typisches Signalwort.'
+        },
+        {
+          sentence: 'Nachdem der Bus abgefahren ___, kam mein Kollege an.',
+          answer: 'war',
+          explanation: 'abfahren ist eine Bewegung und nimmt „sein“.'
+        },
+        {
+          sentence: 'Sie ___ schon nach Hause gegangen, als der Chef zurückkam.',
+          answer: 'war',
+          explanation: 'gehen nimmt „sein“ → war gegangen.'
+        },
+        {
+          sentence: 'Er ___ noch nie in Deutschland gewesen. (Plusquamperfekt)',
+          answer: 'war',
+          explanation: 'sein selbst nimmt „sein“: war gewesen.'
+        },
+        {
+          sentence: 'Wir ___ uns vorher nie gesehen. (Plusquamperfekt)',
+          answer: 'hatten',
+          explanation: 'sehen nimmt „haben“ → hatten gesehen.'
+        },
+        {
+          sentence: 'Als ich das Formular abgeben wollte, ___ das Amt schon geschlossen.',
+          answer: 'hatte',
+          explanation: 'Das Amt schloss vorher — also Plusquamperfekt.'
+        },
+        {
+          sentence: '___ rief ich den Kundenservice an. (Position 1 im Hauptsatz)',
+          answer: 'Danach',
+          explanation: '„nachdem“ wäre hier falsch — das ist ein Nebensatz-Konnektor.'
+        },
+        {
+          sentence: 'Ich fand den Brief erst, ___ ich das ganze Büro durchsucht hatte. (Konnektor)',
+          answer: 'nachdem',
+          explanation: 'Der nachdem-Satz kann auch hinten stehen.'
         }
       ],
       multipleChoice: [
@@ -3645,6 +4575,108 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['Ich hatte angekommen.', 'Ich war angekommen.', 'Ich bin angekommen hatte.'],
           correctIndex: 1,
           explanation: '„ankommen“ nimmt „sein“, deshalb „war angekommen“.'
+        },
+        {
+          question: 'Wie kommst du vom Perfekt zum Plusquamperfekt?',
+          options: [
+            'Das Partizip ändern',
+            'Das Hilfsverb ins Präteritum setzen',
+            'Ein zweites Hilfsverb dazunehmen'
+          ],
+          correctIndex: 1,
+          explanation: 'habe → hatte, bin → war. Das Partizip bleibt gleich.'
+        },
+        {
+          question: 'Welcher Satz mit „nachdem“ ist richtig?',
+          options: [
+            'Nachdem ich bezahlt habe, bekam ich eine Quittung.',
+            'Nachdem ich bezahlt hatte, bekam ich eine Quittung.',
+            'Nachdem ich hatte bezahlt, bekam ich eine Quittung.'
+          ],
+          correctIndex: 1,
+          explanation: 'nachdem + Plusquamperfekt, Hilfsverb am Ende des Nebensatzes.'
+        },
+        {
+          question: 'Welches Wort passt? ___ rief ich den Kundenservice an.',
+          options: ['Nachdem', 'Danach', 'Bevor'],
+          correctIndex: 1,
+          explanation: '„danach“ steht auf Position 1 im Hauptsatz; „nachdem“ braucht einen Nebensatz.'
+        },
+        {
+          question: 'Welcher Nebensatz ist richtig?',
+          options: [
+            '..., weil ich hatte die Karte vergessen.',
+            '..., weil ich die Karte vergessen hatte.',
+            '..., weil ich die Karte hatte vergessen.'
+          ],
+          correctIndex: 1,
+          explanation: 'Im Nebensatz steht das Hilfsverb ganz am Ende.'
+        },
+        {
+          question: 'Welches Hilfsverb passt? Der Bus ___ schon abgefahren.',
+          options: ['hatte', 'war', 'ist'],
+          correctIndex: 1,
+          explanation: 'abfahren ist eine Bewegung und nimmt „sein“.'
+        },
+        {
+          question: 'Welches Hilfsverb passt? Ich ___ den Vertrag bereits unterschrieben.',
+          options: ['hatte', 'war', 'bin'],
+          correctIndex: 0,
+          explanation: 'unterschreiben nimmt „haben“ → hatte.'
+        },
+        {
+          question: 'In welchem Satz ist das Plusquamperfekt NICHT nötig?',
+          options: [
+            'Ich hatte schon bezahlt, als die Mahnung kam.',
+            'Ich hatte gestern lange gearbeitet.',
+            'Sie war schon gegangen, als ich ankam.'
+          ],
+          correctIndex: 1,
+          explanation: 'Ohne zweites Ereignis fehlt der Vergleich. Dann reicht das Perfekt.'
+        },
+        {
+          question: 'Welche Zeitform steht im Hauptsatz nach einem nachdem-Satz?',
+          options: ['Präsens', 'Präteritum', 'noch einmal Plusquamperfekt'],
+          correctIndex: 1,
+          explanation: 'Nachdem ich gegessen hatte, ging ich spazieren.'
+        },
+        {
+          question: 'Welches Wort ist KEIN Signalwort für das Plusquamperfekt?',
+          options: ['schon', 'bereits', 'gerade'],
+          correctIndex: 2,
+          explanation: 'schon, bereits und vorher zeigen: Das war noch früher.'
+        },
+        {
+          question: 'Wie heißt „sein“ selbst im Plusquamperfekt?',
+          options: ['hatte gewesen', 'war gewesen', 'war gesein'],
+          correctIndex: 1,
+          explanation: 'Er war noch nie in Deutschland gewesen.'
+        },
+        {
+          question: 'Welcher Satz erzählt zwei Ereignisse einfach nacheinander?',
+          options: [
+            'Ich stand auf und ging zur Arbeit.',
+            'Ich war aufgestanden und ging zur Arbeit.',
+            'Ich hatte aufgestanden und ging zur Arbeit.'
+          ],
+          correctIndex: 0,
+          explanation: 'Hier reicht das Präteritum — kein Plusquamperfekt nötig.'
+        },
+        {
+          question: 'Welche Form passt für „du“? (Plusquamperfekt mit haben)',
+          options: ['du hatte', 'du hattest', 'du hattet'],
+          correctIndex: 1,
+          explanation: 'Du hattest den Termin schon abgesagt.'
+        },
+        {
+          question: 'Was zeigt das Plusquamperfekt?',
+          options: [
+            'ein Ereignis in der Zukunft',
+            'ein Ereignis vor einem anderen Ereignis in der Vergangenheit',
+            'ein Ereignis, das gerade passiert'
+          ],
+          correctIndex: 1,
+          explanation: 'Es ist einen Schritt weiter zurück als Perfekt und Präteritum.'
         }
       ],
       sentenceBuild: [
@@ -3652,14 +4684,69 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Sag: Zuerst hast du die E-Mail geschickt, danach hast du angerufen. (mit „nachdem“)',
           correctAnswer: 'Nachdem ich die E-Mail geschickt hatte, rief ich an.',
           explanation: 'Der nachdem-Satz steht im Plusquamperfekt, der Hauptsatz im Präteritum.'
+        },
+        {
+          prompt: 'Sag im Plusquamperfekt: Du hast die Rechnung schon bezahlt.',
+          correctAnswer: 'Ich hatte die Rechnung schon bezahlt.',
+          explanation: 'habe → hatte; das Partizip bleibt gleich.'
+        },
+        {
+          prompt: 'Sag im Plusquamperfekt: Du bist schon nach Hause gegangen.',
+          correctAnswer: 'Ich war schon nach Hause gegangen.',
+          explanation: 'gehen nimmt „sein“, also bin → war.'
+        },
+        {
+          prompt: 'Bau den Nebensatz mit „weil“: ich / die Karte / vergessen (Plusquamperfekt).',
+          correctAnswer: 'weil ich die Karte vergessen hatte',
+          explanation: 'Im Nebensatz steht „hatte“ ganz am Ende.'
+        },
+        {
+          prompt: 'Bau den Satz mit „nachdem“: zuerst essen, danach spazieren gehen.',
+          correctAnswer: 'Nachdem wir gegessen hatten, gingen wir spazieren.',
+          explanation: 'nachdem + Plusquamperfekt, Hauptsatz im Präteritum.'
+        },
+        {
+          prompt: 'Sag mit „als“: Du kamst an. Der Kurs hatte schon angefangen.',
+          correctAnswer: 'Als ich ankam, war der Kurs schon angefangen.',
+          explanation: 'Das Frühere steht im Plusquamperfekt.'
+        },
+        {
+          prompt: 'Sag im Plusquamperfekt: Ihr habt den Vertrag bereits unterschrieben. (mit „wir“)',
+          correctAnswer: 'Wir hatten den Vertrag bereits unterschrieben.',
+          explanation: 'unterschreiben nimmt „haben“ → hatten.'
+        },
+        {
+          prompt: 'Sag im Plusquamperfekt: Ihr habt euch vorher nie gesehen. (mit „wir“)',
+          correctAnswer: 'Wir hatten uns vorher nie gesehen.',
+          explanation: '„vorher“ ist ein typisches Signalwort.'
+        },
+        {
+          prompt: 'Sag mit „danach“ im Präteritum: Du riefst den Kundenservice an.',
+          correctAnswer: 'Danach rief ich den Kundenservice an.',
+          explanation: '„danach“ steht auf Position 1, das Verb kommt sofort danach.'
         }
       ]
     },
     reviewCards: [
       { front: 'Formel für das Plusquamperfekt', back: 'hatte/war + Partizip II' },
-      { front: 'Konnektor für das frühere Ereignis', back: 'nachdem' }
+      { front: 'Konnektor für das frühere Ereignis', back: 'nachdem' },
+      { front: 'Vom Perfekt zum Plusquamperfekt', back: 'habe → hatte, bin → war. Partizip bleibt gleich.' },
+      { front: 'hatte oder war?', back: 'Genau wie im Perfekt: hatte bezahlt, war angekommen.' },
+      { front: 'Hauptsatz', back: 'hatte/war Position 2, Partizip II am Ende.' },
+      { front: 'Nebensatz', back: '..., weil ich die Karte vergessen hatte. — Hilfsverb ganz hinten.' },
+      { front: 'nachdem-Kombination', back: 'nachdem + Plusquamperfekt, Hauptsatz im Präteritum.' },
+      { front: 'nachdem oder danach?', back: 'nachdem = Nebensatz. danach = Position 1 im Hauptsatz.' },
+      { front: 'Signalwörter', back: 'schon, bereits, vorher' },
+      { front: 'sein im Plusquamperfekt', back: 'war gewesen' },
+      { front: 'Wann NICHT?', back: 'Wenn zwei Ereignisse einfach nacheinander passieren.' },
+      { front: 'Die Idee in einem Satz', back: 'Ein Schritt weiter zurück als die normale Vergangenheit.' }
     ],
-    relatedTopics: ['b1-nachdem-bevor-waehrend-seitdem', 'b1-narration-time-connectors']
+    relatedTopics: [
+      'b1-nachdem-bevor-waehrend-seitdem',
+      'b1-narration-time-connectors',
+      'b1-a2-past-tense-bridge',
+      'b1-narrative-past-written'
+    ]
   }),
   createB1Topic({
     id: 'b1-narration-time-connectors',
@@ -3668,28 +4755,50 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'zuerst, dann, danach, später, schließlich — und bevor und nachdem.',
     whyItMatters: 'Mit klaren Zeit-Konnektoren versteht der Leser deine Geschichte, deinen Bericht oder deine Beschwerde-E-Mail sofort.',
     difficulty: 'medium',
-    estimatedMinutes: 22,
+    estimatedMinutes: 38,
     prerequisites: ['b1-narrative-past-written', 'b1-plusquamperfekt-intro'],
-    tags: ['connectors', 'narration', 'time'],
+    tags: ['connectors', 'narration', 'time', 'wortstellung'],
     lesson: {
       overview: 'Zum Erzählen brauchst du eine Zeitleiste. Manche Konnektoren stehen im Hauptsatz, andere leiten einen Nebensatz ein.',
       coreRule: 'Nach zuerst/dann/danach/später/schließlich steht das Verb auf Position 2. Nach bevor/nachdem steht das Verb am ENDE.',
       detailedExplanation: [
         'zuerst, dann, danach, später und schließlich stehen oft auf Position 1. Danach kommt sofort das Verb.',
+        'Das ist die wichtigste Regel: Position 1 ist besetzt, also muss das Verb auf Position 2 stehen. Das Subjekt rutscht dahinter.',
+        'Also: Danach rief ich an. Nicht: Danach ich rief an.',
+        'Diese Konnektoren können auch in der Satzmitte stehen: Ich rief danach beim Amt an.',
         '„bevor“ schickt das Verb ans Ende seines Satzes.',
         '„nachdem“ steht sehr oft mit dem Plusquamperfekt, wenn das frühere Ereignis wichtig ist.',
-        'Eine klare Zeitleiste hilft dir in der B1-Prüfung und in echten E-Mails.',
-        'Pack nicht alles in einen Satz. Mach für jeden Schritt einen eigenen Satz.'
+        'Es gibt also zwei Gruppen. Gruppe 1 sind Adverbien im Hauptsatz: zuerst, dann, danach, später, schließlich, zuletzt.',
+        'Gruppe 2 sind Nebensatz-Konnektoren: bevor, nachdem, während, seitdem, sobald und als.',
+        'Bei Gruppe 2 steht immer ein Komma, und das Verb geht ans Ende des Nebensatzes.',
+        '„bevor“ zeigt: Das kommt später. Bevor ich ging, bezahlte ich. Ich bezahlte zuerst.',
+        '„nachdem“ zeigt: Das war früher. Nachdem ich bezahlt hatte, ging ich.',
+        'Achtung: bevor und nachdem sehen ähnlich aus, aber die Reihenfolge ist genau umgekehrt.',
+        '„während“ zeigt: Zwei Dinge passieren gleichzeitig. Während ich wartete, las ich eine Zeitung.',
+        '„sobald“ zeigt: sofort danach. Sobald ich die Antwort bekam, rief ich dich an.',
+        '„seitdem“ zeigt einen Startpunkt: Seitdem ich hier wohne, fahre ich mit dem Rad.',
+        'Der Nebensatz kann vorne oder hinten stehen. Vorne: Bevor ich ging, bezahlte ich. Hinten: Ich bezahlte, bevor ich ging.',
+        'Steht der Nebensatz vorne, ist er Position 1. Dann kommt im Hauptsatz sofort das Verb.',
+        'Pack nicht alles in einen Satz. Mach für jeden Schritt einen eigenen Satz.',
+        'Eine klare Zeitleiste hilft dir in der B1-Prüfung und in echten E-Mails.'
       ],
       structurePatterns: [
         'Zuerst + Verb + Subjekt …',
         'Danach + Verb + Subjekt …',
         'Bevor + Subjekt + Rest + Verb, Hauptsatz.',
-        'Nachdem + Subjekt + Partizip II + hatte/war, Hauptsatz.'
+        'Nachdem + Subjekt + Partizip II + hatte/war, Hauptsatz.',
+        'Während + Subjekt + Rest + Verb, Hauptsatz.',
+        'Sobald + Subjekt + Rest + Verb, Hauptsatz.',
+        'Hauptsatz, bevor + Subjekt + Rest + Verb.',
+        'Konnektor in der Satzmitte: Ich rief danach beim Amt an.'
       ],
       memoryTips: [
         'Ein Konnektor pro Schritt reicht.',
-        'bevor und nachdem sind Nebensatz-Konnektoren — achte auf das Verb am Ende.'
+        'bevor und nachdem sind Nebensatz-Konnektoren — achte auf das Verb am Ende.',
+        'Position 1 besetzt? Dann steht das Verb auf Position 2 und das Subjekt dahinter.',
+        'bevor = das kommt später. nachdem = das war früher. Genau umgekehrt.',
+        'während = gleichzeitig. sobald = sofort danach. seitdem = seit diesem Punkt.',
+        'Nebensatz-Konnektoren haben immer ein Komma.'
       ],
       commonMistakes: [
         {
@@ -3706,6 +4815,31 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: '„nachdem“ benutzen, ohne das frühere Ereignis klar zu zeigen.',
           whyWrong: 'Nach „nachdem“ passt das Plusquamperfekt am besten.',
           correctForm: 'Nachdem ich bezahlt hatte, ging ich.'
+        },
+        {
+          mistake: 'bevor und nachdem verwechseln.',
+          whyWrong: 'Die Reihenfolge ist genau umgekehrt: bevor = das kommt später, nachdem = das war früher.',
+          correctForm: 'Bevor ich ging, bezahlte ich. — Nachdem ich bezahlt hatte, ging ich.'
+        },
+        {
+          mistake: 'Während ich wartete, ich las eine Zeitung.',
+          whyWrong: 'Der Nebensatz ist Position 1. Danach kommt sofort das Verb des Hauptsatzes.',
+          correctForm: 'Während ich wartete, las ich eine Zeitung.'
+        },
+        {
+          mistake: 'Bevor ich ging bezahlte ich.',
+          whyWrong: 'Zwischen Nebensatz und Hauptsatz fehlt das Komma.',
+          correctForm: 'Bevor ich ging, bezahlte ich.'
+        },
+        {
+          mistake: 'Sobald ich bekam die Antwort, rief ich dich an.',
+          whyWrong: '„sobald“ ist ein Nebensatz-Konnektor. Das Verb geht ans Ende.',
+          correctForm: 'Sobald ich die Antwort bekam, rief ich dich an.'
+        },
+        {
+          mistake: 'Zuerst … Dann … Dann … Dann …',
+          whyWrong: 'Der gleiche Konnektor in jedem Satz macht den Text monoton.',
+          correctForm: 'Zuerst … Danach … Später … Schließlich …'
         }
       ],
       examples: [
@@ -3714,19 +4848,48 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Danach erklärte ich das Problem.', english: 'Der nächste Schritt in der Zeitleiste.', breakdown: 'Verb auf Position 2.' },
         { german: 'Später bekam ich eine Antwort.', english: '„Später“ zuerst, danach das Verb.', breakdown: 'Verb auf Position 2.' },
         { german: 'Bevor ich ging, unterschrieb ich das Formular.', english: 'Im bevor-Satz steht das Verb ganz am Ende.', breakdown: 'Nebensatz mit Verb am Ende.' },
-        { german: 'Nachdem ich die Bestätigung bekommen hatte, war ich beruhigt.', english: 'Zuerst die Bestätigung, dann die Ruhe.', breakdown: 'nachdem + Plusquamperfekt.' }
+        { german: 'Nachdem ich die Bestätigung bekommen hatte, war ich beruhigt.', english: 'Zuerst die Bestätigung, dann die Ruhe.', breakdown: 'nachdem + Plusquamperfekt.' },
+        { german: 'Ich rief danach beim Amt an.', english: 'Der Konnektor kann auch in der Satzmitte stehen.', breakdown: 'Subjekt auf Position 1, Verb auf Position 2.' },
+        { german: 'Schließlich bekam ich mein Geld zurück.', english: '„Schließlich“ nennt das letzte Ereignis.', breakdown: 'Verb auf Position 2.' },
+        { german: 'Während ich wartete, las ich eine Zeitung.', english: '„während“ zeigt: zwei Dinge gleichzeitig.', breakdown: 'Nebensatz auf Position 1, dann das Verb.' },
+        { german: 'Sobald ich die Antwort bekam, rief ich dich an.', english: '„sobald“ heißt: sofort danach.', breakdown: 'sobald-Satz mit Verb am Ende.' },
+        { german: 'Seitdem ich hier wohne, fahre ich mit dem Rad.', english: '„seitdem“ nennt den Startpunkt bis heute.', breakdown: 'seitdem-Satz auf Position 1.' },
+        { german: 'Ich bezahlte, bevor ich ging.', english: 'Der Nebensatz kann auch hinten stehen.', breakdown: 'Hauptsatz zuerst, dann der bevor-Satz.' },
+        { german: 'Bevor ich das Formular abschickte, prüfte ich alles noch einmal.', english: 'Zuerst prüfen, dann abschicken — trotz des Wortes „bevor“.', breakdown: 'bevor-Satz mit trennbarem Verb am Ende.' },
+        { german: 'Nachdem der Techniker gegangen war, funktionierte alles wieder.', english: 'gehen nimmt „sein“, deshalb „war gegangen“.', breakdown: 'nachdem + Plusquamperfekt mit war.' },
+        { german: 'Während des Termins klingelte mein Handy.', english: '„während“ kann auch eine Präposition sein — dann folgt ein Nomen.', breakdown: 'während + Genitiv, kein Nebensatz.' },
+        { german: 'Zuletzt schrieb ich eine kurze Zusammenfassung.', english: '„zuletzt“ funktioniert wie „schließlich“.', breakdown: 'Verb auf Position 2.' },
+        { german: 'Zuerst prüfte ich die Rechnung. Danach rief ich an. Schließlich bekam ich eine Gutschrift.', english: 'Drei Schritte, drei Sätze, drei verschiedene Konnektoren.', breakdown: 'Eine saubere Zeitleiste.' },
+        { german: 'Als ich das erste Mal beim Amt war, verstand ich fast nichts.', english: '„als“ steht für ein einmaliges Ereignis in der Vergangenheit.', breakdown: 'als-Satz mit Verb am Ende.' }
       ],
       comparisons: [
         {
           concept: '„danach“ oder „nachdem“?',
           explanation: '„Danach“ beginnt einen Hauptsatz — das Verb steht auf Position 2. „Nachdem“ beginnt einen Nebensatz — das Verb steht am Ende.'
+        },
+        {
+          concept: 'bevor oder nachdem?',
+          explanation: 'Die Reihenfolge ist umgekehrt. Bevor ich ging, bezahlte ich — bezahlen war zuerst. Nachdem ich bezahlt hatte, ging ich — auch hier war bezahlen zuerst, aber das Wort steht am anderen Ereignis.'
+        },
+        {
+          concept: 'während, sobald oder seitdem?',
+          explanation: 'während = gleichzeitig. sobald = sofort danach. seitdem = von diesem Punkt an bis heute.'
+        },
+        {
+          concept: 'Nebensatz vorne oder hinten?',
+          explanation: 'Beides geht. Vorne ist er Position 1, also kommt danach sofort das Verb: Bevor ich ging, bezahlte ich. Hinten bleibt der Hauptsatz normal: Ich bezahlte, bevor ich ging.'
         }
       ],
       quickSummary: [
         'zuerst/dann/danach/später/schließlich → Verb auf Position 2.',
         'bevor/nachdem → Verb am Ende.',
         '„nachdem“ steht oft mit dem Plusquamperfekt.',
-        'Konnektoren bauen eine klare Zeitleiste.'
+        'Konnektoren bauen eine klare Zeitleiste.',
+        'Position 1 besetzt → Verb auf Position 2, Subjekt dahinter.',
+        'Nebensatz-Konnektoren: bevor, nachdem, während, sobald, seitdem, als.',
+        'Vor einem Nebensatz steht immer ein Komma.',
+        'während = gleichzeitig, sobald = sofort danach, seitdem = ab diesem Punkt.',
+        'Der Nebensatz darf vorne oder hinten stehen.'
       ]
     },
     practice: {
@@ -3735,6 +4898,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Steht nach „danach“ am Satzanfang zuerst das Verb?',
           answer: 'Ja',
           explanation: 'Danach rief ich an. — „Danach“ ist Position 1, das Verb kommt auf Position 2.'
+        },
+        {
+          question: 'Nenne fünf Konnektoren, die im Hauptsatz stehen.',
+          answer: 'zuerst, dann, danach, später, schließlich',
+          explanation: 'Auch „zuletzt“ gehört dazu.'
+        },
+        {
+          question: 'Nenne vier Konnektoren, die einen Nebensatz einleiten.',
+          answer: 'bevor, nachdem, während, sobald',
+          explanation: 'Dazu kommen seitdem und als.'
+        },
+        {
+          question: 'Warum rutscht das Subjekt nach „Danach“ hinter das Verb?',
+          answer: 'Weil Position 1 schon besetzt ist.',
+          explanation: 'Das Verb muss im Hauptsatz immer auf Position 2 stehen.'
+        },
+        {
+          question: 'Was ist der Unterschied zwischen „bevor“ und „nachdem“?',
+          answer: 'bevor = das kommt später. nachdem = das war früher.',
+          explanation: 'Die Reihenfolge ist genau umgekehrt.'
+        },
+        {
+          question: 'Was zeigt „während“?',
+          answer: 'Zwei Dinge passieren gleichzeitig.',
+          explanation: 'Während ich wartete, las ich eine Zeitung.'
+        },
+        {
+          question: 'Was zeigt „sobald“?',
+          answer: 'Etwas passiert sofort danach.',
+          explanation: 'Sobald ich die Antwort bekam, rief ich dich an.'
+        },
+        {
+          question: 'Was zeigt „seitdem“?',
+          answer: 'Einen Startpunkt bis heute.',
+          explanation: 'Seitdem ich hier wohne, fahre ich mit dem Rad.'
+        },
+        {
+          question: 'Welche Zeitform passt am besten nach „nachdem“?',
+          answer: 'Das Plusquamperfekt.',
+          explanation: 'Nachdem ich bezahlt hatte, ging ich.'
+        },
+        {
+          question: 'Darf der Nebensatz auch hinten stehen?',
+          answer: 'Ja: Ich bezahlte, bevor ich ging.',
+          explanation: 'Dann bleibt der Hauptsatz ganz normal.'
+        },
+        {
+          question: 'Braucht man vor einem Nebensatz ein Komma?',
+          answer: 'Ja, immer.',
+          explanation: 'Bevor ich ging, bezahlte ich.'
+        },
+        {
+          question: 'Kann „danach“ auch in der Satzmitte stehen?',
+          answer: 'Ja: Ich rief danach beim Amt an.',
+          explanation: 'Dann steht das Subjekt normal auf Position 1.'
         }
       ],
       fillInTheBlank: [
@@ -3742,6 +4960,76 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: 'Nachdem ich bezahlt ___, ging ich nach Hause.',
           answer: 'hatte',
           explanation: 'Nach „nachdem“ steht das frühere Ereignis im Plusquamperfekt.'
+        },
+        {
+          sentence: 'Danach ___ ich den Kundenservice an. (anrufen, Präteritum)',
+          answer: 'rief',
+          explanation: '„Danach“ ist Position 1, also kommt das Verb auf Position 2.'
+        },
+        {
+          sentence: 'Zuerst ___ ich die Kundennummer. (suchen, Präteritum)',
+          answer: 'suchte',
+          explanation: 'Auch nach „Zuerst“ steht das Verb sofort.'
+        },
+        {
+          sentence: 'Schließlich ___ ich mein Geld zurück. (bekommen, Präteritum)',
+          answer: 'bekam',
+          explanation: '„Schließlich“ nennt das letzte Ereignis.'
+        },
+        {
+          sentence: '___ ich ging, unterschrieb ich das Formular. (Konnektor: zuerst unterschreiben)',
+          answer: 'Bevor',
+          explanation: '„bevor“ zeigt: Das andere Ereignis kommt später.'
+        },
+        {
+          sentence: '___ ich die Bestätigung bekommen hatte, war ich beruhigt. (Konnektor)',
+          answer: 'Nachdem',
+          explanation: '„nachdem“ passt zum Plusquamperfekt.'
+        },
+        {
+          sentence: '___ ich wartete, las ich eine Zeitung. (gleichzeitig)',
+          answer: 'Während',
+          explanation: '„während“ zeigt zwei Dinge zur gleichen Zeit.'
+        },
+        {
+          sentence: '___ ich die Antwort bekam, rief ich dich an. (sofort danach)',
+          answer: 'Sobald',
+          explanation: '„sobald“ heißt: unmittelbar danach.'
+        },
+        {
+          sentence: '___ ich hier wohne, fahre ich mit dem Rad. (Startpunkt bis heute)',
+          answer: 'Seitdem',
+          explanation: '„seitdem“ nennt den Beginn eines Zustands.'
+        },
+        {
+          sentence: 'Während ich wartete, ___ ich eine Zeitung. (lesen, Präteritum)',
+          answer: 'las',
+          explanation: 'Der Nebensatz ist Position 1, danach kommt sofort das Verb.'
+        },
+        {
+          sentence: 'Ich bezahlte, bevor ich ___. (gehen, Präteritum)',
+          answer: 'ging',
+          explanation: 'Im bevor-Satz steht das Verb ganz am Ende.'
+        },
+        {
+          sentence: 'Nachdem der Techniker gegangen ___, funktionierte alles wieder.',
+          answer: 'war',
+          explanation: 'gehen nimmt „sein“, also „war gegangen“.'
+        },
+        {
+          sentence: 'Zuletzt ___ ich eine kurze Zusammenfassung. (schreiben, Präteritum)',
+          answer: 'schrieb',
+          explanation: '„zuletzt“ funktioniert wie „schließlich“.'
+        },
+        {
+          sentence: 'Ich rief ___ beim Amt an. (Konnektor in der Satzmitte)',
+          answer: 'danach',
+          explanation: 'In der Satzmitte bleibt das Subjekt auf Position 1.'
+        },
+        {
+          sentence: '___ ich das erste Mal beim Amt war, verstand ich fast nichts. (einmal, Vergangenheit)',
+          answer: 'Als',
+          explanation: '„als“ steht für ein einmaliges Ereignis in der Vergangenheit.'
         }
       ],
       multipleChoice: [
@@ -3750,6 +5038,104 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['danach', 'später', 'bevor'],
           correctIndex: 2,
           explanation: '„bevor“ ist ein Nebensatz-Konnektor.'
+        },
+        {
+          question: 'Welcher Satz ist richtig?',
+          options: ['Danach ich rief an.', 'Danach rief ich an.', 'Danach ich anrief.'],
+          correctIndex: 1,
+          explanation: 'Position 1 ist besetzt, also steht das Verb auf Position 2.'
+        },
+        {
+          question: 'Welcher Satz mit „während“ ist richtig?',
+          options: [
+            'Während ich wartete, ich las eine Zeitung.',
+            'Während ich wartete, las ich eine Zeitung.',
+            'Während ich las eine Zeitung, wartete ich.'
+          ],
+          correctIndex: 1,
+          explanation: 'Der Nebensatz ist Position 1, danach kommt sofort das Verb.'
+        },
+        {
+          question: 'Welcher Satz mit „sobald“ ist richtig?',
+          options: [
+            'Sobald ich bekam die Antwort, rief ich dich an.',
+            'Sobald ich die Antwort bekam, rief ich dich an.',
+            'Sobald bekam ich die Antwort, rief ich dich an.'
+          ],
+          correctIndex: 1,
+          explanation: '„sobald“ ist ein Nebensatz-Konnektor: Verb ans Ende.'
+        },
+        {
+          question: 'Welcher Konnektor zeigt: zwei Dinge gleichzeitig?',
+          options: ['nachdem', 'während', 'sobald', 'bevor'],
+          correctIndex: 1,
+          explanation: 'Während ich wartete, las ich eine Zeitung.'
+        },
+        {
+          question: 'Welcher Konnektor zeigt einen Startpunkt bis heute?',
+          options: ['seitdem', 'bevor', 'danach'],
+          correctIndex: 0,
+          explanation: 'Seitdem ich hier wohne, fahre ich mit dem Rad.'
+        },
+        {
+          question: 'In welchem Satz war das Bezahlen zuerst?',
+          options: [
+            'Bevor ich bezahlte, ging ich.',
+            'Bevor ich ging, bezahlte ich.',
+            'Ich ging, bevor ich bezahlte.'
+          ],
+          correctIndex: 1,
+          explanation: '„bevor“ zeigt: Das Ereignis im Nebensatz kommt später.'
+        },
+        {
+          question: 'Welche Zeitform passt nach „nachdem“?',
+          options: ['Präsens', 'Plusquamperfekt', 'Futur'],
+          correctIndex: 1,
+          explanation: 'Nachdem ich bezahlt hatte, ging ich.'
+        },
+        {
+          question: 'Wo fehlt hier etwas? „Bevor ich ging bezahlte ich.“',
+          options: ['ein Komma', 'ein Hilfsverb', 'ein Subjekt'],
+          correctIndex: 0,
+          explanation: 'Zwischen Nebensatz und Hauptsatz steht immer ein Komma.'
+        },
+        {
+          question: 'Welche Konnektoren-Kette klingt am besten?',
+          options: [
+            'Zuerst … Dann … Dann … Dann …',
+            'Zuerst … Danach … Später … Schließlich …',
+            'Schließlich … Zuerst … Danach … Dann …'
+          ],
+          correctIndex: 1,
+          explanation: 'Abwechslung wirkt besser, und die Reihenfolge muss stimmen.'
+        },
+        {
+          question: 'Welcher Satz mit dem Nebensatz hinten ist richtig?',
+          options: ['Ich bezahlte bevor ich ging.', 'Ich bezahlte, bevor ich ging.', 'Ich bezahlte, bevor ging ich.'],
+          correctIndex: 1,
+          explanation: 'Komma vor dem Nebensatz, Verb am Ende.'
+        },
+        {
+          question: 'Welches Wort gehört NICHT zu den Nebensatz-Konnektoren?',
+          options: ['bevor', 'nachdem', 'danach', 'sobald'],
+          correctIndex: 2,
+          explanation: '„danach“ steht im Hauptsatz auf Position 1.'
+        },
+        {
+          question: 'Welcher Satz mit „nachdem“ ist richtig?',
+          options: [
+            'Nachdem der Techniker gegangen war, funktionierte alles wieder.',
+            'Nachdem der Techniker war gegangen, funktionierte alles wieder.',
+            'Nachdem der Techniker gegangen war, alles funktionierte wieder.'
+          ],
+          correctIndex: 0,
+          explanation: 'Hilfsverb am Ende des Nebensatzes, danach sofort das Verb im Hauptsatz.'
+        },
+        {
+          question: 'Wo steht das Subjekt in „Ich rief danach beim Amt an“?',
+          options: ['auf Position 1', 'auf Position 2', 'am Ende'],
+          correctIndex: 0,
+          explanation: 'Der Konnektor steht in der Satzmitte, also bleibt das Subjekt vorn.'
         }
       ],
       sentenceBuild: [
@@ -3757,14 +5143,70 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Sag: Danach hast du beim Amt angerufen. (mit „ich“, im Präteritum)',
           correctAnswer: 'Danach rief ich beim Amt an.',
           explanation: '„Danach“ auf Position 1, Verb auf Position 2, die Vorsilbe „an“ am Ende.'
+        },
+        {
+          prompt: 'Sag mit „zuerst“ im Präteritum: Du suchst die Kundennummer.',
+          correctAnswer: 'Zuerst suchte ich die Kundennummer.',
+          explanation: 'Konnektor auf Position 1, Verb auf Position 2.'
+        },
+        {
+          prompt: 'Bau den Satz mit „bevor“ vorne: Du gingst. Vorher unterschriebst du das Formular.',
+          correctAnswer: 'Bevor ich ging, unterschrieb ich das Formular.',
+          explanation: 'Im bevor-Satz steht das Verb am Ende; danach folgt sofort das Verb des Hauptsatzes.'
+        },
+        {
+          prompt: 'Bau den Satz mit „während“: Du wartetest. Gleichzeitig last du eine Zeitung.',
+          correctAnswer: 'Während ich wartete, las ich eine Zeitung.',
+          explanation: '„während“ zeigt: zwei Dinge zur gleichen Zeit.'
+        },
+        {
+          prompt: 'Bau den Satz mit „sobald“: Du bekamst die Antwort. Sofort danach riefst du an.',
+          correctAnswer: 'Sobald ich die Antwort bekam, rief ich dich an.',
+          explanation: '„sobald“ schickt das Verb ans Ende des Nebensatzes.'
+        },
+        {
+          prompt: 'Bau den Satz mit „nachdem“: Du bezahltest. Danach gingst du nach Hause.',
+          correctAnswer: 'Nachdem ich bezahlt hatte, ging ich nach Hause.',
+          explanation: 'nachdem + Plusquamperfekt, Hauptsatz im Präteritum.'
+        },
+        {
+          prompt: 'Stell den Nebensatz nach hinten: Bevor ich ging, bezahlte ich.',
+          correctAnswer: 'Ich bezahlte, bevor ich ging.',
+          explanation: 'Steht der Nebensatz hinten, bleibt der Hauptsatz ganz normal.'
+        },
+        {
+          prompt: 'Sag mit „schließlich“ im Präteritum: Du bekommst dein Geld zurück.',
+          correctAnswer: 'Schließlich bekam ich mein Geld zurück.',
+          explanation: '„Schließlich“ nennt das letzte Ereignis.'
+        },
+        {
+          prompt: 'Bau den Satz mit „seitdem“: Du wohnst hier. Seit diesem Punkt fährst du mit dem Rad.',
+          correctAnswer: 'Seitdem ich hier wohne, fahre ich mit dem Rad.',
+          explanation: '„seitdem“ nennt den Startpunkt bis heute.'
         }
       ]
     },
     reviewCards: [
-      { front: 'Konnektoren im Hauptsatz', back: 'zuerst, dann, danach, später, schließlich' },
-      { front: 'Konnektoren im Nebensatz', back: 'bevor, nachdem' }
+      { front: 'Konnektoren im Hauptsatz', back: 'zuerst, dann, danach, später, schließlich, zuletzt' },
+      { front: 'Konnektoren im Nebensatz', back: 'bevor, nachdem, während, sobald, seitdem, als' },
+      { front: 'Warum rutscht das Subjekt?', back: 'Position 1 ist besetzt → Verb auf Position 2, Subjekt dahinter.' },
+      { front: 'bevor', back: 'Das andere Ereignis kommt später: Bevor ich ging, bezahlte ich.' },
+      { front: 'nachdem', back: 'Das war früher: Nachdem ich bezahlt hatte, ging ich.' },
+      { front: 'während', back: 'Gleichzeitig: Während ich wartete, las ich eine Zeitung.' },
+      { front: 'sobald', back: 'Sofort danach: Sobald ich die Antwort bekam, rief ich an.' },
+      { front: 'seitdem', back: 'Startpunkt bis heute: Seitdem ich hier wohne, fahre ich mit dem Rad.' },
+      { front: 'Komma', back: 'Vor jedem Nebensatz steht ein Komma.' },
+      { front: 'Nebensatz hinten', back: 'Ich bezahlte, bevor ich ging. — auch das geht.' },
+      { front: 'Konnektor in der Satzmitte', back: 'Ich rief danach beim Amt an.' },
+      { front: 'Abwechslung', back: 'Nicht dreimal „dann“ — nimm danach, später, schließlich.' }
     ],
-    relatedTopics: ['b1-plusquamperfekt-intro', 'b1-connector-effects']
+    relatedTopics: [
+      'b1-plusquamperfekt-intro',
+      'b1-connector-effects',
+      'b1-nachdem-bevor-waehrend-seitdem',
+      'b1-als-vs-wenn',
+      'b1-narrative-past-written'
+    ]
   }),
   createB1Topic({
     id: 'b1-als-vs-wenn',
@@ -3773,9 +5215,9 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'Zwei Wörter für „wann“ — und wann du welches nimmst.',
     whyItMatters: 'Deutsch trennt genau: ein einmaliges Ereignis in der Vergangenheit oder eine wiederholte Situation und eine Bedingung.',
     difficulty: 'medium',
-    estimatedMinutes: 22,
+    estimatedMinutes: 36,
     prerequisites: ['b1-a2-subordinate-clause-review'],
-    tags: ['subordinate clauses', 'als', 'wenn', 'time'],
+    tags: ['subordinate clauses', 'als', 'wenn', 'time', 'wann'],
     lesson: {
       overview: '„als“ und „wenn“ zeigen beide einen Zeitpunkt. Aber man benutzt sie in verschiedenen Situationen.',
       coreRule: '„als“ steht für EIN Ereignis in der Vergangenheit. „wenn“ steht für wiederholte Ereignisse, für die Gegenwart, für die Zukunft und für Bedingungen.',
@@ -3783,18 +5225,38 @@ export const b1GrammarPart1: GrammarTopic[] = [
         '„als“ zeigt einen einzigen Moment in der Vergangenheit: Als ich in Berlin ankam, regnete es.',
         '„wenn“ zeigt eine wiederholte Situation in der Vergangenheit: Wenn ich früher krank war, blieb ich zu Hause.',
         '„wenn“ zeigt auch eine Bedingung in Gegenwart oder Zukunft: Wenn ich Zeit habe, komme ich mit.',
+        'Stell dir also zwei Fragen. Erste Frage: Ist es Vergangenheit? Zweite Frage: Ist es einmal oder öfter passiert?',
+        'Vergangenheit und einmal → als. Alles andere → wenn.',
+        '„als“ steht auch bei einem längeren Abschnitt in der Vergangenheit: Als ich noch in Indien lebte, arbeitete ich in einem Büro.',
+        'Das ist wichtig: „als“ heißt nicht nur „ein kurzer Moment“. Es heißt „eine Zeit, die nur einmal war“.',
+        'Deshalb sagt man: Als ich ein Kind war … und nicht: Wenn ich ein Kind war …',
+        'Mit „immer wenn“ machst du die Wiederholung ganz deutlich: Immer wenn es regnet, nehme ich die U-Bahn.',
+        'Auch „jedes Mal, wenn“ funktioniert so: Jedes Mal, wenn ich anrufe, ist besetzt.',
+        'Achtung: Es gibt noch ein drittes Wort. „wann“ ist ein Fragewort und steht nur in Fragen.',
+        'Direkt: Wann kommst du? Indirekt: Ich weiß nicht, wann du kommst.',
+        '„wann“ steht nie für eine Bedingung. Sag also nicht: Wann ich Zeit habe, komme ich.',
         'Beide sind Nebensatz-Konnektoren. Das konjugierte Verb steht am Ende.',
-        'Steht der Nebensatz vorne, beginnt der Hauptsatz mit dem Verb.'
+        'Steht der Nebensatz vorne, beginnt der Hauptsatz mit dem Verb.',
+        'Der Nebensatz darf auch hinten stehen: Ich rief an, als die Heizung ausfiel.',
+        'In einem als-Satz steht meistens das Präteritum oder das Perfekt, weil es um die Vergangenheit geht.',
+        'In einem wenn-Satz für die Zukunft steht das Präsens: Wenn ich morgen Zeit habe, komme ich mit.'
       ],
       structurePatterns: [
         'Als + einmaliges Ereignis in der Vergangenheit, Verb + Subjekt …',
         'Wenn + wiederholt oder Bedingung, Verb + Subjekt …',
         'Hauptsatz, als/wenn + Subjekt + Rest + Verb.',
-        'Immer wenn … = jedes Mal'
+        'Immer wenn … = jedes Mal',
+        'Jedes Mal, wenn + Subjekt + Rest + Verb',
+        'Als ich ein Kind war, … (ein längerer Abschnitt, aber nur einmal)',
+        'Indirekte Frage: Ich weiß nicht, wann + Subjekt + Rest + Verb.'
       ],
       memoryTips: [
         'als = ein Moment in der Vergangenheit.',
-        'wenn = jedes Mal, oder: falls.'
+        'wenn = jedes Mal, oder: falls.',
+        'Zwei Fragen: Vergangenheit? Und: nur einmal? Zweimal ja → als.',
+        'Passt „immer“ davor? Dann brauchst du „wenn“.',
+        '„wann“ gehört nur in Fragen — direkt oder indirekt.',
+        'Als ich ein Kind war: eine lange Zeit, aber nur einmal im Leben.'
       ],
       commonMistakes: [
         {
@@ -3811,6 +5273,31 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: 'Nach „als“ das Verb nicht ans Ende stellen.',
           whyWrong: '„als“ leitet einen Nebensatz ein.',
           correctForm: 'Als ich den Brief bekam, war ich überrascht.'
+        },
+        {
+          mistake: 'Wenn ich ein Kind war, wohnte ich in Indien.',
+          whyWrong: 'Die Kindheit war lang, aber sie war nur einmal. Deshalb „als“.',
+          correctForm: 'Als ich ein Kind war, wohnte ich in Indien.'
+        },
+        {
+          mistake: 'Wann ich Zeit habe, rufe ich dich an.',
+          whyWrong: '„wann“ ist ein Fragewort und steht nicht in einer Bedingung.',
+          correctForm: 'Wenn ich Zeit habe, rufe ich dich an.'
+        },
+        {
+          mistake: 'Ich weiß nicht, wenn der Kurs beginnt.',
+          whyWrong: 'In einer indirekten Frage nach der Zeit steht „wann“.',
+          correctForm: 'Ich weiß nicht, wann der Kurs beginnt.'
+        },
+        {
+          mistake: 'Immer als es regnet, nehme ich die U-Bahn.',
+          whyWrong: 'Nach „immer“ steht „wenn“, weil es sich wiederholt.',
+          correctForm: 'Immer wenn es regnet, nehme ich die U-Bahn.'
+        },
+        {
+          mistake: 'Als ich morgen Zeit habe, komme ich vorbei.',
+          whyWrong: '„als“ gibt es nur in der Vergangenheit. Für die Zukunft nimmt man „wenn“.',
+          correctForm: 'Wenn ich morgen Zeit habe, komme ich vorbei.'
         }
       ],
       examples: [
@@ -3819,19 +5306,47 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Wenn ich früher Prüfungen hatte, war ich immer nervös.', english: 'Das ist oft passiert — deshalb „wenn“.', breakdown: 'wiederholt in der Vergangenheit.' },
         { german: 'Wenn ich morgen Zeit habe, komme ich mit.', english: 'Eine Bedingung in der Zukunft.', breakdown: 'wenn + Präsens.' },
         { german: 'Immer wenn es regnet, nehme ich die U-Bahn.', english: '„immer wenn“ heißt: jedes Mal.', breakdown: 'wiederholte Situation.' },
-        { german: 'Ich rief den Vermieter an, als die Heizung ausfiel.', english: 'Der Nebensatz kann auch hinten stehen.', breakdown: 'als-Satz am Satzende.' }
+        { german: 'Ich rief den Vermieter an, als die Heizung ausfiel.', english: 'Der Nebensatz kann auch hinten stehen.', breakdown: 'als-Satz am Satzende.' },
+        { german: 'Als ich ein Kind war, wohnte ich in einer kleinen Stadt.', english: 'Die Kindheit dauerte lange, war aber nur einmal.', breakdown: 'als für einen langen Abschnitt.' },
+        { german: 'Als ich noch studierte, arbeitete ich abends in einem Café.', english: 'Auch das Studium ist ein einmaliger Abschnitt.', breakdown: 'als + Präteritum.' },
+        { german: 'Wenn ich damals Urlaub hatte, fuhr ich immer ans Meer.', english: '„immer“ zeigt die Wiederholung — also „wenn“.', breakdown: 'wiederholt in der Vergangenheit.' },
+        { german: 'Jedes Mal, wenn ich anrufe, ist besetzt.', english: '„jedes Mal, wenn“ ist die deutlichste Form der Wiederholung.', breakdown: 'Wiederholung in der Gegenwart.' },
+        { german: 'Wenn du Fragen hast, schreib mir einfach.', english: 'Eine Bedingung in der Gegenwart.', breakdown: 'wenn + Präsens.' },
+        { german: 'Ich weiß nicht, wann der Kurs beginnt.', english: 'Eine indirekte Frage nach der Zeit — deshalb „wann“.', breakdown: 'wann als Fragewort.' },
+        { german: 'Kannst du mir sagen, wann das Amt öffnet?', english: 'Auch hier fragt man nach der Zeit.', breakdown: 'indirekte Frage mit wann.' },
+        { german: 'Als ich das Formular abgab, war der Schalter schon fast zu.', english: 'Ein einzelner Moment in der Vergangenheit.', breakdown: 'als + Präteritum; abgeben → gab ab.' },
+        { german: 'Wenn der Zug Verspätung hat, nehme ich den Bus.', english: 'Das passiert öfter — also „wenn“.', breakdown: 'Wiederholung plus Bedingung.' },
+        { german: 'Als wir uns das erste Mal trafen, sprachen wir nur Englisch.', english: '„das erste Mal“ zeigt: einmalig.', breakdown: 'als + Präteritum.' },
+        { german: 'Wenn ich nach Hause komme, koche ich zuerst.', english: 'Ein normaler Ablauf, der sich wiederholt.', breakdown: 'wenn + Präsens.' },
+        { german: 'Ich war überrascht, als ich die Rechnung sah.', english: 'Der als-Satz steht hier hinten.', breakdown: 'Hauptsatz zuerst, dann der Nebensatz.' }
       ],
       comparisons: [
         {
           concept: 'Ein Moment oder jedes Mal?',
           explanation: 'Frag dich: Ist es einmal in der Vergangenheit passiert? Dann „als“. Passiert es öfter, oder ist es eine Bedingung? Dann „wenn“.'
+        },
+        {
+          concept: 'als, wenn oder wann?',
+          explanation: 'als = einmal in der Vergangenheit. wenn = wiederholt oder Bedingung. wann = nur in Fragen, direkt oder indirekt.'
+        },
+        {
+          concept: 'Kurz oder lang — egal',
+          explanation: '„als“ hängt nicht von der Länge ab. Als der Brief ankam (kurz) und Als ich ein Kind war (lang) sind beide einmalig.'
+        },
+        {
+          concept: 'Der Test mit „immer“',
+          explanation: 'Kannst du „immer“ davorsetzen? Immer wenn es regnet … Dann ist „wenn“ richtig. Bei „als“ geht das nicht.'
         }
       ],
       quickSummary: [
         'als = einmal in der Vergangenheit.',
         'wenn = wiederholt, Gegenwart, Zukunft oder Bedingung.',
         'Beide schicken das Verb ans Ende.',
-        'Nebensatz vorne → danach kommt das Verb.'
+        'Nebensatz vorne → danach kommt das Verb.',
+        'als gilt auch für lange Abschnitte: Als ich ein Kind war …',
+        'immer wenn / jedes Mal, wenn = deutliche Wiederholung.',
+        'wann steht nur in Fragen: Ich weiß nicht, wann er kommt.',
+        'als + Präteritum; wenn für die Zukunft + Präsens.'
       ]
     },
     practice: {
@@ -3840,6 +5355,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Welches Wort passt zu einem einmaligen Ereignis in der Vergangenheit: als oder wenn?',
           answer: 'als',
           explanation: 'Für ein einmaliges Ereignis in der Vergangenheit nimmt man „als“.'
+        },
+        {
+          question: 'Welche zwei Fragen helfen dir bei der Wahl?',
+          answer: 'Ist es Vergangenheit? Und: War es nur einmal?',
+          explanation: 'Zweimal ja → als. Sonst → wenn.'
+        },
+        {
+          question: 'Heißt „Als ich ein Kind war“ oder „Wenn ich ein Kind war“?',
+          answer: 'Als ich ein Kind war.',
+          explanation: 'Die Kindheit war lang, aber sie war nur einmal.'
+        },
+        {
+          question: 'Wofür brauchst du „wann“?',
+          answer: 'Nur für Fragen — direkt oder indirekt.',
+          explanation: 'Wann kommst du? Ich weiß nicht, wann du kommst.'
+        },
+        {
+          question: 'Was bedeutet „immer wenn“?',
+          answer: 'Jedes Mal.',
+          explanation: 'Immer wenn es regnet, nehme ich die U-Bahn.'
+        },
+        {
+          question: 'Welches Wort passt für eine Bedingung in der Zukunft?',
+          answer: 'wenn',
+          explanation: 'Wenn ich morgen Zeit habe, komme ich mit.'
+        },
+        {
+          question: 'Kann man „als“ für die Zukunft benutzen?',
+          answer: 'Nein, nur für die Vergangenheit.',
+          explanation: 'Für die Zukunft nimmst du immer „wenn“.'
+        },
+        {
+          question: 'Wo steht das Verb in einem als-Satz?',
+          answer: 'Ganz am Ende.',
+          explanation: 'Als ich den Brief bekam, war ich überrascht.'
+        },
+        {
+          question: 'Was kommt direkt nach einem als-Satz am Satzanfang?',
+          answer: 'Das Verb des Hauptsatzes.',
+          explanation: 'Als der Brief ankam, war ich froh.'
+        },
+        {
+          question: 'Darf der als-Satz auch hinten stehen?',
+          answer: 'Ja: Ich rief an, als die Heizung ausfiel.',
+          explanation: 'Dann bleibt der Hauptsatz ganz normal.'
+        },
+        {
+          question: 'Welche Zeitform steht meistens im als-Satz?',
+          answer: 'Das Präteritum.',
+          explanation: 'Es geht ja immer um die Vergangenheit.'
+        },
+        {
+          question: 'Mit welchem Test erkennst du „wenn“?',
+          answer: 'Man kann „immer“ davorsetzen.',
+          explanation: 'Bei „als“ funktioniert dieser Test nicht.'
         }
       ],
       fillInTheBlank: [
@@ -3847,6 +5417,76 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: '___ ich nach Berlin kam, war ich nervös.',
           answer: 'Als',
           explanation: 'Die Ankunft ist einmal passiert.'
+        },
+        {
+          sentence: '___ ich ein Kind war, wohnte ich in einer kleinen Stadt.',
+          answer: 'Als',
+          explanation: 'Die Kindheit war lang, aber nur einmal.'
+        },
+        {
+          sentence: '___ ich morgen Zeit habe, komme ich mit.',
+          answer: 'Wenn',
+          explanation: 'Eine Bedingung in der Zukunft braucht „wenn“.'
+        },
+        {
+          sentence: 'Immer ___ es regnet, nehme ich die U-Bahn.',
+          answer: 'wenn',
+          explanation: 'Nach „immer“ steht „wenn“.'
+        },
+        {
+          sentence: 'Ich weiß nicht, ___ der Kurs beginnt. (Frage nach der Zeit)',
+          answer: 'wann',
+          explanation: 'In einer indirekten Frage steht „wann“.'
+        },
+        {
+          sentence: '___ ich früher Prüfungen hatte, war ich immer nervös.',
+          answer: 'Wenn',
+          explanation: 'Das ist oft passiert — also „wenn“.'
+        },
+        {
+          sentence: '___ ich noch studierte, arbeitete ich abends in einem Café.',
+          answer: 'Als',
+          explanation: 'Das Studium ist ein einmaliger Abschnitt.'
+        },
+        {
+          sentence: 'Jedes Mal, ___ ich anrufe, ist besetzt.',
+          answer: 'wenn',
+          explanation: '„jedes Mal, wenn“ zeigt die Wiederholung.'
+        },
+        {
+          sentence: 'Ich war überrascht, ___ ich die Rechnung sah.',
+          answer: 'als',
+          explanation: 'Ein einzelner Moment in der Vergangenheit.'
+        },
+        {
+          sentence: '___ der Zug Verspätung hat, nehme ich den Bus.',
+          answer: 'Wenn',
+          explanation: 'Das passiert öfter — also „wenn“.'
+        },
+        {
+          sentence: 'Als der Brief ankam, ___ ich erleichtert. (sein, Präteritum)',
+          answer: 'war',
+          explanation: 'Nach dem Nebensatz kommt sofort das Verb.'
+        },
+        {
+          sentence: 'Als ich das Formular ___, war der Schalter fast zu. (abgeben, Präteritum)',
+          answer: 'abgab',
+          explanation: 'Im Nebensatz bleibt das trennbare Verb zusammen.'
+        },
+        {
+          sentence: 'Kannst du mir sagen, ___ das Amt öffnet?',
+          answer: 'wann',
+          explanation: 'Eine indirekte Frage nach der Zeit.'
+        },
+        {
+          sentence: '___ wir uns das erste Mal trafen, sprachen wir nur Englisch.',
+          answer: 'Als',
+          explanation: '„das erste Mal“ zeigt: einmalig.'
+        },
+        {
+          sentence: '___ du Fragen hast, schreib mir einfach.',
+          answer: 'Wenn',
+          explanation: 'Eine Bedingung in der Gegenwart.'
         }
       ],
       multipleChoice: [
@@ -3855,6 +5495,108 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['Als ich morgen Zeit habe, komme ich.', 'Wenn ich morgen Zeit habe, komme ich.', 'Wann ich morgen Zeit habe, komme ich.'],
           correctIndex: 1,
           explanation: 'Bedingungen in der Zukunft brauchen „wenn“.'
+        },
+        {
+          question: 'Welcher Satz über die Kindheit ist richtig?',
+          options: [
+            'Wenn ich ein Kind war, wohnte ich in Indien.',
+            'Als ich ein Kind war, wohnte ich in Indien.',
+            'Wann ich ein Kind war, wohnte ich in Indien.'
+          ],
+          correctIndex: 1,
+          explanation: 'Die Kindheit war lang, aber nur einmal — also „als“.'
+        },
+        {
+          question: 'Welches Wort passt? Ich weiß nicht, ___ der Kurs beginnt.',
+          options: ['als', 'wenn', 'wann'],
+          correctIndex: 2,
+          explanation: 'In einer indirekten Frage nach der Zeit steht „wann“.'
+        },
+        {
+          question: 'Welches Wort passt? Immer ___ es regnet, nehme ich die U-Bahn.',
+          options: ['als', 'wenn', 'wann'],
+          correctIndex: 1,
+          explanation: 'Nach „immer“ steht „wenn“, weil es sich wiederholt.'
+        },
+        {
+          question: 'Welcher Satz beschreibt ein einmaliges Ereignis?',
+          options: [
+            'Wenn ich Urlaub hatte, fuhr ich ans Meer.',
+            'Als ich nach Deutschland kam, konnte ich wenig Deutsch.',
+            'Wenn ich anrufe, ist besetzt.'
+          ],
+          correctIndex: 1,
+          explanation: 'Die Ankunft in Deutschland war einmal.'
+        },
+        {
+          question: 'Welcher Satz ist richtig?',
+          options: [
+            'Als ich den Brief bekam war ich überrascht.',
+            'Als ich den Brief bekam, war ich überrascht.',
+            'Als ich bekam den Brief, war ich überrascht.'
+          ],
+          correctIndex: 1,
+          explanation: 'Komma vor dem Hauptsatz, Verb am Ende des Nebensatzes.'
+        },
+        {
+          question: 'Welches Wort passt? ___ du Fragen hast, schreib mir einfach.',
+          options: ['Als', 'Wenn', 'Wann'],
+          correctIndex: 1,
+          explanation: 'Eine Bedingung in der Gegenwart braucht „wenn“.'
+        },
+        {
+          question: 'Mit welchem Test erkennst du „wenn“?',
+          options: [
+            'Man kann „immer“ davorsetzen.',
+            'Das Verb steht auf Position 2.',
+            'Es steht immer am Satzende.'
+          ],
+          correctIndex: 0,
+          explanation: 'Immer wenn es regnet … Bei „als“ geht das nicht.'
+        },
+        {
+          question: 'Kann „als“ für die Zukunft stehen?',
+          options: ['ja, immer', 'nein, nur für die Vergangenheit', 'nur mit Modalverb'],
+          correctIndex: 1,
+          explanation: 'Für die Zukunft nimmst du „wenn“.'
+        },
+        {
+          question: 'Welcher Satz zeigt eine Wiederholung in der Vergangenheit?',
+          options: [
+            'Als ich Urlaub hatte, fuhr ich ans Meer.',
+            'Wenn ich damals Urlaub hatte, fuhr ich immer ans Meer.',
+            'Wann ich Urlaub hatte, fuhr ich ans Meer.'
+          ],
+          correctIndex: 1,
+          explanation: '„immer“ plus „wenn“ zeigt: Das passierte öfter.'
+        },
+        {
+          question: 'Welches Wort passt? Kannst du mir sagen, ___ das Amt öffnet?',
+          options: ['wenn', 'wann', 'als'],
+          correctIndex: 1,
+          explanation: 'Auch das ist eine indirekte Frage nach der Zeit.'
+        },
+        {
+          question: 'Wo steht der Nebensatz in „Ich rief an, als die Heizung ausfiel“?',
+          options: ['vorne', 'hinten', 'in der Mitte'],
+          correctIndex: 1,
+          explanation: 'Der Nebensatz darf vorne oder hinten stehen.'
+        },
+        {
+          question: 'Welche Zeitform steht meistens im als-Satz?',
+          options: ['Präsens', 'Präteritum', 'Futur'],
+          correctIndex: 1,
+          explanation: 'Es geht immer um die Vergangenheit.'
+        },
+        {
+          question: 'Welcher Satz ist falsch?',
+          options: [
+            'Wenn ich Zeit habe, rufe ich an.',
+            'Wann ich Zeit habe, rufe ich an.',
+            'Als ich Zeit hatte, rief ich an.'
+          ],
+          correctIndex: 1,
+          explanation: '„wann“ steht nicht in einer Bedingung.'
         }
       ],
       sentenceBuild: [
@@ -3862,14 +5604,69 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Sag: Der Brief kam an, und du warst froh. (mit „als“)',
           correctAnswer: 'Als der Brief ankam, war ich froh.',
           explanation: 'Einmaliges Ereignis → „als“. Danach beginnt der Hauptsatz mit „war“.'
+        },
+        {
+          prompt: 'Sag mit „als“: Du warst ein Kind. Du wohntest in Indien.',
+          correctAnswer: 'Als ich ein Kind war, wohnte ich in Indien.',
+          explanation: 'Ein langer, aber einmaliger Abschnitt → „als“.'
+        },
+        {
+          prompt: 'Sag mit „wenn“: Du hast morgen Zeit. Dann kommst du mit.',
+          correctAnswer: 'Wenn ich morgen Zeit habe, komme ich mit.',
+          explanation: 'Bedingung in der Zukunft → „wenn“ + Präsens.'
+        },
+        {
+          prompt: 'Sag mit „immer wenn“: Es regnet. Du nimmst die U-Bahn.',
+          correctAnswer: 'Immer wenn es regnet, nehme ich die U-Bahn.',
+          explanation: '„immer wenn“ zeigt: jedes Mal.'
+        },
+        {
+          prompt: 'Bau die indirekte Frage: Wann beginnt der Kurs? (Ich weiß nicht, …)',
+          correctAnswer: 'Ich weiß nicht, wann der Kurs beginnt.',
+          explanation: 'In der indirekten Frage bleibt „wann“, das Verb geht ans Ende.'
+        },
+        {
+          prompt: 'Sag mit „als“ hinten: Du warst überrascht. Du sahst die Rechnung.',
+          correctAnswer: 'Ich war überrascht, als ich die Rechnung sah.',
+          explanation: 'Der als-Satz darf auch hinten stehen.'
+        },
+        {
+          prompt: 'Sag mit „wenn“: Der Zug hat Verspätung. Du nimmst den Bus.',
+          correctAnswer: 'Wenn der Zug Verspätung hat, nehme ich den Bus.',
+          explanation: 'Das passiert öfter → „wenn“.'
+        },
+        {
+          prompt: 'Sag mit „als“: Du studiertest noch. Du arbeitetest abends in einem Café.',
+          correctAnswer: 'Als ich noch studierte, arbeitete ich abends in einem Café.',
+          explanation: 'Das Studium ist ein einmaliger Abschnitt.'
+        },
+        {
+          prompt: 'Sag mit „wenn“: Du kommst nach Hause. Du kochst zuerst.',
+          correctAnswer: 'Wenn ich nach Hause komme, koche ich zuerst.',
+          explanation: 'Ein Ablauf, der sich wiederholt → „wenn“ + Präsens.'
         }
       ]
     },
     reviewCards: [
       { front: 'Einmal in der Vergangenheit', back: 'als' },
-      { front: 'Wiederholt, Zukunft oder Bedingung', back: 'wenn' }
+      { front: 'Wiederholt, Zukunft oder Bedingung', back: 'wenn' },
+      { front: 'Die zwei Fragen', back: 'Vergangenheit? Nur einmal? Zweimal ja → als.' },
+      { front: 'Lange Abschnitte', back: 'Als ich ein Kind war … — lang, aber nur einmal.' },
+      { front: 'wann', back: 'Nur in Fragen: Wann kommst du? / Ich weiß nicht, wann du kommst.' },
+      { front: 'Der immer-Test', back: 'Passt „immer“ davor? Dann ist „wenn“ richtig.' },
+      { front: 'immer wenn / jedes Mal, wenn', back: 'Deutliche Wiederholung.' },
+      { front: 'Zeitform im als-Satz', back: 'Meistens Präteritum.' },
+      { front: 'Zeitform im wenn-Satz (Zukunft)', back: 'Präsens: Wenn ich morgen Zeit habe, …' },
+      { front: 'Verbposition', back: 'Beide schicken das konjugierte Verb ans Ende.' },
+      { front: 'Nebensatz vorne', back: 'Danach kommt sofort das Verb des Hauptsatzes.' },
+      { front: 'Nebensatz hinten', back: 'Ich rief an, als die Heizung ausfiel.' }
     ],
-    relatedTopics: ['b1-nachdem-bevor-waehrend-seitdem', 'b1-subordinate-modal-perfect-order']
+    relatedTopics: [
+      'b1-nachdem-bevor-waehrend-seitdem',
+      'b1-subordinate-modal-perfect-order',
+      'b1-indirect-questions-review',
+      'b1-hypothetical-wenn'
+    ]
   }),
   createB1Topic({
     id: 'b1-nachdem-bevor-waehrend-seitdem',
@@ -3878,9 +5675,9 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'Ereignisse zeitlich verbinden: vorher, nachher, gleichzeitig und seit einem Zeitpunkt.',
     whyItMatters: 'Mit diesen Konnektoren erklärst du Abläufe in Geschichten, bei Terminen, bei der Arbeit und in Beschwerden.',
     difficulty: 'hard',
-    estimatedMinutes: 28,
+    estimatedMinutes: 40,
     prerequisites: ['b1-plusquamperfekt-intro', 'b1-narration-time-connectors'],
-    tags: ['subordinate clauses', 'time connectors', 'narration'],
+    tags: ['subordinate clauses', 'time connectors', 'narration', 'zeitenfolge'],
     lesson: {
       overview: 'bevor, nachdem, während und seitdem leiten Zeit-Nebensätze ein. Das konjugierte Verb steht immer am Ende.',
       coreRule: 'bevor = vorher. nachdem = danach. während = gleichzeitig. seitdem = ab einem Zeitpunkt bis heute. Alle vier bilden Nebensätze.',
@@ -3889,17 +5686,40 @@ export const b1GrammarPart1: GrammarTopic[] = [
         'Nach „nachdem“ steht das Ereignis, das FRÜHER war — sehr oft im Plusquamperfekt: Nachdem ich bezahlt hatte, ging ich.',
         '„während“ zeigt: Zwei Dinge passieren gleichzeitig. Während ich wartete, las ich die E-Mail.',
         '„seitdem“ zeigt einen Startpunkt in der Vergangenheit, der bis heute wirkt. Beispiel: Seitdem ich umgezogen bin, fahre ich länger zur Arbeit.',
-        'In allen vier Nebensätzen steht das Verb ganz am Ende.'
+        'In allen vier Nebensätzen steht das Verb ganz am Ende.',
+        'Jeder Konnektor hat seine eigene Zeitenfolge. Das ist der schwierigste Teil auf B1.',
+        'Bei „nachdem“ gilt der Zeitsprung: Der Nebensatz steht eine Stufe früher als der Hauptsatz.',
+        'Also: nachdem + Plusquamperfekt → Hauptsatz im Präteritum. Oder: nachdem + Perfekt → Hauptsatz im Präsens.',
+        'Beispiel für die Gegenwart: Nachdem ich gefrühstückt habe, gehe ich zur Arbeit.',
+        'Bei „bevor“ gibt es keinen Zeitsprung. Beide Sätze stehen in der gleichen Zeitform.',
+        'Also: Bevor ich gehe, bezahle ich. Oder in der Vergangenheit: Bevor ich ging, bezahlte ich.',
+        'Auch bei „während“ stehen beide Teile in der gleichen Zeitform, weil alles gleichzeitig passiert.',
+        'Bei „seitdem“ steht der Nebensatz oft im Perfekt und der Hauptsatz im Präsens: Seitdem ich umgezogen bin, brauche ich länger.',
+        'Achtung: „während“ hat noch eine zweite Bedeutung. Es kann auch einen Gegensatz zeigen.',
+        'Beispiel: Ich arbeite gern im Team, während mein Kollege lieber allein arbeitet.',
+        'Achtung: „während“ ist auch eine Präposition. Dann folgt ein Nomen im Genitiv: während des Termins.',
+        '„seit“ und „seitdem“ sind ähnlich. seit + Nomen: seit einem Jahr. seitdem + Nebensatz: seitdem ich hier wohne.',
+        'Der Nebensatz darf immer vorne oder hinten stehen. Vorne ist er Position 1, also folgt sofort das Verb.',
+        'Merke die Reihenfolge im Kopf: Was war zuerst? Dann wähle den Konnektor, nicht umgekehrt.'
       ],
       structurePatterns: [
         'Bevor + Subjekt + Rest + Verb, Hauptsatz.',
         'Nachdem + Subjekt + Partizip II + hatte/war, Hauptsatz.',
         'Während + Subjekt + Rest + Verb, Hauptsatz.',
-        'Seitdem + Subjekt + Rest + Verb, Hauptsatz.'
+        'Seitdem + Subjekt + Rest + Verb, Hauptsatz.',
+        'Zeitsprung: nachdem + Plusquamperfekt → Präteritum',
+        'Zeitsprung in der Gegenwart: nachdem + Perfekt → Präsens',
+        'Kein Zeitsprung: Bevor ich gehe, bezahle ich.',
+        'seit + Nomen (seit einem Jahr) / seitdem + Nebensatz',
+        'während + Genitiv als Präposition: während des Termins'
       ],
       memoryTips: [
         '„nachdem“ schaut zurück — deshalb passt das Plusquamperfekt so gut.',
-        '„während“ heißt: zur gleichen Zeit.'
+        '„während“ heißt: zur gleichen Zeit.',
+        'Nur „nachdem“ macht einen Zeitsprung. bevor und während bleiben in einer Zeit.',
+        'Frag zuerst: Was war zuerst? Danach wählst du den Konnektor.',
+        'seit + Nomen, seitdem + ganzer Satz.',
+        '„während“ kann auch Gegensatz heißen — achte auf den Sinn.'
       ],
       commonMistakes: [
         {
@@ -3916,6 +5736,31 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: '„seitdem“ für ein einzelnes, abgeschlossenes Ereignis benutzen.',
           whyWrong: '„seitdem“ verbindet einen Start in der Vergangenheit mit der Gegenwart.',
           correctForm: 'Seitdem ich hier wohne, nehme ich öfter die Bahn.'
+        },
+        {
+          mistake: 'Nachdem ich frühstücke, gehe ich zur Arbeit.',
+          whyWrong: 'Bei „nachdem“ steht der Nebensatz immer eine Stufe früher.',
+          correctForm: 'Nachdem ich gefrühstückt habe, gehe ich zur Arbeit.'
+        },
+        {
+          mistake: 'Bevor ich gegangen war, bezahlte ich.',
+          whyWrong: 'Bei „bevor“ gibt es keinen Zeitsprung. Beide Teile stehen in der gleichen Zeit.',
+          correctForm: 'Bevor ich ging, bezahlte ich.'
+        },
+        {
+          mistake: 'Während ich gewartet hatte, las ich die E-Mail.',
+          whyWrong: 'Gleichzeitig heißt: gleiche Zeitform in beiden Teilen.',
+          correctForm: 'Während ich wartete, las ich die E-Mail.'
+        },
+        {
+          mistake: 'Seitdem einem Jahr wohne ich hier.',
+          whyWrong: 'Vor einem Nomen steht „seit“, nicht „seitdem“.',
+          correctForm: 'Seit einem Jahr wohne ich hier.'
+        },
+        {
+          mistake: 'Während der Termin klingelte mein Handy.',
+          whyWrong: 'Als Präposition steht „während“ mit dem Genitiv.',
+          correctForm: 'Während des Termins klingelte mein Handy.'
         }
       ],
       examples: [
@@ -3924,19 +5769,47 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Während ich im Wartezimmer saß, füllte ich das Formular aus.', english: 'Beides passiert zur gleichen Zeit.', breakdown: 'während = gleichzeitig.' },
         { german: 'Seitdem ich umgezogen bin, brauche ich länger zur Arbeit.', english: 'Der Umzug war früher, die Folge ist bis heute da.', breakdown: 'seitdem + Perfekt, Hauptsatz im Präsens.' },
         { german: 'Ich rufe dich an, bevor ich losfahre.', english: 'Der Nebensatz kann auch hinten stehen.', breakdown: 'bevor-Satz am Satzende.' },
-        { german: 'Nachdem der Techniker gekommen war, funktionierte das Internet wieder.', english: 'Der Techniker kam zuerst — deshalb „war gekommen“.', breakdown: 'war gekommen = Plusquamperfekt mit „sein“.' }
+        { german: 'Nachdem der Techniker gekommen war, funktionierte das Internet wieder.', english: 'Der Techniker kam zuerst — deshalb „war gekommen“.', breakdown: 'war gekommen = Plusquamperfekt mit „sein“.' },
+        { german: 'Nachdem ich gefrühstückt habe, gehe ich zur Arbeit.', english: 'Der Zeitsprung in der Gegenwart: Perfekt im Nebensatz, Präsens im Hauptsatz.', breakdown: 'nachdem + Perfekt → Präsens.' },
+        { german: 'Bevor ich gehe, bezahle ich.', english: 'Bei „bevor“ stehen beide Teile in der gleichen Zeitform.', breakdown: 'Kein Zeitsprung.' },
+        { german: 'Bevor ich ging, bezahlte ich.', english: 'Der gleiche Satz in der Vergangenheit — wieder ohne Zeitsprung.', breakdown: 'Beide Teile im Präteritum.' },
+        { german: 'Während ich telefonierte, schrieb mein Kollege das Protokoll.', english: 'Zwei Handlungen zur gleichen Zeit, beide im Präteritum.', breakdown: 'während = gleichzeitig.' },
+        { german: 'Ich arbeite gern im Team, während mein Kollege lieber allein arbeitet.', english: 'Hier zeigt „während“ einen Gegensatz, keine Zeit.', breakdown: 'während = Gegensatz.' },
+        { german: 'Während des Termins klingelte mein Handy.', english: 'Als Präposition steht „während“ mit dem Genitiv.', breakdown: 'während + Genitiv: des Termins.' },
+        { german: 'Seit einem Jahr wohne ich in dieser Stadt.', english: 'Vor einem Nomen steht „seit“, nicht „seitdem“.', breakdown: 'seit + Dativ: einem Jahr.' },
+        { german: 'Seitdem ich den Kurs besuche, verstehe ich mehr.', english: 'Vor einem ganzen Satz steht „seitdem“.', breakdown: 'seitdem + Nebensatz, Hauptsatz im Präsens.' },
+        { german: 'Nachdem wir den Vertrag unterschrieben hatten, bekamen wir die Schlüssel.', english: 'Erst unterschreiben, dann die Schlüssel.', breakdown: 'hatten unterschrieben; bekamen.' },
+        { german: 'Bevor du das Formular abschickst, prüfe bitte alles noch einmal.', english: 'Auch mit dem Imperativ funktioniert der bevor-Satz.', breakdown: 'bevor-Satz mit trennbarem Verb am Ende.' },
+        { german: 'Während ich auf den Bus wartete, rief mich mein Chef an.', english: 'Beide Handlungen laufen gleichzeitig im Präteritum.', breakdown: 'während + Präteritum.' }
       ],
       comparisons: [
         {
           concept: '„nachdem“ oder „danach“?',
           explanation: '„nachdem“ leitet einen Nebensatz ein — das Verb steht am Ende. „danach“ beginnt einen Hauptsatz — das Verb steht auf Position 2.'
+        },
+        {
+          concept: 'Der Zeitsprung bei „nachdem“',
+          explanation: 'Nur nachdem springt eine Stufe zurück: Plusquamperfekt → Präteritum, oder Perfekt → Präsens. Bei bevor und während bleibt die Zeitform gleich.'
+        },
+        {
+          concept: 'seit oder seitdem?',
+          explanation: 'seit steht vor einem Nomen: seit einem Jahr. seitdem leitet einen ganzen Nebensatz ein: seitdem ich hier wohne.'
+        },
+        {
+          concept: 'während — Zeit oder Gegensatz?',
+          explanation: 'Zeit: Während ich wartete, las ich. Gegensatz: Ich arbeite gern im Team, während mein Kollege lieber allein arbeitet. Der Sinn zeigt dir, was gemeint ist.'
         }
       ],
       quickSummary: [
         'bevor = vorher.',
         'nachdem = danach, oft mit dem Plusquamperfekt.',
         'während = gleichzeitig.',
-        'seitdem = ab einem Zeitpunkt, mit Wirkung bis heute.'
+        'seitdem = ab einem Zeitpunkt, mit Wirkung bis heute.',
+        'Nur nachdem macht einen Zeitsprung.',
+        'nachdem + Plusquamperfekt → Präteritum; nachdem + Perfekt → Präsens.',
+        'bevor und während: gleiche Zeitform in beiden Teilen.',
+        'seit + Nomen, seitdem + Nebensatz.',
+        'während kann auch Gegensatz heißen oder Präposition mit Genitiv sein.'
       ]
     },
     practice: {
@@ -3945,6 +5818,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Welcher Konnektor steht oft mit dem Plusquamperfekt?',
           answer: 'nachdem',
           explanation: 'Nach „nachdem“ steht das frühere, schon fertige Ereignis.'
+        },
+        {
+          question: 'Welcher der vier Konnektoren macht einen Zeitsprung?',
+          answer: 'Nur „nachdem“.',
+          explanation: 'bevor, während und seitdem bleiben in einer Zeitform.'
+        },
+        {
+          question: 'Welche Zeitenfolge gehört zu „nachdem“ in der Vergangenheit?',
+          answer: 'Plusquamperfekt im Nebensatz, Präteritum im Hauptsatz.',
+          explanation: 'Nachdem ich bezahlt hatte, ging ich.'
+        },
+        {
+          question: 'Welche Zeitenfolge gehört zu „nachdem“ in der Gegenwart?',
+          answer: 'Perfekt im Nebensatz, Präsens im Hauptsatz.',
+          explanation: 'Nachdem ich gefrühstückt habe, gehe ich zur Arbeit.'
+        },
+        {
+          question: 'Welches Ereignis kommt bei „bevor“ zuerst?',
+          answer: 'Das im Hauptsatz.',
+          explanation: 'Bevor ich ging, bezahlte ich. — Bezahlen war zuerst.'
+        },
+        {
+          question: 'Welche Zeitform steht bei „bevor“ im Nebensatz?',
+          answer: 'Die gleiche wie im Hauptsatz.',
+          explanation: 'Bevor ich gehe, bezahle ich. / Bevor ich ging, bezahlte ich.'
+        },
+        {
+          question: 'Was bedeutet „während“ als Zeitkonnektor?',
+          answer: 'Zur gleichen Zeit.',
+          explanation: 'Während ich wartete, las ich die E-Mail.'
+        },
+        {
+          question: 'Welche zweite Bedeutung hat „während“?',
+          answer: 'Einen Gegensatz.',
+          explanation: 'Ich arbeite gern im Team, während mein Kollege lieber allein arbeitet.'
+        },
+        {
+          question: 'Welchen Fall braucht „während“ als Präposition?',
+          answer: 'Den Genitiv.',
+          explanation: 'Während des Termins klingelte mein Handy.'
+        },
+        {
+          question: 'Was ist der Unterschied zwischen „seit“ und „seitdem“?',
+          answer: 'seit + Nomen, seitdem + ganzer Nebensatz.',
+          explanation: 'Seit einem Jahr … / Seitdem ich hier wohne, …'
+        },
+        {
+          question: 'Welche Zeitform steht im Hauptsatz nach „seitdem“?',
+          answer: 'Meistens das Präsens.',
+          explanation: 'Die Wirkung reicht bis heute.'
+        },
+        {
+          question: 'Wo steht das Verb in allen vier Nebensätzen?',
+          answer: 'Ganz am Ende.',
+          explanation: 'Das gilt für bevor, nachdem, während und seitdem.'
         }
       ],
       fillInTheBlank: [
@@ -3952,6 +5880,71 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: 'Nachdem ich bezahlt ___, bekam ich eine Quittung.',
           answer: 'hatte',
           explanation: 'Plusquamperfekt: hatte + Partizip II.'
+        },
+        {
+          sentence: 'Nachdem ich gefrühstückt ___, gehe ich zur Arbeit. (Gegenwart)',
+          answer: 'habe',
+          explanation: 'Zeitsprung in der Gegenwart: Perfekt → Präsens.'
+        },
+        {
+          sentence: '___ ich den Vertrag unterschreibe, lese ich ihn genau. (vorher lesen)',
+          answer: 'Bevor',
+          explanation: 'Erst lesen, dann unterschreiben.'
+        },
+        {
+          sentence: 'Bevor ich ___, bezahlte ich. (gehen, Präteritum)',
+          answer: 'ging',
+          explanation: 'Bei „bevor“ gibt es keinen Zeitsprung.'
+        },
+        {
+          sentence: '___ ich im Wartezimmer saß, füllte ich das Formular aus. (gleichzeitig)',
+          answer: 'Während',
+          explanation: 'Beides passiert zur gleichen Zeit.'
+        },
+        {
+          sentence: '___ ich umgezogen bin, brauche ich länger zur Arbeit. (Start bis heute)',
+          answer: 'Seitdem',
+          explanation: 'Der Umzug war früher, die Folge ist bis heute da.'
+        },
+        {
+          sentence: '___ einem Jahr wohne ich in dieser Stadt. (vor einem Nomen)',
+          answer: 'Seit',
+          explanation: 'Vor einem Nomen steht „seit“.'
+        },
+        {
+          sentence: 'Während ___ Termins klingelte mein Handy. (der Termin, Genitiv)',
+          answer: 'des',
+          explanation: 'Als Präposition steht „während“ mit dem Genitiv.'
+        },
+        {
+          sentence: 'Nachdem der Techniker gekommen ___, funktionierte das Internet wieder.',
+          answer: 'war',
+          explanation: 'kommen nimmt „sein“ → war gekommen.'
+        },
+        {
+          sentence: 'Nachdem wir den Vertrag unterschrieben ___, bekamen wir die Schlüssel.',
+          answer: 'hatten',
+          explanation: 'unterschreiben nimmt „haben“ → hatten unterschrieben.'
+        },
+        {
+          sentence: 'Während ich telefonierte, ___ mein Kollege das Protokoll. (schreiben, Präteritum)',
+          answer: 'schrieb',
+          explanation: 'Der Nebensatz ist Position 1, danach kommt sofort das Verb.'
+        },
+        {
+          sentence: 'Ich rufe dich an, ___ ich losfahre. (vorher anrufen)',
+          answer: 'bevor',
+          explanation: 'Der Nebensatz kann auch hinten stehen.'
+        },
+        {
+          sentence: '___ ich den Kurs besuche, verstehe ich mehr. (Start bis heute)',
+          answer: 'Seitdem',
+          explanation: 'Vor einem ganzen Satz steht „seitdem“.'
+        },
+        {
+          sentence: 'Ich arbeite gern im Team, ___ mein Kollege lieber allein arbeitet. (Gegensatz)',
+          answer: 'während',
+          explanation: 'Hier zeigt „während“ keinen Zeitpunkt, sondern einen Gegensatz.'
         }
       ],
       multipleChoice: [
@@ -3960,6 +5953,112 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['bevor', 'während', 'seitdem'],
           correctIndex: 1,
           explanation: '„während“ zeigt: Beides passiert gleichzeitig.'
+        },
+        {
+          question: 'Welcher Satz mit „nachdem“ ist richtig?',
+          options: [
+            'Nachdem ich frühstücke, gehe ich zur Arbeit.',
+            'Nachdem ich gefrühstückt habe, gehe ich zur Arbeit.',
+            'Nachdem ich gefrühstückt hatte, gehe ich zur Arbeit.'
+          ],
+          correctIndex: 1,
+          explanation: 'Zeitsprung in der Gegenwart: Perfekt im Nebensatz, Präsens im Hauptsatz.'
+        },
+        {
+          question: 'Welcher Satz mit „bevor“ ist richtig?',
+          options: [
+            'Bevor ich gegangen war, bezahlte ich.',
+            'Bevor ich ging, bezahlte ich.',
+            'Bevor ich gehe, bezahlte ich.'
+          ],
+          correctIndex: 1,
+          explanation: 'Bei „bevor“ gibt es keinen Zeitsprung.'
+        },
+        {
+          question: 'Welcher Konnektor macht als Einziger einen Zeitsprung?',
+          options: ['bevor', 'nachdem', 'während', 'seitdem'],
+          correctIndex: 1,
+          explanation: 'Der nachdem-Satz steht immer eine Stufe früher.'
+        },
+        {
+          question: 'In welchem Satz war das Bezahlen zuerst?',
+          options: [
+            'Bevor ich bezahlte, ging ich.',
+            'Bevor ich ging, bezahlte ich.',
+            'Während ich ging, bezahlte ich.'
+          ],
+          correctIndex: 1,
+          explanation: 'Nach „bevor“ steht das spätere Ereignis.'
+        },
+        {
+          question: 'Welches Wort passt? ___ einem Jahr wohne ich hier.',
+          options: ['Seit', 'Seitdem', 'Während'],
+          correctIndex: 0,
+          explanation: 'Vor einem Nomen steht „seit“.'
+        },
+        {
+          question: 'Welches Wort passt? ___ ich hier wohne, nehme ich öfter die Bahn.',
+          options: ['Seit', 'Seitdem', 'Bevor'],
+          correctIndex: 1,
+          explanation: 'Vor einem ganzen Satz steht „seitdem“.'
+        },
+        {
+          question: 'Welcher Satz mit „während“ als Präposition ist richtig?',
+          options: [
+            'Während der Termin klingelte mein Handy.',
+            'Während des Termins klingelte mein Handy.',
+            'Während dem Termin klingelte mein Handy.'
+          ],
+          correctIndex: 1,
+          explanation: 'Als Präposition steht „während“ mit dem Genitiv.'
+        },
+        {
+          question: 'In welchem Satz zeigt „während“ einen Gegensatz?',
+          options: [
+            'Während ich wartete, las ich die E-Mail.',
+            'Ich arbeite gern im Team, während mein Kollege lieber allein arbeitet.',
+            'Während des Termins klingelte mein Handy.'
+          ],
+          correctIndex: 1,
+          explanation: 'Hier geht es nicht um die Zeit, sondern um den Unterschied.'
+        },
+        {
+          question: 'Welche Zeitenfolge gehört zu „nachdem“ in der Vergangenheit?',
+          options: [
+            'Präteritum → Präteritum',
+            'Plusquamperfekt → Präteritum',
+            'Präsens → Präteritum'
+          ],
+          correctIndex: 1,
+          explanation: 'Nachdem ich bezahlt hatte, ging ich.'
+        },
+        {
+          question: 'Welcher Satz mit „während“ ist richtig?',
+          options: [
+            'Während ich gewartet hatte, las ich die E-Mail.',
+            'Während ich wartete, las ich die E-Mail.',
+            'Während ich warte, las ich die E-Mail.'
+          ],
+          correctIndex: 1,
+          explanation: 'Gleichzeitig heißt: gleiche Zeitform in beiden Teilen.'
+        },
+        {
+          question: 'Wo steht das Verb in einem seitdem-Satz?',
+          options: ['auf Position 2', 'ganz am Ende', 'direkt nach dem Subjekt'],
+          correctIndex: 1,
+          explanation: 'Alle vier Konnektoren schicken das Verb ans Ende.'
+        },
+        {
+          question: 'Welches Hilfsverb passt? Nachdem der Techniker gekommen ___, funktionierte alles.',
+          options: ['hatte', 'war', 'ist'],
+          correctIndex: 1,
+          explanation: 'kommen nimmt „sein“ → war gekommen.'
+        },
+        {
+          question: 'Welche Zeitform steht im Hauptsatz nach „seitdem“?',
+          options: ['Präsens', 'Plusquamperfekt', 'Futur'],
+          correctIndex: 0,
+          explanation: 'Die Wirkung reicht bis heute.'
         }
       ],
       sentenceBuild: [
@@ -3967,14 +6066,69 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Sag: Du rufst an, und danach fährst du los. (mit „bevor“)',
           correctAnswer: 'Bevor ich losgehe, rufe ich dich an.',
           explanation: '„bevor“ schickt „losgehe“ ans Ende; der Hauptsatz beginnt mit „rufe“.'
+        },
+        {
+          prompt: 'Bau mit „nachdem“: Du hast bezahlt. Danach bekamst du eine Quittung.',
+          correctAnswer: 'Nachdem ich bezahlt hatte, bekam ich eine Quittung.',
+          explanation: 'Zeitsprung: Plusquamperfekt → Präteritum.'
+        },
+        {
+          prompt: 'Bau mit „nachdem“ in der Gegenwart: Du frühstückst. Danach gehst du zur Arbeit.',
+          correctAnswer: 'Nachdem ich gefrühstückt habe, gehe ich zur Arbeit.',
+          explanation: 'Zeitsprung in der Gegenwart: Perfekt → Präsens.'
+        },
+        {
+          prompt: 'Bau mit „bevor“: Du unterschreibst den Vertrag. Vorher liest du ihn genau.',
+          correctAnswer: 'Bevor ich den Vertrag unterschreibe, lese ich ihn genau.',
+          explanation: 'Kein Zeitsprung: beide Teile im Präsens.'
+        },
+        {
+          prompt: 'Bau mit „während“: Du saßt im Wartezimmer. Gleichzeitig fülltest du das Formular aus.',
+          correctAnswer: 'Während ich im Wartezimmer saß, füllte ich das Formular aus.',
+          explanation: 'Gleiche Zeitform in beiden Teilen.'
+        },
+        {
+          prompt: 'Bau mit „seitdem“: Du bist umgezogen. Seitdem brauchst du länger zur Arbeit.',
+          correctAnswer: 'Seitdem ich umgezogen bin, brauche ich länger zur Arbeit.',
+          explanation: 'seitdem + Perfekt, Hauptsatz im Präsens.'
+        },
+        {
+          prompt: 'Sag mit „seit“ und einem Nomen: Du wohnst ein Jahr in dieser Stadt.',
+          correctAnswer: 'Seit einem Jahr wohne ich in dieser Stadt.',
+          explanation: 'Vor einem Nomen steht „seit“ mit dem Dativ.'
+        },
+        {
+          prompt: 'Stell den Nebensatz nach hinten: Bevor ich losfahre, rufe ich dich an.',
+          correctAnswer: 'Ich rufe dich an, bevor ich losfahre.',
+          explanation: 'Steht der Nebensatz hinten, bleibt der Hauptsatz normal.'
+        },
+        {
+          prompt: 'Bau mit „nachdem“: Ihr habt den Vertrag unterschrieben. Danach bekamt ihr die Schlüssel.',
+          correctAnswer: 'Nachdem wir den Vertrag unterschrieben hatten, bekamen wir die Schlüssel.',
+          explanation: 'Plusquamperfekt im Nebensatz, Präteritum im Hauptsatz.'
         }
       ]
     },
     reviewCards: [
       { front: 'vorher / danach / gleichzeitig / seit', back: 'bevor / nachdem / während / seitdem' },
-      { front: '„nachdem“ mit dem früheren Ereignis', back: 'Nachdem ich bezahlt hatte, ging ich.' }
+      { front: '„nachdem“ mit dem früheren Ereignis', back: 'Nachdem ich bezahlt hatte, ging ich.' },
+      { front: 'Der Zeitsprung', back: 'Nur nachdem springt zurück. bevor und während bleiben in einer Zeit.' },
+      { front: 'nachdem in der Vergangenheit', back: 'Plusquamperfekt → Präteritum' },
+      { front: 'nachdem in der Gegenwart', back: 'Perfekt → Präsens: Nachdem ich gefrühstückt habe, gehe ich.' },
+      { front: 'bevor — welche Zeit?', back: 'Die gleiche in beiden Teilen: Bevor ich ging, bezahlte ich.' },
+      { front: 'Bei „bevor“ zuerst?', back: 'Das Ereignis im Hauptsatz.' },
+      { front: 'seit oder seitdem?', back: 'seit + Nomen (seit einem Jahr) · seitdem + Nebensatz' },
+      { front: 'seitdem — Zeitform im Hauptsatz', back: 'Präsens, weil die Wirkung bis heute reicht.' },
+      { front: 'während als Präposition', back: 'Mit Genitiv: während des Termins' },
+      { front: 'während als Gegensatz', back: 'Ich arbeite im Team, während mein Kollege allein arbeitet.' },
+      { front: 'Verbposition', back: 'Bei allen vier steht das Verb am Ende des Nebensatzes.' }
     ],
-    relatedTopics: ['b1-plusquamperfekt-intro', 'b1-subordinate-modal-perfect-order']
+    relatedTopics: [
+      'b1-plusquamperfekt-intro',
+      'b1-subordinate-modal-perfect-order',
+      'b1-narration-time-connectors',
+      'b1-als-vs-wenn'
+    ]
   }),
   createB1Topic({
     id: 'b1-obwohl-damit-sodass',
@@ -3983,9 +6137,9 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'Gegensatz, Ziel und Folge ausdrücken — mit dem Verb am Ende.',
     whyItMatters: 'Mit diesen Konnektoren erklärst du echte Probleme und Absichten viel genauer als mit einem einfachen weil-Satz.',
     difficulty: 'hard',
-    estimatedMinutes: 26,
+    estimatedMinutes: 40,
     prerequisites: ['a2-damit-vs-um-zu', 'b1-a2-subordinate-clause-review'],
-    tags: ['subordinate clauses', 'obwohl', 'damit', 'sodass'],
+    tags: ['subordinate clauses', 'obwohl', 'damit', 'sodass', 'um zu', 'trotzdem'],
     lesson: {
       overview: 'obwohl, damit und sodass leiten alle einen Nebensatz ein. Aber sie zeigen ganz verschiedene Beziehungen.',
       coreRule: 'obwohl = Gegensatz. damit = Ziel. sodass = Folge. Alle drei schicken das Verb ans Ende.',
@@ -3994,17 +6148,40 @@ export const b1GrammarPart1: GrammarTopic[] = [
         '„damit“ nennt ein Ziel — oft mit zwei verschiedenen Subjekten: Ich erkläre es langsam, damit du es verstehst.',
         '„sodass“ nennt eine Folge: Der Zug hatte Verspätung, sodass ich den Termin verpasste.',
         '„damit“ schaut nach vorne auf ein Ziel. „sodass“ schaut auf das Ergebnis.',
-        'Steht der Nebensatz vorne, beginnt der Hauptsatz mit dem konjugierten Verb.'
+        'Steht der Nebensatz vorne, beginnt der Hauptsatz mit dem konjugierten Verb.',
+        'Bei „damit“ gibt es eine wichtige Regel: Sind beide Subjekte gleich, nimmt man meistens „um … zu“.',
+        'Also: Ich lerne viel, um die Prüfung zu bestehen. Hier ist das Subjekt zweimal „ich“.',
+        'Sind die Subjekte verschieden, geht nur „damit“: Ich erkläre es langsam, damit du es verstehst.',
+        '„um … zu“ hat kein eigenes Subjekt. Deshalb funktioniert es nur bei gleichen Subjekten.',
+        'Achtung: Nach „um“ steht der Infinitiv mit „zu“ ganz am Ende: um die Prüfung zu bestehen.',
+        'Bei trennbaren Verben steht das „zu“ in der Mitte: um den Termin abzusagen.',
+        'Der Gegensatz hat auch eine Hauptsatz-Variante: „trotzdem“. Es steht auf Position 1, danach kommt das Verb.',
+        'Vergleich: Obwohl es regnete, ging ich zum Kurs. — Es regnete, trotzdem ging ich zum Kurs.',
+        'Es gibt auch „obwohl“ als Präposition-Ersatz: „trotz“ + Genitiv. Trotz des Regens ging ich zum Kurs.',
+        'Bei der Folge gibt es zwei Formen. „sodass“ steht als ein Wort am Anfang des Nebensatzes.',
+        'Oder man teilt es: „so … dass“. Der Zug war so voll, dass ich stehen musste.',
+        'Bei „so … dass“ steht ein Adjektiv zwischen „so“ und „dass“. Das betont, wie stark etwas war.',
+        'Achtung: „dass“ ohne „so“ ist etwas anderes. Es gibt nur eine Information weiter: Ich hoffe, dass es klappt.',
+        'Alle diese Nebensätze brauchen ein Komma. Und das konjugierte Verb steht immer am Ende.'
       ],
       structurePatterns: [
         'Obwohl + Subjekt + Rest + Verb, Hauptsatz.',
         'Hauptsatz, damit + Subjekt + Rest + Verb.',
         'Hauptsatz, sodass + Subjekt + Rest + Verb.',
-        'damit = Ziel; sodass = Folge'
+        'damit = Ziel; sodass = Folge',
+        'Gleiches Subjekt: Hauptsatz, um + Rest + zu + Infinitiv.',
+        'Trennbar: um den Termin abzusagen',
+        'Hauptsatz-Gegensatz: …, trotzdem + Verb + Subjekt.',
+        'Trotz + Genitiv: Trotz des Regens ging ich zum Kurs.',
+        'so + Adjektiv + dass: Der Zug war so voll, dass ich stehen musste.'
       ],
       memoryTips: [
         '„damit“ schaut nach vorne: Was will ich erreichen?',
-        '„sodass“ schaut zurück: Was ist dabei herausgekommen?'
+        '„sodass“ schaut zurück: Was ist dabei herausgekommen?',
+        'Gleiches Subjekt → um … zu. Verschiedene Subjekte → damit.',
+        'obwohl = Nebensatz. trotzdem = Position 1 im Hauptsatz.',
+        'Bei trennbaren Verben rutscht das „zu“ in die Mitte: abzusagen.',
+        'so + Adjektiv + dass betont, wie stark etwas war.'
       ],
       commonMistakes: [
         {
@@ -4021,6 +6198,36 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: '„um … zu“ benutzen, wenn die Subjekte verschieden sind.',
           whyWrong: 'Bei zwei verschiedenen Subjekten brauchst du „damit“.',
           correctForm: 'Ich helfe dir, damit du schneller fertig wirst.'
+        },
+        {
+          mistake: 'Ich lerne viel, damit ich die Prüfung bestehe.',
+          whyWrong: 'Das ist nicht falsch, aber bei gleichem Subjekt klingt „um … zu“ besser.',
+          correctForm: 'Ich lerne viel, um die Prüfung zu bestehen.'
+        },
+        {
+          mistake: 'Ich rufe an, um den Termin absagen.',
+          whyWrong: 'Nach „um“ braucht der Infinitiv immer ein „zu“.',
+          correctForm: 'Ich rufe an, um den Termin abzusagen.'
+        },
+        {
+          mistake: 'Ich rufe an, um den Termin zu absagen.',
+          whyWrong: 'Bei trennbaren Verben steht das „zu“ in der Mitte.',
+          correctForm: 'Ich rufe an, um den Termin abzusagen.'
+        },
+        {
+          mistake: 'Es regnete, trotzdem ich ging zum Kurs.',
+          whyWrong: '„trotzdem“ steht auf Position 1, danach kommt sofort das Verb.',
+          correctForm: 'Es regnete, trotzdem ging ich zum Kurs.'
+        },
+        {
+          mistake: 'Obwohl es regnete, ich ging zum Kurs.',
+          whyWrong: 'Der obwohl-Satz ist Position 1. Danach kommt das Verb des Hauptsatzes.',
+          correctForm: 'Obwohl es regnete, ging ich zum Kurs.'
+        },
+        {
+          mistake: 'Der Zug war voll, so dass ich stehen musste.',
+          whyWrong: 'Bei „so … dass“ gehört ein Adjektiv zwischen die beiden Wörter.',
+          correctForm: 'Der Zug war so voll, dass ich stehen musste.'
         }
       ],
       examples: [
@@ -4029,19 +6236,48 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Der Zug fiel aus, sodass viele Fahrgäste zu spät kamen.', english: 'Das ist die Folge — niemand hat es geplant.', breakdown: 'sodass = Folge.' },
         { german: 'Ich spreche langsam, damit Sie alles verstehen.', english: 'Zwei verschiedene Subjekte: ich und Sie. Deshalb „damit“.', breakdown: 'damit bei verschiedenen Subjekten.' },
         { german: 'Obwohl die Wohnung teuer ist, gefällt sie uns.', english: 'Der obwohl-Satz steht vorne, danach kommt das Verb.', breakdown: 'Nebensatz auf Position 1.' },
-        { german: 'Die Leitung war besetzt, sodass ich später noch einmal anrufen musste.', english: 'Die Folge: Ich musste noch einmal anrufen.', breakdown: 'sodass = Folge; Verb am Ende.' }
+        { german: 'Die Leitung war besetzt, sodass ich später noch einmal anrufen musste.', english: 'Die Folge: Ich musste noch einmal anrufen.', breakdown: 'sodass = Folge; Verb am Ende.' },
+        { german: 'Ich lerne jeden Tag, um die Prüfung zu bestehen.', english: 'Beide Subjekte sind „ich“ — deshalb „um … zu“.', breakdown: 'um + zu + Infinitiv am Ende.' },
+        { german: 'Ich rufe an, um den Termin abzusagen.', english: 'Bei trennbaren Verben steht das „zu“ in der Mitte.', breakdown: 'absagen → abzusagen.' },
+        { german: 'Ich helfe dir, damit du schneller fertig wirst.', english: 'Zwei Subjekte: ich und du. Also „damit“.', breakdown: 'damit + eigenes Subjekt.' },
+        { german: 'Es regnete, trotzdem ging ich zum Kurs.', english: '„trotzdem“ steht auf Position 1 im Hauptsatz.', breakdown: 'trotzdem + Verb + Subjekt.' },
+        { german: 'Trotz des Regens ging ich zum Kurs.', english: '„trotz“ ist eine Präposition mit dem Genitiv.', breakdown: 'trotz + Genitiv: des Regens.' },
+        { german: 'Der Zug war so voll, dass ich stehen musste.', english: 'Zwischen „so“ und „dass“ steht ein Adjektiv.', breakdown: 'so + voll + dass.' },
+        { german: 'Das Formular war so kompliziert, dass ich Hilfe brauchte.', english: 'Auch hier betont „so … dass“, wie stark etwas war.', breakdown: 'so + kompliziert + dass.' },
+        { german: 'Ich hoffe, dass alles klappt.', english: '„dass“ ohne „so“ gibt nur eine Information weiter.', breakdown: 'dass-Satz, keine Folge.' },
+        { german: 'Obwohl ich dreimal angerufen habe, hat niemand geantwortet.', english: 'Im obwohl-Satz steht das Hilfsverb ganz am Ende.', breakdown: 'Perfekt im Nebensatz.' },
+        { german: 'Ich nehme den früheren Zug, damit ich pünktlich bin.', english: 'Gleiche Subjekte — hier geht auch „um … zu“.', breakdown: 'damit oder: um pünktlich zu sein.' },
+        { german: 'Die Heizung war kaputt, sodass wir frieren mussten.', english: 'Ein Modalverb im sodass-Satz steht ganz am Ende.', breakdown: 'frieren mussten.' },
+        { german: 'Obwohl das Zimmer klein ist, ist die Miete hoch.', english: 'Zwei Gegensätze in einem kurzen Satz.', breakdown: 'obwohl-Satz auf Position 1.' }
       ],
       comparisons: [
         {
           concept: '„damit“ oder „sodass“?',
           explanation: '„damit“ nennt ein geplantes Ziel. „sodass“ nennt das Ergebnis, das dabei herausgekommen ist.'
+        },
+        {
+          concept: 'damit oder um … zu?',
+          explanation: 'Gleiches Subjekt in beiden Teilen → um … zu (Ich lerne, um zu bestehen). Verschiedene Subjekte → damit (Ich erkläre es, damit du es verstehst).'
+        },
+        {
+          concept: 'obwohl, trotzdem oder trotz?',
+          explanation: 'obwohl leitet einen Nebensatz ein. trotzdem steht auf Position 1 im Hauptsatz. trotz ist eine Präposition mit Genitiv.'
+        },
+        {
+          concept: 'sodass oder so … dass?',
+          explanation: 'sodass steht als ein Wort am Anfang des Nebensatzes. so … dass wird geteilt, und dazwischen steht ein Adjektiv: so voll, dass …'
         }
       ],
       quickSummary: [
         'obwohl = Gegensatz.',
         'damit = Ziel.',
         'sodass = Folge.',
-        'Alle drei schicken das Verb ans Ende.'
+        'Alle drei schicken das Verb ans Ende.',
+        'Gleiches Subjekt → um … zu. Verschiedene Subjekte → damit.',
+        'Trennbar: um den Termin abzusagen.',
+        'trotzdem steht auf Position 1, trotz + Genitiv.',
+        'so + Adjektiv + dass betont die Stärke.',
+        'Vor jedem Nebensatz steht ein Komma.'
       ]
     },
     practice: {
@@ -4050,6 +6286,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Welcher Konnektor nennt eine Folge: damit oder sodass?',
           answer: 'sodass',
           explanation: '„sodass“ nennt das Ergebnis.'
+        },
+        {
+          question: 'Wann nimmst du „um … zu“ statt „damit“?',
+          answer: 'Wenn beide Subjekte gleich sind.',
+          explanation: 'Ich lerne viel, um die Prüfung zu bestehen.'
+        },
+        {
+          question: 'Warum geht „um … zu“ bei verschiedenen Subjekten nicht?',
+          answer: 'Weil „um … zu“ kein eigenes Subjekt hat.',
+          explanation: 'Dann brauchst du „damit“: Ich erkläre es, damit du es verstehst.'
+        },
+        {
+          question: 'Wo steht das „zu“ bei trennbaren Verben?',
+          answer: 'In der Mitte: abzusagen.',
+          explanation: 'Ich rufe an, um den Termin abzusagen.'
+        },
+        {
+          question: 'Wo steht das Verb nach „trotzdem“?',
+          answer: 'Direkt danach, weil „trotzdem“ Position 1 ist.',
+          explanation: 'Es regnete, trotzdem ging ich zum Kurs.'
+        },
+        {
+          question: 'Welchen Fall braucht „trotz“?',
+          answer: 'Den Genitiv.',
+          explanation: 'Trotz des Regens ging ich zum Kurs.'
+        },
+        {
+          question: 'Was steht zwischen „so“ und „dass“?',
+          answer: 'Ein Adjektiv.',
+          explanation: 'Der Zug war so voll, dass ich stehen musste.'
+        },
+        {
+          question: 'Was ist der Unterschied zwischen „dass“ und „sodass“?',
+          answer: '„dass“ gibt eine Information weiter, „sodass“ nennt eine Folge.',
+          explanation: 'Ich hoffe, dass es klappt. / Es regnete, sodass wir blieben.'
+        },
+        {
+          question: 'Was zeigt „obwohl“?',
+          answer: 'Einen Gegensatz — man erwartet etwas anderes.',
+          explanation: 'Obwohl ich müde war, ging ich zum Kurs.'
+        },
+        {
+          question: 'Was kommt direkt nach einem obwohl-Satz am Satzanfang?',
+          answer: 'Das Verb des Hauptsatzes.',
+          explanation: 'Obwohl es regnete, ging ich zum Kurs.'
+        },
+        {
+          question: 'Wo steht das Verb in einem damit-Satz?',
+          answer: 'Ganz am Ende.',
+          explanation: 'Ich spreche langsam, damit Sie alles verstehen.'
+        },
+        {
+          question: 'Nenne die drei Bedeutungen: obwohl, damit, sodass.',
+          answer: 'Gegensatz, Ziel, Folge.',
+          explanation: 'Alle drei sind Nebensatz-Konnektoren.'
         }
       ],
       fillInTheBlank: [
@@ -4057,6 +6348,71 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: '___ ich krank war, ging ich zur Arbeit. (Gegensatz)',
           answer: 'Obwohl',
           explanation: '„obwohl“ zeigt den Gegensatz.'
+        },
+        {
+          sentence: 'Ich spreche langsam, ___ Sie alles verstehen. (Ziel, zwei Subjekte)',
+          answer: 'damit',
+          explanation: 'Verschiedene Subjekte → „damit“.'
+        },
+        {
+          sentence: 'Der Zug fiel aus, ___ viele Fahrgäste zu spät kamen. (Folge)',
+          answer: 'sodass',
+          explanation: '„sodass“ nennt das Ergebnis.'
+        },
+        {
+          sentence: 'Ich lerne jeden Tag, ___ die Prüfung zu bestehen. (gleiches Subjekt)',
+          answer: 'um',
+          explanation: 'Bei gleichem Subjekt nimmt man „um … zu“.'
+        },
+        {
+          sentence: 'Ich rufe an, um den Termin ___. (absagen, mit zu)',
+          answer: 'abzusagen',
+          explanation: 'Bei trennbaren Verben steht das „zu“ in der Mitte.'
+        },
+        {
+          sentence: 'Es regnete, ___ ging ich zum Kurs. (Gegensatz im Hauptsatz)',
+          answer: 'trotzdem',
+          explanation: '„trotzdem“ steht auf Position 1, danach kommt das Verb.'
+        },
+        {
+          sentence: '___ des Regens ging ich zum Kurs. (Präposition + Genitiv)',
+          answer: 'Trotz',
+          explanation: '„trotz“ steht mit dem Genitiv.'
+        },
+        {
+          sentence: 'Der Zug war ___ voll, dass ich stehen musste. (Verstärkung)',
+          answer: 'so',
+          explanation: 'so + Adjektiv + dass betont die Stärke.'
+        },
+        {
+          sentence: 'Ich hoffe, ___ alles klappt. (nur Information)',
+          answer: 'dass',
+          explanation: '„dass“ ohne „so“ nennt keine Folge.'
+        },
+        {
+          sentence: 'Obwohl ich dreimal angerufen ___, hat niemand geantwortet.',
+          answer: 'habe',
+          explanation: 'Im Nebensatz steht das Hilfsverb ganz am Ende.'
+        },
+        {
+          sentence: 'Ich helfe dir, ___ du schneller fertig wirst. (zwei Subjekte)',
+          answer: 'damit',
+          explanation: '„um … zu“ geht hier nicht, weil die Subjekte verschieden sind.'
+        },
+        {
+          sentence: 'Die Heizung war kaputt, sodass wir frieren ___. (müssen, Präteritum)',
+          answer: 'mussten',
+          explanation: 'Das Modalverb steht ganz am Ende des Nebensatzes.'
+        },
+        {
+          sentence: 'Obwohl die Wohnung teuer ___, gefällt sie uns. (sein, Präsens)',
+          answer: 'ist',
+          explanation: 'Im obwohl-Satz steht das Verb am Ende.'
+        },
+        {
+          sentence: 'Das Formular war so kompliziert, ___ ich Hilfe brauchte.',
+          answer: 'dass',
+          explanation: 'Nach „so + Adjektiv“ folgt „dass“.'
         }
       ],
       multipleChoice: [
@@ -4065,6 +6421,120 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['Ich erkläre es langsam, damit du es verstehst.', 'Ich erkläre es langsam, sodass ich es verstand.', 'Ich erkläre es langsam, obwohl du es verstehst.'],
           correctIndex: 0,
           explanation: '„damit“ nennt das geplante Ziel.'
+        },
+        {
+          question: 'Beide Subjekte sind „ich“. Welcher Satz klingt am besten?',
+          options: [
+            'Ich lerne viel, damit ich die Prüfung bestehe.',
+            'Ich lerne viel, um die Prüfung zu bestehen.',
+            'Ich lerne viel, sodass ich die Prüfung bestehe.'
+          ],
+          correctIndex: 1,
+          explanation: 'Bei gleichem Subjekt ist „um … zu“ die normale Wahl.'
+        },
+        {
+          question: 'Die Subjekte sind verschieden. Welcher Satz ist richtig?',
+          options: [
+            'Ich helfe dir, um schneller fertig zu werden.',
+            'Ich helfe dir, damit du schneller fertig wirst.',
+            'Ich helfe dir, sodass du schneller fertig wirst zu.'
+          ],
+          correctIndex: 1,
+          explanation: '„um … zu“ hat kein eigenes Subjekt — hier geht nur „damit“.'
+        },
+        {
+          question: 'Welcher Satz mit einem trennbaren Verb ist richtig?',
+          options: [
+            'Ich rufe an, um den Termin zu absagen.',
+            'Ich rufe an, um den Termin abzusagen.',
+            'Ich rufe an, um den Termin absagen.'
+          ],
+          correctIndex: 1,
+          explanation: 'Das „zu“ steht zwischen Vorsilbe und Verb.'
+        },
+        {
+          question: 'Welcher Satz mit „trotzdem“ ist richtig?',
+          options: [
+            'Es regnete, trotzdem ich ging zum Kurs.',
+            'Es regnete, trotzdem ging ich zum Kurs.',
+            'Es regnete, trotzdem ich zum Kurs ging.'
+          ],
+          correctIndex: 1,
+          explanation: '„trotzdem“ ist Position 1, also kommt das Verb sofort danach.'
+        },
+        {
+          question: 'Welcher Satz mit „obwohl“ ist richtig?',
+          options: [
+            'Obwohl es regnete, ich ging zum Kurs.',
+            'Obwohl es regnete, ging ich zum Kurs.',
+            'Obwohl regnete es, ging ich zum Kurs.'
+          ],
+          correctIndex: 1,
+          explanation: 'Verb am Ende im Nebensatz, danach sofort das Verb im Hauptsatz.'
+        },
+        {
+          question: 'Welchen Fall braucht „trotz“?',
+          options: ['Akkusativ', 'Dativ', 'Genitiv'],
+          correctIndex: 2,
+          explanation: 'Trotz des Regens ging ich zum Kurs.'
+        },
+        {
+          question: 'Welcher Satz mit „so … dass“ ist richtig?',
+          options: [
+            'Der Zug war voll, so dass ich stehen musste.',
+            'Der Zug war so voll, dass ich stehen musste.',
+            'Der Zug war so, dass voll ich stehen musste.'
+          ],
+          correctIndex: 1,
+          explanation: 'Zwischen „so“ und „dass“ steht das Adjektiv.'
+        },
+        {
+          question: 'Welcher Satz nennt eine Folge, die niemand geplant hat?',
+          options: [
+            'Ich spreche langsam, damit Sie mich verstehen.',
+            'Die Leitung war besetzt, sodass ich später anrufen musste.',
+            'Ich lerne viel, um zu bestehen.'
+          ],
+          correctIndex: 1,
+          explanation: '„sodass“ nennt das Ergebnis, nicht die Absicht.'
+        },
+        {
+          question: 'Was zeigt „obwohl“?',
+          options: ['ein Ziel', 'einen Gegensatz', 'eine Folge'],
+          correctIndex: 1,
+          explanation: 'Man erwartet etwas anderes, aber es kommt anders.'
+        },
+        {
+          question: 'Welches Wort passt? Ich hoffe, ___ alles klappt.',
+          options: ['sodass', 'dass', 'damit'],
+          correctIndex: 1,
+          explanation: 'Hier wird nur eine Information weitergegeben.'
+        },
+        {
+          question: 'Wo steht das Modalverb im sodass-Satz?',
+          options: ['auf Position 2', 'ganz am Ende', 'direkt nach „sodass“'],
+          correctIndex: 1,
+          explanation: '…, sodass wir frieren mussten.'
+        },
+        {
+          question: 'Welche drei Bedeutungen gehören zusammen?',
+          options: [
+            'obwohl = Ziel, damit = Folge, sodass = Gegensatz',
+            'obwohl = Gegensatz, damit = Ziel, sodass = Folge',
+            'obwohl = Folge, damit = Gegensatz, sodass = Ziel'
+          ],
+          correctIndex: 1,
+          explanation: 'Das ist die Kernregel dieses Themas.'
+        },
+        {
+          question: 'Welcher Satz drückt den Gegensatz mit einer Präposition aus?',
+          options: [
+            'Obwohl es regnete, ging ich zum Kurs.',
+            'Es regnete, trotzdem ging ich zum Kurs.',
+            'Trotz des Regens ging ich zum Kurs.'
+          ],
+          correctIndex: 2,
+          explanation: '„trotz“ ist eine Präposition und steht mit dem Genitiv.'
         }
       ],
       sentenceBuild: [
@@ -4072,14 +6542,69 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Sag: Der Zug hatte Verspätung. Die Folge: Du hast den Termin verpasst. (mit „sodass“)',
           correctAnswer: 'Der Zug hatte Verspätung, sodass ich den Termin verpasste.',
           explanation: '„sodass“ leitet die Folge ein; das Verb steht am Ende.'
+        },
+        {
+          prompt: 'Bau mit „obwohl“ vorne: Du warst müde. Du gingst zum Deutschkurs.',
+          correctAnswer: 'Obwohl ich müde war, ging ich zum Deutschkurs.',
+          explanation: 'Verb am Ende im Nebensatz, danach sofort das Verb im Hauptsatz.'
+        },
+        {
+          prompt: 'Bau mit „damit“: Du sprichst langsam. Ziel: Alle verstehen dich.',
+          correctAnswer: 'Ich spreche langsam, damit alle mich verstehen.',
+          explanation: 'Verschiedene Subjekte → „damit“; Verb am Ende.'
+        },
+        {
+          prompt: 'Bau mit „um … zu“: Du lernst jeden Tag. Ziel: die Prüfung bestehen.',
+          correctAnswer: 'Ich lerne jeden Tag, um die Prüfung zu bestehen.',
+          explanation: 'Gleiches Subjekt → „um … zu“ mit Infinitiv am Ende.'
+        },
+        {
+          prompt: 'Bau mit „um … zu“: Du rufst an. Ziel: den Termin absagen.',
+          correctAnswer: 'Ich rufe an, um den Termin abzusagen.',
+          explanation: 'Bei trennbaren Verben steht das „zu“ in der Mitte.'
+        },
+        {
+          prompt: 'Sag den gleichen Inhalt mit „trotzdem“: Obwohl es regnete, ging ich zum Kurs.',
+          correctAnswer: 'Es regnete, trotzdem ging ich zum Kurs.',
+          explanation: '„trotzdem“ steht auf Position 1 im Hauptsatz.'
+        },
+        {
+          prompt: 'Bau mit „so … dass“: Der Zug war voll. Die Folge: Du musstest stehen.',
+          correctAnswer: 'Der Zug war so voll, dass ich stehen musste.',
+          explanation: 'Zwischen „so“ und „dass“ steht das Adjektiv.'
+        },
+        {
+          prompt: 'Bau mit „damit“: Du hilfst mir. Ziel: Ich werde schneller fertig.',
+          correctAnswer: 'Ich helfe dir, damit du schneller fertig wirst.',
+          explanation: 'Zwei verschiedene Subjekte → „damit“.'
+        },
+        {
+          prompt: 'Bau mit „obwohl“ hinten: Die Miete ist hoch. Das Zimmer ist klein.',
+          correctAnswer: 'Die Miete ist hoch, obwohl das Zimmer klein ist.',
+          explanation: 'Der obwohl-Satz darf auch hinten stehen.'
         }
       ]
     },
     reviewCards: [
       { front: 'Gegensatz / Ziel / Folge', back: 'obwohl / damit / sodass' },
-      { front: 'damit oder sodass?', back: 'damit = Ziel; sodass = Folge' }
+      { front: 'damit oder sodass?', back: 'damit = Ziel; sodass = Folge' },
+      { front: 'damit oder um … zu?', back: 'Gleiches Subjekt → um … zu. Verschiedene Subjekte → damit.' },
+      { front: 'um … zu — Bau', back: 'um + Rest + zu + Infinitiv am Ende' },
+      { front: 'zu bei trennbaren Verben', back: 'In der Mitte: abzusagen, anzurufen, einzukaufen' },
+      { front: 'Gegensatz — drei Wege', back: 'obwohl (Nebensatz) · trotzdem (Position 1) · trotz + Genitiv' },
+      { front: 'trotzdem', back: 'Es regnete, trotzdem ging ich zum Kurs.' },
+      { front: 'trotz', back: 'Trotz des Regens ging ich zum Kurs. — Genitiv.' },
+      { front: 'so … dass', back: 'Der Zug war so voll, dass ich stehen musste.' },
+      { front: 'dass oder sodass?', back: 'dass = Information. sodass = Folge.' },
+      { front: 'Verbposition', back: 'obwohl, damit, sodass: Verb immer am Ende.' },
+      { front: 'Komma', back: 'Vor jedem dieser Nebensätze steht ein Komma.' }
     ],
-    relatedTopics: ['b1-damit-vs-umzu-advanced', 'b1-connector-effects']
+    relatedTopics: [
+      'b1-damit-vs-umzu-advanced',
+      'b1-connector-effects',
+      'b1-ohne-statt-um-zu',
+      'b1-connectors-consequence-contrast'
+    ]
   }),
   createB1Topic({
     id: 'b1-relative-clauses-core',
@@ -4088,9 +6613,9 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'Nomen genauer beschreiben — Relativpronomen im Nominativ und im Akkusativ.',
     whyItMatters: 'Mit Relativsätzen verbindest du zwei Ideen und musst das Nomen nicht wiederholen.',
     difficulty: 'hard',
-    estimatedMinutes: 28,
+    estimatedMinutes: 40,
     prerequisites: ['b1-a2-subordinate-clause-review', 'a2-article-changes-map'],
-    tags: ['relative clauses', 'subordinate clauses', 'pronouns'],
+    tags: ['relative clauses', 'subordinate clauses', 'pronouns', 'relativpronomen'],
     lesson: {
       overview: 'Ein Relativsatz gibt eine Zusatz-Information über ein Nomen. Das Relativpronomen nimmt Genus und Numerus vom Nomen — den Fall bekommt es aus dem Relativsatz.',
       coreRule: 'Im Nominativ: der, die, das, die. Im Akkusativ: den, die, das, die. Das Verb steht am Ende.',
@@ -4099,17 +6624,39 @@ export const b1GrammarPart1: GrammarTopic[] = [
         'Frag dann: Welche Rolle hat dieses Nomen IM Relativsatz — Subjekt oder Objekt?',
         'Ist es das Subjekt, nimm den Nominativ: der, die, das, die.',
         'Ist es das direkte Objekt, nimm den Akkusativ: den, die, das, die.',
-        'Ein Relativsatz ist ein Nebensatz. Deshalb steht das konjugierte Verb am Ende.'
+        'Das ist die wichtigste Idee: Genus kommt von außen, der Fall kommt von innen.',
+        'Ein Beispiel zeigt das gut. der Kollege, der mir hilft (er hilft → Nominativ). der Kollege, den ich frage (ich frage ihn → Akkusativ).',
+        'Das Genus bleibt in beiden Sätzen gleich, weil „Kollege“ maskulin ist. Nur der Fall ändert sich.',
+        'Ein guter Test: Ersetze das Relativpronomen durch er/ihn, sie, es oder sie. Passt „er“? Dann Nominativ. Passt „ihn“? Dann Akkusativ.',
+        'Die Relativpronomen sehen fast wie die Artikel aus. Nur eine Form ist im Nominativ und Akkusativ anders: maskulin der → den.',
+        'Bei feminin, neutral und Plural sind Nominativ und Akkusativ gleich: die, das, die.',
+        'Deshalb ist die maskuline Form der wichtigste Punkt zum Üben.',
+        'Ein Relativsatz ist ein Nebensatz. Deshalb steht das konjugierte Verb am Ende.',
+        'Im Perfekt steht das Hilfsverb ganz am Ende: der Kollege, den ich gefragt habe.',
+        'Mit einem Modalverb steht das Modalverb ganz am Ende: die Wohnung, die wir bezahlen können.',
+        'Der Relativsatz steht direkt nach dem Nomen. Er wird auf beiden Seiten mit einem Komma abgetrennt.',
+        'Steht der Relativsatz mitten im Satz, geht der Hauptsatz danach normal weiter: Die Frau, die hier arbeitet, ist sehr freundlich.',
+        'Achtung: Der Relativsatz braucht kein neues Subjekt-Pronomen. Sag nicht: der Mann, der er hier arbeitet.',
+        'Auch nach „ein“, „mein“ oder „kein“ bleibt das Relativpronomen gleich: eine Wohnung, die hell ist.'
       ],
       structurePatterns: [
         'Das ist der Mann, der hier arbeitet.',
         'Das ist der Mann, den ich gestern angerufen habe.',
         'Ich suche eine Wohnung, die hell ist.',
-        'Ich suche eine Wohnung, die wir bezahlen können.'
+        'Ich suche eine Wohnung, die wir bezahlen können.',
+        'Nominativ: der · die · das · die',
+        'Akkusativ: den · die · das · die',
+        'Perfekt: …, den ich gefragt habe.',
+        'Modalverb: …, die wir bezahlen können.',
+        'Mitten im Satz: Die Frau, die hier arbeitet, ist freundlich.'
       ],
       memoryTips: [
         'Genus kommt von außen (vom Nomen), der Fall kommt von innen (aus dem Relativsatz).',
-        'Das Verb im Relativsatz steht immer am Ende.'
+        'Das Verb im Relativsatz steht immer am Ende.',
+        'Der Test: Passt „er“? → Nominativ. Passt „ihn“? → Akkusativ.',
+        'Nur maskulin ändert sich: der → den. Alles andere bleibt gleich.',
+        'Komma auf beiden Seiten des Relativsatzes.',
+        'Kein zweites Subjekt: nicht „der Mann, der er arbeitet“.'
       ],
       commonMistakes: [
         {
@@ -4126,6 +6673,36 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: 'Das Nomen wiederholen statt ein Relativpronomen zu benutzen.',
           whyWrong: 'Genau dafür gibt es den Relativsatz.',
           correctForm: 'Das ist die Wohnung, die wir besichtigt haben.'
+        },
+        {
+          mistake: 'Das ist der Mann, der er hier arbeitet.',
+          whyWrong: 'Das Relativpronomen ist schon das Subjekt. Ein zweites Pronomen ist zu viel.',
+          correctForm: 'Das ist der Mann, der hier arbeitet.'
+        },
+        {
+          mistake: 'Der Kollege, der ich gefragt habe, ist neu.',
+          whyWrong: 'Ich habe ihn gefragt — also Akkusativ, also „den“.',
+          correctForm: 'Der Kollege, den ich gefragt habe, ist neu.'
+        },
+        {
+          mistake: 'Die Frau die hier arbeitet ist freundlich.',
+          whyWrong: 'Der Relativsatz braucht auf beiden Seiten ein Komma.',
+          correctForm: 'Die Frau, die hier arbeitet, ist freundlich.'
+        },
+        {
+          mistake: 'Der Kollege, den ich habe gefragt, ist neu.',
+          whyWrong: 'Im Relativsatz steht das Hilfsverb ganz am Ende.',
+          correctForm: 'Der Kollege, den ich gefragt habe, ist neu.'
+        },
+        {
+          mistake: 'Die Wohnung, die wir können bezahlen, ist klein.',
+          whyWrong: 'Auch das Modalverb steht ganz am Ende.',
+          correctForm: 'Die Wohnung, die wir bezahlen können, ist klein.'
+        },
+        {
+          mistake: 'Das Formular, den auf dem Tisch liegt, ist wichtig.',
+          whyWrong: '„Formular“ ist neutral. Dann heißt es „das“, nicht „den“.',
+          correctForm: 'Das Formular, das auf dem Tisch liegt, ist wichtig.'
         }
       ],
       examples: [
@@ -4134,19 +6711,47 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Ich suche eine Wohnung, die nicht zu teuer ist.', english: 'Die Wohnung ist teuer — Subjekt, also Nominativ.', breakdown: 'feminin, Nominativ → die.' },
         { german: 'Die Wohnung, die wir besichtigt haben, war sehr hell.', english: 'Wir haben sie besichtigt — Akkusativ. Feminin sieht gleich aus.', breakdown: 'feminin, Akkusativ → die.' },
         { german: 'Das Formular, das auf dem Tisch liegt, ist wichtig.', english: 'Das Formular liegt — Subjekt, also Nominativ.', breakdown: 'neutral, Nominativ → das.' },
-        { german: 'Das Ticket, das ich gekauft habe, ist nicht gültig.', english: 'Ich habe es gekauft — Akkusativ. Neutral sieht gleich aus.', breakdown: 'neutral, Akkusativ → das.' }
+        { german: 'Das Ticket, das ich gekauft habe, ist nicht gültig.', english: 'Ich habe es gekauft — Akkusativ. Neutral sieht gleich aus.', breakdown: 'neutral, Akkusativ → das.' },
+        { german: 'Die Leute, die neben mir wohnen, sind sehr nett.', english: 'Sie wohnen — Subjekt, also Nominativ Plural.', breakdown: 'Plural, Nominativ → die.' },
+        { german: 'Die Unterlagen, die ich geschickt habe, waren komplett.', english: 'Ich habe sie geschickt — Akkusativ Plural. Sieht gleich aus.', breakdown: 'Plural, Akkusativ → die.' },
+        { german: 'Mein Kollege, der neben mir sitzt, ist heute krank.', english: 'Auch nach „mein“ bleibt das Relativpronomen gleich.', breakdown: 'maskulin, Nominativ → der.' },
+        { german: 'Das ist ein Kurs, den ich sehr empfehlen kann.', english: 'Mit einem Modalverb steht „kann“ ganz am Ende.', breakdown: 'maskulin, Akkusativ → den.' },
+        { german: 'Der Termin, den ich verschoben habe, war am Montag.', english: 'Im Perfekt steht das Hilfsverb am Ende.', breakdown: 'maskulin, Akkusativ → den; habe am Ende.' },
+        { german: 'Die Kollegin, die den Antrag bearbeitet, ist im Urlaub.', english: 'Sie bearbeitet — Subjekt, also Nominativ.', breakdown: 'feminin, Nominativ → die.' },
+        { german: 'Das Paket, das gestern gekommen ist, war für dich.', english: 'Das Paket kam — Subjekt, also Nominativ.', breakdown: 'neutral, Nominativ → das.' },
+        { german: 'Der Brief, den das Amt geschickt hat, war auf Deutsch.', english: 'Das Amt hat ihn geschickt — also Akkusativ.', breakdown: 'maskulin, Akkusativ → den.' },
+        { german: 'Ich habe einen Kollegen, der sehr gut Englisch spricht.', english: 'Der Relativsatz steht am Satzende — dann nur ein Komma.', breakdown: 'maskulin, Nominativ → der.' },
+        { german: 'Die App, die ich benutze, ist kostenlos.', english: 'Ich benutze sie — Akkusativ, feminin.', breakdown: 'feminin, Akkusativ → die.' },
+        { german: 'Das Zimmer, das wir gemietet haben, ist sehr klein.', english: 'Wir haben es gemietet — Akkusativ, neutral.', breakdown: 'neutral, Akkusativ → das.' }
       ],
       comparisons: [
         {
           concept: 'Genus von außen, Fall von innen',
           explanation: 'Das Nomen bestimmt das Genus. Der Relativsatz bestimmt den Fall.'
+        },
+        {
+          concept: 'der oder den?',
+          explanation: 'Nur maskulin ändert sich. Subjekt im Relativsatz → der. Direktes Objekt → den. Bei feminin, neutral und Plural bleibt die Form gleich.'
+        },
+        {
+          concept: 'Der er/ihn-Test',
+          explanation: 'Setz probeweise ein Pronomen ein. Der Kollege — er hilft mir → der. Der Kollege — ich frage ihn → den.'
+        },
+        {
+          concept: 'Wo steht das Verb?',
+          explanation: 'Immer am Ende. Im Perfekt das Hilfsverb (…, den ich gefragt habe), mit Modalverb das Modalverb (…, die wir bezahlen können).'
         }
       ],
       quickSummary: [
         'Ein Relativsatz beschreibt ein Nomen.',
         'Das Genus kommt vom Nomen.',
         'Der Fall kommt aus der Rolle im Relativsatz.',
-        'Das Verb steht am Ende.'
+        'Das Verb steht am Ende.',
+        'Nominativ: der, die, das, die.',
+        'Akkusativ: den, die, das, die.',
+        'Nur maskulin ändert sich: der → den.',
+        'Test: „er“ → Nominativ, „ihn“ → Akkusativ.',
+        'Komma auf beiden Seiten des Relativsatzes.'
       ]
     },
     practice: {
@@ -4155,6 +6760,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Warum heißt es „der Mann, den ich sehe“?',
           answer: 'Weil der Mann im Relativsatz das direkte Objekt ist.',
           explanation: 'Maskulin im Akkusativ → den.'
+        },
+        {
+          question: 'Woher kommt das Genus des Relativpronomens?',
+          answer: 'Vom Nomen davor.',
+          explanation: 'der Kollege → maskulin, die Wohnung → feminin.'
+        },
+        {
+          question: 'Woher kommt der Fall des Relativpronomens?',
+          answer: 'Aus der Rolle im Relativsatz.',
+          explanation: 'Subjekt → Nominativ, direktes Objekt → Akkusativ.'
+        },
+        {
+          question: 'Wie heißen die Relativpronomen im Nominativ?',
+          answer: 'der, die, das, die',
+          explanation: 'Sie sehen aus wie die bestimmten Artikel.'
+        },
+        {
+          question: 'Wie heißen die Relativpronomen im Akkusativ?',
+          answer: 'den, die, das, die',
+          explanation: 'Nur die maskuline Form ändert sich.'
+        },
+        {
+          question: 'Welche Form ist im Nominativ und Akkusativ verschieden?',
+          answer: 'Nur maskulin: der → den.',
+          explanation: 'Feminin, neutral und Plural bleiben gleich.'
+        },
+        {
+          question: 'Wie funktioniert der er/ihn-Test?',
+          answer: 'Passt „er“, dann der. Passt „ihn“, dann den.',
+          explanation: 'Er hilft mir → der. Ich frage ihn → den.'
+        },
+        {
+          question: 'Wo steht das Verb im Relativsatz?',
+          answer: 'Ganz am Ende.',
+          explanation: 'Die Frau, die hier arbeitet, ist freundlich.'
+        },
+        {
+          question: 'Wo steht das Hilfsverb im Perfekt?',
+          answer: 'Ganz am Ende, nach dem Partizip.',
+          explanation: 'der Kollege, den ich gefragt habe'
+        },
+        {
+          question: 'Wie viele Kommas braucht ein Relativsatz in der Satzmitte?',
+          answer: 'Zwei — eins davor, eins danach.',
+          explanation: 'Die Frau, die hier arbeitet, ist freundlich.'
+        },
+        {
+          question: 'Braucht der Relativsatz ein extra Subjekt-Pronomen?',
+          answer: 'Nein.',
+          explanation: 'Nicht: der Mann, der er hier arbeitet.'
+        },
+        {
+          question: 'Ändert sich das Relativpronomen nach „ein“ oder „mein“?',
+          answer: 'Nein, es bleibt gleich.',
+          explanation: 'eine Wohnung, die hell ist.'
         }
       ],
       fillInTheBlank: [
@@ -4162,6 +6822,76 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: 'Das ist der Arzt, ___ mich behandelt hat.',
           answer: 'der',
           explanation: 'Der Arzt behandelt — er ist das Subjekt im Relativsatz.'
+        },
+        {
+          sentence: 'Das ist der Kollege, ___ ich gestern gefragt habe.',
+          answer: 'den',
+          explanation: 'Ich habe ihn gefragt — maskulin im Akkusativ.'
+        },
+        {
+          sentence: 'Die Frau, ___ hier arbeitet, ist sehr freundlich.',
+          answer: 'die',
+          explanation: 'Sie arbeitet — feminin im Nominativ.'
+        },
+        {
+          sentence: 'Die Wohnung, ___ wir besichtigt haben, war sehr hell.',
+          answer: 'die',
+          explanation: 'Wir haben sie besichtigt — feminin im Akkusativ, gleiche Form.'
+        },
+        {
+          sentence: 'Das Formular, ___ auf dem Tisch liegt, ist wichtig.',
+          answer: 'das',
+          explanation: 'Das Formular liegt — neutral im Nominativ.'
+        },
+        {
+          sentence: 'Das Ticket, ___ ich gekauft habe, ist nicht gültig.',
+          answer: 'das',
+          explanation: 'Ich habe es gekauft — neutral im Akkusativ, gleiche Form.'
+        },
+        {
+          sentence: 'Die Leute, ___ neben mir wohnen, sind sehr nett.',
+          answer: 'die',
+          explanation: 'Sie wohnen — Plural im Nominativ.'
+        },
+        {
+          sentence: 'Die Unterlagen, ___ ich geschickt habe, waren komplett.',
+          answer: 'die',
+          explanation: 'Ich habe sie geschickt — Plural im Akkusativ.'
+        },
+        {
+          sentence: 'Ich suche eine Wohnung, ___ nicht zu teuer ist.',
+          answer: 'die',
+          explanation: 'Auch nach „eine“ bleibt das Relativpronomen gleich.'
+        },
+        {
+          sentence: 'Das ist ein Kurs, ___ ich sehr empfehlen kann.',
+          answer: 'den',
+          explanation: 'Ich kann ihn empfehlen — maskulin im Akkusativ.'
+        },
+        {
+          sentence: 'Der Termin, ___ ich verschoben habe, war am Montag.',
+          answer: 'den',
+          explanation: 'Ich habe ihn verschoben — Akkusativ.'
+        },
+        {
+          sentence: 'Das Paket, ___ gestern gekommen ist, war für dich.',
+          answer: 'das',
+          explanation: 'Das Paket kam — neutral im Nominativ.'
+        },
+        {
+          sentence: 'Der Kollege, den ich gefragt ___, ist neu. (Perfekt)',
+          answer: 'habe',
+          explanation: 'Im Relativsatz steht das Hilfsverb ganz am Ende.'
+        },
+        {
+          sentence: 'Die Wohnung, die wir bezahlen ___, ist klein. (können)',
+          answer: 'können',
+          explanation: 'Auch das Modalverb steht ganz am Ende.'
+        },
+        {
+          sentence: 'Die Kollegin, ___ den Antrag bearbeitet, ist im Urlaub.',
+          answer: 'die',
+          explanation: 'Sie bearbeitet — feminin im Nominativ.'
         }
       ],
       multipleChoice: [
@@ -4170,6 +6900,96 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['der', 'den', 'dem'],
           correctIndex: 1,
           explanation: '„Vertrag“ ist maskulin und im Relativsatz das direkte Objekt → den.'
+        },
+        {
+          question: 'Wähle das richtige Pronomen: Das ist der Kollege, ___ mir geholfen hat.',
+          options: ['der', 'den', 'dem'],
+          correctIndex: 0,
+          explanation: 'Er hat geholfen — Subjekt, also Nominativ.'
+        },
+        {
+          question: 'Wähle das richtige Pronomen: Das Formular, ___ auf dem Tisch liegt, ist wichtig.',
+          options: ['der', 'die', 'das'],
+          correctIndex: 2,
+          explanation: '„Formular“ ist neutral und hier das Subjekt.'
+        },
+        {
+          question: 'Wähle das richtige Pronomen: Die Leute, ___ neben mir wohnen, sind nett.',
+          options: ['der', 'die', 'den'],
+          correctIndex: 1,
+          explanation: 'Plural im Nominativ → die.'
+        },
+        {
+          question: 'Welche Form ändert sich zwischen Nominativ und Akkusativ?',
+          options: ['feminin', 'maskulin', 'neutral', 'Plural'],
+          correctIndex: 1,
+          explanation: 'Nur maskulin: der → den.'
+        },
+        {
+          question: 'Welcher Satz ist richtig?',
+          options: [
+            'Das ist der Mann, der er hier arbeitet.',
+            'Das ist der Mann, der hier arbeitet.',
+            'Das ist der Mann, den hier arbeitet.'
+          ],
+          correctIndex: 1,
+          explanation: 'Das Relativpronomen ist schon das Subjekt — kein zweites Pronomen.'
+        },
+        {
+          question: 'Welcher Relativsatz im Perfekt ist richtig?',
+          options: [
+            'Der Kollege, den ich habe gefragt, ist neu.',
+            'Der Kollege, den ich gefragt habe, ist neu.',
+            'Der Kollege, den habe ich gefragt, ist neu.'
+          ],
+          correctIndex: 1,
+          explanation: 'Im Relativsatz steht das Hilfsverb ganz am Ende.'
+        },
+        {
+          question: 'Welcher Satz mit Modalverb ist richtig?',
+          options: [
+            'Die Wohnung, die wir können bezahlen, ist klein.',
+            'Die Wohnung, die wir bezahlen können, ist klein.',
+            'Die Wohnung, die können wir bezahlen, ist klein.'
+          ],
+          correctIndex: 1,
+          explanation: 'Das Modalverb schließt den Relativsatz ab.'
+        },
+        {
+          question: 'Wo fehlt etwas? „Die Frau die hier arbeitet ist freundlich.“',
+          options: ['zwei Kommas', 'ein Hilfsverb', 'ein Relativpronomen'],
+          correctIndex: 0,
+          explanation: 'Der Relativsatz braucht auf beiden Seiten ein Komma.'
+        },
+        {
+          question: 'Der Kollege — ich frage ihn. Welches Pronomen passt?',
+          options: ['der', 'den', 'dem'],
+          correctIndex: 1,
+          explanation: 'Der er/ihn-Test: „ihn“ passt, also Akkusativ.'
+        },
+        {
+          question: 'Der Kollege — er hilft mir. Welches Pronomen passt?',
+          options: ['der', 'den', 'dem'],
+          correctIndex: 0,
+          explanation: 'Der er/ihn-Test: „er“ passt, also Nominativ.'
+        },
+        {
+          question: 'Ändert sich das Relativpronomen nach „eine“?',
+          options: ['ja, es wird „eine“', 'nein, es bleibt „die“', 'ja, es fällt weg'],
+          correctIndex: 1,
+          explanation: 'Ich suche eine Wohnung, die hell ist.'
+        },
+        {
+          question: 'Woher kommt das Genus des Relativpronomens?',
+          options: ['aus dem Relativsatz', 'vom Nomen davor', 'vom Verb'],
+          correctIndex: 1,
+          explanation: 'Genus von außen, Fall von innen.'
+        },
+        {
+          question: 'Wähle das richtige Pronomen: Das Zimmer, ___ wir gemietet haben, ist klein.',
+          options: ['der', 'den', 'das'],
+          correctIndex: 2,
+          explanation: '„Zimmer“ ist neutral; im Akkusativ bleibt die Form „das“.'
         }
       ],
       sentenceBuild: [
@@ -4177,14 +6997,69 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Sag: Die Wohnung war teuer. Ihr habt sie besichtigt. (als Relativsatz, mit „wir“)',
           correctAnswer: 'Die Wohnung, die wir besichtigt haben, war teuer.',
           explanation: '„Wohnung“ ist feminin; im Akkusativ heißt das Relativpronomen „die“.'
+        },
+        {
+          prompt: 'Bau den Relativsatz: Das ist der Kollege. Er hat mir geholfen.',
+          correctAnswer: 'Das ist der Kollege, der mir geholfen hat.',
+          explanation: 'Er ist das Subjekt → Nominativ „der“.'
+        },
+        {
+          prompt: 'Bau den Relativsatz: Das ist der Kollege. Ich habe ihn gestern gefragt.',
+          correctAnswer: 'Das ist der Kollege, den ich gestern gefragt habe.',
+          explanation: 'Ich habe ihn gefragt → Akkusativ „den“.'
+        },
+        {
+          prompt: 'Bau den Relativsatz: Die Frau ist freundlich. Sie arbeitet hier.',
+          correctAnswer: 'Die Frau, die hier arbeitet, ist freundlich.',
+          explanation: 'Der Relativsatz steht mitten im Satz, mit zwei Kommas.'
+        },
+        {
+          prompt: 'Bau den Relativsatz: Das Formular ist wichtig. Es liegt auf dem Tisch.',
+          correctAnswer: 'Das Formular, das auf dem Tisch liegt, ist wichtig.',
+          explanation: 'Neutral im Nominativ → „das“.'
+        },
+        {
+          prompt: 'Bau den Relativsatz: Die Leute sind nett. Sie wohnen neben mir.',
+          correctAnswer: 'Die Leute, die neben mir wohnen, sind nett.',
+          explanation: 'Plural im Nominativ → „die“.'
+        },
+        {
+          prompt: 'Bau den Relativsatz: Ich suche eine Wohnung. Sie ist nicht zu teuer.',
+          correctAnswer: 'Ich suche eine Wohnung, die nicht zu teuer ist.',
+          explanation: 'Auch nach „eine“ bleibt das Relativpronomen „die“.'
+        },
+        {
+          prompt: 'Bau den Relativsatz: Das ist ein Kurs. Ich kann ihn sehr empfehlen.',
+          correctAnswer: 'Das ist ein Kurs, den ich sehr empfehlen kann.',
+          explanation: 'Akkusativ „den“; das Modalverb steht am Ende.'
+        },
+        {
+          prompt: 'Bau den Relativsatz: Das Ticket ist nicht gültig. Ich habe es gekauft.',
+          correctAnswer: 'Das Ticket, das ich gekauft habe, ist nicht gültig.',
+          explanation: 'Neutral im Akkusativ → „das“; Hilfsverb am Ende.'
         }
       ]
     },
     reviewCards: [
       { front: 'Verb im Relativsatz', back: 'Ganz am Ende.' },
-      { front: 'Relativpronomen maskulin, Akkusativ', back: 'den' }
+      { front: 'Relativpronomen maskulin, Akkusativ', back: 'den' },
+      { front: 'Die Kernregel', back: 'Genus von außen (Nomen), Fall von innen (Relativsatz).' },
+      { front: 'Nominativ', back: 'der · die · das · die' },
+      { front: 'Akkusativ', back: 'den · die · das · die' },
+      { front: 'Was ändert sich?', back: 'Nur maskulin: der → den. Der Rest bleibt gleich.' },
+      { front: 'Der er/ihn-Test', back: '„er hilft“ → der · „ich frage ihn“ → den' },
+      { front: 'Perfekt im Relativsatz', back: '…, den ich gefragt habe. — Hilfsverb ganz hinten.' },
+      { front: 'Modalverb im Relativsatz', back: '…, die wir bezahlen können.' },
+      { front: 'Komma', back: 'In der Satzmitte zwei Kommas, am Satzende eins.' },
+      { front: 'Kein zweites Subjekt', back: 'Nicht: der Mann, der er arbeitet.' },
+      { front: 'Nach ein/mein/kein', back: 'Das Relativpronomen bleibt gleich: eine Wohnung, die hell ist.' }
     ],
-    relatedTopics: ['b1-relative-dative-plural', 'b1-relative-pronouns-overview']
+    relatedTopics: [
+      'b1-relative-dative-plural',
+      'b1-relative-pronouns-overview',
+      'b1-a2-cases-longer-sentences',
+      'b1-a2-subordinate-clause-review'
+    ]
   }),
   createB1Topic({
     id: 'b1-relative-dative-plural',
@@ -4193,9 +7068,9 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'Relativpronomen im Dativ — nach Dativ-Verben und nach Präpositionen.',
     whyItMatters: 'Diese Relativsätze brauchst du oft, wenn du Personen, Ämter, Firmen oder Dinge mit einer Präposition beschreibst.',
     difficulty: 'hard',
-    estimatedMinutes: 26,
+    estimatedMinutes: 38,
     prerequisites: ['b1-relative-clauses-core', 'a2-dative-verbs'],
-    tags: ['relative clauses', 'dative', 'pronouns'],
+    tags: ['relative clauses', 'dative', 'pronouns', 'präpositionen'],
     lesson: {
       overview: 'Du brauchst ein Relativpronomen im Dativ, wenn das beschriebene Nomen IM Relativsatz im Dativ steht.',
       coreRule: 'Maskulin und neutral: dem. Feminin: der. Plural: denen.',
@@ -4204,17 +7079,38 @@ export const b1GrammarPart1: GrammarTopic[] = [
         'Der Dativ kann auch von einer Präposition kommen: mit, bei, von, zu, seit, nach, aus.',
         'Im Plural heißt das Relativpronomen im Dativ „denen“ — nicht „die“.',
         'Genus und Numerus kommen weiter vom Nomen. Den Fall bestimmt die Rolle im Relativsatz.',
-        'In formellen Texten sind sie sehr häufig: die Mitarbeiterin, mit der ich gesprochen habe.'
+        'Stell dir also zwei Fragen. Erstens: Welches Genus hat das Nomen? Zweitens: Warum steht es im Dativ?',
+        'Die vier Formen sind: dem (maskulin), der (feminin), dem (neutral), denen (Plural).',
+        'Vergleiche mit den Artikeln: dem, der, dem, den. Nur im Plural ist das Relativpronomen anders — denen statt den.',
+        '„denen“ ist die einzige Form, die man wirklich neu lernen muss.',
+        'Achtung bei feminin: „der“ ist hier Dativ, nicht Nominativ maskulin. Das verwirrt am Anfang.',
+        'Beispiel: die Kollegin, der ich gedankt habe. „der“ steht für „ihr“.',
+        'Ein guter Test: Ersetze das Relativpronomen durch ihm, ihr oder ihnen. Passt es? Dann brauchst du den Dativ.',
+        'Kommt der Dativ von einer Präposition, steht die Präposition VOR dem Relativpronomen.',
+        'Also: die Frau, mit der ich gesprochen habe. Nicht: die Frau, der ich mit gesprochen habe.',
+        'Die Präposition und das Relativpronomen bilden zusammen den Anfang des Nebensatzes.',
+        'Das gilt auch für Akkusativ-Präpositionen: der Kurs, für den ich mich angemeldet habe.',
+        'Bei Wechselpräpositionen entscheidet wie immer die Frage: Wohin? → Akkusativ. Wo? → Dativ.',
+        'In formellen Texten sind sie sehr häufig: die Mitarbeiterin, mit der ich gesprochen habe.',
+        'Das Verb steht auch hier ganz am Ende des Relativsatzes.'
       ],
       structurePatterns: [
         'der Mann, dem ich geholfen habe',
         'die Frau, der ich gedankt habe',
         'das Kind, dem das Spielzeug gehört',
-        'die Leute, mit denen ich gesprochen habe'
+        'die Leute, mit denen ich gesprochen habe',
+        'Dativ: dem · der · dem · denen',
+        'Präposition + Relativpronomen: mit der, von dem, bei denen',
+        'Akkusativ-Präposition: der Kurs, für den ich mich angemeldet habe',
+        'Dativ-Verb: die Ärztin, der ich gedankt habe'
       ],
       memoryTips: [
         '„denen“ ist die Form im Dativ Plural — merk sie dir extra.',
-        'Die Präposition steht vor dem Relativpronomen und behält ihren Fall.'
+        'Die Präposition steht vor dem Relativpronomen und behält ihren Fall.',
+        'Test: Passt ihm, ihr oder ihnen? Dann brauchst du den Dativ.',
+        'Nur „denen“ ist wirklich neu. dem, der, dem kennst du schon von den Artikeln.',
+        'Bei feminin heißt der Dativ „der“ — nicht mit dem maskulinen Nominativ verwechseln.',
+        'Frag immer: Warum Dativ? Vom Verb oder von der Präposition?'
       ],
       commonMistakes: [
         {
@@ -4231,6 +7127,31 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: 'Im maskulinen Dativ „den“ statt „dem“ benutzen.',
           whyWrong: '„den“ ist Akkusativ, „dem“ ist Dativ.',
           correctForm: 'der Mann, dem ich geholfen habe'
+        },
+        {
+          mistake: 'die Frau, der ich mit gesprochen habe',
+          whyWrong: 'Die Präposition steht vor dem Relativpronomen, nicht dahinter.',
+          correctForm: 'die Frau, mit der ich gesprochen habe'
+        },
+        {
+          mistake: 'die Kollegin, dem ich gedankt habe',
+          whyWrong: '„Kollegin“ ist feminin. Der Dativ heißt hier „der“.',
+          correctForm: 'die Kollegin, der ich gedankt habe'
+        },
+        {
+          mistake: 'der Kurs, für dem ich mich angemeldet habe',
+          whyWrong: '„für“ verlangt den Akkusativ, nicht den Dativ.',
+          correctForm: 'der Kurs, für den ich mich angemeldet habe'
+        },
+        {
+          mistake: 'die Leute, mit denen ich gesprochen habe, waren nett — aber: die Leute, mit die ich arbeite',
+          whyWrong: 'Nach einer Dativ-Präposition heißt es im Plural immer „denen“.',
+          correctForm: 'die Leute, mit denen ich arbeite'
+        },
+        {
+          mistake: 'das Kind, der der Ball gehört',
+          whyWrong: '„Kind“ ist neutral. Im Dativ heißt es „dem“.',
+          correctForm: 'das Kind, dem der Ball gehört'
         }
       ],
       examples: [
@@ -4239,19 +7160,47 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Das Kind, dem der Ball gehört, wohnt nebenan.', english: '„gehören“ steht mit dem Dativ.', breakdown: 'neutral, Dativ → dem.' },
         { german: 'Die Kollegen, mit denen ich arbeite, sind hilfsbereit.', english: '„mit“ + Dativ Plural → denen.', breakdown: 'Plural, Dativ → denen.' },
         { german: 'Der Mitarbeiter, von dem ich die Information bekam, war neu.', english: '„von“ verlangt den Dativ.', breakdown: 'von + Dativ maskulin → dem.' },
-        { german: 'Die Frau, bei der ich gewohnt habe, war sehr nett.', english: '„bei“ verlangt den Dativ; feminin → der.', breakdown: 'bei + Dativ feminin → der.' }
+        { german: 'Die Frau, bei der ich gewohnt habe, war sehr nett.', english: '„bei“ verlangt den Dativ; feminin → der.', breakdown: 'bei + Dativ feminin → der.' },
+        { german: 'Die Nachbarn, denen das Auto gehört, sind im Urlaub.', english: '„gehören“ steht mit dem Dativ; Plural → denen.', breakdown: 'Plural, Dativ → denen.' },
+        { german: 'Der Kurs, für den ich mich angemeldet habe, beginnt im Mai.', english: '„für“ verlangt den Akkusativ — nicht jede Präposition bringt den Dativ.', breakdown: 'für + Akkusativ maskulin → den.' },
+        { german: 'Das Amt, von dem ich den Brief bekommen habe, ist in der Stadtmitte.', english: '„von“ verlangt den Dativ; neutral → dem.', breakdown: 'von + Dativ neutral → dem.' },
+        { german: 'Die Firma, bei der ich arbeite, ist ziemlich klein.', english: '„bei“ + Dativ feminin → der.', breakdown: 'bei + der.' },
+        { german: 'Der Kollege, mit dem ich das Büro teile, ist heute krank.', english: '„mit“ + Dativ maskulin → dem.', breakdown: 'mit + dem.' },
+        { german: 'Die Wohnung, in der wir jetzt wohnen, ist größer.', english: 'Frage: Wo? Deshalb steht „in“ hier mit dem Dativ.', breakdown: 'in + Dativ (Wo?) feminin → der.' },
+        { german: 'Das Formular, auf dem die Nummer steht, liegt im Ordner.', english: 'Auch hier ist die Frage Wo? — also Dativ.', breakdown: 'auf + Dativ neutral → dem.' },
+        { german: 'Die Kinder, denen ich Deutsch beibringe, sind sehr motiviert.', english: '„beibringen“ nimmt die Person im Dativ.', breakdown: 'Plural, Dativ → denen.' },
+        { german: 'Der Termin, zu dem ich gehen muss, ist am Freitag.', english: '„zu“ verlangt den Dativ.', breakdown: 'zu + Dativ maskulin → dem.' },
+        { german: 'Die Sachbearbeiterin, der ich alles erklärt habe, war geduldig.', english: '„erklären“ nimmt die Person im Dativ; feminin → der.', breakdown: 'feminin, Dativ → der.' },
+        { german: 'Die Nachbarn, mit denen wir uns gut verstehen, ziehen bald um.', english: '„mit“ + Dativ Plural → denen.', breakdown: 'mit + denen.' }
       ],
       comparisons: [
         {
           concept: 'Woher kommt der Dativ?',
           explanation: 'Der Dativ kommt entweder vom Verb (helfen, danken) oder von einer Präposition (mit, bei, von). Das Relativpronomen muss ihn zeigen.'
+        },
+        {
+          concept: 'Artikel oder Relativpronomen?',
+          explanation: 'Im Dativ sind sie fast gleich: dem, der, dem. Nur im Plural gibt es einen Unterschied — der Artikel heißt „den“, das Relativpronomen „denen“.'
+        },
+        {
+          concept: 'Der ihm/ihr/ihnen-Test',
+          explanation: 'Setz probeweise ein Pronomen ein. Ich habe ihm geholfen → dem. Ich habe ihr gedankt → der. Ich arbeite mit ihnen → denen.'
+        },
+        {
+          concept: 'Nicht jede Präposition bringt den Dativ',
+          explanation: 'mit, bei, von, zu, nach, aus → Dativ. für, ohne, gegen, um → Akkusativ: der Kurs, für den ich mich angemeldet habe.'
         }
       ],
       quickSummary: [
         'Relativpronomen im Dativ: dem, der, dem, denen.',
         'Im Plural: denen.',
         'Präpositionen behalten ihren Fall.',
-        'Das Verb steht weiter am Ende.'
+        'Das Verb steht weiter am Ende.',
+        'Die Präposition steht vor dem Relativpronomen.',
+        'Nur „denen“ ist wirklich neu — der Rest sieht aus wie die Artikel.',
+        'Feminin im Dativ heißt „der“.',
+        'Test: ihm, ihr oder ihnen? Dann Dativ.',
+        'Akkusativ-Präpositionen bleiben Akkusativ: für den, ohne den.'
       ]
     },
     practice: {
@@ -4260,6 +7209,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Wie heißt das Relativpronomen im Dativ Plural?',
           answer: 'denen',
           explanation: 'Beispiel: die Leute, mit denen ich spreche.'
+        },
+        {
+          question: 'Wie heißen die vier Formen im Dativ?',
+          answer: 'dem, der, dem, denen',
+          explanation: 'maskulin, feminin, neutral, Plural.'
+        },
+        {
+          question: 'Welche Form ist anders als der Artikel?',
+          answer: 'Nur der Plural: Artikel „den“, Relativpronomen „denen“.',
+          explanation: 'dem, der, dem sehen genauso aus wie die Artikel.'
+        },
+        {
+          question: 'Wie heißt der Dativ bei einem femininen Nomen?',
+          answer: 'der',
+          explanation: 'die Kollegin, der ich gedankt habe.'
+        },
+        {
+          question: 'Woher kann der Dativ kommen?',
+          answer: 'Vom Verb oder von einer Präposition.',
+          explanation: 'helfen, danken, gehören — oder mit, bei, von, zu.'
+        },
+        {
+          question: 'Nenne fünf Verben mit Dativ.',
+          answer: 'helfen, danken, gefallen, gehören, passen',
+          explanation: 'Dazu kommen fehlen, antworten und beibringen.'
+        },
+        {
+          question: 'Wo steht die Präposition im Relativsatz?',
+          answer: 'Vor dem Relativpronomen.',
+          explanation: 'die Frau, mit der ich gesprochen habe.'
+        },
+        {
+          question: 'Wie funktioniert der ihm/ihr/ihnen-Test?',
+          answer: 'Passt ihm, ihr oder ihnen? Dann brauchst du den Dativ.',
+          explanation: 'Ich habe ihm geholfen → dem.'
+        },
+        {
+          question: 'Bringt jede Präposition den Dativ?',
+          answer: 'Nein. für, ohne, gegen und um bringen den Akkusativ.',
+          explanation: 'der Kurs, für den ich mich angemeldet habe.'
+        },
+        {
+          question: 'Was entscheidet bei einer Wechselpräposition?',
+          answer: 'Die Frage Wohin? oder Wo?',
+          explanation: 'die Wohnung, in der wir wohnen (Wo? → Dativ).'
+        },
+        {
+          question: 'Wo steht das Verb im Relativsatz?',
+          answer: 'Ganz am Ende.',
+          explanation: 'Das gilt auch bei einem Dativ-Relativsatz.'
+        },
+        {
+          question: 'Woher kommt das Genus des Relativpronomens?',
+          answer: 'Vom Nomen davor.',
+          explanation: 'Den Fall bestimmt die Rolle im Relativsatz.'
         }
       ],
       fillInTheBlank: [
@@ -4267,6 +7271,76 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: 'Das ist der Mann, ___ ich geholfen habe.',
           answer: 'dem',
           explanation: '„helfen“ steht mit dem Dativ; maskulin Dativ → dem.'
+        },
+        {
+          sentence: 'Die Ärztin, ___ ich gedankt habe, war sehr freundlich.',
+          answer: 'der',
+          explanation: '„danken“ steht mit dem Dativ; feminin → der.'
+        },
+        {
+          sentence: 'Das Kind, ___ der Ball gehört, wohnt nebenan.',
+          answer: 'dem',
+          explanation: '„gehören“ steht mit dem Dativ; neutral → dem.'
+        },
+        {
+          sentence: 'Die Kollegen, mit ___ ich arbeite, sind hilfsbereit.',
+          answer: 'denen',
+          explanation: '„mit“ + Dativ Plural → denen.'
+        },
+        {
+          sentence: 'Der Mitarbeiter, von ___ ich die Information bekam, war neu.',
+          answer: 'dem',
+          explanation: '„von“ verlangt den Dativ; maskulin → dem.'
+        },
+        {
+          sentence: 'Die Frau, bei ___ ich gewohnt habe, war sehr nett.',
+          answer: 'der',
+          explanation: '„bei“ verlangt den Dativ; feminin → der.'
+        },
+        {
+          sentence: 'Die Nachbarn, ___ das Auto gehört, sind im Urlaub.',
+          answer: 'denen',
+          explanation: '„gehören“ + Dativ Plural → denen.'
+        },
+        {
+          sentence: 'Der Kurs, für ___ ich mich angemeldet habe, beginnt im Mai.',
+          answer: 'den',
+          explanation: '„für“ verlangt den Akkusativ, nicht den Dativ.'
+        },
+        {
+          sentence: 'Die Firma, bei ___ ich arbeite, ist ziemlich klein.',
+          answer: 'der',
+          explanation: '„bei“ + Dativ feminin → der.'
+        },
+        {
+          sentence: 'Der Kollege, mit ___ ich das Büro teile, ist heute krank.',
+          answer: 'dem',
+          explanation: '„mit“ + Dativ maskulin → dem.'
+        },
+        {
+          sentence: 'Die Wohnung, in ___ wir jetzt wohnen, ist größer. (Wo?)',
+          answer: 'der',
+          explanation: 'Frage Wo? → Dativ; feminin → der.'
+        },
+        {
+          sentence: 'Das Formular, auf ___ die Nummer steht, liegt im Ordner. (Wo?)',
+          answer: 'dem',
+          explanation: 'Frage Wo? → Dativ; neutral → dem.'
+        },
+        {
+          sentence: 'Der Termin, zu ___ ich gehen muss, ist am Freitag.',
+          answer: 'dem',
+          explanation: '„zu“ verlangt den Dativ.'
+        },
+        {
+          sentence: 'Die Kinder, ___ ich Deutsch beibringe, sind sehr motiviert.',
+          answer: 'denen',
+          explanation: '„beibringen“ nimmt die Person im Dativ; Plural → denen.'
+        },
+        {
+          sentence: 'Die Sachbearbeiterin, ___ ich alles erklärt habe, war geduldig.',
+          answer: 'der',
+          explanation: '„erklären“ nimmt die Person im Dativ; feminin → der.'
         }
       ],
       multipleChoice: [
@@ -4275,6 +7349,96 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['die', 'denen', 'den'],
           correctIndex: 1,
           explanation: '„mit“ + Dativ Plural → denen.'
+        },
+        {
+          question: 'Wähle das richtige Pronomen: der Mann, ___ ich geholfen habe',
+          options: ['der', 'den', 'dem'],
+          correctIndex: 2,
+          explanation: '„helfen“ steht mit dem Dativ; maskulin → dem.'
+        },
+        {
+          question: 'Wähle das richtige Pronomen: die Kollegin, ___ ich gedankt habe',
+          options: ['die', 'der', 'dem'],
+          correctIndex: 1,
+          explanation: '„danken“ + Dativ, feminin → der.'
+        },
+        {
+          question: 'Welche Reihenfolge ist richtig?',
+          options: [
+            'die Frau, der ich mit gesprochen habe',
+            'die Frau, mit der ich gesprochen habe',
+            'die Frau, mit ich der gesprochen habe'
+          ],
+          correctIndex: 1,
+          explanation: 'Die Präposition steht vor dem Relativpronomen.'
+        },
+        {
+          question: 'Welche Form ist im Plural anders als der Artikel?',
+          options: ['die → denen', 'den → denen', 'dem → denen'],
+          correctIndex: 1,
+          explanation: 'Der Artikel heißt „den“, das Relativpronomen „denen“.'
+        },
+        {
+          question: 'Wähle das richtige Pronomen: der Kurs, für ___ ich mich angemeldet habe',
+          options: ['den', 'dem', 'denen'],
+          correctIndex: 0,
+          explanation: '„für“ verlangt den Akkusativ.'
+        },
+        {
+          question: 'Wähle das richtige Pronomen: die Wohnung, in ___ wir wohnen',
+          options: ['die', 'der', 'denen'],
+          correctIndex: 1,
+          explanation: 'Frage Wo? → Dativ; feminin → der.'
+        },
+        {
+          question: 'Welches Verb bringt im Relativsatz den Dativ?',
+          options: ['besuchen', 'gehören', 'fragen', 'brauchen'],
+          correctIndex: 1,
+          explanation: 'Das Auto gehört ihm → dem/denen.'
+        },
+        {
+          question: 'Wähle das richtige Pronomen: das Kind, ___ der Ball gehört',
+          options: ['das', 'dem', 'den'],
+          correctIndex: 1,
+          explanation: '„Kind“ ist neutral; im Dativ heißt es „dem“.'
+        },
+        {
+          question: 'Wie testest du, ob der Dativ nötig ist?',
+          options: [
+            'Passt „er“ oder „ihn“?',
+            'Passt „ihm“, „ihr“ oder „ihnen“?',
+            'Steht ein Komma davor?'
+          ],
+          correctIndex: 1,
+          explanation: 'Ich habe ihm geholfen → dem.'
+        },
+        {
+          question: 'Wähle das richtige Pronomen: die Nachbarn, mit ___ wir uns gut verstehen',
+          options: ['die', 'den', 'denen'],
+          correctIndex: 2,
+          explanation: '„mit“ + Dativ Plural → denen.'
+        },
+        {
+          question: 'Welcher Satz ist richtig?',
+          options: [
+            'Die Leute, mit die ich arbeite, sind nett.',
+            'Die Leute, mit denen ich arbeite, sind nett.',
+            'Die Leute, mit den ich arbeite, sind nett.'
+          ],
+          correctIndex: 1,
+          explanation: 'Nach einer Dativ-Präposition heißt es im Plural immer „denen“.'
+        },
+        {
+          question: 'Wo steht das Verb im Dativ-Relativsatz?',
+          options: ['auf Position 2', 'ganz am Ende', 'direkt nach dem Pronomen'],
+          correctIndex: 1,
+          explanation: 'Ein Relativsatz ist ein Nebensatz.'
+        },
+        {
+          question: 'Wähle das richtige Pronomen: das Amt, von ___ ich den Brief bekommen habe',
+          options: ['dem', 'den', 'der'],
+          correctIndex: 0,
+          explanation: '„von“ + Dativ neutral → dem.'
         }
       ],
       sentenceBuild: [
@@ -4282,14 +7446,69 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Sag: Die Frau war freundlich. Du hast mit ihr gesprochen. (als Relativsatz)',
           correctAnswer: 'Die Frau, mit der ich gesprochen habe, war freundlich.',
           explanation: '„mit“ verlangt den Dativ; feminin Dativ → der.'
+        },
+        {
+          prompt: 'Bau den Relativsatz: Das ist der Mann. Du hast ihm geholfen.',
+          correctAnswer: 'Das ist der Mann, dem ich geholfen habe.',
+          explanation: '„helfen“ + Dativ, maskulin → dem.'
+        },
+        {
+          prompt: 'Bau den Relativsatz: Die Ärztin war freundlich. Du hast ihr gedankt.',
+          correctAnswer: 'Die Ärztin, der ich gedankt habe, war freundlich.',
+          explanation: '„danken“ + Dativ, feminin → der.'
+        },
+        {
+          prompt: 'Bau den Relativsatz: Die Kollegen sind hilfsbereit. Du arbeitest mit ihnen.',
+          correctAnswer: 'Die Kollegen, mit denen ich arbeite, sind hilfsbereit.',
+          explanation: '„mit“ + Dativ Plural → denen.'
+        },
+        {
+          prompt: 'Bau den Relativsatz: Das Kind wohnt nebenan. Der Ball gehört ihm.',
+          correctAnswer: 'Das Kind, dem der Ball gehört, wohnt nebenan.',
+          explanation: '„gehören“ + Dativ, neutral → dem.'
+        },
+        {
+          prompt: 'Bau den Relativsatz: Die Firma ist klein. Du arbeitest bei ihr.',
+          correctAnswer: 'Die Firma, bei der ich arbeite, ist klein.',
+          explanation: '„bei“ + Dativ feminin → der.'
+        },
+        {
+          prompt: 'Bau den Relativsatz: Das ist der Kurs. Du hast dich für ihn angemeldet.',
+          correctAnswer: 'Das ist der Kurs, für den ich mich angemeldet habe.',
+          explanation: '„für“ verlangt den Akkusativ → den.'
+        },
+        {
+          prompt: 'Bau den Relativsatz: Der Kollege ist krank. Du teilst mit ihm das Büro.',
+          correctAnswer: 'Der Kollege, mit dem ich das Büro teile, ist krank.',
+          explanation: '„mit“ + Dativ maskulin → dem.'
+        },
+        {
+          prompt: 'Bau den Relativsatz: Die Wohnung ist größer. Ihr wohnt jetzt in ihr.',
+          correctAnswer: 'Die Wohnung, in der wir jetzt wohnen, ist größer.',
+          explanation: 'Frage Wo? → Dativ, feminin → der.'
         }
       ]
     },
     reviewCards: [
       { front: 'Relativpronomen im Dativ', back: 'dem, der, dem, denen' },
-      { front: 'Dativ Plural', back: 'denen' }
+      { front: 'Dativ Plural', back: 'denen' },
+      { front: 'Was ist wirklich neu?', back: 'Nur „denen“. dem, der, dem sehen aus wie die Artikel.' },
+      { front: 'Feminin im Dativ', back: 'der — die Kollegin, der ich gedankt habe' },
+      { front: 'Woher kommt der Dativ?', back: 'Vom Verb (helfen, danken, gehören) oder von einer Präposition (mit, bei, von, zu).' },
+      { front: 'Der ihm/ihr/ihnen-Test', back: 'Passt eins davon? Dann Dativ.' },
+      { front: 'Position der Präposition', back: 'Vor dem Relativpronomen: mit der, von dem, bei denen.' },
+      { front: 'Dativ-Verben', back: 'helfen, danken, gefallen, gehören, passen, fehlen, beibringen' },
+      { front: 'Akkusativ-Präpositionen', back: 'für den, ohne den, gegen den, um den' },
+      { front: 'Wechselpräposition', back: 'Wohin? → Akkusativ. Wo? → Dativ: in der Wohnung, in der wir wohnen.' },
+      { front: 'Verbposition', back: 'Auch hier steht das Verb ganz am Ende.' },
+      { front: 'Die Kernregel', back: 'Genus vom Nomen, Fall aus der Rolle im Relativsatz.' }
     ],
-    relatedTopics: ['b1-relative-clauses-core', 'b1-relative-pronouns-overview']
+    relatedTopics: [
+      'b1-relative-clauses-core',
+      'b1-relative-pronouns-overview',
+      'b1-a2-cases-longer-sentences',
+      'b1-verbs-with-prepositions-depth'
+    ]
   }),
   createB1Topic({
     id: 'b1-indirect-questions-review',
@@ -4298,28 +7517,49 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'Höflich fragen mit ob, mit W-Wörtern und mit Präpositionen.',
     whyItMatters: 'Indirekte Fragen brauchst du bei formellen Telefonaten, in E-Mails, beim Kundenservice und bei Terminen.',
     difficulty: 'medium',
-    estimatedMinutes: 22,
+    estimatedMinutes: 38,
     prerequisites: ['a2-indirect-questions', 'a2-preposition-question-words'],
-    tags: ['indirect questions', 'politeness', 'word order'],
+    tags: ['indirect questions', 'politeness', 'word order', 'ob', 'w-fragen'],
     lesson: {
       overview: 'Eine indirekte Frage klingt weicher und höflicher als eine direkte Frage.',
       coreRule: 'Nimm „ob“ bei Ja/Nein-Fragen und das W-Wort bei Informationsfragen. Das konjugierte Verb steht am Ende.',
       detailedExplanation: [
         'Direkt: Ist der Termin frei? Indirekt: Können Sie mir sagen, ob der Termin frei ist?',
         'Direkt: Wann beginnt der Kurs? Indirekt: Wissen Sie, wann der Kurs beginnt?',
+        'Eine indirekte Frage hat also zwei Teile: einen höflichen Rahmen und die eigentliche Frage als Nebensatz.',
+        'Der Rahmen ist eine Frage oder eine Aussage. Die eigentliche Frage steht immer im Nebensatz.',
+        'Deshalb ändert sich die Wortstellung: Aus „Wo ist der Eingang?“ wird „…, wo der Eingang ist“.',
+        'Das ist der häufigste Fehler: Viele behalten die Wortstellung der direkten Frage.',
+        'Merke: In der direkten Frage steht das Verb vorne. In der indirekten Frage steht es hinten.',
+        'Das Fragezeichen richtet sich nach dem Rahmen. Ist der Rahmen eine Frage, steht am Ende ein Fragezeichen.',
+        'Beispiel mit Fragezeichen: Wissen Sie, wann der Zug abfährt?',
+        'Beispiel mit Punkt: Ich weiß nicht, wann der Zug abfährt.',
         'Bei Sachen mit Präposition nimmst du eine wo(r)-Form: Ich weiß nicht, worauf ich achten muss.',
+        'Das r kommt nur, wenn die Präposition mit einem Vokal beginnt: worauf, worüber, woran — aber womit, wofür, wovon.',
         'Bei Personen nimmst du Präposition + wen/wem: Ich weiß nicht, mit wem ich sprechen soll.',
-        'Typische Anfänge: Können Sie mir sagen, … / Wissen Sie, … / Ich möchte fragen, … / Ich weiß nicht, …'
+        'Die Präposition bestimmt den Fall: mit wem (Dativ), für wen (Akkusativ), auf wen (Akkusativ).',
+        'Typische Anfänge: Können Sie mir sagen, … / Wissen Sie, … / Ich möchte fragen, … / Ich weiß nicht, …',
+        'Weitere höfliche Rahmen: Könnten Sie mir bitte sagen, … / Ich hätte eine Frage: …',
+        'Mit „Könnten“ statt „Können“ klingt es noch etwas höflicher.',
+        'Vor dem Nebensatz steht immer ein Komma — auch bei einer Frage.'
       ],
       structurePatterns: [
         'Können Sie mir sagen, ob + Subjekt + Rest + Verb?',
         'Wissen Sie, wann/wo/warum + Subjekt + Rest + Verb?',
         'Ich weiß nicht, worauf + Subjekt + Rest + Verb.',
-        'Ich möchte fragen, mit wem + Subjekt + Rest + Verb.'
+        'Ich möchte fragen, mit wem + Subjekt + Rest + Verb.',
+        'Rahmen als Frage → Fragezeichen: Wissen Sie, wo das ist?',
+        'Rahmen als Aussage → Punkt: Ich weiß nicht, wo das ist.',
+        'Sache: wo(r)- + Präposition — worauf, womit, wofür',
+        'Person: Präposition + wen/wem — auf wen, mit wem, für wen'
       ],
       memoryTips: [
         'Die indirekte Frage klingt höflich, weil die echte Frage in einem anderen Satz steckt.',
-        '„ob“ steht nur bei Ja/Nein-Fragen.'
+        '„ob“ steht nur bei Ja/Nein-Fragen.',
+        'Direkte Frage: Verb vorne. Indirekte Frage: Verb hinten.',
+        'Das Fragezeichen richtet sich nach dem Rahmen, nicht nach dem Nebensatz.',
+        'wo(r)- nur für Sachen. Für Personen immer Präposition + wen/wem.',
+        'Ein r kommt nur vor einem Vokal: worauf, aber womit.'
       ],
       commonMistakes: [
         {
@@ -4336,6 +7576,36 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: '„worauf“ für eine Person benutzen.',
           whyWrong: 'wo(r)-Formen stehen nur für Sachen, nie für Personen.',
           correctForm: 'Auf wen warten Sie?'
+        },
+        {
+          mistake: 'Wissen Sie, wann fährt der Zug ab?',
+          whyWrong: 'Auch nach einem W-Wort steht das Verb am Ende des Nebensatzes.',
+          correctForm: 'Wissen Sie, wann der Zug abfährt?'
+        },
+        {
+          mistake: 'Ich weiß nicht, wo ist der Eingang.',
+          whyWrong: 'Hier steht die Wortstellung der direkten Frage.',
+          correctForm: 'Ich weiß nicht, wo der Eingang ist.'
+        },
+        {
+          mistake: 'Ich weiß nicht wann der Kurs beginnt.',
+          whyWrong: 'Vor dem Nebensatz fehlt das Komma.',
+          correctForm: 'Ich weiß nicht, wann der Kurs beginnt.'
+        },
+        {
+          mistake: 'Ich weiß nicht, wo der Eingang ist?',
+          whyWrong: 'Der Rahmen ist eine Aussage, also steht am Ende ein Punkt.',
+          correctForm: 'Ich weiß nicht, wo der Eingang ist.'
+        },
+        {
+          mistake: 'Ich weiß nicht, womit ich achten muss.',
+          whyWrong: '„achten“ steht mit „auf“, also heißt die Form „worauf“.',
+          correctForm: 'Ich weiß nicht, worauf ich achten muss.'
+        },
+        {
+          mistake: 'Können Sie mir sagen, mit wer ich sprechen soll?',
+          whyWrong: '„mit“ verlangt den Dativ, also „wem“.',
+          correctForm: 'Können Sie mir sagen, mit wem ich sprechen soll?'
         }
       ],
       examples: [
@@ -4344,19 +7614,48 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Ich möchte fragen, welche Unterlagen ich brauche.', english: 'Auch „welche“ ist ein Fragewort.', breakdown: 'welche + Verb am Ende.' },
         { german: 'Ich weiß nicht, worauf ich achten muss.', english: 'Sache + Präposition „auf“ → worauf.', breakdown: 'wo(r)-Form für eine Sache.' },
         { german: 'Können Sie mir sagen, mit wem ich sprechen soll?', english: 'Person + Präposition „mit“ → mit wem.', breakdown: 'Präposition + wem für eine Person.' },
-        { german: 'Ich bin mir nicht sicher, ob die Versicherung das bezahlt.', english: 'Auch nach „Ich bin mir nicht sicher“ folgt ein ob-Satz.', breakdown: 'ob-Satz mit Verb am Ende.' }
+        { german: 'Ich bin mir nicht sicher, ob die Versicherung das bezahlt.', english: 'Auch nach „Ich bin mir nicht sicher“ folgt ein ob-Satz.', breakdown: 'ob-Satz mit Verb am Ende.' },
+        { german: 'Könnten Sie mir bitte sagen, wo der Eingang ist?', english: 'Mit „Könnten“ klingt die Frage noch höflicher.', breakdown: 'Konjunktiv II im Rahmen.' },
+        { german: 'Ich weiß nicht, wo der Eingang ist.', english: 'Der Rahmen ist eine Aussage — deshalb ein Punkt am Ende.', breakdown: 'Aussage + Nebensatz.' },
+        { german: 'Wissen Sie, warum das Amt heute geschlossen ist?', english: 'Auch „warum“ bleibt als W-Wort stehen.', breakdown: 'warum + Verb am Ende.' },
+        { german: 'Ich möchte fragen, wie lange die Bearbeitung dauert.', english: '„wie lange“ ist ein zusammengesetztes Fragewort.', breakdown: 'wie lange + Verb am Ende.' },
+        { german: 'Können Sie mir sagen, ob ich einen Termin brauche?', english: 'Ja/Nein-Frage im höflichen Rahmen.', breakdown: 'ob + Verb am Ende.' },
+        { german: 'Ich weiß nicht, womit ich anfangen soll.', english: '„anfangen mit“ → womit, ohne r.', breakdown: 'wo + mit = womit.' },
+        { german: 'Ich habe gefragt, wofür das Formular ist.', english: '„für“ beginnt mit einem Konsonanten — also kein r.', breakdown: 'wo + für = wofür.' },
+        { german: 'Ich weiß nicht, worüber wir gesprochen haben.', english: '„über“ beginnt mit einem Vokal — deshalb worüber.', breakdown: 'wo + r + über.' },
+        { german: 'Können Sie mir sagen, für wen dieses Formular ist?', english: 'Bei Personen: Präposition + wen im Akkusativ.', breakdown: 'für + wen.' },
+        { german: 'Ich weiß nicht, ob ich das Formular unterschreiben muss.', english: 'Mit Modalverb steht „muss“ ganz am Ende.', breakdown: 'unterschreiben muss.' },
+        { german: 'Wissen Sie, wie viel die Bearbeitung kostet?', english: '„wie viel“ fragt nach dem Preis.', breakdown: 'wie viel + Verb am Ende.' },
+        { german: 'Ich möchte wissen, ob der Antrag schon angekommen ist.', english: 'Im Perfekt steht das Hilfsverb ganz am Ende.', breakdown: 'angekommen ist.' }
       ],
       comparisons: [
         {
           concept: 'Der höfliche Rahmen',
           explanation: '„Wo ist der Eingang?“ ist direkt. „Können Sie mir sagen, wo der Eingang ist?“ klingt viel freundlicher.'
+        },
+        {
+          concept: 'Direkt oder indirekt — wo steht das Verb?',
+          explanation: 'Direkt steht das Verb vorne: Wann fährt der Zug ab? Indirekt steht es hinten: …, wann der Zug abfährt.'
+        },
+        {
+          concept: 'Fragezeichen oder Punkt?',
+          explanation: 'Der Rahmen entscheidet. Wissen Sie, wo das ist? → Fragezeichen. Ich weiß nicht, wo das ist. → Punkt.'
+        },
+        {
+          concept: 'Sache oder Person?',
+          explanation: 'Sache: wo(r)- + Präposition (worauf, womit, wofür). Person: Präposition + wen/wem (auf wen, mit wem, für wen).'
         }
       ],
       quickSummary: [
         '„ob“ bei Ja/Nein-Fragen.',
         'Das W-Wort bleibt bei Informationsfragen.',
         'wo(r)- für Sachen, Präposition + wen/wem für Personen.',
-        'Das Verb steht am Ende.'
+        'Das Verb steht am Ende.',
+        'Direkte Frage: Verb vorne. Indirekte Frage: Verb hinten.',
+        'Das Fragezeichen richtet sich nach dem Rahmen.',
+        'Ein r nur vor einem Vokal: worauf, worüber — aber womit, wofür.',
+        'Die Präposition bestimmt den Fall: mit wem, für wen.',
+        'Vor dem Nebensatz steht immer ein Komma.'
       ]
     },
     practice: {
@@ -4365,6 +7664,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Korrigiere: „Können Sie mir sagen, wo ist der Eingang?“',
           answer: 'Können Sie mir sagen, wo der Eingang ist?',
           explanation: 'In der indirekten Frage steht das Verb am Ende.'
+        },
+        {
+          question: 'Aus welchen zwei Teilen besteht eine indirekte Frage?',
+          answer: 'Aus einem höflichen Rahmen und der Frage als Nebensatz.',
+          explanation: 'Können Sie mir sagen, + wo der Eingang ist?'
+        },
+        {
+          question: 'Wo steht das Verb in einer direkten Frage?',
+          answer: 'Vorne.',
+          explanation: 'Wann fährt der Zug ab?'
+        },
+        {
+          question: 'Wo steht das Verb in einer indirekten Frage?',
+          answer: 'Ganz am Ende.',
+          explanation: '…, wann der Zug abfährt.'
+        },
+        {
+          question: 'Wann nimmst du „ob“?',
+          answer: 'Bei einer Ja/Nein-Frage.',
+          explanation: 'Ich weiß nicht, ob der Termin frei ist.'
+        },
+        {
+          question: 'Was passiert mit dem W-Wort?',
+          answer: 'Es bleibt stehen.',
+          explanation: 'Wissen Sie, wann der Kurs beginnt?'
+        },
+        {
+          question: 'Wovon hängt das Fragezeichen ab?',
+          answer: 'Vom Rahmen.',
+          explanation: 'Wissen Sie, …? → Fragezeichen. Ich weiß nicht, … → Punkt.'
+        },
+        {
+          question: 'Welche Form nimmst du bei einer Sache mit Präposition?',
+          answer: 'Eine wo(r)-Form: worauf, womit, wofür.',
+          explanation: 'Ich weiß nicht, worauf ich achten muss.'
+        },
+        {
+          question: 'Wann kommt bei wo(r)- ein r dazu?',
+          answer: 'Nur vor einem Vokal: worauf, worüber, woran.',
+          explanation: 'Bei einem Konsonanten nicht: womit, wofür, wovon.'
+        },
+        {
+          question: 'Welche Form nimmst du bei einer Person mit Präposition?',
+          answer: 'Präposition + wen oder wem.',
+          explanation: 'mit wem, für wen, auf wen.'
+        },
+        {
+          question: 'Was bestimmt bei Personen den Fall?',
+          answer: 'Die Präposition.',
+          explanation: 'mit wem (Dativ), für wen (Akkusativ).'
+        },
+        {
+          question: 'Nenne drei höfliche Rahmen.',
+          answer: 'Können Sie mir sagen, … / Wissen Sie, … / Ich möchte fragen, …',
+          explanation: 'Mit „Könnten“ klingt es noch höflicher.'
         }
       ],
       fillInTheBlank: [
@@ -4372,6 +7726,71 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: 'Ich weiß nicht, ___ der Termin morgen ist. (Ja/Nein-Frage)',
           answer: 'ob',
           explanation: '„ob“ leitet die indirekte Ja/Nein-Frage ein.'
+        },
+        {
+          sentence: 'Wissen Sie, wann der Zug ___? (abfahren)',
+          answer: 'abfährt',
+          explanation: 'Im Nebensatz bleibt das trennbare Verb zusammen und steht am Ende.'
+        },
+        {
+          sentence: 'Können Sie mir sagen, wo der Eingang ___? (sein)',
+          answer: 'ist',
+          explanation: 'In der indirekten Frage steht das Verb am Ende.'
+        },
+        {
+          sentence: 'Ich möchte fragen, ___ Unterlagen ich brauche. (Frage nach der Auswahl)',
+          answer: 'welche',
+          explanation: 'Auch „welche“ ist ein Fragewort und bleibt stehen.'
+        },
+        {
+          sentence: 'Ich weiß nicht, ___ ich achten muss. (achten auf, Sache)',
+          answer: 'worauf',
+          explanation: '„auf“ beginnt mit einem Vokal, also kommt ein r dazu.'
+        },
+        {
+          sentence: 'Ich weiß nicht, ___ ich anfangen soll. (anfangen mit, Sache)',
+          answer: 'womit',
+          explanation: '„mit“ beginnt mit einem Konsonanten — kein r.'
+        },
+        {
+          sentence: 'Ich habe gefragt, ___ das Formular ist. (für, Sache)',
+          answer: 'wofür',
+          explanation: 'wo + für = wofür, ohne r.'
+        },
+        {
+          sentence: 'Ich weiß nicht, ___ wir gesprochen haben. (über, Sache)',
+          answer: 'worüber',
+          explanation: '„über“ beginnt mit einem Vokal — also worüber.'
+        },
+        {
+          sentence: 'Können Sie mir sagen, mit ___ ich sprechen soll? (Person)',
+          answer: 'wem',
+          explanation: '„mit“ verlangt den Dativ.'
+        },
+        {
+          sentence: 'Können Sie mir sagen, für ___ dieses Formular ist? (Person)',
+          answer: 'wen',
+          explanation: '„für“ verlangt den Akkusativ.'
+        },
+        {
+          sentence: 'Wissen Sie, ___ das Amt heute geschlossen ist? (Frage nach dem Grund)',
+          answer: 'warum',
+          explanation: 'Auch „warum“ bleibt als W-Wort stehen.'
+        },
+        {
+          sentence: 'Ich weiß nicht, ob ich das Formular unterschreiben ___. (müssen)',
+          answer: 'muss',
+          explanation: 'Das Modalverb steht ganz am Ende.'
+        },
+        {
+          sentence: 'Ich möchte wissen, ob der Antrag schon angekommen ___. (sein, Perfekt)',
+          answer: 'ist',
+          explanation: 'Im Perfekt steht das Hilfsverb ganz am Ende.'
+        },
+        {
+          sentence: '___ Sie mir bitte sagen, wo der Eingang ist? (sehr höflich)',
+          answer: 'Könnten',
+          explanation: 'Mit „Könnten“ klingt die Frage höflicher als mit „Können“.'
         }
       ],
       multipleChoice: [
@@ -4380,6 +7799,104 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['Worauf warten Sie?', 'Auf wen warten Sie?', 'Womit warten Sie?'],
           correctIndex: 1,
           explanation: 'Präposition + wen fragt nach einer Person.'
+        },
+        {
+          question: 'Welche indirekte Frage ist richtig?',
+          options: [
+            'Wissen Sie, wann fährt der Zug ab?',
+            'Wissen Sie, wann der Zug abfährt?',
+            'Wissen Sie, wann der Zug ab fährt?'
+          ],
+          correctIndex: 1,
+          explanation: 'Das Verb steht am Ende und bleibt zusammen.'
+        },
+        {
+          question: 'Welches Wort passt? Ich weiß nicht, ___ der Termin frei ist.',
+          options: ['ob', 'wann', 'was'],
+          correctIndex: 0,
+          explanation: 'Man kann mit ja oder nein antworten — also „ob“.'
+        },
+        {
+          question: 'Welcher Satz endet richtig?',
+          options: [
+            'Ich weiß nicht, wo der Eingang ist?',
+            'Ich weiß nicht, wo der Eingang ist.',
+            'Ich weiß nicht, wo ist der Eingang.'
+          ],
+          correctIndex: 1,
+          explanation: 'Der Rahmen ist eine Aussage, also steht am Ende ein Punkt.'
+        },
+        {
+          question: 'Welche Form passt? Ich weiß nicht, ___ ich achten muss.',
+          options: ['womit', 'worauf', 'wofür'],
+          correctIndex: 1,
+          explanation: '„achten“ steht mit „auf“ → worauf.'
+        },
+        {
+          question: 'Welche Form von wo + auf ist richtig?',
+          options: ['woauf', 'worauf', 'wo auf'],
+          correctIndex: 1,
+          explanation: 'Vor einem Vokal kommt ein r dazu.'
+        },
+        {
+          question: 'Welche Form von wo + mit ist richtig?',
+          options: ['wormit', 'womit', 'wo mit'],
+          correctIndex: 1,
+          explanation: '„mit“ beginnt mit einem Konsonanten — kein r.'
+        },
+        {
+          question: 'Welcher Satz mit einer Person ist richtig?',
+          options: [
+            'Können Sie mir sagen, mit wer ich sprechen soll?',
+            'Können Sie mir sagen, mit wem ich sprechen soll?',
+            'Können Sie mir sagen, mit wen ich sprechen soll?'
+          ],
+          correctIndex: 1,
+          explanation: '„mit“ verlangt den Dativ: wem.'
+        },
+        {
+          question: 'Welche Frage klingt am höflichsten?',
+          options: [
+            'Wo ist der Eingang?',
+            'Können Sie mir sagen, wo der Eingang ist?',
+            'Könnten Sie mir bitte sagen, wo der Eingang ist?'
+          ],
+          correctIndex: 2,
+          explanation: '„Könnten“ und „bitte“ machen die Frage besonders höflich.'
+        },
+        {
+          question: 'Wo steht das Verb in einer direkten Frage?',
+          options: ['vorne', 'am Ende', 'in der Mitte'],
+          correctIndex: 0,
+          explanation: 'Wann fährt der Zug ab? — indirekt steht es hinten.'
+        },
+        {
+          question: 'Welcher Satz ist richtig?',
+          options: [
+            'Ich weiß nicht wann der Kurs beginnt.',
+            'Ich weiß nicht, wann der Kurs beginnt.',
+            'Ich weiß, nicht wann der Kurs beginnt.'
+          ],
+          correctIndex: 1,
+          explanation: 'Vor dem Nebensatz steht immer ein Komma.'
+        },
+        {
+          question: 'Wovon hängt das Fragezeichen ab?',
+          options: ['vom Nebensatz', 'vom Rahmen', 'vom W-Wort'],
+          correctIndex: 1,
+          explanation: 'Wissen Sie, …? → Fragezeichen. Ich weiß nicht, … → Punkt.'
+        },
+        {
+          question: 'Welche Form passt bei einer Sache? Ich weiß nicht, ___ er gesprochen hat.',
+          options: ['über wen', 'worüber', 'wovon'],
+          correctIndex: 1,
+          explanation: 'Bei einer Sache nimmt man die wo(r)-Form.'
+        },
+        {
+          question: 'Wo steht das Modalverb in der indirekten Frage?',
+          options: ['auf Position 2', 'ganz am Ende', 'direkt nach „ob“'],
+          correctIndex: 1,
+          explanation: 'Ich weiß nicht, ob ich unterschreiben muss.'
         }
       ],
       sentenceBuild: [
@@ -4387,14 +7904,69 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Frag höflich: Wo ist der Eingang? (mit „Können Sie mir sagen“)',
           correctAnswer: 'Können Sie mir sagen, wo der Eingang ist?',
           explanation: 'In der indirekten Frage steht „ist“ ganz am Ende.'
+        },
+        {
+          prompt: 'Frag höflich: Wann fährt der Zug ab? (mit „Wissen Sie“)',
+          correctAnswer: 'Wissen Sie, wann der Zug abfährt?',
+          explanation: 'Das trennbare Verb bleibt zusammen und steht am Ende.'
+        },
+        {
+          prompt: 'Frag höflich: Ist der Termin noch frei? (mit „Können Sie mir sagen“)',
+          correctAnswer: 'Können Sie mir sagen, ob der Termin noch frei ist?',
+          explanation: 'Ja/Nein-Frage → „ob“.'
+        },
+        {
+          prompt: 'Sag als Aussage: Wann beginnt der Kurs? (mit „Ich weiß nicht“)',
+          correctAnswer: 'Ich weiß nicht, wann der Kurs beginnt.',
+          explanation: 'Der Rahmen ist eine Aussage — am Ende steht ein Punkt.'
+        },
+        {
+          prompt: 'Frag höflich: Warum ist das Amt geschlossen? (mit „Wissen Sie“)',
+          correctAnswer: 'Wissen Sie, warum das Amt geschlossen ist?',
+          explanation: 'Das W-Wort bleibt, das Verb geht ans Ende.'
+        },
+        {
+          prompt: 'Sag mit „Ich weiß nicht“: Worauf muss ich achten?',
+          correctAnswer: 'Ich weiß nicht, worauf ich achten muss.',
+          explanation: 'Sache + auf → worauf; das Modalverb steht am Ende.'
+        },
+        {
+          prompt: 'Frag höflich: Mit wem soll ich sprechen? (mit „Können Sie mir sagen“)',
+          correctAnswer: 'Können Sie mir sagen, mit wem ich sprechen soll?',
+          explanation: 'Person + mit → mit wem (Dativ).'
+        },
+        {
+          prompt: 'Sag mit „Ich möchte fragen“: Welche Unterlagen brauche ich?',
+          correctAnswer: 'Ich möchte fragen, welche Unterlagen ich brauche.',
+          explanation: '„welche“ bleibt stehen, das Verb geht ans Ende.'
+        },
+        {
+          prompt: 'Frag sehr höflich: Wo ist der Eingang? (mit „Könnten Sie mir bitte sagen“)',
+          correctAnswer: 'Könnten Sie mir bitte sagen, wo der Eingang ist?',
+          explanation: '„Könnten“ plus „bitte“ ist die höflichste Form.'
         }
       ]
     },
     reviewCards: [
       { front: 'Höflicher Anfang für eine indirekte Frage', back: 'Können Sie mir sagen, …?' },
-      { front: 'Verb in der indirekten Frage', back: 'Ganz am Ende.' }
+      { front: 'Verb in der indirekten Frage', back: 'Ganz am Ende.' },
+      { front: 'Zwei Teile', back: 'Höflicher Rahmen + Frage als Nebensatz.' },
+      { front: 'Direkt oder indirekt?', back: 'Direkt: Verb vorne. Indirekt: Verb hinten.' },
+      { front: 'ob', back: 'Nur bei Ja/Nein-Fragen.' },
+      { front: 'W-Wort', back: 'Bleibt stehen: wann, wo, warum, wie, welche.' },
+      { front: 'Fragezeichen oder Punkt?', back: 'Der Rahmen entscheidet, nicht der Nebensatz.' },
+      { front: 'Sache mit Präposition', back: 'wo(r)-Form: worauf, worüber, womit, wofür' },
+      { front: 'Wann ein r?', back: 'Nur vor einem Vokal: worauf, worüber — aber womit, wofür.' },
+      { front: 'Person mit Präposition', back: 'Präposition + wen/wem: mit wem, für wen, auf wen' },
+      { front: 'Noch höflicher', back: 'Könnten Sie mir bitte sagen, …?' },
+      { front: 'Komma', back: 'Vor dem Nebensatz steht immer ein Komma.' }
     ],
-    relatedTopics: ['b1-da-wo-compounds', 'b1-reported-questions']
+    relatedTopics: [
+      'b1-da-wo-compounds',
+      'b1-reported-questions',
+      'b1-a2-subordinate-clause-review',
+      'b1-konjunktiv-ii-polite'
+    ]
   }),
   createB1Topic({
     id: 'b1-double-infinitive-basics',
