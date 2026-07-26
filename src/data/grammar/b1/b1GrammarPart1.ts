@@ -7975,28 +7975,49 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'Formen wie „habe arbeiten müssen“ und „hat kommen können“ erkennen.',
     whyItMatters: 'Den doppelten Infinitiv hörst und liest du auf B1 überall — bei Modalverben und bei „lassen“.',
     difficulty: 'hard',
-    estimatedMinutes: 20,
+    estimatedMinutes: 36,
     prerequisites: ['a2-modal-verbs-perfekt-intro', 'b1-modal-praeteritum'],
-    tags: ['double infinitive', 'modal verbs', 'word order'],
+    tags: ['double infinitive', 'modal verbs', 'word order', 'lassen', 'perfekt'],
     lesson: {
       overview: 'Wenn ein Modalverb oder „lassen“ im Perfekt mit einem zweiten Verb steht, kommen am Ende zwei Infinitive.',
       coreRule: 'haben + Hauptverb im Infinitiv + Modalverb im Infinitiv: Ich habe arbeiten müssen.',
       detailedExplanation: [
         'Wenn ein Modalverb und ein Hauptverb zusammenstehen, wird das Modalverb NICHT zum normalen Partizip.',
         'Die zwei Infinitive stehen zusammen am Ende: arbeiten müssen, gehen können, warten müssen.',
+        'Die Reihenfolge ist immer gleich: zuerst das Hauptverb, dann das Modalverb.',
+        'Also: arbeiten müssen. Nicht: müssen arbeiten.',
+        'Achtung: Steht das Modalverb allein, bekommt es doch ein normales Partizip.',
+        'Vergleiche: Ich habe arbeiten müssen. — Aber: Das habe ich nicht gewollt.',
+        'Ohne zweites Verb heißt es also gewollt, gekonnt, gemusst, gedurft.',
+        'Das Hilfsverb ist immer „haben“ — auch bei Verben, die sonst „sein“ nehmen.',
+        'Also: Ich habe gehen müssen. Nicht: Ich bin gehen müssen.',
         '„lassen“ funktioniert genauso: Ich habe mein Fahrrad reparieren lassen.',
-        'Im Nebensatz kann „haben“ vor den zwei Infinitiven stehen. Auf B1 musst du das vor allem erkennen.',
-        'Zum Sprechen ist das Modalverb im Präteritum oft einfacher: Ich musste arbeiten.'
+        'Auch „sehen“ und „hören“ bilden diese Form: Ich habe ihn kommen sehen. Ich habe sie singen hören.',
+        'Im Nebensatz passiert etwas Besonderes. Das Hilfsverb steht NICHT am Ende, sondern VOR den zwei Infinitiven.',
+        'Also: ..., weil ich lange habe arbeiten müssen. Das ist die einzige große Ausnahme von der Regel „Verb ans Ende“.',
+        'Auch im Plusquamperfekt gilt die gleiche Struktur: Ich hatte arbeiten müssen.',
+        'Mit „werden“ sieht es ähnlich aus, ist aber kein Perfekt: Ich werde arbeiten müssen.',
+        'Zum Sprechen ist das Modalverb im Präteritum oft einfacher: Ich musste arbeiten.',
+        'Für die B1-Prüfung reicht meistens das Erkennen. Beim Sprechen darfst du ruhig „musste“ sagen.'
       ],
       structurePatterns: [
         'Ich habe arbeiten müssen.',
         'Wir haben warten müssen.',
         'Sie hat früher gehen können.',
-        'Ich habe das Fahrrad reparieren lassen.'
+        'Ich habe das Fahrrad reparieren lassen.',
+        'Hauptsatz: haben + Hauptverb-Infinitiv + Modalverb-Infinitiv',
+        'Modalverb allein: Das habe ich nicht gewollt.',
+        'Nebensatz: ..., weil ich habe arbeiten müssen.',
+        'Plusquamperfekt: Ich hatte arbeiten müssen.',
+        'sehen/hören: Ich habe ihn kommen sehen.'
       ],
       memoryTips: [
         'Zwei Infinitive am Ende sind beim Modalverb im Perfekt ganz normal.',
-        'Wenn du unsicher bist, nimm beim Sprechen musste/konnte/wollte + Infinitiv.'
+        'Wenn du unsicher bist, nimm beim Sprechen musste/konnte/wollte + Infinitiv.',
+        'Reihenfolge: erst das Hauptverb, dann das Modalverb.',
+        'Zweites Verb da? → Infinitiv. Modalverb allein? → Partizip (gewollt, gekonnt).',
+        'Das Hilfsverb ist immer „haben“ — nie „sein“.',
+        'Im Nebensatz rutscht „habe“ nach vorn, vor die zwei Infinitive.'
       ],
       commonMistakes: [
         {
@@ -8013,6 +8034,31 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: 'Diese Struktur in jedem Satz erzwingen.',
           whyWrong: 'Das Modalverb im Präteritum ist oft einfacher und klingt natürlicher.',
           correctForm: 'Ich musste gehen.'
+        },
+        {
+          mistake: 'Ich habe müssen arbeiten.',
+          whyWrong: 'Die Reihenfolge stimmt nicht: erst das Hauptverb, dann das Modalverb.',
+          correctForm: 'Ich habe arbeiten müssen.'
+        },
+        {
+          mistake: 'Das habe ich nicht wollen.',
+          whyWrong: 'Ohne zweites Verb bekommt das Modalverb ein normales Partizip.',
+          correctForm: 'Das habe ich nicht gewollt.'
+        },
+        {
+          mistake: 'Ich habe mein Fahrrad reparieren gelassen.',
+          whyWrong: 'Auch „lassen“ bleibt hier Infinitiv.',
+          correctForm: 'Ich habe mein Fahrrad reparieren lassen.'
+        },
+        {
+          mistake: '..., weil ich lange arbeiten müssen habe.',
+          whyWrong: 'Beim doppelten Infinitiv steht das Hilfsverb VOR den zwei Infinitiven.',
+          correctForm: '..., weil ich lange habe arbeiten müssen.'
+        },
+        {
+          mistake: 'Ich habe ihn kommen gesehen.',
+          whyWrong: 'Nach „sehen“ und „hören“ steht ebenfalls der doppelte Infinitiv.',
+          correctForm: 'Ich habe ihn kommen sehen.'
         }
       ],
       examples: [
@@ -8021,19 +8067,48 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Sie hat früher nach Hause gehen können.', english: 'Das Modalverb bleibt Infinitiv: können.', breakdown: 'haben + gehen + können.' },
         { german: 'Ich habe mein Fahrrad reparieren lassen.', english: '„lassen“ bildet die gleiche Struktur.', breakdown: 'haben + reparieren + lassen.' },
         { german: 'Er hat den Termin absagen wollen.', english: 'absagen wollen — zwei Infinitive am Ende.', breakdown: 'haben + absagen + wollen.' },
-        { german: 'Wir mussten am Bahnhof warten.', english: 'Die einfachere Variante: Modalverb im Präteritum.', breakdown: 'mussten + Infinitiv.' }
+        { german: 'Wir mussten am Bahnhof warten.', english: 'Die einfachere Variante: Modalverb im Präteritum.', breakdown: 'mussten + Infinitiv.' },
+        { german: 'Das habe ich nicht gewollt.', english: 'Ohne zweites Verb steht das normale Partizip.', breakdown: 'wollen → gewollt.' },
+        { german: 'Früher habe ich das nicht gekonnt.', english: 'Auch „können“ allein bekommt ein Partizip.', breakdown: 'können → gekonnt.' },
+        { german: 'Ich habe gestern zum Arzt gehen müssen.', english: 'gehen nimmt sonst „sein“ — hier aber immer „haben“.', breakdown: 'haben + gehen + müssen.' },
+        { german: 'Wir haben die Wohnung streichen lassen.', english: 'Jemand anders hat gestrichen; wir haben es machen lassen.', breakdown: 'haben + streichen + lassen.' },
+        { german: 'Ich habe ihn schon kommen sehen.', english: 'Nach „sehen“ steht der doppelte Infinitiv.', breakdown: 'haben + kommen + sehen.' },
+        { german: 'Wir haben sie im Garten singen hören.', english: 'Auch „hören“ bildet diese Form.', breakdown: 'haben + singen + hören.' },
+        { german: 'Ich konnte nicht kommen, weil ich habe arbeiten müssen.', english: 'Im Nebensatz steht „habe“ vor den zwei Infinitiven.', breakdown: 'weil + habe + arbeiten + müssen.' },
+        { german: 'Er sagte, dass er den Termin habe absagen müssen.', english: 'Auch im dass-Satz steht das Hilfsverb vorn.', breakdown: 'dass + habe + absagen + müssen.' },
+        { german: 'Ich hatte den ganzen Tag warten müssen.', english: 'Im Plusquamperfekt bleibt die Struktur gleich.', breakdown: 'hatte + warten + müssen.' },
+        { german: 'Nächste Woche werde ich länger arbeiten müssen.', english: 'Mit „werden“ ist es Zukunft, kein Perfekt.', breakdown: 'werde + arbeiten + müssen.' },
+        { german: 'Sie hat den Antrag noch einmal ausfüllen müssen.', english: 'Ein trennbares Verb bleibt am Ende zusammen.', breakdown: 'haben + ausfüllen + müssen.' },
+        { german: 'Ich musste gestern lange arbeiten.', english: 'Beim Sprechen ist diese Form die normale Wahl.', breakdown: 'Präteritum statt doppeltem Infinitiv.' }
       ],
       comparisons: [
         {
           concept: 'Erkennen oder benutzen?',
           explanation: 'Erkenne den doppelten Infinitiv beim Lesen und Hören. Wenn du selbst sprichst, nimm ruhig das Modalverb im Präteritum.'
+        },
+        {
+          concept: 'Infinitiv oder Partizip?',
+          explanation: 'Steht ein zweites Verb dabei, bleibt das Modalverb Infinitiv: Ich habe arbeiten müssen. Steht es allein, kommt das Partizip: Das habe ich nicht gewollt.'
+        },
+        {
+          concept: 'haben oder sein?',
+          explanation: 'Immer haben. Auch bei gehen, fahren oder kommen: Ich habe gehen müssen — nie „Ich bin gehen müssen“.'
+        },
+        {
+          concept: 'Hauptsatz oder Nebensatz?',
+          explanation: 'Im Hauptsatz steht haben auf Position 2 und die Infinitive am Ende. Im Nebensatz rutscht haben vor die zwei Infinitive: …, weil ich habe arbeiten müssen.'
         }
       ],
       quickSummary: [
         'Doppelter Infinitiv = zwei Infinitive am Ende.',
         'Typisch beim Modalverb im Perfekt und bei „lassen“.',
         'Das Hilfsverb ist immer „haben“.',
-        'Beim Sprechen ist das Präteritum oft einfacher.'
+        'Beim Sprechen ist das Präteritum oft einfacher.',
+        'Reihenfolge: erst das Hauptverb, dann das Modalverb.',
+        'Modalverb allein → normales Partizip: gewollt, gekonnt, gemusst.',
+        'Auch sehen, hören und lassen bilden diese Form.',
+        'Im Nebensatz steht das Hilfsverb vor den zwei Infinitiven.',
+        'Im Plusquamperfekt gilt die gleiche Struktur.'
       ]
     },
     practice: {
@@ -8042,6 +8117,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Welches Hilfsverb steht beim doppelten Infinitiv?',
           answer: 'haben',
           explanation: 'Beispiel: Ich habe arbeiten müssen.'
+        },
+        {
+          question: 'Welche Reihenfolge haben die zwei Infinitive?',
+          answer: 'Erst das Hauptverb, dann das Modalverb.',
+          explanation: 'arbeiten müssen — nicht müssen arbeiten.'
+        },
+        {
+          question: 'Wann bekommt ein Modalverb doch ein Partizip?',
+          answer: 'Wenn es allein steht, ohne zweites Verb.',
+          explanation: 'Das habe ich nicht gewollt.'
+        },
+        {
+          question: 'Wie heißen die Partizipien von wollen, können und müssen?',
+          answer: 'gewollt, gekonnt, gemusst',
+          explanation: 'Diese Formen brauchst du nur ohne zweites Verb.'
+        },
+        {
+          question: 'Heißt es „Ich bin gehen müssen“ oder „Ich habe gehen müssen“?',
+          answer: 'Ich habe gehen müssen.',
+          explanation: 'Das Hilfsverb ist immer „haben“, auch bei Bewegungsverben.'
+        },
+        {
+          question: 'Welche Verben bilden außer den Modalverben diese Form?',
+          answer: 'lassen, sehen und hören.',
+          explanation: 'Ich habe ihn kommen sehen.'
+        },
+        {
+          question: 'Wo steht das Hilfsverb im Nebensatz?',
+          answer: 'Vor den zwei Infinitiven.',
+          explanation: '..., weil ich habe arbeiten müssen.'
+        },
+        {
+          question: 'Warum ist der Nebensatz hier eine Ausnahme?',
+          answer: 'Sonst steht das Verb im Nebensatz immer am Ende.',
+          explanation: 'Beim doppelten Infinitiv rutscht es nach vorn.'
+        },
+        {
+          question: 'Wie sieht die Struktur im Plusquamperfekt aus?',
+          answer: 'Genauso, nur mit „hatte“.',
+          explanation: 'Ich hatte den ganzen Tag warten müssen.'
+        },
+        {
+          question: 'Was ist die einfachere Variante beim Sprechen?',
+          answer: 'Das Modalverb im Präteritum.',
+          explanation: 'Ich musste arbeiten.'
+        },
+        {
+          question: 'Was passiert mit einem trennbaren Verb?',
+          answer: 'Es bleibt am Ende ein Wort.',
+          explanation: 'Sie hat den Antrag ausfüllen müssen.'
+        },
+        {
+          question: 'Ist „Ich werde arbeiten müssen“ ein Perfekt?',
+          answer: 'Nein, das ist Zukunft mit „werden“.',
+          explanation: 'Die Form sieht nur ähnlich aus.'
         }
       ],
       fillInTheBlank: [
@@ -8049,6 +8179,71 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: 'Ich habe lange warten ___.',
           answer: 'müssen',
           explanation: 'Doppelter Infinitiv: warten müssen.'
+        },
+        {
+          sentence: 'Ich ___ gestern lange arbeiten müssen. (Hilfsverb)',
+          answer: 'habe',
+          explanation: 'Beim doppelten Infinitiv steht immer „haben“.'
+        },
+        {
+          sentence: 'Ich ___ gestern zum Arzt gehen müssen. (Hilfsverb)',
+          answer: 'habe',
+          explanation: 'Auch bei „gehen“ steht hier „haben“, nicht „sein“.'
+        },
+        {
+          sentence: 'Sie hat früher nach Hause gehen ___. (können)',
+          answer: 'können',
+          explanation: 'Das Modalverb bleibt Infinitiv.'
+        },
+        {
+          sentence: 'Ich habe mein Fahrrad reparieren ___. (lassen)',
+          answer: 'lassen',
+          explanation: '„lassen“ bleibt hier ebenfalls Infinitiv.'
+        },
+        {
+          sentence: 'Das habe ich nicht ___. (wollen, ohne zweites Verb)',
+          answer: 'gewollt',
+          explanation: 'Ohne zweites Verb steht das normale Partizip.'
+        },
+        {
+          sentence: 'Früher habe ich das nicht ___. (können, ohne zweites Verb)',
+          answer: 'gekonnt',
+          explanation: 'Auch „können“ allein bekommt ein Partizip.'
+        },
+        {
+          sentence: 'Ich habe ihn schon kommen ___. (sehen)',
+          answer: 'sehen',
+          explanation: 'Nach „sehen“ steht der doppelte Infinitiv.'
+        },
+        {
+          sentence: 'Wir haben sie im Garten singen ___. (hören)',
+          answer: 'hören',
+          explanation: 'Auch „hören“ bildet diese Form.'
+        },
+        {
+          sentence: 'Ich konnte nicht kommen, weil ich ___ arbeiten müssen. (Hilfsverb im Nebensatz)',
+          answer: 'habe',
+          explanation: 'Im Nebensatz steht das Hilfsverb vor den zwei Infinitiven.'
+        },
+        {
+          sentence: 'Ich ___ den ganzen Tag warten müssen. (Plusquamperfekt)',
+          answer: 'hatte',
+          explanation: 'Im Plusquamperfekt bleibt die Struktur gleich.'
+        },
+        {
+          sentence: 'Er hat den Termin absagen ___. (wollen)',
+          answer: 'wollen',
+          explanation: 'Mit zweitem Verb bleibt das Modalverb Infinitiv.'
+        },
+        {
+          sentence: 'Sie hat den Antrag noch einmal ausfüllen ___. (müssen)',
+          answer: 'müssen',
+          explanation: 'Das trennbare Verb bleibt am Ende zusammen.'
+        },
+        {
+          sentence: 'Wir haben die Wohnung streichen ___. (lassen)',
+          answer: 'lassen',
+          explanation: 'Jemand anders hat gestrichen — wir haben es machen lassen.'
         }
       ],
       multipleChoice: [
@@ -8057,6 +8252,104 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['Ich musste warten.', 'Ich habe warten müssen.', 'Ich habe gewartet.'],
           correctIndex: 1,
           explanation: '„warten müssen“ sind zwei Infinitive.'
+        },
+        {
+          question: 'Welche Reihenfolge ist richtig?',
+          options: ['Ich habe müssen arbeiten.', 'Ich habe arbeiten müssen.', 'Ich habe gearbeitet müssen.'],
+          correctIndex: 1,
+          explanation: 'Erst das Hauptverb, dann das Modalverb.'
+        },
+        {
+          question: 'Welcher Satz ist richtig?',
+          options: ['Ich habe arbeiten gemusst.', 'Ich habe arbeiten müssen.', 'Ich bin arbeiten müssen.'],
+          correctIndex: 1,
+          explanation: 'Mit zweitem Verb bleibt das Modalverb Infinitiv, und das Hilfsverb ist „haben“.'
+        },
+        {
+          question: 'Welches Hilfsverb passt? Ich ___ gestern zum Arzt gehen müssen.',
+          options: ['bin', 'habe', 'war'],
+          correctIndex: 1,
+          explanation: 'Beim doppelten Infinitiv steht immer „haben“.'
+        },
+        {
+          question: 'Das Modalverb steht allein. Welcher Satz ist richtig?',
+          options: ['Das habe ich nicht wollen.', 'Das habe ich nicht gewollt.', 'Das bin ich nicht gewollt.'],
+          correctIndex: 1,
+          explanation: 'Ohne zweites Verb bekommt das Modalverb ein Partizip.'
+        },
+        {
+          question: 'Welcher Satz mit „lassen“ ist richtig?',
+          options: [
+            'Ich habe mein Fahrrad reparieren gelassen.',
+            'Ich habe mein Fahrrad reparieren lassen.',
+            'Ich bin mein Fahrrad reparieren lassen.'
+          ],
+          correctIndex: 1,
+          explanation: 'Auch „lassen“ bleibt Infinitiv.'
+        },
+        {
+          question: 'Welcher Nebensatz ist richtig?',
+          options: [
+            '..., weil ich lange arbeiten müssen habe.',
+            '..., weil ich lange habe arbeiten müssen.',
+            '..., weil ich lange arbeiten habe müssen.'
+          ],
+          correctIndex: 1,
+          explanation: 'Das Hilfsverb steht vor den zwei Infinitiven.'
+        },
+        {
+          question: 'Welcher Satz mit „sehen“ ist richtig?',
+          options: ['Ich habe ihn kommen gesehen.', 'Ich habe ihn kommen sehen.', 'Ich bin ihn kommen sehen.'],
+          correctIndex: 1,
+          explanation: 'Nach „sehen“ steht ebenfalls der doppelte Infinitiv.'
+        },
+        {
+          question: 'Welche Verben bilden außer den Modalverben diese Form?',
+          options: ['gehen und fahren', 'lassen, sehen und hören', 'haben und sein'],
+          correctIndex: 1,
+          explanation: 'Ich habe sie singen hören.'
+        },
+        {
+          question: 'Welcher Satz steht im Plusquamperfekt?',
+          options: [
+            'Ich habe warten müssen.',
+            'Ich hatte warten müssen.',
+            'Ich werde warten müssen.'
+          ],
+          correctIndex: 1,
+          explanation: 'hatte + zwei Infinitive.'
+        },
+        {
+          question: 'Was ist beim Sprechen die einfachere Variante?',
+          options: ['Ich habe arbeiten müssen.', 'Ich musste arbeiten.', 'Ich bin arbeiten gemusst.'],
+          correctIndex: 1,
+          explanation: 'Das Präteritum ist kürzer und sehr üblich.'
+        },
+        {
+          question: 'Wo steht das Hilfsverb im Hauptsatz?',
+          options: ['am Ende', 'auf Position 2', 'zwischen den Infinitiven'],
+          correctIndex: 1,
+          explanation: 'Die zwei Infinitive stehen am Satzende.'
+        },
+        {
+          question: 'Welcher Satz ist Zukunft, kein Perfekt?',
+          options: [
+            'Ich habe arbeiten müssen.',
+            'Ich werde arbeiten müssen.',
+            'Ich hatte arbeiten müssen.'
+          ],
+          correctIndex: 1,
+          explanation: 'Mit „werden“ spricht man über die Zukunft.'
+        },
+        {
+          question: 'Welcher Satz mit einem trennbaren Verb ist richtig?',
+          options: [
+            'Sie hat den Antrag aus füllen müssen.',
+            'Sie hat den Antrag ausfüllen müssen.',
+            'Sie hat den Antrag ausgefüllt müssen.'
+          ],
+          correctIndex: 1,
+          explanation: 'Der Infinitiv bleibt am Ende ein Wort.'
         }
       ],
       sentenceBuild: [
@@ -8064,14 +8357,69 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Sag: Jemand hat dein Handy repariert. (mit „lassen“, im Perfekt)',
           correctAnswer: 'Ich habe mein Handy reparieren lassen.',
           explanation: '„lassen“ bildet den doppelten Infinitiv: reparieren lassen.'
+        },
+        {
+          prompt: 'Sag im Perfekt mit doppeltem Infinitiv: Du musstest gestern lange arbeiten.',
+          correctAnswer: 'Ich habe gestern lange arbeiten müssen.',
+          explanation: 'haben + arbeiten + müssen.'
+        },
+        {
+          prompt: 'Sag im Perfekt mit doppeltem Infinitiv: Ihr musstet am Bahnhof warten.',
+          correctAnswer: 'Wir haben am Bahnhof warten müssen.',
+          explanation: 'Die zwei Infinitive stehen am Ende.'
+        },
+        {
+          prompt: 'Sag im Perfekt: Du musstest zum Arzt gehen.',
+          correctAnswer: 'Ich habe zum Arzt gehen müssen.',
+          explanation: 'Auch bei „gehen“ steht hier „haben“.'
+        },
+        {
+          prompt: 'Sag im Perfekt ohne zweites Verb: Du wolltest das nicht.',
+          correctAnswer: 'Das habe ich nicht gewollt.',
+          explanation: 'Ohne zweites Verb steht das Partizip „gewollt“.'
+        },
+        {
+          prompt: 'Sag mit „sehen“ im Perfekt: Du hast ihn kommen sehen.',
+          correctAnswer: 'Ich habe ihn kommen sehen.',
+          explanation: 'Nach „sehen“ steht der doppelte Infinitiv.'
+        },
+        {
+          prompt: 'Bau den Nebensatz mit „weil“: ich / arbeiten müssen (Perfekt).',
+          correctAnswer: 'weil ich habe arbeiten müssen',
+          explanation: 'Im Nebensatz steht das Hilfsverb vor den zwei Infinitiven.'
+        },
+        {
+          prompt: 'Sag im Plusquamperfekt: Du musstest den ganzen Tag warten.',
+          correctAnswer: 'Ich hatte den ganzen Tag warten müssen.',
+          explanation: 'hatte + warten + müssen.'
+        },
+        {
+          prompt: 'Sag einfacher im Präteritum: Ich habe gestern arbeiten müssen.',
+          correctAnswer: 'Ich musste gestern arbeiten.',
+          explanation: 'Beim Sprechen ist das Präteritum die normale Wahl.'
         }
       ]
     },
     reviewCards: [
       { front: 'Modalverb im Perfekt', back: 'haben + Infinitiv + Modalverb im Infinitiv' },
-      { front: 'Die einfachere Variante', back: 'Ich musste arbeiten.' }
+      { front: 'Die einfachere Variante', back: 'Ich musste arbeiten.' },
+      { front: 'Reihenfolge', back: 'Erst das Hauptverb, dann das Modalverb: arbeiten müssen.' },
+      { front: 'Infinitiv oder Partizip?', back: 'Zweites Verb da → Infinitiv. Modalverb allein → gewollt, gekonnt, gemusst.' },
+      { front: 'Hilfsverb', back: 'Immer haben — auch bei gehen, fahren, kommen.' },
+      { front: 'Auch mit lassen', back: 'Ich habe mein Fahrrad reparieren lassen.' },
+      { front: 'Auch mit sehen und hören', back: 'Ich habe ihn kommen sehen. Ich habe sie singen hören.' },
+      { front: 'Nebensatz — die Ausnahme', back: '..., weil ich habe arbeiten müssen. — Hilfsverb VOR den Infinitiven.' },
+      { front: 'Plusquamperfekt', back: 'Ich hatte warten müssen.' },
+      { front: 'Trennbares Verb', back: 'Sie hat den Antrag ausfüllen müssen. — am Ende ein Wort.' },
+      { front: 'Nicht verwechseln', back: 'Ich werde arbeiten müssen = Zukunft, kein Perfekt.' },
+      { front: 'Für die Prüfung', back: 'Erkennen reicht. Beim Sprechen sag „musste“.' }
     ],
-    relatedTopics: ['b1-lassen-brauchen-patterns', 'b1-subordinate-modal-perfect-order']
+    relatedTopics: [
+      'b1-lassen-brauchen-patterns',
+      'b1-subordinate-modal-perfect-order',
+      'b1-modal-praeteritum',
+      'b1-a2-past-tense-bridge'
+    ]
   }),
   createB1Topic({
     id: 'b1-konjunktiv-ii-polite',
