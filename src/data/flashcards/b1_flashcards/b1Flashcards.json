@@ -14116,5 +14116,6138 @@
     "formality": "neutral",
     "chapterRelevance": "A natural word pairing that makes B1 speech sound fluent — learn the whole chunk, not just the noun.",
     "memoryHook": "You break stress DOWN (ab-bauen), like taking apart a wall."
+  },
+  {
+    "id": "b1-ch02-027",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "sich an etwas erinnern",
+    "english": "to remember something",
+    "phonetics": "",
+    "audioText": "sich an etwas erinnern",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich erinnere mich gut an meine Schulzeit.",
+      "english": "I remember my school days well."
+    },
+    "example2": {
+      "german": "Erinnerst du dich noch an unseren ersten Urlaub?",
+      "english": "Do you still remember our first holiday?"
+    },
+    "synonyms": [
+      "sich entsinnen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Reflexive + fixed preposition: sich erinnern AN + accusative.",
+    "commonMistake": "It is 'an' + accusative, not 'von'. And it is reflexive: sich erinnern.",
+    "tags": [
+      "B1",
+      "collocation",
+      "past"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Telling stories about the past — the natural verb+noun chunks for narration.",
+    "memoryHook": "You turn your mind ON (an) a memory."
+  },
+  {
+    "id": "b1-ch02-028",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Erinnerung wecken",
+    "english": "to evoke a memory",
+    "phonetics": "",
+    "audioText": "eine Erinnerung wecken",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Dieses Lied weckt schöne Erinnerungen.",
+      "english": "This song evokes lovely memories."
+    },
+    "example2": {
+      "german": "Der Geruch weckte alte Erinnerungen an zu Hause.",
+      "english": "The smell brought back old memories of home."
+    },
+    "synonyms": [
+      "hervorrufen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'wecken' (to wake) is the standard verb for bringing a memory to life.",
+    "commonMistake": "Memories are 'geweckt' (woken), not 'gemacht'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "past"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Telling stories about the past — the natural verb+noun chunks for narration.",
+    "memoryHook": "A memory sleeps until something WAKES (weckt) it."
+  },
+  {
+    "id": "b1-ch02-029",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "aus Fehlern lernen",
+    "english": "to learn from mistakes",
+    "phonetics": "",
+    "audioText": "aus Fehlern lernen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Man sollte aus seinen Fehlern lernen.",
+      "english": "One should learn from one's mistakes."
+    },
+    "example2": {
+      "german": "Aus diesem Fehler habe ich viel gelernt.",
+      "english": "I learned a lot from this mistake."
+    },
+    "synonyms": [
+      "Lehren ziehen aus"
+    ],
+    "antonyms": [],
+    "grammarTip": "Fixed: 'aus' + dative Fehlern (dative plural adds -n).",
+    "commonMistake": "It is 'aus Fehlern', not 'von Fehlern'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "past"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Telling stories about the past — the natural verb+noun chunks for narration."
+  },
+  {
+    "id": "b1-ch02-030",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "den Kontakt halten",
+    "english": "to keep in touch",
+    "phonetics": "",
+    "audioText": "den Kontakt halten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Wir haben über die Jahre den Kontakt gehalten.",
+      "english": "We kept in touch over the years."
+    },
+    "example2": {
+      "german": "Trotz der Entfernung halten sie engen Kontakt.",
+      "english": "Despite the distance they stay in close contact."
+    },
+    "synonyms": [
+      "in Verbindung bleiben"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Kontakt halten mit' + dative. Opposite: den Kontakt verlieren.",
+    "commonMistake": "You 'halten' (hold/keep) contact, you do not 'bleiben' it.",
+    "tags": [
+      "B1",
+      "collocation",
+      "past"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Telling stories about the past — the natural verb+noun chunks for narration."
+  },
+  {
+    "id": "b1-ch02-031",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "den Kontakt verlieren",
+    "english": "to lose contact",
+    "phonetics": "",
+    "audioText": "den Kontakt verlieren",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Nach der Schule haben wir den Kontakt verloren.",
+      "english": "After school we lost contact."
+    },
+    "example2": {
+      "german": "Ich möchte den Kontakt zu dir nicht verlieren.",
+      "english": "I do not want to lose contact with you."
+    },
+    "synonyms": [
+      "sich aus den Augen verlieren"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Kontakt verlieren zu' + dative. Perfekt: hat verloren.",
+    "commonMistake": "Contact is 'verloren', and the person takes 'zu' + dative.",
+    "tags": [
+      "B1",
+      "collocation",
+      "past"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Telling stories about the past — the natural verb+noun chunks for narration."
+  },
+  {
+    "id": "b1-ch02-032",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Freundschaft schließen",
+    "english": "to make a friendship",
+    "phonetics": "",
+    "audioText": "eine Freundschaft schließen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Im Urlaub haben wir neue Freundschaften geschlossen.",
+      "english": "On holiday we made new friendships."
+    },
+    "example2": {
+      "german": "Sie schloss schnell Freundschaft mit den Nachbarn.",
+      "english": "She quickly made friends with the neighbours."
+    },
+    "synonyms": [
+      "Freunde werden"
+    ],
+    "antonyms": [],
+    "grammarTip": "Friendships are 'geschlossen' (from schließen).",
+    "commonMistake": "Friendships are 'geschlossen', not 'gemacht'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "past"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Telling stories about the past — the natural verb+noun chunks for narration."
+  },
+  {
+    "id": "b1-ch02-033",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Eindruck hinterlassen",
+    "english": "to leave an impression",
+    "phonetics": "",
+    "audioText": "einen Eindruck hinterlassen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Der Film hat einen bleibenden Eindruck hinterlassen.",
+      "english": "The film left a lasting impression."
+    },
+    "example2": {
+      "german": "Sie hat bei allen einen guten Eindruck hinterlassen.",
+      "english": "She left a good impression on everyone."
+    },
+    "synonyms": [
+      "Spuren hinterlassen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'hinterlassen' (inseparable) = to leave behind.",
+    "commonMistake": "To leave an impression is 'hinterlassen', not just 'lassen'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "past"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Telling stories about the past — the natural verb+noun chunks for narration."
+  },
+  {
+    "id": "b1-ch02-034",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Entscheidung bereuen",
+    "english": "to regret a decision",
+    "phonetics": "",
+    "audioText": "eine Entscheidung bereuen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich bereue diese Entscheidung bis heute.",
+      "english": "I regret this decision to this day."
+    },
+    "example2": {
+      "german": "Er hat es nie bereut, ausgewandert zu sein.",
+      "english": "He never regretted emigrating."
+    },
+    "synonyms": [
+      "bedauern"
+    ],
+    "antonyms": [],
+    "grammarTip": "'bereuen' takes an accusative object or a zu-clause.",
+    "commonMistake": "'bereuen' means to regret; do not confuse with 'bedauern' (to be sorry about, more formal).",
+    "tags": [
+      "B1",
+      "collocation",
+      "past"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Telling stories about the past — the natural verb+noun chunks for narration."
+  },
+  {
+    "id": "b1-ch02-035",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Kindheit verbringen",
+    "english": "to spend a childhood",
+    "phonetics": "",
+    "audioText": "eine Kindheit verbringen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Sie hat ihre Kindheit auf dem Land verbracht.",
+      "english": "She spent her childhood in the countryside."
+    },
+    "example2": {
+      "german": "Wir verbrachten eine glückliche Kindheit zusammen.",
+      "english": "We spent a happy childhood together."
+    },
+    "synonyms": [
+      "aufwachsen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Like Zeit verbringen — periods of life are 'verbracht'.",
+    "commonMistake": "Childhood you 'verbringen', not 'ausgeben'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "past"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Telling stories about the past — the natural verb+noun chunks for narration."
+  },
+  {
+    "id": "b1-ch02-036",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "in Erinnerungen schwelgen",
+    "english": "to reminisce",
+    "phonetics": "",
+    "audioText": "in Erinnerungen schwelgen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Beim Fotoalbum schwelgen wir gern in Erinnerungen.",
+      "english": "With the photo album we love to reminisce."
+    },
+    "example2": {
+      "german": "Die alten Freunde schwelgten den ganzen Abend in Erinnerungen.",
+      "english": "The old friends reminisced all evening."
+    },
+    "synonyms": [
+      "sich erinnern"
+    ],
+    "antonyms": [],
+    "grammarTip": "'schwelgen in' + dative = to indulge/wallow in.",
+    "commonMistake": "A slightly poetic but common B1+ chunk; 'in' takes dative here.",
+    "tags": [
+      "B1",
+      "collocation",
+      "past"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Telling stories about the past — the natural verb+noun chunks for narration."
+  },
+  {
+    "id": "b1-ch02-037",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine wichtige Rolle spielen",
+    "english": "to play an important role",
+    "phonetics": "",
+    "audioText": "eine wichtige Rolle spielen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Die Familie spielte in seinem Leben eine wichtige Rolle.",
+      "english": "Family played an important role in his life."
+    },
+    "example2": {
+      "german": "Der Zufall hat dabei eine wichtige Rolle gespielt.",
+      "english": "Chance played an important role in it."
+    },
+    "synonyms": [
+      "von Bedeutung sein"
+    ],
+    "antonyms": [],
+    "grammarTip": "Figurative 'eine Rolle spielen' = to matter; adjective declines after 'eine'.",
+    "commonMistake": "Roles are 'gespielt', and importance uses this fixed image.",
+    "tags": [
+      "B1",
+      "collocation",
+      "past"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Telling stories about the past — the natural verb+noun chunks for narration."
+  },
+  {
+    "id": "b1-ch02-038",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Erfolg haben",
+    "english": "to be successful",
+    "phonetics": "",
+    "audioText": "Erfolg haben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Mit viel Fleiß hatte sie großen Erfolg.",
+      "english": "With a lot of diligence she had great success."
+    },
+    "example2": {
+      "german": "Nicht jeder Versuch hat Erfolg.",
+      "english": "Not every attempt is successful."
+    },
+    "synonyms": [
+      "erfolgreich sein"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Erfolg haben' = to succeed; 'erfolgreich sein' is the adjective form.",
+    "commonMistake": "Success you 'haben'; 'Erfolg machen' is wrong.",
+    "tags": [
+      "B1",
+      "collocation",
+      "past"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Telling stories about the past — the natural verb+noun chunks for narration."
+  },
+  {
+    "id": "b1-ch03-021",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Pläne schmieden",
+    "english": "to make plans",
+    "phonetics": "",
+    "audioText": "Pläne schmieden",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Wir schmieden schon Pläne für den Sommer.",
+      "english": "We are already making plans for the summer."
+    },
+    "example2": {
+      "german": "Zusammen schmiedeten sie große Zukunftspläne.",
+      "english": "Together they made big plans for the future."
+    },
+    "synonyms": [
+      "Pläne machen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Idiomatic: plans are 'geschmiedet' (forged, like metal).",
+    "commonMistake": "Plans are 'geschmiedet' or 'gemacht'; 'schmieden' sounds more ambitious.",
+    "tags": [
+      "B1",
+      "collocation",
+      "future"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Talking about plans and goals — the chunks that sound intentional, not word-for-word.",
+    "memoryHook": "You FORGE (schmieden) plans like a blacksmith."
+  },
+  {
+    "id": "b1-ch03-022",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "ein Ziel erreichen",
+    "english": "to reach a goal",
+    "phonetics": "",
+    "audioText": "ein Ziel erreichen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Mit Disziplin kann man jedes Ziel erreichen.",
+      "english": "With discipline you can reach any goal."
+    },
+    "example2": {
+      "german": "Sie hat ihr Ziel schneller erreicht als gedacht.",
+      "english": "She reached her goal faster than expected."
+    },
+    "synonyms": [
+      "ein Ziel verwirklichen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Goals are 'erreicht' (from erreichen).",
+    "commonMistake": "Goals are 'erreicht', not 'angekommen'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "future"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Talking about plans and goals — the chunks that sound intentional, not word-for-word."
+  },
+  {
+    "id": "b1-ch03-023",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "sich ein Ziel setzen",
+    "english": "to set oneself a goal",
+    "phonetics": "",
+    "audioText": "sich ein Ziel setzen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Setz dir realistische Ziele.",
+      "english": "Set yourself realistic goals."
+    },
+    "example2": {
+      "german": "Ich habe mir für dieses Jahr ein klares Ziel gesetzt.",
+      "english": "I set myself a clear goal for this year."
+    },
+    "synonyms": [
+      "ein Ziel anstreben"
+    ],
+    "antonyms": [],
+    "grammarTip": "Reflexive dative: sich (dat) ein Ziel setzen.",
+    "commonMistake": "You 'setzen' (set) a goal for yourself; note the reflexive dative 'mir/dir'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "future"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Talking about plans and goals — the chunks that sound intentional, not word-for-word."
+  },
+  {
+    "id": "b1-ch03-024",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Traum verwirklichen",
+    "english": "to fulfil a dream",
+    "phonetics": "",
+    "audioText": "einen Traum verwirklichen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Mit dem eigenen Café hat sie sich einen Traum verwirklicht.",
+      "english": "With her own café she fulfilled a dream."
+    },
+    "example2": {
+      "german": "Er arbeitet hart, um seinen Traum zu verwirklichen.",
+      "english": "He works hard to make his dream come true."
+    },
+    "synonyms": [
+      "wahr werden lassen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'verwirklichen' = to make real (wirklich).",
+    "commonMistake": "Dreams are 'verwirklicht'; 'einen Traum machen' is wrong.",
+    "tags": [
+      "B1",
+      "collocation",
+      "future"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Talking about plans and goals — the chunks that sound intentional, not word-for-word."
+  },
+  {
+    "id": "b1-ch03-025",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Fortschritte machen",
+    "english": "to make progress",
+    "phonetics": "",
+    "audioText": "Fortschritte machen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Du machst wirklich große Fortschritte im Deutschen.",
+      "english": "You are really making great progress in German."
+    },
+    "example2": {
+      "german": "Das Projekt macht langsam Fortschritte.",
+      "english": "The project is slowly making progress."
+    },
+    "synonyms": [
+      "vorankommen",
+      "sich verbessern"
+    ],
+    "antonyms": [],
+    "grammarTip": "Usually plural 'Fortschritte machen'.",
+    "commonMistake": "Progress you 'machen'; the noun is usually plural here.",
+    "tags": [
+      "B1",
+      "collocation",
+      "future"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Talking about plans and goals — the chunks that sound intentional, not word-for-word."
+  },
+  {
+    "id": "b1-ch03-026",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Prioritäten setzen",
+    "english": "to set priorities",
+    "phonetics": "",
+    "audioText": "Prioritäten setzen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Man muss klare Prioritäten setzen.",
+      "english": "You have to set clear priorities."
+    },
+    "example2": {
+      "german": "Sie setzt die Familie an erste Stelle.",
+      "english": "She puts family first."
+    },
+    "synonyms": [
+      "Schwerpunkte setzen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Prioritäten setzen' = to prioritise.",
+    "commonMistake": "Priorities are 'gesetzt' (set), not 'gemacht'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "future"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Talking about plans and goals — the chunks that sound intentional, not word-for-word."
+  },
+  {
+    "id": "b1-ch03-027",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Chancen nutzen",
+    "english": "to seize opportunities",
+    "phonetics": "",
+    "audioText": "Chancen nutzen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Nutze die Chance, solange du kannst.",
+      "english": "Seize the opportunity while you can."
+    },
+    "example2": {
+      "german": "Sie hat jede Chance genutzt, um zu lernen.",
+      "english": "She used every chance to learn."
+    },
+    "synonyms": [
+      "eine Gelegenheit ergreifen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'eine Chance nutzen' = to take advantage of.",
+    "commonMistake": "Opportunities you 'nutzen' (use); 'eine Chance nehmen' is wrong.",
+    "tags": [
+      "B1",
+      "collocation",
+      "future"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Talking about plans and goals — the chunks that sound intentional, not word-for-word."
+  },
+  {
+    "id": "b1-ch03-028",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Entschluss fassen",
+    "english": "to make a resolution",
+    "phonetics": "",
+    "audioText": "einen Entschluss fassen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Endlich hat er den Entschluss gefasst, umzuziehen.",
+      "english": "He finally made the decision to move."
+    },
+    "example2": {
+      "german": "Wir haben den festen Entschluss gefasst aufzuhören.",
+      "english": "We made the firm decision to stop."
+    },
+    "synonyms": [
+      "sich entschließen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Fixed: 'einen Entschluss fassen' (to grasp a resolution).",
+    "commonMistake": "A resolution is 'gefasst' (grasped), not 'gemacht'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "future"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Talking about plans and goals — the chunks that sound intentional, not word-for-word."
+  },
+  {
+    "id": "b1-ch03-029",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "etwas in Angriff nehmen",
+    "english": "to tackle something",
+    "phonetics": "",
+    "audioText": "etwas in Angriff nehmen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Wir sollten das Problem endlich in Angriff nehmen.",
+      "english": "We should finally tackle the problem."
+    },
+    "example2": {
+      "german": "Sie nahm die Aufgabe mutig in Angriff.",
+      "english": "She tackled the task bravely."
+    },
+    "synonyms": [
+      "anpacken",
+      "beginnen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Idiomatic: 'in Angriff nehmen' = to set about doing.",
+    "commonMistake": "Tasks are taken 'in Angriff'; it means to start energetically.",
+    "tags": [
+      "B1",
+      "collocation",
+      "future"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Talking about plans and goals — the chunks that sound intentional, not word-for-word."
+  },
+  {
+    "id": "b1-ch03-030",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "die Zukunft planen",
+    "english": "to plan the future",
+    "phonetics": "",
+    "audioText": "die Zukunft planen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Junge Leute planen ihre Zukunft oft genau.",
+      "english": "Young people often plan their future carefully."
+    },
+    "example2": {
+      "german": "Es ist schwer, die Zukunft genau zu planen.",
+      "english": "It is hard to plan the future exactly."
+    },
+    "synonyms": [
+      "vorausplanen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Simple verb+noun; 'planen' takes an accusative object.",
+    "commonMistake": "Straightforward, but pairs naturally with 'genau/sorgfältig'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "future"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Talking about plans and goals — the chunks that sound intentional, not word-for-word."
+  },
+  {
+    "id": "b1-ch03-031",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "auf etwas hinarbeiten",
+    "english": "to work towards something",
+    "phonetics": "",
+    "audioText": "auf etwas hinarbeiten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Sie arbeitet seit Jahren auf diesen Abschluss hin.",
+      "english": "She has been working towards this degree for years."
+    },
+    "example2": {
+      "german": "Wir arbeiten alle auf dasselbe Ziel hin.",
+      "english": "We are all working towards the same goal."
+    },
+    "synonyms": [
+      "anstreben"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'hinarbeiten auf' + accusative.",
+    "commonMistake": "Fixed 'auf ... hin', accusative for the goal.",
+    "tags": [
+      "B1",
+      "collocation",
+      "future"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Talking about plans and goals — the chunks that sound intentional, not word-for-word."
+  },
+  {
+    "id": "b1-ch03-032",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Verantwortung tragen",
+    "english": "to bear responsibility",
+    "phonetics": "",
+    "audioText": "Verantwortung tragen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Als Chefin trägt sie viel Verantwortung.",
+      "english": "As a boss she bears a lot of responsibility."
+    },
+    "example2": {
+      "german": "Wir alle tragen Verantwortung für die Umwelt.",
+      "english": "We all bear responsibility for the environment."
+    },
+    "synonyms": [
+      "haften"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Verantwortung tragen' (bear) vs 'übernehmen' (take on).",
+    "commonMistake": "Responsibility you 'tragen' (carry) or 'übernehmen'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "future"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Talking about plans and goals — the chunks that sound intentional, not word-for-word."
+  },
+  {
+    "id": "b1-ch04-021",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "seine Meinung äußern",
+    "english": "to express one's opinion",
+    "phonetics": "",
+    "audioText": "seine Meinung äußern",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Jeder darf hier seine Meinung frei äußern.",
+      "english": "Everyone may freely express their opinion here."
+    },
+    "example2": {
+      "german": "Sie äußerte ihre Meinung sehr deutlich.",
+      "english": "She expressed her opinion very clearly."
+    },
+    "synonyms": [
+      "seine Meinung sagen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'äußern' = to voice; takes an accusative object.",
+    "commonMistake": "Opinions are 'geäußert' (voiced); do not say 'eine Meinung sagen'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "opinion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Giving opinions with the right verb partner instead of translating from English."
+  },
+  {
+    "id": "b1-ch04-022",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Meinung vertreten",
+    "english": "to hold a view",
+    "phonetics": "",
+    "audioText": "eine Meinung vertreten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Er vertritt eine sehr klare Meinung dazu.",
+      "english": "He holds a very clear view on it."
+    },
+    "example2": {
+      "german": "In diesem Punkt vertreten wir dieselbe Meinung.",
+      "english": "On this point we hold the same view."
+    },
+    "synonyms": [
+      "einen Standpunkt vertreten"
+    ],
+    "antonyms": [],
+    "grammarTip": "'vertreten' = to represent/hold a position.",
+    "commonMistake": "Views are 'vertreten', not 'gehalten'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "opinion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Giving opinions with the right verb partner instead of translating from English."
+  },
+  {
+    "id": "b1-ch04-023",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Stellung nehmen",
+    "english": "to take a position",
+    "phonetics": "",
+    "audioText": "Stellung nehmen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Der Politiker wollte dazu keine Stellung nehmen.",
+      "english": "The politician did not want to comment on it."
+    },
+    "example2": {
+      "german": "Bitte nehmen Sie zu diesem Vorschlag Stellung.",
+      "english": "Please comment on this proposal."
+    },
+    "synonyms": [
+      "sich äußern zu"
+    ],
+    "antonyms": [],
+    "grammarTip": "Fixed: 'Stellung nehmen zu' + dative.",
+    "commonMistake": "'Stellung nehmen zu' + dative — a formal 'to comment on'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "opinion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Giving opinions with the right verb partner instead of translating from English."
+  },
+  {
+    "id": "b1-ch04-024",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Kritik üben",
+    "english": "to criticise",
+    "phonetics": "",
+    "audioText": "Kritik üben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Viele üben Kritik an der neuen Regel.",
+      "english": "Many criticise the new rule."
+    },
+    "example2": {
+      "german": "Er übte scharfe Kritik an dem Plan.",
+      "english": "He sharply criticised the plan."
+    },
+    "synonyms": [
+      "kritisieren",
+      "bemängeln"
+    ],
+    "antonyms": [],
+    "grammarTip": "Fixed: 'Kritik üben an' + dative.",
+    "commonMistake": "Criticism is 'geübt' (practised), with 'an' + dative — not 'machen'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "opinion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Giving opinions with the right verb partner instead of translating from English."
+  },
+  {
+    "id": "b1-ch04-025",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "jemandem zustimmen",
+    "english": "to agree with someone",
+    "phonetics": "",
+    "audioText": "jemandem zustimmen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "In diesem Punkt stimme ich dir völlig zu.",
+      "english": "On this point I completely agree with you."
+    },
+    "example2": {
+      "german": "Die meisten stimmten dem Vorschlag zu.",
+      "english": "Most agreed with the proposal."
+    },
+    "synonyms": [
+      "einverstanden sein",
+      "beipflichten"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'zustimmen' + dative person or thing.",
+    "commonMistake": "'zustimmen' takes the DATIVE, not accusative: ich stimme DIR zu.",
+    "tags": [
+      "B1",
+      "collocation",
+      "opinion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Giving opinions with the right verb partner instead of translating from English."
+  },
+  {
+    "id": "b1-ch04-026",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "etwas in Frage stellen",
+    "english": "to question something",
+    "phonetics": "",
+    "audioText": "etwas in Frage stellen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Niemand stellt seine Ehrlichkeit in Frage.",
+      "english": "No one questions his honesty."
+    },
+    "example2": {
+      "german": "Die Studie stellt diese Theorie in Frage.",
+      "english": "The study calls this theory into question."
+    },
+    "synonyms": [
+      "anzweifeln",
+      "bezweifeln"
+    ],
+    "antonyms": [],
+    "grammarTip": "Idiomatic: 'in Frage stellen' = to cast doubt on.",
+    "commonMistake": "It means to doubt, not to ask a question.",
+    "tags": [
+      "B1",
+      "collocation",
+      "opinion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Giving opinions with the right verb partner instead of translating from English."
+  },
+  {
+    "id": "b1-ch04-027",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Kompromiss finden",
+    "english": "to find a compromise",
+    "phonetics": "",
+    "audioText": "einen Kompromiss finden",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Am Ende fanden beide Seiten einen Kompromiss.",
+      "english": "In the end both sides found a compromise."
+    },
+    "example2": {
+      "german": "Wir müssen einen fairen Kompromiss finden.",
+      "english": "We have to find a fair compromise."
+    },
+    "synonyms": [
+      "sich einigen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'einen Kompromiss finden/schließen/eingehen'.",
+    "commonMistake": "Compromises are 'gefunden' or 'geschlossen', not 'gemacht'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "opinion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Giving opinions with the right verb partner instead of translating from English."
+  },
+  {
+    "id": "b1-ch04-028",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Gründe nennen",
+    "english": "to give reasons",
+    "phonetics": "",
+    "audioText": "Gründe nennen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Kannst du mir gute Gründe dafür nennen?",
+      "english": "Can you give me good reasons for it?"
+    },
+    "example2": {
+      "german": "Sie nannte mehrere Gründe für ihre Entscheidung.",
+      "english": "She gave several reasons for her decision."
+    },
+    "synonyms": [
+      "Gründe angeben",
+      "begründen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Gründe nennen/angeben' = to state reasons.",
+    "commonMistake": "Reasons are 'genannt' or 'angegeben'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "opinion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Giving opinions with the right verb partner instead of translating from English."
+  },
+  {
+    "id": "b1-ch04-029",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "zu dem Schluss kommen",
+    "english": "to reach the conclusion",
+    "phonetics": "",
+    "audioText": "zu dem Schluss kommen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich bin zu dem Schluss gekommen, dass es sich lohnt.",
+      "english": "I came to the conclusion that it is worth it."
+    },
+    "example2": {
+      "german": "Die Experten kamen zu dem gleichen Schluss.",
+      "english": "The experts reached the same conclusion."
+    },
+    "synonyms": [
+      "schlussfolgern"
+    ],
+    "antonyms": [],
+    "grammarTip": "Fixed: 'zu dem Schluss kommen, dass ...'; Perfekt with sein.",
+    "commonMistake": "Conclusions you 'kommen zu' (come to), Perfekt with sein.",
+    "tags": [
+      "B1",
+      "collocation",
+      "opinion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Giving opinions with the right verb partner instead of translating from English."
+  },
+  {
+    "id": "b1-ch04-030",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Bedenken äußern",
+    "english": "to voice concerns",
+    "phonetics": "",
+    "audioText": "Bedenken äußern",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Einige Eltern äußerten Bedenken gegen den Plan.",
+      "english": "Some parents voiced concerns about the plan."
+    },
+    "example2": {
+      "german": "Sie äußerte Bedenken, ob das funktioniert.",
+      "english": "She voiced doubts about whether it would work."
+    },
+    "synonyms": [
+      "Zweifel äußern"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Bedenken' is plural here; pairs with 'äußern/haben'.",
+    "commonMistake": "Concerns are 'geäußert' (voiced).",
+    "tags": [
+      "B1",
+      "collocation",
+      "opinion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Giving opinions with the right verb partner instead of translating from English."
+  },
+  {
+    "id": "b1-ch04-031",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "recht haben",
+    "english": "to be right",
+    "phonetics": "",
+    "audioText": "recht haben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Da hast du völlig recht.",
+      "english": "You are completely right there."
+    },
+    "example2": {
+      "german": "Am Ende hat sie recht behalten.",
+      "english": "In the end she turned out to be right."
+    },
+    "synonyms": [
+      "im Recht sein"
+    ],
+    "antonyms": [],
+    "grammarTip": "'recht haben' = to be right; 'recht behalten' = to turn out right.",
+    "commonMistake": "You 'haben' recht (have it), you are not 'sein' right.",
+    "tags": [
+      "B1",
+      "collocation",
+      "opinion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Giving opinions with the right verb partner instead of translating from English."
+  },
+  {
+    "id": "b1-ch04-032",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Vorschlag machen",
+    "english": "to make a suggestion",
+    "phonetics": "",
+    "audioText": "einen Vorschlag machen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Darf ich einen Vorschlag machen?",
+      "english": "May I make a suggestion?"
+    },
+    "example2": {
+      "german": "Sie machte einen konstruktiven Vorschlag.",
+      "english": "She made a constructive suggestion."
+    },
+    "synonyms": [
+      "vorschlagen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Suggestions are 'gemacht' — one of the few nouns that really uses machen.",
+    "commonMistake": "Here 'machen' is correct: einen Vorschlag machen.",
+    "tags": [
+      "B1",
+      "collocation",
+      "opinion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Giving opinions with the right verb partner instead of translating from English."
+  },
+  {
+    "id": "b1-ch05-021",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "sich um eine Stelle bewerben",
+    "english": "to apply for a job",
+    "phonetics": "",
+    "audioText": "sich um eine Stelle bewerben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich habe mich um eine Stelle als Ingenieur beworben.",
+      "english": "I applied for a job as an engineer."
+    },
+    "example2": {
+      "german": "Sie bewirbt sich um eine neue Position.",
+      "english": "She is applying for a new position."
+    },
+    "synonyms": [
+      "sich um eine Stelle bewerben"
+    ],
+    "antonyms": [],
+    "grammarTip": "Reflexive: 'sich bewerben um' + accusative.",
+    "commonMistake": "It is 'sich bewerben um' + accusative, and it is reflexive.",
+    "tags": [
+      "B1",
+      "collocation",
+      "work"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Workplace German — the pairings you need in an office or interview."
+  },
+  {
+    "id": "b1-ch05-022",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "ein Praktikum machen",
+    "english": "to do an internship",
+    "phonetics": "",
+    "audioText": "ein Praktikum machen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Nach dem Studium macht er ein Praktikum.",
+      "english": "After his studies he is doing an internship."
+    },
+    "example2": {
+      "german": "Ich habe ein Praktikum bei einer Bank gemacht.",
+      "english": "I did an internship at a bank."
+    },
+    "synonyms": [
+      "ein Praktikum absolvieren"
+    ],
+    "antonyms": [],
+    "grammarTip": "Internships are 'gemacht' or 'absolviert'.",
+    "commonMistake": "Internships you 'machen' or 'absolvieren'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "work"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Workplace German — the pairings you need in an office or interview."
+  },
+  {
+    "id": "b1-ch05-023",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Überstunden machen",
+    "english": "to work overtime",
+    "phonetics": "",
+    "audioText": "Überstunden machen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Diese Woche muss ich viele Überstunden machen.",
+      "english": "This week I have to work a lot of overtime."
+    },
+    "example2": {
+      "german": "Er macht ungern Überstunden.",
+      "english": "He does not like working overtime."
+    },
+    "synonyms": [
+      "länger arbeiten"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Überstunden' is plural; pairs with 'machen'.",
+    "commonMistake": "Overtime you 'machen', not 'arbeiten'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "work"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Workplace German — the pairings you need in an office or interview."
+  },
+  {
+    "id": "b1-ch05-024",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Besprechung abhalten",
+    "english": "to hold a meeting",
+    "phonetics": "",
+    "audioText": "eine Besprechung abhalten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Wir halten jeden Montag eine Besprechung ab.",
+      "english": "We hold a meeting every Monday."
+    },
+    "example2": {
+      "german": "Der Chef hielt eine kurze Besprechung ab.",
+      "english": "The boss held a short meeting."
+    },
+    "synonyms": [
+      "ein Meeting halten"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'abhalten' = to hold (an event).",
+    "commonMistake": "Meetings are 'abgehalten' or 'durchgeführt'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "work"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Workplace German — the pairings you need in an office or interview."
+  },
+  {
+    "id": "b1-ch05-025",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Kontakte knüpfen",
+    "english": "to make contacts",
+    "phonetics": "",
+    "audioText": "Kontakte knüpfen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Auf der Messe kann man gut Kontakte knüpfen.",
+      "english": "At the trade fair you can make good contacts."
+    },
+    "example2": {
+      "german": "Sie knüpfte schnell berufliche Kontakte.",
+      "english": "She quickly made professional contacts."
+    },
+    "synonyms": [
+      "Netzwerke aufbauen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Idiomatic: contacts are 'geknüpft' (tied, like threads).",
+    "commonMistake": "Contacts are 'geknüpft' (tied), not 'gemacht'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "work"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Workplace German — the pairings you need in an office or interview."
+  },
+  {
+    "id": "b1-ch05-026",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "ein Gehalt verhandeln",
+    "english": "to negotiate a salary",
+    "phonetics": "",
+    "audioText": "ein Gehalt verhandeln",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Beim Jobwechsel sollte man das Gehalt verhandeln.",
+      "english": "When changing jobs you should negotiate the salary."
+    },
+    "example2": {
+      "german": "Sie hat ein höheres Gehalt verhandelt.",
+      "english": "She negotiated a higher salary."
+    },
+    "synonyms": [
+      "über das Gehalt sprechen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'verhandeln' = to negotiate; takes an accusative object.",
+    "commonMistake": "Salaries are 'verhandelt'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "work"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Workplace German — the pairings you need in an office or interview."
+  },
+  {
+    "id": "b1-ch05-027",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Aufgabe erledigen",
+    "english": "to complete a task",
+    "phonetics": "",
+    "audioText": "eine Aufgabe erledigen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich muss noch ein paar Aufgaben erledigen.",
+      "english": "I still have to get a few tasks done."
+    },
+    "example2": {
+      "german": "Sie erledigt ihre Aufgaben immer zuverlässig.",
+      "english": "She always completes her tasks reliably."
+    },
+    "synonyms": [
+      "eine Aufgabe bewältigen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'erledigen' = to get done/deal with.",
+    "commonMistake": "Tasks are 'erledigt', not 'gefertig'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "work"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Workplace German — the pairings you need in an office or interview."
+  },
+  {
+    "id": "b1-ch05-028",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Frist einhalten",
+    "english": "to meet a deadline",
+    "phonetics": "",
+    "audioText": "eine Frist einhalten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Es ist wichtig, die Frist einzuhalten.",
+      "english": "It is important to meet the deadline."
+    },
+    "example2": {
+      "german": "Wir haben die Frist knapp eingehalten.",
+      "english": "We just met the deadline."
+    },
+    "synonyms": [
+      "termingerecht liefern"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'einhalten' = to keep to.",
+    "commonMistake": "Deadlines are 'eingehalten' (kept), not 'getroffen'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "work"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Workplace German — the pairings you need in an office or interview."
+  },
+  {
+    "id": "b1-ch05-029",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Feierabend machen",
+    "english": "to finish work",
+    "phonetics": "",
+    "audioText": "Feierabend machen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich mache heute früher Feierabend.",
+      "english": "I am finishing work earlier today."
+    },
+    "example2": {
+      "german": "Nach acht Stunden macht sie Feierabend.",
+      "english": "After eight hours she finishes for the day."
+    },
+    "synonyms": [
+      "Schluss machen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Idiomatic 'Feierabend machen' = to knock off work.",
+    "commonMistake": "'Feierabend' is the end of the workday; you 'machen' it.",
+    "tags": [
+      "B1",
+      "collocation",
+      "work"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Workplace German — the pairings you need in an office or interview."
+  },
+  {
+    "id": "b1-ch05-030",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "unter Druck arbeiten",
+    "english": "to work under pressure",
+    "phonetics": "",
+    "audioText": "unter Druck arbeiten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Im Krankenhaus muss man oft unter Druck arbeiten.",
+      "english": "In a hospital you often have to work under pressure."
+    },
+    "example2": {
+      "german": "Sie arbeitet gut, auch unter Druck.",
+      "english": "She works well, even under pressure."
+    },
+    "synonyms": [
+      "unter Stress stehen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'unter Druck' + dative; pairs with arbeiten/stehen.",
+    "commonMistake": "Fixed 'unter Druck', dative.",
+    "tags": [
+      "B1",
+      "collocation",
+      "work"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Workplace German — the pairings you need in an office or interview."
+  },
+  {
+    "id": "b1-ch05-031",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "sich beruflich weiterentwickeln",
+    "english": "to develop professionally",
+    "phonetics": "",
+    "audioText": "sich beruflich weiterentwickeln",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Er möchte sich beruflich weiterentwickeln.",
+      "english": "He wants to develop professionally."
+    },
+    "example2": {
+      "german": "Fortbildungen helfen, sich weiterzuentwickeln.",
+      "english": "Training courses help you develop further."
+    },
+    "synonyms": [
+      "sich fortbilden"
+    ],
+    "antonyms": [],
+    "grammarTip": "Reflexive separable 'sich weiterentwickeln'.",
+    "commonMistake": "Reflexive; 'weiter' is the separable prefix.",
+    "tags": [
+      "B1",
+      "collocation",
+      "work"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Workplace German — the pairings you need in an office or interview."
+  },
+  {
+    "id": "b1-ch05-032",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Bewerbung schreiben",
+    "english": "to write an application",
+    "phonetics": "",
+    "audioText": "eine Bewerbung schreiben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich schreibe gerade eine Bewerbung.",
+      "english": "I am writing an application right now."
+    },
+    "example2": {
+      "german": "Eine gute Bewerbung braucht Zeit.",
+      "english": "A good application takes time."
+    },
+    "synonyms": [
+      "sich bewerben"
+    ],
+    "antonyms": [],
+    "grammarTip": "'eine Bewerbung schreiben/einreichen'.",
+    "commonMistake": "Applications are 'geschrieben' or 'eingereicht'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "work"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Workplace German — the pairings you need in an office or interview."
+  },
+  {
+    "id": "b1-ch06-021",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Prüfung ablegen",
+    "english": "to sit an exam",
+    "phonetics": "",
+    "audioText": "eine Prüfung ablegen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Nächste Woche lege ich eine Prüfung ab.",
+      "english": "Next week I am sitting an exam."
+    },
+    "example2": {
+      "german": "Er hat die Prüfung erfolgreich abgelegt.",
+      "english": "He successfully sat the exam."
+    },
+    "synonyms": [
+      "eine Prüfung machen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Formal 'eine Prüfung ablegen' = to take an exam.",
+    "commonMistake": "Exams are 'abgelegt' (formal) or you 'machen' them (neutral).",
+    "tags": [
+      "B1",
+      "collocation",
+      "study"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "University and exam life — the standard academic chunks."
+  },
+  {
+    "id": "b1-ch06-022",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Prüfung bestehen",
+    "english": "to pass an exam",
+    "phonetics": "",
+    "audioText": "eine Prüfung bestehen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich hoffe, dass ich die Prüfung bestehe.",
+      "english": "I hope I pass the exam."
+    },
+    "example2": {
+      "german": "Sie hat die Prüfung mit Bestnote bestanden.",
+      "english": "She passed the exam with the top grade."
+    },
+    "synonyms": [
+      "schaffen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'bestehen' = to pass; opposite: durchfallen.",
+    "commonMistake": "To pass is 'bestehen'; do not confuse with 'bestehen aus' (to consist of).",
+    "tags": [
+      "B1",
+      "collocation",
+      "study"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "University and exam life — the standard academic chunks."
+  },
+  {
+    "id": "b1-ch06-023",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "durch eine Prüfung fallen",
+    "english": "to fail an exam",
+    "phonetics": "",
+    "audioText": "durch eine Prüfung fallen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Leider ist er durch die Prüfung gefallen.",
+      "english": "Unfortunately he failed the exam."
+    },
+    "example2": {
+      "german": "Wenn du nicht lernst, fällst du durch.",
+      "english": "If you do not study, you will fail."
+    },
+    "synonyms": [
+      "nicht bestehen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Idiomatic 'durchfallen' (separable), Perfekt with sein.",
+    "commonMistake": "To fail is 'durchfallen' — Perfekt with sein: ist durchgefallen.",
+    "tags": [
+      "B1",
+      "collocation",
+      "study"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "University and exam life — the standard academic chunks."
+  },
+  {
+    "id": "b1-ch06-024",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Kurs belegen",
+    "english": "to enrol in a course",
+    "phonetics": "",
+    "audioText": "einen Kurs belegen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich möchte einen Deutschkurs belegen.",
+      "english": "I would like to enrol in a German course."
+    },
+    "example2": {
+      "german": "Sie hat mehrere Kurse belegt.",
+      "english": "She enrolled in several courses."
+    },
+    "synonyms": [
+      "sich für einen Kurs anmelden"
+    ],
+    "antonyms": [],
+    "grammarTip": "'belegen' = to enrol in / take (a course).",
+    "commonMistake": "Courses are 'belegt', not 'genommen'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "study"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "University and exam life — the standard academic chunks."
+  },
+  {
+    "id": "b1-ch06-025",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Vorlesung besuchen",
+    "english": "to attend a lecture",
+    "phonetics": "",
+    "audioText": "eine Vorlesung besuchen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Morgens besuche ich zwei Vorlesungen.",
+      "english": "In the mornings I attend two lectures."
+    },
+    "example2": {
+      "german": "Er besucht selten Vorlesungen.",
+      "english": "He rarely attends lectures."
+    },
+    "synonyms": [
+      "an einer Vorlesung teilnehmen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'besuchen' = to attend (a class/event).",
+    "commonMistake": "Lectures you 'besuchen' (attend), not 'gehen zu' (though possible informally).",
+    "tags": [
+      "B1",
+      "collocation",
+      "study"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "University and exam life — the standard academic chunks."
+  },
+  {
+    "id": "b1-ch06-026",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Hausarbeit schreiben",
+    "english": "to write a term paper",
+    "phonetics": "",
+    "audioText": "eine Hausarbeit schreiben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Bis Ende März muss ich eine Hausarbeit schreiben.",
+      "english": "By the end of March I have to write a term paper."
+    },
+    "example2": {
+      "german": "Das Schreiben der Hausarbeit war anstrengend.",
+      "english": "Writing the term paper was exhausting."
+    },
+    "synonyms": [
+      "eine Arbeit verfassen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Hausarbeit' = academic paper, not housework here.",
+    "commonMistake": "In a study context 'Hausarbeit' means a term paper.",
+    "tags": [
+      "B1",
+      "collocation",
+      "study"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "University and exam life — the standard academic chunks."
+  },
+  {
+    "id": "b1-ch06-027",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "für eine Prüfung lernen",
+    "english": "to study for an exam",
+    "phonetics": "",
+    "audioText": "für eine Prüfung lernen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich lerne gerade für die Prüfung.",
+      "english": "I am studying for the exam right now."
+    },
+    "example2": {
+      "german": "Sie lernt jeden Tag für die Klausur.",
+      "english": "She studies for the test every day."
+    },
+    "synonyms": [
+      "sich vorbereiten auf"
+    ],
+    "antonyms": [],
+    "grammarTip": "'lernen für' + accusative; 'Klausur' is a written test.",
+    "commonMistake": "'lernen' means both to learn and to study/revise.",
+    "tags": [
+      "B1",
+      "collocation",
+      "study"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "University and exam life — the standard academic chunks."
+  },
+  {
+    "id": "b1-ch06-028",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "ein Referat halten",
+    "english": "to give a presentation",
+    "phonetics": "",
+    "audioText": "ein Referat halten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Morgen halte ich ein Referat über das Klima.",
+      "english": "Tomorrow I am giving a presentation about the climate."
+    },
+    "example2": {
+      "german": "Ihr Referat war sehr gut vorbereitet.",
+      "english": "Her presentation was very well prepared."
+    },
+    "synonyms": [
+      "einen Vortrag halten"
+    ],
+    "antonyms": [],
+    "grammarTip": "Academic talks are 'gehalten'; a 'Referat' is a student presentation.",
+    "commonMistake": "A 'Referat' (academic talk) is 'gehalten', like a Vortrag.",
+    "tags": [
+      "B1",
+      "collocation",
+      "study"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "University and exam life — the standard academic chunks."
+  },
+  {
+    "id": "b1-ch06-029",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Notizen machen",
+    "english": "to take notes",
+    "phonetics": "",
+    "audioText": "Notizen machen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Mach dir am besten Notizen.",
+      "english": "You had better take notes."
+    },
+    "example2": {
+      "german": "Während des Vortrags machte er Notizen.",
+      "english": "During the talk he took notes."
+    },
+    "synonyms": [
+      "mitschreiben"
+    ],
+    "antonyms": [],
+    "grammarTip": "'sich (dat) Notizen machen'.",
+    "commonMistake": "Notes you 'machen' (make), not 'nehmen'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "study"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "University and exam life — the standard academic chunks."
+  },
+  {
+    "id": "b1-ch06-030",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "sich auf etwas konzentrieren",
+    "english": "to concentrate on something",
+    "phonetics": "",
+    "audioText": "sich auf etwas konzentrieren",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich kann mich nicht auf das Lernen konzentrieren.",
+      "english": "I cannot concentrate on studying."
+    },
+    "example2": {
+      "german": "Konzentrier dich auf das Wesentliche.",
+      "english": "Concentrate on what is essential."
+    },
+    "synonyms": [
+      "sich fokussieren auf"
+    ],
+    "antonyms": [],
+    "grammarTip": "Reflexive + fixed 'sich konzentrieren auf' + accusative.",
+    "commonMistake": "'konzentrieren auf' + accusative, and it is reflexive.",
+    "tags": [
+      "B1",
+      "collocation",
+      "study"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "University and exam life — the standard academic chunks."
+  },
+  {
+    "id": "b1-ch06-031",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "ein Studium abschließen",
+    "english": "to complete a degree",
+    "phonetics": "",
+    "audioText": "ein Studium abschließen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Sie hat ihr Studium mit Auszeichnung abgeschlossen.",
+      "english": "She completed her degree with distinction."
+    },
+    "example2": {
+      "german": "Er will sein Studium bald abschließen.",
+      "english": "He wants to complete his degree soon."
+    },
+    "synonyms": [
+      "ein Studium beenden"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'abschließen' = to finish/conclude.",
+    "commonMistake": "Degrees are 'abgeschlossen', not 'gefertig'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "study"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "University and exam life — the standard academic chunks."
+  },
+  {
+    "id": "b1-ch06-032",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "den Stoff wiederholen",
+    "english": "to revise the material",
+    "phonetics": "",
+    "audioText": "den Stoff wiederholen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Vor der Prüfung wiederhole ich den ganzen Stoff.",
+      "english": "Before the exam I revise all the material."
+    },
+    "example2": {
+      "german": "Wir haben den Stoff gemeinsam wiederholt.",
+      "english": "We revised the material together."
+    },
+    "synonyms": [
+      "repetieren"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Stoff' here = subject matter; 'wiederholen' = to revise.",
+    "commonMistake": "'Stoff' means learning material in this context.",
+    "tags": [
+      "B1",
+      "collocation",
+      "study"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "University and exam life — the standard academic chunks."
+  },
+  {
+    "id": "b1-ch07-021",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Wohnung mieten",
+    "english": "to rent an apartment",
+    "phonetics": "",
+    "audioText": "eine Wohnung mieten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Wir möchten eine größere Wohnung mieten.",
+      "english": "We would like to rent a bigger apartment."
+    },
+    "example2": {
+      "german": "Sie hat eine Wohnung im Zentrum gemietet.",
+      "english": "She rented an apartment in the centre."
+    },
+    "synonyms": [
+      "eine Wohnung suchen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'mieten' = to rent (as tenant); 'vermieten' = to rent out.",
+    "commonMistake": "Tenant 'mietet', landlord 'vermietet' — opposite directions.",
+    "tags": [
+      "B1",
+      "collocation",
+      "housing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Renting and contracts — the fixed expressions landlords and tenants use."
+  },
+  {
+    "id": "b1-ch07-022",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Vertrag unterschreiben",
+    "english": "to sign a contract",
+    "phonetics": "",
+    "audioText": "einen Vertrag unterschreiben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Vor dem Einzug muss man den Vertrag unterschreiben.",
+      "english": "Before moving in you have to sign the contract."
+    },
+    "example2": {
+      "german": "Bitte unterschreiben Sie den Vertrag hier.",
+      "english": "Please sign the contract here."
+    },
+    "synonyms": [
+      "einen Vertrag unterzeichnen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'unterschreiben' (inseparable) = to sign.",
+    "commonMistake": "Contracts are 'unterschrieben' or 'unterzeichnet' (formal).",
+    "tags": [
+      "B1",
+      "collocation",
+      "housing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Renting and contracts — the fixed expressions landlords and tenants use."
+  },
+  {
+    "id": "b1-ch07-023",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Miete zahlen",
+    "english": "to pay rent",
+    "phonetics": "",
+    "audioText": "Miete zahlen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Die Miete zahle ich immer am Monatsanfang.",
+      "english": "I always pay the rent at the start of the month."
+    },
+    "example2": {
+      "german": "Er kann die hohe Miete kaum zahlen.",
+      "english": "He can barely pay the high rent."
+    },
+    "synonyms": [
+      "Miete überweisen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Miete zahlen' (no article needed).",
+    "commonMistake": "Rent you 'zahlen' (pay).",
+    "tags": [
+      "B1",
+      "collocation",
+      "housing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Renting and contracts — the fixed expressions landlords and tenants use."
+  },
+  {
+    "id": "b1-ch07-024",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Kaution hinterlegen",
+    "english": "to pay a deposit",
+    "phonetics": "",
+    "audioText": "eine Kaution hinterlegen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Bei Einzug muss man eine Kaution hinterlegen.",
+      "english": "When moving in you have to pay a deposit."
+    },
+    "example2": {
+      "german": "Die Kaution beträgt drei Monatsmieten.",
+      "english": "The deposit is three months' rent."
+    },
+    "synonyms": [
+      "eine Kaution zahlen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Kaution hinterlegen' = to lodge a deposit.",
+    "commonMistake": "A deposit is 'hinterlegt' (lodged), not just 'gezahlt'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "housing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Renting and contracts — the fixed expressions landlords and tenants use."
+  },
+  {
+    "id": "b1-ch07-025",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "den Vertrag kündigen",
+    "english": "to terminate the contract",
+    "phonetics": "",
+    "audioText": "den Vertrag kündigen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich möchte den Mietvertrag zum Monatsende kündigen.",
+      "english": "I would like to terminate the lease at the end of the month."
+    },
+    "example2": {
+      "german": "Sie hat den Vertrag fristgerecht gekündigt.",
+      "english": "She terminated the contract on time."
+    },
+    "synonyms": [
+      "den Vertrag auflösen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'kündigen' = to give notice / cancel a contract.",
+    "commonMistake": "'kündigen' cancels contracts; 'absagen' cancels events.",
+    "tags": [
+      "B1",
+      "collocation",
+      "housing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Renting and contracts — the fixed expressions landlords and tenants use."
+  },
+  {
+    "id": "b1-ch07-026",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Wohnung besichtigen",
+    "english": "to view an apartment",
+    "phonetics": "",
+    "audioText": "eine Wohnung besichtigen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Morgen besichtigen wir zwei Wohnungen.",
+      "english": "Tomorrow we are viewing two apartments."
+    },
+    "example2": {
+      "german": "Kann ich die Wohnung heute besichtigen?",
+      "english": "Can I view the apartment today?"
+    },
+    "synonyms": [
+      "sich eine Wohnung ansehen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'besichtigen' = to view/inspect.",
+    "commonMistake": "Viewings are 'besichtigt', not 'gesehen'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "housing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Renting and contracts — the fixed expressions landlords and tenants use."
+  },
+  {
+    "id": "b1-ch07-027",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Nebenkosten abrechnen",
+    "english": "to settle utility costs",
+    "phonetics": "",
+    "audioText": "Nebenkosten abrechnen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Einmal im Jahr werden die Nebenkosten abgerechnet.",
+      "english": "Once a year the utility costs are settled."
+    },
+    "example2": {
+      "german": "Der Vermieter rechnet die Nebenkosten ab.",
+      "english": "The landlord settles the utility costs."
+    },
+    "synonyms": [
+      "die Kosten abrechnen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'abrechnen' = to settle accounts.",
+    "commonMistake": "'Nebenkosten' are the extra utility charges on top of rent.",
+    "tags": [
+      "B1",
+      "collocation",
+      "housing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Renting and contracts — the fixed expressions landlords and tenants use."
+  },
+  {
+    "id": "b1-ch07-028",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "sich über etwas beschweren",
+    "english": "to complain about something",
+    "phonetics": "",
+    "audioText": "sich über etwas beschweren",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Die Nachbarn beschweren sich über den Lärm.",
+      "english": "The neighbours complain about the noise."
+    },
+    "example2": {
+      "german": "Ich möchte mich über die Heizung beschweren.",
+      "english": "I would like to complain about the heating."
+    },
+    "synonyms": [
+      "sich beklagen über"
+    ],
+    "antonyms": [],
+    "grammarTip": "Reflexive 'sich beschweren über' + accusative.",
+    "commonMistake": "It is reflexive and takes 'über' + accusative.",
+    "tags": [
+      "B1",
+      "collocation",
+      "housing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Renting and contracts — the fixed expressions landlords and tenants use."
+  },
+  {
+    "id": "b1-ch07-029",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Lärm verursachen",
+    "english": "to cause noise",
+    "phonetics": "",
+    "audioText": "Lärm verursachen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Die Baustelle verursacht viel Lärm.",
+      "english": "The construction site causes a lot of noise."
+    },
+    "example2": {
+      "german": "Nachts sollte man keinen Lärm verursachen.",
+      "english": "At night you should not make noise."
+    },
+    "synonyms": [
+      "Lärm machen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'verursachen' = to cause; formal-neutral.",
+    "commonMistake": "Noise you 'verursachen' (cause) or 'machen' (informal).",
+    "tags": [
+      "B1",
+      "collocation",
+      "housing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Renting and contracts — the fixed expressions landlords and tenants use."
+  },
+  {
+    "id": "b1-ch07-030",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Schaden melden",
+    "english": "to report damage",
+    "phonetics": "",
+    "audioText": "einen Schaden melden",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Bitte melden Sie den Schaden sofort.",
+      "english": "Please report the damage immediately."
+    },
+    "example2": {
+      "german": "Sie hat den Wasserschaden dem Vermieter gemeldet.",
+      "english": "She reported the water damage to the landlord."
+    },
+    "synonyms": [
+      "Schaden anzeigen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'melden' = to report; person in dative.",
+    "commonMistake": "Damage is 'gemeldet' (reported), person in dative.",
+    "tags": [
+      "B1",
+      "collocation",
+      "housing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Renting and contracts — the fixed expressions landlords and tenants use."
+  },
+  {
+    "id": "b1-ch07-031",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "den Mietvertrag verlängern",
+    "english": "to extend the lease",
+    "phonetics": "",
+    "audioText": "den Mietvertrag verlängern",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Wir möchten den Mietvertrag um ein Jahr verlängern.",
+      "english": "We would like to extend the lease by one year."
+    },
+    "example2": {
+      "german": "Der Vertrag wurde automatisch verlängert.",
+      "english": "The contract was extended automatically."
+    },
+    "synonyms": [
+      "den Vertrag erneuern"
+    ],
+    "antonyms": [],
+    "grammarTip": "'verlängern um' + accusative (by how much).",
+    "commonMistake": "Contracts are 'verlängert' (extended).",
+    "tags": [
+      "B1",
+      "collocation",
+      "housing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Renting and contracts — the fixed expressions landlords and tenants use."
+  },
+  {
+    "id": "b1-ch07-032",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "in eine Wohnung einziehen",
+    "english": "to move into an apartment",
+    "phonetics": "",
+    "audioText": "in eine Wohnung einziehen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Nächsten Monat ziehen wir in die neue Wohnung ein.",
+      "english": "Next month we are moving into the new apartment."
+    },
+    "example2": {
+      "german": "Wann ziehst du ein?",
+      "english": "When are you moving in?"
+    },
+    "synonyms": [
+      "umziehen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'einziehen', Perfekt with sein; opposite: ausziehen.",
+    "commonMistake": "'einziehen' (move in) and 'ausziehen' (move out), both with sein.",
+    "tags": [
+      "B1",
+      "collocation",
+      "housing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Renting and contracts — the fixed expressions landlords and tenants use."
+  },
+  {
+    "id": "b1-ch08-021",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Termin ausmachen",
+    "english": "to make an appointment",
+    "phonetics": "",
+    "audioText": "einen Termin ausmachen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich muss beim Zahnarzt einen Termin ausmachen.",
+      "english": "I have to make an appointment at the dentist's."
+    },
+    "example2": {
+      "german": "Können wir einen Termin ausmachen?",
+      "english": "Can we make an appointment?"
+    },
+    "synonyms": [
+      "einen Termin vereinbaren"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'ausmachen' = to arrange (colloquial variant of vereinbaren).",
+    "commonMistake": "'ausmachen' is the everyday word; 'vereinbaren' is more formal.",
+    "tags": [
+      "B1",
+      "collocation",
+      "health"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "At the doctor and with insurance — the everyday health chunks."
+  },
+  {
+    "id": "b1-ch08-022",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "sich krankmelden",
+    "english": "to call in sick",
+    "phonetics": "",
+    "audioText": "sich krankmelden",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich muss mich heute krankmelden.",
+      "english": "I have to call in sick today."
+    },
+    "example2": {
+      "german": "Sie hat sich für zwei Tage krankgemeldet.",
+      "english": "She called in sick for two days."
+    },
+    "synonyms": [
+      "sich krankschreiben lassen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Reflexive separable 'sich krankmelden'.",
+    "commonMistake": "Reflexive; 'krank' is part of the separable verb.",
+    "tags": [
+      "B1",
+      "collocation",
+      "health"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "At the doctor and with insurance — the everyday health chunks."
+  },
+  {
+    "id": "b1-ch08-023",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Medikamente einnehmen",
+    "english": "to take medication",
+    "phonetics": "",
+    "audioText": "Medikamente einnehmen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Nehmen Sie die Medikamente dreimal täglich ein.",
+      "english": "Take the medication three times a day."
+    },
+    "example2": {
+      "german": "Er muss regelmäßig Medikamente einnehmen.",
+      "english": "He has to take medication regularly."
+    },
+    "synonyms": [
+      "Tabletten nehmen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Formal 'einnehmen' for medicine (not just 'nehmen').",
+    "commonMistake": "Medicine is 'eingenommen' (formal) — 'nehmen' is fine informally.",
+    "tags": [
+      "B1",
+      "collocation",
+      "health"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "At the doctor and with insurance — the everyday health chunks."
+  },
+  {
+    "id": "b1-ch08-024",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Diagnose stellen",
+    "english": "to make a diagnosis",
+    "phonetics": "",
+    "audioText": "eine Diagnose stellen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Der Arzt konnte schnell eine Diagnose stellen.",
+      "english": "The doctor was able to make a diagnosis quickly."
+    },
+    "example2": {
+      "german": "Eine genaue Diagnose zu stellen, ist nicht leicht.",
+      "english": "Making an exact diagnosis is not easy."
+    },
+    "synonyms": [
+      "diagnostizieren"
+    ],
+    "antonyms": [],
+    "grammarTip": "Diagnoses are 'gestellt' (like questions).",
+    "commonMistake": "A diagnosis is 'gestellt', not 'gemacht'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "health"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "At the doctor and with insurance — the everyday health chunks."
+  },
+  {
+    "id": "b1-ch08-025",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "sich untersuchen lassen",
+    "english": "to get examined",
+    "phonetics": "",
+    "audioText": "sich untersuchen lassen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Du solltest dich mal untersuchen lassen.",
+      "english": "You should get yourself examined."
+    },
+    "example2": {
+      "german": "Sie lässt sich jährlich untersuchen.",
+      "english": "She gets examined every year."
+    },
+    "synonyms": [
+      "zum Arzt gehen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'sich untersuchen lassen' = to have oneself examined (lassen + infinitive).",
+    "commonMistake": "'lassen' here means to have something done to you.",
+    "tags": [
+      "B1",
+      "collocation",
+      "health"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "At the doctor and with insurance — the everyday health chunks."
+  },
+  {
+    "id": "b1-ch08-026",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Schmerzen haben",
+    "english": "to be in pain",
+    "phonetics": "",
+    "audioText": "Schmerzen haben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich habe seit gestern starke Schmerzen.",
+      "english": "I have had severe pain since yesterday."
+    },
+    "example2": {
+      "german": "Wo genau haben Sie Schmerzen?",
+      "english": "Where exactly do you have pain?"
+    },
+    "synonyms": [
+      "Schmerzen verspüren"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Schmerzen' is usually plural; pairs with 'haben'.",
+    "commonMistake": "Pain you 'haben' (have); usually plural in German.",
+    "tags": [
+      "B1",
+      "collocation",
+      "health"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "At the doctor and with insurance — the everyday health chunks."
+  },
+  {
+    "id": "b1-ch08-027",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Versicherung abschließen",
+    "english": "to take out insurance",
+    "phonetics": "",
+    "audioText": "eine Versicherung abschließen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Man sollte eine gute Krankenversicherung abschließen.",
+      "english": "You should take out good health insurance."
+    },
+    "example2": {
+      "german": "Wir haben eine neue Versicherung abgeschlossen.",
+      "english": "We took out new insurance."
+    },
+    "synonyms": [
+      "sich versichern"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'abschließen' = to conclude/take out.",
+    "commonMistake": "Insurance is 'abgeschlossen' (taken out), not 'gekauft'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "health"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "At the doctor and with insurance — the everyday health chunks."
+  },
+  {
+    "id": "b1-ch08-028",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Antrag stellen",
+    "english": "to submit an application",
+    "phonetics": "",
+    "audioText": "einen Antrag stellen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Für die Erstattung müssen Sie einen Antrag stellen.",
+      "english": "For the reimbursement you have to submit an application."
+    },
+    "example2": {
+      "german": "Sie hat einen Antrag auf Kindergeld gestellt.",
+      "english": "She submitted an application for child benefit."
+    },
+    "synonyms": [
+      "einen Antrag einreichen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Applications are 'gestellt' (like questions); 'Antrag auf' + accusative.",
+    "commonMistake": "Applications are 'gestellt', with 'auf' + accusative.",
+    "tags": [
+      "B1",
+      "collocation",
+      "health"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "At the doctor and with insurance — the everyday health chunks."
+  },
+  {
+    "id": "b1-ch08-029",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "sich erholen",
+    "english": "to recover",
+    "phonetics": "",
+    "audioText": "sich erholen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Nach der Grippe muss er sich erst erholen.",
+      "english": "After the flu he first has to recover."
+    },
+    "example2": {
+      "german": "Im Urlaub erhole ich mich am besten.",
+      "english": "I recover best on holiday."
+    },
+    "synonyms": [
+      "gesund werden"
+    ],
+    "antonyms": [],
+    "grammarTip": "Reflexive 'sich erholen von' + dative.",
+    "commonMistake": "Reflexive; recovery 'von' + dative.",
+    "tags": [
+      "B1",
+      "collocation",
+      "health"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "At the doctor and with insurance — the everyday health chunks."
+  },
+  {
+    "id": "b1-ch08-030",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Beschwerden haben",
+    "english": "to have symptoms",
+    "phonetics": "",
+    "audioText": "Beschwerden haben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Haben Sie noch andere Beschwerden?",
+      "english": "Do you have any other symptoms?"
+    },
+    "example2": {
+      "german": "Ihre Beschwerden sind zum Glück harmlos.",
+      "english": "Her symptoms are fortunately harmless."
+    },
+    "synonyms": [
+      "Symptome haben"
+    ],
+    "antonyms": [],
+    "grammarTip": "Medical 'Beschwerden' = complaints/symptoms (plural).",
+    "commonMistake": "'Beschwerden' means symptoms here, not complaints.",
+    "tags": [
+      "B1",
+      "collocation",
+      "health"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "At the doctor and with insurance — the everyday health chunks."
+  },
+  {
+    "id": "b1-ch08-031",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "ein Rezept ausstellen",
+    "english": "to write a prescription",
+    "phonetics": "",
+    "audioText": "ein Rezept ausstellen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Der Arzt stellt mir ein Rezept aus.",
+      "english": "The doctor writes me a prescription."
+    },
+    "example2": {
+      "german": "Für das Medikament brauchen Sie ein Rezept.",
+      "english": "For the medication you need a prescription."
+    },
+    "synonyms": [
+      "verschreiben"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'ausstellen' = to issue.",
+    "commonMistake": "Prescriptions are 'ausgestellt' (issued).",
+    "tags": [
+      "B1",
+      "collocation",
+      "health"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "At the doctor and with insurance — the everyday health chunks."
+  },
+  {
+    "id": "b1-ch08-032",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "gesund bleiben",
+    "english": "to stay healthy",
+    "phonetics": "",
+    "audioText": "gesund bleiben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Bewegung hilft, gesund zu bleiben.",
+      "english": "Exercise helps you stay healthy."
+    },
+    "example2": {
+      "german": "Bleib gesund!",
+      "english": "Stay healthy!"
+    },
+    "synonyms": [
+      "fit bleiben"
+    ],
+    "antonyms": [],
+    "grammarTip": "'bleiben' + adjective (no ending): gesund bleiben.",
+    "commonMistake": "Adjective after 'bleiben' stays uninflected: gesund.",
+    "tags": [
+      "B1",
+      "collocation",
+      "health"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "At the doctor and with insurance — the everyday health chunks."
+  },
+  {
+    "id": "b1-ch09-021",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Reise buchen",
+    "english": "to book a trip",
+    "phonetics": "",
+    "audioText": "eine Reise buchen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Wir haben die Reise online gebucht.",
+      "english": "We booked the trip online."
+    },
+    "example2": {
+      "german": "Buchst du den Flug oder ich?",
+      "english": "Are you booking the flight or am I?"
+    },
+    "synonyms": [
+      "eine Reise reservieren"
+    ],
+    "antonyms": [],
+    "grammarTip": "'buchen' = to book (trips, flights, rooms).",
+    "commonMistake": "Trips are 'gebucht', not 'reserviert' (which is for tables/seats).",
+    "tags": [
+      "B1",
+      "collocation",
+      "travel"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Travel problems and complaints — the customer-service chunks."
+  },
+  {
+    "id": "b1-ch09-022",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Flug verpassen",
+    "english": "to miss a flight",
+    "phonetics": "",
+    "audioText": "einen Flug verpassen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Wegen des Staus haben wir den Flug verpasst.",
+      "english": "Because of the traffic jam we missed the flight."
+    },
+    "example2": {
+      "german": "Beeil dich, sonst verpasst du den Flug.",
+      "english": "Hurry up or you will miss the flight."
+    },
+    "synonyms": [
+      "den Anschluss verpassen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'verpassen' = to miss (transport, chances).",
+    "commonMistake": "To miss transport is 'verpassen', not 'vermissen' (to miss a person).",
+    "tags": [
+      "B1",
+      "collocation",
+      "travel"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Travel problems and complaints — the customer-service chunks."
+  },
+  {
+    "id": "b1-ch09-023",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Reklamation einreichen",
+    "english": "to file a complaint",
+    "phonetics": "",
+    "audioText": "eine Reklamation einreichen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich möchte eine Reklamation einreichen.",
+      "english": "I would like to file a complaint."
+    },
+    "example2": {
+      "german": "Die Reklamation wurde schnell bearbeitet.",
+      "english": "The complaint was processed quickly."
+    },
+    "synonyms": [
+      "sich beschweren"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Reklamation' = a formal product/service complaint.",
+    "commonMistake": "'Reklamation' is a formal complaint; 'Beschwerde' is more general.",
+    "tags": [
+      "B1",
+      "collocation",
+      "travel"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Travel problems and complaints — the customer-service chunks."
+  },
+  {
+    "id": "b1-ch09-024",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Geld zurückverlangen",
+    "english": "to demand a refund",
+    "phonetics": "",
+    "audioText": "Geld zurückverlangen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Bei einem Defekt kann man das Geld zurückverlangen.",
+      "english": "With a defect you can demand your money back."
+    },
+    "example2": {
+      "german": "Sie verlangte ihr Geld zurück.",
+      "english": "She demanded her money back."
+    },
+    "synonyms": [
+      "eine Rückerstattung fordern"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'zurückverlangen'.",
+    "commonMistake": "You 'verlangen ... zurück' — demand the money back.",
+    "tags": [
+      "B1",
+      "collocation",
+      "travel"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Travel problems and complaints — the customer-service chunks."
+  },
+  {
+    "id": "b1-ch09-025",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Verspätung haben",
+    "english": "to be delayed",
+    "phonetics": "",
+    "audioText": "eine Verspätung haben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Der Zug hat zwanzig Minuten Verspätung.",
+      "english": "The train is twenty minutes late."
+    },
+    "example2": {
+      "german": "Unser Flug hatte eine große Verspätung.",
+      "english": "Our flight had a big delay."
+    },
+    "synonyms": [
+      "sich verspäten"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Verspätung haben' = to be running late.",
+    "commonMistake": "Transport 'hat Verspätung'; a person 'ist zu spät'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "travel"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Travel problems and complaints — the customer-service chunks."
+  },
+  {
+    "id": "b1-ch09-026",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "den Zug erreichen",
+    "english": "to catch the train",
+    "phonetics": "",
+    "audioText": "den Zug erreichen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Wenn wir rennen, erreichen wir den Zug noch.",
+      "english": "If we run, we will still catch the train."
+    },
+    "example2": {
+      "german": "Sie hat den letzten Zug gerade noch erreicht.",
+      "english": "She just caught the last train."
+    },
+    "synonyms": [
+      "den Zug bekommen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'erreichen' = to reach/catch (transport).",
+    "commonMistake": "To catch transport is 'erreichen', not 'fangen'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "travel"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Travel problems and complaints — the customer-service chunks."
+  },
+  {
+    "id": "b1-ch09-027",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "das Gepäck aufgeben",
+    "english": "to check in luggage",
+    "phonetics": "",
+    "audioText": "das Gepäck aufgeben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Am Schalter kann man das Gepäck aufgeben.",
+      "english": "At the counter you can check in your luggage."
+    },
+    "example2": {
+      "german": "Ich gebe nur einen Koffer auf.",
+      "english": "I am only checking in one suitcase."
+    },
+    "synonyms": [
+      "einchecken"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'aufgeben' = to check in / hand over.",
+    "commonMistake": "Luggage is 'aufgegeben' (handed over), opposite of 'abholen'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "travel"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Travel problems and complaints — the customer-service chunks."
+  },
+  {
+    "id": "b1-ch09-028",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Buchung stornieren",
+    "english": "to cancel a booking",
+    "phonetics": "",
+    "audioText": "eine Buchung stornieren",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich musste die Buchung leider stornieren.",
+      "english": "Unfortunately I had to cancel the booking."
+    },
+    "example2": {
+      "german": "Stornieren Sie die Reservierung rechtzeitig.",
+      "english": "Cancel the reservation in time."
+    },
+    "synonyms": [
+      "eine Reservierung absagen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'stornieren' = to cancel (bookings, orders).",
+    "commonMistake": "Bookings are 'storniert'; events are 'abgesagt'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "travel"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Travel problems and complaints — the customer-service chunks."
+  },
+  {
+    "id": "b1-ch09-029",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Ersatz verlangen",
+    "english": "to demand a replacement",
+    "phonetics": "",
+    "audioText": "Ersatz verlangen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Für das kaputte Teil kann man Ersatz verlangen.",
+      "english": "For the broken part you can demand a replacement."
+    },
+    "example2": {
+      "german": "Sie verlangte Ersatz für den Schaden.",
+      "english": "She demanded a replacement for the damage."
+    },
+    "synonyms": [
+      "Ersatz fordern"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Ersatz verlangen/fordern' = to demand a substitute.",
+    "commonMistake": "'Ersatz' = replacement; you 'verlangen' it (demand).",
+    "tags": [
+      "B1",
+      "collocation",
+      "travel"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Travel problems and complaints — the customer-service chunks."
+  },
+  {
+    "id": "b1-ch09-030",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Entschädigung fordern",
+    "english": "to demand compensation",
+    "phonetics": "",
+    "audioText": "eine Entschädigung fordern",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Die Passagiere fordern eine Entschädigung.",
+      "english": "The passengers demand compensation."
+    },
+    "example2": {
+      "german": "Er hat eine Entschädigung für die Verspätung gefordert.",
+      "english": "He demanded compensation for the delay."
+    },
+    "synonyms": [
+      "Schadenersatz verlangen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Entschädigung fordern' = to claim compensation.",
+    "commonMistake": "Compensation is 'gefordert' (demanded).",
+    "tags": [
+      "B1",
+      "collocation",
+      "travel"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Travel problems and complaints — the customer-service chunks."
+  },
+  {
+    "id": "b1-ch09-031",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "den Aufenthalt verlängern",
+    "english": "to extend the stay",
+    "phonetics": "",
+    "audioText": "den Aufenthalt verlängern",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Wir möchten unseren Aufenthalt um zwei Tage verlängern.",
+      "english": "We would like to extend our stay by two days."
+    },
+    "example2": {
+      "german": "Kann ich den Aufenthalt im Hotel verlängern?",
+      "english": "Can I extend my stay at the hotel?"
+    },
+    "synonyms": [
+      "länger bleiben"
+    ],
+    "antonyms": [],
+    "grammarTip": "'verlängern um' + accusative.",
+    "commonMistake": "Stays are 'verlängert' (extended).",
+    "tags": [
+      "B1",
+      "collocation",
+      "travel"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Travel problems and complaints — the customer-service chunks."
+  },
+  {
+    "id": "b1-ch09-032",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "um Hilfe bitten",
+    "english": "to ask for help",
+    "phonetics": "",
+    "audioText": "um Hilfe bitten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Zögere nicht, um Hilfe zu bitten.",
+      "english": "Do not hesitate to ask for help."
+    },
+    "example2": {
+      "german": "Sie bat einen Passanten um Hilfe.",
+      "english": "She asked a passer-by for help."
+    },
+    "synonyms": [
+      "Hilfe erbitten"
+    ],
+    "antonyms": [],
+    "grammarTip": "'jemanden um etwas bitten' = to ask sb for sth.",
+    "commonMistake": "'bitten um' + accusative; the person is accusative too.",
+    "tags": [
+      "B1",
+      "collocation",
+      "travel"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Travel problems and complaints — the customer-service chunks."
+  },
+  {
+    "id": "b1-ch10-021",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen guten Eindruck hinterlassen",
+    "english": "to leave a good impression",
+    "phonetics": "",
+    "audioText": "einen guten Eindruck hinterlassen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Der neue Kollege hat einen guten Eindruck hinterlassen.",
+      "english": "The new colleague left a good impression."
+    },
+    "example2": {
+      "german": "Ihre Rede hinterließ einen starken Eindruck.",
+      "english": "Her speech left a strong impression."
+    },
+    "synonyms": [
+      "Eindruck machen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'hinterlassen' (inseparable) = to leave behind.",
+    "commonMistake": "Impressions are 'hinterlassen' (left behind).",
+    "tags": [
+      "B1",
+      "collocation",
+      "description"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Describing people and things — chunks that make your descriptions richer."
+  },
+  {
+    "id": "b1-ch10-022",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Wert legen auf",
+    "english": "to place value on",
+    "phonetics": "",
+    "audioText": "Wert legen auf",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Sie legt großen Wert auf Pünktlichkeit.",
+      "english": "She places great value on punctuality."
+    },
+    "example2": {
+      "german": "Wir legen Wert auf Qualität.",
+      "english": "We value quality."
+    },
+    "synonyms": [
+      "etwas schätzen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Fixed: 'Wert legen auf' + accusative.",
+    "commonMistake": "'legen auf' + accusative; means to consider important.",
+    "tags": [
+      "B1",
+      "collocation",
+      "description"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Describing people and things — chunks that make your descriptions richer."
+  },
+  {
+    "id": "b1-ch10-023",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Unterschied machen",
+    "english": "to make a difference",
+    "phonetics": "",
+    "audioText": "einen Unterschied machen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Kleine Gesten können einen großen Unterschied machen.",
+      "english": "Small gestures can make a big difference."
+    },
+    "example2": {
+      "german": "Das macht keinen Unterschied für mich.",
+      "english": "That makes no difference to me."
+    },
+    "synonyms": [
+      "sich unterscheiden"
+    ],
+    "antonyms": [],
+    "grammarTip": "'einen Unterschied machen' = to matter/differ.",
+    "commonMistake": "Here 'machen' is correct: to make a difference.",
+    "tags": [
+      "B1",
+      "collocation",
+      "description"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Describing people and things — chunks that make your descriptions richer."
+  },
+  {
+    "id": "b1-ch10-024",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Aufmerksamkeit erregen",
+    "english": "to attract attention",
+    "phonetics": "",
+    "audioText": "Aufmerksamkeit erregen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ihr Kleid erregte viel Aufmerksamkeit.",
+      "english": "Her dress attracted a lot of attention."
+    },
+    "example2": {
+      "german": "Der Fall erregte großes öffentliches Aufsehen.",
+      "english": "The case attracted great public attention."
+    },
+    "synonyms": [
+      "auffallen",
+      "Aufsehen erregen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Aufmerksamkeit erregen' = to draw attention.",
+    "commonMistake": "Attention is 'erregt' (aroused/attracted).",
+    "tags": [
+      "B1",
+      "collocation",
+      "description"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Describing people and things — chunks that make your descriptions richer."
+  },
+  {
+    "id": "b1-ch10-025",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Beitrag leisten",
+    "english": "to make a contribution",
+    "phonetics": "",
+    "audioText": "einen Beitrag leisten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Jeder kann einen Beitrag zum Umweltschutz leisten.",
+      "english": "Everyone can make a contribution to protecting the environment."
+    },
+    "example2": {
+      "german": "Sie leistete einen wichtigen Beitrag.",
+      "english": "She made an important contribution."
+    },
+    "synonyms": [
+      "beitragen zu"
+    ],
+    "antonyms": [],
+    "grammarTip": "'einen Beitrag leisten zu' + dative.",
+    "commonMistake": "Contributions are 'geleistet' (rendered), not 'gemacht'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "description"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Describing people and things — chunks that make your descriptions richer."
+  },
+  {
+    "id": "b1-ch10-026",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Interesse wecken",
+    "english": "to arouse interest",
+    "phonetics": "",
+    "audioText": "Interesse wecken",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Das Thema weckte mein Interesse.",
+      "english": "The topic aroused my interest."
+    },
+    "example2": {
+      "german": "Ein guter Titel weckt Interesse.",
+      "english": "A good title arouses interest."
+    },
+    "synonyms": [
+      "Neugier wecken"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Interesse wecken' (to wake) = to spark interest.",
+    "commonMistake": "Interest is 'geweckt' (woken).",
+    "tags": [
+      "B1",
+      "collocation",
+      "description"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Describing people and things — chunks that make your descriptions richer."
+  },
+  {
+    "id": "b1-ch10-027",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Vertrauen gewinnen",
+    "english": "to gain trust",
+    "phonetics": "",
+    "audioText": "Vertrauen gewinnen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Es dauert, das Vertrauen der Kunden zu gewinnen.",
+      "english": "It takes time to gain customers' trust."
+    },
+    "example2": {
+      "german": "Mit Ehrlichkeit gewinnt man Vertrauen.",
+      "english": "With honesty you gain trust."
+    },
+    "synonyms": [
+      "Vertrauen aufbauen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Vertrauen gewinnen' vs 'Vertrauen schenken' (to give trust).",
+    "commonMistake": "Trust you 'gewinnen' (win) or 'schenken' (give).",
+    "tags": [
+      "B1",
+      "collocation",
+      "description"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Describing people and things — chunks that make your descriptions richer."
+  },
+  {
+    "id": "b1-ch10-028",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Beziehung aufbauen",
+    "english": "to build a relationship",
+    "phonetics": "",
+    "audioText": "eine Beziehung aufbauen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Eine gute Beziehung baut man langsam auf.",
+      "english": "You build a good relationship slowly."
+    },
+    "example2": {
+      "german": "Sie hat eine enge Beziehung zu ihren Schülern aufgebaut.",
+      "english": "She built a close relationship with her students."
+    },
+    "synonyms": [
+      "eine Bindung entwickeln"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'aufbauen' = to build up.",
+    "commonMistake": "Relationships are 'aufgebaut' (built up).",
+    "tags": [
+      "B1",
+      "collocation",
+      "description"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Describing people and things — chunks that make your descriptions richer."
+  },
+  {
+    "id": "b1-ch10-029",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Fähigkeit entwickeln",
+    "english": "to develop a skill",
+    "phonetics": "",
+    "audioText": "eine Fähigkeit entwickeln",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Kinder entwickeln früh sprachliche Fähigkeiten.",
+      "english": "Children develop language skills early."
+    },
+    "example2": {
+      "german": "Diese Fähigkeit muss man entwickeln.",
+      "english": "You have to develop this skill."
+    },
+    "synonyms": [
+      "eine Kompetenz erwerben"
+    ],
+    "antonyms": [],
+    "grammarTip": "'entwickeln' = to develop; 'Fähigkeit' = ability.",
+    "commonMistake": "Skills are 'entwickelt' (developed).",
+    "tags": [
+      "B1",
+      "collocation",
+      "description"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Describing people and things — chunks that make your descriptions richer."
+  },
+  {
+    "id": "b1-ch10-030",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Charakter beschreiben",
+    "english": "to describe a character",
+    "phonetics": "",
+    "audioText": "einen Charakter beschreiben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Kannst du ihren Charakter kurz beschreiben?",
+      "english": "Can you briefly describe her character?"
+    },
+    "example2": {
+      "german": "Der Autor beschreibt jede Figur genau.",
+      "english": "The author describes each character precisely."
+    },
+    "synonyms": [
+      "charakterisieren"
+    ],
+    "antonyms": [],
+    "grammarTip": "'beschreiben' takes an accusative object.",
+    "commonMistake": "Characters are 'beschrieben' (described).",
+    "tags": [
+      "B1",
+      "collocation",
+      "description"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Describing people and things — chunks that make your descriptions richer."
+  },
+  {
+    "id": "b1-ch10-031",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "sich einen Namen machen",
+    "english": "to make a name for oneself",
+    "phonetics": "",
+    "audioText": "sich einen Namen machen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Als Künstlerin hat sie sich einen Namen gemacht.",
+      "english": "As an artist she made a name for herself."
+    },
+    "example2": {
+      "german": "Er hat sich in der Branche einen Namen gemacht.",
+      "english": "He made a name for himself in the industry."
+    },
+    "synonyms": [
+      "berühmt werden"
+    ],
+    "antonyms": [],
+    "grammarTip": "Reflexive dative idiom: sich (dat) einen Namen machen.",
+    "commonMistake": "Fixed idiom = to become well known.",
+    "tags": [
+      "B1",
+      "collocation",
+      "description"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Describing people and things — chunks that make your descriptions richer."
+  },
+  {
+    "id": "b1-ch10-032",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Eindruck schinden",
+    "english": "to show off",
+    "phonetics": "",
+    "audioText": "Eindruck schinden",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Mit dem Auto will er nur Eindruck schinden.",
+      "english": "With the car he just wants to show off."
+    },
+    "example2": {
+      "german": "Sie muss keinen Eindruck schinden.",
+      "english": "She does not need to show off."
+    },
+    "synonyms": [
+      "angeben",
+      "protzen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Colloquial idiom 'Eindruck schinden' = to try to impress.",
+    "commonMistake": "Informal; means to try too hard to impress.",
+    "tags": [
+      "B1",
+      "collocation",
+      "description"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Describing people and things — chunks that make your descriptions richer."
+  },
+  {
+    "id": "b1-ch11-021",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "um einen Gefallen bitten",
+    "english": "to ask for a favour",
+    "phonetics": "",
+    "audioText": "um einen Gefallen bitten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Darf ich dich um einen Gefallen bitten?",
+      "english": "May I ask you for a favour?"
+    },
+    "example2": {
+      "german": "Sie bat mich um einen kleinen Gefallen.",
+      "english": "She asked me for a small favour."
+    },
+    "synonyms": [
+      "um Hilfe bitten"
+    ],
+    "antonyms": [],
+    "grammarTip": "'jemanden um etwas bitten' — accusative person + 'um' + accusative.",
+    "commonMistake": "'bitten um' + accusative; the person is also accusative.",
+    "tags": [
+      "B1",
+      "collocation",
+      "polite"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Polite requests and advice — the softened, considerate chunks."
+  },
+  {
+    "id": "b1-ch11-022",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Rat geben",
+    "english": "to give advice",
+    "phonetics": "",
+    "audioText": "einen Rat geben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Darf ich dir einen Rat geben?",
+      "english": "May I give you a piece of advice?"
+    },
+    "example2": {
+      "german": "Sie gab mir einen guten Rat.",
+      "english": "She gave me good advice."
+    },
+    "synonyms": [
+      "einen Ratschlag geben"
+    ],
+    "antonyms": [],
+    "grammarTip": "'einen Rat geben' = one piece of advice; person in dative.",
+    "commonMistake": "'Rat' as advice; 'Ratschläge' is the countable plural.",
+    "tags": [
+      "B1",
+      "collocation",
+      "polite"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Polite requests and advice — the softened, considerate chunks."
+  },
+  {
+    "id": "b1-ch11-023",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Ratschlag befolgen",
+    "english": "to follow advice",
+    "phonetics": "",
+    "audioText": "einen Ratschlag befolgen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich habe deinen Ratschlag befolgt.",
+      "english": "I followed your advice."
+    },
+    "example2": {
+      "german": "Er befolgt selten gute Ratschläge.",
+      "english": "He rarely follows good advice."
+    },
+    "synonyms": [
+      "einem Rat folgen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'befolgen' = to follow (advice, rules).",
+    "commonMistake": "Advice you 'befolgen' (follow), not 'folgen' (which needs dative).",
+    "tags": [
+      "B1",
+      "collocation",
+      "polite"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Polite requests and advice — the softened, considerate chunks."
+  },
+  {
+    "id": "b1-ch11-024",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "um Erlaubnis bitten",
+    "english": "to ask for permission",
+    "phonetics": "",
+    "audioText": "um Erlaubnis bitten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Du musst deine Eltern um Erlaubnis bitten.",
+      "english": "You have to ask your parents for permission."
+    },
+    "example2": {
+      "german": "Er bat höflich um Erlaubnis.",
+      "english": "He politely asked for permission."
+    },
+    "synonyms": [
+      "um Genehmigung bitten"
+    ],
+    "antonyms": [],
+    "grammarTip": "'um Erlaubnis bitten' = to request permission.",
+    "commonMistake": "Permission you 'bitten um', person accusative.",
+    "tags": [
+      "B1",
+      "collocation",
+      "polite"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Polite requests and advice — the softened, considerate chunks."
+  },
+  {
+    "id": "b1-ch11-025",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Wunsch äußern",
+    "english": "to express a wish",
+    "phonetics": "",
+    "audioText": "einen Wunsch äußern",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Sie äußerte den Wunsch, früher zu gehen.",
+      "english": "She expressed the wish to leave earlier."
+    },
+    "example2": {
+      "german": "Haben Sie noch einen Wunsch?",
+      "english": "Do you have any other wish?"
+    },
+    "synonyms": [
+      "sich etwas wünschen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'einen Wunsch äußern/haben'.",
+    "commonMistake": "Wishes are 'geäußert' (voiced).",
+    "tags": [
+      "B1",
+      "collocation",
+      "polite"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Polite requests and advice — the softened, considerate chunks."
+  },
+  {
+    "id": "b1-ch11-026",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Verständnis zeigen",
+    "english": "to show understanding",
+    "phonetics": "",
+    "audioText": "Verständnis zeigen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Der Chef zeigte Verständnis für ihre Lage.",
+      "english": "The boss showed understanding for her situation."
+    },
+    "example2": {
+      "german": "Bitte zeigen Sie etwas Verständnis.",
+      "english": "Please show some understanding."
+    },
+    "synonyms": [
+      "Verständnis haben"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Verständnis zeigen/haben für' + accusative.",
+    "commonMistake": "Understanding you 'zeigen' (show) or 'haben' (have), 'für' + accusative.",
+    "tags": [
+      "B1",
+      "collocation",
+      "polite"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Polite requests and advice — the softened, considerate chunks."
+  },
+  {
+    "id": "b1-ch11-027",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "jemandem einen Tipp geben",
+    "english": "to give someone a tip",
+    "phonetics": "",
+    "audioText": "jemandem einen Tipp geben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Kannst du mir einen Tipp geben?",
+      "english": "Can you give me a tip?"
+    },
+    "example2": {
+      "german": "Sie gab mir einen nützlichen Tipp.",
+      "english": "She gave me a useful tip."
+    },
+    "synonyms": [
+      "einen Hinweis geben"
+    ],
+    "antonyms": [],
+    "grammarTip": "'einen Tipp geben' — person in dative.",
+    "commonMistake": "Tips you 'geben' (give); person is dative.",
+    "tags": [
+      "B1",
+      "collocation",
+      "polite"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Polite requests and advice — the softened, considerate chunks."
+  },
+  {
+    "id": "b1-ch11-028",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Bitte äußern",
+    "english": "to make a request",
+    "phonetics": "",
+    "audioText": "eine Bitte äußern",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Darf ich eine Bitte äußern?",
+      "english": "May I make a request?"
+    },
+    "example2": {
+      "german": "Er äußerte die Bitte um mehr Zeit.",
+      "english": "He made the request for more time."
+    },
+    "synonyms": [
+      "um etwas bitten"
+    ],
+    "antonyms": [],
+    "grammarTip": "'eine Bitte äußern/haben'; 'Bitte um' + accusative.",
+    "commonMistake": "Requests are 'geäußert' (voiced).",
+    "tags": [
+      "B1",
+      "collocation",
+      "polite"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Polite requests and advice — the softened, considerate chunks."
+  },
+  {
+    "id": "b1-ch11-029",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Hilfe anbieten",
+    "english": "to offer help",
+    "phonetics": "",
+    "audioText": "Hilfe anbieten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Sie bot mir sofort ihre Hilfe an.",
+      "english": "She immediately offered me her help."
+    },
+    "example2": {
+      "german": "Kann ich dir meine Hilfe anbieten?",
+      "english": "Can I offer you my help?"
+    },
+    "synonyms": [
+      "helfen wollen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'anbieten' = to offer; person in dative.",
+    "commonMistake": "Help is 'angeboten' (offered); person dative.",
+    "tags": [
+      "B1",
+      "collocation",
+      "polite"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Polite requests and advice — the softened, considerate chunks."
+  },
+  {
+    "id": "b1-ch11-030",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "jemanden um Rat fragen",
+    "english": "to ask someone for advice",
+    "phonetics": "",
+    "audioText": "jemanden um Rat fragen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Frag doch deinen Lehrer um Rat.",
+      "english": "Why not ask your teacher for advice?"
+    },
+    "example2": {
+      "german": "Ich habe einen Experten um Rat gefragt.",
+      "english": "I asked an expert for advice."
+    },
+    "synonyms": [
+      "sich Rat holen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'jemanden um Rat fragen' — accusative person + 'um' + Rat.",
+    "commonMistake": "'fragen um' here means to seek advice; person accusative.",
+    "tags": [
+      "B1",
+      "collocation",
+      "polite"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Polite requests and advice — the softened, considerate chunks."
+  },
+  {
+    "id": "b1-ch11-031",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "höflich nachfragen",
+    "english": "to ask politely",
+    "phonetics": "",
+    "audioText": "höflich nachfragen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Wenn du unsicher bist, frag höflich nach.",
+      "english": "If you are unsure, ask politely."
+    },
+    "example2": {
+      "german": "Sie fragte höflich nach dem Weg.",
+      "english": "She politely asked for directions."
+    },
+    "synonyms": [
+      "sich erkundigen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'nachfragen' = to inquire/follow up.",
+    "commonMistake": "'nachfragen' = to ask again / inquire further.",
+    "tags": [
+      "B1",
+      "collocation",
+      "polite"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Polite requests and advice — the softened, considerate chunks."
+  },
+  {
+    "id": "b1-ch11-032",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Rücksicht üben",
+    "english": "to exercise consideration",
+    "phonetics": "",
+    "audioText": "Rücksicht üben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "In der Bibliothek sollte man Rücksicht üben.",
+      "english": "In the library one should be considerate."
+    },
+    "example2": {
+      "german": "Rücksicht zu üben, kostet nichts.",
+      "english": "Being considerate costs nothing."
+    },
+    "synonyms": [
+      "Rücksicht nehmen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Formal variant of 'Rücksicht nehmen'.",
+    "commonMistake": "'üben' here = to exercise (a quality); more formal than 'nehmen'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "polite"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Polite requests and advice — the softened, considerate chunks."
+  },
+  {
+    "id": "b1-ch12-021",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Antrag bearbeiten",
+    "english": "to process an application",
+    "phonetics": "",
+    "audioText": "einen Antrag bearbeiten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Die Behörde bearbeitet den Antrag gerade.",
+      "english": "The authority is currently processing the application."
+    },
+    "example2": {
+      "german": "Der Antrag wird in zwei Wochen bearbeitet.",
+      "english": "The application will be processed in two weeks."
+    },
+    "synonyms": [
+      "einen Antrag prüfen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'bearbeiten' = to process/handle (often passive in official German).",
+    "commonMistake": "Applications are 'bearbeitet' (processed).",
+    "tags": [
+      "B1",
+      "collocation",
+      "official"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Official and administrative German — the bureaucratic chunks."
+  },
+  {
+    "id": "b1-ch12-022",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Vorschriften einhalten",
+    "english": "to comply with regulations",
+    "phonetics": "",
+    "audioText": "Vorschriften einhalten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Alle müssen die Sicherheitsvorschriften einhalten.",
+      "english": "Everyone has to comply with the safety regulations."
+    },
+    "example2": {
+      "german": "Die Vorschriften wurden nicht eingehalten.",
+      "english": "The regulations were not complied with."
+    },
+    "synonyms": [
+      "Regeln befolgen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'einhalten' = to keep to/observe.",
+    "commonMistake": "Regulations are 'eingehalten' (observed).",
+    "tags": [
+      "B1",
+      "collocation",
+      "official"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Official and administrative German — the bureaucratic chunks."
+  },
+  {
+    "id": "b1-ch12-023",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Genehmigung erteilen",
+    "english": "to grant a permit",
+    "phonetics": "",
+    "audioText": "eine Genehmigung erteilen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Die Stadt hat die Genehmigung erteilt.",
+      "english": "The city granted the permit."
+    },
+    "example2": {
+      "german": "Ohne Genehmigung darf man nicht bauen.",
+      "english": "Without a permit you may not build."
+    },
+    "synonyms": [
+      "eine Erlaubnis geben"
+    ],
+    "antonyms": [],
+    "grammarTip": "'erteilen' = to grant/issue (formal).",
+    "commonMistake": "Permits are 'erteilt' (granted), not 'gegeben'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "official"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Official and administrative German — the bureaucratic chunks."
+  },
+  {
+    "id": "b1-ch12-024",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Unterlagen einreichen",
+    "english": "to submit documents",
+    "phonetics": "",
+    "audioText": "Unterlagen einreichen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Bitte reichen Sie alle Unterlagen bis Freitag ein.",
+      "english": "Please submit all documents by Friday."
+    },
+    "example2": {
+      "german": "Die Unterlagen wurden fristgerecht eingereicht.",
+      "english": "The documents were submitted on time."
+    },
+    "synonyms": [
+      "Dokumente vorlegen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'einreichen' = to hand in/submit.",
+    "commonMistake": "Documents are 'eingereicht' (submitted).",
+    "tags": [
+      "B1",
+      "collocation",
+      "official"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Official and administrative German — the bureaucratic chunks."
+  },
+  {
+    "id": "b1-ch12-025",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Bescheinigung ausstellen",
+    "english": "to issue a certificate",
+    "phonetics": "",
+    "audioText": "eine Bescheinigung ausstellen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Das Amt stellt eine Bescheinigung aus.",
+      "english": "The office issues a certificate."
+    },
+    "example2": {
+      "german": "Ich brauche eine Bescheinigung vom Arzt.",
+      "english": "I need a certificate from the doctor."
+    },
+    "synonyms": [
+      "ein Zeugnis ausstellen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'ausstellen' = to issue.",
+    "commonMistake": "Certificates are 'ausgestellt' (issued).",
+    "tags": [
+      "B1",
+      "collocation",
+      "official"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Official and administrative German — the bureaucratic chunks."
+  },
+  {
+    "id": "b1-ch12-026",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Bescheid erhalten",
+    "english": "to receive a notice",
+    "phonetics": "",
+    "audioText": "einen Bescheid erhalten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Sie hat einen positiven Bescheid erhalten.",
+      "english": "She received a positive notice."
+    },
+    "example2": {
+      "german": "Wann bekomme ich einen Bescheid?",
+      "english": "When will I get a decision?"
+    },
+    "synonyms": [
+      "eine Antwort bekommen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Bescheid' = official notice/decision; pairs with erhalten/bekommen.",
+    "commonMistake": "A 'Bescheid' is an official reply; you 'erhalten' or 'bekommen' it.",
+    "tags": [
+      "B1",
+      "collocation",
+      "official"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Official and administrative German — the bureaucratic chunks."
+  },
+  {
+    "id": "b1-ch12-027",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Maßnahme ergreifen",
+    "english": "to take a measure",
+    "phonetics": "",
+    "audioText": "eine Maßnahme ergreifen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Die Regierung ergriff strenge Maßnahmen.",
+      "english": "The government took strict measures."
+    },
+    "example2": {
+      "german": "Es müssen dringend Maßnahmen ergriffen werden.",
+      "english": "Measures must be taken urgently."
+    },
+    "synonyms": [
+      "Maßnahmen treffen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Maßnahmen ergreifen/treffen' = to take action.",
+    "commonMistake": "Measures are 'ergriffen' or 'getroffen', not 'gemacht'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "official"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Official and administrative German — the bureaucratic chunks."
+  },
+  {
+    "id": "b1-ch12-028",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Beschluss fassen",
+    "english": "to pass a resolution",
+    "phonetics": "",
+    "audioText": "einen Beschluss fassen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Der Ausschuss hat einen Beschluss gefasst.",
+      "english": "The committee passed a resolution."
+    },
+    "example2": {
+      "german": "Es wurde ein wichtiger Beschluss gefasst.",
+      "english": "An important resolution was passed."
+    },
+    "synonyms": [
+      "beschließen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'einen Beschluss fassen' (to grasp a decision).",
+    "commonMistake": "Resolutions are 'gefasst' (grasped), like Entschluss.",
+    "tags": [
+      "B1",
+      "collocation",
+      "official"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Official and administrative German — the bureaucratic chunks."
+  },
+  {
+    "id": "b1-ch12-029",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Frist setzen",
+    "english": "to set a deadline",
+    "phonetics": "",
+    "audioText": "eine Frist setzen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Die Behörde setzte eine Frist von zwei Wochen.",
+      "english": "The authority set a deadline of two weeks."
+    },
+    "example2": {
+      "german": "Man hat uns eine klare Frist gesetzt.",
+      "english": "We were given a clear deadline."
+    },
+    "synonyms": [
+      "eine Frist festlegen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'eine Frist setzen' = to impose a deadline.",
+    "commonMistake": "Deadlines are 'gesetzt' (set) or 'eingehalten' (met).",
+    "tags": [
+      "B1",
+      "collocation",
+      "official"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Official and administrative German — the bureaucratic chunks."
+  },
+  {
+    "id": "b1-ch12-030",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Daten erfassen",
+    "english": "to record data",
+    "phonetics": "",
+    "audioText": "Daten erfassen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Das System erfasst alle Daten automatisch.",
+      "english": "The system records all data automatically."
+    },
+    "example2": {
+      "german": "Persönliche Daten werden vertraulich erfasst.",
+      "english": "Personal data is recorded confidentially."
+    },
+    "synonyms": [
+      "Daten speichern"
+    ],
+    "antonyms": [],
+    "grammarTip": "'erfassen' = to capture/record.",
+    "commonMistake": "Data is 'erfasst' (recorded/captured).",
+    "tags": [
+      "B1",
+      "collocation",
+      "official"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Official and administrative German — the bureaucratic chunks."
+  },
+  {
+    "id": "b1-ch12-031",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Vertrag abschließen",
+    "english": "to conclude a contract",
+    "phonetics": "",
+    "audioText": "einen Vertrag abschließen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Beide Parteien haben einen Vertrag abgeschlossen.",
+      "english": "Both parties concluded a contract."
+    },
+    "example2": {
+      "german": "Der Vertrag wurde gestern abgeschlossen.",
+      "english": "The contract was concluded yesterday."
+    },
+    "synonyms": [
+      "einen Vertrag schließen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'abschließen' = to conclude/finalise.",
+    "commonMistake": "Contracts are 'abgeschlossen' (concluded).",
+    "tags": [
+      "B1",
+      "collocation",
+      "official"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Official and administrative German — the bureaucratic chunks."
+  },
+  {
+    "id": "b1-ch12-032",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Gebühr erheben",
+    "english": "to charge a fee",
+    "phonetics": "",
+    "audioText": "eine Gebühr erheben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Die Bank erhebt eine kleine Gebühr.",
+      "english": "The bank charges a small fee."
+    },
+    "example2": {
+      "german": "Für den Antrag wird eine Gebühr erhoben.",
+      "english": "A fee is charged for the application."
+    },
+    "synonyms": [
+      "Kosten berechnen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'eine Gebühr erheben' = to levy a fee (formal).",
+    "commonMistake": "Fees are 'erhoben' (levied), not 'genommen'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "official"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Official and administrative German — the bureaucratic chunks."
+  },
+  {
+    "id": "b1-ch13-021",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "sich schriftlich an jemanden wenden",
+    "english": "to contact someone in writing",
+    "phonetics": "",
+    "audioText": "sich schriftlich an jemanden wenden",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Bitte wenden Sie sich schriftlich an das Büro.",
+      "english": "Please contact the office in writing."
+    },
+    "example2": {
+      "german": "Ich habe mich schriftlich an die Firma gewandt.",
+      "english": "I contacted the company in writing."
+    },
+    "synonyms": [
+      "sich an jemanden richten"
+    ],
+    "antonyms": [],
+    "grammarTip": "Reflexive 'sich wenden an' + accusative.",
+    "commonMistake": "'sich wenden an' + accusative; formal way to say 'to contact'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "writing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Formal emails and letters — the fixed written-request chunks."
+  },
+  {
+    "id": "b1-ch13-022",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "um Rückmeldung bitten",
+    "english": "to ask for a reply",
+    "phonetics": "",
+    "audioText": "um Rückmeldung bitten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich bitte um eine kurze Rückmeldung.",
+      "english": "I am asking for a brief reply."
+    },
+    "example2": {
+      "german": "Wir bitten um Rückmeldung bis Freitag.",
+      "english": "We ask for a reply by Friday."
+    },
+    "synonyms": [
+      "um eine Antwort bitten"
+    ],
+    "antonyms": [],
+    "grammarTip": "'um Rückmeldung bitten' = to request feedback/reply.",
+    "commonMistake": "'Rückmeldung' = feedback/response; you 'bitten um' it.",
+    "tags": [
+      "B1",
+      "collocation",
+      "writing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Formal emails and letters — the fixed written-request chunks."
+  },
+  {
+    "id": "b1-ch13-023",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Anfrage stellen",
+    "english": "to make an inquiry",
+    "phonetics": "",
+    "audioText": "eine Anfrage stellen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich möchte eine Anfrage zu Ihrem Angebot stellen.",
+      "english": "I would like to make an inquiry about your offer."
+    },
+    "example2": {
+      "german": "Ihre Anfrage haben wir erhalten.",
+      "english": "We have received your inquiry."
+    },
+    "synonyms": [
+      "sich erkundigen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Inquiries are 'gestellt' (like questions).",
+    "commonMistake": "Inquiries are 'gestellt', not 'gemacht'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "writing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Formal emails and letters — the fixed written-request chunks."
+  },
+  {
+    "id": "b1-ch13-024",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Bezug nehmen auf",
+    "english": "to refer to",
+    "phonetics": "",
+    "audioText": "Bezug nehmen auf",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich nehme Bezug auf Ihr Schreiben vom 3. Mai.",
+      "english": "I refer to your letter of 3 May."
+    },
+    "example2": {
+      "german": "Der Bericht nimmt Bezug auf frühere Studien.",
+      "english": "The report refers to earlier studies."
+    },
+    "synonyms": [
+      "sich beziehen auf"
+    ],
+    "antonyms": [],
+    "grammarTip": "Fixed formal phrase: 'Bezug nehmen auf' + accusative.",
+    "commonMistake": "Very formal 'to refer to'; 'auf' + accusative.",
+    "tags": [
+      "B1",
+      "collocation",
+      "writing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Formal emails and letters — the fixed written-request chunks."
+  },
+  {
+    "id": "b1-ch13-025",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Beschwerde einreichen",
+    "english": "to submit a complaint",
+    "phonetics": "",
+    "audioText": "eine Beschwerde einreichen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Der Kunde reichte eine schriftliche Beschwerde ein.",
+      "english": "The customer submitted a written complaint."
+    },
+    "example2": {
+      "german": "Wo kann ich eine Beschwerde einreichen?",
+      "english": "Where can I submit a complaint?"
+    },
+    "synonyms": [
+      "sich beschweren"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'einreichen' = to submit.",
+    "commonMistake": "Complaints are 'eingereicht' (submitted).",
+    "tags": [
+      "B1",
+      "collocation",
+      "writing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Formal emails and letters — the fixed written-request chunks."
+  },
+  {
+    "id": "b1-ch13-026",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "um eine Bestätigung bitten",
+    "english": "to ask for confirmation",
+    "phonetics": "",
+    "audioText": "um eine Bestätigung bitten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Bitte senden Sie mir eine Bestätigung.",
+      "english": "Please send me a confirmation."
+    },
+    "example2": {
+      "german": "Ich bitte Sie um eine schriftliche Bestätigung.",
+      "english": "I ask you for a written confirmation."
+    },
+    "synonyms": [
+      "eine Zusage erbitten"
+    ],
+    "antonyms": [],
+    "grammarTip": "'um Bestätigung bitten' = to request confirmation.",
+    "commonMistake": "Confirmation you 'bitten um' (request).",
+    "tags": [
+      "B1",
+      "collocation",
+      "writing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Formal emails and letters — the fixed written-request chunks."
+  },
+  {
+    "id": "b1-ch13-027",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "mit freundlichen Grüßen",
+    "english": "kind regards",
+    "phonetics": "",
+    "audioText": "mit freundlichen Grüßen",
+    "partOfSpeech": "phrase",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Mit freundlichen Grüßen, Anna Müller.",
+      "english": "Kind regards, Anna Müller."
+    },
+    "example2": {
+      "german": "Der Brief endet mit freundlichen Grüßen.",
+      "english": "The letter ends with kind regards."
+    },
+    "synonyms": [
+      "viele Grüße"
+    ],
+    "antonyms": [],
+    "grammarTip": "Standard formal email/letter closing.",
+    "commonMistake": "The default polite sign-off in German letters and emails.",
+    "tags": [
+      "B1",
+      "collocation",
+      "writing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Formal emails and letters — the fixed written-request chunks."
+  },
+  {
+    "id": "b1-ch13-028",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "sich für etwas bedanken",
+    "english": "to thank for something",
+    "phonetics": "",
+    "audioText": "sich für etwas bedanken",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich bedanke mich für Ihre schnelle Antwort.",
+      "english": "I thank you for your quick reply."
+    },
+    "example2": {
+      "german": "Sie bedankte sich herzlich für die Hilfe.",
+      "english": "She thanked warmly for the help."
+    },
+    "synonyms": [
+      "danken für"
+    ],
+    "antonyms": [],
+    "grammarTip": "Reflexive 'sich bedanken für' + accusative.",
+    "commonMistake": "Reflexive; 'für' + accusative for the thing.",
+    "tags": [
+      "B1",
+      "collocation",
+      "writing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Formal emails and letters — the fixed written-request chunks."
+  },
+  {
+    "id": "b1-ch13-029",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "um Verständnis bitten",
+    "english": "to ask for understanding",
+    "phonetics": "",
+    "audioText": "um Verständnis bitten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Wir bitten um Ihr Verständnis für die Verzögerung.",
+      "english": "We ask for your understanding for the delay."
+    },
+    "example2": {
+      "german": "Ich bitte um Verständnis, dass ich absagen muss.",
+      "english": "I ask for understanding that I have to cancel."
+    },
+    "synonyms": [
+      "um Nachsicht bitten"
+    ],
+    "antonyms": [],
+    "grammarTip": "Common polite formula in formal writing.",
+    "commonMistake": "Fixed courtesy phrase for apologising formally.",
+    "tags": [
+      "B1",
+      "collocation",
+      "writing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Formal emails and letters — the fixed written-request chunks."
+  },
+  {
+    "id": "b1-ch13-030",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Termin bestätigen",
+    "english": "to confirm an appointment",
+    "phonetics": "",
+    "audioText": "einen Termin bestätigen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Hiermit bestätige ich unseren Termin am Montag.",
+      "english": "I hereby confirm our appointment on Monday."
+    },
+    "example2": {
+      "german": "Bitte bestätigen Sie den Termin per Mail.",
+      "english": "Please confirm the appointment by email."
+    },
+    "synonyms": [
+      "zusagen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'bestätigen' = to confirm.",
+    "commonMistake": "Appointments are 'bestätigt' (confirmed).",
+    "tags": [
+      "B1",
+      "collocation",
+      "writing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Formal emails and letters — the fixed written-request chunks."
+  },
+  {
+    "id": "b1-ch13-031",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Informationen anfordern",
+    "english": "to request information",
+    "phonetics": "",
+    "audioText": "Informationen anfordern",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich möchte weitere Informationen anfordern.",
+      "english": "I would like to request further information."
+    },
+    "example2": {
+      "german": "Sie forderte Informationen zum Kurs an.",
+      "english": "She requested information about the course."
+    },
+    "synonyms": [
+      "um Auskunft bitten"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'anfordern' = to request (formal).",
+    "commonMistake": "Information is 'angefordert' (requested), stronger than 'fragen'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "writing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Formal emails and letters — the fixed written-request chunks."
+  },
+  {
+    "id": "b1-ch13-032",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "zur Verfügung stehen",
+    "english": "to be available",
+    "phonetics": "",
+    "audioText": "zur Verfügung stehen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Bei Fragen stehe ich Ihnen gern zur Verfügung.",
+      "english": "If you have questions, I am happy to be available."
+    },
+    "example2": {
+      "german": "Wir stehen Ihnen jederzeit zur Verfügung.",
+      "english": "We are available to you at any time."
+    },
+    "synonyms": [
+      "erreichbar sein"
+    ],
+    "antonyms": [],
+    "grammarTip": "Fixed formal phrase 'zur Verfügung stehen'.",
+    "commonMistake": "A polite closing offer of help in formal writing.",
+    "tags": [
+      "B1",
+      "collocation",
+      "writing"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Formal emails and letters — the fixed written-request chunks."
+  },
+  {
+    "id": "b1-ch14-021",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "jemandem widersprechen",
+    "english": "to contradict someone",
+    "phonetics": "",
+    "audioText": "jemandem widersprechen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Da muss ich dir leider widersprechen.",
+      "english": "I am afraid I have to disagree with you there."
+    },
+    "example2": {
+      "german": "Niemand wagte, dem Chef zu widersprechen.",
+      "english": "No one dared to contradict the boss."
+    },
+    "synonyms": [
+      "anderer Meinung sein"
+    ],
+    "antonyms": [],
+    "grammarTip": "'widersprechen' takes the DATIVE.",
+    "commonMistake": "'widersprechen' + dative, not accusative: ich widerspreche DIR.",
+    "tags": [
+      "B1",
+      "collocation",
+      "discussion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Discussion and debate — agreeing, objecting and explaining."
+  },
+  {
+    "id": "b1-ch14-022",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Einwand erheben",
+    "english": "to raise an objection",
+    "phonetics": "",
+    "audioText": "einen Einwand erheben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Darf ich einen Einwand erheben?",
+      "english": "May I raise an objection?"
+    },
+    "example2": {
+      "german": "Gegen den Plan wurde ein Einwand erhoben.",
+      "english": "An objection was raised against the plan."
+    },
+    "synonyms": [
+      "Einspruch erheben"
+    ],
+    "antonyms": [],
+    "grammarTip": "'einen Einwand erheben' = to voice an objection.",
+    "commonMistake": "Objections are 'erhoben' (raised), not 'gemacht'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "discussion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Discussion and debate — agreeing, objecting and explaining."
+  },
+  {
+    "id": "b1-ch14-023",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "ein Beispiel nennen",
+    "english": "to give an example",
+    "phonetics": "",
+    "audioText": "ein Beispiel nennen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Kannst du ein konkretes Beispiel nennen?",
+      "english": "Can you give a concrete example?"
+    },
+    "example2": {
+      "german": "Sie nannte mehrere Beispiele.",
+      "english": "She gave several examples."
+    },
+    "synonyms": [
+      "ein Beispiel geben"
+    ],
+    "antonyms": [],
+    "grammarTip": "'ein Beispiel nennen/geben'.",
+    "commonMistake": "Examples are 'genannt' (named) or 'gegeben' (given).",
+    "tags": [
+      "B1",
+      "collocation",
+      "discussion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Discussion and debate — agreeing, objecting and explaining."
+  },
+  {
+    "id": "b1-ch14-024",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "auf den Punkt kommen",
+    "english": "to get to the point",
+    "phonetics": "",
+    "audioText": "auf den Punkt kommen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Komm bitte auf den Punkt.",
+      "english": "Please get to the point."
+    },
+    "example2": {
+      "german": "Sie kommt immer schnell auf den Punkt.",
+      "english": "She always gets to the point quickly."
+    },
+    "synonyms": [
+      "zur Sache kommen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Idiomatic; Perfekt with sein: ist auf den Punkt gekommen.",
+    "commonMistake": "Means to stop rambling; Perfekt with sein.",
+    "tags": [
+      "B1",
+      "collocation",
+      "discussion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Discussion and debate — agreeing, objecting and explaining."
+  },
+  {
+    "id": "b1-ch14-025",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "jemanden überzeugen",
+    "english": "to convince someone",
+    "phonetics": "",
+    "audioText": "jemanden überzeugen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Seine Argumente haben mich überzeugt.",
+      "english": "His arguments convinced me."
+    },
+    "example2": {
+      "german": "Sie konnte alle von ihrem Plan überzeugen.",
+      "english": "She could convince everyone of her plan."
+    },
+    "synonyms": [
+      "gewinnen für"
+    ],
+    "antonyms": [],
+    "grammarTip": "'jemanden überzeugen von' + dative.",
+    "commonMistake": "'überzeugen von' + dative for the thing; person accusative.",
+    "tags": [
+      "B1",
+      "collocation",
+      "discussion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Discussion and debate — agreeing, objecting and explaining."
+  },
+  {
+    "id": "b1-ch14-026",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Debatte führen",
+    "english": "to hold a debate",
+    "phonetics": "",
+    "audioText": "eine Debatte führen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Sie führen eine hitzige Debatte über das Thema.",
+      "english": "They are holding a heated debate about the topic."
+    },
+    "example2": {
+      "german": "Wir sollten eine sachliche Debatte führen.",
+      "english": "We should hold an objective debate."
+    },
+    "synonyms": [
+      "diskutieren"
+    ],
+    "antonyms": [],
+    "grammarTip": "'eine Debatte/Diskussion führen'.",
+    "commonMistake": "Debates are 'geführt' (led/held), not 'gemacht'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "discussion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Discussion and debate — agreeing, objecting and explaining."
+  },
+  {
+    "id": "b1-ch14-027",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "etwas veranschaulichen",
+    "english": "to illustrate something",
+    "phonetics": "",
+    "audioText": "etwas veranschaulichen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ein Beispiel veranschaulicht die Regel.",
+      "english": "An example illustrates the rule."
+    },
+    "example2": {
+      "german": "Sie veranschaulichte ihre These mit Zahlen.",
+      "english": "She illustrated her thesis with figures."
+    },
+    "synonyms": [
+      "verdeutlichen",
+      "illustrieren"
+    ],
+    "antonyms": [],
+    "grammarTip": "'veranschaulichen' = to make vivid/clear.",
+    "commonMistake": "Means to make something visual/clear with examples.",
+    "tags": [
+      "B1",
+      "collocation",
+      "discussion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Discussion and debate — agreeing, objecting and explaining."
+  },
+  {
+    "id": "b1-ch14-028",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "das Wort ergreifen",
+    "english": "to take the floor",
+    "phonetics": "",
+    "audioText": "das Wort ergreifen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "In der Sitzung ergriff sie das Wort.",
+      "english": "In the meeting she took the floor."
+    },
+    "example2": {
+      "german": "Er ergriff das Wort und stellte eine Frage.",
+      "english": "He took the floor and asked a question."
+    },
+    "synonyms": [
+      "sich zu Wort melden"
+    ],
+    "antonyms": [],
+    "grammarTip": "Idiomatic 'das Wort ergreifen' = to start speaking.",
+    "commonMistake": "Fixed idiom for beginning to speak in a group.",
+    "tags": [
+      "B1",
+      "collocation",
+      "discussion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Discussion and debate — agreeing, objecting and explaining."
+  },
+  {
+    "id": "b1-ch14-029",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "zur Diskussion stellen",
+    "english": "to open for discussion",
+    "phonetics": "",
+    "audioText": "zur Diskussion stellen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich möchte einen Vorschlag zur Diskussion stellen.",
+      "english": "I would like to open a proposal for discussion."
+    },
+    "example2": {
+      "german": "Das Thema wurde zur Diskussion gestellt.",
+      "english": "The topic was opened for discussion."
+    },
+    "synonyms": [
+      "zur Debatte stellen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Fixed 'zur Diskussion stellen'.",
+    "commonMistake": "Means to put something up for debate.",
+    "tags": [
+      "B1",
+      "collocation",
+      "discussion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Discussion and debate — agreeing, objecting and explaining."
+  },
+  {
+    "id": "b1-ch14-030",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "einen Standpunkt vertreten",
+    "english": "to hold a viewpoint",
+    "phonetics": "",
+    "audioText": "einen Standpunkt vertreten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Jeder darf seinen eigenen Standpunkt vertreten.",
+      "english": "Everyone may hold their own viewpoint."
+    },
+    "example2": {
+      "german": "Sie vertritt einen klaren Standpunkt.",
+      "english": "She holds a clear viewpoint."
+    },
+    "synonyms": [
+      "eine Position beziehen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'einen Standpunkt vertreten' = to represent a position.",
+    "commonMistake": "Viewpoints are 'vertreten' (represented).",
+    "tags": [
+      "B1",
+      "collocation",
+      "discussion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Discussion and debate — agreeing, objecting and explaining."
+  },
+  {
+    "id": "b1-ch14-031",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Missverständnisse vermeiden",
+    "english": "to avoid misunderstandings",
+    "phonetics": "",
+    "audioText": "Missverständnisse vermeiden",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Klare Sprache hilft, Missverständnisse zu vermeiden.",
+      "english": "Clear language helps to avoid misunderstandings."
+    },
+    "example2": {
+      "german": "Um Missverständnisse zu vermeiden, frage ich nach.",
+      "english": "To avoid misunderstandings, I ask."
+    },
+    "synonyms": [
+      "Klarheit schaffen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'vermeiden' = to avoid; often with zu-clause.",
+    "commonMistake": "Misunderstandings are 'vermieden' (avoided).",
+    "tags": [
+      "B1",
+      "collocation",
+      "discussion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Discussion and debate — agreeing, objecting and explaining."
+  },
+  {
+    "id": "b1-ch14-032",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Recht geben",
+    "english": "to agree that someone is right",
+    "phonetics": "",
+    "audioText": "Recht geben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "In diesem Punkt muss ich dir Recht geben.",
+      "english": "On this point I have to agree you are right."
+    },
+    "example2": {
+      "german": "Am Ende gaben ihr alle Recht.",
+      "english": "In the end everyone agreed she was right."
+    },
+    "synonyms": [
+      "zustimmen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'jemandem Recht geben' — dative person.",
+    "commonMistake": "Means to concede someone is right; person dative.",
+    "tags": [
+      "B1",
+      "collocation",
+      "discussion"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Discussion and debate — agreeing, objecting and explaining."
+  },
+  {
+    "id": "b1-ch15-021",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Nachricht verschicken",
+    "english": "to send a message",
+    "phonetics": "",
+    "audioText": "eine Nachricht verschicken",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich verschicke dir gleich die Adresse.",
+      "english": "I will send you the address in a moment."
+    },
+    "example2": {
+      "german": "Sie verschickte die Einladung per Mail.",
+      "english": "She sent the invitation by email."
+    },
+    "synonyms": [
+      "eine Nachricht senden"
+    ],
+    "antonyms": [],
+    "grammarTip": "'verschicken' = to send off/dispatch.",
+    "commonMistake": "Messages are 'verschickt' (sent off).",
+    "tags": [
+      "B1",
+      "collocation",
+      "media"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Media, tech and society — the digital-life chunks."
+  },
+  {
+    "id": "b1-ch15-022",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "im Internet surfen",
+    "english": "to surf the internet",
+    "phonetics": "",
+    "audioText": "im Internet surfen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Abends surfe ich oft im Internet.",
+      "english": "In the evening I often surf the internet."
+    },
+    "example2": {
+      "german": "Sie surft stundenlang im Netz.",
+      "english": "She surfs the net for hours."
+    },
+    "synonyms": [
+      "online sein"
+    ],
+    "antonyms": [],
+    "grammarTip": "'im Internet/Netz surfen' — location dative.",
+    "commonMistake": "Fixed 'im Internet', dative.",
+    "tags": [
+      "B1",
+      "collocation",
+      "media"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Media, tech and society — the digital-life chunks."
+  },
+  {
+    "id": "b1-ch15-023",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine App herunterladen",
+    "english": "to download an app",
+    "phonetics": "",
+    "audioText": "eine App herunterladen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Lade dir die App kostenlos herunter.",
+      "english": "Download the app for free."
+    },
+    "example2": {
+      "german": "Ich habe eine neue App heruntergeladen.",
+      "english": "I downloaded a new app."
+    },
+    "synonyms": [
+      "downloaden",
+      "installieren"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'herunterladen' = to download.",
+    "commonMistake": "Apps are 'heruntergeladen' (downloaded).",
+    "tags": [
+      "B1",
+      "collocation",
+      "media"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Media, tech and society — the digital-life chunks."
+  },
+  {
+    "id": "b1-ch15-024",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Daten speichern",
+    "english": "to save data",
+    "phonetics": "",
+    "audioText": "Daten speichern",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Vergiss nicht, die Datei zu speichern.",
+      "english": "Do not forget to save the file."
+    },
+    "example2": {
+      "german": "Alle Daten werden sicher gespeichert.",
+      "english": "All data is stored securely."
+    },
+    "synonyms": [
+      "Daten sichern"
+    ],
+    "antonyms": [],
+    "grammarTip": "'speichern' = to save/store.",
+    "commonMistake": "Data is 'gespeichert' (saved).",
+    "tags": [
+      "B1",
+      "collocation",
+      "media"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Media, tech and society — the digital-life chunks."
+  },
+  {
+    "id": "b1-ch15-025",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "ein Konto erstellen",
+    "english": "to create an account",
+    "phonetics": "",
+    "audioText": "ein Konto erstellen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Um mitzumachen, musst du ein Konto erstellen.",
+      "english": "To join in, you have to create an account."
+    },
+    "example2": {
+      "german": "Sie hat ein neues Konto erstellt.",
+      "english": "She created a new account."
+    },
+    "synonyms": [
+      "ein Konto anlegen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'ein Konto erstellen/anlegen'.",
+    "commonMistake": "Accounts are 'erstellt' or 'angelegt', not 'gemacht'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "media"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Media, tech and society — the digital-life chunks."
+  },
+  {
+    "id": "b1-ch15-026",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "die Privatsphäre schützen",
+    "english": "to protect privacy",
+    "phonetics": "",
+    "audioText": "die Privatsphäre schützen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Man sollte seine Privatsphäre online schützen.",
+      "english": "You should protect your privacy online."
+    },
+    "example2": {
+      "german": "Diese Einstellung schützt deine Privatsphäre.",
+      "english": "This setting protects your privacy."
+    },
+    "synonyms": [
+      "Daten schützen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'schützen' = to protect.",
+    "commonMistake": "Privacy is 'geschützt' (protected).",
+    "tags": [
+      "B1",
+      "collocation",
+      "media"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Media, tech and society — the digital-life chunks."
+  },
+  {
+    "id": "b1-ch15-027",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Fake News verbreiten",
+    "english": "to spread fake news",
+    "phonetics": "",
+    "audioText": "Fake News verbreiten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Im Netz werden schnell Fake News verbreitet.",
+      "english": "Fake news spreads quickly online."
+    },
+    "example2": {
+      "german": "Man sollte keine Falschmeldungen verbreiten.",
+      "english": "One should not spread false reports."
+    },
+    "synonyms": [
+      "Gerüchte verbreiten"
+    ],
+    "antonyms": [],
+    "grammarTip": "'verbreiten' = to spread/disseminate.",
+    "commonMistake": "News/rumours are 'verbreitet' (spread).",
+    "tags": [
+      "B1",
+      "collocation",
+      "media"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Media, tech and society — the digital-life chunks."
+  },
+  {
+    "id": "b1-ch15-028",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Datei anhängen",
+    "english": "to attach a file",
+    "phonetics": "",
+    "audioText": "eine Datei anhängen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich hänge dir die Datei an die Mail an.",
+      "english": "I am attaching the file to the email for you."
+    },
+    "example2": {
+      "german": "Vergiss nicht, das Dokument anzuhängen.",
+      "english": "Do not forget to attach the document."
+    },
+    "synonyms": [
+      "als Anhang senden"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'anhängen' = to attach; 'an' + accusative.",
+    "commonMistake": "Files are 'angehängt' (attached).",
+    "tags": [
+      "B1",
+      "collocation",
+      "media"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Media, tech and society — the digital-life chunks."
+  },
+  {
+    "id": "b1-ch15-029",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "den Bildschirm sperren",
+    "english": "to lock the screen",
+    "phonetics": "",
+    "audioText": "den Bildschirm sperren",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Sperr den Bildschirm, wenn du gehst.",
+      "english": "Lock the screen when you leave."
+    },
+    "example2": {
+      "german": "Das Handy sperrt den Bildschirm automatisch.",
+      "english": "The phone locks the screen automatically."
+    },
+    "synonyms": [
+      "das Gerät sperren"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'sperren' = to lock/block.",
+    "commonMistake": "Screens/accounts are 'gesperrt' (locked/blocked).",
+    "tags": [
+      "B1",
+      "collocation",
+      "media"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Media, tech and society — the digital-life chunks."
+  },
+  {
+    "id": "b1-ch15-030",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Einfluss ausüben",
+    "english": "to exert influence",
+    "phonetics": "",
+    "audioText": "Einfluss ausüben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Werbung übt großen Einfluss auf uns aus.",
+      "english": "Advertising exerts great influence on us."
+    },
+    "example2": {
+      "german": "Sie übt viel Einfluss auf die Gruppe aus.",
+      "english": "She exerts a lot of influence on the group."
+    },
+    "synonyms": [
+      "beeinflussen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'Einfluss ausüben auf' + accusative.",
+    "commonMistake": "Influence is 'ausgeübt' (exerted); 'auf' + accusative.",
+    "tags": [
+      "B1",
+      "collocation",
+      "media"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Media, tech and society — the digital-life chunks."
+  },
+  {
+    "id": "b1-ch15-031",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "im Internet recherchieren",
+    "english": "to research online",
+    "phonetics": "",
+    "audioText": "im Internet recherchieren",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Für die Arbeit recherchiere ich im Internet.",
+      "english": "For the paper I research online."
+    },
+    "example2": {
+      "german": "Sie recherchierte gründlich im Netz.",
+      "english": "She researched thoroughly online."
+    },
+    "synonyms": [
+      "nachschlagen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'recherchieren' = to research (facts, sources).",
+    "commonMistake": "'recherchieren' is for research; 'suchen' is just to search.",
+    "tags": [
+      "B1",
+      "collocation",
+      "media"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Media, tech and society — the digital-life chunks."
+  },
+  {
+    "id": "b1-ch15-032",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "auf dem neuesten Stand sein",
+    "english": "to be up to date",
+    "phonetics": "",
+    "audioText": "auf dem neuesten Stand sein",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Mit der App bist du immer auf dem neuesten Stand.",
+      "english": "With the app you are always up to date."
+    },
+    "example2": {
+      "german": "Ich halte mich über Technik auf dem neuesten Stand.",
+      "english": "I keep myself up to date on technology."
+    },
+    "synonyms": [
+      "aktuell informiert sein"
+    ],
+    "antonyms": [],
+    "grammarTip": "Fixed 'auf dem neuesten Stand sein/bleiben'.",
+    "commonMistake": "Fixed phrase for being current with information.",
+    "tags": [
+      "B1",
+      "collocation",
+      "media"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "Media, tech and society — the digital-life chunks."
+  },
+  {
+    "id": "b1-ch16-021",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Rede halten",
+    "english": "to give a speech",
+    "phonetics": "",
+    "audioText": "eine Rede halten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Der Bürgermeister hielt eine kurze Rede.",
+      "english": "The mayor gave a short speech."
+    },
+    "example2": {
+      "german": "Sie hält morgen eine Rede vor der Klasse.",
+      "english": "She is giving a speech to the class tomorrow."
+    },
+    "synonyms": [
+      "einen Vortrag halten"
+    ],
+    "antonyms": [],
+    "grammarTip": "Speeches, like talks, are 'gehalten'.",
+    "commonMistake": "Speeches are 'gehalten' (held), not 'gemacht'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "review"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "High-value B1 chunks worth mastering before you move on."
+  },
+  {
+    "id": "b1-ch16-022",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "sich Mühe geben",
+    "english": "to make an effort",
+    "phonetics": "",
+    "audioText": "sich Mühe geben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Gib dir mehr Mühe beim Schreiben.",
+      "english": "Make more of an effort with your writing."
+    },
+    "example2": {
+      "german": "Sie hat sich große Mühe gegeben.",
+      "english": "She made a great effort."
+    },
+    "synonyms": [
+      "sich anstrengen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Reflexive dative idiom 'sich (dat) Mühe geben'.",
+    "commonMistake": "Fixed reflexive-dative idiom for trying hard.",
+    "tags": [
+      "B1",
+      "collocation",
+      "review"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "High-value B1 chunks worth mastering before you move on."
+  },
+  {
+    "id": "b1-ch16-023",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Ausnahme machen",
+    "english": "to make an exception",
+    "phonetics": "",
+    "audioText": "eine Ausnahme machen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Nur dieses Mal mache ich eine Ausnahme.",
+      "english": "Just this once I will make an exception."
+    },
+    "example2": {
+      "german": "Für dich mache ich gern eine Ausnahme.",
+      "english": "For you I am happy to make an exception."
+    },
+    "synonyms": [
+      "eine Ausnahme zulassen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'eine Ausnahme machen' — machen is correct here.",
+    "commonMistake": "Exceptions are 'gemacht' (made).",
+    "tags": [
+      "B1",
+      "collocation",
+      "review"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "High-value B1 chunks worth mastering before you move on."
+  },
+  {
+    "id": "b1-ch16-024",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "auf dem Laufenden bleiben",
+    "english": "to stay up to date",
+    "phonetics": "",
+    "audioText": "auf dem Laufenden bleiben",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Mit dem Newsletter bleibst du auf dem Laufenden.",
+      "english": "With the newsletter you stay up to date."
+    },
+    "example2": {
+      "german": "Ich möchte auf dem Laufenden bleiben.",
+      "english": "I want to stay in the loop."
+    },
+    "synonyms": [
+      "auf dem neuesten Stand bleiben"
+    ],
+    "antonyms": [],
+    "grammarTip": "Fixed idiom 'auf dem Laufenden sein/bleiben'.",
+    "commonMistake": "Means to stay informed about ongoing developments.",
+    "tags": [
+      "B1",
+      "collocation",
+      "review"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "High-value B1 chunks worth mastering before you move on."
+  },
+  {
+    "id": "b1-ch16-025",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Gelegenheit ergreifen",
+    "english": "to seize an opportunity",
+    "phonetics": "",
+    "audioText": "eine Gelegenheit ergreifen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ergreife die Gelegenheit, solange sie da ist.",
+      "english": "Seize the opportunity while it is there."
+    },
+    "example2": {
+      "german": "Sie ergriff die Gelegenheit sofort.",
+      "english": "She seized the opportunity immediately."
+    },
+    "synonyms": [
+      "eine Chance nutzen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'eine Gelegenheit ergreifen/nutzen'.",
+    "commonMistake": "Opportunities are 'ergriffen' (seized) or 'genutzt'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "review"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "High-value B1 chunks worth mastering before you move on."
+  },
+  {
+    "id": "b1-ch16-026",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Herausforderung annehmen",
+    "english": "to accept a challenge",
+    "phonetics": "",
+    "audioText": "eine Herausforderung annehmen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Er nimmt jede Herausforderung gern an.",
+      "english": "He gladly accepts every challenge."
+    },
+    "example2": {
+      "german": "Wir haben die Herausforderung angenommen.",
+      "english": "We accepted the challenge."
+    },
+    "synonyms": [
+      "sich einer Aufgabe stellen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'annehmen' = to accept/take on.",
+    "commonMistake": "Challenges are 'angenommen' (accepted).",
+    "tags": [
+      "B1",
+      "collocation",
+      "review"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "High-value B1 chunks worth mastering before you move on."
+  },
+  {
+    "id": "b1-ch16-027",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Fortschritte erzielen",
+    "english": "to achieve progress",
+    "phonetics": "",
+    "audioText": "Fortschritte erzielen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Das Team hat große Fortschritte erzielt.",
+      "english": "The team achieved great progress."
+    },
+    "example2": {
+      "german": "Wir erzielen langsam Fortschritte.",
+      "english": "We are slowly achieving progress."
+    },
+    "synonyms": [
+      "vorankommen"
+    ],
+    "antonyms": [],
+    "grammarTip": "'Fortschritte erzielen/machen'.",
+    "commonMistake": "Progress is 'erzielt' (achieved) or 'gemacht'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "review"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "High-value B1 chunks worth mastering before you move on."
+  },
+  {
+    "id": "b1-ch16-028",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "ein Fazit ziehen",
+    "english": "to draw a conclusion",
+    "phonetics": "",
+    "audioText": "ein Fazit ziehen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Am Ende zog sie ein positives Fazit.",
+      "english": "In the end she drew a positive conclusion."
+    },
+    "example2": {
+      "german": "Welches Fazit ziehst du daraus?",
+      "english": "What conclusion do you draw from it?"
+    },
+    "synonyms": [
+      "zusammenfassen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Idiomatic 'ein Fazit ziehen' = to sum up.",
+    "commonMistake": "Conclusions are 'gezogen' (drawn), like 'Schluss'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "review"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "High-value B1 chunks worth mastering before you move on."
+  },
+  {
+    "id": "b1-ch16-029",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "den Überblick behalten",
+    "english": "to keep track",
+    "phonetics": "",
+    "audioText": "den Überblick behalten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Bei so vielen Terminen behalte ich kaum den Überblick.",
+      "english": "With so many appointments I can barely keep track."
+    },
+    "example2": {
+      "german": "Eine Liste hilft, den Überblick zu behalten.",
+      "english": "A list helps to keep track."
+    },
+    "synonyms": [
+      "die Übersicht behalten"
+    ],
+    "antonyms": [],
+    "grammarTip": "'den Überblick behalten/verlieren'.",
+    "commonMistake": "You 'behalten' (keep) or 'verlieren' (lose) the overview.",
+    "tags": [
+      "B1",
+      "collocation",
+      "review"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "High-value B1 chunks worth mastering before you move on."
+  },
+  {
+    "id": "b1-ch16-030",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "eine Gewohnheit ablegen",
+    "english": "to break a habit",
+    "phonetics": "",
+    "audioText": "eine Gewohnheit ablegen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Es ist schwer, eine schlechte Gewohnheit abzulegen.",
+      "english": "It is hard to break a bad habit."
+    },
+    "example2": {
+      "german": "Sie hat das Rauchen als Gewohnheit abgelegt.",
+      "english": "She gave up smoking as a habit."
+    },
+    "synonyms": [
+      "sich etwas abgewöhnen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'ablegen' = to shed/drop (a habit).",
+    "commonMistake": "Habits are 'abgelegt' (shed), not 'gestoppt'.",
+    "tags": [
+      "B1",
+      "collocation",
+      "review"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "High-value B1 chunks worth mastering before you move on."
+  },
+  {
+    "id": "b1-ch16-031",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "in Kontakt treten",
+    "english": "to get in touch",
+    "phonetics": "",
+    "audioText": "in Kontakt treten",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Ich möchte mit der Firma in Kontakt treten.",
+      "english": "I would like to get in touch with the company."
+    },
+    "example2": {
+      "german": "Bitte treten Sie mit uns in Kontakt.",
+      "english": "Please get in touch with us."
+    },
+    "synonyms": [
+      "Kontakt aufnehmen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Formal 'in Kontakt treten mit' + dative; Perfekt with sein.",
+    "commonMistake": "Formal way to say 'to make contact'; with sein.",
+    "tags": [
+      "B1",
+      "collocation",
+      "review"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "High-value B1 chunks worth mastering before you move on."
+  },
+  {
+    "id": "b1-ch16-032",
+    "type": "collocation",
+    "difficulty": "medium",
+    "german": "Verständnis aufbringen",
+    "english": "to muster understanding",
+    "phonetics": "",
+    "audioText": "Verständnis aufbringen",
+    "partOfSpeech": "collocation",
+    "gender": "",
+    "plural": "",
+    "example1": {
+      "german": "Sie brachte viel Verständnis für die Situation auf.",
+      "english": "She mustered a lot of understanding for the situation."
+    },
+    "example2": {
+      "german": "Man muss etwas Geduld aufbringen.",
+      "english": "You have to muster some patience."
+    },
+    "synonyms": [
+      "Verständnis zeigen"
+    ],
+    "antonyms": [],
+    "grammarTip": "Separable 'aufbringen' = to summon (patience/understanding).",
+    "commonMistake": "'aufbringen' = to summon up a quality like patience.",
+    "tags": [
+      "B1",
+      "collocation",
+      "review"
+    ],
+    "frequencyRank": 60,
+    "formality": "neutral",
+    "chapterRelevance": "High-value B1 chunks worth mastering before you move on."
   }
 ]
