@@ -8428,9 +8428,9 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'Mit könnte, würde, hätte und wäre klingst du höflich und respektvoll.',
     whyItMatters: 'Du brauchst das auf dem Amt, in der Bank, beim Arzt, beim Kundenservice und in formellen E-Mails.',
     difficulty: 'medium',
-    estimatedMinutes: 24,
+    estimatedMinutes: 38,
     prerequisites: ['a2-polite-requests-invitations-excuses'],
-    tags: ['konjunktiv ii', 'politeness', 'requests'],
+    tags: ['konjunktiv ii', 'politeness', 'requests', 'formell', 'würde'],
     lesson: {
       overview: 'Der Konjunktiv II macht eine Bitte weicher und weniger direkt als das Präsens.',
       coreRule: 'Nimm könnten, würden, hätten und wären für höfliche Bitten und vorsichtige Fragen.',
@@ -8439,17 +8439,39 @@ export const b1GrammarPart1: GrammarTopic[] = [
         '„Würden Sie …?“ ist ebenfalls höflich; danach steht ein Infinitiv am Ende.',
         '„Hätten Sie …?“ passt bei Terminen, Zeit und Möglichkeiten.',
         '„Wären Sie so freundlich, …?“ ist besonders formell und sehr höflich.',
-        'Der Konjunktiv II schafft Abstand — genau das brauchst du bei fremden Menschen und bei Behörden.'
+        'Der Konjunktiv II schafft Abstand — genau das brauchst du bei fremden Menschen und bei Behörden.',
+        'Für den Alltag brauchst du nur vier Formen: könnte, würde, hätte und wäre.',
+        'Diese vier decken fast jede höfliche Situation ab. Mehr musst du auf B1 nicht können.',
+        'Die Formen kommen vom Präteritum plus Umlaut: konnte → könnte, hatte → hätte, war → wäre.',
+        'Bei „werden“ heißt es wurde → würde. Diese Form brauchst du besonders oft.',
+        'Die Endungen sind bei allen gleich: -e, -est, -e, -en, -et, -en.',
+        'Also: ich könnte, du könntest, er könnte, wir könnten, ihr könntet, sie könnten.',
+        'Achtung: Ohne Umlaut ist es Vergangenheit. Ich konnte = Vergangenheit. Ich könnte = höflich.',
+        'Das ist der häufigste Fehler in diesem Thema. Der Umlaut ist das ganze Signal.',
+        'Nach „würde“ steht immer ein Infinitiv am Ende: Würden Sie mir bitte helfen?',
+        'Bei haben, sein und den Modalverben nimmt man NICHT „würde“. Man sagt hätte, wäre, könnte.',
+        'Also nicht: Ich würde gern einen Termin haben. Besser: Ich hätte gern einen Termin.',
+        'Mit „bitte“ wird jede Bitte noch freundlicher. Es steht meistens nach dem Subjekt oder nach dem Objekt.',
+        '„Ich hätte gern …“ ist die normale Bestellung im Café, im Geschäft und am Schalter.',
+        'Für die Du-Form gilt das Gleiche, nur mit anderen Endungen: Könntest du mich zurückrufen?'
       ],
       structurePatterns: [
         'Könnten Sie mir bitte helfen?',
         'Würden Sie das bitte unterschreiben?',
         'Hätten Sie morgen einen Termin frei?',
-        'Wären Sie so freundlich, mir zu antworten?'
+        'Wären Sie so freundlich, mir zu antworten?',
+        'Ich hätte gern + Nomen im Akkusativ',
+        'würde + Infinitiv am Ende',
+        'Endungen: -e, -est, -e, -en, -et, -en',
+        'Präteritum + Umlaut: konnte → könnte, hatte → hätte, war → wäre, wurde → würde'
       ],
       memoryTips: [
         '„Könnten Sie …?“ funktioniert fast immer.',
-        'Für Termine und Zeit: „Hätten Sie …?“'
+        'Für Termine und Zeit: „Hätten Sie …?“',
+        'Vier Formen reichen: könnte, würde, hätte, wäre.',
+        'Der Umlaut ist das Signal: konnte = Vergangenheit, könnte = höflich.',
+        'Bei haben, sein und Modalverben kein „würde“ benutzen.',
+        'Nach „würde“ steht der Infinitiv ganz am Ende.'
       ],
       commonMistakes: [
         {
@@ -8466,6 +8488,36 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: 'Auf dem Amt „Ich will …“ sagen.',
           whyWrong: 'Das klingt zu direkt.',
           correctForm: 'Ich hätte gern einen Termin.'
+        },
+        {
+          mistake: 'Konnten Sie mir bitte helfen?',
+          whyWrong: 'Ohne Umlaut ist es Vergangenheit. Die höfliche Form braucht den Umlaut.',
+          correctForm: 'Könnten Sie mir bitte helfen?'
+        },
+        {
+          mistake: 'Ich würde gern einen Termin haben.',
+          whyWrong: 'Bei „haben“ nimmt man nicht „würde“, sondern direkt „hätte“.',
+          correctForm: 'Ich hätte gern einen Termin.'
+        },
+        {
+          mistake: 'Ich würde froh sein, wenn Sie antworten.',
+          whyWrong: 'Auch bei „sein“ nimmt man die eigene Form „wäre“.',
+          correctForm: 'Ich wäre froh, wenn Sie antworten.'
+        },
+        {
+          mistake: 'Würden Sie mir bitte helfen können?',
+          whyWrong: 'Ein Modalverb braucht kein „würde“. „Könnten Sie“ reicht.',
+          correctForm: 'Könnten Sie mir bitte helfen?'
+        },
+        {
+          mistake: 'Ich hätte gern einen Termin bitte haben.',
+          whyWrong: 'Nach „hätte gern“ folgt nur ein Nomen, kein zweites Verb.',
+          correctForm: 'Ich hätte gern einen Termin.'
+        },
+        {
+          mistake: 'Könnten du mir helfen?',
+          whyWrong: 'Bei „du“ heißt die Form „könntest“.',
+          correctForm: 'Könntest du mir helfen?'
         }
       ],
       examples: [
@@ -8474,19 +8526,48 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Hätten Sie morgen einen freien Termin?', english: 'So fragst du höflich nach einer Möglichkeit.', breakdown: 'Konjunktiv II von haben: hätten.' },
         { german: 'Wären Sie so freundlich, mir die Datei zu schicken?', english: 'Sehr formell und sehr höflich.', breakdown: 'Konjunktiv II von sein: wären.' },
         { german: 'Ich hätte gern eine Kopie der Rechnung.', english: '„Ich hätte gern …“ ist die freundliche Bitte um eine Sache.', breakdown: 'hätte gern + Nomen.' },
-        { german: 'Könntest du mich später zurückrufen?', english: 'Die gleiche Form, aber mit „du“.', breakdown: 'könntest = du-Form.' }
+        { german: 'Könntest du mich später zurückrufen?', english: 'Die gleiche Form, aber mit „du“.', breakdown: 'könntest = du-Form.' },
+        { german: 'Ich konnte gestern leider nicht kommen.', english: 'Ohne Umlaut: das ist die Vergangenheit, keine Bitte.', breakdown: 'konnte = Präteritum.' },
+        { german: 'Könnten wir den Termin vielleicht verschieben?', english: '„vielleicht“ macht die Bitte noch vorsichtiger.', breakdown: 'könnten + Infinitiv am Ende.' },
+        { german: 'Würden Sie mir bitte die Nummer geben?', english: 'würden + Infinitiv „geben“ am Satzende.', breakdown: 'würden … geben.' },
+        { german: 'Hätten Sie kurz Zeit für eine Frage?', english: 'So fragst du höflich nach Zeit.', breakdown: 'hätten + Nomen.' },
+        { german: 'Ich wäre Ihnen sehr dankbar für eine schnelle Antwort.', english: 'Ein typischer Schlusssatz in einer formellen E-Mail.', breakdown: 'wäre + Adjektiv.' },
+        { german: 'Ich hätte gern einen Kaffee, bitte.', english: 'Die normale Bestellung im Café.', breakdown: 'hätte gern + Akkusativ.' },
+        { german: 'Dürfte ich Sie kurz etwas fragen?', english: 'Auch „dürfte“ ist eine sehr höfliche Form.', breakdown: 'dürfen → dürfte.' },
+        { german: 'Könnten Sie das bitte noch einmal wiederholen?', english: 'Sehr nützlich, wenn du etwas nicht verstanden hast.', breakdown: 'könnten + Infinitiv am Ende.' },
+        { german: 'Würdest du mir kurz helfen?', english: 'Die Du-Form von „würden“.', breakdown: 'würdest = du-Form.' },
+        { german: 'Wir hätten noch eine Frage zum Vertrag.', english: 'Höflicher als „Wir haben noch eine Frage“.', breakdown: 'hätten = wir-Form.' },
+        { german: 'Es wäre schön, wenn Sie bis Freitag antworten könnten.', english: 'Zwei Konjunktiv-II-Formen in einem Satz.', breakdown: 'wäre + könnten am Ende.' },
+        { german: 'Ich möchte gern einen Termin vereinbaren.', english: '„möchte“ ist ebenfalls höflich und sehr häufig.', breakdown: 'möchte + Infinitiv am Ende.' }
       ],
       comparisons: [
         {
           concept: '„kann“ oder „könnte“?',
           explanation: '„kann“ ist direkt. „könnte“ ist weicher und höflicher.'
+        },
+        {
+          concept: 'konnte oder könnte?',
+          explanation: 'Der Umlaut entscheidet. Ich konnte nicht kommen = Vergangenheit. Könnten Sie mir helfen? = höfliche Bitte.'
+        },
+        {
+          concept: 'würde oder eigene Form?',
+          explanation: 'Bei den meisten Verben nimmt man würde + Infinitiv. Aber haben, sein und die Modalverben haben eigene Formen: hätte, wäre, könnte, dürfte.'
+        },
+        {
+          concept: 'Wie höflich?',
+          explanation: 'Direkt: Helfen Sie mir. Höflich: Können Sie mir helfen? Sehr höflich: Könnten Sie mir bitte helfen? Am höflichsten: Wären Sie so freundlich, mir zu helfen?'
         }
       ],
       quickSummary: [
         'Der Konjunktiv II macht die Bitte weicher.',
         '„Könnten Sie …?“ passt fast immer.',
         'Nach „würde“ steht der Infinitiv am Ende.',
-        '„Ich hätte gern …“ ist die höfliche Art zu sagen, was du willst.'
+        '„Ich hätte gern …“ ist die höfliche Art zu sagen, was du willst.',
+        'Vier Formen reichen: könnte, würde, hätte, wäre.',
+        'Präteritum + Umlaut: konnte → könnte, hatte → hätte, war → wäre.',
+        'Ohne Umlaut ist es Vergangenheit.',
+        'Bei haben, sein und Modalverben kein „würde“.',
+        'Endungen: -e, -est, -e, -en, -et, -en.'
       ]
     },
     practice: {
@@ -8495,6 +8576,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Was ist höflicher: „Können Sie“ oder „Könnten Sie“?',
           answer: 'Könnten Sie',
           explanation: 'Der Konjunktiv II klingt weicher.'
+        },
+        {
+          question: 'Welche vier Formen brauchst du auf B1 vor allem?',
+          answer: 'könnte, würde, hätte und wäre.',
+          explanation: 'Damit deckst du fast jede höfliche Situation ab.'
+        },
+        {
+          question: 'Wie bildet man diese Formen?',
+          answer: 'Präteritum plus Umlaut.',
+          explanation: 'konnte → könnte, hatte → hätte, war → wäre, wurde → würde.'
+        },
+        {
+          question: 'Was ist der Unterschied zwischen „konnte“ und „könnte“?',
+          answer: 'konnte ist Vergangenheit, könnte ist höflich.',
+          explanation: 'Der Umlaut ist das ganze Signal.'
+        },
+        {
+          question: 'Wie lauten die Endungen im Konjunktiv II?',
+          answer: '-e, -est, -e, -en, -et, -en',
+          explanation: 'ich könnte, du könntest, er könnte, wir könnten.'
+        },
+        {
+          question: 'Was steht nach „würde“?',
+          answer: 'Ein Infinitiv am Satzende.',
+          explanation: 'Würden Sie mir bitte helfen?'
+        },
+        {
+          question: 'Bei welchen Verben nimmt man kein „würde“?',
+          answer: 'Bei haben, sein und den Modalverben.',
+          explanation: 'Dort sagt man hätte, wäre, könnte, dürfte.'
+        },
+        {
+          question: 'Wie bestellst du höflich im Café?',
+          answer: 'Ich hätte gern einen Kaffee.',
+          explanation: 'Nach „hätte gern“ folgt ein Nomen im Akkusativ.'
+        },
+        {
+          question: 'Wie heißt „können“ im Konjunktiv II bei „du“?',
+          answer: 'könntest',
+          explanation: 'Könntest du mich später zurückrufen?'
+        },
+        {
+          question: 'Welche Form von „dürfen“ ist besonders höflich?',
+          answer: 'dürfte',
+          explanation: 'Dürfte ich Sie kurz etwas fragen?'
+        },
+        {
+          question: 'Wie fragst du höflich nach Zeit?',
+          answer: 'Hätten Sie kurz Zeit?',
+          explanation: '„Hätten Sie …?“ passt für Zeit, Termine und Möglichkeiten.'
+        },
+        {
+          question: 'Welcher Satz passt gut ans Ende einer formellen E-Mail?',
+          answer: 'Ich wäre Ihnen für eine schnelle Antwort dankbar.',
+          explanation: '„wäre“ klingt freundlich und formell.'
         }
       ],
       fillInTheBlank: [
@@ -8502,6 +8638,71 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: '___ Sie mir bitte helfen? (können, Konjunktiv II)',
           answer: 'Könnten',
           explanation: '„Könnten Sie“ ist die höfliche Form.'
+        },
+        {
+          sentence: '___ Sie das Formular bitte unterschreiben? (werden, Konjunktiv II)',
+          answer: 'Würden',
+          explanation: 'Nach „Würden Sie“ steht der Infinitiv am Ende.'
+        },
+        {
+          sentence: '___ Sie morgen einen freien Termin? (haben, Konjunktiv II)',
+          answer: 'Hätten',
+          explanation: 'So fragst du höflich nach einer Möglichkeit.'
+        },
+        {
+          sentence: '___ Sie so freundlich, mir die Datei zu schicken? (sein, Konjunktiv II)',
+          answer: 'Wären',
+          explanation: 'Sehr formell und sehr höflich.'
+        },
+        {
+          sentence: 'Ich ___ gern eine Kopie der Rechnung. (haben, Konjunktiv II)',
+          answer: 'hätte',
+          explanation: '„Ich hätte gern …“ ist die freundliche Bitte um eine Sache.'
+        },
+        {
+          sentence: '___ du mich später zurückrufen? (können, Konjunktiv II, du)',
+          answer: 'Könntest',
+          explanation: 'Bei „du“ endet die Form auf -est.'
+        },
+        {
+          sentence: 'Ich ___ Ihnen für eine schnelle Antwort dankbar. (sein, Konjunktiv II)',
+          answer: 'wäre',
+          explanation: 'Ein typischer Schlusssatz in einer formellen E-Mail.'
+        },
+        {
+          sentence: '___ ich Sie kurz etwas fragen? (dürfen, Konjunktiv II)',
+          answer: 'Dürfte',
+          explanation: '„Dürfte ich …?“ ist besonders höflich.'
+        },
+        {
+          sentence: '___ du mir kurz helfen? (werden, Konjunktiv II, du)',
+          answer: 'Würdest',
+          explanation: 'Die Du-Form von „würden“.'
+        },
+        {
+          sentence: 'Wir ___ noch eine Frage zum Vertrag. (haben, Konjunktiv II)',
+          answer: 'hätten',
+          explanation: 'Höflicher als „Wir haben noch eine Frage“.'
+        },
+        {
+          sentence: 'Es ___ schön, wenn Sie bis Freitag antworten könnten. (sein, Konjunktiv II)',
+          answer: 'wäre',
+          explanation: '„Es wäre schön, wenn …“ ist eine sehr weiche Bitte.'
+        },
+        {
+          sentence: 'Ich ___ gestern leider nicht kommen. (können, Vergangenheit)',
+          answer: 'konnte',
+          explanation: 'Ohne Umlaut: hier geht es um die Vergangenheit.'
+        },
+        {
+          sentence: '___ wir den Termin vielleicht verschieben? (können, Konjunktiv II)',
+          answer: 'Könnten',
+          explanation: '„vielleicht“ macht die Bitte noch vorsichtiger.'
+        },
+        {
+          sentence: 'Ich ___ gern einen Termin vereinbaren. (mögen, höflich)',
+          answer: 'möchte',
+          explanation: '„möchte“ ist ebenfalls höflich und sehr häufig.'
         }
       ],
       multipleChoice: [
@@ -8510,6 +8711,100 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['Geben Sie mir den Termin.', 'Ich will einen Termin.', 'Hätten Sie einen Termin frei?'],
           correctIndex: 2,
           explanation: '„Hätten Sie …?“ ist eine höfliche Frage nach einer Möglichkeit.'
+        },
+        {
+          question: 'Welche Form ist die höfliche Bitte?',
+          options: ['Konnten Sie mir helfen?', 'Könnten Sie mir helfen?', 'Konntest Sie mir helfen?'],
+          correctIndex: 1,
+          explanation: 'Der Umlaut macht aus der Vergangenheit die höfliche Form.'
+        },
+        {
+          question: 'Wie bildet man den Konjunktiv II von „haben“?',
+          options: ['habte', 'hätte', 'hatte'],
+          correctIndex: 1,
+          explanation: 'Präteritum „hatte“ plus Umlaut → hätte.'
+        },
+        {
+          question: 'Welcher Satz ist besser?',
+          options: [
+            'Ich würde gern einen Termin haben.',
+            'Ich hätte gern einen Termin.',
+            'Ich will gern einen Termin haben.'
+          ],
+          correctIndex: 1,
+          explanation: 'Bei „haben“ nimmt man die eigene Form „hätte“, kein „würde“.'
+        },
+        {
+          question: 'Was steht nach „würden“?',
+          options: ['ein Partizip', 'ein Infinitiv am Ende', 'ein konjugiertes Verb'],
+          correctIndex: 1,
+          explanation: 'Würden Sie das bitte unterschreiben?'
+        },
+        {
+          question: 'Bei welchen Verben nimmt man kein „würde“?',
+          options: [
+            'bei allen Verben',
+            'bei haben, sein und den Modalverben',
+            'nur bei trennbaren Verben'
+          ],
+          correctIndex: 1,
+          explanation: 'Dort gibt es eigene Formen: hätte, wäre, könnte.'
+        },
+        {
+          question: 'Welche Form passt für „du“?',
+          options: ['Könnten du mir helfen?', 'Könntest du mir helfen?', 'Könnte du mir helfen?'],
+          correctIndex: 1,
+          explanation: 'Bei „du“ endet die Form auf -est.'
+        },
+        {
+          question: 'Was bedeutet „Ich konnte nicht kommen“?',
+          options: ['eine höfliche Bitte', 'die Vergangenheit', 'eine Frage'],
+          correctIndex: 1,
+          explanation: 'Ohne Umlaut ist es Präteritum.'
+        },
+        {
+          question: 'Wie bestellst du höflich im Café?',
+          options: ['Ich will einen Kaffee.', 'Ich hätte gern einen Kaffee.', 'Geben Sie mir Kaffee.'],
+          correctIndex: 1,
+          explanation: '„Ich hätte gern …“ ist die normale höfliche Bestellung.'
+        },
+        {
+          question: 'Welche Form von „dürfen“ ist der Konjunktiv II?',
+          options: ['durfte', 'dürfte', 'gedurft'],
+          correctIndex: 1,
+          explanation: 'Dürfte ich Sie kurz etwas fragen?'
+        },
+        {
+          question: 'Welche Bitte um Hilfe ist am höflichsten?',
+          options: [
+            'Helfen Sie mir.',
+            'Können Sie mir helfen?',
+            'Wären Sie so freundlich, mir zu helfen?'
+          ],
+          correctIndex: 2,
+          explanation: '„Wären Sie so freundlich …?“ ist die formellste Variante.'
+        },
+        {
+          question: 'Wie lauten die Endungen im Konjunktiv II?',
+          options: ['-e, -st, -t, -en, -t, -en', '-e, -est, -e, -en, -et, -en', '-te, -test, -te, -ten'],
+          correctIndex: 1,
+          explanation: 'ich könnte, du könntest, er könnte, wir könnten.'
+        },
+        {
+          question: 'Welcher Satz passt ans Ende einer formellen E-Mail?',
+          options: [
+            'Antworten Sie schnell.',
+            'Ich wäre Ihnen für eine schnelle Antwort dankbar.',
+            'Ich will eine schnelle Antwort.'
+          ],
+          correctIndex: 1,
+          explanation: '„wäre“ klingt freundlich und formell.'
+        },
+        {
+          question: 'Welche Form von „werden“ ist der Konjunktiv II?',
+          options: ['wurde', 'würde', 'geworden'],
+          correctIndex: 1,
+          explanation: 'wurde + Umlaut → würde.'
         }
       ],
       sentenceBuild: [
@@ -8517,14 +8812,69 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Bitte höflich: Die Person soll dir die Datei schicken. (mit „würden Sie“)',
           correctAnswer: 'Würden Sie mir bitte die Datei schicken?',
           explanation: 'Nach „Würden Sie“ steht der Infinitiv am Ende.'
+        },
+        {
+          prompt: 'Bitte höflich um Hilfe. (mit „könnten Sie“)',
+          correctAnswer: 'Könnten Sie mir bitte helfen?',
+          explanation: 'Die sicherste höfliche Standardbitte.'
+        },
+        {
+          prompt: 'Frag höflich nach einem Termin. (mit „hätten Sie“)',
+          correctAnswer: 'Hätten Sie morgen einen freien Termin?',
+          explanation: '„Hätten Sie …?“ fragt nach einer Möglichkeit.'
+        },
+        {
+          prompt: 'Bestell höflich einen Kaffee. (mit „ich hätte gern“)',
+          correctAnswer: 'Ich hätte gern einen Kaffee.',
+          explanation: 'Nach „hätte gern“ folgt ein Nomen im Akkusativ.'
+        },
+        {
+          prompt: 'Bitte deinen Freund höflich um einen Rückruf. (mit „könntest du“)',
+          correctAnswer: 'Könntest du mich später zurückrufen?',
+          explanation: 'Bei „du“ heißt die Form „könntest“.'
+        },
+        {
+          prompt: 'Frag sehr höflich um Erlaubnis. (mit „dürfte ich“)',
+          correctAnswer: 'Dürfte ich Sie kurz etwas fragen?',
+          explanation: '„Dürfte ich …?“ ist besonders vorsichtig.'
+        },
+        {
+          prompt: 'Schreib den Schlusssatz einer E-Mail. (mit „ich wäre dankbar“)',
+          correctAnswer: 'Ich wäre Ihnen für eine schnelle Antwort dankbar.',
+          explanation: '„wäre“ klingt freundlich und formell.'
+        },
+        {
+          prompt: 'Bitte höflich um eine Wiederholung. (mit „könnten Sie“)',
+          correctAnswer: 'Könnten Sie das bitte noch einmal wiederholen?',
+          explanation: 'Sehr nützlich, wenn du etwas nicht verstanden hast.'
+        },
+        {
+          prompt: 'Frag vorsichtig nach einer Verschiebung. (mit „könnten wir“)',
+          correctAnswer: 'Könnten wir den Termin vielleicht verschieben?',
+          explanation: '„vielleicht“ macht die Bitte noch weicher.'
         }
       ]
     },
     reviewCards: [
       { front: 'Höfliche Bitte', back: 'Könnten Sie …?' },
-      { front: 'Höflich sagen, was du willst', back: 'Ich hätte gern …' }
+      { front: 'Höflich sagen, was du willst', back: 'Ich hätte gern …' },
+      { front: 'Die vier Formen für B1', back: 'könnte · würde · hätte · wäre' },
+      { front: 'Wie gebildet?', back: 'Präteritum + Umlaut: konnte → könnte, hatte → hätte, war → wäre, wurde → würde' },
+      { front: 'Der Umlaut entscheidet', back: 'konnte = Vergangenheit · könnte = höflich' },
+      { front: 'Endungen', back: '-e, -est, -e, -en, -et, -en' },
+      { front: 'Nach würde', back: 'Infinitiv am Satzende: Würden Sie mir helfen?' },
+      { front: 'Kein würde bei …', back: 'haben, sein und den Modalverben — dort hätte, wäre, könnte, dürfte' },
+      { front: 'Nach Zeit fragen', back: 'Hätten Sie kurz Zeit?' },
+      { front: 'Sehr formell', back: 'Wären Sie so freundlich, mir zu helfen?' },
+      { front: 'Um Erlaubnis fragen', back: 'Dürfte ich Sie kurz etwas fragen?' },
+      { front: 'E-Mail-Schluss', back: 'Ich wäre Ihnen für eine schnelle Antwort dankbar.' }
     ],
-    relatedTopics: ['b1-wuerde-infinitive-fixed-forms', 'b1-formal-emails-complaints']
+    relatedTopics: [
+      'b1-wuerde-infinitive-fixed-forms',
+      'b1-formal-emails-complaints',
+      'b1-hypothetical-wenn',
+      'b1-wishes-advice-unreal'
+    ]
   }),
   createB1Topic({
     id: 'b1-hypothetical-wenn',
@@ -8533,9 +8883,9 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'Sagen, was passieren würde, wenn etwas anders wäre.',
     whyItMatters: 'Mit irrealen Sätzen sprichst du über Wünsche, über Pläne, die nicht möglich sind, über Ratschläge und über Vorstellungen.',
     difficulty: 'hard',
-    estimatedMinutes: 28,
+    estimatedMinutes: 40,
     prerequisites: ['b1-konjunktiv-ii-polite'],
-    tags: ['konjunktiv ii', 'hypotheticals', 'wenn'],
+    tags: ['konjunktiv ii', 'hypotheticals', 'wenn', 'irreal', 'bedingung'],
     lesson: {
       overview: 'Mit dem Konjunktiv II beschreibst du eine Bedingung, die nicht real ist — und was dann passieren würde.',
       coreRule: 'wenn + Konjunktiv II (die Bedingung), dann würde + Infinitiv oder eine feste Form (das Ergebnis).',
@@ -8544,17 +8894,38 @@ export const b1GrammarPart1: GrammarTopic[] = [
         'Steht der wenn-Satz vorne, beginnt der Hauptsatz oft mit „würde“.',
         'Feste Formen, die du oft brauchst: hätte, wäre, könnte, müsste, sollte und würde.',
         'Du kannst mit dem Hauptsatz oder mit dem wenn-Satz beginnen.',
-        'Diese Sätze sind irreal: Die Bedingung ist nicht wahr oder nicht sicher.'
+        'Diese Sätze sind irreal: Die Bedingung ist nicht wahr oder nicht sicher.',
+        'Der Unterschied zum realen wenn-Satz ist wichtig. Real: Wenn ich Zeit habe, komme ich. Irreal: Wenn ich Zeit hätte, würde ich kommen.',
+        'Beim realen Satz ist es möglich. Beim irrealen Satz ist es nicht so — ich habe keine Zeit.',
+        'Beide Teile stehen im Konjunktiv II. Das ist wichtig: nicht nur der wenn-Satz.',
+        'Im wenn-Satz stehen meistens hätte, wäre oder eine Modalverb-Form.',
+        'Im Hauptsatz steht sehr oft „würde“ + Infinitiv, weil die meisten Verben keine eigene schöne Form haben.',
+        'Bei haben, sein und den Modalverben nimmt man aber die eigene Form: hätte, wäre, könnte, müsste, sollte, dürfte.',
+        'Also nicht: Wenn ich Zeit haben würde. Besser: Wenn ich Zeit hätte.',
+        'Zweimal „würde“ in einem Satz klingt schwer. Nimm dann lieber eine feste Form.',
+        'Steht der wenn-Satz vorne, ist er Position 1. Danach kommt sofort das Verb des Hauptsatzes.',
+        'Man kann „wenn“ auch weglassen. Dann steht das Verb ganz vorne: Hätte ich Zeit, würde ich kommen.',
+        'Statt „dann“ kann man den Hauptsatz auch mit „so“ oder ganz ohne Wort beginnen. „dann“ ist aber sehr üblich.',
+        'Für die Vergangenheit nimmst du hätte oder wäre + Partizip II: Wenn ich das gewusst hätte, hätte ich anders reagiert.',
+        'Diese Form brauchst du, wenn du über etwas sprichst, das schon vorbei ist und nicht mehr zu ändern ist.'
       ],
       structurePatterns: [
         'Wenn ich Zeit hätte, würde ich kommen.',
         'Ich würde kommen, wenn ich Zeit hätte.',
         'Wenn ich mehr Geld hätte, könnte ich umziehen.',
-        'Wenn ich du wäre, würde ich anrufen.'
+        'Wenn ich du wäre, würde ich anrufen.',
+        'Wenn + Subjekt + Rest + Konjunktiv II, (dann) + Verb + Subjekt …',
+        'Ohne wenn: Hätte ich Zeit, würde ich kommen.',
+        'Vergangenheit: Wenn ich das gewusst hätte, hätte ich anders reagiert.',
+        'Feste Formen statt würde: hätte, wäre, könnte, müsste, sollte'
       ],
       memoryTips: [
         'Im wenn-Satz steht das Verb am Ende. Steht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb.',
-        'Lerne „hätte“ und „wäre“ auswendig — du brauchst sie ständig.'
+        'Lerne „hätte“ und „wäre“ auswendig — du brauchst sie ständig.',
+        'Beide Teile stehen im Konjunktiv II, nicht nur der wenn-Satz.',
+        'Zweimal „würde“ vermeiden: nimm hätte, wäre oder könnte.',
+        'Real = Präsens (habe/komme). Irreal = Konjunktiv II (hätte/würde).',
+        'Vergangenheit: hätte oder wäre + Partizip II.'
       ],
       commonMistakes: [
         {
@@ -8571,6 +8942,31 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: 'Zweimal „würde“ benutzen, obwohl eine feste Form besser passt.',
           whyWrong: 'hätte, wäre und könnte sind kürzer und klingen natürlicher.',
           correctForm: 'Wenn ich mehr Zeit hätte, könnte ich lernen.'
+        },
+        {
+          mistake: 'Wenn ich Zeit haben würde, würde ich kommen.',
+          whyWrong: 'Bei „haben“ nimmt man die eigene Form „hätte“, nicht „würde haben“.',
+          correctForm: 'Wenn ich Zeit hätte, würde ich kommen.'
+        },
+        {
+          mistake: 'Wenn ich du sein würde, würde ich anrufen.',
+          whyWrong: 'Auch bei „sein“ gibt es die eigene Form „wäre“.',
+          correctForm: 'Wenn ich du wäre, würde ich anrufen.'
+        },
+        {
+          mistake: 'Wenn ich Zeit hätte, ich würde kommen.',
+          whyWrong: 'Der wenn-Satz ist Position 1. Danach kommt sofort das Verb.',
+          correctForm: 'Wenn ich Zeit hätte, würde ich kommen.'
+        },
+        {
+          mistake: 'Wenn ich Zeit hätte, komme ich.',
+          whyWrong: 'Auch der Hauptsatz braucht den Konjunktiv II.',
+          correctForm: 'Wenn ich Zeit hätte, würde ich kommen.'
+        },
+        {
+          mistake: 'Wenn ich das wusste, hätte ich anders reagiert.',
+          whyWrong: 'Für die Vergangenheit braucht man hätte + Partizip II.',
+          correctForm: 'Wenn ich das gewusst hätte, hätte ich anders reagiert.'
         }
       ],
       examples: [
@@ -8579,19 +8975,48 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Wenn ich du wäre, würde ich die Versicherung anrufen.', english: 'So gibst du höflich einen Rat.', breakdown: 'wäre + würde.' },
         { german: 'Wenn die Miete niedriger wäre, könnten wir die Wohnung nehmen.', english: 'Statt „würden“ steht hier die feste Form „könnten“.', breakdown: 'wäre + könnten.' },
         { german: 'Ich müsste früher losfahren, wenn der Zug ausfallen würde.', english: '„müsste“ ist die feste Form von müssen.', breakdown: 'müsste + würde.' },
-        { german: 'Wenn ich das gewusst hätte, hätte ich anders reagiert.', english: 'Das ist schon der Konjunktiv II der Vergangenheit.', breakdown: 'hätte + Partizip II (Vergangenheit).' }
+        { german: 'Wenn ich das gewusst hätte, hätte ich anders reagiert.', english: 'Das ist schon der Konjunktiv II der Vergangenheit.', breakdown: 'hätte + Partizip II (Vergangenheit).' },
+        { german: 'Wenn ich Zeit habe, komme ich vorbei.', english: 'Das ist real und möglich — deshalb Präsens.', breakdown: 'realer wenn-Satz.' },
+        { german: 'Wenn ich Zeit hätte, würde ich vorbeikommen.', english: 'Der gleiche Inhalt, aber irreal — ich habe keine Zeit.', breakdown: 'irrealer wenn-Satz.' },
+        { german: 'Wenn ich besser Deutsch könnte, würde ich mich sofort bewerben.', english: '„könnte“ ist die feste Form von können.', breakdown: 'könnte + würde.' },
+        { german: 'Wenn du früher aufstehen würdest, wärst du pünktlich.', english: 'Im Hauptsatz steht „wärst“ statt noch einem „würde“.', breakdown: 'würdest + wärst.' },
+        { german: 'Hätte ich mehr Geld, würde ich eine größere Wohnung suchen.', english: 'Ohne „wenn“ steht das Verb ganz vorne.', breakdown: 'Hätte + würde.' },
+        { german: 'Wäre ich an deiner Stelle, würde ich sofort anrufen.', english: 'Auch hier fehlt „wenn“ — die Bedeutung bleibt gleich.', breakdown: 'Wäre + würde.' },
+        { german: 'Wenn das Wetter besser wäre, dann würden wir spazieren gehen.', english: '„dann“ macht das Ergebnis noch deutlicher.', breakdown: 'wäre + dann + würden.' },
+        { german: 'Wenn ich nicht krank gewesen wäre, hätte ich den Termin gehabt.', english: 'Vergangenheit mit „wäre“ + Partizip II.', breakdown: 'wäre gewesen + hätte gehabt.' },
+        { german: 'Wenn wir früher gebucht hätten, wäre der Flug billiger gewesen.', english: 'Beide Teile stehen in der Vergangenheit.', breakdown: 'hätten gebucht + wäre gewesen.' },
+        { german: 'Ich würde gern helfen, wenn ich mehr Zeit hätte.', english: 'Der Hauptsatz steht vorne, der wenn-Satz hinten.', breakdown: 'würde + hätte.' },
+        { german: 'Wenn der Bus pünktlich käme, müsste ich nicht so früh los.', english: '„käme“ ist die feste Form von kommen.', breakdown: 'käme + müsste.' },
+        { german: 'Wenn ich du wäre, würde ich das nicht machen.', english: 'Der Standardsatz für einen Rat.', breakdown: 'wäre + würde.' }
       ],
       comparisons: [
         {
           concept: 'Reales oder irreales „wenn“?',
           explanation: '„Wenn ich Zeit habe, komme ich“ ist möglich und real. „Wenn ich Zeit hätte, würde ich kommen“ ist irreal — ich habe keine Zeit.'
+        },
+        {
+          concept: 'würde oder feste Form?',
+          explanation: 'Die meisten Verben nehmen würde + Infinitiv. Aber haben, sein und die Modalverben haben eigene Formen: hätte, wäre, könnte, müsste, sollte.'
+        },
+        {
+          concept: 'Mit oder ohne „wenn“?',
+          explanation: 'Wenn ich Zeit hätte, würde ich kommen. — Hätte ich Zeit, würde ich kommen. Ohne „wenn“ steht das Verb ganz vorne. Die Bedeutung bleibt gleich.'
+        },
+        {
+          concept: 'Gegenwart oder Vergangenheit?',
+          explanation: 'Gegenwart: Wenn ich Zeit hätte, würde ich kommen. Vergangenheit: Wenn ich Zeit gehabt hätte, wäre ich gekommen — jetzt ist nichts mehr zu ändern.'
         }
       ],
       quickSummary: [
         'Der Konjunktiv II zeigt: Die Situation ist nicht real.',
         'Im wenn-Satz steht das Verb am Ende.',
         'Im Ergebnis steht oft „würde“ + Infinitiv.',
-        'hätte, wäre und könnte sind die wichtigsten festen Formen.'
+        'hätte, wäre und könnte sind die wichtigsten festen Formen.',
+        'Beide Teile stehen im Konjunktiv II.',
+        'Real = Präsens, irreal = Konjunktiv II.',
+        'Bei haben, sein und Modalverben kein „würde“.',
+        'Ohne „wenn“ steht das Verb ganz vorne: Hätte ich Zeit, …',
+        'Vergangenheit: hätte oder wäre + Partizip II.'
       ]
     },
     practice: {
@@ -8600,6 +9025,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Ergänze: Wenn ich Zeit ___, würde ich kommen.',
           answer: 'hätte',
           explanation: '„hätte“ ist der Konjunktiv II von haben.'
+        },
+        {
+          question: 'Was ist der Unterschied zwischen real und irreal?',
+          answer: 'Real steht im Präsens, irreal im Konjunktiv II.',
+          explanation: 'Wenn ich Zeit habe, komme ich. / Wenn ich Zeit hätte, würde ich kommen.'
+        },
+        {
+          question: 'In welchem Teil steht der Konjunktiv II?',
+          answer: 'In beiden Teilen.',
+          explanation: 'Nicht nur im wenn-Satz, auch im Hauptsatz.'
+        },
+        {
+          question: 'Wo steht das Verb im wenn-Satz?',
+          answer: 'Ganz am Ende.',
+          explanation: 'Wenn ich mehr Zeit hätte, …'
+        },
+        {
+          question: 'Was kommt nach einem wenn-Satz am Satzanfang?',
+          answer: 'Das Verb des Hauptsatzes.',
+          explanation: 'Wenn ich Zeit hätte, würde ich kommen.'
+        },
+        {
+          question: 'Bei welchen Verben nimmt man kein „würde“?',
+          answer: 'Bei haben, sein und den Modalverben.',
+          explanation: 'Dort sagt man hätte, wäre, könnte, müsste, sollte.'
+        },
+        {
+          question: 'Wie kann man „wenn“ weglassen?',
+          answer: 'Das Verb steht dann ganz vorne: Hätte ich Zeit, …',
+          explanation: 'Die Bedeutung bleibt genau gleich.'
+        },
+        {
+          question: 'Wie bildet man den Konjunktiv II der Vergangenheit?',
+          answer: 'hätte oder wäre + Partizip II.',
+          explanation: 'Wenn ich das gewusst hätte, hätte ich anders reagiert.'
+        },
+        {
+          question: 'Wann brauchst du die Vergangenheitsform?',
+          answer: 'Wenn die Situation schon vorbei und nicht mehr zu ändern ist.',
+          explanation: 'Wenn wir früher gebucht hätten, wäre es billiger gewesen.'
+        },
+        {
+          question: 'Wie gibst du mit einem wenn-Satz einen Rat?',
+          answer: 'Wenn ich du wäre, würde ich …',
+          explanation: 'Das ist der Standardsatz für einen freundlichen Rat.'
+        },
+        {
+          question: 'Warum sagt man nicht „Wenn ich Zeit haben würde“?',
+          answer: 'Weil „haben“ die eigene Form „hätte“ hat.',
+          explanation: 'Zweimal „würde“ klingt schwer.'
+        },
+        {
+          question: 'Welches Wort macht das Ergebnis noch deutlicher?',
+          answer: 'dann',
+          explanation: 'Wenn das Wetter besser wäre, dann würden wir spazieren gehen.'
         }
       ],
       fillInTheBlank: [
@@ -8607,6 +9087,71 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: 'Wenn ich du ___, würde ich anrufen.',
           answer: 'wäre',
           explanation: '„wäre“ ist der Konjunktiv II von sein.'
+        },
+        {
+          sentence: 'Wenn ich mehr Zeit ___, würde ich jeden Tag Deutsch üben.',
+          answer: 'hätte',
+          explanation: '„hätte“ ist der Konjunktiv II von haben.'
+        },
+        {
+          sentence: 'Ich ___ den Job annehmen, wenn die Arbeitszeiten besser wären.',
+          answer: 'würde',
+          explanation: 'Im Hauptsatz steht „würde“ + Infinitiv.'
+        },
+        {
+          sentence: 'Wenn die Miete niedriger wäre, ___ wir die Wohnung nehmen. (können)',
+          answer: 'könnten',
+          explanation: 'Statt „würden“ passt hier die feste Form „könnten“.'
+        },
+        {
+          sentence: 'Ich ___ früher losfahren, wenn der Zug ausfallen würde. (müssen)',
+          answer: 'müsste',
+          explanation: '„müsste“ ist die feste Form von müssen.'
+        },
+        {
+          sentence: 'Wenn ich das gewusst ___, hätte ich anders reagiert.',
+          answer: 'hätte',
+          explanation: 'Vergangenheit: hätte + Partizip II.'
+        },
+        {
+          sentence: 'Wenn ich besser Deutsch ___, würde ich mich bewerben. (können)',
+          answer: 'könnte',
+          explanation: '„könnte“ ist die feste Form von können.'
+        },
+        {
+          sentence: 'Wenn du früher aufstehen würdest, ___ du pünktlich. (sein)',
+          answer: 'wärst',
+          explanation: 'Im Hauptsatz steht „wärst“ statt noch einem „würde“.'
+        },
+        {
+          sentence: '___ ich mehr Geld, würde ich eine größere Wohnung suchen. (ohne „wenn“)',
+          answer: 'Hätte',
+          explanation: 'Ohne „wenn“ steht das Verb ganz vorne.'
+        },
+        {
+          sentence: 'Wenn das Wetter besser wäre, ___ würden wir spazieren gehen. (Signalwort)',
+          answer: 'dann',
+          explanation: '„dann“ macht das Ergebnis noch deutlicher.'
+        },
+        {
+          sentence: 'Wenn wir früher gebucht hätten, ___ der Flug billiger gewesen. (sein)',
+          answer: 'wäre',
+          explanation: 'Vergangenheit: wäre + Partizip II.'
+        },
+        {
+          sentence: 'Wenn der Bus pünktlich ___, müsste ich nicht so früh los. (kommen)',
+          answer: 'käme',
+          explanation: '„käme“ ist die feste Form von kommen.'
+        },
+        {
+          sentence: 'Wenn ich Zeit ___, komme ich vorbei. (real, Präsens)',
+          answer: 'habe',
+          explanation: 'Real und möglich — deshalb Präsens.'
+        },
+        {
+          sentence: 'Wenn ich nicht krank gewesen ___, hätte ich den Termin gehabt. (sein)',
+          answer: 'wäre',
+          explanation: 'Vergangenheit mit „wäre“ + Partizip II.'
         }
       ],
       multipleChoice: [
@@ -8615,6 +9160,112 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['Wenn ich Zeit habe, komme ich.', 'Wenn ich Zeit hätte, würde ich kommen.', 'Ich habe Zeit und komme.'],
           correctIndex: 1,
           explanation: 'hätte und würde zeigen: Die Bedingung ist nicht real.'
+        },
+        {
+          question: 'Welcher Satz ist besser?',
+          options: [
+            'Wenn ich Zeit haben würde, würde ich kommen.',
+            'Wenn ich Zeit hätte, würde ich kommen.',
+            'Wenn ich Zeit habe, würde ich kommen.'
+          ],
+          correctIndex: 1,
+          explanation: 'Bei „haben“ nimmt man die eigene Form „hätte“.'
+        },
+        {
+          question: 'Welcher Satz ist richtig?',
+          options: [
+            'Wenn ich Zeit hätte, ich würde kommen.',
+            'Wenn ich Zeit hätte, würde ich kommen.',
+            'Wenn ich hätte Zeit, würde ich kommen.'
+          ],
+          correctIndex: 1,
+          explanation: 'Der wenn-Satz ist Position 1, danach kommt sofort das Verb.'
+        },
+        {
+          question: 'In welchem Teil steht der Konjunktiv II?',
+          options: ['nur im wenn-Satz', 'nur im Hauptsatz', 'in beiden Teilen'],
+          correctIndex: 2,
+          explanation: 'Wenn ich Zeit hätte, würde ich kommen.'
+        },
+        {
+          question: 'Wie sagt man das ohne „wenn“?',
+          options: [
+            'Ich hätte Zeit, würde ich kommen.',
+            'Hätte ich Zeit, würde ich kommen.',
+            'Würde ich Zeit haben, käme ich.'
+          ],
+          correctIndex: 1,
+          explanation: 'Ohne „wenn“ steht das Verb ganz vorne.'
+        },
+        {
+          question: 'Welche Form von „sein“ ist der Konjunktiv II?',
+          options: ['war', 'wäre', 'gewesen'],
+          correctIndex: 1,
+          explanation: 'Wenn ich du wäre, würde ich anrufen.'
+        },
+        {
+          question: 'Wie gibst du höflich einen Rat?',
+          options: [
+            'Du musst die Versicherung anrufen.',
+            'Wenn ich du wäre, würde ich die Versicherung anrufen.',
+            'Ruf die Versicherung an.'
+          ],
+          correctIndex: 1,
+          explanation: '„Wenn ich du wäre …“ klingt viel freundlicher.'
+        },
+        {
+          question: 'Welcher Satz spricht über die Vergangenheit?',
+          options: [
+            'Wenn ich Zeit hätte, würde ich kommen.',
+            'Wenn ich Zeit gehabt hätte, wäre ich gekommen.',
+            'Wenn ich Zeit habe, komme ich.'
+          ],
+          correctIndex: 1,
+          explanation: 'hätte + Partizip II zeigt: Das ist schon vorbei.'
+        },
+        {
+          question: 'Welcher Satz ist real und möglich?',
+          options: [
+            'Wenn ich Zeit hätte, würde ich vorbeikommen.',
+            'Wenn ich Zeit habe, komme ich vorbei.',
+            'Hätte ich Zeit, käme ich vorbei.'
+          ],
+          correctIndex: 1,
+          explanation: 'Der reale wenn-Satz steht im Präsens.'
+        },
+        {
+          question: 'Welche Form passt? Wenn die Miete niedriger wäre, ___ wir die Wohnung nehmen.',
+          options: ['könnten', 'können', 'konnten'],
+          correctIndex: 0,
+          explanation: 'Auch im Hauptsatz steht der Konjunktiv II.'
+        },
+        {
+          question: 'Welche Form von „müssen“ ist der Konjunktiv II?',
+          options: ['musste', 'müsste', 'gemusst'],
+          correctIndex: 1,
+          explanation: 'Ich müsste früher losfahren.'
+        },
+        {
+          question: 'Welches Wort macht das Ergebnis deutlicher?',
+          options: ['dann', 'weil', 'obwohl'],
+          correctIndex: 0,
+          explanation: 'Wenn das Wetter besser wäre, dann würden wir spazieren gehen.'
+        },
+        {
+          question: 'Warum klingt „Wenn ich Zeit haben würde“ schlecht?',
+          options: [
+            'Es ist grammatisch falsch.',
+            'Zweimal „würde“ klingt schwer; „hätte“ ist kürzer.',
+            'Man darf „wenn“ nicht benutzen.'
+          ],
+          correctIndex: 1,
+          explanation: 'Bei haben, sein und Modalverben nimmt man die feste Form.'
+        },
+        {
+          question: 'Welche Form von „kommen“ ist der Konjunktiv II?',
+          options: ['kam', 'käme', 'gekommen'],
+          correctIndex: 1,
+          explanation: 'Wenn der Bus pünktlich käme, …'
         }
       ],
       sentenceBuild: [
@@ -8622,14 +9273,69 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Sag: Du hast nicht mehr Geld. Sonst würdest du umziehen. (irrealer Satz mit „wenn“)',
           correctAnswer: 'Wenn ich mehr Geld hätte, würde ich umziehen.',
           explanation: '„hätte“ im wenn-Satz, „würde“ + Infinitiv im Hauptsatz.'
+        },
+        {
+          prompt: 'Gib einen Rat: Die Person soll die Versicherung anrufen. (mit „Wenn ich du wäre“)',
+          correctAnswer: 'Wenn ich du wäre, würde ich die Versicherung anrufen.',
+          explanation: 'Der Standardsatz für einen freundlichen Rat.'
+        },
+        {
+          prompt: 'Sag irreal: Du hast keine Zeit. Sonst würdest du kommen.',
+          correctAnswer: 'Wenn ich Zeit hätte, würde ich kommen.',
+          explanation: 'Beide Teile stehen im Konjunktiv II.'
+        },
+        {
+          prompt: 'Sag den gleichen Satz ohne „wenn“: Wenn ich Zeit hätte, würde ich kommen.',
+          correctAnswer: 'Hätte ich Zeit, würde ich kommen.',
+          explanation: 'Ohne „wenn“ steht das Verb ganz vorne.'
+        },
+        {
+          prompt: 'Stell den Hauptsatz nach vorn: Wenn ich Zeit hätte, würde ich helfen.',
+          correctAnswer: 'Ich würde helfen, wenn ich Zeit hätte.',
+          explanation: 'Der wenn-Satz darf auch hinten stehen.'
+        },
+        {
+          prompt: 'Sag irreal mit „könnten“: Die Miete ist zu hoch. Sonst nähmt ihr die Wohnung.',
+          correctAnswer: 'Wenn die Miete niedriger wäre, könnten wir die Wohnung nehmen.',
+          explanation: 'Statt „würden“ passt hier die feste Form „könnten“.'
+        },
+        {
+          prompt: 'Sag in der Vergangenheit: Du wusstest es nicht. Sonst hättest du anders reagiert.',
+          correctAnswer: 'Wenn ich das gewusst hätte, hätte ich anders reagiert.',
+          explanation: 'Vergangenheit: hätte + Partizip II in beiden Teilen.'
+        },
+        {
+          prompt: 'Sag in der Vergangenheit: Ihr habt spät gebucht. Sonst wäre der Flug billiger gewesen.',
+          correctAnswer: 'Wenn wir früher gebucht hätten, wäre der Flug billiger gewesen.',
+          explanation: 'hätten + Partizip II, dann wäre + Partizip II.'
+        },
+        {
+          prompt: 'Sag real im Präsens: Du hast Zeit. Dann kommst du vorbei.',
+          correctAnswer: 'Wenn ich Zeit habe, komme ich vorbei.',
+          explanation: 'Der reale wenn-Satz steht im Präsens.'
         }
       ]
     },
     reviewCards: [
       { front: 'Die irreale Bedingung', back: 'Wenn ich Zeit hätte …' },
-      { front: 'Das Muster mit „würde“', back: 'würde + Infinitiv am Ende' }
+      { front: 'Das Muster mit „würde“', back: 'würde + Infinitiv am Ende' },
+      { front: 'Real oder irreal?', back: 'Real: Wenn ich Zeit habe, komme ich. Irreal: Wenn ich Zeit hätte, würde ich kommen.' },
+      { front: 'Wo steht der Konjunktiv II?', back: 'In beiden Teilen, nicht nur im wenn-Satz.' },
+      { front: 'Feste Formen', back: 'hätte, wäre, könnte, müsste, sollte, käme' },
+      { front: 'Kein würde bei …', back: 'haben, sein und den Modalverben' },
+      { front: 'Ohne wenn', back: 'Hätte ich Zeit, würde ich kommen.' },
+      { front: 'Verbposition', back: 'wenn-Satz: Verb am Ende. Danach sofort das Verb des Hauptsatzes.' },
+      { front: 'Vergangenheit', back: 'hätte / wäre + Partizip II: Wenn ich das gewusst hätte, …' },
+      { front: 'Rat geben', back: 'Wenn ich du wäre, würde ich …' },
+      { front: 'dann', back: 'Macht das Ergebnis deutlicher: …, dann würden wir kommen.' },
+      { front: 'Der wenn-Satz darf …', back: '… vorne oder hinten stehen.' }
     ],
-    relatedTopics: ['b1-wishes-advice-unreal', 'b1-wuerde-infinitive-fixed-forms']
+    relatedTopics: [
+      'b1-wishes-advice-unreal',
+      'b1-wuerde-infinitive-fixed-forms',
+      'b1-konjunktiv-ii-polite',
+      'b1-als-vs-wenn'
+    ]
   }),
   createB1Topic({
     id: 'b1-wishes-advice-unreal',
@@ -8638,9 +9344,9 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'hätte gern, wäre gern, sollte — für Wünsche und für freundliche Ratschläge.',
     whyItMatters: 'Auf B1 musst du sagen, was du lieber möchtest, höflich einen Rat geben und über Situationen sprechen, die nicht real sind.',
     difficulty: 'medium',
-    estimatedMinutes: 24,
+    estimatedMinutes: 38,
     prerequisites: ['b1-hypothetical-wenn'],
-    tags: ['konjunktiv ii', 'wishes', 'advice'],
+    tags: ['konjunktiv ii', 'wishes', 'advice', 'ratschlag', 'wunsch'],
     lesson: {
       overview: 'Der Konjunktiv II ist nicht nur für höfliche Bitten da. Du drückst damit auch Wünsche, Ratschläge und irreale Situationen aus.',
       coreRule: '„Ich hätte gern“ für eine Sache. „Ich wäre gern“ für einen Zustand. „Du solltest“ für einen Rat. hätte/wäre/würde für irreale Ideen.',
@@ -8649,17 +9355,39 @@ export const b1GrammarPart1: GrammarTopic[] = [
         '„Ich wäre gern …“ beschreibt einen Zustand, den du gern hättest: Ich wäre gern besser vorbereitet.',
         '„Du solltest …“ gibt einen Rat. Das klingt viel weicher als „du musst“.',
         'Für irreale Situationen nimmst du hätte, wäre oder würde.',
-        'Mit dieser Grammatik klingst du nachdenklich statt zu direkt.'
+        'Mit dieser Grammatik klingst du nachdenklich statt zu direkt.',
+        'Merke den Unterschied: hätte gern + Nomen, wäre gern + Adjektiv, würde gern + Infinitiv.',
+        'Also: Ich hätte gern einen Kaffee. Ich wäre gern fitter. Ich würde gern früher anfangen.',
+        'Für einen Rat gibt es mehrere Möglichkeiten. „Du solltest …“ ist die einfachste und häufigste.',
+        '„An deiner Stelle würde ich …“ ist noch freundlicher, weil du von dir selbst sprichst.',
+        '„Es wäre besser, wenn …“ klingt sehr vorsichtig und höflich.',
+        'Auch „Wenn ich du wäre, würde ich …“ gehört zu dieser Gruppe.',
+        'Für einen starken Wunsch nimmst du „Ich wünschte“ oder „Wenn ich nur …“.',
+        'Beispiel: Ich wünschte, ich hätte mehr Zeit. Oder: Wenn ich nur mehr Zeit hätte!',
+        'Diese Sätze zeigen: Der Wunsch ist nicht real. Deshalb steht überall der Konjunktiv II.',
+        'Mit „bloß“ oder „nur“ wird der Wunsch noch stärker: Wenn ich das bloß früher gewusst hätte!',
+        'Für einen Wunsch in der Vergangenheit nimmst du hätte oder wäre + Partizip II.',
+        'Beispiel: Ich wünschte, ich hätte früher angefangen. Das kann man jetzt nicht mehr ändern.',
+        'Achtung: „Ich möchte“ ist auch Konjunktiv II, aber es klingt schon fast normal. Es ist die freundliche Form von „ich will“.'
       ],
       structurePatterns: [
         'Ich hätte gern + Nomen.',
         'Ich wäre gern + Adjektiv oder Nomen.',
         'Du solltest + Infinitiv.',
-        'Ich würde gern + Infinitiv.'
+        'Ich würde gern + Infinitiv.',
+        'An deiner Stelle würde ich + Infinitiv.',
+        'Es wäre besser, wenn + Nebensatz.',
+        'Ich wünschte, ich hätte / wäre …',
+        'Wenn ich nur + Konjunktiv II!',
+        'Vergangenheit: Ich wünschte, ich hätte … + Partizip II.'
       ],
       memoryTips: [
         '„solltest“ ist ein Rat, „musst“ ist Druck.',
-        '„Ich hätte gern …“ ist dein Satz für jeden höflichen Wunsch.'
+        '„Ich hätte gern …“ ist dein Satz für jeden höflichen Wunsch.',
+        'hätte gern + Nomen · wäre gern + Adjektiv · würde gern + Infinitiv.',
+        'Rat von dir selbst: An deiner Stelle würde ich …',
+        'Starker Wunsch: Ich wünschte, … / Wenn ich nur …!',
+        'Vergangener Wunsch: hätte oder wäre + Partizip II.'
       ],
       commonMistakes: [
         {
@@ -8676,6 +9404,31 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: '„wäre“ und „würde“ verwechseln.',
           whyWrong: '„wäre“ steht für einen Zustand. „würde“ braucht ein zweites Verb.',
           correctForm: 'Ich wäre gern früher da. Ich würde gern früher kommen.'
+        },
+        {
+          mistake: 'Ich hätte gern besser vorbereitet.',
+          whyWrong: 'Vor einem Adjektiv steht „wäre gern“, nicht „hätte gern“.',
+          correctForm: 'Ich wäre gern besser vorbereitet.'
+        },
+        {
+          mistake: 'Ich hätte gern früher anfangen.',
+          whyWrong: 'Vor einem Infinitiv steht „würde gern“.',
+          correctForm: 'Ich würde gern früher anfangen.'
+        },
+        {
+          mistake: 'Ich wünschte, ich habe mehr Zeit.',
+          whyWrong: 'Nach „Ich wünschte“ steht immer der Konjunktiv II.',
+          correctForm: 'Ich wünschte, ich hätte mehr Zeit.'
+        },
+        {
+          mistake: 'An deiner Stelle ich würde den Vermieter anrufen.',
+          whyWrong: '„An deiner Stelle“ ist Position 1, danach kommt sofort das Verb.',
+          correctForm: 'An deiner Stelle würde ich den Vermieter anrufen.'
+        },
+        {
+          mistake: 'Ich wünschte, ich habe früher angefangen.',
+          whyWrong: 'Für einen Wunsch in der Vergangenheit braucht man hätte + Partizip II.',
+          correctForm: 'Ich wünschte, ich hätte früher angefangen.'
         }
       ],
       examples: [
@@ -8684,19 +9437,48 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Du solltest die Rechnung sofort prüfen.', english: 'Ein freundlicher Rat.', breakdown: 'solltest + Infinitiv am Ende.' },
         { german: 'Ich würde gern früher anfangen.', english: 'Nach „würde gern“ steht der Infinitiv am Ende.', breakdown: 'würde gern + Infinitiv.' },
         { german: 'An deiner Stelle würde ich den Vermieter schriftlich informieren.', english: '„An deiner Stelle …“ ist eine sehr freundliche Art, einen Rat zu geben.', breakdown: 'würde + Infinitiv.' },
-        { german: 'Es wäre besser, wenn wir vorher anrufen würden.', english: 'Eine vorsichtige Empfehlung.', breakdown: 'wäre + wenn-Satz mit würde.' }
+        { german: 'Es wäre besser, wenn wir vorher anrufen würden.', english: 'Eine vorsichtige Empfehlung.', breakdown: 'wäre + wenn-Satz mit würde.' },
+        { german: 'Ich wünschte, ich hätte mehr Zeit für die Familie.', english: 'Ein starker Wunsch — die Situation ist nicht real.', breakdown: 'wünschte + hätte.' },
+        { german: 'Wenn ich nur früher angefangen hätte!', english: 'Ein Wunsch über die Vergangenheit, den man nicht mehr ändern kann.', breakdown: 'nur + hätte + Partizip II.' },
+        { german: 'Ich wünschte, ich wäre schon fertig.', english: '„wäre“ steht für einen Zustand.', breakdown: 'wünschte + wäre.' },
+        { german: 'Du solltest dich früher um den Termin kümmern.', english: 'Ein Rat mit einem Reflexivverb.', breakdown: 'solltest + Infinitiv am Ende.' },
+        { german: 'Sie sollten die Unterlagen lieber per Post schicken.', english: 'Der gleiche Rat in der Sie-Form.', breakdown: 'sollten + Infinitiv.' },
+        { german: 'An Ihrer Stelle würde ich noch einmal nachfragen.', english: 'Die formelle Variante des freundlichen Rats.', breakdown: 'An Ihrer Stelle + würde.' },
+        { german: 'Es wäre gut, wenn Sie den Antrag heute abschicken.', english: 'Eine höfliche Empfehlung ohne Druck.', breakdown: 'wäre gut + wenn-Satz.' },
+        { german: 'Wenn ich das bloß früher gewusst hätte!', english: '„bloß“ macht den Wunsch noch stärker.', breakdown: 'bloß + hätte + gewusst.' },
+        { german: 'Ich möchte gern einen Termin vereinbaren.', english: '„möchte“ ist die freundliche Form von „will“.', breakdown: 'möchte + Infinitiv am Ende.' },
+        { german: 'Wir hätten gern einen Tisch für zwei Personen.', english: 'Die normale Bitte im Restaurant.', breakdown: 'hätten gern + Nomen.' },
+        { german: 'Ich wäre gern schon zu Hause.', english: 'Ein Zustand, den ich mir wünsche.', breakdown: 'wäre gern + Ortsangabe.' },
+        { german: 'Du solltest nicht so viel arbeiten.', english: 'Auch ein Rat kann eine Warnung sein.', breakdown: 'solltest + nicht + Infinitiv.' }
       ],
       comparisons: [
         {
           concept: '„müssen“ oder „sollten“?',
           explanation: '„müssen“ klingt nach Pflicht. „sollten“ ist ein Rat und klingt viel weicher.'
+        },
+        {
+          concept: 'hätte gern, wäre gern oder würde gern?',
+          explanation: 'hätte gern + Nomen (einen Kaffee). wäre gern + Adjektiv (fitter). würde gern + Infinitiv (früher anfangen).'
+        },
+        {
+          concept: 'Drei Wege für einen Rat',
+          explanation: 'Du solltest … (direkt und einfach). An deiner Stelle würde ich … (freundlicher). Es wäre besser, wenn … (sehr vorsichtig).'
+        },
+        {
+          concept: 'Wunsch jetzt oder Wunsch über früher?',
+          explanation: 'Jetzt: Ich wünschte, ich hätte mehr Zeit. Über früher: Ich wünschte, ich hätte früher angefangen — das ist nicht mehr zu ändern.'
         }
       ],
       quickSummary: [
         'Ich hätte gern … = ein Wunsch nach einer Sache.',
         'Ich wäre gern … = ein Wunsch nach einem Zustand.',
         'Du solltest … = ein Rat.',
-        'Ich würde gern + Infinitiv = ich möchte etwas tun.'
+        'Ich würde gern + Infinitiv = ich möchte etwas tun.',
+        'An deiner Stelle würde ich … = ein freundlicher Rat.',
+        'Es wäre besser, wenn … = eine vorsichtige Empfehlung.',
+        'Ich wünschte, … = ein starker Wunsch.',
+        'Wenn ich nur / bloß …! = ein sehr starker Wunsch.',
+        'Vergangener Wunsch: hätte oder wäre + Partizip II.'
       ]
     },
     practice: {
@@ -8705,6 +9487,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Was klingt weicher: „du musst“ oder „du solltest“?',
           answer: 'du solltest',
           explanation: '„solltest“ ist ein Rat, „musst“ ist eine Pflicht.'
+        },
+        {
+          question: 'Was steht nach „hätte gern“?',
+          answer: 'Ein Nomen im Akkusativ.',
+          explanation: 'Ich hätte gern einen Kaffee.'
+        },
+        {
+          question: 'Was steht nach „wäre gern“?',
+          answer: 'Ein Adjektiv oder eine Ortsangabe.',
+          explanation: 'Ich wäre gern fitter. Ich wäre gern zu Hause.'
+        },
+        {
+          question: 'Was steht nach „würde gern“?',
+          answer: 'Ein Infinitiv am Satzende.',
+          explanation: 'Ich würde gern früher anfangen.'
+        },
+        {
+          question: 'Nenne drei Wege, einen Rat zu geben.',
+          answer: 'Du solltest … / An deiner Stelle würde ich … / Es wäre besser, wenn …',
+          explanation: 'Alle drei klingen weicher als „du musst“.'
+        },
+        {
+          question: 'Was kommt nach „An deiner Stelle“?',
+          answer: 'Sofort das Verb.',
+          explanation: 'An deiner Stelle würde ich anrufen.'
+        },
+        {
+          question: 'Welche Zeitform steht nach „Ich wünschte“?',
+          answer: 'Immer der Konjunktiv II.',
+          explanation: 'Ich wünschte, ich hätte mehr Zeit.'
+        },
+        {
+          question: 'Wie machst du einen Wunsch noch stärker?',
+          answer: 'Mit „nur“ oder „bloß“.',
+          explanation: 'Wenn ich das bloß früher gewusst hätte!'
+        },
+        {
+          question: 'Wie drückst du einen Wunsch über die Vergangenheit aus?',
+          answer: 'Mit hätte oder wäre + Partizip II.',
+          explanation: 'Ich wünschte, ich hätte früher angefangen.'
+        },
+        {
+          question: 'Was ist „möchte“?',
+          answer: 'Die freundliche Form von „will“.',
+          explanation: 'Es ist auch ein Konjunktiv II, klingt aber ganz normal.'
+        },
+        {
+          question: 'Wie lautet der Rat in der Sie-Form?',
+          answer: 'Sie sollten …',
+          explanation: 'Sie sollten die Unterlagen per Post schicken.'
+        },
+        {
+          question: 'Warum steht bei Wünschen der Konjunktiv II?',
+          answer: 'Weil der Wunsch nicht real ist.',
+          explanation: 'Die Realität ist anders — genau das zeigt die Form.'
         }
       ],
       fillInTheBlank: [
@@ -8712,6 +9549,71 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: 'Ich ___ gern einen Termin.',
           answer: 'hätte',
           explanation: '„Ich hätte gern …“ ist der höfliche Wunsch.'
+        },
+        {
+          sentence: 'Ich ___ gern besser vorbereitet. (Zustand)',
+          answer: 'wäre',
+          explanation: 'Vor einem Adjektiv steht „wäre gern“.'
+        },
+        {
+          sentence: 'Ich ___ gern früher anfangen. (mit Infinitiv)',
+          answer: 'würde',
+          explanation: 'Vor einem Infinitiv steht „würde gern“.'
+        },
+        {
+          sentence: 'Du ___ die Rechnung sofort prüfen. (Rat)',
+          answer: 'solltest',
+          explanation: '„solltest“ + Infinitiv am Ende.'
+        },
+        {
+          sentence: 'An deiner Stelle ___ ich den Vermieter anrufen.',
+          answer: 'würde',
+          explanation: 'Nach „An deiner Stelle“ kommt sofort das Verb.'
+        },
+        {
+          sentence: 'Es ___ besser, wenn wir vorher anrufen würden. (sein)',
+          answer: 'wäre',
+          explanation: 'Eine vorsichtige Empfehlung.'
+        },
+        {
+          sentence: 'Ich ___, ich hätte mehr Zeit. (starker Wunsch)',
+          answer: 'wünschte',
+          explanation: 'Nach „Ich wünschte“ steht der Konjunktiv II.'
+        },
+        {
+          sentence: 'Ich wünschte, ich ___ mehr Zeit. (haben)',
+          answer: 'hätte',
+          explanation: 'Der Wunsch ist nicht real, also Konjunktiv II.'
+        },
+        {
+          sentence: 'Wenn ich ___ früher angefangen hätte! (Verstärkung)',
+          answer: 'nur',
+          explanation: '„nur“ oder „bloß“ macht den Wunsch stärker.'
+        },
+        {
+          sentence: 'Ich wünschte, ich ___ schon fertig. (sein)',
+          answer: 'wäre',
+          explanation: '„wäre“ steht für einen Zustand.'
+        },
+        {
+          sentence: 'Sie ___ die Unterlagen lieber per Post schicken. (Rat, Sie-Form)',
+          answer: 'sollten',
+          explanation: 'Der gleiche Rat in der formellen Form.'
+        },
+        {
+          sentence: 'Wir ___ gern einen Tisch für zwei Personen. (haben)',
+          answer: 'hätten',
+          explanation: 'Die normale Bitte im Restaurant.'
+        },
+        {
+          sentence: 'Ich ___ gern einen Termin vereinbaren. (mögen, höflich)',
+          answer: 'möchte',
+          explanation: '„möchte“ ist die freundliche Form von „will“.'
+        },
+        {
+          sentence: 'Ich wünschte, ich hätte früher ___. (anfangen, Partizip II)',
+          answer: 'angefangen',
+          explanation: 'Vergangener Wunsch: hätte + Partizip II.'
         }
       ],
       multipleChoice: [
@@ -8720,6 +9622,104 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['Ich würde gern besser vorbereitet.', 'Ich wäre gern besser vorbereitet.', 'Ich hätte gern besser vorbereitet.'],
           correctIndex: 1,
           explanation: 'Für einen Zustand nimmt man „wäre“.'
+        },
+        {
+          question: 'Welcher Satz mit einem Nomen ist richtig?',
+          options: ['Ich hätte gern einen Kaffee.', 'Ich wäre gern einen Kaffee.', 'Ich würde gern einen Kaffee.'],
+          correctIndex: 0,
+          explanation: 'Vor einem Nomen steht „hätte gern“.'
+        },
+        {
+          question: 'Welcher Satz mit einem Infinitiv ist richtig?',
+          options: ['Ich hätte gern früher anfangen.', 'Ich würde gern früher anfangen.', 'Ich wäre gern früher anfangen.'],
+          correctIndex: 1,
+          explanation: 'Vor einem Infinitiv steht „würde gern“.'
+        },
+        {
+          question: 'Welcher Satz ist ein freundlicher Rat?',
+          options: ['Du musst die Versicherung anrufen.', 'Du solltest die Versicherung anrufen.', 'Ruf die Versicherung an.'],
+          correctIndex: 1,
+          explanation: '„solltest“ ist ein Rat, kein Druck.'
+        },
+        {
+          question: 'Welcher Satz ist richtig?',
+          options: [
+            'An deiner Stelle ich würde anrufen.',
+            'An deiner Stelle würde ich anrufen.',
+            'An deiner Stelle würde anrufen ich.'
+          ],
+          correctIndex: 1,
+          explanation: '„An deiner Stelle“ ist Position 1, danach kommt das Verb.'
+        },
+        {
+          question: 'Was folgt nach „Ich wünschte“?',
+          options: ['das Präsens', 'der Konjunktiv II', 'das Perfekt'],
+          correctIndex: 1,
+          explanation: 'Ich wünschte, ich hätte mehr Zeit.'
+        },
+        {
+          question: 'Welcher Satz nach „Ich wünschte“ ist richtig?',
+          options: [
+            'Ich wünschte, ich habe mehr Zeit.',
+            'Ich wünschte, ich hätte mehr Zeit.',
+            'Ich wünschte, ich werde mehr Zeit haben.'
+          ],
+          correctIndex: 1,
+          explanation: 'Der Wunsch ist nicht real — also Konjunktiv II.'
+        },
+        {
+          question: 'Welches Wort macht einen Wunsch stärker?',
+          options: ['bloß', 'aber', 'schon'],
+          correctIndex: 0,
+          explanation: 'Wenn ich das bloß früher gewusst hätte!'
+        },
+        {
+          question: 'Welcher Satz ist ein Wunsch über die Vergangenheit?',
+          options: [
+            'Ich wünschte, ich hätte mehr Zeit.',
+            'Ich wünschte, ich hätte früher angefangen.',
+            'Ich hätte gern mehr Zeit.'
+          ],
+          correctIndex: 1,
+          explanation: 'hätte + Partizip II zeigt: Das ist vorbei.'
+        },
+        {
+          question: 'Welche Empfehlung klingt am vorsichtigsten?',
+          options: [
+            'Du musst den Antrag heute abschicken.',
+            'Du solltest den Antrag heute abschicken.',
+            'Es wäre gut, wenn du den Antrag heute abschickst.'
+          ],
+          correctIndex: 2,
+          explanation: '„Es wäre gut, wenn …“ ist die weichste Form.'
+        },
+        {
+          question: 'Was ist „möchte“?',
+          options: ['ein Imperativ', 'die freundliche Form von „will“', 'eine Vergangenheitsform'],
+          correctIndex: 1,
+          explanation: 'Es ist auch ein Konjunktiv II, klingt aber ganz normal.'
+        },
+        {
+          question: 'Wie lautet der Rat in der Sie-Form?',
+          options: ['Sie solltest …', 'Sie sollten …', 'Sie sollen …'],
+          correctIndex: 1,
+          explanation: 'Sie sollten die Unterlagen per Post schicken.'
+        },
+        {
+          question: 'Welcher Satz passt im Restaurant?',
+          options: ['Wir wollen einen Tisch.', 'Wir hätten gern einen Tisch für zwei.', 'Wir wären gern einen Tisch.'],
+          correctIndex: 1,
+          explanation: 'Vor einem Nomen steht „hätten gern“.'
+        },
+        {
+          question: 'Warum steht bei Wünschen der Konjunktiv II?',
+          options: [
+            'weil der Wunsch in der Zukunft liegt',
+            'weil der Wunsch nicht real ist',
+            'weil er höflich sein muss'
+          ],
+          correctIndex: 1,
+          explanation: 'Die Realität ist anders — das zeigt die Form.'
         }
       ],
       sentenceBuild: [
@@ -8727,14 +9727,69 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Gib einen Rat: Die Person soll die Versicherung anrufen. (mit „du solltest“)',
           correctAnswer: 'Du solltest die Versicherung anrufen.',
           explanation: '„solltest“ + Infinitiv am Ende.'
+        },
+        {
+          prompt: 'Bitte höflich um einen Termin. (mit „ich hätte gern“)',
+          correctAnswer: 'Ich hätte gern einen Beratungstermin.',
+          explanation: 'Vor einem Nomen steht „hätte gern“.'
+        },
+        {
+          prompt: 'Sag einen Wunsch nach einem Zustand. (mit „ich wäre gern“, besser vorbereitet)',
+          correctAnswer: 'Ich wäre gern besser vorbereitet.',
+          explanation: 'Vor einem Adjektiv steht „wäre gern“.'
+        },
+        {
+          prompt: 'Sag einen Wunsch mit Infinitiv. (mit „ich würde gern“, früher anfangen)',
+          correctAnswer: 'Ich würde gern früher anfangen.',
+          explanation: 'Vor einem Infinitiv steht „würde gern“.'
+        },
+        {
+          prompt: 'Gib einen Rat mit „An deiner Stelle“: den Vermieter anrufen.',
+          correctAnswer: 'An deiner Stelle würde ich den Vermieter anrufen.',
+          explanation: 'Nach „An deiner Stelle“ kommt sofort das Verb.'
+        },
+        {
+          prompt: 'Sag einen starken Wunsch: Du willst mehr Zeit. (mit „Ich wünschte“)',
+          correctAnswer: 'Ich wünschte, ich hätte mehr Zeit.',
+          explanation: 'Nach „Ich wünschte“ steht der Konjunktiv II.'
+        },
+        {
+          prompt: 'Sag einen Wunsch über die Vergangenheit. (mit „Ich wünschte“, früher anfangen)',
+          correctAnswer: 'Ich wünschte, ich hätte früher angefangen.',
+          explanation: 'hätte + Partizip II für die Vergangenheit.'
+        },
+        {
+          prompt: 'Gib eine vorsichtige Empfehlung. (mit „Es wäre besser, wenn“, vorher anrufen)',
+          correctAnswer: 'Es wäre besser, wenn wir vorher anrufen würden.',
+          explanation: '„Es wäre besser, wenn …“ klingt sehr höflich.'
+        },
+        {
+          prompt: 'Bestell im Restaurant für zwei Personen. (mit „wir hätten gern“)',
+          correctAnswer: 'Wir hätten gern einen Tisch für zwei Personen.',
+          explanation: 'Die normale höfliche Bitte im Restaurant.'
         }
       ]
     },
     reviewCards: [
       { front: 'Höflicher Wunsch nach einer Sache', back: 'Ich hätte gern …' },
-      { front: 'Freundlicher Rat', back: 'Du solltest …' }
+      { front: 'Freundlicher Rat', back: 'Du solltest …' },
+      { front: 'Die drei „gern“-Muster', back: 'hätte gern + Nomen · wäre gern + Adjektiv · würde gern + Infinitiv' },
+      { front: 'Rat von dir selbst', back: 'An deiner Stelle würde ich … — danach sofort das Verb.' },
+      { front: 'Sehr vorsichtige Empfehlung', back: 'Es wäre besser, wenn …' },
+      { front: 'Starker Wunsch', back: 'Ich wünschte, ich hätte / wäre …' },
+      { front: 'Noch stärker', back: 'Wenn ich das nur / bloß früher gewusst hätte!' },
+      { front: 'Wunsch über früher', back: 'hätte oder wäre + Partizip II' },
+      { front: 'sollten in der Sie-Form', back: 'Sie sollten die Unterlagen per Post schicken.' },
+      { front: 'möchte', back: 'Die freundliche Form von „will“ — auch ein Konjunktiv II.' },
+      { front: 'müssen oder sollten?', back: 'müssen = Pflicht. sollten = Rat.' },
+      { front: 'Warum Konjunktiv II?', back: 'Weil der Wunsch nicht real ist.' }
     ],
-    relatedTopics: ['b1-konjunktiv-ii-polite', 'b1-everyday-advice']
+    relatedTopics: [
+      'b1-konjunktiv-ii-polite',
+      'b1-everyday-advice',
+      'b1-hypothetical-wenn',
+      'b1-wuerde-infinitive-fixed-forms'
+    ]
   }),
   createB1Topic({
     id: 'b1-wuerde-infinitive-fixed-forms',
@@ -8743,9 +9798,9 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: '„würde“ als flexible Lösung — und hätte, wäre, könnte, müsste, sollte auswendig lernen.',
     whyItMatters: 'Damit hast du auf B1 ein einfaches System für fast jeden irrealen Satz.',
     difficulty: 'medium',
-    estimatedMinutes: 24,
+    estimatedMinutes: 36,
     prerequisites: ['b1-hypothetical-wenn', 'b1-wishes-advice-unreal'],
-    tags: ['konjunktiv ii', 'würde', 'fixed forms'],
+    tags: ['konjunktiv ii', 'würde', 'fixed forms', 'system'],
     lesson: {
       overview: 'Deutsch hat viele Konjunktiv-II-Formen. Auf B1 reichen dir „würde“ + Infinitiv und ein paar feste Formen.',
       coreRule: 'Nimm „würde“ + Infinitiv bei den meisten Verben. Nimm die feste Form bei den häufigen Verben haben, sein, können, müssen und sollen.',
@@ -8754,17 +9809,38 @@ export const b1GrammarPart1: GrammarTopic[] = [
         '„hätte“ und „wäre“ sind besser als „würde haben“ oder „würde sein“.',
         'könnte, müsste und sollte sind sehr häufig — lerne sie auswendig.',
         '„würde“ + Infinitiv passt besonders gut zu regelmäßigen Verben: Ich würde anrufen, kaufen, schreiben.',
-        'Benutze „würde“ nicht zu oft, wenn eine kurze feste Form natürlicher ist.'
+        'Benutze „würde“ nicht zu oft, wenn eine kurze feste Form natürlicher ist.',
+        'Es gibt also eine einfache Entscheidung: feste Form oder „würde“?',
+        'Die Liste der festen Formen ist kurz: hätte, wäre, würde, könnte, müsste, sollte, dürfte und wüsste.',
+        'Diese acht Formen decken fast alles ab, was du auf B1 brauchst.',
+        'Alle anderen Verben nimmst du einfach mit „würde“ + Infinitiv.',
+        'Das ist der große Vorteil: Du musst nicht für jedes Verb eine eigene Form lernen.',
+        '„würde“ selbst wird konjugiert: ich würde, du würdest, er würde, wir würden, ihr würdet, sie würden.',
+        'Es gibt auch alte Formen wie käme, ginge, gäbe oder täte. Sie klingen heute oft literarisch.',
+        'Auf B1 musst du sie erkennen, aber nicht selbst benutzen. Nimm ruhig „würde kommen“ statt „käme“.',
+        'Eine Ausnahme ist „wüsste“. Diese Form ist im Alltag ganz normal: Ich wüsste gern, wann der Kurs beginnt.',
+        'Auch „bräuchte“ hört man sehr oft: Ich bräuchte noch eine Unterschrift.',
+        'Im Nebensatz steht „würde“ ganz am Ende: ..., wenn ich mehr Zeit hätte und früher anfangen würde.',
+        'Achtung: Bei einem Modalverb brauchst du nie „würde“. Sag „ich könnte“, nicht „ich würde können“.',
+        'Kurz gesagt: Feste Form, wenn es eine gibt. Sonst „würde“ + Infinitiv.'
       ],
       structurePatterns: [
         'Ich würde + Infinitiv.',
         'Ich hätte / ich wäre.',
         'Ich könnte / ich müsste / ich sollte.',
-        'Wenn …, würde ich …'
+        'Wenn …, würde ich …',
+        'Die acht festen Formen: hätte, wäre, würde, könnte, müsste, sollte, dürfte, wüsste',
+        'würde konjugiert: würde, würdest, würde, würden, würdet, würden',
+        'Nebensatz: …, wenn ich früher anfangen würde.',
+        'Nie: würde + Modalverb. Immer: könnte, müsste, sollte.'
       ],
       memoryTips: [
         '„würde“ ist die flexible Notlösung — sie passt fast immer.',
-        'hätte, wäre, könnte, müsste und sollte sind die kurzen, eleganten Formen.'
+        'hätte, wäre, könnte, müsste und sollte sind die kurzen, eleganten Formen.',
+        'Acht feste Formen lernen, alles andere mit „würde“ lösen.',
+        'Alte Formen wie käme oder ginge nur erkennen, nicht benutzen.',
+        'wüsste und bräuchte sind im Alltag ganz normal.',
+        'Bei einem Modalverb nie „würde“ dazunehmen.'
       ],
       commonMistakes: [
         {
@@ -8781,6 +9857,26 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: '„würde“ mit einem Modalverb im Infinitiv kombinieren.',
           whyWrong: 'könnte, müsste und sollte sind die richtigen festen Formen.',
           correctForm: 'Ich könnte morgen kommen.'
+        },
+        {
+          mistake: 'Ich würde wissen gern, wann der Kurs beginnt.',
+          whyWrong: 'Bei „wissen“ nimmt man die feste Form „wüsste“.',
+          correctForm: 'Ich wüsste gern, wann der Kurs beginnt.'
+        },
+        {
+          mistake: 'Ich würde noch eine Unterschrift brauchen.',
+          whyWrong: 'Nicht falsch, aber „bräuchte“ ist im Alltag viel üblicher.',
+          correctForm: 'Ich bräuchte noch eine Unterschrift.'
+        },
+        {
+          mistake: 'Ich würde sein froh über eine Antwort.',
+          whyWrong: 'Bei „sein“ gibt es die feste Form „wäre“.',
+          correctForm: 'Ich wäre froh über eine Antwort.'
+        },
+        {
+          mistake: '..., wenn ich würde früher anfangen.',
+          whyWrong: 'Im Nebensatz steht „würde“ ganz am Ende.',
+          correctForm: '..., wenn ich früher anfangen würde.'
         }
       ],
       examples: [
@@ -8789,19 +9885,48 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Es wäre besser, vorher zu fragen.', english: 'Feste Form statt „würde sein“.', breakdown: 'wäre (feste Form).' },
         { german: 'Ich könnte morgen früher kommen.', english: 'Feste Form von können.', breakdown: 'könnte (feste Form).' },
         { german: 'Wir müssten die Unterlagen neu hochladen.', english: 'Feste Form von müssen.', breakdown: 'müssten (feste Form).' },
-        { german: 'Du solltest den Vertrag nicht sofort unterschreiben.', english: '„solltest“ gibt einen Rat.', breakdown: 'solltest (feste Form).' }
+        { german: 'Du solltest den Vertrag nicht sofort unterschreiben.', english: '„solltest“ gibt einen Rat.', breakdown: 'solltest (feste Form).' },
+        { german: 'Ich wüsste gern, wann der Kurs beginnt.', english: '„wüsste“ ist im Alltag ganz normal.', breakdown: 'wissen → wüsste.' },
+        { german: 'Ich bräuchte noch eine Unterschrift von Ihnen.', english: 'Auch „bräuchte“ hört man sehr oft.', breakdown: 'brauchen → bräuchte.' },
+        { german: 'Dürfte ich Sie kurz stören?', english: 'Feste Form von dürfen — sehr höflich.', breakdown: 'dürfen → dürfte.' },
+        { german: 'Du würdest mir wirklich helfen.', english: '„würde“ wird ganz normal konjugiert.', breakdown: 'du würdest.' },
+        { german: 'Wir würden die Wohnung gern noch einmal besichtigen.', english: 'Der Infinitiv steht ganz am Ende.', breakdown: 'würden + besichtigen.' },
+        { german: 'Es wäre schön, wenn Sie früher antworten würden.', english: 'Im Nebensatz steht „würden“ ganz am Ende.', breakdown: 'wäre + würden am Satzende.' },
+        { german: 'Ich würde gern früher anfangen, aber es geht nicht.', english: 'würde + gern + Infinitiv ist sehr häufig.', breakdown: 'würde gern + Infinitiv.' },
+        { german: 'An deiner Stelle würde ich sofort anrufen.', english: 'Auch beim Rat steht der Infinitiv am Ende.', breakdown: 'würde + anrufen.' },
+        { german: 'Wenn ich mehr Zeit hätte, würde ich einen Kurs machen.', english: 'Feste Form im wenn-Satz, „würde“ im Hauptsatz.', breakdown: 'hätte + würde.' },
+        { german: 'Ihr würdet das sicher auch so machen.', english: 'Die ihr-Form von „würde“.', breakdown: 'ihr würdet.' },
+        { german: 'Er käme gern früher.', english: 'Eine alte Form — du musst sie nur erkennen.', breakdown: 'kommen → käme (literarisch).' },
+        { german: 'Er würde gern früher kommen.', english: 'Der gleiche Satz in der normalen B1-Form.', breakdown: 'würde + kommen.' }
       ],
       comparisons: [
         {
           concept: 'Flexibel oder fest?',
           explanation: '„würde“ + Infinitiv passt bei sehr vielen Verben. Bei den häufigen Verben klingt die feste Form natürlicher.'
+        },
+        {
+          concept: 'Die acht festen Formen',
+          explanation: 'hätte, wäre, würde, könnte, müsste, sollte, dürfte und wüsste. Mehr brauchst du auf B1 nicht — alles andere läuft über „würde“.'
+        },
+        {
+          concept: 'käme oder würde kommen?',
+          explanation: 'Beide sind richtig. „käme“ klingt literarisch, „würde kommen“ ist die normale gesprochene Form. Erkenne die alte Form, benutze die neue.'
+        },
+        {
+          concept: 'Wo steht würde?',
+          explanation: 'Im Hauptsatz auf Position 2, der Infinitiv am Ende. Im Nebensatz steht „würde“ selbst ganz am Ende: …, wenn ich anfangen würde.'
         }
       ],
       quickSummary: [
         '„würde“ + Infinitiv ist die flexible Lösung.',
         'Nimm hätte, wäre, könnte, müsste und sollte oft.',
         'Nach „würde“ steht der Infinitiv am Ende.',
-        'Vermeide „würde haben“ und „würde sein“.'
+        'Vermeide „würde haben“ und „würde sein“.',
+        'Acht feste Formen: hätte, wäre, würde, könnte, müsste, sollte, dürfte, wüsste.',
+        'wüsste und bräuchte sind im Alltag ganz normal.',
+        'Alte Formen wie käme oder ginge nur erkennen.',
+        'Bei einem Modalverb nie „würde“ dazunehmen.',
+        'Im Nebensatz steht „würde“ ganz am Ende.'
       ]
     },
     practice: {
@@ -8810,6 +9935,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Was klingt natürlicher: „ich würde sein“ oder „ich wäre“?',
           answer: 'ich wäre',
           explanation: '„wäre“ ist die übliche feste Form.'
+        },
+        {
+          question: 'Nenne die acht festen Formen für B1.',
+          answer: 'hätte, wäre, würde, könnte, müsste, sollte, dürfte, wüsste',
+          explanation: 'Alles andere läuft über „würde“ + Infinitiv.'
+        },
+        {
+          question: 'Wie entscheidest du zwischen fester Form und „würde“?',
+          answer: 'Gibt es eine feste Form? Dann nimm sie. Sonst „würde“.',
+          explanation: 'Das ist das ganze System auf B1.'
+        },
+        {
+          question: 'Wie wird „würde“ konjugiert?',
+          answer: 'würde, würdest, würde, würden, würdet, würden',
+          explanation: 'Es funktioniert wie ein Modalverb.'
+        },
+        {
+          question: 'Wo steht der Infinitiv nach „würde“?',
+          answer: 'Ganz am Ende des Satzes.',
+          explanation: 'Ich würde morgen beim Amt anrufen.'
+        },
+        {
+          question: 'Wo steht „würde“ im Nebensatz?',
+          answer: 'Ganz am Ende.',
+          explanation: '..., wenn ich früher anfangen würde.'
+        },
+        {
+          question: 'Braucht ein Modalverb ein „würde“?',
+          answer: 'Nein, nie.',
+          explanation: 'Sag „ich könnte“, nicht „ich würde können“.'
+        },
+        {
+          question: 'Wie heißt „wissen“ im Konjunktiv II?',
+          answer: 'wüsste',
+          explanation: 'Ich wüsste gern, wann der Kurs beginnt.'
+        },
+        {
+          question: 'Wie heißt „brauchen“ im Konjunktiv II?',
+          answer: 'bräuchte',
+          explanation: 'Ich bräuchte noch eine Unterschrift.'
+        },
+        {
+          question: 'Was machst du mit alten Formen wie „käme“ oder „ginge“?',
+          answer: 'Erkennen, aber nicht selbst benutzen.',
+          explanation: 'Sag lieber „würde kommen“ und „würde gehen“.'
+        },
+        {
+          question: 'Warum ist „würde“ so praktisch?',
+          answer: 'Du musst nicht für jedes Verb eine eigene Form lernen.',
+          explanation: 'Eine Form deckt fast alle Verben ab.'
+        },
+        {
+          question: 'Welche zwei Formen solltest du nie mit „würde“ bilden?',
+          answer: '„würde haben“ und „würde sein“.',
+          explanation: 'Dafür gibt es hätte und wäre.'
         }
       ],
       fillInTheBlank: [
@@ -8817,6 +9997,71 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: 'Ich würde morgen beim Amt ___. (anrufen)',
           answer: 'anrufen',
           explanation: 'Der Infinitiv steht am Ende.'
+        },
+        {
+          sentence: 'Ich ___ gern eine schriftliche Bestätigung. (haben, feste Form)',
+          answer: 'hätte',
+          explanation: 'Feste Form statt „würde haben“.'
+        },
+        {
+          sentence: 'Es ___ besser, vorher zu fragen. (sein, feste Form)',
+          answer: 'wäre',
+          explanation: 'Feste Form statt „würde sein“.'
+        },
+        {
+          sentence: 'Ich ___ morgen früher kommen. (können, feste Form)',
+          answer: 'könnte',
+          explanation: 'Bei einem Modalverb nie „würde“ dazunehmen.'
+        },
+        {
+          sentence: 'Wir ___ die Unterlagen neu hochladen. (müssen, feste Form)',
+          answer: 'müssten',
+          explanation: 'Feste Form von müssen.'
+        },
+        {
+          sentence: 'Ich ___ gern, wann der Kurs beginnt. (wissen, feste Form)',
+          answer: 'wüsste',
+          explanation: '„wüsste“ ist im Alltag ganz normal.'
+        },
+        {
+          sentence: 'Ich ___ noch eine Unterschrift von Ihnen. (brauchen, feste Form)',
+          answer: 'bräuchte',
+          explanation: 'Auch „bräuchte“ hört man sehr oft.'
+        },
+        {
+          sentence: '___ ich Sie kurz stören? (dürfen, feste Form)',
+          answer: 'Dürfte',
+          explanation: 'Feste Form von dürfen — sehr höflich.'
+        },
+        {
+          sentence: 'Du ___ mir wirklich helfen. (werden, Konjunktiv II)',
+          answer: 'würdest',
+          explanation: 'Die du-Form von „würde“.'
+        },
+        {
+          sentence: 'Ihr ___ das sicher auch so machen. (werden, Konjunktiv II)',
+          answer: 'würdet',
+          explanation: 'Die ihr-Form von „würde“.'
+        },
+        {
+          sentence: 'Es wäre schön, wenn Sie früher antworten ___. (werden, Nebensatz)',
+          answer: 'würden',
+          explanation: 'Im Nebensatz steht „würden“ ganz am Ende.'
+        },
+        {
+          sentence: 'Wenn ich mehr Zeit hätte, ___ ich einen Kurs machen. (werden)',
+          answer: 'würde',
+          explanation: 'Feste Form im wenn-Satz, „würde“ im Hauptsatz.'
+        },
+        {
+          sentence: 'Wir ___ die Wohnung gern noch einmal besichtigen. (werden)',
+          answer: 'würden',
+          explanation: 'Der Infinitiv steht ganz am Ende.'
+        },
+        {
+          sentence: 'Du ___ den Vertrag nicht sofort unterschreiben. (sollen, Rat)',
+          answer: 'solltest',
+          explanation: '„solltest“ gibt einen Rat.'
         }
       ],
       multipleChoice: [
@@ -8825,6 +10070,100 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['Ich würde können kommen.', 'Ich könnte kommen.', 'Ich würde kommen können hätte.'],
           correctIndex: 1,
           explanation: '„könnte“ ist der Konjunktiv II von können.'
+        },
+        {
+          question: 'Welcher Satz klingt natürlicher?',
+          options: ['Ich würde gern einen Termin haben.', 'Ich hätte gern einen Termin.', 'Ich würde haben gern einen Termin.'],
+          correctIndex: 1,
+          explanation: 'Bei „haben“ nimmt man die feste Form „hätte“.'
+        },
+        {
+          question: 'Welcher Satz mit „sein“ klingt natürlicher?',
+          options: ['Ich würde froh sein.', 'Ich wäre froh.', 'Ich würde sein froh.'],
+          correctIndex: 1,
+          explanation: 'Bei „sein“ gibt es die feste Form „wäre“.'
+        },
+        {
+          question: 'Wie viele feste Formen brauchst du auf B1?',
+          options: ['drei', 'acht', 'über zwanzig'],
+          correctIndex: 1,
+          explanation: 'hätte, wäre, würde, könnte, müsste, sollte, dürfte, wüsste.'
+        },
+        {
+          question: 'Welche Form von „wissen“ ist richtig?',
+          options: ['würde wissen', 'wüsste', 'wisste'],
+          correctIndex: 1,
+          explanation: 'Ich wüsste gern, wann der Kurs beginnt.'
+        },
+        {
+          question: 'Welche Form von „brauchen“ hört man im Alltag oft?',
+          options: ['bräuchte', 'brauchte', 'würde brauchen'],
+          correctIndex: 0,
+          explanation: 'Ich bräuchte noch eine Unterschrift.'
+        },
+        {
+          question: 'Wo steht der Infinitiv nach „würde“?',
+          options: ['direkt nach „würde“', 'ganz am Ende', 'auf Position 1'],
+          correctIndex: 1,
+          explanation: 'Ich würde morgen beim Amt anrufen.'
+        },
+        {
+          question: 'Welcher Nebensatz ist richtig?',
+          options: [
+            '..., wenn ich würde früher anfangen.',
+            '..., wenn ich früher anfangen würde.',
+            '..., wenn würde ich früher anfangen.'
+          ],
+          correctIndex: 1,
+          explanation: 'Im Nebensatz steht „würde“ ganz am Ende.'
+        },
+        {
+          question: 'Was machst du mit der Form „käme“?',
+          options: [
+            'immer statt „würde kommen“ benutzen',
+            'erkennen, aber „würde kommen“ sagen',
+            'sie ist falsch'
+          ],
+          correctIndex: 1,
+          explanation: '„käme“ klingt literarisch; „würde kommen“ ist die normale Form.'
+        },
+        {
+          question: 'Welche Form passt für „du“?',
+          options: ['du würde', 'du würdest', 'du würdet'],
+          correctIndex: 1,
+          explanation: 'würde, würdest, würde, würden, würdet, würden.'
+        },
+        {
+          question: 'Welche Form passt für „ihr“?',
+          options: ['ihr würden', 'ihr würdet', 'ihr würdest'],
+          correctIndex: 1,
+          explanation: 'Die ihr-Form endet auf -et.'
+        },
+        {
+          question: 'Warum ist „würde“ so praktisch?',
+          options: [
+            'Es ist höflicher als alle anderen Formen.',
+            'Man muss nicht für jedes Verb eine eigene Form lernen.',
+            'Es steht immer am Satzanfang.'
+          ],
+          correctIndex: 1,
+          explanation: 'Eine Form deckt fast alle Verben ab.'
+        },
+        {
+          question: 'Welche Kombination ist immer falsch?',
+          options: ['würde + Infinitiv', 'würde + Modalverb', 'hätte + gern'],
+          correctIndex: 1,
+          explanation: 'Modalverben haben eigene Formen: könnte, müsste, sollte.'
+        },
+        {
+          question: 'Welcher Satz ist richtig?',
+          options: [
+            'Es wäre schön, wenn Sie würden früher antworten.',
+            'Es wäre schön, wenn Sie früher antworten würden.',
+            'Es würde schön sein, wenn Sie früher antworten würden.'
+          ],
+          correctIndex: 1,
+          explanation: 'Feste Form „wäre“ im Hauptsatz, „würden“ am Ende des Nebensatzes.'
         }
       ],
       sentenceBuild: [
@@ -8832,14 +10171,69 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Sag: Du würdest eine E-Mail schreiben. (mit „ich“)',
           correctAnswer: 'Ich würde eine E-Mail schreiben.',
           explanation: '„würde“ + Infinitiv am Ende.'
+        },
+        {
+          prompt: 'Sag mit „würde“: Du rufst den Kundenservice noch einmal an.',
+          correctAnswer: 'Ich würde den Kundenservice noch einmal anrufen.',
+          explanation: 'Der Infinitiv steht ganz am Ende.'
+        },
+        {
+          prompt: 'Sag mit der festen Form: Du möchtest eine schriftliche Bestätigung.',
+          correctAnswer: 'Ich hätte gern eine schriftliche Bestätigung.',
+          explanation: 'Bei „haben“ nimmt man „hätte“, nicht „würde haben“.'
+        },
+        {
+          prompt: 'Sag mit der festen Form: Du könntest morgen früher kommen.',
+          correctAnswer: 'Ich könnte morgen früher kommen.',
+          explanation: 'Bei einem Modalverb nie „würde“ dazunehmen.'
+        },
+        {
+          prompt: 'Sag mit „wüsste“: Du willst wissen, wann der Kurs beginnt.',
+          correctAnswer: 'Ich wüsste gern, wann der Kurs beginnt.',
+          explanation: '„wüsste“ ist im Alltag ganz normal.'
+        },
+        {
+          prompt: 'Sag mit „bräuchte“: Du brauchst noch eine Unterschrift.',
+          correctAnswer: 'Ich bräuchte noch eine Unterschrift.',
+          explanation: 'Die feste Form von brauchen.'
+        },
+        {
+          prompt: 'Bau den Nebensatz: Es wäre schön. Bedingung: Sie antworten früher.',
+          correctAnswer: 'Es wäre schön, wenn Sie früher antworten würden.',
+          explanation: 'Im Nebensatz steht „würden“ ganz am Ende.'
+        },
+        {
+          prompt: 'Sag mit „würden“: Ihr besichtigt die Wohnung gern noch einmal.',
+          correctAnswer: 'Wir würden die Wohnung gern noch einmal besichtigen.',
+          explanation: 'würden + Infinitiv am Ende.'
+        },
+        {
+          prompt: 'Sag den literarischen Satz normal: Er käme gern früher.',
+          correctAnswer: 'Er würde gern früher kommen.',
+          explanation: '„würde kommen“ ist die normale B1-Form.'
         }
       ]
     },
     reviewCards: [
       { front: 'Satzbau mit „würde“', back: 'würde + Infinitiv am Ende' },
-      { front: 'Die wichtigsten festen Formen', back: 'hätte, wäre, könnte, müsste, sollte' }
+      { front: 'Die wichtigsten festen Formen', back: 'hätte, wäre, könnte, müsste, sollte' },
+      { front: 'Die acht Formen für B1', back: 'hätte · wäre · würde · könnte · müsste · sollte · dürfte · wüsste' },
+      { front: 'Das ganze System', back: 'Feste Form, wenn es eine gibt. Sonst würde + Infinitiv.' },
+      { front: 'würde konjugiert', back: 'würde, würdest, würde, würden, würdet, würden' },
+      { front: 'Nie kombinieren', back: 'würde + Modalverb. Sag „ich könnte“, nicht „ich würde können“.' },
+      { front: 'Nie sagen', back: '„würde haben“ und „würde sein“ — dafür gibt es hätte und wäre.' },
+      { front: 'wüsste', back: 'Ich wüsste gern, wann der Kurs beginnt.' },
+      { front: 'bräuchte', back: 'Ich bräuchte noch eine Unterschrift.' },
+      { front: 'Alte Formen', back: 'käme, ginge, gäbe, täte — nur erkennen, nicht benutzen.' },
+      { front: 'würde im Nebensatz', back: 'Ganz am Ende: …, wenn ich anfangen würde.' },
+      { front: 'Der Vorteil', back: 'Eine Form für fast alle Verben — kein Auswendiglernen.' }
     ],
-    relatedTopics: ['b1-konjunktiv-ii-polite', 'b1-hypothetical-wenn']
+    relatedTopics: [
+      'b1-konjunktiv-ii-polite',
+      'b1-hypothetical-wenn',
+      'b1-wishes-advice-unreal',
+      'b1-modal-praeteritum'
+    ]
   }),
   createB1Topic({
     id: 'b1-passive-present-praeteritum',
@@ -8848,9 +10242,9 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'werden + Partizip II — der Blick auf das, was mit einer Sache passiert.',
     whyItMatters: 'Das Passiv steht überall in offiziellen Briefen, Formularen, Anleitungen und Service-Nachrichten.',
     difficulty: 'hard',
-    estimatedMinutes: 28,
+    estimatedMinutes: 40,
     prerequisites: ['a2-perfekt-depth', 'b1-regular-praeteritum'],
-    tags: ['passive voice', 'werden', 'official German'],
+    tags: ['passive voice', 'werden', 'official German', 'vorgangspassiv'],
     lesson: {
       overview: 'Das Vorgangspassiv beschreibt eine Handlung aus der Sicht der Sache — nicht aus der Sicht der Person.',
       coreRule: 'Präsens: werden + Partizip II. Präteritum: wurde/wurden + Partizip II.',
@@ -8859,17 +10253,40 @@ export const b1GrammarPart1: GrammarTopic[] = [
         'Das alte Objekt wird zum Subjekt des Passivsatzes.',
         'Wer die Handlung macht, ist oft nicht wichtig oder gar nicht bekannt.',
         'Im Präsens: wird / werden. Das Formular wird ausgefüllt.',
-        'Im Präteritum: wurde / wurden. Der Antrag wurde geprüft.'
+        'Im Präteritum: wurde / wurden. Der Antrag wurde geprüft.',
+        'So baust du einen Passivsatz in drei Schritten. Erstens: Nimm das Akkusativ-Objekt aus dem Aktivsatz.',
+        'Zweitens: Mach es zum Subjekt im Nominativ. Aus „den Antrag“ wird „der Antrag“.',
+        'Drittens: Nimm werden in der richtigen Form plus das Partizip II am Ende.',
+        'Die Formen von werden im Präsens: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.',
+        'Im Präteritum: ich wurde, du wurdest, er wurde, wir wurden, ihr wurdet, sie wurden.',
+        'Achtung: „werden“ hat hier nichts mit der Zukunft zu tun. Es ist nur das Hilfsverb für das Passiv.',
+        'Das Partizip II steht immer ganz am Ende des Satzes.',
+        'Willst du doch sagen, wer handelt, nimm „von“ + Dativ: Der Schaden wurde von der Versicherung geprüft.',
+        'Für ein Mittel oder eine Ursache nimmt man „durch“ + Akkusativ: Der Brief wurde durch einen Fehler verzögert.',
+        'Aber Achtung: In den meisten offiziellen Sätzen fehlt die Person ganz. Das ist der Sinn des Passivs.',
+        'Nur Verben mit einem Akkusativ-Objekt können ein normales Passiv bilden.',
+        'Verben wie helfen, danken oder gefallen haben kein Akkusativ-Objekt. Sie bilden das Passiv anders.',
+        'Man sagt dann zum Beispiel: Mir wurde geholfen. Hier gibt es kein Subjekt im Nominativ.',
+        'Im Nebensatz steht das konjugierte „wird“ oder „wurde“ ganz am Ende: ..., weil der Antrag geprüft wird.'
       ],
       structurePatterns: [
         'Subjekt + wird + Partizip II.',
         'Subjekt + wurde + Partizip II.',
         'Plural: Die Dokumente werden/wurden geprüft.',
-        'Wer? (optional): von + Dativ'
+        'Wer? (optional): von + Dativ',
+        'Mittel oder Ursache: durch + Akkusativ',
+        'werden Präsens: werde, wirst, wird, werden, werdet, werden',
+        'werden Präteritum: wurde, wurdest, wurde, wurden, wurdet, wurden',
+        'Nebensatz: …, weil der Antrag geprüft wird.',
+        'Dativ-Verb: Mir wurde geholfen.'
       ],
       memoryTips: [
         'Frag im Passiv immer: Was passiert mit der Sache?',
-        '„werden“ trägt die Zeit, das Partizip trägt die Handlung.'
+        '„werden“ trägt die Zeit, das Partizip trägt die Handlung.',
+        'Drei Schritte: Akkusativ-Objekt → Subjekt → werden + Partizip II.',
+        '„werden“ heißt hier nicht Zukunft. Es ist nur das Passiv-Hilfsverb.',
+        'Person: von + Dativ. Ursache: durch + Akkusativ.',
+        'Nur Verben mit Akkusativ-Objekt bilden das normale Passiv.'
       ],
       commonMistakes: [
         {
@@ -8886,6 +10303,31 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: 'Das alte Objekt im Akkusativ lassen.',
           whyWrong: 'Im Passiv wird das alte Objekt zum Subjekt im Nominativ.',
           correctForm: 'Der Vertrag wird unterschrieben.'
+        },
+        {
+          mistake: 'Der Antrag wird von der Mitarbeiterin prüfen.',
+          whyWrong: 'Nach „werden“ steht das Partizip II, nicht der Infinitiv.',
+          correctForm: 'Der Antrag wird von der Mitarbeiterin geprüft.'
+        },
+        {
+          mistake: 'Der Antrag wurde von die Mitarbeiterin geprüft.',
+          whyWrong: '„von“ verlangt immer den Dativ.',
+          correctForm: 'Der Antrag wurde von der Mitarbeiterin geprüft.'
+        },
+        {
+          mistake: 'Die Dokumente wird hochgeladen.',
+          whyWrong: 'Im Plural heißt das Hilfsverb „werden“.',
+          correctForm: 'Die Dokumente werden hochgeladen.'
+        },
+        {
+          mistake: 'Der Antrag wird morgen geprüft werden.',
+          whyWrong: 'Hier steht „werden“ doppelt. Für das Passiv reicht eine Form.',
+          correctForm: 'Der Antrag wird morgen geprüft.'
+        },
+        {
+          mistake: '..., weil der Antrag wird geprüft.',
+          whyWrong: 'Im Nebensatz steht das konjugierte Verb ganz am Ende.',
+          correctForm: '..., weil der Antrag geprüft wird.'
         }
       ],
       examples: [
@@ -8894,19 +10336,48 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Die Dokumente werden hochgeladen.', english: 'Im Plural heißt es „werden“.', breakdown: 'Plural: werden + Partizip II.' },
         { german: 'Der Vertrag wurde gestern unterschrieben.', english: 'Im Präteritum heißt es „wurde“.', breakdown: 'wurde + unterschrieben.' },
         { german: 'Die Rechnung wurde automatisch bezahlt.', english: 'Auch hier: niemand wird als Person genannt.', breakdown: 'wurde + bezahlt.' },
-        { german: 'Der Schaden wurde von der Versicherung geprüft.', english: 'Wenn du sagen willst, WER es macht: von + Dativ.', breakdown: 'von + Dativ (optional).' }
+        { german: 'Der Schaden wurde von der Versicherung geprüft.', english: 'Wenn du sagen willst, WER es macht: von + Dativ.', breakdown: 'von + Dativ (optional).' },
+        { german: 'Der Mitarbeiter prüft den Antrag.', english: 'Der Aktivsatz: Die Person steht im Mittelpunkt.', breakdown: 'Aktiv: Subjekt + Verb + Akkusativ-Objekt.' },
+        { german: 'Der Antrag wird vom Mitarbeiter geprüft.', english: 'Der gleiche Inhalt im Passiv. vom = von dem.', breakdown: 'von + Dativ maskulin → vom.' },
+        { german: 'Die Wohnung wird jeden Freitag geputzt.', english: 'Eine regelmäßige Handlung im Passiv Präsens.', breakdown: 'wird + geputzt.' },
+        { german: 'Die Heizung wurde letzte Woche repariert.', english: 'Verben auf -ieren haben kein „ge-“ im Partizip.', breakdown: 'wurde + repariert.' },
+        { german: 'Die Briefe wurden gestern verschickt.', english: 'Plural im Präteritum: wurden.', breakdown: 'wurden + verschickt.' },
+        { german: 'Der Brief wurde durch einen Fehler verzögert.', english: 'Für eine Ursache nimmt man „durch“ + Akkusativ.', breakdown: 'durch + Akkusativ.' },
+        { german: 'Mir wurde im Amt schnell geholfen.', english: '„helfen“ hat kein Akkusativ-Objekt — deshalb bleibt „mir“ im Dativ.', breakdown: 'Dativ-Verb im Passiv.' },
+        { german: 'Das Paket wird morgen geliefert.', english: 'Ein typischer Satz aus einer Service-Nachricht.', breakdown: 'wird + geliefert.' },
+        { german: 'Die Formulare werden im Büro abgegeben.', english: 'Trennbare Verben bleiben im Partizip zusammen.', breakdown: 'abgeben → abgegeben.' },
+        { german: 'Ich weiß, dass der Antrag heute bearbeitet wird.', english: 'Im Nebensatz steht „wird“ ganz am Ende.', breakdown: 'bearbeitet wird.' },
+        { german: 'Die Tür wurde von einem Nachbarn geöffnet.', english: 'Hier ist die Person doch wichtig — also von + Dativ.', breakdown: 'von einem Nachbarn.' },
+        { german: 'Hier wird nicht geraucht.', english: 'Ein Passivsatz ganz ohne Subjekt — typisch für Regeln.', breakdown: 'wird + geraucht.' }
       ],
       comparisons: [
         {
           concept: 'Aktiv oder Passiv?',
           explanation: 'Im Aktiv steht die Person im Mittelpunkt. Im Passiv steht das, was mit der Sache passiert.'
+        },
+        {
+          concept: 'Die drei Schritte',
+          explanation: 'Aktiv: Der Mitarbeiter prüft den Antrag. 1. Nimm „den Antrag“. 2. Mach daraus „der Antrag“. 3. wird + geprüft. Fertig: Der Antrag wird geprüft.'
+        },
+        {
+          concept: 'von oder durch?',
+          explanation: 'von + Dativ für eine Person: von der Versicherung geprüft. durch + Akkusativ für eine Ursache oder ein Mittel: durch einen Fehler verzögert.'
+        },
+        {
+          concept: 'werden — Passiv oder Zukunft?',
+          explanation: 'Mit Partizip II ist es Passiv: Der Antrag wird geprüft. Mit Infinitiv ist es Zukunft: Ich werde den Antrag prüfen.'
         }
       ],
       quickSummary: [
         'Passiv Präsens: wird/werden + Partizip II.',
         'Passiv Präteritum: wurde/wurden + Partizip II.',
         'Das alte Objekt wird zum Subjekt.',
-        'Sehr häufig in offiziellen Texten.'
+        'Sehr häufig in offiziellen Texten.',
+        'Das Partizip II steht immer am Satzende.',
+        'Person: von + Dativ. Ursache: durch + Akkusativ.',
+        'Nur Verben mit Akkusativ-Objekt bilden das normale Passiv.',
+        'Dativ-Verben: Mir wurde geholfen.',
+        'Im Nebensatz steht wird/wurde ganz am Ende.'
       ]
     },
     practice: {
@@ -8915,6 +10386,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Wie heißt der Passivsatz zu „Der Mitarbeiter prüft den Antrag“?',
           answer: 'Der Antrag wird geprüft.',
           explanation: 'Das alte Objekt wird zum Subjekt.'
+        },
+        {
+          question: 'Welche drei Schritte brauchst du für ein Passiv?',
+          answer: 'Akkusativ-Objekt nehmen, zum Subjekt machen, werden + Partizip II.',
+          explanation: 'den Antrag → der Antrag → wird geprüft.'
+        },
+        {
+          question: 'Wie heißt das Hilfsverb im Vorgangspassiv?',
+          answer: 'werden',
+          explanation: 'Nicht „sein“ — das wäre etwas anderes.'
+        },
+        {
+          question: 'Wo steht das Partizip II im Passivsatz?',
+          answer: 'Ganz am Ende.',
+          explanation: 'Der Vertrag wurde gestern unterschrieben.'
+        },
+        {
+          question: 'Wie lauten die Präsensformen von „werden“?',
+          answer: 'werde, wirst, wird, werden, werdet, werden',
+          explanation: 'Im Plural heißt es „werden“.'
+        },
+        {
+          question: 'Wie lauten die Präteritumformen von „werden“?',
+          answer: 'wurde, wurdest, wurde, wurden, wurdet, wurden',
+          explanation: 'Der Antrag wurde geprüft.'
+        },
+        {
+          question: 'Wie sagst du, WER die Handlung macht?',
+          answer: 'Mit „von“ + Dativ.',
+          explanation: 'Der Schaden wurde von der Versicherung geprüft.'
+        },
+        {
+          question: 'Welche Präposition nimmst du für eine Ursache?',
+          answer: '„durch“ + Akkusativ.',
+          explanation: 'Der Brief wurde durch einen Fehler verzögert.'
+        },
+        {
+          question: 'Welche Verben können ein normales Passiv bilden?',
+          answer: 'Nur Verben mit einem Akkusativ-Objekt.',
+          explanation: 'helfen und danken bilden es anders.'
+        },
+        {
+          question: 'Wie heißt das Passiv von „Jemand hat mir geholfen“?',
+          answer: 'Mir wurde geholfen.',
+          explanation: '„helfen“ hat kein Akkusativ-Objekt, also bleibt „mir“ im Dativ.'
+        },
+        {
+          question: 'Wo steht „wird“ im Nebensatz?',
+          answer: 'Ganz am Ende.',
+          explanation: '..., weil der Antrag geprüft wird.'
+        },
+        {
+          question: 'Woran erkennst du Passiv und nicht Zukunft?',
+          answer: 'Am Partizip II. Bei Zukunft steht ein Infinitiv.',
+          explanation: 'wird geprüft = Passiv. wird prüfen = Zukunft.'
         }
       ],
       fillInTheBlank: [
@@ -8922,6 +10448,71 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: 'Das Formular ___ ausgefüllt.',
           answer: 'wird',
           explanation: 'Passiv Präsens: wird + Partizip II.'
+        },
+        {
+          sentence: 'Die Dokumente ___ hochgeladen. (Passiv Präsens, Plural)',
+          answer: 'werden',
+          explanation: 'Im Plural heißt das Hilfsverb „werden“.'
+        },
+        {
+          sentence: 'Der Vertrag ___ gestern unterschrieben. (Passiv Präteritum)',
+          answer: 'wurde',
+          explanation: 'wurde + Partizip II.'
+        },
+        {
+          sentence: 'Die Briefe ___ gestern verschickt. (Passiv Präteritum, Plural)',
+          answer: 'wurden',
+          explanation: 'Plural im Präteritum: wurden.'
+        },
+        {
+          sentence: 'Der Antrag wird von der Mitarbeiterin ___. (prüfen, Partizip II)',
+          answer: 'geprüft',
+          explanation: 'Nach „werden“ steht das Partizip II.'
+        },
+        {
+          sentence: 'Die Heizung wurde letzte Woche ___. (reparieren, Partizip II)',
+          answer: 'repariert',
+          explanation: 'Verben auf -ieren haben kein „ge-“.'
+        },
+        {
+          sentence: 'Der Schaden wurde ___ der Versicherung geprüft. (Person)',
+          answer: 'von',
+          explanation: '„von“ + Dativ nennt die handelnde Person.'
+        },
+        {
+          sentence: 'Der Brief wurde ___ einen Fehler verzögert. (Ursache)',
+          answer: 'durch',
+          explanation: '„durch“ + Akkusativ nennt die Ursache.'
+        },
+        {
+          sentence: 'Der Antrag wurde von ___ Mitarbeiterin geprüft. (die Mitarbeiterin)',
+          answer: 'der',
+          explanation: '„von“ verlangt den Dativ.'
+        },
+        {
+          sentence: '___ wurde im Amt schnell geholfen. (ich, Dativ)',
+          answer: 'Mir',
+          explanation: '„helfen“ hat kein Akkusativ-Objekt.'
+        },
+        {
+          sentence: 'Die Formulare werden im Büro ___. (abgeben, Partizip II)',
+          answer: 'abgegeben',
+          explanation: 'Trennbare Verben bleiben im Partizip zusammen.'
+        },
+        {
+          sentence: 'Ich weiß, dass der Antrag heute bearbeitet ___. (Passiv Präsens)',
+          answer: 'wird',
+          explanation: 'Im Nebensatz steht „wird“ ganz am Ende.'
+        },
+        {
+          sentence: 'Das Paket ___ morgen geliefert. (Passiv Präsens)',
+          answer: 'wird',
+          explanation: 'Ein typischer Satz aus einer Service-Nachricht.'
+        },
+        {
+          sentence: 'Hier ___ nicht geraucht. (Passiv Präsens, Regel)',
+          answer: 'wird',
+          explanation: 'Ein Passivsatz ganz ohne Subjekt.'
         }
       ],
       multipleChoice: [
@@ -8930,6 +10521,104 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['Der Antrag wird geprüft.', 'Der Antrag wurde geprüft.', 'Der Antrag ist geprüft.'],
           correctIndex: 1,
           explanation: 'wurde + Partizip II = Passiv Präteritum.'
+        },
+        {
+          question: 'Welches Hilfsverb braucht das Vorgangspassiv?',
+          options: ['sein', 'werden', 'haben'],
+          correctIndex: 1,
+          explanation: 'Das Formular wird geprüft.'
+        },
+        {
+          question: 'Was passiert mit dem Akkusativ-Objekt im Passiv?',
+          options: [
+            'Es bleibt im Akkusativ.',
+            'Es wird zum Subjekt im Nominativ.',
+            'Es fällt weg.'
+          ],
+          correctIndex: 1,
+          explanation: 'den Antrag → der Antrag.'
+        },
+        {
+          question: 'Welcher Satz ist richtig?',
+          options: [
+            'Der Antrag wird von der Mitarbeiterin prüfen.',
+            'Der Antrag wird von der Mitarbeiterin geprüft.',
+            'Der Antrag wird von der Mitarbeiterin zu prüfen.'
+          ],
+          correctIndex: 1,
+          explanation: 'Nach „werden“ steht das Partizip II.'
+        },
+        {
+          question: 'Welche Präposition nennt die handelnde Person?',
+          options: ['durch + Akkusativ', 'von + Dativ', 'mit + Dativ'],
+          correctIndex: 1,
+          explanation: 'von der Versicherung geprüft.'
+        },
+        {
+          question: 'Welche Präposition nennt eine Ursache?',
+          options: ['von + Dativ', 'durch + Akkusativ', 'für + Akkusativ'],
+          correctIndex: 1,
+          explanation: 'durch einen Fehler verzögert.'
+        },
+        {
+          question: 'Welcher Satz ist Passiv, welcher Zukunft?',
+          options: [
+            'Ich werde den Antrag prüfen. = Passiv',
+            'Der Antrag wird geprüft. = Passiv',
+            'Beide sind Passiv.'
+          ],
+          correctIndex: 1,
+          explanation: 'Partizip II = Passiv. Infinitiv = Zukunft.'
+        },
+        {
+          question: 'Welcher Satz im Plural ist richtig?',
+          options: ['Die Dokumente wird hochgeladen.', 'Die Dokumente werden hochgeladen.', 'Die Dokumente wurde hochgeladen.'],
+          correctIndex: 1,
+          explanation: 'Im Plural heißt es „werden“.'
+        },
+        {
+          question: 'Welcher Nebensatz ist richtig?',
+          options: [
+            '..., weil der Antrag wird geprüft.',
+            '..., weil der Antrag geprüft wird.',
+            '..., weil wird der Antrag geprüft.'
+          ],
+          correctIndex: 1,
+          explanation: 'Im Nebensatz steht das konjugierte Verb am Ende.'
+        },
+        {
+          question: 'Welches Verb kann KEIN normales Passiv bilden?',
+          options: ['prüfen', 'helfen', 'unterschreiben', 'liefern'],
+          correctIndex: 1,
+          explanation: '„helfen“ hat kein Akkusativ-Objekt: Mir wurde geholfen.'
+        },
+        {
+          question: 'Wie heißt das Passiv von „Jemand hat mir geholfen“?',
+          options: ['Ich wurde geholfen.', 'Mir wurde geholfen.', 'Mich wurde geholfen.'],
+          correctIndex: 1,
+          explanation: 'Bei Dativ-Verben bleibt die Person im Dativ.'
+        },
+        {
+          question: 'Wo steht das Partizip II?',
+          options: ['auf Position 2', 'direkt nach dem Subjekt', 'ganz am Ende'],
+          correctIndex: 2,
+          explanation: 'Der Vertrag wurde gestern unterschrieben.'
+        },
+        {
+          question: 'Welcher Satz ist eine typische Regel im Passiv?',
+          options: ['Hier raucht man nicht.', 'Hier wird nicht geraucht.', 'Hier ist nicht geraucht.'],
+          correctIndex: 1,
+          explanation: 'Ein Passivsatz ganz ohne Subjekt.'
+        },
+        {
+          question: 'Welcher Satz mit „von“ ist richtig?',
+          options: [
+            'Der Antrag wurde von die Mitarbeiterin geprüft.',
+            'Der Antrag wurde von der Mitarbeiterin geprüft.',
+            'Der Antrag wurde von dem Mitarbeiterin geprüft.'
+          ],
+          correctIndex: 1,
+          explanation: '„von“ verlangt den Dativ: von der Mitarbeiterin.'
         }
       ],
       sentenceBuild: [
@@ -8937,14 +10626,69 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Sag im Passiv: Jemand hat den Vertrag gestern unterschrieben. (Präteritum)',
           correctAnswer: 'Der Vertrag wurde gestern unterschrieben.',
           explanation: 'wurde + unterschrieben.'
+        },
+        {
+          prompt: 'Sag im Passiv Präsens: Der Mitarbeiter prüft den Antrag.',
+          correctAnswer: 'Der Antrag wird geprüft.',
+          explanation: 'Das Akkusativ-Objekt wird zum Subjekt.'
+        },
+        {
+          prompt: 'Sag im Passiv Präsens: Jemand füllt das Formular aus.',
+          correctAnswer: 'Das Formular wird ausgefüllt.',
+          explanation: 'Trennbares Verb: ausgefüllt am Ende.'
+        },
+        {
+          prompt: 'Sag im Passiv Präsens: Jemand lädt die Dokumente hoch.',
+          correctAnswer: 'Die Dokumente werden hochgeladen.',
+          explanation: 'Plural: werden + Partizip II.'
+        },
+        {
+          prompt: 'Sag im Passiv Präteritum: Jemand hat die Heizung repariert.',
+          correctAnswer: 'Die Heizung wurde repariert.',
+          explanation: 'wurde + repariert, ohne „ge-“.'
+        },
+        {
+          prompt: 'Sag im Passiv mit „von“: Die Versicherung prüfte den Schaden.',
+          correctAnswer: 'Der Schaden wurde von der Versicherung geprüft.',
+          explanation: 'von + Dativ nennt die handelnde Person.'
+        },
+        {
+          prompt: 'Sag im Passiv Präteritum: Jemand hat die Briefe gestern verschickt.',
+          correctAnswer: 'Die Briefe wurden gestern verschickt.',
+          explanation: 'Plural im Präteritum: wurden.'
+        },
+        {
+          prompt: 'Sag im Passiv: Jemand hat mir im Amt schnell geholfen.',
+          correctAnswer: 'Mir wurde im Amt schnell geholfen.',
+          explanation: '„helfen“ hat kein Akkusativ-Objekt.'
+        },
+        {
+          prompt: 'Bau den Nebensatz: Ich weiß das. Der Antrag wird heute bearbeitet.',
+          correctAnswer: 'Ich weiß, dass der Antrag heute bearbeitet wird.',
+          explanation: 'Im Nebensatz steht „wird“ ganz am Ende.'
         }
       ]
     },
     reviewCards: [
       { front: 'Passiv Präsens', back: 'werden + Partizip II' },
-      { front: 'Passiv Präteritum', back: 'wurde/wurden + Partizip II' }
+      { front: 'Passiv Präteritum', back: 'wurde/wurden + Partizip II' },
+      { front: 'Die drei Schritte', back: 'Akkusativ-Objekt → Subjekt im Nominativ → werden + Partizip II' },
+      { front: 'werden Präsens', back: 'werde, wirst, wird, werden, werdet, werden' },
+      { front: 'werden Präteritum', back: 'wurde, wurdest, wurde, wurden, wurdet, wurden' },
+      { front: 'Wo steht das Partizip?', back: 'Immer ganz am Satzende.' },
+      { front: 'Wer handelt?', back: 'von + Dativ: von der Versicherung geprüft' },
+      { front: 'Ursache oder Mittel', back: 'durch + Akkusativ: durch einen Fehler verzögert' },
+      { front: 'Welche Verben?', back: 'Nur Verben mit Akkusativ-Objekt bilden das normale Passiv.' },
+      { front: 'Dativ-Verben', back: 'Mir wurde geholfen. — kein Subjekt im Nominativ' },
+      { front: 'Im Nebensatz', back: '…, weil der Antrag geprüft wird.' },
+      { front: 'Passiv oder Zukunft?', back: 'wird geprüft = Passiv · wird prüfen = Zukunft' }
     ],
-    relatedTopics: ['b1-passive-perfect', 'b1-passive-with-modals']
+    relatedTopics: [
+      'b1-passive-perfect',
+      'b1-passive-with-modals',
+      'b1-man-vs-passive',
+      'b1-narrative-past-written'
+    ]
   }),
   createB1Topic({
     id: 'b1-passive-perfect',
@@ -8953,9 +10697,9 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'Formen wie „ist geprüft worden“ erkennen und verstehen.',
     whyItMatters: 'Das Perfekt Passiv hörst du in Statusmeldungen und liest es in Nachrichten über abgeschlossene Vorgänge.',
     difficulty: 'hard',
-    estimatedMinutes: 20,
+    estimatedMinutes: 36,
     prerequisites: ['b1-passive-present-praeteritum'],
-    tags: ['passive voice', 'perfekt', 'worden'],
+    tags: ['passive voice', 'perfekt', 'worden', 'zustandspassiv'],
     lesson: {
       overview: 'Das Perfekt Passiv sagt: Der Vorgang ist fertig.',
       coreRule: 'ist/sind + Partizip II + worden.',
@@ -8964,17 +10708,39 @@ export const b1GrammarPart1: GrammarTopic[] = [
         'Passiv Perfekt: Der Antrag ist geprüft worden.',
         '„worden“ ist das spezielle Passiv-Partizip von „werden“. Hier steht NIE „geworden“.',
         'Im Plural: sind. Die Unterlagen sind geprüft worden.',
-        'Auf B1 musst du diese Form vor allem erkennen — du musst sie nicht ständig selbst benutzen.'
+        'Auf B1 musst du diese Form vor allem erkennen — du musst sie nicht ständig selbst benutzen.',
+        'Merke dir die Reihenfolge am Satzende: erst das Partizip der Handlung, dann „worden“.',
+        'Also: ist geprüft worden. Nicht: ist worden geprüft.',
+        'Das Hilfsverb ist immer „sein“, nie „haben“. Auch bei Verben, die sonst „haben“ nehmen.',
+        'Aktiv: Ich habe den Antrag geprüft. Passiv Perfekt: Der Antrag ist geprüft worden.',
+        'Es gibt auch das Plusquamperfekt Passiv: war + Partizip II + worden.',
+        'Beispiel: Der Antrag war schon geprüft worden, als ich anrief.',
+        'Sehr wichtig ist der Unterschied zwischen Vorgang und Zustand.',
+        'Vorgangspassiv mit „werden“: Die Tür wird geöffnet. Da passiert gerade etwas.',
+        'Zustandspassiv mit „sein“: Die Tür ist geöffnet. Das ist das Ergebnis.',
+        'Deshalb heißt es: Der Antrag ist geprüft worden (Vorgang fertig) — aber: Der Antrag ist geprüft (Zustand jetzt).',
+        'Ein guter Test: Steht „worden“ dabei? Dann geht es um den Vorgang.',
+        'Im Nebensatz rutscht das Hilfsverb „ist“ nach vorn, vor die beiden Partizipien.',
+        'Also: ..., weil der Antrag schon geprüft worden ist. Diese Form ist auch möglich und sehr häufig.',
+        'Im Alltag hört man oft lieber das Präteritum Passiv: Der Antrag wurde geprüft. Das ist kürzer.'
       ],
       structurePatterns: [
         'Der Antrag ist geprüft worden.',
         'Die Unterlagen sind hochgeladen worden.',
         'Das Problem ist gelöst worden.',
-        'Die Rechnung ist bezahlt worden.'
+        'Die Rechnung ist bezahlt worden.',
+        'Reihenfolge am Ende: Partizip II + worden',
+        'Plusquamperfekt Passiv: war + Partizip II + worden',
+        'Zustandspassiv: Die Tür ist geöffnet. (kein „worden“)',
+        'Nebensatz: …, weil der Antrag geprüft worden ist.'
       ],
       memoryTips: [
         'Das Perfekt Passiv endet immer auf „worden“.',
-        '„geworden“ passt hier nie.'
+        '„geworden“ passt hier nie.',
+        'Reihenfolge: erst die Handlung, dann „worden“.',
+        'Das Hilfsverb ist immer „sein“, nie „haben“.',
+        'Steht „worden“ dabei? Dann ist es ein Vorgang, kein Zustand.',
+        'Im Alltag ist „wurde geprüft“ oft die einfachere Wahl.'
       ],
       commonMistakes: [
         {
@@ -8991,6 +10757,26 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: '„haben“ als Hilfsverb benutzen.',
           whyWrong: 'Das Perfekt Passiv nimmt immer „sein“.',
           correctForm: 'Das Formular ist ausgefüllt worden.'
+        },
+        {
+          mistake: 'Der Antrag ist worden geprüft.',
+          whyWrong: 'Die Reihenfolge stimmt nicht: erst die Handlung, dann „worden“.',
+          correctForm: 'Der Antrag ist geprüft worden.'
+        },
+        {
+          mistake: 'Die Dokumente ist hochgeladen worden.',
+          whyWrong: 'Im Plural heißt das Hilfsverb „sind“.',
+          correctForm: 'Die Dokumente sind hochgeladen worden.'
+        },
+        {
+          mistake: '..., weil der Antrag geprüft worden hat.',
+          whyWrong: 'Auch im Nebensatz ist das Hilfsverb „sein“, nicht „haben“.',
+          correctForm: '..., weil der Antrag geprüft worden ist.'
+        },
+        {
+          mistake: '„Die Tür ist geöffnet worden“ und „Die Tür ist geöffnet“ für das Gleiche halten.',
+          whyWrong: 'Mit „worden“ geht es um den Vorgang, ohne „worden“ um den Zustand.',
+          correctForm: 'Die Tür ist geöffnet worden. — Die Tür ist geöffnet.'
         }
       ],
       examples: [
@@ -8999,19 +10785,48 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Die Rechnung ist bezahlt worden.', english: 'Der Vorgang ist abgeschlossen.', breakdown: 'ist + bezahlt + worden.' },
         { german: 'Das Problem ist gestern gelöst worden.', english: 'Auch mit Zeitangabe steht „worden“ am Ende.', breakdown: 'ist + gelöst + worden.' },
         { german: 'Der Termin ist automatisch storniert worden.', english: 'So klingt eine offizielle Statusmeldung.', breakdown: 'ist + storniert + worden.' },
-        { german: 'Die Karte ist noch nicht aktiviert worden.', english: 'Auch verneint steht „worden“ am Ende.', breakdown: 'ist … nicht + aktiviert + worden.' }
+        { german: 'Die Karte ist noch nicht aktiviert worden.', english: 'Auch verneint steht „worden“ am Ende.', breakdown: 'ist … nicht + aktiviert + worden.' },
+        { german: 'Er ist letztes Jahr Arzt geworden.', english: 'Hier ist „werden“ das Hauptverb — deshalb „geworden“.', breakdown: 'werden → geworden (kein Passiv).' },
+        { german: 'Die Tür wird gerade geöffnet.', english: 'Vorgangspassiv: Es passiert jetzt.', breakdown: 'wird + geöffnet.' },
+        { german: 'Die Tür ist geöffnet worden.', english: 'Der Vorgang ist fertig — jemand hat sie geöffnet.', breakdown: 'ist + geöffnet + worden.' },
+        { german: 'Die Tür ist geöffnet.', english: 'Zustandspassiv: Das ist das Ergebnis, kein Vorgang.', breakdown: 'sein + Partizip II, ohne „worden“.' },
+        { german: 'Der Antrag war schon geprüft worden, als ich anrief.', english: 'Plusquamperfekt Passiv mit „war“.', breakdown: 'war + geprüft + worden.' },
+        { german: 'Ich weiß, dass der Vertrag schon unterschrieben worden ist.', english: 'Im Nebensatz steht „ist“ ganz am Ende.', breakdown: 'unterschrieben worden ist.' },
+        { german: 'Die Wohnung ist letzte Woche renoviert worden.', english: 'Ein typischer Satz über einen fertigen Vorgang.', breakdown: 'ist + renoviert + worden.' },
+        { german: 'Mir ist noch nicht geantwortet worden.', english: 'Auch bei Dativ-Verben funktioniert das Perfekt Passiv.', breakdown: 'Dativ + ist + geantwortet + worden.' },
+        { german: 'Die Formulare sind gestern abgegeben worden.', english: 'Trennbares Verb im Partizip: abgegeben.', breakdown: 'sind + abgegeben + worden.' },
+        { german: 'Der Antrag wurde geprüft.', english: 'Im Alltag oft die einfachere Variante.', breakdown: 'Präteritum Passiv statt Perfekt.' },
+        { german: 'Das Paket ist heute Morgen geliefert worden.', english: 'Eine typische Statusmeldung.', breakdown: 'ist + geliefert + worden.' },
+        { german: 'Ist die Rechnung schon bezahlt worden?', english: 'Auch als Frage steht „worden“ am Ende.', breakdown: 'Ist … bezahlt worden?' }
       ],
       comparisons: [
         {
           concept: '„worden“ oder „geworden“?',
           explanation: '„geworden“ gehört zum Verb „werden“ (Er ist Arzt geworden). „worden“ gehört ins Passiv.'
+        },
+        {
+          concept: 'Vorgang oder Zustand?',
+          explanation: 'Mit „worden“ geht es um den Vorgang: Die Tür ist geöffnet worden. Ohne „worden“ um den Zustand: Die Tür ist geöffnet.'
+        },
+        {
+          concept: 'Die drei Passiv-Zeiten',
+          explanation: 'Präsens: wird geprüft. Präteritum: wurde geprüft. Perfekt: ist geprüft worden. Plusquamperfekt: war geprüft worden.'
+        },
+        {
+          concept: 'Perfekt oder Präteritum Passiv?',
+          explanation: 'Beide sind richtig. „wurde geprüft“ ist kürzer und im Alltag häufiger. „ist geprüft worden“ betont, dass der Vorgang jetzt fertig ist.'
         }
       ],
       quickSummary: [
         'Perfekt Passiv: ist/sind + Partizip II + worden.',
         'Immer „worden“, nie „geworden“.',
         'Sehr häufig in Statusmeldungen.',
-        'Auf B1 zählt vor allem das Erkennen.'
+        'Auf B1 zählt vor allem das Erkennen.',
+        'Reihenfolge: erst die Handlung, dann „worden“.',
+        'Das Hilfsverb ist immer „sein“.',
+        'Plusquamperfekt Passiv: war + Partizip II + worden.',
+        'Ohne „worden“ ist es ein Zustand: Die Tür ist geöffnet.',
+        'Im Nebensatz steht „ist“ ganz am Ende.'
       ]
     },
     practice: {
@@ -9020,6 +10835,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Mit welchem Wort endet das Perfekt Passiv?',
           answer: 'worden',
           explanation: 'Beispiel: ist geprüft worden.'
+        },
+        {
+          question: 'Wie lautet die Formel?',
+          answer: 'ist/sind + Partizip II + worden.',
+          explanation: 'Der Antrag ist geprüft worden.'
+        },
+        {
+          question: 'Welches Hilfsverb braucht das Perfekt Passiv?',
+          answer: 'Immer „sein“.',
+          explanation: 'Auch bei Verben, die sonst „haben“ nehmen.'
+        },
+        {
+          question: 'Was ist der Unterschied zwischen „worden“ und „geworden“?',
+          answer: '„worden“ gehört ins Passiv, „geworden“ zum Verb werden.',
+          explanation: 'Er ist Arzt geworden. — Der Antrag ist geprüft worden.'
+        },
+        {
+          question: 'In welcher Reihenfolge stehen die Wörter am Satzende?',
+          answer: 'Erst das Partizip der Handlung, dann „worden“.',
+          explanation: 'ist geprüft worden.'
+        },
+        {
+          question: 'Wie heißt das Perfekt Passiv im Plural?',
+          answer: 'sind + Partizip II + worden.',
+          explanation: 'Die Dokumente sind hochgeladen worden.'
+        },
+        {
+          question: 'Wie bildet man das Plusquamperfekt Passiv?',
+          answer: 'war + Partizip II + worden.',
+          explanation: 'Der Antrag war schon geprüft worden.'
+        },
+        {
+          question: 'Was ist der Unterschied: „Die Tür ist geöffnet worden“ und „Die Tür ist geöffnet“?',
+          answer: 'Mit „worden“ ist es ein Vorgang, ohne „worden“ ein Zustand.',
+          explanation: 'Der Zustand beschreibt das Ergebnis.'
+        },
+        {
+          question: 'Wie erkennst du das Vorgangspassiv?',
+          answer: 'An „werden“ oder „worden“.',
+          explanation: 'Ohne diese Wörter geht es um einen Zustand.'
+        },
+        {
+          question: 'Wo steht „ist“ im Nebensatz?',
+          answer: 'Ganz am Ende.',
+          explanation: '..., weil der Antrag geprüft worden ist.'
+        },
+        {
+          question: 'Nenne die vier Passiv-Zeiten.',
+          answer: 'wird geprüft, wurde geprüft, ist geprüft worden, war geprüft worden.',
+          explanation: 'Präsens, Präteritum, Perfekt, Plusquamperfekt.'
+        },
+        {
+          question: 'Welche Form ist im Alltag oft einfacher?',
+          answer: 'Das Präteritum Passiv: wurde geprüft.',
+          explanation: 'Es ist kürzer als „ist geprüft worden“.'
         }
       ],
       fillInTheBlank: [
@@ -9027,6 +10897,71 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: 'Der Antrag ist geprüft ___.',
           answer: 'worden',
           explanation: 'Das Perfekt Passiv endet auf „worden“.'
+        },
+        {
+          sentence: 'Die Dokumente ___ hochgeladen worden. (Plural)',
+          answer: 'sind',
+          explanation: 'Im Plural heißt das Hilfsverb „sind“.'
+        },
+        {
+          sentence: 'Die Rechnung ___ bezahlt worden. (Singular)',
+          answer: 'ist',
+          explanation: 'Das Perfekt Passiv nimmt immer „sein“.'
+        },
+        {
+          sentence: 'Das Problem ist gestern gelöst ___.',
+          answer: 'worden',
+          explanation: 'Auch mit Zeitangabe steht „worden“ am Ende.'
+        },
+        {
+          sentence: 'Er ist letztes Jahr Arzt ___. (werden als Hauptverb)',
+          answer: 'geworden',
+          explanation: 'Hier ist „werden“ kein Passiv-Hilfsverb.'
+        },
+        {
+          sentence: 'Der Antrag ___ schon geprüft worden, als ich anrief. (Plusquamperfekt)',
+          answer: 'war',
+          explanation: 'Plusquamperfekt Passiv: war + Partizip II + worden.'
+        },
+        {
+          sentence: 'Ich weiß, dass der Vertrag schon unterschrieben worden ___.',
+          answer: 'ist',
+          explanation: 'Im Nebensatz steht „ist“ ganz am Ende.'
+        },
+        {
+          sentence: 'Die Wohnung ist letzte Woche renoviert ___.',
+          answer: 'worden',
+          explanation: 'Ein fertiger Vorgang.'
+        },
+        {
+          sentence: 'Die Formulare sind gestern ___ worden. (abgeben, Partizip II)',
+          answer: 'abgegeben',
+          explanation: 'Trennbares Verb im Partizip.'
+        },
+        {
+          sentence: 'Mir ist noch nicht ___ worden. (antworten, Partizip II)',
+          answer: 'geantwortet',
+          explanation: 'Auch Dativ-Verben bilden das Perfekt Passiv.'
+        },
+        {
+          sentence: 'Die Tür ist geöffnet ___. (Vorgang ist fertig)',
+          answer: 'worden',
+          explanation: 'Mit „worden“ geht es um den Vorgang.'
+        },
+        {
+          sentence: 'Das Paket ist heute Morgen geliefert ___.',
+          answer: 'worden',
+          explanation: 'Eine typische Statusmeldung.'
+        },
+        {
+          sentence: '___ die Rechnung schon bezahlt worden? (Frage)',
+          answer: 'Ist',
+          explanation: 'Auch als Frage steht „worden“ am Ende.'
+        },
+        {
+          sentence: 'Der Termin ist automatisch storniert ___.',
+          answer: 'worden',
+          explanation: 'So klingt eine offizielle Statusmeldung.'
         }
       ],
       multipleChoice: [
@@ -9035,6 +10970,108 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['Der Antrag hat geprüft worden.', 'Der Antrag ist geprüft geworden.', 'Der Antrag ist geprüft worden.'],
           correctIndex: 2,
           explanation: 'ist + Partizip II + worden.'
+        },
+        {
+          question: 'Welches Hilfsverb braucht das Perfekt Passiv?',
+          options: ['haben', 'sein', 'werden'],
+          correctIndex: 1,
+          explanation: 'Die Rechnung ist bezahlt worden.'
+        },
+        {
+          question: 'Welche Reihenfolge ist richtig?',
+          options: ['ist worden geprüft', 'ist geprüft worden', 'geprüft ist worden'],
+          correctIndex: 1,
+          explanation: 'Erst die Handlung, dann „worden“.'
+        },
+        {
+          question: 'In welchem Satz ist „werden“ das Hauptverb?',
+          options: [
+            'Der Antrag ist geprüft worden.',
+            'Er ist letztes Jahr Arzt geworden.',
+            'Die Tür ist geöffnet worden.'
+          ],
+          correctIndex: 1,
+          explanation: 'Deshalb heißt es dort „geworden“.'
+        },
+        {
+          question: 'Welcher Satz beschreibt einen Zustand?',
+          options: ['Die Tür wird geöffnet.', 'Die Tür ist geöffnet worden.', 'Die Tür ist geöffnet.'],
+          correctIndex: 2,
+          explanation: 'Ohne „worden“ geht es um das Ergebnis.'
+        },
+        {
+          question: 'Welcher Satz beschreibt einen fertigen Vorgang?',
+          options: ['Die Tür ist geöffnet.', 'Die Tür ist geöffnet worden.', 'Die Tür war offen.'],
+          correctIndex: 1,
+          explanation: 'Mit „worden“ geht es um den Vorgang.'
+        },
+        {
+          question: 'Welcher Satz im Plural ist richtig?',
+          options: [
+            'Die Dokumente ist hochgeladen worden.',
+            'Die Dokumente sind hochgeladen worden.',
+            'Die Dokumente haben hochgeladen worden.'
+          ],
+          correctIndex: 1,
+          explanation: 'Im Plural heißt das Hilfsverb „sind“.'
+        },
+        {
+          question: 'Wie bildet man das Plusquamperfekt Passiv?',
+          options: ['ist + Partizip II + worden', 'war + Partizip II + worden', 'hatte + Partizip II + worden'],
+          correctIndex: 1,
+          explanation: 'Der Antrag war schon geprüft worden.'
+        },
+        {
+          question: 'Welcher Nebensatz ist richtig?',
+          options: [
+            '..., weil der Antrag geprüft worden hat.',
+            '..., weil der Antrag geprüft worden ist.',
+            '..., weil der Antrag ist geprüft worden.'
+          ],
+          correctIndex: 1,
+          explanation: 'Das Hilfsverb „ist“ steht ganz am Ende.'
+        },
+        {
+          question: 'Welche Form ist im Alltag oft einfacher?',
+          options: ['ist geprüft worden', 'wurde geprüft', 'war geprüft worden'],
+          correctIndex: 1,
+          explanation: 'Das Präteritum Passiv ist kürzer.'
+        },
+        {
+          question: 'Welcher Satz ist das Perfekt Passiv von „Jemand hat die Wohnung renoviert“?',
+          options: [
+            'Die Wohnung hat renoviert worden.',
+            'Die Wohnung ist renoviert worden.',
+            'Die Wohnung ist renoviert geworden.'
+          ],
+          correctIndex: 1,
+          explanation: 'ist + renoviert + worden.'
+        },
+        {
+          question: 'Woran erkennst du das Vorgangspassiv?',
+          options: ['an „sein“', 'an „werden“ oder „worden“', 'an „haben“'],
+          correctIndex: 1,
+          explanation: 'Ohne diese Wörter geht es um einen Zustand.'
+        },
+        {
+          question: 'Welcher Satz mit einem Dativ-Verb ist richtig?',
+          options: [
+            'Ich bin noch nicht geantwortet worden.',
+            'Mir ist noch nicht geantwortet worden.',
+            'Mich ist noch nicht geantwortet worden.'
+          ],
+          correctIndex: 1,
+          explanation: 'Bei Dativ-Verben bleibt die Person im Dativ.'
+        },
+        {
+          question: 'Welche vier Passiv-Zeiten gibt es auf B1?',
+          options: [
+            'wird, wurde, ist worden, war worden',
+            'wird, hat, ist, war',
+            'wird, würde, wäre, worden'
+          ],
+          correctIndex: 0,
+          explanation: 'Präsens, Präteritum, Perfekt, Plusquamperfekt.'
         }
       ],
       sentenceBuild: [
@@ -9042,14 +11079,69 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Sag im Perfekt Passiv: Jemand hat die Rechnung bezahlt.',
           correctAnswer: 'Die Rechnung ist bezahlt worden.',
           explanation: 'ist + bezahlt + worden.'
+        },
+        {
+          prompt: 'Sag im Perfekt Passiv: Jemand hat den Antrag geprüft.',
+          correctAnswer: 'Der Antrag ist geprüft worden.',
+          explanation: 'Das Hilfsverb ist „sein“.'
+        },
+        {
+          prompt: 'Sag im Perfekt Passiv: Jemand hat die Dokumente hochgeladen.',
+          correctAnswer: 'Die Dokumente sind hochgeladen worden.',
+          explanation: 'Im Plural heißt es „sind“.'
+        },
+        {
+          prompt: 'Sag im Perfekt Passiv: Jemand hat die Wohnung renoviert.',
+          correctAnswer: 'Die Wohnung ist renoviert worden.',
+          explanation: 'Verben auf -ieren haben kein „ge-“.'
+        },
+        {
+          prompt: 'Sag im Perfekt Passiv: Jemand hat das Paket geliefert.',
+          correctAnswer: 'Das Paket ist geliefert worden.',
+          explanation: 'Eine typische Statusmeldung.'
+        },
+        {
+          prompt: 'Sag im Plusquamperfekt Passiv: Der Antrag war schon geprüft.',
+          correctAnswer: 'Der Antrag war schon geprüft worden.',
+          explanation: 'war + Partizip II + worden.'
+        },
+        {
+          prompt: 'Frag im Perfekt Passiv: Ist die Rechnung schon bezahlt?',
+          correctAnswer: 'Ist die Rechnung schon bezahlt worden?',
+          explanation: 'Auch als Frage steht „worden“ am Ende.'
+        },
+        {
+          prompt: 'Bau den Nebensatz: Ich weiß das. Der Vertrag ist schon unterschrieben worden.',
+          correctAnswer: 'Ich weiß, dass der Vertrag schon unterschrieben worden ist.',
+          explanation: '„ist“ rutscht im Nebensatz ans Ende.'
+        },
+        {
+          prompt: 'Sag im Perfekt Passiv: Jemand hat mir noch nicht geantwortet.',
+          correctAnswer: 'Mir ist noch nicht geantwortet worden.',
+          explanation: 'Bei Dativ-Verben bleibt die Person im Dativ.'
         }
       ]
     },
     reviewCards: [
       { front: 'Formel für das Perfekt Passiv', back: 'ist/sind + Partizip II + worden' },
-      { front: 'Das letzte Wort im Perfekt Passiv', back: 'worden' }
+      { front: 'Das letzte Wort im Perfekt Passiv', back: 'worden' },
+      { front: 'Hilfsverb', back: 'Immer „sein“ — nie „haben“.' },
+      { front: 'worden oder geworden?', back: 'worden = Passiv · geworden = werden als Hauptverb (Er ist Arzt geworden).' },
+      { front: 'Reihenfolge am Ende', back: 'Erst die Handlung, dann „worden“: ist geprüft worden.' },
+      { front: 'Plusquamperfekt Passiv', back: 'war + Partizip II + worden' },
+      { front: 'Die vier Passiv-Zeiten', back: 'wird geprüft · wurde geprüft · ist geprüft worden · war geprüft worden' },
+      { front: 'Vorgang oder Zustand?', back: 'Mit worden = Vorgang. Ohne worden = Zustand.' },
+      { front: 'Zustandspassiv', back: 'Die Tür ist geöffnet. — das Ergebnis, kein Vorgang' },
+      { front: 'Im Nebensatz', back: '…, weil der Antrag geprüft worden ist.' },
+      { front: 'Dativ-Verben', back: 'Mir ist noch nicht geantwortet worden.' },
+      { front: 'Im Alltag', back: '„wurde geprüft“ ist kürzer und sehr häufig.' }
     ],
-    relatedTopics: ['b1-passive-present-praeteritum', 'b1-passive-with-modals']
+    relatedTopics: [
+      'b1-passive-present-praeteritum',
+      'b1-passive-with-modals',
+      'b1-man-vs-passive',
+      'b1-plusquamperfekt-intro'
+    ]
   }),
   createB1Topic({
     id: 'b1-passive-with-modals',
@@ -9058,9 +11150,9 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'Strukturen wie „Das muss bezahlt werden“.',
     whyItMatters: 'Offizielle Anweisungen sagen oft, was gemacht werden muss, kann oder soll — ohne eine Person zu nennen.',
     difficulty: 'hard',
-    estimatedMinutes: 22,
+    estimatedMinutes: 36,
     prerequisites: ['b1-passive-present-praeteritum', 'a2-modal-verbs-deeper'],
-    tags: ['passive voice', 'modal verbs', 'official German'],
+    tags: ['passive voice', 'modal verbs', 'official German', 'regeln'],
     lesson: {
       overview: 'Das Passiv mit Modalverb verbindet eine Pflicht, eine Möglichkeit oder eine Erlaubnis mit einer passiven Handlung.',
       coreRule: 'Das Modalverb steht auf Position 2. Am Ende stehen Partizip II + werden: Das Formular muss ausgefüllt werden.',
@@ -9069,17 +11161,40 @@ export const b1GrammarPart1: GrammarTopic[] = [
         'Das Partizip steht vor „werden“: bezahlt werden, geprüft werden.',
         'Diese Struktur steht in Regeln und Anleitungen.',
         'Wer die Handlung macht, ist normalerweise nicht wichtig.',
-        'Die Verneinung „nicht“ steht vor dem Partizip: Hier darf nicht geraucht werden.'
+        'Die Verneinung „nicht“ steht vor dem Partizip: Hier darf nicht geraucht werden.',
+        'Merke dir die Satzklammer: Das Modalverb öffnet sie auf Position 2, „werden“ schließt sie am Ende.',
+        'Dazwischen steht alles andere, und direkt vor „werden“ steht das Partizip II.',
+        'Also: Das Formular muss bis Freitag vollständig ausgefüllt werden.',
+        'Das Modalverb trägt die Zeit. Präsens: muss. Präteritum: musste.',
+        'Beispiel im Präteritum: Das Problem konnte schnell gelöst werden.',
+        'Ein Perfekt gibt es hier auf B1 praktisch nicht. Nimm für die Vergangenheit einfach das Präteritum.',
+        'Die verschiedenen Modalverben geben dem Satz eine andere Bedeutung.',
+        'müssen = Pflicht. können = Möglichkeit. sollen = Anweisung. dürfen = Erlaubnis.',
+        'Verneint ist der Unterschied besonders wichtig: „muss nicht“ heißt, es ist nicht nötig.',
+        '„darf nicht“ heißt dagegen: Es ist verboten. Hier darf nicht geraucht werden.',
+        'Im Nebensatz rutscht das Modalverb ganz ans Ende, hinter „werden“.',
+        'Also: ..., weil das Formular ausgefüllt werden muss.',
+        'Sehr oft steht dieser Satztyp ohne echtes Subjekt: Hier darf nicht geparkt werden.',
+        'Du kannst den gleichen Inhalt auch aktiv mit „man“ sagen: Man muss das Formular ausfüllen.'
       ],
       structurePatterns: [
         'Das muss bezahlt werden.',
         'Der Antrag kann online gestellt werden.',
         'Die Unterlagen sollen hochgeladen werden.',
-        'Hier darf nicht geraucht werden.'
+        'Hier darf nicht geraucht werden.',
+        'Satzklammer: Modalverb (Position 2) … Partizip II + werden (Ende)',
+        'Präteritum: Das Problem konnte gelöst werden.',
+        'Nebensatz: …, weil das Formular ausgefüllt werden muss.',
+        'Ohne Subjekt: Hier darf nicht geparkt werden.',
+        'Aktiv mit man: Man muss das Formular ausfüllen.'
       ],
       memoryTips: [
         'Das Modalverb öffnet die Satzklammer, „werden“ schließt sie.',
-        'Partizip + werden funktioniert wie ein Infinitiv im Passiv.'
+        'Partizip + werden funktioniert wie ein Infinitiv im Passiv.',
+        'Nur das Modalverb wird konjugiert — „werden“ bleibt immer Infinitiv.',
+        'Das Modalverb trägt die Zeit: muss / musste.',
+        '„muss nicht“ = nicht nötig. „darf nicht“ = verboten.',
+        'Im Nebensatz steht das Modalverb ganz hinten.'
       ],
       commonMistakes: [
         {
@@ -9096,6 +11211,26 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: '„sein“ statt „werden“ benutzen.',
           whyWrong: 'Das Vorgangspassiv nimmt „werden“.',
           correctForm: 'Der Antrag kann geprüft werden.'
+        },
+        {
+          mistake: 'Das Formular muss werden ausgefüllt.',
+          whyWrong: 'Die Reihenfolge stimmt nicht: erst das Partizip, dann „werden“.',
+          correctForm: 'Das Formular muss ausgefüllt werden.'
+        },
+        {
+          mistake: '..., weil das Formular ausgefüllt werden muss — aber: weil das Formular muss ausgefüllt werden.',
+          whyWrong: 'Im Nebensatz steht das Modalverb ganz am Ende.',
+          correctForm: '..., weil das Formular ausgefüllt werden muss.'
+        },
+        {
+          mistake: '„Das muss nicht bezahlt werden“ und „Das darf nicht bezahlt werden“ für das Gleiche halten.',
+          whyWrong: '„muss nicht“ heißt: nicht nötig. „darf nicht“ heißt: verboten.',
+          correctForm: 'Das muss nicht bezahlt werden. — Das darf nicht bezahlt werden.'
+        },
+        {
+          mistake: 'Für die Vergangenheit „hat gelöst werden können“ sagen.',
+          whyWrong: 'Auf B1 nimmt man das Modalverb einfach im Präteritum.',
+          correctForm: 'Das Problem konnte schnell gelöst werden.'
         }
       ],
       examples: [
@@ -9104,19 +11239,48 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Der Antrag kann online gestellt werden.', english: '„kann“ nennt eine Möglichkeit.', breakdown: 'kann + gestellt + werden.' },
         { german: 'Die Dokumente sollen als PDF hochgeladen werden.', english: '„sollen“ ist eine Anweisung.', breakdown: 'sollen + hochgeladen + werden.' },
         { german: 'Hier darf nicht geraucht werden.', english: 'Ein Verbot — sehr typisch auf Schildern.', breakdown: 'darf nicht + geraucht + werden.' },
-        { german: 'Das Problem konnte schnell gelöst werden.', english: 'Das Modalverb trägt die Vergangenheit: konnte.', breakdown: 'konnte + gelöst + werden.' }
+        { german: 'Das Problem konnte schnell gelöst werden.', english: 'Das Modalverb trägt die Vergangenheit: konnte.', breakdown: 'konnte + gelöst + werden.' },
+        { german: 'Die Miete muss bis zum dritten Werktag überwiesen werden.', english: 'Ein typischer Satz aus einem Mietvertrag.', breakdown: 'muss + überwiesen + werden.' },
+        { german: 'Der Termin kann telefonisch vereinbart werden.', english: '„kann“ zeigt eine Möglichkeit an.', breakdown: 'kann + vereinbart + werden.' },
+        { german: 'Die Formulare müssen persönlich abgegeben werden.', english: 'Im Plural heißt das Modalverb „müssen“.', breakdown: 'müssen + abgegeben + werden.' },
+        { german: 'Das Paket musste noch einmal verschickt werden.', english: 'Präteritum: musste.', breakdown: 'musste + verschickt + werden.' },
+        { german: 'Hier darf nicht geparkt werden.', english: 'Ein Verbotsschild ganz ohne Subjekt.', breakdown: 'darf nicht + geparkt + werden.' },
+        { german: 'Die Gebühr muss nicht sofort bezahlt werden.', english: '„muss nicht“ heißt: Es ist nicht nötig.', breakdown: 'muss nicht = keine Pflicht.' },
+        { german: 'Diese Tür darf nicht geöffnet werden.', english: '„darf nicht“ heißt: Es ist verboten.', breakdown: 'darf nicht = Verbot.' },
+        { german: 'Ich weiß, dass der Antrag noch geprüft werden muss.', english: 'Im Nebensatz steht „muss“ ganz am Ende.', breakdown: 'geprüft werden muss.' },
+        { german: 'Man muss das Formular vollständig ausfüllen.', english: 'Der gleiche Inhalt aktiv mit „man“.', breakdown: 'Aktiv statt Passiv.' },
+        { german: 'Die Unterlagen sollten besser per Post geschickt werden.', english: '„sollten“ macht daraus eine Empfehlung.', breakdown: 'sollten + geschickt + werden.' },
+        { german: 'Kann der Termin verschoben werden?', english: 'Auch als Frage steht „werden“ am Ende.', breakdown: 'Kann … verschoben werden?' },
+        { german: 'Das Passwort sollte regelmäßig geändert werden.', english: 'Eine freundliche Empfehlung im Passiv.', breakdown: 'sollte + geändert + werden.' }
       ],
       comparisons: [
         {
           concept: 'Aktiv oder Passiv mit Modalverb?',
           explanation: '„Sie müssen das Formular ausfüllen“ nennt die Person. „Das Formular muss ausgefüllt werden“ nennt nur die Sache.'
+        },
+        {
+          concept: 'muss nicht oder darf nicht?',
+          explanation: '„Das muss nicht bezahlt werden“ heißt: Es ist nicht nötig. „Das darf nicht bezahlt werden“ heißt: Es ist verboten.'
+        },
+        {
+          concept: 'Die vier Modalverben im Passiv',
+          explanation: 'müssen = Pflicht · können = Möglichkeit · sollen = Anweisung · dürfen = Erlaubnis. Verneint wird daraus ein Verbot.'
+        },
+        {
+          concept: 'Hauptsatz oder Nebensatz?',
+          explanation: 'Hauptsatz: Das Formular muss ausgefüllt werden. Nebensatz: …, weil das Formular ausgefüllt werden muss — das Modalverb rutscht ganz nach hinten.'
         }
       ],
       quickSummary: [
         'Passiv mit Modalverb = Modalverb + Partizip II + werden.',
         'Nur das Modalverb wird konjugiert.',
         '„werden“ steht am Ende.',
-        'Sehr häufig in Regeln und Anleitungen.'
+        'Sehr häufig in Regeln und Anleitungen.',
+        'Das Modalverb trägt die Zeit: muss / musste.',
+        'Reihenfolge am Ende: Partizip II + werden.',
+        '„muss nicht“ = nicht nötig. „darf nicht“ = verboten.',
+        'Im Nebensatz steht das Modalverb ganz hinten.',
+        'Der gleiche Inhalt geht auch aktiv mit „man“.'
       ]
     },
     practice: {
@@ -9125,6 +11289,61 @@ export const b1GrammarPart1: GrammarTopic[] = [
           question: 'Ergänze: Das Formular muss ausgefüllt ___.',
           answer: 'werden',
           explanation: 'Das Passiv mit Modalverb endet auf „werden“.'
+        },
+        {
+          question: 'Wie lautet die Formel?',
+          answer: 'Modalverb + Partizip II + werden.',
+          explanation: 'Die Rechnung muss bezahlt werden.'
+        },
+        {
+          question: 'Welches Verb wird konjugiert?',
+          answer: 'Nur das Modalverb.',
+          explanation: '„werden“ bleibt immer Infinitiv.'
+        },
+        {
+          question: 'Was steht direkt vor „werden“?',
+          answer: 'Das Partizip II.',
+          explanation: 'ausgefüllt werden, bezahlt werden.'
+        },
+        {
+          question: 'Welches Wort trägt die Zeit?',
+          answer: 'Das Modalverb.',
+          explanation: 'muss = Präsens, musste = Präteritum.'
+        },
+        {
+          question: 'Wie sagst du das im Präteritum?',
+          answer: 'Mit dem Modalverb im Präteritum.',
+          explanation: 'Das Problem konnte schnell gelöst werden.'
+        },
+        {
+          question: 'Was bedeutet „muss nicht“?',
+          answer: 'Es ist nicht nötig.',
+          explanation: 'Die Gebühr muss nicht sofort bezahlt werden.'
+        },
+        {
+          question: 'Was bedeutet „darf nicht“?',
+          answer: 'Es ist verboten.',
+          explanation: 'Hier darf nicht geraucht werden.'
+        },
+        {
+          question: 'Wo steht das Modalverb im Nebensatz?',
+          answer: 'Ganz am Ende, hinter „werden“.',
+          explanation: '..., weil das Formular ausgefüllt werden muss.'
+        },
+        {
+          question: 'Welche Bedeutung hat „kann“ in diesen Sätzen?',
+          answer: 'Eine Möglichkeit.',
+          explanation: 'Der Antrag kann online gestellt werden.'
+        },
+        {
+          question: 'Wie kannst du den gleichen Inhalt aktiv sagen?',
+          answer: 'Mit „man“.',
+          explanation: 'Man muss das Formular ausfüllen.'
+        },
+        {
+          question: 'Wo steht „nicht“ in diesen Sätzen?',
+          answer: 'Vor dem Partizip.',
+          explanation: 'Hier darf nicht geparkt werden.'
         }
       ],
       fillInTheBlank: [
@@ -9132,6 +11351,71 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: 'Die Rechnung muss bezahlt ___.',
           answer: 'werden',
           explanation: 'muss + bezahlt + werden.'
+        },
+        {
+          sentence: 'Der Antrag ___ online gestellt werden. (können, Präsens)',
+          answer: 'kann',
+          explanation: '„kann“ nennt eine Möglichkeit.'
+        },
+        {
+          sentence: 'Die Dokumente ___ als PDF hochgeladen werden. (sollen, Plural)',
+          answer: 'sollen',
+          explanation: '„sollen“ ist eine Anweisung.'
+        },
+        {
+          sentence: 'Hier ___ nicht geraucht werden. (dürfen, Verbot)',
+          answer: 'darf',
+          explanation: '„darf nicht“ heißt: Es ist verboten.'
+        },
+        {
+          sentence: 'Das Problem ___ schnell gelöst werden. (können, Präteritum)',
+          answer: 'konnte',
+          explanation: 'Das Modalverb trägt die Vergangenheit.'
+        },
+        {
+          sentence: 'Das Formular muss vollständig ___ werden. (ausfüllen, Partizip II)',
+          answer: 'ausgefüllt',
+          explanation: 'Trennbares Verb im Partizip II.'
+        },
+        {
+          sentence: 'Die Formulare ___ persönlich abgegeben werden. (müssen, Plural)',
+          answer: 'müssen',
+          explanation: 'Im Plural heißt das Modalverb „müssen“.'
+        },
+        {
+          sentence: 'Das Paket ___ noch einmal verschickt werden. (müssen, Präteritum)',
+          answer: 'musste',
+          explanation: 'Präteritum: musste.'
+        },
+        {
+          sentence: 'Die Miete muss bis zum dritten Werktag ___ werden. (überweisen, Partizip II)',
+          answer: 'überwiesen',
+          explanation: 'Untrennbares Verb, kein „ge-“.'
+        },
+        {
+          sentence: 'Ich weiß, dass der Antrag noch geprüft werden ___. (müssen)',
+          answer: 'muss',
+          explanation: 'Im Nebensatz steht das Modalverb ganz am Ende.'
+        },
+        {
+          sentence: 'Das Passwort ___ regelmäßig geändert werden. (sollen, Empfehlung)',
+          answer: 'sollte',
+          explanation: '„sollte“ macht daraus eine freundliche Empfehlung.'
+        },
+        {
+          sentence: '___ der Termin verschoben werden? (können, Frage)',
+          answer: 'Kann',
+          explanation: 'Auch als Frage steht „werden“ am Ende.'
+        },
+        {
+          sentence: 'Hier ___ nicht geparkt werden. (dürfen)',
+          answer: 'darf',
+          explanation: 'Ein Verbotsschild ohne Subjekt.'
+        },
+        {
+          sentence: '___ muss das Formular vollständig ausfüllen. (aktiv, unbestimmt)',
+          answer: 'Man',
+          explanation: 'Der gleiche Inhalt aktiv mit „man“.'
         }
       ],
       multipleChoice: [
@@ -9140,6 +11424,108 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['Der Antrag kann online gestellt werden.', 'Der Antrag kann online gestellt wird.', 'Der Antrag ist kann online gestellt.'],
           correctIndex: 0,
           explanation: 'Nur das Modalverb wird konjugiert; „werden“ bleibt Infinitiv.'
+        },
+        {
+          question: 'Welche Reihenfolge ist am Satzende richtig?',
+          options: ['werden + Partizip II', 'Partizip II + werden', 'Partizip II + worden'],
+          correctIndex: 1,
+          explanation: 'Das Formular muss ausgefüllt werden.'
+        },
+        {
+          question: 'Welches Verb trägt die Zeit?',
+          options: ['das Partizip', 'das Modalverb', '„werden“'],
+          correctIndex: 1,
+          explanation: 'muss = Präsens, musste = Präteritum.'
+        },
+        {
+          question: 'Was bedeutet „Die Gebühr muss nicht bezahlt werden“?',
+          options: ['Es ist verboten.', 'Es ist nicht nötig.', 'Es ist unmöglich.'],
+          correctIndex: 1,
+          explanation: '„muss nicht“ heißt: keine Pflicht.'
+        },
+        {
+          question: 'Was bedeutet „Diese Tür darf nicht geöffnet werden“?',
+          options: ['Es ist nicht nötig.', 'Es ist verboten.', 'Es ist schwierig.'],
+          correctIndex: 1,
+          explanation: '„darf nicht“ heißt: Verbot.'
+        },
+        {
+          question: 'Welcher Nebensatz ist richtig?',
+          options: [
+            '..., weil das Formular muss ausgefüllt werden.',
+            '..., weil das Formular ausgefüllt werden muss.',
+            '..., weil das Formular ausgefüllt muss werden.'
+          ],
+          correctIndex: 1,
+          explanation: 'Das Modalverb steht ganz am Ende.'
+        },
+        {
+          question: 'Welcher Satz steht im Präteritum?',
+          options: [
+            'Das Problem kann gelöst werden.',
+            'Das Problem konnte gelöst werden.',
+            'Das Problem ist gelöst worden.'
+          ],
+          correctIndex: 1,
+          explanation: 'Das Modalverb steht im Präteritum: konnte.'
+        },
+        {
+          question: 'Welches Modalverb nennt eine Möglichkeit?',
+          options: ['müssen', 'können', 'dürfen'],
+          correctIndex: 1,
+          explanation: 'Der Antrag kann online gestellt werden.'
+        },
+        {
+          question: 'Welches Modalverb nennt eine Pflicht?',
+          options: ['können', 'dürfen', 'müssen'],
+          correctIndex: 2,
+          explanation: 'Die Rechnung muss bezahlt werden.'
+        },
+        {
+          question: 'Wie sagst du „Das Formular muss ausgefüllt werden“ aktiv?',
+          options: [
+            'Man muss das Formular ausfüllen.',
+            'Das Formular muss man ausgefüllt.',
+            'Man ist das Formular ausgefüllt.'
+          ],
+          correctIndex: 0,
+          explanation: 'Aktiv mit „man“ statt Passiv.'
+        },
+        {
+          question: 'Wo steht „nicht“?',
+          options: ['nach „werden“', 'vor dem Partizip', 'am Satzanfang'],
+          correctIndex: 1,
+          explanation: 'Hier darf nicht geraucht werden.'
+        },
+        {
+          question: 'Welcher Satz im Plural ist richtig?',
+          options: [
+            'Die Formulare muss abgegeben werden.',
+            'Die Formulare müssen abgegeben werden.',
+            'Die Formulare müssen abgegeben wird.'
+          ],
+          correctIndex: 1,
+          explanation: 'Das Modalverb passt sich dem Subjekt an.'
+        },
+        {
+          question: 'Welcher Satz ist eine freundliche Empfehlung?',
+          options: [
+            'Das Passwort muss geändert werden.',
+            'Das Passwort sollte regelmäßig geändert werden.',
+            'Das Passwort darf nicht geändert werden.'
+          ],
+          correctIndex: 1,
+          explanation: '„sollte“ ist weicher als „muss“.'
+        },
+        {
+          question: 'Welche Frage ist richtig gebaut?',
+          options: [
+            'Kann der Termin verschoben werden?',
+            'Kann der Termin verschieben werden?',
+            'Kann werden der Termin verschoben?'
+          ],
+          correctIndex: 0,
+          explanation: 'Partizip II + werden am Ende.'
         }
       ],
       sentenceBuild: [
@@ -9147,14 +11533,69 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Sag im Passiv: Man soll die Unterlagen hochladen.',
           correctAnswer: 'Die Unterlagen sollen hochgeladen werden.',
           explanation: 'sollen + hochgeladen + werden.'
+        },
+        {
+          prompt: 'Sag im Passiv: Man muss das Formular ausfüllen.',
+          correctAnswer: 'Das Formular muss ausgefüllt werden.',
+          explanation: 'muss + ausgefüllt + werden.'
+        },
+        {
+          prompt: 'Sag im Passiv: Man kann den Antrag online stellen.',
+          correctAnswer: 'Der Antrag kann online gestellt werden.',
+          explanation: '„kann“ nennt eine Möglichkeit.'
+        },
+        {
+          prompt: 'Sag im Passiv: Man muss die Rechnung bis Freitag bezahlen.',
+          correctAnswer: 'Die Rechnung muss bis Freitag bezahlt werden.',
+          explanation: 'Die Zeitangabe steht in der Satzklammer.'
+        },
+        {
+          prompt: 'Sag im Passiv Präteritum: Man konnte das Problem schnell lösen.',
+          correctAnswer: 'Das Problem konnte schnell gelöst werden.',
+          explanation: 'Das Modalverb trägt die Vergangenheit.'
+        },
+        {
+          prompt: 'Schreib das Verbot: Rauchen ist hier verboten. (mit „dürfen“)',
+          correctAnswer: 'Hier darf nicht geraucht werden.',
+          explanation: 'Ein Verbotssatz ohne Subjekt.'
+        },
+        {
+          prompt: 'Sag im Passiv: Man muss die Formulare persönlich abgeben.',
+          correctAnswer: 'Die Formulare müssen persönlich abgegeben werden.',
+          explanation: 'Im Plural heißt das Modalverb „müssen“.'
+        },
+        {
+          prompt: 'Bau den Nebensatz: Ich weiß das. Der Antrag muss noch geprüft werden.',
+          correctAnswer: 'Ich weiß, dass der Antrag noch geprüft werden muss.',
+          explanation: 'Das Modalverb rutscht ans Ende.'
+        },
+        {
+          prompt: 'Frag im Passiv: Kann man den Termin verschieben?',
+          correctAnswer: 'Kann der Termin verschoben werden?',
+          explanation: 'Partizip II + werden am Satzende.'
         }
       ]
     },
     reviewCards: [
       { front: 'Formel: Passiv mit Modalverb', back: 'Modalverb + Partizip II + werden' },
-      { front: 'Beispiel', back: 'Die Rechnung muss bezahlt werden.' }
+      { front: 'Beispiel', back: 'Die Rechnung muss bezahlt werden.' },
+      { front: 'Die Satzklammer', back: 'Modalverb auf Position 2, „werden“ am Ende.' },
+      { front: 'Was wird konjugiert?', back: 'Nur das Modalverb. „werden“ bleibt Infinitiv.' },
+      { front: 'Reihenfolge am Ende', back: 'Partizip II + werden — nie umgekehrt.' },
+      { front: 'Die Zeit', back: 'Das Modalverb trägt sie: muss / musste.' },
+      { front: 'muss nicht', back: 'Es ist nicht nötig.' },
+      { front: 'darf nicht', back: 'Es ist verboten.' },
+      { front: 'Die vier Bedeutungen', back: 'müssen = Pflicht · können = Möglichkeit · sollen = Anweisung · dürfen = Erlaubnis' },
+      { front: 'Im Nebensatz', back: '…, weil das Formular ausgefüllt werden muss.' },
+      { front: 'Ohne Subjekt', back: 'Hier darf nicht geparkt werden.' },
+      { front: 'Aktiv-Variante', back: 'Man muss das Formular ausfüllen.' }
     ],
-    relatedTopics: ['b1-passive-perfect', 'b1-man-vs-passive']
+    relatedTopics: [
+      'b1-passive-perfect',
+      'b1-man-vs-passive',
+      'b1-passive-present-praeteritum',
+      'b1-modal-praeteritum'
+    ]
   }),
   createB1Topic({
     id: 'b1-man-vs-passive',
@@ -9163,9 +11604,9 @@ export const b1GrammarPart1: GrammarTopic[] = [
     shortDescription: 'Wann nimmst du einen man-Satz und wann das Passiv?',
     whyItMatters: 'Im Deutschen benutzt man beim Sprechen sehr oft „man“ — dort, wo ein Text lieber das Passiv nimmt.',
     difficulty: 'medium',
-    estimatedMinutes: 20,
+    estimatedMinutes: 36,
     prerequisites: ['b1-passive-present-praeteritum', 'a2-man-kann-man-muss'],
-    tags: ['passive voice', 'man', 'style'],
+    tags: ['passive voice', 'man', 'style', 'register'],
     lesson: {
       overview: '„man“ und das Passiv nennen beide keine bestimmte Person. Aber sie klingen ganz verschieden.',
       coreRule: 'Nimm „man“ im Gespräch für allgemeine Handlungen. Nimm das Passiv in formellen und offiziellen Texten.',
@@ -9174,17 +11615,39 @@ export const b1GrammarPart1: GrammarTopic[] = [
         'Das Passiv klingt offizieller: Das Formular muss online ausgefüllt werden.',
         '„man“ steht immer mit dem Verb in der 3. Person Singular.',
         'Im Passiv wird die betroffene Sache zum Subjekt.',
-        'Auf B1 solltest du beides verstehen und je nach Ton wählen.'
+        'Auf B1 solltest du beides verstehen und je nach Ton wählen.',
+        'So machst du aus einem man-Satz ein Passiv: Nimm das Akkusativ-Objekt und mach es zum Subjekt.',
+        'Aus „Man prüft den Antrag“ wird „Der Antrag wird geprüft“.',
+        'Umgekehrt geht es genauso: Aus „Der Antrag wird geprüft“ wird „Man prüft den Antrag“.',
+        'Achtung: „man“ ist nicht „der Mann“. Es hat nichts mit einer männlichen Person zu tun.',
+        '„man“ hat auch andere Formen: im Akkusativ „einen“, im Dativ „einem“.',
+        'Beispiel: Wenn man wartet, hilft einem irgendwann jemand.',
+        'Diese Formen brauchst du selten. Wichtig ist vor allem der Nominativ „man“.',
+        'Es gibt Sätze ohne Akkusativ-Objekt. Dort ist das Passiv schwieriger.',
+        'Beispiel: Man arbeitet hier viel. Im Passiv heißt es dann: Hier wird viel gearbeitet.',
+        'Das nennt man unpersönliches Passiv. Es hat gar kein echtes Subjekt.',
+        'Solche Sätze stehen oft auf Schildern und in Regeln: Hier wird nicht geraucht.',
+        'Es gibt noch eine dritte Möglichkeit: „sich lassen“. Das Fenster lässt sich nicht öffnen.',
+        'Das bedeutet ungefähr: Das Fenster kann nicht geöffnet werden. Es klingt aber leichter.',
+        'Kurz gesagt: Sprichst du? Nimm „man“. Schreibst du offiziell? Nimm das Passiv.'
       ],
       structurePatterns: [
         'Man muss + Objekt + Infinitiv.',
         'Objekt + muss + Partizip II + werden.',
         'Man kann hier bezahlen.',
-        'Hier kann bezahlt werden.'
+        'Hier kann bezahlt werden.',
+        'man · einen (Akkusativ) · einem (Dativ)',
+        'Unpersönliches Passiv: Hier wird viel gearbeitet.',
+        'sich lassen: Das Fenster lässt sich nicht öffnen.',
+        'Umwandlung: Man prüft den Antrag. ↔ Der Antrag wird geprüft.'
       ],
       memoryTips: [
         '„man“ = praktische Anweisung im Gespräch.',
-        'Passiv = offizielle Sprache im Text.'
+        'Passiv = offizielle Sprache im Text.',
+        '„man“ hat nichts mit „der Mann“ zu tun.',
+        'Kein Akkusativ-Objekt? Dann wird es ein unpersönliches Passiv.',
+        'Die Formen: man, einen, einem.',
+        '„sich lassen“ ist eine leichte Alternative zum Passiv.'
       ],
       commonMistakes: [
         {
@@ -9201,6 +11664,26 @@ export const b1GrammarPart1: GrammarTopic[] = [
           mistake: 'Vergessen, dass sich im Passiv das Subjekt ändert.',
           whyWrong: 'Die betroffene Sache steht im Nominativ.',
           correctForm: 'Der Antrag wird geprüft.'
+        },
+        {
+          mistake: 'Man können hier mit Karte bezahlen.',
+          whyWrong: '„man“ nimmt immer die Form der 3. Person Singular.',
+          correctForm: 'Man kann hier mit Karte bezahlen.'
+        },
+        {
+          mistake: 'Wenn man wartet, hilft man irgendwann jemand.',
+          whyWrong: 'Im Dativ heißt „man“ nicht „man“, sondern „einem“.',
+          correctForm: 'Wenn man wartet, hilft einem irgendwann jemand.'
+        },
+        {
+          mistake: 'Man arbeitet hier viel → Viel wird hier gearbeitet von man.',
+          whyWrong: '„man“ verschwindet im Passiv immer. Es wird nie mit „von“ genannt.',
+          correctForm: 'Hier wird viel gearbeitet.'
+        },
+        {
+          mistake: '„man“ und „der Mann“ verwechseln.',
+          whyWrong: '„man“ ist ein Pronomen für alle Menschen, keine männliche Person.',
+          correctForm: 'Man muss hier warten.'
         }
       ],
       examples: [
@@ -9209,19 +11692,48 @@ export const b1GrammarPart1: GrammarTopic[] = [
         { german: 'Man kann hier mit Karte bezahlen.', english: 'Ein ganz normaler Satz im Alltag.', breakdown: 'man + kann + Infinitiv.' },
         { german: 'Hier kann mit Karte bezahlt werden.', english: 'Das gleiche, aber offiziell — typisch für ein Schild.', breakdown: 'unpersönliches Passiv.' },
         { german: 'Man hat mir gesagt, dass ich warten soll.', english: '„man“ für unbekannte Personen.', breakdown: 'man + Perfekt.' },
-        { german: 'Mir wurde gesagt, dass ich warten soll.', english: 'Das gleiche im Passiv.', breakdown: 'wurde + gesagt.' }
+        { german: 'Mir wurde gesagt, dass ich warten soll.', english: 'Das gleiche im Passiv.', breakdown: 'wurde + gesagt.' },
+        { german: 'Man prüft den Antrag sehr genau.', english: 'Der Aktivsatz mit „man“.', breakdown: 'man + Verb + Akkusativ-Objekt.' },
+        { german: 'Der Antrag wird sehr genau geprüft.', english: 'Der gleiche Inhalt im Passiv.', breakdown: 'Das Objekt wird zum Subjekt.' },
+        { german: 'Man arbeitet in dieser Firma viel.', english: 'Hier gibt es kein Akkusativ-Objekt.', breakdown: 'man + Verb, ohne Objekt.' },
+        { german: 'In dieser Firma wird viel gearbeitet.', english: 'Unpersönliches Passiv — ganz ohne Subjekt.', breakdown: 'wird + gearbeitet.' },
+        { german: 'Hier wird nicht geraucht.', english: 'Ein typischer Regelsatz auf einem Schild.', breakdown: 'unpersönliches Passiv.' },
+        { german: 'Wenn man lange wartet, wird man langsam nervös.', english: '„man“ kann im gleichen Satz mehrmals stehen.', breakdown: 'man im Nominativ.' },
+        { german: 'Wenn man wartet, hilft einem irgendwann jemand.', english: 'Im Dativ heißt „man“ dann „einem“.', breakdown: 'man → einem (Dativ).' },
+        { german: 'So etwas ärgert einen wirklich.', english: 'Im Akkusativ heißt „man“ dann „einen“.', breakdown: 'man → einen (Akkusativ).' },
+        { german: 'Das Fenster lässt sich nicht öffnen.', english: 'Eine leichte Alternative zum Passiv.', breakdown: 'sich lassen statt „kann geöffnet werden“.' },
+        { german: 'Das Problem lässt sich schnell lösen.', english: 'Bedeutet: Das Problem kann schnell gelöst werden.', breakdown: 'lässt sich + Infinitiv.' },
+        { german: 'Man sagt, dass der Kurs sehr gut ist.', english: '„man sagt“ für eine allgemeine Meinung.', breakdown: 'man + sagen + dass-Satz.' },
+        { german: 'In Deutschland isst man viel Brot.', english: 'Eine allgemeine Aussage über ein Land.', breakdown: 'man + Verb im Singular.' }
       ],
       comparisons: [
         {
           concept: 'Welcher Ton?',
           explanation: '„man“ ist einfacher und klingt nach Gespräch. Das Passiv ist formeller und steht öfter in offiziellen Texten.'
+        },
+        {
+          concept: 'So wandelst du um',
+          explanation: 'Man prüft den Antrag. → Nimm „den Antrag“, mach daraus „der Antrag“, und nimm wird + geprüft. Fertig: Der Antrag wird geprüft.'
+        },
+        {
+          concept: 'Mit oder ohne Objekt?',
+          explanation: 'Mit Akkusativ-Objekt wird daraus ein normales Passiv. Ohne Objekt entsteht ein unpersönliches Passiv: Hier wird viel gearbeitet.'
+        },
+        {
+          concept: 'Die dritte Möglichkeit: sich lassen',
+          explanation: 'Das Fenster lässt sich nicht öffnen = Das Fenster kann nicht geöffnet werden. Kürzer und leichter als das Passiv mit Modalverb.'
         }
       ],
       quickSummary: [
         '„man“ ist allgemein und gesprochen.',
         'Das Passiv ist formell und steht im Text.',
         '„man“ steht immer im Singular.',
-        'Im Passiv wird das alte Objekt zum Subjekt.'
+        'Im Passiv wird das alte Objekt zum Subjekt.',
+        '„man“ verschwindet im Passiv ganz — nie mit „von“ nennen.',
+        'Die Formen: man, einen (Akk.), einem (Dat.).',
+        'Ohne Objekt entsteht ein unpersönliches Passiv.',
+        '„man“ hat nichts mit „der Mann“ zu tun.',
+        'sich lassen ist eine leichte Alternative.'
       ]
     },
     practice: {
@@ -9237,6 +11749,71 @@ export const b1GrammarPart1: GrammarTopic[] = [
           sentence: 'Man ___ hier mit Karte bezahlen.',
           answer: 'kann',
           explanation: '„man“ steht immer mit der Form der 3. Person Singular.'
+        },
+        {
+          sentence: 'Man ___ den Antrag online ausfüllen. (müssen)',
+          answer: 'muss',
+          explanation: '„man“ nimmt die Form der 3. Person Singular.'
+        },
+        {
+          sentence: 'In dieser Firma ___ viel gearbeitet. (unpersönliches Passiv)',
+          answer: 'wird',
+          explanation: 'Ohne Objekt entsteht ein unpersönliches Passiv.'
+        },
+        {
+          sentence: 'Hier ___ nicht geraucht. (unpersönliches Passiv)',
+          answer: 'wird',
+          explanation: 'Ein typischer Regelsatz auf einem Schild.'
+        },
+        {
+          sentence: 'Wenn man wartet, hilft ___ irgendwann jemand. (man im Dativ)',
+          answer: 'einem',
+          explanation: 'Im Dativ heißt „man“ dann „einem“.'
+        },
+        {
+          sentence: 'So etwas ärgert ___ wirklich. (man im Akkusativ)',
+          answer: 'einen',
+          explanation: 'Im Akkusativ heißt „man“ dann „einen“.'
+        },
+        {
+          sentence: 'Das Fenster ___ sich nicht öffnen. (lassen)',
+          answer: 'lässt',
+          explanation: '„sich lassen“ ist eine leichte Alternative zum Passiv.'
+        },
+        {
+          sentence: 'Das Problem lässt ___ schnell lösen. (Reflexivpronomen)',
+          answer: 'sich',
+          explanation: 'Bedeutet: Das Problem kann schnell gelöst werden.'
+        },
+        {
+          sentence: 'Der Antrag ___ sehr genau geprüft. (Passiv Präsens)',
+          answer: 'wird',
+          explanation: 'Das Objekt aus dem man-Satz wird zum Subjekt.'
+        },
+        {
+          sentence: '___ sagt, dass der Kurs sehr gut ist. (allgemeine Meinung)',
+          answer: 'Man',
+          explanation: '„man sagt“ für eine allgemeine Meinung.'
+        },
+        {
+          sentence: 'In Deutschland ___ man viel Brot. (essen)',
+          answer: 'isst',
+          explanation: '„man“ steht mit der 3. Person Singular.'
+        },
+        {
+          sentence: 'Mir ___ gesagt, dass ich warten soll. (Passiv Präteritum)',
+          answer: 'wurde',
+          explanation: 'Das Passiv zu „Man hat mir gesagt“.'
+        },
+        {
+          sentence: 'Hier ___ mit Karte bezahlt werden. (Passiv mit Modalverb)',
+          answer: 'kann',
+          explanation: 'Das offizielle Gegenstück zu „Man kann hier bezahlen“.'
+        },
+        {
+          sentence: 'Wenn man lange wartet, wird ___ langsam nervös. (man)',
+          answer: 'man',
+          explanation: 'Im Nominativ bleibt es „man“.'
         }
       ],
       multipleChoice: [
@@ -9245,6 +11822,100 @@ export const b1GrammarPart1: GrammarTopic[] = [
           options: ['Man prüft den Antrag.', 'Der Antrag wird geprüft.', 'Wir prüfen den Antrag.'],
           correctIndex: 1,
           explanation: 'Das Passiv nennt keine Person und klingt offiziell.'
+        },
+        {
+          question: 'Welcher Satz klingt mehr nach Gespräch?',
+          options: ['Hier kann mit Karte bezahlt werden.', 'Man kann hier mit Karte bezahlen.', 'Es wird hier bezahlt.'],
+          correctIndex: 1,
+          explanation: 'man-Sätze sind im Alltag natürlicher.'
+        },
+        {
+          question: 'Welche Verbform passt zu „man“?',
+          options: ['Man können hier bezahlen.', 'Man kann hier bezahlen.', 'Man könnt hier bezahlen.'],
+          correctIndex: 1,
+          explanation: '„man“ nimmt immer die 3. Person Singular.'
+        },
+        {
+          question: 'Wie heißt „man“ im Dativ?',
+          options: ['man', 'einem', 'einen'],
+          correctIndex: 1,
+          explanation: 'Wenn man wartet, hilft einem jemand.'
+        },
+        {
+          question: 'Wie heißt „man“ im Akkusativ?',
+          options: ['einen', 'einem', 'man'],
+          correctIndex: 0,
+          explanation: 'So etwas ärgert einen wirklich.'
+        },
+        {
+          question: 'Wie lautet das Passiv zu „Man prüft den Antrag“?',
+          options: ['Der Antrag wird geprüft.', 'Den Antrag wird geprüft.', 'Man wird den Antrag geprüft.'],
+          correctIndex: 0,
+          explanation: 'Das Akkusativ-Objekt wird zum Subjekt im Nominativ.'
+        },
+        {
+          question: 'Wie lautet das Passiv zu „Man arbeitet hier viel“?',
+          options: ['Hier wird viel gearbeitet.', 'Hier wird man viel gearbeitet.', 'Viel wird hier von man gearbeitet.'],
+          correctIndex: 0,
+          explanation: 'Ohne Objekt entsteht ein unpersönliches Passiv.'
+        },
+        {
+          question: 'Kann man „man“ im Passiv mit „von“ nennen?',
+          options: ['ja, immer', 'nein, nie', 'nur im Präteritum'],
+          correctIndex: 1,
+          explanation: '„man“ verschwindet im Passiv vollständig.'
+        },
+        {
+          question: 'Was bedeutet „Das Fenster lässt sich nicht öffnen“?',
+          options: [
+            'Das Fenster will sich nicht öffnen.',
+            'Das Fenster kann nicht geöffnet werden.',
+            'Das Fenster muss geöffnet werden.'
+          ],
+          correctIndex: 1,
+          explanation: '„sich lassen“ ist eine leichte Alternative zum Passiv.'
+        },
+        {
+          question: 'Was ist „man“?',
+          options: [
+            'eine männliche Person',
+            'ein Pronomen für alle Menschen',
+            'ein Nomen'
+          ],
+          correctIndex: 1,
+          explanation: '„man“ hat nichts mit „der Mann“ zu tun.'
+        },
+        {
+          question: 'Welcher Satz passt auf ein Schild?',
+          options: ['Man raucht hier nicht.', 'Hier wird nicht geraucht.', 'Ich rauche hier nicht.'],
+          correctIndex: 1,
+          explanation: 'Unpersönliches Passiv ist typisch für Regeln.'
+        },
+        {
+          question: 'Welcher Satz ist richtig?',
+          options: [
+            'Wenn man wartet, hilft man irgendwann jemand.',
+            'Wenn man wartet, hilft einem irgendwann jemand.',
+            'Wenn man wartet, hilft einen irgendwann jemand.'
+          ],
+          correctIndex: 1,
+          explanation: '„helfen“ steht mit dem Dativ: einem.'
+        },
+        {
+          question: 'Wann brauchst du ein unpersönliches Passiv?',
+          options: [
+            'wenn es kein Akkusativ-Objekt gibt',
+            'wenn die Person wichtig ist',
+            'nur im Präteritum'
+          ],
+          correctIndex: 0,
+          explanation: 'Man arbeitet viel. → Hier wird viel gearbeitet.'
+        },
+        {
+          question: 'Welcher Satz drückt eine allgemeine Meinung aus?',
+          options: ['Ich sage, der Kurs ist gut.', 'Man sagt, dass der Kurs gut ist.', 'Der Kurs wird gesagt.'],
+          correctIndex: 1,
+          explanation: '„man sagt“ nennt keine bestimmte Person.'
         }
       ],
       sentenceBuild: [
@@ -9252,13 +11923,68 @@ export const b1GrammarPart1: GrammarTopic[] = [
           prompt: 'Schreib im Passiv: Man muss die Rechnung bezahlen.',
           correctAnswer: 'Die Rechnung muss bezahlt werden.',
           explanation: 'Passiv mit Modalverb: muss + bezahlt + werden.'
+        },
+        {
+          prompt: 'Schreib im Passiv: Man prüft den Antrag sehr genau.',
+          correctAnswer: 'Der Antrag wird sehr genau geprüft.',
+          explanation: 'Das Objekt wird zum Subjekt.'
+        },
+        {
+          prompt: 'Schreib mit „man“: Der Antrag muss online ausgefüllt werden.',
+          correctAnswer: 'Man muss den Antrag online ausfüllen.',
+          explanation: 'Aus dem Passiv wird ein man-Satz im Aktiv.'
+        },
+        {
+          prompt: 'Schreib im unpersönlichen Passiv: Man arbeitet in dieser Firma viel.',
+          correctAnswer: 'In dieser Firma wird viel gearbeitet.',
+          explanation: 'Ohne Objekt entsteht ein unpersönliches Passiv.'
+        },
+        {
+          prompt: 'Schreib das Verbotsschild: Man raucht hier nicht.',
+          correctAnswer: 'Hier wird nicht geraucht.',
+          explanation: 'Unpersönliches Passiv für eine Regel.'
+        },
+        {
+          prompt: 'Schreib mit „man“: Hier kann mit Karte bezahlt werden.',
+          correctAnswer: 'Man kann hier mit Karte bezahlen.',
+          explanation: 'Die gesprochene Variante mit „man“.'
+        },
+        {
+          prompt: 'Schreib im Passiv: Man hat mir gesagt, dass ich warten soll.',
+          correctAnswer: 'Mir wurde gesagt, dass ich warten soll.',
+          explanation: 'Bei Dativ-Verben bleibt die Person im Dativ.'
+        },
+        {
+          prompt: 'Sag es mit „sich lassen“: Das Problem kann schnell gelöst werden.',
+          correctAnswer: 'Das Problem lässt sich schnell lösen.',
+          explanation: '„sich lassen“ ist kürzer als das Passiv mit Modalverb.'
+        },
+        {
+          prompt: 'Sag es mit „sich lassen“: Das Fenster kann nicht geöffnet werden.',
+          correctAnswer: 'Das Fenster lässt sich nicht öffnen.',
+          explanation: 'lässt sich + Infinitiv am Ende.'
         }
       ]
     },
     reviewCards: [
       { front: 'Anweisung im Gespräch', back: 'Man muss das Formular ausfüllen.' },
-      { front: 'Anweisung im offiziellen Text', back: 'Das Formular muss ausgefüllt werden.' }
+      { front: 'Anweisung im offiziellen Text', back: 'Das Formular muss ausgefüllt werden.' },
+      { front: 'Die Umwandlung', back: 'Man prüft den Antrag. ↔ Der Antrag wird geprüft.' },
+      { front: 'Verbform bei man', back: 'Immer 3. Person Singular: man kann, man muss, man isst.' },
+      { front: 'Die drei Formen', back: 'man (Nom.) · einen (Akk.) · einem (Dat.)' },
+      { front: 'man im Passiv', back: 'Es verschwindet ganz — nie mit „von“ nennen.' },
+      { front: 'Kein Akkusativ-Objekt?', back: 'Dann unpersönliches Passiv: Hier wird viel gearbeitet.' },
+      { front: 'Typisch auf Schildern', back: 'Hier wird nicht geraucht.' },
+      { front: 'sich lassen', back: 'Das Fenster lässt sich nicht öffnen. = kann nicht geöffnet werden' },
+      { front: 'man ist nicht der Mann', back: 'Es ist ein Pronomen für alle Menschen.' },
+      { front: 'Allgemeine Meinung', back: 'Man sagt, dass der Kurs gut ist.' },
+      { front: 'Die Faustregel', back: 'Sprechen → man. Offiziell schreiben → Passiv.' }
     ],
-    relatedTopics: ['b1-passive-with-modals', 'b1-formal-emails-complaints']
+    relatedTopics: [
+      'b1-passive-with-modals',
+      'b1-formal-emails-complaints',
+      'b1-passive-present-praeteritum',
+      'b1-indefinite-quantifier-pronouns'
+    ]
   })
 ];
