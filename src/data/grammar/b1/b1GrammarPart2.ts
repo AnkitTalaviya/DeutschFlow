@@ -3436,9 +3436,9 @@ export const b1GrammarPart2: GrammarTopic[] = [
     shortDescription: 'Pronomen stehen vor Nomen — und die Reihenfolge von Akkusativ und Dativ.',
     whyItMatters: 'Du brauchst das jedes Mal, wenn du jemandem etwas gibst, schickst, zeigst oder erklärst.',
     difficulty: 'hard',
-    estimatedMinutes: 28,
+    estimatedMinutes: 38,
     prerequisites: ['a2-object-pronouns-review', 'b1-a2-cases-longer-sentences'],
-    tags: ['word order', 'pronouns', 'objects'],
+    tags: ['word order', 'pronouns', 'objects', 'reihenfolge'],
     lesson: {
       overview: 'Die Reihenfolge der Objekte ändert sich, wenn aus einem Nomen ein Pronomen wird.',
       coreRule: 'Zwei Nomen: Dativ vor Akkusativ. Zwei Pronomen: Akkusativ vor Dativ.',
@@ -3447,22 +3447,50 @@ export const b1GrammarPart2: GrammarTopic[] = [
         'Pronomen + Nomen: Ich gebe ihm die Datei. Das Pronomen steht vor dem Nomen.',
         'Zwei Pronomen: Ich gebe sie ihm. Jetzt steht der Akkusativ VOR dem Dativ.',
         'Eine kurze Zeitangabe steht oft vor den Objekten: Ich gebe ihm morgen die Datei.',
-        'Kurze Pronomen stehen gern nah beim Verb.'
+        'Kurze Pronomen stehen gern nah beim Verb.',
+        'Es gibt also drei Fälle. Merke sie dir am besten als kleine Tabelle.',
+        'Fall 1 — zwei Nomen: Dativ zuerst. Ich schicke dem Amt die Unterlagen.',
+        'Fall 2 — ein Pronomen und ein Nomen: Das Pronomen zuerst, egal welcher Fall.',
+        'Also: Ich schicke ihm die Unterlagen. Und auch: Ich schicke sie dem Amt.',
+        'Fall 3 — zwei Pronomen: Akkusativ zuerst. Ich schicke sie ihm.',
+        'Nur bei zwei Pronomen dreht sich die Reihenfolge um. Das ist der ganze Trick.',
+        'Der Grund ist einfach: Kurze, bekannte Informationen stehen im Deutschen weiter vorn.',
+        'Ein Pronomen ist kurz und bekannt. Deshalb rutscht es nach vorn, nah zum Verb.',
+        'Achtung: Auch nach Position 1 bleibt diese Reihenfolge gleich.',
+        'Beispiel: Morgen schicke ich sie ihm. Das Pronomen folgt direkt auf das Subjekt.',
+        'Steht das Subjekt selbst hinten, kommen die Pronomen sogar davor: Morgen schickt sie ihm der Kollege.',
+        'Im Nebensatz gilt dasselbe: ..., weil ich sie ihm morgen schicke.',
+        'Die Pronomen behalten immer den Fall des Nomens, das sie ersetzen.',
+        'den Vertrag → ihn. die Datei → sie. das Formular → es. dem Chef → ihm. der Kollegin → ihr.',
+        'Vorsicht bei „sie“: Es kann Akkusativ oder Dativ-Plural-Ersatz sein. Nur die Position zeigt den Fall.'
       ],
       structurePatterns: [
         'Nomen im Dativ + Nomen im Akkusativ',
         'Pronomen im Dativ + Nomen im Akkusativ',
         'Pronomen im Akkusativ + Pronomen im Dativ',
-        'Verb + Pronomen + Zeit/Details'
+        'Verb + Pronomen + Zeit/Details',
+        'Fall 1: dem Amt die Unterlagen',
+        'Fall 2: ihm die Unterlagen / sie dem Amt',
+        'Fall 3: sie ihm',
+        'Nach Position 1: Morgen schicke ich sie ihm.',
+        'Nebensatz: …, weil ich sie ihm schicke.'
       ],
       memoryTips: [
         'Pronomen rutschen nach links — nah zum Verb.',
-        'Die wichtigste Regel: Zwei Pronomen → Akkusativ zuerst.'
+        'Die wichtigste Regel: Zwei Pronomen → Akkusativ zuerst.',
+        'Drei Fälle: zwei Nomen · Pronomen + Nomen · zwei Pronomen.',
+        'Nur bei zwei Pronomen dreht sich die Reihenfolge um.',
+        'Kurz und bekannt steht vorn — deshalb stehen Pronomen früh.',
+        'Das Pronomen behält den Fall des Nomens: den Vertrag → ihn.'
       ],
       commonMistakes: [
         { mistake: '„Ich gebe ihm sie“ sagen.', whyWrong: 'Bei zwei Pronomen steht der Akkusativ zuerst.', correctForm: 'Ich gebe sie ihm.' },
         { mistake: 'Ein Nomen vor ein kurzes Pronomen stellen.', whyWrong: 'Das Pronomen steht vor dem Nomen.', correctForm: 'Ich schicke ihm die Datei.' },
-        { mistake: 'Den Fall vergessen, wenn aus dem Nomen ein Pronomen wird.', whyWrong: 'Das Pronomen behält immer den Fall des Nomens.', correctForm: 'den Vertrag → ihn; dem Chef → ihm' }
+        { mistake: 'Den Fall vergessen, wenn aus dem Nomen ein Pronomen wird.', whyWrong: 'Das Pronomen behält immer den Fall des Nomens.', correctForm: 'den Vertrag → ihn; dem Chef → ihm' },
+        { mistake: '„Ich schicke dem Amt sie“ sagen.', whyWrong: 'Ein Pronomen steht immer vor einem Nomen.', correctForm: 'Ich schicke sie dem Amt.' },
+        { mistake: '„Morgen schicke ich ihm sie“ sagen.', whyWrong: 'Auch nach Position 1 gilt: Akkusativ vor Dativ.', correctForm: 'Morgen schicke ich sie ihm.' },
+        { mistake: '„…, weil ich ihm sie schicke“ sagen.', whyWrong: 'Im Nebensatz gilt die gleiche Reihenfolge.', correctForm: '…, weil ich sie ihm schicke.' },
+        { mistake: 'Bei zwei Nomen den Akkusativ zuerst stellen.', whyWrong: 'Bei zwei Nomen steht der Dativ zuerst.', correctForm: 'Ich gebe dem Kollegen die Datei.' }
       ],
       examples: [
         { german: 'Ich gebe dem Kollegen die Datei.', english: 'Zwei Nomen: erst der Dativ, dann der Akkusativ.', breakdown: 'Dativ vor Akkusativ.' },
@@ -3470,29 +3498,133 @@ export const b1GrammarPart2: GrammarTopic[] = [
         { german: 'Ich gebe sie ihm.', english: 'Zwei Pronomen: jetzt steht der Akkusativ zuerst.', breakdown: 'Akkusativ vor Dativ.' },
         { german: 'Kannst du mir den Link schicken?', english: 'Pronomen im Dativ vor dem Nomen im Akkusativ.', breakdown: 'mir + den Link.' },
         { german: 'Kannst du ihn mir schicken?', english: 'Jetzt sind es zwei Pronomen — Akkusativ zuerst.', breakdown: 'ihn (Akkusativ) + mir (Dativ).' },
-        { german: 'Sie erklärt es uns morgen.', english: 'Beide Pronomen stehen vor der Zeitangabe.', breakdown: 'es (Akkusativ) + uns (Dativ) + morgen.' }
+        { german: 'Sie erklärt es uns morgen.', english: 'Beide Pronomen stehen vor der Zeitangabe.', breakdown: 'es (Akkusativ) + uns (Dativ) + morgen.' },
+        { german: 'Ich schicke sie dem Amt.', english: 'Auch ein Akkusativ-Pronomen steht vor einem Dativ-Nomen.', breakdown: 'Pronomen vor Nomen.' },
+        { german: 'Morgen schicke ich sie ihm.', english: 'Auch nach Position 1 bleibt die Reihenfolge gleich.', breakdown: 'Akkusativ vor Dativ.' },
+        { german: 'Ich kann sie ihm leider nicht schicken.', english: 'Die Pronomen stehen direkt nach dem Modalverb.', breakdown: 'Modalverb + Pronomen + nicht + Infinitiv.' },
+        { german: 'Ich habe sie ihm gestern geschickt.', english: 'Im Perfekt stehen die Pronomen ganz vorn.', breakdown: 'haben + Pronomen + Zeit + Partizip.' },
+        { german: 'Ich weiß, dass ich sie ihm schicken muss.', english: 'Im Nebensatz gilt die gleiche Reihenfolge.', breakdown: 'Nebensatz mit zwei Pronomen.' },
+        { german: 'Der Kollege hat mir den Vertrag gezeigt.', english: 'Pronomen im Dativ, Nomen im Akkusativ.', breakdown: 'mir + den Vertrag.' },
+        { german: 'Der Kollege hat ihn mir gezeigt.', english: 'Zwei Pronomen: ihn (Akkusativ) zuerst.', breakdown: 'ihn + mir.' },
+        { german: 'Bringst du es mir bitte mit?', english: '„es“ steht als Akkusativ vor dem Dativ.', breakdown: 'es + mir.' },
+        { german: 'Ich erkläre es dir gern noch einmal.', english: 'Sehr häufig im Alltag.', breakdown: 'es (Akkusativ) + dir (Dativ).' },
+        { german: 'Wir haben ihnen die Unterlagen schon geschickt.', english: 'Dativ Plural als Pronomen, Akkusativ als Nomen.', breakdown: 'ihnen + die Unterlagen.' },
+        { german: 'Wir haben sie ihnen schon geschickt.', english: 'Jetzt sind beide Pronomen — Akkusativ zuerst.', breakdown: 'sie + ihnen.' },
+        { german: 'Sie hat mir das Formular gegeben.', english: 'Das Pronomen im Dativ steht vor dem Nomen.', breakdown: 'mir + das Formular.' }
       ],
       comparisons: [
-        { concept: 'Nomen oder Pronomen?', explanation: 'Die Reihenfolge ist nicht gleich! Zwei Nomen: Dativ zuerst. Zwei Pronomen: Akkusativ zuerst.' }
+        { concept: 'Nomen oder Pronomen?', explanation: 'Die Reihenfolge ist nicht gleich! Zwei Nomen: Dativ zuerst. Zwei Pronomen: Akkusativ zuerst.' },
+        { concept: 'Die drei Fälle', explanation: '1. Zwei Nomen → Dativ zuerst. 2. Pronomen + Nomen → Pronomen zuerst, egal welcher Fall. 3. Zwei Pronomen → Akkusativ zuerst.' },
+        { concept: 'Warum stehen Pronomen vorn?', explanation: 'Kurze und schon bekannte Informationen stehen im Deutschen weiter vorn. Ein Pronomen ist beides.' },
+        { concept: 'Ändert sich etwas im Nebensatz?', explanation: 'Nein. …, weil ich sie ihm schicke. Die Reihenfolge der Objekte bleibt immer gleich.' }
       ],
       quickSummary: [
         'Zwei Nomen: Dativ vor Akkusativ.',
         'Pronomen steht vor Nomen.',
         'Zwei Pronomen: Akkusativ vor Dativ.',
-        'Das Pronomen behält den Fall des Nomens.'
+        'Das Pronomen behält den Fall des Nomens.',
+        'Nur bei zwei Pronomen dreht sich die Reihenfolge um.',
+        'Kurz und bekannt steht vorn.',
+        'Auch nach Position 1 bleibt die Reihenfolge gleich.',
+        'Im Nebensatz gilt dasselbe.',
+        'den Vertrag → ihn · dem Chef → ihm · die Datei → sie.'
       ]
     },
     practice: {
-      quickChecks: [{ question: 'Ersetze „dem Chef die Datei“ durch zwei Pronomen.', answer: 'sie ihm', explanation: 'die Datei → sie; dem Chef → ihm. Akkusativ zuerst.' }],
-      fillInTheBlank: [{ sentence: 'Ich gebe ___ ___. (die Datei = sie; dem Chef = ihm)', answer: 'sie ihm', explanation: 'Zwei Pronomen: Akkusativ vor Dativ.' }],
-      multipleChoice: [{ question: 'Wähle die richtige Reihenfolge bei zwei Pronomen.', options: ['Ich gebe ihm sie.', 'Ich gebe sie ihm.', 'Ich sie gebe ihm.'], correctIndex: 1, explanation: 'Akkusativ („sie“) vor Dativ („ihm“).' }],
-      sentenceBuild: [{ prompt: 'Frag: Kann die Person dir den Link schicken? (mit zwei Pronomen)', correctAnswer: 'Kannst du ihn mir schicken?', explanation: '„ihn“ (Akkusativ) steht vor „mir“ (Dativ).' }]
+      quickChecks: [
+        { question: 'Ersetze „dem Chef die Datei“ durch zwei Pronomen.', answer: 'sie ihm', explanation: 'die Datei → sie; dem Chef → ihm. Akkusativ zuerst.' },
+        { question: 'Welche drei Fälle gibt es?', answer: 'Zwei Nomen, Pronomen + Nomen, zwei Pronomen.', explanation: 'Nur beim dritten dreht sich die Reihenfolge um.' },
+        { question: 'Welche Reihenfolge gilt bei zwei Nomen?', answer: 'Dativ vor Akkusativ.', explanation: 'Ich gebe dem Kollegen die Datei.' },
+        { question: 'Welche Reihenfolge gilt bei zwei Pronomen?', answer: 'Akkusativ vor Dativ.', explanation: 'Ich gebe sie ihm.' },
+        { question: 'Wo steht ein Pronomen neben einem Nomen?', answer: 'Immer vor dem Nomen.', explanation: 'Ich schicke ihm die Unterlagen. / Ich schicke sie dem Amt.' },
+        { question: 'Warum stehen Pronomen weiter vorn?', answer: 'Weil sie kurz und schon bekannt sind.', explanation: 'Bekannte Information steht im Deutschen vorn.' },
+        { question: 'Ändert sich die Reihenfolge im Nebensatz?', answer: 'Nein.', explanation: '…, weil ich sie ihm schicke.' },
+        { question: 'Ändert sich etwas nach Position 1?', answer: 'Nein.', explanation: 'Morgen schicke ich sie ihm.' },
+        { question: 'Wie heißt „den Vertrag“ als Pronomen?', answer: 'ihn', explanation: 'Das Pronomen behält den Fall.' },
+        { question: 'Wie heißt „dem Chef“ als Pronomen?', answer: 'ihm', explanation: 'Dativ maskulin → ihm.' },
+        { question: 'Wie heißt „der Kollegin“ als Pronomen?', answer: 'ihr', explanation: 'Dativ feminin → ihr.' },
+        { question: 'Woran erkennst du bei „sie“ den Fall?', answer: 'An der Position im Satz.', explanation: 'Steht es vorn bei zwei Pronomen, ist es Akkusativ.' }
+      ],
+      fillInTheBlank: [
+        { sentence: 'Ich gebe ___ ___. (die Datei = sie; dem Chef = ihm)', answer: 'sie ihm', explanation: 'Zwei Pronomen: Akkusativ vor Dativ.' },
+        { sentence: 'Ich gebe ___ die Datei. (dem Kollegen als Pronomen)', answer: 'ihm', explanation: 'Das Pronomen steht vor dem Nomen.' },
+        { sentence: 'Ich schicke ___ dem Amt. (die Unterlagen als Pronomen)', answer: 'sie', explanation: 'Auch ein Akkusativ-Pronomen steht vor dem Nomen.' },
+        { sentence: 'Kannst du ___ mir schicken? (den Link als Pronomen)', answer: 'ihn', explanation: 'Akkusativ maskulin → ihn.' },
+        { sentence: 'Der Kollege hat ___ mir gezeigt. (den Vertrag als Pronomen)', answer: 'ihn', explanation: 'Akkusativ vor Dativ.' },
+        { sentence: 'Sie erklärt ___ uns morgen. (das Formular als Pronomen)', answer: 'es', explanation: 'Akkusativ neutral → es.' },
+        { sentence: 'Morgen schicke ich sie ___. (dem Chef als Pronomen)', answer: 'ihm', explanation: 'Auch nach Position 1: Akkusativ vor Dativ.' },
+        { sentence: 'Ich habe sie ___ gestern geschickt. (der Kollegin als Pronomen)', answer: 'ihr', explanation: 'Dativ feminin → ihr.' },
+        { sentence: 'Wir haben sie ___ schon geschickt. (den Kollegen, Plural)', answer: 'ihnen', explanation: 'Dativ Plural → ihnen.' },
+        { sentence: 'Ich erkläre es ___ gern noch einmal. (du, Dativ)', answer: 'dir', explanation: 'es (Akkusativ) vor dir (Dativ).' },
+        { sentence: 'Bringst du es ___ bitte mit? (ich, Dativ)', answer: 'mir', explanation: 'Akkusativ vor Dativ.' },
+        { sentence: 'Ich weiß, dass ich sie ___ schicken muss. (er, Dativ)', answer: 'ihm', explanation: 'Im Nebensatz gilt die gleiche Reihenfolge.' },
+        { sentence: 'Sie hat ___ das Formular gegeben. (ich, Dativ)', answer: 'mir', explanation: 'Pronomen im Dativ vor dem Nomen.' },
+        { sentence: 'Ich kann sie ihm leider nicht ___. (schicken)', answer: 'schicken', explanation: 'Der Infinitiv steht am Ende.' }
+      ],
+      multipleChoice: [
+        { question: 'Wähle die richtige Reihenfolge bei zwei Pronomen.', options: ['Ich gebe ihm sie.', 'Ich gebe sie ihm.', 'Ich sie gebe ihm.'], correctIndex: 1, explanation: 'Akkusativ („sie“) vor Dativ („ihm“).' },
+        { question: 'Welche Reihenfolge gilt bei zwei Nomen?', options: ['Akkusativ vor Dativ', 'Dativ vor Akkusativ', 'egal'], correctIndex: 1, explanation: 'Ich gebe dem Kollegen die Datei.' },
+        { question: 'Welcher Satz mit Pronomen und Nomen ist richtig?', options: ['Ich schicke dem Amt sie.', 'Ich schicke sie dem Amt.', 'Ich schicke sie es dem Amt.'], correctIndex: 1, explanation: 'Das Pronomen steht vor dem Nomen.' },
+        { question: 'Welcher Satz nach Position 1 ist richtig?', options: ['Morgen schicke ich ihm sie.', 'Morgen schicke ich sie ihm.', 'Morgen ich schicke sie ihm.'], correctIndex: 1, explanation: 'Auch hier: Akkusativ vor Dativ.' },
+        { question: 'Welcher Nebensatz ist richtig?', options: [
+            '…, weil ich ihm sie schicke.',
+            '…, weil ich sie ihm schicke.',
+            '…, weil ich sie schicke ihm.'
+          ], correctIndex: 1, explanation: 'Im Nebensatz gilt die gleiche Reihenfolge.' },
+        { question: 'In welchem Fall dreht sich die Reihenfolge um?', options: ['bei zwei Nomen', 'bei Pronomen + Nomen', 'bei zwei Pronomen'], correctIndex: 2, explanation: 'Nur dort steht der Akkusativ zuerst.' },
+        { question: 'Warum stehen Pronomen weiter vorn?', options: [
+            'weil sie wichtiger sind',
+            'weil sie kurz und schon bekannt sind',
+            'weil sie immer im Akkusativ stehen'
+          ], correctIndex: 1, explanation: 'Bekannte Information steht vorn.' },
+        { question: 'Wie heißt „den Vertrag“ als Pronomen?', options: ['ihm', 'ihn', 'es'], correctIndex: 1, explanation: 'Akkusativ maskulin → ihn.' },
+        { question: 'Wie heißt „der Kollegin“ als Pronomen?', options: ['sie', 'ihr', 'ihn'], correctIndex: 1, explanation: 'Dativ feminin → ihr.' },
+        { question: 'Wie heißt „den Kollegen“ (Plural) im Dativ als Pronomen?', options: ['sie', 'ihnen', 'ihr'], correctIndex: 1, explanation: 'Dativ Plural → ihnen.' },
+        { question: 'Welcher Satz im Perfekt ist richtig?', options: [
+            'Ich habe gestern sie ihm geschickt.',
+            'Ich habe sie ihm gestern geschickt.',
+            'Ich habe ihm sie gestern geschickt.'
+          ], correctIndex: 1, explanation: 'Die Pronomen stehen direkt nach dem Hilfsverb.' },
+        { question: 'Welcher Satz mit Modalverb ist richtig?', options: [
+            'Ich kann ihm sie nicht schicken.',
+            'Ich kann sie ihm nicht schicken.',
+            'Ich kann nicht sie ihm schicken.'
+          ], correctIndex: 1, explanation: 'Akkusativ vor Dativ, „nicht“ danach.' },
+        { question: 'Welcher Satz ist richtig?', options: ['Ich erkläre dir es.', 'Ich erkläre es dir.', 'Ich es erkläre dir.'], correctIndex: 1, explanation: 'es (Akkusativ) vor dir (Dativ).' },
+        { question: 'Woran erkennst du bei „sie“ den Fall?', options: ['an der Endung', 'an der Position', 'am Artikel'], correctIndex: 1, explanation: 'Bei zwei Pronomen steht der Akkusativ zuerst.' }
+      ],
+      sentenceBuild: [
+        { prompt: 'Frag: Kann die Person dir den Link schicken? (mit zwei Pronomen)', correctAnswer: 'Kannst du ihn mir schicken?', explanation: '„ihn“ (Akkusativ) steht vor „mir“ (Dativ).' },
+        { prompt: 'Sag mit zwei Pronomen: Du gibst dem Chef die Datei.', correctAnswer: 'Ich gebe sie ihm.', explanation: 'Akkusativ vor Dativ.' },
+        { prompt: 'Sag mit einem Pronomen: Du gibst dem Kollegen die Datei.', correctAnswer: 'Ich gebe ihm die Datei.', explanation: 'Das Pronomen steht vor dem Nomen.' },
+        { prompt: 'Sag mit einem Pronomen für das Objekt: Du schickst dem Amt die Unterlagen.', correctAnswer: 'Ich schicke sie dem Amt.', explanation: 'Auch ein Akkusativ-Pronomen steht vor dem Nomen.' },
+        { prompt: 'Sag mit „morgen“ am Anfang: Du schickst sie ihm.', correctAnswer: 'Morgen schicke ich sie ihm.', explanation: 'Nach Position 1 bleibt die Reihenfolge gleich.' },
+        { prompt: 'Sag im Perfekt: Du hast sie ihm gestern geschickt.', correctAnswer: 'Ich habe sie ihm gestern geschickt.', explanation: 'Die Pronomen stehen direkt nach dem Hilfsverb.' },
+        { prompt: 'Bau den Nebensatz: Ich weiß das. Ich muss sie ihm schicken.', correctAnswer: 'Ich weiß, dass ich sie ihm schicken muss.', explanation: 'Im Nebensatz gilt die gleiche Reihenfolge.' },
+        { prompt: 'Sag mit zwei Pronomen: Der Kollege hat dir den Vertrag gezeigt.', correctAnswer: 'Der Kollege hat ihn mir gezeigt.', explanation: 'ihn (Akkusativ) vor mir (Dativ).' },
+        { prompt: 'Sag mit zwei Pronomen: Ihr habt den Kollegen die Unterlagen geschickt.', correctAnswer: 'Wir haben sie ihnen geschickt.', explanation: 'sie (Akkusativ) vor ihnen (Dativ Plural).' }
+      ]
     },
     reviewCards: [
       { front: 'Zwei Pronomen — Reihenfolge', back: 'Akkusativ vor Dativ: Ich gebe sie ihm.' },
-      { front: 'Pronomen + Nomen', back: 'Ich gebe ihm die Datei.' }
+      { front: 'Pronomen + Nomen', back: 'Ich gebe ihm die Datei.' },
+      { front: 'Die drei Fälle', back: '2 Nomen → Dativ zuerst · Pronomen + Nomen → Pronomen zuerst · 2 Pronomen → Akkusativ zuerst' },
+      { front: 'Zwei Nomen', back: 'Ich gebe dem Kollegen die Datei.' },
+      { front: 'Akkusativ-Pronomen + Nomen', back: 'Ich schicke sie dem Amt.' },
+      { front: 'Warum vorn?', back: 'Pronomen sind kurz und schon bekannt.' },
+      { front: 'Nach Position 1', back: 'Morgen schicke ich sie ihm. — gleiche Reihenfolge' },
+      { front: 'Im Nebensatz', back: '…, weil ich sie ihm schicke.' },
+      { front: 'Akkusativ-Pronomen', back: 'ihn · sie · es · sie (Plural)' },
+      { front: 'Dativ-Pronomen', back: 'ihm · ihr · ihm · ihnen' },
+      { front: 'Der Fall bleibt', back: 'den Vertrag → ihn · dem Chef → ihm · der Kollegin → ihr' },
+      { front: 'Sehr häufig', back: 'Ich erkläre es dir. · Kannst du ihn mir schicken?' }
     ],
-    relatedTopics: ['b1-a2-cases-longer-sentences', 'b1-pronoun-reference-clarity']
+    relatedTopics: [
+      'b1-a2-cases-longer-sentences',
+      'b1-pronoun-reference-clarity',
+      'b1-tekamolo-deeper',
+      'b1-nicht-position-advanced'
+    ]
   }),
   createB1Topic({
     id: 'b1-tekamolo-deeper',
@@ -3501,9 +3633,9 @@ export const b1GrammarPart2: GrammarTopic[] = [
     shortDescription: 'Zeit, Grund, Art und Ort in langen Sätzen richtig ordnen.',
     whyItMatters: 'Mit der natürlichen Reihenfolge klingen deine Sätze klarer — und nicht wie eine Übersetzung.',
     difficulty: 'medium',
-    estimatedMinutes: 24,
+    estimatedMinutes: 36,
     prerequisites: ['a1-tmp-word-order', 'b1-sentence-brackets-advanced'],
-    tags: ['word order', 'tekamolo', 'adverbs'],
+    tags: ['word order', 'tekamolo', 'adverbs', 'mittelfeld'],
     lesson: {
       overview: 'TeKaMoLo ist eine Hilfe für die Reihenfolge der Details: temporal, kausal, modal, lokal.',
       coreRule: 'Die neutrale Reihenfolge ist: Zeit — Grund — Art — Ort. Für die Betonung darfst du davon abweichen.',
@@ -3512,22 +3644,50 @@ export const b1GrammarPart2: GrammarTopic[] = [
         'Kausal — warum? wegen des Streiks, aus diesem Grund.',
         'Modal — wie? mit dem Bus, schnell, online.',
         'Lokal — wo? wohin? im Büro, nach Berlin.',
-        'Das ist eine Hilfe, kein Gefängnis. Für die Betonung kannst du Teile verschieben — aber Position 2 und die Satzklammer bleiben.'
+        'Das ist eine Hilfe, kein Gefängnis. Für die Betonung kannst du Teile verschieben — aber Position 2 und die Satzklammer bleiben.',
+        'Die Reihenfolge gilt im Mittelfeld — also zwischen dem Verb und dem letzten Verbteil.',
+        'Wenn du nur zwei Angaben hast, merke dir vor allem eine Sache: Zeit steht vor Ort.',
+        'Also: Ich fahre morgen nach Berlin. Nicht: Ich fahre nach Berlin morgen.',
+        'In vielen Sprachen ist es umgekehrt. Deshalb passiert dieser Fehler so oft.',
+        'Der kausale Teil ist selten. Meistens hast du nur Zeit, Art und Ort.',
+        'Objekte stehen normalerweise vor den Angaben: Ich schicke dir morgen die Unterlagen.',
+        'Aber Pronomen stehen noch weiter vorn, direkt nach dem Verb: Ich schicke sie dir morgen.',
+        'Auch das Subjekt kann nach dem Verb stehen, wenn etwas anderes auf Position 1 steht.',
+        'Beispiel: Morgen fahre ich mit dem Bus zur Arbeit. „Morgen“ steht dann nicht mehr im Mittelfeld.',
+        'Das ist ein guter Trick: Stell eine Angabe auf Position 1, dann wird das Mittelfeld kürzer.',
+        'Was auf Position 1 steht, ist auch betont. Damit lenkst du die Aufmerksamkeit.',
+        'Vergleiche: Ich fahre morgen nach Berlin. — Morgen fahre ich nach Berlin. (Der Zeitpunkt ist wichtig.)',
+        'Achtung: Auf Position 1 steht nur EIN Element. Zwei Angaben dort sind falsch.',
+        'Im Nebensatz gilt die gleiche Reihenfolge: ..., weil ich morgen mit dem Bus zur Arbeit fahre.',
+        'Merke dir am Ende nur zwei Dinge: Zeit vor Ort, und Pronomen ganz vorn. Der Rest kommt mit der Übung.'
       ],
       structurePatterns: [
         'Ich fahre morgen wegen des Streiks mit dem Bus zur Arbeit.',
         'Heute arbeite ich wegen des Termins online von zu Hause.',
         'Wir schicken die Unterlagen morgen aus Sicherheitsgründen per Post ans Amt.',
-        'Merke dir vor allem: Zeit vor Ort.'
+        'Merke dir vor allem: Zeit vor Ort.',
+        'Pronomen ganz vorn: Ich schicke sie dir morgen.',
+        'Objekt vor Angabe: Ich schicke dir morgen die Unterlagen.',
+        'Position 1 betont: Morgen fahre ich nach Berlin.',
+        'Nur EIN Element auf Position 1',
+        'Nebensatz: …, weil ich morgen mit dem Bus fahre.'
       ],
       memoryTips: [
         'TeKaMoLo = wann, warum, wie, wo.',
-        'Nimm es, wenn du nicht weißt, was natürlich klingt.'
+        'Nimm es, wenn du nicht weißt, was natürlich klingt.',
+        'Wenn du nur zwei Angaben hast: Zeit vor Ort.',
+        'Pronomen stehen immer ganz vorn im Mittelfeld.',
+        'Etwas auf Position 1 stellen macht das Mittelfeld kürzer — und betont es.',
+        'Auf Position 1 passt nur ein Element.'
       ],
       commonMistakes: [
         { mistake: 'Die Reihenfolge aus der eigenen Sprache übernehmen.', whyWrong: 'Im Deutschen steht die Zeit meistens vor dem Ort.', correctForm: 'Ich fahre morgen nach Berlin.' },
         { mistake: 'Alle Details vor das Verb stellen.', whyWrong: 'Vor dem Verb steht im Hauptsatz nur EIN Teil.', correctForm: 'Morgen fahre ich wegen des Streiks mit dem Bus.' },
-        { mistake: 'TeKaMoLo als harte Regel sehen.', whyWrong: 'Betonung und kurze Pronomen ändern die Reihenfolge.', correctForm: 'Nimm es als neutrale Hilfe.' }
+        { mistake: 'TeKaMoLo als harte Regel sehen.', whyWrong: 'Betonung und kurze Pronomen ändern die Reihenfolge.', correctForm: 'Nimm es als neutrale Hilfe.' },
+        { mistake: '„Morgen ich fahre nach Berlin“ sagen.', whyWrong: 'Nach Position 1 kommt sofort das Verb.', correctForm: 'Morgen fahre ich nach Berlin.' },
+        { mistake: '„Morgen mit dem Bus fahre ich zur Arbeit“ sagen.', whyWrong: 'Auf Position 1 steht nur EIN Element.', correctForm: 'Morgen fahre ich mit dem Bus zur Arbeit.' },
+        { mistake: '„Ich schicke morgen sie dir“ sagen.', whyWrong: 'Pronomen stehen ganz vorn im Mittelfeld, vor den Angaben.', correctForm: 'Ich schicke sie dir morgen.' },
+        { mistake: '„Ich fahre nach Berlin morgen“ sagen.', whyWrong: 'Im Deutschen steht die Zeit vor dem Ort.', correctForm: 'Ich fahre morgen nach Berlin.' }
       ],
       examples: [
         { german: 'Ich fahre morgen mit dem Zug nach Hamburg.', english: 'Zeit — Art — Ort.', breakdown: 'morgen (Zeit), mit dem Zug (Art), nach Hamburg (Ort).' },
@@ -3535,29 +3695,129 @@ export const b1GrammarPart2: GrammarTopic[] = [
         { german: 'Sie schickt die Dokumente morgen per E-Mail ans Amt.', english: 'Zeit — Art — Richtung.', breakdown: 'morgen, per E-Mail, ans Amt.' },
         { german: 'Er wartet seit einer Stunde nervös im Wartezimmer.', english: 'Zeit — Art — Ort.', breakdown: 'seit einer Stunde, nervös, im Wartezimmer.' },
         { german: 'Heute gehe ich wegen des Termins früher nach Hause.', english: 'Die Zeit steht vorne, danach kommt sofort das Verb.', breakdown: 'Zeit auf Position 1.' },
-        { german: 'Wir haben gestern aus Versehen die falsche Datei hochgeladen.', english: 'Zeit — Grund — Objekt — Verbteil am Ende.', breakdown: 'gestern, aus Versehen, die falsche Datei, hochgeladen.' }
+        { german: 'Wir haben gestern aus Versehen die falsche Datei hochgeladen.', english: 'Zeit — Grund — Objekt — Verbteil am Ende.', breakdown: 'gestern, aus Versehen, die falsche Datei, hochgeladen.' },
+        { german: 'Ich fahre morgen nach Berlin.', english: 'Die einfachste Regel: Zeit vor Ort.', breakdown: 'Zeit — Ort.' },
+        { german: 'Morgen fahre ich nach Berlin.', english: 'Die Zeit auf Position 1 betont den Zeitpunkt.', breakdown: 'Position 1 + Verb + Subjekt.' },
+        { german: 'Ich schicke dir morgen die Unterlagen.', english: 'Das Objekt-Pronomen steht vor der Zeitangabe.', breakdown: 'Pronomen — Zeit — Nomen.' },
+        { german: 'Ich schicke sie dir morgen.', english: 'Zwei Pronomen stehen ganz vorn.', breakdown: 'Akkusativ — Dativ — Zeit.' },
+        { german: 'Ich gehe heute Abend mit Freunden ins Kino.', english: 'Zeit — Art — Ort.', breakdown: 'heute Abend, mit Freunden, ins Kino.' },
+        { german: 'Sie ist gestern wegen des Staus zu spät gekommen.', english: 'Zeit — Grund — Art, dann das Partizip.', breakdown: 'gestern, wegen des Staus, zu spät.' },
+        { german: 'Wir treffen uns am Montag im Büro.', english: 'Nur zwei Angaben: Zeit vor Ort.', breakdown: 'am Montag, im Büro.' },
+        { german: 'Ich habe den Antrag gestern online abgeschickt.', english: 'Objekt — Zeit — Art — Verbteil.', breakdown: 'den Antrag, gestern, online.' },
+        { german: 'Wegen des Streiks fahre ich heute mit dem Rad.', english: 'Der Grund steht auf Position 1 und ist betont.', breakdown: 'Grund auf Position 1.' },
+        { german: 'Ich weiß, dass er morgen mit dem Bus zur Arbeit fährt.', english: 'Im Nebensatz gilt die gleiche Reihenfolge.', breakdown: 'Nebensatz mit TeKaMoLo.' },
+        { german: 'Sie hat mir das Formular gestern im Büro gegeben.', english: 'Pronomen — Objekt — Zeit — Ort.', breakdown: 'mir, das Formular, gestern, im Büro.' },
+        { german: 'Im Sommer fahren wir meistens ans Meer.', english: 'Eine Zeitangabe auf Position 1, dann Art und Ort.', breakdown: 'Position 1 + Verb + Subjekt.' }
       ],
       comparisons: [
-        { concept: 'Regel oder Hilfe?', explanation: 'Das Verb auf Position 2 ist eine harte Regel. TeKaMoLo ist nur eine Hilfe für die natürliche Reihenfolge.' }
+        { concept: 'Regel oder Hilfe?', explanation: 'Das Verb auf Position 2 ist eine harte Regel. TeKaMoLo ist nur eine Hilfe für die natürliche Reihenfolge.' },
+        { concept: 'Die eine Regel zum Merken', explanation: 'Wenn du dir nur eine Sache merkst: Zeit steht vor Ort. Ich fahre morgen nach Berlin — nicht umgekehrt.' },
+        { concept: 'Wo stehen Objekte?', explanation: 'Objekte stehen vor den Angaben: Ich schicke dir morgen die Unterlagen. Pronomen stehen noch weiter vorn: Ich schicke sie dir morgen.' },
+        { concept: 'Position 1 nutzen', explanation: 'Stell eine Angabe nach vorn. Das macht das Mittelfeld kürzer und betont die Angabe: Morgen fahre ich nach Berlin. Aber nur EIN Element passt dorthin.' }
       ],
       quickSummary: [
         'TeKaMoLo = Zeit, Grund, Art, Ort.',
         'Es hilft bei der neutralen Reihenfolge.',
         'Position 2 und die Satzklammer sind wichtiger.',
-        'Für die Betonung darfst du verschieben.'
+        'Für die Betonung darfst du verschieben.',
+        'Die wichtigste Regel: Zeit vor Ort.',
+        'Objekte stehen vor den Angaben.',
+        'Pronomen stehen ganz vorn im Mittelfeld.',
+        'Auf Position 1 passt nur ein Element.',
+        'Im Nebensatz gilt die gleiche Reihenfolge.'
       ]
     },
     practice: {
-      quickChecks: [{ question: 'Wofür steht TeKaMoLo?', answer: 'temporal, kausal, modal, lokal', explanation: 'Wann, warum, wie, wo.' }],
-      fillInTheBlank: [{ sentence: 'Ich fahre ___ mit dem Zug nach Berlin. (Zeit)', answer: 'morgen', explanation: 'Die Zeit steht vor der Art und vor dem Ort.' }],
-      multipleChoice: [{ question: 'Welche Reihenfolge ist am natürlichsten?', options: ['Ich fahre nach Berlin morgen mit dem Zug.', 'Ich fahre morgen mit dem Zug nach Berlin.', 'Ich morgen fahre nach Berlin mit dem Zug.'], correctIndex: 1, explanation: 'Zeit — Art — Ort klingt natürlich.' }],
-      sentenceBuild: [{ prompt: 'Sag: Du fährst morgen mit dem Bus zur Arbeit.', correctAnswer: 'Ich fahre morgen mit dem Bus zur Arbeit.', explanation: 'Zeit — Art — Ort.' }]
+      quickChecks: [
+        { question: 'Wofür steht TeKaMoLo?', answer: 'temporal, kausal, modal, lokal', explanation: 'Wann, warum, wie, wo.' },
+        { question: 'Welche Regel solltest du dir vor allem merken?', answer: 'Zeit steht vor Ort.', explanation: 'Ich fahre morgen nach Berlin.' },
+        { question: 'Wo gilt die TeKaMoLo-Reihenfolge?', answer: 'Im Mittelfeld.', explanation: 'Also zwischen dem Verb und dem letzten Verbteil.' },
+        { question: 'Wo stehen Objekte?', answer: 'Vor den Angaben.', explanation: 'Ich schicke dir morgen die Unterlagen.' },
+        { question: 'Wo stehen Pronomen?', answer: 'Ganz vorn im Mittelfeld.', explanation: 'Ich schicke sie dir morgen.' },
+        { question: 'Wie viele Elemente passen auf Position 1?', answer: 'Nur eins.', explanation: 'Morgen fahre ich mit dem Bus zur Arbeit.' },
+        { question: 'Was passiert, wenn du eine Angabe auf Position 1 stellst?', answer: 'Sie wird betont, und das Mittelfeld wird kürzer.', explanation: 'Morgen fahre ich nach Berlin.' },
+        { question: 'Was kommt direkt nach Position 1?', answer: 'Das Verb.', explanation: 'Nicht das Subjekt.' },
+        { question: 'Ist TeKaMoLo eine harte Regel?', answer: 'Nein, nur eine Hilfe.', explanation: 'Position 2 und die Satzklammer sind die echten Regeln.' },
+        { question: 'Welcher Teil von TeKaMoLo ist am seltensten?', answer: 'Der kausale Teil.', explanation: 'Meistens hast du nur Zeit, Art und Ort.' },
+        { question: 'Gilt die Reihenfolge auch im Nebensatz?', answer: 'Ja.', explanation: '…, weil ich morgen mit dem Bus fahre.' },
+        { question: 'Warum machen viele den Fehler „nach Berlin morgen“?', answer: 'Weil es in vielen Sprachen umgekehrt ist.', explanation: 'Im Deutschen steht die Zeit vorn.' }
+      ],
+      fillInTheBlank: [
+        { sentence: 'Ich fahre ___ mit dem Zug nach Berlin. (Zeit)', answer: 'morgen', explanation: 'Die Zeit steht vor der Art und vor dem Ort.' },
+        { sentence: 'Wir arbeiten heute ___ der Baustelle von zu Hause. (Grund)', answer: 'wegen', explanation: 'Der kausale Teil steht nach der Zeit.' },
+        { sentence: 'Sie schickt die Dokumente morgen ___ E-Mail ans Amt. (Art)', answer: 'per', explanation: 'Die Art steht vor dem Ort.' },
+        { sentence: 'Morgen ___ ich nach Berlin. (fahren)', answer: 'fahre', explanation: 'Nach Position 1 kommt sofort das Verb.' },
+        { sentence: 'Ich schicke ___ dir morgen. (die Unterlagen als Pronomen)', answer: 'sie', explanation: 'Pronomen stehen ganz vorn im Mittelfeld.' },
+        { sentence: 'Wir treffen uns am Montag ___ Büro. (Ort)', answer: 'im', explanation: 'Zeit vor Ort.' },
+        { sentence: 'Ich habe den Antrag gestern online ___. (abschicken, Partizip II)', answer: 'abgeschickt', explanation: 'Der Verbteil steht am Ende.' },
+        { sentence: '___ des Streiks fahre ich heute mit dem Rad. (Grund)', answer: 'Wegen', explanation: 'Der Grund steht auf Position 1 und ist betont.' },
+        { sentence: 'Ich gehe heute Abend ___ Freunden ins Kino. (Art)', answer: 'mit', explanation: 'Zeit — Art — Ort.' },
+        { sentence: 'Ich weiß, dass er morgen mit dem Bus zur Arbeit ___. (fahren)', answer: 'fährt', explanation: 'Im Nebensatz steht das Verb am Ende.' },
+        { sentence: 'Sie hat mir das Formular gestern ___ Büro gegeben. (Ort)', answer: 'im', explanation: 'Die Ortsangabe steht am Schluss.' },
+        { sentence: 'Er wartet ___ einer Stunde nervös im Wartezimmer. (Zeit)', answer: 'seit', explanation: 'Zeit — Art — Ort.' },
+        { sentence: 'Im Sommer ___ wir meistens ans Meer. (fahren)', answer: 'fahren', explanation: 'Nach Position 1 kommt das Verb.' },
+        { sentence: 'Sie ist gestern ___ des Staus zu spät gekommen. (Grund)', answer: 'wegen', explanation: 'Zeit — Grund — Art.' }
+      ],
+      multipleChoice: [
+        { question: 'Welche Reihenfolge ist am natürlichsten?', options: ['Ich fahre nach Berlin morgen mit dem Zug.', 'Ich fahre morgen mit dem Zug nach Berlin.', 'Ich morgen fahre nach Berlin mit dem Zug.'], correctIndex: 1, explanation: 'Zeit — Art — Ort klingt natürlich.' },
+        { question: 'Welche Regel gilt bei nur zwei Angaben?', options: ['Ort vor Zeit', 'Zeit vor Ort', 'egal'], correctIndex: 1, explanation: 'Ich fahre morgen nach Berlin.' },
+        { question: 'Welcher Satz mit „Morgen“ auf Position 1 ist richtig?', options: ['Morgen ich fahre nach Berlin.', 'Morgen fahre ich nach Berlin.', 'Morgen nach Berlin fahre ich.'], correctIndex: 1, explanation: 'Nach Position 1 kommt sofort das Verb.' },
+        { question: 'Wie viele Elemente passen auf Position 1?', options: ['eins', 'zwei', 'beliebig viele'], correctIndex: 0, explanation: 'Sonst steht das Verb nicht mehr auf Position 2.' },
+        { question: 'Welcher Satz mit Pronomen ist richtig?', options: ['Ich schicke morgen sie dir.', 'Ich schicke sie dir morgen.', 'Ich schicke dir sie morgen.'], correctIndex: 1, explanation: 'Pronomen stehen ganz vorn, Akkusativ zuerst.' },
+        { question: 'Wo stehen Objekte im Mittelfeld?', options: ['nach den Angaben', 'vor den Angaben', 'ganz am Ende'], correctIndex: 1, explanation: 'Ich schicke dir morgen die Unterlagen.' },
+        { question: 'Wofür steht das „Ka“ in TeKaMoLo?', options: ['kausal — warum?', 'kurz — wie lange?', 'konkret — was?'], correctIndex: 0, explanation: 'wegen des Streiks, aus diesem Grund.' },
+        { question: 'Wofür steht das „Mo“?', options: ['modal — wie?', 'morgen — wann?', 'Modalverb'], correctIndex: 0, explanation: 'mit dem Bus, schnell, online.' },
+        { question: 'Ist TeKaMoLo eine harte Regel?', options: ['ja, immer', 'nein, nur eine Hilfe', 'nur im Nebensatz'], correctIndex: 1, explanation: 'Position 2 ist die echte Regel.' },
+        { question: 'Was passiert, wenn du eine Angabe auf Position 1 stellst?', options: [
+            'Der Satz wird falsch.',
+            'Sie wird betont und das Mittelfeld wird kürzer.',
+            'Das Verb rutscht ans Ende.'
+          ], correctIndex: 1, explanation: 'Morgen fahre ich nach Berlin.' },
+        { question: 'Welcher Satz mit zwei Angaben ist richtig?', options: [
+            'Morgen mit dem Bus fahre ich zur Arbeit.',
+            'Morgen fahre ich mit dem Bus zur Arbeit.',
+            'Mit dem Bus morgen fahre ich zur Arbeit.'
+          ], correctIndex: 1, explanation: 'Auf Position 1 steht nur ein Element.' },
+        { question: 'Gilt die Reihenfolge im Nebensatz auch?', options: ['ja', 'nein', 'nur mit „weil“'], correctIndex: 0, explanation: '…, weil ich morgen mit dem Bus fahre.' },
+        { question: 'Welcher Satz ist am natürlichsten?', options: [
+            'Wir treffen uns im Büro am Montag.',
+            'Wir treffen uns am Montag im Büro.',
+            'Wir uns treffen am Montag im Büro.'
+          ], correctIndex: 1, explanation: 'Zeit vor Ort.' },
+        { question: 'Welcher Teil von TeKaMoLo ist am seltensten?', options: ['temporal', 'kausal', 'lokal'], correctIndex: 1, explanation: 'Meistens hast du nur Zeit, Art und Ort.' }
+      ],
+      sentenceBuild: [
+        { prompt: 'Sag: Du fährst morgen mit dem Bus zur Arbeit.', correctAnswer: 'Ich fahre morgen mit dem Bus zur Arbeit.', explanation: 'Zeit — Art — Ort.' },
+        { prompt: 'Sag: Du fährst morgen mit dem Zug nach Hamburg.', correctAnswer: 'Ich fahre morgen mit dem Zug nach Hamburg.', explanation: 'Zeit vor Art vor Ort.' },
+        { prompt: 'Sag mit der Zeit auf Position 1: Du fährst morgen nach Berlin.', correctAnswer: 'Morgen fahre ich nach Berlin.', explanation: 'Nach Position 1 kommt sofort das Verb.' },
+        { prompt: 'Sag: Ihr trefft euch am Montag im Büro.', correctAnswer: 'Wir treffen uns am Montag im Büro.', explanation: 'Zeit vor Ort.' },
+        { prompt: 'Sag mit zwei Pronomen: Du schickst ihr die Unterlagen morgen.', correctAnswer: 'Ich schicke sie ihr morgen.', explanation: 'Pronomen stehen ganz vorn.' },
+        { prompt: 'Sag mit dem Grund auf Position 1: Du fährst heute wegen des Streiks mit dem Rad.', correctAnswer: 'Wegen des Streiks fahre ich heute mit dem Rad.', explanation: 'Der Grund steht betont auf Position 1.' },
+        { prompt: 'Sag: Du hast den Antrag gestern online abgeschickt.', correctAnswer: 'Ich habe den Antrag gestern online abgeschickt.', explanation: 'Objekt — Zeit — Art — Verbteil.' },
+        { prompt: 'Sag: Du gehst heute Abend mit Freunden ins Kino.', correctAnswer: 'Ich gehe heute Abend mit Freunden ins Kino.', explanation: 'Zeit — Art — Ort.' },
+        { prompt: 'Bau den Nebensatz: Ich weiß das. Er fährt morgen nach Berlin.', correctAnswer: 'Ich weiß, dass er morgen nach Berlin fährt.', explanation: 'Im Nebensatz gilt die gleiche Reihenfolge.' }
+      ]
     },
     reviewCards: [
       { front: 'TeKaMoLo', back: 'temporal, kausal, modal, lokal' },
-      { front: 'Neutrale Reihenfolge', back: 'morgen mit dem Zug nach Berlin' }
+      { front: 'Neutrale Reihenfolge', back: 'morgen mit dem Zug nach Berlin' },
+      { front: 'Die eine Regel', back: 'Zeit steht vor Ort.' },
+      { front: 'Wo gilt es?', back: 'Im Mittelfeld — zwischen den beiden Verbteilen.' },
+      { front: 'Objekte', back: 'Stehen vor den Angaben: Ich schicke dir morgen die Unterlagen.' },
+      { front: 'Pronomen', back: 'Stehen ganz vorn: Ich schicke sie dir morgen.' },
+      { front: 'Position 1', back: 'Nur EIN Element — danach sofort das Verb.' },
+      { front: 'Betonung', back: 'Was auf Position 1 steht, ist betont.' },
+      { front: 'Regel oder Hilfe?', back: 'Position 2 ist die Regel. TeKaMoLo ist nur eine Hilfe.' },
+      { front: 'Der seltenste Teil', back: 'kausal — meistens gibt es nur Zeit, Art und Ort.' },
+      { front: 'Im Nebensatz', back: 'Gleiche Reihenfolge: …, weil ich morgen mit dem Bus fahre.' },
+      { front: 'Häufiger Fehler', back: 'nach Berlin morgen — im Deutschen steht die Zeit vorn.' }
     ],
-    relatedTopics: ['b1-sentence-brackets-advanced', 'b1-connector-effects']
+    relatedTopics: [
+      'b1-sentence-brackets-advanced',
+      'b1-connector-effects',
+      'b1-pronoun-position-multiple-objects',
+      'b1-nicht-position-advanced'
+    ]
   }),
   createB1Topic({
     id: 'b1-subordinate-modal-perfect-order',
@@ -3566,33 +3826,60 @@ export const b1GrammarPart2: GrammarTopic[] = [
     shortDescription: 'Das Verb am Ende — auch bei Modalverb, Perfekt, Passiv und doppeltem Infinitiv.',
     whyItMatters: 'Genau hier machen viele B1-Lernende Fehler — besonders in E-Mails und Erklärungen.',
     difficulty: 'hard',
-    estimatedMinutes: 30,
+    estimatedMinutes: 38,
     prerequisites: ['b1-a2-subordinate-clause-review', 'b1-sentence-brackets-advanced', 'b1-double-infinitive-basics'],
-    tags: ['subordinate clauses', 'word order', 'verb-final'],
+    tags: ['subordinate clauses', 'word order', 'verb-final', 'Verbgruppe'],
     lesson: {
       overview: 'Im Nebensatz steht das konjugierte Verb am Ende. Wenn mehrere Verbteile zusammenkommen, musst du die Reihenfolge genau kennen.',
       coreRule: 'Im Nebensatz steht das konjugierte Verb (das Hilfsverb oder das Modalverb) ganz am Ende. Es steht hinter dem Partizip oder dem Infinitiv.',
       detailedExplanation: [
-        'Einfach: …, weil ich krank bin.',
+        'Du kennst schon die Grundregel: Nach „weil“, „dass“, „wenn“ oder „ob“ steht das Verb am Ende.',
+        'Einfach: …, weil ich krank bin. Nur ein Verb — das ist leicht.',
+        'Auf B1 stehen dort aber oft zwei oder drei Verbteile. Dann brauchst du die Reihenfolge.',
+        'Die goldene Regel: Das KONJUGIERTE Verb steht ganz hinten. Alle anderen Verbteile stehen davor.',
+        'Konjugiert heißt: Das Verb passt zum Subjekt (ich bin, du hast, er muss).',
         'Perfekt: …, weil ich den Termin verpasst habe. (Erst das Partizip, dann „habe“.)',
+        'Im Hauptsatz war es genau umgekehrt: Ich habe den Termin verpasst. Im Nebensatz dreht sich die Verbgruppe um.',
         'Modalverb: …, weil ich länger warten musste. (Erst der Infinitiv, dann „musste“.)',
-        'Passiv mit Modalverb: …, weil das Formular ausgefüllt werden muss.',
-        'Beim doppelten Infinitiv steht „haben“ ausnahmsweise VOR den zwei Infinitiven: …, weil ich habe arbeiten müssen. Auf B1 reicht es, das zu erkennen.'
+        'Auch hier: Im Hauptsatz „ich musste warten“, im Nebensatz „weil ich warten musste“.',
+        'Passiv: …, weil der Antrag geprüft wird. Erst das Partizip, dann „wird“.',
+        'Passiv mit Modalverb: …, weil das Formular ausgefüllt werden muss. Drei Teile: Partizip — werden — Modalverb.',
+        'Merke die Reihenfolge dieser drei Teile: ausgefüllt (Partizip) → werden → muss (konjugiert).',
+        'Plusquamperfekt: …, nachdem ich angerufen hatte. Auch hier schließt das Hilfsverb den Satz.',
+        'Konjunktiv II: …, dass ich früher hätte anrufen sollen. Hier gibt es eine Ausnahme.',
+        'Beim doppelten Infinitiv steht „haben“ ausnahmsweise VOR den zwei Infinitiven: …, weil ich habe arbeiten müssen.',
+        'Warum? Zwei Infinitive am Stück sind sonst zu schwer zu hören. Deshalb rutscht das Hilfsverb nach vorn.',
+        'Auf B1 reicht es, diese Ausnahme zu erkennen. Du musst sie nicht selbst bilden.',
+        'Ein Tipp fürs Verstehen: Lies zuerst bis zum Komma. Dann such am Ende die ganze Verbgruppe.',
+        'Ein Tipp fürs Schreiben: Schreib zuerst den Hauptsatz. Dann dreh die Verbgruppe für den Nebensatz um.',
+        'Diese Regel gilt bei ALLEN Nebensätzen — auch bei Relativsätzen: der Mann, der lange warten musste.'
       ],
       structurePatterns: [
         'weil + Subjekt + Objekt + Partizip II + Hilfsverb',
         'weil + Subjekt + Objekt + Infinitiv + Modalverb',
+        'weil + Subjekt + Partizip II + werden (Passiv)',
         'weil + Subjekt + Partizip II + werden + Modalverb',
-        'weil + Subjekt + haben + Infinitiv + Modalverb im Infinitiv'
+        'nachdem + Subjekt + Partizip II + hatte (Plusquamperfekt)',
+        'weil + Subjekt + haben + Infinitiv + Modalverb im Infinitiv',
+        'der/die/das + Subjekt + Infinitiv + Modalverb (Relativsatz)',
+        'ob + Subjekt + Infinitiv + Infinitiv + Modalverb'
       ],
       memoryTips: [
         'Im Nebensatz stapeln sich die Verben am Ende.',
-        'Such zuerst die ganze Verbgruppe, dann verstehst du den Satz.'
+        'Such zuerst die ganze Verbgruppe, dann verstehst du den Satz.',
+        'Das konjugierte Verb ist der Schlussstein — es steht ganz hinten.',
+        'Hauptsatz und Nebensatz sind ein Spiegel: „habe verpasst“ wird zu „verpasst habe“.',
+        'Drei Teile im Passiv: Partizip — werden — Modalverb. Immer in dieser Reihenfolge.',
+        'Nur beim doppelten Infinitiv springt das Hilfsverb nach vorn.'
       ],
       commonMistakes: [
         { mistake: 'Nach „weil“ die Wortstellung des Hauptsatzes benutzen.', whyWrong: 'Nach „weil“ steht das Verb am Ende.', correctForm: 'weil ich den Termin verpasst habe' },
         { mistake: 'Das Modalverb zu früh stellen.', whyWrong: 'Das konjugierte Modalverb schließt den Nebensatz ab.', correctForm: 'weil ich arbeiten musste' },
-        { mistake: 'Im Nebensatz das Passiv-„werden“ vergessen.', whyWrong: 'Auch im Nebensatz braucht das Passiv „werden“.', correctForm: 'weil das Formular geprüft werden muss' }
+        { mistake: 'Im Nebensatz das Passiv-„werden“ vergessen.', whyWrong: 'Auch im Nebensatz braucht das Passiv „werden“.', correctForm: 'weil das Formular geprüft werden muss' },
+        { mistake: '„weil das Formular muss ausgefüllt werden“', whyWrong: 'Das Modalverb steht am Ende, nicht in der Mitte.', correctForm: 'weil das Formular ausgefüllt werden muss' },
+        { mistake: '„dass er hat die Rechnung bezahlt“', whyWrong: 'Das Hilfsverb gehört hinter das Partizip.', correctForm: 'dass er die Rechnung bezahlt hat' },
+        { mistake: '„nachdem ich hatte angerufen“', whyWrong: 'Auch im Plusquamperfekt steht „hatte“ ganz am Ende.', correctForm: 'nachdem ich angerufen hatte' },
+        { mistake: 'Im Relativsatz die Verbgruppe nicht umdrehen.', whyWrong: 'Auch der Relativsatz ist ein Nebensatz.', correctForm: 'der Mann, der lange warten musste' }
       ],
       examples: [
         { german: 'Ich kam zu spät, weil ich den Zug verpasst habe.', english: 'Erst das Partizip, dann „habe“ ganz am Ende.', breakdown: 'Partizip II + Hilfsverb.' },
@@ -3600,29 +3887,125 @@ export const b1GrammarPart2: GrammarTopic[] = [
         { german: 'Ich bin unsicher, ob das Formular neu ausgefüllt werden muss.', english: 'Drei Verbteile am Ende: ausgefüllt — werden — muss.', breakdown: 'Partizip + werden + Modalverb.' },
         { german: 'Er sagt, dass er die Rechnung schon bezahlt hat.', english: 'Auch im dass-Satz steht „hat“ am Ende.', breakdown: 'Partizip II + Hilfsverb.' },
         { german: 'Ich weiß nicht, ob ich hätte früher anrufen sollen.', english: 'Hier steht „hätte“ ausnahmsweise vorne — das ist der doppelte Infinitiv.', breakdown: 'hätte + Infinitiv + Modalverb.' },
-        { german: 'Sie erklärte, dass sie habe lange warten müssen.', english: 'Auch hier steht das Hilfsverb vor den zwei Infinitiven.', breakdown: 'habe + warten + müssen.' }
+        { german: 'Sie erklärte, dass sie habe lange warten müssen.', english: 'Auch hier steht das Hilfsverb vor den zwei Infinitiven.', breakdown: 'habe + warten + müssen.' },
+        { german: 'Ich habe den Termin verpasst.', english: 'Im Hauptsatz steht „habe“ vorn.', breakdown: 'Hilfsverb auf Position 2.' },
+        { german: 'Es tut mir leid, dass ich den Termin verpasst habe.', english: 'Im Nebensatz rutscht „habe“ ganz nach hinten.', breakdown: 'Der Spiegel zum Hauptsatz.' },
+        { german: 'Ich schreibe Ihnen, weil ich meinen Termin verschieben muss.', english: 'Infinitiv plus Modalverb — typisch für E-Mails.', breakdown: 'Infinitiv + Modalverb.' },
+        { german: 'Sie fragt, ob der Antrag schon geprüft wird.', english: 'Passiv im Nebensatz: erst „geprüft“, dann „wird“.', breakdown: 'Partizip + werden.' },
+        { german: 'Ich bin sicher, dass die Wohnung bald vermietet wird.', english: 'Auch hier schließt „wird“ den Nebensatz.', breakdown: 'Passiv Präsens.' },
+        { german: 'Er erklärte, dass die Rechnung sofort bezahlt werden musste.', english: 'Vier Teile: bezahlt — werden — musste.', breakdown: 'Passiv plus Modalverb im Präteritum.' },
+        { german: 'Nachdem ich das Formular abgeschickt hatte, kam die Antwort schnell.', english: 'Plusquamperfekt: „hatte“ steht am Ende.', breakdown: 'Partizip + hatte.' },
+        { german: 'Das ist der Kollege, der mir gestern geholfen hat.', english: 'Der Relativsatz folgt derselben Regel.', breakdown: 'Partizip + Hilfsverb.' },
+        { german: 'Ich kenne niemanden, der so lange warten musste.', english: 'Relativsatz mit Modalverb am Ende.', breakdown: 'Infinitiv + Modalverb.' },
+        { german: 'Sie sagt, dass sie nicht kommen kann.', english: 'Die Verneinung steht vor der Verbgruppe.', breakdown: 'nicht + Infinitiv + Modalverb.' },
+        { german: 'Ich weiß nicht, wann der Brief abgeschickt worden ist.', english: 'Passiv Perfekt: abgeschickt — worden — ist.', breakdown: 'Drei Teile im Passiv Perfekt.' },
+        { german: 'Wir warten, bis das Paket geliefert worden ist.', english: 'Auch nach „bis“ steht die Verbgruppe am Ende.', breakdown: 'Partizip + worden + ist.' }
       ],
       comparisons: [
-        { concept: 'Einfach oder komplex?', explanation: 'Im einfachen Nebensatz steht ein Verb am Ende. Auf B1 können dort zwei oder drei Verbteile stehen.' }
+        { concept: 'Einfach oder komplex?', explanation: 'Im einfachen Nebensatz steht ein Verb am Ende. Auf B1 können dort zwei oder drei Verbteile stehen.' },
+        { concept: 'Hauptsatz gegen Nebensatz', explanation: 'Hauptsatz: Ich habe gewartet. Nebensatz: …, weil ich gewartet habe. Die Verbgruppe dreht sich um.' },
+        { concept: 'Perfekt gegen Modalverb', explanation: 'Perfekt: …, weil ich gewartet habe (Partizip + Hilfsverb). Modalverb: …, weil ich warten musste (Infinitiv + Modalverb).' },
+        { concept: 'Normale Regel gegen doppelten Infinitiv', explanation: 'Normal steht das Hilfsverb hinten: …, weil ich gearbeitet habe. Beim doppelten Infinitiv vorn: …, weil ich habe arbeiten müssen.' }
       ],
       quickSummary: [
         'Im Nebensatz stehen die Verben am Ende.',
+        'Das konjugierte Verb steht ganz hinten.',
         'Im Perfekt schließt das Hilfsverb den Satz.',
         'Beim Modalverb steht erst der Infinitiv, dann das Modalverb.',
-        'Im Passiv mit Modalverb: Partizip + werden + Modalverb.'
+        'Im Passiv mit Modalverb: Partizip + werden + Modalverb.',
+        'Im Plusquamperfekt: Partizip + hatte.',
+        'Die Regel gilt auch im Relativsatz.',
+        'Nur beim doppelten Infinitiv steht das Hilfsverb vorn.',
+        'Tipp: Hauptsatz schreiben, dann die Verbgruppe umdrehen.'
       ]
     },
     practice: {
-      quickChecks: [{ question: 'Korrigiere: „weil ich habe den Zug verpasst“', answer: 'weil ich den Zug verpasst habe', explanation: 'Das Hilfsverb steht ganz am Ende.' }],
-      fillInTheBlank: [{ sentence: '…, weil ich arbeiten ___. (müssen, Präteritum)', answer: 'musste', explanation: 'Das konjugierte Modalverb schließt den Nebensatz.' }],
-      multipleChoice: [{ question: 'Welcher Nebensatz ist richtig?', options: ['weil das Formular muss ausgefüllt werden', 'weil das Formular ausgefüllt werden muss', 'weil muss das Formular ausgefüllt werden'], correctIndex: 1, explanation: 'Die ganze Verbgruppe steht am Ende.' }],
-      sentenceBuild: [{ prompt: 'Nenne den Grund: Du hast den Zug verpasst. (mit „weil“)', correctAnswer: 'weil ich den Zug verpasst habe', explanation: 'Erst das Partizip, dann das Hilfsverb.' }]
+      quickChecks: [
+        { question: 'Korrigiere: „weil ich habe den Zug verpasst“', answer: 'weil ich den Zug verpasst habe', explanation: 'Das Hilfsverb steht ganz am Ende.' },
+        { question: 'Welches Verb steht im Nebensatz ganz hinten?', answer: 'Das konjugierte Verb.', explanation: 'Also das Hilfsverb oder das Modalverb.' },
+        { question: 'Perfekt im Nebensatz — welche Reihenfolge?', answer: 'Partizip, dann Hilfsverb.', explanation: '…, weil ich bezahlt habe.' },
+        { question: 'Modalverb im Nebensatz — welche Reihenfolge?', answer: 'Infinitiv, dann Modalverb.', explanation: '…, weil ich warten musste.' },
+        { question: 'Passiv mit Modalverb — welche drei Teile?', answer: 'Partizip, werden, Modalverb.', explanation: '…, weil es geprüft werden muss.' },
+        { question: 'Korrigiere: „dass er hat die Rechnung bezahlt“', answer: 'dass er die Rechnung bezahlt hat', explanation: 'Das Hilfsverb gehört ans Ende.' },
+        { question: 'Gilt die Regel auch im Relativsatz?', answer: 'Ja.', explanation: 'der Mann, der lange warten musste.' },
+        { question: 'Wo steht „hatte“ im Nebensatz?', answer: 'Am Ende.', explanation: 'nachdem ich angerufen hatte.' },
+        { question: 'Wann steht das Hilfsverb ausnahmsweise vorn?', answer: 'Beim doppelten Infinitiv.', explanation: '…, weil ich habe arbeiten müssen.' },
+        { question: 'Wo steht „nicht“ im Nebensatz?', answer: 'Vor der Verbgruppe.', explanation: '…, dass sie nicht kommen kann.' },
+        { question: 'Was ist der schnellste Trick beim Schreiben?', answer: 'Hauptsatz bilden, dann die Verbgruppe umdrehen.', explanation: 'Ich habe gewartet → weil ich gewartet habe.' },
+        { question: 'Wie liest du einen langen Nebensatz?', answer: 'Zuerst die Verbgruppe am Ende suchen.', explanation: 'Dann wird der Rest klar.' }
+      ],
+      fillInTheBlank: [
+        { sentence: '…, weil ich arbeiten ___. (müssen, Präteritum)', answer: 'musste', explanation: 'Das konjugierte Modalverb schließt den Nebensatz.' },
+        { sentence: 'Es tut mir leid, dass ich den Termin verpasst ___. (haben)', answer: 'habe', explanation: 'Das Hilfsverb steht ganz am Ende.' },
+        { sentence: 'Sie fragt, ob der Antrag schon geprüft ___. (werden, Präsens)', answer: 'wird', explanation: 'Im Passiv steht erst das Partizip, dann „wird“.' },
+        { sentence: 'Ich bin unsicher, ob das Formular ausgefüllt werden ___. (müssen)', answer: 'muss', explanation: 'Das Modalverb steht ganz hinten.' },
+        { sentence: 'Nachdem ich das Formular abgeschickt ___, kam die Antwort. (haben, Plusquamperfekt)', answer: 'hatte', explanation: 'Auch im Plusquamperfekt schließt das Hilfsverb.' },
+        { sentence: 'Das ist der Kollege, der mir gestern geholfen ___. (haben)', answer: 'hat', explanation: 'Der Relativsatz folgt derselben Regel.' },
+        { sentence: 'Ich kenne niemanden, der so lange warten ___. (müssen, Präteritum)', answer: 'musste', explanation: 'Infinitiv plus Modalverb am Ende.' },
+        { sentence: 'Sie sagt, dass sie heute nicht kommen ___. (können)', answer: 'kann', explanation: '„nicht“ steht vor der Verbgruppe.' },
+        { sentence: 'Ich schreibe Ihnen, weil ich meinen Termin verschieben ___. (müssen)', answer: 'muss', explanation: 'Typischer Satz aus einer E-Mail.' },
+        { sentence: 'Wir warten, bis das Paket geliefert worden ___. (sein)', answer: 'ist', explanation: 'Passiv Perfekt: geliefert — worden — ist.' },
+        { sentence: 'Er erklärte, dass die Rechnung sofort bezahlt werden ___. (müssen, Präteritum)', answer: 'musste', explanation: 'Vier Teile, das Modalverb schließt.' },
+        { sentence: 'Ich bin sicher, dass die Wohnung bald vermietet ___. (werden)', answer: 'wird', explanation: 'Passiv Präsens im Nebensatz.' },
+        { sentence: 'Ich weiß nicht, ob ich früher ___ anrufen sollen. (haben, Konjunktiv II)', answer: 'hätte', explanation: 'Beim doppelten Infinitiv steht das Hilfsverb vorn.' },
+        { sentence: 'Er sagt, dass er den Brief noch nicht gelesen ___. (haben)', answer: 'hat', explanation: 'Partizip plus Hilfsverb.' }
+      ],
+      multipleChoice: [
+        { question: 'Welcher Nebensatz ist richtig?', options: ['weil das Formular muss ausgefüllt werden', 'weil das Formular ausgefüllt werden muss', 'weil muss das Formular ausgefüllt werden'], correctIndex: 1, explanation: 'Die ganze Verbgruppe steht am Ende.' },
+        { question: 'Welches Verb steht im Nebensatz ganz hinten?', options: ['das konjugierte Verb', 'der Infinitiv', 'das Partizip'], correctIndex: 0, explanation: 'Alle anderen Verbteile stehen davor.' },
+        { question: 'Welcher Satz mit „dass“ ist richtig?', options: ['dass er hat die Rechnung bezahlt', 'dass er die Rechnung bezahlt hat', 'dass hat er die Rechnung bezahlt'], correctIndex: 1, explanation: 'Erst das Partizip, dann das Hilfsverb.' },
+        { question: 'Welcher Satz mit Modalverb ist richtig?', options: ['weil sie musste arbeiten', 'weil sie arbeiten musste', 'weil arbeiten sie musste'], correctIndex: 1, explanation: 'Infinitiv plus Modalverb.' },
+        { question: 'Welche Reihenfolge gilt im Passiv mit Modalverb?', options: ['werden + Partizip + Modalverb', 'Partizip + werden + Modalverb', 'Modalverb + Partizip + werden'], correctIndex: 1, explanation: 'geprüft — werden — muss.' },
+        { question: 'Welcher Satz im Plusquamperfekt ist richtig?', options: ['nachdem ich hatte angerufen', 'nachdem ich angerufen hatte', 'nachdem hatte ich angerufen'], correctIndex: 1, explanation: '„hatte“ steht ganz am Ende.' },
+        { question: 'Welcher Relativsatz ist richtig?', options: ['der Mann, der musste lange warten', 'der Mann, der lange warten musste', 'der Mann, der lange musste warten'], correctIndex: 1, explanation: 'Auch der Relativsatz ist ein Nebensatz.' },
+        { question: 'Wo steht „nicht“ im Nebensatz?', options: ['vor der Verbgruppe', 'nach der Verbgruppe', 'direkt nach „dass“'], correctIndex: 0, explanation: '…, dass sie nicht kommen kann.' },
+        { question: 'Wann steht das Hilfsverb ausnahmsweise vorn?', options: ['im Passiv', 'beim doppelten Infinitiv', 'im Relativsatz'], correctIndex: 1, explanation: '…, weil ich habe arbeiten müssen.' },
+        { question: 'Welcher Passivsatz im Nebensatz ist richtig?', options: ['ob der Antrag wird geprüft', 'ob der Antrag geprüft wird', 'ob geprüft der Antrag wird'], correctIndex: 1, explanation: 'Partizip plus „wird“.' },
+        { question: 'Wie wird „Ich habe gewartet“ zum Nebensatz?', options: ['weil ich habe gewartet', 'weil ich gewartet habe', 'weil habe ich gewartet'], correctIndex: 1, explanation: 'Die Verbgruppe dreht sich um.' },
+        { question: 'Welcher Satz im Passiv Perfekt ist richtig?', options: ['bis das Paket ist geliefert worden', 'bis das Paket geliefert worden ist', 'bis geliefert das Paket worden ist'], correctIndex: 1, explanation: 'geliefert — worden — ist.' },
+        { question: 'Welcher Satz aus einer E-Mail ist richtig?', options: [
+            'Ich schreibe Ihnen, weil ich muss meinen Termin verschieben.',
+            'Ich schreibe Ihnen, weil ich meinen Termin verschieben muss.',
+            'Ich schreibe Ihnen, weil meinen Termin ich verschieben muss.'
+          ], correctIndex: 1, explanation: 'Infinitiv plus Modalverb am Ende.' },
+        { question: 'Welcher Satz mit Konjunktiv II ist richtig?', options: [
+            'ob ich früher anrufen sollen hätte',
+            'ob ich hätte früher anrufen sollen',
+            'ob ich früher hätte anrufen sollen müssen'
+          ], correctIndex: 1, explanation: 'Beim doppelten Infinitiv steht „hätte“ vorn.' }
+      ],
+      sentenceBuild: [
+        { prompt: 'Nenne den Grund: Du hast den Zug verpasst. (mit „weil“)', correctAnswer: 'weil ich den Zug verpasst habe', explanation: 'Erst das Partizip, dann das Hilfsverb.' },
+        { prompt: 'Sag es mit „dass“: Du hast die Rechnung bezahlt.', correctAnswer: 'dass ich die Rechnung bezahlt habe', explanation: 'Das Hilfsverb schließt den Nebensatz.' },
+        { prompt: 'Nenne den Grund: Du musstest arbeiten. (mit „weil“)', correctAnswer: 'weil ich arbeiten musste', explanation: 'Infinitiv plus Modalverb.' },
+        { prompt: 'Sag es im Passiv mit „ob“: Wird der Antrag geprüft?', correctAnswer: 'ob der Antrag geprüft wird', explanation: 'Partizip plus „wird“.' },
+        { prompt: 'Sag es mit „weil“: Das Formular muss ausgefüllt werden.', correctAnswer: 'weil das Formular ausgefüllt werden muss', explanation: 'Partizip — werden — Modalverb.' },
+        { prompt: 'Sag es mit „nachdem“: Du hattest angerufen.', correctAnswer: 'nachdem ich angerufen hatte', explanation: '„hatte“ steht ganz am Ende.' },
+        { prompt: 'Bau den Relativsatz: Der Kollege hat mir geholfen.', correctAnswer: 'der Kollege, der mir geholfen hat', explanation: 'Auch hier steht das Hilfsverb hinten.' },
+        { prompt: 'Sag es mit „dass“: Sie kann nicht kommen.', correctAnswer: 'dass sie nicht kommen kann', explanation: '„nicht“ steht vor der Verbgruppe.' },
+        { prompt: 'Schreib den Grund für eine E-Mail: Du musst deinen Termin verschieben.', correctAnswer: 'weil ich meinen Termin verschieben muss', explanation: 'Infinitiv plus Modalverb.' }
+      ]
     },
     reviewCards: [
       { front: 'Perfekt im Nebensatz', back: '…, weil ich bezahlt habe.' },
-      { front: 'Passiv mit Modalverb im Nebensatz', back: '…, weil es bezahlt werden muss.' }
+      { front: 'Passiv mit Modalverb im Nebensatz', back: '…, weil es bezahlt werden muss.' },
+      { front: 'Die goldene Regel', back: 'Das konjugierte Verb steht ganz hinten.' },
+      { front: 'Modalverb im Nebensatz', back: 'Erst der Infinitiv, dann das Modalverb: weil ich warten musste.' },
+      { front: 'Passiv im Nebensatz', back: '…, ob der Antrag geprüft wird.' },
+      { front: 'Plusquamperfekt', back: '…, nachdem ich angerufen hatte.' },
+      { front: 'Relativsatz', back: 'Gleiche Regel: der Mann, der warten musste.' },
+      { front: 'Passiv Perfekt', back: '…, bis das Paket geliefert worden ist.' },
+      { front: 'Wo steht „nicht“?', back: 'Vor der Verbgruppe: …, dass sie nicht kommen kann.' },
+      { front: 'Doppelter Infinitiv', back: 'Ausnahme — das Hilfsverb steht vorn: weil ich habe arbeiten müssen.' },
+      { front: 'Trick fürs Schreiben', back: 'Hauptsatz bilden, dann die Verbgruppe umdrehen.' },
+      { front: 'Trick fürs Lesen', back: 'Zuerst die Verbgruppe am Ende suchen.' }
     ],
-    relatedTopics: ['b1-double-infinitive-basics', 'b1-passive-with-modals']
+    relatedTopics: [
+      'b1-double-infinitive-basics',
+      'b1-passive-with-modals',
+      'b1-sentence-brackets-advanced',
+      'b1-a2-subordinate-clause-review'
+    ]
   }),
   createB1Topic({
     id: 'b1-connector-effects',
@@ -3631,33 +4014,61 @@ export const b1GrammarPart2: GrammarTopic[] = [
     shortDescription: 'Drei Gruppen von Konnektoren — und jede stellt das Verb anders.',
     whyItMatters: 'Wenn du einen Konnektor wählst, wählst du immer auch eine Wortstellung.',
     difficulty: 'hard',
-    estimatedMinutes: 28,
+    estimatedMinutes: 36,
     prerequisites: ['a2-coordinate-connectors', 'a2-adverbial-connectors', 'b1-a2-subordinate-clause-review'],
-    tags: ['connectors', 'word order', 'sentence structure'],
+    tags: ['connectors', 'word order', 'sentence structure', 'Konnektoren'],
     lesson: {
       overview: 'Die deutschen Konnektoren bilden drei Gruppen. Jede Gruppe wirkt anders auf das Verb.',
       coreRule: 'Gruppe 1 ändert nichts. Gruppe 2 schickt das Verb ans Ende. Gruppe 3 steht auf Position 1 — danach kommt sofort das Verb.',
       detailedExplanation: [
+        'Konnektoren verbinden zwei Aussagen. Aber sie tun noch etwas: Sie bestimmen die Wortstellung.',
+        'Deshalb reicht es nicht, die Bedeutung zu lernen. Du musst auch die Gruppe kennen.',
         'Gruppe 1 (Hauptsatz + Hauptsatz): und, aber, oder, denn, sondern. Das Verb bleibt auf Position 2.',
-        'Gruppe 2 (Nebensatz): weil, dass, wenn, obwohl, damit, nachdem. Das Verb geht ans ENDE.',
-        'Gruppe 3 (Adverbien): deshalb, trotzdem, danach, außerdem, allerdings. Sie stehen auf Position 1 — danach kommt das Verb.',
+        'Diese fünf stehen auf „Position 0“ — sie zählen nicht mit. Danach folgt ein ganz normaler Hauptsatz.',
+        'Merkhilfe für Gruppe 1: ADUSO — aber, denn, und, sondern, oder.',
+        'Gruppe 2 (Nebensatz): weil, dass, wenn, obwohl, damit, nachdem, bevor, während, ob. Das Verb geht ans ENDE.',
+        'Gruppe 2 hat den größten Effekt. Der ganze Satz wird zum Nebensatz.',
+        'Ein Nebensatz kann auch vorn stehen: Weil ich krank bin, bleibe ich zu Hause. Dann folgt sofort das Verb des Hauptsatzes.',
+        'Gruppe 3 (Adverbien): deshalb, deswegen, trotzdem, danach, außerdem, allerdings, sonst, dann.',
+        'Diese Wörter sind selbst ein Satzglied. Sie besetzen Position 1 — danach kommt das Verb.',
+        'Falsch ist also „Trotzdem ich gehe“. Richtig ist „Trotzdem gehe ich“.',
+        'Gruppe 3 kann auch im Mittelfeld stehen: Ich gehe trotzdem zur Arbeit. Das ist neutraler.',
         'Die Bedeutung kann gleich sein, die Grammatik ist es nicht: denn und weil; aber und trotzdem.',
+        'Grund: denn (G1), weil (G2), deshalb (G3). Alle drei nennen einen Grund oder eine Folge.',
+        'Gegensatz: aber (G1), obwohl (G2), trotzdem (G3). Alle drei zeigen einen Kontrast.',
+        'Zeit: dann (G3), nachdem (G2), danach (G3). Auch hier gibt es alle Gruppen.',
+        'Ein wichtiger Unterschied: „obwohl“ steht im Nebensatz mit dem Kontrast. „trotzdem“ steht im Hauptsatz mit der Überraschung.',
+        'Obwohl ich krank bin, gehe ich zur Arbeit. = Ich bin krank. Trotzdem gehe ich zur Arbeit.',
+        'Vor „und“ und „oder“ steht oft kein Komma. Vor „aber“, „denn“ und „sondern“ steht ein Komma.',
+        'Vor jedem Nebensatz aus Gruppe 2 steht immer ein Komma.',
         'Wenn du diese drei Gruppen sicher kannst, wird dein Schreiben auf B1 sofort besser.'
       ],
       structurePatterns: [
         '…, denn ich bin krank. (Gruppe 1)',
         '…, weil ich krank bin. (Gruppe 2)',
         'Trotzdem gehe ich zur Arbeit. (Gruppe 3)',
-        'Ich bin krank, aber ich gehe zur Arbeit. (Gruppe 1)'
+        'Ich bin krank, aber ich gehe zur Arbeit. (Gruppe 1)',
+        'Weil ich krank bin, bleibe ich zu Hause. (Gruppe 2 vorn)',
+        'Ich gehe trotzdem zur Arbeit. (Gruppe 3 im Mittelfeld)',
+        'Obwohl ich müde bin, lerne ich weiter. (Gruppe 2, Kontrast)',
+        'Der Zug fiel aus. Deshalb kam ich zu spät. (Gruppe 3, Folge)'
       ],
       memoryTips: [
         'Der Konnektor entscheidet auch über die Wortstellung.',
-        'Lerne die Konnektoren immer in ihrer Gruppe.'
+        'Lerne die Konnektoren immer in ihrer Gruppe.',
+        'ADUSO — aber, denn, und, sondern, oder: diese fünf ändern nichts.',
+        'Gruppe 2 endet auf einem Verb. Gruppe 3 beginnt mit einem Verb.',
+        'Frag dich: Steht danach das Subjekt oder das Verb?',
+        'Gleicher Sinn, andere Gruppe: denn — weil — deshalb.'
       ],
       commonMistakes: [
         { mistake: 'Nach „denn“ das Verb ans Ende stellen.', whyWrong: '„denn“ gehört zu Gruppe 1 — das Verb bleibt auf Position 2.', correctForm: '…, denn ich bin krank.' },
         { mistake: 'Nach „weil“ die Wortstellung des Hauptsatzes benutzen.', whyWrong: '„weil“ gehört zu Gruppe 2 — das Verb geht ans Ende.', correctForm: '…, weil ich krank bin.' },
-        { mistake: 'Nach „trotzdem“ das Subjekt zuerst stellen.', whyWrong: '„trotzdem“ steht auf Position 1 — danach kommt sofort das Verb.', correctForm: 'Trotzdem gehe ich.' }
+        { mistake: 'Nach „trotzdem“ das Subjekt zuerst stellen.', whyWrong: '„trotzdem“ steht auf Position 1 — danach kommt sofort das Verb.', correctForm: 'Trotzdem gehe ich.' },
+        { mistake: '„Deshalb ich kam zu spät.“', whyWrong: 'Auch „deshalb“ besetzt Position 1.', correctForm: 'Deshalb kam ich zu spät.' },
+        { mistake: '„Obwohl ich bin müde, lerne ich weiter.“', whyWrong: '„obwohl“ ist Gruppe 2 — das Verb geht ans Ende.', correctForm: 'Obwohl ich müde bin, lerne ich weiter.' },
+        { mistake: 'Nach einem Nebensatz vorn das Subjekt zuerst stellen.', whyWrong: 'Der Nebensatz ist Position 1 — danach kommt das Verb.', correctForm: 'Weil ich krank bin, bleibe ich zu Hause.' },
+        { mistake: '„obwohl“ und „trotzdem“ im selben Satz benutzen.', whyWrong: 'Beide zeigen denselben Kontrast — einer reicht.', correctForm: 'Obwohl ich krank bin, gehe ich zur Arbeit.' }
       ],
       examples: [
         { german: 'Ich bleibe zu Hause, denn ich bin krank.', english: 'Nach „denn“ bleibt das Verb auf Position 2.', breakdown: 'Gruppe 1.' },
@@ -3665,28 +4076,125 @@ export const b1GrammarPart2: GrammarTopic[] = [
         { german: 'Ich bin krank, aber ich gehe zur Arbeit.', english: 'Nach „aber“ bleibt das Verb auf Position 2.', breakdown: 'Gruppe 1.' },
         { german: 'Ich bin krank. Trotzdem gehe ich zur Arbeit.', english: '„Trotzdem“ ist Position 1 — danach kommt „gehe“.', breakdown: 'Gruppe 3.' },
         { german: 'Der Zug fiel aus. Deshalb kam ich zu spät.', english: '„Deshalb“ ist Position 1 — danach kommt „kam“.', breakdown: 'Gruppe 3.' },
-        { german: 'Nachdem ich angerufen hatte, bekam ich einen neuen Termin.', english: 'Nach „nachdem“ steht das Verb am Ende.', breakdown: 'Gruppe 2.' }
+        { german: 'Nachdem ich angerufen hatte, bekam ich einen neuen Termin.', english: 'Nach „nachdem“ steht das Verb am Ende.', breakdown: 'Gruppe 2.' },
+        { german: 'Weil ich krank bin, bleibe ich heute zu Hause.', english: 'Der Nebensatz ist Position 1 — danach kommt „bleibe“.', breakdown: 'Gruppe 2 vorn.' },
+        { german: 'Ich gehe trotzdem zur Arbeit.', english: '„trotzdem“ kann auch im Mittelfeld stehen.', breakdown: 'Gruppe 3, neutrale Stellung.' },
+        { german: 'Obwohl ich müde bin, lerne ich noch eine Stunde.', english: 'Der Kontrast steht im Nebensatz.', breakdown: 'Gruppe 2, Kontrast.' },
+        { german: 'Ich habe keine Zeit, sondern ich muss arbeiten.', english: '„sondern“ gehört zu ADUSO — das Verb bleibt auf Position 2.', breakdown: 'Gruppe 1.' },
+        { german: 'Ich rufe an, damit wir einen Termin finden.', english: '„damit“ nennt das Ziel und schickt das Verb ans Ende.', breakdown: 'Gruppe 2, Ziel.' },
+        { german: 'Bevor ich einkaufe, schreibe ich eine Liste.', english: 'Auch „bevor“ ist Gruppe 2.', breakdown: 'Gruppe 2 vorn.' },
+        { german: 'Der Kurs ist teuer. Außerdem ist er sehr früh.', english: '„Außerdem“ besetzt Position 1.', breakdown: 'Gruppe 3, Ergänzung.' },
+        { german: 'Ich muss jetzt gehen, sonst verpasse ich den Bus.', english: '„sonst“ nennt die Folge und steht auf Position 1.', breakdown: 'Gruppe 3, Warnung.' },
+        { german: 'Das Zimmer ist schön. Allerdings ist die Miete hoch.', english: '„Allerdings“ schränkt ein und besetzt Position 1.', breakdown: 'Gruppe 3, Einschränkung.' },
+        { german: 'Ich lerne jeden Tag, damit ich die Prüfung bestehe.', english: 'Nach „damit“ steht „bestehe“ am Ende.', breakdown: 'Gruppe 2, Ziel.' },
+        { german: 'Wir essen zuerst, und danach gehen wir spazieren.', english: '„und“ ändert nichts, „danach“ besetzt Position 1.', breakdown: 'Gruppe 1 plus Gruppe 3.' },
+        { german: 'Ich weiß nicht, ob der Kurs noch frei ist.', english: '„ob“ ist Gruppe 2 — „ist“ steht am Ende.', breakdown: 'Gruppe 2, indirekte Frage.' }
       ],
       comparisons: [
-        { concept: 'Gleiche Bedeutung, andere Grammatik', explanation: '„denn“ und „weil“ nennen beide einen Grund — aber die Wortstellung ist verschieden.' }
+        { concept: 'Gleiche Bedeutung, andere Grammatik', explanation: '„denn“ und „weil“ nennen beide einen Grund — aber die Wortstellung ist verschieden.' },
+        { concept: 'Grund in drei Gruppen', explanation: 'denn ich bin krank (G1) — weil ich krank bin (G2) — deshalb bleibe ich zu Hause (G3).' },
+        { concept: 'Gegensatz in drei Gruppen', explanation: 'aber ich gehe zur Arbeit (G1) — obwohl ich krank bin (G2) — trotzdem gehe ich (G3).' },
+        { concept: '„obwohl“ oder „trotzdem“?', explanation: '„obwohl“ steht beim Problem, „trotzdem“ bei der Überraschung. Benutze nur eins von beiden.' },
+        { concept: 'Position 1 oder Mittelfeld?', explanation: 'Trotzdem gehe ich zur Arbeit betont stark. Ich gehe trotzdem zur Arbeit klingt neutraler.' }
       ],
       quickSummary: [
         'Gruppe 1 (und, aber, denn): Verb bleibt auf Position 2.',
         'Gruppe 2 (weil, dass, wenn): Verb geht ans Ende.',
         'Gruppe 3 (deshalb, trotzdem): Konnektor auf Position 1, dann das Verb.',
+        'ADUSO ist die Merkhilfe für Gruppe 1.',
+        'Ein Nebensatz vorn ist Position 1 — danach kommt das Verb.',
+        'Gruppe 3 kann auch im Mittelfeld stehen.',
+        'Vor jedem Nebensatz steht ein Komma.',
+        'Benutze „obwohl“ und „trotzdem“ nie zusammen.',
         'Lerne Bedeutung und Grammatik immer zusammen.'
       ]
     },
     practice: {
-      quickChecks: [{ question: 'Welcher Konnektor schickt das Verb ans Ende: denn oder weil?', answer: 'weil', explanation: '„weil“ leitet einen Nebensatz ein.' }],
-      fillInTheBlank: [{ sentence: 'Ich bin krank. Trotzdem ___ ich zur Arbeit. (gehen)', answer: 'gehe', explanation: 'Nach „Trotzdem“ kommt sofort das Verb.' }],
-      multipleChoice: [{ question: 'Welcher Satz ist richtig?', options: ['Ich bleibe, denn ich krank bin.', 'Ich bleibe, weil ich krank bin.', 'Ich bleibe, weil bin ich krank.'], correctIndex: 1, explanation: 'Nach „weil“ steht „bin“ am Ende.' }],
-      sentenceBuild: [{ prompt: 'Sag: Du bist krank. Die Folge: Du bleibst zu Hause. (mit „deshalb“)', correctAnswer: 'Ich bin krank, deshalb bleibe ich zu Hause.', explanation: 'Nach „deshalb“ kommt sofort das Verb.' }]
+      quickChecks: [
+        { question: 'Welcher Konnektor schickt das Verb ans Ende: denn oder weil?', answer: 'weil', explanation: '„weil“ leitet einen Nebensatz ein.' },
+        { question: 'Was bedeutet ADUSO?', answer: 'aber, denn, und, sondern, oder', explanation: 'Das sind die Konnektoren aus Gruppe 1.' },
+        { question: 'Was macht Gruppe 1 mit dem Verb?', answer: 'Nichts — es bleibt auf Position 2.', explanation: 'Ich bleibe zu Hause, denn ich bin krank.' },
+        { question: 'Was macht Gruppe 2 mit dem Verb?', answer: 'Es geht ans Ende.', explanation: '…, weil ich krank bin.' },
+        { question: 'Was kommt nach einem Konnektor aus Gruppe 3?', answer: 'Das Verb.', explanation: 'Trotzdem gehe ich zur Arbeit.' },
+        { question: 'Korrigiere: „Trotzdem ich gehe zur Arbeit.“', answer: 'Trotzdem gehe ich zur Arbeit.', explanation: '„trotzdem“ besetzt Position 1.' },
+        { question: 'Zu welcher Gruppe gehört „obwohl“?', answer: 'Gruppe 2.', explanation: 'Obwohl ich müde bin, lerne ich weiter.' },
+        { question: 'Zu welcher Gruppe gehört „deshalb“?', answer: 'Gruppe 3.', explanation: 'Deshalb kam ich zu spät.' },
+        { question: 'Was folgt auf einen Nebensatz auf Position 1?', answer: 'Das Verb des Hauptsatzes.', explanation: 'Weil ich krank bin, bleibe ich zu Hause.' },
+        { question: 'Darfst du „obwohl“ und „trotzdem“ zusammen benutzen?', answer: 'Nein.', explanation: 'Beide zeigen denselben Kontrast.' },
+        { question: 'Wo steht bei Gruppe 2 immer ein Komma?', answer: 'Vor dem Nebensatz.', explanation: 'Ich bleibe zu Hause, weil ich krank bin.' },
+        { question: 'Kann „trotzdem“ auch im Mittelfeld stehen?', answer: 'Ja.', explanation: 'Ich gehe trotzdem zur Arbeit.' }
+      ],
+      fillInTheBlank: [
+        { sentence: 'Ich bin krank. Trotzdem ___ ich zur Arbeit. (gehen)', answer: 'gehe', explanation: 'Nach „Trotzdem“ kommt sofort das Verb.' },
+        { sentence: 'Ich bleibe zu Hause, denn ich ___ krank. (sein)', answer: 'bin', explanation: 'Nach „denn“ bleibt das Verb auf Position 2.' },
+        { sentence: 'Ich bleibe zu Hause, weil ich krank ___. (sein)', answer: 'bin', explanation: 'Nach „weil“ steht das Verb am Ende.' },
+        { sentence: 'Der Zug fiel aus. Deshalb ___ ich zu spät. (kommen, Präteritum)', answer: 'kam', explanation: '„Deshalb“ besetzt Position 1.' },
+        { sentence: 'Weil ich krank bin, ___ ich heute zu Hause. (bleiben)', answer: 'bleibe', explanation: 'Der Nebensatz ist Position 1.' },
+        { sentence: 'Obwohl ich müde ___, lerne ich weiter. (sein)', answer: 'bin', explanation: '„obwohl“ schickt das Verb ans Ende.' },
+        { sentence: 'Ich rufe an, ___ wir einen Termin finden. (Ziel)', answer: 'damit', explanation: '„damit“ nennt das Ziel und ist Gruppe 2.' },
+        { sentence: 'Ich muss jetzt gehen, ___ verpasse ich den Bus. (Folge)', answer: 'sonst', explanation: '„sonst“ ist Gruppe 3.' },
+        { sentence: 'Der Kurs ist teuer. ___ ist er sehr früh. (Ergänzung)', answer: 'Außerdem', explanation: 'Position 1, danach das Verb.' },
+        { sentence: 'Ich habe keine Zeit, ___ ich muss arbeiten. (Korrektur)', answer: 'sondern', explanation: '„sondern“ gehört zu ADUSO.' },
+        { sentence: 'Ich weiß nicht, ob der Kurs noch frei ___. (sein)', answer: 'ist', explanation: '„ob“ ist Gruppe 2.' },
+        { sentence: '___ ich einkaufe, schreibe ich eine Liste. (Zeit, vorher)', answer: 'Bevor', explanation: '„bevor“ ist Gruppe 2.' },
+        { sentence: 'Das Zimmer ist schön. ___ ist die Miete hoch. (Einschränkung)', answer: 'Allerdings', explanation: 'Position 1, danach das Verb.' },
+        { sentence: 'Wir essen zuerst, und danach ___ wir spazieren. (gehen)', answer: 'gehen', explanation: '„danach“ besetzt Position 1.' }
+      ],
+      multipleChoice: [
+        { question: 'Welcher Satz mit „weil“ ist richtig?', options: ['Ich bleibe, denn ich krank bin.', 'Ich bleibe, weil ich krank bin.', 'Ich bleibe, weil bin ich krank.'], correctIndex: 1, explanation: 'Nach „weil“ steht „bin“ am Ende.' },
+        { question: 'Was macht Gruppe 1 mit dem Verb?', options: ['schickt es ans Ende', 'lässt es auf Position 2', 'stellt es auf Position 1'], correctIndex: 1, explanation: 'ADUSO ändert nichts.' },
+        { question: 'Welcher Satz mit „trotzdem“ ist richtig?', options: ['Trotzdem ich gehe zur Arbeit.', 'Trotzdem gehe ich zur Arbeit.', 'Trotzdem zur Arbeit ich gehe.'], correctIndex: 1, explanation: '„trotzdem“ besetzt Position 1.' },
+        { question: 'Welcher Satz mit „denn“ ist richtig?', options: ['Ich bleibe zu Hause, denn ich bin krank.', 'Ich bleibe zu Hause, denn ich krank bin.', 'Ich bleibe zu Hause, denn bin ich krank.'], correctIndex: 0, explanation: '„denn“ ist Gruppe 1.' },
+        { question: 'Zu welcher Gruppe gehört „obwohl“?', options: ['Gruppe 1', 'Gruppe 2', 'Gruppe 3'], correctIndex: 1, explanation: 'Das Verb geht ans Ende.' },
+        { question: 'Zu welcher Gruppe gehört „deshalb“?', options: ['Gruppe 1', 'Gruppe 2', 'Gruppe 3'], correctIndex: 2, explanation: 'Es besetzt Position 1.' },
+        { question: 'Welcher Satz mit einem Nebensatz vorn ist richtig?', options: ['Weil ich krank bin, ich bleibe zu Hause.', 'Weil ich krank bin, bleibe ich zu Hause.', 'Weil ich bin krank, bleibe ich zu Hause.'], correctIndex: 1, explanation: 'Der Nebensatz ist Position 1.' },
+        { question: 'Welcher Satz mit „obwohl“ ist richtig?', options: ['Obwohl ich bin müde, lerne ich weiter.', 'Obwohl ich müde bin, lerne ich weiter.', 'Obwohl bin ich müde, lerne ich weiter.'], correctIndex: 1, explanation: 'Gruppe 2 schickt das Verb ans Ende.' },
+        { question: 'Welche Verbindung ist doppelt gemoppelt?', options: [
+            'Obwohl ich krank bin, gehe ich zur Arbeit.',
+            'Obwohl ich krank bin, gehe ich trotzdem zur Arbeit.',
+            'Ich bin krank. Trotzdem gehe ich zur Arbeit.'
+          ], correctIndex: 1, explanation: '„obwohl“ und „trotzdem“ sagen dasselbe.' },
+        { question: 'Welcher Satz mit „damit“ ist richtig?', options: ['Ich rufe an, damit wir finden einen Termin.', 'Ich rufe an, damit wir einen Termin finden.', 'Ich rufe an, damit finden wir einen Termin.'], correctIndex: 1, explanation: '„damit“ ist Gruppe 2.' },
+        { question: 'Wofür steht ADUSO?', options: [
+            'aber, denn, und, sondern, oder',
+            'als, dass, um, so, ob',
+            'aber, danach, und, sonst, obwohl'
+          ], correctIndex: 0, explanation: 'Die fünf Konnektoren aus Gruppe 1.' },
+        { question: 'Welcher Satz mit „sonst“ ist richtig?', options: ['Ich muss gehen, sonst ich verpasse den Bus.', 'Ich muss gehen, sonst verpasse ich den Bus.', 'Ich muss gehen, sonst den Bus ich verpasse.'], correctIndex: 1, explanation: '„sonst“ ist Gruppe 3.' },
+        { question: 'Wo kann „trotzdem“ noch stehen?', options: ['im Mittelfeld', 'am Satzende', 'direkt vor dem Komma'], correctIndex: 0, explanation: 'Ich gehe trotzdem zur Arbeit.' },
+        { question: 'Welcher Satz mit „ob“ ist richtig?', options: ['Ich weiß nicht, ob ist der Kurs frei.', 'Ich weiß nicht, ob der Kurs frei ist.', 'Ich weiß nicht, ob der Kurs ist frei.'], correctIndex: 1, explanation: '„ob“ ist Gruppe 2.' }
+      ],
+      sentenceBuild: [
+        { prompt: 'Sag: Du bist krank. Die Folge: Du bleibst zu Hause. (mit „deshalb“)', correctAnswer: 'Ich bin krank, deshalb bleibe ich zu Hause.', explanation: 'Nach „deshalb“ kommt sofort das Verb.' },
+        { prompt: 'Nenne den Grund mit „weil“: Du bleibst zu Hause. Du bist krank.', correctAnswer: 'Ich bleibe zu Hause, weil ich krank bin.', explanation: 'Gruppe 2 schickt das Verb ans Ende.' },
+        { prompt: 'Nenne den Grund mit „denn“: Du bleibst zu Hause. Du bist krank.', correctAnswer: 'Ich bleibe zu Hause, denn ich bin krank.', explanation: 'Gruppe 1 ändert nichts.' },
+        { prompt: 'Stell den Nebensatz nach vorn: Ich bleibe zu Hause, weil ich krank bin.', correctAnswer: 'Weil ich krank bin, bleibe ich zu Hause.', explanation: 'Der Nebensatz ist Position 1.' },
+        { prompt: 'Sag es mit „obwohl“: Du bist müde. Du lernst weiter.', correctAnswer: 'Obwohl ich müde bin, lerne ich weiter.', explanation: 'Der Kontrast steht im Nebensatz.' },
+        { prompt: 'Sag es mit „trotzdem“: Du bist krank. Du gehst zur Arbeit.', correctAnswer: 'Ich bin krank, trotzdem gehe ich zur Arbeit.', explanation: 'Nach „trotzdem“ kommt das Verb.' },
+        { prompt: 'Nenne das Ziel mit „damit“: Du rufst an. Ihr findet einen Termin.', correctAnswer: 'Ich rufe an, damit wir einen Termin finden.', explanation: '„damit“ ist Gruppe 2.' },
+        { prompt: 'Sag es mit „sonst“: Du musst jetzt gehen. Du verpasst den Bus.', correctAnswer: 'Ich muss jetzt gehen, sonst verpasse ich den Bus.', explanation: '„sonst“ besetzt Position 1.' },
+        { prompt: 'Sag es mit „bevor“: Du schreibst eine Liste. Danach kaufst du ein.', correctAnswer: 'Bevor ich einkaufe, schreibe ich eine Liste.', explanation: 'Der Nebensatz steht vorn.' }
+      ]
     },
     reviewCards: [
       { front: '„denn“ oder „weil“?', back: 'denn ich bin krank / weil ich krank bin' },
-      { front: 'Wortstellung nach „trotzdem“', back: 'Trotzdem gehe ich …' }
+      { front: 'Wortstellung nach „trotzdem“', back: 'Trotzdem gehe ich …' },
+      { front: 'ADUSO', back: 'aber, denn, und, sondern, oder — Gruppe 1, Verb bleibt auf Position 2.' },
+      { front: 'Gruppe 2', back: 'weil, dass, wenn, obwohl, damit, ob — Verb ans Ende.' },
+      { front: 'Gruppe 3', back: 'deshalb, trotzdem, außerdem, sonst — Position 1, dann das Verb.' },
+      { front: 'Nebensatz vorn', back: 'Weil ich krank bin, bleibe ich zu Hause.' },
+      { front: 'Grund in drei Gruppen', back: 'denn (G1) — weil (G2) — deshalb (G3)' },
+      { front: 'Gegensatz in drei Gruppen', back: 'aber (G1) — obwohl (G2) — trotzdem (G3)' },
+      { front: '„obwohl“ plus „trotzdem“', back: 'Nie zusammen — einer reicht.' },
+      { front: 'Komma', back: 'Vor jedem Nebensatz aus Gruppe 2 steht ein Komma.' },
+      { front: 'Gruppe 3 im Mittelfeld', back: 'Ich gehe trotzdem zur Arbeit. — neutraler.' },
+      { front: 'Die schnelle Frage', back: 'Kommt danach das Subjekt oder das Verb?' }
     ],
-    relatedTopics: ['b1-connectors-consequence-contrast', 'b1-subordinate-modal-perfect-order']
+    relatedTopics: [
+      'b1-connectors-consequence-contrast',
+      'b1-subordinate-modal-perfect-order',
+      'b1-a2-subordinate-clause-review',
+      'b1-tekamolo-deeper'
+    ]
   })
 ];
