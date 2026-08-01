@@ -3765,6 +3765,56 @@
         "food-drink",
         "noun"
       ]
+    },
+    {
+      "id": "food-177",
+      "german": "Weintraube",
+      "english": "grape",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VAIN-trow-be",
+      "examples": [
+        {
+          "german": "Zum Käse gab es rote Weintrauben.",
+          "english": "There were red grapes with the cheese."
+        },
+        {
+          "german": "Weintraube = die Frucht, aus der man Wein macht",
+          "english": "Weintraube = the fruit wine is made from"
+        }
+      ],
+      "gender": "die",
+      "plural": "Weintrauben",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
+    },
+    {
+      "id": "food-178",
+      "german": "Kartoffelschips",
+      "english": "crisps",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "kar-TO-fel-ships",
+      "examples": [
+        {
+          "german": "Zum Film gab es Kartoffelschips.",
+          "english": "There were crisps with the film."
+        },
+        {
+          "german": "Kartoffelschips = dünne, salzige Kartoffelscheiben",
+          "english": "Kartoffelschips = thin, salty slices of potato"
+        }
+      ],
+      "gender": "die",
+      "plural": "Kartoffelschips",
+      "tags": [
+        "topic",
+        "food-drink",
+        "noun"
+      ]
     }
   ],
   "usageNotes": [

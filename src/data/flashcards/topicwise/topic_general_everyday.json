@@ -6823,6 +6823,113 @@
         "topic",
         "general-everyday"
       ]
+    },
+    {
+      "id": "gen-312",
+      "german": "sich verirren",
+      "english": "to get lost",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh fer-IR-ren",
+      "examples": [
+        {
+          "german": "Im Wald haben wir uns völlig verirrt.",
+          "english": "We got completely lost in the forest."
+        },
+        {
+          "german": "sich verirren = den Weg nicht mehr finden",
+          "english": "sich verirren = to no longer find the way"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "verirrt sich",
+        "preterite": "verirrte sich",
+        "perfect": "hat sich verirrt"
+      }
+    },
+    {
+      "id": "gen-313",
+      "german": "obgleich",
+      "english": "although",
+      "level": "A2",
+      "partOfSpeech": "conjunction",
+      "phonetics": "op-GLAIKH",
+      "examples": [
+        {
+          "german": "Obgleich es regnete, sind wir spazieren gegangen.",
+          "english": "Although it was raining, we went for a walk."
+        },
+        {
+          "german": "obgleich = obwohl",
+          "english": "obgleich = even though"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "conjunction"
+      ]
+    },
+    {
+      "id": "gen-314",
+      "german": "wertlos",
+      "english": "worthless",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "VAYRT-lohs",
+      "examples": [
+        {
+          "german": "Ohne Unterschrift ist der Vertrag wertlos.",
+          "english": "Without a signature the contract is worthless."
+        },
+        {
+          "german": "wertlos = ohne Wert",
+          "english": "wertlos = with no value"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "gen-315",
+      "german": "Tschüs",
+      "english": "bye, see you",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "chues",
+      "examples": [
+        {
+          "german": "Tschüs, bis morgen!",
+          "english": "Bye, see you tomorrow!"
+        },
+        {
+          "german": "Tschüs = ein lockerer Abschiedsgruß",
+          "english": "Tschüs = a casual way of saying goodbye"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "general-everyday",
+        "phrase",
+        "colloquial"
+      ]
     }
   ],
   "usageNotes": [

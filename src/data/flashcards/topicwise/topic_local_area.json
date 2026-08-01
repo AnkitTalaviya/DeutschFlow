@@ -5114,6 +5114,244 @@
         "local-area",
         "verb"
       ]
+    },
+    {
+      "id": "local-234",
+      "german": "Bäcker",
+      "english": "baker, baker’s",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BE-ker",
+      "examples": [
+        {
+          "german": "Beim Bäcker hole ich jeden Morgen Brötchen.",
+          "english": "I get rolls from the baker every morning."
+        },
+        {
+          "german": "Bäcker = jemand, der Brot backt",
+          "english": "Bäcker = someone who bakes bread"
+        }
+      ],
+      "gender": "der",
+      "plural": "Bäcker",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-235",
+      "german": "Metzger",
+      "english": "butcher",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "METS-ger",
+      "examples": [
+        {
+          "german": "Der Metzger an der Ecke hat gute Wurst.",
+          "english": "The butcher on the corner has good sausage."
+        },
+        {
+          "german": "Metzger = jemand, der Fleisch verkauft",
+          "english": "Metzger = someone who sells meat"
+        }
+      ],
+      "gender": "der",
+      "plural": "Metzger",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-236",
+      "german": "Kathedrale",
+      "english": "cathedral",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ka-te-DRAH-le",
+      "examples": [
+        {
+          "german": "Die Kathedrale ist aus dem 13. Jahrhundert.",
+          "english": "The cathedral dates from the 13th century."
+        },
+        {
+          "german": "Kathedrale = eine sehr große Kirche",
+          "english": "Kathedrale = a very large church"
+        }
+      ],
+      "gender": "die",
+      "plural": "Kathedralen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-237",
+      "german": "Hauptstraße",
+      "english": "main road, high street",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWPT-shtrah-se",
+      "examples": [
+        {
+          "german": "Die Geschäfte sind alle in der Hauptstraße.",
+          "english": "The shops are all on the high street."
+        },
+        {
+          "german": "Hauptstraße = die wichtigste Straße im Ort",
+          "english": "Hauptstraße = the most important street in a place"
+        }
+      ],
+      "gender": "die",
+      "plural": "Hauptstraßen",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-238",
+      "german": "Fußweg",
+      "english": "footpath",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOOS-vayk",
+      "examples": [
+        {
+          "german": "Zum See führt ein schmaler Fußweg.",
+          "english": "A narrow footpath leads to the lake."
+        },
+        {
+          "german": "Fußweg = ein Weg nur für Fußgänger",
+          "english": "Fußweg = a path only for pedestrians"
+        }
+      ],
+      "gender": "der",
+      "plural": "Fußwege",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-239",
+      "german": "Heimfahrt",
+      "english": "journey home",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAIM-fart",
+      "examples": [
+        {
+          "german": "Auf der Heimfahrt standen wir im Stau.",
+          "english": "We were stuck in traffic on the journey home."
+        },
+        {
+          "german": "Heimfahrt = die Fahrt nach Hause",
+          "english": "Heimfahrt = the trip back home"
+        }
+      ],
+      "gender": "die",
+      "plural": "Heimfahrten",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-240",
+      "german": "Abflug",
+      "english": "departure (flight)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-flook",
+      "examples": [
+        {
+          "german": "Der Abflug verspätet sich um eine Stunde.",
+          "english": "The departure is delayed by an hour."
+        },
+        {
+          "german": "Abflug = wenn das Flugzeug startet",
+          "english": "Abflug = when the plane takes off"
+        }
+      ],
+      "gender": "der",
+      "plural": "Abflüge",
+      "tags": [
+        "topic",
+        "local-area",
+        "noun"
+      ]
+    },
+    {
+      "id": "local-241",
+      "german": "warten auf",
+      "english": "to wait for",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "VAR-ten owf",
+      "examples": [
+        {
+          "german": "Ich warte seit zwanzig Minuten auf den Bus.",
+          "english": "I have been waiting for the bus for twenty minutes."
+        },
+        {
+          "german": "warten auf = bleiben, bis jemand oder etwas kommt",
+          "english": "warten auf = to stay until someone or something comes"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "verb",
+        "accusative"
+      ],
+      "forms": {
+        "present": "wartet",
+        "preterite": "wartete",
+        "perfect": "hat gewartet"
+      }
+    },
+    {
+      "id": "local-242",
+      "german": "zusammenstoßen mit",
+      "english": "to collide with",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "tsu-ZAM-men-shtoh-sen",
+      "examples": [
+        {
+          "german": "Das Auto ist mit einem Fahrrad zusammengestoßen.",
+          "english": "The car collided with a bicycle."
+        },
+        {
+          "german": "zusammenstoßen mit = gegen etwas fahren oder laufen",
+          "english": "zusammenstoßen mit = to crash into something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "local-area",
+        "verb",
+        "separable",
+        "dative"
+      ],
+      "forms": {
+        "present": "stößt zusammen",
+        "preterite": "stieß zusammen",
+        "perfect": "ist zusammengestoßen"
+      }
     }
   ],
   "usageNotes": [

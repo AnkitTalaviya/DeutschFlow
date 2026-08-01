@@ -4140,6 +4140,31 @@
         "sport-health",
         "noun"
       ]
+    },
+    {
+      "id": "sport-185",
+      "german": "Haare",
+      "english": "hair",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAH-re",
+      "examples": [
+        {
+          "german": "Ich lasse mir morgen die Haare schneiden.",
+          "english": "I am getting my hair cut tomorrow."
+        },
+        {
+          "german": "Haare = was auf dem Kopf wächst",
+          "english": "Haare = what grows on your head"
+        }
+      ],
+      "gender": "die",
+      "plural": "Haare",
+      "tags": [
+        "topic",
+        "sport-healthy-lifestyle",
+        "noun"
+      ]
     }
   ],
   "usageNotes": [

@@ -1580,6 +1580,56 @@
         "tv-film-music",
         "noun"
       ]
+    },
+    {
+      "id": "gcse-tvfm-073",
+      "german": "Querflöte",
+      "english": "flute",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KVAYR-floe-te",
+      "examples": [
+        {
+          "german": "Sie spielt seit zehn Jahren Querflöte.",
+          "english": "She has played the flute for ten years."
+        },
+        {
+          "german": "Querflöte = ein Instrument, das man quer hält",
+          "english": "Querflöte = an instrument you hold sideways"
+        }
+      ],
+      "gender": "die",
+      "plural": "Querflöten",
+      "tags": [
+        "topic",
+        "gcse-tv-film-music",
+        "noun"
+      ]
+    },
+    {
+      "id": "gcse-tvfm-074",
+      "german": "gebührenfrei",
+      "english": "free of charge, toll-free",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-BUE-ren-frai",
+      "examples": [
+        {
+          "german": "Die Hotline ist gebührenfrei.",
+          "english": "The hotline is free of charge."
+        },
+        {
+          "german": "gebührenfrei = ohne Gebühren",
+          "english": "gebührenfrei = without fees"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "gcse-tv-film-music",
+        "adjective"
+      ]
     }
   ],
   "usageNotes": [

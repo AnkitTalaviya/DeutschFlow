@@ -2207,6 +2207,361 @@
         "work-future",
         "noun"
       ]
+    },
+    {
+      "id": "work-103",
+      "german": "sich beschweren",
+      "english": "to complain",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh be-SHVAY-ren",
+      "examples": [
+        {
+          "german": "Er hat sich beim Chef über den Lärm beschwert.",
+          "english": "He complained to the boss about the noise."
+        },
+        {
+          "german": "sich beschweren = sagen, dass man nicht zufrieden ist",
+          "english": "sich beschweren = to say that you are not satisfied"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future-jobs",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "beschwert sich",
+        "preterite": "beschwerte sich",
+        "perfect": "hat sich beschwert"
+      }
+    },
+    {
+      "id": "work-104",
+      "german": "sich beklagen",
+      "english": "to complain, to grumble",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh be-KLAH-gen",
+      "examples": [
+        {
+          "german": "Über die Bezahlung kann ich mich nicht beklagen.",
+          "english": "I cannot complain about the pay."
+        },
+        {
+          "german": "sich beklagen = unzufrieden über etwas sprechen",
+          "english": "sich beklagen = to speak with dissatisfaction about something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future-jobs",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "beklagt sich",
+        "preterite": "beklagte sich",
+        "perfect": "hat sich beklagt"
+      }
+    },
+    {
+      "id": "work-105",
+      "german": "sich entspannen",
+      "english": "to relax",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh ent-SHPAN-nen",
+      "examples": [
+        {
+          "german": "Am Wochenende entspanne ich mich am liebsten im Garten.",
+          "english": "At the weekend I most like relaxing in the garden."
+        },
+        {
+          "german": "sich entspannen = ruhig werden und abschalten",
+          "english": "sich entspannen = to calm down and switch off"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future-jobs",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "entspannt sich",
+        "preterite": "entspannte sich",
+        "perfect": "hat sich entspannt"
+      }
+    },
+    {
+      "id": "work-106",
+      "german": "sich lohnen",
+      "english": "to be worthwhile",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh LOH-nen",
+      "examples": [
+        {
+          "german": "Der frühe Start lohnt sich wirklich.",
+          "english": "The early start really is worthwhile."
+        },
+        {
+          "german": "sich lohnen = die Mühe wert sein",
+          "english": "sich lohnen = to be worth the effort"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future-jobs",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "lohnt sich",
+        "preterite": "lohnte sich",
+        "perfect": "hat sich gelohnt"
+      }
+    },
+    {
+      "id": "work-107",
+      "german": "sich schämen",
+      "english": "to be ashamed",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh SHAY-men",
+      "examples": [
+        {
+          "german": "Du brauchst dich nicht zu schämen.",
+          "english": "You do not need to be ashamed."
+        },
+        {
+          "german": "sich schämen = ein schlechtes Gefühl über sich selbst haben",
+          "english": "sich schämen = to feel bad about yourself"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future-jobs",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "schämt sich",
+        "preterite": "schämte sich",
+        "perfect": "hat sich geschämt"
+      }
+    },
+    {
+      "id": "work-108",
+      "german": "Ausland",
+      "english": "abroad",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-lant",
+      "examples": [
+        {
+          "german": "Sie möchte ein Jahr im Ausland arbeiten.",
+          "english": "She would like to work abroad for a year."
+        },
+        {
+          "german": "Ausland = alle Länder außer dem eigenen",
+          "english": "Ausland = all countries except your own"
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future-jobs",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-109",
+      "german": "Meinungsumfrage",
+      "english": "opinion survey",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MAI-nungs-um-frah-ge",
+      "examples": [
+        {
+          "german": "Die Meinungsumfrage zeigt ein klares Ergebnis.",
+          "english": "The opinion survey shows a clear result."
+        },
+        {
+          "german": "Meinungsumfrage = eine Befragung zu Meinungen",
+          "english": "Meinungsumfrage = a survey about opinions"
+        }
+      ],
+      "gender": "die",
+      "plural": "Meinungsumfragen",
+      "tags": [
+        "topic",
+        "work-future-jobs",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-110",
+      "german": "Rundfahrt",
+      "english": "guided tour",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RUNT-fart",
+      "examples": [
+        {
+          "german": "Die Rundfahrt durch die Stadt dauert zwei Stunden.",
+          "english": "The tour of the city takes two hours."
+        },
+        {
+          "german": "Rundfahrt = eine Fahrt zu vielen Orten",
+          "english": "Rundfahrt = a trip to many places"
+        }
+      ],
+      "gender": "die",
+      "plural": "Rundfahrten",
+      "tags": [
+        "topic",
+        "work-future-jobs",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-111",
+      "german": "Seemann",
+      "english": "sailor",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZAY-man",
+      "examples": [
+        {
+          "german": "Sein Großvater war Seemann.",
+          "english": "His grandfather was a sailor."
+        },
+        {
+          "german": "Seemann = jemand, der auf einem Schiff arbeitet",
+          "english": "Seemann = someone who works on a ship"
+        }
+      ],
+      "gender": "der",
+      "plural": "Seeleute",
+      "tags": [
+        "topic",
+        "work-future-jobs",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-112",
+      "german": "Gasthof",
+      "english": "inn, pub",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "GAST-hohf",
+      "examples": [
+        {
+          "german": "Wir haben im Gasthof am Markt übernachtet.",
+          "english": "We stayed at the inn on the market square."
+        },
+        {
+          "german": "Gasthof = ein Lokal mit Essen und Zimmern",
+          "english": "Gasthof = a place with food and rooms"
+        }
+      ],
+      "gender": "der",
+      "plural": "Gasthöfe",
+      "tags": [
+        "topic",
+        "work-future-jobs",
+        "noun"
+      ]
+    },
+    {
+      "id": "work-113",
+      "german": "per Anhalter fahren",
+      "english": "to hitch-hike",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "per AN-hal-ter FAH-ren",
+      "examples": [
+        {
+          "german": "Früher ist er oft per Anhalter gefahren.",
+          "english": "He often used to hitch-hike."
+        },
+        {
+          "german": "per Anhalter fahren = kostenlos in fremden Autos mitfahren",
+          "english": "per Anhalter fahren = to ride for free in strangers’ cars"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future-jobs",
+        "phrase"
+      ]
+    },
+    {
+      "id": "work-114",
+      "german": "ums Leben kommen",
+      "english": "to lose your life",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ums LAY-ben KOM-men",
+      "examples": [
+        {
+          "german": "Bei dem Unfall ist niemand ums Leben gekommen.",
+          "english": "Nobody lost their life in the accident."
+        },
+        {
+          "german": "ums Leben kommen = bei einem Unglück sterben",
+          "english": "ums Leben kommen = to die in an accident"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future-jobs",
+        "phrase"
+      ]
+    },
+    {
+      "id": "work-115",
+      "german": "stürmisch",
+      "english": "stormy",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "SHTUER-mish",
+      "examples": [
+        {
+          "german": "Am Meer war es gestern sehr stürmisch.",
+          "english": "It was very stormy at the seaside yesterday."
+        },
+        {
+          "german": "stürmisch = mit viel Wind",
+          "english": "stürmisch = with a lot of wind"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "work-future-jobs",
+        "adjective"
+      ]
     }
   ],
   "usageNotes": [

@@ -3747,6 +3747,138 @@
         "school-life",
         "verb"
       ]
+    },
+    {
+      "id": "school-169",
+      "german": "Examen",
+      "english": "examination",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ek-SAH-men",
+      "examples": [
+        {
+          "german": "Er hat sein Examen mit gut bestanden.",
+          "english": "He passed his examination with a good grade."
+        },
+        {
+          "german": "Examen = eine große Abschlussprüfung",
+          "english": "Examen = a big final exam"
+        }
+      ],
+      "gender": "das",
+      "plural": "Examen",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-170",
+      "german": "Trimester",
+      "english": "term",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tri-MES-ter",
+      "examples": [
+        {
+          "german": "Das zweite Trimester beginnt im Januar.",
+          "english": "The second term starts in January."
+        },
+        {
+          "german": "Trimester = ein Drittel des Schuljahres",
+          "english": "Trimester = a third of the school year"
+        }
+      ],
+      "gender": "das",
+      "plural": "Trimester",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "school-171",
+      "german": "Mathe",
+      "english": "maths",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MA-te",
+      "examples": [
+        {
+          "german": "In Mathe schreiben wir morgen einen Test.",
+          "english": "We have a maths test tomorrow."
+        },
+        {
+          "german": "Mathe = das Schulfach Mathematik",
+          "english": "Mathe = the school subject mathematics"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "noun",
+        "colloquial"
+      ]
+    },
+    {
+      "id": "school-172",
+      "german": "nachsitzen müssen",
+      "english": "to be kept in, to get detention",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "NAKH-zit-sen",
+      "examples": [
+        {
+          "german": "Wer zu spät kommt, muss nachsitzen.",
+          "english": "Anyone who is late gets detention."
+        },
+        {
+          "german": "nachsitzen müssen = nach dem Unterricht in der Schule bleiben",
+          "english": "nachsitzen müssen = to stay at school after lessons"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "phrase"
+      ]
+    },
+    {
+      "id": "school-173",
+      "german": "sich bessern",
+      "english": "to improve",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh BES-sern",
+      "examples": [
+        {
+          "german": "Seine Noten haben sich deutlich gebessert.",
+          "english": "His marks have improved considerably."
+        },
+        {
+          "german": "sich bessern = besser werden",
+          "english": "sich bessern = to get better"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "school-life",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "bessert sich",
+        "preterite": "besserte sich",
+        "perfect": "hat sich gebessert"
+      }
     }
   ],
   "usageNotes": [

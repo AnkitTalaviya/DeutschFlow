@@ -2394,6 +2394,81 @@
         "socialising",
         "verb"
       ]
+    },
+    {
+      "id": "social-106",
+      "german": "Tannenbaum",
+      "english": "Christmas tree",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TAN-nen-bowm",
+      "examples": [
+        {
+          "german": "Der Tannenbaum steht schon im Wohnzimmer.",
+          "english": "The Christmas tree is already in the living room."
+        },
+        {
+          "german": "Tannenbaum = der geschmückte Baum zu Weihnachten",
+          "english": "Tannenbaum = the decorated tree at Christmas"
+        }
+      ],
+      "gender": "der",
+      "plural": "Tannenbäume",
+      "tags": [
+        "topic",
+        "socialising-festivals",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-107",
+      "german": "Terminkalender",
+      "english": "diary, appointment calendar",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ter-MEEN-ka-len-der",
+      "examples": [
+        {
+          "german": "Ich trage das gleich in meinen Terminkalender ein.",
+          "english": "I will put that in my diary right away."
+        },
+        {
+          "german": "Terminkalender = ein Buch für alle Termine",
+          "english": "Terminkalender = a book for all your appointments"
+        }
+      ],
+      "gender": "der",
+      "plural": "Terminkalender",
+      "tags": [
+        "topic",
+        "socialising-festivals",
+        "noun"
+      ]
+    },
+    {
+      "id": "social-108",
+      "german": "die Sehenswürdigkeiten besichtigen",
+      "english": "to go sightseeing",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ZAY-ens-vuer-dikh-kai-ten",
+      "examples": [
+        {
+          "german": "Am Sonntag besichtigen wir die Sehenswürdigkeiten.",
+          "english": "On Sunday we are going sightseeing."
+        },
+        {
+          "german": "die Sehenswürdigkeiten besichtigen = die wichtigen Orte einer Stadt ansehen",
+          "english": "die Sehenswürdigkeiten besichtigen = to look at the important places in a city"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "socialising-festivals",
+        "phrase"
+      ]
     }
   ],
   "usageNotes": [

@@ -9472,6 +9472,232 @@
         "home-life",
         "noun"
       ]
+    },
+    {
+      "id": "home-433",
+      "german": "Enkelkind",
+      "english": "grandchild",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ENG-kel-kint",
+      "examples": [
+        {
+          "german": "Meine Eltern haben jetzt vier Enkelkinder.",
+          "english": "My parents now have four grandchildren."
+        },
+        {
+          "german": "Enkelkind = das Kind von Sohn oder Tochter",
+          "english": "Enkelkind = the child of your son or daughter"
+        }
+      ],
+      "gender": "das",
+      "plural": "Enkelkinder",
+      "tags": [
+        "topic",
+        "home-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "home-434",
+      "german": "Großmutter",
+      "english": "grandmother",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "GROHS-mu-ter",
+      "examples": [
+        {
+          "german": "Meine Großmutter wohnt im selben Haus.",
+          "english": "My grandmother lives in the same house."
+        },
+        {
+          "german": "Großmutter = die Mutter von Mutter oder Vater",
+          "english": "Großmutter = the mother of your mother or father"
+        }
+      ],
+      "gender": "die",
+      "plural": "Großmütter",
+      "tags": [
+        "topic",
+        "home-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "home-435",
+      "german": "Kusine",
+      "english": "cousin (f.)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ku-ZEE-ne",
+      "examples": [
+        {
+          "german": "Meine Kusine kommt aus Hamburg.",
+          "english": "My cousin comes from Hamburg."
+        },
+        {
+          "german": "Kusine = die Tochter von Onkel oder Tante",
+          "english": "Kusine = the daughter of your uncle or aunt"
+        }
+      ],
+      "gender": "die",
+      "plural": "Kusinen",
+      "tags": [
+        "topic",
+        "home-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "home-436",
+      "german": "Vetter",
+      "english": "cousin (m.)",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FE-ter",
+      "examples": [
+        {
+          "german": "Mein Vetter arbeitet als Koch.",
+          "english": "My cousin works as a cook."
+        },
+        {
+          "german": "Vetter = der Sohn von Onkel oder Tante",
+          "english": "Vetter = the son of your uncle or aunt"
+        }
+      ],
+      "gender": "der",
+      "plural": "Vettern",
+      "tags": [
+        "topic",
+        "home-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "home-437",
+      "german": "Mikrowellenherd",
+      "english": "microwave oven",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MEE-kro-vel-len-hayrt",
+      "examples": [
+        {
+          "german": "Stell die Suppe kurz in den Mikrowellenherd.",
+          "english": "Put the soup in the microwave for a moment."
+        },
+        {
+          "german": "Mikrowellenherd = ein Gerät, das Essen schnell warm macht",
+          "english": "Mikrowellenherd = a device that heats food quickly"
+        }
+      ],
+      "gender": "der",
+      "plural": "Mikrowellenherde",
+      "tags": [
+        "topic",
+        "home-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "home-438",
+      "german": "Büstenhalter",
+      "english": "bra",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BUES-ten-hal-ter",
+      "examples": [
+        {
+          "german": "Der Büstenhalter ist in der Wäsche.",
+          "english": "The bra is in the wash."
+        },
+        {
+          "german": "Büstenhalter = ein Kleidungsstück für die Brust",
+          "english": "Büstenhalter = a piece of clothing for the chest"
+        }
+      ],
+      "gender": "der",
+      "plural": "Büstenhalter",
+      "tags": [
+        "topic",
+        "home-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "home-439",
+      "german": "Schlips",
+      "english": "tie",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "shlips",
+      "examples": [
+        {
+          "german": "Zum Vorstellungsgespräch trägt er einen Schlips.",
+          "english": "He wears a tie to the job interview."
+        },
+        {
+          "german": "Schlips = ein Band um den Hals zum Anzug",
+          "english": "Schlips = a band round the neck worn with a suit"
+        }
+      ],
+      "gender": "der",
+      "plural": "Schlipse",
+      "tags": [
+        "topic",
+        "home-life",
+        "noun"
+      ]
+    },
+    {
+      "id": "home-440",
+      "german": "blöd",
+      "english": "stupid, daft",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "bloet",
+      "examples": [
+        {
+          "german": "So ein blöder Fehler!",
+          "english": "What a stupid mistake!"
+        },
+        {
+          "german": "blöd = dumm oder ärgerlich",
+          "english": "blöd = stupid or annoying"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "home-life",
+        "adjective",
+        "colloquial"
+      ]
+    },
+    {
+      "id": "home-441",
+      "german": "mittellang",
+      "english": "medium-length",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "MI-tel-lang",
+      "examples": [
+        {
+          "german": "Sie hat mittellange braune Haare.",
+          "english": "She has medium-length brown hair."
+        },
+        {
+          "german": "mittellang = nicht kurz und nicht lang",
+          "english": "mittellang = neither short nor long"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "home-life",
+        "adjective"
+      ]
     }
   ],
   "usageNotes": [
