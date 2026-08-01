@@ -3484,6 +3484,330 @@
         "preposition",
         "genitive"
       ]
+    },
+    {
+      "id": "ch5-150",
+      "german": "Ich möchte etwas reklamieren.",
+      "english": "I would like to make a complaint.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "re-kla-MEE-ren",
+      "examples": [
+        {
+          "german": "Guten Tag, ich möchte etwas reklamieren.",
+          "english": "Hello, I would like to make a complaint."
+        },
+        {
+          "german": "Ich möchte etwas reklamieren. = Ich habe ein Problem mit einer Ware.",
+          "english": "Ich möchte etwas reklamieren. = I have a problem with an item."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase",
+        "redemittel",
+        "reklamation"
+      ]
+    },
+    {
+      "id": "ch5-151",
+      "german": "Das Gerät ist leider defekt.",
+      "english": "The device is unfortunately faulty.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "de-FEKT",
+      "examples": [
+        {
+          "german": "Nach zwei Wochen ist das Gerät leider defekt.",
+          "english": "After two weeks the device is unfortunately faulty."
+        },
+        {
+          "german": "Das Gerät ist leider defekt. = Es funktioniert nicht.",
+          "english": "Das Gerät ist leider defekt. = It does not work."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase",
+        "redemittel",
+        "reklamation"
+      ]
+    },
+    {
+      "id": "ch5-152",
+      "german": "Hier ist der Kassenbon.",
+      "english": "Here is the receipt.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "KAS-sen-bohn",
+      "examples": [
+        {
+          "german": "Hier ist der Kassenbon von letzter Woche.",
+          "english": "Here is the receipt from last week."
+        },
+        {
+          "german": "Hier ist der Kassenbon. = Das ist mein Beleg vom Kauf.",
+          "english": "Hier ist der Kassenbon. = That is my proof of purchase."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase",
+        "redemittel",
+        "reklamation"
+      ]
+    },
+    {
+      "id": "ch5-153",
+      "german": "Ich hätte gern mein Geld zurück.",
+      "english": "I would like my money back.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "gelt tsu-RUEK",
+      "examples": [
+        {
+          "german": "Am liebsten hätte ich gern mein Geld zurück.",
+          "english": "I would prefer to have my money back."
+        },
+        {
+          "german": "Ich hätte gern mein Geld zurück. = Ich möchte eine Rückerstattung.",
+          "english": "Ich hätte gern mein Geld zurück. = I would like a refund."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase",
+        "redemittel",
+        "reklamation"
+      ]
+    },
+    {
+      "id": "ch5-154",
+      "german": "Könnten Sie es umtauschen?",
+      "english": "Could you exchange it?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "UM-tow-shen",
+      "examples": [
+        {
+          "german": "Könnten Sie es gegen ein neues umtauschen?",
+          "english": "Could you exchange it for a new one?"
+        },
+        {
+          "german": "Könnten Sie es umtauschen? = Ich möchte ein anderes Stück.",
+          "english": "Könnten Sie es umtauschen? = I would like a different one."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase",
+        "redemittel",
+        "reklamation"
+      ]
+    },
+    {
+      "id": "ch5-155",
+      "german": "Das war so nicht vereinbart.",
+      "english": "That is not what we agreed.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-AIN-bart",
+      "examples": [
+        {
+          "german": "Der Preis war so nicht vereinbart.",
+          "english": "That is not the price we agreed."
+        },
+        {
+          "german": "Das war so nicht vereinbart. = Wir hatten etwas anderes abgemacht.",
+          "english": "Das war so nicht vereinbart. = We had agreed something different."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase",
+        "redemittel",
+        "reklamation"
+      ]
+    },
+    {
+      "id": "ch5-156",
+      "german": "Die Lieferung ist unvollständig.",
+      "english": "The delivery is incomplete.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "UN-fol-shten-dikh",
+      "examples": [
+        {
+          "german": "Die Lieferung ist leider unvollständig, ein Teil fehlt.",
+          "english": "The delivery is unfortunately incomplete, one part is missing."
+        },
+        {
+          "german": "Die Lieferung ist unvollständig. = Es fehlt etwas.",
+          "english": "Die Lieferung ist unvollständig. = Something is missing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase",
+        "redemittel",
+        "reklamation"
+      ]
+    },
+    {
+      "id": "ch5-157",
+      "german": "Ich bin damit nicht einverstanden.",
+      "english": "I do not agree with that.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AIN-fer-shtan-den",
+      "examples": [
+        {
+          "german": "Mit dieser Lösung bin ich nicht einverstanden.",
+          "english": "I do not agree with this solution."
+        },
+        {
+          "german": "Ich bin damit nicht einverstanden. = Das akzeptiere ich nicht.",
+          "english": "Ich bin damit nicht einverstanden. = I do not accept that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase",
+        "redemittel",
+        "reklamation"
+      ]
+    },
+    {
+      "id": "ch5-158",
+      "german": "Was schlagen Sie vor?",
+      "english": "What do you suggest?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHLAH-gen zee for",
+      "examples": [
+        {
+          "german": "Und was schlagen Sie jetzt vor?",
+          "english": "And what do you suggest now?"
+        },
+        {
+          "german": "Was schlagen Sie vor? = Welche Lösung haben Sie?",
+          "english": "Was schlagen Sie vor? = What solution do you have?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase",
+        "redemittel",
+        "reklamation"
+      ]
+    },
+    {
+      "id": "ch5-159",
+      "german": "Ich bestehe auf einer Reparatur.",
+      "english": "I insist on a repair.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-SHTAY-e owf",
+      "examples": [
+        {
+          "german": "Ich bestehe auf einer kostenlosen Reparatur.",
+          "english": "I insist on a free repair."
+        },
+        {
+          "german": "Ich bestehe auf einer Reparatur. = Ich will unbedingt eine Reparatur.",
+          "english": "Ich bestehe auf einer Reparatur. = I definitely want a repair."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase",
+        "redemittel",
+        "reklamation"
+      ]
+    },
+    {
+      "id": "ch5-160",
+      "german": "Damit wäre ich einverstanden.",
+      "english": "I would be happy with that.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "DAH-mit VAY-re ikh",
+      "examples": [
+        {
+          "german": "Ein Gutschein? Ja, damit wäre ich einverstanden.",
+          "english": "A voucher? Yes, I would be happy with that."
+        },
+        {
+          "german": "Damit wäre ich einverstanden. = Diese Lösung akzeptiere ich.",
+          "english": "Damit wäre ich einverstanden. = I accept this solution."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase",
+        "redemittel",
+        "reklamation"
+      ]
+    },
+    {
+      "id": "ch5-161",
+      "german": "Könnte ich bitte den Chef sprechen?",
+      "english": "Could I speak to the manager, please?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "den shef SHPRE-khen",
+      "examples": [
+        {
+          "german": "Könnte ich dann bitte den Chef sprechen?",
+          "english": "Could I speak to the manager then, please?"
+        },
+        {
+          "german": "Könnte ich bitte den Chef sprechen? = Ich möchte mit der Leitung reden.",
+          "english": "Könnte ich bitte den Chef sprechen? = I would like to speak to the management."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase",
+        "redemittel",
+        "reklamation"
+      ]
     }
   ],
   "usageNotes": [

@@ -3614,6 +3614,330 @@
         "chapter-4",
         "adjective"
       ]
+    },
+    {
+      "id": "ch4-157",
+      "german": "Wie geht es Ihnen denn so?",
+      "english": "How are you doing?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee gayt es EE-nen",
+      "examples": [
+        {
+          "german": "Guten Morgen, wie geht es Ihnen denn so?",
+          "english": "Good morning, how are you doing?"
+        },
+        {
+          "german": "Wie geht es Ihnen denn so? = Eine freundliche Frage zum Anfang.",
+          "english": "Wie geht es Ihnen denn so? = A friendly opening question."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase",
+        "redemittel",
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "ch4-158",
+      "german": "Schönes Wetter heute, nicht wahr?",
+      "english": "Lovely weather today, isn’t it?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "nikht vahr",
+      "examples": [
+        {
+          "german": "Schönes Wetter heute, nicht wahr?",
+          "english": "Lovely weather today, isn’t it?"
+        },
+        {
+          "german": "Schönes Wetter heute, nicht wahr? = Ein einfacher Einstieg ins Gespräch.",
+          "english": "Schönes Wetter heute, nicht wahr? = A simple way into a conversation."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase",
+        "redemittel",
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "ch4-159",
+      "german": "Arbeiten Sie schon lange hier?",
+      "english": "Have you been working here long?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "shon LANG-e heer",
+      "examples": [
+        {
+          "german": "Sagen Sie, arbeiten Sie schon lange hier?",
+          "english": "Tell me, have you been working here long?"
+        },
+        {
+          "german": "Arbeiten Sie schon lange hier? = Eine typische Frage im Betrieb.",
+          "english": "Arbeiten Sie schon lange hier? = A typical question at work."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase",
+        "redemittel",
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "ch4-160",
+      "german": "Was machen Sie beruflich?",
+      "english": "What do you do for a living?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-ROOF-likh",
+      "examples": [
+        {
+          "german": "Und was machen Sie beruflich?",
+          "english": "And what do you do for a living?"
+        },
+        {
+          "german": "Was machen Sie beruflich? = Welchen Beruf haben Sie?",
+          "english": "Was machen Sie beruflich? = What is your profession?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase",
+        "redemittel",
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "ch4-161",
+      "german": "Da haben Sie recht.",
+      "english": "You are right there.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "dah HAH-ben zee rekht",
+      "examples": [
+        {
+          "german": "Ja, da haben Sie völlig recht.",
+          "english": "Yes, you are absolutely right there."
+        },
+        {
+          "german": "Da haben Sie recht. = Ich stimme Ihnen zu.",
+          "english": "Da haben Sie recht. = I agree with you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase",
+        "redemittel",
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "ch4-162",
+      "german": "Das kenne ich.",
+      "english": "I know that feeling.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "das KEN-ne ikh",
+      "examples": [
+        {
+          "german": "Montagmorgen ist schwer? Das kenne ich.",
+          "english": "Monday morning is hard? I know that feeling."
+        },
+        {
+          "german": "Das kenne ich. = Das habe ich auch schon erlebt.",
+          "english": "Das kenne ich. = I have experienced that too."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase",
+        "redemittel",
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "ch4-163",
+      "german": "Wie war Ihr Wochenende?",
+      "english": "How was your weekend?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee var eer",
+      "examples": [
+        {
+          "german": "Guten Morgen! Wie war Ihr Wochenende?",
+          "english": "Good morning! How was your weekend?"
+        },
+        {
+          "german": "Wie war Ihr Wochenende? = Eine Frage nach den freien Tagen.",
+          "english": "Wie war Ihr Wochenende? = A question about the days off."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase",
+        "redemittel",
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "ch4-164",
+      "german": "Haben Sie etwas Schönes vor?",
+      "english": "Do you have anything nice planned?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "et-vas SHOE-nes for",
+      "examples": [
+        {
+          "german": "Haben Sie am Wochenende etwas Schönes vor?",
+          "english": "Do you have anything nice planned for the weekend?"
+        },
+        {
+          "german": "Haben Sie etwas Schönes vor? = Was planen Sie?",
+          "english": "Haben Sie etwas Schönes vor? = What are you planning?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase",
+        "redemittel",
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "ch4-165",
+      "german": "Ach, wirklich?",
+      "english": "Oh, really?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "akh VIRK-likh",
+      "examples": [
+        {
+          "german": "Sie waren in Japan? Ach, wirklich?",
+          "english": "You were in Japan? Oh, really?"
+        },
+        {
+          "german": "Ach, wirklich? = So zeigt man Interesse.",
+          "english": "Ach, wirklich? = This is how you show interest."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase",
+        "redemittel",
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "ch4-166",
+      "german": "Das freut mich für Sie.",
+      "english": "I am glad for you.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "das froyt mikh",
+      "examples": [
+        {
+          "german": "Sie haben die Stelle bekommen? Das freut mich für Sie!",
+          "english": "You got the job? I am glad for you!"
+        },
+        {
+          "german": "Das freut mich für Sie. = Ich finde das schön für Sie.",
+          "english": "Das freut mich für Sie. = I think that is nice for you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase",
+        "redemittel",
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "ch4-167",
+      "german": "Ich muss dann mal weiter.",
+      "english": "I had better get going.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "mal VAI-ter",
+      "examples": [
+        {
+          "german": "So, ich muss dann mal weiter. Bis später!",
+          "english": "Right, I had better get going. See you later!"
+        },
+        {
+          "german": "Ich muss dann mal weiter. = So beendet man höflich ein Gespräch.",
+          "english": "Ich muss dann mal weiter. = This is how you politely end a conversation."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase",
+        "redemittel",
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "ch4-168",
+      "german": "Wir sehen uns dann.",
+      "english": "See you then.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "veer ZAY-en uns",
+      "examples": [
+        {
+          "german": "Alles Gute, wir sehen uns dann.",
+          "english": "All the best, see you then."
+        },
+        {
+          "german": "Wir sehen uns dann. = Bis zum nächsten Mal.",
+          "english": "Wir sehen uns dann. = Until next time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase",
+        "redemittel",
+        "smalltalk"
+      ]
     }
   ],
   "usageNotes": [

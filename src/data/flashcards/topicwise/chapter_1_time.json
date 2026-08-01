@@ -3930,6 +3930,249 @@
         "chapter-1",
         "noun"
       ]
+    },
+    {
+      "id": "ch1-169",
+      "german": "Wann hätten Sie einen Termin frei?",
+      "english": "When do you have an appointment free?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "van HET-ten zee",
+      "examples": [
+        {
+          "german": "Wann hätten Sie denn nächste Woche einen Termin frei?",
+          "english": "When would you have an appointment free next week?"
+        },
+        {
+          "german": "Wann hätten Sie einen Termin frei? = Wann ist bei Ihnen noch Platz?",
+          "english": "Wann hätten Sie einen Termin frei? = When do you still have space?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "phrase",
+        "redemittel",
+        "termin"
+      ]
+    },
+    {
+      "id": "ch1-170",
+      "german": "Da kann ich mich ganz nach Ihnen richten.",
+      "english": "I can fit in with you entirely.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "nakh EE-nen RIKH-ten",
+      "examples": [
+        {
+          "german": "Uhrzeit ist egal, da kann ich mich ganz nach Ihnen richten.",
+          "english": "The time does not matter, I can fit in with you entirely."
+        },
+        {
+          "german": "Da kann ich mich ganz nach Ihnen richten. = Ich bin flexibel und nehme Ihren Vorschlag.",
+          "english": "Da kann ich mich ganz nach Ihnen richten. = I am flexible and will take your suggestion."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "phrase",
+        "redemittel",
+        "termin"
+      ]
+    },
+    {
+      "id": "ch1-171",
+      "german": "Leider kann ich den Termin nicht wahrnehmen.",
+      "english": "Unfortunately I cannot keep the appointment.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "nikht VAHR-nay-men",
+      "examples": [
+        {
+          "german": "Leider kann ich den Termin am Freitag nicht wahrnehmen.",
+          "english": "Unfortunately I cannot keep the appointment on Friday."
+        },
+        {
+          "german": "Leider kann ich den Termin nicht wahrnehmen. = Ich kann leider nicht kommen.",
+          "english": "Leider kann ich den Termin nicht wahrnehmen. = Unfortunately I cannot come."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "phrase",
+        "redemittel",
+        "termin"
+      ]
+    },
+    {
+      "id": "ch1-172",
+      "german": "Ich müsste den Termin leider absagen.",
+      "english": "I am afraid I have to cancel the appointment.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AP-zah-gen",
+      "examples": [
+        {
+          "german": "Ich müsste den Termin leider absagen, mir ist etwas dazwischengekommen.",
+          "english": "I am afraid I have to cancel the appointment, something has come up."
+        },
+        {
+          "german": "Ich müsste den Termin leider absagen. = Ich kann nicht kommen und sage ab.",
+          "english": "Ich müsste den Termin leider absagen. = I cannot come and am cancelling."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "phrase",
+        "redemittel",
+        "termin"
+      ]
+    },
+    {
+      "id": "ch1-173",
+      "german": "Soll ich Ihnen einen neuen Termin geben?",
+      "english": "Shall I give you a new appointment?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "zol ikh EE-nen",
+      "examples": [
+        {
+          "german": "Soll ich Ihnen gleich einen neuen Termin geben?",
+          "english": "Shall I give you a new appointment right away?"
+        },
+        {
+          "german": "Soll ich Ihnen einen neuen Termin geben? = Möchten Sie gleich einen anderen Termin?",
+          "english": "Soll ich Ihnen einen neuen Termin geben? = Would you like another appointment straight away?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "phrase",
+        "redemittel",
+        "termin"
+      ]
+    },
+    {
+      "id": "ch1-174",
+      "german": "Ich melde mich noch einmal.",
+      "english": "I will get in touch again.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh MEL-de mikh",
+      "examples": [
+        {
+          "german": "Vielen Dank, ich melde mich noch einmal.",
+          "english": "Thank you, I will get in touch again."
+        },
+        {
+          "german": "Ich melde mich noch einmal. = Ich rufe später wieder an.",
+          "english": "Ich melde mich noch einmal. = I will call again later."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "phrase",
+        "redemittel",
+        "termin"
+      ]
+    },
+    {
+      "id": "ch1-175",
+      "german": "Geht das bei Ihnen?",
+      "english": "Does that work for you?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "gayt das bai EE-nen",
+      "examples": [
+        {
+          "german": "Halb elf am Donnerstag – geht das bei Ihnen?",
+          "english": "Half past ten on Thursday – does that work for you?"
+        },
+        {
+          "german": "Geht das bei Ihnen? = Ist das für Sie möglich?",
+          "english": "Geht das bei Ihnen? = Is that possible for you?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "phrase",
+        "redemittel",
+        "termin"
+      ]
+    },
+    {
+      "id": "ch1-176",
+      "german": "Mir ist etwas dazwischengekommen.",
+      "english": "Something has come up.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "da-TSVI-shen-ge-kom-men",
+      "examples": [
+        {
+          "german": "Es tut mir leid, mir ist etwas dazwischengekommen.",
+          "english": "I am sorry, something has come up."
+        },
+        {
+          "german": "Mir ist etwas dazwischengekommen. = Ich habe unerwartet ein Problem.",
+          "english": "Mir ist etwas dazwischengekommen. = I unexpectedly have a problem."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "phrase",
+        "redemittel",
+        "termin"
+      ]
+    },
+    {
+      "id": "ch1-177",
+      "german": "Vielen Dank für Ihr Verständnis.",
+      "english": "Thank you for your understanding.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-SHTENT-nis",
+      "examples": [
+        {
+          "german": "Ich sage den Termin ab. Vielen Dank für Ihr Verständnis.",
+          "english": "I am cancelling the appointment. Thank you for your understanding."
+        },
+        {
+          "german": "Vielen Dank für Ihr Verständnis. = Danke, dass Sie das akzeptieren.",
+          "english": "Vielen Dank für Ihr Verständnis. = Thank you for accepting that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "phrase",
+        "redemittel",
+        "termin"
+      ]
     }
   ],
   "usageNotes": [

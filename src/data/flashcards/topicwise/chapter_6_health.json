@@ -3472,6 +3472,330 @@
         "chapter-6",
         "noun"
       ]
+    },
+    {
+      "id": "ch6-149",
+      "german": "Ich habe seit drei Tagen Halsschmerzen.",
+      "english": "I have had a sore throat for three days.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "HALS-shmer-tsen",
+      "examples": [
+        {
+          "german": "Ich habe seit drei Tagen starke Halsschmerzen.",
+          "english": "I have had a bad sore throat for three days."
+        },
+        {
+          "german": "Ich habe seit drei Tagen Halsschmerzen. = Mein Hals tut seit drei Tagen weh.",
+          "english": "Ich habe seit drei Tagen Halsschmerzen. = My throat has hurt for three days."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "phrase",
+        "redemittel",
+        "apotheke"
+      ]
+    },
+    {
+      "id": "ch6-150",
+      "german": "Haben Sie etwas gegen Husten?",
+      "english": "Do you have anything for a cough?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "GAY-gen HOOS-ten",
+      "examples": [
+        {
+          "german": "Haben Sie etwas gegen trockenen Husten?",
+          "english": "Do you have anything for a dry cough?"
+        },
+        {
+          "german": "Haben Sie etwas gegen Husten? = Ich brauche ein Mittel gegen Husten.",
+          "english": "Haben Sie etwas gegen Husten? = I need something for a cough."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "phrase",
+        "redemittel",
+        "apotheke"
+      ]
+    },
+    {
+      "id": "ch6-151",
+      "german": "Ist das rezeptfrei?",
+      "english": "Is that available without a prescription?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "re-TSEPT-frai",
+      "examples": [
+        {
+          "german": "Ist das Medikament rezeptfrei?",
+          "english": "Is the medicine available without a prescription?"
+        },
+        {
+          "german": "Ist das rezeptfrei? = Brauche ich dafür ein Rezept?",
+          "english": "Ist das rezeptfrei? = Do I need a prescription for it?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "phrase",
+        "redemittel",
+        "apotheke"
+      ]
+    },
+    {
+      "id": "ch6-152",
+      "german": "Wie oft soll ich das nehmen?",
+      "english": "How often should I take it?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee oft zol ikh",
+      "examples": [
+        {
+          "german": "Und wie oft soll ich das am Tag nehmen?",
+          "english": "And how often should I take it a day?"
+        },
+        {
+          "german": "Wie oft soll ich das nehmen? = Wie ist die Dosierung?",
+          "english": "Wie oft soll ich das nehmen? = What is the dosage?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "phrase",
+        "redemittel",
+        "apotheke"
+      ]
+    },
+    {
+      "id": "ch6-153",
+      "german": "Gibt es Nebenwirkungen?",
+      "english": "Are there any side effects?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "NAY-ben-vir-kung-en",
+      "examples": [
+        {
+          "german": "Gibt es bei dem Mittel Nebenwirkungen?",
+          "english": "Are there any side effects with this medicine?"
+        },
+        {
+          "german": "Gibt es Nebenwirkungen? = Kann das Medikament schaden?",
+          "english": "Gibt es Nebenwirkungen? = Can the medicine cause harm?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "phrase",
+        "redemittel",
+        "apotheke"
+      ]
+    },
+    {
+      "id": "ch6-154",
+      "german": "Ich vertrage kein Penicillin.",
+      "english": "I cannot tolerate penicillin.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-TRAH-ge",
+      "examples": [
+        {
+          "german": "Bitte beachten Sie: Ich vertrage kein Penicillin.",
+          "english": "Please note: I cannot tolerate penicillin."
+        },
+        {
+          "german": "Ich vertrage kein Penicillin. = Ich reagiere schlecht darauf.",
+          "english": "Ich vertrage kein Penicillin. = I react badly to it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "phrase",
+        "redemittel",
+        "apotheke"
+      ]
+    },
+    {
+      "id": "ch6-155",
+      "german": "Nehmen Sie noch andere Medikamente?",
+      "english": "Are you taking any other medication?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "me-di-ka-MEN-te",
+      "examples": [
+        {
+          "german": "Nehmen Sie zurzeit noch andere Medikamente?",
+          "english": "Are you currently taking any other medication?"
+        },
+        {
+          "german": "Nehmen Sie noch andere Medikamente? = Eine typische Frage der Apothekerin.",
+          "english": "Nehmen Sie noch andere Medikamente? = A typical question from the pharmacist."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "phrase",
+        "redemittel",
+        "apotheke"
+      ]
+    },
+    {
+      "id": "ch6-156",
+      "german": "Vor oder nach dem Essen?",
+      "english": "Before or after meals?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "for OH-der nakh",
+      "examples": [
+        {
+          "german": "Soll ich die Tabletten vor oder nach dem Essen nehmen?",
+          "english": "Should I take the tablets before or after meals?"
+        },
+        {
+          "german": "Vor oder nach dem Essen? = Wann genau nehme ich es ein?",
+          "english": "Vor oder nach dem Essen? = When exactly do I take it?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "phrase",
+        "redemittel",
+        "apotheke"
+      ]
+    },
+    {
+      "id": "ch6-157",
+      "german": "Damit sollten Sie zum Arzt gehen.",
+      "english": "You should see a doctor about that.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsum ARTST",
+      "examples": [
+        {
+          "german": "Bei diesen Beschwerden sollten Sie zum Arzt gehen.",
+          "english": "With these symptoms you should see a doctor."
+        },
+        {
+          "german": "Damit sollten Sie zum Arzt gehen. = Das ist ein Fall für den Arzt.",
+          "english": "Damit sollten Sie zum Arzt gehen. = That is a case for the doctor."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "phrase",
+        "redemittel",
+        "apotheke"
+      ]
+    },
+    {
+      "id": "ch6-158",
+      "german": "Mir ist übel.",
+      "english": "I feel sick.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "meer ist UE-bel",
+      "examples": [
+        {
+          "german": "Seit heute Morgen ist mir übel.",
+          "english": "I have felt sick since this morning."
+        },
+        {
+          "german": "Mir ist übel. = Ich fühle mich schlecht im Magen.",
+          "english": "Mir ist übel. = I feel bad in my stomach."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "phrase",
+        "redemittel",
+        "apotheke"
+      ]
+    },
+    {
+      "id": "ch6-159",
+      "german": "Ich habe hohes Fieber.",
+      "english": "I have a high temperature.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "HOH-es FEE-ber",
+      "examples": [
+        {
+          "german": "Seit gestern habe ich hohes Fieber.",
+          "english": "I have had a high temperature since yesterday."
+        },
+        {
+          "german": "Ich habe hohes Fieber. = Meine Temperatur ist sehr hoch.",
+          "english": "Ich habe hohes Fieber. = My temperature is very high."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "phrase",
+        "redemittel",
+        "apotheke"
+      ]
+    },
+    {
+      "id": "ch6-160",
+      "german": "Gute Besserung!",
+      "english": "Get well soon!",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "GOO-te BES-se-rung",
+      "examples": [
+        {
+          "german": "Hier sind Ihre Tabletten. Gute Besserung!",
+          "english": "Here are your tablets. Get well soon!"
+        },
+        {
+          "german": "Gute Besserung! = Ich wünsche Ihnen bessere Gesundheit.",
+          "english": "Gute Besserung! = I wish you better health."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "phrase",
+        "redemittel",
+        "apotheke"
+      ]
     }
   ],
   "usageNotes": [

@@ -3869,6 +3869,330 @@
         "phrase",
         "reflexive"
       ]
+    },
+    {
+      "id": "ch3-169",
+      "german": "Ich rufe an wegen …",
+      "english": "I am calling about …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "VAY-gen",
+      "examples": [
+        {
+          "german": "Guten Tag, ich rufe an wegen der Heizung in meiner Wohnung.",
+          "english": "Hello, I am calling about the heating in my flat."
+        },
+        {
+          "german": "Ich rufe an wegen … = Das ist der Grund für meinen Anruf.",
+          "english": "Ich rufe an wegen … = That is the reason for my call."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase",
+        "redemittel",
+        "wohnen"
+      ]
+    },
+    {
+      "id": "ch3-170",
+      "german": "Bei mir ist die Heizung ausgefallen.",
+      "english": "My heating has broken down.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "OWS-ge-fal-len",
+      "examples": [
+        {
+          "german": "Seit gestern ist bei mir die Heizung ausgefallen.",
+          "english": "My heating has been out since yesterday."
+        },
+        {
+          "german": "Bei mir ist die Heizung ausgefallen. = Meine Heizung funktioniert nicht mehr.",
+          "english": "Bei mir ist die Heizung ausgefallen. = My heating no longer works."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase",
+        "redemittel",
+        "wohnen"
+      ]
+    },
+    {
+      "id": "ch3-171",
+      "german": "Könnten Sie sich darum kümmern?",
+      "english": "Could you see to it?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "KUEM-mern",
+      "examples": [
+        {
+          "german": "Könnten Sie sich bitte bald darum kümmern?",
+          "english": "Could you please see to it soon?"
+        },
+        {
+          "german": "Könnten Sie sich darum kümmern? = Können Sie das Problem lösen?",
+          "english": "Könnten Sie sich darum kümmern? = Can you solve the problem?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase",
+        "redemittel",
+        "wohnen"
+      ]
+    },
+    {
+      "id": "ch3-172",
+      "german": "Wer trägt die Kosten dafür?",
+      "english": "Who bears the costs for that?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "vayr traykt dee KOS-ten",
+      "examples": [
+        {
+          "german": "Und wer trägt die Kosten für die Reparatur?",
+          "english": "And who bears the costs for the repair?"
+        },
+        {
+          "german": "Wer trägt die Kosten dafür? = Wer muss das bezahlen?",
+          "english": "Wer trägt die Kosten dafür? = Who has to pay for it?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase",
+        "redemittel",
+        "wohnen"
+      ]
+    },
+    {
+      "id": "ch3-173",
+      "german": "Wann könnte jemand vorbeikommen?",
+      "english": "When could someone come round?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "for-BAI-kom-men",
+      "examples": [
+        {
+          "german": "Wann könnte denn jemand vorbeikommen und es ansehen?",
+          "english": "When could someone come round and look at it?"
+        },
+        {
+          "german": "Wann könnte jemand vorbeikommen? = Wann kommt jemand zu mir?",
+          "english": "Wann könnte jemand vorbeikommen? = When will someone come to me?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase",
+        "redemittel",
+        "wohnen"
+      ]
+    },
+    {
+      "id": "ch3-174",
+      "german": "Das ist seit Wochen so.",
+      "english": "It has been like this for weeks.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "zait VOKH-en",
+      "examples": [
+        {
+          "german": "Das ist jetzt schon seit Wochen so.",
+          "english": "It has been like this for weeks now."
+        },
+        {
+          "german": "Das ist seit Wochen so. = Das Problem besteht schon lange.",
+          "english": "Das ist seit Wochen so. = The problem has existed for a long time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase",
+        "redemittel",
+        "wohnen"
+      ]
+    },
+    {
+      "id": "ch3-175",
+      "german": "Ich möchte mich über den Lärm beschweren.",
+      "english": "I would like to complain about the noise.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-SHVAY-ren",
+      "examples": [
+        {
+          "german": "Ich möchte mich über den Lärm im Treppenhaus beschweren.",
+          "english": "I would like to complain about the noise in the stairwell."
+        },
+        {
+          "german": "Ich möchte mich über den Lärm beschweren. = Ich bin mit dem Lärm nicht einverstanden.",
+          "english": "Ich möchte mich über den Lärm beschweren. = I am not happy with the noise."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase",
+        "redemittel",
+        "wohnen"
+      ]
+    },
+    {
+      "id": "ch3-176",
+      "german": "Wie hoch sind die Nebenkosten?",
+      "english": "How high are the additional costs?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "NAY-ben-kos-ten",
+      "examples": [
+        {
+          "german": "Wie hoch sind denn die Nebenkosten im Monat?",
+          "english": "How high are the additional costs per month?"
+        },
+        {
+          "german": "Wie hoch sind die Nebenkosten? = Was zahle ich neben der Miete?",
+          "english": "Wie hoch sind die Nebenkosten? = What do I pay besides the rent?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase",
+        "redemittel",
+        "wohnen"
+      ]
+    },
+    {
+      "id": "ch3-177",
+      "german": "Ist die Wohnung noch frei?",
+      "english": "Is the flat still available?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "nokh frai",
+      "examples": [
+        {
+          "german": "Guten Tag, ist die Wohnung aus der Anzeige noch frei?",
+          "english": "Hello, is the flat from the advert still available?"
+        },
+        {
+          "german": "Ist die Wohnung noch frei? = Kann man die Wohnung noch mieten?",
+          "english": "Ist die Wohnung noch frei? = Can the flat still be rented?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase",
+        "redemittel",
+        "wohnen"
+      ]
+    },
+    {
+      "id": "ch3-178",
+      "german": "Könnte ich sie mir einmal ansehen?",
+      "english": "Could I have a look at it?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-zay-en",
+      "examples": [
+        {
+          "german": "Könnte ich sie mir vielleicht am Wochenende einmal ansehen?",
+          "english": "Could I perhaps have a look at it at the weekend?"
+        },
+        {
+          "german": "Könnte ich sie mir einmal ansehen? = Ich möchte die Wohnung besichtigen.",
+          "english": "Könnte ich sie mir einmal ansehen? = I would like to view the flat."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase",
+        "redemittel",
+        "wohnen"
+      ]
+    },
+    {
+      "id": "ch3-179",
+      "german": "Ab wann wäre sie verfügbar?",
+      "english": "From when would it be available?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-FUEK-bar",
+      "examples": [
+        {
+          "german": "Und ab wann wäre die Wohnung verfügbar?",
+          "english": "And from when would the flat be available?"
+        },
+        {
+          "german": "Ab wann wäre sie verfügbar? = Wann kann ich einziehen?",
+          "english": "Ab wann wäre sie verfügbar? = When can I move in?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase",
+        "redemittel",
+        "wohnen"
+      ]
+    },
+    {
+      "id": "ch3-180",
+      "german": "Ich melde mich, wenn sich etwas ändert.",
+      "english": "I will get in touch if anything changes.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ven zikh et-vas EN-dert",
+      "examples": [
+        {
+          "german": "Ich melde mich, wenn sich etwas ändert.",
+          "english": "I will get in touch if anything changes."
+        },
+        {
+          "german": "Ich melde mich, wenn sich etwas ändert. = Ich sage Bescheid bei Neuigkeiten.",
+          "english": "Ich melde mich, wenn sich etwas ändert. = I will let you know if there is news."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase",
+        "redemittel",
+        "wohnen"
+      ]
     }
   ],
   "usageNotes": [

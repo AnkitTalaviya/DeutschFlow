@@ -3226,6 +3226,330 @@
         "preterite": "verzichtete",
         "perfect": "hat verzichtet"
       }
+    },
+    {
+      "id": "ch8-138",
+      "german": "In dem Text geht es um …",
+      "english": "The text is about …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "gayt es um",
+      "examples": [
+        {
+          "german": "In dem Text geht es um die Folgen des Klimawandels.",
+          "english": "The text is about the consequences of climate change."
+        },
+        {
+          "german": "In dem Text geht es um … = Das ist das Thema.",
+          "english": "In dem Text geht es um … = That is the topic."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase",
+        "redemittel",
+        "zusammenfassen"
+      ]
+    },
+    {
+      "id": "ch8-139",
+      "german": "Der Text handelt von …",
+      "english": "The text deals with …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "HAN-delt fon",
+      "examples": [
+        {
+          "german": "Der Text handelt von nachhaltiger Mode.",
+          "english": "The text deals with sustainable fashion."
+        },
+        {
+          "german": "Der Text handelt von … = Das ist der Inhalt.",
+          "english": "Der Text handelt von … = That is the content."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase",
+        "redemittel",
+        "zusammenfassen"
+      ]
+    },
+    {
+      "id": "ch8-140",
+      "german": "Zunächst wird erklärt, dass …",
+      "english": "First it is explained that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsu-NEKST",
+      "examples": [
+        {
+          "german": "Zunächst wird erklärt, wie das Problem entsteht.",
+          "english": "First it is explained how the problem arises."
+        },
+        {
+          "german": "Zunächst wird erklärt, dass … = Das kommt als Erstes.",
+          "english": "Zunächst wird erklärt, dass … = That comes first."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase",
+        "redemittel",
+        "zusammenfassen"
+      ]
+    },
+    {
+      "id": "ch8-141",
+      "german": "Danach geht es darum, …",
+      "english": "After that it is about …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "da-ROOM",
+      "examples": [
+        {
+          "german": "Danach geht es darum, was jeder selbst tun kann.",
+          "english": "After that it is about what everyone can do themselves."
+        },
+        {
+          "german": "Danach geht es darum, … = Das ist der nächste Punkt.",
+          "english": "Danach geht es darum, … = That is the next point."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase",
+        "redemittel",
+        "zusammenfassen"
+      ]
+    },
+    {
+      "id": "ch8-142",
+      "german": "Ein wichtiger Punkt ist, dass …",
+      "english": "An important point is that …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "VIKH-ti-ger punkt",
+      "examples": [
+        {
+          "german": "Ein wichtiger Punkt ist, dass die Kosten steigen.",
+          "english": "An important point is that the costs are rising."
+        },
+        {
+          "german": "Ein wichtiger Punkt ist, dass … = Das ist besonders wichtig.",
+          "english": "Ein wichtiger Punkt ist, dass … = That is particularly important."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase",
+        "redemittel",
+        "zusammenfassen"
+      ]
+    },
+    {
+      "id": "ch8-143",
+      "german": "Zusammenfassend kann man sagen, dass …",
+      "english": "To sum up, you can say that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsu-ZAM-men-fas-sent",
+      "examples": [
+        {
+          "german": "Zusammenfassend kann man sagen, dass sich vieles ändern muss.",
+          "english": "To sum up, you can say that a lot has to change."
+        },
+        {
+          "german": "Zusammenfassend kann man sagen, dass … = Das ist das Fazit.",
+          "english": "Zusammenfassend kann man sagen, dass … = That is the conclusion."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase",
+        "redemittel",
+        "zusammenfassen"
+      ]
+    },
+    {
+      "id": "ch8-144",
+      "german": "Kurz gesagt: …",
+      "english": "In short: …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "kurts ge-ZAKT",
+      "examples": [
+        {
+          "german": "Kurz gesagt: Wir müssen weniger verbrauchen.",
+          "english": "In short: we have to consume less."
+        },
+        {
+          "german": "Kurz gesagt: … = Das ist die kurze Version.",
+          "english": "Kurz gesagt: … = That is the short version."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase",
+        "redemittel",
+        "zusammenfassen"
+      ]
+    },
+    {
+      "id": "ch8-145",
+      "german": "Im Gegensatz dazu …",
+      "english": "In contrast to that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "GAY-gen-zats",
+      "examples": [
+        {
+          "german": "Im Gegensatz dazu sind die Preise auf dem Land niedriger.",
+          "english": "In contrast to that, prices in the countryside are lower."
+        },
+        {
+          "german": "Im Gegensatz dazu … = Das ist der Unterschied.",
+          "english": "Im Gegensatz dazu … = That is the difference."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase",
+        "redemittel",
+        "zusammenfassen"
+      ]
+    },
+    {
+      "id": "ch8-146",
+      "german": "Darüber hinaus wird erwähnt, dass …",
+      "english": "Furthermore it is mentioned that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "DA-rue-ber hi-NOWS",
+      "examples": [
+        {
+          "german": "Darüber hinaus wird erwähnt, dass die Studie neu ist.",
+          "english": "Furthermore it is mentioned that the study is new."
+        },
+        {
+          "german": "Darüber hinaus wird erwähnt, dass … = Das kommt noch dazu.",
+          "english": "Darüber hinaus wird erwähnt, dass … = That comes on top of it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase",
+        "redemittel",
+        "zusammenfassen"
+      ]
+    },
+    {
+      "id": "ch8-147",
+      "german": "Der Autor kommt zu dem Schluss, dass …",
+      "english": "The author concludes that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoo daym SHLUS",
+      "examples": [
+        {
+          "german": "Der Autor kommt zu dem Schluss, dass Teilen sinnvoll ist.",
+          "english": "The author concludes that sharing makes sense."
+        },
+        {
+          "german": "Der Autor kommt zu dem Schluss, dass … = Das ist das Ergebnis des Textes.",
+          "english": "Der Autor kommt zu dem Schluss, dass … = That is the result of the text."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase",
+        "redemittel",
+        "zusammenfassen"
+      ]
+    },
+    {
+      "id": "ch8-148",
+      "german": "Auf der einen Seite … auf der anderen Seite …",
+      "english": "On the one hand … on the other hand …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "owf der AI-nen ZAI-te",
+      "examples": [
+        {
+          "german": "Auf der einen Seite spart man Geld, auf der anderen Seite kostet es Zeit.",
+          "english": "On the one hand you save money, on the other hand it costs time."
+        },
+        {
+          "german": "Auf der einen Seite … auf der anderen Seite … = So zeigt man beide Seiten.",
+          "english": "Auf der einen Seite … auf der anderen Seite … = This is how you show both sides."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase",
+        "redemittel",
+        "zusammenfassen"
+      ]
+    },
+    {
+      "id": "ch8-149",
+      "german": "Abschließend möchte ich sagen, dass …",
+      "english": "Finally I would like to say that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AP-shlee-sent",
+      "examples": [
+        {
+          "german": "Abschließend möchte ich sagen, dass sich der Aufwand lohnt.",
+          "english": "Finally I would like to say that the effort is worth it."
+        },
+        {
+          "german": "Abschließend möchte ich sagen, dass … = Das ist mein letzter Punkt.",
+          "english": "Abschließend möchte ich sagen, dass … = That is my last point."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase",
+        "redemittel",
+        "zusammenfassen"
+      ]
     }
   ],
   "usageNotes": [

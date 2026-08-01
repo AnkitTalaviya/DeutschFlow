@@ -3780,6 +3780,330 @@
         "chapter-2",
         "noun"
       ]
+    },
+    {
+      "id": "ch2-160",
+      "german": "Könnten Sie mir bitte sagen, …",
+      "english": "Could you please tell me …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "KOEN-ten zee meer",
+      "examples": [
+        {
+          "german": "Könnten Sie mir bitte sagen, wo der Kurs stattfindet?",
+          "english": "Could you please tell me where the course takes place?"
+        },
+        {
+          "german": "Könnten Sie mir bitte sagen, … = Ich möchte höflich etwas wissen.",
+          "english": "Könnten Sie mir bitte sagen, … = I would like to know something politely."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase",
+        "redemittel",
+        "information"
+      ]
+    },
+    {
+      "id": "ch2-161",
+      "german": "Ich hätte da eine Frage.",
+      "english": "I have a question.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh HET-te dah",
+      "examples": [
+        {
+          "german": "Entschuldigung, ich hätte da eine Frage.",
+          "english": "Excuse me, I have a question."
+        },
+        {
+          "german": "Ich hätte da eine Frage. = Ich möchte etwas fragen.",
+          "english": "Ich hätte da eine Frage. = I would like to ask something."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase",
+        "redemittel",
+        "information"
+      ]
+    },
+    {
+      "id": "ch2-162",
+      "german": "Wissen Sie zufällig, ob …",
+      "english": "Do you happen to know whether …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSOO-fel-likh",
+      "examples": [
+        {
+          "german": "Wissen Sie zufällig, ob das Büro heute geöffnet ist?",
+          "english": "Do you happen to know whether the office is open today?"
+        },
+        {
+          "german": "Wissen Sie zufällig, ob … = Vielleicht wissen Sie es ja.",
+          "english": "Wissen Sie zufällig, ob … = Perhaps you happen to know."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase",
+        "redemittel",
+        "information"
+      ]
+    },
+    {
+      "id": "ch2-163",
+      "german": "Darf ich Sie kurz etwas fragen?",
+      "english": "May I ask you something briefly?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "darf ikh zee kurts",
+      "examples": [
+        {
+          "german": "Entschuldigen Sie, darf ich Sie kurz etwas fragen?",
+          "english": "Excuse me, may I ask you something briefly?"
+        },
+        {
+          "german": "Darf ich Sie kurz etwas fragen? = Ich möchte höflich um Erlaubnis bitten.",
+          "english": "Darf ich Sie kurz etwas fragen? = I would like to politely ask permission."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase",
+        "redemittel",
+        "information"
+      ]
+    },
+    {
+      "id": "ch2-164",
+      "german": "Ich wollte mich erkundigen nach …",
+      "english": "I wanted to enquire about …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "er-KUN-di-gen",
+      "examples": [
+        {
+          "german": "Ich wollte mich nach den Öffnungszeiten erkundigen.",
+          "english": "I wanted to enquire about the opening hours."
+        },
+        {
+          "german": "Ich wollte mich erkundigen nach … = Ich möchte Informationen bekommen.",
+          "english": "Ich wollte mich erkundigen nach … = I would like to get information."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase",
+        "redemittel",
+        "information"
+      ]
+    },
+    {
+      "id": "ch2-165",
+      "german": "Wäre es möglich, …?",
+      "english": "Would it be possible to …?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "VAY-re es MOEG-likh",
+      "examples": [
+        {
+          "german": "Wäre es möglich, die Unterlagen per Mail zu bekommen?",
+          "english": "Would it be possible to get the documents by email?"
+        },
+        {
+          "german": "Wäre es möglich, …? = Geht das vielleicht?",
+          "english": "Wäre es möglich, …? = Is that perhaps possible?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase",
+        "redemittel",
+        "information"
+      ]
+    },
+    {
+      "id": "ch2-166",
+      "german": "An wen kann ich mich da wenden?",
+      "english": "Who should I turn to about this?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "an vayn kan ikh",
+      "examples": [
+        {
+          "german": "An wen kann ich mich da wenden?",
+          "english": "Who should I turn to about this?"
+        },
+        {
+          "german": "An wen kann ich mich da wenden? = Wer ist dafür zuständig?",
+          "english": "An wen kann ich mich da wenden? = Who is responsible for this?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase",
+        "redemittel",
+        "information"
+      ]
+    },
+    {
+      "id": "ch2-167",
+      "german": "Könnten Sie das bitte wiederholen?",
+      "english": "Could you please repeat that?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee-der-HOH-len",
+      "examples": [
+        {
+          "german": "Entschuldigung, könnten Sie das bitte wiederholen?",
+          "english": "Sorry, could you please repeat that?"
+        },
+        {
+          "german": "Könnten Sie das bitte wiederholen? = Ich habe es nicht verstanden.",
+          "english": "Könnten Sie das bitte wiederholen? = I did not understand it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase",
+        "redemittel",
+        "information"
+      ]
+    },
+    {
+      "id": "ch2-168",
+      "german": "Habe ich das richtig verstanden, dass …",
+      "english": "Have I understood correctly that …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "RIKH-tikh fer-SHTAN-den",
+      "examples": [
+        {
+          "german": "Habe ich das richtig verstanden, dass der Kurs kostenlos ist?",
+          "english": "Have I understood correctly that the course is free?"
+        },
+        {
+          "german": "Habe ich das richtig verstanden, dass … = Ich will sicher sein, dass ich es verstanden habe.",
+          "english": "Habe ich das richtig verstanden, dass … = I want to be sure I have understood it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase",
+        "redemittel",
+        "information"
+      ]
+    },
+    {
+      "id": "ch2-169",
+      "german": "Vielen Dank für die Auskunft.",
+      "english": "Thank you for the information.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "OWS-kunft",
+      "examples": [
+        {
+          "german": "Das hilft mir sehr, vielen Dank für die Auskunft.",
+          "english": "That helps me a lot, thank you for the information."
+        },
+        {
+          "german": "Vielen Dank für die Auskunft. = Danke für die Information.",
+          "english": "Vielen Dank für die Auskunft. = Thanks for the information."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase",
+        "redemittel",
+        "information"
+      ]
+    },
+    {
+      "id": "ch2-170",
+      "german": "Das ist mir noch nicht ganz klar.",
+      "english": "That is not quite clear to me yet.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "nokh nikht gants klahr",
+      "examples": [
+        {
+          "german": "Entschuldigung, das ist mir noch nicht ganz klar.",
+          "english": "Sorry, that is not quite clear to me yet."
+        },
+        {
+          "german": "Das ist mir noch nicht ganz klar. = Ich verstehe es noch nicht richtig.",
+          "english": "Das ist mir noch nicht ganz klar. = I do not properly understand it yet."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase",
+        "redemittel",
+        "information"
+      ]
+    },
+    {
+      "id": "ch2-171",
+      "german": "Wo finde ich denn …?",
+      "english": "Where can I find …?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "voh FIN-de ikh",
+      "examples": [
+        {
+          "german": "Wo finde ich denn das Sekretariat?",
+          "english": "Where can I find the office?"
+        },
+        {
+          "german": "Wo finde ich denn …? = Ich suche einen Ort oder eine Sache.",
+          "english": "Wo finde ich denn …? = I am looking for a place or a thing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase",
+        "redemittel",
+        "information"
+      ]
     }
   ],
   "usageNotes": [

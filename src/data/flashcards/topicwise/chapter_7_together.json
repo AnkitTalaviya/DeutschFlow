@@ -3438,6 +3438,330 @@
         "chapter-7",
         "noun"
       ]
+    },
+    {
+      "id": "ch7-147",
+      "german": "Das ist so etwas Ähnliches wie …",
+      "english": "That is something similar to …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AY-likh-es",
+      "examples": [
+        {
+          "german": "Ein Kombi ist so etwas Ähnliches wie ein großes Auto.",
+          "english": "An estate car is something similar to a big car."
+        },
+        {
+          "german": "Das ist so etwas Ähnliches wie … = Es ist fast wie eine andere Sache.",
+          "english": "Das ist so etwas Ähnliches wie … = It is almost like another thing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase",
+        "redemittel",
+        "umschreiben"
+      ]
+    },
+    {
+      "id": "ch7-148",
+      "german": "Das ist ein Ding, mit dem man …",
+      "english": "It is a thing you use to …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ain ding mit daym",
+      "examples": [
+        {
+          "german": "Ein Korkenzieher ist ein Ding, mit dem man Flaschen öffnet.",
+          "english": "A corkscrew is a thing you use to open bottles."
+        },
+        {
+          "german": "Das ist ein Ding, mit dem man … = So beschreibt man einen Gegenstand.",
+          "english": "Das ist ein Ding, mit dem man … = This is how you describe an object."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase",
+        "redemittel",
+        "umschreiben"
+      ]
+    },
+    {
+      "id": "ch7-149",
+      "german": "Das Gegenteil von …",
+      "english": "the opposite of …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "GAY-gen-tail",
+      "examples": [
+        {
+          "german": "„Billig“ ist das Gegenteil von „teuer“.",
+          "english": "“Cheap” is the opposite of “expensive”."
+        },
+        {
+          "german": "Das Gegenteil von … = Das Wort mit der anderen Bedeutung.",
+          "english": "Das Gegenteil von … = The word with the opposite meaning."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase",
+        "redemittel",
+        "umschreiben"
+      ]
+    },
+    {
+      "id": "ch7-150",
+      "german": "Wie sagt man das auf Deutsch?",
+      "english": "How do you say that in German?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "owf DOYTSH",
+      "examples": [
+        {
+          "german": "Wie sagt man das noch mal auf Deutsch?",
+          "english": "How do you say that in German again?"
+        },
+        {
+          "german": "Wie sagt man das auf Deutsch? = Ich suche das deutsche Wort.",
+          "english": "Wie sagt man das auf Deutsch? = I am looking for the German word."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase",
+        "redemittel",
+        "umschreiben"
+      ]
+    },
+    {
+      "id": "ch7-151",
+      "german": "Mir fällt das Wort gerade nicht ein.",
+      "english": "I cannot think of the word right now.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "nikht AIN-fal-len",
+      "examples": [
+        {
+          "german": "Wie heißt das noch … mir fällt das Wort gerade nicht ein.",
+          "english": "What is it called … I cannot think of the word right now."
+        },
+        {
+          "german": "Mir fällt das Wort gerade nicht ein. = Ich weiß das Wort im Moment nicht.",
+          "english": "Mir fällt das Wort gerade nicht ein. = I do not know the word at the moment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase",
+        "redemittel",
+        "umschreiben"
+      ]
+    },
+    {
+      "id": "ch7-152",
+      "german": "Ich meine so etwas wie …",
+      "english": "I mean something like …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh MAI-ne",
+      "examples": [
+        {
+          "german": "Ich meine so etwas wie einen kleinen Schrank.",
+          "english": "I mean something like a small cupboard."
+        },
+        {
+          "german": "Ich meine so etwas wie … = Ich beschreibe es ungenau.",
+          "english": "Ich meine so etwas wie … = I am describing it roughly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase",
+        "redemittel",
+        "umschreiben"
+      ]
+    },
+    {
+      "id": "ch7-153",
+      "german": "Man benutzt es, um … zu …",
+      "english": "You use it to …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-NUTST es um",
+      "examples": [
+        {
+          "german": "Man benutzt es, um Gemüse zu schneiden.",
+          "english": "You use it to cut vegetables."
+        },
+        {
+          "german": "Man benutzt es, um … zu … = So erklärt man den Zweck.",
+          "english": "Man benutzt es, um … zu … = This is how you explain the purpose."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase",
+        "redemittel",
+        "umschreiben"
+      ]
+    },
+    {
+      "id": "ch7-154",
+      "german": "Es sieht aus wie …",
+      "english": "It looks like …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "es zeet ows vee",
+      "examples": [
+        {
+          "german": "Es sieht aus wie ein Löffel, ist aber flacher.",
+          "english": "It looks like a spoon, but flatter."
+        },
+        {
+          "german": "Es sieht aus wie … = So beschreibt man das Aussehen.",
+          "english": "Es sieht aus wie … = This is how you describe the appearance."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase",
+        "redemittel",
+        "umschreiben"
+      ]
+    },
+    {
+      "id": "ch7-155",
+      "german": "Wie heißt das noch mal?",
+      "english": "What is it called again?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee haist das",
+      "examples": [
+        {
+          "german": "Dieses Gerät … wie heißt das noch mal?",
+          "english": "This device … what is it called again?"
+        },
+        {
+          "german": "Wie heißt das noch mal? = Ich habe das Wort vergessen.",
+          "english": "Wie heißt das noch mal? = I have forgotten the word."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase",
+        "redemittel",
+        "umschreiben"
+      ]
+    },
+    {
+      "id": "ch7-156",
+      "german": "Anders gesagt: …",
+      "english": "Put differently: …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-ders ge-ZAKT",
+      "examples": [
+        {
+          "german": "Anders gesagt: Es ist zu teuer für uns.",
+          "english": "Put differently: it is too expensive for us."
+        },
+        {
+          "german": "Anders gesagt: … = Ich erkläre es mit anderen Worten.",
+          "english": "Anders gesagt: … = I am explaining it in other words."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase",
+        "redemittel",
+        "umschreiben"
+      ]
+    },
+    {
+      "id": "ch7-157",
+      "german": "Ich weiß nicht, wie ich es sagen soll.",
+      "english": "I do not know how to say it.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee ikh es ZAH-gen zol",
+      "examples": [
+        {
+          "german": "Ich weiß nicht, wie ich es auf Deutsch sagen soll.",
+          "english": "I do not know how to say it in German."
+        },
+        {
+          "german": "Ich weiß nicht, wie ich es sagen soll. = Mir fehlen die Worte.",
+          "english": "Ich weiß nicht, wie ich es sagen soll. = I am lacking the words."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase",
+        "redemittel",
+        "umschreiben"
+      ]
+    },
+    {
+      "id": "ch7-158",
+      "german": "Verstehen Sie, was ich meine?",
+      "english": "Do you know what I mean?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vas ikh MAI-ne",
+      "examples": [
+        {
+          "german": "Es ist so ein rundes Ding – verstehen Sie, was ich meine?",
+          "english": "It is a round thing – do you know what I mean?"
+        },
+        {
+          "german": "Verstehen Sie, was ich meine? = Ist meine Erklärung klar?",
+          "english": "Verstehen Sie, was ich meine? = Is my explanation clear?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase",
+        "redemittel",
+        "umschreiben"
+      ]
     }
   ],
   "usageNotes": [
