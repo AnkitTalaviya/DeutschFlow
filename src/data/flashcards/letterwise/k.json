@@ -3623,6 +3623,102 @@
         "letter-k",
         "adjective"
       ]
+    },
+    {
+      "id": "de-k-160",
+      "german": "Kiosk",
+      "english": "kiosk, newsstand",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Kioske",
+      "phonetics": "KEE-osk",
+      "examples": [
+        {
+          "german": "Am Kiosk gibt es auch Fahrkarten.",
+          "english": "You can also get tickets at the kiosk."
+        },
+        {
+          "german": "Kiosk = ein kleiner Laden für Zeitungen und Getränke",
+          "english": "Kiosk = a small shop for newspapers and drinks"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-161",
+      "german": "Krankenschwester",
+      "english": "nurse",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Krankenschwestern",
+      "phonetics": "KRANG-ken-shves-ter",
+      "examples": [
+        {
+          "german": "Die Krankenschwester hat mir das Medikament gebracht.",
+          "english": "The nurse brought me the medicine."
+        },
+        {
+          "german": "Krankenschwester = eine Frau, die im Krankenhaus pflegt",
+          "english": "Krankenschwester = a woman who cares for patients in hospital"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-162",
+      "german": "Kälte",
+      "english": "cold",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "KEL-te",
+      "examples": [
+        {
+          "german": "Bei dieser Kälte bleibe ich lieber zu Hause.",
+          "english": "In this cold I would rather stay at home."
+        },
+        {
+          "german": "Kälte = sehr niedrige Temperatur",
+          "english": "Kälte = very low temperature"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-k-163",
+      "german": "kulturell",
+      "english": "cultural",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "kul-tu-REL",
+      "examples": [
+        {
+          "german": "Die Stadt hat ein großes kulturelles Angebot.",
+          "english": "The city has a wide cultural offering."
+        },
+        {
+          "german": "kulturell = die Kultur betreffend",
+          "english": "kulturell = concerning culture"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-k",
+        "adjective"
+      ]
     }
   ],
   "usageNotes": [

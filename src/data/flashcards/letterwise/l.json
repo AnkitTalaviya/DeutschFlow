@@ -2156,6 +2156,54 @@
         "letter-l",
         "verb"
       ]
+    },
+    {
+      "id": "de-l-091",
+      "german": "Lieblingsessen",
+      "english": "favourite food",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Lieblingsessen",
+      "phonetics": "LEEP-lings-es-sen",
+      "examples": [
+        {
+          "german": "Mein Lieblingsessen ist immer noch Kartoffelsuppe.",
+          "english": "My favourite food is still potato soup."
+        },
+        {
+          "german": "Lieblingsessen = das Essen, das man am liebsten mag",
+          "english": "Lieblingsessen = the food you like best"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-l-092",
+      "german": "längst",
+      "english": "long since",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "lengst",
+      "examples": [
+        {
+          "german": "Der Zug ist längst abgefahren.",
+          "english": "The train left long ago."
+        },
+        {
+          "german": "längst = schon lange",
+          "english": "längst = for a long time already"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-l",
+        "adverb"
+      ]
     }
   ],
   "usageNotes": [

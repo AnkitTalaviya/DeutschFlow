@@ -2216,6 +2216,54 @@
         "letter-p",
         "verb"
       ]
+    },
+    {
+      "id": "de-p-101",
+      "german": "Postfach",
+      "english": "PO box",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Postfächer",
+      "phonetics": "POST-fakh",
+      "examples": [
+        {
+          "german": "Schreiben Sie bitte an unser Postfach.",
+          "english": "Please write to our PO box."
+        },
+        {
+          "german": "Postfach = ein Fach bei der Post für Briefe",
+          "english": "Postfach = a box at the post office for letters"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-p-102",
+      "german": "Profi",
+      "english": "professional, pro",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Profis",
+      "phonetics": "PROH-fee",
+      "examples": [
+        {
+          "german": "Diese Reparatur sollte ein Profi machen.",
+          "english": "A professional should do this repair."
+        },
+        {
+          "german": "Profi = jemand, der etwas beruflich sehr gut kann",
+          "english": "Profi = someone who does something professionally and very well"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-p",
+        "noun"
+      ]
     }
   ],
   "usageNotes": [

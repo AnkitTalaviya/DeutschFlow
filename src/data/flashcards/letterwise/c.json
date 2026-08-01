@@ -271,6 +271,54 @@
         "letter-c",
         "noun"
       ]
+    },
+    {
+      "id": "de-c-014",
+      "german": "Couch",
+      "english": "couch, sofa",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Couches",
+      "phonetics": "kowtsh",
+      "examples": [
+        {
+          "german": "Abends sitzen wir gern auf der Couch.",
+          "english": "In the evening we like sitting on the couch."
+        },
+        {
+          "german": "Couch = ein weiches Möbel zum Sitzen",
+          "english": "Couch = a soft piece of furniture to sit on"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-c",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-c-015",
+      "german": "Creme",
+      "english": "cream",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Cremes",
+      "phonetics": "kraym",
+      "examples": [
+        {
+          "german": "Diese Creme hilft gegen trockene Haut.",
+          "english": "This cream helps against dry skin."
+        },
+        {
+          "german": "Creme = etwas Weiches für die Haut",
+          "english": "Creme = something soft for the skin"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-c",
+        "noun"
+      ]
     }
   ],
   "usageNotes": [

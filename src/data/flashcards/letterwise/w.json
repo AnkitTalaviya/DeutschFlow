@@ -2821,6 +2821,79 @@
         "letter-w",
         "verb"
       ]
+    },
+    {
+      "id": "de-w-121",
+      "german": "wahnsinnig",
+      "english": "incredibly, insane",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VAHN-zin-nikh",
+      "examples": [
+        {
+          "german": "Das war wahnsinnig nett von dir.",
+          "english": "That was incredibly kind of you."
+        },
+        {
+          "german": "wahnsinnig = sehr, sehr stark",
+          "english": "wahnsinnig = very, very strong"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adjective",
+        "colloquial"
+      ]
+    },
+    {
+      "id": "de-w-122",
+      "german": "wohl",
+      "english": "probably; well",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "vohl",
+      "examples": [
+        {
+          "german": "Er hat wohl den Bus verpasst.",
+          "english": "He has probably missed the bus."
+        },
+        {
+          "german": "wohl = wahrscheinlich",
+          "english": "wohl = probably"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-w-123",
+      "german": "wunderschön",
+      "english": "beautiful",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "VUN-der-shoen",
+      "examples": [
+        {
+          "german": "Von hier hat man einen wunderschönen Blick.",
+          "english": "You have a beautiful view from here."
+        },
+        {
+          "german": "wunderschön = sehr, sehr schön",
+          "english": "wunderschön = very, very beautiful"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-w",
+        "adjective"
+      ]
     }
   ],
   "usageNotes": [

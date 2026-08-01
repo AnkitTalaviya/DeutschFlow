@@ -4685,6 +4685,126 @@
         "letter-b",
         "noun"
       ]
+    },
+    {
+      "id": "de-b-202",
+      "german": "Batterie",
+      "english": "battery",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Batterien",
+      "phonetics": "ba-te-REE",
+      "examples": [
+        {
+          "german": "Die Batterie in der Fernbedienung ist leer.",
+          "english": "The battery in the remote control is dead."
+        },
+        {
+          "german": "Batterie = sie gibt einem Gerät Strom",
+          "english": "Batterie = it gives a device power"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-203",
+      "german": "Beginn",
+      "english": "start, beginning",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "be-GIN",
+      "examples": [
+        {
+          "german": "Der Beginn der Veranstaltung ist um 19 Uhr.",
+          "english": "The start of the event is at 7 p.m."
+        },
+        {
+          "german": "Beginn = der Anfang von etwas",
+          "english": "Beginn = the start of something"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-204",
+      "german": "Blitz",
+      "english": "lightning",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Blitze",
+      "phonetics": "blits",
+      "examples": [
+        {
+          "german": "Nach dem Blitz kam sofort der Donner.",
+          "english": "The thunder came right after the lightning."
+        },
+        {
+          "german": "Blitz = das helle Licht bei einem Gewitter",
+          "english": "Blitz = the bright light in a thunderstorm"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-205",
+      "german": "Butter",
+      "english": "butter",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "BU-ter",
+      "examples": [
+        {
+          "german": "Ich hätte gern ein Brot mit Butter.",
+          "english": "I would like a slice of bread with butter."
+        },
+        {
+          "german": "Butter = ein Streichfett aus Milch",
+          "english": "Butter = a spreadable fat made from milk"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-b-206",
+      "german": "bereits",
+      "english": "already",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "be-RAITS",
+      "examples": [
+        {
+          "german": "Der Brief ist bereits abgeschickt.",
+          "english": "The letter has already been sent."
+        },
+        {
+          "german": "bereits = schon",
+          "english": "bereits = already"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-b",
+        "adverb"
+      ]
     }
   ],
   "usageNotes": [

@@ -2644,6 +2644,30 @@
         "verb",
         "reflexive"
       ]
+    },
+    {
+      "id": "de-h-117",
+      "german": "haltbar",
+      "english": "keeps, durable",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "HALT-bar",
+      "examples": [
+        {
+          "german": "Die Milch ist noch bis Freitag haltbar.",
+          "english": "The milk keeps until Friday."
+        },
+        {
+          "german": "haltbar = so, dass es nicht schnell schlecht wird",
+          "english": "haltbar = such that it does not spoil quickly"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-h",
+        "adjective"
+      ]
     }
   ],
   "usageNotes": [

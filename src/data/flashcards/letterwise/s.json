@@ -6658,6 +6658,102 @@
         "letter-s",
         "verb"
       ]
+    },
+    {
+      "id": "de-s-295",
+      "german": "Schutz",
+      "english": "protection",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "shuts",
+      "examples": [
+        {
+          "german": "Der Helm bietet guten Schutz.",
+          "english": "The helmet offers good protection."
+        },
+        {
+          "german": "Schutz = etwas, das vor Gefahr bewahrt",
+          "english": "Schutz = something that keeps you from danger"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-296",
+      "german": "Schülerin",
+      "english": "pupil, student (f.)",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Schülerinnen",
+      "phonetics": "SHUE-le-rin",
+      "examples": [
+        {
+          "german": "Sie ist Schülerin an einem Gymnasium.",
+          "english": "She is a pupil at a grammar school."
+        },
+        {
+          "german": "Schülerin = ein Mädchen, das zur Schule geht",
+          "english": "Schülerin = a girl who goes to school"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-s-297",
+      "german": "spätestens",
+      "english": "at the latest",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "SHPAY-tes-tens",
+      "examples": [
+        {
+          "german": "Ich bin spätestens um acht zu Hause.",
+          "english": "I will be home at eight at the latest."
+        },
+        {
+          "german": "spätestens = nicht später als",
+          "english": "spätestens = no later than"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-s-298",
+      "german": "steil",
+      "english": "steep",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "shtail",
+      "examples": [
+        {
+          "german": "Der Weg zum Gipfel ist ziemlich steil.",
+          "english": "The path to the summit is fairly steep."
+        },
+        {
+          "german": "steil = stark nach oben oder unten",
+          "english": "steil = sharply up or down"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-s",
+        "adjective"
+      ]
     }
   ],
   "usageNotes": [

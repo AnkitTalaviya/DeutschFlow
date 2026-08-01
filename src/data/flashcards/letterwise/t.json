@@ -2480,6 +2480,54 @@
         "letter-t",
         "verb"
       ]
+    },
+    {
+      "id": "de-t-113",
+      "german": "Typ",
+      "english": "type, sort",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Typen",
+      "phonetics": "tuep",
+      "examples": [
+        {
+          "german": "Welchen Typ von Vertrag möchten Sie?",
+          "english": "Which type of contract would you like?"
+        },
+        {
+          "german": "Typ = eine Art oder Sorte",
+          "english": "Typ = a kind or sort"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-t-114",
+      "german": "Tätigkeit",
+      "english": "activity, occupation",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Tätigkeiten",
+      "phonetics": "TAY-tikh-kait",
+      "examples": [
+        {
+          "german": "Bitte beschreiben Sie Ihre bisherige Tätigkeit.",
+          "english": "Please describe your previous occupation."
+        },
+        {
+          "german": "Tätigkeit = das, was jemand tut oder arbeitet",
+          "english": "Tätigkeit = what someone does or works at"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-t",
+        "noun"
+      ]
     }
   ],
   "usageNotes": [

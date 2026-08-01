@@ -2244,6 +2244,54 @@
         "letter-r",
         "adjective"
       ]
+    },
+    {
+      "id": "de-r-098",
+      "german": "Raum",
+      "english": "room, space",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Räume",
+      "phonetics": "rowm",
+      "examples": [
+        {
+          "german": "Im hinteren Raum ist noch Platz frei.",
+          "english": "There is still space free in the back room."
+        },
+        {
+          "german": "Raum = ein Zimmer oder freier Platz",
+          "english": "Raum = a room or free space"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-r-099",
+      "german": "Rind",
+      "english": "beef, cattle",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Rinder",
+      "phonetics": "rint",
+      "examples": [
+        {
+          "german": "Diese Wurst ist vom Rind.",
+          "english": "This sausage is beef."
+        },
+        {
+          "german": "Rind = das Tier oder sein Fleisch",
+          "english": "Rind = the animal or its meat"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-r",
+        "noun"
+      ]
     }
   ],
   "usageNotes": [

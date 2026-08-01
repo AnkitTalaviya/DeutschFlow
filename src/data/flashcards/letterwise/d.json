@@ -2189,6 +2189,54 @@
         "letter-d",
         "verb"
       ]
+    },
+    {
+      "id": "de-d-098",
+      "german": "daneben",
+      "english": "next to it, beside it",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "da-NAY-ben",
+      "examples": [
+        {
+          "german": "Da ist die Post und daneben eine Bäckerei.",
+          "english": "There is the post office and next to it a bakery."
+        },
+        {
+          "german": "daneben = direkt neben dieser Sache",
+          "english": "daneben = directly next to this thing"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "adverb"
+      ]
+    },
+    {
+      "id": "de-d-099",
+      "german": "dasselbe",
+      "english": "the same thing",
+      "partOfSpeech": "pronoun",
+      "gender": "",
+      "plural": "",
+      "phonetics": "das-ZEL-be",
+      "examples": [
+        {
+          "german": "Ich nehme dasselbe wie du.",
+          "english": "I will have the same as you."
+        },
+        {
+          "german": "dasselbe = genau die gleiche Sache",
+          "english": "dasselbe = exactly the same thing"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-d",
+        "pronoun"
+      ]
     }
   ],
   "usageNotes": [

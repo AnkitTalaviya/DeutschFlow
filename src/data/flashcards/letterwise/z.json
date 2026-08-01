@@ -1784,6 +1784,36 @@
         "letter-z",
         "number"
       ]
+    },
+    {
+      "id": "de-z-079",
+      "german": "zugehen",
+      "english": "to close; to head towards",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "TSOO-gay-en",
+      "examples": [
+        {
+          "german": "Die Tür geht nicht mehr richtig zu.",
+          "english": "The door does not close properly any more."
+        },
+        {
+          "german": "zugehen = sich schließen oder sich nähern",
+          "english": "zugehen = to shut or to approach"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-z",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "geht zu",
+        "preterite": "ging zu",
+        "perfect": "ist zugegangen"
+      }
     }
   ],
   "usageNotes": [

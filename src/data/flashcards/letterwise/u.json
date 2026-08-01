@@ -1913,6 +1913,54 @@
         "letter-u",
         "adjective"
       ]
+    },
+    {
+      "id": "de-u-084",
+      "german": "Unglück",
+      "english": "accident, misfortune",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "",
+      "phonetics": "UN-gluek",
+      "examples": [
+        {
+          "german": "Zum Glück ist bei dem Unglück niemand verletzt worden.",
+          "english": "Fortunately nobody was hurt in the accident."
+        },
+        {
+          "german": "Unglück = ein schlimmes Ereignis",
+          "english": "Unglück = a bad event"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-u-085",
+      "german": "Unterstützung",
+      "english": "support",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Unterstützungen",
+      "phonetics": "un-ter-SHTUET-sung",
+      "examples": [
+        {
+          "german": "Ohne die Unterstützung der Familie ginge das nicht.",
+          "english": "It would not work without the family’s support."
+        },
+        {
+          "german": "Unterstützung = Hilfe für jemanden",
+          "english": "Unterstützung = help for someone"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-u",
+        "noun"
+      ]
     }
   ],
   "usageNotes": [

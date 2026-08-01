@@ -1899,6 +1899,54 @@
         "verb",
         "separable"
       ]
+    },
+    {
+      "id": "de-n-084",
+      "german": "netto",
+      "english": "net",
+      "partOfSpeech": "adjective",
+      "gender": "",
+      "plural": "",
+      "phonetics": "NE-toh",
+      "examples": [
+        {
+          "german": "Wie viel verdienen Sie netto?",
+          "english": "How much do you earn net?"
+        },
+        {
+          "german": "netto = ohne Steuern und Abzüge",
+          "english": "netto = without tax and deductions"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adjective"
+      ]
+    },
+    {
+      "id": "de-n-085",
+      "german": "nämlich",
+      "english": "namely, you see",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "NAYM-likh",
+      "examples": [
+        {
+          "german": "Ich kann nicht kommen, ich bin nämlich krank.",
+          "english": "I cannot come; you see, I am ill."
+        },
+        {
+          "german": "nämlich = das erklärt den Grund",
+          "english": "nämlich = this explains the reason"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-n",
+        "adverb"
+      ]
     }
   ],
   "usageNotes": [

@@ -3159,6 +3159,155 @@
         "verb",
         "separable"
       ]
+    },
+    {
+      "id": "de-v-134",
+      "german": "Verkehrszeichen",
+      "english": "road sign",
+      "partOfSpeech": "noun",
+      "gender": "das",
+      "plural": "Verkehrszeichen",
+      "phonetics": "fer-KAYRS-tsai-khen",
+      "examples": [
+        {
+          "german": "Dieses Verkehrszeichen bedeutet Halteverbot.",
+          "english": "This road sign means no stopping."
+        },
+        {
+          "german": "Verkehrszeichen = ein Schild für den Straßenverkehr",
+          "english": "Verkehrszeichen = a sign for road traffic"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-135",
+      "german": "Versichertenkarte",
+      "english": "health insurance card",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Versichertenkarten",
+      "phonetics": "fer-ZIKH-er-ten-kar-te",
+      "examples": [
+        {
+          "german": "Bitte legen Sie Ihre Versichertenkarte vor.",
+          "english": "Please present your health insurance card."
+        },
+        {
+          "german": "Versichertenkarte = die Karte für den Arztbesuch",
+          "english": "Versichertenkarte = the card for visiting the doctor"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-136",
+      "german": "Verwaltung",
+      "english": "administration",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Verwaltungen",
+      "phonetics": "fer-VAL-tung",
+      "examples": [
+        {
+          "german": "Die Verwaltung hat heute bis 16 Uhr geöffnet.",
+          "english": "The administration is open until 4 p.m. today."
+        },
+        {
+          "german": "Verwaltung = die Stelle, die etwas organisiert",
+          "english": "Verwaltung = the office that organises something"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-137",
+      "german": "Vorwurf",
+      "english": "accusation, reproach",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Vorwürfe",
+      "phonetics": "FOR-vurf",
+      "examples": [
+        {
+          "german": "Das ist ein schwerer Vorwurf.",
+          "english": "That is a serious accusation."
+        },
+        {
+          "german": "Vorwurf = wenn man jemandem die Schuld gibt",
+          "english": "Vorwurf = when you blame someone"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-v-138",
+      "german": "verlaufen",
+      "english": "to run, to go (of a course)",
+      "partOfSpeech": "verb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fer-LOW-fen",
+      "examples": [
+        {
+          "german": "Die Prüfung ist gut verlaufen.",
+          "english": "The exam went well."
+        },
+        {
+          "german": "verlaufen = einen bestimmten Weg oder Ablauf nehmen",
+          "english": "verlaufen = to take a certain path or course"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "verb"
+      ],
+      "forms": {
+        "present": "verläuft",
+        "preterite": "verlief",
+        "perfect": "ist verlaufen"
+      }
+    },
+    {
+      "id": "de-v-139",
+      "german": "voraus",
+      "english": "ahead, in advance",
+      "partOfSpeech": "adverb",
+      "gender": "",
+      "plural": "",
+      "phonetics": "fo-ROWS",
+      "examples": [
+        {
+          "german": "Vielen Dank im Voraus!",
+          "english": "Many thanks in advance!"
+        },
+        {
+          "german": "voraus = vorher oder vorn",
+          "english": "voraus = beforehand or in front"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-v",
+        "adverb"
+      ]
     }
   ],
   "usageNotes": [

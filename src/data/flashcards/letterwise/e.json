@@ -4452,6 +4452,55 @@
         "letter-e",
         "adjective"
       ]
+    },
+    {
+      "id": "de-e-189",
+      "german": "Erhöhung",
+      "english": "increase, rise",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Erhöhungen",
+      "phonetics": "er-HOE-ung",
+      "examples": [
+        {
+          "german": "Die Erhöhung der Miete kam überraschend.",
+          "english": "The rent increase came as a surprise."
+        },
+        {
+          "german": "Erhöhung = wenn etwas mehr oder höher wird",
+          "english": "Erhöhung = when something becomes more or higher"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-e-190",
+      "german": "einschließlich",
+      "english": "including",
+      "partOfSpeech": "preposition",
+      "gender": "",
+      "plural": "",
+      "phonetics": "AIN-shlees-likh",
+      "examples": [
+        {
+          "german": "Der Preis gilt einschließlich Frühstück.",
+          "english": "The price applies including breakfast."
+        },
+        {
+          "german": "einschließlich = zusammen mit",
+          "english": "einschließlich = together with"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-e",
+        "preposition",
+        "genitive"
+      ]
     }
   ],
   "usageNotes": [

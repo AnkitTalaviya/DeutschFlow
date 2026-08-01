@@ -4782,6 +4782,78 @@
           "english": "Your income tax card will be sent to you automatically."
         }
       ]
+    },
+    {
+      "id": "de-a-199",
+      "german": "Anrufbeantworter",
+      "english": "answering machine",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Anrufbeantworter",
+      "phonetics": "AN-roof-be-ant-vor-ter",
+      "examples": [
+        {
+          "german": "Sprechen Sie mir bitte auf den Anrufbeantworter.",
+          "english": "Please leave me a message on the answering machine."
+        },
+        {
+          "german": "Anrufbeantworter = ein Gerät, das Nachrichten aufnimmt",
+          "english": "Anrufbeantworter = a device that records messages"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-a-200",
+      "german": "Auftrag",
+      "english": "order, assignment",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Aufträge",
+      "phonetics": "OWF-trahk",
+      "examples": [
+        {
+          "german": "Der Handwerker hat den Auftrag angenommen.",
+          "english": "The tradesman accepted the order."
+        },
+        {
+          "german": "Auftrag = eine Aufgabe, die jemand für einen anderen macht",
+          "english": "Auftrag = a job someone does for someone else"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-a-201",
+      "german": "Ärger",
+      "english": "trouble, annoyance",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "",
+      "phonetics": "ER-ger",
+      "examples": [
+        {
+          "german": "Mit dem Vermieter gab es leider Ärger.",
+          "english": "Unfortunately there was trouble with the landlord."
+        },
+        {
+          "german": "Ärger = Probleme oder schlechte Laune",
+          "english": "Ärger = problems or a bad mood"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-a",
+        "noun"
+      ]
     }
   ],
   "usageNotes": [

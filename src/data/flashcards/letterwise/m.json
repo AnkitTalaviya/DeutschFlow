@@ -2720,6 +2720,54 @@
         "verb",
         "separable"
       ]
+    },
+    {
+      "id": "de-m-122",
+      "german": "Maßnahme",
+      "english": "measure, step",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "Maßnahmen",
+      "phonetics": "MAHS-nah-me",
+      "examples": [
+        {
+          "german": "Die Stadt hat neue Maßnahmen gegen Lärm beschlossen.",
+          "english": "The city has decided on new measures against noise."
+        },
+        {
+          "german": "Maßnahme = etwas, das man gegen ein Problem tut",
+          "english": "Maßnahme = something you do about a problem"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-m-123",
+      "german": "Mühe",
+      "english": "effort, trouble",
+      "partOfSpeech": "noun",
+      "gender": "die",
+      "plural": "",
+      "phonetics": "MUE-e",
+      "examples": [
+        {
+          "german": "Vielen Dank für Ihre Mühe!",
+          "english": "Many thanks for your trouble!"
+        },
+        {
+          "german": "Mühe = die Arbeit und Kraft für etwas",
+          "english": "Mühe = the work and energy for something"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-m",
+        "noun"
+      ]
     }
   ],
   "usageNotes": [

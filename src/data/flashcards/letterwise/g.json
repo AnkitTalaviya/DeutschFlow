@@ -3381,6 +3381,54 @@
         "letter-g",
         "verb"
       ]
+    },
+    {
+      "id": "de-g-150",
+      "german": "Grill",
+      "english": "barbecue, grill",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Grills",
+      "phonetics": "gril",
+      "examples": [
+        {
+          "german": "Im Sommer steht der Grill jeden Samstag im Garten.",
+          "english": "In summer the barbecue is in the garden every Saturday."
+        },
+        {
+          "german": "Grill = ein Gerät zum Braten im Freien",
+          "english": "Grill = a device for cooking outdoors"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
+    },
+    {
+      "id": "de-g-151",
+      "german": "Großvater",
+      "english": "grandfather",
+      "partOfSpeech": "noun",
+      "gender": "der",
+      "plural": "Großväter",
+      "phonetics": "GROHS-fah-ter",
+      "examples": [
+        {
+          "german": "Mein Großvater erzählt gern von früher.",
+          "english": "My grandfather likes talking about the old days."
+        },
+        {
+          "german": "Großvater = der Vater von Mutter oder Vater",
+          "english": "Großvater = the father of your mother or father"
+        }
+      ],
+      "tags": [
+        "dtz",
+        "letter-g",
+        "noun"
+      ]
     }
   ],
   "usageNotes": [
