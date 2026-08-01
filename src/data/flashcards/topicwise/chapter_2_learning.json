@@ -2686,6 +2686,1100 @@
         "chapter-2",
         "adjective"
       ]
+    },
+    {
+      "id": "ch2-120",
+      "german": "unterwegs sein",
+      "english": "to be out and about",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "un-ter-VAYKS zain",
+      "examples": [
+        {
+          "german": "Ich bin den ganzen Tag in der Stadt unterwegs.",
+          "english": "I am out and about in town all day."
+        },
+        {
+          "german": "unterwegs sein = nicht zu Hause, sondern draußen sein",
+          "english": "unterwegs sein = to be out rather than at home"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch2-121",
+      "german": "Angst haben vor",
+      "english": "to be afraid of",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ANGST hah-ben for",
+      "examples": [
+        {
+          "german": "Viele Menschen haben Angst vor Veränderungen.",
+          "english": "Many people are afraid of change."
+        },
+        {
+          "german": "Angst haben vor = sich vor etwas fürchten",
+          "english": "Angst haben vor = to be frightened of something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch2-122",
+      "german": "verlieren",
+      "english": "to lose",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-LEE-ren",
+      "examples": [
+        {
+          "german": "Er hat letztes Jahr seinen Arbeitsplatz verloren.",
+          "english": "He lost his job last year."
+        },
+        {
+          "german": "verlieren = etwas nicht mehr haben",
+          "english": "verlieren = to no longer have something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ],
+      "forms": {
+        "present": "verliert",
+        "preterite": "verlor",
+        "perfect": "hat verloren"
+      }
+    },
+    {
+      "id": "ch2-123",
+      "german": "aufmachen",
+      "english": "to open up, to start up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-makh-en",
+      "examples": [
+        {
+          "german": "Sie möchte nächstes Jahr einen eigenen Laden aufmachen.",
+          "english": "She wants to open her own shop next year."
+        },
+        {
+          "german": "aufmachen = ein Geschäft neu eröffnen",
+          "english": "aufmachen = to open a new business"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "macht auf",
+        "preterite": "machte auf",
+        "perfect": "hat aufgemacht"
+      }
+    },
+    {
+      "id": "ch2-124",
+      "german": "Möglichkeit",
+      "english": "opportunity, possibility",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MOEG-likh-kait",
+      "examples": [
+        {
+          "german": "Ich hatte noch keine Möglichkeit, alles zu planen.",
+          "english": "I have not had the opportunity to plan everything yet."
+        },
+        {
+          "german": "Möglichkeit = eine Chance, etwas zu tun",
+          "english": "Möglichkeit = a chance to do something"
+        }
+      ],
+      "gender": "die",
+      "plural": "Möglichkeiten",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-125",
+      "german": "festlegen",
+      "english": "to set, to fix",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FEST-lay-gen",
+      "examples": [
+        {
+          "german": "Wir müssen noch einen Termin festlegen.",
+          "english": "We still have to set a date."
+        },
+        {
+          "german": "festlegen = etwas verbindlich bestimmen",
+          "english": "festlegen = to decide something definitively"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "legt fest",
+        "preterite": "legte fest",
+        "perfect": "hat festgelegt"
+      }
+    },
+    {
+      "id": "ch2-126",
+      "german": "Angebot",
+      "english": "offer, range",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-ge-boht",
+      "examples": [
+        {
+          "german": "Die Volkshochschule hat ein großes Angebot an Kursen.",
+          "english": "The adult education centre has a wide range of courses."
+        },
+        {
+          "german": "Angebot = was man bekommen oder wählen kann",
+          "english": "Angebot = what you can get or choose from"
+        }
+      ],
+      "gender": "das",
+      "plural": "Angebote",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-127",
+      "german": "Macht",
+      "english": "power",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "makht",
+      "examples": [
+        {
+          "german": "Wissen bedeutet auch Macht.",
+          "english": "Knowledge also means power."
+        },
+        {
+          "german": "Macht = die Kraft, etwas zu bestimmen",
+          "english": "Macht = the ability to decide things"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-128",
+      "german": "Allgemeinbildung",
+      "english": "general knowledge",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "al-ge-MAIN-bil-dung",
+      "examples": [
+        {
+          "german": "Zeitunglesen ist gut für die Allgemeinbildung.",
+          "english": "Reading the paper is good for your general knowledge."
+        },
+        {
+          "german": "Allgemeinbildung = Grundwissen über viele Themen",
+          "english": "Allgemeinbildung = basic knowledge about many subjects"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-129",
+      "german": "auswendig lernen",
+      "english": "to learn by heart",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "OWS-ven-dikh LER-nen",
+      "examples": [
+        {
+          "german": "Als Kind musste ich viele Gedichte auswendig lernen.",
+          "english": "As a child I had to learn many poems by heart."
+        },
+        {
+          "german": "auswendig lernen = etwas ohne Text im Kopf behalten",
+          "english": "auswendig lernen = to keep something in your head without a text"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch2-130",
+      "german": "Zusammenhang",
+      "english": "connection, context",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "tsu-ZAM-men-hang",
+      "examples": [
+        {
+          "german": "Wichtiger als Fakten ist es, Zusammenhänge zu verstehen.",
+          "english": "Understanding connections matters more than facts."
+        },
+        {
+          "german": "Zusammenhang = die Verbindung zwischen mehreren Dingen",
+          "english": "Zusammenhang = the link between several things"
+        }
+      ],
+      "gender": "der",
+      "plural": "Zusammenhänge",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-131",
+      "german": "vermitteln",
+      "english": "to convey, to teach",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-MIT-teln",
+      "examples": [
+        {
+          "german": "Gute Lehrer vermitteln nicht nur Wissen.",
+          "english": "Good teachers convey more than just knowledge."
+        },
+        {
+          "german": "vermitteln = jemandem etwas beibringen",
+          "english": "vermitteln = to pass something on to someone"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ],
+      "forms": {
+        "present": "vermittelt",
+        "preterite": "vermittelte",
+        "perfect": "hat vermittelt"
+      }
+    },
+    {
+      "id": "ch2-132",
+      "german": "betrachten",
+      "english": "to consider, to view",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-TRAKH-ten",
+      "examples": [
+        {
+          "german": "Man sollte jede Quelle kritisch betrachten.",
+          "english": "You should view every source critically."
+        },
+        {
+          "german": "betrachten = etwas genau ansehen und bewerten",
+          "english": "betrachten = to look at something closely and judge it"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ],
+      "forms": {
+        "present": "betrachtet",
+        "preterite": "betrachtete",
+        "perfect": "hat betrachtet"
+      }
+    },
+    {
+      "id": "ch2-133",
+      "german": "filtern",
+      "english": "to filter",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FIL-tern",
+      "examples": [
+        {
+          "german": "Im Internet muss man Informationen filtern.",
+          "english": "On the internet you have to filter information."
+        },
+        {
+          "german": "filtern = das Wichtige vom Unwichtigen trennen",
+          "english": "filtern = to separate what matters from what does not"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ],
+      "forms": {
+        "present": "filtert",
+        "preterite": "filterte",
+        "perfect": "hat gefiltert"
+      }
+    },
+    {
+      "id": "ch2-134",
+      "german": "verknüpfen",
+      "english": "to link",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-KNUEP-fen",
+      "examples": [
+        {
+          "german": "Wer Informationen verknüpft, behält sie besser.",
+          "english": "People who link information remember it better."
+        },
+        {
+          "german": "verknüpfen = zwei Dinge miteinander verbinden",
+          "english": "verknüpfen = to connect two things with each other"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ],
+      "forms": {
+        "present": "verknüpft",
+        "preterite": "verknüpfte",
+        "perfect": "hat verknüpft"
+      }
+    },
+    {
+      "id": "ch2-135",
+      "german": "Datenflut",
+      "english": "flood of data",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "DAH-ten-floot",
+      "examples": [
+        {
+          "german": "Gegen die Datenflut hilft nur eine gute Auswahl.",
+          "english": "Only careful selection helps against the flood of data."
+        },
+        {
+          "german": "Datenflut = sehr viele Informationen auf einmal",
+          "english": "Datenflut = a very large amount of information at once"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-136",
+      "german": "verfügen über",
+      "english": "to have at your disposal",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-FUE-gen ue-ber",
+      "examples": [
+        {
+          "german": "Sie verfügt über sehr gute Sprachkenntnisse.",
+          "english": "She has very good language skills."
+        },
+        {
+          "german": "verfügen über = etwas haben und benutzen können",
+          "english": "verfügen über = to have something and be able to use it"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb",
+        "accusative"
+      ],
+      "forms": {
+        "present": "verfügt",
+        "preterite": "verfügte",
+        "perfect": "hat verfügt"
+      }
+    },
+    {
+      "id": "ch2-137",
+      "german": "enthalten",
+      "english": "to contain",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ent-HAL-ten",
+      "examples": [
+        {
+          "german": "Der Artikel enthält viele nützliche Beispiele.",
+          "english": "The article contains many useful examples."
+        },
+        {
+          "german": "enthalten = etwas in sich haben",
+          "english": "enthalten = to have something inside it"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ],
+      "forms": {
+        "present": "enthält",
+        "preterite": "enthielt",
+        "perfect": "hat enthalten"
+      }
+    },
+    {
+      "id": "ch2-138",
+      "german": "notwendig",
+      "english": "necessary",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "NOHT-ven-dikh",
+      "examples": [
+        {
+          "german": "Für den Kurs ist ein Laptop notwendig.",
+          "english": "A laptop is necessary for the course."
+        },
+        {
+          "german": "notwendig = unbedingt nötig",
+          "english": "notwendig = absolutely needed"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-139",
+      "german": "ständig",
+      "english": "constantly",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "SHTEN-dikh",
+      "examples": [
+        {
+          "german": "Mein Handy klingelt ständig.",
+          "english": "My phone rings constantly."
+        },
+        {
+          "german": "ständig = immer wieder, ohne Pause",
+          "english": "ständig = again and again, without a break"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch2-140",
+      "german": "gesellschaftlich",
+      "english": "social, societal",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-ZEL-shaft-likh",
+      "examples": [
+        {
+          "german": "Über gesellschaftliche Themen diskutieren wir oft.",
+          "english": "We often discuss social topics."
+        },
+        {
+          "german": "gesellschaftlich = die ganze Gesellschaft betreffend",
+          "english": "gesellschaftlich = concerning society as a whole"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-141",
+      "german": "benutzen",
+      "english": "to use",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-NUT-sen",
+      "examples": [
+        {
+          "german": "Darf ich kurz dein Wörterbuch benutzen?",
+          "english": "May I use your dictionary for a moment?"
+        },
+        {
+          "german": "benutzen = etwas für einen Zweck nehmen",
+          "english": "benutzen = to take something for a purpose"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ],
+      "forms": {
+        "present": "benutzt",
+        "preterite": "benutzte",
+        "perfect": "hat benutzt"
+      }
+    },
+    {
+      "id": "ch2-142",
+      "german": "reichen",
+      "english": "to be enough",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "RAI-khen",
+      "examples": [
+        {
+          "german": "Eine Stunde Lernen am Tag reicht nicht.",
+          "english": "One hour of study a day is not enough."
+        },
+        {
+          "german": "reichen = genug sein",
+          "english": "reichen = to be sufficient"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ],
+      "forms": {
+        "present": "reicht",
+        "preterite": "reichte",
+        "perfect": "hat gereicht"
+      }
+    },
+    {
+      "id": "ch2-143",
+      "german": "in der Lage sein",
+      "english": "to be able to",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "in der LAH-ge zain",
+      "examples": [
+        {
+          "german": "Nach dem Kurs bin ich in der Lage, E-Mails zu schreiben.",
+          "english": "After the course I am able to write emails."
+        },
+        {
+          "german": "in der Lage sein = etwas können",
+          "english": "in der Lage sein = to be capable of something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch2-144",
+      "german": "unterscheiden",
+      "english": "to distinguish",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "un-ter-SHAI-den",
+      "examples": [
+        {
+          "german": "Man muss Meinung und Fakt unterscheiden.",
+          "english": "You have to distinguish opinion from fact."
+        },
+        {
+          "german": "unterscheiden = den Unterschied zwischen zwei Dingen sehen",
+          "english": "unterscheiden = to see the difference between two things"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ],
+      "forms": {
+        "present": "unterscheidet",
+        "preterite": "unterschied",
+        "perfect": "hat unterschieden"
+      }
+    },
+    {
+      "id": "ch2-145",
+      "german": "umgehen mit",
+      "english": "to deal with, to handle",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "UM-gay-en mit",
+      "examples": [
+        {
+          "german": "Kinder lernen früh, mit Medien umzugehen.",
+          "english": "Children learn early how to handle media."
+        },
+        {
+          "german": "umgehen mit = mit etwas richtig arbeiten",
+          "english": "umgehen mit = to work with something properly"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb",
+        "separable",
+        "dative"
+      ],
+      "forms": {
+        "present": "geht um",
+        "preterite": "ging um",
+        "perfect": "ist umgegangen"
+      }
+    },
+    {
+      "id": "ch2-146",
+      "german": "herstellen",
+      "english": "to establish, to produce",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "HAIR-shtel-len",
+      "examples": [
+        {
+          "german": "Der Text stellt einen Zusammenhang zwischen Schlaf und Lernen her.",
+          "english": "The text establishes a connection between sleep and learning."
+        },
+        {
+          "german": "herstellen = etwas machen oder aufbauen",
+          "english": "herstellen = to make or build something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "stellt her",
+        "preterite": "stellte her",
+        "perfect": "hat hergestellt"
+      }
+    },
+    {
+      "id": "ch2-147",
+      "german": "außergewöhnlich",
+      "english": "exceptional",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "OW-ser-ge-voen-likh",
+      "examples": [
+        {
+          "german": "Sie hat ein außergewöhnliches Gedächtnis.",
+          "english": "She has an exceptional memory."
+        },
+        {
+          "german": "außergewöhnlich = nicht normal, sondern besonders",
+          "english": "außergewöhnlich = not ordinary but special"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch2-148",
+      "german": "Genie",
+      "english": "genius",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "zhe-NEE",
+      "examples": [
+        {
+          "german": "Niemand wird als Genie geboren.",
+          "english": "Nobody is born a genius."
+        },
+        {
+          "german": "Genie = ein Mensch mit sehr großem Talent",
+          "english": "Genie = a person with very great talent"
+        }
+      ],
+      "gender": "das",
+      "plural": "Genies",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-149",
+      "german": "bestehen",
+      "english": "to pass",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHTAY-en",
+      "examples": [
+        {
+          "german": "Ich habe den Test beim zweiten Versuch bestanden.",
+          "english": "I passed the test on the second attempt."
+        },
+        {
+          "german": "bestehen = eine Prüfung erfolgreich machen",
+          "english": "bestehen = to complete an exam successfully"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ],
+      "forms": {
+        "present": "besteht",
+        "preterite": "bestand",
+        "perfect": "hat bestanden"
+      }
+    },
+    {
+      "id": "ch2-150",
+      "german": "Lerntechnik",
+      "english": "learning technique",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LERN-tekh-nik",
+      "examples": [
+        {
+          "german": "Karteikarten sind eine sehr alte Lerntechnik.",
+          "english": "Flashcards are a very old learning technique."
+        },
+        {
+          "german": "Lerntechnik = eine Methode, um besser zu lernen",
+          "english": "Lerntechnik = a method for learning better"
+        }
+      ],
+      "gender": "die",
+      "plural": "Lerntechniken",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-151",
+      "german": "Erfolg",
+      "english": "success",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "er-FOLK",
+      "examples": [
+        {
+          "german": "Der Erfolg kam erst nach Jahren.",
+          "english": "Success only came after years."
+        },
+        {
+          "german": "Erfolg = ein gutes Ergebnis nach viel Arbeit",
+          "english": "Erfolg = a good result after a lot of work"
+        }
+      ],
+      "gender": "der",
+      "plural": "Erfolge",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-152",
+      "german": "hart arbeiten",
+      "english": "to work hard",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "hart AR-bai-ten",
+      "examples": [
+        {
+          "german": "Wer ein Instrument lernen will, muss hart arbeiten.",
+          "english": "Anyone who wants to learn an instrument has to work hard."
+        },
+        {
+          "german": "hart arbeiten = sich sehr anstrengen",
+          "english": "hart arbeiten = to make a great effort"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch2-153",
+      "german": "herausfinden",
+      "english": "to find out",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "he-ROWS-fin-den",
+      "examples": [
+        {
+          "german": "Forscher haben herausgefunden, dass Pausen wichtig sind.",
+          "english": "Researchers have found out that breaks are important."
+        },
+        {
+          "german": "herausfinden = etwas Neues erfahren",
+          "english": "herausfinden = to learn something new"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "findet heraus",
+        "preterite": "fand heraus",
+        "perfect": "hat herausgefunden"
+      }
+    },
+    {
+      "id": "ch2-154",
+      "german": "Übung",
+      "english": "practice, exercise",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "UE-bung",
+      "examples": [
+        {
+          "german": "Jahrelange Übung macht den Unterschied.",
+          "english": "Years of practice make the difference."
+        },
+        {
+          "german": "Übung = das regelmäßige Wiederholen",
+          "english": "Übung = regular repetition"
+        }
+      ],
+      "gender": "die",
+      "plural": "Übungen",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-155",
+      "german": "Können",
+      "english": "ability, skill",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KOEN-nen",
+      "examples": [
+        {
+          "german": "Sein Können hat mich sehr beeindruckt.",
+          "english": "His ability impressed me a lot."
+        },
+        {
+          "german": "Können = das, was jemand wirklich kann",
+          "english": "Können = what someone is genuinely able to do"
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-156",
+      "german": "erreichen",
+      "english": "to achieve, to reach",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "er-RAI-khen",
+      "examples": [
+        {
+          "german": "Mit Geduld kann man viel erreichen.",
+          "english": "With patience you can achieve a lot."
+        },
+        {
+          "german": "erreichen = ein Ziel schaffen",
+          "english": "erreichen = to manage to reach a goal"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "verb"
+      ],
+      "forms": {
+        "present": "erreicht",
+        "preterite": "erreichte",
+        "perfect": "hat erreicht"
+      }
+    },
+    {
+      "id": "ch2-157",
+      "german": "unabhängig von",
+      "english": "independent of",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "UN-ab-heng-ikh fon",
+      "examples": [
+        {
+          "german": "Unabhängig vom Alter kann jeder eine Sprache lernen.",
+          "english": "Independent of age, anyone can learn a language."
+        },
+        {
+          "german": "unabhängig von = ohne Verbindung zu etwas anderem",
+          "english": "unabhängig von = with no link to something else"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "adjective",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch2-158",
+      "german": "Durchhaltevermögen",
+      "english": "perseverance",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "DURKH-hal-te-fer-moe-gen",
+      "examples": [
+        {
+          "german": "Ohne Durchhaltevermögen schafft man keine Prüfung.",
+          "english": "Without perseverance you will not pass an exam."
+        },
+        {
+          "german": "Durchhaltevermögen = die Kraft, nicht aufzugeben",
+          "english": "Durchhaltevermögen = the strength not to give up"
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch2-159",
+      "german": "Begeisterung",
+      "english": "enthusiasm",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-GAI-ste-rung",
+      "examples": [
+        {
+          "german": "Er spricht mit großer Begeisterung über seine Arbeit.",
+          "english": "He speaks about his work with great enthusiasm."
+        },
+        {
+          "german": "Begeisterung = große Freude an einer Sache",
+          "english": "Begeisterung = great joy in something"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-2",
+        "noun"
+      ]
     }
   ],
   "usageNotes": [

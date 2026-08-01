@@ -2139,6 +2139,1305 @@
         "chapter-7",
         "noun"
       ]
+    },
+    {
+      "id": "ch7-098",
+      "german": "den Weg versperren",
+      "english": "to block the way",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "den VAYK fer-SHPER-ren",
+      "examples": [
+        {
+          "german": "Ein parkendes Auto versperrte uns den Weg.",
+          "english": "A parked car blocked our way."
+        },
+        {
+          "german": "den Weg versperren = jemanden nicht durchlassen",
+          "english": "den Weg versperren = to stop someone getting through"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch7-099",
+      "german": "Bildung",
+      "english": "education",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BIL-dung",
+      "examples": [
+        {
+          "german": "Alle Menschen brauchen einen Zugang zu Bildung.",
+          "english": "All people need access to education."
+        },
+        {
+          "german": "Bildung = das Lernen in Schule und Ausbildung",
+          "english": "Bildung = learning at school and in training"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-100",
+      "german": "wertvoll",
+      "english": "valuable",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "VAYRT-fol",
+      "examples": [
+        {
+          "german": "Deine Erfahrung ist für das Team sehr wertvoll.",
+          "english": "Your experience is very valuable to the team."
+        },
+        {
+          "german": "wertvoll = viel wert",
+          "english": "wertvoll = worth a lot"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-101",
+      "german": "ermöglichen",
+      "english": "to make possible, to enable",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "er-MOEG-likh-en",
+      "examples": [
+        {
+          "german": "Ein Stipendium ermöglicht ihr das Studium.",
+          "english": "A scholarship enables her to study."
+        },
+        {
+          "german": "ermöglichen = etwas möglich machen",
+          "english": "ermöglichen = to make something possible"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ],
+      "forms": {
+        "present": "ermöglicht",
+        "preterite": "ermöglichte",
+        "perfect": "hat ermöglicht"
+      }
+    },
+    {
+      "id": "ch7-102",
+      "german": "Bereicherung",
+      "english": "enrichment",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-RAI-khe-rung",
+      "examples": [
+        {
+          "german": "Andere Kulturen sind für mich eine Bereicherung.",
+          "english": "Other cultures are an enrichment for me."
+        },
+        {
+          "german": "Bereicherung = etwas, das das Leben besser macht",
+          "english": "Bereicherung = something that makes life better"
+        }
+      ],
+      "gender": "die",
+      "plural": "Bereicherungen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-103",
+      "german": "Selbstbestimmung",
+      "english": "self-determination",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZELPST-be-shtim-mung",
+      "examples": [
+        {
+          "german": "Selbstbestimmung ist ein wichtiges Grundrecht.",
+          "english": "Self-determination is an important basic right."
+        },
+        {
+          "german": "Selbstbestimmung = selbst über das eigene Leben entscheiden",
+          "english": "Selbstbestimmung = deciding about your own life yourself"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-104",
+      "german": "etwas bestimmen",
+      "english": "to determine something",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHTIM-men",
+      "examples": [
+        {
+          "german": "Jeder soll selbst bestimmen, wie er lebt.",
+          "english": "Everyone should determine for themselves how they live."
+        },
+        {
+          "german": "etwas bestimmen = über etwas entscheiden",
+          "english": "etwas bestimmen = to decide about something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ],
+      "forms": {
+        "present": "bestimmt",
+        "preterite": "bestimmte",
+        "perfect": "hat bestimmt"
+      }
+    },
+    {
+      "id": "ch7-105",
+      "german": "etwas vorschreiben",
+      "english": "to dictate, to prescribe",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "FOR-shrai-ben",
+      "examples": [
+        {
+          "german": "Niemand kann mir vorschreiben, was ich anziehe.",
+          "english": "Nobody can dictate what I wear."
+        },
+        {
+          "german": "etwas vorschreiben = sagen, was jemand tun muss",
+          "english": "etwas vorschreiben = to say what someone has to do"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "schreibt vor",
+        "preterite": "schrieb vor",
+        "perfect": "hat vorgeschrieben"
+      }
+    },
+    {
+      "id": "ch7-106",
+      "german": "Einstellung",
+      "english": "attitude",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-shtel-lung",
+      "examples": [
+        {
+          "german": "Er hat eine sehr offene Einstellung zu neuen Ideen.",
+          "english": "He has a very open attitude to new ideas."
+        },
+        {
+          "german": "Einstellung = die Meinung und Haltung zu etwas",
+          "english": "Einstellung = your opinion and stance on something"
+        }
+      ],
+      "gender": "die",
+      "plural": "Einstellungen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-107",
+      "german": "Meinungsfreiheit",
+      "english": "freedom of speech",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MAI-nungs-frai-hait",
+      "examples": [
+        {
+          "german": "Meinungsfreiheit hat aber auch Grenzen.",
+          "english": "Freedom of speech has limits too, though."
+        },
+        {
+          "german": "Meinungsfreiheit = das Recht, seine Meinung zu sagen",
+          "english": "Meinungsfreiheit = the right to say your opinion"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-108",
+      "german": "jemanden beleidigen",
+      "english": "to insult someone",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-LAI-di-gen",
+      "examples": [
+        {
+          "german": "Im Netz beleidigen viele Menschen anonym andere.",
+          "english": "Online many people insult others anonymously."
+        },
+        {
+          "german": "jemanden beleidigen = jemandem mit Worten wehtun",
+          "english": "jemanden beleidigen = to hurt someone with words"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ],
+      "forms": {
+        "present": "beleidigt",
+        "preterite": "beleidigte",
+        "perfect": "hat beleidigt"
+      }
+    },
+    {
+      "id": "ch7-109",
+      "german": "anonym",
+      "english": "anonymous",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "a-no-NUEM",
+      "examples": [
+        {
+          "german": "Die Umfrage ist völlig anonym.",
+          "english": "The survey is completely anonymous."
+        },
+        {
+          "german": "anonym = ohne den eigenen Namen",
+          "english": "anonym = without giving your own name"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-110",
+      "german": "selbstverständlich",
+      "english": "of course, self-evident",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "zelpst-fer-SHTENT-likh",
+      "examples": [
+        {
+          "german": "Hilfe unter Nachbarn ist für uns selbstverständlich.",
+          "english": "Helping between neighbours is self-evident for us."
+        },
+        {
+          "german": "selbstverständlich = ganz normal und klar",
+          "english": "selbstverständlich = completely normal and obvious"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-111",
+      "german": "Gerechtigkeit",
+      "english": "justice, fairness",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-REKH-tikh-kait",
+      "examples": [
+        {
+          "german": "Für mehr Gerechtigkeit muss sich vieles ändern.",
+          "english": "For more justice a lot has to change."
+        },
+        {
+          "german": "Gerechtigkeit = alle werden gleich und fair behandelt",
+          "english": "Gerechtigkeit = everyone is treated equally and fairly"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-112",
+      "german": "Pflichtbewusstsein",
+      "english": "sense of duty",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PFLIKHT-be-vust-zain",
+      "examples": [
+        {
+          "german": "Sein Pflichtbewusstsein ist wirklich vorbildlich.",
+          "english": "His sense of duty is truly exemplary."
+        },
+        {
+          "german": "Pflichtbewusstsein = das Gefühl, Aufgaben ernst nehmen zu müssen",
+          "english": "Pflichtbewusstsein = the feeling that you must take duties seriously"
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-113",
+      "german": "Finsternis",
+      "english": "darkness",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FIN-ster-nis",
+      "examples": [
+        {
+          "german": "Im Polarwinter herrscht monatelang Finsternis.",
+          "english": "In the polar winter there is darkness for months."
+        },
+        {
+          "german": "Finsternis = völlige Dunkelheit",
+          "english": "Finsternis = complete darkness"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-114",
+      "german": "Einsamkeit",
+      "english": "loneliness",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-zahm-kait",
+      "examples": [
+        {
+          "german": "Die Einsamkeit war für ihn die größte Herausforderung.",
+          "english": "Loneliness was the biggest challenge for him."
+        },
+        {
+          "german": "Einsamkeit = das Gefühl, allein zu sein",
+          "english": "Einsamkeit = the feeling of being alone"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-115",
+      "german": "Forscher",
+      "english": "researcher",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-sher",
+      "examples": [
+        {
+          "german": "Die Forscher bleiben ein halbes Jahr auf der Station.",
+          "english": "The researchers stay at the station for six months."
+        },
+        {
+          "german": "Forscher = jemand, der wissenschaftlich arbeitet",
+          "english": "Forscher = someone who does scientific work"
+        }
+      ],
+      "gender": "der",
+      "plural": "Forscher",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-116",
+      "german": "auftauchen",
+      "english": "to appear, to turn up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-tow-khen",
+      "examples": [
+        {
+          "german": "Nach Wochen tauchte endlich ein Schiff auf.",
+          "english": "After weeks a ship finally appeared."
+        },
+        {
+          "german": "auftauchen = plötzlich sichtbar werden",
+          "english": "auftauchen = to become visible suddenly"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "taucht auf",
+        "preterite": "tauchte auf",
+        "perfect": "ist aufgetaucht"
+      }
+    },
+    {
+      "id": "ch7-117",
+      "german": "Eindruck",
+      "english": "impression",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-druk",
+      "examples": [
+        {
+          "german": "Der erste Eindruck war überwältigend.",
+          "english": "The first impression was overwhelming."
+        },
+        {
+          "german": "Eindruck = das Bild, das man von etwas bekommt",
+          "english": "Eindruck = the picture you get of something"
+        }
+      ],
+      "gender": "der",
+      "plural": "Eindrücke",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-118",
+      "german": "gigantisch",
+      "english": "gigantic",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "gi-GAN-tish",
+      "examples": [
+        {
+          "german": "Vor uns lag ein gigantischer Gletscher.",
+          "english": "A gigantic glacier lay in front of us."
+        },
+        {
+          "german": "gigantisch = extrem groß",
+          "english": "gigantisch = extremely large"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-119",
+      "german": "Bachelor",
+      "english": "bachelor's degree",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BET-she-ler",
+      "examples": [
+        {
+          "german": "Nach dem Bachelor hat sie ein Jahr gearbeitet.",
+          "english": "After her bachelor’s degree she worked for a year."
+        },
+        {
+          "german": "Bachelor = der erste Studienabschluss",
+          "english": "Bachelor = the first university degree"
+        }
+      ],
+      "gender": "der",
+      "plural": "Bachelor",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-120",
+      "german": "Master",
+      "english": "master's degree",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MAS-ter",
+      "examples": [
+        {
+          "german": "Sie hat einen Master in Meeresbiologie.",
+          "english": "She has a master’s degree in marine biology."
+        },
+        {
+          "german": "Master = der zweite Studienabschluss",
+          "english": "Master = the second university degree"
+        }
+      ],
+      "gender": "der",
+      "plural": "Master",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-121",
+      "german": "Einrichtung",
+      "english": "facility, institution",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-rikh-tung",
+      "examples": [
+        {
+          "german": "Die Forschungseinrichtung liegt weit im Süden.",
+          "english": "The research facility lies far to the south."
+        },
+        {
+          "german": "Einrichtung = ein Gebäude oder eine Organisation für einen Zweck",
+          "english": "Einrichtung = a building or organisation for a purpose"
+        }
+      ],
+      "gender": "die",
+      "plural": "Einrichtungen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-122",
+      "german": "Einfluss",
+      "english": "influence",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-flus",
+      "examples": [
+        {
+          "german": "Das Klima hat großen Einfluss auf das Leben dort.",
+          "english": "The climate has a big influence on life there."
+        },
+        {
+          "german": "Einfluss = die Wirkung auf etwas anderes",
+          "english": "Einfluss = the effect on something else"
+        }
+      ],
+      "gender": "der",
+      "plural": "Einflüsse",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-123",
+      "german": "lediglich",
+      "english": "merely, only",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "LAY-dikh-likh",
+      "examples": [
+        {
+          "german": "Lediglich zwölf Personen leben dort im Winter.",
+          "english": "Merely twelve people live there in winter."
+        },
+        {
+          "german": "lediglich = nur",
+          "english": "lediglich = just"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch7-124",
+      "german": "überwältigend",
+      "english": "overwhelming",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ue-ber-VEL-ti-gent",
+      "examples": [
+        {
+          "german": "Die Landschaft war überwältigend schön.",
+          "english": "The landscape was overwhelmingly beautiful."
+        },
+        {
+          "german": "überwältigend = so stark, dass es einen fast umwirft",
+          "english": "überwältigend = so strong it almost knocks you over"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-125",
+      "german": "zwischenmenschlich",
+      "english": "interpersonal",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "TSVI-shen-mensh-likh",
+      "examples": [
+        {
+          "german": "Auf engem Raum werden zwischenmenschliche Themen wichtig.",
+          "english": "In tight quarters interpersonal matters become important."
+        },
+        {
+          "german": "zwischenmenschlich = zwischen Menschen",
+          "english": "zwischenmenschlich = between people"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-126",
+      "german": "etwas meistern",
+      "english": "to master something",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "MAIS-tern",
+      "examples": [
+        {
+          "german": "Das Team hat die Situation gut gemeistert.",
+          "english": "The team mastered the situation well."
+        },
+        {
+          "german": "etwas meistern = eine schwere Aufgabe gut schaffen",
+          "english": "etwas meistern = to manage a hard task well"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ],
+      "forms": {
+        "present": "meistert",
+        "preterite": "meisterte",
+        "perfect": "hat gemeistert"
+      }
+    },
+    {
+      "id": "ch7-127",
+      "german": "aufs Gemüt drücken",
+      "english": "to get you down",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "owfs ge-MUET DRUE-ken",
+      "examples": [
+        {
+          "german": "Die lange Dunkelheit drückt aufs Gemüt.",
+          "english": "The long darkness gets you down."
+        },
+        {
+          "german": "aufs Gemüt drücken = die Stimmung schlecht machen",
+          "english": "aufs Gemüt drücken = to make your mood worse"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch7-128",
+      "german": "eingeschränkt sein",
+      "english": "to be limited",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AIN-ge-shrenkt zain",
+      "examples": [
+        {
+          "german": "Der Kontakt nach Hause ist stark eingeschränkt.",
+          "english": "Contact with home is severely limited."
+        },
+        {
+          "german": "eingeschränkt sein = nicht alles machen können",
+          "english": "eingeschränkt sein = not to be able to do everything"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch7-129",
+      "german": "Freundschaften aufbauen",
+      "english": "to build friendships",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "FROYNT-shaf-ten OWF-bow-en",
+      "examples": [
+        {
+          "german": "An einem neuen Ort muss man erst Freundschaften aufbauen.",
+          "english": "In a new place you first have to build friendships."
+        },
+        {
+          "german": "Freundschaften aufbauen = neue Freunde finden",
+          "english": "Freundschaften aufbauen = to make new friends"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch7-130",
+      "german": "auf professioneller Ebene",
+      "english": "on a professional level",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "owf pro-fes-yo-NEL-ler AY-be-ne",
+      "examples": [
+        {
+          "german": "Auf professioneller Ebene lief die Zusammenarbeit gut.",
+          "english": "On a professional level the cooperation went well."
+        },
+        {
+          "german": "auf professioneller Ebene = im beruflichen Bereich",
+          "english": "auf professioneller Ebene = in a work context"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch7-131",
+      "german": "sich zurücknehmen",
+      "english": "to hold back",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh tsu-RUEK-nay-men",
+      "examples": [
+        {
+          "german": "In der Gruppe muss man sich manchmal zurücknehmen.",
+          "english": "In a group you sometimes have to hold back."
+        },
+        {
+          "german": "sich zurücknehmen = sich nicht in den Vordergrund stellen",
+          "english": "sich zurücknehmen = not to put yourself in the foreground"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb",
+        "separable",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "nimmt sich zurück",
+        "preterite": "nahm sich zurück",
+        "perfect": "hat sich zurückgenommen"
+      }
+    },
+    {
+      "id": "ch7-132",
+      "german": "wahrnehmen",
+      "english": "to perceive, to notice",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "VAHR-nay-men",
+      "examples": [
+        {
+          "german": "Nach Wochen nimmt man jedes Geräusch bewusst wahr.",
+          "english": "After weeks you consciously notice every sound."
+        },
+        {
+          "german": "wahrnehmen = etwas mit den Sinnen bemerken",
+          "english": "wahrnehmen = to notice something with your senses"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "nimmt wahr",
+        "preterite": "nahm wahr",
+        "perfect": "hat wahrgenommen"
+      }
+    },
+    {
+      "id": "ch7-133",
+      "german": "Aufenthalt",
+      "english": "stay",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OWF-ent-halt",
+      "examples": [
+        {
+          "german": "Mein Aufenthalt dauerte sechs Monate.",
+          "english": "My stay lasted six months."
+        },
+        {
+          "german": "Aufenthalt = die Zeit, die man an einem Ort bleibt",
+          "english": "Aufenthalt = the time you stay in a place"
+        }
+      ],
+      "gender": "der",
+      "plural": "Aufenthalte",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-134",
+      "german": "Biografie",
+      "english": "biography, life story",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "bi-o-gra-FEE",
+      "examples": [
+        {
+          "german": "Jede Biografie hat ihre eigenen Brüche.",
+          "english": "Every life story has its own breaks."
+        },
+        {
+          "german": "Biografie = die Geschichte eines Lebens",
+          "english": "Biografie = the story of a life"
+        }
+      ],
+      "gender": "die",
+      "plural": "Biografien",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-135",
+      "german": "aktuell",
+      "english": "current",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ak-tu-EL",
+      "examples": [
+        {
+          "german": "Meine aktuelle Adresse steht im Formular.",
+          "english": "My current address is in the form."
+        },
+        {
+          "german": "aktuell = jetzt gültig, neu",
+          "english": "aktuell = valid now, up to date"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch7-136",
+      "german": "verwirklichen",
+      "english": "to realise, to fulfil",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-VIRK-likh-en",
+      "examples": [
+        {
+          "german": "Hier konnte sie ihren Traum verwirklichen.",
+          "english": "Here she was able to fulfil her dream."
+        },
+        {
+          "german": "verwirklichen = einen Plan Wirklichkeit werden lassen",
+          "english": "verwirklichen = to make a plan become reality"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ],
+      "forms": {
+        "present": "verwirklicht",
+        "preterite": "verwirklichte",
+        "perfect": "hat verwirklicht"
+      }
+    },
+    {
+      "id": "ch7-137",
+      "german": "ein Angebot bekommen",
+      "english": "to get an offer",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ain AN-ge-boht be-KOM-men",
+      "examples": [
+        {
+          "german": "Nach dem Gespräch hat er ein Angebot bekommen.",
+          "english": "After the interview he got an offer."
+        },
+        {
+          "german": "ein Angebot bekommen = eine Stelle oder Chance angeboten bekommen",
+          "english": "ein Angebot bekommen = to be offered a job or chance"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch7-138",
+      "german": "zugreifen",
+      "english": "to seize the chance, to grab",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "TSOO-grai-fen",
+      "examples": [
+        {
+          "german": "Bei so einem Angebot muss man sofort zugreifen.",
+          "english": "With an offer like that you have to seize the chance at once."
+        },
+        {
+          "german": "zugreifen = eine Gelegenheit schnell nutzen",
+          "english": "zugreifen = to take an opportunity quickly"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "greift zu",
+        "preterite": "griff zu",
+        "perfect": "hat zugegriffen"
+      }
+    },
+    {
+      "id": "ch7-139",
+      "german": "auswandern",
+      "english": "to emigrate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-van-dern",
+      "examples": [
+        {
+          "german": "Seine Großeltern sind nach Kanada ausgewandert.",
+          "english": "His grandparents emigrated to Canada."
+        },
+        {
+          "german": "auswandern = für immer in ein anderes Land ziehen",
+          "english": "auswandern = to move to another country for good"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "wandert aus",
+        "preterite": "wanderte aus",
+        "perfect": "ist ausgewandert"
+      }
+    },
+    {
+      "id": "ch7-140",
+      "german": "Sicherheit",
+      "english": "security, safety",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZIKH-er-hait",
+      "examples": [
+        {
+          "german": "Ein fester Vertrag gibt mir Sicherheit.",
+          "english": "A permanent contract gives me security."
+        },
+        {
+          "german": "Sicherheit = das Gefühl, dass nichts passiert",
+          "english": "Sicherheit = the feeling that nothing will happen"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-141",
+      "german": "solange",
+      "english": "as long as",
+      "level": "B1",
+      "partOfSpeech": "conjunction",
+      "phonetics": "zo-LANG-e",
+      "examples": [
+        {
+          "german": "Solange ich hier wohne, bleibe ich angemeldet.",
+          "english": "As long as I live here I stay registered."
+        },
+        {
+          "german": "solange = in der ganzen Zeit, in der",
+          "english": "solange = during the whole time that"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "conjunction"
+      ]
+    },
+    {
+      "id": "ch7-142",
+      "german": "Zusage",
+      "english": "acceptance, confirmation",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-zah-ge",
+      "examples": [
+        {
+          "german": "Auf die Zusage habe ich drei Wochen gewartet.",
+          "english": "I waited three weeks for the acceptance."
+        },
+        {
+          "german": "Zusage = eine positive Antwort",
+          "english": "Zusage = a positive answer"
+        }
+      ],
+      "gender": "die",
+      "plural": "Zusagen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch7-143",
+      "german": "momentan",
+      "english": "at the moment",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "mo-men-TAHN",
+      "examples": [
+        {
+          "german": "Momentan suche ich noch eine Wohnung.",
+          "english": "At the moment I am still looking for a flat."
+        },
+        {
+          "german": "momentan = gerade jetzt",
+          "english": "momentan = right now"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch7-144",
+      "german": "jemandem auffallen",
+      "english": "to strike someone",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-fal-len",
+      "examples": [
+        {
+          "german": "Mir ist aufgefallen, wie freundlich alle sind.",
+          "english": "It struck me how friendly everyone is."
+        },
+        {
+          "german": "jemandem auffallen = von jemandem bemerkt werden",
+          "english": "jemandem auffallen = to be noticed by someone"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb",
+        "separable",
+        "dative"
+      ],
+      "forms": {
+        "present": "fällt auf",
+        "preterite": "fiel auf",
+        "perfect": "ist aufgefallen"
+      }
+    },
+    {
+      "id": "ch7-145",
+      "german": "etwas vertiefen",
+      "english": "to deepen something",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-TEE-fen",
+      "examples": [
+        {
+          "german": "Ich möchte meine Deutschkenntnisse vertiefen.",
+          "english": "I would like to deepen my knowledge of German."
+        },
+        {
+          "german": "etwas vertiefen = etwas gründlicher machen",
+          "english": "etwas vertiefen = to make something more thorough"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "verb"
+      ],
+      "forms": {
+        "present": "vertieft",
+        "preterite": "vertiefte",
+        "perfect": "hat vertieft"
+      }
+    },
+    {
+      "id": "ch7-146",
+      "german": "Aufenthaltsgenehmigung",
+      "english": "residence permit",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "OWF-ent-halts-ge-nay-mi-gung",
+      "examples": [
+        {
+          "german": "Meine Aufenthaltsgenehmigung gilt noch zwei Jahre.",
+          "english": "My residence permit is valid for another two years."
+        },
+        {
+          "german": "Aufenthaltsgenehmigung = die Erlaubnis, im Land zu bleiben",
+          "english": "Aufenthaltsgenehmigung = the permission to stay in the country"
+        }
+      ],
+      "gender": "die",
+      "plural": "Aufenthaltsgenehmigungen",
+      "tags": [
+        "chapter",
+        "chapter-7",
+        "noun"
+      ]
     }
   ],
   "usageNotes": [

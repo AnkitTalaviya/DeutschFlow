@@ -2585,6 +2585,1290 @@
         "chapter-3",
         "noun"
       ]
+    },
+    {
+      "id": "ch3-120",
+      "german": "der Dumme sein",
+      "english": "to be the one who loses out",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "der DUM-me zain",
+      "examples": [
+        {
+          "german": "Wer zuletzt aufräumt, ist immer der Dumme.",
+          "english": "Whoever tidies up last always loses out."
+        },
+        {
+          "german": "der Dumme sein = am Ende den Nachteil haben",
+          "english": "der Dumme sein = to end up with the disadvantage"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase",
+        "colloquial"
+      ]
+    },
+    {
+      "id": "ch3-121",
+      "german": "faul",
+      "english": "lazy",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "fowl",
+      "examples": [
+        {
+          "german": "Am Sonntag bin ich gern mal faul.",
+          "english": "On Sundays I like being lazy."
+        },
+        {
+          "german": "faul = ohne Lust zu arbeiten",
+          "english": "faul = not wanting to work"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-122",
+      "german": "abstellen",
+      "english": "to put down, to park",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-shtel-len",
+      "examples": [
+        {
+          "german": "Bitte stellen Sie Ihr Fahrrad nicht im Hausflur ab.",
+          "english": "Please do not park your bike in the hallway."
+        },
+        {
+          "german": "abstellen = etwas an einen Platz stellen",
+          "english": "abstellen = to put something in a place"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "stellt ab",
+        "preterite": "stellte ab",
+        "perfect": "hat abgestellt"
+      }
+    },
+    {
+      "id": "ch3-123",
+      "german": "Spielsachen",
+      "english": "toys",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPEEL-zakh-en",
+      "examples": [
+        {
+          "german": "Die Kinder sollen ihre Spielsachen selbst wegräumen.",
+          "english": "The children should put their toys away themselves."
+        },
+        {
+          "german": "Spielsachen = Dinge, mit denen Kinder spielen",
+          "english": "Spielsachen = things children play with"
+        }
+      ],
+      "gender": "die",
+      "plural": "Spielsachen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "ch3-124",
+      "german": "Vorabend",
+      "english": "evening before",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-ah-bent",
+      "examples": [
+        {
+          "german": "Am Vorabend stelle ich die Mülltonne raus.",
+          "english": "On the evening before I put the bin out."
+        },
+        {
+          "german": "Vorabend = der Abend vor einem bestimmten Tag",
+          "english": "Vorabend = the evening before a particular day"
+        }
+      ],
+      "gender": "der",
+      "plural": "Vorabende",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-125",
+      "german": "auf alle Fälle",
+      "english": "in any case, definitely",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "owf AL-le FEL-le",
+      "examples": [
+        {
+          "german": "Ich komme auf alle Fälle zu deiner Party.",
+          "english": "I will definitely come to your party."
+        },
+        {
+          "german": "auf alle Fälle = ganz sicher",
+          "english": "auf alle Fälle = definitely"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch3-126",
+      "german": "Gehweg",
+      "english": "pavement, footpath",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GAY-vayk",
+      "examples": [
+        {
+          "german": "Im Winter müssen die Mieter den Gehweg räumen.",
+          "english": "In winter the tenants have to clear the pavement."
+        },
+        {
+          "german": "Gehweg = der Weg neben der Straße für Fußgänger",
+          "english": "Gehweg = the path next to the road for pedestrians"
+        }
+      ],
+      "gender": "der",
+      "plural": "Gehwege",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-127",
+      "german": "säubern",
+      "english": "to clean",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ZOY-bern",
+      "examples": [
+        {
+          "german": "Einmal pro Woche säubern wir das Treppenhaus.",
+          "english": "Once a week we clean the stairwell."
+        },
+        {
+          "german": "säubern = sauber machen",
+          "english": "säubern = to make clean"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ],
+      "forms": {
+        "present": "säubert",
+        "preterite": "säuberte",
+        "perfect": "hat gesäubert"
+      }
+    },
+    {
+      "id": "ch3-128",
+      "german": "Wohnblock",
+      "english": "block of flats",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VOHN-blok",
+      "examples": [
+        {
+          "german": "In unserem Wohnblock leben über hundert Menschen.",
+          "english": "Over a hundred people live in our block of flats."
+        },
+        {
+          "german": "Wohnblock = ein großes Haus mit vielen Wohnungen",
+          "english": "Wohnblock = a large building with many flats"
+        }
+      ],
+      "gender": "der",
+      "plural": "Wohnblocks",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-129",
+      "german": "Hochhaus",
+      "english": "high-rise",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HOHKH-hows",
+      "examples": [
+        {
+          "german": "Aus dem Hochhaus hat man einen tollen Blick.",
+          "english": "You get a great view from the high-rise."
+        },
+        {
+          "german": "Hochhaus = ein sehr hohes Gebäude",
+          "english": "Hochhaus = a very tall building"
+        }
+      ],
+      "gender": "das",
+      "plural": "Hochhäuser",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-130",
+      "german": "Einwohner",
+      "english": "inhabitants",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-vohn-er",
+      "examples": [
+        {
+          "german": "Die Stadt hat rund 80.000 Einwohner.",
+          "english": "The town has around 80,000 inhabitants."
+        },
+        {
+          "german": "Einwohner = die Menschen, die in einem Ort leben",
+          "english": "Einwohner = the people who live in a place"
+        }
+      ],
+      "gender": "der",
+      "plural": "Einwohner",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-131",
+      "german": "im Durchschnitt",
+      "english": "on average",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "im DURKH-shnit",
+      "examples": [
+        {
+          "german": "Im Durchschnitt zahlt man hier 900 Euro Miete.",
+          "english": "On average people pay 900 euros rent here."
+        },
+        {
+          "german": "im Durchschnitt = normalerweise, wenn man alles zusammenrechnet",
+          "english": "im Durchschnitt = normally, when you add everything up"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch3-132",
+      "german": "auffallend",
+      "english": "striking, noticeably",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "OWF-fal-lent",
+      "examples": [
+        {
+          "german": "Die Mieten sind auffallend schnell gestiegen.",
+          "english": "Rents have risen noticeably fast."
+        },
+        {
+          "german": "auffallend = so, dass man es sofort bemerkt",
+          "english": "auffallend = so that you notice it immediately"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-133",
+      "german": "zur Miete wohnen",
+      "english": "to rent, to live in rented accommodation",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoor MEE-te VOH-nen",
+      "examples": [
+        {
+          "german": "Über die Hälfte der Deutschen wohnt zur Miete.",
+          "english": "More than half of Germans live in rented accommodation."
+        },
+        {
+          "german": "zur Miete wohnen = in einer Wohnung wohnen, die einem nicht gehört",
+          "english": "zur Miete wohnen = to live in a flat you do not own"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch3-134",
+      "german": "Mietkosten",
+      "english": "rental costs",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MEET-kos-ten",
+      "examples": [
+        {
+          "german": "Die Mietkosten sind mein größter Ausgabenposten.",
+          "english": "Rental costs are my biggest expense."
+        },
+        {
+          "german": "Mietkosten = das Geld, das man für die Wohnung zahlt",
+          "english": "Mietkosten = the money you pay for your flat"
+        }
+      ],
+      "gender": "die",
+      "plural": "Mietkosten",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "ch3-135",
+      "german": "Einkommen",
+      "english": "income",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-kom-men",
+      "examples": [
+        {
+          "german": "Die Miete frisst ein Drittel meines monatlichen Einkommens.",
+          "english": "The rent eats up a third of my monthly income."
+        },
+        {
+          "german": "Einkommen = das Geld, das man regelmäßig verdient",
+          "english": "Einkommen = the money you earn regularly"
+        }
+      ],
+      "gender": "das",
+      "plural": "Einkommen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-136",
+      "german": "Tendenz",
+      "english": "trend",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ten-DENTS",
+      "examples": [
+        {
+          "german": "Die Preise steigen, Tendenz steigend.",
+          "english": "Prices are rising, and the trend continues upward."
+        },
+        {
+          "german": "Tendenz = die Richtung einer Entwicklung",
+          "english": "Tendenz = the direction of a development"
+        }
+      ],
+      "gender": "die",
+      "plural": "Tendenzen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-137",
+      "german": "das Vielfache",
+      "english": "many times over",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "das FEEL-fakh-e",
+      "examples": [
+        {
+          "german": "In der Innenstadt kostet ein Zimmer um ein Vielfaches mehr.",
+          "english": "In the city centre a room costs many times more."
+        },
+        {
+          "german": "das Vielfache = sehr viel mehr als etwas anderes",
+          "english": "das Vielfache = a great deal more than something else"
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-138",
+      "german": "abgelegen",
+      "english": "remote",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AP-ge-lay-gen",
+      "examples": [
+        {
+          "german": "In abgelegenen Regionen ist Wohnen deutlich billiger.",
+          "english": "In remote regions living is considerably cheaper."
+        },
+        {
+          "german": "abgelegen = weit weg von der Stadt",
+          "english": "abgelegen = far away from town"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-139",
+      "german": "Heimwerker",
+      "english": "DIY enthusiast",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HAIM-ver-ker",
+      "examples": [
+        {
+          "german": "Mein Nachbar ist ein begeisterter Heimwerker.",
+          "english": "My neighbour is an enthusiastic DIY enthusiast."
+        },
+        {
+          "german": "Heimwerker = jemand, der zu Hause selbst repariert und baut",
+          "english": "Heimwerker = someone who repairs and builds things at home"
+        }
+      ],
+      "gender": "der",
+      "plural": "Heimwerker",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-140",
+      "german": "handwerklich tätig sein",
+      "english": "to do practical work",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "HANT-verk-likh TAY-tikh zain",
+      "examples": [
+        {
+          "german": "Er ist gern handwerklich tätig und baut alles selbst.",
+          "english": "He likes doing practical work and builds everything himself."
+        },
+        {
+          "german": "handwerklich tätig sein = mit den Händen arbeiten und reparieren",
+          "english": "handwerklich tätig sein = to work and repair with your hands"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch3-141",
+      "german": "Geschick",
+      "english": "skill, dexterity",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-SHIK",
+      "examples": [
+        {
+          "german": "Für diese Arbeit braucht man handwerkliches Geschick.",
+          "english": "This work requires practical skill."
+        },
+        {
+          "german": "Geschick = die Fähigkeit, etwas gut zu machen",
+          "english": "Geschick = the ability to do something well"
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-142",
+      "german": "unterschiedlich",
+      "english": "different, varying",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "un-ter-SHEED-likh",
+      "examples": [
+        {
+          "german": "Die Mieten sind je nach Stadtteil sehr unterschiedlich.",
+          "english": "Rents vary a lot depending on the district."
+        },
+        {
+          "german": "unterschiedlich = nicht gleich",
+          "english": "unterschiedlich = not the same"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-143",
+      "german": "Kostenersparnis",
+      "english": "cost saving",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KOS-ten-er-shpar-nis",
+      "examples": [
+        {
+          "german": "Selbst renovieren bringt eine große Kostenersparnis.",
+          "english": "Renovating yourself brings a big cost saving."
+        },
+        {
+          "german": "Kostenersparnis = das Geld, das man nicht ausgeben muss",
+          "english": "Kostenersparnis = the money you do not have to spend"
+        }
+      ],
+      "gender": "die",
+      "plural": "Kostenersparnisse",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-144",
+      "german": "scheitern",
+      "english": "to fail",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHAI-tern",
+      "examples": [
+        {
+          "german": "Das Projekt ist am Geld gescheitert.",
+          "english": "The project failed because of money."
+        },
+        {
+          "german": "scheitern = ein Ziel nicht erreichen",
+          "english": "scheitern = to not reach a goal"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ],
+      "forms": {
+        "present": "scheitert",
+        "preterite": "scheiterte",
+        "perfect": "ist gescheitert"
+      }
+    },
+    {
+      "id": "ch3-145",
+      "german": "unterschätzen",
+      "english": "to underestimate",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "un-ter-SHET-sen",
+      "examples": [
+        {
+          "german": "Ich habe den Zeitaufwand völlig unterschätzt.",
+          "english": "I completely underestimated how much time it would take."
+        },
+        {
+          "german": "unterschätzen = etwas für kleiner halten, als es ist",
+          "english": "unterschätzen = to think something is smaller than it is"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ],
+      "forms": {
+        "present": "unterschätzt",
+        "preterite": "unterschätzte",
+        "perfect": "hat unterschätzt"
+      }
+    },
+    {
+      "id": "ch3-146",
+      "german": "unvollendet",
+      "english": "unfinished",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "UN-fol-en-det",
+      "examples": [
+        {
+          "german": "Das Badezimmer blieb jahrelang unvollendet.",
+          "english": "The bathroom remained unfinished for years."
+        },
+        {
+          "german": "unvollendet = noch nicht fertig",
+          "english": "unvollendet = not yet finished"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-147",
+      "german": "in einem festen Arbeitsverhältnis",
+      "english": "in permanent employment",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "in AI-nem FES-ten AR-baits-fer-helt-nis",
+      "examples": [
+        {
+          "german": "Für den Kredit muss man in einem festen Arbeitsverhältnis sein.",
+          "english": "For the loan you have to be in permanent employment."
+        },
+        {
+          "german": "in einem festen Arbeitsverhältnis = fest angestellt sein",
+          "english": "in einem festen Arbeitsverhältnis = to have a permanent job"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch3-148",
+      "german": "scheinen",
+      "english": "to seem, to shine",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHAI-nen",
+      "examples": [
+        {
+          "german": "In der Nacht scheint die Stadt zu schlafen.",
+          "english": "At night the city seems to be asleep."
+        },
+        {
+          "german": "scheinen = so aussehen wie",
+          "english": "scheinen = to look as if"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ],
+      "forms": {
+        "present": "scheint",
+        "preterite": "schien",
+        "perfect": "hat geschienen"
+      }
+    },
+    {
+      "id": "ch3-149",
+      "german": "ausgehen",
+      "english": "to go out",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-gay-en",
+      "examples": [
+        {
+          "german": "Um Mitternacht gehen die Lichter im Büro aus.",
+          "english": "At midnight the lights in the office go out."
+        },
+        {
+          "german": "ausgehen = aufhören zu brennen oder zu leuchten",
+          "english": "ausgehen = to stop burning or shining"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "geht aus",
+        "preterite": "ging aus",
+        "perfect": "ist ausgegangen"
+      }
+    },
+    {
+      "id": "ch3-150",
+      "german": "kuscheln",
+      "english": "to cuddle",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "KU-sheln",
+      "examples": [
+        {
+          "german": "Abends kuscheln wir auf dem Sofa.",
+          "english": "In the evening we cuddle on the sofa."
+        },
+        {
+          "german": "kuscheln = sich eng und warm aneinanderlegen",
+          "english": "kuscheln = to lie close and warm together"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ],
+      "forms": {
+        "present": "kuschelt",
+        "preterite": "kuschelte",
+        "perfect": "hat gekuschelt"
+      }
+    },
+    {
+      "id": "ch3-151",
+      "german": "fließen",
+      "english": "to flow",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FLEE-sen",
+      "examples": [
+        {
+          "german": "In den Leitungen fließt auch nachts Strom.",
+          "english": "Electricity flows through the cables at night too."
+        },
+        {
+          "german": "fließen = sich wie Wasser bewegen",
+          "english": "fließen = to move like water"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ],
+      "forms": {
+        "present": "fließt",
+        "preterite": "floss",
+        "perfect": "ist geflossen"
+      }
+    },
+    {
+      "id": "ch3-152",
+      "german": "Schaden",
+      "english": "damage",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHAH-den",
+      "examples": [
+        {
+          "german": "Der Sturm hat großen Schaden angerichtet.",
+          "english": "The storm caused a great deal of damage."
+        },
+        {
+          "german": "Schaden = etwas ist kaputt oder schlechter geworden",
+          "english": "Schaden = something has broken or got worse"
+        }
+      ],
+      "gender": "der",
+      "plural": "Schäden",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-153",
+      "german": "merken",
+      "english": "to notice",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "MER-ken",
+      "examples": [
+        {
+          "german": "Nachts merkt man erst, wie laut die Straße ist.",
+          "english": "Only at night do you notice how loud the street is."
+        },
+        {
+          "german": "merken = etwas bemerken",
+          "english": "merken = to become aware of something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb"
+      ],
+      "forms": {
+        "present": "merkt",
+        "preterite": "merkte",
+        "perfect": "hat gemerkt"
+      }
+    },
+    {
+      "id": "ch3-154",
+      "german": "Störung",
+      "english": "disruption, fault",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTOE-rung",
+      "examples": [
+        {
+          "german": "Wegen einer technischen Störung fiel der Strom aus.",
+          "english": "The power failed because of a technical fault."
+        },
+        {
+          "german": "Störung = ein Problem, das etwas unterbricht",
+          "english": "Störung = a problem that interrupts something"
+        }
+      ],
+      "gender": "die",
+      "plural": "Störungen",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-155",
+      "german": "im Dunkeln sitzen",
+      "english": "to sit in the dark",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "im DUN-keln ZIT-sen",
+      "examples": [
+        {
+          "german": "Nach dem Stromausfall saßen wir im Dunkeln.",
+          "english": "After the power cut we sat in the dark."
+        },
+        {
+          "german": "im Dunkeln sitzen = kein Licht haben",
+          "english": "im Dunkeln sitzen = to have no light"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch3-156",
+      "german": "Fahrgast",
+      "english": "passenger",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FAR-gast",
+      "examples": [
+        {
+          "german": "Der letzte Fahrgast stieg um halb drei aus.",
+          "english": "The last passenger got off at half past two."
+        },
+        {
+          "german": "Fahrgast = eine Person in Bus, Bahn oder Taxi",
+          "english": "Fahrgast = a person on a bus, train or in a taxi"
+        }
+      ],
+      "gender": "der",
+      "plural": "Fahrgäste",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-157",
+      "german": "Stadtrand",
+      "english": "outskirts",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTAT-rant",
+      "examples": [
+        {
+          "german": "Am Stadtrand ist die Miete deutlich niedriger.",
+          "english": "On the outskirts the rent is considerably lower."
+        },
+        {
+          "german": "Stadtrand = der äußere Teil einer Stadt",
+          "english": "Stadtrand = the outer part of a city"
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-158",
+      "german": "Notruf",
+      "english": "emergency call",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NOHT-roof",
+      "examples": [
+        {
+          "german": "Der Notruf 112 ist rund um die Uhr erreichbar.",
+          "english": "The emergency number 112 can be reached around the clock."
+        },
+        {
+          "german": "Notruf = ein Anruf, wenn schnell Hilfe nötig ist",
+          "english": "Notruf = a call when help is needed fast"
+        }
+      ],
+      "gender": "der",
+      "plural": "Notrufe",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-159",
+      "german": "Notfall",
+      "english": "emergency",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NOHT-fal",
+      "examples": [
+        {
+          "german": "Im Notfall rufen Sie bitte sofort an.",
+          "english": "In an emergency please call immediately."
+        },
+        {
+          "german": "Notfall = eine gefährliche Situation, die sofort Hilfe braucht",
+          "english": "Notfall = a dangerous situation needing immediate help"
+        }
+      ],
+      "gender": "der",
+      "plural": "Notfälle",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-160",
+      "german": "Dienst",
+      "english": "duty, shift",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "deenst",
+      "examples": [
+        {
+          "german": "Heute Nacht habe ich Dienst im Krankenhaus.",
+          "english": "Tonight I am on duty at the hospital."
+        },
+        {
+          "german": "Dienst = die Zeit, in der man arbeiten muss",
+          "english": "Dienst = the time when you have to work"
+        }
+      ],
+      "gender": "der",
+      "plural": "Dienste",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-161",
+      "german": "verzweifelt",
+      "english": "desperate",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-TSVAI-felt",
+      "examples": [
+        {
+          "german": "Am Telefon klang sie völlig verzweifelt.",
+          "english": "On the phone she sounded completely desperate."
+        },
+        {
+          "german": "verzweifelt = ohne Hoffnung und sehr traurig",
+          "english": "verzweifelt = without hope and very sad"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-162",
+      "german": "einsam",
+      "english": "lonely",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "AIN-zahm",
+      "examples": [
+        {
+          "german": "Nachts fühlen sich viele Menschen einsam.",
+          "english": "At night many people feel lonely."
+        },
+        {
+          "german": "einsam = allein und ohne Kontakt",
+          "english": "einsam = alone and without contact"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-163",
+      "german": "kompetent",
+      "english": "competent",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "kom-pe-TENT",
+      "examples": [
+        {
+          "german": "Die Beraterin hat mir sehr kompetent geholfen.",
+          "english": "The adviser helped me very competently."
+        },
+        {
+          "german": "kompetent = so, dass man etwas wirklich gut kann",
+          "english": "kompetent = genuinely good at something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch3-164",
+      "german": "weiterleiten an",
+      "english": "to forward to",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "VAI-ter-lai-ten an",
+      "examples": [
+        {
+          "german": "Ich leite Ihre Anfrage an die Kollegin weiter.",
+          "english": "I will forward your enquiry to my colleague."
+        },
+        {
+          "german": "weiterleiten an = etwas an eine andere Person schicken",
+          "english": "weiterleiten an = to send something on to another person"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "verb",
+        "separable",
+        "accusative"
+      ],
+      "forms": {
+        "present": "leitet weiter",
+        "preterite": "leitete weiter",
+        "perfect": "hat weitergeleitet"
+      }
+    },
+    {
+      "id": "ch3-165",
+      "german": "Seelsorge",
+      "english": "pastoral care, counselling",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZAYL-zor-ge",
+      "examples": [
+        {
+          "german": "Die Telefonseelsorge ist Tag und Nacht besetzt.",
+          "english": "The telephone counselling service is staffed day and night."
+        },
+        {
+          "german": "Seelsorge = Hilfe für Menschen in seelischer Not",
+          "english": "Seelsorge = help for people in emotional distress"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch3-166",
+      "german": "Verständnis haben für",
+      "english": "to have sympathy for",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-SHTENT-nis hah-ben fuer",
+      "examples": [
+        {
+          "german": "Ich habe volles Verständnis für Ihre Sorgen.",
+          "english": "I have every sympathy for your worries."
+        },
+        {
+          "german": "Verständnis haben für = die Situation eines anderen gut verstehen",
+          "english": "Verständnis haben für = to understand another person's situation"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase",
+        "accusative"
+      ]
+    },
+    {
+      "id": "ch3-167",
+      "german": "mitten in der Nacht",
+      "english": "in the middle of the night",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "MIT-ten in der NAKHT",
+      "examples": [
+        {
+          "german": "Mitten in der Nacht klingelte das Telefon.",
+          "english": "The phone rang in the middle of the night."
+        },
+        {
+          "german": "mitten in der Nacht = sehr spät in der Nacht",
+          "english": "mitten in der Nacht = very late at night"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch3-168",
+      "german": "sich strafbar machen",
+      "english": "to break the law",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "zikh SHTRAF-bar makh-en",
+      "examples": [
+        {
+          "german": "Wer keine Hilfe holt, macht sich strafbar.",
+          "english": "Anyone who fails to get help is breaking the law."
+        },
+        {
+          "german": "sich strafbar machen = etwas Verbotenes tun",
+          "english": "sich strafbar machen = to do something forbidden"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-3",
+        "phrase",
+        "reflexive"
+      ]
     }
   ],
   "usageNotes": [

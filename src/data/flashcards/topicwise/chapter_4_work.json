@@ -2343,6 +2343,1277 @@
         "chapter-4",
         "noun"
       ]
+    },
+    {
+      "id": "ch4-109",
+      "german": "inzwischen",
+      "english": "meanwhile, by now",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "in-TSVI-shen",
+      "examples": [
+        {
+          "german": "Inzwischen arbeite ich seit fünf Jahren in dieser Firma.",
+          "english": "By now I have been working at this company for five years."
+        },
+        {
+          "german": "inzwischen = in der Zeit dazwischen; jetzt schon",
+          "english": "inzwischen = in the time since then; by now"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch4-110",
+      "german": "etwas entwickeln",
+      "english": "to develop something",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ent-VIK-eln",
+      "examples": [
+        {
+          "german": "Das Team entwickelt gerade eine neue App.",
+          "english": "The team is currently developing a new app."
+        },
+        {
+          "german": "etwas entwickeln = etwas Neues aufbauen",
+          "english": "etwas entwickeln = to build something new"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ],
+      "forms": {
+        "present": "entwickelt",
+        "preterite": "entwickelte",
+        "perfect": "hat entwickelt"
+      }
+    },
+    {
+      "id": "ch4-111",
+      "german": "auffallen",
+      "english": "to stand out, to be noticed",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-fal-len",
+      "examples": [
+        {
+          "german": "Im Vorstellungsgespräch ist mir seine Ruhe aufgefallen.",
+          "english": "In the interview his calmness stood out to me."
+        },
+        {
+          "german": "auffallen = so sein, dass andere es bemerken",
+          "english": "auffallen = to be such that others notice it"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "fällt auf",
+        "preterite": "fiel auf",
+        "perfect": "ist aufgefallen"
+      }
+    },
+    {
+      "id": "ch4-112",
+      "german": "anstarren",
+      "english": "to stare at",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-shtar-ren",
+      "examples": [
+        {
+          "german": "Bitte starren Sie die Kollegen nicht so an.",
+          "english": "Please do not stare at your colleagues like that."
+        },
+        {
+          "german": "anstarren = jemanden lange und direkt ansehen",
+          "english": "anstarren = to look at someone long and directly"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "starrt an",
+        "preterite": "starrte an",
+        "perfect": "hat angestarrt"
+      }
+    },
+    {
+      "id": "ch4-113",
+      "german": "erscheinen",
+      "english": "to appear",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "er-SHAI-nen",
+      "examples": [
+        {
+          "german": "Die Aufgabe erschien mir am Anfang unmöglich.",
+          "english": "The task appeared impossible to me at first."
+        },
+        {
+          "german": "erscheinen = sichtbar werden oder wirken wie",
+          "english": "erscheinen = to become visible or to seem"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ],
+      "forms": {
+        "present": "erscheint",
+        "preterite": "erschien",
+        "perfect": "ist erschienen"
+      }
+    },
+    {
+      "id": "ch4-114",
+      "german": "Inklusion",
+      "english": "inclusion",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "in-kloo-ZYOHN",
+      "examples": [
+        {
+          "german": "Der Betrieb setzt sich stark für Inklusion ein.",
+          "english": "The company is strongly committed to inclusion."
+        },
+        {
+          "german": "Inklusion = alle Menschen gehören dazu und machen mit",
+          "english": "Inklusion = everyone belongs and takes part"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-115",
+      "german": "Gleichberechtigung",
+      "english": "equal rights",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "GLAIKH-be-rekh-ti-gung",
+      "examples": [
+        {
+          "german": "Bei der Gleichberechtigung im Beruf gibt es noch viel zu tun.",
+          "english": "There is still much to do on equal rights at work."
+        },
+        {
+          "german": "Gleichberechtigung = alle haben die gleichen Rechte",
+          "english": "Gleichberechtigung = everyone has the same rights"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-116",
+      "german": "etwas auf die Bühne bringen",
+      "english": "to stage something",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "owf dee BUE-ne BRING-en",
+      "examples": [
+        {
+          "german": "Sie hat das Stück mit Laien auf die Bühne gebracht.",
+          "english": "She staged the play with amateur actors."
+        },
+        {
+          "german": "etwas auf die Bühne bringen = etwas im Theater zeigen",
+          "english": "etwas auf die Bühne bringen = to show something in a theatre"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch4-117",
+      "german": "Vertreter",
+      "english": "representative",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-TRAY-ter",
+      "examples": [
+        {
+          "german": "Der Vertreter der Belegschaft sprach mit dem Chef.",
+          "english": "The staff representative spoke to the boss."
+        },
+        {
+          "german": "Vertreter = jemand, der für andere spricht",
+          "english": "Vertreter = someone who speaks for others"
+        }
+      ],
+      "gender": "der",
+      "plural": "Vertreter",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-118",
+      "german": "Folge",
+      "english": "consequence",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOL-ge",
+      "examples": [
+        {
+          "german": "Die Entscheidung hatte Folgen für das ganze Team.",
+          "english": "The decision had consequences for the whole team."
+        },
+        {
+          "german": "Folge = was nach etwas passiert",
+          "english": "Folge = what happens after something"
+        }
+      ],
+      "gender": "die",
+      "plural": "Folgen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-119",
+      "german": "Artist",
+      "english": "circus artist, performer",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ar-TIST",
+      "examples": [
+        {
+          "german": "Als Artist trainiert er sechs Stunden am Tag.",
+          "english": "As a performer he trains six hours a day."
+        },
+        {
+          "german": "Artist = ein Künstler im Zirkus oder Varieté",
+          "english": "Artist = a performer in a circus or variety show"
+        }
+      ],
+      "gender": "der",
+      "plural": "Artisten",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun",
+        "n-declension"
+      ]
+    },
+    {
+      "id": "ch4-120",
+      "german": "Begabung",
+      "english": "talent",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-GAH-bung",
+      "examples": [
+        {
+          "german": "Sie hat eine besondere Begabung für Sprachen.",
+          "english": "She has a special talent for languages."
+        },
+        {
+          "german": "Begabung = ein natürliches Talent für etwas",
+          "english": "Begabung = a natural talent for something"
+        }
+      ],
+      "gender": "die",
+      "plural": "Begabungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-121",
+      "german": "Entschluss",
+      "english": "decision",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ent-SHLUS",
+      "examples": [
+        {
+          "german": "Mein Entschluss steht fest: Ich kündige.",
+          "english": "My decision is final: I am resigning."
+        },
+        {
+          "german": "Entschluss = eine feste Entscheidung",
+          "english": "Entschluss = a firm decision"
+        }
+      ],
+      "gender": "der",
+      "plural": "Entschlüsse",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-122",
+      "german": "schwerfallen",
+      "english": "to be difficult for someone",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHVAYR-fal-len",
+      "examples": [
+        {
+          "german": "Der Abschied vom alten Team ist mir schwergefallen.",
+          "english": "Saying goodbye to the old team was hard for me."
+        },
+        {
+          "german": "schwerfallen = für jemanden schwer sein",
+          "english": "schwerfallen = to be hard for someone"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb",
+        "separable",
+        "dative"
+      ],
+      "forms": {
+        "present": "fällt schwer",
+        "preterite": "fiel schwer",
+        "perfect": "ist schwergefallen"
+      }
+    },
+    {
+      "id": "ch4-123",
+      "german": "bewältigen",
+      "english": "to manage, to cope with",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-VEL-ti-gen",
+      "examples": [
+        {
+          "german": "Die Arbeit war viel, aber wir haben sie bewältigt.",
+          "english": "There was a lot of work, but we managed it."
+        },
+        {
+          "german": "bewältigen = eine schwere Aufgabe schaffen",
+          "english": "bewältigen = to get a difficult task done"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ],
+      "forms": {
+        "present": "bewältigt",
+        "preterite": "bewältigte",
+        "perfect": "hat bewältigt"
+      }
+    },
+    {
+      "id": "ch4-124",
+      "german": "aufgeben",
+      "english": "to give up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-gay-ben",
+      "examples": [
+        {
+          "german": "Nach drei Absagen wollte ich fast aufgeben.",
+          "english": "After three rejections I almost wanted to give up."
+        },
+        {
+          "german": "aufgeben = mit etwas aufhören",
+          "english": "aufgeben = to stop doing something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "gibt auf",
+        "preterite": "gab auf",
+        "perfect": "hat aufgegeben"
+      }
+    },
+    {
+      "id": "ch4-125",
+      "german": "aufnehmen",
+      "english": "to record; to admit",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-nay-men",
+      "examples": [
+        {
+          "german": "Der Verein nimmt jedes Jahr neue Mitglieder auf.",
+          "english": "The club admits new members every year."
+        },
+        {
+          "german": "aufnehmen = etwas speichern oder jemanden dazunehmen",
+          "english": "aufnehmen = to record something or take someone in"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "nimmt auf",
+        "preterite": "nahm auf",
+        "perfect": "hat aufgenommen"
+      }
+    },
+    {
+      "id": "ch4-126",
+      "german": "Kontakte knüpfen",
+      "english": "to make contacts",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "kon-TAK-te KNUEP-fen",
+      "examples": [
+        {
+          "german": "Auf Messen kann man gut Kontakte knüpfen.",
+          "english": "Trade fairs are a good place to make contacts."
+        },
+        {
+          "german": "Kontakte knüpfen = neue Leute kennenlernen",
+          "english": "Kontakte knüpfen = to get to know new people"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch4-127",
+      "german": "hochladen",
+      "english": "to upload",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "HOHKH-lah-den",
+      "examples": [
+        {
+          "german": "Bitte laden Sie Ihren Lebenslauf hoch.",
+          "english": "Please upload your CV."
+        },
+        {
+          "german": "hochladen = eine Datei ins Internet stellen",
+          "english": "hochladen = to put a file onto the internet"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "lädt hoch",
+        "preterite": "lud hoch",
+        "perfect": "hat hochgeladen"
+      }
+    },
+    {
+      "id": "ch4-128",
+      "german": "Netzwerk",
+      "english": "network",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NETS-verk",
+      "examples": [
+        {
+          "german": "Ein gutes Netzwerk hilft bei der Jobsuche.",
+          "english": "A good network helps when looking for a job."
+        },
+        {
+          "german": "Netzwerk = die Menschen, die man beruflich kennt",
+          "english": "Netzwerk = the people you know professionally"
+        }
+      ],
+      "gender": "das",
+      "plural": "Netzwerke",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-129",
+      "german": "Anschreiben",
+      "english": "cover letter",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-shrai-ben",
+      "examples": [
+        {
+          "german": "Das Anschreiben sollte höchstens eine Seite lang sein.",
+          "english": "The cover letter should be one page at most."
+        },
+        {
+          "german": "Anschreiben = der Brief zur Bewerbung",
+          "english": "Anschreiben = the letter that goes with an application"
+        }
+      ],
+      "gender": "das",
+      "plural": "Anschreiben",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-130",
+      "german": "Unternehmen",
+      "english": "company",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "un-ter-NAY-men",
+      "examples": [
+        {
+          "german": "Das Unternehmen sucht zwei neue Mitarbeiter.",
+          "english": "The company is looking for two new employees."
+        },
+        {
+          "german": "Unternehmen = eine Firma",
+          "english": "Unternehmen = a firm"
+        }
+      ],
+      "gender": "das",
+      "plural": "Unternehmen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-131",
+      "german": "Berufserfahrung",
+      "english": "work experience",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-ROOFS-er-fah-rung",
+      "examples": [
+        {
+          "german": "Für die Stelle braucht man drei Jahre Berufserfahrung.",
+          "english": "The position requires three years of work experience."
+        },
+        {
+          "german": "Berufserfahrung = die Zeit, die man schon gearbeitet hat",
+          "english": "Berufserfahrung = the time you have already spent working"
+        }
+      ],
+      "gender": "die",
+      "plural": "Berufserfahrungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-132",
+      "german": "Fähigkeit",
+      "english": "ability, skill",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FAY-ikh-kait",
+      "examples": [
+        {
+          "german": "Im Lebenslauf nennt man auch persönliche Fähigkeiten.",
+          "english": "In a CV you also list personal skills."
+        },
+        {
+          "german": "Fähigkeit = etwas, das man gut kann",
+          "english": "Fähigkeit = something you are good at"
+        }
+      ],
+      "gender": "die",
+      "plural": "Fähigkeiten",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-133",
+      "german": "Feedback",
+      "english": "feedback",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FEET-bek",
+      "examples": [
+        {
+          "german": "Nach der Probezeit gab es ein offenes Feedback.",
+          "english": "After the probation period there was open feedback."
+        },
+        {
+          "german": "Feedback = eine Rückmeldung zu einer Leistung",
+          "english": "Feedback = a response to how you did"
+        }
+      ],
+      "gender": "das",
+      "plural": "Feedbacks",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-134",
+      "german": "Staatsangehörigkeit",
+      "english": "nationality",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTAHTS-an-ge-hoe-rikh-kait",
+      "examples": [
+        {
+          "german": "Im Formular müssen Sie Ihre Staatsangehörigkeit angeben.",
+          "english": "In the form you have to state your nationality."
+        },
+        {
+          "german": "Staatsangehörigkeit = das Land, zu dem man rechtlich gehört",
+          "english": "Staatsangehörigkeit = the country you legally belong to"
+        }
+      ],
+      "gender": "die",
+      "plural": "Staatsangehörigkeiten",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-135",
+      "german": "Arbeitsweise",
+      "english": "way of working",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-baits-vai-ze",
+      "examples": [
+        {
+          "german": "Ich schätze seine ruhige, genaue Arbeitsweise.",
+          "english": "I value his calm, precise way of working."
+        },
+        {
+          "german": "Arbeitsweise = wie jemand seine Arbeit macht",
+          "english": "Arbeitsweise = how someone does their work"
+        }
+      ],
+      "gender": "die",
+      "plural": "Arbeitsweisen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-136",
+      "german": "erfahren",
+      "english": "experienced",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "er-FAH-ren",
+      "examples": [
+        {
+          "german": "Wir suchen eine erfahrene Bürokraft.",
+          "english": "We are looking for an experienced office worker."
+        },
+        {
+          "german": "erfahren = mit viel Praxis",
+          "english": "erfahren = with a lot of practice"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-137",
+      "german": "zuverlässig",
+      "english": "reliable",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "TSOO-fer-les-sikh",
+      "examples": [
+        {
+          "german": "Sie ist immer pünktlich und sehr zuverlässig.",
+          "english": "She is always punctual and very reliable."
+        },
+        {
+          "german": "zuverlässig = so, dass man sich auf die Person verlassen kann",
+          "english": "zuverlässig = such that you can depend on the person"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-138",
+      "german": "verantwortungsbewusst",
+      "english": "responsible",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-ANT-vor-tungs-be-vust",
+      "examples": [
+        {
+          "german": "Für diese Stelle muss man verantwortungsbewusst handeln.",
+          "english": "For this job you have to act responsibly."
+        },
+        {
+          "german": "verantwortungsbewusst = so, dass man Verantwortung ernst nimmt",
+          "english": "verantwortungsbewusst = taking responsibility seriously"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-139",
+      "german": "Flexibilität",
+      "english": "flexibility",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "flek-si-bi-li-TAYT",
+      "examples": [
+        {
+          "german": "Die Firma erwartet ein hohes Maß an Flexibilität.",
+          "english": "The company expects a high degree of flexibility."
+        },
+        {
+          "german": "Flexibilität = die Fähigkeit, sich schnell umzustellen",
+          "english": "Flexibilität = the ability to adapt quickly"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-140",
+      "german": "des Weiteren",
+      "english": "furthermore",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "des VAI-te-ren",
+      "examples": [
+        {
+          "german": "Des Weiteren lege ich meine Zeugnisse bei.",
+          "english": "Furthermore, I enclose my references."
+        },
+        {
+          "german": "des Weiteren = außerdem (sehr formell)",
+          "english": "des Weiteren = in addition (very formal)"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch4-141",
+      "german": "überzeugen",
+      "english": "to convince",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ue-ber-TSOY-gen",
+      "examples": [
+        {
+          "german": "Mit diesem Anschreiben überzeugen Sie sicher.",
+          "english": "With this cover letter you will certainly convince them."
+        },
+        {
+          "german": "überzeugen = jemanden von etwas sicher machen",
+          "english": "überzeugen = to make someone certain of something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ],
+      "forms": {
+        "present": "überzeugt",
+        "preterite": "überzeugte",
+        "perfect": "hat überzeugt"
+      }
+    },
+    {
+      "id": "ch4-142",
+      "german": "Unterschrift",
+      "english": "signature",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "UN-ter-shrift",
+      "examples": [
+        {
+          "german": "Unter dem Vertrag fehlt noch Ihre Unterschrift.",
+          "english": "Your signature is still missing from the contract."
+        },
+        {
+          "german": "Unterschrift = der eigene Name unter einem Text",
+          "english": "Unterschrift = your own name written under a text"
+        }
+      ],
+      "gender": "die",
+      "plural": "Unterschriften",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-143",
+      "german": "Zeugnis",
+      "english": "certificate, reference",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOYK-nis",
+      "examples": [
+        {
+          "german": "Bitte schicken Sie uns Ihr letztes Zeugnis.",
+          "english": "Please send us your most recent reference."
+        },
+        {
+          "german": "Zeugnis = ein Papier über Noten oder Arbeit",
+          "english": "Zeugnis = a document about grades or employment"
+        }
+      ],
+      "gender": "das",
+      "plural": "Zeugnisse",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-144",
+      "german": "Albtraum",
+      "english": "nightmare",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ALP-trowm",
+      "examples": [
+        {
+          "german": "Ein Leben ganz ohne Aufgaben wäre für mich ein Albtraum.",
+          "english": "A life with no tasks at all would be a nightmare for me."
+        },
+        {
+          "german": "Albtraum = ein sehr schlechter Traum oder eine schlimme Situation",
+          "english": "Albtraum = a very bad dream or a terrible situation"
+        }
+      ],
+      "gender": "der",
+      "plural": "Albträume",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-145",
+      "german": "Vorstellung",
+      "english": "idea, notion",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-shtel-lung",
+      "examples": [
+        {
+          "german": "Ich habe eine klare Vorstellung von meinem Traumjob.",
+          "english": "I have a clear idea of my dream job."
+        },
+        {
+          "german": "Vorstellung = ein Bild im Kopf von etwas",
+          "english": "Vorstellung = a picture in your head of something"
+        }
+      ],
+      "gender": "die",
+      "plural": "Vorstellungen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-146",
+      "german": "sich etwas vorstellen",
+      "english": "to imagine something",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh FOR-shtel-len",
+      "examples": [
+        {
+          "german": "Stell dir vor, du müsstest nie wieder arbeiten.",
+          "english": "Imagine you never had to work again."
+        },
+        {
+          "german": "sich etwas vorstellen = ein Bild von etwas im Kopf haben",
+          "english": "sich etwas vorstellen = to have a picture of something in your head"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb",
+        "separable",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "stellt sich vor",
+        "preterite": "stellte sich vor",
+        "perfect": "hat sich vorgestellt"
+      }
+    },
+    {
+      "id": "ch4-147",
+      "german": "klingen",
+      "english": "to sound",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "KLING-en",
+      "examples": [
+        {
+          "german": "Das klingt wirklich verlockend.",
+          "english": "That sounds really tempting."
+        },
+        {
+          "german": "klingen = einen bestimmten Eindruck machen",
+          "english": "klingen = to give a certain impression"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "verb"
+      ],
+      "forms": {
+        "present": "klingt",
+        "preterite": "klang",
+        "perfect": "hat geklungen"
+      }
+    },
+    {
+      "id": "ch4-148",
+      "german": "kaputt",
+      "english": "shattered, worn out",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ka-PUT",
+      "examples": [
+        {
+          "german": "Abends bin ich oft völlig kaputt.",
+          "english": "In the evening I am often completely shattered."
+        },
+        {
+          "german": "kaputt = sehr müde",
+          "english": "kaputt = very tired"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective",
+        "colloquial"
+      ]
+    },
+    {
+      "id": "ch4-149",
+      "german": "Anerkennung",
+      "english": "recognition",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-er-ken-nung",
+      "examples": [
+        {
+          "german": "Viele arbeiten auch wegen der Anerkennung.",
+          "english": "Many people work for the recognition too."
+        },
+        {
+          "german": "Anerkennung = Lob und Respekt von anderen",
+          "english": "Anerkennung = praise and respect from others"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-150",
+      "german": "in den Tag hineinleben",
+      "english": "to live for the moment",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "in den TAHK hi-NAIN-lay-ben",
+      "examples": [
+        {
+          "german": "Im Urlaub lebe ich gern einfach in den Tag hinein.",
+          "english": "On holiday I like simply living for the moment."
+        },
+        {
+          "german": "in den Tag hineinleben = ohne Plan und ohne feste Zeiten leben",
+          "english": "in den Tag hineinleben = to live with no plan and no fixed times"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch4-151",
+      "german": "sinnvoll",
+      "english": "meaningful",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ZIN-fol",
+      "examples": [
+        {
+          "german": "Ich möchte etwas Sinnvolles tun.",
+          "english": "I want to do something meaningful."
+        },
+        {
+          "german": "sinnvoll = mit einem klaren Zweck",
+          "english": "sinnvoll = with a clear purpose"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch4-152",
+      "german": "ansonsten",
+      "english": "otherwise",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "an-ZON-sten",
+      "examples": [
+        {
+          "german": "Ansonsten bin ich mit der Stelle sehr zufrieden.",
+          "english": "Otherwise I am very happy with the job."
+        },
+        {
+          "german": "ansonsten = sonst, in allen anderen Fällen",
+          "english": "ansonsten = otherwise, in all other cases"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch4-153",
+      "german": "etwas auf sich zukommen lassen",
+      "english": "to wait and see",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "owf zikh TSOO-kom-men las-sen",
+      "examples": [
+        {
+          "german": "Ich lasse das einfach auf mich zukommen.",
+          "english": "I will just wait and see what happens."
+        },
+        {
+          "german": "etwas auf sich zukommen lassen = nicht planen und abwarten",
+          "english": "etwas auf sich zukommen lassen = not to plan and simply wait"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch4-154",
+      "german": "auf jeden Fall",
+      "english": "definitely",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "owf YAY-den FAL",
+      "examples": [
+        {
+          "german": "Ich bewerbe mich auf jeden Fall.",
+          "english": "I am definitely going to apply."
+        },
+        {
+          "german": "auf jeden Fall = ganz sicher",
+          "english": "auf jeden Fall = certainly"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch4-155",
+      "german": "Routine",
+      "english": "routine",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "roo-TEE-ne",
+      "examples": [
+        {
+          "german": "Eine feste Routine gibt dem Tag Struktur.",
+          "english": "A fixed routine gives the day structure."
+        },
+        {
+          "german": "Routine = immer gleiche Abläufe",
+          "english": "Routine = processes that are always the same"
+        }
+      ],
+      "gender": "die",
+      "plural": "Routinen",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch4-156",
+      "german": "eintönig",
+      "english": "monotonous",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AIN-toe-nikh",
+      "examples": [
+        {
+          "german": "Die Arbeit am Band ist sehr eintönig.",
+          "english": "Work on the assembly line is very monotonous."
+        },
+        {
+          "german": "eintönig = immer gleich und langweilig",
+          "english": "eintönig = always the same and boring"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-4",
+        "adjective"
+      ]
     }
   ],
   "usageNotes": [

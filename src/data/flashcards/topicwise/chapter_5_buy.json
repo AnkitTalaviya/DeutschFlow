@@ -2222,6 +2222,1268 @@
         "chapter-5",
         "adjective"
       ]
+    },
+    {
+      "id": "ch5-102",
+      "german": "leihen",
+      "english": "to lend, to borrow",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "LAI-en",
+      "examples": [
+        {
+          "german": "Kannst du mir bis morgen dein Fahrrad leihen?",
+          "english": "Can you lend me your bike until tomorrow?"
+        },
+        {
+          "german": "leihen = jemandem etwas für kurze Zeit geben",
+          "english": "leihen = to give someone something for a short time"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ],
+      "forms": {
+        "present": "leiht",
+        "preterite": "lieh",
+        "perfect": "hat geliehen"
+      }
+    },
+    {
+      "id": "ch5-103",
+      "german": "boomen",
+      "english": "to boom",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "BOO-men",
+      "examples": [
+        {
+          "german": "Plattformen zum Tauschen boomen seit einigen Jahren.",
+          "english": "Platforms for swapping have been booming for some years."
+        },
+        {
+          "german": "boomen = sehr schnell größer werden",
+          "english": "boomen = to grow very quickly"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ],
+      "forms": {
+        "present": "boomt",
+        "preterite": "boomte",
+        "perfect": "hat geboomt"
+      }
+    },
+    {
+      "id": "ch5-104",
+      "german": "Werkzeug",
+      "english": "tool",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VERK-tsoyk",
+      "examples": [
+        {
+          "german": "Im Repair-Café kann man Werkzeug ausleihen.",
+          "english": "At the repair café you can borrow tools."
+        },
+        {
+          "german": "Werkzeug = ein Gerät zum Reparieren und Bauen",
+          "english": "Werkzeug = a device for repairing and building"
+        }
+      ],
+      "gender": "das",
+      "plural": "Werkzeuge",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-105",
+      "german": "praktizieren",
+      "english": "to practise, to put into practice",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "prak-ti-TSEE-ren",
+      "examples": [
+        {
+          "german": "Viele Familien praktizieren das Teilen schon lange.",
+          "english": "Many families have been practising sharing for a long time."
+        },
+        {
+          "german": "praktizieren = etwas regelmäßig so machen",
+          "english": "praktizieren = to do something regularly in that way"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ],
+      "forms": {
+        "present": "praktiziert",
+        "preterite": "praktizierte",
+        "perfect": "hat praktiziert"
+      }
+    },
+    {
+      "id": "ch5-106",
+      "german": "schonen",
+      "english": "to conserve, to go easy on",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHOH-nen",
+      "examples": [
+        {
+          "german": "Wer gebraucht kauft, schont die Umwelt.",
+          "english": "People who buy second-hand conserve the environment."
+        },
+        {
+          "german": "schonen = vorsichtig damit umgehen, damit es bleibt",
+          "english": "schonen = to treat carefully so that it lasts"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ],
+      "forms": {
+        "present": "schont",
+        "preterite": "schonte",
+        "perfect": "hat geschont"
+      }
+    },
+    {
+      "id": "ch5-107",
+      "german": "kostenlos",
+      "english": "free of charge",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "KOS-ten-lohs",
+      "examples": [
+        {
+          "german": "Die Nutzung der Plattform ist völlig kostenlos.",
+          "english": "Using the platform is completely free of charge."
+        },
+        {
+          "german": "kostenlos = ohne Geld, gratis",
+          "english": "kostenlos = without money, for free"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-108",
+      "german": "Konzept",
+      "english": "concept",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-TSEPT",
+      "examples": [
+        {
+          "german": "Das Konzept ist einfach: Jeder gibt, was er nicht braucht.",
+          "english": "The concept is simple: everyone gives what they do not need."
+        },
+        {
+          "german": "Konzept = die Grundidee hinter einer Sache",
+          "english": "Konzept = the basic idea behind something"
+        }
+      ],
+      "gender": "das",
+      "plural": "Konzepte",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-109",
+      "german": "einen Beitrag leisten",
+      "english": "to make a contribution",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AI-nen BAI-trahk LAIS-ten",
+      "examples": [
+        {
+          "german": "Jeder kann einen Beitrag zum Klimaschutz leisten.",
+          "english": "Everyone can make a contribution to climate protection."
+        },
+        {
+          "german": "einen Beitrag leisten = bei etwas mithelfen",
+          "english": "einen Beitrag leisten = to help with something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch5-110",
+      "german": "allerdings",
+      "english": "however, admittedly",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "AL-ler-dings",
+      "examples": [
+        {
+          "german": "Das Angebot ist gut. Allerdings ist die Auswahl klein.",
+          "english": "The offer is good. However, the choice is small."
+        },
+        {
+          "german": "allerdings = aber; das schränkt etwas ein",
+          "english": "allerdings = but; this limits something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch5-111",
+      "german": "Plattform",
+      "english": "platform",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "PLAT-form",
+      "examples": [
+        {
+          "german": "Über die Plattform findet man schnell einen Mitfahrer.",
+          "english": "Through the platform you quickly find someone to share a ride with."
+        },
+        {
+          "german": "Plattform = eine Website, auf der Menschen etwas anbieten",
+          "english": "Plattform = a website where people offer things"
+        }
+      ],
+      "gender": "die",
+      "plural": "Plattformen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-112",
+      "german": "vermieten",
+      "english": "to rent out",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-MEE-ten",
+      "examples": [
+        {
+          "german": "Sie vermietet ihr Zimmer über das Wochenende.",
+          "english": "She rents out her room over the weekend."
+        },
+        {
+          "german": "vermieten = jemandem etwas gegen Geld überlassen",
+          "english": "vermieten = to let someone use something for money"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ],
+      "forms": {
+        "present": "vermietet",
+        "preterite": "vermietete",
+        "perfect": "hat vermietet"
+      }
+    },
+    {
+      "id": "ch5-113",
+      "german": "ähnlich",
+      "english": "similar",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AY-likh",
+      "examples": [
+        {
+          "german": "Die beiden Apps funktionieren sehr ähnlich.",
+          "english": "The two apps work very similarly."
+        },
+        {
+          "german": "ähnlich = fast gleich",
+          "english": "ähnlich = almost the same"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-114",
+      "german": "Nachbarschaft",
+      "english": "neighbourhood",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NAKH-bar-shaft",
+      "examples": [
+        {
+          "german": "In unserer Nachbarschaft hilft man sich gegenseitig.",
+          "english": "In our neighbourhood people help each other."
+        },
+        {
+          "german": "Nachbarschaft = die Menschen, die in der Nähe wohnen",
+          "english": "Nachbarschaft = the people who live nearby"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-115",
+      "german": "Hilfe benötigen",
+      "english": "to need help",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "HIL-fe be-NOE-ti-gen",
+      "examples": [
+        {
+          "german": "Wer Hilfe benötigt, schreibt einfach in die Gruppe.",
+          "english": "Anyone who needs help just writes in the group."
+        },
+        {
+          "german": "Hilfe benötigen = Hilfe brauchen",
+          "english": "Hilfe benötigen = to require help"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch5-116",
+      "german": "Vermittlung",
+      "english": "brokering, placement",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-MIT-lung",
+      "examples": [
+        {
+          "german": "Die App übernimmt die Vermittlung zwischen Nachbarn.",
+          "english": "The app handles the brokering between neighbours."
+        },
+        {
+          "german": "Vermittlung = das Zusammenbringen von zwei Seiten",
+          "english": "Vermittlung = bringing two sides together"
+        }
+      ],
+      "gender": "die",
+      "plural": "Vermittlungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-117",
+      "german": "Übernachtungsmöglichkeit",
+      "english": "place to stay",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ue-ber-NAKH-tungs-moeg-likh-kait",
+      "examples": [
+        {
+          "german": "Für eine Nacht suche ich noch eine Übernachtungsmöglichkeit.",
+          "english": "I am still looking for a place to stay for one night."
+        },
+        {
+          "german": "Übernachtungsmöglichkeit = ein Ort, an dem man schlafen kann",
+          "english": "Übernachtungsmöglichkeit = a place where you can sleep"
+        }
+      ],
+      "gender": "die",
+      "plural": "Übernachtungsmöglichkeiten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-118",
+      "german": "Gemeinschaft",
+      "english": "community",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-MAIN-shaft",
+      "examples": [
+        {
+          "german": "Das Projekt stärkt die Gemeinschaft im Viertel.",
+          "english": "The project strengthens the community in the district."
+        },
+        {
+          "german": "Gemeinschaft = eine Gruppe, die zusammengehört",
+          "english": "Gemeinschaft = a group that belongs together"
+        }
+      ],
+      "gender": "die",
+      "plural": "Gemeinschaften",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-119",
+      "german": "Zukunftsforschung",
+      "english": "futures research",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-kunfts-for-shung",
+      "examples": [
+        {
+          "german": "Die Zukunftsforschung arbeitet mit Daten und Trends.",
+          "english": "Futures research works with data and trends."
+        },
+        {
+          "german": "Zukunftsforschung = die Wissenschaft von dem, was kommen könnte",
+          "english": "Zukunftsforschung = the study of what might come"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-120",
+      "german": "Forschungsrichtung",
+      "english": "field of research",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-shungs-rikh-tung",
+      "examples": [
+        {
+          "german": "Das ist eine noch junge Forschungsrichtung.",
+          "english": "That is still a young field of research."
+        },
+        {
+          "german": "Forschungsrichtung = ein bestimmtes Gebiet der Wissenschaft",
+          "english": "Forschungsrichtung = a particular area of science"
+        }
+      ],
+      "gender": "die",
+      "plural": "Forschungsrichtungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-121",
+      "german": "untersuchen",
+      "english": "to examine, to investigate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "un-ter-ZOO-khen",
+      "examples": [
+        {
+          "german": "Die Studie untersucht, wie wir in zehn Jahren einkaufen.",
+          "english": "The study investigates how we will shop in ten years."
+        },
+        {
+          "german": "untersuchen = etwas genau prüfen",
+          "english": "untersuchen = to check something closely"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ],
+      "forms": {
+        "present": "untersucht",
+        "preterite": "untersuchte",
+        "perfect": "hat untersucht"
+      }
+    },
+    {
+      "id": "ch5-122",
+      "german": "Schlüsse ziehen",
+      "english": "to draw conclusions",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHLUE-se TSEE-en",
+      "examples": [
+        {
+          "german": "Aus den Zahlen kann man klare Schlüsse ziehen.",
+          "english": "You can draw clear conclusions from the figures."
+        },
+        {
+          "german": "Schlüsse ziehen = aus Informationen ein Ergebnis ableiten",
+          "english": "Schlüsse ziehen = to derive a result from information"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch5-123",
+      "german": "wahr",
+      "english": "true",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "vahr",
+      "examples": [
+        {
+          "german": "Nicht jede Prognose wird wahr.",
+          "english": "Not every forecast comes true."
+        },
+        {
+          "german": "wahr = richtig, keine Lüge",
+          "english": "wahr = correct, not a lie"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-124",
+      "german": "Voraussage",
+      "english": "prediction",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-ows-zah-ge",
+      "examples": [
+        {
+          "german": "Seine Voraussage ist tatsächlich eingetroffen.",
+          "english": "His prediction actually came true."
+        },
+        {
+          "german": "Voraussage = eine Aussage über die Zukunft",
+          "english": "Voraussage = a statement about the future"
+        }
+      ],
+      "gender": "die",
+      "plural": "Voraussagen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-125",
+      "german": "eine Prognose erstellen",
+      "english": "to make a forecast",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "prog-NOH-ze er-SHTEL-len",
+      "examples": [
+        {
+          "german": "Fachleute erstellen jedes Jahr eine neue Prognose.",
+          "english": "Experts make a new forecast every year."
+        },
+        {
+          "german": "eine Prognose erstellen = sagen, was wahrscheinlich passieren wird",
+          "english": "eine Prognose erstellen = to say what will probably happen"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch5-126",
+      "german": "erarbeiten",
+      "english": "to work out, to develop",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "er-AR-bai-ten",
+      "examples": [
+        {
+          "german": "Die Gruppe hat gemeinsam eine Lösung erarbeitet.",
+          "english": "The group worked out a solution together."
+        },
+        {
+          "german": "erarbeiten = etwas durch Arbeit entwickeln",
+          "english": "erarbeiten = to develop something through work"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ],
+      "forms": {
+        "present": "erarbeitet",
+        "preterite": "erarbeitete",
+        "perfect": "hat erarbeitet"
+      }
+    },
+    {
+      "id": "ch5-127",
+      "german": "Passwort",
+      "english": "password",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PAS-vort",
+      "examples": [
+        {
+          "german": "Mein Passwort habe ich leider vergessen.",
+          "english": "Unfortunately I have forgotten my password."
+        },
+        {
+          "german": "Passwort = ein geheimes Wort zum Anmelden",
+          "english": "Passwort = a secret word for logging in"
+        }
+      ],
+      "gender": "das",
+      "plural": "Passwörter",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-128",
+      "german": "Fingerabdruck",
+      "english": "fingerprint",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FING-er-ap-druk",
+      "examples": [
+        {
+          "german": "Das Handy öffnet sich per Fingerabdruck.",
+          "english": "The phone opens with a fingerprint."
+        },
+        {
+          "german": "Fingerabdruck = das Muster auf der Fingerspitze",
+          "english": "Fingerabdruck = the pattern on your fingertip"
+        }
+      ],
+      "gender": "der",
+      "plural": "Fingerabdrücke",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-129",
+      "german": "nötig sein",
+      "english": "to be necessary",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "NOE-tikh zain",
+      "examples": [
+        {
+          "german": "Ein Ausweis ist für die Anmeldung nötig.",
+          "english": "An ID card is necessary for registration."
+        },
+        {
+          "german": "nötig sein = gebraucht werden",
+          "english": "nötig sein = to be needed"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch5-130",
+      "german": "nützlich",
+      "english": "useful",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "NUETS-likh",
+      "examples": [
+        {
+          "german": "Diese App ist im Alltag wirklich nützlich.",
+          "english": "This app is really useful in everyday life."
+        },
+        {
+          "german": "nützlich = gut zu gebrauchen",
+          "english": "nützlich = good to use"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-131",
+      "german": "an Bedeutung verlieren",
+      "english": "to become less important",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "an be-DOY-tung fer-LEE-ren",
+      "examples": [
+        {
+          "german": "Bargeld verliert langsam an Bedeutung.",
+          "english": "Cash is slowly becoming less important."
+        },
+        {
+          "german": "an Bedeutung verlieren = weniger wichtig werden",
+          "english": "an Bedeutung verlieren = to grow less important"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch5-132",
+      "german": "ersetzen",
+      "english": "to replace",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "er-ZET-sen",
+      "examples": [
+        {
+          "german": "Die Karte hat den Schlüssel komplett ersetzt.",
+          "english": "The card has completely replaced the key."
+        },
+        {
+          "german": "ersetzen = etwas Neues an die Stelle von etwas Altem setzen",
+          "english": "ersetzen = to put something new in place of something old"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ],
+      "forms": {
+        "present": "ersetzt",
+        "preterite": "ersetzte",
+        "perfect": "hat ersetzt"
+      }
+    },
+    {
+      "id": "ch5-133",
+      "german": "gemütlich",
+      "english": "cosy",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-MUET-likh",
+      "examples": [
+        {
+          "german": "Mit Teppich und Lampe wird das Zimmer gemütlich.",
+          "english": "With a rug and a lamp the room becomes cosy."
+        },
+        {
+          "german": "gemütlich = warm und angenehm",
+          "english": "gemütlich = warm and pleasant"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-134",
+      "german": "ordentlich",
+      "english": "tidy",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "OR-dent-likh",
+      "examples": [
+        {
+          "german": "Sein Schreibtisch ist immer sehr ordentlich.",
+          "english": "His desk is always very tidy."
+        },
+        {
+          "german": "ordentlich = aufgeräumt, alles am Platz",
+          "english": "ordentlich = tidied up, everything in its place"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-135",
+      "german": "kühl",
+      "english": "cool",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "kuel",
+      "examples": [
+        {
+          "german": "Weiße Wände wirken auf mich kühl.",
+          "english": "White walls feel cool to me."
+        },
+        {
+          "german": "kühl = ein bisschen kalt",
+          "english": "kühl = a little cold"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-136",
+      "german": "steril",
+      "english": "sterile, clinical",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "shte-REEL",
+      "examples": [
+        {
+          "german": "Ganz ohne Deko sieht der Raum steril aus.",
+          "english": "With no decoration at all the room looks clinical."
+        },
+        {
+          "german": "steril = sehr sauber, aber ohne Wärme",
+          "english": "steril = very clean but without warmth"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-137",
+      "german": "Stil",
+      "english": "style",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "shteel",
+      "examples": [
+        {
+          "german": "Ihre Wohnung ist in einem klaren, hellen Stil eingerichtet.",
+          "english": "Her flat is furnished in a clear, bright style."
+        },
+        {
+          "german": "Stil = die Art, wie etwas gemacht ist",
+          "english": "Stil = the way something is done"
+        }
+      ],
+      "gender": "der",
+      "plural": "Stile",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-138",
+      "german": "Minimalist",
+      "english": "minimalist",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "mi-ni-ma-LIST",
+      "examples": [
+        {
+          "german": "Als Minimalist besitzt er nur hundert Dinge.",
+          "english": "As a minimalist he owns only a hundred things."
+        },
+        {
+          "german": "Minimalist = jemand, der mit sehr wenig lebt",
+          "english": "Minimalist = someone who lives with very little"
+        }
+      ],
+      "gender": "der",
+      "plural": "Minimalisten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun",
+        "n-declension"
+      ]
+    },
+    {
+      "id": "ch5-139",
+      "german": "sich trennen von",
+      "english": "to part with",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh TREN-nen fon",
+      "examples": [
+        {
+          "german": "Von alten Büchern trenne ich mich nur schwer.",
+          "english": "I find it hard to part with old books."
+        },
+        {
+          "german": "sich trennen von = etwas weggeben und nicht mehr behalten",
+          "english": "sich trennen von = to give something away and no longer keep it"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb",
+        "reflexive",
+        "dative"
+      ],
+      "forms": {
+        "present": "trennt sich",
+        "preterite": "trennte sich",
+        "perfect": "hat sich getrennt"
+      }
+    },
+    {
+      "id": "ch5-140",
+      "german": "reduzieren",
+      "english": "to reduce",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "re-du-TSEE-ren",
+      "examples": [
+        {
+          "german": "Wir wollen unsere Kosten deutlich reduzieren.",
+          "english": "We want to reduce our costs considerably."
+        },
+        {
+          "german": "reduzieren = weniger machen",
+          "english": "reduzieren = to make less"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb"
+      ],
+      "forms": {
+        "present": "reduziert",
+        "preterite": "reduzierte",
+        "perfect": "hat reduziert"
+      }
+    },
+    {
+      "id": "ch5-141",
+      "german": "sich etwas überlegen",
+      "english": "to think something over",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh ue-ber-LAY-gen",
+      "examples": [
+        {
+          "german": "Überlegen Sie sich in Ruhe, was Sie wirklich brauchen.",
+          "english": "Take your time to think over what you really need."
+        },
+        {
+          "german": "sich etwas überlegen = gut über etwas nachdenken",
+          "english": "sich etwas überlegen = to think carefully about something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "überlegt sich",
+        "preterite": "überlegte sich",
+        "perfect": "hat sich überlegt"
+      }
+    },
+    {
+      "id": "ch5-142",
+      "german": "Gegenstand",
+      "english": "object, item",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GAY-gen-shtant",
+      "examples": [
+        {
+          "german": "Jeder Gegenstand in dieser Wohnung hat einen Zweck.",
+          "english": "Every object in this flat has a purpose."
+        },
+        {
+          "german": "Gegenstand = ein einzelnes Ding",
+          "english": "Gegenstand = a single thing"
+        }
+      ],
+      "gender": "der",
+      "plural": "Gegenstände",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-143",
+      "german": "Eigentum",
+      "english": "property",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AI-gen-toom",
+      "examples": [
+        {
+          "german": "Teilen ist heute oft wichtiger als Eigentum.",
+          "english": "Sharing is often more important than property today."
+        },
+        {
+          "german": "Eigentum = alles, was einem gehört",
+          "english": "Eigentum = everything that belongs to you"
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-144",
+      "german": "Zeit haben für",
+      "english": "to have time for",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSAIT hah-ben fuer",
+      "examples": [
+        {
+          "german": "Mit weniger Besitz habe ich mehr Zeit für Freunde.",
+          "english": "With fewer possessions I have more time for friends."
+        },
+        {
+          "german": "Zeit haben für = Zeit für etwas frei haben",
+          "english": "Zeit haben für = to have time free for something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "phrase",
+        "accusative"
+      ]
+    },
+    {
+      "id": "ch5-145",
+      "german": "Ressource",
+      "english": "resource",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "res-SOOR-se",
+      "examples": [
+        {
+          "german": "Wasser ist eine knappe Ressource.",
+          "english": "Water is a scarce resource."
+        },
+        {
+          "german": "Ressource = etwas Wertvolles, das begrenzt ist",
+          "english": "Ressource = something valuable that is limited"
+        }
+      ],
+      "gender": "die",
+      "plural": "Ressourcen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-146",
+      "german": "Lebensweise",
+      "english": "way of life",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-bens-vai-ze",
+      "examples": [
+        {
+          "german": "Eine einfache Lebensweise macht viele Menschen zufriedener.",
+          "english": "A simple way of life makes many people more content."
+        },
+        {
+          "german": "Lebensweise = wie jemand lebt",
+          "english": "Lebensweise = how someone lives"
+        }
+      ],
+      "gender": "die",
+      "plural": "Lebensweisen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-147",
+      "german": "überflüssig",
+      "english": "superfluous, unnecessary",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "UE-ber-flues-sikh",
+      "examples": [
+        {
+          "german": "Alles Überflüssige habe ich verschenkt.",
+          "english": "I gave away everything that was superfluous."
+        },
+        {
+          "german": "überflüssig = nicht nötig",
+          "english": "überflüssig = not needed"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-148",
+      "german": "innerhalb",
+      "english": "within, inside",
+      "level": "B2",
+      "partOfSpeech": "preposition",
+      "phonetics": "IN-ner-halp",
+      "examples": [
+        {
+          "german": "Innerhalb der Schulferien ist alles teurer.",
+          "english": "Within the school holidays everything is more expensive."
+        },
+        {
+          "german": "innerhalb = in einem bestimmten Zeitraum oder Bereich",
+          "english": "innerhalb = in a particular period or area"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "preposition",
+        "genitive"
+      ]
+    },
+    {
+      "id": "ch5-149",
+      "german": "außerhalb",
+      "english": "outside of",
+      "level": "B2",
+      "partOfSpeech": "preposition",
+      "phonetics": "OW-ser-halp",
+      "examples": [
+        {
+          "german": "Außerhalb der Öffnungszeiten erreichen Sie uns per Mail.",
+          "english": "Outside opening hours you can reach us by email."
+        },
+        {
+          "german": "außerhalb = nicht in einem bestimmten Zeitraum oder Bereich",
+          "english": "außerhalb = not in a particular period or area"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "preposition",
+        "genitive"
+      ]
     }
   ],
   "usageNotes": [

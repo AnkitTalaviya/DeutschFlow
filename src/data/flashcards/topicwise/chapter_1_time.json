@@ -2797,6 +2797,1139 @@
         "chapter-1",
         "noun"
       ]
+    },
+    {
+      "id": "ch1-128",
+      "german": "ohne Ende",
+      "english": "endlessly, tons of",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "OH-ne EN-de",
+      "examples": [
+        {
+          "german": "Ich habe zurzeit Stress ohne Ende.",
+          "english": "I have endless stress at the moment."
+        },
+        {
+          "german": "ohne Ende = sehr viel",
+          "english": "ohne Ende = a great deal"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "phrase",
+        "colloquial"
+      ]
+    },
+    {
+      "id": "ch1-129",
+      "german": "gießen",
+      "english": "to water, to pour",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "GEE-sen",
+      "examples": [
+        {
+          "german": "Am Abend gieße ich die Blumen auf dem Balkon.",
+          "english": "In the evening I water the flowers on the balcony."
+        },
+        {
+          "german": "gießen = Wasser auf Pflanzen geben",
+          "english": "gießen = to give water to plants"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ],
+      "forms": {
+        "present": "gießt",
+        "preterite": "goss",
+        "perfect": "hat gegossen"
+      }
+    },
+    {
+      "id": "ch1-130",
+      "german": "einräumen",
+      "english": "to put away, to tidy into",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-roy-men",
+      "examples": [
+        {
+          "german": "Ich räume die Spülmaschine jeden Morgen ein.",
+          "english": "I empty the dishwasher every morning."
+        },
+        {
+          "german": "einräumen = Sachen an ihren Platz stellen",
+          "english": "einräumen = to put things in their place"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "räumt ein",
+        "preterite": "räumte ein",
+        "perfect": "hat eingeräumt"
+      }
+    },
+    {
+      "id": "ch1-131",
+      "german": "Sauerei",
+      "english": "mess",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "zow-e-RAI",
+      "examples": [
+        {
+          "german": "Nach der Party war die Küche eine einzige Sauerei.",
+          "english": "After the party the kitchen was one big mess."
+        },
+        {
+          "german": "Sauerei = große Unordnung oder viel Schmutz",
+          "english": "Sauerei = a big mess or a lot of dirt"
+        }
+      ],
+      "gender": "die",
+      "plural": "Sauereien",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun",
+        "colloquial"
+      ]
+    },
+    {
+      "id": "ch1-132",
+      "german": "sterben",
+      "english": "to die",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHTER-ben",
+      "examples": [
+        {
+          "german": "Meine Urgroßmutter ist mit 96 Jahren gestorben.",
+          "english": "My great-grandmother died at the age of 96."
+        },
+        {
+          "german": "sterben = aufhören zu leben",
+          "english": "sterben = to stop living"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ],
+      "forms": {
+        "present": "stirbt",
+        "preterite": "starb",
+        "perfect": "ist gestorben"
+      }
+    },
+    {
+      "id": "ch1-133",
+      "german": "anbauen",
+      "english": "to grow, to cultivate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-bow-en",
+      "examples": [
+        {
+          "german": "Früher haben viele Familien ihr Gemüse selbst angebaut.",
+          "english": "In the past many families grew their own vegetables."
+        },
+        {
+          "german": "anbauen = Pflanzen selbst pflanzen und pflegen",
+          "english": "anbauen = to plant and tend crops yourself"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "baut an",
+        "preterite": "baute an",
+        "perfect": "hat angebaut"
+      }
+    },
+    {
+      "id": "ch1-134",
+      "german": "ernten",
+      "english": "to harvest",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ERN-ten",
+      "examples": [
+        {
+          "german": "Im September ernten wir die Äpfel im Garten.",
+          "english": "In September we harvest the apples in the garden."
+        },
+        {
+          "german": "ernten = reife Früchte vom Feld holen",
+          "english": "ernten = to bring in ripe crops from the field"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ],
+      "forms": {
+        "present": "erntet",
+        "preterite": "erntete",
+        "perfect": "hat geerntet"
+      }
+    },
+    {
+      "id": "ch1-135",
+      "german": "nähen",
+      "english": "to sew",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "NAY-en",
+      "examples": [
+        {
+          "german": "Meine Großmutter hat früher alle Kleider selbst genäht.",
+          "english": "My grandmother used to sew all her clothes herself."
+        },
+        {
+          "german": "nähen = Stoff mit Nadel und Faden verbinden",
+          "english": "nähen = to join fabric with a needle and thread"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ],
+      "forms": {
+        "present": "näht",
+        "preterite": "nähte",
+        "perfect": "hat genäht"
+      }
+    },
+    {
+      "id": "ch1-136",
+      "german": "Spülmaschine",
+      "english": "dishwasher",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPUEL-ma-shee-ne",
+      "examples": [
+        {
+          "german": "Stell die Teller bitte in die Spülmaschine.",
+          "english": "Please put the plates in the dishwasher."
+        },
+        {
+          "german": "Spülmaschine = eine Maschine, die das Geschirr wäscht",
+          "english": "Spülmaschine = a machine that washes the dishes"
+        }
+      ],
+      "gender": "die",
+      "plural": "Spülmaschinen",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-137",
+      "german": "Staubsauger",
+      "english": "vacuum cleaner",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTOWP-zow-ger",
+      "examples": [
+        {
+          "german": "Der neue Staubsauger ist viel leiser als der alte.",
+          "english": "The new vacuum cleaner is much quieter than the old one."
+        },
+        {
+          "german": "Staubsauger = ein Gerät, das den Boden sauber macht",
+          "english": "Staubsauger = a device that cleans the floor"
+        }
+      ],
+      "gender": "der",
+      "plural": "Staubsauger",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-138",
+      "german": "höchstwahrscheinlich",
+      "english": "most probably",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "HOEKST-var-shine-likh",
+      "examples": [
+        {
+          "german": "Höchstwahrscheinlich kommt sie erst morgen zurück.",
+          "english": "She will most probably not be back until tomorrow."
+        },
+        {
+          "german": "höchstwahrscheinlich = fast sicher",
+          "english": "höchstwahrscheinlich = almost certainly"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch1-139",
+      "german": "pflegen",
+      "english": "to maintain, to look after",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "PFLAY-gen",
+      "examples": [
+        {
+          "german": "Man muss Freundschaften pflegen, sonst gehen sie verloren.",
+          "english": "You have to maintain friendships, otherwise they are lost."
+        },
+        {
+          "german": "pflegen = sich regelmäßig um etwas kümmern",
+          "english": "pflegen = to look after something regularly"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ],
+      "forms": {
+        "present": "pflegt",
+        "preterite": "pflegte",
+        "perfect": "hat gepflegt"
+      }
+    },
+    {
+      "id": "ch1-140",
+      "german": "auf dem Laufenden sein",
+      "english": "to be up to date",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "owf dem LOW-fen-den zain",
+      "examples": [
+        {
+          "german": "Über eine App bleibe ich immer auf dem Laufenden.",
+          "english": "An app keeps me up to date at all times."
+        },
+        {
+          "german": "auf dem Laufenden sein = alle neuen Informationen kennen",
+          "english": "auf dem Laufenden sein = to know all the latest information"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch1-141",
+      "german": "Kissen",
+      "english": "pillow, cushion",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KIS-sen",
+      "examples": [
+        {
+          "german": "Auf dem Sofa liegen vier bunte Kissen.",
+          "english": "There are four colourful cushions on the sofa."
+        },
+        {
+          "german": "Kissen = etwas Weiches zum Sitzen oder Schlafen",
+          "english": "Kissen = something soft for sitting or sleeping on"
+        }
+      ],
+      "gender": "das",
+      "plural": "Kissen",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-142",
+      "german": "Stimme",
+      "english": "voice",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTIM-me",
+      "examples": [
+        {
+          "german": "Am Telefon habe ich seine Stimme sofort erkannt.",
+          "english": "I recognised his voice on the phone immediately."
+        },
+        {
+          "german": "Stimme = der Klang, mit dem ein Mensch spricht",
+          "english": "Stimme = the sound a person speaks with"
+        }
+      ],
+      "gender": "die",
+      "plural": "Stimmen",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-143",
+      "german": "sich etwas besorgen",
+      "english": "to get hold of something",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh besorgen",
+      "examples": [
+        {
+          "german": "Ich muss mir noch eine Fahrkarte besorgen.",
+          "english": "I still have to get myself a ticket."
+        },
+        {
+          "german": "sich etwas besorgen = sich etwas holen, das man braucht",
+          "english": "sich etwas besorgen = to get something you need"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "besorgt sich",
+        "preterite": "besorgte sich",
+        "perfect": "hat sich besorgt"
+      }
+    },
+    {
+      "id": "ch1-144",
+      "german": "Loch",
+      "english": "hole",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "lokh",
+      "examples": [
+        {
+          "german": "In meiner Jacke ist ein kleines Loch.",
+          "english": "There is a small hole in my jacket."
+        },
+        {
+          "german": "Loch = eine offene Stelle in etwas",
+          "english": "Loch = an open place in something"
+        }
+      ],
+      "gender": "das",
+      "plural": "Löcher",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-145",
+      "german": "anstehen",
+      "english": "to queue, to be pending",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-shtay-en",
+      "examples": [
+        {
+          "german": "Vor der Kasse mussten wir zwanzig Minuten anstehen.",
+          "english": "We had to queue at the till for twenty minutes."
+        },
+        {
+          "german": "anstehen = in einer Reihe warten",
+          "english": "anstehen = to wait in a line"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "steht an",
+        "preterite": "stand an",
+        "perfect": "hat angestanden"
+      }
+    },
+    {
+      "id": "ch1-146",
+      "german": "draufgehen",
+      "english": "to be used up, to go west",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "DROWF-gay-en",
+      "examples": [
+        {
+          "german": "Für die Miete geht fast mein halbes Gehalt drauf.",
+          "english": "Almost half my salary goes on the rent."
+        },
+        {
+          "german": "draufgehen = ganz verbraucht werden",
+          "english": "draufgehen = to get completely used up"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb",
+        "separable",
+        "colloquial"
+      ],
+      "forms": {
+        "present": "geht drauf",
+        "preterite": "ging drauf",
+        "perfect": "ist draufgegangen"
+      }
+    },
+    {
+      "id": "ch1-147",
+      "german": "auslassen",
+      "english": "to skip, to leave out",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-las-sen",
+      "examples": [
+        {
+          "german": "Heute lasse ich das Frühstück aus, ich habe keine Zeit.",
+          "english": "I am skipping breakfast today, I have no time."
+        },
+        {
+          "german": "auslassen = etwas nicht machen und weitergehen",
+          "english": "auslassen = to not do something and move on"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "lässt aus",
+        "preterite": "ließ aus",
+        "perfect": "hat ausgelassen"
+      }
+    },
+    {
+      "id": "ch1-148",
+      "german": "Gefallen",
+      "english": "favour",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-FAL-len",
+      "examples": [
+        {
+          "german": "Kannst du mir bitte einen Gefallen tun?",
+          "english": "Could you do me a favour, please?"
+        },
+        {
+          "german": "Gefallen = etwas Nettes, das man für jemanden tut",
+          "english": "Gefallen = something kind you do for someone"
+        }
+      ],
+      "gender": "der",
+      "plural": "Gefallen",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-149",
+      "german": "Gefahr",
+      "english": "danger",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-FAR",
+      "examples": [
+        {
+          "german": "Bei Glatteis besteht Gefahr für Fußgänger.",
+          "english": "When there is black ice there is danger for pedestrians."
+        },
+        {
+          "german": "Gefahr = eine Situation, in der etwas passieren kann",
+          "english": "Gefahr = a situation in which something bad can happen"
+        }
+      ],
+      "gender": "die",
+      "plural": "Gefahren",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-150",
+      "german": "tot umfallen",
+      "english": "to drop dead",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "toht UM-fal-len",
+      "examples": [
+        {
+          "german": "Nach dem Marathon war ich so müde, dass ich fast tot umgefallen wäre.",
+          "english": "After the marathon I was so tired I nearly dropped dead."
+        },
+        {
+          "german": "tot umfallen = plötzlich sterben",
+          "english": "tot umfallen = to die suddenly"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "phrase",
+        "colloquial"
+      ]
+    },
+    {
+      "id": "ch1-151",
+      "german": "Sinnesorgan",
+      "english": "sense organ",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZIN-nes-or-gahn",
+      "examples": [
+        {
+          "german": "Das Auge ist unser wichtigstes Sinnesorgan.",
+          "english": "The eye is our most important sense organ."
+        },
+        {
+          "german": "Sinnesorgan = ein Körperteil zum Sehen, Hören oder Riechen",
+          "english": "Sinnesorgan = a body part for seeing, hearing or smelling"
+        }
+      ],
+      "gender": "das",
+      "plural": "Sinnesorgane",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-152",
+      "german": "empfinden",
+      "english": "to feel, to perceive",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "emp-FIN-den",
+      "examples": [
+        {
+          "german": "Jeder Mensch empfindet Zeit ein bisschen anders.",
+          "english": "Everyone perceives time a little differently."
+        },
+        {
+          "german": "empfinden = etwas innerlich spüren",
+          "english": "empfinden = to sense something inwardly"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ],
+      "forms": {
+        "present": "empfindet",
+        "preterite": "empfand",
+        "perfect": "hat empfunden"
+      }
+    },
+    {
+      "id": "ch1-153",
+      "german": "Lehre",
+      "english": "study, doctrine",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-re",
+      "examples": [
+        {
+          "german": "Die Lehre von der Zeit heißt Chronobiologie.",
+          "english": "The study of time is called chronobiology."
+        },
+        {
+          "german": "Lehre = die Wissenschaft von einem Thema",
+          "english": "Lehre = the study of a particular subject"
+        }
+      ],
+      "gender": "die",
+      "plural": "Lehren",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-154",
+      "german": "enorm",
+      "english": "enormous, hugely",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "e-NORM",
+      "examples": [
+        {
+          "german": "Eine feste Routine hilft mir enorm.",
+          "english": "A fixed routine helps me enormously."
+        },
+        {
+          "german": "enorm = sehr groß oder sehr stark",
+          "english": "enorm = very big or very strong"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch1-155",
+      "german": "regulieren",
+      "english": "to regulate",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "re-gu-LEE-ren",
+      "examples": [
+        {
+          "german": "Der Körper reguliert die Temperatur ganz allein.",
+          "english": "The body regulates its temperature all by itself."
+        },
+        {
+          "german": "regulieren = etwas steuern und im Gleichgewicht halten",
+          "english": "regulieren = to control something and keep it in balance"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ],
+      "forms": {
+        "present": "reguliert",
+        "preterite": "regulierte",
+        "perfect": "hat reguliert"
+      }
+    },
+    {
+      "id": "ch1-156",
+      "german": "die innere Uhr",
+      "english": "body clock",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "IN-ne-re OOR",
+      "examples": [
+        {
+          "german": "Meine innere Uhr weckt mich auch ohne Wecker.",
+          "english": "My body clock wakes me even without an alarm."
+        },
+        {
+          "german": "die innere Uhr = das natürliche Zeitgefühl im Körper",
+          "english": "die innere Uhr = the body's natural sense of time"
+        }
+      ],
+      "gender": "die",
+      "plural": "inneren Uhren",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-157",
+      "german": "ticken",
+      "english": "to tick",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "TIK-ken",
+      "examples": [
+        {
+          "german": "Die alte Wanduhr tickt sehr laut.",
+          "english": "The old wall clock ticks very loudly."
+        },
+        {
+          "german": "ticken = regelmäßige kurze Geräusche machen",
+          "english": "ticken = to make regular short sounds"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ],
+      "forms": {
+        "present": "tickt",
+        "preterite": "tickte",
+        "perfect": "hat getickt"
+      }
+    },
+    {
+      "id": "ch1-158",
+      "german": "topfit",
+      "english": "in top shape",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "TOP-fit",
+      "examples": [
+        {
+          "german": "Nach dem Urlaub fühle ich mich wieder topfit.",
+          "english": "After the holiday I feel in top shape again."
+        },
+        {
+          "german": "topfit = körperlich sehr fit",
+          "english": "topfit = physically very fit"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adjective",
+        "colloquial"
+      ]
+    },
+    {
+      "id": "ch1-159",
+      "german": "verkraften",
+      "english": "to cope with",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-KRAF-ten",
+      "examples": [
+        {
+          "german": "Die Zeitumstellung verkrafte ich jedes Jahr schlecht.",
+          "english": "I cope badly with the time change every year."
+        },
+        {
+          "german": "verkraften = etwas Schweres aushalten",
+          "english": "verkraften = to bear something difficult"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ],
+      "forms": {
+        "present": "verkraftet",
+        "preterite": "verkraftete",
+        "perfect": "hat verkraftet"
+      }
+    },
+    {
+      "id": "ch1-160",
+      "german": "hellwach",
+      "english": "wide awake",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "HEL-vakh",
+      "examples": [
+        {
+          "german": "Um Mitternacht war ich plötzlich hellwach.",
+          "english": "At midnight I was suddenly wide awake."
+        },
+        {
+          "german": "hellwach = ganz wach und aufmerksam",
+          "english": "hellwach = completely awake and alert"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch1-161",
+      "german": "sich anpassen",
+      "english": "to adapt",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh AN-pas-sen",
+      "examples": [
+        {
+          "german": "Der Körper passt sich langsam an den neuen Rhythmus an.",
+          "english": "The body slowly adapts to the new rhythm."
+        },
+        {
+          "german": "sich anpassen = sich an eine neue Situation gewöhnen",
+          "english": "sich anpassen = to get used to a new situation"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb",
+        "separable",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "passt sich an",
+        "preterite": "passte sich an",
+        "perfect": "hat sich angepasst"
+      }
+    },
+    {
+      "id": "ch1-162",
+      "german": "unternehmen",
+      "english": "to do, to undertake",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "un-ter-NAY-men",
+      "examples": [
+        {
+          "german": "Am Wochenende unternehmen wir etwas mit den Kindern.",
+          "english": "At the weekend we do something with the children."
+        },
+        {
+          "german": "unternehmen = etwas gemeinsam machen",
+          "english": "unternehmen = to do something together"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ],
+      "forms": {
+        "present": "unternimmt",
+        "preterite": "unternahm",
+        "perfect": "hat unternommen"
+      }
+    },
+    {
+      "id": "ch1-163",
+      "german": "Gehirn",
+      "english": "brain",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-HIRN",
+      "examples": [
+        {
+          "german": "Im Schlaf sortiert das Gehirn die Erlebnisse des Tages.",
+          "english": "During sleep the brain sorts through the day’s experiences."
+        },
+        {
+          "german": "Gehirn = das Organ im Kopf zum Denken",
+          "english": "Gehirn = the organ in the head used for thinking"
+        }
+      ],
+      "gender": "das",
+      "plural": "Gehirne",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-164",
+      "german": "verarbeiten",
+      "english": "to process",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-AR-bai-ten",
+      "examples": [
+        {
+          "german": "Nachts verarbeitet das Gehirn neue Informationen.",
+          "english": "At night the brain processes new information."
+        },
+        {
+          "german": "verarbeiten = Informationen ordnen und verstehen",
+          "english": "verarbeiten = to sort and understand information"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ],
+      "forms": {
+        "present": "verarbeitet",
+        "preterite": "verarbeitete",
+        "perfect": "hat verarbeitet"
+      }
+    },
+    {
+      "id": "ch1-165",
+      "german": "Verbindung",
+      "english": "connection",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-BIN-dung",
+      "examples": [
+        {
+          "german": "Zwischen Schlaf und Konzentration gibt es eine klare Verbindung.",
+          "english": "There is a clear connection between sleep and concentration."
+        },
+        {
+          "german": "Verbindung = eine Linie zwischen zwei Dingen",
+          "english": "Verbindung = a link between two things"
+        }
+      ],
+      "gender": "die",
+      "plural": "Verbindungen",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-166",
+      "german": "Effekt",
+      "english": "effect",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "e-FEKT",
+      "examples": [
+        {
+          "german": "Kaffee am Abend hat bei mir einen starken Effekt.",
+          "english": "Coffee in the evening has a strong effect on me."
+        },
+        {
+          "german": "Effekt = die Wirkung von etwas",
+          "english": "Effekt = the result something produces"
+        }
+      ],
+      "gender": "der",
+      "plural": "Effekte",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch1-167",
+      "german": "erleben",
+      "english": "to experience",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "er-LAY-ben",
+      "examples": [
+        {
+          "german": "Im Urlaub habe ich viel Schönes erlebt.",
+          "english": "I experienced a lot of lovely things on holiday."
+        },
+        {
+          "german": "erleben = etwas selbst mitmachen",
+          "english": "erleben = to go through something yourself"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "verb"
+      ],
+      "forms": {
+        "present": "erlebt",
+        "preterite": "erlebte",
+        "perfect": "hat erlebt"
+      }
+    },
+    {
+      "id": "ch1-168",
+      "german": "Widerspruch",
+      "english": "contradiction",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VEE-der-shprukh",
+      "examples": [
+        {
+          "german": "In seinem Bericht gibt es einen klaren Widerspruch.",
+          "english": "There is a clear contradiction in his report."
+        },
+        {
+          "german": "Widerspruch = zwei Aussagen, die nicht zusammenpassen",
+          "english": "Widerspruch = two statements that do not fit together"
+        }
+      ],
+      "gender": "der",
+      "plural": "Widersprüche",
+      "tags": [
+        "chapter",
+        "chapter-1",
+        "noun"
+      ]
     }
   ],
   "usageNotes": [

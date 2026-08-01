@@ -2061,6 +2061,1171 @@
         "chapter-8",
         "adjective"
       ]
+    },
+    {
+      "id": "ch8-096",
+      "german": "Hitzewelle",
+      "english": "heatwave",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HIT-se-vel-le",
+      "examples": [
+        {
+          "german": "Im Juli gab es eine Hitzewelle mit über 38 Grad.",
+          "english": "In July there was a heatwave with over 38 degrees."
+        },
+        {
+          "german": "Hitzewelle = eine lange Zeit mit sehr hohen Temperaturen",
+          "english": "Hitzewelle = a long period of very high temperatures"
+        }
+      ],
+      "gender": "die",
+      "plural": "Hitzewellen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-097",
+      "german": "Waldbrand",
+      "english": "forest fire",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VALT-brant",
+      "examples": [
+        {
+          "german": "Nach der Trockenheit brachen mehrere Waldbrände aus.",
+          "english": "After the drought several forest fires broke out."
+        },
+        {
+          "german": "Waldbrand = ein Feuer im Wald",
+          "english": "Waldbrand = a fire in the forest"
+        }
+      ],
+      "gender": "der",
+      "plural": "Waldbrände",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-098",
+      "german": "Hochwasser",
+      "english": "flooding",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HOHKH-vas-ser",
+      "examples": [
+        {
+          "german": "Das Hochwasser hat viele Keller zerstört.",
+          "english": "The flooding destroyed many cellars."
+        },
+        {
+          "german": "Hochwasser = sehr viel Wasser, das über die Ufer tritt",
+          "english": "Hochwasser = a lot of water that comes over the banks"
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-099",
+      "german": "bezeichnen",
+      "english": "to denote, to describe as",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-TSAIKH-nen",
+      "examples": [
+        {
+          "german": "Der Begriff bezeichnet die Erwärmung der Erde.",
+          "english": "The term denotes the warming of the earth."
+        },
+        {
+          "german": "bezeichnen = einen Namen für etwas benutzen",
+          "english": "bezeichnen = to use a name for something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ],
+      "forms": {
+        "present": "bezeichnet",
+        "preterite": "bezeichnete",
+        "perfect": "hat bezeichnet"
+      }
+    },
+    {
+      "id": "ch8-100",
+      "german": "sich anpassen an",
+      "english": "to adapt to",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh AN-pas-sen an",
+      "examples": [
+        {
+          "german": "Städte müssen sich an das neue Klima anpassen.",
+          "english": "Cities have to adapt to the new climate."
+        },
+        {
+          "german": "sich anpassen an = sich auf eine neue Lage einstellen",
+          "english": "sich anpassen an = to adjust to a new situation"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb",
+        "separable",
+        "reflexive",
+        "accusative"
+      ],
+      "forms": {
+        "present": "passt sich an",
+        "preterite": "passte sich an",
+        "perfect": "hat sich angepasst"
+      }
+    },
+    {
+      "id": "ch8-101",
+      "german": "etwas unternehmen gegen",
+      "english": "to take action against",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "un-ter-NAY-men GAY-gen",
+      "examples": [
+        {
+          "german": "Wir müssen endlich etwas gegen die Verschmutzung unternehmen.",
+          "english": "We finally have to take action against the pollution."
+        },
+        {
+          "german": "etwas unternehmen gegen = etwas gegen ein Problem tun",
+          "english": "etwas unternehmen gegen = to do something about a problem"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase",
+        "accusative"
+      ]
+    },
+    {
+      "id": "ch8-102",
+      "german": "schmelzen",
+      "english": "to melt",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHMEL-tsen",
+      "examples": [
+        {
+          "german": "Die Gletscher schmelzen immer schneller.",
+          "english": "The glaciers are melting faster and faster."
+        },
+        {
+          "german": "schmelzen = durch Wärme flüssig werden",
+          "english": "schmelzen = to become liquid through heat"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ],
+      "forms": {
+        "present": "schmilzt",
+        "preterite": "schmolz",
+        "perfect": "ist geschmolzen"
+      }
+    },
+    {
+      "id": "ch8-103",
+      "german": "in Gefahr sein",
+      "english": "to be in danger",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "in ge-FAR zain",
+      "examples": [
+        {
+          "german": "Viele Tierarten sind in Gefahr.",
+          "english": "Many animal species are in danger."
+        },
+        {
+          "german": "in Gefahr sein = bedroht sein",
+          "english": "in Gefahr sein = to be under threat"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch8-104",
+      "german": "sich häufen",
+      "english": "to become more frequent",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh HOY-fen",
+      "examples": [
+        {
+          "german": "Extreme Wetterlagen häufen sich.",
+          "english": "Extreme weather situations are becoming more frequent."
+        },
+        {
+          "german": "sich häufen = immer öfter passieren",
+          "english": "sich häufen = to happen more and more often"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "häuft sich",
+        "preterite": "häufte sich",
+        "perfect": "hat sich gehäuft"
+      }
+    },
+    {
+      "id": "ch8-105",
+      "german": "schuld sein an",
+      "english": "to be to blame for",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHULT zain an",
+      "examples": [
+        {
+          "german": "Der Mensch ist am Klimawandel schuld.",
+          "english": "Humans are to blame for climate change."
+        },
+        {
+          "german": "schuld sein an = für etwas Schlechtes verantwortlich sein",
+          "english": "schuld sein an = to be responsible for something bad"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch8-106",
+      "german": "vor allem",
+      "english": "above all",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "for AL-lem",
+      "examples": [
+        {
+          "german": "Vor allem die Städte werden immer heißer.",
+          "english": "Above all the cities are getting hotter and hotter."
+        },
+        {
+          "german": "vor allem = besonders",
+          "english": "vor allem = especially"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch8-107",
+      "german": "verursachen",
+      "english": "to cause",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-OOR-zakh-en",
+      "examples": [
+        {
+          "german": "Der Verkehr verursacht einen großen Teil der Emissionen.",
+          "english": "Traffic causes a large part of the emissions."
+        },
+        {
+          "german": "verursachen = der Grund für etwas sein",
+          "english": "verursachen = to be the reason for something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ],
+      "forms": {
+        "present": "verursacht",
+        "preterite": "verursachte",
+        "perfect": "hat verursacht"
+      }
+    },
+    {
+      "id": "ch8-108",
+      "german": "sich verpflichten zu",
+      "english": "to commit to",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh fer-PFLIKH-ten tsoo",
+      "examples": [
+        {
+          "german": "Die Länder haben sich zu weniger CO2 verpflichtet.",
+          "english": "The countries have committed to less CO2."
+        },
+        {
+          "german": "sich verpflichten zu = fest versprechen, etwas zu tun",
+          "english": "sich verpflichten zu = to promise firmly to do something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb",
+        "reflexive",
+        "dative"
+      ],
+      "forms": {
+        "present": "verpflichtet sich",
+        "preterite": "verpflichtete sich",
+        "perfect": "hat sich verpflichtet"
+      }
+    },
+    {
+      "id": "ch8-109",
+      "german": "verringern",
+      "english": "to reduce",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-RING-ern",
+      "examples": [
+        {
+          "german": "Wir wollen unseren Verbrauch deutlich verringern.",
+          "english": "We want to reduce our consumption considerably."
+        },
+        {
+          "german": "verringern = kleiner oder weniger machen",
+          "english": "verringern = to make smaller or less"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ],
+      "forms": {
+        "present": "verringert",
+        "preterite": "verringerte",
+        "perfect": "hat verringert"
+      }
+    },
+    {
+      "id": "ch8-110",
+      "german": "voranbringen",
+      "english": "to advance, to move forward",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fo-RAN-bring-en",
+      "examples": [
+        {
+          "german": "Neue Technik kann den Klimaschutz voranbringen.",
+          "english": "New technology can advance climate protection."
+        },
+        {
+          "german": "voranbringen = etwas weiterentwickeln",
+          "english": "voranbringen = to develop something further"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "bringt voran",
+        "preterite": "brachte voran",
+        "perfect": "hat vorangebracht"
+      }
+    },
+    {
+      "id": "ch8-111",
+      "german": "Hauptbestandteil",
+      "english": "main component",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOWPT-be-shtant-tail",
+      "examples": [
+        {
+          "german": "Baumwolle ist der Hauptbestandteil vieler T-Shirts.",
+          "english": "Cotton is the main component of many T-shirts."
+        },
+        {
+          "german": "Hauptbestandteil = der wichtigste Teil von etwas",
+          "english": "Hauptbestandteil = the most important part of something"
+        }
+      ],
+      "gender": "der",
+      "plural": "Hauptbestandteile",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-112",
+      "german": "Anbau",
+      "english": "cultivation",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-bow",
+      "examples": [
+        {
+          "german": "Der Anbau von Baumwolle braucht sehr viel Wasser.",
+          "english": "The cultivation of cotton needs a great deal of water."
+        },
+        {
+          "german": "Anbau = das Pflanzen und Wachsenlassen",
+          "english": "Anbau = the planting and growing of crops"
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-113",
+      "german": "einsetzen",
+      "english": "to use, to deploy",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-zet-sen",
+      "examples": [
+        {
+          "german": "Beim Anbau werden viele Pestizide eingesetzt.",
+          "english": "A lot of pesticides are used in cultivation."
+        },
+        {
+          "german": "einsetzen = etwas für einen Zweck benutzen",
+          "english": "einsetzen = to use something for a purpose"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "setzt ein",
+        "preterite": "setzte ein",
+        "perfect": "hat eingesetzt"
+      }
+    },
+    {
+      "id": "ch8-114",
+      "german": "färben",
+      "english": "to dye",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FER-ben",
+      "examples": [
+        {
+          "german": "Die Stoffe werden mit Chemikalien gefärbt.",
+          "english": "The fabrics are dyed with chemicals."
+        },
+        {
+          "german": "färben = einer Sache eine Farbe geben",
+          "english": "färben = to give something a colour"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ],
+      "forms": {
+        "present": "färbt",
+        "preterite": "färbte",
+        "perfect": "hat gefärbt"
+      }
+    },
+    {
+      "id": "ch8-115",
+      "german": "bleichen",
+      "english": "to bleach",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "BLAI-khen",
+      "examples": [
+        {
+          "german": "Vor dem Färben wird der Stoff gebleicht.",
+          "english": "Before dyeing, the fabric is bleached."
+        },
+        {
+          "german": "bleichen = etwas weiß oder heller machen",
+          "english": "bleichen = to make something white or lighter"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ],
+      "forms": {
+        "present": "bleicht",
+        "preterite": "bleichte",
+        "perfect": "hat gebleicht"
+      }
+    },
+    {
+      "id": "ch8-116",
+      "german": "behandeln mit",
+      "english": "to treat with",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-HAN-deln mit",
+      "examples": [
+        {
+          "german": "Die Jeans wird mit Chemikalien behandelt.",
+          "english": "The jeans are treated with chemicals."
+        },
+        {
+          "german": "behandeln mit = etwas auf eine Sache geben",
+          "english": "behandeln mit = to apply something to a thing"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb",
+        "dative"
+      ],
+      "forms": {
+        "present": "behandelt",
+        "preterite": "behandelte",
+        "perfect": "hat behandelt"
+      }
+    },
+    {
+      "id": "ch8-117",
+      "german": "benötigen",
+      "english": "to require",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-NOE-ti-gen",
+      "examples": [
+        {
+          "german": "Für ein T-Shirt benötigt man 2.700 Liter Wasser.",
+          "english": "A T-shirt requires 2,700 litres of water."
+        },
+        {
+          "german": "benötigen = brauchen",
+          "english": "benötigen = to need"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ],
+      "forms": {
+        "present": "benötigt",
+        "preterite": "benötigte",
+        "perfect": "hat benötigt"
+      }
+    },
+    {
+      "id": "ch8-118",
+      "german": "katastrophal",
+      "english": "catastrophic",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ka-tas-tro-FAHL",
+      "examples": [
+        {
+          "german": "Die Arbeitsbedingungen sind teilweise katastrophal.",
+          "english": "The working conditions are in part catastrophic."
+        },
+        {
+          "german": "katastrophal = sehr schlecht",
+          "english": "katastrophal = very bad"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch8-119",
+      "german": "ein schlechtes Gewissen haben",
+      "english": "to have a bad conscience",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ain SHLEKH-tes ge-VIS-sen",
+      "examples": [
+        {
+          "german": "Beim Fliegen habe ich ein schlechtes Gewissen.",
+          "english": "I have a bad conscience about flying."
+        },
+        {
+          "german": "ein schlechtes Gewissen haben = sich schuldig fühlen",
+          "english": "ein schlechtes Gewissen haben = to feel guilty"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch8-120",
+      "german": "umweltverträglich",
+      "english": "environmentally friendly",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "UM-velt-fer-trayk-likh",
+      "examples": [
+        {
+          "german": "Diese Verpackung ist umweltverträglich.",
+          "english": "This packaging is environmentally friendly."
+        },
+        {
+          "german": "umweltverträglich = gut für die Umwelt",
+          "english": "umweltverträglich = good for the environment"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch8-121",
+      "german": "sich etwas leisten können",
+      "english": "to be able to afford something",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh LAIS-ten koen-nen",
+      "examples": [
+        {
+          "german": "Faire Mode kann sich nicht jeder leisten.",
+          "english": "Not everyone can afford fair fashion."
+        },
+        {
+          "german": "sich etwas leisten können = genug Geld für etwas haben",
+          "english": "sich etwas leisten können = to have enough money for something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "leistet sich",
+        "preterite": "leistete sich",
+        "perfect": "hat sich geleistet"
+      }
+    },
+    {
+      "id": "ch8-122",
+      "german": "nachhaltig",
+      "english": "sustainable",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "NAKH-hal-tikh",
+      "examples": [
+        {
+          "german": "Wir wollen nachhaltiger einkaufen.",
+          "english": "We want to shop more sustainably."
+        },
+        {
+          "german": "nachhaltig = so, dass es auch in Zukunft funktioniert",
+          "english": "nachhaltig = in a way that also works in the future"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch8-123",
+      "german": "schaden",
+      "english": "to harm",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHAH-den",
+      "examples": [
+        {
+          "german": "Zu viel Licht schadet den Insekten.",
+          "english": "Too much light harms insects."
+        },
+        {
+          "german": "schaden = schlecht für etwas sein",
+          "english": "schaden = to be bad for something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb",
+        "dative"
+      ],
+      "forms": {
+        "present": "schadet",
+        "preterite": "schadete",
+        "perfect": "hat geschadet"
+      }
+    },
+    {
+      "id": "ch8-124",
+      "german": "Lichtverschmutzung",
+      "english": "light pollution",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LIKHT-fer-shmut-sung",
+      "examples": [
+        {
+          "german": "In Großstädten ist die Lichtverschmutzung enorm.",
+          "english": "In large cities light pollution is enormous."
+        },
+        {
+          "german": "Lichtverschmutzung = zu viel künstliches Licht in der Nacht",
+          "english": "Lichtverschmutzung = too much artificial light at night"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-125",
+      "german": "leuchten",
+      "english": "to shine, to glow",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "LOYKH-ten",
+      "examples": [
+        {
+          "german": "Die Reklame leuchtet die ganze Nacht.",
+          "english": "The advertising sign shines all night."
+        },
+        {
+          "german": "leuchten = Licht abgeben",
+          "english": "leuchten = to give off light"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ],
+      "forms": {
+        "present": "leuchtet",
+        "preterite": "leuchtete",
+        "perfect": "hat geleuchtet"
+      }
+    },
+    {
+      "id": "ch8-126",
+      "german": "blenden",
+      "english": "to dazzle",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "BLEN-den",
+      "examples": [
+        {
+          "german": "Das Licht der Scheinwerfer blendet mich.",
+          "english": "The light from the headlights dazzles me."
+        },
+        {
+          "german": "blenden = so hell sein, dass man nichts mehr sieht",
+          "english": "blenden = to be so bright that you cannot see"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ],
+      "forms": {
+        "present": "blendet",
+        "preterite": "blendete",
+        "perfect": "hat geblendet"
+      }
+    },
+    {
+      "id": "ch8-127",
+      "german": "Verschwendung",
+      "english": "waste",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-SHVEN-dung",
+      "examples": [
+        {
+          "german": "Die Verschwendung von Ressourcen muss aufhören.",
+          "english": "The waste of resources has to stop."
+        },
+        {
+          "german": "Verschwendung = der unnötige Verbrauch von etwas",
+          "english": "Verschwendung = the unnecessary use of something"
+        }
+      ],
+      "gender": "die",
+      "plural": "Verschwendungen",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-128",
+      "german": "anlocken",
+      "english": "to attract",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-lok-ken",
+      "examples": [
+        {
+          "german": "Helles Licht lockt nachts Insekten an.",
+          "english": "Bright light attracts insects at night."
+        },
+        {
+          "german": "anlocken = dafür sorgen, dass jemand kommt",
+          "english": "anlocken = to make someone or something come"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "lockt an",
+        "preterite": "lockte an",
+        "perfect": "hat angelockt"
+      }
+    },
+    {
+      "id": "ch8-129",
+      "german": "Vielfalt",
+      "english": "diversity, variety",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FEEL-falt",
+      "examples": [
+        {
+          "german": "Die Vielfalt der Arten nimmt leider ab.",
+          "english": "The diversity of species is unfortunately decreasing."
+        },
+        {
+          "german": "Vielfalt = viele verschiedene Arten oder Formen",
+          "english": "Vielfalt = many different kinds or forms"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-130",
+      "german": "Insekt",
+      "english": "insect",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "in-ZEKT",
+      "examples": [
+        {
+          "german": "Ohne Insekten gibt es kein Obst.",
+          "english": "Without insects there is no fruit."
+        },
+        {
+          "german": "Insekt = ein kleines Tier mit sechs Beinen",
+          "english": "Insekt = a small animal with six legs"
+        }
+      ],
+      "gender": "das",
+      "plural": "Insekten",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-131",
+      "german": "Vermehrung",
+      "english": "reproduction",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-MAY-rung",
+      "examples": [
+        {
+          "german": "Künstliches Licht stört die Vermehrung vieler Tiere.",
+          "english": "Artificial light disturbs the reproduction of many animals."
+        },
+        {
+          "german": "Vermehrung = wenn Tiere oder Pflanzen mehr werden",
+          "english": "Vermehrung = when animals or plants increase in number"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-132",
+      "german": "schwächen",
+      "english": "to weaken",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHVE-khen",
+      "examples": [
+        {
+          "german": "Dauerlicht schwächt die Tiere stark.",
+          "english": "Constant light weakens the animals considerably."
+        },
+        {
+          "german": "schwächen = schwächer machen",
+          "english": "schwächen = to make weaker"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb"
+      ],
+      "forms": {
+        "present": "schwächt",
+        "preterite": "schwächte",
+        "perfect": "hat geschwächt"
+      }
+    },
+    {
+      "id": "ch8-133",
+      "german": "Ermüdung",
+      "english": "exhaustion",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "er-MUE-dung",
+      "examples": [
+        {
+          "german": "Viele Insekten sterben vor Ermüdung.",
+          "english": "Many insects die of exhaustion."
+        },
+        {
+          "german": "Ermüdung = starke Müdigkeit",
+          "english": "Ermüdung = severe tiredness"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-134",
+      "german": "dramatisch",
+      "english": "dramatic",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "dra-MAH-tish",
+      "examples": [
+        {
+          "german": "Die Zahlen sind in den letzten Jahren dramatisch gesunken.",
+          "english": "The figures have fallen dramatically in recent years."
+        },
+        {
+          "german": "dramatisch = sehr stark und beunruhigend",
+          "english": "dramatisch = very strong and worrying"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch8-135",
+      "german": "Nest",
+      "english": "nest",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "nest",
+      "examples": [
+        {
+          "german": "Im Baum vor dem Fenster ist ein Nest.",
+          "english": "There is a nest in the tree outside the window."
+        },
+        {
+          "german": "Nest = der Platz, an dem Vögel ihre Jungen bekommen",
+          "english": "Nest = the place where birds have their young"
+        }
+      ],
+      "gender": "das",
+      "plural": "Nester",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-136",
+      "german": "Nachwuchs",
+      "english": "offspring, young",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAKH-vuks",
+      "examples": [
+        {
+          "german": "Im Frühling kümmern sich die Vögel um ihren Nachwuchs.",
+          "english": "In spring the birds look after their young."
+        },
+        {
+          "german": "Nachwuchs = die jungen Tiere oder Kinder",
+          "english": "Nachwuchs = the young animals or children"
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch8-137",
+      "german": "verzichten auf",
+      "english": "to do without",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-TSIKH-ten owf",
+      "examples": [
+        {
+          "german": "Nachts sollte man auf helles Licht verzichten.",
+          "english": "At night you should do without bright light."
+        },
+        {
+          "german": "verzichten auf = etwas absichtlich nicht nehmen",
+          "english": "verzichten auf = to deliberately not take something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-8",
+        "verb",
+        "accusative"
+      ],
+      "forms": {
+        "present": "verzichtet",
+        "preterite": "verzichtete",
+        "perfect": "hat verzichtet"
+      }
     }
   ],
   "usageNotes": [

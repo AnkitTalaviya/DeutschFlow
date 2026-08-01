@@ -2349,6 +2349,1129 @@
         "chapter-6",
         "noun"
       ]
+    },
+    {
+      "id": "ch6-108",
+      "german": "Abstand",
+      "english": "interval, distance",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-shtant",
+      "examples": [
+        {
+          "german": "Essen Sie in regelmäßigen Abständen kleine Portionen.",
+          "english": "Eat small portions at regular intervals."
+        },
+        {
+          "german": "Abstand = der Platz oder die Zeit zwischen zwei Dingen",
+          "english": "Abstand = the space or time between two things"
+        }
+      ],
+      "gender": "der",
+      "plural": "Abstände",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-109",
+      "german": "zusammenstellen",
+      "english": "to put together, to compile",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "tsu-ZAM-men-shtel-len",
+      "examples": [
+        {
+          "german": "Ich stelle mir jeden Morgen ein gesundes Frühstück zusammen.",
+          "english": "Every morning I put together a healthy breakfast."
+        },
+        {
+          "german": "zusammenstellen = einzelne Teile zu einem Ganzen ordnen",
+          "english": "zusammenstellen = to arrange single parts into a whole"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "stellt zusammen",
+        "preterite": "stellte zusammen",
+        "perfect": "hat zusammengestellt"
+      }
+    },
+    {
+      "id": "ch6-110",
+      "german": "qualitativ hochwertig",
+      "english": "high-quality",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "kva-li-ta-TEEF HOHKH-ver-tikh",
+      "examples": [
+        {
+          "german": "Qualitativ hochwertige Lebensmittel kosten mehr.",
+          "english": "High-quality food costs more."
+        },
+        {
+          "german": "qualitativ hochwertig = von sehr guter Qualität",
+          "english": "qualitativ hochwertig = of very good quality"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-111",
+      "german": "hauptsächlich",
+      "english": "mainly",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "HOWPT-zekh-likh",
+      "examples": [
+        {
+          "german": "Ich esse hauptsächlich Gemüse und Obst.",
+          "english": "I mainly eat vegetables and fruit."
+        },
+        {
+          "german": "hauptsächlich = zum größten Teil",
+          "english": "hauptsächlich = for the most part"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch6-112",
+      "german": "sich etwas gönnen",
+      "english": "to treat yourself to something",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh GOEN-nen",
+      "examples": [
+        {
+          "german": "Am Sonntag gönne ich mir ein Stück Kuchen.",
+          "english": "On Sunday I treat myself to a piece of cake."
+        },
+        {
+          "german": "sich etwas gönnen = sich etwas Schönes erlauben",
+          "english": "sich etwas gönnen = to allow yourself something nice"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "gönnt sich",
+        "preterite": "gönnte sich",
+        "perfect": "hat sich gegönnt"
+      }
+    },
+    {
+      "id": "ch6-113",
+      "german": "ab und zu",
+      "english": "now and then",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ap unt TSOO",
+      "examples": [
+        {
+          "german": "Ab und zu esse ich auch mal Fast Food.",
+          "english": "Now and then I eat fast food too."
+        },
+        {
+          "german": "ab und zu = manchmal, nicht oft",
+          "english": "ab und zu = sometimes, not often"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch6-114",
+      "german": "aufgehen in",
+      "english": "to be absorbed in",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-gay-en in",
+      "examples": [
+        {
+          "german": "Sie geht völlig in ihrem Beruf auf.",
+          "english": "She is completely absorbed in her job."
+        },
+        {
+          "german": "aufgehen in = etwas mit ganzem Herzen machen",
+          "english": "aufgehen in = to do something with your whole heart"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "separable",
+        "dative"
+      ],
+      "forms": {
+        "present": "geht auf",
+        "preterite": "ging auf",
+        "perfect": "ist aufgegangen"
+      }
+    },
+    {
+      "id": "ch6-115",
+      "german": "bestehen aus",
+      "english": "to consist of",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHTAY-en ows",
+      "examples": [
+        {
+          "german": "Das Gericht besteht aus Reis, Gemüse und Fisch.",
+          "english": "The dish consists of rice, vegetables and fish."
+        },
+        {
+          "german": "bestehen aus = aus bestimmten Teilen gemacht sein",
+          "english": "bestehen aus = to be made of particular parts"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "dative"
+      ],
+      "forms": {
+        "present": "besteht aus",
+        "preterite": "bestand aus",
+        "perfect": "hat bestanden"
+      }
+    },
+    {
+      "id": "ch6-116",
+      "german": "vergeblich",
+      "english": "in vain",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "fer-GAYP-likh",
+      "examples": [
+        {
+          "german": "Nährstoffe sucht man in Fast Food vergeblich.",
+          "english": "You look for nutrients in fast food in vain."
+        },
+        {
+          "german": "vergeblich = ohne Erfolg",
+          "english": "vergeblich = without success"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch6-117",
+      "german": "greifen zu",
+      "english": "to reach for",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "GRAI-fen tsoo",
+      "examples": [
+        {
+          "german": "Abends greife ich zu oft zu Fertiggerichten.",
+          "english": "In the evening I reach for ready meals too often."
+        },
+        {
+          "german": "greifen zu = etwas nehmen und benutzen",
+          "english": "greifen zu = to take and use something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "separable",
+        "dative"
+      ],
+      "forms": {
+        "present": "greift zu",
+        "preterite": "griff zu",
+        "perfect": "hat gegriffen"
+      }
+    },
+    {
+      "id": "ch6-118",
+      "german": "sich austauschen",
+      "english": "to exchange ideas",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh OWS-tow-shen",
+      "examples": [
+        {
+          "german": "In der Gruppe tauschen wir uns über Rezepte aus.",
+          "english": "In the group we exchange ideas about recipes."
+        },
+        {
+          "german": "sich austauschen = miteinander über etwas sprechen",
+          "english": "sich austauschen = to talk with each other about something"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "separable",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "tauscht sich aus",
+        "preterite": "tauschte sich aus",
+        "perfect": "hat sich ausgetauscht"
+      }
+    },
+    {
+      "id": "ch6-119",
+      "german": "nebensächlich",
+      "english": "unimportant, secondary",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "NAY-ben-zekh-likh",
+      "examples": [
+        {
+          "german": "Der Preis ist mir bei Lebensmitteln eher nebensächlich.",
+          "english": "With food the price is rather unimportant to me."
+        },
+        {
+          "german": "nebensächlich = nicht wichtig",
+          "english": "nebensächlich = not important"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-120",
+      "german": "Laie",
+      "english": "layperson",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAI-e",
+      "examples": [
+        {
+          "german": "Als Laie sollte man Symptome nicht selbst deuten.",
+          "english": "As a layperson you should not interpret symptoms yourself."
+        },
+        {
+          "german": "Laie = jemand ohne Fachwissen",
+          "english": "Laie = someone without expert knowledge"
+        }
+      ],
+      "gender": "der",
+      "plural": "Laien",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun",
+        "n-declension"
+      ]
+    },
+    {
+      "id": "ch6-121",
+      "german": "verlässlich",
+      "english": "reliable",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-LES-likh",
+      "examples": [
+        {
+          "german": "Suchen Sie im Netz nach verlässlichen Quellen.",
+          "english": "Look for reliable sources online."
+        },
+        {
+          "german": "verlässlich = so, dass man sich darauf verlassen kann",
+          "english": "verlässlich = such that you can rely on it"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-122",
+      "german": "Knochen",
+      "english": "bone",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KNOKH-en",
+      "examples": [
+        {
+          "german": "Milch und Bewegung sind gut für die Knochen.",
+          "english": "Milk and exercise are good for the bones."
+        },
+        {
+          "german": "Knochen = der harte Teil im Körper",
+          "english": "Knochen = the hard part inside the body"
+        }
+      ],
+      "gender": "der",
+      "plural": "Knochen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-123",
+      "german": "Gelenk",
+      "english": "joint",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-LENK",
+      "examples": [
+        {
+          "german": "Nach dem Joggen tun mir die Gelenke weh.",
+          "english": "After jogging my joints hurt."
+        },
+        {
+          "german": "Gelenk = die bewegliche Stelle zwischen zwei Knochen",
+          "english": "Gelenk = the movable place between two bones"
+        }
+      ],
+      "gender": "das",
+      "plural": "Gelenke",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-124",
+      "german": "registrieren",
+      "english": "to register, to note",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "re-gis-TREE-ren",
+      "examples": [
+        {
+          "german": "Ich habe registriert, dass ich abends unruhig bin.",
+          "english": "I have noted that I am restless in the evenings."
+        },
+        {
+          "german": "registrieren = etwas bewusst bemerken",
+          "english": "registrieren = to notice something consciously"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb"
+      ],
+      "forms": {
+        "present": "registriert",
+        "preterite": "registrierte",
+        "perfect": "hat registriert"
+      }
+    },
+    {
+      "id": "ch6-125",
+      "german": "Stimmung",
+      "english": "mood",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTIM-mung",
+      "examples": [
+        {
+          "german": "Sport hebt bei mir sofort die Stimmung.",
+          "english": "Exercise immediately lifts my mood."
+        },
+        {
+          "german": "Stimmung = wie man sich gerade fühlt",
+          "english": "Stimmung = how you are feeling at the moment"
+        }
+      ],
+      "gender": "die",
+      "plural": "Stimmungen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-126",
+      "german": "beeinträchtigen",
+      "english": "to impair",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-AIN-trekh-ti-gen",
+      "examples": [
+        {
+          "german": "Zu wenig Schlaf beeinträchtigt die Konzentration.",
+          "english": "Too little sleep impairs concentration."
+        },
+        {
+          "german": "beeinträchtigen = etwas schlechter machen",
+          "english": "beeinträchtigen = to make something worse"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb"
+      ],
+      "forms": {
+        "present": "beeinträchtigt",
+        "preterite": "beeinträchtigte",
+        "perfect": "hat beeinträchtigt"
+      }
+    },
+    {
+      "id": "ch6-127",
+      "german": "die Folge sein",
+      "english": "to be the result",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "dee FOL-ge zain",
+      "examples": [
+        {
+          "german": "Kopfschmerzen können die Folge von Stress sein.",
+          "english": "Headaches can be the result of stress."
+        },
+        {
+          "german": "die Folge sein = daraus entstehen",
+          "english": "die Folge sein = to arise from it"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch6-128",
+      "german": "Mannschaft",
+      "english": "team",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MAN-shaft",
+      "examples": [
+        {
+          "german": "Unsere Mannschaft hat das Spiel klar gewonnen.",
+          "english": "Our team won the game clearly."
+        },
+        {
+          "german": "Mannschaft = eine Gruppe von Sportlern",
+          "english": "Mannschaft = a group of athletes"
+        }
+      ],
+      "gender": "die",
+      "plural": "Mannschaften",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-129",
+      "german": "Wettkampf",
+      "english": "competition",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VET-kampf",
+      "examples": [
+        {
+          "german": "Am Samstag ist der große Wettkampf.",
+          "english": "The big competition is on Saturday."
+        },
+        {
+          "german": "Wettkampf = ein sportlicher Kampf um den Sieg",
+          "english": "Wettkampf = a sporting contest for victory"
+        }
+      ],
+      "gender": "der",
+      "plural": "Wettkämpfe",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-130",
+      "german": "basieren auf",
+      "english": "to be based on",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "ba-ZEE-ren owf",
+      "examples": [
+        {
+          "german": "Der Sport basiert auf klaren Regeln.",
+          "english": "The sport is based on clear rules."
+        },
+        {
+          "german": "basieren auf = auf einer Grundlage stehen",
+          "english": "basieren auf = to rest on a foundation"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "dative"
+      ],
+      "forms": {
+        "present": "basiert",
+        "preterite": "basierte",
+        "perfect": "hat basiert"
+      }
+    },
+    {
+      "id": "ch6-131",
+      "german": "Spielregel",
+      "english": "rule of the game",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPEEL-ray-gel",
+      "examples": [
+        {
+          "german": "Vor dem Start erklärt der Trainer die Spielregeln.",
+          "english": "Before the start the coach explains the rules of the game."
+        },
+        {
+          "german": "Spielregel = eine Regel, die im Spiel gilt",
+          "english": "Spielregel = a rule that applies in the game"
+        }
+      ],
+      "gender": "die",
+      "plural": "Spielregeln",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-132",
+      "german": "Erlaubnis",
+      "english": "permission",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "er-LOWP-nis",
+      "examples": [
+        {
+          "german": "Ohne Erlaubnis der Eltern darf er nicht mitfahren.",
+          "english": "Without his parents’ permission he may not come along."
+        },
+        {
+          "german": "Erlaubnis = die Zustimmung, etwas zu tun",
+          "english": "Erlaubnis = consent to do something"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-133",
+      "german": "sich verlassen auf",
+      "english": "to rely on",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh fer-LAS-sen owf",
+      "examples": [
+        {
+          "german": "Im Team muss man sich auf die anderen verlassen können.",
+          "english": "In a team you have to be able to rely on the others."
+        },
+        {
+          "german": "sich verlassen auf = sicher sein, dass jemand hilft",
+          "english": "sich verlassen auf = to be sure that someone will help"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "reflexive",
+        "accusative"
+      ],
+      "forms": {
+        "present": "verlässt sich",
+        "preterite": "verließ sich",
+        "perfect": "hat sich verlassen"
+      }
+    },
+    {
+      "id": "ch6-134",
+      "german": "ankommen auf",
+      "english": "to depend on",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-kom-men owf",
+      "examples": [
+        {
+          "german": "Beim Marathon kommt es auf die Vorbereitung an.",
+          "english": "In a marathon it depends on the preparation."
+        },
+        {
+          "german": "ankommen auf = wichtig sein für das Ergebnis",
+          "english": "ankommen auf = to be decisive for the result"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "separable",
+        "accusative"
+      ],
+      "forms": {
+        "present": "kommt an",
+        "preterite": "kam an",
+        "perfect": "ist angekommen"
+      }
+    },
+    {
+      "id": "ch6-135",
+      "german": "gewinnen an",
+      "english": "to gain in",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "ge-VIN-nen an",
+      "examples": [
+        {
+          "german": "Der Sport gewinnt an Bedeutung.",
+          "english": "The sport is gaining in importance."
+        },
+        {
+          "german": "gewinnen an = mehr davon bekommen",
+          "english": "gewinnen an = to get more of it"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "dative"
+      ],
+      "forms": {
+        "present": "gewinnt",
+        "preterite": "gewann",
+        "perfect": "hat gewonnen"
+      }
+    },
+    {
+      "id": "ch6-136",
+      "german": "überqueren",
+      "english": "to cross",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "ue-ber-KVAY-ren",
+      "examples": [
+        {
+          "german": "Zu Fuß hat sie die Alpen überquert.",
+          "english": "She crossed the Alps on foot."
+        },
+        {
+          "german": "überqueren = von einer Seite auf die andere gehen",
+          "english": "überqueren = to go from one side to the other"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb"
+      ],
+      "forms": {
+        "present": "überquert",
+        "preterite": "überquerte",
+        "perfect": "hat überquert"
+      }
+    },
+    {
+      "id": "ch6-137",
+      "german": "gehbehindert sein",
+      "english": "to have a walking disability",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "GAY-be-hin-dert zain",
+      "examples": [
+        {
+          "german": "Auch gehbehinderte Menschen können diesen Sport machen.",
+          "english": "People with a walking disability can do this sport too."
+        },
+        {
+          "german": "gehbehindert sein = nicht oder nur schwer laufen können",
+          "english": "gehbehindert sein = to be unable or barely able to walk"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "phrase"
+      ]
+    },
+    {
+      "id": "ch6-138",
+      "german": "Leistung",
+      "english": "performance, achievement",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LAIS-tung",
+      "examples": [
+        {
+          "german": "Das war eine großartige sportliche Leistung.",
+          "english": "That was a great sporting achievement."
+        },
+        {
+          "german": "Leistung = was jemand geschafft hat",
+          "english": "Leistung = what someone has achieved"
+        }
+      ],
+      "gender": "die",
+      "plural": "Leistungen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-139",
+      "german": "Ausrüstung",
+      "english": "equipment, gear",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OWS-rues-tung",
+      "examples": [
+        {
+          "german": "Die Ausrüstung kann man vor Ort leihen.",
+          "english": "You can hire the equipment on site."
+        },
+        {
+          "german": "Ausrüstung = alle Dinge, die man für eine Aktivität braucht",
+          "english": "Ausrüstung = all the things you need for an activity"
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-140",
+      "german": "Turnier",
+      "english": "tournament",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "tur-NEER",
+      "examples": [
+        {
+          "german": "Das Turnier dauert drei Tage.",
+          "english": "The tournament lasts three days."
+        },
+        {
+          "german": "Turnier = ein Wettkampf mit vielen Spielen",
+          "english": "Turnier = a competition with many matches"
+        }
+      ],
+      "gender": "das",
+      "plural": "Turniere",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-141",
+      "german": "Zuschauer",
+      "english": "spectator",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-show-er",
+      "examples": [
+        {
+          "german": "Über tausend Zuschauer waren im Stadion.",
+          "english": "More than a thousand spectators were in the stadium."
+        },
+        {
+          "german": "Zuschauer = jemand, der zusieht",
+          "english": "Zuschauer = someone who watches"
+        }
+      ],
+      "gender": "der",
+      "plural": "Zuschauer",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-142",
+      "german": "Tor",
+      "english": "goal",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "tohr",
+      "examples": [
+        {
+          "german": "In der letzten Minute fiel das entscheidende Tor.",
+          "english": "The decisive goal was scored in the last minute."
+        },
+        {
+          "german": "Tor = der Punkt beim Fußball",
+          "english": "Tor = the point scored in football"
+        }
+      ],
+      "gender": "das",
+      "plural": "Tore",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-143",
+      "german": "strapazieren",
+      "english": "to strain, to put a strain on",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "shtra-pa-TSEE-ren",
+      "examples": [
+        {
+          "german": "Der Film hat unsere Lachmuskeln ganz schön strapaziert.",
+          "english": "The film really put a strain on our laughing muscles."
+        },
+        {
+          "german": "strapazieren = stark belasten",
+          "english": "strapazieren = to put under heavy load"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb"
+      ],
+      "forms": {
+        "present": "strapaziert",
+        "preterite": "strapazierte",
+        "perfect": "hat strapaziert"
+      }
+    },
+    {
+      "id": "ch6-144",
+      "german": "sich halten an",
+      "english": "to stick to",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh HAL-ten an",
+      "examples": [
+        {
+          "german": "Alle müssen sich an die Regeln halten.",
+          "english": "Everyone has to stick to the rules."
+        },
+        {
+          "german": "sich halten an = eine Regel befolgen",
+          "english": "sich halten an = to follow a rule"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb",
+        "reflexive",
+        "accusative"
+      ],
+      "forms": {
+        "present": "hält sich",
+        "preterite": "hielt sich",
+        "perfect": "hat sich gehalten"
+      }
+    },
+    {
+      "id": "ch6-145",
+      "german": "strikt",
+      "english": "strict",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "shtrikt",
+      "examples": [
+        {
+          "german": "Der Trainer ist bei der Pünktlichkeit strikt.",
+          "english": "The coach is strict about punctuality."
+        },
+        {
+          "german": "strikt = sehr streng",
+          "english": "strikt = very strict"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-146",
+      "german": "schlagen",
+      "english": "to beat",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHLAH-gen",
+      "examples": [
+        {
+          "german": "Vor dem Absprung schlägt mein Herz sehr schnell.",
+          "english": "Before the jump my heart beats very fast."
+        },
+        {
+          "german": "schlagen = schnell und regelmäßig klopfen",
+          "english": "schlagen = to knock quickly and regularly"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verb"
+      ],
+      "forms": {
+        "present": "schlägt",
+        "preterite": "schlug",
+        "perfect": "hat geschlagen"
+      }
+    },
+    {
+      "id": "ch6-147",
+      "german": "Absprung",
+      "english": "jump, take-off",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-shprung",
+      "examples": [
+        {
+          "german": "Der Absprung war der schwierigste Teil.",
+          "english": "The take-off was the hardest part."
+        },
+        {
+          "german": "Absprung = der Moment, in dem man abspringt",
+          "english": "Absprung = the moment you jump off"
+        }
+      ],
+      "gender": "der",
+      "plural": "Absprünge",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-148",
+      "german": "Fallschirm",
+      "english": "parachute",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FAL-shirm",
+      "examples": [
+        {
+          "german": "Der Fallschirm öffnete sich nach drei Sekunden.",
+          "english": "The parachute opened after three seconds."
+        },
+        {
+          "german": "Fallschirm = ein Schirm, der den Fall langsam macht",
+          "english": "Fallschirm = a canopy that slows the fall"
+        }
+      ],
+      "gender": "der",
+      "plural": "Fallschirme",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "noun"
+      ]
     }
   ],
   "usageNotes": [
