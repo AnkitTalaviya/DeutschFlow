@@ -52,6 +52,23 @@ function extractArticle(german: string): 'der' | 'die' | 'das' | null {
   return match[1].toLowerCase() as 'der' | 'die' | 'das';
 }
 
+/**
+ * Set the final word of a heading in coral italic — the signature headline
+ * treatment in df_design (Deutsch*flow*, "German that *actually* sticks").
+ * Single-word titles are left alone; italicising the whole thing looks broken.
+ */
+function emphasiseLastWord(title: string) {
+  const words = title.trim().split(/\s+/);
+  if (words.length < 2) return title;
+  const last = words.pop() as string;
+  return (
+    <>
+      {words.join(' ')}{' '}
+      <span style={{ fontStyle: 'italic', color: colors.brand.coral }}>{last}</span>
+    </>
+  );
+}
+
 /** True for topics where the article declension reference table adds value. */
 function isCaseTopic(topicId: string): boolean {
   return /article|nominativ|akkusativ|dativ|genitiv|accusativ|nominative|accusative|dative|genitive/i.test(topicId);
@@ -416,21 +433,32 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
         />
       )}
 
-      {/* ── Title + meta ─────────────────────────────────────────────────────── */}
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+      {/* ── Title + meta ─────────────────────────────────────────────────────
+          Fraunces at weight 400 with the last word set in coral italic, which
+          is the headline treatment used throughout df_design (Deutsch*flow*,
+          "German that *actually* sticks"). */}
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+        <span style={{
+          fontFamily: fonts.mono, fontSize: 10, fontWeight: 600, letterSpacing: '0.1em',
+          textTransform: 'uppercase', color: colors.semantic.ai,
+          background: `${colors.semantic.ai}1A`, padding: '4px 9px', borderRadius: 6,
+          alignSelf: 'flex-start',
+        }}>
+          {topic.level}{topic.category ? ` · ${topic.category}` : ''}
+        </span>
         <h1
           className="wrap-anywhere"
-          style={{ fontFamily: fonts.display, fontSize: 28, fontWeight: 800, letterSpacing: '-0.03em', color: colors.text.primary, margin: 0, lineHeight: 1.15 }}
+          style={{ fontFamily: fonts.display, fontSize: 27, fontWeight: 400, letterSpacing: '-0.025em', color: colors.text.primary, margin: 0, lineHeight: 1.15 }}
         >
-          {topic.title}
+          {emphasiseLastWord(topic.title)}
         </h1>
         <p
-          className={cn('wrap-anywhere font-medium', textClass)}
+          className={cn('wrap-anywhere', textClass)}
           style={{ color: colors.text.secondary, margin: 0 }}
         >
           {topic.summary}
         </p>
-        <p style={{ fontFamily: fonts.mono, fontSize: 10, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: colors.text.quaternary, margin: 0 }}>
+        <p style={{ fontFamily: fonts.mono, fontSize: 10, fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: colors.text.quaternary, margin: 0 }}>
           {t('grammarTopic.readingQuiz', { min: readingMinutes, count: topic.quiz.length })}
         </p>
       </div>
