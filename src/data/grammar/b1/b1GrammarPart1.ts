@@ -3808,7 +3808,7 @@ export const b1GrammarPart1: GrammarTopic[] = [
     ],
     relatedTopics: [
       'b1-double-infinitive-basics',
-      'b1-advice-sollte',
+      'b1-wishes-advice-unreal',
       'b1-konjunktiv-ii-polite',
       'b1-perfekt-vs-praeteritum'
     ]

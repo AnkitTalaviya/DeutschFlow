@@ -1284,6 +1284,9 @@
     "backToCredits": "Zurück zu Credits"
   },
   "grammarLesson": {
+    "recap": "Wiederholung",
+    "tapToFlip": "Zum Umdrehen tippen",
+    "nextUp": "Weiter mit",
     "rule": "Die Regel",
     "check": "Kurze Frage",
     "reveal": "Antwort zeigen",

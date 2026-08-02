@@ -52,6 +52,8 @@ export interface GrammarLessonContent {
   mistakes: { wrong: string; why: string; right: string }[];
   /** Q/A pairs used for the between-section checks. Previously unused entirely. */
   checks: { question: string; answer: string; explanation?: string }[];
+  /** Front/back recap pairs shown as flip cards at the end. Previously unused. */
+  recap: { front: string; back: string }[];
 }
 
 export interface GrammarTopicDefinition {
@@ -79,6 +81,8 @@ export interface GrammarTopicDefinition {
   lesson?: GrammarLessonContent;
   /** Example sentences keep their breakdown line for the lesson view. */
   exampleNotes?: Record<string, string>;
+  /** Ids of topics to offer as the next step once the lesson is finished. */
+  relatedTopics?: string[];
 }
 
 function createTopic(topic: GrammarTopicDefinition) {
@@ -199,7 +203,9 @@ export function adaptBackendGrammarTopic(topic: GrammarTopic): GrammarTopicDefin
           right: m.correctForm,
         })) ?? [],
       checks: topic.practice.quickChecks ?? [],
+      recap: topic.reviewCards ?? [],
     },
+    relatedTopics: topic.relatedTopics ?? [],
     exampleNotes: Object.fromEntries(
       topic.lesson.examples
         .filter((e) => e.breakdown)

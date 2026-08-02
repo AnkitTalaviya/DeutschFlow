@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { ArrowRight, Check, Eye, Lightbulb, RotateCcw, Scale, Sparkles, Target, X } from 'lucide-react';
+import { ArrowRight, Check, Eye, Layers, Lightbulb, RotateCcw, Scale, Sparkles, Target, X } from 'lucide-react';
 
 import type { GrammarLessonContent } from '../../data/grammarTopics';
 import type { GrammarExample } from '../../data/grammarTopics';
@@ -29,7 +29,13 @@ type Step =
   | { kind: 'mistakes' }
   | { kind: 'compare' }
   | { kind: 'tips' }
+  | { kind: 'recap' }
   | { kind: 'summary' };
+
+export interface RelatedTopicLink {
+  id: string;
+  title: string;
+}
 
 interface GrammarLessonProps {
   lesson: GrammarLessonContent;
@@ -40,6 +46,9 @@ interface GrammarLessonProps {
   onComplete?: () => void;
   onStartQuiz: () => void;
   quizCount: number;
+  /** Resolved neighbours offered after the summary, to keep the run going. */
+  related?: RelatedTopicLink[];
+  onOpenTopic?: (id: string) => void;
 }
 
 const GENDER_RE = /\b(der|die|das|den|dem|des)\b/gi;
@@ -178,8 +187,63 @@ function CheckStep({
   );
 }
 
+/** Recap round: tap a card to flip it. Fast reinforcement without re-reading. */
+function RecapStep({ cards, textClass }: { cards: { front: string; back: string }[]; textClass: string }) {
+  const { t } = useTranslation();
+  const [flipped, setFlipped] = useState<Set<number>>(new Set());
+  const toggle = (i: number) =>
+    setFlipped((prev) => {
+      const next = new Set(prev);
+      next.has(i) ? next.delete(i) : next.add(i);
+      return next;
+    });
+
+  return (
+    <>
+      <StepLabel icon={<Layers size={13} />}>
+        {t('grammarLesson.recap')} · {flipped.size}/{cards.length}
+      </StepLabel>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+        {cards.map((c, i) => {
+          const open = flipped.has(i);
+          return (
+            <button
+              key={i}
+              onClick={() => toggle(i)}
+              aria-expanded={open}
+              style={{
+                textAlign: 'left', width: '100%', cursor: 'pointer',
+                borderRadius: radius.xl, padding: '13px 15px',
+                background: open ? 'rgba(123,140,255,0.08)' : colors.surface.s2,
+                border: `1px solid ${open ? `${colors.semantic.ai}44` : 'transparent'}`,
+                display: 'flex', flexDirection: 'column', gap: open ? 7 : 0,
+                transition: 'background 200ms cubic-bezier(0.16,1,0.3,1)',
+              }}
+            >
+              <span style={{ color: colors.text.primary, fontWeight: 700, fontSize: 15, lineHeight: 1.4 }}>
+                {c.front}
+              </span>
+              {open ? (
+                <ColouredGerman text={c.back} size={15} />
+              ) : (
+                <span style={{
+                  fontFamily: fonts.mono, fontSize: 9, fontWeight: 700, letterSpacing: '0.12em',
+                  textTransform: 'uppercase', color: colors.text.quaternary, marginTop: 5,
+                }}>
+                  {t('grammarLesson.tapToFlip')}
+                </span>
+              )}
+            </button>
+          );
+        })}
+      </div>
+    </>
+  );
+}
+
 export function GrammarLesson({
   lesson, examples, exampleNotes, textClass, onComplete, onStartQuiz, quizCount,
+  related = [], onOpenTopic,
 }: GrammarLessonProps) {
   const { t } = useTranslation();
 
@@ -197,6 +261,7 @@ export function GrammarLesson({
     if (lesson.mistakes.length) { out.push({ kind: 'mistakes' }); pushCheck(); }
     if (lesson.comparisons.length) { out.push({ kind: 'compare' }); pushCheck(); }
     if (lesson.tips.length) { out.push({ kind: 'tips' }); pushCheck(); }
+    if (lesson.recap.length) out.push({ kind: 'recap' });
     out.push({ kind: 'summary' });
     return out;
   }, [lesson]);
@@ -374,6 +439,9 @@ export function GrammarLesson({
           </>
         )}
 
+        {/* ── Wiederholung (flip cards) ──────────────────────────────────── */}
+        {step.kind === 'recap' && <RecapStep cards={lesson.recap} textClass={textClass} />}
+
         {/* ── Zusammenfassung ────────────────────────────────────────────── */}
         {step.kind === 'summary' && (
           <>
@@ -399,6 +467,33 @@ export function GrammarLesson({
               }}>
                 {t('grammarLesson.checksDone', { count: checksDone })}
               </p>
+            )}
+
+            {/* Finishing a topic should hand straight to the next one rather
+                than dead-ending on a summary. */}
+            {related.length > 0 && onOpenTopic && (
+              <div style={{
+                borderTop: `1px solid ${colors.line.default}`, paddingTop: 14, marginTop: 4,
+                display: 'flex', flexDirection: 'column', gap: 9,
+              }}>
+                <StepLabel icon={<ArrowRight size={13} />}>{t('grammarLesson.nextUp')}</StepLabel>
+                {related.map((r) => (
+                  <button
+                    key={r.id}
+                    onClick={() => onOpenTopic(r.id)}
+                    style={{
+                      textAlign: 'left', cursor: 'pointer', width: '100%',
+                      borderRadius: radius.lg, padding: '12px 14px',
+                      background: colors.surface.s2, border: `1px solid ${colors.line.default}`,
+                      color: colors.text.secondary, fontSize: 14, fontWeight: 600,
+                      display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10,
+                    }}
+                  >
+                    <span className="wrap-anywhere">{r.title}</span>
+                    <ArrowRight size={14} style={{ color: colors.brand.coral, flexShrink: 0 }} />
+                  </button>
+                ))}
+              </div>
             )}
           </>
         )}

@@ -8,7 +8,7 @@ import { useFeatureToggle } from '../../hooks/useAIFeatureToggles';
 import { FeatureOffBanner } from '../billing/FeatureOffBanner';
 import { useAuth } from '../../hooks/useAuth';
 import { useGrammarProgress } from '../../hooks/useGrammarProgress';
-import { useGrammarTopic } from '../../hooks/useGrammarTopics';
+import { useGrammarTopic, useGrammarTopics } from '../../hooks/useGrammarTopics';
 import { useLearningSession } from '../../hooks/useLearningSession';
 import {
   LINE_SPACING_CLASSES,
@@ -148,8 +148,11 @@ function ArticleDeclensionTable() {
 
 export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
   const { t } = useTranslation();
-  const topicId = sessionStorage.getItem(GRAMMAR_TOPIC_ID_KEY) ?? '';
+  // State rather than a bare sessionStorage read, so the "next topic" links at
+  // the end of a lesson can move to a neighbour without a full navigation.
+  const [topicId, setTopicId] = useState(() => sessionStorage.getItem(GRAMMAR_TOPIC_ID_KEY) ?? '');
   const { topic, loading: topicLoading } = useGrammarTopic(topicId);
+  const { topics: siblingTopics } = useGrammarTopics(topic?.level);
   const { user } = useAuth();
   const { recordMap, saveProgress } = useGrammarProgress();
   const { getFeatureAvailability, openSetup, formatProviderError } = useAIProvider();
@@ -247,6 +250,22 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
 
   const handleStartQuiz = () => {
     setView('grammar-quiz');
+  };
+
+  // Related-topic ids resolved to titles. Ids that no longer exist are dropped
+  // rather than rendered as dead links.
+  const relatedLinks = (topic?.relatedTopics ?? [])
+    .map((id) => {
+      const match = siblingTopics.find((s) => s.id === id);
+      return match ? { id: match.id, title: match.title } : null;
+    })
+    .filter((x): x is { id: string; title: string } => x !== null);
+
+  const handleOpenTopic = (nextId: string) => {
+    window.sessionStorage.setItem(GRAMMAR_TOPIC_ID_KEY, nextId);
+    setTopicId(nextId);
+    pageOpenedAtRef.current = Date.now();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleMarkComplete = async () => {
@@ -431,6 +450,8 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
           textClass={textClass}
           onStartQuiz={handleStartQuiz}
           quizCount={topic.quiz.length}
+          related={relatedLinks}
+          onOpenTopic={handleOpenTopic}
         />
       ) : (
         <section style={{
