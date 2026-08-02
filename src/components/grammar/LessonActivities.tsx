@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Check, RotateCcw, X } from 'lucide-react';
+import { Check, Lightbulb, RotateCcw, Sparkles, X } from 'lucide-react';
 
 import { cn } from '../../lib/utils';
 import { colors, fonts, radius } from '../../lib/theme/tokens';
@@ -21,6 +21,87 @@ import { colors, fonts, radius } from '../../lib/theme/tokens';
 
 export interface ActivityResult {
   correct: boolean;
+}
+
+/**
+ * Scaffolding, because this is a lesson and not an exam.
+ *
+ * The learner is meeting the pattern, not being measured on it, so help is
+ * offered before the answer rather than only after it. Two levels:
+ *
+ *   1. the rule stays on screen the whole time, so the answer is always
+ *      derivable without remembering anything;
+ *   2. a Tipp button gives a concrete, mechanical leg-up — half the wrong
+ *      options removed, the first letter shown, the first word placed, one
+ *      pair solved.
+ *
+ * Taking a Tipp is recorded but does not make the answer wrong. Nothing here
+ * hides the rule to make the activity harder.
+ */
+export interface ActivitySupport {
+  /** The core rule. Always visible above the activity. */
+  rule: string;
+  /** A memory hook, revealed by the Tipp button. */
+  tip?: string;
+}
+
+/** The rule, kept on screen so the learner can always work the answer out. */
+export function RuleHint({ rule, textClass }: { rule: string; textClass: string }) {
+  const { t } = useTranslation();
+  return (
+    <div style={{
+      borderRadius: 12, padding: '10px 12px', background: colors.brand.coralGlow,
+      display: 'flex', alignItems: 'flex-start', gap: 8,
+    }}>
+      <Sparkles size={13} style={{ color: colors.brand.coral, flexShrink: 0, marginTop: 3 }} />
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
+        <span style={{
+          fontFamily: fonts.mono, fontSize: 9, fontWeight: 600, letterSpacing: '0.1em',
+          textTransform: 'uppercase', color: colors.brand.coral,
+        }}>
+          {t('grammarLesson.rule')}
+        </span>
+        <span className={cn('wrap-anywhere', textClass)} style={{ color: colors.text.mid }}>
+          {rule}
+        </span>
+      </div>
+    </div>
+  );
+}
+
+/** Tipp button plus the memory hook it reveals. */
+export function TipRow({ tip, used, onUse, extraLabel, textClass }: {
+  tip?: string; used: boolean; onUse: () => void; extraLabel?: string; textClass: string;
+}) {
+  const { t } = useTranslation();
+  if (!tip && !extraLabel) return null;
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+      {!used ? (
+        <button
+          onClick={onUse}
+          style={{
+            alignSelf: 'flex-start', display: 'flex', alignItems: 'center', gap: 6,
+            padding: '8px 12px', borderRadius: 10, cursor: 'pointer',
+            background: 'rgba(255,178,62,0.10)', border: `1px solid ${colors.semantic.attention}33`,
+            color: colors.semantic.attention, fontWeight: 700, fontSize: 12.5,
+          }}
+        >
+          <Lightbulb size={13} />
+          {extraLabel ?? t('grammarLesson.showTip')}
+        </button>
+      ) : tip ? (
+        <div style={{
+          borderRadius: 12, padding: '10px 12px',
+          background: 'rgba(255,178,62,0.08)', border: `1px solid ${colors.semantic.attention}2E`,
+          display: 'flex', alignItems: 'flex-start', gap: 8,
+        }}>
+          <Lightbulb size={13} style={{ color: colors.semantic.attention, flexShrink: 0, marginTop: 3 }} />
+          <span className={cn('wrap-anywhere', textClass)} style={{ color: colors.text.mid }}>{tip}</span>
+        </div>
+      ) : null}
+    </div>
+  );
 }
 
 // ── shared bits ──────────────────────────────────────────────────────────────
@@ -75,13 +156,23 @@ export function Feedback({ correct, explanation, textClass }: {
 
 // ── multiple choice ──────────────────────────────────────────────────────────
 
-export function ChoiceActivity({ item, textClass, onAnswer }: {
+export function ChoiceActivity({ item, support, textClass, onAnswer }: {
   item: { question: string; options: string[]; correctIndex: number; explanation?: string };
+  support: ActivitySupport;
   textClass: string;
   onAnswer: (r: ActivityResult) => void;
 }) {
+  const { t } = useTranslation();
   const [picked, setPicked] = useState<number | null>(null);
+  const [tipUsed, setTipUsed] = useState(false);
   const done = picked !== null;
+
+  // Tipp removes half the wrong options, deterministically.
+  const removed = useMemo(() => {
+    if (!tipUsed) return new Set<number>();
+    const wrong = item.options.map((_, i) => i).filter((i) => i !== item.correctIndex);
+    return new Set(wrong.slice(0, Math.max(1, Math.floor(wrong.length / 2))));
+  }, [tipUsed, item]);
 
   const choose = (i: number) => {
     if (done) return;
@@ -91,6 +182,7 @@ export function ChoiceActivity({ item, textClass, onAnswer }: {
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+      <RuleHint rule={support.rule} textClass={textClass} />
       <p className="wrap-anywhere" style={{
         fontFamily: fonts.display, fontSize: 19, fontWeight: 400, lineHeight: 1.3,
         color: colors.text.primary, margin: 0, letterSpacing: '-0.015em',
@@ -99,12 +191,19 @@ export function ChoiceActivity({ item, textClass, onAnswer }: {
       </p>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 7 }}>
         {item.options.map((opt, i) => {
-          const state = !done ? 'idle'
+          const gone = removed.has(i);
+          const state = gone ? 'muted'
+            : !done ? 'idle'
             : i === item.correctIndex ? 'right'
             : i === picked ? 'wrong'
             : 'muted';
           return (
-            <button key={i} onClick={() => choose(i)} disabled={done} style={optionStyle(state)}>
+            <button
+              key={i}
+              onClick={() => choose(i)}
+              disabled={done || gone}
+              style={{ ...optionStyle(state), textDecoration: gone ? 'line-through' : undefined }}
+            >
               <span className="wrap-anywhere">{opt}</span>
               {state === 'right' && <Check size={15} style={{ color: colors.semantic.success, flexShrink: 0 }} />}
               {state === 'wrong' && <X size={15} style={{ color: colors.semantic.error, flexShrink: 0 }} />}
@@ -112,6 +211,15 @@ export function ChoiceActivity({ item, textClass, onAnswer }: {
           );
         })}
       </div>
+      {!done && (
+        <TipRow
+          tip={support.tip}
+          used={tipUsed}
+          onUse={() => setTipUsed(true)}
+          extraLabel={t('grammarLesson.removeWrong')}
+          textClass={textClass}
+        />
+      )}
       {done && (
         <Feedback correct={picked === item.correctIndex} explanation={item.explanation} textClass={textClass} />
       )}
@@ -121,13 +229,15 @@ export function ChoiceActivity({ item, textClass, onAnswer }: {
 
 // ── true / false ─────────────────────────────────────────────────────────────
 
-export function TrueFalseActivity({ item, textClass, onAnswer }: {
+export function TrueFalseActivity({ item, support, textClass, onAnswer }: {
   item: { sentence: string; isCorrect: boolean; explanation: string };
+  support: ActivitySupport;
   textClass: string;
   onAnswer: (r: ActivityResult) => void;
 }) {
   const { t } = useTranslation();
   const [picked, setPicked] = useState<boolean | null>(null);
+  const [tipUsed, setTipUsed] = useState(false);
   const done = picked !== null;
 
   const choose = (v: boolean) => {
@@ -138,6 +248,7 @@ export function TrueFalseActivity({ item, textClass, onAnswer }: {
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+      <RuleHint rule={support.rule} textClass={textClass} />
       <div style={{
         borderRadius: 14, padding: '15px 16px', background: colors.surface.s2,
         border: `1px solid ${colors.line.soft}`,
@@ -166,6 +277,7 @@ export function TrueFalseActivity({ item, textClass, onAnswer }: {
           );
         })}
       </div>
+      {!done && <TipRow tip={support.tip} used={tipUsed} onUse={() => setTipUsed(true)} textClass={textClass} />}
       {done && (
         <Feedback correct={picked === item.isCorrect} explanation={item.explanation} textClass={textClass} />
       )}
@@ -176,13 +288,16 @@ export function TrueFalseActivity({ item, textClass, onAnswer }: {
 // ── fill in the blank, answered by tapping ───────────────────────────────────
 
 /** Distractors come from the other blanks in the same topic, so they are real. */
-export function BlankActivity({ item, distractors, textClass, onAnswer }: {
+export function BlankActivity({ item, distractors, support, textClass, onAnswer }: {
   item: { sentence: string; answer: string; explanation?: string };
   distractors: string[];
+  support: ActivitySupport;
   textClass: string;
   onAnswer: (r: ActivityResult) => void;
 }) {
+  const { t } = useTranslation();
   const [picked, setPicked] = useState<string | null>(null);
+  const [tipUsed, setTipUsed] = useState(false);
   const done = picked !== null;
 
   const options = useMemo(() => {
@@ -205,6 +320,7 @@ export function BlankActivity({ item, distractors, textClass, onAnswer }: {
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 13 }}>
+      <RuleHint rule={support.rule} textClass={textClass} />
       <p className="wrap-anywhere" style={{
         fontFamily: fonts.display, fontSize: 17, lineHeight: 1.5, color: colors.text.primary, margin: 0,
       }}>
@@ -220,7 +336,7 @@ export function BlankActivity({ item, distractors, textClass, onAnswer }: {
             : colors.text.quaternary,
           fontWeight: 600,
         }}>
-          {picked ?? '?'}
+          {picked ?? (tipUsed ? `${item.answer[0]}…` : '?')}
         </span>
         {after}
       </p>
@@ -244,6 +360,15 @@ export function BlankActivity({ item, distractors, textClass, onAnswer }: {
         })}
       </div>
 
+      {!done && (
+        <TipRow
+          tip={support.tip}
+          used={tipUsed}
+          onUse={() => setTipUsed(true)}
+          extraLabel={t('grammarLesson.showFirstLetter')}
+          textClass={textClass}
+        />
+      )}
       {done && (
         <Feedback correct={picked === item.answer} explanation={item.explanation} textClass={textClass} />
       )}
@@ -253,8 +378,9 @@ export function BlankActivity({ item, distractors, textClass, onAnswer }: {
 
 // ── build the sentence by tapping words in order ─────────────────────────────
 
-export function BuildActivity({ item, textClass, onAnswer }: {
+export function BuildActivity({ item, support, textClass, onAnswer }: {
   item: { prompt: string; correctAnswer: string; explanation?: string };
+  support: ActivitySupport;
   textClass: string;
   onAnswer: (r: ActivityResult) => void;
 }) {
@@ -267,6 +393,14 @@ export function BuildActivity({ item, textClass, onAnswer }: {
 
   const [placed, setPlaced] = useState<{ w: string; id: number }[]>([]);
   const [checked, setChecked] = useState(false);
+  const [tipUsed, setTipUsed] = useState(false);
+
+  // Tipp puts the opening word in place — the hardest part of German word
+  // order is knowing what comes first.
+  const startMe = () => {
+    setTipUsed(true);
+    setPlaced((prev) => (prev.length === 0 ? [{ w: target[0], id: 0 }] : prev));
+  };
   const remaining = pool.filter((p) => !placed.some((q) => q.id === p.id));
   const correct = placed.map((p) => p.w).join(' ') === target.join(' ');
 
@@ -277,6 +411,7 @@ export function BuildActivity({ item, textClass, onAnswer }: {
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 13 }}>
+      <RuleHint rule={support.rule} textClass={textClass} />
       <p className={cn('wrap-anywhere', textClass)} style={{ color: colors.text.mid, margin: 0 }}>
         {item.prompt}
       </p>
@@ -325,6 +460,16 @@ export function BuildActivity({ item, textClass, onAnswer }: {
         ))}
       </div>
 
+      {!checked && (
+        <TipRow
+          tip={support.tip}
+          used={tipUsed}
+          onUse={startMe}
+          extraLabel={t('grammarLesson.startMe')}
+          textClass={textClass}
+        />
+      )}
+
       {!checked ? (
         <div style={{ display: 'flex', gap: 8 }}>
           <button
@@ -366,8 +511,9 @@ export function BuildActivity({ item, textClass, onAnswer }: {
 // ── matching game ────────────────────────────────────────────────────────────
 
 /** Tap a term, then its match. Wrong pairs bounce back. */
-export function MatchActivity({ pairs, textClass, onAnswer }: {
+export function MatchActivity({ pairs, support, textClass, onAnswer }: {
   pairs: { front: string; back: string }[];
+  support: ActivitySupport;
   textClass: string;
   onAnswer: (r: ActivityResult) => void;
 }) {
@@ -382,6 +528,14 @@ export function MatchActivity({ pairs, textClass, onAnswer }: {
   const [solved, setSolved] = useState<Set<number>>(new Set());
   const [miss, setMiss] = useState<number | null>(null);
   const [errors, setErrors] = useState(0);
+  const [tipUsed, setTipUsed] = useState(false);
+
+  /** Tipp solves the first outstanding pair, to get the round moving. */
+  const solveOne = () => {
+    setTipUsed(true);
+    const next = round.findIndex((_, i) => !solved.has(i));
+    if (next >= 0) setSolved((prev) => new Set(prev).add(next));
+  };
 
   const pick = (i: number) => {
     if (solved.has(i)) return;
@@ -405,6 +559,7 @@ export function MatchActivity({ pairs, textClass, onAnswer }: {
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+      <RuleHint rule={support.rule} textClass={textClass} />
       <p className={cn('wrap-anywhere', textClass)} style={{ color: colors.text.mid, margin: 0 }}>
         {t('grammarLesson.matchHint')} · {solved.size}/{round.length}
       </p>
@@ -453,6 +608,9 @@ export function MatchActivity({ pairs, textClass, onAnswer }: {
           ))}
         </div>
       </div>
+      {solved.size < round.length && (
+        <TipRow used={tipUsed} onUse={solveOne} extraLabel={t('grammarLesson.solveOne')} textClass={textClass} />
+      )}
       {solved.size === round.length && (
         <Feedback
           correct={errors === 0}

@@ -238,6 +238,14 @@ export function GrammarLesson({
   // they are always plausible answers of the right kind.
   const blankPool = useMemo(() => lesson.blanks.map((x) => x.answer), [lesson.blanks]);
 
+  // Scaffolding passed to every activity: the rule stays on screen, and a
+  // different memory hook is offered behind the Tipp button each time so the
+  // learner is not shown the same one five times.
+  const support = (n: number) => ({
+    rule: lesson.coreRule,
+    tip: lesson.tips.length ? lesson.tips[n % lesson.tips.length] : undefined,
+  });
+
   return (
     <section style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
       {/* hairline progress + mono counter (ScreenPlacementQuiz) */}
@@ -290,7 +298,7 @@ export function GrammarLesson({
             <Eyebrow tone={colors.semantic.success}>
               <Target size={11} />{t('grammarLesson.chooseOne')}
             </Eyebrow>
-            <ChoiceActivity key={`c${step.index}`} item={lesson.choices[step.index]} textClass={textClass} onAnswer={record} />
+            <ChoiceActivity key={`c${step.index}`} item={lesson.choices[step.index]} support={support(step.index)} textClass={textClass} onAnswer={record} />
           </>
         )}
 
@@ -299,7 +307,7 @@ export function GrammarLesson({
             <Eyebrow tone={colors.semantic.ai}>
               <PenLine size={11} />{t('grammarLesson.fillGap')}
             </Eyebrow>
-            <BlankActivity key={`b${step.index}`} item={lesson.blanks[step.index]} distractors={blankPool} textClass={textClass} onAnswer={record} />
+            <BlankActivity key={`b${step.index}`} item={lesson.blanks[step.index]} distractors={blankPool} support={support(step.index + 1)} textClass={textClass} onAnswer={record} />
           </>
         )}
 
@@ -308,7 +316,7 @@ export function GrammarLesson({
             <Eyebrow tone={colors.semantic.error}>
               <Scale size={11} />{t('grammarLesson.rightOrWrong')}
             </Eyebrow>
-            <TrueFalseActivity key={`t${step.index}`} item={toTrueFalse(lesson.mistakes[step.index], step.index)} textClass={textClass} onAnswer={record} />
+            <TrueFalseActivity key={`t${step.index}`} item={toTrueFalse(lesson.mistakes[step.index], step.index)} support={support(step.index + 2)} textClass={textClass} onAnswer={record} />
           </>
         )}
 
@@ -317,7 +325,7 @@ export function GrammarLesson({
             <Eyebrow tone={colors.brand.coral}>
               <Blocks size={11} />{t('grammarLesson.buildSentence')}
             </Eyebrow>
-            <BuildActivity key={`s${step.index}`} item={lesson.builds[step.index]} textClass={textClass} onAnswer={record} />
+            <BuildActivity key={`s${step.index}`} item={lesson.builds[step.index]} support={support(step.index + 3)} textClass={textClass} onAnswer={record} />
           </>
         )}
 
@@ -326,7 +334,7 @@ export function GrammarLesson({
             <Eyebrow tone={colors.semantic.attention}>
               <Layers size={11} />{t('grammarLesson.matchGame')}
             </Eyebrow>
-            <MatchActivity pairs={lesson.recap} textClass={textClass} onAnswer={record} />
+            <MatchActivity pairs={lesson.recap} support={support(4)} textClass={textClass} onAnswer={record} />
           </>
         )}
 

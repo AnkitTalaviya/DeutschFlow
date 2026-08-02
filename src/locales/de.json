@@ -1284,6 +1284,11 @@
     "backToCredits": "Zurück zu Credits"
   },
   "grammarLesson": {
+    "showTip": "Tipp anzeigen",
+    "removeWrong": "Zwei falsche entfernen",
+    "showFirstLetter": "Ersten Buchstaben zeigen",
+    "startMe": "Erstes Wort setzen",
+    "solveOne": "Ein Paar lösen",
     "chooseOne": "Wähl eine Antwort",
     "fillGap": "Ergänze die Lücke",
     "rightOrWrong": "Richtig oder falsch?",
