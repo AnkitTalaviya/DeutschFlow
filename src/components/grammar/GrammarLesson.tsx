@@ -1,10 +1,14 @@
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { ArrowRight, Check, Eye, Layers, Lightbulb, RotateCcw, Scale, Sparkles, Target, X } from 'lucide-react';
+import { ArrowRight, Blocks, Check, Eye, Layers, Lightbulb, PenLine, RotateCcw, Scale, Sparkles, Target, X } from 'lucide-react';
 
 import type { GrammarExample, GrammarLessonContent } from '../../data/grammarTopics';
 import { cn } from '../../lib/utils';
 import { colors, fonts, radius } from '../../lib/theme/tokens';
+import type { ActivityResult } from './LessonActivities';
+import {
+  BlankActivity, BuildActivity, ChoiceActivity, MatchActivity, TrueFalseActivity,
+} from './LessonActivities';
 
 /**
  * The lesson as a sequence of one-screen steps instead of one long scroll.
@@ -24,13 +28,32 @@ import { colors, fonts, radius } from '../../lib/theme/tokens';
 
 type Step =
   | { kind: 'rule' }
-  | { kind: 'check'; index: number }
   | { kind: 'patterns' }
-  | { kind: 'mistakes' }
   | { kind: 'compare' }
   | { kind: 'tips' }
-  | { kind: 'recap' }
-  | { kind: 'summary' };
+  | { kind: 'summary' }
+  // activities — each one requires an answer before it gives feedback
+  | { kind: 'choice'; index: number }
+  | { kind: 'blank'; index: number }
+  | { kind: 'build'; index: number }
+  | { kind: 'truefalse'; index: number }
+  | { kind: 'match' };
+
+/**
+ * `commonMistakes` is a wrong form plus the correct one. That is already a
+ * true/false item — half the time show the wrong sentence (answer: falsch),
+ * half the time the corrected one (answer: richtig). Alternating by index
+ * keeps it deterministic, so a learner returning to a topic sees the same
+ * questions rather than a reshuffle.
+ */
+function toTrueFalse(m: { wrong: string; why: string; right: string }, i: number) {
+  const showCorrect = i % 2 === 1;
+  return {
+    sentence: showCorrect ? m.right : m.wrong.replace(/^„|["“”]|“ sagen\.$|\ssagen\.$/g, '').trim(),
+    isCorrect: showCorrect,
+    explanation: showCorrect ? m.why : `${m.why} Richtig: ${m.right}`,
+  };
+}
 
 export interface RelatedTopicLink {
   id: string;
@@ -161,159 +184,59 @@ function DeepDive({ lines, label, textClass }: { lines: string[]; label: string;
   );
 }
 
-/** One retrieval check: think first, then reveal. */
-function CheckStep({
-  check, textClass, onAnswered,
-}: {
-  check: { question: string; answer: string; explanation?: string };
-  textClass: string;
-  onAnswered: () => void;
-}) {
-  const { t } = useTranslation();
-  const [revealed, setRevealed] = useState(false);
-
-  return (
-    <>
-      <Eyebrow tone={colors.semantic.success}>
-        <Target size={11} />{t('grammarLesson.check')}
-      </Eyebrow>
-      <p
-        className="wrap-anywhere"
-        style={{
-          fontFamily: fonts.display, fontSize: 21, fontWeight: 400, letterSpacing: '-0.02em',
-          lineHeight: 1.3, color: colors.text.primary, margin: 0,
-        }}
-      >
-        {check.question}
-      </p>
-
-      {!revealed ? (
-        <button
-          onClick={() => { setRevealed(true); onAnswered(); }}
-          style={{
-            display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8,
-            padding: 14, borderRadius: 14, background: colors.surface.s2,
-            border: `1px solid ${colors.line.soft}`, color: colors.text.mid,
-            fontWeight: 600, fontSize: 14, cursor: 'pointer',
-          }}
-        >
-          <Eye size={15} />{t('grammarLesson.reveal')}
-        </button>
-      ) : (
-        <div style={{
-          borderRadius: 14, padding: 15,
-          background: 'rgba(107,226,181,0.09)', border: `1px solid ${colors.semantic.success}40`,
-          display: 'flex', flexDirection: 'column', gap: 9,
-        }}>
-          <div style={{ display: 'flex', alignItems: 'flex-start', gap: 9 }}>
-            <Check size={15} style={{ color: colors.semantic.success, flexShrink: 0, marginTop: 4 }} />
-            <German text={check.answer} size={17} />
-          </div>
-          {check.explanation && (
-            <p className={cn('wrap-anywhere', textClass)} style={{ color: colors.text.secondary, margin: 0 }}>
-              {check.explanation}
-            </p>
-          )}
-        </div>
-      )}
-    </>
-  );
-}
-
-/** Recap round: tap a card to flip it. Fast reinforcement without re-reading. */
-function RecapStep({ cards }: { cards: { front: string; back: string }[] }) {
-  const { t } = useTranslation();
-  const [flipped, setFlipped] = useState<Set<number>>(new Set());
-  const toggle = (i: number) =>
-    setFlipped((prev) => {
-      const next = new Set(prev);
-      if (next.has(i)) next.delete(i); else next.add(i);
-      return next;
-    });
-
-  return (
-    <>
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-        <Eyebrow tone={colors.semantic.ai}>
-          <Layers size={11} />{t('grammarLesson.recap')}
-        </Eyebrow>
-        <span style={{ fontFamily: fonts.mono, fontSize: 11, color: colors.text.tertiary }}>
-          {flipped.size}/{cards.length}
-        </span>
-      </div>
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 7 }}>
-        {cards.map((c, i) => {
-          const open = flipped.has(i);
-          return (
-            <button
-              key={i}
-              onClick={() => toggle(i)}
-              aria-expanded={open}
-              style={{
-                textAlign: 'left', width: '100%', cursor: 'pointer',
-                borderRadius: 14, padding: '12px 14px',
-                background: open ? 'rgba(123,140,255,0.09)' : colors.surface.s2,
-                border: `1px solid ${open ? `${colors.semantic.ai}40` : colors.line.soft}`,
-                display: 'flex', flexDirection: 'column', gap: open ? 7 : 4,
-                transition: 'background 200ms cubic-bezier(0.16,1,0.3,1)',
-              }}
-            >
-              <span style={{ color: colors.text.mid, fontWeight: 600, fontSize: 13.5, lineHeight: 1.4 }}>
-                {c.front}
-              </span>
-              {open ? (
-                <German text={c.back} size={15} block />
-              ) : (
-                <span style={{
-                  fontFamily: fonts.mono, fontSize: 9, fontWeight: 600, letterSpacing: '0.1em',
-                  textTransform: 'uppercase', color: colors.text.quaternary,
-                }}>
-                  {t('grammarLesson.tapToFlip')}
-                </span>
-              )}
-            </button>
-          );
-        })}
-      </div>
-    </>
-  );
-}
-
 export function GrammarLesson({
   lesson, examples, exampleNotes, textClass, onComplete, onStartQuiz, quizCount,
   related = [], onOpenTopic,
 }: GrammarLessonProps) {
   const { t } = useTranslation();
 
-  // Build the step list from whatever this topic actually has. A check is
-  // slotted after each content section so retrieval is spaced through the
-  // lesson rather than saved for the quiz.
+  // Every content screen is followed by something the learner has to answer,
+  // and the mistakes list becomes a true/false round instead of a read. The
+  // result is more activity screens than reading screens.
   const steps = useMemo<Step[]>(() => {
     const out: Step[] = [{ kind: 'rule' }];
-    let check = 0;
-    const pushCheck = () => {
-      if (check < lesson.checks.length) out.push({ kind: 'check', index: check++ });
-    };
-    pushCheck();
-    if (lesson.patterns.length) { out.push({ kind: 'patterns' }); pushCheck(); }
-    if (lesson.mistakes.length) { out.push({ kind: 'mistakes' }); pushCheck(); }
-    if (lesson.comparisons.length) { out.push({ kind: 'compare' }); pushCheck(); }
-    if (lesson.tips.length) { out.push({ kind: 'tips' }); pushCheck(); }
-    if (lesson.recap.length) out.push({ kind: 'recap' });
+    let c = 0, b = 0, s = 0, tf = 0;
+    const choice = () => { if (c < lesson.choices.length) out.push({ kind: 'choice', index: c++ }); };
+    const blank = () => { if (b < lesson.blanks.length) out.push({ kind: 'blank', index: b++ }); };
+    const build = () => { if (s < lesson.builds.length) out.push({ kind: 'build', index: s++ }); };
+    const trueFalse = () => { if (tf < lesson.mistakes.length) out.push({ kind: 'truefalse', index: tf++ }); };
+
+    choice();
+    if (lesson.patterns.length) out.push({ kind: 'patterns' });
+    blank();
+    trueFalse();
+    choice();
+    if (lesson.comparisons.length) out.push({ kind: 'compare' });
+    blank();
+    trueFalse();
+    build();
+    if (lesson.tips.length) out.push({ kind: 'tips' });
+    choice();
+    if (lesson.recap.length >= 2) out.push({ kind: 'match' });
+    build();
     out.push({ kind: 'summary' });
     return out;
   }, [lesson]);
 
   const [at, setAt] = useState(0);
-  const [checksDone, setChecksDone] = useState(0);
+  const [score, setScore] = useState({ right: 0, total: 0 });
   const step = steps[at];
   const isLast = at === steps.length - 1;
+  const activityCount = steps.filter((x) =>
+    x.kind === 'choice' || x.kind === 'blank' || x.kind === 'build' || x.kind === 'truefalse' || x.kind === 'match').length;
+
+  const record = (r: ActivityResult) =>
+    setScore((prev) => ({ right: prev.right + (r.correct ? 1 : 0), total: prev.total + 1 }));
 
   const go = (next: number) => {
     const clamped = Math.max(0, Math.min(steps.length - 1, next));
     setAt(clamped);
     if (clamped === steps.length - 1) onComplete?.();
   };
+
+  // Distractors for a blank come from the other blanks in the same topic, so
+  // they are always plausible answers of the right kind.
+  const blankPool = useMemo(() => lesson.blanks.map((x) => x.answer), [lesson.blanks]);
 
   return (
     <section style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
@@ -361,14 +284,50 @@ export function GrammarLesson({
           </>
         )}
 
-        {/* ── Retrieval check ────────────────────────────────────────────── */}
-        {step.kind === 'check' && (
-          <CheckStep
-            key={step.index}
-            check={lesson.checks[step.index]}
-            textClass={textClass}
-            onAnswered={() => setChecksDone((n) => n + 1)}
-          />
+        {/* ── Activities ─────────────────────────────────────────────────── */}
+        {step.kind === 'choice' && (
+          <>
+            <Eyebrow tone={colors.semantic.success}>
+              <Target size={11} />{t('grammarLesson.chooseOne')}
+            </Eyebrow>
+            <ChoiceActivity key={`c${step.index}`} item={lesson.choices[step.index]} textClass={textClass} onAnswer={record} />
+          </>
+        )}
+
+        {step.kind === 'blank' && (
+          <>
+            <Eyebrow tone={colors.semantic.ai}>
+              <PenLine size={11} />{t('grammarLesson.fillGap')}
+            </Eyebrow>
+            <BlankActivity key={`b${step.index}`} item={lesson.blanks[step.index]} distractors={blankPool} textClass={textClass} onAnswer={record} />
+          </>
+        )}
+
+        {step.kind === 'truefalse' && (
+          <>
+            <Eyebrow tone={colors.semantic.error}>
+              <Scale size={11} />{t('grammarLesson.rightOrWrong')}
+            </Eyebrow>
+            <TrueFalseActivity key={`t${step.index}`} item={toTrueFalse(lesson.mistakes[step.index], step.index)} textClass={textClass} onAnswer={record} />
+          </>
+        )}
+
+        {step.kind === 'build' && (
+          <>
+            <Eyebrow tone={colors.brand.coral}>
+              <Blocks size={11} />{t('grammarLesson.buildSentence')}
+            </Eyebrow>
+            <BuildActivity key={`s${step.index}`} item={lesson.builds[step.index]} textClass={textClass} onAnswer={record} />
+          </>
+        )}
+
+        {step.kind === 'match' && (
+          <>
+            <Eyebrow tone={colors.semantic.attention}>
+              <Layers size={11} />{t('grammarLesson.matchGame')}
+            </Eyebrow>
+            <MatchActivity pairs={lesson.recap} textClass={textClass} onAnswer={record} />
+          </>
         )}
 
         {/* ── Muster ─────────────────────────────────────────────────────── */}
@@ -390,40 +349,6 @@ export function GrammarLesson({
           </>
         )}
 
-        {/* ── Typische Fehler ────────────────────────────────────────────── */}
-        {step.kind === 'mistakes' && (
-          <>
-            <Eyebrow tone={colors.semantic.error}>
-              <X size={11} />{t('grammarLesson.mistakes')}
-            </Eyebrow>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-              {lesson.mistakes.map((m, i) => (
-                <div key={i} style={{
-                  borderRadius: 14, padding: 14, background: colors.surface.s2,
-                  display: 'flex', flexDirection: 'column', gap: 7,
-                }}>
-                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: 9 }}>
-                    <X size={14} style={{ color: colors.semantic.error, flexShrink: 0, marginTop: 4 }} />
-                    <span style={{
-                      fontFamily: fonts.display, fontSize: 15, lineHeight: 1.4,
-                      color: colors.text.secondary, textDecoration: 'line-through',
-                      textDecorationColor: `${colors.semantic.error}66`,
-                    }}>
-                      {m.wrong}
-                    </span>
-                  </div>
-                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: 9 }}>
-                    <Check size={14} style={{ color: colors.semantic.success, flexShrink: 0, marginTop: 4 }} />
-                    <German text={m.right} size={15} />
-                  </div>
-                  <span style={{ color: colors.text.secondary, fontSize: 12.5, lineHeight: 1.45, marginLeft: 23 }}>
-                    {m.why}
-                  </span>
-                </div>
-              ))}
-            </div>
-          </>
-        )}
 
         {/* ── Vergleich ──────────────────────────────────────────────────── */}
         {step.kind === 'compare' && (
@@ -473,8 +398,6 @@ export function GrammarLesson({
           </>
         )}
 
-        {/* ── Wiederholung ───────────────────────────────────────────────── */}
-        {step.kind === 'recap' && <RecapStep cards={lesson.recap} />}
 
         {/* ── Zusammenfassung ────────────────────────────────────────────── */}
         {step.kind === 'summary' && (
@@ -491,10 +414,10 @@ export function GrammarLesson({
               ))}
             </div>
 
-            {checksDone > 0 && (
+            {score.total > 0 && (
               <GlowNote>
                 <span style={{ color: colors.brand.coral, fontWeight: 600 }}>
-                  {t('grammarLesson.checksDone', { count: checksDone })}
+                  {t('grammarLesson.score', { right: score.right, total: score.total })}
                 </span>
               </GlowNote>
             )}

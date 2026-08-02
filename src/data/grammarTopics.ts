@@ -52,8 +52,16 @@ export interface GrammarLessonContent {
   mistakes: { wrong: string; why: string; right: string }[];
   /** Q/A pairs used for the between-section checks. Previously unused entirely. */
   checks: { question: string; answer: string; explanation?: string }[];
-  /** Front/back recap pairs shown as flip cards at the end. Previously unused. */
+  /** Front/back recap pairs, used for the matching game. */
   recap: { front: string; back: string }[];
+  /**
+   * Answerable practice, mirrored into the lesson so activities can be
+   * interleaved between sections instead of all being saved for the end quiz.
+   * The quiz still gets the same items — this is a read, not a move.
+   */
+  choices: { question: string; options: string[]; correctIndex: number; explanation?: string }[];
+  blanks: { sentence: string; answer: string; explanation?: string }[];
+  builds: { prompt: string; correctAnswer: string; explanation?: string }[];
 }
 
 export interface GrammarTopicDefinition {
@@ -204,6 +212,9 @@ export function adaptBackendGrammarTopic(topic: GrammarTopic): GrammarTopicDefin
         })) ?? [],
       checks: topic.practice.quickChecks ?? [],
       recap: topic.reviewCards ?? [],
+      choices: topic.practice.multipleChoice ?? [],
+      blanks: topic.practice.fillInTheBlank ?? [],
+      builds: topic.practice.sentenceBuild ?? [],
     },
     relatedTopics: topic.relatedTopics ?? [],
     exampleNotes: Object.fromEntries(
