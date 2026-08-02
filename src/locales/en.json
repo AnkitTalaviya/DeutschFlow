@@ -1284,6 +1284,8 @@
     "backToCredits": "Back to Credits"
   },
   "grammarLesson": {
+    "morePatterns": "{{count}} more patterns",
+    "tapForExample": "Tap a pattern to see it in a real sentence",
     "showTip": "Show a tip",
     "removeWrong": "Remove two wrong answers",
     "showFirstLetter": "Show the first letter",

@@ -9,6 +9,7 @@ import type { ActivityResult } from './LessonActivities';
 import {
   BlankActivity, BuildActivity, ChoiceActivity, MatchActivity, TrueFalseActivity,
 } from './LessonActivities';
+import { PatternCards } from './PatternCards';
 
 /**
  * The lesson as a sequence of one-screen steps instead of one long scroll.
@@ -344,16 +345,12 @@ export function GrammarLesson({
             <Eyebrow tone={colors.brand.coral}>
               <Target size={11} />{t('grammarLesson.patterns')}
             </Eyebrow>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-              {lesson.patterns.map((p, i) => (
-                <div key={i} style={{
-                  borderRadius: 12, padding: '10px 13px', background: colors.surface.s2,
-                  borderLeft: `2px solid ${colors.brand.coral}`,
-                }}>
-                  <German text={p} size={14.5} block />
-                </div>
-              ))}
-            </div>
+            <PatternCards
+              patterns={lesson.patterns}
+              examples={examples}
+              exampleNotes={exampleNotes}
+              textClass={textClass}
+            />
           </>
         )}
 
