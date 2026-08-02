@@ -2,6 +2,7 @@ import { GrammarIndex, GrammarTopic, GrammarTopicMeta } from '../../types/gramma
 import { b1GrammarPart1 } from './b1/b1GrammarPart1';
 import { b1GrammarPart2 } from './b1/b1GrammarPart2';
 import { b1GrammarPart3 } from './b1/b1GrammarPart3';
+import { b1GrammarPart4 } from './b1/b1GrammarPart4';
 
 export const B1_CATEGORIES = [
   'A2 Review',
@@ -16,13 +17,15 @@ export const B1_CATEGORIES = [
   'Connectors',
   'Adjectives',
   'Pronouns',
-  'Everyday Structures'
+  'Everyday Structures',
+  'Satzbausteine'
 ];
 
 export const b1Grammar: GrammarTopic[] = [
   ...b1GrammarPart1,
   ...b1GrammarPart2,
-  ...b1GrammarPart3
+  ...b1GrammarPart3,
+  ...b1GrammarPart4
 ];
 
 export const b1GrammarLearningOrder = b1Grammar.map((topic) => topic.id);
