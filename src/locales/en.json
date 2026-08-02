@@ -1282,5 +1282,20 @@
     "viewMyCredits": "View My Credits",
     "tryAgain": "Try Again",
     "backToCredits": "Back to Credits"
+  },
+  "grammarLesson": {
+    "rule": "The rule",
+    "check": "Quick check",
+    "reveal": "Show answer",
+    "patterns": "Patterns",
+    "mistakes": "Common mistakes",
+    "compare": "Compare",
+    "tips": "Memory hooks",
+    "summary": "Summary",
+    "moreDetail": "Go deeper",
+    "next": "Continue",
+    "back": "Back",
+    "toQuiz": "Practice — {{count}} questions",
+    "checksDone": "{{count}} checks done"
   }
 }

@@ -26,6 +26,34 @@ export interface GrammarQuizQuestionDefinition {
   explanation: string;
 }
 
+/**
+ * The lesson content in the shape it was authored, instead of flattened into
+ * one `explanation` blob.
+ *
+ * Why this exists: the adapter used to join overview + coreRule +
+ * detailedExplanation + structurePatterns + quickSummary into a single string,
+ * which the topic page then split back apart and rendered as ~39 identical
+ * paragraphs. Two whole fields never made it to the screen at all —
+ * `comparisons` was dropped, and five of the six `memoryTips` were discarded
+ * because only `[0]` became `quickTip`.
+ *
+ * Keeping the parts separate lets the lesson view render each one as what it
+ * actually is: a rule, a table, a wrong/right pair, a checklist. `explanation`
+ * is still produced for the inline A1/A2 topics and as a fallback.
+ */
+export interface GrammarLessonContent {
+  overview: string;
+  coreRule: string;
+  detail: string[];
+  patterns: string[];
+  tips: string[];
+  comparisons: { concept: string; explanation: string }[];
+  summary: string[];
+  mistakes: { wrong: string; why: string; right: string }[];
+  /** Q/A pairs used for the between-section checks. Previously unused entirely. */
+  checks: { question: string; answer: string; explanation?: string }[];
+}
+
 export interface GrammarTopicDefinition {
   id: string;
   level: CEFRLevel;
@@ -43,6 +71,14 @@ export interface GrammarTopicDefinition {
   examples: GrammarExample[];
   quickTip: string;
   quiz: GrammarQuizQuestionDefinition[];
+  /**
+   * Present only for topics that come through `adaptBackendGrammarTopic`
+   * (B1 and above). The inline A1/A2 topics have no structured lesson, so the
+   * topic page falls back to rendering `explanation`.
+   */
+  lesson?: GrammarLessonContent;
+  /** Example sentences keep their breakdown line for the lesson view. */
+  exampleNotes?: Record<string, string>;
 }
 
 function createTopic(topic: GrammarTopicDefinition) {
@@ -148,6 +184,27 @@ export function adaptBackendGrammarTopic(topic: GrammarTopic): GrammarTopicDefin
       ) ?? [],
     examples: topic.lesson.examples.map(({ german, english }) => ({ german, english })),
     quiz: interleave(multipleChoiceQuestions, fillBlankQuestions, sentenceOrderQuestions),
+    lesson: {
+      overview: topic.lesson.overview,
+      coreRule: topic.lesson.coreRule,
+      detail: topic.lesson.detailedExplanation,
+      patterns: topic.lesson.structurePatterns ?? [],
+      tips: topic.lesson.memoryTips ?? [],
+      comparisons: topic.lesson.comparisons ?? [],
+      summary: topic.lesson.quickSummary,
+      mistakes:
+        topic.lesson.commonMistakes?.map((m) => ({
+          wrong: m.mistake,
+          why: m.whyWrong,
+          right: m.correctForm,
+        })) ?? [],
+      checks: topic.practice.quickChecks ?? [],
+    },
+    exampleNotes: Object.fromEntries(
+      topic.lesson.examples
+        .filter((e) => e.breakdown)
+        .map((e) => [e.german, e.breakdown as string]),
+    ),
   });
 }
 

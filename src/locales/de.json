@@ -1282,5 +1282,20 @@
     "viewMyCredits": "Meine Credits ansehen",
     "tryAgain": "Erneut versuchen",
     "backToCredits": "Zurück zu Credits"
+  },
+  "grammarLesson": {
+    "rule": "Die Regel",
+    "check": "Kurze Frage",
+    "reveal": "Antwort zeigen",
+    "patterns": "Muster",
+    "mistakes": "Typische Fehler",
+    "compare": "Vergleich",
+    "tips": "Merksätze",
+    "summary": "Zusammenfassung",
+    "moreDetail": "Mehr dazu",
+    "next": "Weiter",
+    "back": "Zurück",
+    "toQuiz": "Üben — {{count}} Fragen",
+    "checksDone": "{{count}} Fragen beantwortet"
   }
 }

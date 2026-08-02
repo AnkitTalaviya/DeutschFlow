@@ -26,6 +26,7 @@ import type { AppView } from '../../types';
 import { AIRestrictedNotice } from '../AIRestrictedNotice';
 import { GenderChip, CEFRBadge } from '../ui/Badge';
 import { colors, fonts, radius } from '../../lib/theme/tokens';
+import { GrammarLesson } from './GrammarLesson';
 import { QuizHistorySummary } from './QuizHistorySummary';
 import { ReadingControls } from './ReadingControls';
 
@@ -418,23 +419,44 @@ export function GrammarTopicPage({ setView, onBack }: GrammarTopicPageProps) {
       {/* ── Declension reference table (case/article topics only) ────────────── */}
       {isCaseTopic(topic.id) && <ArticleDeclensionTable />}
 
-      {/* ── Explanation card ─────────────────────────────────────────────────── */}
+      {/* ── Lesson ───────────────────────────────────────────────────────────
+          Topics that come through the backend adapter (B1+) carry a structured
+          `lesson`, so they get the stepped, interactive view. The inline A1/A2
+          topics have no structured lesson and keep the original prose card. */}
+      {topic.lesson ? (
+        <GrammarLesson
+          lesson={topic.lesson}
+          examples={topic.examples}
+          exampleNotes={topic.exampleNotes}
+          textClass={textClass}
+          onStartQuiz={handleStartQuiz}
+          quizCount={topic.quiz.length}
+        />
+      ) : (
+        <section style={{
+          borderRadius: radius['3xl'], background: colors.surface.s1,
+          border: `1px solid ${colors.line.default}`, padding: 20,
+          display: 'flex', flexDirection: 'column', gap: 16,
+        }}>
+          {topic.explanation.split('\n\n').filter(Boolean).map((para, i) => (
+            <p
+              key={i}
+              className={cn('wrap-anywhere font-medium', textClass)}
+              style={{ color: colors.text.secondary, margin: 0 }}
+            >
+              {para}
+            </p>
+          ))}
+        </section>
+      )}
+
+      {/* ── Why it matters + quick tip ───────────────────────────────────────── */}
       <section style={{
         borderRadius: radius['3xl'], background: colors.surface.s1,
         border: `1px solid ${colors.line.default}`, padding: 20,
         display: 'flex', flexDirection: 'column', gap: 16,
       }}>
-        {topic.explanation.split('\n\n').filter(Boolean).map((para, i) => (
-          <p
-            key={i}
-            className={cn('wrap-anywhere font-medium', textClass)}
-            style={{ color: colors.text.secondary, margin: 0 }}
-          >
-            {para}
-          </p>
-        ))}
-
-        <div style={{ borderTop: `1px solid ${colors.line.default}`, paddingTop: 16, display: 'flex', flexDirection: 'column', gap: 12 }}>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
           <div>
             <p style={{ fontFamily: fonts.mono, fontSize: 9, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: colors.text.quaternary, margin: '0 0 4px' }}>
               {t('grammarTopic.whyItMatters')}
