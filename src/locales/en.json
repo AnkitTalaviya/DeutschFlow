@@ -1284,6 +1284,7 @@
     "backToCredits": "Back to Credits"
   },
   "grammarLesson": {
+    "recall": "Do you remember?",
     "morePatterns": "{{count}} more patterns",
     "tapForExample": "Tap a pattern to see it in a real sentence",
     "showTip": "Show a tip",

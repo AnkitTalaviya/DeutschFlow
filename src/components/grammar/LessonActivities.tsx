@@ -508,6 +508,95 @@ export function BuildActivity({ item, support, textClass, onAnswer }: {
   );
 }
 
+// ── recall: answer a question from the topic's own quick checks ─────────────
+
+/**
+ * `quickChecks` are short question/answer pairs — average answer length 23
+ * characters — which makes the other answers in the same topic usable as
+ * options. That keeps the distractors on-topic and plausible instead of
+ * inventing wrong answers, and it gives these 853 items somewhere to live:
+ * they were surfaced as reveal buttons, then orphaned when the reveals were
+ * replaced by real activities.
+ */
+export function RecallActivity({ item, pool, support, textClass, onAnswer }: {
+  item: { question: string; answer: string; explanation?: string };
+  pool: string[];
+  support: ActivitySupport;
+  textClass: string;
+  onAnswer: (r: ActivityResult) => void;
+}) {
+  const { t } = useTranslation();
+  const [picked, setPicked] = useState<string | null>(null);
+  const [tipUsed, setTipUsed] = useState(false);
+  const done = picked !== null;
+
+  const options = useMemo(() => {
+    const others = pool.filter((a) => a !== item.answer && a.length <= 60);
+    const seen = new Set<string>();
+    const uniq = others.filter((a) => {
+      const k = a.toLowerCase();
+      if (seen.has(k)) return false;
+      seen.add(k);
+      return true;
+    });
+    const step = Math.max(1, Math.floor(uniq.length / 3));
+    const picks = [uniq[0], uniq[step], uniq[step * 2]].filter(Boolean).slice(0, 3);
+    return [item.answer, ...picks].sort((a, b) => a.localeCompare(b, 'de'));
+  }, [item.answer, pool]);
+
+  const removed = useMemo(() => {
+    if (!tipUsed) return new Set<string>();
+    const wrong = options.filter((o) => o !== item.answer);
+    return new Set(wrong.slice(0, Math.max(1, Math.floor(wrong.length / 2))));
+  }, [tipUsed, options, item.answer]);
+
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+      <RuleHint rule={support.rule} textClass={textClass} />
+      <p className="wrap-anywhere" style={{
+        fontFamily: fonts.display, fontSize: 19, fontWeight: 400, lineHeight: 1.3,
+        color: colors.text.primary, margin: 0, letterSpacing: '-0.015em',
+      }}>
+        {item.question}
+      </p>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 7 }}>
+        {options.map((opt) => {
+          const gone = removed.has(opt);
+          const state = gone ? 'muted'
+            : !done ? 'idle'
+            : opt === item.answer ? 'right'
+            : opt === picked ? 'wrong'
+            : 'muted';
+          return (
+            <button
+              key={opt}
+              onClick={() => { if (!done && !gone) { setPicked(opt); onAnswer({ correct: opt === item.answer }); } }}
+              disabled={done || gone}
+              style={{ ...optionStyle(state), textDecoration: gone ? 'line-through' : undefined }}
+            >
+              <span className="wrap-anywhere">{opt}</span>
+              {state === 'right' && <Check size={15} style={{ color: colors.semantic.success, flexShrink: 0 }} />}
+              {state === 'wrong' && <X size={15} style={{ color: colors.semantic.error, flexShrink: 0 }} />}
+            </button>
+          );
+        })}
+      </div>
+      {!done && (
+        <TipRow
+          tip={support.tip}
+          used={tipUsed}
+          onUse={() => setTipUsed(true)}
+          extraLabel={t('grammarLesson.removeWrong')}
+          textClass={textClass}
+        />
+      )}
+      {done && (
+        <Feedback correct={picked === item.answer} explanation={item.explanation} textClass={textClass} />
+      )}
+    </div>
+  );
+}
+
 // ── matching game ────────────────────────────────────────────────────────────
 
 /** Tap a term, then its match. Wrong pairs bounce back. */

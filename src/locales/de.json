@@ -1284,6 +1284,7 @@
     "backToCredits": "Zurück zu Credits"
   },
   "grammarLesson": {
+    "recall": "Weißt du es noch?",
     "morePatterns": "Noch {{count}} Muster",
     "tapForExample": "Tippe ein Muster an für ein echtes Beispiel",
     "showTip": "Tipp anzeigen",

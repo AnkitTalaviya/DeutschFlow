@@ -7,7 +7,7 @@ import { cn } from '../../lib/utils';
 import { colors, fonts, radius } from '../../lib/theme/tokens';
 import type { ActivityResult } from './LessonActivities';
 import {
-  BlankActivity, BuildActivity, ChoiceActivity, MatchActivity, TrueFalseActivity,
+  BlankActivity, BuildActivity, ChoiceActivity, MatchActivity, RecallActivity, TrueFalseActivity,
 } from './LessonActivities';
 import { PatternCards } from './PatternCards';
 
@@ -38,6 +38,7 @@ type Step =
   | { kind: 'blank'; index: number }
   | { kind: 'build'; index: number }
   | { kind: 'truefalse'; index: number }
+  | { kind: 'recall'; index: number }
   | { kind: 'match' };
 
 /**
@@ -196,21 +197,24 @@ export function GrammarLesson({
   // result is more activity screens than reading screens.
   const steps = useMemo<Step[]>(() => {
     const out: Step[] = [{ kind: 'rule' }];
-    let c = 0, b = 0, s = 0, tf = 0;
+    let c = 0, b = 0, s = 0, tf = 0, rc = 0;
     const choice = () => { if (c < lesson.choices.length) out.push({ kind: 'choice', index: c++ }); };
     const blank = () => { if (b < lesson.blanks.length) out.push({ kind: 'blank', index: b++ }); };
     const build = () => { if (s < lesson.builds.length) out.push({ kind: 'build', index: s++ }); };
     const trueFalse = () => { if (tf < lesson.mistakes.length) out.push({ kind: 'truefalse', index: tf++ }); };
+    const recall = () => { if (rc < lesson.checks.length) out.push({ kind: 'recall', index: rc++ }); };
 
     choice();
     if (lesson.patterns.length) out.push({ kind: 'patterns' });
     blank();
+    recall();
     trueFalse();
     choice();
     if (lesson.comparisons.length) out.push({ kind: 'compare' });
     blank();
     trueFalse();
     build();
+    recall();
     if (lesson.tips.length) out.push({ kind: 'tips' });
     choice();
     if (lesson.recap.length >= 2) out.push({ kind: 'match' });
@@ -224,7 +228,8 @@ export function GrammarLesson({
   const step = steps[at];
   const isLast = at === steps.length - 1;
   const activityCount = steps.filter((x) =>
-    x.kind === 'choice' || x.kind === 'blank' || x.kind === 'build' || x.kind === 'truefalse' || x.kind === 'match').length;
+    x.kind === 'choice' || x.kind === 'blank' || x.kind === 'build'
+    || x.kind === 'truefalse' || x.kind === 'recall' || x.kind === 'match').length;
 
   const record = (r: ActivityResult) =>
     setScore((prev) => ({ right: prev.right + (r.correct ? 1 : 0), total: prev.total + 1 }));
@@ -238,6 +243,7 @@ export function GrammarLesson({
   // Distractors for a blank come from the other blanks in the same topic, so
   // they are always plausible answers of the right kind.
   const blankPool = useMemo(() => lesson.blanks.map((x) => x.answer), [lesson.blanks]);
+  const recallPool = useMemo(() => lesson.checks.map((x) => x.answer), [lesson.checks]);
 
   // Scaffolding passed to every activity: the rule stays on screen, and a
   // different memory hook is offered behind the Tipp button each time so the
@@ -327,6 +333,15 @@ export function GrammarLesson({
               <Blocks size={11} />{t('grammarLesson.buildSentence')}
             </Eyebrow>
             <BuildActivity key={`s${step.index}`} item={lesson.builds[step.index]} support={support(step.index + 3)} textClass={textClass} onAnswer={record} />
+          </>
+        )}
+
+        {step.kind === 'recall' && (
+          <>
+            <Eyebrow tone={colors.semantic.success}>
+              <Target size={11} />{t('grammarLesson.recall')}
+            </Eyebrow>
+            <RecallActivity key={`r${step.index}`} item={lesson.checks[step.index]} pool={recallPool} support={support(step.index + 4)} textClass={textClass} onAnswer={record} />
           </>
         )}
 
