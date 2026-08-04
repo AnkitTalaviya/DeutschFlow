@@ -775,7 +775,12 @@ export function ChapterDetailPage({
                     color: done ? colors.text.secondary : disabled ? colors.text.quaternary : colors.text.primary,
                     margin: 0,
                   }}>
-                    {activity.title}
+                    {/* Activity titles come from backend chapter content, where
+                        some are plain text and some (C1 chapter 1) are i18n
+                        keys. defaultValue makes both work: a key resolves, and
+                        anything that is not a key passes through unchanged
+                        instead of rendering as the literal string. */}
+                    {t(activity.title, { defaultValue: activity.title })}
                   </p>
 
                   {/* Footer badge */}

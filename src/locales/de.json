@@ -1323,5 +1323,19 @@
     "back": "Zurück",
     "toQuiz": "Üben — {{count}} Fragen",
     "checksDone": "{{count}} Fragen beantwortet"
+  },
+  "c1": {
+    "chapter1": {
+      "activity": {
+        "grammar": "B2-Wiederholung: Register, Satzkomplexität, Präzision — Lücken erkennen",
+        "flashcards": "C1-Brückenwortschatz und registerspezifische Ausdrücke",
+        "pronunciation": "Natürlicher C1-Rhythmus, registergerechte Intonation",
+        "story": "Das erste Gespräch auf C1-Niveau",
+        "quiz": "Grenze B2/C1: Register, Syntax und Präzision",
+        "listening": "Authentischer Fachdialog mit Registerwechsel",
+        "writing": "Selbsteinschätzung auf C1-Niveau",
+        "speaking": "Stell dich auf C1-Niveau vor — präzise, flüssig, ohne Lernermerkmale"
+      }
+    }
   }
 }
