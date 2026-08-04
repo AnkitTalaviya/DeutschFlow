@@ -297,4 +297,28 @@
   body {
     @apply transition-colors duration-300 font-sans text-slate-900 bg-white overscroll-none;
   }
+
+  /* Native <select> popups are drawn by the platform, not by us. Styling the
+     <select> alone colours the closed control but leaves the open list at the
+     OS default — which on the Android webview is a white sheet, so the
+     near-white --color-df-tx became white-on-white and unreadable.
+     <option> has to be coloured explicitly, and the value must be a real
+     colour rather than a Tailwind opacity-modified one, because the popup is
+     rendered outside the page's compositing. Applies to all 9 selects. */
+  select {
+    color: var(--color-df-tx);
+    background-color: var(--color-df-s2);
+  }
+
+  select option {
+    color: var(--color-df-tx);
+    background-color: var(--color-df-s2);
+  }
+
+  /* Firefox keeps the checked row's own colours; give it the accent so the
+     current value is still identifiable in the open list. */
+  select option:checked {
+    color: var(--color-df-bg);
+    background-color: var(--color-df-coral);
+  }
 }

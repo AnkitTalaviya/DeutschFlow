@@ -236,7 +236,7 @@ export function FlashcardThemeGenerator({
               disabled={pdfExporting}
               aria-label={t('srs.pdf.downloadDeck')}
               title={t('srs.pdf.downloadDeck')}
-              className="flex items-center gap-2 rounded-xl border border-df-line px-3 py-2 text-xs font-bold text-df-tx2 hover:bg-df-s2 hover:bg-df-s3 disabled:opacity-50"
+              className="flex items-center gap-2 rounded-xl border border-df-line px-3 py-2 text-xs font-bold text-df-tx2 hover:bg-df-s3 disabled:opacity-50"
             >
               {pdfExporting ? <Loader2 size={14} className="animate-spin" /> : <Download size={14} />}
               <span className="hidden sm:inline">{t('srs.pdf.download')}</span>
@@ -244,7 +244,7 @@ export function FlashcardThemeGenerator({
             <button
               onClick={() => void handleSave(false)}
               disabled={saving}
-              className="rounded-xl border border-df-line px-4 py-2 text-xs font-bold text-df-tx2 hover:bg-df-s2 hover:bg-df-s3 disabled:opacity-50"
+              className="rounded-xl border border-df-line px-4 py-2 text-xs font-bold text-df-tx2 hover:bg-df-s3 disabled:opacity-50"
             >
               {saving ? t('srs.saving') : t('srs.saveDeck')}
             </button>
@@ -260,13 +260,13 @@ export function FlashcardThemeGenerator({
         </div>
 
         {(error || pdfError) && (
-          <div className="rounded-2xl border border-df-rose/25 bg-df-rose/10 px-4 py-3 text-sm font-medium text-df-rose dark:text-df-rose">
+          <div className="rounded-2xl border border-df-rose/25 bg-df-rose/10 px-4 py-3 text-sm font-medium text-df-rose">
             {error ?? pdfError}
           </div>
         )}
 
         {message && (
-          <div className="rounded-2xl border border-df-coral/25 bg-df-coral/10 px-4 py-3 text-sm font-medium text-df-coral dark:text-df-coral">
+          <div className="rounded-2xl border border-df-coral/25 bg-df-coral/10 px-4 py-3 text-sm font-medium text-df-coral">
             {message}
           </div>
         )}
@@ -290,10 +290,14 @@ export function FlashcardThemeGenerator({
         <div className="h-px flex-1 bg-df-s2" />
       </div>
 
-      <div className="space-y-4 rounded-[2rem] border border-df-line bg-white/90 p-5 shadow-[0_20px_60px_-30px_rgba(15,23,42,0.45)] backdrop-blur bg-df-s1/95 dark:shadow-none">
+      {/* bg-white/90 used to sit alongside bg-df-s1/95 here. Which one won was
+          down to Tailwind's output order, and bg-white won — so in dark mode
+          this card rendered near-white text (--color-df-tx #F4F4F7) on a white
+          background and was unreadable. The token handles every theme. */}
+      <div className="space-y-4 rounded-[2rem] border border-df-line bg-df-s1/95 p-5 shadow-[0_20px_60px_-30px_rgba(15,23,42,0.45)] backdrop-blur dark:shadow-none">
         <div className="flex items-center justify-between gap-3">
           <h3 className="text-xl font-black tracking-tight text-df-tx">{t('srs.buildFreshDeck')}</h3>
-          <div className="rounded-2xl bg-df-coral/10 p-3 text-df-coral dark:text-df-coral">
+          <div className="rounded-2xl bg-df-coral/10 p-3 text-df-coral">
             <WandSparkles size={18} />
           </div>
         </div>
@@ -311,7 +315,7 @@ export function FlashcardThemeGenerator({
               <span className="flex min-w-0 items-center gap-2">
                 <span className="truncate">{theme}</span>
                 {FLASHCARD_THEMES.find((th) => th.label === theme)?.curated && (
-                  <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-df-mint/10 px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wide text-df-mint dark:text-df-mint">
+                  <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-df-mint/10 px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wide text-df-mint">
                     <Database size={9} /> {t('srs.themePicker.deck')}
                   </span>
                 )}
@@ -397,7 +401,7 @@ export function FlashcardThemeGenerator({
         </div>
 
         {message && (
-          <div className="rounded-2xl border border-df-coral/25 bg-df-coral/10 px-4 py-3 text-sm font-medium text-df-coral dark:text-df-coral">
+          <div className="rounded-2xl border border-df-coral/25 bg-df-coral/10 px-4 py-3 text-sm font-medium text-df-coral">
             {message}
           </div>
         )}
@@ -407,7 +411,7 @@ export function FlashcardThemeGenerator({
         )}
 
         {error && (
-          <div className="rounded-2xl border border-df-rose/25 bg-df-rose/10 px-4 py-3 text-sm font-medium text-df-rose dark:text-df-rose">
+          <div className="rounded-2xl border border-df-rose/25 bg-df-rose/10 px-4 py-3 text-sm font-medium text-df-rose">
             {error}
           </div>
         )}
