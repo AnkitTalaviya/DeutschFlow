@@ -5,11 +5,12 @@
   "level": "B1",
   "category": "topics",
   "icon": "🕰️",
-  "description": "Everything you need to talk about what happened — ready-made openers (Früher …, Als ich Kind war …, Soweit ich mich erinnere …), the time and memory words they hang on, the verbs for telling and remembering, and Geschichte vocabulary including the German 20th century (Mauerfall, Wiedervereinigung, Nachkriegszeit). A2–C1, each with gender/plural or verb tenses, pronunciation and a translated example.",
+  "description": "Everything you need to talk about what happened. Openers for telling a story (Früher …, Als ich Kind war …), past↔present comparisons (Im Vergleich zu früher …, Anders als heute …), time references, story ordering, what the listener says back, hedging a memory you are unsure of, life events, regret with Konjunktiv II, and Geschichte vocabulary including the German 20th century. A2–C1, each card with gender/plural or verb tenses, pronunciation and a translated example.",
   "usageNotes": [
-    "Four blocks: Redemittel, Wortschatz, verbs and Geschichte — filter by level or pick “Any level” for the lot.",
-    "Redemittel cards are whole sentence openers; say them aloud as one piece.",
-    "Verb cards show Präsens/Präteritum/Perfekt — for the past most of these want the Perfekt in speech."
+    "Nine blocks — Redemittel, Vergleich, Zeitangaben, Struktur, Reagieren, Unsicherheit, Leben, Verben, Geschichte. Filter by level or pick “Any level” for the lot.",
+    "Phrase cards are whole openers: say them aloud as one piece rather than word by word.",
+    "The Reagieren block is what the OTHER person says — learn a few or the conversation stops after your story.",
+    "Verb cards show Präsens/Präteritum/Perfekt; in speech the past usually wants the Perfekt."
   ],
   "flashcards": [
     {
@@ -1371,6 +1372,1369 @@
         "topic",
         "talking-about-the-past",
         "adjective"
+      ]
+    },
+    {
+      "id": "past-062",
+      "german": "Früher …, heute …",
+      "english": "In the past … today …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FRUE-er HOY-te",
+      "examples": [
+        {
+          "german": "Früher hatten wir Karten, heute haben wir Apps.",
+          "english": "In the past we had maps, today we have apps."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "vergleich"
+      ]
+    },
+    {
+      "id": "past-063",
+      "german": "Im Vergleich zu früher …",
+      "english": "Compared with the past …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "im fer-GLAIKH tsoo",
+      "examples": [
+        {
+          "german": "Im Vergleich zu früher ist alles viel schneller.",
+          "english": "Compared with the past everything is much faster."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "vergleich",
+        "dative"
+      ]
+    },
+    {
+      "id": "past-064",
+      "german": "Anders als heute …",
+      "english": "Unlike today …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-ders als HOY-te",
+      "examples": [
+        {
+          "german": "Anders als heute schrieb man damals Briefe.",
+          "english": "Unlike today, people wrote letters back then."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "vergleich"
+      ]
+    },
+    {
+      "id": "past-065",
+      "german": "Während früher …, ist heute …",
+      "english": "While in the past …, today …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "VAY-rent FRUE-er",
+      "examples": [
+        {
+          "german": "Während früher alle telefonierten, schreibt heute jeder.",
+          "english": "While everyone used to phone, today everyone texts."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "vergleich"
+      ]
+    },
+    {
+      "id": "past-066",
+      "german": "Damals …, inzwischen …",
+      "english": "Back then …, in the meantime …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "DA-mahls in-TSVI-shen",
+      "examples": [
+        {
+          "german": "Damals war es ein Dorf, inzwischen ist es eine Stadt.",
+          "english": "Back then it was a village, since then it has become a town."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "vergleich"
+      ]
+    },
+    {
+      "id": "past-067",
+      "german": "Verglichen mit damals …",
+      "english": "Compared with back then …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-GLI-khen mit",
+      "examples": [
+        {
+          "german": "Verglichen mit damals verdiene ich gut.",
+          "english": "Compared with back then I earn well."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "vergleich",
+        "dative"
+      ]
+    },
+    {
+      "id": "past-068",
+      "german": "Das hat sich geändert.",
+      "english": "That has changed.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "das hat zikh ge-EN-dert",
+      "examples": [
+        {
+          "german": "Früher war das verboten — das hat sich geändert.",
+          "english": "That used to be forbidden — that has changed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "vergleich"
+      ]
+    },
+    {
+      "id": "past-069",
+      "german": "Heute ist das nicht mehr so.",
+      "english": "That is no longer the case today.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "HOY-te ist das nikht mayr zoh",
+      "examples": [
+        {
+          "german": "Damals war Rauchen normal. Heute ist das nicht mehr so.",
+          "english": "Smoking was normal then. That is no longer the case today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "vergleich"
+      ]
+    },
+    {
+      "id": "past-070",
+      "german": "Es ist besser/schlechter geworden.",
+      "english": "It has got better/worse.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "es ist BES-ser ge-VOR-den",
+      "examples": [
+        {
+          "german": "Die Luft ist deutlich besser geworden.",
+          "english": "The air has got noticeably better."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "vergleich"
+      ]
+    },
+    {
+      "id": "past-071",
+      "german": "Es gibt kaum noch …",
+      "english": "There are hardly any … left",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "es gipt kowm nokh",
+      "examples": [
+        {
+          "german": "Es gibt kaum noch Telefonzellen.",
+          "english": "There are hardly any phone boxes left."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "vergleich"
+      ]
+    },
+    {
+      "id": "past-072",
+      "german": "… wurde durch … ersetzt.",
+      "english": "… was replaced by …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "VUR-de durkh er-ZETST",
+      "examples": [
+        {
+          "german": "Die Schreibmaschine wurde durch den Computer ersetzt.",
+          "english": "The typewriter was replaced by the computer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "vergleich",
+        "accusative"
+      ]
+    },
+    {
+      "id": "past-073",
+      "german": "der Unterschied",
+      "english": "the difference",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "UN-ter-sheed",
+      "examples": [
+        {
+          "german": "Der größte Unterschied ist das Tempo.",
+          "english": "The biggest difference is the pace."
+        }
+      ],
+      "gender": "der",
+      "plural": "Unterschiede",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-074",
+      "german": "vor drei Jahren",
+      "english": "three years ago",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "for drai YAH-ren",
+      "examples": [
+        {
+          "german": "Vor drei Jahren bin ich hierhergezogen.",
+          "english": "Three years ago I moved here."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "zeitangabe",
+        "dative"
+      ]
+    },
+    {
+      "id": "past-075",
+      "german": "letztes Jahr",
+      "english": "last year",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "LETS-tes yar",
+      "examples": [
+        {
+          "german": "Letztes Jahr war ich in Wien.",
+          "english": "Last year I was in Vienna."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "zeitangabe"
+      ]
+    },
+    {
+      "id": "past-076",
+      "german": "in den 90er Jahren",
+      "english": "in the nineties",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "in dayn NOYN-tsi-ger",
+      "examples": [
+        {
+          "german": "In den 90er Jahren war das noch anders.",
+          "english": "In the nineties it was still different."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "zeitangabe"
+      ]
+    },
+    {
+      "id": "past-077",
+      "german": "mit achtzehn",
+      "english": "at eighteen",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "mit AKHT-tsayn",
+      "examples": [
+        {
+          "german": "Mit achtzehn bin ich ausgezogen.",
+          "english": "At eighteen I moved out."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "zeitangabe"
+      ]
+    },
+    {
+      "id": "past-078",
+      "german": "zu dieser Zeit",
+      "english": "at that time",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoo DEE-zer TSAIT",
+      "examples": [
+        {
+          "german": "Zu dieser Zeit hatte ich noch kein Auto.",
+          "english": "At that time I still had no car."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "zeitangabe"
+      ]
+    },
+    {
+      "id": "past-079",
+      "german": "als Kind",
+      "english": "as a child",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "als KINT",
+      "examples": [
+        {
+          "german": "Als Kind wollte ich Pilot werden.",
+          "english": "As a child I wanted to be a pilot."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "zeitangabe"
+      ]
+    },
+    {
+      "id": "past-080",
+      "german": "bis vor Kurzem",
+      "english": "until recently",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "bis for KURT-sem",
+      "examples": [
+        {
+          "german": "Bis vor Kurzem wusste ich das nicht.",
+          "english": "Until recently I did not know that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "zeitangabe"
+      ]
+    },
+    {
+      "id": "past-081",
+      "german": "seit Jahren",
+      "english": "for years",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "zait YAH-ren",
+      "examples": [
+        {
+          "german": "Wir kennen uns seit Jahren.",
+          "english": "We have known each other for years."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "zeitangabe",
+        "dative"
+      ]
+    },
+    {
+      "id": "past-082",
+      "german": "am Anfang",
+      "english": "at the beginning",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "am AN-fang",
+      "examples": [
+        {
+          "german": "Am Anfang war alles fremd.",
+          "english": "At the beginning everything was unfamiliar."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "zeitangabe"
+      ]
+    },
+    {
+      "id": "past-083",
+      "german": "das Jahrzehnt über",
+      "english": "throughout the decade",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "das yar-TSAYNT ue-ber",
+      "examples": [
+        {
+          "german": "Das Jahrzehnt über blieb die Miete stabil.",
+          "english": "Throughout the decade the rent stayed stable."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "zeitangabe"
+      ]
+    },
+    {
+      "id": "past-084",
+      "german": "davor",
+      "english": "before that",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "da-FOR",
+      "examples": [
+        {
+          "german": "Davor hatte ich in Köln gewohnt.",
+          "english": "Before that I had lived in Cologne."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "adverb",
+        "struktur"
+      ]
+    },
+    {
+      "id": "past-085",
+      "german": "danach",
+      "english": "after that",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "da-NAKH",
+      "examples": [
+        {
+          "german": "Danach sind wir essen gegangen.",
+          "english": "After that we went out to eat."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "adverb",
+        "struktur"
+      ]
+    },
+    {
+      "id": "past-086",
+      "german": "kurz darauf",
+      "english": "shortly afterwards",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "kurts da-ROWF",
+      "examples": [
+        {
+          "german": "Kurz darauf kam die Zusage.",
+          "english": "Shortly afterwards the acceptance arrived."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "struktur"
+      ]
+    },
+    {
+      "id": "past-087",
+      "german": "währenddessen",
+      "english": "meanwhile",
+      "level": "B2",
+      "partOfSpeech": "adverb",
+      "phonetics": "VAY-rent-des-sen",
+      "examples": [
+        {
+          "german": "Währenddessen wartete ich draußen.",
+          "english": "Meanwhile I waited outside."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "adverb",
+        "struktur"
+      ]
+    },
+    {
+      "id": "past-088",
+      "german": "am Ende",
+      "english": "in the end",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "am EN-de",
+      "examples": [
+        {
+          "german": "Am Ende hat alles gut geklappt.",
+          "english": "In the end everything worked out."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "struktur"
+      ]
+    },
+    {
+      "id": "past-089",
+      "german": "nachdem",
+      "english": "after (conjunction)",
+      "level": "B1",
+      "partOfSpeech": "conjunction",
+      "phonetics": "nakh-DAYM",
+      "examples": [
+        {
+          "german": "Nachdem ich angerufen hatte, wurde es einfacher.",
+          "english": "After I had called, it got easier."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "conjunction",
+        "struktur"
+      ]
+    },
+    {
+      "id": "past-090",
+      "german": "und dann auf einmal",
+      "english": "and then all of a sudden",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "unt dan owf AIN-mahl",
+      "examples": [
+        {
+          "german": "Und dann auf einmal ging das Licht aus.",
+          "english": "And then all of a sudden the light went out."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "struktur"
+      ]
+    },
+    {
+      "id": "past-091",
+      "german": "zum Schluss",
+      "english": "finally",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsum SHLUS",
+      "examples": [
+        {
+          "german": "Zum Schluss haben wir uns bedankt.",
+          "english": "Finally we said thank you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "struktur"
+      ]
+    },
+    {
+      "id": "past-092",
+      "german": "Echt?",
+      "english": "Really?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ekht",
+      "examples": [
+        {
+          "german": "Du warst in Japan? Echt?",
+          "english": "You were in Japan? Really?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "reagieren",
+        "colloquial"
+      ]
+    },
+    {
+      "id": "past-093",
+      "german": "Das wusste ich gar nicht.",
+      "english": "I had no idea.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "das VUS-te ikh gar nikht",
+      "examples": [
+        {
+          "german": "Ihr habt zusammen studiert? Das wusste ich gar nicht.",
+          "english": "You studied together? I had no idea."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "reagieren"
+      ]
+    },
+    {
+      "id": "past-094",
+      "german": "Erzähl weiter!",
+      "english": "Go on!",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "er-TSAYL VAI-ter",
+      "examples": [
+        {
+          "german": "Und dann? Erzähl weiter!",
+          "english": "And then? Go on!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "reagieren"
+      ]
+    },
+    {
+      "id": "past-095",
+      "german": "Das kann ich mir vorstellen.",
+      "english": "I can imagine.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "das kan ikh meer FOR-shtel-len",
+      "examples": [
+        {
+          "german": "Das war sicher anstrengend. — Das kann ich mir vorstellen.",
+          "english": "That must have been tiring. — I can imagine."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "reagieren"
+      ]
+    },
+    {
+      "id": "past-096",
+      "german": "Wie ist das denn passiert?",
+      "english": "How did that happen?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee ist das den pa-SEERT",
+      "examples": [
+        {
+          "german": "Wie ist das denn passiert?",
+          "english": "How did that happen?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "reagieren"
+      ]
+    },
+    {
+      "id": "past-097",
+      "german": "Das tut mir leid.",
+      "english": "I am sorry to hear that.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "das toot meer LAIT",
+      "examples": [
+        {
+          "german": "Deine Oma ist gestorben? Das tut mir leid.",
+          "english": "Your grandmother died? I am sorry to hear that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "reagieren"
+      ]
+    },
+    {
+      "id": "past-098",
+      "german": "Was für ein Glück!",
+      "english": "What luck!",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vas fuer ain GLUEK",
+      "examples": [
+        {
+          "german": "Niemand wurde verletzt — was für ein Glück!",
+          "english": "Nobody was hurt — what luck!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "reagieren"
+      ]
+    },
+    {
+      "id": "past-099",
+      "german": "Im Ernst?",
+      "english": "Seriously?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "im ERNST",
+      "examples": [
+        {
+          "german": "Ihr seid zu Fuß gegangen? Im Ernst?",
+          "english": "You walked? Seriously?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "reagieren",
+        "colloquial"
+      ]
+    },
+    {
+      "id": "past-100",
+      "german": "Und wie ging es weiter?",
+      "english": "And what happened next?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "unt vee ging es VAI-ter",
+      "examples": [
+        {
+          "german": "Und wie ging es weiter?",
+          "english": "And what happened next?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "reagieren"
+      ]
+    },
+    {
+      "id": "past-101",
+      "german": "Das klingt spannend.",
+      "english": "That sounds exciting.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "das klingt SHPAN-nent",
+      "examples": [
+        {
+          "german": "Das klingt wirklich spannend.",
+          "english": "That sounds really exciting."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "reagieren"
+      ]
+    },
+    {
+      "id": "past-102",
+      "german": "Ich glaube, es war …",
+      "english": "I think it was …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh GLOW-be es var",
+      "examples": [
+        {
+          "german": "Ich glaube, es war 2017.",
+          "english": "I think it was 2017."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "unsicher"
+      ]
+    },
+    {
+      "id": "past-103",
+      "german": "Wenn ich mich richtig erinnere",
+      "english": "If I remember rightly",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ven ikh mikh RIKH-tikh",
+      "examples": [
+        {
+          "german": "Wenn ich mich richtig erinnere, war es ein Dienstag.",
+          "english": "If I remember rightly, it was a Tuesday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "unsicher",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "past-104",
+      "german": "Ich bin mir nicht sicher, aber …",
+      "english": "I am not sure, but …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh bin meer nikht ZI-kher",
+      "examples": [
+        {
+          "german": "Ich bin mir nicht sicher, aber es war im Herbst.",
+          "english": "I am not sure, but it was in autumn."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "unsicher"
+      ]
+    },
+    {
+      "id": "past-105",
+      "german": "Es könnte … gewesen sein.",
+      "english": "It might have been …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "es KOEN-te ge-VAY-zen zain",
+      "examples": [
+        {
+          "german": "Es könnte 2015 gewesen sein.",
+          "english": "It might have been 2015."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "unsicher"
+      ]
+    },
+    {
+      "id": "past-106",
+      "german": "So genau weiß ich das nicht mehr.",
+      "english": "I do not remember exactly.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "zoh ge-NOW vais ikh",
+      "examples": [
+        {
+          "german": "So genau weiß ich das nicht mehr.",
+          "english": "I do not remember exactly any more."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "unsicher"
+      ]
+    },
+    {
+      "id": "past-107",
+      "german": "Mir fällt gerade nicht ein, …",
+      "english": "I cannot think of … right now",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "meer felt ge-RAH-de nikht ain",
+      "examples": [
+        {
+          "german": "Mir fällt gerade nicht ein, wie er hieß.",
+          "english": "I cannot think of his name right now."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "unsicher",
+        "dative"
+      ]
+    },
+    {
+      "id": "past-108",
+      "german": "geboren werden",
+      "english": "to be born",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "ge-BOH-ren VAYR-den",
+      "examples": [
+        {
+          "german": "Ich bin 1995 in Pune geboren.",
+          "english": "I was born in Pune in 1995."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "verb",
+        "leben"
+      ],
+      "forms": {
+        "present": "wird geboren",
+        "preterite": "wurde geboren",
+        "perfect": "ist geboren worden"
+      }
+    },
+    {
+      "id": "past-109",
+      "german": "umziehen",
+      "english": "to move house",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "UM-tsee-en",
+      "examples": [
+        {
+          "german": "Wir sind letzten Sommer umgezogen.",
+          "english": "We moved house last summer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "verb",
+        "leben",
+        "separable"
+      ],
+      "forms": {
+        "present": "zieht um",
+        "preterite": "zog um",
+        "perfect": "ist umgezogen"
+      }
+    },
+    {
+      "id": "past-110",
+      "german": "heiraten",
+      "english": "to marry",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "HAI-rah-ten",
+      "examples": [
+        {
+          "german": "Sie haben 2020 geheiratet.",
+          "english": "They married in 2020."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "verb",
+        "leben"
+      ],
+      "forms": {
+        "present": "heiratet",
+        "preterite": "heiratete",
+        "perfect": "hat geheiratet"
+      }
+    },
+    {
+      "id": "past-111",
+      "german": "sich kennenlernen",
+      "english": "to meet, to get to know each other",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh KEN-nen-ler-nen",
+      "examples": [
+        {
+          "german": "Wir haben uns in der Uni kennengelernt.",
+          "english": "We met at university."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "verb",
+        "leben",
+        "separable",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "lernt sich kennen",
+        "preterite": "lernte sich kennen",
+        "perfect": "hat sich kennengelernt"
+      }
+    },
+    {
+      "id": "past-112",
+      "german": "den Abschluss machen",
+      "english": "to graduate",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "dayn AP-shlus MA-khen",
+      "examples": [
+        {
+          "german": "Ich habe 2018 meinen Abschluss gemacht.",
+          "english": "I graduated in 2018."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "leben"
+      ]
+    },
+    {
+      "id": "past-113",
+      "german": "sich bewerben",
+      "english": "to apply",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh be-VER-ben",
+      "examples": [
+        {
+          "german": "Damals habe ich mich überall beworben.",
+          "english": "Back then I applied everywhere."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "verb",
+        "leben",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "bewirbt sich",
+        "preterite": "bewarb sich",
+        "perfect": "hat sich beworben"
+      }
+    },
+    {
+      "id": "past-114",
+      "german": "auswandern",
+      "english": "to emigrate",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWS-van-dern",
+      "examples": [
+        {
+          "german": "Meine Tante ist nach Kanada ausgewandert.",
+          "english": "My aunt emigrated to Canada."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "verb",
+        "leben",
+        "separable"
+      ],
+      "forms": {
+        "present": "wandert aus",
+        "preterite": "wanderte aus",
+        "perfect": "ist ausgewandert"
+      }
+    },
+    {
+      "id": "past-115",
+      "german": "der Wendepunkt",
+      "english": "turning point",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VEN-de-punkt",
+      "examples": [
+        {
+          "german": "Der Umzug war ein Wendepunkt für mich.",
+          "english": "The move was a turning point for me."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wendepunkte",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun",
+        "leben"
+      ]
+    },
+    {
+      "id": "past-116",
+      "german": "Ich hätte … sollen.",
+      "english": "I should have …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh HET-te ZOL-len",
+      "examples": [
+        {
+          "german": "Ich hätte früher fragen sollen.",
+          "english": "I should have asked sooner."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "bedauern"
+      ]
+    },
+    {
+      "id": "past-117",
+      "german": "Wenn ich das gewusst hätte, …",
+      "english": "If I had known that, …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ven ikh das ge-VUST HET-te",
+      "examples": [
+        {
+          "german": "Wenn ich das gewusst hätte, wäre ich gekommen.",
+          "english": "If I had known that, I would have come."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "bedauern"
+      ]
+    },
+    {
+      "id": "past-118",
+      "german": "Leider habe ich …",
+      "english": "Unfortunately I …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "LAI-der HAH-be ikh",
+      "examples": [
+        {
+          "german": "Leider habe ich die Chance verpasst.",
+          "english": "Unfortunately I missed the chance."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "bedauern"
+      ]
+    },
+    {
+      "id": "past-119",
+      "german": "Das war ein Fehler.",
+      "english": "That was a mistake.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "das var ain FAY-ler",
+      "examples": [
+        {
+          "german": "Im Nachhinein war das ein Fehler.",
+          "english": "In hindsight that was a mistake."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "bedauern"
+      ]
+    },
+    {
+      "id": "past-120",
+      "german": "Ich bereue nichts.",
+      "english": "I regret nothing.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh be-ROY-e NIKHTS",
+      "examples": [
+        {
+          "german": "Es war hart, aber ich bereue nichts.",
+          "english": "It was hard, but I regret nothing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "bedauern"
+      ]
+    },
+    {
+      "id": "past-121",
+      "german": "An deiner Stelle hätte ich …",
+      "english": "In your place I would have …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "an DAI-ner SHTEL-le",
+      "examples": [
+        {
+          "german": "An deiner Stelle hätte ich gekündigt.",
+          "english": "In your place I would have resigned."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "bedauern"
       ]
     }
   ]
