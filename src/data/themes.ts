@@ -98,6 +98,7 @@ export const FLASHCARD_THEMES: ThemeOption[] = [
   { id: 'local-area', label: 'Local Area & Getting Around', description: 'Countryside, shops & town facilities, cars, trains, planes & boats, and directions — A2 + B1, with tenses & plurals.', category: 'topics', curated: true },
   { id: 'general-everyday', label: 'General & Everyday Words', description: 'Time & sequence words, connectors & question words, modal & common verbs, greetings & quantities — A2 + B1.', category: 'topics', curated: true },
   { id: 'home-life', label: 'Home Life, Friends & Relationships', description: 'Daily routine & chores, describing people, clothes, the house & furniture, family & friends, pets, materials & colours — A2 + B1.', category: 'topics', curated: true },
+  { id: 'talking-about-the-past', label: 'Talking About the Past', description: 'Openers for telling a story (Früher …, Als ich Kind war …), time & memory words, verbs for remembering, and Geschichte vocabulary incl. Mauerfall & Wiedervereinigung — A2–C1.', category: 'topics', curated: true },
 
   // ── Guided chapters (a step-by-step B1+ course; each chapter pairs with a grammar quiz) ──
   { id: 'chapter-1', label: 'Chapter 1 · Time & Everyday Life', description: 'Time & everyday life: past/present/future, chronotypes, work & appointments, time adverbs & routine verbs — B1 (with A2 basics & some B2). Grammar focus: the past tenses.', category: 'chapters', curated: true },

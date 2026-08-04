@@ -45,6 +45,7 @@ import topicEnvironment from './topic_environment_society.json';
 import topicLocalArea from './topic_local_area.json';
 import topicGeneral from './topic_general_everyday.json';
 import topicHomeLife from './topic_home_life.json';
+import topicPast from './topic_talking_about_the_past.json';
 import chapter1Time from './chapter_1_time.json';
 import chapter2Learning from './chapter_2_learning.json';
 import chapter3Home from './chapter_3_home.json';
@@ -117,6 +118,7 @@ export const TOPICWISE_DECKS: TopicwiseDeck[] = [
   topicLocalArea as unknown as TopicwiseDeck,
   topicGeneral as unknown as TopicwiseDeck,
   topicHomeLife as unknown as TopicwiseDeck,
+  topicPast as unknown as TopicwiseDeck,
   chapter1Time as unknown as TopicwiseDeck,
   chapter2Learning as unknown as TopicwiseDeck,
   chapter3Home as unknown as TopicwiseDeck,

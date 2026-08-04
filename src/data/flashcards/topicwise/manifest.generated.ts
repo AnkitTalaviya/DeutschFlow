@@ -289,6 +289,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_sport_healthy_lifestyle.json'),
   },
   {
+    file: "topic_talking_about_the_past.json",
+    theme: "Talking About the Past",
+    levels: ["A2","B1","B2","C1"],
+    count: 61,
+    load: () => import('./topic_talking_about_the_past.json'),
+  },
+  {
     file: "topic_work_future_jobs.json",
     theme: "Work, Future Study & Jobs",
     levels: ["A2","B1"],

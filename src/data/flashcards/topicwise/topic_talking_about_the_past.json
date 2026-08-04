@@ -1,0 +1,1377 @@
+{
+  "topicId": "talking-about-the-past",
+  "topicTitle": "Talking About the Past",
+  "theme": "Talking About the Past",
+  "level": "B1",
+  "category": "topics",
+  "icon": "🕰️",
+  "description": "Everything you need to talk about what happened — ready-made openers (Früher …, Als ich Kind war …, Soweit ich mich erinnere …), the time and memory words they hang on, the verbs for telling and remembering, and Geschichte vocabulary including the German 20th century (Mauerfall, Wiedervereinigung, Nachkriegszeit). A2–C1, each with gender/plural or verb tenses, pronunciation and a translated example.",
+  "usageNotes": [
+    "Four blocks: Redemittel, Wortschatz, verbs and Geschichte — filter by level or pick “Any level” for the lot.",
+    "Redemittel cards are whole sentence openers; say them aloud as one piece.",
+    "Verb cards show Präsens/Präteritum/Perfekt — for the past most of these want the Perfekt in speech."
+  ],
+  "flashcards": [
+    {
+      "id": "past-001",
+      "german": "Früher …",
+      "english": "In the past …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FRUE-er",
+      "examples": [
+        {
+          "german": "Früher hatten wir kein Internet zu Hause.",
+          "english": "In the past we had no internet at home."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "past-002",
+      "german": "Damals …",
+      "english": "Back then …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "DA-mahls",
+      "examples": [
+        {
+          "german": "Damals war ich noch in der Schule.",
+          "english": "Back then I was still at school."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "past-003",
+      "german": "Als ich Kind war, …",
+      "english": "When I was a child, …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "als ikh KINT var",
+      "examples": [
+        {
+          "german": "Als ich Kind war, haben wir jeden Sommer gezeltet.",
+          "english": "When I was a child we camped every summer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "past-004",
+      "german": "Ich erinnere mich (an)",
+      "english": "I remember",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ikh er-IN-ne-re mikh",
+      "examples": [
+        {
+          "german": "Ich erinnere mich noch gut an meinen ersten Tag.",
+          "english": "I still remember my first day well."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "verb",
+        "redemittel",
+        "reflexive",
+        "accusative"
+      ],
+      "forms": {
+        "present": "erinnert sich",
+        "preterite": "erinnerte sich",
+        "perfect": "hat sich erinnert"
+      }
+    },
+    {
+      "id": "past-005",
+      "german": "Soweit ich mich erinnere, …",
+      "english": "As far as I remember, …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "zo-VAIT ikh mikh",
+      "examples": [
+        {
+          "german": "Soweit ich mich erinnere, war das 2019.",
+          "english": "As far as I remember, that was in 2019."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "past-006",
+      "german": "Eines Tages …",
+      "english": "One day …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AI-nes TAH-ges",
+      "examples": [
+        {
+          "german": "Eines Tages stand er einfach vor der Tür.",
+          "english": "One day he simply stood at the door."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "redemittel",
+        "genitive"
+      ]
+    },
+    {
+      "id": "past-007",
+      "german": "Plötzlich …",
+      "english": "Suddenly …",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "phonetics": "PLOETS-likh",
+      "examples": [
+        {
+          "german": "Plötzlich ging das Licht aus.",
+          "english": "Suddenly the light went out."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "adverb",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "past-008",
+      "german": "Zuerst … dann … schließlich",
+      "english": "First … then … finally",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsu-AYRST",
+      "examples": [
+        {
+          "german": "Zuerst haben wir gepackt, dann sind wir losgefahren.",
+          "english": "First we packed, then we set off."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "past-009",
+      "german": "Es war einmal …",
+      "english": "Once upon a time …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "es var AIN-mahl",
+      "examples": [
+        {
+          "german": "Es war einmal ein kleines Dorf am Fluss.",
+          "english": "Once upon a time there was a small village by the river."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "past-010",
+      "german": "Das ist lange her.",
+      "english": "That was a long time ago.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "das ist LANG-e hayr",
+      "examples": [
+        {
+          "german": "Wir haben uns 2015 gesehen — das ist lange her.",
+          "english": "We met in 2015 — that was a long time ago."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "past-011",
+      "german": "Wie war das damals?",
+      "english": "What was it like back then?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee var das DA-mahls",
+      "examples": [
+        {
+          "german": "Erzähl mal, wie war das damals?",
+          "english": "Tell me, what was it like back then?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "past-012",
+      "german": "Ich habe vergessen, dass …",
+      "english": "I forgot that …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh HAH-be fer-GES-sen",
+      "examples": [
+        {
+          "german": "Ich habe ganz vergessen, dass wir uns kennen.",
+          "english": "I completely forgot that we know each other."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "past-013",
+      "german": "Wenn ich zurückdenke, …",
+      "english": "Looking back, …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ven ikh tsu-RUEK-den-ke",
+      "examples": [
+        {
+          "german": "Wenn ich zurückdenke, war das die beste Zeit.",
+          "english": "Looking back, that was the best time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "past-014",
+      "german": "Im Nachhinein …",
+      "english": "In hindsight …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "im NAKH-hi-nain",
+      "examples": [
+        {
+          "german": "Im Nachhinein war die Entscheidung richtig.",
+          "english": "In hindsight the decision was right."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "past-015",
+      "german": "Seitdem …",
+      "english": "Since then …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ZAIT-daym",
+      "examples": [
+        {
+          "german": "Seitdem wohne ich in Hamburg.",
+          "english": "Since then I have lived in Hamburg."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "phrase",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "past-016",
+      "german": "Vergangenheit",
+      "english": "the past",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-GANG-en-hait",
+      "examples": [
+        {
+          "german": "Über die Vergangenheit spricht er nicht gern.",
+          "english": "He does not like talking about the past."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-017",
+      "german": "Erinnerung",
+      "english": "memory",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "er-IN-ne-rung",
+      "examples": [
+        {
+          "german": "An diesen Tag habe ich eine schöne Erinnerung.",
+          "english": "I have a lovely memory of that day."
+        }
+      ],
+      "gender": "die",
+      "plural": "Erinnerungen",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-018",
+      "german": "Kindheit",
+      "english": "childhood",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KINT-hait",
+      "examples": [
+        {
+          "german": "Meine Kindheit habe ich auf dem Land verbracht.",
+          "english": "I spent my childhood in the countryside."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-019",
+      "german": "Jugend",
+      "english": "youth, adolescence",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "YOO-gent",
+      "examples": [
+        {
+          "german": "In meiner Jugend habe ich viel Sport gemacht.",
+          "english": "In my youth I did a lot of sport."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-020",
+      "german": "Erlebnis",
+      "english": "experience (event)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "er-LAYP-nis",
+      "examples": [
+        {
+          "german": "Die Reise war ein besonderes Erlebnis.",
+          "english": "The trip was a special experience."
+        }
+      ],
+      "gender": "das",
+      "plural": "Erlebnisse",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-021",
+      "german": "Ereignis",
+      "english": "event, occurrence",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "er-AIK-nis",
+      "examples": [
+        {
+          "german": "Der Mauerfall war ein historisches Ereignis.",
+          "english": "The fall of the Wall was a historic event."
+        }
+      ],
+      "gender": "das",
+      "plural": "Ereignisse",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-022",
+      "german": "neulich",
+      "english": "the other day",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "NOY-likh",
+      "examples": [
+        {
+          "german": "Neulich habe ich ihn im Bus getroffen.",
+          "english": "The other day I met him on the bus."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "adverb"
+      ]
+    },
+    {
+      "id": "past-023",
+      "german": "kürzlich",
+      "english": "recently",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "KUERTS-likh",
+      "examples": [
+        {
+          "german": "Kürzlich ist sie umgezogen.",
+          "english": "She moved recently."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "adverb"
+      ]
+    },
+    {
+      "id": "past-024",
+      "german": "vorhin",
+      "english": "a moment ago",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "for-HIN",
+      "examples": [
+        {
+          "german": "Vorhin hat jemand für dich angerufen.",
+          "english": "Someone called for you a moment ago."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "adverb"
+      ]
+    },
+    {
+      "id": "past-025",
+      "german": "einst",
+      "english": "once, formerly",
+      "level": "C1",
+      "partOfSpeech": "adverb",
+      "phonetics": "ainst",
+      "examples": [
+        {
+          "german": "Hier stand einst eine große Fabrik.",
+          "english": "A large factory once stood here."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "adverb"
+      ]
+    },
+    {
+      "id": "past-026",
+      "german": "ehemalig",
+      "english": "former",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AY-e-mah-likh",
+      "examples": [
+        {
+          "german": "Mein ehemaliger Chef lebt jetzt in Wien.",
+          "english": "My former boss now lives in Vienna."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "adjective"
+      ]
+    },
+    {
+      "id": "past-027",
+      "german": "vergangen",
+      "english": "past, last",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-GANG-en",
+      "examples": [
+        {
+          "german": "Vergangenes Jahr war schwierig für uns.",
+          "english": "Last year was difficult for us."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "adjective"
+      ]
+    },
+    {
+      "id": "past-028",
+      "german": "damalig",
+      "english": "then, of that time",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "DA-mah-likh",
+      "examples": [
+        {
+          "german": "Der damalige Bürgermeister hat das entschieden.",
+          "english": "The mayor at the time decided that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "adjective"
+      ]
+    },
+    {
+      "id": "past-029",
+      "german": "Vergangenheitsform",
+      "english": "past tense",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-GANG-en-haits-form",
+      "examples": [
+        {
+          "german": "Für Geschichten nimmst du die Vergangenheitsform.",
+          "english": "For stories you use the past tense."
+        }
+      ],
+      "gender": "die",
+      "plural": "Vergangenheitsformen",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-030",
+      "german": "Zeitangabe",
+      "english": "time reference",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAIT-an-gah-be",
+      "examples": [
+        {
+          "german": "Ohne Zeitangabe versteht man die Reihenfolge nicht.",
+          "english": "Without a time reference the order is unclear."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zeitangaben",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-031",
+      "german": "vergessen",
+      "english": "to forget",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-GES-sen",
+      "examples": [
+        {
+          "german": "Ich habe seinen Namen völlig vergessen.",
+          "english": "I completely forgot his name."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "verb"
+      ],
+      "forms": {
+        "present": "vergisst",
+        "preterite": "vergaß",
+        "perfect": "hat vergessen"
+      }
+    },
+    {
+      "id": "past-032",
+      "german": "erzählen",
+      "english": "to tell, to recount",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "er-TSAY-len",
+      "examples": [
+        {
+          "german": "Erzähl mir von deiner Kindheit!",
+          "english": "Tell me about your childhood!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "verb"
+      ],
+      "forms": {
+        "present": "erzählt",
+        "preterite": "erzählte",
+        "perfect": "hat erzählt"
+      }
+    },
+    {
+      "id": "past-033",
+      "german": "berichten",
+      "english": "to report",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-RIKH-ten",
+      "examples": [
+        {
+          "german": "Zeitzeugen berichten von damals.",
+          "english": "Contemporary witnesses report on that time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "verb"
+      ],
+      "forms": {
+        "present": "berichtet",
+        "preterite": "berichtete",
+        "perfect": "hat berichtet"
+      }
+    },
+    {
+      "id": "past-034",
+      "german": "aufwachsen",
+      "english": "to grow up",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "OWF-vak-sen",
+      "examples": [
+        {
+          "german": "Ich bin in einem kleinen Dorf aufgewachsen.",
+          "english": "I grew up in a small village."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "wächst auf",
+        "preterite": "wuchs auf",
+        "perfect": "ist aufgewachsen"
+      }
+    },
+    {
+      "id": "past-035",
+      "german": "erleben",
+      "english": "to experience",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "er-LAY-ben",
+      "examples": [
+        {
+          "german": "Meine Großeltern haben den Krieg erlebt.",
+          "english": "My grandparents lived through the war."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "verb"
+      ],
+      "forms": {
+        "present": "erlebt",
+        "preterite": "erlebte",
+        "perfect": "hat erlebt"
+      }
+    },
+    {
+      "id": "past-036",
+      "german": "geschehen",
+      "english": "to happen, to occur",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "ge-SHAY-en",
+      "examples": [
+        {
+          "german": "Niemand weiß genau, was damals geschehen ist.",
+          "english": "Nobody knows exactly what happened back then."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "verb"
+      ],
+      "forms": {
+        "present": "geschieht",
+        "preterite": "geschah",
+        "perfect": "ist geschehen"
+      }
+    },
+    {
+      "id": "past-037",
+      "german": "stattfinden",
+      "english": "to take place",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHTAT-fin-den",
+      "examples": [
+        {
+          "german": "Die Wahl fand im Herbst statt.",
+          "english": "The election took place in autumn."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "findet statt",
+        "preterite": "fand statt",
+        "perfect": "hat stattgefunden"
+      }
+    },
+    {
+      "id": "past-038",
+      "german": "sich verändern",
+      "english": "to change",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "zikh fer-EN-dern",
+      "examples": [
+        {
+          "german": "Die Stadt hat sich stark verändert.",
+          "english": "The city has changed a great deal."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "verändert sich",
+        "preterite": "veränderte sich",
+        "perfect": "hat sich verändert"
+      }
+    },
+    {
+      "id": "past-039",
+      "german": "nachdenken über",
+      "english": "to reflect on",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "NAKH-den-ken",
+      "examples": [
+        {
+          "german": "Ich denke oft über früher nach.",
+          "english": "I often reflect on the past."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "verb",
+        "separable",
+        "accusative"
+      ],
+      "forms": {
+        "present": "denkt nach",
+        "preterite": "dachte nach",
+        "perfect": "hat nachgedacht"
+      }
+    },
+    {
+      "id": "past-040",
+      "german": "vermissen",
+      "english": "to miss",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-MIS-sen",
+      "examples": [
+        {
+          "german": "Ich vermisse die Zeit an der Uni.",
+          "english": "I miss my time at university."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "verb"
+      ],
+      "forms": {
+        "present": "vermisst",
+        "preterite": "vermisste",
+        "perfect": "hat vermisst"
+      }
+    },
+    {
+      "id": "past-041",
+      "german": "Geschichte",
+      "english": "history; story",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-SHIKH-te",
+      "examples": [
+        {
+          "german": "Geschichte war mein Lieblingsfach.",
+          "english": "History was my favourite subject."
+        }
+      ],
+      "gender": "die",
+      "plural": "Geschichten",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-042",
+      "german": "Jahrhundert",
+      "english": "century",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "yar-HUN-dert",
+      "examples": [
+        {
+          "german": "Die Kirche stammt aus dem 13. Jahrhundert.",
+          "english": "The church dates from the 13th century."
+        }
+      ],
+      "gender": "das",
+      "plural": "Jahrhunderte",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-043",
+      "german": "Jahrzehnt",
+      "english": "decade",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "yar-TSAYNT",
+      "examples": [
+        {
+          "german": "In den letzten Jahrzehnten hat sich viel getan.",
+          "english": "A lot has happened in recent decades."
+        }
+      ],
+      "gender": "das",
+      "plural": "Jahrzehnte",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-044",
+      "german": "Epoche",
+      "english": "era, epoch",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "e-PO-khe",
+      "examples": [
+        {
+          "german": "Mit ihm begann eine neue Epoche.",
+          "english": "A new era began with him."
+        }
+      ],
+      "gender": "die",
+      "plural": "Epochen",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-045",
+      "german": "Mittelalter",
+      "english": "the Middle Ages",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MIT-tel-al-ter",
+      "examples": [
+        {
+          "german": "Im Mittelalter war die Stadt eine Festung.",
+          "english": "In the Middle Ages the town was a fortress."
+        }
+      ],
+      "gender": "das",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-046",
+      "german": "Krieg",
+      "english": "war",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "kreek",
+      "examples": [
+        {
+          "german": "Nach dem Krieg wurde vieles neu gebaut.",
+          "english": "After the war much was rebuilt."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kriege",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-047",
+      "german": "Frieden",
+      "english": "peace",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FREE-den",
+      "examples": [
+        {
+          "german": "Seit 1945 herrscht hier Frieden.",
+          "english": "There has been peace here since 1945."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-048",
+      "german": "Nachkriegszeit",
+      "english": "the post-war period",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAKH-kreeks-tsait",
+      "examples": [
+        {
+          "german": "In der Nachkriegszeit fehlte es an allem.",
+          "english": "In the post-war period everything was in short supply."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-049",
+      "german": "Mauer",
+      "english": "wall",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MOW-er",
+      "examples": [
+        {
+          "german": "Die Mauer fiel im November 1989.",
+          "english": "The Wall fell in November 1989."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mauern",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-050",
+      "german": "Mauerfall",
+      "english": "the fall of the Wall",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MOW-er-fal",
+      "examples": [
+        {
+          "german": "Der Mauerfall veränderte ganz Europa.",
+          "english": "The fall of the Wall changed all of Europe."
+        }
+      ],
+      "gender": "der",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-051",
+      "german": "Wiedervereinigung",
+      "english": "reunification",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VEE-der-fer-ai-ni-gung",
+      "examples": [
+        {
+          "german": "Die Wiedervereinigung war 1990.",
+          "english": "Reunification took place in 1990."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-052",
+      "german": "Revolution",
+      "english": "revolution",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-vo-lu-TSYOHN",
+      "examples": [
+        {
+          "german": "Die friedliche Revolution begann in Leipzig.",
+          "english": "The peaceful revolution began in Leipzig."
+        }
+      ],
+      "gender": "die",
+      "plural": "Revolutionen",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-053",
+      "german": "Zeitzeuge",
+      "english": "contemporary witness",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAIT-tsoy-ge",
+      "examples": [
+        {
+          "german": "Ein Zeitzeuge hat in der Schule erzählt.",
+          "english": "A contemporary witness spoke at the school."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zeitzeugen",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun",
+        "n-declension"
+      ]
+    },
+    {
+      "id": "past-054",
+      "german": "Quelle",
+      "english": "source",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KVEL-le",
+      "examples": [
+        {
+          "german": "Historiker prüfen jede Quelle genau.",
+          "english": "Historians check every source carefully."
+        }
+      ],
+      "gender": "die",
+      "plural": "Quellen",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-055",
+      "german": "Denkmal",
+      "english": "memorial, monument",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "DENK-mahl",
+      "examples": [
+        {
+          "german": "Am Platz steht ein Denkmal für die Opfer.",
+          "english": "There is a memorial to the victims on the square."
+        }
+      ],
+      "gender": "das",
+      "plural": "Denkmäler",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-056",
+      "german": "Jahrestag",
+      "english": "anniversary (of an event)",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "YAH-res-tahk",
+      "examples": [
+        {
+          "german": "Zum Jahrestag gab es eine Ausstellung.",
+          "english": "There was an exhibition for the anniversary."
+        }
+      ],
+      "gender": "der",
+      "plural": "Jahrestage",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-057",
+      "german": "Vorfahren",
+      "english": "ancestors",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-fah-ren",
+      "examples": [
+        {
+          "german": "Meine Vorfahren kamen aus Schlesien.",
+          "english": "My ancestors came from Silesia."
+        }
+      ],
+      "gender": "die",
+      "plural": "Vorfahren",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "past-058",
+      "german": "Herkunft",
+      "english": "origin, background",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HAYR-kunft",
+      "examples": [
+        {
+          "german": "Sie spricht offen über ihre Herkunft.",
+          "english": "She speaks openly about her background."
+        }
+      ],
+      "gender": "die",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-059",
+      "german": "Tradition",
+      "english": "tradition",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "tra-di-TSYOHN",
+      "examples": [
+        {
+          "german": "Diese Tradition gibt es seit hundert Jahren.",
+          "english": "This tradition has existed for a hundred years."
+        }
+      ],
+      "gender": "die",
+      "plural": "Traditionen",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "noun"
+      ]
+    },
+    {
+      "id": "past-060",
+      "german": "altmodisch",
+      "english": "old-fashioned",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ALT-moh-dish",
+      "examples": [
+        {
+          "german": "Das Wort klingt heute etwas altmodisch.",
+          "english": "The word sounds rather old-fashioned today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "adjective"
+      ]
+    },
+    {
+      "id": "past-061",
+      "german": "historisch",
+      "english": "historical",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "his-TOH-rish",
+      "examples": [
+        {
+          "german": "Die Altstadt hat viele historische Gebäude.",
+          "english": "The old town has many historical buildings."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "talking-about-the-past",
+        "adjective"
+      ]
+    }
+  ]
+}
