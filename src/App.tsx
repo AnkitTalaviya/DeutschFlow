@@ -60,6 +60,7 @@ const SprechenPage = lazy(() => import('./components/sprechen/SprechenPage').the
 const GrammarTopicPage = lazy(() => import('./components/grammar/GrammarTopicPage').then((m) => ({ default: m.GrammarTopicPage })));
 const GrammarQuizPage = lazy(() => import('./components/grammar/GrammarQuizPage').then((m) => ({ default: m.GrammarQuizPage })));
 const QuizzesLibraryPage = lazy(() => import('./components/quizzes/QuizzesLibraryPage').then((m) => ({ default: m.QuizzesLibraryPage })));
+const TrainingHub = lazy(() => import('./components/training/TrainingHub').then((m) => ({ default: m.TrainingHub })));
 const StarredVocab = lazy(() => import('./components/StarredVocab').then((m) => ({ default: m.StarredVocab })));
 const Phrasebook = lazy(() => import('./components/phrasebook/Phrasebook').then((m) => ({ default: m.Phrasebook })));
 const TipHistoryPage = lazy(() => import('./components/tips/TipHistoryPage').then((m) => ({ default: m.TipHistoryPage })));
@@ -364,6 +365,7 @@ function AuthenticatedApp() {
       case 'grammar-topic':   return <GrammarTopicPage setView={setView} onBack={() => goBack()} />;
       case 'grammar-quiz':    return <GrammarQuizPage setView={setView} onBack={() => goBack()} />;
       case 'quizzes':         return <QuizzesLibraryPage onBack={() => goBack()} />;
+      case 'training':        return <TrainingHub setView={setView} onBack={() => goBack()} />;
       case 'daily-tips':  return <TipHistoryPage onBack={() => goBack()} />;
       case 'games':       return <GamesHub setView={setView} onBack={() => goBack()} />;
       case 'credits':     return <CreditsPage onBack={() => goBack()} />;

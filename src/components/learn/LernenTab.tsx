@@ -85,7 +85,7 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
           justifyContent: 'space-between',
           width: '100%',
           padding: '12px 16px',
-          marginBottom: 20,
+          marginBottom: 10,
           background: `linear-gradient(135deg, ${colors.surface.s2} 0%, ${colors.surface.s1} 100%)`,
           border: `1px solid ${colors.line.default}`,
           borderRadius: radius.xl,
@@ -105,6 +105,44 @@ export function LernenTab({ setView, onShowGrammarBrowser }: LernenTabProps) {
             </div>
             <div style={{ fontFamily: fonts.body, fontSize: 11, color: colors.text.tertiary, marginTop: 1 }}>
               Teste dich — Modalverben und mehr
+            </div>
+          </div>
+        </div>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={colors.text.tertiary} strokeWidth={2} strokeLinecap="round">
+          <path d="M9 18l6-6-6-6" />
+        </svg>
+      </button>
+
+      {/* Zertifikatstraining — exam-format practice, A1–C2, all sections */}
+      <button
+        onClick={() => setView('training')}
+        aria-label="Open exam training"
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          width: '100%',
+          padding: '12px 16px',
+          marginBottom: 20,
+          background: `linear-gradient(135deg, ${colors.surface.s2} 0%, ${colors.surface.s1} 100%)`,
+          border: `1px solid ${colors.brand.coral}44`,
+          borderRadius: radius.xl,
+          cursor: 'pointer',
+          textAlign: 'left',
+          transition: `opacity ${motion.duration.micro} ${motion.easing.standard}`,
+        }}
+      >
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke={colors.brand.coral} strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
+            <path d="M22 10L12 5 2 10l10 5 10-5z" />
+            <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5" />
+          </svg>
+          <div>
+            <div style={{ fontFamily: fonts.body, fontSize: 13, fontWeight: 600, color: colors.text.primary }}>
+              Zertifikatstraining
+            </div>
+            <div style={{ fontFamily: fonts.body, fontSize: 11, color: colors.text.tertiary, marginTop: 1 }}>
+              Prüfungsformate A1–C2 — Sprachbausteine, Lesen, Hören, Schreiben, Sprechen
             </div>
           </div>
         </div>

@@ -1,0 +1,318 @@
+import { useCallback, useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import {
+  ArrowLeft, BookOpen, Check, Headphones, Mic, PenLine, Puzzle, TrendingDown,
+} from 'lucide-react';
+
+import type { CEFRLevel } from '../../types';
+import type { AppView } from '../../types';
+import type { ProductionTask, ReadingTask, TrainingSkill } from '../../types/training';
+import { CLOZE_TASKS } from '../../data/training/clozeTasks';
+import { READING_TASKS } from '../../data/training/readingTasks';
+import { PRODUCTION_TASKS } from '../../data/training/productionTasks';
+import { getResults, saveResult, weakestPoints } from '../../lib/training/trainingStore';
+import { colors, fonts } from '../../lib/theme/tokens';
+import { GRAMMAR_TOPIC_ID_KEY } from '../grammar/GrammarTopicPage';
+import { ClozeTaskPage } from './ClozeTaskPage';
+import { ProductionTaskPage } from './ProductionTaskPage';
+import { ReadingTaskPage } from './ReadingTaskPage';
+
+/**
+ * Zertifikatstraining — exam-format practice across every level and section.
+ *
+ * No certificate is named anywhere, and that is deliberate: the section shapes
+ * are common to German exams generally, and a learner who has never decided
+ * which one to sit still benefits from the format practice.
+ *
+ * The hub owns the whole flow rather than adding six entries to AppView. That
+ * keeps the change to navigation to a single new view, which is what the
+ * existing custom stack is comfortable with.
+ */
+
+const LEVELS: CEFRLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const LEVEL_KEY = 'sprako:training:level';
+
+const SECTIONS: {
+  id: TrainingSkill;
+  de: string;
+  icon: typeof Puzzle;
+  accent: string;
+}[] = [
+  { id: 'sprachbausteine', de: 'Sprachbausteine', icon: Puzzle, accent: colors.semantic.ai },
+  { id: 'lesen', de: 'Leseverstehen', icon: BookOpen, accent: colors.semantic.ai },
+  { id: 'hoeren', de: 'Hörverstehen', icon: Headphones, accent: colors.semantic.attention },
+  { id: 'schreiben', de: 'Schreiben', icon: PenLine, accent: colors.semantic.success },
+  { id: 'sprechen', de: 'Sprechen', icon: Mic, accent: colors.brand.coral },
+];
+
+type OpenTask =
+  | { kind: 'cloze'; id: string }
+  | { kind: 'reading'; id: string }
+  | { kind: 'production'; id: string };
+
+interface TrainingHubProps {
+  setView: (view: AppView) => void;
+  onBack: () => void;
+}
+
+export function TrainingHub({ setView, onBack }: TrainingHubProps) {
+  const { t } = useTranslation();
+  const [level, setLevel] = useState<CEFRLevel>(() => {
+    try {
+      const saved = localStorage.getItem(LEVEL_KEY);
+      return LEVELS.includes(saved as CEFRLevel) ? (saved as CEFRLevel) : 'B1';
+    } catch {
+      return 'B1';
+    }
+  });
+  const [open, setOpen] = useState<OpenTask | null>(null);
+  const [resultsVersion, setResultsVersion] = useState(0);
+
+  const results = useMemo(() => getResults(), [resultsVersion]);
+  const weak = useMemo(() => weakestPoints(4), [resultsVersion]);
+
+  const pickLevel = (next: CEFRLevel) => {
+    setLevel(next);
+    try { localStorage.setItem(LEVEL_KEY, next); } catch { /* private mode */ }
+  };
+
+  const openTopic = useCallback((topicId: string) => {
+    try { window.sessionStorage.setItem(GRAMMAR_TOPIC_ID_KEY, topicId); } catch { /* ignore */ }
+    setView('grammar-topic');
+  }, [setView]);
+
+  // ── An open task takes over the screen ────────────────────────────────────
+  if (open) {
+    const close = () => { setOpen(null); setResultsVersion((n) => n + 1); };
+
+    if (open.kind === 'cloze') {
+      const task = CLOZE_TASKS.find((c) => c.id === open.id);
+      if (task) {
+        return (
+          <ClozeTaskPage
+            task={task}
+            onBack={close}
+            onOpenTopic={openTopic}
+            onComplete={({ correct, total, weakPoints }) => saveResult({
+              taskId: task.id, correct, total, weakPoints,
+              completedAt: new Date().toISOString(),
+            })}
+          />
+        );
+      }
+    }
+    if (open.kind === 'reading') {
+      const task = READING_TASKS.find((r) => r.id === open.id);
+      if (task) {
+        return (
+          <ReadingTaskPage
+            task={task}
+            onBack={close}
+            onComplete={({ correct, total }) => saveResult({
+              taskId: task.id, correct, total, weakPoints: [],
+              completedAt: new Date().toISOString(),
+            })}
+          />
+        );
+      }
+    }
+    if (open.kind === 'production') {
+      const task = PRODUCTION_TASKS.find((p) => p.id === open.id);
+      if (task) return <ProductionTaskPage task={task} onBack={close} />;
+    }
+    // Unknown id — fall through to the hub rather than showing a blank screen.
+    // No state reset here: setting state during render is not allowed, and the
+    // stale id is harmless because the next tap replaces it.
+  }
+
+  const clozeHere = CLOZE_TASKS.filter((c) => c.level === level);
+  const readingHere = READING_TASKS.filter((r) => r.level === level && r.skill === 'lesen');
+  const listeningHere = READING_TASKS.filter((r) => r.level === level && r.skill === 'hoeren');
+  const writingHere = PRODUCTION_TASKS.filter((p) => p.level === level && p.skill === 'schreiben');
+  const speakingHere = PRODUCTION_TASKS.filter((p) => p.level === level && p.skill === 'sprechen');
+
+  const bySection: Record<TrainingSkill, { id: string; title: string; minutes: number; open: OpenTask }[]> = {
+    sprachbausteine: clozeHere.map((c) => ({ id: c.id, title: c.title, minutes: c.minutes, open: { kind: 'cloze', id: c.id } })),
+    lesen: readingHere.map((r) => ({ id: r.id, title: r.title, minutes: r.minutes, open: { kind: 'reading', id: r.id } })),
+    hoeren: listeningHere.map((r) => ({ id: r.id, title: r.title, minutes: r.minutes, open: { kind: 'reading', id: r.id } })),
+    schreiben: writingHere.map((p) => ({ id: p.id, title: p.title, minutes: p.minutes, open: { kind: 'production', id: p.id } })),
+    sprechen: speakingHere.map((p) => ({ id: p.id, title: p.title, minutes: p.minutes, open: { kind: 'production', id: p.id } })),
+  };
+
+  const total = Object.values(bySection).reduce((n, list) => n + list.length, 0);
+  const done = Object.values(bySection)
+    .flat()
+    .filter((task) => results[task.id]).length;
+
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 14, paddingBottom: 32 }}>
+      {/* ── Header ───────────────────────────────────────────────────────── */}
+      <div style={{ display: 'flex', alignItems: 'flex-start', gap: 10 }}>
+        <button
+          onClick={onBack}
+          aria-label={t('common.back')}
+          style={{
+            padding: 10, borderRadius: 12, cursor: 'pointer', display: 'flex', flexShrink: 0,
+            background: colors.surface.s2, border: `1px solid ${colors.line.soft}`,
+            color: colors.text.secondary,
+          }}
+        >
+          <ArrowLeft size={16} />
+        </button>
+        <div style={{ flex: 1, minWidth: 0 }}>
+          <h1 className="wrap-anywhere" style={{
+            fontFamily: fonts.display, fontSize: 26, fontWeight: 400, letterSpacing: '-0.025em',
+            color: colors.text.primary, margin: 0, lineHeight: 1.1,
+          }}>
+            Zertifikats<span style={{ fontStyle: 'italic', color: colors.brand.coral }}>training</span>
+          </h1>
+          <p className="wrap-anywhere" style={{
+            color: colors.text.secondary, fontSize: 13, lineHeight: 1.5, margin: '6px 0 0',
+          }}>
+            {t('training.hubIntro')}
+          </p>
+        </div>
+      </div>
+
+      {/* ── Level picker ─────────────────────────────────────────────────── */}
+      <div style={{ display: 'flex', gap: 6, overflowX: 'auto', paddingBottom: 2 }}>
+        {LEVELS.map((l) => (
+          <button
+            key={l}
+            onClick={() => pickLevel(l)}
+            style={{
+              padding: '8px 14px', borderRadius: 10, cursor: 'pointer', flexShrink: 0,
+              fontFamily: fonts.mono, fontSize: 12.5, fontWeight: 700, letterSpacing: '0.04em',
+              background: level === l ? colors.brand.coral : colors.surface.s2,
+              border: `1px solid ${level === l ? colors.brand.coral : colors.line.soft}`,
+              color: level === l ? '#fff' : colors.text.secondary,
+            }}
+          >
+            {l}
+          </button>
+        ))}
+      </div>
+
+      {/* ── Progress at this level ───────────────────────────────────────── */}
+      <div style={{
+        borderRadius: 14, padding: '12px 14px', background: colors.surface.s1,
+        border: `1px solid ${colors.line.soft}`, display: 'flex', alignItems: 'center', gap: 12,
+      }}>
+        <div style={{ flex: 1, minWidth: 0 }}>
+          <span style={{ display: 'block', color: colors.text.mid, fontSize: 13, fontWeight: 600 }}>
+            {t('training.levelProgress', { level, done, total })}
+          </span>
+          <div style={{
+            height: 5, borderRadius: 3, marginTop: 8, overflow: 'hidden',
+            background: colors.surface.s3,
+          }}>
+            <div style={{
+              width: total ? `${(done / total) * 100}%` : '0%', height: '100%',
+              background: colors.brand.coral, borderRadius: 3,
+              transition: 'width 400ms cubic-bezier(0.16,1,0.3,1)',
+            }} />
+          </div>
+        </div>
+      </div>
+
+      {/* ── What you keep getting wrong ──────────────────────────────────── */}
+      {weak.length > 0 && (
+        <div style={{
+          borderRadius: 16, padding: 14, background: colors.surface.s1,
+          border: `1px solid ${colors.brand.coral}44`, display: 'flex', flexDirection: 'column', gap: 9,
+        }}>
+          <span style={{
+            display: 'flex', alignItems: 'center', gap: 7,
+            fontFamily: fonts.mono, fontSize: 10, fontWeight: 600, letterSpacing: '0.1em',
+            textTransform: 'uppercase', color: colors.brand.coral,
+          }}>
+            <TrendingDown size={12} />{t('training.yourWeakPoints')}
+          </span>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+            {weak.map((w) => (
+              <span key={w.point} style={{
+                padding: '6px 10px', borderRadius: 9, fontSize: 12.5,
+                background: colors.surface.s2, border: `1px solid ${colors.line.soft}`,
+                color: colors.text.mid,
+              }}>
+                {w.point}
+                <span style={{ fontFamily: fonts.mono, fontSize: 10, color: colors.text.quaternary, marginLeft: 6 }}>
+                  ×{w.misses}
+                </span>
+              </span>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* ── Sections ─────────────────────────────────────────────────────── */}
+      {SECTIONS.map((section) => {
+        const tasks = bySection[section.id];
+        const Icon = section.icon;
+        return (
+          <div key={section.id} style={{
+            borderRadius: 16, padding: 14, background: colors.surface.s1,
+            border: `1px solid ${colors.line.soft}`, display: 'flex', flexDirection: 'column', gap: 9,
+          }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+              <span style={{
+                display: 'flex', padding: 8, borderRadius: 10, flexShrink: 0,
+                background: `${section.accent}1A`, color: section.accent,
+              }}>
+                <Icon size={15} />
+              </span>
+              <div style={{ flex: 1, minWidth: 0 }}>
+                <span style={{ display: 'block', color: colors.text.primary, fontSize: 14.5, fontWeight: 700 }}>
+                  {section.de}
+                </span>
+                <span style={{ display: 'block', color: colors.text.tertiary, fontSize: 12, marginTop: 1 }}>
+                  {t(`training.desc.${section.id}`)}
+                </span>
+              </div>
+            </div>
+
+            {tasks.length === 0 ? (
+              <span style={{ color: colors.text.quaternary, fontSize: 12.5, padding: '4px 2px' }}>
+                {t('training.noneAtLevel', { level })}
+              </span>
+            ) : tasks.map((task) => {
+              const result = results[task.id];
+              return (
+                <button
+                  key={task.id}
+                  onClick={() => setOpen(task.open)}
+                  style={{
+                    display: 'flex', alignItems: 'center', gap: 10, width: '100%',
+                    textAlign: 'left', padding: '11px 13px', borderRadius: 12, cursor: 'pointer',
+                    background: colors.surface.s2, border: `1px solid ${colors.line.soft}`,
+                  }}
+                >
+                  <span className="wrap-anywhere" style={{
+                    flex: 1, color: colors.text.primary, fontFamily: fonts.display, fontSize: 15,
+                  }}>
+                    {task.title}
+                  </span>
+                  {result ? (
+                    <span style={{
+                      display: 'inline-flex', alignItems: 'center', gap: 4, flexShrink: 0,
+                      fontFamily: fonts.mono, fontSize: 11, fontWeight: 700,
+                      color: result.correct === result.total ? colors.semantic.success : colors.text.tertiary,
+                    }}>
+                      <Check size={12} />{result.correct}/{result.total}
+                    </span>
+                  ) : (
+                    <span style={{
+                      flexShrink: 0, fontFamily: fonts.mono, fontSize: 11, color: colors.text.quaternary,
+                    }}>
+                      {task.minutes} min
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
