@@ -271,7 +271,7 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     file: "topic_restaurant_service.json",
     theme: "Restaurant — Booking to Bill",
     levels: ["A1","A2","B1","B2","C1"],
-    count: 201,
+    count: 269,
     load: () => import('./topic_restaurant_service.json'),
   },
   {
