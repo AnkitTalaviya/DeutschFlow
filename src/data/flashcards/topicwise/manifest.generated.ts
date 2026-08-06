@@ -233,6 +233,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_environment_society.json'),
   },
   {
+    file: "topic_finding_a_job.json",
+    theme: "Finding a Job — Ad to Contract",
+    levels: ["A1","A2","B1","B2","C1"],
+    count: 194,
+    load: () => import('./topic_finding_a_job.json'),
+  },
+  {
     file: "topic_food_drink.json",
     theme: "Food & Drink",
     levels: ["A2","B1"],

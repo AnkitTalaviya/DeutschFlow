@@ -1,0 +1,4645 @@
+{
+  "topicId": "finding-a-job",
+  "topicTitle": "Finding a Job — Ad to Contract",
+  "theme": "Finding a Job — Ad to Contract",
+  "level": "B1",
+  "category": "topics",
+  "icon": "💼",
+  "description": "The whole hunt, end to end and from both sides of the desk: searching, reading a job advert in its own compressed language, assembling the documents, writing the Anschreiben and the tabular Lebenslauf, the invitation, the interview as a real conversation — their questions, your answers, and the questions you ask back — describing yourself, negotiating salary, the offer or the rejection, the contract and the first day. Plus what an international applicant actually runs into: Anerkennung of a foreign qualification, Arbeitserlaubnis, and the coded language of the German Arbeitszeugnis. A2–C1, every card with the phrase in a real sentence.",
+  "usageNotes": [
+    "Eighteen blocks follow the hunt in order — Suche, Einfach fragen, Anzeige, Unterlagen, Anschreiben, Lebenslauf, Einladung, Online, Termin, Fragen, Antworten, Rückfragen, Eigenschaften, Gehalt, Entscheidung, Vertrag, Anerkennung, Kündigen.",
+    "Most of this deck is B1 and above, because written applications are. The „Einfach fragen\" block is the A1–A2 exception: ten sentences that are enough to ask in a shop, a workshop or a kitchen, which is where a great many first jobs actually come from.",
+    "Role tags: bewerber (what you say and write), arbeitgeber (what they say and write), beide. Learn the arbeitgeber cards too — an interview question you have never heard is far harder than one you have.",
+    "The Fragen block is the eleven questions that come up in almost every German interview. The Antworten block gives you a first sentence for each; the rest is your own material.",
+    "Job adverts have their own compressed grammar — „Ihre Aufgaben\", „Sie bringen mit\", „m/w/d\", „zum nächstmöglichen Termin\". The Anzeige block teaches it so the advert stops being a wall.",
+    "The German Lebenslauf is tabular, not prose, and the Anschreiben is one page. Both are stricter in form than a CV and cover letter in English.",
+    "Zeugnissprache is real and coded: „stets zu unserer vollsten Zufriedenheit\" is a top grade, „bemüht\" is a bad one. Two cards flag it — read any reference you are given with that in mind.",
+    "Verb cards show Präsens / Präteritum / Perfekt."
+  ],
+  "flashcards": [
+    {
+      "id": "job-001",
+      "german": "die Stellenanzeige",
+      "english": "the job advert",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTE-len-an-tsai-ge",
+      "examples": [
+        {
+          "german": "Ich habe Ihre Stellenanzeige online gelesen.",
+          "english": "I read your job advert online."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stellenanzeigen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "suche",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-002",
+      "german": "die Stellensuche",
+      "english": "the job search",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTE-len-zoo-khe",
+      "examples": [
+        {
+          "german": "Die Stellensuche dauert länger, als ich dachte.",
+          "english": "The job search is taking longer than I thought."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stellensuchen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "suche",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-003",
+      "german": "die Jobbörse",
+      "english": "the job board",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "DSHOP-ber-ze",
+      "examples": [
+        {
+          "german": "Ich schaue jeden Morgen in die Jobbörse.",
+          "english": "I check the job board every morning."
+        }
+      ],
+      "gender": "die",
+      "plural": "Jobbörsen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "suche",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-004",
+      "german": "sich bewerben um",
+      "english": "to apply for",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-VER-ben oom",
+      "examples": [
+        {
+          "german": "Ich bewerbe mich um die Stelle als Pflegefachkraft.",
+          "english": "I am applying for the post of qualified nurse."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "suche",
+        "bewerber",
+        "verb",
+        "reflexive",
+        "akkusativ"
+      ],
+      "forms": {
+        "present": "bewirbt sich",
+        "preterite": "bewarb sich",
+        "perfect": "hat sich beworben"
+      }
+    },
+    {
+      "id": "job-005",
+      "german": "sich bewerben bei",
+      "english": "to apply to (a company)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-VER-ben bai",
+      "examples": [
+        {
+          "german": "Ich habe mich bei drei Firmen beworben.",
+          "english": "I have applied to three companies."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "suche",
+        "bewerber",
+        "verb",
+        "reflexive",
+        "dativ"
+      ]
+    },
+    {
+      "id": "job-006",
+      "german": "die Initiativbewerbung",
+      "english": "the speculative application",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "i-ni-tsya-TEEF-be-ver-boong",
+      "examples": [
+        {
+          "german": "Ich schicke eine Initiativbewerbung, auch ohne Anzeige.",
+          "english": "I am sending a speculative application, even without an advert."
+        }
+      ],
+      "gender": "die",
+      "plural": "Initiativbewerbungen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "suche",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-007",
+      "german": "die Agentur für Arbeit",
+      "english": "the employment agency",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "a-gen-TOOR fuer AR-bait",
+      "examples": [
+        {
+          "german": "Die Agentur für Arbeit hat mir eine Stelle vorgeschlagen.",
+          "english": "The employment agency suggested a job to me."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "suche",
+        "bewerber",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-008",
+      "german": "der Arbeitsvermittler",
+      "english": "the job adviser",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-baits-fer-mit-ler",
+      "examples": [
+        {
+          "german": "Mein Arbeitsvermittler ruft mich morgen an.",
+          "english": "My job adviser is calling me tomorrow."
+        }
+      ],
+      "gender": "der",
+      "plural": "Arbeitsvermittler",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "suche",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-009",
+      "german": "über Kontakte",
+      "english": "through contacts",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "UE-ber kon-TAK-te",
+      "examples": [
+        {
+          "german": "Die meisten Stellen bekommt man über Kontakte.",
+          "english": "Most jobs are found through contacts."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "suche",
+        "bewerber",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-010",
+      "german": "die Empfehlung",
+      "english": "the referral, the recommendation",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "emp-FAY-loong",
+      "examples": [
+        {
+          "german": "Ich bewerbe mich auf Empfehlung einer Kollegin.",
+          "english": "I am applying on a colleague’s recommendation."
+        }
+      ],
+      "gender": "die",
+      "plural": "Empfehlungen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "suche",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-011",
+      "german": "befristet",
+      "english": "fixed-term",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-FRIS-tet",
+      "examples": [
+        {
+          "german": "Die Stelle ist zunächst auf ein Jahr befristet.",
+          "english": "The post is initially limited to one year."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "suche",
+        "bewerber",
+        "adjektiv",
+        "vertrag"
+      ]
+    },
+    {
+      "id": "job-012",
+      "german": "unbefristet",
+      "english": "permanent",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "OON-be-fris-tet",
+      "examples": [
+        {
+          "german": "Ich suche eine unbefristete Stelle.",
+          "english": "I am looking for a permanent position."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "suche",
+        "bewerber",
+        "adjektiv",
+        "vertrag"
+      ]
+    },
+    {
+      "id": "job-013",
+      "german": "der Werkstudent",
+      "english": "the working student",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VERK-shtoo-dent",
+      "examples": [
+        {
+          "german": "Neben dem Studium arbeite ich als Werkstudent.",
+          "english": "Alongside my studies I work as a working student."
+        }
+      ],
+      "gender": "der",
+      "plural": "Werkstudenten",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "suche",
+        "bewerber",
+        "noun",
+        "n-declension"
+      ]
+    },
+    {
+      "id": "job-014",
+      "german": "der Minijob",
+      "english": "the small part-time job",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MI-ni-dshop",
+      "examples": [
+        {
+          "german": "Ein Minijob ist bis 556 Euro steuerfrei.",
+          "english": "A mini-job is tax-free up to 556 euros."
+        }
+      ],
+      "gender": "der",
+      "plural": "Minijobs",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "suche",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-015",
+      "german": "der Quereinstieg",
+      "english": "the career change into a new field",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KVAYR-ain-shtiik",
+      "examples": [
+        {
+          "german": "Der Quereinstieg in die IT ist durchaus möglich.",
+          "english": "Changing careers into IT is entirely possible."
+        }
+      ],
+      "gender": "der",
+      "plural": "Quereinstiege",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "suche",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-016",
+      "german": "Ich suche Arbeit.",
+      "english": "I'm looking for work.",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh ZOO-khe AR-bait",
+      "examples": [
+        {
+          "german": "Guten Tag, ich suche Arbeit.",
+          "english": "Hello, I am looking for work."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einfach",
+        "bewerber",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-017",
+      "german": "Haben Sie eine Stelle frei?",
+      "english": "Do you have a vacancy?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHTE-le frai",
+      "examples": [
+        {
+          "german": "Entschuldigung, haben Sie eine Stelle frei?",
+          "english": "Excuse me, do you have a vacancy?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einfach",
+        "bewerber",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-018",
+      "german": "Ich suche einen Job als …",
+      "english": "I'm looking for a job as …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "dshop als",
+      "examples": [
+        {
+          "german": "Ich suche einen Job als Verkäuferin.",
+          "english": "I am looking for a job as a shop assistant."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einfach",
+        "bewerber",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-019",
+      "german": "Ich kann sofort anfangen.",
+      "english": "I can start straight away.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "zo-FORT AN-fang-en",
+      "examples": [
+        {
+          "german": "Ich kann sofort anfangen, auch morgen.",
+          "english": "I can start straight away, tomorrow even."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einfach",
+        "bewerber",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-020",
+      "german": "Ich habe schon gearbeitet als …",
+      "english": "I have worked as … before",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-AR-bai-tet",
+      "examples": [
+        {
+          "german": "Ich habe schon als Köchin gearbeitet.",
+          "english": "I have worked as a cook before."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einfach",
+        "bewerber",
+        "perfekt"
+      ]
+    },
+    {
+      "id": "job-021",
+      "german": "Ich lerne noch Deutsch.",
+      "english": "I'm still learning German.",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "LER-ne nokh",
+      "examples": [
+        {
+          "german": "Ich lerne noch Deutsch, aber ich verstehe viel.",
+          "english": "I am still learning German, but I understand a lot."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einfach",
+        "bewerber",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-022",
+      "german": "Wie viele Stunden sind das?",
+      "english": "How many hours is that?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHTOON-den",
+      "examples": [
+        {
+          "german": "Wie viele Stunden pro Woche sind das?",
+          "english": "How many hours per week is that?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einfach",
+        "bewerber",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-023",
+      "german": "Was verdient man da?",
+      "english": "What does that pay?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-DEENT man",
+      "examples": [
+        {
+          "german": "Und was verdient man da ungefähr?",
+          "english": "And roughly what does that pay?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einfach",
+        "bewerber",
+        "umgangssprache",
+        "gehalt"
+      ]
+    },
+    {
+      "id": "job-024",
+      "german": "Kann ich mich hier bewerben?",
+      "english": "Can I apply here?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-VER-ben",
+      "examples": [
+        {
+          "german": "Kann ich mich bei Ihnen direkt bewerben?",
+          "english": "Can I apply to you directly?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einfach",
+        "bewerber",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "job-025",
+      "german": "Wen kann ich ansprechen?",
+      "english": "Who should I speak to?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-shpre-khen",
+      "examples": [
+        {
+          "german": "Wen kann ich wegen der Stelle ansprechen?",
+          "english": "Who can I speak to about the job?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einfach",
+        "bewerber",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-026",
+      "german": "Wir suchen zum 1. März …",
+      "english": "We are looking, from 1 March, for …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "veer ZOO-khen",
+      "examples": [
+        {
+          "german": "Wir suchen zum 1. März eine Bürokauffrau.",
+          "english": "From 1 March we are looking for an office administrator."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anzeige",
+        "arbeitgeber",
+        "anzeigensprache"
+      ]
+    },
+    {
+      "id": "job-027",
+      "german": "m/w/d",
+      "english": "male/female/diverse",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "em vay day",
+      "examples": [
+        {
+          "german": "Gesucht wird ein Projektleiter (m/w/d).",
+          "english": "A project manager (m/f/d) is sought."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anzeige",
+        "arbeitgeber",
+        "anzeigensprache",
+        "abkuerzung"
+      ]
+    },
+    {
+      "id": "job-028",
+      "german": "Ihre Aufgaben",
+      "english": "your responsibilities",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "EE-re AUF-gah-ben",
+      "examples": [
+        {
+          "german": "Ihre Aufgaben: Kundenbetreuung und Terminplanung.",
+          "english": "Your responsibilities: customer care and scheduling."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anzeige",
+        "arbeitgeber",
+        "anzeigensprache"
+      ]
+    },
+    {
+      "id": "job-029",
+      "german": "Sie bringen mit",
+      "english": "what you bring",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "zee BRING-en mit",
+      "examples": [
+        {
+          "german": "Sie bringen mit: eine abgeschlossene Ausbildung.",
+          "english": "What you bring: a completed apprenticeship."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anzeige",
+        "arbeitgeber",
+        "anzeigensprache"
+      ]
+    },
+    {
+      "id": "job-030",
+      "german": "Wir bieten",
+      "english": "what we offer",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "veer BEE-ten",
+      "examples": [
+        {
+          "german": "Wir bieten: flexible Arbeitszeiten und 30 Urlaubstage.",
+          "english": "We offer flexible hours and 30 days of leave."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anzeige",
+        "arbeitgeber",
+        "anzeigensprache"
+      ]
+    },
+    {
+      "id": "job-031",
+      "german": "die Voraussetzung",
+      "english": "the requirement",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-aus-zet-soong",
+      "examples": [
+        {
+          "german": "Eine Voraussetzung ist Deutsch auf Niveau B2.",
+          "english": "One requirement is German at level B2."
+        }
+      ],
+      "gender": "die",
+      "plural": "Voraussetzungen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anzeige",
+        "arbeitgeber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-032",
+      "german": "das Anforderungsprofil",
+      "english": "the requirements profile",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-for-de-roongs-pro-feel",
+      "examples": [
+        {
+          "german": "Ich erfülle das Anforderungsprofil fast vollständig.",
+          "english": "I meet the requirements profile almost entirely."
+        }
+      ],
+      "gender": "das",
+      "plural": "Anforderungsprofile",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anzeige",
+        "arbeitgeber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-033",
+      "german": "Berufserfahrung erwünscht",
+      "english": "work experience desirable",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-ROOFS-er-fah-roong",
+      "examples": [
+        {
+          "german": "Berufserfahrung erwünscht, aber nicht Bedingung.",
+          "english": "Work experience desirable but not required."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anzeige",
+        "arbeitgeber",
+        "anzeigensprache"
+      ]
+    },
+    {
+      "id": "job-034",
+      "german": "Kenntnisse in …",
+      "english": "knowledge of …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "KENT-ni-se",
+      "examples": [
+        {
+          "german": "Gute Kenntnisse in Excel werden vorausgesetzt.",
+          "english": "Good knowledge of Excel is assumed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anzeige",
+        "arbeitgeber",
+        "anzeigensprache",
+        "dativ"
+      ]
+    },
+    {
+      "id": "job-035",
+      "german": "das Einstiegsgehalt",
+      "english": "the starting salary",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-shtiiks-ge-halt",
+      "examples": [
+        {
+          "german": "Das Einstiegsgehalt liegt bei 42.000 Euro.",
+          "english": "The starting salary is 42,000 euros."
+        }
+      ],
+      "gender": "das",
+      "plural": "Einstiegsgehälter",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anzeige",
+        "arbeitgeber",
+        "noun",
+        "gehalt"
+      ]
+    },
+    {
+      "id": "job-036",
+      "german": "die Bewerbungsfrist",
+      "english": "the application deadline",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-VER-boongs-frist",
+      "examples": [
+        {
+          "german": "Die Bewerbungsfrist endet am 30. April.",
+          "english": "The application deadline is 30 April."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bewerbungsfristen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anzeige",
+        "arbeitgeber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-037",
+      "german": "der Ansprechpartner",
+      "english": "the contact person",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-shprekh-part-ner",
+      "examples": [
+        {
+          "german": "Ihr Ansprechpartner ist Herr Doganay.",
+          "english": "Your contact person is Mr Doganay."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ansprechpartner",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anzeige",
+        "arbeitgeber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-038",
+      "german": "die Bewerbungsunterlagen",
+      "english": "the application documents",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-VER-boongs-oon-ter-lah-gen",
+      "examples": [
+        {
+          "german": "Meine Bewerbungsunterlagen sende ich Ihnen als PDF.",
+          "english": "I am sending you my application documents as a PDF."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bewerbungsunterlagen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "unterlagen",
+        "bewerber",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "job-039",
+      "german": "das Anschreiben",
+      "english": "the cover letter",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-shrai-ben",
+      "examples": [
+        {
+          "german": "Das Anschreiben sollte eine Seite nicht überschreiten.",
+          "english": "The cover letter should not exceed one page."
+        }
+      ],
+      "gender": "das",
+      "plural": "Anschreiben",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "unterlagen",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-040",
+      "german": "der Lebenslauf",
+      "english": "the CV",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-bens-lauf",
+      "examples": [
+        {
+          "german": "Im deutschen Lebenslauf steht alles tabellarisch.",
+          "english": "In a German CV everything is set out in a table."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lebensläufe",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "unterlagen",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-041",
+      "german": "tabellarisch",
+      "english": "in tabular form",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ta-be-LAH-rish",
+      "examples": [
+        {
+          "german": "Ein tabellarischer Lebenslauf ist in Deutschland Standard.",
+          "english": "A tabular CV is standard in Germany."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "unterlagen",
+        "bewerber",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "job-042",
+      "german": "das Zeugnis",
+      "english": "the certificate, the reference",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOYK-nis",
+      "examples": [
+        {
+          "german": "Bitte legen Sie Ihre Zeugnisse bei.",
+          "english": "Please enclose your certificates."
+        }
+      ],
+      "gender": "das",
+      "plural": "Zeugnisse",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "unterlagen",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-043",
+      "german": "das Arbeitszeugnis",
+      "english": "the employer’s reference",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-baits-tsoyk-nis",
+      "examples": [
+        {
+          "german": "Mein Arbeitszeugnis ist sehr wohlwollend formuliert.",
+          "english": "My reference is worded very favourably."
+        }
+      ],
+      "gender": "das",
+      "plural": "Arbeitszeugnisse",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "unterlagen",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-044",
+      "german": "das Motivationsschreiben",
+      "english": "the letter of motivation",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "mo-ti-va-TSYOHNS-shrai-ben",
+      "examples": [
+        {
+          "german": "Für das Stipendium braucht man ein Motivationsschreiben.",
+          "english": "A letter of motivation is needed for the scholarship."
+        }
+      ],
+      "gender": "das",
+      "plural": "Motivationsschreiben",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "unterlagen",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-045",
+      "german": "die Anlage",
+      "english": "the enclosure, the attachment",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-lah-ge",
+      "examples": [
+        {
+          "german": "Anlagen: Lebenslauf, Zeugnisse, Zertifikate.",
+          "english": "Enclosures: CV, certificates, qualifications."
+        }
+      ],
+      "gender": "die",
+      "plural": "Anlagen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "unterlagen",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-046",
+      "german": "beglaubigt",
+      "english": "certified (officially)",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-GLAU-bikt",
+      "examples": [
+        {
+          "german": "Wir benötigen eine beglaubigte Kopie des Abschlusses.",
+          "english": "We require a certified copy of the degree."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "unterlagen",
+        "bewerber",
+        "adjektiv",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-047",
+      "german": "vollständig",
+      "english": "complete",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "FOL-shten-dikh",
+      "examples": [
+        {
+          "german": "Bitte senden Sie vollständige Unterlagen.",
+          "english": "Please send complete documents."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "unterlagen",
+        "bewerber",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "job-048",
+      "german": "Sehr geehrte Frau …,",
+      "english": "Dear Ms …,",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "zayr ge-AYR-te",
+      "examples": [
+        {
+          "german": "Sehr geehrte Frau Bauer, mit großem Interesse …",
+          "english": "Dear Ms Bauer, with great interest …"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anschreiben",
+        "bewerber",
+        "formell",
+        "anrede"
+      ]
+    },
+    {
+      "id": "job-049",
+      "german": "Sehr geehrte Damen und Herren,",
+      "english": "Dear Sir or Madam,",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "DAH-men oont HE-ren",
+      "examples": [
+        {
+          "german": "Sehr geehrte Damen und Herren, hiermit bewerbe ich mich …",
+          "english": "Dear Sir or Madam, I hereby apply …"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anschreiben",
+        "bewerber",
+        "formell",
+        "anrede"
+      ]
+    },
+    {
+      "id": "job-050",
+      "german": "mit großem Interesse",
+      "english": "with great interest",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "mit GROH-sem in-te-RE-se",
+      "examples": [
+        {
+          "german": "Mit großem Interesse habe ich Ihre Anzeige gelesen.",
+          "english": "I read your advert with great interest."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anschreiben",
+        "bewerber",
+        "formell",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-051",
+      "german": "hiermit bewerbe ich mich",
+      "english": "I hereby apply",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "HEER-mit",
+      "examples": [
+        {
+          "german": "Hiermit bewerbe ich mich um die ausgeschriebene Stelle.",
+          "english": "I hereby apply for the advertised position."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anschreiben",
+        "bewerber",
+        "formell",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-052",
+      "german": "Zurzeit arbeite ich als …",
+      "english": "At present I work as …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoor-TSAIT",
+      "examples": [
+        {
+          "german": "Zurzeit arbeite ich als Erzieherin in einer Kita.",
+          "english": "At present I work as a nursery teacher."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anschreiben",
+        "bewerber",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-053",
+      "german": "Meine Stärken liegen in …",
+      "english": "My strengths lie in …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHTER-ken LEE-gen",
+      "examples": [
+        {
+          "german": "Meine Stärken liegen in der Organisation und im Kundenkontakt.",
+          "english": "My strengths lie in organisation and customer contact."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anschreiben",
+        "bewerber",
+        "formell",
+        "dativ"
+      ]
+    },
+    {
+      "id": "job-054",
+      "german": "Besonders reizt mich …",
+      "english": "What particularly appeals to me is …",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "RAITST mikh",
+      "examples": [
+        {
+          "german": "Besonders reizt mich die internationale Ausrichtung Ihres Hauses.",
+          "english": "The international focus of your company particularly appeals to me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anschreiben",
+        "bewerber",
+        "formell",
+        "akkusativ"
+      ]
+    },
+    {
+      "id": "job-055",
+      "german": "Ich bringe … mit.",
+      "english": "I bring … with me.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "BRING-e mit",
+      "examples": [
+        {
+          "german": "Ich bringe fünf Jahre Berufserfahrung mit.",
+          "english": "I bring five years of professional experience."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anschreiben",
+        "bewerber",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "job-056",
+      "german": "Gerne stelle ich mich vor.",
+      "english": "I would be glad to introduce myself.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHTE-le mikh for",
+      "examples": [
+        {
+          "german": "Gerne stelle ich mich Ihnen persönlich vor.",
+          "english": "I would be glad to introduce myself to you in person."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anschreiben",
+        "bewerber",
+        "verb",
+        "separable",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "job-057",
+      "german": "Über eine Einladung freue ich mich.",
+      "english": "I would welcome an invitation.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ain-LAH-doong",
+      "examples": [
+        {
+          "german": "Über eine Einladung zum Gespräch würde ich mich sehr freuen.",
+          "english": "I would be delighted to receive an invitation to an interview."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anschreiben",
+        "bewerber",
+        "formell",
+        "konjunktiv"
+      ]
+    },
+    {
+      "id": "job-058",
+      "german": "Mit freundlichen Grüßen",
+      "english": "Yours sincerely",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FROYNT-likh-en GRUE-sen",
+      "examples": [
+        {
+          "german": "Mit freundlichen Grüßen, Amara Okonkwo",
+          "english": "Yours sincerely, Amara Okonkwo"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anschreiben",
+        "bewerber",
+        "formell",
+        "grussformel"
+      ]
+    },
+    {
+      "id": "job-059",
+      "german": "zum nächstmöglichen Termin",
+      "english": "at the earliest possible date",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "NAYKST-merk-likh-en",
+      "examples": [
+        {
+          "german": "Ich kann zum nächstmöglichen Termin anfangen.",
+          "english": "I can start at the earliest possible date."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anschreiben",
+        "bewerber",
+        "formell",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-060",
+      "german": "persönliche Daten",
+      "english": "personal details",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "per-ZERN-likh-e DAH-ten",
+      "examples": [
+        {
+          "german": "Unter „Persönliche Daten\" stehen Name und Geburtsdatum.",
+          "english": "Name and date of birth go under \"personal details\"."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "lebenslauf",
+        "bewerber",
+        "lebenslauf"
+      ]
+    },
+    {
+      "id": "job-061",
+      "german": "die Berufserfahrung",
+      "english": "the work experience",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-ROOFS-er-fah-roong",
+      "examples": [
+        {
+          "german": "Meine Berufserfahrung umfasst sechs Jahre.",
+          "english": "My work experience covers six years."
+        }
+      ],
+      "gender": "die",
+      "plural": "Berufserfahrungen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "lebenslauf",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-062",
+      "german": "der Werdegang",
+      "english": "the career path",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "VAYR-de-gang",
+      "examples": [
+        {
+          "german": "Mein beruflicher Werdegang ist nicht ganz geradlinig.",
+          "english": "My career path is not entirely straight."
+        }
+      ],
+      "gender": "der",
+      "plural": "Werdegänge",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "lebenslauf",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-063",
+      "german": "von … bis …",
+      "english": "from … to …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fon … bis",
+      "examples": [
+        {
+          "german": "Von 2019 bis 2023 war ich bei Siemens.",
+          "english": "From 2019 to 2023 I was at Siemens."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "lebenslauf",
+        "bewerber",
+        "lebenslauf"
+      ]
+    },
+    {
+      "id": "job-064",
+      "german": "seit … tätig als",
+      "english": "working as … since",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "zait … TAY-tikh",
+      "examples": [
+        {
+          "german": "Seit 2023 tätig als Teamleiterin.",
+          "english": "Working as team leader since 2023."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "lebenslauf",
+        "bewerber",
+        "lebenslauf"
+      ]
+    },
+    {
+      "id": "job-065",
+      "german": "zuständig für",
+      "english": "responsible for",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSOO-shten-dikh fuer",
+      "examples": [
+        {
+          "german": "Zuständig für die Betreuung von 40 Kunden.",
+          "english": "Responsible for looking after 40 clients."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "lebenslauf",
+        "bewerber",
+        "lebenslauf",
+        "akkusativ"
+      ]
+    },
+    {
+      "id": "job-066",
+      "german": "die Sprachkenntnisse",
+      "english": "the language skills",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPRAHKH-kent-ni-se",
+      "examples": [
+        {
+          "german": "Meine Sprachkenntnisse: Hindi, Englisch, Deutsch.",
+          "english": "My language skills: Hindi, English, German."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sprachkenntnisse",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "lebenslauf",
+        "bewerber",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "job-067",
+      "german": "die Muttersprache",
+      "english": "the native language",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MOO-ter-shprah-khe",
+      "examples": [
+        {
+          "german": "Tamilisch ist meine Muttersprache.",
+          "english": "Tamil is my native language."
+        }
+      ],
+      "gender": "die",
+      "plural": "Muttersprachen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "lebenslauf",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-068",
+      "german": "verhandlungssicher",
+      "english": "business fluent",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-HAND-loongs-zi-kher",
+      "examples": [
+        {
+          "german": "Englisch verhandlungssicher, Deutsch fließend.",
+          "english": "English business fluent, German fluent."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "lebenslauf",
+        "bewerber",
+        "adjektiv",
+        "lebenslauf"
+      ]
+    },
+    {
+      "id": "job-069",
+      "german": "fließend",
+      "english": "fluent",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "FLEE-sent",
+      "examples": [
+        {
+          "german": "Ich spreche fließend Deutsch.",
+          "english": "I speak fluent German."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "lebenslauf",
+        "bewerber",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "job-070",
+      "german": "Grundkenntnisse",
+      "english": "basic knowledge",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "GROONT-kent-ni-se",
+      "examples": [
+        {
+          "german": "Französisch: Grundkenntnisse.",
+          "english": "French: basic knowledge."
+        }
+      ],
+      "gender": "die",
+      "plural": "Grundkenntnisse",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "lebenslauf",
+        "bewerber",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "job-071",
+      "german": "der Führerschein",
+      "english": "the driving licence",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FUE-rer-shain",
+      "examples": [
+        {
+          "german": "Führerschein Klasse B vorhanden.",
+          "english": "Category B driving licence held."
+        }
+      ],
+      "gender": "der",
+      "plural": "Führerscheine",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "lebenslauf",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-072",
+      "german": "die Weiterbildung",
+      "english": "the further training",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VAI-ter-bil-doong",
+      "examples": [
+        {
+          "german": "Ich habe eine Weiterbildung im Projektmanagement gemacht.",
+          "english": "I did further training in project management."
+        }
+      ],
+      "gender": "die",
+      "plural": "Weiterbildungen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "lebenslauf",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-073",
+      "german": "die Eingangsbestätigung",
+      "english": "the acknowledgement of receipt",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-gangs-be-shtay-ti-goong",
+      "examples": [
+        {
+          "german": "Sie erhalten in Kürze eine Eingangsbestätigung.",
+          "english": "You will shortly receive an acknowledgement of receipt."
+        }
+      ],
+      "gender": "die",
+      "plural": "Eingangsbestätigungen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einladung",
+        "arbeitgeber",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-074",
+      "german": "Wir laden Sie gerne ein.",
+      "english": "We would be glad to invite you.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "LAH-den zee gern ain",
+      "examples": [
+        {
+          "german": "Wir laden Sie gerne zu einem Gespräch ein.",
+          "english": "We would be glad to invite you to an interview."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einladung",
+        "arbeitgeber",
+        "verb",
+        "separable",
+        "formell"
+      ]
+    },
+    {
+      "id": "job-075",
+      "german": "das Vorstellungsgespräch",
+      "english": "the job interview",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-shte-loongs-ge-shprekh",
+      "examples": [
+        {
+          "german": "Das Vorstellungsgespräch findet am Dienstag statt.",
+          "english": "The interview takes place on Tuesday."
+        }
+      ],
+      "gender": "das",
+      "plural": "Vorstellungsgespräche",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einladung",
+        "arbeitgeber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-076",
+      "german": "Passt Ihnen Dienstag?",
+      "english": "Does Tuesday suit you?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "past EE-nen",
+      "examples": [
+        {
+          "german": "Passt Ihnen Dienstag um 10 Uhr?",
+          "english": "Does Tuesday at 10 suit you?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einladung",
+        "arbeitgeber",
+        "dativ",
+        "termin"
+      ]
+    },
+    {
+      "id": "job-077",
+      "german": "der Terminvorschlag",
+      "english": "the proposed appointment",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ter-MEEN-for-shlahk",
+      "examples": [
+        {
+          "german": "Hier drei Terminvorschläge zur Auswahl.",
+          "english": "Here are three proposed times to choose from."
+        }
+      ],
+      "gender": "der",
+      "plural": "Terminvorschläge",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einladung",
+        "arbeitgeber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-078",
+      "german": "zusagen",
+      "english": "to accept, to confirm",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "TSOO-zah-gen",
+      "examples": [
+        {
+          "german": "Ich sage den Termin gern zu.",
+          "english": "I am glad to confirm the appointment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einladung",
+        "arbeitgeber",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "sagt zu",
+        "preterite": "sagte zu",
+        "perfect": "hat zugesagt"
+      }
+    },
+    {
+      "id": "job-079",
+      "german": "absagen",
+      "english": "to decline, to cancel",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-zah-gen",
+      "examples": [
+        {
+          "german": "Leider muss ich den Termin absagen.",
+          "english": "Unfortunately I have to cancel the appointment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einladung",
+        "arbeitgeber",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "sagt ab",
+        "preterite": "sagte ab",
+        "perfect": "hat abgesagt"
+      }
+    },
+    {
+      "id": "job-080",
+      "german": "das Telefoninterview",
+      "english": "the phone interview",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "te-le-FOHN-in-ter-vyoo",
+      "examples": [
+        {
+          "german": "Zuerst gibt es ein kurzes Telefoninterview.",
+          "english": "First there is a short phone interview."
+        }
+      ],
+      "gender": "das",
+      "plural": "Telefoninterviews",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einladung",
+        "arbeitgeber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-081",
+      "german": "das Bewerbungsverfahren",
+      "english": "the application process",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-VER-boongs-fer-fah-ren",
+      "examples": [
+        {
+          "german": "Das Bewerbungsverfahren dauert etwa vier Wochen.",
+          "english": "The application process takes about four weeks."
+        }
+      ],
+      "gender": "das",
+      "plural": "Bewerbungsverfahren",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "einladung",
+        "arbeitgeber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-082",
+      "german": "das Bewerberportal",
+      "english": "the applicant portal",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-VER-ber-por-tahl",
+      "examples": [
+        {
+          "german": "Die Bewerbung läuft nur über das Bewerberportal.",
+          "english": "The application goes through the applicant portal only."
+        }
+      ],
+      "gender": "das",
+      "plural": "Bewerberportale",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "online",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-083",
+      "german": "hochladen",
+      "english": "to upload",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "HOHKH-lah-den",
+      "examples": [
+        {
+          "german": "Bitte laden Sie Ihre Zeugnisse hoch.",
+          "english": "Please upload your certificates."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "online",
+        "bewerber",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "lädt hoch",
+        "preterite": "lud hoch",
+        "perfect": "hat hochgeladen"
+      }
+    },
+    {
+      "id": "job-084",
+      "german": "der Anhang",
+      "english": "the attachment",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-hang",
+      "examples": [
+        {
+          "german": "Im Anhang finden Sie meinen Lebenslauf.",
+          "english": "Please find my CV attached."
+        }
+      ],
+      "gender": "der",
+      "plural": "Anhänge",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "online",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-085",
+      "german": "Anbei sende ich Ihnen …",
+      "english": "Please find enclosed …",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "an-BAI",
+      "examples": [
+        {
+          "german": "Anbei sende ich Ihnen meine vollständigen Unterlagen.",
+          "english": "Please find enclosed my complete documents."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "online",
+        "bewerber",
+        "formell"
+      ]
+    },
+    {
+      "id": "job-086",
+      "german": "der Betreff",
+      "english": "the subject line",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-TREF",
+      "examples": [
+        {
+          "german": "Im Betreff steht die Kennziffer der Stelle.",
+          "english": "The job reference number goes in the subject line."
+        }
+      ],
+      "gender": "der",
+      "plural": "Betreffe",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "online",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-087",
+      "german": "die Kennziffer",
+      "english": "the reference number",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KEN-tsi-fer",
+      "examples": [
+        {
+          "german": "Bitte geben Sie die Kennziffer 4711 an.",
+          "english": "Please quote reference number 4711."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kennziffern",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "online",
+        "bewerber",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-088",
+      "german": "absenden",
+      "english": "to send off, to submit",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-zen-den",
+      "examples": [
+        {
+          "german": "Ich habe die Bewerbung gerade abgesendet.",
+          "english": "I have just submitted the application."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "online",
+        "bewerber",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "sendet ab",
+        "preterite": "sendete ab",
+        "perfect": "hat abgesendet"
+      }
+    },
+    {
+      "id": "job-089",
+      "german": "das Bewerbungsfoto",
+      "english": "the application photo",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-VER-boongs-foh-to",
+      "examples": [
+        {
+          "german": "Ein Bewerbungsfoto ist üblich, aber nicht Pflicht.",
+          "english": "An application photo is customary but not compulsory."
+        }
+      ],
+      "gender": "das",
+      "plural": "Bewerbungsfotos",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "online",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-090",
+      "german": "Ich bin für 10 Uhr angemeldet.",
+      "english": "I have an appointment at 10.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-ge-mel-det",
+      "examples": [
+        {
+          "german": "Guten Tag, ich bin für 10 Uhr angemeldet.",
+          "english": "Hello, I have an appointment at ten."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "termin",
+        "bewerber",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-091",
+      "german": "Ich habe einen Termin bei …",
+      "english": "I have an appointment with …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ter-MEEN bai",
+      "examples": [
+        {
+          "german": "Ich habe einen Termin bei Frau Lang.",
+          "english": "I have an appointment with Ms Lang."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "termin",
+        "bewerber",
+        "dativ"
+      ]
+    },
+    {
+      "id": "job-092",
+      "german": "der Empfang",
+      "english": "the reception",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "emp-FANG",
+      "examples": [
+        {
+          "german": "Bitte melden Sie sich am Empfang.",
+          "english": "Please report to reception."
+        }
+      ],
+      "gender": "der",
+      "plural": "Empfänge",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "termin",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-093",
+      "german": "sich melden",
+      "english": "to report, to check in",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "MEL-den",
+      "examples": [
+        {
+          "german": "Melden Sie sich bitte im dritten Stock.",
+          "english": "Please check in on the third floor."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "termin",
+        "bewerber",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "meldet sich",
+        "preterite": "meldete sich",
+        "perfect": "hat sich gemeldet"
+      }
+    },
+    {
+      "id": "job-094",
+      "german": "Freut mich, Sie kennenzulernen.",
+      "english": "Pleased to meet you.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "KE-nen-tsoo-ler-nen",
+      "examples": [
+        {
+          "german": "Guten Tag, freut mich, Sie kennenzulernen.",
+          "english": "Hello, pleased to meet you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "termin",
+        "bewerber",
+        "redemittel",
+        "hoeflich"
+      ]
+    },
+    {
+      "id": "job-095",
+      "german": "Danke, dass Sie sich Zeit nehmen.",
+      "english": "Thank you for making time.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsait NAY-men",
+      "examples": [
+        {
+          "german": "Vielen Dank, dass Sie sich heute Zeit nehmen.",
+          "english": "Thank you very much for making time today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "termin",
+        "bewerber",
+        "hoeflich",
+        "nebensatz"
+      ]
+    },
+    {
+      "id": "job-096",
+      "german": "Ich habe mich sehr gefreut.",
+      "english": "I was very pleased.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-FROYT",
+      "examples": [
+        {
+          "german": "Über die Einladung habe ich mich sehr gefreut.",
+          "english": "I was very pleased to get the invitation."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "termin",
+        "bewerber",
+        "perfekt",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "job-097",
+      "german": "nachfassen",
+      "english": "to follow up",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "NAHKH-fa-sen",
+      "examples": [
+        {
+          "german": "Nach zwei Wochen darf man ruhig nachfassen.",
+          "english": "After two weeks it is fine to follow up."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "termin",
+        "bewerber",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "fasst nach",
+        "preterite": "fasste nach",
+        "perfect": "hat nachgefasst"
+      }
+    },
+    {
+      "id": "job-098",
+      "german": "Ich wollte nach dem Stand fragen.",
+      "english": "I wanted to ask how things stand.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "nahkh daym SHTANT",
+      "examples": [
+        {
+          "german": "Ich wollte kurz nach dem Stand meiner Bewerbung fragen.",
+          "english": "I wanted to ask briefly how my application stands."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "termin",
+        "bewerber",
+        "hoeflich",
+        "dativ"
+      ]
+    },
+    {
+      "id": "job-099",
+      "german": "Ich bleibe gern in Kontakt.",
+      "english": "I would be glad to stay in touch.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "in KON-takt",
+      "examples": [
+        {
+          "german": "Ich bleibe gern mit Ihnen in Kontakt.",
+          "english": "I would be glad to stay in touch with you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "termin",
+        "bewerber",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-100",
+      "german": "Erzählen Sie etwas über sich.",
+      "english": "Tell us something about yourself.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "er-TSAY-len zee",
+      "examples": [
+        {
+          "german": "Erzählen Sie uns doch kurz etwas über sich.",
+          "english": "Do tell us briefly about yourself."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "fragen",
+        "arbeitgeber",
+        "imperativ",
+        "interviewfrage"
+      ]
+    },
+    {
+      "id": "job-101",
+      "german": "Warum bewerben Sie sich bei uns?",
+      "english": "Why are you applying to us?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "va-ROOM",
+      "examples": [
+        {
+          "german": "Und warum bewerben Sie sich gerade bei uns?",
+          "english": "And why are you applying to us in particular?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "fragen",
+        "arbeitgeber",
+        "interviewfrage"
+      ]
+    },
+    {
+      "id": "job-102",
+      "german": "Was sind Ihre Stärken?",
+      "english": "What are your strengths?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHTER-ken",
+      "examples": [
+        {
+          "german": "Was würden Sie als Ihre größten Stärken bezeichnen?",
+          "english": "What would you describe as your greatest strengths?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "fragen",
+        "arbeitgeber",
+        "interviewfrage"
+      ]
+    },
+    {
+      "id": "job-103",
+      "german": "Was sind Ihre Schwächen?",
+      "english": "What are your weaknesses?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHVE-khen",
+      "examples": [
+        {
+          "german": "Und wo sehen Sie Ihre Schwächen?",
+          "english": "And where do you see your weaknesses?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "fragen",
+        "arbeitgeber",
+        "interviewfrage"
+      ]
+    },
+    {
+      "id": "job-104",
+      "german": "Wo sehen Sie sich in fünf Jahren?",
+      "english": "Where do you see yourself in five years?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ZAY-en zee zikh",
+      "examples": [
+        {
+          "german": "Wo sehen Sie sich beruflich in fünf Jahren?",
+          "english": "Where do you see yourself professionally in five years?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "fragen",
+        "arbeitgeber",
+        "interviewfrage",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "job-105",
+      "german": "Warum möchten Sie wechseln?",
+      "english": "Why do you want to move on?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "VEK-seln",
+      "examples": [
+        {
+          "german": "Warum möchten Sie Ihren jetzigen Arbeitgeber wechseln?",
+          "english": "Why do you want to change your current employer?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "fragen",
+        "arbeitgeber",
+        "interviewfrage"
+      ]
+    },
+    {
+      "id": "job-106",
+      "german": "Wie sind Sie auf uns gestoßen?",
+      "english": "How did you come across us?",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-SHTOH-sen",
+      "examples": [
+        {
+          "german": "Wie sind Sie eigentlich auf uns gestoßen?",
+          "english": "How did you come across us, actually?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "fragen",
+        "arbeitgeber",
+        "interviewfrage",
+        "idiom"
+      ]
+    },
+    {
+      "id": "job-107",
+      "german": "Sind Sie belastbar?",
+      "english": "Can you handle pressure?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-LAST-bahr",
+      "examples": [
+        {
+          "german": "Die Stelle ist fordernd — sind Sie belastbar?",
+          "english": "The job is demanding — can you handle pressure?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "fragen",
+        "arbeitgeber",
+        "interviewfrage"
+      ]
+    },
+    {
+      "id": "job-108",
+      "german": "Wann könnten Sie anfangen?",
+      "english": "When could you start?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-fang-en",
+      "examples": [
+        {
+          "german": "Und wann könnten Sie frühestens anfangen?",
+          "english": "And when could you start at the earliest?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "fragen",
+        "arbeitgeber",
+        "interviewfrage",
+        "konjunktiv"
+      ]
+    },
+    {
+      "id": "job-109",
+      "german": "Haben Sie noch Fragen an uns?",
+      "english": "Do you have any questions for us?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "FRAH-gen an oons",
+      "examples": [
+        {
+          "german": "Haben Sie zum Schluss noch Fragen an uns?",
+          "english": "Finally, do you have any questions for us?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "fragen",
+        "arbeitgeber",
+        "interviewfrage"
+      ]
+    },
+    {
+      "id": "job-110",
+      "german": "Was sind Ihre Gehaltsvorstellungen?",
+      "english": "What are your salary expectations?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-HALTS-for-shte-loong-en",
+      "examples": [
+        {
+          "german": "Was sind denn Ihre Gehaltsvorstellungen?",
+          "english": "So what are your salary expectations?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "fragen",
+        "arbeitgeber",
+        "interviewfrage",
+        "gehalt"
+      ]
+    },
+    {
+      "id": "job-111",
+      "german": "Ich habe … Jahre Erfahrung in …",
+      "english": "I have … years of experience in …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "er-FAH-roong",
+      "examples": [
+        {
+          "german": "Ich habe vier Jahre Erfahrung in der Logistik.",
+          "english": "I have four years of experience in logistics."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "antworten",
+        "bewerber",
+        "redemittel",
+        "dativ"
+      ]
+    },
+    {
+      "id": "job-112",
+      "german": "In meiner letzten Stelle …",
+      "english": "In my last position …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "LETS-ten SHTE-le",
+      "examples": [
+        {
+          "german": "In meiner letzten Stelle war ich für das Lager zuständig.",
+          "english": "In my last position I was responsible for the warehouse."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "antworten",
+        "bewerber",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-113",
+      "german": "Was mich an der Stelle reizt",
+      "english": "what appeals to me about the job",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "RAITST",
+      "examples": [
+        {
+          "german": "Was mich an der Stelle reizt, ist die Verantwortung.",
+          "english": "What appeals to me about the job is the responsibility."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "antworten",
+        "bewerber",
+        "redemittel",
+        "nebensatz"
+      ]
+    },
+    {
+      "id": "job-114",
+      "german": "Ich arbeite gern im Team.",
+      "english": "I like working in a team.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "im TEEM",
+      "examples": [
+        {
+          "german": "Ich arbeite gern im Team, aber auch selbstständig.",
+          "english": "I like working in a team, but also independently."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "antworten",
+        "bewerber",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-115",
+      "german": "Ich möchte mich weiterentwickeln.",
+      "english": "I want to develop further.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "VAI-ter-ent-vi-keln",
+      "examples": [
+        {
+          "german": "Ich möchte mich fachlich weiterentwickeln.",
+          "english": "I want to develop further professionally."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "antworten",
+        "bewerber",
+        "verb",
+        "separable",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "job-116",
+      "german": "Daran arbeite ich gerade.",
+      "english": "That's something I'm working on.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "da-RAN",
+      "examples": [
+        {
+          "german": "Ich bin manchmal zu genau — daran arbeite ich gerade.",
+          "english": "I am sometimes too meticulous — that is something I am working on."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "antworten",
+        "bewerber",
+        "redemittel",
+        "schwaeche"
+      ]
+    },
+    {
+      "id": "job-117",
+      "german": "Ich habe mich bewusst … entschieden.",
+      "english": "I deliberately decided …",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-VOOST",
+      "examples": [
+        {
+          "german": "Ich habe mich bewusst für Ihr Unternehmen entschieden.",
+          "english": "I deliberately decided in favour of your company."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "antworten",
+        "bewerber",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "job-118",
+      "german": "Das kann ich an einem Beispiel zeigen.",
+      "english": "I can show that with an example.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "BAI-shpeel",
+      "examples": [
+        {
+          "german": "Das kann ich Ihnen an einem Beispiel zeigen.",
+          "english": "I can show you that with an example."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "antworten",
+        "bewerber",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-119",
+      "german": "Darauf war ich vorbereitet.",
+      "english": "I was prepared for that.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FOR-be-rai-tet",
+      "examples": [
+        {
+          "german": "Auf diese Frage war ich vorbereitet.",
+          "english": "I was prepared for that question."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "antworten",
+        "bewerber",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-120",
+      "german": "Dürfte ich kurz überlegen?",
+      "english": "Might I think for a moment?",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ue-ber-LAY-gen",
+      "examples": [
+        {
+          "german": "Dürfte ich darüber kurz nachdenken?",
+          "english": "Might I think about that for a moment?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "antworten",
+        "bewerber",
+        "hoeflich",
+        "konjunktiv"
+      ]
+    },
+    {
+      "id": "job-121",
+      "german": "Ich bin sofort verfügbar.",
+      "english": "I am available immediately.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-FUEK-bahr",
+      "examples": [
+        {
+          "german": "Ich bin ab sofort verfügbar.",
+          "english": "I am available with immediate effect."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "antworten",
+        "bewerber",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-122",
+      "german": "Ich habe eine Kündigungsfrist.",
+      "english": "I have a notice period.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "KUEN-di-goongs-frist",
+      "examples": [
+        {
+          "german": "Ich habe eine Kündigungsfrist von drei Monaten.",
+          "english": "I have a notice period of three months."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "antworten",
+        "bewerber",
+        "vertrag"
+      ]
+    },
+    {
+      "id": "job-123",
+      "german": "Wie sieht ein typischer Tag aus?",
+      "english": "What does a typical day look like?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "TUE-pi-sher",
+      "examples": [
+        {
+          "german": "Wie sieht ein typischer Arbeitstag bei Ihnen aus?",
+          "english": "What does a typical working day here look like?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "rueckfragen",
+        "bewerber",
+        "verb",
+        "separable",
+        "rueckfrage"
+      ]
+    },
+    {
+      "id": "job-124",
+      "german": "Wie ist das Team aufgestellt?",
+      "english": "How is the team set up?",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUF-ge-shtelt",
+      "examples": [
+        {
+          "german": "Wie ist das Team denn aufgestellt?",
+          "english": "How is the team set up, then?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "rueckfragen",
+        "bewerber",
+        "rueckfrage"
+      ]
+    },
+    {
+      "id": "job-125",
+      "german": "Gibt es die Möglichkeit auf Homeoffice?",
+      "english": "Is working from home possible?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "MERK-likh-kait",
+      "examples": [
+        {
+          "german": "Gibt es bei Ihnen die Möglichkeit auf Homeoffice?",
+          "english": "Is there a possibility of working from home here?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "rueckfragen",
+        "bewerber",
+        "rueckfrage"
+      ]
+    },
+    {
+      "id": "job-126",
+      "german": "Wie geht es jetzt weiter?",
+      "english": "What are the next steps?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "VAI-ter",
+      "examples": [
+        {
+          "german": "Wie geht es im Verfahren jetzt weiter?",
+          "english": "What are the next steps in the process?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "rueckfragen",
+        "bewerber",
+        "rueckfrage",
+        "separable"
+      ]
+    },
+    {
+      "id": "job-127",
+      "german": "Wann kann ich mit Rückmeldung rechnen?",
+      "english": "When can I expect to hear back?",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "RUEK-mel-doong",
+      "examples": [
+        {
+          "german": "Wann kann ich mit einer Rückmeldung rechnen?",
+          "english": "When can I expect to hear back?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "rueckfragen",
+        "bewerber",
+        "rueckfrage",
+        "verb"
+      ]
+    },
+    {
+      "id": "job-128",
+      "german": "Wer wäre mein Ansprechpartner?",
+      "english": "Who would my contact be?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-shprekh-part-ner",
+      "examples": [
+        {
+          "german": "Wer wäre denn im Alltag mein Ansprechpartner?",
+          "english": "Who would my day-to-day contact be?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "rueckfragen",
+        "bewerber",
+        "rueckfrage",
+        "konjunktiv"
+      ]
+    },
+    {
+      "id": "job-129",
+      "german": "Wie wird eingearbeitet?",
+      "english": "How does the induction work?",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AIN-ge-ar-bai-tet",
+      "examples": [
+        {
+          "german": "Wie werden neue Kolleginnen bei Ihnen eingearbeitet?",
+          "english": "How are new colleagues inducted here?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "rueckfragen",
+        "bewerber",
+        "rueckfrage",
+        "passiv"
+      ]
+    },
+    {
+      "id": "job-130",
+      "german": "die Einarbeitung",
+      "english": "the induction",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-ar-bai-toong",
+      "examples": [
+        {
+          "german": "Die Einarbeitung dauert etwa sechs Wochen.",
+          "english": "The induction takes about six weeks."
+        }
+      ],
+      "gender": "die",
+      "plural": "Einarbeitungen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "rueckfragen",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-131",
+      "german": "teamfähig",
+      "english": "a good team player",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "TEEM-fay-ikh",
+      "examples": [
+        {
+          "german": "Ich bin teamfähig und arbeite gern mit anderen.",
+          "english": "I am a good team player and enjoy working with others."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "eigenschaften",
+        "bewerber",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "job-132",
+      "german": "belastbar",
+      "english": "resilient, able to cope",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-LAST-bahr",
+      "examples": [
+        {
+          "german": "Auch unter Zeitdruck bleibe ich belastbar.",
+          "english": "Even under time pressure I stay resilient."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "eigenschaften",
+        "bewerber",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "job-133",
+      "german": "zuverlässig",
+      "english": "reliable",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "TSOO-fer-le-sikh",
+      "examples": [
+        {
+          "german": "Meine Kolleginnen beschreiben mich als zuverlässig.",
+          "english": "My colleagues describe me as reliable."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "eigenschaften",
+        "bewerber",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "job-134",
+      "german": "selbstständig",
+      "english": "independent, self-reliant",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ZELPST-shten-dikh",
+      "examples": [
+        {
+          "german": "Ich arbeite gern selbstständig.",
+          "english": "I like working independently."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "eigenschaften",
+        "bewerber",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "job-135",
+      "german": "strukturiert",
+      "english": "methodical",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "shtrook-too-REERT",
+      "examples": [
+        {
+          "german": "Ich gehe strukturiert an neue Aufgaben heran.",
+          "english": "I approach new tasks methodically."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "eigenschaften",
+        "bewerber",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "job-136",
+      "german": "kommunikationsstark",
+      "english": "a strong communicator",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ko-moo-ni-ka-TSYOHNS-shtark",
+      "examples": [
+        {
+          "german": "Im Kundenkontakt bin ich kommunikationsstark.",
+          "english": "In customer contact I am a strong communicator."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "eigenschaften",
+        "bewerber",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "job-137",
+      "german": "lernbereit",
+      "english": "willing to learn",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "LERN-be-rait",
+      "examples": [
+        {
+          "german": "Ich bin sehr lernbereit und offen für Neues.",
+          "english": "I am very willing to learn and open to new things."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "eigenschaften",
+        "bewerber",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "job-138",
+      "german": "sorgfältig",
+      "english": "careful, thorough",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ZORK-fel-tikh",
+      "examples": [
+        {
+          "german": "Ich arbeite sehr sorgfältig.",
+          "english": "I work very thoroughly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "eigenschaften",
+        "bewerber",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "job-139",
+      "german": "lösungsorientiert",
+      "english": "solution-oriented",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "LER-zoongs-o-ri-en-teert",
+      "examples": [
+        {
+          "german": "Ich denke lösungsorientiert statt problemorientiert.",
+          "english": "I think in terms of solutions rather than problems."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "eigenschaften",
+        "bewerber",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "job-140",
+      "german": "durchsetzungsstark",
+      "english": "assertive",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "DOORKH-zet-soongs-shtark",
+      "examples": [
+        {
+          "german": "Als Führungskraft muss man durchsetzungsstark sein.",
+          "english": "As a manager you have to be assertive."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "eigenschaften",
+        "bewerber",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "job-141",
+      "german": "die Stärke",
+      "english": "the strength",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTER-ke",
+      "examples": [
+        {
+          "german": "Eine meiner Stärken ist die Geduld.",
+          "english": "One of my strengths is patience."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stärken",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "eigenschaften",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-142",
+      "german": "die Schwäche",
+      "english": "the weakness",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHVE-khe",
+      "examples": [
+        {
+          "german": "Meine größte Schwäche ist Ungeduld.",
+          "english": "My biggest weakness is impatience."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schwächen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "eigenschaften",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-143",
+      "german": "die Gehaltsvorstellung",
+      "english": "the salary expectation",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-HALTS-for-shte-loong",
+      "examples": [
+        {
+          "german": "Bitte nennen Sie Ihre Gehaltsvorstellung.",
+          "english": "Please state your salary expectation."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gehaltsvorstellungen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "gehalt",
+        "beide",
+        "noun",
+        "gehalt"
+      ]
+    },
+    {
+      "id": "job-144",
+      "german": "das Bruttojahresgehalt",
+      "english": "the gross annual salary",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "BROO-to-yah-res-ge-halt",
+      "examples": [
+        {
+          "german": "Ich stelle mir ein Bruttojahresgehalt von 55.000 Euro vor.",
+          "english": "I envisage a gross annual salary of 55,000 euros."
+        }
+      ],
+      "gender": "das",
+      "plural": "Bruttojahresgehälter",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "gehalt",
+        "beide",
+        "noun",
+        "gehalt"
+      ]
+    },
+    {
+      "id": "job-145",
+      "german": "brutto",
+      "english": "gross (before tax)",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "BROO-to",
+      "examples": [
+        {
+          "german": "Das sind 3.500 Euro brutto im Monat.",
+          "english": "That is 3,500 euros gross per month."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "gehalt",
+        "beide",
+        "gehalt"
+      ]
+    },
+    {
+      "id": "job-146",
+      "german": "netto",
+      "english": "net (after tax)",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "NE-to",
+      "examples": [
+        {
+          "german": "Netto bleiben davon etwa 2.300 Euro.",
+          "english": "About 2,300 euros of that remains after tax."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "gehalt",
+        "beide",
+        "gehalt"
+      ]
+    },
+    {
+      "id": "job-147",
+      "german": "verhandeln",
+      "english": "to negotiate",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-HAN-deln",
+      "examples": [
+        {
+          "german": "Über das Gehalt lässt sich verhandeln.",
+          "english": "The salary is negotiable."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "gehalt",
+        "beide",
+        "verb",
+        "gehalt"
+      ],
+      "forms": {
+        "present": "verhandelt",
+        "preterite": "verhandelte",
+        "perfect": "hat verhandelt"
+      }
+    },
+    {
+      "id": "job-148",
+      "german": "der Spielraum",
+      "english": "the room for manoeuvre",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPEEL-raum",
+      "examples": [
+        {
+          "german": "Gibt es beim Gehalt noch Spielraum?",
+          "english": "Is there any room for manoeuvre on the salary?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Spielräume",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "gehalt",
+        "beide",
+        "noun",
+        "gehalt",
+        "idiom"
+      ]
+    },
+    {
+      "id": "job-149",
+      "german": "Ich orientiere mich am Tarif.",
+      "english": "I'm going by the collective rate.",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ta-REEF",
+      "examples": [
+        {
+          "german": "Ich orientiere mich am Tarif der Branche.",
+          "english": "I am going by the industry’s collective rate."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "gehalt",
+        "beide",
+        "gehalt",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "job-150",
+      "german": "die Zusatzleistung",
+      "english": "the additional benefit",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-zats-lais-toong",
+      "examples": [
+        {
+          "german": "Welche Zusatzleistungen bieten Sie an?",
+          "english": "What additional benefits do you offer?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Zusatzleistungen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "gehalt",
+        "beide",
+        "noun",
+        "gehalt"
+      ]
+    },
+    {
+      "id": "job-151",
+      "german": "das 13. Monatsgehalt",
+      "english": "the 13th month salary",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "MOH-nats-ge-halt",
+      "examples": [
+        {
+          "german": "Bei uns gibt es ein 13. Monatsgehalt.",
+          "english": "We pay a 13th month salary here."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "gehalt",
+        "beide",
+        "gehalt"
+      ]
+    },
+    {
+      "id": "job-152",
+      "german": "der Urlaubsanspruch",
+      "english": "the holiday entitlement",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "OOR-laups-an-shprookh",
+      "examples": [
+        {
+          "german": "Der Urlaubsanspruch beträgt 30 Tage.",
+          "english": "The holiday entitlement is 30 days."
+        }
+      ],
+      "gender": "der",
+      "plural": "Urlaubsansprüche",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "gehalt",
+        "beide",
+        "noun",
+        "vertrag"
+      ]
+    },
+    {
+      "id": "job-153",
+      "german": "der Zuschuss",
+      "english": "the subsidy, the allowance",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-shoos",
+      "examples": [
+        {
+          "german": "Wir zahlen einen Zuschuss zum Deutschlandticket.",
+          "english": "We pay an allowance towards the travel ticket."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zuschüsse",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "gehalt",
+        "beide",
+        "noun",
+        "gehalt"
+      ]
+    },
+    {
+      "id": "job-154",
+      "german": "die Zusage",
+      "english": "the acceptance, the offer",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-zah-ge",
+      "examples": [
+        {
+          "german": "Heute kam endlich die Zusage!",
+          "english": "The offer finally came today!"
+        }
+      ],
+      "gender": "die",
+      "plural": "Zusagen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "entscheidung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-155",
+      "german": "die Absage",
+      "english": "the rejection",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-zah-ge",
+      "examples": [
+        {
+          "german": "Ich habe schon zwölf Absagen bekommen.",
+          "english": "I have already had twelve rejections."
+        }
+      ],
+      "gender": "die",
+      "plural": "Absagen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "entscheidung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-156",
+      "german": "Wir freuen uns, Sie … begrüßen zu dürfen",
+      "english": "We are delighted to welcome you",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-GRUE-sen",
+      "examples": [
+        {
+          "german": "Wir freuen uns, Sie im Team begrüßen zu dürfen.",
+          "english": "We are delighted to welcome you to the team."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "entscheidung",
+        "beide",
+        "formell",
+        "zusage"
+      ]
+    },
+    {
+      "id": "job-157",
+      "german": "Leider müssen wir Ihnen mitteilen",
+      "english": "We regret to inform you",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "MIT-tai-len",
+      "examples": [
+        {
+          "german": "Leider müssen wir Ihnen mitteilen, dass wir uns anders entschieden haben.",
+          "english": "We regret to inform you that we have decided otherwise."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "entscheidung",
+        "beide",
+        "formell",
+        "absage"
+      ]
+    },
+    {
+      "id": "job-158",
+      "german": "Wir haben uns anders entschieden.",
+      "english": "We have decided otherwise.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-ders",
+      "examples": [
+        {
+          "german": "Wir haben uns leider für einen anderen Kandidaten entschieden.",
+          "english": "Unfortunately we have decided in favour of another candidate."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "entscheidung",
+        "beide",
+        "absage",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "job-159",
+      "german": "Ich nehme das Angebot an.",
+      "english": "I accept the offer.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-ge-boht",
+      "examples": [
+        {
+          "german": "Ich nehme Ihr Angebot sehr gern an.",
+          "english": "I am very glad to accept your offer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "entscheidung",
+        "beide",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "job-160",
+      "german": "Dürfte ich es mir überlegen?",
+      "english": "Might I think it over?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ue-ber-LAY-gen",
+      "examples": [
+        {
+          "german": "Dürfte ich mir das bis Montag überlegen?",
+          "english": "Might I think it over until Monday?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "entscheidung",
+        "beide",
+        "hoeflich",
+        "konjunktiv"
+      ]
+    },
+    {
+      "id": "job-161",
+      "german": "die Bedenkzeit",
+      "english": "the time to consider",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-DENK-tsait",
+      "examples": [
+        {
+          "german": "Man gibt Ihnen normalerweise ein paar Tage Bedenkzeit.",
+          "english": "You are normally given a few days to consider."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "entscheidung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-162",
+      "german": "Vielen Dank für die Rückmeldung.",
+      "english": "Thank you for getting back to me.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "RUEK-mel-doong",
+      "examples": [
+        {
+          "german": "Vielen Dank für Ihre schnelle Rückmeldung.",
+          "english": "Thank you for your quick reply."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "entscheidung",
+        "beide",
+        "formell"
+      ]
+    },
+    {
+      "id": "job-163",
+      "german": "Darf ich nach dem Grund fragen?",
+      "english": "May I ask the reason?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "nahkh daym GROONT",
+      "examples": [
+        {
+          "german": "Darf ich nach dem Grund für die Absage fragen?",
+          "english": "May I ask the reason for the rejection?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "entscheidung",
+        "beide",
+        "hoeflich",
+        "dativ"
+      ]
+    },
+    {
+      "id": "job-164",
+      "german": "der Arbeitsvertrag",
+      "english": "the employment contract",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-baits-fer-trahk",
+      "examples": [
+        {
+          "german": "Bitte lesen Sie den Arbeitsvertrag in Ruhe durch.",
+          "english": "Please read the employment contract carefully."
+        }
+      ],
+      "gender": "der",
+      "plural": "Arbeitsverträge",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "vertrag",
+        "beide",
+        "noun",
+        "vertrag"
+      ]
+    },
+    {
+      "id": "job-165",
+      "german": "die Probezeit",
+      "english": "the probation period",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PROH-be-tsait",
+      "examples": [
+        {
+          "german": "Die Probezeit beträgt sechs Monate.",
+          "english": "The probation period is six months."
+        }
+      ],
+      "gender": "die",
+      "plural": "Probezeiten",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "vertrag",
+        "beide",
+        "noun",
+        "vertrag"
+      ]
+    },
+    {
+      "id": "job-166",
+      "german": "die Kündigungsfrist",
+      "english": "the notice period",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KUEN-di-goongs-frist",
+      "examples": [
+        {
+          "german": "In der Probezeit gilt eine kurze Kündigungsfrist.",
+          "english": "A short notice period applies during probation."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kündigungsfristen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "vertrag",
+        "beide",
+        "noun",
+        "vertrag"
+      ]
+    },
+    {
+      "id": "job-167",
+      "german": "der Eintrittstermin",
+      "english": "the start date",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-trits-ter-meen",
+      "examples": [
+        {
+          "german": "Als Eintrittstermin ist der 1. Juni vorgesehen.",
+          "english": "The start date is set for 1 June."
+        }
+      ],
+      "gender": "der",
+      "plural": "Eintrittstermine",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "vertrag",
+        "beide",
+        "noun",
+        "vertrag"
+      ]
+    },
+    {
+      "id": "job-168",
+      "german": "die Wochenarbeitszeit",
+      "english": "the weekly working hours",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VO-khen-ar-baits-tsait",
+      "examples": [
+        {
+          "german": "Die Wochenarbeitszeit beträgt 38,5 Stunden.",
+          "english": "The weekly working time is 38.5 hours."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wochenarbeitszeiten",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "vertrag",
+        "beide",
+        "noun",
+        "vertrag"
+      ]
+    },
+    {
+      "id": "job-169",
+      "german": "unterschreiben",
+      "english": "to sign",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "oon-ter-SHRAI-ben",
+      "examples": [
+        {
+          "german": "Ich habe den Vertrag gestern unterschrieben.",
+          "english": "I signed the contract yesterday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "vertrag",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "unterschreibt",
+        "preterite": "unterschrieb",
+        "perfect": "hat unterschrieben"
+      }
+    },
+    {
+      "id": "job-170",
+      "german": "die Sozialversicherung",
+      "english": "the social insurance",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "zo-TSYAHL-fer-zi-khe-roong",
+      "examples": [
+        {
+          "german": "Die Sozialversicherung wird automatisch abgezogen.",
+          "english": "Social insurance is deducted automatically."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sozialversicherungen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "vertrag",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-171",
+      "german": "die Steuer-Identifikationsnummer",
+      "english": "the tax ID number",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTOY-er-i-den-ti-fi-ka-TSYOHNS-noo-mer",
+      "examples": [
+        {
+          "german": "Für den ersten Lohn brauchen wir Ihre Steuer-Identifikationsnummer.",
+          "english": "We need your tax ID number for the first payslip."
+        }
+      ],
+      "gender": "die",
+      "plural": "Steuer-Identifikationsnummern",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "vertrag",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-172",
+      "german": "die Lohnsteuer",
+      "english": "the income tax (on wages)",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LOHN-shtoy-er",
+      "examples": [
+        {
+          "german": "Die Lohnsteuer hängt von der Steuerklasse ab.",
+          "english": "Income tax depends on your tax class."
+        }
+      ],
+      "gender": "die",
+      "plural": "Lohnsteuern",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "vertrag",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-173",
+      "german": "die Steuerklasse",
+      "english": "the tax class",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTOY-er-kla-se",
+      "examples": [
+        {
+          "german": "Verheiratete können die Steuerklasse wechseln.",
+          "english": "Married people can change their tax class."
+        }
+      ],
+      "gender": "die",
+      "plural": "Steuerklassen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "vertrag",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-174",
+      "german": "der erste Arbeitstag",
+      "english": "the first day at work",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ER-ste AR-baits-tahk",
+      "examples": [
+        {
+          "german": "Mein erster Arbeitstag ist am Montag.",
+          "english": "My first day at work is on Monday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "vertrag",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "job-175",
+      "german": "die Anerkennung",
+      "english": "the recognition (of a qualification)",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-er-ke-noong",
+      "examples": [
+        {
+          "german": "Ich beantrage die Anerkennung meines Abschlusses.",
+          "english": "I am applying for recognition of my degree."
+        }
+      ],
+      "gender": "die",
+      "plural": "Anerkennungen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anerkennung",
+        "bewerber",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-176",
+      "german": "der ausländische Abschluss",
+      "english": "the foreign qualification",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUS-len-di-she AP-shloos",
+      "examples": [
+        {
+          "german": "Mein ausländischer Abschluss muss geprüft werden.",
+          "english": "My foreign qualification has to be assessed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anerkennung",
+        "bewerber",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-177",
+      "german": "die Gleichwertigkeit",
+      "english": "the equivalence",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "GLAIKH-vayr-tikh-kait",
+      "examples": [
+        {
+          "german": "Die Behörde prüft die Gleichwertigkeit der Ausbildung.",
+          "english": "The authority assesses the equivalence of the training."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anerkennung",
+        "bewerber",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-178",
+      "german": "die Arbeitserlaubnis",
+      "english": "the work permit",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-baits-er-laup-nis",
+      "examples": [
+        {
+          "german": "Ohne Arbeitserlaubnis darf ich nicht anfangen.",
+          "english": "Without a work permit I may not start."
+        }
+      ],
+      "gender": "die",
+      "plural": "Arbeitserlaubnisse",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anerkennung",
+        "bewerber",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-179",
+      "german": "der Aufenthaltstitel",
+      "english": "the residence permit",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AUF-ent-halts-tee-tel",
+      "examples": [
+        {
+          "german": "Mein Aufenthaltstitel erlaubt jede Beschäftigung.",
+          "english": "My residence permit allows any employment."
+        }
+      ],
+      "gender": "der",
+      "plural": "Aufenthaltstitel",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anerkennung",
+        "bewerber",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-180",
+      "german": "die Blaue Karte EU",
+      "english": "the EU Blue Card",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "BLAU-e KAR-te",
+      "examples": [
+        {
+          "german": "Mit der Blauen Karte EU geht es schneller.",
+          "english": "With the EU Blue Card it is quicker."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anerkennung",
+        "bewerber",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-181",
+      "german": "der Sprachnachweis",
+      "english": "the proof of language level",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPRAHKH-nahkh-vais",
+      "examples": [
+        {
+          "german": "Als Sprachnachweis reicht ein B2-Zertifikat.",
+          "english": "A B2 certificate suffices as proof of language level."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sprachnachweise",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anerkennung",
+        "bewerber",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-182",
+      "german": "die beglaubigte Übersetzung",
+      "english": "the certified translation",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ue-ber-ZET-soong",
+      "examples": [
+        {
+          "german": "Legen Sie bitte eine beglaubigte Übersetzung bei.",
+          "english": "Please enclose a certified translation."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anerkennung",
+        "bewerber",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-183",
+      "german": "der Antrag",
+      "english": "the application (to an authority)",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-trahk",
+      "examples": [
+        {
+          "german": "Der Antrag dauert etwa drei Monate.",
+          "english": "The application takes about three months."
+        }
+      ],
+      "gender": "der",
+      "plural": "Anträge",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anerkennung",
+        "bewerber",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-184",
+      "german": "beantragen",
+      "english": "to apply for (officially)",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-AN-trah-gen",
+      "examples": [
+        {
+          "german": "Ich habe die Anerkennung im März beantragt.",
+          "english": "I applied for recognition in March."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "anerkennung",
+        "bewerber",
+        "verb",
+        "amtsdeutsch"
+      ],
+      "forms": {
+        "present": "beantragt",
+        "preterite": "beantragte",
+        "perfect": "hat beantragt"
+      }
+    },
+    {
+      "id": "job-185",
+      "german": "kündigen",
+      "english": "to give notice, to quit",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "KUEN-di-gen",
+      "examples": [
+        {
+          "german": "Ich habe zum Monatsende gekündigt.",
+          "english": "I gave notice as of the end of the month."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "kuendigen",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "kündigt",
+        "preterite": "kündigte",
+        "perfect": "hat gekündigt"
+      }
+    },
+    {
+      "id": "job-186",
+      "german": "die Kündigung",
+      "english": "the notice, the dismissal",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KUEN-di-goong",
+      "examples": [
+        {
+          "german": "Die Kündigung muss schriftlich erfolgen.",
+          "english": "Notice must be given in writing."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kündigungen",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "kuendigen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "job-187",
+      "german": "zum nächstmöglichen Zeitpunkt",
+      "english": "at the earliest possible date",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSAIT-poongkt",
+      "examples": [
+        {
+          "german": "Ich kündige zum nächstmöglichen Zeitpunkt.",
+          "english": "I am giving notice with effect from the earliest possible date."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "kuendigen",
+        "beide",
+        "formell",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-188",
+      "german": "der Aufhebungsvertrag",
+      "english": "the termination agreement",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AUF-hay-boongs-fer-trahk",
+      "examples": [
+        {
+          "german": "Wir haben einen Aufhebungsvertrag geschlossen.",
+          "english": "We concluded a termination agreement."
+        }
+      ],
+      "gender": "der",
+      "plural": "Aufhebungsverträge",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "kuendigen",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-189",
+      "german": "freistellen",
+      "english": "to release from duties",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "FRAI-shte-len",
+      "examples": [
+        {
+          "german": "Ich bin bis zum Vertragsende freigestellt.",
+          "english": "I am released from duties until the contract ends."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "kuendigen",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "stellt frei",
+        "preterite": "stellte frei",
+        "perfect": "hat freigestellt"
+      }
+    },
+    {
+      "id": "job-190",
+      "german": "sich arbeitslos melden",
+      "english": "to register as unemployed",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AR-baits-lohs MEL-den",
+      "examples": [
+        {
+          "german": "Man muss sich rechtzeitig arbeitslos melden.",
+          "english": "You have to register as unemployed in good time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "kuendigen",
+        "beide",
+        "verb",
+        "reflexive",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-191",
+      "german": "das Arbeitslosengeld",
+      "english": "the unemployment benefit",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-baits-loh-zen-gelt",
+      "examples": [
+        {
+          "german": "Das Arbeitslosengeld wird monatlich überwiesen.",
+          "english": "Unemployment benefit is transferred monthly."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "kuendigen",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-192",
+      "german": "das qualifizierte Arbeitszeugnis",
+      "english": "the detailed employer’s reference",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "kva-li-fi-TSEER-tes",
+      "examples": [
+        {
+          "german": "Auf ein qualifiziertes Arbeitszeugnis haben Sie Anspruch.",
+          "english": "You are entitled to a detailed employer’s reference."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "kuendigen",
+        "beide",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "job-193",
+      "german": "stets zu unserer vollsten Zufriedenheit",
+      "english": "always to our fullest satisfaction",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "FOL-sten tsoo-FREE-den-hait",
+      "examples": [
+        {
+          "german": "„Stets zu unserer vollsten Zufriedenheit\" heißt: Note 1.",
+          "english": "\"Always to our fullest satisfaction\" means: top grade."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "kuendigen",
+        "beide",
+        "zeugnissprache",
+        "idiom"
+      ]
+    },
+    {
+      "id": "job-194",
+      "german": "die Zeugnissprache",
+      "english": "the coded language of references",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOYK-nis-shprah-khe",
+      "examples": [
+        {
+          "german": "In der Zeugnissprache bedeutet „bemüht\" eine schlechte Note.",
+          "english": "In reference code, \"made an effort\" means a poor grade."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "finding-a-job",
+        "kuendigen",
+        "beide",
+        "noun",
+        "zeugnissprache"
+      ]
+    }
+  ]
+}
