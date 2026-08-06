@@ -5,16 +5,19 @@
   "level": "B2",
   "category": "topics",
   "icon": "💻",
-  "description": "Ninety seconds of a recruiter’s attention at a stand, as a computer-science student about a year from finishing with real experience behind you. The whole encounter: finding your way round the fair, opening the conversation, the pitch itself in six moves, talking about your degree and when you finish, the working vocabulary of a developer, telling an experience story that ends in a number, the questions you ask back, what the recruiter says, closing with a business card, and the follow-up email the next morning. Plus what to say when your German runs out. A1–C1.",
+  "description": "Ninety seconds of a recruiter’s attention at a stand, as a computer-science student about a year from finishing with real experience behind you. The whole encounter: finding your way round the fair, opening the conversation, the pitch itself in six moves, talking about your degree and when you finish, the working vocabulary of a developer, telling an experience story that ends in a number, working out what the company actually does, asking straight out about placements and openings, the questions you ask back, what the recruiter says, keeping the conversation going — including how to admit you do not know something — closing with a business card, and the follow-up email the next morning. Plus what to say when your German runs out. A1–C1.",
   "usageNotes": [
-    "Thirteen blocks — Messe, Ansprechen, Pitch, Studium, Tech, Erfahrung, Stärken, Fragen stellen, Recruiter, Abschluss, Nachfassen, Sprache, Smalltalk.",
+    "Sixteen blocks — Messe, Ansprechen, Pitch, Studium, Tech, Erfahrung, Stärken, Firma, Nachfragen, Fragen stellen, Recruiter, Reagieren, Abschluss, Nachfassen, Sprache, Smalltalk.",
     "The Pitch block is the heart of the deck: six numbered moves in order, three of them with a follow-on card, plus two ways to compress the whole thing. Study it front to back and you have rehearsed the pitch. Assembled, it reads: „Guten Tag, mein Name ist … Ich studiere Informatik an der TU Darmstadt und bin im siebten Semester — in einem Jahr bin ich mit dem Master fertig. Mein Schwerpunkt liegt auf Backend-Entwicklung, hauptsächlich Java und Spring Boot. Neben dem Studium war ich zwei Jahre Werkstudent bei einem Logistikunternehmen; dabei habe ich eine Schnittstelle für die Sendungsverfolgung mitgebaut — das Ergebnis war eine um 40 Prozent kürzere Antwortzeit. Ich suche für nächstes Jahr einen Einstieg als Backend-Entwickler. Was mich an Ihrem Unternehmen interessiert, ist die Arbeit an verteilten Systemen. Wie sieht bei Ihnen der Einstieg für Absolventen aus?\"",
     "Swap in your own facts — university, semester, stack, employer, number. The shape is what matters: who I am, when I am free, what I can do, what I actually built and what it changed, what I want, why you — then a question, so it becomes a conversation instead of a monologue.",
     "Move 4c is the one most people skip. „Das Ergebnis war …\" with a real figure is what a recruiter remembers an hour later; „Ich habe an einem Projekt mitgearbeitet\" is not.",
     "Ending on a question (move 6b) hands the conversation back. A pitch that stops dead leaves the recruiter to restart it, and many will not.",
     "Role tags: bewerber (you), arbeitgeber (the recruiter), beide. The Recruiter block is the fourteen things they actually say — including the brush-offs, „Bewerben Sie sich über das Portal\" and „Melden Sie sich im Frühjahr\".",
     "The Tech block is a developer’s working vocabulary — Versionsverwaltung, Bereitstellung, Testabdeckung, Schnittstelle in the API sense — not the general technology words that the Science & Technology deck already covers.",
-    "The Sprache block exists because your German will run out mid-sentence at some point. „Entschuldigen Sie, wie bitte?\" and „Dürfen wir kurz auf Englisch weitersprechen?\" are far better than guessing."
+    "The Sprache block exists because your German will run out mid-sentence at some point. „Entschuldigen Sie, wie bitte?\" and „Dürfen wir kurz auf Englisch weitersprechen?\" are far better than guessing.",
+    "Half the stands belong to companies you have never heard of, and several of those are the good ones. The Firma block asks plainly what they do — „Was macht Ihr Unternehmen genau?\", and „Ehrlich gesagt sagt mir Ihr Name noch nichts\". At a fair that is not an admission of ignorance, it is the conversation starting.",
+    "Nachfragen is the direct ask: placements, working-student roles, open positions, whether the placement is paid, and whether they take people on afterwards („Übernehmen Sie Praktikanten?\"). That last one is the question with the most riding on it and the one people forget.",
+    "Reagieren is the four minutes you spend not pitching. It ends with the four ways to admit you do not know something — „Damit hatte ich noch nicht zu tun, aber das würde ich gern lernen.\" Bluffing a technology in front of a developer fails immediately; saying that sentence does not."
   ],
   "flashcards": [
     {
@@ -2340,6 +2343,686 @@
     },
     {
       "id": "messe-098",
+      "german": "Was macht Ihr Unternehmen genau?",
+      "english": "What exactly does your company do?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "oon-ter-NAY-men",
+      "examples": [
+        {
+          "german": "Erzählen Sie mir kurz — was macht Ihr Unternehmen genau?",
+          "english": "Tell me briefly — what exactly does your company do?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "firma",
+        "bewerber",
+        "firmenfrage"
+      ]
+    },
+    {
+      "id": "messe-099",
+      "german": "Ihr Name sagt mir noch nichts.",
+      "english": "I don't know your name yet.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "zahkt meer nokh nikhts",
+      "examples": [
+        {
+          "german": "Ehrlich gesagt sagt mir Ihr Name noch nichts — was machen Sie?",
+          "english": "Honestly, I do not know your name yet — what do you do?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "firma",
+        "bewerber",
+        "firmenfrage",
+        "ehrlich",
+        "dativ"
+      ]
+    },
+    {
+      "id": "messe-100",
+      "german": "In welcher Branche sind Sie?",
+      "english": "What sector are you in?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "BRAN-she",
+      "examples": [
+        {
+          "german": "In welcher Branche sind Sie genau unterwegs?",
+          "english": "What sector are you in exactly?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "firma",
+        "bewerber",
+        "firmenfrage"
+      ]
+    },
+    {
+      "id": "messe-101",
+      "german": "die Branche",
+      "english": "the sector, the industry",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "BRAN-she",
+      "examples": [
+        {
+          "german": "Die Branche wächst gerade sehr schnell.",
+          "english": "The sector is growing very fast at the moment."
+        }
+      ],
+      "gender": "die",
+      "plural": "Branchen",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "firma",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "messe-102",
+      "german": "das Kerngeschäft",
+      "english": "the core business",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KERN-ge-sheft",
+      "examples": [
+        {
+          "german": "Was ist Ihr Kerngeschäft?",
+          "english": "What is your core business?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Kerngeschäfte",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "firma",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "messe-103",
+      "german": "Wer sind Ihre Kunden?",
+      "english": "Who are your customers?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "KOON-den",
+      "examples": [
+        {
+          "german": "Wer sind denn typischerweise Ihre Kunden?",
+          "english": "Who are your customers typically?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "firma",
+        "bewerber",
+        "firmenfrage"
+      ]
+    },
+    {
+      "id": "messe-104",
+      "german": "Produkt oder Dienstleistung?",
+      "english": "Product or service?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "DEENST-lais-toong",
+      "examples": [
+        {
+          "german": "Verkaufen Sie ein Produkt oder eine Dienstleistung?",
+          "english": "Do you sell a product or a service?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "firma",
+        "bewerber",
+        "firmenfrage"
+      ]
+    },
+    {
+      "id": "messe-105",
+      "german": "der Mittelstand",
+      "english": "the German mid-sized sector",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "MI-tel-shtant",
+      "examples": [
+        {
+          "german": "Wir gehören zum klassischen Mittelstand.",
+          "english": "We belong to the classic mid-sized sector."
+        }
+      ],
+      "gender": "der",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "firma",
+        "bewerber",
+        "noun",
+        "wirtschaft"
+      ]
+    },
+    {
+      "id": "messe-106",
+      "german": "der Konzern",
+      "english": "the corporation, the group",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-TSERN",
+      "examples": [
+        {
+          "german": "Ein Konzern arbeitet anders als ein Start-up.",
+          "english": "A corporation works differently from a start-up."
+        }
+      ],
+      "gender": "der",
+      "plural": "Konzerne",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "firma",
+        "bewerber",
+        "noun",
+        "wirtschaft"
+      ]
+    },
+    {
+      "id": "messe-107",
+      "german": "Wie viele Mitarbeitende haben Sie?",
+      "english": "How many staff do you have?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "MIT-ar-bai-ten-de",
+      "examples": [
+        {
+          "german": "Wie viele Mitarbeitende haben Sie am Standort?",
+          "english": "How many staff do you have at this site?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "firma",
+        "bewerber",
+        "firmenfrage"
+      ]
+    },
+    {
+      "id": "messe-108",
+      "german": "der Standort",
+      "english": "the site, the location",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTANT-ort",
+      "examples": [
+        {
+          "german": "Der Entwicklungsstandort ist in Leipzig.",
+          "english": "The development site is in Leipzig."
+        }
+      ],
+      "gender": "der",
+      "plural": "Standorte",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "firma",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "messe-109",
+      "german": "Woran arbeitet Ihr Team gerade?",
+      "english": "What is your team working on?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "vo-RAN",
+      "examples": [
+        {
+          "german": "Woran arbeitet Ihr Entwicklungsteam gerade?",
+          "english": "What is your development team working on at the moment?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "firma",
+        "bewerber",
+        "firmenfrage"
+      ]
+    },
+    {
+      "id": "messe-110",
+      "german": "Entwickeln Sie im Haus?",
+      "english": "Do you develop in-house?",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "im HAUS",
+      "examples": [
+        {
+          "german": "Entwickeln Sie im Haus oder mit externen Dienstleistern?",
+          "english": "Do you develop in-house or with external providers?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "firma",
+        "bewerber",
+        "firmenfrage",
+        "it"
+      ]
+    },
+    {
+      "id": "messe-111",
+      "german": "Was unterscheidet Sie von …?",
+      "english": "What sets you apart from …?",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "oon-ter-SHAI-det",
+      "examples": [
+        {
+          "german": "Was unterscheidet Sie von den großen Anbietern?",
+          "english": "What sets you apart from the big providers?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "firma",
+        "bewerber",
+        "firmenfrage",
+        "dativ"
+      ]
+    },
+    {
+      "id": "messe-112",
+      "german": "Das war mir neu.",
+      "english": "That was new to me.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "meer NOY",
+      "examples": [
+        {
+          "german": "Interessant, das war mir neu.",
+          "english": "Interesting, that was new to me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "firma",
+        "bewerber",
+        "reagieren",
+        "dativ"
+      ]
+    },
+    {
+      "id": "messe-113",
+      "german": "Bieten Sie Praktika an?",
+      "english": "Do you offer placements?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "PRAK-ti-ka",
+      "examples": [
+        {
+          "german": "Bieten Sie auch Praktika für Studierende an?",
+          "english": "Do you offer placements for students too?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "nachfragen",
+        "bewerber",
+        "verb",
+        "separable",
+        "nachfrage"
+      ]
+    },
+    {
+      "id": "messe-114",
+      "german": "das Praktikum",
+      "english": "the placement, the internship",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "PRAK-ti-koom",
+      "examples": [
+        {
+          "german": "Ich suche ein Praktikum für sechs Monate.",
+          "english": "I am looking for a six-month placement."
+        }
+      ],
+      "gender": "das",
+      "plural": "Praktika",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "nachfragen",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "messe-115",
+      "german": "Suchen Sie Werkstudenten?",
+      "english": "Are you looking for working students?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ZOO-khen zee",
+      "examples": [
+        {
+          "german": "Suchen Sie im Moment Werkstudenten?",
+          "english": "Are you looking for working students at the moment?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "nachfragen",
+        "bewerber",
+        "nachfrage"
+      ]
+    },
+    {
+      "id": "messe-116",
+      "german": "Haben Sie offene Stellen?",
+      "english": "Do you have vacancies?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "O-fe-ne SHTE-len",
+      "examples": [
+        {
+          "german": "Haben Sie zurzeit offene Stellen im Backend?",
+          "english": "Do you currently have backend vacancies?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "nachfragen",
+        "bewerber",
+        "nachfrage"
+      ]
+    },
+    {
+      "id": "messe-117",
+      "german": "Was für Profile suchen Sie?",
+      "english": "What profiles are you looking for?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "pro-FEE-le",
+      "examples": [
+        {
+          "german": "Was für Profile suchen Sie gerade besonders?",
+          "english": "What profiles are you particularly looking for right now?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "nachfragen",
+        "bewerber",
+        "nachfrage"
+      ]
+    },
+    {
+      "id": "messe-118",
+      "german": "Ab wann könnte ich anfangen?",
+      "english": "From when could I start?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ap VAN",
+      "examples": [
+        {
+          "german": "Ab wann könnte ich frühestens anfangen?",
+          "english": "From when could I start at the earliest?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "nachfragen",
+        "bewerber",
+        "nachfrage",
+        "konjunktiv"
+      ]
+    },
+    {
+      "id": "messe-119",
+      "german": "Wie lange dauert das Praktikum?",
+      "english": "How long is the placement?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "DAU-ert",
+      "examples": [
+        {
+          "german": "Wie lange dauert das Praktikum bei Ihnen?",
+          "english": "How long is the placement with you?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "nachfragen",
+        "bewerber",
+        "nachfrage"
+      ]
+    },
+    {
+      "id": "messe-120",
+      "german": "Ist das Praktikum vergütet?",
+      "english": "Is the placement paid?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-GUE-tet",
+      "examples": [
+        {
+          "german": "Ist das Praktikum vergütet, und wenn ja, wie?",
+          "english": "Is the placement paid, and if so, how?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "nachfragen",
+        "bewerber",
+        "nachfrage",
+        "gehalt"
+      ]
+    },
+    {
+      "id": "messe-121",
+      "german": "die Vergütung",
+      "english": "the remuneration",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-GUE-toong",
+      "examples": [
+        {
+          "german": "Die Vergütung liegt bei 1.400 Euro im Monat.",
+          "english": "The remuneration is 1,400 euros a month."
+        }
+      ],
+      "gender": "die",
+      "plural": "Vergütungen",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "nachfragen",
+        "bewerber",
+        "noun",
+        "gehalt"
+      ]
+    },
+    {
+      "id": "messe-122",
+      "german": "die Übernahme",
+      "english": "being taken on permanently",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ue-ber-NAH-me",
+      "examples": [
+        {
+          "german": "Wie hoch sind die Chancen auf Übernahme?",
+          "english": "How good are the chances of being taken on?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Übernahmen",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "nachfragen",
+        "bewerber",
+        "noun"
+      ]
+    },
+    {
+      "id": "messe-123",
+      "german": "Übernehmen Sie Praktikanten?",
+      "english": "Do you take placement students on?",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ue-ber-NAY-men",
+      "examples": [
+        {
+          "german": "Übernehmen Sie Praktikanten nach dem Abschluss?",
+          "english": "Do you take placement students on after graduation?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "nachfragen",
+        "bewerber",
+        "nachfrage"
+      ]
+    },
+    {
+      "id": "messe-124",
+      "german": "Gibt es feste Bewerbungsphasen?",
+      "english": "Are there fixed application windows?",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "FES-te",
+      "examples": [
+        {
+          "german": "Gibt es feste Bewerbungsphasen oder laufend?",
+          "english": "Are there fixed application windows or is it ongoing?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "nachfragen",
+        "bewerber",
+        "nachfrage"
+      ]
+    },
+    {
+      "id": "messe-125",
+      "german": "Nehmen Sie auch Studierende?",
+      "english": "Do you take students too?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "shtoo-DEE-ren-de",
+      "examples": [
+        {
+          "german": "Nehmen Sie auch Studierende ohne Abschluss?",
+          "english": "Do you take students without a degree as well?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "nachfragen",
+        "bewerber",
+        "nachfrage"
+      ]
+    },
+    {
+      "id": "messe-126",
+      "german": "Das wäre genau mein Thema.",
+      "english": "That would be exactly my area.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "TAY-ma",
+      "examples": [
+        {
+          "german": "Verteilte Systeme? Das wäre genau mein Thema.",
+          "english": "Distributed systems? That would be exactly my area."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "nachfragen",
+        "bewerber",
+        "reagieren",
+        "konjunktiv"
+      ]
+    },
+    {
+      "id": "messe-127",
       "german": "Welche Einstiegsmöglichkeiten gibt es?",
       "english": "What entry options are there?",
       "level": "B2",
@@ -2362,7 +3045,7 @@
       ]
     },
     {
-      "id": "messe-099",
+      "id": "messe-128",
       "german": "Suchen Sie auch Werkstudenten?",
       "english": "Do you also take working students?",
       "level": "B2",
@@ -2385,7 +3068,7 @@
       ]
     },
     {
-      "id": "messe-100",
+      "id": "messe-129",
       "german": "Kann man die Masterarbeit schreiben?",
       "english": "Can I write my thesis with you?",
       "level": "B2",
@@ -2408,7 +3091,7 @@
       ]
     },
     {
-      "id": "messe-101",
+      "id": "messe-130",
       "german": "Mit welchem Stack arbeiten Sie?",
       "english": "What stack do you work with?",
       "level": "B2",
@@ -2432,7 +3115,7 @@
       ]
     },
     {
-      "id": "messe-102",
+      "id": "messe-131",
       "german": "Wie groß sind die Teams?",
       "english": "How big are the teams?",
       "level": "B1",
@@ -2455,7 +3138,7 @@
       ]
     },
     {
-      "id": "messe-103",
+      "id": "messe-132",
       "german": "Wie viel Verantwortung bekommt man?",
       "english": "How much responsibility do you get?",
       "level": "B2",
@@ -2478,7 +3161,7 @@
       ]
     },
     {
-      "id": "messe-104",
+      "id": "messe-133",
       "german": "Wie läuft die Bewerbung ab?",
       "english": "What is the application process?",
       "level": "B1",
@@ -2502,7 +3185,7 @@
       ]
     },
     {
-      "id": "messe-105",
+      "id": "messe-134",
       "german": "Ist Deutsch B2 ausreichend?",
       "english": "Is German at B2 enough?",
       "level": "B2",
@@ -2526,7 +3209,7 @@
       ]
     },
     {
-      "id": "messe-106",
+      "id": "messe-135",
       "german": "Arbeiten die Teams auf Englisch?",
       "english": "Do the teams work in English?",
       "level": "B1",
@@ -2550,7 +3233,7 @@
       ]
     },
     {
-      "id": "messe-107",
+      "id": "messe-136",
       "german": "Gibt es Homeoffice-Regelungen?",
       "english": "Are there rules on working from home?",
       "level": "B2",
@@ -2573,7 +3256,7 @@
       ]
     },
     {
-      "id": "messe-108",
+      "id": "messe-137",
       "german": "Worauf achten Sie bei Bewerbungen?",
       "english": "What do you look for in applications?",
       "level": "C1",
@@ -2596,7 +3279,7 @@
       ]
     },
     {
-      "id": "messe-109",
+      "id": "messe-138",
       "german": "Was studieren Sie denn?",
       "english": "So what are you studying?",
       "level": "A2",
@@ -2619,7 +3302,7 @@
       ]
     },
     {
-      "id": "messe-110",
+      "id": "messe-139",
       "german": "In welchem Semester sind Sie?",
       "english": "What semester are you in?",
       "level": "B1",
@@ -2642,7 +3325,7 @@
       ]
     },
     {
-      "id": "messe-111",
+      "id": "messe-140",
       "german": "Wann werden Sie fertig?",
       "english": "When will you finish?",
       "level": "B1",
@@ -2665,7 +3348,7 @@
       ]
     },
     {
-      "id": "messe-112",
+      "id": "messe-141",
       "german": "Welche Sprachen beherrschen Sie?",
       "english": "Which languages do you master?",
       "level": "B2",
@@ -2689,7 +3372,7 @@
       ]
     },
     {
-      "id": "messe-113",
+      "id": "messe-142",
       "german": "Haben Sie schon praktische Erfahrung?",
       "english": "Do you have practical experience?",
       "level": "B1",
@@ -2712,7 +3395,7 @@
       ]
     },
     {
-      "id": "messe-114",
+      "id": "messe-143",
       "german": "Praktikum oder Direkteinstieg?",
       "english": "Placement or direct entry?",
       "level": "B2",
@@ -2735,7 +3418,7 @@
       ]
     },
     {
-      "id": "messe-115",
+      "id": "messe-144",
       "german": "Was reizt Sie an uns?",
       "english": "What appeals to you about us?",
       "level": "C1",
@@ -2758,7 +3441,7 @@
       ]
     },
     {
-      "id": "messe-116",
+      "id": "messe-145",
       "german": "Schicken Sie mir Ihre Unterlagen.",
       "english": "Send me your documents.",
       "level": "B1",
@@ -2782,7 +3465,7 @@
       ]
     },
     {
-      "id": "messe-117",
+      "id": "messe-146",
       "german": "Hier ist meine Karte.",
       "english": "Here's my card.",
       "level": "A2",
@@ -2805,7 +3488,7 @@
       ]
     },
     {
-      "id": "messe-118",
+      "id": "messe-147",
       "german": "Bewerben Sie sich über das Portal.",
       "english": "Apply through the portal.",
       "level": "B2",
@@ -2828,7 +3511,7 @@
       ]
     },
     {
-      "id": "messe-119",
+      "id": "messe-148",
       "german": "Wir haben gerade eine Stelle offen.",
       "english": "We have a vacancy right now.",
       "level": "B1",
@@ -2851,7 +3534,7 @@
       ]
     },
     {
-      "id": "messe-120",
+      "id": "messe-149",
       "german": "Melden Sie sich im Frühjahr.",
       "english": "Get in touch in the spring.",
       "level": "B2",
@@ -2875,7 +3558,7 @@
       ]
     },
     {
-      "id": "messe-121",
+      "id": "messe-150",
       "german": "Das passt gut zu unserem Profil.",
       "english": "That fits our profile well.",
       "level": "B2",
@@ -2899,7 +3582,7 @@
       ]
     },
     {
-      "id": "messe-122",
+      "id": "messe-151",
       "german": "Nehmen Sie sich gern einen Flyer.",
       "english": "Do take a flyer.",
       "level": "B1",
@@ -2922,7 +3605,367 @@
       ]
     },
     {
-      "id": "messe-123",
+      "id": "messe-152",
+      "german": "Das klingt spannend.",
+      "english": "That sounds exciting.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "KLINGT SHPA-nent",
+      "examples": [
+        {
+          "german": "Das klingt wirklich spannend.",
+          "english": "That sounds really exciting."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "reagieren",
+        "bewerber",
+        "reagieren"
+      ]
+    },
+    {
+      "id": "messe-153",
+      "german": "Ach, interessant!",
+      "english": "Oh, interesting!",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "akh in-te-re-SANT",
+      "examples": [
+        {
+          "german": "Ach, interessant — davon wusste ich nichts.",
+          "english": "Oh, interesting — I did not know that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "reagieren",
+        "bewerber",
+        "reagieren",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "messe-154",
+      "german": "Verstehe.",
+      "english": "I see.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-SHTAY-e",
+      "examples": [
+        {
+          "german": "Verstehe. Und wie läuft das dann konkret ab?",
+          "english": "I see. And how does that work in practice?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "reagieren",
+        "bewerber",
+        "reagieren",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "messe-155",
+      "german": "Genau das suche ich.",
+      "english": "That's exactly what I'm looking for.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-NAU das",
+      "examples": [
+        {
+          "german": "Genau das suche ich eigentlich.",
+          "english": "That is exactly what I am looking for, in fact."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "reagieren",
+        "bewerber",
+        "reagieren"
+      ]
+    },
+    {
+      "id": "messe-156",
+      "german": "Das passt gut zu meinem Profil.",
+      "english": "That fits my profile well.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "past goot tsoo",
+      "examples": [
+        {
+          "german": "Das passt gut zu meinem Schwerpunkt.",
+          "english": "That fits my specialisation well."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "reagieren",
+        "bewerber",
+        "reagieren",
+        "dativ"
+      ]
+    },
+    {
+      "id": "messe-157",
+      "german": "Können Sie mir mehr dazu sagen?",
+      "english": "Can you tell me more about it?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "MAYR da-TSOO",
+      "examples": [
+        {
+          "german": "Können Sie mir dazu noch etwas mehr sagen?",
+          "english": "Can you tell me a bit more about that?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "reagieren",
+        "bewerber",
+        "reagieren",
+        "dativ"
+      ]
+    },
+    {
+      "id": "messe-158",
+      "german": "Wie meinen Sie das?",
+      "english": "How do you mean?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee MAI-nen zee das",
+      "examples": [
+        {
+          "german": "Wie meinen Sie das genau?",
+          "english": "How exactly do you mean that?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "reagieren",
+        "bewerber",
+        "reagieren"
+      ]
+    },
+    {
+      "id": "messe-159",
+      "german": "Habe ich das richtig verstanden?",
+      "english": "Have I understood that correctly?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "RIKH-tikh",
+      "examples": [
+        {
+          "german": "Habe ich das richtig verstanden, dass es ein Trainee-Programm gibt?",
+          "english": "Have I understood correctly that there is a graduate scheme?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "reagieren",
+        "bewerber",
+        "reagieren",
+        "nebensatz"
+      ]
+    },
+    {
+      "id": "messe-160",
+      "german": "Das ist eine gute Frage.",
+      "english": "That's a good question.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "GOO-te FRAH-ge",
+      "examples": [
+        {
+          "german": "Das ist eine gute Frage — da muss ich kurz überlegen.",
+          "english": "That is a good question — let me think for a moment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "reagieren",
+        "bewerber",
+        "reagieren",
+        "zeit-gewinnen"
+      ]
+    },
+    {
+      "id": "messe-161",
+      "german": "Da muss ich kurz überlegen.",
+      "english": "Let me think for a moment.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ue-ber-LAY-gen",
+      "examples": [
+        {
+          "german": "Da muss ich kurz überlegen, das hatte ich lange nicht.",
+          "english": "Let me think a moment, I have not done that in a while."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "reagieren",
+        "bewerber",
+        "reagieren",
+        "zeit-gewinnen"
+      ]
+    },
+    {
+      "id": "messe-162",
+      "german": "Ehrlich gesagt …",
+      "english": "To be honest …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AYR-likh ge-ZAHKT",
+      "examples": [
+        {
+          "german": "Ehrlich gesagt kenne ich das Framework nur vom Namen.",
+          "english": "To be honest I only know the framework by name."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "reagieren",
+        "bewerber",
+        "reagieren",
+        "ehrlich"
+      ]
+    },
+    {
+      "id": "messe-163",
+      "german": "Damit kenne ich mich weniger aus.",
+      "english": "I'm less familiar with that.",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "KE-ne mikh aus",
+      "examples": [
+        {
+          "german": "Mit Kubernetes kenne ich mich weniger aus.",
+          "english": "I am less familiar with Kubernetes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "reagieren",
+        "bewerber",
+        "reagieren",
+        "ehrlich",
+        "separable"
+      ]
+    },
+    {
+      "id": "messe-164",
+      "german": "Damit hatte ich noch nicht zu tun.",
+      "english": "I haven't worked with that yet.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoo TOON",
+      "examples": [
+        {
+          "german": "Damit hatte ich im Studium noch nicht zu tun.",
+          "english": "I have not worked with that in my studies yet."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "reagieren",
+        "bewerber",
+        "reagieren",
+        "ehrlich",
+        "idiom"
+      ]
+    },
+    {
+      "id": "messe-165",
+      "german": "Aber das würde ich gern lernen.",
+      "english": "But I would like to learn it.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "VUER-de … LER-nen",
+      "examples": [
+        {
+          "german": "Damit hatte ich noch nicht zu tun, aber das würde ich gern lernen.",
+          "english": "I have not worked with that, but I would like to learn it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "reagieren",
+        "bewerber",
+        "reagieren",
+        "konjunktiv"
+      ]
+    },
+    {
+      "id": "messe-166",
+      "german": "Da würde ich mich einarbeiten.",
+      "english": "I'd get up to speed on that.",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AIN-ar-bai-ten",
+      "examples": [
+        {
+          "german": "In Go würde ich mich schnell einarbeiten.",
+          "english": "I would get up to speed on Go quickly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "it-jobmesse",
+        "reagieren",
+        "bewerber",
+        "reagieren",
+        "konjunktiv",
+        "separable"
+      ]
+    },
+    {
+      "id": "messe-167",
       "german": "die Visitenkarte",
       "english": "the business card",
       "level": "B1",
@@ -2945,7 +3988,7 @@
       ]
     },
     {
-      "id": "messe-124",
+      "id": "messe-168",
       "german": "Darf ich Ihnen meinen Lebenslauf dalassen?",
       "english": "May I leave you my CV?",
       "level": "B2",
@@ -2969,7 +4012,7 @@
       ]
     },
     {
-      "id": "messe-125",
+      "id": "messe-169",
       "german": "Wie erreiche ich Sie am besten?",
       "english": "What's the best way to reach you?",
       "level": "B2",
@@ -2992,7 +4035,7 @@
       ]
     },
     {
-      "id": "messe-126",
+      "id": "messe-170",
       "german": "Darf ich mich auf Sie berufen?",
       "english": "May I mention your name?",
       "level": "C1",
@@ -3017,7 +4060,7 @@
       ]
     },
     {
-      "id": "messe-127",
+      "id": "messe-171",
       "german": "Ich melde mich nächste Woche.",
       "english": "I'll get in touch next week.",
       "level": "B1",
@@ -3041,7 +4084,7 @@
       ]
     },
     {
-      "id": "messe-128",
+      "id": "messe-172",
       "german": "Vielen Dank für das Gespräch.",
       "english": "Thank you for the conversation.",
       "level": "B1",
@@ -3064,7 +4107,7 @@
       ]
     },
     {
-      "id": "messe-129",
+      "id": "messe-173",
       "german": "Das war sehr hilfreich.",
       "english": "That was very helpful.",
       "level": "B1",
@@ -3087,7 +4130,7 @@
       ]
     },
     {
-      "id": "messe-130",
+      "id": "messe-174",
       "german": "Ich schaue mir das in Ruhe an.",
       "english": "I'll have a proper look at it.",
       "level": "B2",
@@ -3111,7 +4154,7 @@
       ]
     },
     {
-      "id": "messe-131",
+      "id": "messe-175",
       "german": "Bis dahin einen schönen Tag!",
       "english": "Have a good day until then!",
       "level": "A2",
@@ -3134,7 +4177,7 @@
       ]
     },
     {
-      "id": "messe-132",
+      "id": "messe-176",
       "german": "Wir haben uns auf der Messe unterhalten.",
       "english": "We spoke at the fair.",
       "level": "B2",
@@ -3159,7 +4202,7 @@
       ]
     },
     {
-      "id": "messe-133",
+      "id": "messe-177",
       "german": "Sie hatten mich gebeten, …",
       "english": "You asked me to …",
       "level": "C1",
@@ -3183,7 +4226,7 @@
       ]
     },
     {
-      "id": "messe-134",
+      "id": "messe-178",
       "german": "wie besprochen",
       "english": "as discussed",
       "level": "B2",
@@ -3207,7 +4250,7 @@
       ]
     },
     {
-      "id": "messe-135",
+      "id": "messe-179",
       "german": "im Anschluss an unser Gespräch",
       "english": "following our conversation",
       "level": "C1",
@@ -3231,7 +4274,7 @@
       ]
     },
     {
-      "id": "messe-136",
+      "id": "messe-180",
       "german": "Ich fand unser Gespräch sehr interessant.",
       "english": "I found our conversation very interesting.",
       "level": "B2",
@@ -3255,7 +4298,7 @@
       ]
     },
     {
-      "id": "messe-137",
+      "id": "messe-181",
       "german": "Gern würde ich den Kontakt vertiefen.",
       "english": "I would gladly take the contact further.",
       "level": "C1",
@@ -3279,7 +4322,7 @@
       ]
     },
     {
-      "id": "messe-138",
+      "id": "messe-182",
       "german": "Ich stehe für Rückfragen zur Verfügung.",
       "english": "I am available for any questions.",
       "level": "C1",
@@ -3303,7 +4346,7 @@
       ]
     },
     {
-      "id": "messe-139",
+      "id": "messe-183",
       "german": "das LinkedIn-Profil",
       "english": "the LinkedIn profile",
       "level": "B2",
@@ -3327,7 +4370,7 @@
       ]
     },
     {
-      "id": "messe-140",
+      "id": "messe-184",
       "german": "Ich freue mich auf Ihre Rückmeldung.",
       "english": "I look forward to hearing from you.",
       "level": "B2",
@@ -3351,7 +4394,7 @@
       ]
     },
     {
-      "id": "messe-141",
+      "id": "messe-185",
       "german": "Deutsch auf B2-Niveau",
       "english": "German at B2 level",
       "level": "B1",
@@ -3374,7 +4417,7 @@
       ]
     },
     {
-      "id": "messe-142",
+      "id": "messe-186",
       "german": "Ich verstehe mehr, als ich spreche.",
       "english": "I understand more than I speak.",
       "level": "B1",
@@ -3398,7 +4441,7 @@
       ]
     },
     {
-      "id": "messe-143",
+      "id": "messe-187",
       "german": "Entschuldigen Sie, wie bitte?",
       "english": "Sorry, could you repeat that?",
       "level": "A2",
@@ -3422,7 +4465,7 @@
       ]
     },
     {
-      "id": "messe-144",
+      "id": "messe-188",
       "german": "Könnten Sie das bitte wiederholen?",
       "english": "Could you repeat that, please?",
       "level": "B1",
@@ -3446,7 +4489,7 @@
       ]
     },
     {
-      "id": "messe-145",
+      "id": "messe-189",
       "german": "Dürfen wir auf Englisch weitersprechen?",
       "english": "May we continue in English?",
       "level": "B2",
@@ -3470,7 +4513,7 @@
       ]
     },
     {
-      "id": "messe-146",
+      "id": "messe-190",
       "german": "Meine Arbeitssprache ist Englisch.",
       "english": "My working language is English.",
       "level": "B2",
@@ -3493,7 +4536,7 @@
       ]
     },
     {
-      "id": "messe-147",
+      "id": "messe-191",
       "german": "Ich arbeite an meinem Deutsch.",
       "english": "I'm working on my German.",
       "level": "B1",
@@ -3517,7 +4560,7 @@
       ]
     },
     {
-      "id": "messe-148",
+      "id": "messe-192",
       "german": "Bist du auch am Suchen?",
       "english": "Are you job-hunting too?",
       "level": "B1",
@@ -3541,7 +4584,7 @@
       ]
     },
     {
-      "id": "messe-149",
+      "id": "messe-193",
       "german": "Was studierst du?",
       "english": "What do you study?",
       "level": "A1",
@@ -3564,7 +4607,7 @@
       ]
     },
     {
-      "id": "messe-150",
+      "id": "messe-194",
       "german": "Warst du schon bei …?",
       "english": "Have you been to … yet?",
       "level": "A2",
@@ -3588,7 +4631,7 @@
       ]
     },
     {
-      "id": "messe-151",
+      "id": "messe-195",
       "german": "Lohnt sich der Stand?",
       "english": "Is the stand worth it?",
       "level": "B2",
@@ -3613,7 +4656,7 @@
       ]
     },
     {
-      "id": "messe-152",
+      "id": "messe-196",
       "german": "Ich bin zum ersten Mal hier.",
       "english": "It's my first time here.",
       "level": "A2",
@@ -3636,7 +4679,7 @@
       ]
     },
     {
-      "id": "messe-153",
+      "id": "messe-197",
       "german": "Viel Erfolg noch!",
       "english": "Good luck!",
       "level": "A2",
@@ -3659,7 +4702,7 @@
       ]
     },
     {
-      "id": "messe-154",
+      "id": "messe-198",
       "german": "Drücke dir die Daumen.",
       "english": "Fingers crossed for you.",
       "level": "B1",
@@ -3683,7 +4726,7 @@
       ]
     },
     {
-      "id": "messe-155",
+      "id": "messe-199",
       "german": "Man sieht sich.",
       "english": "See you around.",
       "level": "B1",

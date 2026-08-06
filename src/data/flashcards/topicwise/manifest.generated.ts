@@ -271,7 +271,7 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     file: "topic_it_jobmesse_pitch.json",
     theme: "IT Careers Fair — Pitch Yourself",
     levels: ["A1","A2","B1","B2","C1"],
-    count: 155,
+    count: 199,
     load: () => import('./topic_it_jobmesse_pitch.json'),
   },
   {
