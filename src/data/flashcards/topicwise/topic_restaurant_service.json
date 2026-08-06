@@ -1,0 +1,4795 @@
+{
+  "topicId": "restaurant-booking-to-bill",
+  "topicTitle": "Restaurant — Booking to Bill",
+  "theme": "Restaurant — Booking to Bill",
+  "level": "A2",
+  "category": "topics",
+  "icon": "🍽️",
+  "description": "A whole restaurant visit end to end, from every side of the table: booking a table and taking the booking, arriving and seating, reading the menu and explaining it, ordering and taking the order, drinks and courses, complaints and the apologies that answer them, the bill, splitting it and tipping, then leaving and reviewing. Plus the staff side — shifts, the till, the order slip — and the owner side: suppliers, costing, licences and hygiene. A1–C1, each card with the phrase in a real sentence.",
+  "usageNotes": [
+    "Sixteen blocks follow the visit in order — Reservierung, Ankommen, Karte, Empfehlen, Bestellen, Getränke, Gänge, Am Tisch, Reklamation, Bezahlen, Abschied, Personal, Betrieb, Lieferung.",
+    "Every card carries a role tag: gast (what you say), kellner (what the staff say), inhaber (the business side), beide (either). Learn the kellner cards too — you cannot follow a conversation where you only know your own half.",
+    "„das Menü\" is a set menu, not the menu. The menu is „die Speisekarte\" — this trips up almost every English speaker.",
+    "Tipping in German is spoken, not written: you say „Stimmt so\" or name the rounded-up total („Machen Sie 25\") as you hand the money over. You do not fill in a line on the slip.",
+    "Verb cards show Präsens / Präteritum / Perfekt. Almost everything spoken in a restaurant wants the Perfekt."
+  ],
+  "flashcards": [
+    {
+      "id": "rest-001",
+      "german": "einen Tisch reservieren",
+      "english": "to book a table",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "RE-zer-VEE-ren",
+      "examples": [
+        {
+          "german": "Ich möchte für Samstag einen Tisch reservieren.",
+          "english": "I would like to book a table for Saturday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "gast",
+        "reservieren"
+      ],
+      "forms": {
+        "present": "reserviert",
+        "preterite": "reservierte",
+        "perfect": "hat reserviert"
+      }
+    },
+    {
+      "id": "rest-002",
+      "german": "die Reservierung",
+      "english": "the reservation",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-zer-VEE-rung",
+      "examples": [
+        {
+          "german": "Ich habe eine Reservierung auf den Namen Khan.",
+          "english": "I have a reservation under the name Khan."
+        }
+      ],
+      "gender": "die",
+      "plural": "Reservierungen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "gast",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-003",
+      "german": "Ich hätte gern einen Tisch.",
+      "english": "I'd like a table.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh HET-te gern",
+      "examples": [
+        {
+          "german": "Guten Tag, ich hätte gern einen Tisch für zwei Personen.",
+          "english": "Hello, I would like a table for two."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "gast",
+        "redemittel",
+        "konjunktiv"
+      ]
+    },
+    {
+      "id": "rest-004",
+      "german": "für zwei Personen",
+      "english": "for two people",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fuer tsvai per-ZOH-nen",
+      "examples": [
+        {
+          "german": "Einen Tisch für zwei Personen, bitte.",
+          "english": "A table for two, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-005",
+      "german": "Wir sind zu viert.",
+      "english": "There are four of us.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "veer zint tsu FEERT",
+      "examples": [
+        {
+          "german": "Wir sind zu viert — haben Sie noch etwas frei?",
+          "english": "There are four of us — do you have anything left?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "gast",
+        "redemittel",
+        "zahlen"
+      ]
+    },
+    {
+      "id": "rest-006",
+      "german": "Haben Sie noch etwas frei?",
+      "english": "Do you have anything free?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "HAH-ben zee nokh",
+      "examples": [
+        {
+          "german": "Haben Sie heute Abend noch etwas frei?",
+          "english": "Do you have anything free this evening?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-007",
+      "german": "auf den Namen …",
+      "english": "under the name …",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "auf dayn NAH-men",
+      "examples": [
+        {
+          "german": "Die Reservierung ist auf den Namen Weber.",
+          "english": "The booking is under the name Weber."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-008",
+      "german": "ein Tisch am Fenster",
+      "english": "a table by the window",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "am FENS-ter",
+      "examples": [
+        {
+          "german": "Wir hätten gern einen Tisch am Fenster.",
+          "english": "We would like a table by the window."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "gast",
+        "wunsch"
+      ]
+    },
+    {
+      "id": "rest-009",
+      "german": "ein Tisch draußen",
+      "english": "a table outside",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "DRAU-sen",
+      "examples": [
+        {
+          "german": "Geht auch ein Tisch draußen auf der Terrasse?",
+          "english": "Would a table outside on the terrace be possible?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "gast",
+        "wunsch"
+      ]
+    },
+    {
+      "id": "rest-010",
+      "german": "der Kinderstuhl",
+      "english": "the high chair",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KIN-der-shtool",
+      "examples": [
+        {
+          "german": "Bräuchten Sie einen Kinderstuhl?",
+          "english": "Would you need a high chair?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Kinderstühle",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "gast",
+        "noun",
+        "familie"
+      ]
+    },
+    {
+      "id": "rest-011",
+      "german": "barrierefrei",
+      "english": "step-free, accessible",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ba-ri-AY-re-frai",
+      "examples": [
+        {
+          "german": "Ist Ihr Restaurant barrierefrei?",
+          "english": "Is your restaurant step-free?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "gast",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "rest-012",
+      "german": "die Reservierung absagen",
+      "english": "to cancel the booking",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-zah-gen",
+      "examples": [
+        {
+          "german": "Ich muss die Reservierung leider absagen.",
+          "english": "Unfortunately I have to cancel the booking."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "gast",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "sagt ab",
+        "preterite": "sagte ab",
+        "perfect": "hat abgesagt"
+      }
+    },
+    {
+      "id": "rest-013",
+      "german": "verschieben",
+      "english": "to move (to another time)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-SHEE-ben",
+      "examples": [
+        {
+          "german": "Können wir die Reservierung auf 20 Uhr verschieben?",
+          "english": "Can we move the booking to 8 p.m.?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "gast",
+        "verb"
+      ],
+      "forms": {
+        "present": "verschiebt",
+        "preterite": "verschob",
+        "perfect": "hat verschoben"
+      }
+    },
+    {
+      "id": "rest-014",
+      "german": "Wir kommen etwas später.",
+      "english": "We'll be a little late.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ET-vas SHPAY-ter",
+      "examples": [
+        {
+          "german": "Wir kommen etwas später — halten Sie den Tisch bitte.",
+          "english": "We will be a little late — please hold the table."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-015",
+      "german": "Für wann darf es sein?",
+      "english": "For when would that be?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fuer VAN darf es zain",
+      "examples": [
+        {
+          "german": "Sehr gern — für wann darf es sein?",
+          "english": "Certainly — for when would that be?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-016",
+      "german": "Auf welchen Namen?",
+      "english": "Under what name?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "auf VEL-khen NAH-men",
+      "examples": [
+        {
+          "german": "Auf welchen Namen darf ich das notieren?",
+          "english": "What name shall I put it under?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-017",
+      "german": "ausgebucht",
+      "english": "fully booked",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "AUS-ge-bookht",
+      "examples": [
+        {
+          "german": "Leider sind wir am Samstag komplett ausgebucht.",
+          "english": "Unfortunately we are completely booked up on Saturday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "kellner",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "rest-018",
+      "german": "Wir hätten noch um 21 Uhr.",
+      "english": "We still have 9 p.m.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "veer HET-ten nokh",
+      "examples": [
+        {
+          "german": "Um 19 Uhr geht leider nicht, wir hätten noch um 21 Uhr.",
+          "english": "Seven is not possible, but we still have nine."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "kellner",
+        "redemittel",
+        "konjunktiv"
+      ]
+    },
+    {
+      "id": "rest-019",
+      "german": "den Tisch frei halten",
+      "english": "to hold the table",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "frai HAL-ten",
+      "examples": [
+        {
+          "german": "Wir halten den Tisch 15 Minuten für Sie frei.",
+          "english": "We will hold the table for you for 15 minutes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "kellner",
+        "verb"
+      ],
+      "forms": {
+        "present": "hält frei",
+        "preterite": "hielt frei",
+        "perfect": "hat frei gehalten"
+      }
+    },
+    {
+      "id": "rest-020",
+      "german": "die Warteliste",
+      "english": "the waiting list",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VAR-te-lis-te",
+      "examples": [
+        {
+          "german": "Ich setze Sie gern auf die Warteliste.",
+          "english": "I am happy to put you on the waiting list."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wartelisten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-021",
+      "german": "Darf ich um … bitten?",
+      "english": "May I ask for …?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "darf ikh oom … BIT-ten",
+      "examples": [
+        {
+          "german": "Darf ich um eine Telefonnummer bitten?",
+          "english": "May I ask for a telephone number?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "kellner",
+        "hoeflich"
+      ]
+    },
+    {
+      "id": "rest-022",
+      "german": "bestätigen",
+      "english": "to confirm",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHTAY-ti-gen",
+      "examples": [
+        {
+          "german": "Wir bestätigen die Reservierung per SMS.",
+          "english": "We confirm the booking by text message."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "kellner",
+        "verb"
+      ],
+      "forms": {
+        "present": "bestätigt",
+        "preterite": "bestätigte",
+        "perfect": "hat bestätigt"
+      }
+    },
+    {
+      "id": "rest-023",
+      "german": "der Sonderwunsch",
+      "english": "the special request",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZON-der-voonsh",
+      "examples": [
+        {
+          "german": "Haben Sie Sonderwünsche, zum Beispiel eine Allergie?",
+          "english": "Do you have any special requests, an allergy for instance?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Sonderwünsche",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-024",
+      "german": "Es tut mir leid, aber …",
+      "english": "I'm sorry, but …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "es toot meer LAIT",
+      "examples": [
+        {
+          "german": "Es tut mir leid, aber da ist alles belegt.",
+          "english": "I am sorry, but everything is taken then."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-025",
+      "german": "belegt",
+      "english": "taken, occupied",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-LAYKT",
+      "examples": [
+        {
+          "german": "Alle Tische sind heute Abend belegt.",
+          "english": "All the tables are taken this evening."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reservierung",
+        "kellner",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "rest-026",
+      "german": "Haben Sie reserviert?",
+      "english": "Do you have a reservation?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ha-ben zee re-zer-VEERT",
+      "examples": [
+        {
+          "german": "Guten Abend! Haben Sie reserviert?",
+          "english": "Good evening! Do you have a reservation?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ankommen",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-027",
+      "german": "Folgen Sie mir bitte.",
+      "english": "Please follow me.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FOL-gen zee meer",
+      "examples": [
+        {
+          "german": "Ihr Tisch ist hinten — folgen Sie mir bitte.",
+          "english": "Your table is at the back — please follow me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ankommen",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-028",
+      "german": "Nehmen Sie bitte Platz.",
+      "english": "Please take a seat.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "NAY-men zee PLATS",
+      "examples": [
+        {
+          "german": "Nehmen Sie bitte Platz, ich bringe gleich die Karte.",
+          "english": "Please take a seat, I will bring the menu right away."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ankommen",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-029",
+      "german": "Darf ich die Jacke nehmen?",
+      "english": "May I take your coat?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "YA-ke",
+      "examples": [
+        {
+          "german": "Darf ich Ihnen die Jacke abnehmen?",
+          "english": "May I take your coat for you?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ankommen",
+        "kellner",
+        "hoeflich"
+      ]
+    },
+    {
+      "id": "rest-030",
+      "german": "die Garderobe",
+      "english": "the cloakroom",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "gar-de-ROH-be",
+      "examples": [
+        {
+          "german": "Die Garderobe ist gleich rechts.",
+          "english": "The cloakroom is just to the right."
+        }
+      ],
+      "gender": "die",
+      "plural": "Garderoben",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ankommen",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-031",
+      "german": "Ist dieser Tisch frei?",
+      "english": "Is this table free?",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ist DEE-zer tish frai",
+      "examples": [
+        {
+          "german": "Entschuldigung, ist dieser Tisch noch frei?",
+          "english": "Excuse me, is this table still free?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ankommen",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-032",
+      "german": "Ist hier noch frei?",
+      "english": "Is this seat taken?",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ist heer nokh FRAI",
+      "examples": [
+        {
+          "german": "Ist hier noch frei? — Ja, bitte sehr.",
+          "english": "Is this seat free? — Yes, please do."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ankommen",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-033",
+      "german": "Wir sitzen lieber drinnen.",
+      "english": "We'd rather sit inside.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "LEE-ber DRIN-nen",
+      "examples": [
+        {
+          "german": "Wir sitzen lieber drinnen, draußen ist es zu kalt.",
+          "english": "We would rather sit inside, it is too cold outside."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ankommen",
+        "gast",
+        "redemittel",
+        "komparativ"
+      ]
+    },
+    {
+      "id": "rest-034",
+      "german": "die Terrasse",
+      "english": "the terrace",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "te-RA-se",
+      "examples": [
+        {
+          "german": "Auf der Terrasse ist noch ein Tisch frei.",
+          "english": "There is still a table free on the terrace."
+        }
+      ],
+      "gender": "die",
+      "plural": "Terrassen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ankommen",
+        "gast",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-035",
+      "german": "der Stammgast",
+      "english": "the regular",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTAM-gast",
+      "examples": [
+        {
+          "german": "Herr Öztürk ist bei uns Stammgast.",
+          "english": "Mr Öztürk is a regular here."
+        }
+      ],
+      "gender": "der",
+      "plural": "Stammgäste",
+      "tags": [
+        "topic",
+        "restaurant",
+        "ankommen",
+        "gast",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-036",
+      "german": "die Speisekarte",
+      "english": "the menu",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPAI-ze-kar-te",
+      "examples": [
+        {
+          "german": "Könnten wir bitte die Speisekarte haben?",
+          "english": "Could we have the menu, please?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Speisekarten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "karte",
+        "gast",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-037",
+      "german": "die Getränkekarte",
+      "english": "the drinks menu",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-TRENG-ke-kar-te",
+      "examples": [
+        {
+          "german": "Bringen Sie uns bitte auch die Getränkekarte.",
+          "english": "Please bring us the drinks menu as well."
+        }
+      ],
+      "gender": "die",
+      "plural": "Getränkekarten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "karte",
+        "gast",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-038",
+      "german": "das Tagesgericht",
+      "english": "the dish of the day",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TAH-ges-ge-rikht",
+      "examples": [
+        {
+          "german": "Was ist heute das Tagesgericht?",
+          "english": "What is the dish of the day today?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Tagesgerichte",
+      "tags": [
+        "topic",
+        "restaurant",
+        "karte",
+        "gast",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-039",
+      "german": "das Menü",
+      "english": "the set menu",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "me-NUE",
+      "examples": [
+        {
+          "german": "Das Menü kostet 32 Euro mit Vorspeise und Nachtisch.",
+          "english": "The set menu costs 32 euros with a starter and dessert."
+        }
+      ],
+      "gender": "das",
+      "plural": "Menüs",
+      "tags": [
+        "topic",
+        "restaurant",
+        "karte",
+        "gast",
+        "noun",
+        "falscher-freund"
+      ]
+    },
+    {
+      "id": "rest-040",
+      "german": "Was können Sie empfehlen?",
+      "english": "What can you recommend?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "emp-FAY-len",
+      "examples": [
+        {
+          "german": "Wir kennen uns nicht aus — was können Sie empfehlen?",
+          "english": "We do not know the food — what can you recommend?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "karte",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-041",
+      "german": "die Spezialität des Hauses",
+      "english": "the house speciality",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "shpe-tsya-li-TAYT",
+      "examples": [
+        {
+          "german": "Der Zwiebelrostbraten ist die Spezialität des Hauses.",
+          "english": "The onion roast is the house speciality."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "karte",
+        "gast",
+        "genitiv"
+      ]
+    },
+    {
+      "id": "rest-042",
+      "german": "Ist das vegetarisch?",
+      "english": "Is that vegetarian?",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ve-ge-TAH-rish",
+      "examples": [
+        {
+          "german": "Entschuldigung, ist die Suppe vegetarisch?",
+          "english": "Excuse me, is the soup vegetarian?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "karte",
+        "gast",
+        "ernaehrung"
+      ]
+    },
+    {
+      "id": "rest-043",
+      "german": "Ich esse kein Fleisch.",
+      "english": "I don't eat meat.",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "kain FLAISH",
+      "examples": [
+        {
+          "german": "Ich esse kein Fleisch — was haben Sie ohne?",
+          "english": "I do not eat meat — what do you have without?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "karte",
+        "gast",
+        "ernaehrung"
+      ]
+    },
+    {
+      "id": "rest-044",
+      "german": "Ich bin allergisch gegen …",
+      "english": "I'm allergic to …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "a-LER-gish GAY-gen",
+      "examples": [
+        {
+          "german": "Ich bin allergisch gegen Nüsse.",
+          "english": "I am allergic to nuts."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "karte",
+        "gast",
+        "ernaehrung",
+        "akkusativ"
+      ]
+    },
+    {
+      "id": "rest-045",
+      "german": "die Unverträglichkeit",
+      "english": "the intolerance",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "OON-fer-trayk-likh-kait",
+      "examples": [
+        {
+          "german": "Ich habe eine Laktoseunverträglichkeit.",
+          "english": "I have a lactose intolerance."
+        }
+      ],
+      "gender": "die",
+      "plural": "Unverträglichkeiten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "karte",
+        "gast",
+        "noun",
+        "ernaehrung"
+      ]
+    },
+    {
+      "id": "rest-046",
+      "german": "glutenfrei",
+      "english": "gluten-free",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "gloo-TAYN-frai",
+      "examples": [
+        {
+          "german": "Haben Sie auch glutenfreies Brot?",
+          "english": "Do you have gluten-free bread as well?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "karte",
+        "gast",
+        "adjektiv",
+        "ernaehrung"
+      ]
+    },
+    {
+      "id": "rest-047",
+      "german": "Enthält das Gericht …?",
+      "english": "Does the dish contain …?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ent-HELT",
+      "examples": [
+        {
+          "german": "Enthält das Gericht Sahne?",
+          "english": "Does the dish contain cream?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "karte",
+        "gast",
+        "ernaehrung"
+      ]
+    },
+    {
+      "id": "rest-048",
+      "german": "Ist das scharf?",
+      "english": "Is that spicy?",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ist das SHARF",
+      "examples": [
+        {
+          "german": "Ist das Curry sehr scharf?",
+          "english": "Is the curry very spicy?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "karte",
+        "gast",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "rest-049",
+      "german": "Wie groß ist die Portion?",
+      "english": "How big is the portion?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "por-TSYOHN",
+      "examples": [
+        {
+          "german": "Wie groß ist die Portion — reicht das für zwei?",
+          "english": "How big is the portion — is it enough for two?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "karte",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-050",
+      "german": "die Beilage",
+      "english": "the side dish",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BAI-lah-ge",
+      "examples": [
+        {
+          "german": "Welche Beilage möchten Sie dazu?",
+          "english": "Which side would you like with that?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Beilagen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "karte",
+        "gast",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-051",
+      "german": "Was ist da drin?",
+      "english": "What's in it?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "vas ist da DRIN",
+      "examples": [
+        {
+          "german": "Und was ist da genau drin?",
+          "english": "And what exactly is in it?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "karte",
+        "gast",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "rest-052",
+      "german": "Darf ich etwas empfehlen?",
+      "english": "May I recommend something?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "emp-FAY-len",
+      "examples": [
+        {
+          "german": "Darf ich Ihnen etwas empfehlen? Der Fisch ist heute frisch.",
+          "english": "May I recommend something? The fish is fresh today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "empfehlen",
+        "kellner",
+        "hoeflich"
+      ]
+    },
+    {
+      "id": "rest-053",
+      "german": "Ich kann Ihnen … empfehlen.",
+      "english": "I can recommend … to you.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh kan EE-nen",
+      "examples": [
+        {
+          "german": "Ich kann Ihnen den Rinderbraten sehr empfehlen.",
+          "english": "I can highly recommend the beef roast to you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "empfehlen",
+        "kellner",
+        "redemittel",
+        "dativ"
+      ]
+    },
+    {
+      "id": "rest-054",
+      "german": "Dazu passt gut …",
+      "english": "… goes well with that.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "da-TSOO past goot",
+      "examples": [
+        {
+          "german": "Dazu passt gut ein trockener Weißwein.",
+          "english": "A dry white wine goes well with that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "empfehlen",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-055",
+      "german": "Das ist heute frisch.",
+      "english": "That's fresh today.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FRISH",
+      "examples": [
+        {
+          "german": "Nehmen Sie den Fisch, der ist heute ganz frisch.",
+          "english": "Take the fish, it is completely fresh today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "empfehlen",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-056",
+      "german": "zubereitet mit …",
+      "english": "prepared with …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSOO-be-rai-tet",
+      "examples": [
+        {
+          "german": "Das Gericht ist mit Sahne zubereitet.",
+          "english": "The dish is prepared with cream."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "empfehlen",
+        "kellner",
+        "partizip"
+      ]
+    },
+    {
+      "id": "rest-057",
+      "german": "Das ist leider aus.",
+      "english": "That's sold out, sorry.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "LAI-der aus",
+      "examples": [
+        {
+          "german": "Die Ente ist heute leider schon aus.",
+          "english": "Unfortunately the duck has already sold out today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "empfehlen",
+        "kellner",
+        "redemittel",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "rest-058",
+      "german": "Wir können es ohne … machen.",
+      "english": "We can make it without …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "OH-ne",
+      "examples": [
+        {
+          "german": "Wir können es gern ohne Zwiebeln machen.",
+          "english": "We are happy to make it without onions."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "empfehlen",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-059",
+      "german": "enthält Spuren von …",
+      "english": "contains traces of …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHPOO-ren",
+      "examples": [
+        {
+          "german": "Das Dessert enthält Spuren von Nüssen.",
+          "english": "The dessert contains traces of nuts."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "empfehlen",
+        "kellner",
+        "ernaehrung"
+      ]
+    },
+    {
+      "id": "rest-060",
+      "german": "Das dauert etwa …",
+      "english": "That takes about …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "DAU-ert",
+      "examples": [
+        {
+          "german": "Das dauert etwa 20 Minuten, ist das in Ordnung?",
+          "english": "That takes about 20 minutes, is that all right?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "empfehlen",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-061",
+      "german": "bestellen",
+      "english": "to order",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHTEL-len",
+      "examples": [
+        {
+          "german": "Wir möchten gern bestellen.",
+          "english": "We would like to order."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bestellen",
+        "gast",
+        "verb"
+      ],
+      "forms": {
+        "present": "bestellt",
+        "preterite": "bestellte",
+        "perfect": "hat bestellt"
+      }
+    },
+    {
+      "id": "rest-062",
+      "german": "Ich hätte gern …",
+      "english": "I'd like …",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh HET-te gern",
+      "examples": [
+        {
+          "german": "Ich hätte gern die Tomatensuppe.",
+          "english": "I would like the tomato soup."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bestellen",
+        "gast",
+        "redemittel",
+        "konjunktiv"
+      ]
+    },
+    {
+      "id": "rest-063",
+      "german": "Ich nehme …",
+      "english": "I'll have …",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh NAY-me",
+      "examples": [
+        {
+          "german": "Ich nehme das Schnitzel mit Pommes.",
+          "english": "I will have the schnitzel with chips."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bestellen",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-064",
+      "german": "Für mich bitte …",
+      "english": "For me, please …",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fuer MIKH BIT-te",
+      "examples": [
+        {
+          "german": "Für mich bitte einen Salat.",
+          "english": "A salad for me, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bestellen",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-065",
+      "german": "Einmal … , bitte.",
+      "english": "One … , please.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AIN-mahl",
+      "examples": [
+        {
+          "german": "Einmal Gulasch und zweimal Salat, bitte.",
+          "english": "One goulash and two salads, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bestellen",
+        "gast",
+        "redemittel",
+        "zahlen"
+      ]
+    },
+    {
+      "id": "rest-066",
+      "german": "Als Vorspeise nehme ich …",
+      "english": "As a starter I will have …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "als FOR-shpai-ze",
+      "examples": [
+        {
+          "german": "Als Vorspeise nehme ich die Suppe.",
+          "english": "As a starter I will have the soup."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bestellen",
+        "gast",
+        "struktur"
+      ]
+    },
+    {
+      "id": "rest-067",
+      "german": "Als Hauptgang hätte ich …",
+      "english": "As a main I would like …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "HAUPT-gang",
+      "examples": [
+        {
+          "german": "Als Hauptgang hätte ich gern den Braten.",
+          "english": "As a main course I would like the roast."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bestellen",
+        "gast",
+        "struktur"
+      ]
+    },
+    {
+      "id": "rest-068",
+      "german": "Zum Nachtisch möchte ich …",
+      "english": "For dessert I would like …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "NAHKH-tish",
+      "examples": [
+        {
+          "german": "Zum Nachtisch möchte ich das Eis.",
+          "english": "For dessert I would like the ice cream."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bestellen",
+        "gast",
+        "struktur"
+      ]
+    },
+    {
+      "id": "rest-069",
+      "german": "Das Gleiche für mich.",
+      "english": "The same for me.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "das GLAI-khe",
+      "examples": [
+        {
+          "german": "Das Gleiche für mich, bitte.",
+          "english": "The same for me, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bestellen",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-070",
+      "german": "ohne Zwiebeln, bitte",
+      "english": "without onions, please",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "OH-ne TSVEE-beln",
+      "examples": [
+        {
+          "german": "Den Salat bitte ohne Zwiebeln.",
+          "english": "The salad without onions, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bestellen",
+        "gast",
+        "sonderwunsch"
+      ]
+    },
+    {
+      "id": "rest-071",
+      "german": "mit extra Käse",
+      "english": "with extra cheese",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "mit EX-tra KAY-ze",
+      "examples": [
+        {
+          "german": "Die Pizza bitte mit extra Käse.",
+          "english": "The pizza with extra cheese, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bestellen",
+        "gast",
+        "sonderwunsch"
+      ]
+    },
+    {
+      "id": "rest-072",
+      "german": "Wir brauchen noch Zeit.",
+      "english": "We need a bit more time.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "BRAU-khen nokh tsait",
+      "examples": [
+        {
+          "german": "Wir brauchen noch einen Moment Zeit.",
+          "english": "We still need a moment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bestellen",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-073",
+      "german": "Das war’s, danke.",
+      "english": "That's all, thanks.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "das VARS",
+      "examples": [
+        {
+          "german": "Das war’s erst mal, danke.",
+          "english": "That is all for now, thank you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bestellen",
+        "gast",
+        "redemittel",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "rest-074",
+      "german": "durchgebraten",
+      "english": "well done",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "DOORKH-ge-brah-ten",
+      "examples": [
+        {
+          "german": "Ich hätte das Steak gern durchgebraten.",
+          "english": "I would like the steak well done."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bestellen",
+        "gast",
+        "adjektiv",
+        "fleisch"
+      ]
+    },
+    {
+      "id": "rest-075",
+      "german": "medium",
+      "english": "medium",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "MEH-di-oom",
+      "examples": [
+        {
+          "german": "Bitte medium, nicht zu blutig.",
+          "english": "Medium, please, not too rare."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bestellen",
+        "gast",
+        "adjektiv",
+        "fleisch"
+      ]
+    },
+    {
+      "id": "rest-076",
+      "german": "blutig",
+      "english": "rare",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "BLOO-tikh",
+      "examples": [
+        {
+          "german": "Mein Mann isst sein Steak gern blutig.",
+          "english": "My husband likes his steak rare."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bestellen",
+        "gast",
+        "adjektiv",
+        "fleisch"
+      ]
+    },
+    {
+      "id": "rest-077",
+      "german": "Was darf es sein?",
+      "english": "What can I get you?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "vas DARF es zain",
+      "examples": [
+        {
+          "german": "Guten Abend, was darf es sein?",
+          "english": "Good evening, what can I get you?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "aufnehmen",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-078",
+      "german": "Haben Sie schon gewählt?",
+      "english": "Have you decided yet?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-VAYLT",
+      "examples": [
+        {
+          "german": "Haben Sie schon gewählt, oder brauchen Sie noch etwas Zeit?",
+          "english": "Have you decided, or do you need more time?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "aufnehmen",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-079",
+      "german": "Möchten Sie etwas trinken?",
+      "english": "Would you like something to drink?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "MERKH-ten zee",
+      "examples": [
+        {
+          "german": "Möchten Sie schon etwas trinken?",
+          "english": "Would you like something to drink already?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "aufnehmen",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-080",
+      "german": "Und als Hauptgang?",
+      "english": "And for the main course?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "oont als HAUPT-gang",
+      "examples": [
+        {
+          "german": "Sehr gern. Und als Hauptgang?",
+          "english": "Certainly. And for the main course?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "aufnehmen",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-081",
+      "german": "Wie hätten Sie es gern?",
+      "english": "How would you like it?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee HET-ten zee es gern",
+      "examples": [
+        {
+          "german": "Wie hätten Sie das Steak gern?",
+          "english": "How would you like the steak?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "aufnehmen",
+        "kellner",
+        "konjunktiv"
+      ]
+    },
+    {
+      "id": "rest-082",
+      "german": "Darf es noch etwas sein?",
+      "english": "Would you like anything else?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "nokh ET-vas zain",
+      "examples": [
+        {
+          "german": "Darf es sonst noch etwas sein?",
+          "english": "Would there be anything else?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "aufnehmen",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-083",
+      "german": "Ich wiederhole: …",
+      "english": "Let me repeat: …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee-der-HOH-le",
+      "examples": [
+        {
+          "german": "Ich wiederhole: einmal Suppe, zweimal Salat.",
+          "english": "Let me repeat: one soup, two salads."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "aufnehmen",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-084",
+      "german": "Kommt sofort.",
+      "english": "Coming right up.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "komt zo-FORT",
+      "examples": [
+        {
+          "german": "Zwei Bier — kommt sofort.",
+          "english": "Two beers — coming right up."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "aufnehmen",
+        "kellner",
+        "redemittel",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "rest-085",
+      "german": "Guten Appetit!",
+      "english": "Enjoy your meal!",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "GOO-ten a-pe-TEET",
+      "examples": [
+        {
+          "german": "So, hier ist Ihr Essen. Guten Appetit!",
+          "english": "Here is your food. Enjoy your meal!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "aufnehmen",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-086",
+      "german": "servieren",
+      "english": "to serve",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "zer-VEE-ren",
+      "examples": [
+        {
+          "german": "Wir servieren das Frühstück bis 11 Uhr.",
+          "english": "We serve breakfast until 11 a.m."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "aufnehmen",
+        "kellner",
+        "verb"
+      ],
+      "forms": {
+        "present": "serviert",
+        "preterite": "servierte",
+        "perfect": "hat serviert"
+      }
+    },
+    {
+      "id": "rest-087",
+      "german": "das Getränk",
+      "english": "the drink",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-TRENGK",
+      "examples": [
+        {
+          "german": "Möchten Sie noch ein Getränk?",
+          "english": "Would you like another drink?"
+        }
+      ],
+      "gender": "das",
+      "plural": "Getränke",
+      "tags": [
+        "topic",
+        "restaurant",
+        "getraenke",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-088",
+      "german": "still oder mit Kohlensäure",
+      "english": "still or sparkling",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "KOH-len-zoy-re",
+      "examples": [
+        {
+          "german": "Ein Wasser bitte — still oder mit Kohlensäure?",
+          "english": "A water please — still or sparkling?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "getraenke",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-089",
+      "german": "das Leitungswasser",
+      "english": "the tap water",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAI-toongs-va-ser",
+      "examples": [
+        {
+          "german": "Könnten wir bitte auch Leitungswasser haben?",
+          "english": "Could we have tap water as well, please?"
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "restaurant",
+        "getraenke",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-090",
+      "german": "vom Fass",
+      "english": "on tap, draught",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fom FAS",
+      "examples": [
+        {
+          "german": "Haben Sie das Bier auch vom Fass?",
+          "english": "Do you have the beer on tap as well?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "getraenke",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-091",
+      "german": "die Weinkarte",
+      "english": "the wine list",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VAIN-kar-te",
+      "examples": [
+        {
+          "german": "Dürfte ich die Weinkarte sehen?",
+          "english": "Might I see the wine list?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Weinkarten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "getraenke",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-092",
+      "german": "ein Viertel Weißwein",
+      "english": "a quarter litre of white wine",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ain FEER-tel",
+      "examples": [
+        {
+          "german": "Ein Viertel Weißwein, bitte.",
+          "english": "A quarter litre of white wine, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "getraenke",
+        "beide",
+        "mengen"
+      ]
+    },
+    {
+      "id": "rest-093",
+      "german": "der Aperitif",
+      "english": "the aperitif",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "a-pe-ri-TEEF",
+      "examples": [
+        {
+          "german": "Möchten Sie vorab einen Aperitif?",
+          "english": "Would you like an aperitif beforehand?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Aperitifs",
+      "tags": [
+        "topic",
+        "restaurant",
+        "getraenke",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-094",
+      "german": "Noch eine Runde, bitte.",
+      "english": "Another round, please.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ROON-de",
+      "examples": [
+        {
+          "german": "Noch eine Runde für alle, bitte.",
+          "english": "Another round for everyone, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "getraenke",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-095",
+      "german": "Zum Wohl!",
+      "english": "Cheers!",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoom VOHL",
+      "examples": [
+        {
+          "german": "Zum Wohl — auf einen schönen Abend!",
+          "english": "Cheers — to a lovely evening!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "getraenke",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-096",
+      "german": "koffeinfrei",
+      "english": "decaffeinated",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ko-fe-EEN-frai",
+      "examples": [
+        {
+          "german": "Einen koffeinfreien Kaffee, bitte.",
+          "english": "A decaf coffee, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "getraenke",
+        "beide",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "rest-097",
+      "german": "die Vorspeise",
+      "english": "the starter",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-shpai-ze",
+      "examples": [
+        {
+          "german": "Als Vorspeise gibt es heute eine Kürbissuppe.",
+          "english": "For a starter today there is pumpkin soup."
+        }
+      ],
+      "gender": "die",
+      "plural": "Vorspeisen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "gaenge",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-098",
+      "german": "der Hauptgang",
+      "english": "the main course",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAUPT-gang",
+      "examples": [
+        {
+          "german": "Der Hauptgang kommt in zehn Minuten.",
+          "english": "The main course is coming in ten minutes."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hauptgänge",
+      "tags": [
+        "topic",
+        "restaurant",
+        "gaenge",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-099",
+      "german": "die Nachspeise",
+      "english": "the dessert",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAHKH-shpai-ze",
+      "examples": [
+        {
+          "german": "Möchten Sie noch eine Nachspeise?",
+          "english": "Would you like a dessert as well?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Nachspeisen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "gaenge",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-100",
+      "german": "das Gedeck",
+      "english": "the place setting",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-DEK",
+      "examples": [
+        {
+          "german": "Bitte decken Sie ein Gedeck mehr ein.",
+          "english": "Please lay one more place setting."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gedecke",
+      "tags": [
+        "topic",
+        "restaurant",
+        "gaenge",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-101",
+      "german": "hausgemacht",
+      "english": "homemade",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "HAUS-ge-makht",
+      "examples": [
+        {
+          "german": "Die Nudeln sind alle hausgemacht.",
+          "english": "The pasta is all homemade."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "gaenge",
+        "beide",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "rest-102",
+      "german": "paniert",
+      "english": "breaded",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "pa-NEERT",
+      "examples": [
+        {
+          "german": "Das Schnitzel wird paniert und gebraten.",
+          "english": "The schnitzel is breaded and fried."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "gaenge",
+        "beide",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "rest-103",
+      "german": "gedünstet",
+      "english": "steamed",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-DUENS-tet",
+      "examples": [
+        {
+          "german": "Dazu gibt es gedünstetes Gemüse.",
+          "english": "There are steamed vegetables with it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "gaenge",
+        "beide",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "rest-104",
+      "german": "gegrillt",
+      "english": "grilled",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-GRILT",
+      "examples": [
+        {
+          "german": "Ich nehme den gegrillten Fisch.",
+          "english": "I will take the grilled fish."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "gaenge",
+        "beide",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "rest-105",
+      "german": "die Zubereitung",
+      "english": "the preparation",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-be-rai-toong",
+      "examples": [
+        {
+          "german": "Die Zubereitung dauert etwa eine halbe Stunde.",
+          "english": "The preparation takes about half an hour."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zubereitungen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "gaenge",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-106",
+      "german": "à la carte",
+      "english": "à la carte",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "a la KART",
+      "examples": [
+        {
+          "german": "Abends kochen wir nur à la carte.",
+          "english": "In the evening we cook à la carte only."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "gaenge",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-107",
+      "german": "der Nachschlag",
+      "english": "a second helping",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAHKH-shlahk",
+      "examples": [
+        {
+          "german": "Möchte noch jemand einen Nachschlag?",
+          "english": "Does anyone want a second helping?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Nachschläge",
+      "tags": [
+        "topic",
+        "restaurant",
+        "gaenge",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-108",
+      "german": "lauwarm",
+      "english": "lukewarm",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "LAU-varm",
+      "examples": [
+        {
+          "german": "Die Suppe war leider nur lauwarm.",
+          "english": "Unfortunately the soup was only lukewarm."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "gaenge",
+        "beide",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "rest-109",
+      "german": "Entschuldigung!",
+      "english": "Excuse me!",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ent-SHOOL-di-goong",
+      "examples": [
+        {
+          "german": "Entschuldigung, könnten Sie uns kurz helfen?",
+          "english": "Excuse me, could you help us a moment?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "am-tisch",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-110",
+      "german": "Könnten Sie bitte …?",
+      "english": "Could you please …?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "KERN-ten zee",
+      "examples": [
+        {
+          "german": "Könnten Sie uns bitte noch Brot bringen?",
+          "english": "Could you bring us some more bread, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "am-tisch",
+        "gast",
+        "hoeflich",
+        "konjunktiv"
+      ]
+    },
+    {
+      "id": "rest-111",
+      "german": "die Serviette",
+      "english": "the napkin",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "zer-VYE-te",
+      "examples": [
+        {
+          "german": "Könnte ich bitte noch eine Serviette haben?",
+          "english": "Could I have another napkin, please?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Servietten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "am-tisch",
+        "gast",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-112",
+      "german": "Ich bin satt.",
+      "english": "I'm full.",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh bin ZAT",
+      "examples": [
+        {
+          "german": "Danke, ich bin wirklich satt.",
+          "english": "Thank you, I am really full."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "am-tisch",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-113",
+      "german": "Es schmeckt hervorragend.",
+      "english": "It's excellent.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "her-for-RAH-gent",
+      "examples": [
+        {
+          "german": "Bitte richten Sie der Küche aus: Es schmeckt hervorragend.",
+          "english": "Please tell the kitchen: it is excellent."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "am-tisch",
+        "gast",
+        "lob"
+      ]
+    },
+    {
+      "id": "rest-114",
+      "german": "Können wir das einpacken?",
+      "english": "Can we take this away?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AIN-pa-ken",
+      "examples": [
+        {
+          "german": "Können wir den Rest bitte einpacken lassen?",
+          "english": "Could we have the rest packed up, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "am-tisch",
+        "gast",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "rest-115",
+      "german": "Wo sind die Toiletten?",
+      "english": "Where are the toilets?",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "to-a-LE-ten",
+      "examples": [
+        {
+          "german": "Entschuldigung, wo sind die Toiletten?",
+          "english": "Excuse me, where are the toilets?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "am-tisch",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-116",
+      "german": "Schmeckt es Ihnen?",
+      "english": "Are you enjoying it?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHMEKT es EE-nen",
+      "examples": [
+        {
+          "german": "Schmeckt es Ihnen? — Sehr gut, danke.",
+          "english": "Are you enjoying it? — Very much, thank you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "am-tisch",
+        "kellner",
+        "dativ"
+      ]
+    },
+    {
+      "id": "rest-117",
+      "german": "Alles in Ordnung?",
+      "english": "Is everything all right?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "A-les in ORT-noong",
+      "examples": [
+        {
+          "german": "Alles in Ordnung bei Ihnen?",
+          "english": "Is everything all right for you?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "am-tisch",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-118",
+      "german": "abräumen",
+      "english": "to clear (the table)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-roy-men",
+      "examples": [
+        {
+          "german": "Darf ich schon abräumen?",
+          "english": "May I clear the plates already?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "am-tisch",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "räumt ab",
+        "preterite": "räumte ab",
+        "perfect": "hat abgeräumt"
+      }
+    },
+    {
+      "id": "rest-119",
+      "german": "nachschenken",
+      "english": "to top up (a glass)",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "NAHKH-sheng-ken",
+      "examples": [
+        {
+          "german": "Darf ich Ihnen noch etwas nachschenken?",
+          "english": "May I top up your glass?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "am-tisch",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "schenkt nach",
+        "preterite": "schenkte nach",
+        "perfect": "hat nachgeschenkt"
+      }
+    },
+    {
+      "id": "rest-120",
+      "german": "Ich bringe es Ihnen gleich.",
+      "english": "I'll bring it right away.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "BRING-e",
+      "examples": [
+        {
+          "german": "Einen Moment, ich bringe es Ihnen gleich.",
+          "english": "One moment, I will bring it to you right away."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "am-tisch",
+        "kellner",
+        "redemittel",
+        "dativ"
+      ]
+    },
+    {
+      "id": "rest-121",
+      "german": "sich beschweren",
+      "english": "to complain",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHVAY-ren",
+      "examples": [
+        {
+          "german": "Ich möchte mich nicht beschweren, aber das Essen ist kalt.",
+          "english": "I do not want to complain, but the food is cold."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reklamation",
+        "gast",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "beschwert sich",
+        "preterite": "beschwerte sich",
+        "perfect": "hat sich beschwert"
+      }
+    },
+    {
+      "id": "rest-122",
+      "german": "Das habe ich nicht bestellt.",
+      "english": "I didn't order this.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "nikht be-SHTELT",
+      "examples": [
+        {
+          "german": "Entschuldigung, das habe ich nicht bestellt.",
+          "english": "Excuse me, I did not order this."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reklamation",
+        "gast",
+        "perfekt"
+      ]
+    },
+    {
+      "id": "rest-123",
+      "german": "Das Essen ist kalt.",
+      "english": "The food is cold.",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ist KALT",
+      "examples": [
+        {
+          "german": "Leider ist das Essen kalt.",
+          "english": "Unfortunately the food is cold."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reklamation",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-124",
+      "german": "Wir warten schon lange.",
+      "english": "We've been waiting a while.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "VAR-ten shohn LANG-e",
+      "examples": [
+        {
+          "german": "Wir warten schon über eine halbe Stunde.",
+          "english": "We have been waiting over half an hour."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reklamation",
+        "gast",
+        "zeit"
+      ]
+    },
+    {
+      "id": "rest-125",
+      "german": "Das Fleisch ist nicht durch.",
+      "english": "The meat isn't cooked through.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "nikht DOORKH",
+      "examples": [
+        {
+          "german": "Das Fleisch ist leider nicht durch.",
+          "english": "Unfortunately the meat is not cooked through."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reklamation",
+        "gast",
+        "fleisch"
+      ]
+    },
+    {
+      "id": "rest-126",
+      "german": "Da ist ein Haar drin.",
+      "english": "There's a hair in it.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ain HAHR drin",
+      "examples": [
+        {
+          "german": "Entschuldigung, im Salat ist ein Haar.",
+          "english": "Excuse me, there is a hair in the salad."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reklamation",
+        "gast",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "rest-127",
+      "german": "noch einmal aufwärmen",
+      "english": "to warm up again",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AUF-ver-men",
+      "examples": [
+        {
+          "german": "Könnten Sie das bitte noch einmal aufwärmen?",
+          "english": "Could you warm this up again, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reklamation",
+        "gast",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "wärmt auf",
+        "preterite": "wärmte auf",
+        "perfect": "hat aufgewärmt"
+      }
+    },
+    {
+      "id": "rest-128",
+      "german": "Der Betrag stimmt nicht.",
+      "english": "The amount isn't right.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-TRAHK shtimt nikht",
+      "examples": [
+        {
+          "german": "Entschuldigung, der Betrag stimmt nicht.",
+          "english": "Excuse me, the amount is not right."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reklamation",
+        "gast",
+        "rechnung"
+      ]
+    },
+    {
+      "id": "rest-129",
+      "german": "Das tut mir sehr leid.",
+      "english": "I'm very sorry.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "toot meer zayr LAIT",
+      "examples": [
+        {
+          "german": "Das tut mir sehr leid, ich kümmere mich sofort darum.",
+          "english": "I am very sorry, I will see to it right away."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reklamation",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-130",
+      "german": "Ich kümmere mich darum.",
+      "english": "I'll take care of it.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "KUEM-me-re mikh",
+      "examples": [
+        {
+          "german": "Ich kümmere mich sofort darum.",
+          "english": "I will take care of it immediately."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reklamation",
+        "kellner",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "rest-131",
+      "german": "Ich bringe Ihnen einen neuen.",
+      "english": "I'll bring you a new one.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "NOY-en",
+      "examples": [
+        {
+          "german": "Ich bringe Ihnen umgehend einen neuen Teller.",
+          "english": "I will bring you a new plate immediately."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reklamation",
+        "kellner",
+        "dativ"
+      ]
+    },
+    {
+      "id": "rest-132",
+      "german": "Das geht auf uns.",
+      "english": "That's on the house.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "gayt auf OONS",
+      "examples": [
+        {
+          "german": "Der Nachtisch geht selbstverständlich auf uns.",
+          "english": "The dessert is on us, of course."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reklamation",
+        "kellner",
+        "redemittel",
+        "idiom"
+      ]
+    },
+    {
+      "id": "rest-133",
+      "german": "Wir nehmen es von der Rechnung.",
+      "english": "We'll take it off the bill.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fon der REKH-noong",
+      "examples": [
+        {
+          "german": "Selbstverständlich nehmen wir das Gericht von der Rechnung.",
+          "english": "Of course we will take the dish off the bill."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reklamation",
+        "kellner",
+        "rechnung"
+      ]
+    },
+    {
+      "id": "rest-134",
+      "german": "als Entschuldigung",
+      "english": "by way of apology",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ent-SHOOL-di-goong",
+      "examples": [
+        {
+          "german": "Darf ich Ihnen als Entschuldigung einen Espresso anbieten?",
+          "english": "May I offer you an espresso by way of apology?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reklamation",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-135",
+      "german": "die Beschwerde",
+      "english": "the complaint",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-SHVAYR-de",
+      "examples": [
+        {
+          "german": "Wir nehmen jede Beschwerde ernst.",
+          "english": "We take every complaint seriously."
+        }
+      ],
+      "gender": "die",
+      "plural": "Beschwerden",
+      "tags": [
+        "topic",
+        "restaurant",
+        "reklamation",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-136",
+      "german": "Die Rechnung, bitte.",
+      "english": "The bill, please.",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "dee REKH-noong",
+      "examples": [
+        {
+          "german": "Entschuldigung, die Rechnung, bitte.",
+          "english": "Excuse me, the bill, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-137",
+      "german": "Zahlen, bitte!",
+      "english": "The bill, please!",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSAH-len BIT-te",
+      "examples": [
+        {
+          "german": "Zahlen, bitte! Wir müssen leider los.",
+          "english": "The bill, please! We have to be off."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "gast",
+        "redemittel",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "rest-138",
+      "german": "die Rechnung",
+      "english": "the bill",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "REKH-noong",
+      "examples": [
+        {
+          "german": "Könnten wir bitte die Rechnung haben?",
+          "english": "Could we have the bill, please?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Rechnungen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "gast",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-139",
+      "german": "getrennt zahlen",
+      "english": "to pay separately",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-TRENT TSAH-len",
+      "examples": [
+        {
+          "german": "Wir möchten bitte getrennt zahlen.",
+          "english": "We would like to pay separately, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-140",
+      "german": "zusammen zahlen",
+      "english": "to pay together",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoo-ZA-men",
+      "examples": [
+        {
+          "german": "Wir zahlen zusammen.",
+          "english": "We are paying together."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-141",
+      "german": "Ich lade dich ein.",
+      "english": "It's my treat.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "LAH-de dikh ain",
+      "examples": [
+        {
+          "german": "Steck das Geld weg, ich lade dich ein.",
+          "english": "Put your money away, it is my treat."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "gast",
+        "verb",
+        "separable",
+        "idiom"
+      ]
+    },
+    {
+      "id": "rest-142",
+      "german": "Stimmt so.",
+      "english": "Keep the change.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHTIMT zoh",
+      "examples": [
+        {
+          "german": "Hier sind 30 Euro — stimmt so.",
+          "english": "Here is 30 euros — keep the change."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "gast",
+        "trinkgeld",
+        "idiom"
+      ]
+    },
+    {
+      "id": "rest-143",
+      "german": "Machen Sie 25.",
+      "english": "Make it 25.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "MA-khen zee",
+      "examples": [
+        {
+          "german": "Das macht 23,40 — machen Sie 25.",
+          "english": "That comes to 23.40 — make it 25."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "gast",
+        "trinkgeld",
+        "idiom"
+      ]
+    },
+    {
+      "id": "rest-144",
+      "german": "das Trinkgeld",
+      "english": "the tip",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TRINGK-gelt",
+      "examples": [
+        {
+          "german": "In Deutschland gibt man etwa zehn Prozent Trinkgeld.",
+          "english": "In Germany you give about ten per cent as a tip."
+        }
+      ],
+      "gender": "das",
+      "plural": "Trinkgelder",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "gast",
+        "noun",
+        "trinkgeld"
+      ]
+    },
+    {
+      "id": "rest-145",
+      "german": "Kann ich mit Karte zahlen?",
+      "english": "Can I pay by card?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "mit KAR-te",
+      "examples": [
+        {
+          "german": "Kann ich bei Ihnen mit Karte zahlen?",
+          "english": "Can I pay by card here?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-146",
+      "german": "kontaktlos zahlen",
+      "english": "to pay contactless",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "kon-TAKT-lohs",
+      "examples": [
+        {
+          "german": "Kann man hier auch kontaktlos zahlen?",
+          "english": "Can you pay contactless here as well?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "gast",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-147",
+      "german": "die Quittung",
+      "english": "the receipt",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KVI-toong",
+      "examples": [
+        {
+          "german": "Könnte ich bitte eine Quittung bekommen?",
+          "english": "Could I have a receipt, please?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Quittungen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "gast",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-148",
+      "german": "auf die Firma",
+      "english": "on the company account",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "auf dee FEER-ma",
+      "examples": [
+        {
+          "german": "Ich brauche eine Rechnung auf die Firma.",
+          "english": "I need an invoice made out to the company."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "gast",
+        "geschaeft"
+      ]
+    },
+    {
+      "id": "rest-149",
+      "german": "Zusammen oder getrennt?",
+      "english": "Together or separately?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoo-ZA-men OH-der",
+      "examples": [
+        {
+          "german": "Zahlen Sie zusammen oder getrennt?",
+          "english": "Are you paying together or separately?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-150",
+      "german": "Das macht … Euro.",
+      "english": "That comes to … euros.",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "das MAKHT",
+      "examples": [
+        {
+          "german": "Das macht zusammen 42,50 Euro.",
+          "english": "That comes to 42.50 euros altogether."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "kellner",
+        "redemittel",
+        "zahlen"
+      ]
+    },
+    {
+      "id": "rest-151",
+      "german": "Bar oder mit Karte?",
+      "english": "Cash or card?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "BAHR OH-der mit KAR-te",
+      "examples": [
+        {
+          "german": "Bar oder mit Karte, bitte?",
+          "english": "Cash or card, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-152",
+      "german": "Nur Bargeld, bitte.",
+      "english": "Cash only, please.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "noor BAHR-gelt",
+      "examples": [
+        {
+          "german": "Tut mir leid, wir nehmen nur Bargeld.",
+          "english": "Sorry, we only take cash."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "kellner",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-153",
+      "german": "das Wechselgeld",
+      "english": "the change",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "VEK-sel-gelt",
+      "examples": [
+        {
+          "german": "Hier ist Ihr Wechselgeld.",
+          "english": "Here is your change."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-154",
+      "german": "inbegriffen",
+      "english": "included",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "IN-be-gri-fen",
+      "examples": [
+        {
+          "german": "Ist das Trinkgeld schon inbegriffen?",
+          "english": "Is the tip already included?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "kellner",
+        "adjektiv",
+        "trinkgeld"
+      ]
+    },
+    {
+      "id": "rest-155",
+      "german": "abkassieren",
+      "english": "to take payment",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-ka-see-ren",
+      "examples": [
+        {
+          "german": "Darf ich schon abkassieren?",
+          "english": "May I take payment already?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "bezahlen",
+        "kellner",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "kassiert ab",
+        "preterite": "kassierte ab",
+        "perfect": "hat abkassiert"
+      }
+    },
+    {
+      "id": "rest-156",
+      "german": "Hat es Ihnen geschmeckt?",
+      "english": "Did you enjoy your meal?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-SHMEKT",
+      "examples": [
+        {
+          "german": "Hat es Ihnen geschmeckt? — Ausgezeichnet, danke.",
+          "english": "Did you enjoy it? — Excellent, thank you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "abschied",
+        "beide",
+        "perfekt",
+        "dativ"
+      ]
+    },
+    {
+      "id": "rest-157",
+      "german": "Es war ausgezeichnet.",
+      "english": "It was excellent.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUS-ge-tsaikh-net",
+      "examples": [
+        {
+          "german": "Vielen Dank, es war ausgezeichnet.",
+          "english": "Thank you very much, it was excellent."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "abschied",
+        "beide",
+        "lob"
+      ]
+    },
+    {
+      "id": "rest-158",
+      "german": "Einen schönen Abend noch!",
+      "english": "Have a nice evening!",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHER-nen AH-bent",
+      "examples": [
+        {
+          "german": "Auf Wiedersehen und einen schönen Abend noch!",
+          "english": "Goodbye and have a nice evening!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "abschied",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-159",
+      "german": "Wir kommen gern wieder.",
+      "english": "We'll gladly come again.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "gern VEE-der",
+      "examples": [
+        {
+          "german": "Es hat uns sehr gefallen, wir kommen gern wieder.",
+          "english": "We liked it very much, we will gladly come again."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "abschied",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-160",
+      "german": "die Bewertung",
+      "english": "the review",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-VAYR-toong",
+      "examples": [
+        {
+          "german": "Wir freuen uns über eine Bewertung im Netz.",
+          "english": "We would appreciate a review online."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bewertungen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "abschied",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-161",
+      "german": "weiterempfehlen",
+      "english": "to recommend to others",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "VAI-ter-emp-fay-len",
+      "examples": [
+        {
+          "german": "Das Lokal kann ich nur weiterempfehlen.",
+          "english": "I can only recommend this place to others."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "abschied",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "empfiehlt weiter",
+        "preterite": "empfahl weiter",
+        "perfect": "hat weiterempfohlen"
+      }
+    },
+    {
+      "id": "rest-162",
+      "german": "der Kellner / die Kellnerin",
+      "english": "the waiter / waitress",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "KEL-ner",
+      "examples": [
+        {
+          "german": "Der Kellner nimmt gerade die Bestellung auf.",
+          "english": "The waiter is taking the order right now."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kellner",
+      "tags": [
+        "topic",
+        "restaurant",
+        "personal",
+        "kellner",
+        "noun",
+        "beruf"
+      ]
+    },
+    {
+      "id": "rest-163",
+      "german": "die Bedienung",
+      "english": "the server; the service",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-DEE-noong",
+      "examples": [
+        {
+          "german": "Die Bedienung war heute sehr freundlich.",
+          "english": "The service was very friendly today."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bedienungen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "personal",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-164",
+      "german": "der Koch / die Köchin",
+      "english": "the cook, the chef",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "KOKH",
+      "examples": [
+        {
+          "german": "Unser Koch macht die Soßen alle selbst.",
+          "english": "Our chef makes all the sauces himself."
+        }
+      ],
+      "gender": "der",
+      "plural": "Köche",
+      "tags": [
+        "topic",
+        "restaurant",
+        "personal",
+        "kellner",
+        "noun",
+        "beruf"
+      ]
+    },
+    {
+      "id": "rest-165",
+      "german": "der Küchenchef",
+      "english": "the head chef",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KUE-khen-shef",
+      "examples": [
+        {
+          "german": "Der Küchenchef stellt die Karte jeden Monat neu zusammen.",
+          "english": "The head chef puts together a new menu every month."
+        }
+      ],
+      "gender": "der",
+      "plural": "Küchenchefs",
+      "tags": [
+        "topic",
+        "restaurant",
+        "personal",
+        "kellner",
+        "noun",
+        "beruf"
+      ]
+    },
+    {
+      "id": "rest-166",
+      "german": "die Spülkraft",
+      "english": "the kitchen porter",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPUEL-kraft",
+      "examples": [
+        {
+          "german": "Wir suchen dringend eine Spülkraft für abends.",
+          "english": "We urgently need a kitchen porter for evenings."
+        }
+      ],
+      "gender": "die",
+      "plural": "Spülkräfte",
+      "tags": [
+        "topic",
+        "restaurant",
+        "personal",
+        "kellner",
+        "noun",
+        "beruf"
+      ]
+    },
+    {
+      "id": "rest-167",
+      "german": "die Schicht",
+      "english": "the shift",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHIKHT",
+      "examples": [
+        {
+          "german": "Ich habe heute die späte Schicht.",
+          "english": "I am on the late shift today."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schichten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "personal",
+        "kellner",
+        "noun",
+        "arbeit"
+      ]
+    },
+    {
+      "id": "rest-168",
+      "german": "der Schichtplan",
+      "english": "the shift rota",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHIKHT-plahn",
+      "examples": [
+        {
+          "german": "Der Schichtplan hängt in der Küche aus.",
+          "english": "The shift rota is posted in the kitchen."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schichtpläne",
+      "tags": [
+        "topic",
+        "restaurant",
+        "personal",
+        "kellner",
+        "noun",
+        "arbeit"
+      ]
+    },
+    {
+      "id": "rest-169",
+      "german": "einspringen",
+      "english": "to fill in for someone",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-shpring-en",
+      "examples": [
+        {
+          "german": "Kannst du am Samstag für mich einspringen?",
+          "english": "Can you fill in for me on Saturday?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "personal",
+        "kellner",
+        "verb",
+        "separable",
+        "arbeit"
+      ],
+      "forms": {
+        "present": "springt ein",
+        "preterite": "sprang ein",
+        "perfect": "ist eingesprungen"
+      }
+    },
+    {
+      "id": "rest-170",
+      "german": "der Feierabend",
+      "english": "the end of the shift",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FAI-er-ah-bent",
+      "examples": [
+        {
+          "german": "Um Mitternacht ist endlich Feierabend.",
+          "english": "At midnight it is finally the end of the shift."
+        }
+      ],
+      "gender": "der",
+      "plural": "Feierabende",
+      "tags": [
+        "topic",
+        "restaurant",
+        "personal",
+        "kellner",
+        "noun",
+        "arbeit"
+      ]
+    },
+    {
+      "id": "rest-171",
+      "german": "die Kasse",
+      "english": "the till",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KA-se",
+      "examples": [
+        {
+          "german": "Bitte gib den Betrag in die Kasse ein.",
+          "english": "Please enter the amount into the till."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kassen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "personal",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-172",
+      "german": "der Bon",
+      "english": "the order slip, the receipt",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "BONG",
+      "examples": [
+        {
+          "german": "Der Bon geht direkt an die Küche.",
+          "english": "The slip goes straight to the kitchen."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bons",
+      "tags": [
+        "topic",
+        "restaurant",
+        "personal",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-173",
+      "german": "die Theke",
+      "english": "the counter, the bar",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TAY-ke",
+      "examples": [
+        {
+          "german": "Die Getränke stehen schon an der Theke.",
+          "english": "The drinks are already waiting at the bar."
+        }
+      ],
+      "gender": "die",
+      "plural": "Theken",
+      "tags": [
+        "topic",
+        "restaurant",
+        "personal",
+        "kellner",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-174",
+      "german": "das Trinkgeld teilen",
+      "english": "to split the tips",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "TAI-len",
+      "examples": [
+        {
+          "german": "Bei uns wird das Trinkgeld am Ende geteilt.",
+          "english": "Here the tips are split at the end."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "personal",
+        "kellner",
+        "trinkgeld",
+        "arbeit"
+      ]
+    },
+    {
+      "id": "rest-175",
+      "german": "die Bestellung weitergeben",
+      "english": "to pass the order on",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "VAI-ter-gay-ben",
+      "examples": [
+        {
+          "german": "Gib die Bestellung bitte gleich an die Küche weiter.",
+          "english": "Please pass the order straight on to the kitchen."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "personal",
+        "kellner",
+        "verb",
+        "separable",
+        "arbeit"
+      ]
+    },
+    {
+      "id": "rest-176",
+      "german": "der Inhaber / die Inhaberin",
+      "english": "the owner",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "IN-hah-ber",
+      "examples": [
+        {
+          "german": "Die Inhaberin steht abends selbst in der Küche.",
+          "english": "The owner stands in the kitchen herself in the evening."
+        }
+      ],
+      "gender": "der",
+      "plural": "Inhaber",
+      "tags": [
+        "topic",
+        "restaurant",
+        "betrieb",
+        "inhaber",
+        "noun",
+        "beruf"
+      ]
+    },
+    {
+      "id": "rest-177",
+      "german": "der Gastwirt",
+      "english": "the landlord, the innkeeper",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "GAST-veert",
+      "examples": [
+        {
+          "german": "Der Gastwirt kennt fast jeden Gast beim Namen.",
+          "english": "The innkeeper knows nearly every guest by name."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gastwirte",
+      "tags": [
+        "topic",
+        "restaurant",
+        "betrieb",
+        "inhaber",
+        "noun",
+        "beruf"
+      ]
+    },
+    {
+      "id": "rest-178",
+      "german": "die Gastronomie",
+      "english": "the restaurant trade",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "gas-tro-no-MEE",
+      "examples": [
+        {
+          "german": "In der Gastronomie sind die Arbeitszeiten hart.",
+          "english": "In the restaurant trade the hours are hard."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "restaurant",
+        "betrieb",
+        "inhaber",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-179",
+      "german": "die Gaststätte",
+      "english": "the restaurant (official term)",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "GAST-shte-te",
+      "examples": [
+        {
+          "german": "Für eine Gaststätte braucht man eine Erlaubnis.",
+          "english": "You need a licence to run a restaurant."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gaststätten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "betrieb",
+        "inhaber",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "rest-180",
+      "german": "der Lieferant",
+      "english": "the supplier",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "lee-fe-RANT",
+      "examples": [
+        {
+          "german": "Unser Lieferant bringt das Gemüse dienstags.",
+          "english": "Our supplier brings the vegetables on Tuesdays."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lieferanten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "betrieb",
+        "inhaber",
+        "noun",
+        "n-declension"
+      ]
+    },
+    {
+      "id": "rest-181",
+      "german": "der Wareneinsatz",
+      "english": "the cost of goods",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "VAH-ren-ain-zats",
+      "examples": [
+        {
+          "german": "Der Wareneinsatz sollte unter 30 Prozent liegen.",
+          "english": "The cost of goods should stay under 30 per cent."
+        }
+      ],
+      "gender": "der",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "restaurant",
+        "betrieb",
+        "inhaber",
+        "noun",
+        "kalkulation"
+      ]
+    },
+    {
+      "id": "rest-182",
+      "german": "kalkulieren",
+      "english": "to cost, to price up",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "kal-koo-LEE-ren",
+      "examples": [
+        {
+          "german": "Wir müssen die Karte neu kalkulieren.",
+          "english": "We have to price up the menu again."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "betrieb",
+        "inhaber",
+        "verb",
+        "kalkulation"
+      ],
+      "forms": {
+        "present": "kalkuliert",
+        "preterite": "kalkulierte",
+        "perfect": "hat kalkuliert"
+      }
+    },
+    {
+      "id": "rest-183",
+      "german": "der Umsatz",
+      "english": "the turnover",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-zats",
+      "examples": [
+        {
+          "german": "Im Sommer machen wir den meisten Umsatz.",
+          "english": "We make the most turnover in summer."
+        }
+      ],
+      "gender": "der",
+      "plural": "Umsätze",
+      "tags": [
+        "topic",
+        "restaurant",
+        "betrieb",
+        "inhaber",
+        "noun",
+        "kalkulation"
+      ]
+    },
+    {
+      "id": "rest-184",
+      "german": "die Personalkosten",
+      "english": "the staff costs",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "per-zo-NAHL-kos-ten",
+      "examples": [
+        {
+          "german": "Die Personalkosten sind stark gestiegen.",
+          "english": "Staff costs have risen sharply."
+        }
+      ],
+      "gender": "die",
+      "plural": "Personalkosten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "betrieb",
+        "inhaber",
+        "noun",
+        "plural-only",
+        "kalkulation"
+      ]
+    },
+    {
+      "id": "rest-185",
+      "german": "die Auslastung",
+      "english": "the occupancy rate",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AUS-las-toong",
+      "examples": [
+        {
+          "german": "Unter der Woche ist die Auslastung schwach.",
+          "english": "During the week the occupancy rate is weak."
+        }
+      ],
+      "gender": "die",
+      "plural": "Auslastungen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "betrieb",
+        "inhaber",
+        "noun",
+        "kalkulation"
+      ]
+    },
+    {
+      "id": "rest-186",
+      "german": "die Hygienevorschriften",
+      "english": "the hygiene regulations",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "hue-gee-AY-ne-for-shrif-ten",
+      "examples": [
+        {
+          "german": "Die Hygienevorschriften werden streng kontrolliert.",
+          "english": "The hygiene regulations are strictly enforced."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hygienevorschriften",
+      "tags": [
+        "topic",
+        "restaurant",
+        "betrieb",
+        "inhaber",
+        "noun",
+        "plural-only",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "rest-187",
+      "german": "die Lebensmittelkontrolle",
+      "english": "the food inspection",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-bens-mi-tel-kon-tro-le",
+      "examples": [
+        {
+          "german": "Heute Morgen war die Lebensmittelkontrolle da.",
+          "english": "The food inspection was here this morning."
+        }
+      ],
+      "gender": "die",
+      "plural": "Lebensmittelkontrollen",
+      "tags": [
+        "topic",
+        "restaurant",
+        "betrieb",
+        "inhaber",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "rest-188",
+      "german": "die Öffnungszeiten",
+      "english": "the opening hours",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "ERF-noongs-tsai-ten",
+      "examples": [
+        {
+          "german": "Unsere Öffnungszeiten stehen an der Tür.",
+          "english": "Our opening hours are on the door."
+        }
+      ],
+      "gender": "die",
+      "plural": "Öffnungszeiten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "betrieb",
+        "inhaber",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "rest-189",
+      "german": "der Ruhetag",
+      "english": "the closing day",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ROO-e-tahk",
+      "examples": [
+        {
+          "german": "Montag ist bei uns Ruhetag.",
+          "english": "Monday is our closing day."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ruhetage",
+      "tags": [
+        "topic",
+        "restaurant",
+        "betrieb",
+        "inhaber",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-190",
+      "german": "Mitarbeiter einstellen",
+      "english": "to hire staff",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AIN-shtel-len",
+      "examples": [
+        {
+          "german": "Wir stellen für den Sommer zwei Aushilfen ein.",
+          "english": "We are hiring two temporary staff for the summer."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "betrieb",
+        "inhaber",
+        "verb",
+        "separable",
+        "arbeit"
+      ]
+    },
+    {
+      "id": "rest-191",
+      "german": "die Probezeit",
+      "english": "the probation period",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PROH-be-tsait",
+      "examples": [
+        {
+          "german": "Die Probezeit dauert sechs Monate.",
+          "english": "The probation period lasts six months."
+        }
+      ],
+      "gender": "die",
+      "plural": "Probezeiten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "betrieb",
+        "inhaber",
+        "noun",
+        "arbeit"
+      ]
+    },
+    {
+      "id": "rest-192",
+      "german": "zum Mitnehmen",
+      "english": "to take away",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoom MIT-nay-men",
+      "examples": [
+        {
+          "german": "Einen Kaffee zum Mitnehmen, bitte.",
+          "english": "A coffee to take away, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "lieferung",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-193",
+      "german": "Hier essen oder mitnehmen?",
+      "english": "Eat in or take away?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "heer E-sen",
+      "examples": [
+        {
+          "german": "Hier essen oder zum Mitnehmen?",
+          "english": "Eating in or taking away?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "lieferung",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "rest-194",
+      "german": "der Lieferdienst",
+      "english": "the delivery service",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LEE-fer-deenst",
+      "examples": [
+        {
+          "german": "Abends haben wir auch einen Lieferdienst.",
+          "english": "In the evening we also have a delivery service."
+        }
+      ],
+      "gender": "der",
+      "plural": "Lieferdienste",
+      "tags": [
+        "topic",
+        "restaurant",
+        "lieferung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-195",
+      "german": "liefern",
+      "english": "to deliver",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "LEE-fern",
+      "examples": [
+        {
+          "german": "Liefern Sie auch in die Altstadt?",
+          "english": "Do you deliver to the old town as well?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "lieferung",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "liefert",
+        "preterite": "lieferte",
+        "perfect": "hat geliefert"
+      }
+    },
+    {
+      "id": "rest-196",
+      "german": "abholen",
+      "english": "to collect, to pick up",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-hoh-len",
+      "examples": [
+        {
+          "german": "Ich hole die Bestellung in 20 Minuten ab.",
+          "english": "I will pick the order up in 20 minutes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "lieferung",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "holt ab",
+        "preterite": "holte ab",
+        "perfect": "hat abgeholt"
+      }
+    },
+    {
+      "id": "rest-197",
+      "german": "der Mindestbestellwert",
+      "english": "the minimum order value",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MIN-dest-be-shtel-vayrt",
+      "examples": [
+        {
+          "german": "Der Mindestbestellwert liegt bei 15 Euro.",
+          "english": "The minimum order value is 15 euros."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mindestbestellwerte",
+      "tags": [
+        "topic",
+        "restaurant",
+        "lieferung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-198",
+      "german": "die Liefergebühr",
+      "english": "the delivery fee",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LEE-fer-ge-buer",
+      "examples": [
+        {
+          "german": "Ab 30 Euro entfällt die Liefergebühr.",
+          "english": "From 30 euros the delivery fee is waived."
+        }
+      ],
+      "gender": "die",
+      "plural": "Liefergebühren",
+      "tags": [
+        "topic",
+        "restaurant",
+        "lieferung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-199",
+      "german": "die Lieferzeit",
+      "english": "the delivery time",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LEE-fer-tsait",
+      "examples": [
+        {
+          "german": "Die Lieferzeit beträgt etwa 40 Minuten.",
+          "english": "The delivery time is about 40 minutes."
+        }
+      ],
+      "gender": "die",
+      "plural": "Lieferzeiten",
+      "tags": [
+        "topic",
+        "restaurant",
+        "lieferung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "rest-200",
+      "german": "warm halten",
+      "english": "to keep warm",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "VARM HAL-ten",
+      "examples": [
+        {
+          "german": "Die Box hält das Essen eine halbe Stunde warm.",
+          "english": "The box keeps the food warm for half an hour."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "restaurant",
+        "lieferung",
+        "beide",
+        "verb"
+      ]
+    },
+    {
+      "id": "rest-201",
+      "german": "der Pfandbecher",
+      "english": "the deposit cup",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PFANT-be-kher",
+      "examples": [
+        {
+          "german": "Den Pfandbecher können Sie überall zurückgeben.",
+          "english": "You can return the deposit cup anywhere."
+        }
+      ],
+      "gender": "der",
+      "plural": "Pfandbecher",
+      "tags": [
+        "topic",
+        "restaurant",
+        "lieferung",
+        "beide",
+        "noun"
+      ]
+    }
+  ]
+}
