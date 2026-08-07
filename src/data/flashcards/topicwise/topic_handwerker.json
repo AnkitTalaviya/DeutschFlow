@@ -1,0 +1,1771 @@
+{
+  "topicId": "handwerker",
+  "topicTitle": "Handwerker & Reparatur",
+  "theme": "Handwerker & Reparatur",
+  "level": "B2",
+  "category": "topics",
+  "icon": "🔧",
+  "description": "Something in the flat has broken and now you have to describe it to a stranger on the phone. Reporting a defect to the landlord or property management, water, heating and electrical problems in the words Germans actually use, which trade does what, arranging a visit inside a four-hour window, the conversation at the door, what it costs and who pays — plus the tenancy vocabulary you will meet along the way: Mietminderung, Instandhaltung, Kleinreparaturklausel, Übergabeprotokoll. A2–C1.",
+  "usageNotes": [
+    "Ten blocks: Melden, Wasser, Heizung, Strom, Handwerker, Termin, Vor Ort, Kosten, Mietrecht, Mängel.",
+    "Report defects in writing. A phone call gets things fixed faster, but only a written report creates a record with a date on it — and the date is what everything else depends on.",
+    "Ask for a Kostenvoranschlag, and ask separately about the Anfahrtspauschale. The call-out charge is added on top of the hourly rate and surprises people on the invoice.",
+    "Klempner and Installateur mean much the same thing in everyday speech; the word varies by region rather than by trade.",
+    "Schimmel and lüften belong together for a reason: mould is the commonest tenant–landlord dispute in Germany, and the landlord’s first move is almost always to say the flat was not aired properly. Knowing both words lets you have that conversation.",
+    "The Mietrecht block teaches what the terms MEAN — Mietminderung, Instandhaltung, Kleinreparaturklausel. It is vocabulary, not legal advice. For an actual case, the word you want is Mieterverein: the tenants’ association, which gives legal advice to members.",
+    "The Übergabeprotokoll at move-in and move-out is worth the card it is on. What is written in it decides arguments about your deposit years later."
+  ],
+  "flashcards": [
+    {
+      "id": "hdw-001",
+      "german": "der Mangel",
+      "english": "the defect",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MANG-el",
+      "examples": [
+        {
+          "german": "Ich möchte einen Mangel in der Wohnung melden.",
+          "english": "I would like to report a defect in the flat."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mängel",
+      "tags": [
+        "topic",
+        "handwerker",
+        "melden",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "hdw-002",
+      "german": "einen Mangel melden",
+      "english": "to report a defect",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "MEL-den",
+      "examples": [
+        {
+          "german": "Melden Sie den Mangel am besten schriftlich.",
+          "english": "It is best to report the defect in writing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "melden",
+        "kollokation",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "hdw-003",
+      "german": "Bei mir ist … kaputt.",
+      "english": "My … is broken.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ka-POOT",
+      "examples": [
+        {
+          "german": "Bei mir ist die Heizung kaputt.",
+          "english": "My heating is broken."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "melden",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-004",
+      "german": "… funktioniert nicht mehr.",
+      "english": "… no longer works.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "foonk-tsyo-NEERT",
+      "examples": [
+        {
+          "german": "Der Aufzug funktioniert seit gestern nicht mehr.",
+          "english": "The lift has not worked since yesterday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "melden",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-005",
+      "german": "seit wann?",
+      "english": "since when?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "zait VAN",
+      "examples": [
+        {
+          "german": "Seit wann besteht das Problem? — Seit Montag.",
+          "english": "Since when has the problem existed? — Since Monday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "melden",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-006",
+      "german": "die Hausverwaltung",
+      "english": "the property management",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAUS-fer-val-toong",
+      "examples": [
+        {
+          "german": "Rufen Sie zuerst die Hausverwaltung an.",
+          "english": "Call the property management first."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hausverwaltungen",
+      "tags": [
+        "topic",
+        "handwerker",
+        "melden",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-007",
+      "german": "der Vermieter",
+      "english": "the landlord",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-MEE-ter",
+      "examples": [
+        {
+          "german": "Der Vermieter muss den Schaden beheben lassen.",
+          "english": "The landlord has to have the damage fixed."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vermieter",
+      "tags": [
+        "topic",
+        "handwerker",
+        "melden",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-008",
+      "german": "schriftlich melden",
+      "english": "to report in writing",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHRIFT-likh",
+      "examples": [
+        {
+          "german": "Mündlich reicht nicht — melden Sie es schriftlich.",
+          "english": "Verbally is not enough — report it in writing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "melden",
+        "kollokation",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "hdw-009",
+      "german": "eine Frist setzen",
+      "english": "to set a deadline",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "FRIST ZET-sen",
+      "examples": [
+        {
+          "german": "Setzen Sie eine Frist zur Behebung des Mangels.",
+          "english": "Set a deadline for the defect to be remedied."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "melden",
+        "kollokation",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "hdw-010",
+      "german": "beheben",
+      "english": "to remedy, to fix",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-HAY-ben",
+      "examples": [
+        {
+          "german": "Der Schaden wurde noch nicht behoben.",
+          "english": "The damage has not yet been remedied."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "melden",
+        "verb",
+        "passiv"
+      ],
+      "forms": {
+        "present": "behebt",
+        "preterite": "behob",
+        "perfect": "hat behoben"
+      }
+    },
+    {
+      "id": "hdw-011",
+      "german": "der Wasserschaden",
+      "english": "the water damage",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "VA-ser-shah-den",
+      "examples": [
+        {
+          "german": "In der Küche gibt es einen Wasserschaden.",
+          "english": "There is water damage in the kitchen."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wasserschäden",
+      "tags": [
+        "topic",
+        "handwerker",
+        "wasser",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-012",
+      "german": "es tropft",
+      "english": "it's dripping",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "es TROPFT",
+      "examples": [
+        {
+          "german": "Der Wasserhahn tropft die ganze Nacht.",
+          "english": "The tap drips all night."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "wasser",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-013",
+      "german": "undicht",
+      "english": "leaking, not watertight",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "OON-dikht",
+      "examples": [
+        {
+          "german": "Das Rohr unter dem Waschbecken ist undicht.",
+          "english": "The pipe under the basin is leaking."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "wasser",
+        "adjective"
+      ]
+    },
+    {
+      "id": "hdw-014",
+      "german": "verstopft",
+      "english": "blocked",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-SHTOPFT",
+      "examples": [
+        {
+          "german": "Der Abfluss ist verstopft.",
+          "english": "The drain is blocked."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "wasser",
+        "adjective"
+      ]
+    },
+    {
+      "id": "hdw-015",
+      "german": "der Abfluss",
+      "english": "the drain",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-floos",
+      "examples": [
+        {
+          "german": "Das Wasser läuft nicht mehr durch den Abfluss ab.",
+          "english": "The water no longer drains away."
+        }
+      ],
+      "gender": "der",
+      "plural": "Abflüsse",
+      "tags": [
+        "topic",
+        "handwerker",
+        "wasser",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-016",
+      "german": "der Wasserhahn",
+      "english": "the tap",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VA-ser-hahn",
+      "examples": [
+        {
+          "german": "Der Wasserhahn lässt sich nicht mehr zudrehen.",
+          "english": "The tap will not turn off any more."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wasserhähne",
+      "tags": [
+        "topic",
+        "handwerker",
+        "wasser",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-017",
+      "german": "die Spülung",
+      "english": "the flush",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPUE-loong",
+      "examples": [
+        {
+          "german": "Die Spülung läuft dauernd.",
+          "english": "The flush runs continuously."
+        }
+      ],
+      "gender": "die",
+      "plural": "Spülungen",
+      "tags": [
+        "topic",
+        "handwerker",
+        "wasser",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-018",
+      "german": "der Haupthahn",
+      "english": "the mains stopcock",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "HAUPT-hahn",
+      "examples": [
+        {
+          "german": "Bei einem Rohrbruch sofort den Haupthahn zudrehen.",
+          "english": "With a burst pipe, close the mains stopcock at once."
+        }
+      ],
+      "gender": "der",
+      "plural": "Haupthähne",
+      "tags": [
+        "topic",
+        "handwerker",
+        "wasser",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "hdw-019",
+      "german": "die Heizung",
+      "english": "the heating",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAI-tsoong",
+      "examples": [
+        {
+          "german": "Die Heizung wird nicht warm.",
+          "english": "The heating does not get warm."
+        }
+      ],
+      "gender": "die",
+      "plural": "Heizungen",
+      "tags": [
+        "topic",
+        "handwerker",
+        "heizung",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-020",
+      "german": "der Heizkörper",
+      "english": "the radiator",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAITS-ker-per",
+      "examples": [
+        {
+          "german": "Der Heizkörper im Schlafzimmer bleibt kalt.",
+          "english": "The radiator in the bedroom stays cold."
+        }
+      ],
+      "gender": "der",
+      "plural": "Heizkörper",
+      "tags": [
+        "topic",
+        "handwerker",
+        "heizung",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-021",
+      "german": "entlüften",
+      "english": "to bleed (a radiator)",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "ent-LUEF-ten",
+      "examples": [
+        {
+          "german": "Man muss den Heizkörper entlüften.",
+          "english": "The radiator needs bleeding."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "heizung",
+        "verb"
+      ],
+      "forms": {
+        "present": "entlüftet",
+        "preterite": "entlüftete",
+        "perfect": "hat entlüftet"
+      }
+    },
+    {
+      "id": "hdw-022",
+      "german": "das Thermostat",
+      "english": "the thermostat",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ter-mo-SHTAHT",
+      "examples": [
+        {
+          "german": "Das Thermostat lässt sich nicht mehr drehen.",
+          "english": "The thermostat will not turn any more."
+        }
+      ],
+      "gender": "das",
+      "plural": "Thermostate",
+      "tags": [
+        "topic",
+        "handwerker",
+        "heizung",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-023",
+      "german": "kein warmes Wasser",
+      "english": "no hot water",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "VAR-mes VA-ser",
+      "examples": [
+        {
+          "german": "Wir haben seit gestern kein warmes Wasser.",
+          "english": "We have had no hot water since yesterday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "heizung",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-024",
+      "german": "der Boiler",
+      "english": "the water heater",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "BOY-ler",
+      "examples": [
+        {
+          "german": "Der Boiler macht komische Geräusche.",
+          "english": "The water heater is making strange noises."
+        }
+      ],
+      "gender": "der",
+      "plural": "Boiler",
+      "tags": [
+        "topic",
+        "handwerker",
+        "heizung",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-025",
+      "german": "die Nebenkostenabrechnung",
+      "english": "the service charge statement",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "NAY-ben-kos-ten-ap-rekh-noong",
+      "examples": [
+        {
+          "german": "Die Heizkosten stehen in der Nebenkostenabrechnung.",
+          "english": "Heating costs are in the service charge statement."
+        }
+      ],
+      "gender": "die",
+      "plural": "Nebenkostenabrechnungen",
+      "tags": [
+        "topic",
+        "handwerker",
+        "heizung",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "hdw-026",
+      "german": "Der Strom ist weg.",
+      "english": "The power's out.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHTROHM ist vek",
+      "examples": [
+        {
+          "german": "In der ganzen Wohnung ist der Strom weg.",
+          "english": "The power is out in the whole flat."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "strom",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-027",
+      "german": "die Sicherung",
+      "english": "the fuse",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ZI-khe-roong",
+      "examples": [
+        {
+          "german": "Die Sicherung ist rausgeflogen.",
+          "english": "The fuse has tripped."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sicherungen",
+      "tags": [
+        "topic",
+        "handwerker",
+        "strom",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-028",
+      "german": "der Sicherungskasten",
+      "english": "the fuse box",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZI-khe-roongs-kas-ten",
+      "examples": [
+        {
+          "german": "Der Sicherungskasten ist im Flur.",
+          "english": "The fuse box is in the hallway."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sicherungskästen",
+      "tags": [
+        "topic",
+        "handwerker",
+        "strom",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-029",
+      "german": "die Steckdose",
+      "english": "the socket",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTEK-doh-ze",
+      "examples": [
+        {
+          "german": "Die Steckdose im Bad geht nicht.",
+          "english": "The socket in the bathroom does not work."
+        }
+      ],
+      "gender": "die",
+      "plural": "Steckdosen",
+      "tags": [
+        "topic",
+        "handwerker",
+        "strom",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-030",
+      "german": "der Kurzschluss",
+      "english": "the short circuit",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KOORTS-shloos",
+      "examples": [
+        {
+          "german": "Es gab einen Kurzschluss.",
+          "english": "There was a short circuit."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kurzschlüsse",
+      "tags": [
+        "topic",
+        "handwerker",
+        "strom",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-031",
+      "german": "der Zählerstand",
+      "english": "the meter reading",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAY-ler-shtant",
+      "examples": [
+        {
+          "german": "Bitte geben Sie den Zählerstand durch.",
+          "english": "Please report the meter reading."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zählerstände",
+      "tags": [
+        "topic",
+        "handwerker",
+        "strom",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-032",
+      "german": "der Handwerker",
+      "english": "the tradesperson",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HANT-ver-ker",
+      "examples": [
+        {
+          "german": "Wann kommt der Handwerker?",
+          "english": "When is the tradesperson coming?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Handwerker",
+      "tags": [
+        "topic",
+        "handwerker",
+        "handwerker",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-033",
+      "german": "der Installateur",
+      "english": "the plumber",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "in-sta-la-TER",
+      "examples": [
+        {
+          "german": "Der Installateur kommt morgen früh.",
+          "english": "The plumber is coming tomorrow morning."
+        }
+      ],
+      "gender": "der",
+      "plural": "Installateure",
+      "tags": [
+        "topic",
+        "handwerker",
+        "handwerker",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-034",
+      "german": "der Klempner",
+      "english": "the plumber (colloquial)",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLEMP-ner",
+      "examples": [
+        {
+          "german": "Klempner und Installateur meinen meistens dasselbe.",
+          "english": "Klempner and Installateur usually mean the same thing."
+        }
+      ],
+      "gender": "der",
+      "plural": "Klempner",
+      "tags": [
+        "topic",
+        "handwerker",
+        "handwerker",
+        "noun",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "hdw-035",
+      "german": "der Elektriker",
+      "english": "the electrician",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "e-LEK-tri-ker",
+      "examples": [
+        {
+          "german": "Das muss ein Elektriker machen.",
+          "english": "An electrician has to do that."
+        }
+      ],
+      "gender": "der",
+      "plural": "Elektriker",
+      "tags": [
+        "topic",
+        "handwerker",
+        "handwerker",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-036",
+      "german": "der Maler",
+      "english": "the painter and decorator",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MAH-ler",
+      "examples": [
+        {
+          "german": "Der Maler streicht die Wohnung vor dem Einzug.",
+          "english": "The decorator paints the flat before you move in."
+        }
+      ],
+      "gender": "der",
+      "plural": "Maler",
+      "tags": [
+        "topic",
+        "handwerker",
+        "handwerker",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-037",
+      "german": "der Schreiner",
+      "english": "the carpenter",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHRAI-ner",
+      "examples": [
+        {
+          "german": "Die Tür muss ein Schreiner richten.",
+          "english": "A carpenter has to fix the door."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schreiner",
+      "tags": [
+        "topic",
+        "handwerker",
+        "handwerker",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-038",
+      "german": "der Monteur",
+      "english": "the fitter, the service engineer",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "mon-TER",
+      "examples": [
+        {
+          "german": "Der Monteur ruft vorher an.",
+          "english": "The fitter will call beforehand."
+        }
+      ],
+      "gender": "der",
+      "plural": "Monteure",
+      "tags": [
+        "topic",
+        "handwerker",
+        "handwerker",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-039",
+      "german": "der Schlüsseldienst",
+      "english": "the locksmith service",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHLUE-sel-deenst",
+      "examples": [
+        {
+          "german": "Der Schlüsseldienst ist rund um die Uhr erreichbar.",
+          "english": "The locksmith service is available around the clock."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schlüsseldienste",
+      "tags": [
+        "topic",
+        "handwerker",
+        "handwerker",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-040",
+      "german": "Wann können Sie kommen?",
+      "english": "When can you come?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "VAN ker-nen zee",
+      "examples": [
+        {
+          "german": "Wann können Sie frühestens kommen?",
+          "english": "When is the earliest you can come?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "termin",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-041",
+      "german": "das Zeitfenster",
+      "english": "the time window",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAIT-fens-ter",
+      "examples": [
+        {
+          "german": "Der Monteur kommt im Zeitfenster von 8 bis 12.",
+          "english": "The fitter comes in the window from 8 to 12."
+        }
+      ],
+      "gender": "das",
+      "plural": "Zeitfenster",
+      "tags": [
+        "topic",
+        "handwerker",
+        "termin",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-042",
+      "german": "Ich bin zu Hause zwischen …",
+      "english": "I'm home between …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoo HAU-ze",
+      "examples": [
+        {
+          "german": "Ich bin zwischen neun und zwölf zu Hause.",
+          "english": "I am at home between nine and twelve."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "termin",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-043",
+      "german": "Es ist dringend.",
+      "english": "It's urgent.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "DRING-ent",
+      "examples": [
+        {
+          "german": "Es ist dringend — das Wasser läuft noch.",
+          "english": "It is urgent — the water is still running."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "termin",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-044",
+      "german": "Geht das auch früher?",
+      "english": "Could it be sooner?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "FRUE-er",
+      "examples": [
+        {
+          "german": "Geht das auch früher als nächste Woche?",
+          "english": "Could it be sooner than next week?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "termin",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-045",
+      "german": "Rufen Sie vorher an?",
+      "english": "Will you call beforehand?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "FOR-her",
+      "examples": [
+        {
+          "german": "Rufen Sie bitte vorher kurz an.",
+          "english": "Please call shortly beforehand."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "termin",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-046",
+      "german": "den Termin verschieben",
+      "english": "to move the appointment",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-SHEE-ben",
+      "examples": [
+        {
+          "german": "Können wir den Termin verschieben?",
+          "english": "Can we move the appointment?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "termin",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "hdw-047",
+      "german": "Der Handwerker ist nicht gekommen.",
+      "english": "The tradesperson didn't come.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-KO-men",
+      "examples": [
+        {
+          "german": "Der Handwerker ist gestern gar nicht gekommen.",
+          "english": "The tradesperson did not come at all yesterday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "termin",
+        "perfekt"
+      ]
+    },
+    {
+      "id": "hdw-048",
+      "german": "Kommen Sie herein.",
+      "english": "Come in.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "he-RAIN",
+      "examples": [
+        {
+          "german": "Guten Tag, kommen Sie herein.",
+          "english": "Hello, come in."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "vor-ort",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-049",
+      "german": "Ich zeige es Ihnen.",
+      "english": "I'll show you.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSAI-ge",
+      "examples": [
+        {
+          "german": "Kommen Sie mit, ich zeige es Ihnen.",
+          "english": "Come with me, I will show you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "vor-ort",
+        "dative"
+      ]
+    },
+    {
+      "id": "hdw-050",
+      "german": "Ich schaue mir das an.",
+      "english": "I'll take a look.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHAU-e meer",
+      "examples": [
+        {
+          "german": "Ich schaue mir das mal kurz an.",
+          "english": "I will take a quick look at it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "vor-ort",
+        "reflexive",
+        "separable"
+      ]
+    },
+    {
+      "id": "hdw-051",
+      "german": "die Ursache",
+      "english": "the cause",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "OOR-zah-khe",
+      "examples": [
+        {
+          "german": "Die Ursache ist ein defektes Ventil.",
+          "english": "The cause is a faulty valve."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ursachen",
+      "tags": [
+        "topic",
+        "handwerker",
+        "vor-ort",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-052",
+      "german": "Das muss ausgetauscht werden.",
+      "english": "That has to be replaced.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUS-ge-tausht",
+      "examples": [
+        {
+          "german": "Das Teil muss komplett ausgetauscht werden.",
+          "english": "The part has to be replaced entirely."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "vor-ort",
+        "passiv"
+      ]
+    },
+    {
+      "id": "hdw-053",
+      "german": "provisorisch",
+      "english": "as a temporary fix",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "pro-vi-ZOH-rish",
+      "examples": [
+        {
+          "german": "Ich repariere das provisorisch, das Ersatzteil kommt nächste Woche.",
+          "english": "I will fix it temporarily, the part arrives next week."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "vor-ort",
+        "adjective"
+      ]
+    },
+    {
+      "id": "hdw-054",
+      "german": "Ich brauche noch ein Ersatzteil.",
+      "english": "I still need a spare part.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "er-ZATS-tail",
+      "examples": [
+        {
+          "german": "Ich brauche noch ein Ersatzteil und komme wieder.",
+          "english": "I still need a spare part and will come back."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "vor-ort",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-055",
+      "german": "Können Sie hier unterschreiben?",
+      "english": "Could you sign here?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "oon-ter-SHRAI-ben",
+      "examples": [
+        {
+          "german": "Können Sie mir das hier bitte unterschreiben?",
+          "english": "Could you sign this for me, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "vor-ort",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-056",
+      "german": "der Kostenvoranschlag",
+      "english": "the cost estimate",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KOS-ten-for-an-shlahk",
+      "examples": [
+        {
+          "german": "Machen Sie bitte vorher einen Kostenvoranschlag.",
+          "english": "Please give me a cost estimate first."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kostenvoranschläge",
+      "tags": [
+        "topic",
+        "handwerker",
+        "kosten",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "hdw-057",
+      "german": "die Anfahrtspauschale",
+      "english": "the call-out charge",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-fahrts-pau-shah-le",
+      "examples": [
+        {
+          "german": "Die Anfahrtspauschale kommt noch dazu.",
+          "english": "The call-out charge is added on top."
+        }
+      ],
+      "gender": "die",
+      "plural": "Anfahrtspauschalen",
+      "tags": [
+        "topic",
+        "handwerker",
+        "kosten",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "hdw-058",
+      "german": "der Stundensatz",
+      "english": "the hourly rate",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTOON-den-zats",
+      "examples": [
+        {
+          "german": "Wie hoch ist Ihr Stundensatz?",
+          "english": "What is your hourly rate?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Stundensätze",
+      "tags": [
+        "topic",
+        "handwerker",
+        "kosten",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-059",
+      "german": "die Materialkosten",
+      "english": "the cost of materials",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ma-te-ri-AHL-kos-ten",
+      "examples": [
+        {
+          "german": "Materialkosten kommen extra.",
+          "english": "Materials are charged separately."
+        }
+      ],
+      "gender": "die",
+      "plural": "Materialkosten",
+      "tags": [
+        "topic",
+        "handwerker",
+        "kosten",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "hdw-060",
+      "german": "Wer zahlt das?",
+      "english": "Who pays for that?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "vayr TSAHLT das",
+      "examples": [
+        {
+          "german": "Wer zahlt das — ich oder der Vermieter?",
+          "english": "Who pays for that — me or the landlord?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "kosten",
+        "redemittel",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "hdw-061",
+      "german": "auf Rechnung",
+      "english": "invoiced",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "auf REKH-noong",
+      "examples": [
+        {
+          "german": "Bitte auf Rechnung, nicht bar.",
+          "english": "By invoice please, not cash."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "kosten",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-062",
+      "german": "Das war teurer als besprochen.",
+      "english": "That was more than we agreed.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-SHPRO-khen",
+      "examples": [
+        {
+          "german": "Die Rechnung ist teurer als besprochen.",
+          "english": "The invoice is higher than agreed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "kosten",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-063",
+      "german": "die Mietminderung",
+      "english": "the rent reduction",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "MEET-min-de-roong",
+      "examples": [
+        {
+          "german": "Bei erheblichen Mängeln ist eine Mietminderung möglich.",
+          "english": "With significant defects a rent reduction is possible."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mietminderungen",
+      "tags": [
+        "topic",
+        "handwerker",
+        "mietrecht",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "hdw-064",
+      "german": "die Instandhaltung",
+      "english": "the upkeep, maintenance",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "in-SHTANT-hal-toong",
+      "examples": [
+        {
+          "german": "Die Instandhaltung ist Sache des Vermieters.",
+          "english": "Upkeep is the landlord’s responsibility."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "handwerker",
+        "mietrecht",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "hdw-065",
+      "german": "die Kleinreparaturklausel",
+      "english": "the minor repairs clause",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KLAIN-re-pa-ra-toor-klau-zel",
+      "examples": [
+        {
+          "german": "Die Kleinreparaturklausel steht im Mietvertrag.",
+          "english": "The minor repairs clause is in the tenancy agreement."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kleinreparaturklauseln",
+      "tags": [
+        "topic",
+        "handwerker",
+        "mietrecht",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "hdw-066",
+      "german": "der Mietvertrag",
+      "english": "the tenancy agreement",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MEET-fer-trahk",
+      "examples": [
+        {
+          "german": "Schauen Sie in den Mietvertrag.",
+          "english": "Have a look in the tenancy agreement."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mietverträge",
+      "tags": [
+        "topic",
+        "handwerker",
+        "mietrecht",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-067",
+      "german": "verpflichtet sein zu",
+      "english": "to be obliged to",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-PFLIKH-tet",
+      "examples": [
+        {
+          "german": "Der Vermieter ist zur Instandhaltung verpflichtet.",
+          "english": "The landlord is obliged to maintain the property."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "mietrecht",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "hdw-068",
+      "german": "der Mieterverein",
+      "english": "the tenants’ association",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MEE-ter-fer-ain",
+      "examples": [
+        {
+          "german": "Beim Mieterverein bekommt man Rechtsberatung.",
+          "english": "You get legal advice at the tenants’ association."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mietervereine",
+      "tags": [
+        "topic",
+        "handwerker",
+        "mietrecht",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "hdw-069",
+      "german": "die Wohnung abnehmen",
+      "english": "to do the handover inspection",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AP-nay-men",
+      "examples": [
+        {
+          "german": "Beim Auszug wird die Wohnung abgenommen.",
+          "english": "The flat is inspected at handover when you move out."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "mietrecht",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "hdw-070",
+      "german": "das Übergabeprotokoll",
+      "english": "the handover record",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "UE-ber-gah-be-pro-to-kol",
+      "examples": [
+        {
+          "german": "Alles kommt ins Übergabeprotokoll.",
+          "english": "Everything goes into the handover record."
+        }
+      ],
+      "gender": "das",
+      "plural": "Übergabeprotokolle",
+      "tags": [
+        "topic",
+        "handwerker",
+        "mietrecht",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "hdw-071",
+      "german": "der Schimmel",
+      "english": "the mould",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHI-mel",
+      "examples": [
+        {
+          "german": "In der Ecke im Bad ist Schimmel.",
+          "english": "There is mould in the corner of the bathroom."
+        }
+      ],
+      "gender": "der",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "handwerker",
+        "maengel",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "hdw-072",
+      "german": "lüften",
+      "english": "to air (a room)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "LUEF-ten",
+      "examples": [
+        {
+          "german": "Man soll dreimal täglich richtig lüften.",
+          "english": "You should air the rooms properly three times a day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "maengel",
+        "verb",
+        "wichtig"
+      ],
+      "forms": {
+        "present": "lüftet",
+        "preterite": "lüftete",
+        "perfect": "hat gelüftet"
+      }
+    },
+    {
+      "id": "hdw-073",
+      "german": "die Feuchtigkeit",
+      "english": "the damp",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOYKH-tikh-kait",
+      "examples": [
+        {
+          "german": "Die Feuchtigkeit kommt von außen.",
+          "english": "The damp is coming from outside."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "handwerker",
+        "maengel",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-074",
+      "german": "Das Fenster schließt nicht.",
+      "english": "The window doesn't close.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHLEEST",
+      "examples": [
+        {
+          "german": "Das Fenster im Wohnzimmer schließt nicht richtig.",
+          "english": "The living room window does not close properly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "maengel",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-075",
+      "german": "Die Tür klemmt.",
+      "english": "The door sticks.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "KLEMT",
+      "examples": [
+        {
+          "german": "Die Wohnungstür klemmt seit dem Winter.",
+          "english": "The flat door has stuck since the winter."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "maengel",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "hdw-076",
+      "german": "der Rollladen",
+      "english": "the roller shutter",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ROL-lah-den",
+      "examples": [
+        {
+          "german": "Der Rollladen lässt sich nicht mehr hochziehen.",
+          "english": "The roller shutter will not go up any more."
+        }
+      ],
+      "gender": "der",
+      "plural": "Rollläden",
+      "tags": [
+        "topic",
+        "handwerker",
+        "maengel",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-077",
+      "german": "die Klingel",
+      "english": "the doorbell",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KLING-el",
+      "examples": [
+        {
+          "german": "Die Klingel funktioniert nicht.",
+          "english": "The doorbell does not work."
+        }
+      ],
+      "gender": "die",
+      "plural": "Klingeln",
+      "tags": [
+        "topic",
+        "handwerker",
+        "maengel",
+        "noun"
+      ]
+    },
+    {
+      "id": "hdw-078",
+      "german": "Der Aufzug ist defekt.",
+      "english": "The lift is out of order.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "de-FEKT",
+      "examples": [
+        {
+          "german": "Der Aufzug ist seit einer Woche defekt.",
+          "english": "The lift has been out of order for a week."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "handwerker",
+        "maengel",
+        "redemittel"
+      ]
+    }
+  ]
+}

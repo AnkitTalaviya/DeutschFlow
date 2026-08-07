@@ -282,6 +282,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_general_everyday.json'),
   },
   {
+    file: "topic_handwerker.json",
+    theme: "Handwerker & Reparatur",
+    levels: ["A2","B1","B2","C1"],
+    count: 78,
+    load: () => import('./topic_handwerker.json'),
+  },
+  {
     file: "topic_holidays_exchanges.json",
     theme: "Holidays & Exchanges",
     levels: ["A2","B1"],

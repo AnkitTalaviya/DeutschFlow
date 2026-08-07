@@ -26,17 +26,17 @@ the bottom.
 | 4 | **Zahlen laut sagen** — decimal comma, reversed tens, halb drei | **51** | ✅ done |
 | 5 | **Notfall & Erste Hilfe** — 112/110/116 117, injuries, first aid, A&E | **83** | ✅ done |
 | 6 | **Auto & Verkehr** — licence, TÜV, Werkstatt, Panne, Parken, Bußgeld | **90** | ✅ done |
-| 7 | *and more* — remaining candidates below | — | ⬜ open |
+| 7 | **Handwerker & Reparatur** — Mangel melden, Wasser/Heizung/Strom, Kosten, Mietrecht | **78** | ✅ done |
 
 One deck per commit.
 
-### Remaining candidates
+### Remaining candidate
+
+Only one left, and it is deliberately unbuilt:
 
 - **Eltern & Schule** — the one genuine zero in the probe. Kita-Platz,
   Elternabend, Krankmeldung, Zeugnis, Elterngeld, Klassenlehrerin. Only worth
   building if there are children in the picture — not assumed.
-- **Handwerker & Reparatur** — Wasserschaden, Heizung, Hausverwaltung, Mangel
-  melden, Termin für den Monteur.
 
 ---
 
