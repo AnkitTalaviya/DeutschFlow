@@ -1,0 +1,1604 @@
+{
+  "topicId": "eltern-schule",
+  "topicTitle": "Eltern & Schule",
+  "theme": "Eltern & Schule",
+  "level": "B2",
+  "category": "topics",
+  "icon": "🎒",
+  "description": "German school and childcare from the parent’s side, which is a different language from the pupil’s: finding a Kita place and surviving the Eingewöhnung, starting school, the school types and the recommendation at the end of year four that sorts children between them, parents’ evenings and the notes that come home, reporting a child sick, grades and reports, tutoring and support, the benefits and the offices that pay them, and how to raise a worry with a teacher. A2–C1.",
+  "usageNotes": [
+    "Nine blocks: Kita, Einschulung, Schulsystem, Kommunikation, Krankmeldung, Noten, Lernen, Geld, Gespräch.",
+    "Apply for a Kita-Platz far earlier than feels reasonable. In many cities the waiting lists are long enough that parents register during pregnancy, and there is no way to make up lost time later.",
+    "Grades run the other way from many countries: eine Eins is the BEST mark and eine Sechs the worst. Reading a report with the opposite assumption is a memorable mistake.",
+    "The Empfehlung at the end of Grundschule, usually year four, steers a child towards Gymnasium, Realschule or Gesamtschule. It is the most consequential moment in German schooling and it arrives early — the vocabulary for discussing it is in the Schulsystem block.",
+    "Report a sick child the same morning, usually by phone, and send a written Entschuldigung afterwards. From about the third day schools generally ask for an Attest from a doctor.",
+    "Eingewöhnung is the settling-in period at a Kita and it is not a formality: a parent has to be available for it, often for two or three weeks. Worth knowing before you promise an employer a start date.",
+    "Elterngeld and Elternzeit are different things: the money and the leave. You can have one without the other, and they are applied for in different places.",
+    "The Gespräch block is the one to have ready before a parents’ evening. „Ich mache mir Sorgen um …\" and „Wie kann ich zu Hause helfen?\" open the conversation you actually came for."
+  ],
+  "flashcards": [
+    {
+      "id": "sch-001",
+      "german": "die Kita",
+      "english": "the day nursery",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KEE-ta",
+      "examples": [
+        {
+          "german": "Unser Sohn geht seit einem Jahr in die Kita.",
+          "english": "Our son has been going to nursery for a year."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kitas",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kita",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-002",
+      "german": "der Kita-Platz",
+      "english": "the nursery place",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KEE-ta-plats",
+      "examples": [
+        {
+          "german": "Einen Kita-Platz muss man sehr früh beantragen.",
+          "english": "You have to apply for a nursery place very early."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kita-Plätze",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kita",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "sch-003",
+      "german": "sich um einen Platz bewerben",
+      "english": "to apply for a place",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-VER-ben",
+      "examples": [
+        {
+          "german": "Wir haben uns bei fünf Kitas um einen Platz beworben.",
+          "english": "We applied for a place at five nurseries."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kita",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "sch-004",
+      "german": "die Warteliste",
+      "english": "the waiting list",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VAR-te-lis-te",
+      "examples": [
+        {
+          "german": "Wir stehen noch auf der Warteliste.",
+          "english": "We are still on the waiting list."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wartelisten",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kita",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-005",
+      "german": "die Eingewöhnung",
+      "english": "the settling-in period",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-ge-ver-noong",
+      "examples": [
+        {
+          "german": "Die Eingewöhnung dauert etwa drei Wochen.",
+          "english": "The settling-in period lasts about three weeks."
+        }
+      ],
+      "gender": "die",
+      "plural": "Eingewöhnungen",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kita",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "sch-006",
+      "german": "die Erzieherin",
+      "english": "the nursery teacher",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "er-TSEE-e-rin",
+      "examples": [
+        {
+          "german": "Die Erzieherin hat uns alles gezeigt.",
+          "english": "The nursery teacher showed us everything."
+        }
+      ],
+      "gender": "die",
+      "plural": "Erzieherinnen",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kita",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-007",
+      "german": "die Betreuungszeiten",
+      "english": "the childcare hours",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-TROY-oongs-tsai-ten",
+      "examples": [
+        {
+          "german": "Welche Betreuungszeiten bieten Sie an?",
+          "english": "What childcare hours do you offer?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Betreuungszeiten",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kita",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "sch-008",
+      "german": "der Elternbeitrag",
+      "english": "the parental contribution",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "EL-tern-bai-trahk",
+      "examples": [
+        {
+          "german": "Der Elternbeitrag richtet sich nach dem Einkommen.",
+          "english": "The parental contribution depends on income."
+        }
+      ],
+      "gender": "der",
+      "plural": "Elternbeiträge",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kita",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-009",
+      "german": "die Tagesmutter",
+      "english": "the childminder",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TAH-ges-moo-ter",
+      "examples": [
+        {
+          "german": "Bis zum Kita-Platz haben wir eine Tagesmutter.",
+          "english": "Until we get a nursery place we have a childminder."
+        }
+      ],
+      "gender": "die",
+      "plural": "Tagesmütter",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kita",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-010",
+      "german": "der Hort",
+      "english": "the after-school club",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "HORT",
+      "examples": [
+        {
+          "german": "Nach der Schule geht sie in den Hort.",
+          "english": "After school she goes to the after-school club."
+        }
+      ],
+      "gender": "der",
+      "plural": "Horte",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kita",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-011",
+      "german": "die Einschulung",
+      "english": "the first day of school",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-shoo-loong",
+      "examples": [
+        {
+          "german": "Die Einschulung ist im September.",
+          "english": "The first day of school is in September."
+        }
+      ],
+      "gender": "die",
+      "plural": "Einschulungen",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "einschulung",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-012",
+      "german": "schulpflichtig",
+      "english": "of compulsory school age",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "SHOOL-pflikh-tikh",
+      "examples": [
+        {
+          "german": "Mit sechs Jahren ist ein Kind schulpflichtig.",
+          "english": "A child is of compulsory school age at six."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "einschulung",
+        "adjective",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "sch-013",
+      "german": "die Schuleingangsuntersuchung",
+      "english": "the school entry medical",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHOOL-ain-gangs-oon-ter-zoo-khoong",
+      "examples": [
+        {
+          "german": "Vor der Einschulung gibt es eine Schuleingangsuntersuchung.",
+          "english": "Before starting school there is an entry medical."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schuleingangsuntersuchungen",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "einschulung",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "sch-014",
+      "german": "die Schultüte",
+      "english": "the school cone",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHOOL-tue-te",
+      "examples": [
+        {
+          "german": "Zur Einschulung bekommt jedes Kind eine Schultüte.",
+          "english": "Every child gets a school cone on the first day."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schultüten",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "einschulung",
+        "noun",
+        "kultur"
+      ]
+    },
+    {
+      "id": "sch-015",
+      "german": "der Schulranzen",
+      "english": "the school satchel",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHOOL-ran-tsen",
+      "examples": [
+        {
+          "german": "Der Schulranzen sollte nicht zu schwer sein.",
+          "english": "The satchel should not be too heavy."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schulranzen",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "einschulung",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-016",
+      "german": "zurückstellen",
+      "english": "to defer school entry",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "tsoo-RUEK-shte-len",
+      "examples": [
+        {
+          "german": "Das Kind wurde ein Jahr zurückgestellt.",
+          "english": "The child’s school entry was deferred by a year."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "einschulung",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "stellt zurück",
+        "preterite": "stellte zurück",
+        "perfect": "hat zurückgestellt"
+      }
+    },
+    {
+      "id": "sch-017",
+      "german": "die Grundschule",
+      "english": "the primary school",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GROONT-shoo-le",
+      "examples": [
+        {
+          "german": "Die Grundschule geht bis zur vierten Klasse.",
+          "english": "Primary school goes up to year four."
+        }
+      ],
+      "gender": "die",
+      "plural": "Grundschulen",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "schulsystem",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-018",
+      "german": "das Gymnasium",
+      "english": "the academic secondary school",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "guem-NAH-zee-oom",
+      "examples": [
+        {
+          "german": "Das Gymnasium führt zum Abitur.",
+          "english": "The Gymnasium leads to the Abitur."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gymnasien",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "schulsystem",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-019",
+      "german": "die Realschule",
+      "english": "the intermediate secondary school",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ray-AHL-shoo-le",
+      "examples": [
+        {
+          "german": "Nach der Realschule folgt oft eine Ausbildung.",
+          "english": "After Realschule an apprenticeship often follows."
+        }
+      ],
+      "gender": "die",
+      "plural": "Realschulen",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "schulsystem",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-020",
+      "german": "die Gesamtschule",
+      "english": "the comprehensive school",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-ZAMT-shoo-le",
+      "examples": [
+        {
+          "german": "An der Gesamtschule sind alle Abschlüsse möglich.",
+          "english": "All qualifications are possible at a comprehensive."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gesamtschulen",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "schulsystem",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-021",
+      "german": "die Empfehlung",
+      "english": "the school recommendation",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "emp-FAY-loong",
+      "examples": [
+        {
+          "german": "Am Ende der vierten Klasse gibt es eine Empfehlung.",
+          "english": "At the end of year four there is a recommendation."
+        }
+      ],
+      "gender": "die",
+      "plural": "Empfehlungen",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "schulsystem",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "sch-022",
+      "german": "der Übertritt",
+      "english": "the transfer to secondary school",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "UE-ber-trit",
+      "examples": [
+        {
+          "german": "Der Übertritt wird in der vierten Klasse entschieden.",
+          "english": "The transfer is decided in year four."
+        }
+      ],
+      "gender": "der",
+      "plural": "Übertritte",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "schulsystem",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "sch-023",
+      "german": "das Abitur",
+      "english": "the university entrance qualification",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "a-bi-TOOR",
+      "examples": [
+        {
+          "german": "Mit dem Abitur kann man studieren.",
+          "english": "With the Abitur you can go to university."
+        }
+      ],
+      "gender": "das",
+      "plural": "Abiture",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "schulsystem",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-024",
+      "german": "die Klassenstufe",
+      "english": "the year group",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLA-sen-shtoo-fe",
+      "examples": [
+        {
+          "german": "Er ist in der siebten Klassenstufe.",
+          "english": "He is in year seven."
+        }
+      ],
+      "gender": "die",
+      "plural": "Klassenstufen",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "schulsystem",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-025",
+      "german": "die Ganztagsschule",
+      "english": "the all-day school",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "GANTS-tahks-shoo-le",
+      "examples": [
+        {
+          "german": "An der Ganztagsschule gibt es auch Mittagessen.",
+          "english": "The all-day school also provides lunch."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ganztagsschulen",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "schulsystem",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-026",
+      "german": "der Elternabend",
+      "english": "the parents’ evening",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "EL-tern-ah-bent",
+      "examples": [
+        {
+          "german": "Am Dienstag ist Elternabend.",
+          "english": "There is a parents’ evening on Tuesday."
+        }
+      ],
+      "gender": "der",
+      "plural": "Elternabende",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kommunikation",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "sch-027",
+      "german": "das Elterngespräch",
+      "english": "the parent–teacher meeting",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "EL-tern-ge-shprekh",
+      "examples": [
+        {
+          "german": "Ich hätte gern ein Elterngespräch.",
+          "english": "I would like a parent–teacher meeting."
+        }
+      ],
+      "gender": "das",
+      "plural": "Elterngespräche",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kommunikation",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-028",
+      "german": "die Klassenlehrerin",
+      "english": "the class teacher",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KLA-sen-lay-re-rin",
+      "examples": [
+        {
+          "german": "Die Klassenlehrerin hat angerufen.",
+          "english": "The class teacher rang."
+        }
+      ],
+      "gender": "die",
+      "plural": "Klassenlehrerinnen",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kommunikation",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-029",
+      "german": "die Sprechstunde",
+      "english": "the consultation hour",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPREKH-shtoon-de",
+      "examples": [
+        {
+          "german": "Die Sprechstunde ist donnerstags um 14 Uhr.",
+          "english": "The consultation hour is Thursdays at 2 p.m."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sprechstunden",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kommunikation",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-030",
+      "german": "das Mitteilungsheft",
+      "english": "the home–school notebook",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "MIT-tai-loongs-heft",
+      "examples": [
+        {
+          "german": "Bitte unterschreiben Sie im Mitteilungsheft.",
+          "english": "Please sign in the home–school notebook."
+        }
+      ],
+      "gender": "das",
+      "plural": "Mitteilungshefte",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kommunikation",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-031",
+      "german": "der Elternbrief",
+      "english": "the letter to parents",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "EL-tern-breef",
+      "examples": [
+        {
+          "german": "Im Elternbrief steht alles zum Ausflug.",
+          "english": "The letter to parents has everything about the trip."
+        }
+      ],
+      "gender": "der",
+      "plural": "Elternbriefe",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kommunikation",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-032",
+      "german": "der Elternbeirat",
+      "english": "the parents’ council",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "EL-tern-bai-raht",
+      "examples": [
+        {
+          "german": "Sie ist im Elternbeirat der Schule.",
+          "english": "She is on the school parents’ council."
+        }
+      ],
+      "gender": "der",
+      "plural": "Elternbeiräte",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kommunikation",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-033",
+      "german": "die Einverständniserklärung",
+      "english": "the consent form",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-fer-shtent-nis-er-klay-roong",
+      "examples": [
+        {
+          "german": "Ohne Einverständniserklärung darf sie nicht mitfahren.",
+          "english": "Without the consent form she cannot come along."
+        }
+      ],
+      "gender": "die",
+      "plural": "Einverständniserklärungen",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "kommunikation",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "sch-034",
+      "german": "krankmelden",
+      "english": "to report a child sick",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "KRANK-mel-den",
+      "examples": [
+        {
+          "german": "Ich muss meinen Sohn krankmelden.",
+          "english": "I have to report my son sick."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "krankmeldung",
+        "verb",
+        "separable",
+        "wichtig"
+      ],
+      "forms": {
+        "present": "meldet krank",
+        "preterite": "meldete krank",
+        "perfect": "hat krankgemeldet"
+      }
+    },
+    {
+      "id": "sch-035",
+      "german": "Mein Kind ist krank.",
+      "english": "My child is ill.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "main KINT ist krank",
+      "examples": [
+        {
+          "german": "Guten Morgen, mein Kind ist krank und kommt heute nicht.",
+          "english": "Good morning, my child is ill and will not come today."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "krankmeldung",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "sch-036",
+      "german": "die Entschuldigung",
+      "english": "the absence note",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ent-SHOOL-di-goong",
+      "examples": [
+        {
+          "german": "Bringen Sie bitte eine schriftliche Entschuldigung mit.",
+          "english": "Please bring a written absence note."
+        }
+      ],
+      "gender": "die",
+      "plural": "Entschuldigungen",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "krankmeldung",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-037",
+      "german": "das Attest",
+      "english": "the doctor’s certificate",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "a-TEST",
+      "examples": [
+        {
+          "german": "Ab dem dritten Tag braucht die Schule ein Attest.",
+          "english": "From the third day the school needs a doctor’s certificate."
+        }
+      ],
+      "gender": "das",
+      "plural": "Atteste",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "krankmeldung",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-038",
+      "german": "fehlen",
+      "english": "to be absent",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FAY-len",
+      "examples": [
+        {
+          "german": "Sie hat letzte Woche zweimal gefehlt.",
+          "english": "She was absent twice last week."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "krankmeldung",
+        "verb"
+      ],
+      "forms": {
+        "present": "fehlt",
+        "preterite": "fehlte",
+        "perfect": "hat gefehlt"
+      }
+    },
+    {
+      "id": "sch-039",
+      "german": "die Beurlaubung",
+      "english": "the authorised leave of absence",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-OOR-lau-boong",
+      "examples": [
+        {
+          "german": "Für die Reise brauchen wir eine Beurlaubung.",
+          "english": "We need authorised leave for the trip."
+        }
+      ],
+      "gender": "die",
+      "plural": "Beurlaubungen",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "krankmeldung",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "sch-040",
+      "german": "unentschuldigt",
+      "english": "unexcused",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "OON-ent-shool-dikt",
+      "examples": [
+        {
+          "german": "Unentschuldigte Fehlzeiten stehen im Zeugnis.",
+          "english": "Unexcused absences appear on the report."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "krankmeldung",
+        "adjective"
+      ]
+    },
+    {
+      "id": "sch-041",
+      "german": "die Note",
+      "english": "the grade, the mark",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "NOH-te",
+      "examples": [
+        {
+          "german": "Sie hat in Mathe eine gute Note bekommen.",
+          "english": "She got a good grade in maths."
+        }
+      ],
+      "gender": "die",
+      "plural": "Noten",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "noten",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-042",
+      "german": "eine Eins ist die beste Note",
+      "english": "a one is the best grade",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AINS",
+      "examples": [
+        {
+          "german": "In Deutschland ist eine Eins die beste und eine Sechs die schlechteste Note.",
+          "english": "In Germany a one is the best and a six the worst grade."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "noten",
+        "wichtig",
+        "kultur"
+      ]
+    },
+    {
+      "id": "sch-043",
+      "german": "das Zeugnis",
+      "english": "the school report",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOYK-nis",
+      "examples": [
+        {
+          "german": "Das Zeugnis gibt es vor den Sommerferien.",
+          "english": "The report comes before the summer holidays."
+        }
+      ],
+      "gender": "das",
+      "plural": "Zeugnisse",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "noten",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-044",
+      "german": "das Halbjahreszeugnis",
+      "english": "the mid-year report",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "HALP-yah-res-tsoyk-nis",
+      "examples": [
+        {
+          "german": "Das Halbjahreszeugnis kommt im Februar.",
+          "english": "The mid-year report comes in February."
+        }
+      ],
+      "gender": "das",
+      "plural": "Halbjahreszeugnisse",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "noten",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-045",
+      "german": "die Versetzung",
+      "english": "moving up a year",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-ZET-soong",
+      "examples": [
+        {
+          "german": "Die Versetzung ist gefährdet.",
+          "english": "Moving up a year is at risk."
+        }
+      ],
+      "gender": "die",
+      "plural": "Versetzungen",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "noten",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "sch-046",
+      "german": "sitzenbleiben",
+      "english": "to repeat a year",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "ZIT-sen-blai-ben",
+      "examples": [
+        {
+          "german": "Er ist in der siebten Klasse sitzengeblieben.",
+          "english": "He repeated year seven."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "noten",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "bleibt sitzen",
+        "preterite": "blieb sitzen",
+        "perfect": "ist sitzengeblieben"
+      }
+    },
+    {
+      "id": "sch-047",
+      "german": "die Klassenarbeit",
+      "english": "the class test",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLA-sen-ar-bait",
+      "examples": [
+        {
+          "german": "Am Freitag schreiben sie eine Klassenarbeit.",
+          "english": "They have a class test on Friday."
+        }
+      ],
+      "gender": "die",
+      "plural": "Klassenarbeiten",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "noten",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-048",
+      "german": "die mündliche Mitarbeit",
+      "english": "oral participation",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "MUENT-li-khe MIT-ar-bait",
+      "examples": [
+        {
+          "german": "Die mündliche Mitarbeit zählt zur Hälfte.",
+          "english": "Oral participation counts for half."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "noten",
+        "schule"
+      ]
+    },
+    {
+      "id": "sch-049",
+      "german": "die Hausaufgaben",
+      "english": "the homework",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAUS-auf-gah-ben",
+      "examples": [
+        {
+          "german": "Hast du deine Hausaufgaben gemacht?",
+          "english": "Have you done your homework?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Hausaufgaben",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "lernen",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "sch-050",
+      "german": "die Nachhilfe",
+      "english": "the private tutoring",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAHKH-hil-fe",
+      "examples": [
+        {
+          "german": "Er bekommt seit einem Jahr Nachhilfe in Mathe.",
+          "english": "He has had maths tutoring for a year."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "lernen",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-051",
+      "german": "der Förderunterricht",
+      "english": "the remedial lessons",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "FER-der-oon-ter-rikht",
+      "examples": [
+        {
+          "german": "Die Schule bietet Förderunterricht an.",
+          "english": "The school offers remedial lessons."
+        }
+      ],
+      "gender": "der",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "lernen",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-052",
+      "german": "die Lernschwierigkeiten",
+      "english": "learning difficulties",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "LERN-shvee-rikh-kai-ten",
+      "examples": [
+        {
+          "german": "Wir vermuten Lernschwierigkeiten beim Lesen.",
+          "english": "We suspect learning difficulties with reading."
+        }
+      ],
+      "gender": "die",
+      "plural": "Lernschwierigkeiten",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "lernen",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "sch-053",
+      "german": "der Stundenplan",
+      "english": "the timetable",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTOON-den-plahn",
+      "examples": [
+        {
+          "german": "Der neue Stundenplan hängt aus.",
+          "english": "The new timetable is up."
+        }
+      ],
+      "gender": "der",
+      "plural": "Stundenpläne",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "lernen",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-054",
+      "german": "die AG (Arbeitsgemeinschaft)",
+      "english": "the after-school club/activity",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ah-GAY",
+      "examples": [
+        {
+          "german": "Sie geht in die Theater-AG.",
+          "english": "She goes to the drama club."
+        }
+      ],
+      "gender": "die",
+      "plural": "AGs",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "lernen",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-055",
+      "german": "der Elternsprechtag",
+      "english": "the parents’ consultation day",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "EL-tern-shprekh-tahk",
+      "examples": [
+        {
+          "german": "Am Elternsprechtag hat man zehn Minuten pro Lehrer.",
+          "english": "On consultation day you get ten minutes per teacher."
+        }
+      ],
+      "gender": "der",
+      "plural": "Elternsprechtage",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "lernen",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-056",
+      "german": "das Kindergeld",
+      "english": "the child benefit",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KIN-der-gelt",
+      "examples": [
+        {
+          "german": "Kindergeld beantragt man bei der Familienkasse.",
+          "english": "Child benefit is applied for at the Familienkasse."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "geld",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "sch-057",
+      "german": "die Familienkasse",
+      "english": "the child benefit office",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "fa-MEE-lyen-ka-se",
+      "examples": [
+        {
+          "german": "Die Familienkasse hat den Antrag bewilligt.",
+          "english": "The child benefit office approved the application."
+        }
+      ],
+      "gender": "die",
+      "plural": "Familienkassen",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "geld",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "sch-058",
+      "german": "das Elterngeld",
+      "english": "the parental allowance",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "EL-tern-gelt",
+      "examples": [
+        {
+          "german": "Elterngeld gibt es nach der Geburt für bis zu 14 Monate.",
+          "english": "Parental allowance is paid for up to 14 months after the birth."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "geld",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-059",
+      "german": "die Elternzeit",
+      "english": "the parental leave",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "EL-tern-tsait",
+      "examples": [
+        {
+          "german": "Ich nehme drei Monate Elternzeit.",
+          "english": "I am taking three months’ parental leave."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "geld",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "sch-060",
+      "german": "die Geburtsurkunde",
+      "english": "the birth certificate",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-BOORTS-oor-koon-de",
+      "examples": [
+        {
+          "german": "Für alle Anträge braucht man die Geburtsurkunde.",
+          "english": "You need the birth certificate for every application."
+        }
+      ],
+      "gender": "die",
+      "plural": "Geburtsurkunden",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "geld",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-061",
+      "german": "der Kinderzuschlag",
+      "english": "the child supplement",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KIN-der-tsoo-shlahk",
+      "examples": [
+        {
+          "german": "Bei geringem Einkommen gibt es den Kinderzuschlag.",
+          "english": "On a low income there is a child supplement."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kinderzuschläge",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "geld",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-062",
+      "german": "das Bildungspaket",
+      "english": "the education support package",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "BIL-doongs-pa-kayt",
+      "examples": [
+        {
+          "german": "Über das Bildungspaket wird der Schulausflug bezahlt.",
+          "english": "The school trip is paid for through the education package."
+        }
+      ],
+      "gender": "das",
+      "plural": "Bildungspakete",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "geld",
+        "noun"
+      ]
+    },
+    {
+      "id": "sch-063",
+      "german": "Ich mache mir Sorgen um …",
+      "english": "I'm worried about …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ZOR-gen oom",
+      "examples": [
+        {
+          "german": "Ich mache mir Sorgen um seine Noten in Deutsch.",
+          "english": "I am worried about his German marks."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "gespraech",
+        "redemittel",
+        "accusative"
+      ]
+    },
+    {
+      "id": "sch-064",
+      "german": "Wie kommt mein Kind zurecht?",
+      "english": "How is my child getting on?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoo-REKHT",
+      "examples": [
+        {
+          "german": "Wie kommt meine Tochter in der Klasse zurecht?",
+          "english": "How is my daughter getting on in the class?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "gespraech",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "sch-065",
+      "german": "Gibt es Probleme?",
+      "english": "Are there any problems?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "pro-BLAY-me",
+      "examples": [
+        {
+          "german": "Gibt es Probleme, von denen ich wissen sollte?",
+          "english": "Are there problems I should know about?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "gespraech",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "sch-066",
+      "german": "Wie kann ich zu Hause helfen?",
+      "english": "How can I help at home?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoo HAU-ze",
+      "examples": [
+        {
+          "german": "Wie kann ich zu Hause am besten helfen?",
+          "english": "How can I best help at home?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "gespraech",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "sch-067",
+      "german": "Können wir einen Termin vereinbaren?",
+      "english": "Could we arrange a meeting?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-AIN-bah-ren",
+      "examples": [
+        {
+          "german": "Können wir dazu einen Termin vereinbaren?",
+          "english": "Could we arrange a meeting about that?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "gespraech",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "sch-068",
+      "german": "Mein Deutsch ist noch nicht so gut.",
+      "english": "My German isn't very good yet.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "DOYTSH",
+      "examples": [
+        {
+          "german": "Entschuldigung, mein Deutsch ist noch nicht so gut.",
+          "english": "Sorry, my German is not very good yet."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "gespraech",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "sch-069",
+      "german": "Könnten Sie mir das schriftlich geben?",
+      "english": "Could you give me that in writing?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHRIFT-likh",
+      "examples": [
+        {
+          "german": "Könnten Sie mir das bitte schriftlich mitgeben?",
+          "english": "Could you send that home in writing?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "gespraech",
+        "hoeflich"
+      ]
+    },
+    {
+      "id": "sch-070",
+      "german": "Vielen Dank für Ihre Zeit.",
+      "english": "Thank you for your time.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fuer EE-re tsait",
+      "examples": [
+        {
+          "german": "Vielen Dank für Ihre Zeit und das Gespräch.",
+          "english": "Thank you for your time and the conversation."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "eltern-schule",
+        "gespraech",
+        "hoeflich"
+      ]
+    }
+  ]
+}

@@ -254,6 +254,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_beim_amt.json'),
   },
   {
+    file: "topic_eltern_schule.json",
+    theme: "Eltern & Schule",
+    levels: ["A2","B1","B2","C1"],
+    count: 70,
+    load: () => import('./topic_eltern_schule.json'),
+  },
+  {
     file: "topic_environment_society.json",
     theme: "Environment, Culture & Social Issues",
     levels: ["A2","B1"],
