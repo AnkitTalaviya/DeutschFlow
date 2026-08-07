@@ -5815,6 +5815,26 @@ export const b1GrammarPart1: GrammarTopic[] = [
     practice: {
       quickChecks: [
         {
+          question: 'Welche drei temporalen Präpositionen stehen mit dem Genitiv?',
+          answer: 'innerhalb, außerhalb und während.',
+          explanation: 'Alle drei: während meines Urlaubs, innerhalb einer Woche.'
+        },
+        {
+          question: 'Was ist der Unterschied zwischen „seit zwei Jahren" und „vor zwei Jahren"?',
+          answer: '„seit" dauert bis jetzt, „vor" ist ein Punkt in der Vergangenheit.',
+          explanation: 'Seit zwei Jahren wohne ich hier. Vor zwei Jahren bin ich eingezogen.'
+        },
+        {
+          question: 'Wie heißt die Klammer für „ungefähr zu dieser Zeit"?',
+          answer: 'um … herum: um Ostern herum.',
+          explanation: 'Beide Teile gehören zusammen.'
+        },
+        {
+          question: 'Welchen Kasus verlangt „innerhalb"?',
+          answer: 'Den Genitiv: innerhalb einer Woche.',
+          explanation: 'Nicht den Dativ, auch wenn das oft gehört wird.'
+        },
+        {
           question: 'Welcher Konnektor steht oft mit dem Plusquamperfekt?',
           answer: 'nachdem',
           explanation: 'Nach „nachdem“ steht das frühere, schon fertige Ereignis.'
@@ -5876,6 +5896,36 @@ export const b1GrammarPart1: GrammarTopic[] = [
         }
       ],
       fillInTheBlank: [
+        {
+          sentence: '___ der Aktion habe ich viel mehr Platz in der Wohnung. (Zeitraum bis jetzt)',
+          answer: 'Seit',
+          explanation: 'seit + Dativ für einen Zeitraum, der andauert.'
+        },
+        {
+          sentence: '___ einer Woche muss die Reklamation bearbeitet sein. (Frist)',
+          answer: 'Innerhalb',
+          explanation: 'innerhalb + Genitiv nennt eine Frist.'
+        },
+        {
+          sentence: '___ Einkaufen achte ich auf die Herkunft der Produkte.',
+          answer: 'Beim',
+          explanation: 'bei + dem = beim, für etwas, das gleichzeitig passiert.'
+        },
+        {
+          sentence: '___ vier Wochen wird alles aussortiert, was niemand mitgenommen hat.',
+          answer: 'Nach',
+          explanation: 'nach + Dativ für den Zeitpunkt danach.'
+        },
+        {
+          sentence: '___ Anfang an wollte ich weniger besitzen.',
+          answer: 'Von',
+          explanation: 'Die feste Wendung heißt „von Anfang an".'
+        },
+        {
+          sentence: 'Der Laden ist ___ 12 und 13 Uhr geschlossen.',
+          answer: 'zwischen',
+          explanation: 'zwischen + Dativ für einen Zeitraum mit zwei Grenzen.'
+        },
         {
           sentence: 'Nachdem ich bezahlt ___, bekam ich eine Quittung.',
           answer: 'hatte',
@@ -5948,6 +5998,42 @@ export const b1GrammarPart1: GrammarTopic[] = [
         }
       ],
       multipleChoice: [
+        {
+          question: '„___ zwei Jahren steht bei uns im Hof ein Umsonstschrank."',
+          options: ['Seit', 'Vor', 'Ab'],
+          correctIndex: 0,
+          explanation: '„seit" beschreibt einen Zeitraum, der bis jetzt dauert. „vor zwei Jahren" wäre ein Punkt.'
+        },
+        {
+          question: '„___ meines Urlaubs habe ich die Wohnung renoviert."',
+          options: ['Während', 'Innerhalb', 'Bei'],
+          correctIndex: 0,
+          explanation: '„während" + Genitiv: beides passiert gleichzeitig.'
+        },
+        {
+          question: 'Welche Präposition verlangt den Genitiv?',
+          options: ['innerhalb', 'seit', 'gegen'],
+          correctIndex: 0,
+          explanation: 'innerhalb, außerhalb und während stehen mit dem Genitiv.'
+        },
+        {
+          question: '„Sie können die Ware ___ von 14 Tagen zurückgeben."',
+          options: ['innerhalb', 'außerhalb', 'während'],
+          correctIndex: 0,
+          explanation: '„innerhalb" nennt eine Frist: in diesem Zeitraum, nicht später.'
+        },
+        {
+          question: '„Ich lebe schon ___ zwei Jahre in dieser Wohnung."',
+          options: ['über', 'seit', 'ab'],
+          correctIndex: 0,
+          explanation: '„über" + Akkusativ heißt hier „mehr als". Mit „seit" hieße es „seit zwei Jahren".'
+        },
+        {
+          question: '„___ Ostern herum habe ich immer frei."',
+          options: ['Um', 'An', 'In'],
+          correctIndex: 0,
+          explanation: 'Die feste Klammer „um … herum" bedeutet „ungefähr zu dieser Zeit".'
+        },
         {
           question: 'Welcher Konnektor bedeutet „zur gleichen Zeit“?',
           options: ['bevor', 'während', 'seitdem'],
@@ -6062,6 +6148,11 @@ export const b1GrammarPart1: GrammarTopic[] = [
         }
       ],
       sentenceBuild: [
+        {
+          prompt: 'Bilden Sie den Satz mit einer temporalen Präposition.',
+          correctAnswer: 'Während meines Urlaubs habe ich die Wohnung renoviert',
+          explanation: 'während + Genitiv am Satzanfang, dann Verb an zweiter Stelle.'
+        },
         {
           prompt: 'Sag: Du rufst an, und danach fährst du los. (mit „bevor“)',
           correctAnswer: 'Bevor ich losgehe, rufe ich dich an.',
@@ -10383,6 +10474,26 @@ export const b1GrammarPart1: GrammarTopic[] = [
     practice: {
       quickChecks: [
         {
+          question: 'Wie heißt der Passivsatz zu „Die Nachbarn organisieren den Hofflohmarkt"?',
+          answer: 'Der Hofflohmarkt wird von den Nachbarn organisiert.',
+          explanation: 'Akkusativ-Objekt wird Subjekt, Handelnde mit von + Dativ.'
+        },
+        {
+          question: 'Präsens oder Präteritum: „Das Netzwerk ___ 2015 gegründet"?',
+          answer: 'wurde — Präteritum, weil eine Jahreszahl dabeisteht.',
+          explanation: 'Eine Zeitangabe in der Vergangenheit zieht das Präteritum nach sich.'
+        },
+        {
+          question: 'Warum sagt man „Bezahlt wird nichts" und nicht „Man bezahlt nichts"?',
+          answer: 'Weil der Vorgang wichtig ist und nicht, wer handelt.',
+          explanation: 'Beides ist richtig; das Passiv betont die Handlung selbst.'
+        },
+        {
+          question: 'Wie nennt man die Person, die im Passivsatz handelt, wenn man sie doch nennt?',
+          answer: 'Mit von + Dativ: von allen Nachbarn.',
+          explanation: 'von + Dativ ist die übliche Form dafür.'
+        },
+        {
           question: 'Wie heißt der Passivsatz zu „Der Mitarbeiter prüft den Antrag“?',
           answer: 'Der Antrag wird geprüft.',
           explanation: 'Das alte Objekt wird zum Subjekt.'
@@ -10444,6 +10555,36 @@ export const b1GrammarPart1: GrammarTopic[] = [
         }
       ],
       fillInTheBlank: [
+        {
+          sentence: 'Der Umsonstschrank ___ von allen Bewohnerinnen und Bewohnern genutzt.',
+          answer: 'wird',
+          explanation: 'Singular „der Schrank" + Präsens: wird genutzt.'
+        },
+        {
+          sentence: 'Die Idee ___ damals bei einem Hoffest entwickelt.',
+          answer: 'wurde',
+          explanation: '„damals" verlangt das Präteritum: wurde entwickelt.'
+        },
+        {
+          sentence: 'Im Supermarkt ___ jeden Tag viele Lebensmittel weggeworfen.',
+          answer: 'werden',
+          explanation: 'Plural „Lebensmittel" + Präsens: werden weggeworfen.'
+        },
+        {
+          sentence: 'Ein Waschplatz für Fahrräder ___ letztes Jahr eingerichtet.',
+          answer: 'wurde',
+          explanation: 'Singular + Vergangenheit: wurde eingerichtet.'
+        },
+        {
+          sentence: 'Gebrauchte Kleider ___ auf dem Hofflohmarkt getauscht.',
+          answer: 'werden',
+          explanation: 'Plural + Präsens: werden getauscht.'
+        },
+        {
+          sentence: 'Das Fahrrad ___ am Wochenende von einem Nachbarn repariert.',
+          answer: 'wird',
+          explanation: 'Singular + Präsens: wird repariert.'
+        },
         {
           sentence: 'Das Formular ___ ausgefüllt.',
           answer: 'wird',
@@ -10516,6 +10657,42 @@ export const b1GrammarPart1: GrammarTopic[] = [
         }
       ],
       multipleChoice: [
+        {
+          question: 'Im Hof: „Der Hofflohmarkt ___ jedes Jahr im Mai organisiert."',
+          options: ['wird', 'ist', 'hat'],
+          correctIndex: 0,
+          explanation: 'Gegenwart und Vorgangspassiv: werden im Präsens + Partizip II.'
+        },
+        {
+          question: '„Das Netzwerk ___ 2015 gegründet." — Welche Form passt?',
+          options: ['wird', 'wurde', 'worden'],
+          correctIndex: 1,
+          explanation: 'Die Jahreszahl zeigt Vergangenheit, also werden im Präteritum: wurde gegründet.'
+        },
+        {
+          question: '„Die Blumen ___ während meiner Abwesenheit gegossen."',
+          options: ['wird', 'werden', 'wurden'],
+          correctIndex: 1,
+          explanation: '„Die Blumen" ist Plural und es geht um eine Absprache für jetzt: werden gegossen.'
+        },
+        {
+          question: 'Welcher Satz ist der Passivsatz zu „Alle Nachbarn nutzen das Lastenfahrrad"?',
+          options: ['Das Lastenfahrrad wird von allen Nachbarn genutzt.', 'Das Lastenfahrrad nutzt alle Nachbarn.', 'Alle Nachbarn werden das Lastenfahrrad genutzt.'],
+          correctIndex: 0,
+          explanation: 'Das Akkusativ-Objekt „das Lastenfahrrad" wird zum Subjekt; die Handelnden kommen mit von + Dativ.'
+        },
+        {
+          question: '„Im Repair-Café ___ defekte Geräte repariert."',
+          options: ['wird', 'werden', 'wurde'],
+          correctIndex: 1,
+          explanation: '„defekte Geräte" ist Plural, also werden.'
+        },
+        {
+          question: 'Warum steht hier das Passiv: „Bezahlt wird nichts."?',
+          options: ['Weil unwichtig ist, wer nicht bezahlt.', 'Weil der Satz höflicher klingt.', 'Weil „nichts" immer ein Passiv verlangt.'],
+          correctIndex: 0,
+          explanation: 'Das Passiv rückt den Vorgang in den Vordergrund und lässt die handelnde Person weg.'
+        },
         {
           question: 'Welcher Satz steht im Passiv Präteritum?',
           options: ['Der Antrag wird geprüft.', 'Der Antrag wurde geprüft.', 'Der Antrag ist geprüft.'],
@@ -10622,6 +10799,11 @@ export const b1GrammarPart1: GrammarTopic[] = [
         }
       ],
       sentenceBuild: [
+        {
+          prompt: 'Bilden Sie den Passivsatz im Präsens.',
+          correctAnswer: 'Das Lastenfahrrad wird von allen Familien genutzt',
+          explanation: 'Subjekt, dann werden, dann von + Dativ, Partizip II am Ende.'
+        },
         {
           prompt: 'Sag im Passiv: Jemand hat den Vertrag gestern unterschrieben. (Präteritum)',
           correctAnswer: 'Der Vertrag wurde gestern unterschrieben.',
@@ -10832,6 +11014,26 @@ export const b1GrammarPart1: GrammarTopic[] = [
     practice: {
       quickChecks: [
         {
+          question: 'Wie lautet das Partizip von „werden" im Passiv Perfekt?',
+          answer: 'worden — nicht „geworden".',
+          explanation: 'Das ge- fällt weg, sobald werden Hilfsverb im Passiv ist.'
+        },
+        {
+          question: 'Mit welchem Hilfsverb bildet man das Passiv Perfekt?',
+          answer: 'Mit sein: Der Schrank ist aufgestellt worden.',
+          explanation: 'Nicht mit haben, auch wenn der Aktivsatz haben nimmt.'
+        },
+        {
+          question: 'Was ist der Unterschied: „Die Tür ist geschlossen" und „Die Tür ist geschlossen worden"?',
+          answer: 'Das erste ist ein Zustand, das zweite ein Vorgang.',
+          explanation: 'Zustandspassiv ohne worden, Vorgangspassiv mit worden.'
+        },
+        {
+          question: 'Wo steht „worden" im Satz?',
+          answer: 'Ganz am Ende, nach dem Partizip II.',
+          explanation: 'Der Schrank ist gestern aufgestellt worden.'
+        },
+        {
           question: 'Mit welchem Wort endet das Perfekt Passiv?',
           answer: 'worden',
           explanation: 'Beispiel: ist geprüft worden.'
@@ -10893,6 +11095,36 @@ export const b1GrammarPart1: GrammarTopic[] = [
         }
       ],
       fillInTheBlank: [
+        {
+          sentence: 'Der Nachbarschaftsverein ist letztes Jahr gegründet ___.',
+          answer: 'worden',
+          explanation: 'Passiv Perfekt endet auf „worden", nie auf „geworden".'
+        },
+        {
+          sentence: 'Das Werkzeug ___ schon längst zurückgegeben worden.',
+          answer: 'ist',
+          explanation: 'sein im Präsens + Partizip II + worden.'
+        },
+        {
+          sentence: 'Im Hof ___ ein Waschplatz eingerichtet worden.',
+          answer: 'ist',
+          explanation: 'Singular: ist eingerichtet worden.'
+        },
+        {
+          sentence: 'Die alten Möbel sind auf dem Hofflohmarkt verkauft ___.',
+          answer: 'worden',
+          explanation: 'Auch hier: worden, nicht geworden.'
+        },
+        {
+          sentence: 'Blumen ___ im Frühjahr gepflanzt worden.',
+          answer: 'sind',
+          explanation: 'Plural: sind gepflanzt worden.'
+        },
+        {
+          sentence: 'Das Fahrrad im Hof ___ endlich repariert worden.',
+          answer: 'ist',
+          explanation: 'Singular: ist repariert worden.'
+        },
         {
           sentence: 'Der Antrag ist geprüft ___.',
           answer: 'worden',
@@ -10965,6 +11197,42 @@ export const b1GrammarPart1: GrammarTopic[] = [
         }
       ],
       multipleChoice: [
+        {
+          question: '„Die Idee ist in den USA entwickelt ___."',
+          options: ['geworden', 'worden', 'werden'],
+          correctIndex: 1,
+          explanation: 'Im Passiv Perfekt heißt das Partizip von werden nicht „geworden", sondern „worden".'
+        },
+        {
+          question: '„Die Gegenstände sind doch schon längst entfernt ___!"',
+          options: ['worden', 'geworden', 'gewesen'],
+          correctIndex: 0,
+          explanation: 'sein im Präsens + Partizip II + worden.'
+        },
+        {
+          question: 'Welcher Satz im Passiv Perfekt ist richtig?',
+          options: ['Der Schrank ist letztes Jahr aufgestellt worden.', 'Der Schrank hat letztes Jahr aufgestellt worden.', 'Der Schrank ist letztes Jahr aufgestellt geworden.'],
+          correctIndex: 0,
+          explanation: 'Das Passiv Perfekt bildet man mit sein, nicht mit haben — und mit „worden".'
+        },
+        {
+          question: '„Das Treppenhaus ___ gestern geputzt worden."',
+          options: ['hat', 'ist', 'wird'],
+          correctIndex: 1,
+          explanation: 'sein im Präsens + Partizip II + worden.'
+        },
+        {
+          question: 'Was ist der Unterschied zwischen „ist geputzt worden" und „ist geputzt"?',
+          options: ['„worden" beschreibt den Vorgang, ohne „worden" den Zustand.', 'Es gibt keinen Unterschied.', '„worden" ist nur umgangssprachlich.'],
+          correctIndex: 0,
+          explanation: 'Vorgangspassiv mit worden, Zustandspassiv ohne. Das Treppenhaus ist geputzt = es ist jetzt sauber.'
+        },
+        {
+          question: '„Die Einkäufe für Frau Yilmaz ___ schon besorgt worden."',
+          options: ['ist', 'sind', 'haben'],
+          correctIndex: 1,
+          explanation: '„die Einkäufe" ist Plural: sind besorgt worden.'
+        },
         {
           question: 'Wähle das richtige Perfekt Passiv.',
           options: ['Der Antrag hat geprüft worden.', 'Der Antrag ist geprüft geworden.', 'Der Antrag ist geprüft worden.'],
@@ -11075,6 +11343,11 @@ export const b1GrammarPart1: GrammarTopic[] = [
         }
       ],
       sentenceBuild: [
+        {
+          prompt: 'Bilden Sie den Satz im Passiv Perfekt.',
+          correctAnswer: 'Ein Nachbarschaftsverein ist letztes Jahr gegründet worden',
+          explanation: 'sein, dann die Zeitangabe, dann Partizip II + worden am Ende.'
+        },
         {
           prompt: 'Sag im Perfekt Passiv: Jemand hat die Rechnung bezahlt.',
           correctAnswer: 'Die Rechnung ist bezahlt worden.',
@@ -11286,6 +11559,26 @@ export const b1GrammarPart1: GrammarTopic[] = [
     practice: {
       quickChecks: [
         {
+          question: 'Wie lautet die Regel für das Passiv mit Modalverb?',
+          answer: 'Modalverb + Partizip II + werden im Infinitiv.',
+          explanation: 'Das Auto musste verkauft werden.'
+        },
+        {
+          question: 'Wo stehen Partizip II und werden im Satz?',
+          answer: 'Beide am Ende — erst das Partizip, dann werden.',
+          explanation: '… genutzt werden. Nie umgekehrt.'
+        },
+        {
+          question: 'Was ist der Unterschied zwischen „müssen nicht" und „dürfen nicht"?',
+          answer: '„müssen nicht" = keine Pflicht; „dürfen nicht" = Verbot.',
+          explanation: 'Ein häufiger Fehler, weil Englisch hier anders funktioniert.'
+        },
+        {
+          question: 'Wie fragt man nach einer Erlaubnis im Passiv?',
+          answer: 'Mit dürfen: Dürfen hier Autos abgestellt werden?',
+          explanation: 'Modalverb an Position 1 in der Frage.'
+        },
+        {
           question: 'Ergänze: Das Formular muss ausgefüllt ___.',
           answer: 'werden',
           explanation: 'Das Passiv mit Modalverb endet auf „werden“.'
@@ -11347,6 +11640,36 @@ export const b1GrammarPart1: GrammarTopic[] = [
         }
       ],
       fillInTheBlank: [
+        {
+          sentence: 'Im Umsonstschrank können Dinge ___ werden.',
+          answer: 'abgelegt',
+          explanation: 'Partizip II vor „werden": abgelegt werden.'
+        },
+        {
+          sentence: 'Der Garten darf von allen Bewohnern genutzt ___.',
+          answer: 'werden',
+          explanation: 'werden steht im Infinitiv ganz am Ende.'
+        },
+        {
+          sentence: 'Alte Kleidung ___ öfter getauscht werden. (Vorschlag)',
+          answer: 'sollte',
+          explanation: 'Konjunktiv II für einen Rat: sollte.'
+        },
+        {
+          sentence: '___ hier Fahrräder abgestellt werden? (Erlaubnis)',
+          answer: 'Dürfen',
+          explanation: 'Nach Erlaubnis fragt man mit dürfen.'
+        },
+        {
+          sentence: 'Das Fahrrad im Hof muss dringend repariert ___.',
+          answer: 'werden',
+          explanation: 'Modalverb + Partizip II + werden im Infinitiv.'
+        },
+        {
+          sentence: 'Lebensmittel, die man noch essen kann, ___ verschenkt werden.',
+          answer: 'könnten',
+          explanation: 'Höflicher Vorschlag im Konjunktiv II: könnten.'
+        },
         {
           sentence: 'Die Rechnung muss bezahlt ___.',
           answer: 'werden',
@@ -11419,6 +11742,42 @@ export const b1GrammarPart1: GrammarTopic[] = [
         }
       ],
       multipleChoice: [
+        {
+          question: '„Dürfen hier eigentlich Autos ___?"',
+          options: ['abgestellt werden', 'abstellen werden', 'abgestellt sein'],
+          correctIndex: 0,
+          explanation: 'Modalverb + Partizip II + werden im Infinitiv.'
+        },
+        {
+          question: '„Kaputte Elektrogeräte ___ nicht sofort weggeworfen werden."',
+          options: ['müssen', 'müssten', 'mussten'],
+          correctIndex: 0,
+          explanation: 'Gegenwart: müssen nicht = es ist nicht nötig.'
+        },
+        {
+          question: '„Kleidung ___ viel öfter getauscht werden."',
+          options: ['soll', 'sollte', 'sollen'],
+          correctIndex: 1,
+          explanation: 'Ein Vorschlag oder Rat: sollte. Singular „Kleidung", also sollte.'
+        },
+        {
+          question: 'Welche Wortstellung ist richtig?',
+          options: ['Der Garten darf von allen Bewohnern genutzt werden.', 'Der Garten darf von allen Bewohnern werden genutzt.', 'Der Garten wird von allen Bewohnern nutzen dürfen.'],
+          correctIndex: 0,
+          explanation: 'Erst Partizip II, dann werden im Infinitiv — beide ganz am Ende.'
+        },
+        {
+          question: '„Könnten diese Lebensmittel nicht ___?"',
+          options: ['verschenkt werden', 'verschenken werden', 'geschenkt sein'],
+          correctIndex: 0,
+          explanation: 'Partizip II + werden im Infinitiv.'
+        },
+        {
+          question: 'Was bedeutet „Kaputte Geräte müssen nicht weggeworfen werden"?',
+          options: ['Es ist nicht nötig, sie wegzuwerfen.', 'Es ist verboten, sie wegzuwerfen.', 'Sie werden bestimmt nicht weggeworfen.'],
+          correctIndex: 0,
+          explanation: '„müssen nicht" heißt: keine Pflicht. Ein Verbot wäre „dürfen nicht".'
+        },
         {
           question: 'Welcher Satz ist richtig?',
           options: ['Der Antrag kann online gestellt werden.', 'Der Antrag kann online gestellt wird.', 'Der Antrag ist kann online gestellt.'],
@@ -11529,6 +11888,11 @@ export const b1GrammarPart1: GrammarTopic[] = [
         }
       ],
       sentenceBuild: [
+        {
+          prompt: 'Bilden Sie den Satz im Passiv mit Modalverb.',
+          correctAnswer: 'Der Garten darf von allen Bewohnern genutzt werden',
+          explanation: 'Modalverb an zweiter Stelle, Partizip II und werden am Ende.'
+        },
         {
           prompt: 'Sag im Passiv: Man soll die Unterlagen hochladen.',
           correctAnswer: 'Die Unterlagen sollen hochgeladen werden.',
@@ -11739,12 +12103,62 @@ export const b1GrammarPart1: GrammarTopic[] = [
     practice: {
       quickChecks: [
         {
+          question: 'Wann nimmt man lieber das Passiv als „man"?',
+          answer: 'In offiziellen Texten, Aushängen und Meldungen.',
+          explanation: '„man" ist die gesprochene, allgemeine Variante.'
+        },
+        {
+          question: 'Wann ist Aktiv besser als Passiv?',
+          answer: 'Wenn die handelnde Person gerade das Interessante ist.',
+          explanation: 'Meine Freundin hat die App entwickelt — darum geht es ja.'
+        },
+        {
+          question: 'Kann man „man" im Passivsatz benutzen?',
+          answer: 'Nein. Entweder man + Aktiv oder Passiv ohne man.',
+          explanation: '„Man wird gebaut" ist kein möglicher Satz.'
+        },
+        {
+          question: 'Warum steht auf Schildern fast immer das Passiv?',
+          answer: 'Weil niemanden interessiert, wer genau handelt.',
+          explanation: 'Hier werden Wohnungen gebaut.'
+        },
+        {
           question: 'Was klingt mehr nach Gespräch: „Man muss warten“ oder „Es muss gewartet werden“?',
           answer: 'Man muss warten',
           explanation: 'man-Sätze klingen im Gespräch natürlicher.'
         }
       ],
       fillInTheBlank: [
+        {
+          sentence: 'Aushang: Am Samstag ___ der Hof gemeinsam aufgeräumt.',
+          answer: 'wird',
+          explanation: 'Bekanntmachung, also Passiv Präsens.'
+        },
+        {
+          sentence: 'Gesprochen: In Deutschland trennt ___ den Müll ziemlich genau.',
+          answer: 'man',
+          explanation: 'Allgemeine Aussage im Gespräch: man.'
+        },
+        {
+          sentence: 'Schild: Hier ___ Wohnungen gebaut.',
+          answer: 'werden',
+          explanation: 'Plural „Wohnungen": werden gebaut.'
+        },
+        {
+          sentence: 'Stolz: Meine Freundin ___ diese App selbst entwickelt.',
+          answer: 'hat',
+          explanation: 'Die Person ist die Pointe, also Aktiv im Perfekt.'
+        },
+        {
+          sentence: 'Frage in der App: Wann ___ die Papiertonnen geleert?',
+          answer: 'werden',
+          explanation: 'Plural + Passiv Präsens.'
+        },
+        {
+          sentence: 'Allgemein: Kleidung sollte ___ öfter tauschen. (mit „man")',
+          answer: 'man',
+          explanation: 'Mit man bleibt der Satz Aktiv: … sollte man öfter tauschen.'
+        },
         {
           sentence: 'Man ___ hier mit Karte bezahlen.',
           answer: 'kann',
@@ -11817,6 +12231,42 @@ export const b1GrammarPart1: GrammarTopic[] = [
         }
       ],
       multipleChoice: [
+        {
+          question: 'Welche Formulierung passt besser auf ein Schild an einer Baustelle?',
+          options: ['Hier werden Wohnungen gebaut.', 'Hier baut jemand Wohnungen.', 'Hier baut man Wohnungen und zwar schnell.'],
+          correctIndex: 0,
+          explanation: 'Auf Schildern und in Meldungen steht das Passiv, weil der Handelnde unwichtig ist.'
+        },
+        {
+          question: 'Sie erzählen stolz von der App Ihrer Freundin. Was sagen Sie?',
+          options: ['Meine Freundin hat diese App entwickelt.', 'Diese App wurde entwickelt.', 'Man hat diese App entwickelt.'],
+          correctIndex: 0,
+          explanation: 'Hier ist die handelnde Person gerade das Interessante — also Aktiv.'
+        },
+        {
+          question: 'Sie fragen in der Nachbarschafts-App nach den Papiertonnen. Was ist natürlicher?',
+          options: ['Kann mir bitte jemand sagen, wann die Papiertonnen geleert werden?', 'Wisst ihr, wann jemand kommt und die Papiertonnen leert?', 'Wann leert man eigentlich die Papiertonnen?'],
+          correctIndex: 0,
+          explanation: 'Sie wollen den Zeitpunkt wissen, nicht wer kommt: Passiv.'
+        },
+        {
+          question: 'Wann ist „man" die bessere Wahl als das Passiv?',
+          options: ['Wenn es um Menschen allgemein geht, im gesprochenen Deutsch.', 'Immer, wenn man den Handelnden nicht kennt.', 'In offiziellen Texten und Formularen.'],
+          correctIndex: 0,
+          explanation: '„man" klingt gesprochen und allgemein; das Passiv ist die schriftliche, offizielle Variante.'
+        },
+        {
+          question: '„Vor dem Supermarkt sind neue Parkplätze gebaut worden." Warum kein Aktiv?',
+          options: ['Weil unwichtig ist, welche Firma sie gebaut hat.', 'Weil Aktiv hier grammatisch falsch wäre.', 'Weil das Perfekt immer Passiv verlangt.'],
+          correctIndex: 0,
+          explanation: 'Die Firma interessiert niemanden — nur das Ergebnis zählt.'
+        },
+        {
+          question: 'Welcher Satz gehört eher in einen Aushang im Treppenhaus?',
+          options: ['Am Samstag wird der Hof gemeinsam aufgeräumt.', 'Am Samstag räumen wir alle zusammen den Hof auf.', 'Am Samstag räumt man den Hof auf.'],
+          correctIndex: 0,
+          explanation: 'Aushänge und Bekanntmachungen benutzen typischerweise das Passiv.'
+        },
         {
           question: 'Welcher Satz klingt offizieller?',
           options: ['Man prüft den Antrag.', 'Der Antrag wird geprüft.', 'Wir prüfen den Antrag.'],
@@ -11919,6 +12369,11 @@ export const b1GrammarPart1: GrammarTopic[] = [
         }
       ],
       sentenceBuild: [
+        {
+          prompt: 'Bilden Sie den Passivsatz für einen Aushang.',
+          correctAnswer: 'Am Samstag wird der Hof gemeinsam aufgeräumt',
+          explanation: 'Zeitangabe, dann wird, Subjekt, Partizip II am Ende.'
+        },
         {
           prompt: 'Schreib im Passiv: Man muss die Rechnung bezahlen.',
           correctAnswer: 'Die Rechnung muss bezahlt werden.',
