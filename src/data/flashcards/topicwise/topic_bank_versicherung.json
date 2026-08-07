@@ -1,0 +1,1884 @@
+{
+  "topicId": "bank-versicherung",
+  "topicTitle": "Bank & Versicherung",
+  "theme": "Bank & Versicherung",
+  "level": "B2",
+  "category": "topics",
+  "icon": "🏦",
+  "description": "Personal admin, which the other decks only had compound nouns for. Opening a current account and what to bring, how German payments actually move (Überweisung, Dauerauftrag, Lastschrift, and the Verwendungszweck that makes them findable), the overdraft and what it costs, Schufa and Bonität, blocking a lost card, then insurance: statutory versus private health cover, the policies people actually hold, making a claim with an excess, and getting out of a contract before it renews itself. A2–C1.",
+  "usageNotes": [
+    "Ten blocks: Konto, Zahlungen, Kredit, Karte, Bankgespräch, Krankenversicherung, Versicherungen, Schaden, Kündigen, Vergleichen.",
+    "Statutory versus private health insurance (gesetzlich / privat) is the biggest and least reversible decision in this deck. Switching from private back to statutory is difficult and sometimes impossible, so the two words are worth understanding properly before signing anything.",
+    "The Verwendungszweck on a transfer is not decoration. German payments are matched by that reference, so a rent or invoice payment sent without it can sit unallocated for weeks while you are chased for money you already sent.",
+    "Haftpflichtversicherung is not legally required and almost every household has one anyway. If a deck sends you to look up one policy, look up that one.",
+    "Two words explain most contract traps: Mindestlaufzeit and „verlängert sich automatisch\". A contract you forget to cancel inside the Kündigungsfrist renews itself, usually for a year.",
+    "Selbstbeteiligung is the excess: the part you pay yourself before the insurer pays anything. A cheap policy is often just a policy with a high one.",
+    "Role tags: kunde, berater, beide."
+  ],
+  "flashcards": [
+    {
+      "id": "bnk-001",
+      "german": "das Girokonto",
+      "english": "the current account",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZHEE-ro-kon-to",
+      "examples": [
+        {
+          "german": "Für das Gehalt brauchen Sie ein Girokonto.",
+          "english": "You need a current account for your salary."
+        }
+      ],
+      "gender": "das",
+      "plural": "Girokonten",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "konto",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-002",
+      "german": "ein Konto eröffnen",
+      "english": "to open an account",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "er-ERF-nen",
+      "examples": [
+        {
+          "german": "Ich möchte ein Konto eröffnen.",
+          "english": "I would like to open an account."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "konto",
+        "beide",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "bnk-003",
+      "german": "die IBAN",
+      "english": "the IBAN",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "EE-ban",
+      "examples": [
+        {
+          "german": "Meine IBAN beginnt mit DE.",
+          "english": "My IBAN starts with DE."
+        }
+      ],
+      "gender": "die",
+      "plural": "IBANs",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "konto",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-004",
+      "german": "der Kontoauszug",
+      "english": "the bank statement",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KON-to-aus-tsook",
+      "examples": [
+        {
+          "german": "Den Kontoauszug bekomme ich online.",
+          "english": "I get my bank statement online."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kontoauszüge",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "konto",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-005",
+      "german": "der Kontostand",
+      "english": "the account balance",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KON-to-shtant",
+      "examples": [
+        {
+          "german": "Der Kontostand ist leider im Minus.",
+          "english": "The balance is unfortunately in the red."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kontostände",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "konto",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-006",
+      "german": "die Girocard",
+      "english": "the German debit card",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZHEE-ro-kart",
+      "examples": [
+        {
+          "german": "Mit der Girocard zahlt man fast überall.",
+          "english": "You can pay almost everywhere with a Girocard."
+        }
+      ],
+      "gender": "die",
+      "plural": "Girocards",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "konto",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-007",
+      "german": "der Kontoinhaber",
+      "english": "the account holder",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KON-to-in-hah-ber",
+      "examples": [
+        {
+          "german": "Der Kontoinhaber muss persönlich unterschreiben.",
+          "english": "The account holder has to sign in person."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kontoinhaber",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "konto",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "bnk-008",
+      "german": "das Gemeinschaftskonto",
+      "english": "the joint account",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-MAIN-shafts-kon-to",
+      "examples": [
+        {
+          "german": "Wir führen ein Gemeinschaftskonto.",
+          "english": "We have a joint account."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gemeinschaftskonten",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "konto",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-009",
+      "german": "das Konto auflösen",
+      "english": "to close the account",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUF-ler-zen",
+      "examples": [
+        {
+          "german": "Ich möchte mein Konto auflösen.",
+          "english": "I would like to close my account."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "konto",
+        "beide",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "bnk-010",
+      "german": "die Kontoführungsgebühr",
+      "english": "the account maintenance fee",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "KON-to-fue-roongs-ge-buer",
+      "examples": [
+        {
+          "german": "Bei dieser Bank fällt keine Kontoführungsgebühr an.",
+          "english": "This bank charges no account maintenance fee."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kontoführungsgebühren",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "konto",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-011",
+      "german": "die Überweisung",
+      "english": "the bank transfer",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ue-ber-VAI-zoong",
+      "examples": [
+        {
+          "german": "Die Überweisung dauert einen Werktag.",
+          "english": "The transfer takes one working day."
+        }
+      ],
+      "gender": "die",
+      "plural": "Überweisungen",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "zahlungen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-012",
+      "german": "überweisen",
+      "english": "to transfer",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "ue-ber-VAI-zen",
+      "examples": [
+        {
+          "german": "Ich überweise Ihnen den Betrag morgen.",
+          "english": "I will transfer you the amount tomorrow."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "zahlungen",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "überweist",
+        "preterite": "überwies",
+        "perfect": "hat überwiesen"
+      }
+    },
+    {
+      "id": "bnk-013",
+      "german": "der Verwendungszweck",
+      "english": "the payment reference",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-VEN-doongs-tsvek",
+      "examples": [
+        {
+          "german": "Geben Sie im Verwendungszweck die Rechnungsnummer an.",
+          "english": "Enter the invoice number as the payment reference."
+        }
+      ],
+      "gender": "der",
+      "plural": "Verwendungszwecke",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "zahlungen",
+        "beide",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "bnk-014",
+      "german": "der Empfänger",
+      "english": "the recipient",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "emp-FENG-er",
+      "examples": [
+        {
+          "german": "Der Empfänger muss genau stimmen.",
+          "english": "The recipient has to be exactly right."
+        }
+      ],
+      "gender": "der",
+      "plural": "Empfänger",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "zahlungen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-015",
+      "german": "der Dauerauftrag",
+      "english": "the standing order",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "DAU-er-auf-trahk",
+      "examples": [
+        {
+          "german": "Die Miete läuft über einen Dauerauftrag.",
+          "english": "The rent goes out by standing order."
+        }
+      ],
+      "gender": "der",
+      "plural": "Daueraufträge",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "zahlungen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-016",
+      "german": "die Lastschrift",
+      "english": "the direct debit",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAST-shrift",
+      "examples": [
+        {
+          "german": "Der Beitrag wird per Lastschrift eingezogen.",
+          "english": "The contribution is collected by direct debit."
+        }
+      ],
+      "gender": "die",
+      "plural": "Lastschriften",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "zahlungen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-017",
+      "german": "das SEPA-Lastschriftmandat",
+      "english": "the SEPA direct debit mandate",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZAY-pa-LAST-shrift-man-daht",
+      "examples": [
+        {
+          "german": "Bitte unterschreiben Sie das SEPA-Lastschriftmandat.",
+          "english": "Please sign the SEPA direct debit mandate."
+        }
+      ],
+      "gender": "das",
+      "plural": "SEPA-Lastschriftmandate",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "zahlungen",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "bnk-018",
+      "german": "abbuchen",
+      "english": "to debit",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-boo-khen",
+      "examples": [
+        {
+          "german": "Der Betrag wird am Ersten abgebucht.",
+          "english": "The amount is debited on the first."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "zahlungen",
+        "beide",
+        "verb",
+        "separable",
+        "passiv"
+      ],
+      "forms": {
+        "present": "bucht ab",
+        "preterite": "buchte ab",
+        "perfect": "hat abgebucht"
+      }
+    },
+    {
+      "id": "bnk-019",
+      "german": "die Gutschrift",
+      "english": "the credit",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "GOOT-shrift",
+      "examples": [
+        {
+          "german": "Die Gutschrift erscheint in zwei Tagen.",
+          "english": "The credit appears in two days."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gutschriften",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "zahlungen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-020",
+      "german": "die Rücklastschrift",
+      "english": "the returned direct debit",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "RUEK-last-shrift",
+      "examples": [
+        {
+          "german": "Eine Rücklastschrift kostet zusätzlich Gebühren.",
+          "english": "A returned direct debit costs extra fees."
+        }
+      ],
+      "gender": "die",
+      "plural": "Rücklastschriften",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "zahlungen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-021",
+      "german": "der Dispokredit",
+      "english": "the overdraft",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "DIS-po-kre-deet",
+      "examples": [
+        {
+          "german": "Der Dispo ist teuer — die Zinsen sind hoch.",
+          "english": "The overdraft is expensive — the interest is high."
+        }
+      ],
+      "gender": "der",
+      "plural": "Dispokredite",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "kredit",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-022",
+      "german": "das Konto überziehen",
+      "english": "to overdraw the account",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ue-ber-TSEE-en",
+      "examples": [
+        {
+          "german": "Ich habe das Konto um 200 Euro überzogen.",
+          "english": "I have overdrawn the account by 200 euros."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "kredit",
+        "beide",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "bnk-023",
+      "german": "im Minus sein",
+      "english": "to be in the red",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "im MEE-noos",
+      "examples": [
+        {
+          "german": "Am Monatsende bin ich oft im Minus.",
+          "english": "At the end of the month I am often in the red."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "kredit",
+        "beide",
+        "idiom"
+      ]
+    },
+    {
+      "id": "bnk-024",
+      "german": "die Zinsen",
+      "english": "the interest",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSIN-zen",
+      "examples": [
+        {
+          "german": "Für den Dispo zahlt man hohe Zinsen.",
+          "english": "You pay high interest on an overdraft."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zinsen",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "kredit",
+        "beide",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "bnk-025",
+      "german": "der Kredit",
+      "english": "the loan",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "kre-DEET",
+      "examples": [
+        {
+          "german": "Für das Auto habe ich einen Kredit aufgenommen.",
+          "english": "I took out a loan for the car."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kredite",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "kredit",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-026",
+      "german": "die Rate",
+      "english": "the instalment",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAH-te",
+      "examples": [
+        {
+          "german": "Die Rate wird monatlich abgebucht.",
+          "english": "The instalment is debited monthly."
+        }
+      ],
+      "gender": "die",
+      "plural": "Raten",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "kredit",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-027",
+      "german": "die Bonität",
+      "english": "the creditworthiness",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "bo-ni-TAYT",
+      "examples": [
+        {
+          "german": "Die Bank prüft zuerst Ihre Bonität.",
+          "english": "The bank checks your creditworthiness first."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "kredit",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-028",
+      "german": "die Schufa-Auskunft",
+      "english": "the credit report",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHOO-fa-aus-koonft",
+      "examples": [
+        {
+          "german": "Für die Wohnung braucht man eine Schufa-Auskunft.",
+          "english": "You need a credit report for the flat."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schufa-Auskünfte",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "kredit",
+        "beide",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "bnk-029",
+      "german": "die Karte sperren lassen",
+      "english": "to have the card blocked",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHPE-ren",
+      "examples": [
+        {
+          "german": "Ich muss meine Karte sperren lassen — sie ist weg.",
+          "english": "I need to have my card blocked — it is gone."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "karte",
+        "beide",
+        "kollokation",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "bnk-030",
+      "german": "die PIN",
+      "english": "the PIN",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PIN",
+      "examples": [
+        {
+          "german": "Geben Sie bitte Ihre PIN ein.",
+          "english": "Please enter your PIN."
+        }
+      ],
+      "gender": "die",
+      "plural": "PINs",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "karte",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-031",
+      "german": "die TAN",
+      "english": "the transaction number",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "TAHN",
+      "examples": [
+        {
+          "german": "Sie bekommen die TAN auf Ihr Handy.",
+          "english": "You get the TAN on your phone."
+        }
+      ],
+      "gender": "die",
+      "plural": "TANs",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "karte",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-032",
+      "german": "die Karte wurde abgelehnt.",
+      "english": "The card was declined.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AP-ge-laynt",
+      "examples": [
+        {
+          "german": "Entschuldigung, die Karte wurde abgelehnt.",
+          "english": "Sorry, the card was declined."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "karte",
+        "beide",
+        "passiv"
+      ]
+    },
+    {
+      "id": "bnk-033",
+      "german": "nicht gedeckt",
+      "english": "insufficient funds",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "nikht ge-DEKT",
+      "examples": [
+        {
+          "german": "Das Konto war nicht gedeckt.",
+          "english": "There were insufficient funds in the account."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "karte",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "bnk-034",
+      "german": "das Online-Banking",
+      "english": "online banking",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ON-lain-beng-king",
+      "examples": [
+        {
+          "german": "Im Online-Banking sehe ich alle Umsätze.",
+          "english": "I can see all transactions in online banking."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "karte",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-035",
+      "german": "der Umsatz",
+      "english": "the transaction (on a statement)",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "OOM-zats",
+      "examples": [
+        {
+          "german": "Diesen Umsatz kenne ich nicht.",
+          "english": "I do not recognise this transaction."
+        }
+      ],
+      "gender": "der",
+      "plural": "Umsätze",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "karte",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-036",
+      "german": "Ich möchte ein Konto eröffnen.",
+      "english": "I'd like to open an account.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "er-ERF-nen",
+      "examples": [
+        {
+          "german": "Guten Tag, ich möchte ein Konto eröffnen.",
+          "english": "Hello, I would like to open an account."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "bankgespraech",
+        "kunde",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "bnk-037",
+      "german": "Welche Unterlagen brauche ich?",
+      "english": "What documents do I need?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "OON-ter-lah-gen",
+      "examples": [
+        {
+          "german": "Welche Unterlagen brauche ich dafür?",
+          "english": "What documents do I need for that?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "bankgespraech",
+        "kunde",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "bnk-038",
+      "german": "Was kostet das im Monat?",
+      "english": "What does it cost per month?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "im MOH-naht",
+      "examples": [
+        {
+          "german": "Und was kostet das Konto im Monat?",
+          "english": "And what does the account cost per month?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "bankgespraech",
+        "kunde",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "bnk-039",
+      "german": "Gibt es versteckte Kosten?",
+      "english": "Are there hidden costs?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-SHTEK-te",
+      "examples": [
+        {
+          "german": "Gibt es irgendwelche versteckten Kosten?",
+          "english": "Are there any hidden costs?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "bankgespraech",
+        "kunde",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "bnk-040",
+      "german": "Bitte legitimieren Sie sich.",
+      "english": "Please prove your identity.",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "le-gi-ti-MEE-ren",
+      "examples": [
+        {
+          "german": "Bitte legitimieren Sie sich mit Ihrem Ausweis.",
+          "english": "Please prove your identity with your ID."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "bankgespraech",
+        "berater",
+        "amtsdeutsch",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "bnk-041",
+      "german": "Haben Sie einen Termin?",
+      "english": "Do you have an appointment?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ter-MEEN",
+      "examples": [
+        {
+          "german": "Guten Tag, haben Sie einen Termin bei uns?",
+          "english": "Hello, do you have an appointment with us?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "bankgespraech",
+        "berater",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "bnk-042",
+      "german": "Ich berate Sie gern dazu.",
+      "english": "I'd be glad to advise you.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-RAH-te",
+      "examples": [
+        {
+          "german": "Zu den Tarifen berate ich Sie gern.",
+          "english": "I would be glad to advise you on the tariffs."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "bankgespraech",
+        "berater",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "bnk-043",
+      "german": "Das schicken wir Ihnen zu.",
+      "english": "We'll send that to you.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSOO-shi-ken",
+      "examples": [
+        {
+          "german": "Die Karte schicken wir Ihnen per Post zu.",
+          "english": "We will send you the card by post."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "bankgespraech",
+        "berater",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "bnk-044",
+      "german": "gesetzlich versichert",
+      "english": "covered by statutory insurance",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-ZETS-likh",
+      "examples": [
+        {
+          "german": "Ich bin gesetzlich versichert.",
+          "english": "I have statutory health insurance."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "krankenversicherung",
+        "beide",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "bnk-045",
+      "german": "privat versichert",
+      "english": "privately insured",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "pri-VAHT",
+      "examples": [
+        {
+          "german": "Als Selbstständiger ist er privat versichert.",
+          "english": "As a self-employed person he is privately insured."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "krankenversicherung",
+        "beide",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "bnk-046",
+      "german": "die Krankenkasse",
+      "english": "the health insurance fund",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KRANG-ken-ka-se",
+      "examples": [
+        {
+          "german": "Welche Krankenkasse haben Sie?",
+          "english": "Which health insurance fund are you with?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Krankenkassen",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "krankenversicherung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-047",
+      "german": "der Beitrag",
+      "english": "the contribution, the premium",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "BAI-trahk",
+      "examples": [
+        {
+          "german": "Der Beitrag wird vom Gehalt abgezogen.",
+          "english": "The contribution is deducted from your salary."
+        }
+      ],
+      "gender": "der",
+      "plural": "Beiträge",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "krankenversicherung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-048",
+      "german": "der Arbeitgeberanteil",
+      "english": "the employer’s share",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AR-bait-gay-ber-an-tail",
+      "examples": [
+        {
+          "german": "Die Hälfte zahlt der Arbeitgeber — der Arbeitgeberanteil.",
+          "english": "The employer pays half — the employer’s share."
+        }
+      ],
+      "gender": "der",
+      "plural": "Arbeitgeberanteile",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "krankenversicherung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-049",
+      "german": "die Versichertenkarte",
+      "english": "the health insurance card",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-ZI-kher-ten-kar-te",
+      "examples": [
+        {
+          "german": "Bringen Sie bitte Ihre Versichertenkarte mit.",
+          "english": "Please bring your health insurance card."
+        }
+      ],
+      "gender": "die",
+      "plural": "Versichertenkarten",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "krankenversicherung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-050",
+      "german": "die Zuzahlung",
+      "english": "the co-payment",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-tsah-loong",
+      "examples": [
+        {
+          "german": "Bei Medikamenten gibt es eine Zuzahlung.",
+          "english": "There is a co-payment on medicines."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zuzahlungen",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "krankenversicherung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-051",
+      "german": "die Familienversicherung",
+      "english": "family cover",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "fa-MEE-lyen-fer-zi-khe-roong",
+      "examples": [
+        {
+          "german": "Kinder sind in der Familienversicherung mitversichert.",
+          "english": "Children are covered under family insurance."
+        }
+      ],
+      "gender": "die",
+      "plural": "Familienversicherungen",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "krankenversicherung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-052",
+      "german": "die Kasse wechseln",
+      "english": "to switch insurer",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "VEK-seln",
+      "examples": [
+        {
+          "german": "Man kann die Kasse einmal im Jahr wechseln.",
+          "english": "You can switch insurer once a year."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "krankenversicherung",
+        "beide",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "bnk-053",
+      "german": "die Haftpflichtversicherung",
+      "english": "personal liability insurance",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAFT-pflikht-fer-zi-khe-roong",
+      "examples": [
+        {
+          "german": "Eine Haftpflichtversicherung hat in Deutschland fast jeder.",
+          "english": "Almost everyone in Germany has liability insurance."
+        }
+      ],
+      "gender": "die",
+      "plural": "Haftpflichtversicherungen",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "versicherungen",
+        "beide",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "bnk-054",
+      "german": "die Hausratversicherung",
+      "english": "contents insurance",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAUS-raht-fer-zi-khe-roong",
+      "examples": [
+        {
+          "german": "Die Hausratversicherung zahlt bei Einbruch.",
+          "english": "Contents insurance pays out in case of burglary."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hausratversicherungen",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "versicherungen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-055",
+      "german": "die Rechtsschutzversicherung",
+      "english": "legal expenses insurance",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "REKHTS-shoots-fer-zi-khe-roong",
+      "examples": [
+        {
+          "german": "Ohne Rechtsschutzversicherung kann ein Prozess teuer werden.",
+          "english": "Without legal expenses insurance a case can get expensive."
+        }
+      ],
+      "gender": "die",
+      "plural": "Rechtsschutzversicherungen",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "versicherungen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-056",
+      "german": "die Kfz-Versicherung",
+      "english": "car insurance",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "kah-ef-TSET-fer-zi-khe-roong",
+      "examples": [
+        {
+          "german": "Ohne Kfz-Versicherung darf man nicht fahren.",
+          "english": "You may not drive without car insurance."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kfz-Versicherungen",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "versicherungen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-057",
+      "german": "die Police",
+      "english": "the policy",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "po-LEE-se",
+      "examples": [
+        {
+          "german": "In der Police steht, was genau versichert ist.",
+          "english": "The policy states exactly what is covered."
+        }
+      ],
+      "gender": "die",
+      "plural": "Policen",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "versicherungen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-058",
+      "german": "der Versicherungsschutz",
+      "english": "the insurance cover",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-ZI-khe-roongs-shoots",
+      "examples": [
+        {
+          "german": "Der Versicherungsschutz beginnt am 1. Juli.",
+          "english": "Cover begins on 1 July."
+        }
+      ],
+      "gender": "der",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "versicherungen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-059",
+      "german": "versichert sein gegen",
+      "english": "to be insured against",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-ZI-khert",
+      "examples": [
+        {
+          "german": "Sind Sie gegen Wasserschäden versichert?",
+          "english": "Are you insured against water damage?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "versicherungen",
+        "beide",
+        "accusative"
+      ]
+    },
+    {
+      "id": "bnk-060",
+      "german": "einen Schaden melden",
+      "english": "to report a claim",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHAH-den MEL-den",
+      "examples": [
+        {
+          "german": "Ich möchte einen Schaden melden.",
+          "english": "I would like to report a claim."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "schaden",
+        "beide",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "bnk-061",
+      "german": "der Schadensfall",
+      "english": "the claim, the loss event",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHAH-dens-fal",
+      "examples": [
+        {
+          "german": "Im Schadensfall rufen Sie diese Nummer an.",
+          "english": "In the event of a claim, call this number."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schadensfälle",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "schaden",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "bnk-062",
+      "german": "die Selbstbeteiligung",
+      "english": "the excess, the deductible",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZELPST-be-tai-li-goong",
+      "examples": [
+        {
+          "german": "Die Selbstbeteiligung beträgt 150 Euro.",
+          "english": "The excess is 150 euros."
+        }
+      ],
+      "gender": "die",
+      "plural": "Selbstbeteiligungen",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "schaden",
+        "beide",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "bnk-063",
+      "german": "erstatten",
+      "english": "to reimburse",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "er-SHTA-ten",
+      "examples": [
+        {
+          "german": "Die Versicherung erstattet den Rest.",
+          "english": "The insurer reimburses the rest."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "schaden",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "erstattet",
+        "preterite": "erstattete",
+        "perfect": "hat erstattet"
+      }
+    },
+    {
+      "id": "bnk-064",
+      "german": "der Gutachter",
+      "english": "the assessor",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "GOOT-akh-ter",
+      "examples": [
+        {
+          "german": "Ein Gutachter schaut sich den Schaden an.",
+          "english": "An assessor inspects the damage."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gutachter",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "schaden",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-065",
+      "german": "die Schadensmeldung",
+      "english": "the claim notification",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHAH-dens-mel-doong",
+      "examples": [
+        {
+          "german": "Die Schadensmeldung muss innerhalb einer Woche erfolgen.",
+          "english": "The claim must be notified within a week."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schadensmeldungen",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "schaden",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "bnk-066",
+      "german": "haften für",
+      "english": "to be liable for",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "HAF-ten",
+      "examples": [
+        {
+          "german": "Für den Schaden haftet der Verursacher.",
+          "english": "The person who caused it is liable for the damage."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "schaden",
+        "beide",
+        "verb",
+        "accusative"
+      ],
+      "forms": {
+        "present": "haftet",
+        "preterite": "haftete",
+        "perfect": "hat gehaftet"
+      }
+    },
+    {
+      "id": "bnk-067",
+      "german": "den Vertrag kündigen",
+      "english": "to cancel the contract",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "KUEN-di-gen",
+      "examples": [
+        {
+          "german": "Ich möchte den Vertrag zum Monatsende kündigen.",
+          "english": "I would like to cancel the contract at the end of the month."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "kuendigen",
+        "beide",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "bnk-068",
+      "german": "die Kündigungsfrist",
+      "english": "the notice period",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KUEN-di-goongs-frist",
+      "examples": [
+        {
+          "german": "Die Kündigungsfrist beträgt drei Monate.",
+          "english": "The notice period is three months."
+        }
+      ],
+      "gender": "die",
+      "plural": "Kündigungsfristen",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "kuendigen",
+        "beide",
+        "noun",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "bnk-069",
+      "german": "fristgerecht kündigen",
+      "english": "to cancel within the notice period",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "FRIST-ge-rekht",
+      "examples": [
+        {
+          "german": "Bitte kündigen Sie fristgerecht und schriftlich.",
+          "english": "Please cancel within the notice period and in writing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "kuendigen",
+        "beide",
+        "kollokation",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "bnk-070",
+      "german": "die Mindestlaufzeit",
+      "english": "the minimum term",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "MIN-dest-lauf-tsait",
+      "examples": [
+        {
+          "german": "Der Vertrag hat eine Mindestlaufzeit von 24 Monaten.",
+          "english": "The contract has a minimum term of 24 months."
+        }
+      ],
+      "gender": "die",
+      "plural": "Mindestlaufzeiten",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "kuendigen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-071",
+      "german": "sich automatisch verlängern",
+      "english": "to renew automatically",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-LENG-ern",
+      "examples": [
+        {
+          "german": "Sonst verlängert sich der Vertrag automatisch um ein Jahr.",
+          "english": "Otherwise the contract renews automatically for a year."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "kuendigen",
+        "beide",
+        "reflexive",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "bnk-072",
+      "german": "das Widerrufsrecht",
+      "english": "the right of withdrawal",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "VEE-der-roofs-rekht",
+      "examples": [
+        {
+          "german": "Sie haben 14 Tage Widerrufsrecht.",
+          "english": "You have a 14-day right of withdrawal."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "kuendigen",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "bnk-073",
+      "german": "die Bestätigung der Kündigung",
+      "english": "confirmation of cancellation",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-SHTAY-ti-goong",
+      "examples": [
+        {
+          "german": "Bitte schicken Sie mir eine Bestätigung der Kündigung.",
+          "english": "Please send me confirmation of the cancellation."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "kuendigen",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "bnk-074",
+      "german": "der Tarif",
+      "english": "the tariff, the plan",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ta-REEF",
+      "examples": [
+        {
+          "german": "Welcher Tarif passt am besten zu mir?",
+          "english": "Which plan suits me best?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Tarife",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "vergleichen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-075",
+      "german": "die Leistung",
+      "english": "the benefit, what is covered",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAIS-toong",
+      "examples": [
+        {
+          "german": "Vergleichen Sie nicht nur den Preis, sondern die Leistungen.",
+          "english": "Do not just compare the price, compare what is covered."
+        }
+      ],
+      "gender": "die",
+      "plural": "Leistungen",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "vergleichen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "bnk-076",
+      "german": "die Bedingungen",
+      "english": "the terms and conditions",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-DING-oong-en",
+      "examples": [
+        {
+          "german": "Lesen Sie die Bedingungen genau.",
+          "english": "Read the terms carefully."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bedingungen",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "vergleichen",
+        "beide",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "bnk-077",
+      "german": "das Kleingedruckte",
+      "english": "the small print",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KLAIN-ge-drook-te",
+      "examples": [
+        {
+          "german": "Das Kleingedruckte ist hier besonders wichtig.",
+          "english": "The small print is especially important here."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "vergleichen",
+        "beide",
+        "noun",
+        "idiom"
+      ]
+    },
+    {
+      "id": "bnk-078",
+      "german": "der Anbieter wechseln",
+      "english": "to switch provider",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-bee-ter",
+      "examples": [
+        {
+          "german": "Ich möchte den Anbieter wechseln.",
+          "english": "I would like to switch provider."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "vergleichen",
+        "beide",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "bnk-079",
+      "german": "sich lohnen",
+      "english": "to be worth it",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "LOH-nen",
+      "examples": [
+        {
+          "german": "Ein Vergleich lohnt sich fast immer.",
+          "english": "Comparing is almost always worth it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "bank-versicherung",
+        "vergleichen",
+        "beide",
+        "verb",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "lohnt sich",
+        "preterite": "lohnte sich",
+        "perfect": "hat sich gelohnt"
+      }
+    }
+  ]
+}

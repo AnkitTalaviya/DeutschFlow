@@ -22,8 +22,8 @@ the bottom.
 |---|---|---|---|
 | 1 | **Am Telefon** — the whole call, both sides, + spelling alphabet | **101** | ✅ done |
 | 2 | **Beim Amt** — Termin, Anmeldung, Antrag, Bescheid, Widerspruch | **96** | ✅ done |
-| 3 | **Bank & Versicherung** — Konto, Lastschrift, kündigen, gesetzlich vs. privat | ~120 | ⬜ todo |
-| 4 | **Zahlen laut sagen** — decimal comma, reversed tens, halb drei | ~70 | ⬜ todo |
+| 3 | **Bank & Versicherung** — Konto, Lastschrift, kündigen, gesetzlich vs. privat | **79** | ✅ done |
+| 4 | **Zahlen laut sagen** — decimal comma, reversed tens, halb drei | **51** | ✅ done |
 | 5 | *and more* — candidates below | — | ⬜ todo |
 
 One deck per commit.

@@ -1,0 +1,1166 @@
+{
+  "topicId": "zahlen-sagen",
+  "topicTitle": "Zahlen laut sagen — Numbers by Ear",
+  "theme": "Zahlen laut sagen — Numbers by Ear",
+  "level": "B1",
+  "category": "topics",
+  "icon": "🔢",
+  "description": "The numbers you can read perfectly and still fail to hear. German says the units before the tens (zweiundvierzig), uses a comma where English uses a decimal point and a dot where English uses a comma, drops the currency in prices, dictates phone numbers in pairs, and counts half hours forward — so halb drei is 2:30, not 3:30. Every card front is the spoken form, because that is the side that breaks. A1–C1.",
+  "usageNotes": [
+    "Eight blocks: Reihenfolge, Dezimal, Preise, Nummern, Uhrzeit, Datum, Mengen, Nachfragen.",
+    "„halb drei\" is 2:30. German counts towards the coming hour, so halb drei is half *to* three. This causes real missed appointments and is the single most expensive item in the deck.",
+    "The separators are swapped relative to English: 3,5 is three point five, and 1.000 is one thousand. A price list read with English habits is off by a factor of a thousand.",
+    "Numbers put the units first — zweiundvierzig is 4 then 2 on paper but „two-and-forty\" by ear. Fine when you read, brutal when someone dictates an IBAN at speed.",
+    "The pairs that actually get confused on the phone are 16/60 and 17/70. Germans say „zwo\" instead of „zwei\" for exactly this reason — to keep it apart from „drei\".",
+    "Prices usually drop the currency: €4,99 is „vier neunundneunzig\". If you are waiting to hear „Euro\" you will miss the number.",
+    "The Nachfragen block is the safety net. Asking „War das fünfzehn oder fünfzig?\" is completely normal and much cheaper than guessing."
+  ],
+  "flashcards": [
+    {
+      "id": "zah-001",
+      "german": "zweiundvierzig (42)",
+      "english": "forty-two",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSVAI-oont-feer-tsikh",
+      "examples": [
+        {
+          "german": "Zweiundvierzig — erst die Zwei, dann die Vierzig.",
+          "english": "Forty-two — the two first, then the forty."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "reihenfolge",
+        "grundzahl",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "zah-002",
+      "german": "einundzwanzig (21)",
+      "english": "twenty-one",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AIN-oont-tsvan-tsikh",
+      "examples": [
+        {
+          "german": "Ich bin einundzwanzig Jahre alt.",
+          "english": "I am twenty-one years old."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "reihenfolge",
+        "grundzahl"
+      ]
+    },
+    {
+      "id": "zah-003",
+      "german": "siebenundsechzig (67)",
+      "english": "sixty-seven",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ZEE-ben-oont-zekh-tsikh",
+      "examples": [
+        {
+          "german": "Hausnummer siebenundsechzig.",
+          "english": "House number sixty-seven."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "reihenfolge",
+        "grundzahl"
+      ]
+    },
+    {
+      "id": "zah-004",
+      "german": "dreihundertvierundzwanzig (324)",
+      "english": "three hundred and twenty-four",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "DRAI-hoon-dert-feer-oont-tsvan-tsikh",
+      "examples": [
+        {
+          "german": "Dreihundertvierundzwanzig Euro.",
+          "english": "Three hundred and twenty-four euros."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "reihenfolge",
+        "grundzahl"
+      ]
+    },
+    {
+      "id": "zah-005",
+      "german": "sechzehn oder sechzig?",
+      "english": "sixteen or sixty?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ZEKH-tsayn / ZEKH-tsikh",
+      "examples": [
+        {
+          "german": "Sechzehn oder sechzig? Bitte noch einmal.",
+          "english": "Sixteen or sixty? Once more, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "reihenfolge",
+        "verwechslung",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "zah-006",
+      "german": "siebzehn oder siebzig?",
+      "english": "seventeen or seventy?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ZEEP-tsayn / ZEEP-tsikh",
+      "examples": [
+        {
+          "german": "War das siebzehn oder siebzig?",
+          "english": "Was that seventeen or seventy?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "reihenfolge",
+        "verwechslung"
+      ]
+    },
+    {
+      "id": "zah-007",
+      "german": "zwo statt zwei",
+      "english": "zwo instead of zwei",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSVOH",
+      "examples": [
+        {
+          "german": "Am Telefon sagt man oft „zwo\", damit man es nicht mit „drei\" verwechselt.",
+          "english": "On the phone people often say \"zwo\" so it is not confused with \"drei\"."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "reihenfolge",
+        "telefon",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "zah-008",
+      "german": "drei Komma fünf (3,5)",
+      "english": "three point five",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "drai KO-ma fuenf",
+      "examples": [
+        {
+          "german": "Das Paket wiegt drei Komma fünf Kilo.",
+          "english": "The parcel weighs three point five kilos."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "dezimal",
+        "dezimal",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "zah-009",
+      "german": "null Komma acht (0,8)",
+      "english": "nought point eight",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "nool KO-ma akht",
+      "examples": [
+        {
+          "german": "Null Komma acht Prozent.",
+          "english": "Nought point eight per cent."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "dezimal",
+        "dezimal"
+      ]
+    },
+    {
+      "id": "zah-010",
+      "german": "das Komma",
+      "english": "the decimal comma",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KO-ma",
+      "examples": [
+        {
+          "german": "Im Deutschen trennt ein Komma die Nachkommastellen, kein Punkt.",
+          "english": "In German a comma separates decimals, not a full stop."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kommas",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "dezimal",
+        "noun",
+        "dezimal"
+      ]
+    },
+    {
+      "id": "zah-011",
+      "german": "der Punkt als Tausendertrennzeichen",
+      "english": "the dot as thousands separator",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "TAU-zen-der",
+      "examples": [
+        {
+          "german": "1.000 heißt tausend — der Punkt trennt die Tausender.",
+          "english": "1.000 means one thousand — the dot separates thousands."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "dezimal",
+        "dezimal",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "zah-012",
+      "german": "eine Million zweihunderttausend",
+      "english": "one million two hundred thousand",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "mi-lee-OHN",
+      "examples": [
+        {
+          "german": "1.200.000 — eine Million zweihunderttausend.",
+          "english": "1,200,000 — one million two hundred thousand."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "dezimal",
+        "grosse-zahlen"
+      ]
+    },
+    {
+      "id": "zah-013",
+      "german": "die Milliarde",
+      "english": "the billion (1,000 million)",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "mi-lee-AR-de",
+      "examples": [
+        {
+          "german": "Vorsicht: eine Milliarde ist eine englische billion.",
+          "english": "Careful: eine Milliarde is an English billion."
+        }
+      ],
+      "gender": "die",
+      "plural": "Milliarden",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "dezimal",
+        "noun",
+        "verwechslung"
+      ]
+    },
+    {
+      "id": "zah-014",
+      "german": "vier neunundneunzig (4,99 €)",
+      "english": "four ninety-nine",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "feer NOYN-oont-noyn-tsikh",
+      "examples": [
+        {
+          "german": "Das macht vier neunundneunzig.",
+          "english": "That comes to four ninety-nine."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "preise",
+        "preis",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "zah-015",
+      "german": "acht Euro fünfzig",
+      "english": "eight euros fifty",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "akht OY-ro FUENF-tsikh",
+      "examples": [
+        {
+          "german": "Das macht dann acht Euro fünfzig.",
+          "english": "That will be eight euros fifty."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "preise",
+        "preis"
+      ]
+    },
+    {
+      "id": "zah-016",
+      "german": "zwei fünfzig",
+      "english": "two fifty",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsvai FUENF-tsikh",
+      "examples": [
+        {
+          "german": "Ein Kaffee kostet zwei fünfzig. („Euro\" fällt oft weg.)",
+          "english": "A coffee costs two fifty. (\"Euro\" is often dropped.)"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "preise",
+        "preis",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "zah-017",
+      "german": "Was macht das?",
+      "english": "What does that come to?",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vas MAKHT das",
+      "examples": [
+        {
+          "german": "Was macht das zusammen?",
+          "english": "What does that come to altogether?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "preise",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "zah-018",
+      "german": "der Cent",
+      "english": "the cent",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSENT",
+      "examples": [
+        {
+          "german": "Neunundneunzig Cent.",
+          "english": "Ninety-nine cents."
+        }
+      ],
+      "gender": "der",
+      "plural": "Cent",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "preise",
+        "noun",
+        "preis"
+      ]
+    },
+    {
+      "id": "zah-019",
+      "german": "rund / knapp",
+      "english": "roughly / just under",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "roont / knap",
+      "examples": [
+        {
+          "german": "Knapp zwanzig Euro — also etwas weniger als zwanzig.",
+          "english": "Just under twenty euros — so slightly less than twenty."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "preise",
+        "schaetzung"
+      ]
+    },
+    {
+      "id": "zah-020",
+      "german": "Nummern in Zweierpaaren",
+      "english": "numbers in pairs",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSVAI-er-pah-ren",
+      "examples": [
+        {
+          "german": "06 12 34 56 — man diktiert oft in Zweierpaaren: null sechs, zwölf, …",
+          "english": "Numbers are often dictated in pairs."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "nummern",
+        "telefon",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "zah-021",
+      "german": "einzeln durchgeben",
+      "english": "to give digit by digit",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AIN-tseln",
+      "examples": [
+        {
+          "german": "Ich gebe die Nummer lieber einzeln durch: null, sechs, eins, zwei …",
+          "english": "I will give the number digit by digit."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "nummern",
+        "telefon"
+      ]
+    },
+    {
+      "id": "zah-022",
+      "german": "die Vorwahl",
+      "english": "the dialling code",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOR-vahl",
+      "examples": [
+        {
+          "german": "Die Vorwahl ist null acht neun.",
+          "english": "The dialling code is zero eight nine."
+        }
+      ],
+      "gender": "die",
+      "plural": "Vorwahlen",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "nummern",
+        "noun",
+        "telefon"
+      ]
+    },
+    {
+      "id": "zah-023",
+      "german": "Können Sie das wiederholen?",
+      "english": "Could you repeat that?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee-der-HOH-len",
+      "examples": [
+        {
+          "german": "Können Sie die Nummer bitte wiederholen?",
+          "english": "Could you repeat the number, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "nummern",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "zah-024",
+      "german": "Ich lese es Ihnen noch mal vor.",
+      "english": "I'll read it back to you.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FOR-lay-zen",
+      "examples": [
+        {
+          "german": "Ich lese es Ihnen zur Kontrolle noch mal vor.",
+          "english": "I will read it back to you to check."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "nummern",
+        "redemittel",
+        "separable"
+      ]
+    },
+    {
+      "id": "zah-025",
+      "german": "halb drei (2:30)",
+      "english": "half past two",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "halp DRAI",
+      "examples": [
+        {
+          "german": "Halb drei ist 2:30 — halb WEG von drei, nicht halb nach zwei.",
+          "english": "Halb drei is 2:30 — half *to* three, not half past three."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "uhrzeit",
+        "uhrzeit",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "zah-026",
+      "german": "halb sieben (6:30)",
+      "english": "half past six",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "halp ZEE-ben",
+      "examples": [
+        {
+          "german": "Wir treffen uns um halb sieben, also um 18:30.",
+          "english": "We are meeting at half six, that is 18:30."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "uhrzeit",
+        "uhrzeit",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "zah-027",
+      "german": "Viertel nach drei (3:15)",
+      "english": "quarter past three",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FEER-tel nahkh",
+      "examples": [
+        {
+          "german": "Viertel nach drei, also 15:15.",
+          "english": "Quarter past three, so 15:15."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "uhrzeit",
+        "uhrzeit"
+      ]
+    },
+    {
+      "id": "zah-028",
+      "german": "Viertel vor vier (3:45)",
+      "english": "quarter to four",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FEER-tel for",
+      "examples": [
+        {
+          "german": "Viertel vor vier — 15:45.",
+          "english": "Quarter to four — 15:45."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "uhrzeit",
+        "uhrzeit"
+      ]
+    },
+    {
+      "id": "zah-029",
+      "german": "dreiviertel vier (3:45)",
+      "english": "quarter to four (regional)",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "drai-FEER-tel feer",
+      "examples": [
+        {
+          "german": "Im Osten und Süden sagt man „dreiviertel vier\" für 15:45.",
+          "english": "In the east and south people say \"dreiviertel vier\" for 15:45."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "uhrzeit",
+        "uhrzeit",
+        "regional"
+      ]
+    },
+    {
+      "id": "zah-030",
+      "german": "fünf nach halb acht (7:35)",
+      "english": "twenty-five to eight",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fuenf nahkh halp",
+      "examples": [
+        {
+          "german": "Fünf nach halb acht ist 7:35.",
+          "english": "Fünf nach halb acht is 7:35."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "uhrzeit",
+        "uhrzeit",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "zah-031",
+      "german": "vierzehn Uhr dreißig",
+      "english": "fourteen thirty",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FEER-tsayn oor DRAI-sikh",
+      "examples": [
+        {
+          "german": "Offiziell sagt man vierzehn Uhr dreißig, im Alltag halb drei.",
+          "english": "Officially fourteen thirty, in everyday speech halb drei."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "uhrzeit",
+        "uhrzeit"
+      ]
+    },
+    {
+      "id": "zah-032",
+      "german": "Punkt neun",
+      "english": "nine on the dot",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "poonkt NOYN",
+      "examples": [
+        {
+          "german": "Wir fangen Punkt neun an.",
+          "english": "We start at nine on the dot."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "uhrzeit",
+        "uhrzeit"
+      ]
+    },
+    {
+      "id": "zah-033",
+      "german": "gegen sechs",
+      "english": "around six",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "GAY-gen zeks",
+      "examples": [
+        {
+          "german": "Ich komme gegen sechs.",
+          "english": "I will come around six."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "uhrzeit",
+        "uhrzeit",
+        "schaetzung"
+      ]
+    },
+    {
+      "id": "zah-034",
+      "german": "am ersten Dritten",
+      "english": "on the first of March",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "am AYR-sten DRI-ten",
+      "examples": [
+        {
+          "german": "1.3. spricht man „am ersten Dritten\".",
+          "english": "1.3. is spoken as \"on the first of the third\"."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "datum",
+        "datum",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "zah-035",
+      "german": "am dritten Mai",
+      "english": "on the third of May",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "am DRI-ten mai",
+      "examples": [
+        {
+          "german": "Der Termin ist am dritten Mai.",
+          "english": "The appointment is on the third of May."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "datum",
+        "datum"
+      ]
+    },
+    {
+      "id": "zah-036",
+      "german": "Tag vor Monat",
+      "english": "day before month",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tahk for MOH-naht",
+      "examples": [
+        {
+          "german": "05.08. ist der 5. August, nicht der 8. Mai.",
+          "english": "05.08. is 5 August, not 8 May."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "datum",
+        "datum",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "zah-037",
+      "german": "zweitausendfünfundzwanzig",
+      "english": "two thousand twenty-five",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSVAI-tau-zent",
+      "examples": [
+        {
+          "german": "Im Jahr zweitausendfünfundzwanzig.",
+          "english": "In the year two thousand twenty-five."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "datum",
+        "datum"
+      ]
+    },
+    {
+      "id": "zah-038",
+      "german": "neunzehnhundertneunzig",
+      "english": "nineteen ninety",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "NOYN-tsayn-hoon-dert",
+      "examples": [
+        {
+          "german": "Sie ist neunzehnhundertneunzig geboren.",
+          "english": "She was born in nineteen ninety."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "datum",
+        "datum"
+      ]
+    },
+    {
+      "id": "zah-039",
+      "german": "der Wievielte ist heute?",
+      "english": "What's the date today?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "dayr vee-FEEL-te",
+      "examples": [
+        {
+          "german": "Der Wievielte ist heute? — Der siebte.",
+          "english": "What is the date today? — The seventh."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "datum",
+        "datum",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "zah-040",
+      "german": "ein Pfund (500 g)",
+      "english": "a pound (500 g)",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ain PFOONT",
+      "examples": [
+        {
+          "german": "Ein Pfund Hackfleisch, bitte — also 500 Gramm.",
+          "english": "A pound of mince, please — that is 500 grams."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "mengen",
+        "mengen",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "zah-041",
+      "german": "ein halbes Kilo",
+      "english": "half a kilo",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ain HAL-bes KEE-lo",
+      "examples": [
+        {
+          "german": "Ein halbes Kilo Tomaten.",
+          "english": "Half a kilo of tomatoes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "mengen",
+        "mengen"
+      ]
+    },
+    {
+      "id": "zah-042",
+      "german": "anderthalb (1,5)",
+      "english": "one and a half",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-dert-halp",
+      "examples": [
+        {
+          "german": "Anderthalb Stunden — also eineinhalb.",
+          "english": "One and a half hours."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "mengen",
+        "mengen"
+      ]
+    },
+    {
+      "id": "zah-043",
+      "german": "ein Drittel / zwei Drittel",
+      "english": "a third / two thirds",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "DRI-tel",
+      "examples": [
+        {
+          "german": "Ein Drittel der Befragten war dagegen.",
+          "english": "A third of respondents were against it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "mengen",
+        "bruch"
+      ]
+    },
+    {
+      "id": "zah-044",
+      "german": "die Hälfte",
+      "english": "the half",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HELF-te",
+      "examples": [
+        {
+          "german": "Die Hälfte reicht mir.",
+          "english": "Half is enough for me."
+        }
+      ],
+      "gender": "die",
+      "plural": "Hälften",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "mengen",
+        "noun",
+        "bruch"
+      ]
+    },
+    {
+      "id": "zah-045",
+      "german": "doppelt so viel",
+      "english": "twice as much",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "DO-pelt zo feel",
+      "examples": [
+        {
+          "german": "Das kostet doppelt so viel wie letztes Jahr.",
+          "english": "That costs twice as much as last year."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "mengen",
+        "vergleich"
+      ]
+    },
+    {
+      "id": "zah-046",
+      "german": "Prozent",
+      "english": "per cent",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "pro-TSENT",
+      "examples": [
+        {
+          "german": "Um dreißig Prozent reduziert.",
+          "english": "Reduced by thirty per cent."
+        }
+      ],
+      "gender": "das",
+      "plural": "Prozent",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "mengen",
+        "noun"
+      ]
+    },
+    {
+      "id": "zah-047",
+      "german": "War das fünfzehn oder fünfzig?",
+      "english": "Was that fifteen or fifty?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FUENF-tsayn",
+      "examples": [
+        {
+          "german": "Entschuldigung, war das fünfzehn oder fünfzig?",
+          "english": "Sorry, was that fifteen or fifty?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "nachfragen",
+        "redemittel",
+        "wichtig"
+      ]
+    },
+    {
+      "id": "zah-048",
+      "german": "Können Sie das langsamer sagen?",
+      "english": "Could you say that more slowly?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "LANG-zah-mer",
+      "examples": [
+        {
+          "german": "Können Sie die Zahl bitte langsamer sagen?",
+          "english": "Could you say the number more slowly, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "nachfragen",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "zah-049",
+      "german": "Ziffer für Ziffer, bitte.",
+      "english": "Digit by digit, please.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSI-fer",
+      "examples": [
+        {
+          "german": "Ziffer für Ziffer, bitte — ich schreibe mit.",
+          "english": "Digit by digit, please — I am writing it down."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "nachfragen",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "zah-050",
+      "german": "Ich wiederhole: …",
+      "english": "Let me repeat: …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vee-der-HOH-le",
+      "examples": [
+        {
+          "german": "Ich wiederhole: null eins sieben sechs.",
+          "english": "Let me repeat: zero one seven six."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "nachfragen",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "zah-051",
+      "german": "Habe ich das richtig notiert?",
+      "english": "Have I noted that correctly?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "no-TEERT",
+      "examples": [
+        {
+          "german": "Habe ich das richtig notiert — dreiundzwanzig?",
+          "english": "Have I noted that correctly — twenty-three?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "zahlen-sagen",
+        "nachfragen",
+        "redemittel"
+      ]
+    }
+  ]
+}

@@ -233,6 +233,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_am_telefon.json'),
   },
   {
+    file: "topic_bank_versicherung.json",
+    theme: "Bank & Versicherung",
+    levels: ["A2","B1","B2","C1"],
+    count: 79,
+    load: () => import('./topic_bank_versicherung.json'),
+  },
+  {
     file: "topic_beim_amt.json",
     theme: "Beim Amt — German Bureaucracy",
     levels: ["A1","A2","B1","B2","C1"],
@@ -343,5 +350,12 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     levels: ["A2","B1"],
     count: 115,
     load: () => import('./topic_work_future_jobs.json'),
+  },
+  {
+    file: "topic_zahlen_sagen.json",
+    theme: "Zahlen laut sagen — Numbers by Ear",
+    levels: ["A1","A2","B1","B2","C1"],
+    count: 51,
+    load: () => import('./topic_zahlen_sagen.json'),
   },
 ];
