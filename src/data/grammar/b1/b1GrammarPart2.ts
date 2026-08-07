@@ -1192,6 +1192,10 @@ export const b1GrammarPart2: GrammarTopic[] = [
     },
     practice: {
       quickChecks: [
+        { question: 'Was bestimmt bei Verben mit Präpositionen den Kasus?', answer: 'Die Präposition, nicht das Verb.', explanation: 'teilnehmen an + Dativ, sich entscheiden für + Akkusativ.' },
+        { question: 'Welche Präpositionen verlangen hier immer den Dativ?', answer: 'aus, bei, mit, nach, von, zu, unter, vor, zwischen.', explanation: 'Diese Gruppe ist fest.' },
+        { question: 'Welche verlangen immer den Akkusativ?', answer: 'für, gegen, um, über.', explanation: 'Auch diese Gruppe ist fest.' },
+        { question: 'Kann ein Verb zwei Präpositionen haben?', answer: 'Ja: sprechen mit … über, sich bedanken bei … für.', explanation: 'Dann hat jede ihren eigenen Kasus.' },
         { question: 'Welche Präposition steht nach „sich kümmern“?', answer: 'um', explanation: 'sich kümmern um + Akkusativ.' },
         { question: 'Hat die Präposition hier eine eigene Bedeutung?', answer: 'Nein, sie gehört fest zum Verb.', explanation: 'Deshalb kann man sie nicht übersetzen.' },
         { question: 'Welche Präpositionen stehen fast immer mit dem Akkusativ?', answer: 'auf, über, für und um.', explanation: 'warten auf, sprechen über, sorgen für, bitten um.' },
@@ -1206,6 +1210,12 @@ export const b1GrammarPart2: GrammarTopic[] = [
         { question: 'Wie lernst du diese Ausdrücke am besten?', answer: 'In Gruppen nach der Präposition.', explanation: 'Alle mit „auf“ zusammen, alle mit „über“ zusammen.' }
       ],
       fillInTheBlank: [
+        { sentence: 'Jede kann sich ___ jede verlassen.', answer: 'auf', explanation: 'sich verlassen auf + Akkusativ.' },
+        { sentence: 'Sie achtet ___ eine gesunde Ernährung.', answer: 'auf', explanation: 'achten auf + Akkusativ.' },
+        { sentence: 'Kannst du dich bitte ___ die Ausrüstung kümmern?', answer: 'um', explanation: 'sich kümmern um + Akkusativ.' },
+        { sentence: 'Wir können uns schon ___ sechs Pokale freuen.', answer: 'auf', explanation: 'sich freuen auf + Akkusativ, wenn es um die Zukunft geht.' },
+        { sentence: 'Der Arzt warnt ___ zu viel Belastung.', answer: 'vor', explanation: 'warnen vor + Dativ.' },
+        { sentence: 'Sie hat mit 70 ___ dem Wettkampfschwimmen angefangen.', answer: 'mit', explanation: 'anfangen mit + Dativ.' },
         { sentence: 'Ich bewerbe mich ___ die Stelle.', answer: 'um', explanation: 'Der feste Ausdruck ist „sich bewerben um“.' },
         { sentence: 'Ich kümmere mich ___ die Rechnung.', answer: 'um', explanation: 'sich kümmern um + Akkusativ.' },
         { sentence: 'Wir beschweren uns ___ den schlechten Service.', answer: 'über', explanation: 'sich beschweren über + Akkusativ.' },
@@ -1222,6 +1232,12 @@ export const b1GrammarPart2: GrammarTopic[] = [
         { sentence: 'Ich freue mich schon ___ den Urlaub. (Zukunft)', answer: 'auf', explanation: '„auf“ zeigt in die Zukunft.' }
       ],
       multipleChoice: [
+        { question: '„Siebzehn Frauen nehmen regelmäßig ___ Training teil."', options: ['am', 'im', 'zum'], correctIndex: 0, explanation: 'teilnehmen an + Dativ: an dem Training = am Training.' },
+        { question: '„Die Siegerin bedankt sich ___ ihrem Trainer für die Unterstützung."', options: ['bei', 'zu', 'an'], correctIndex: 0, explanation: 'sich bedanken bei + Dativ (die Person) und für + Akkusativ (die Sache).' },
+        { question: 'Welche Präposition passt: „Wir investieren das Geld ___ unsere Ausrüstung."?', options: ['in', 'an', 'für'], correctIndex: 0, explanation: 'investieren in + Akkusativ — Richtung, also Akkusativ.' },
+        { question: '„Unsere Trainerin engagiert sich sehr ___ Frauenfußball."', options: ['für', 'um', 'an'], correctIndex: 0, explanation: 'sich engagieren für + Akkusativ.' },
+        { question: 'Warum muss man Verb, Präposition und Kasus zusammen lernen?', options: ['Weil die Präposition den Kasus der Ergänzung bestimmt.', 'Weil die Präposition immer Dativ verlangt.', 'Weil man sonst das Verb nicht konjugieren kann.'], correctIndex: 0, explanation: 'Bei Verben mit Präpositionen bestimmt die Präposition den Kasus — nicht die übliche Regel.' },
+        { question: '„Der Sportreporter spricht ___ der Teilnehmerin ___ ihre Vorbereitung."', options: ['mit … über', 'zu … von', 'bei … für'], correctIndex: 0, explanation: 'Manche Verben haben zwei Präpositionen: sprechen mit + Dativ über + Akkusativ.' },
         { question: 'Wähle den richtigen Ausdruck.', options: ['teilnehmen an einem Kurs', 'teilnehmen auf einen Kurs', 'teilnehmen über einen Kurs'], correctIndex: 0, explanation: 'teilnehmen an + Dativ.' },
         { question: 'Welche Präposition passt? Ich warte ___ den Bus.', options: ['für', 'auf', 'über'], correctIndex: 1, explanation: 'warten auf + Akkusativ.' },
         { question: 'Welche Präposition passt? Ich interessiere mich ___ Musik.', options: ['über', 'für', 'an'], correctIndex: 1, explanation: 'sich interessieren für + Akkusativ.' },
@@ -1242,6 +1258,7 @@ export const b1GrammarPart2: GrammarTopic[] = [
         { question: 'Welche Präposition passt? Ich bedanke mich ___ Ihre Hilfe.', options: ['für', 'über', 'um'], correctIndex: 0, explanation: 'sich bedanken für + Akkusativ.' }
       ],
       sentenceBuild: [
+        { prompt: 'Bilden Sie den Satz mit Verb und Präposition.', correctAnswer: 'Sie bedankt sich bei ihrem Trainer für die Unterstützung', explanation: 'Reflexivpronomen, dann bei + Dativ, dann für + Akkusativ.' },
         { prompt: 'Sag: Die Versicherung entscheidet das. (mit „abhängen von“)', correctAnswer: 'Das hängt von der Versicherung ab.', explanation: 'abhängen von + Dativ; die Vorsilbe „ab“ steht am Ende.' },
         { prompt: 'Sag: Du kümmerst dich um die Rechnung.', correctAnswer: 'Ich kümmere mich um die Rechnung.', explanation: 'sich kümmern um + Akkusativ.' },
         { prompt: 'Sag: Du bewirbst dich um eine Stelle bei der Bank.', correctAnswer: 'Ich bewerbe mich um eine Stelle bei der Bank.', explanation: 'sich bewerben um + Akkusativ.' },
@@ -1376,6 +1393,10 @@ export const b1GrammarPart2: GrammarTopic[] = [
     },
     practice: {
       quickChecks: [
+        { question: 'Wann nimmt man wo(r)- / da(r)- und wann Präposition + Pronomen?', answer: 'wo(r)-/da(r)- bei Sachen und Ereignissen, Präposition + Pronomen bei Personen.', explanation: 'woran denkst du? — an wen denkst du?' },
+        { question: 'Wann wird ein r eingefügt?', answer: 'Wenn die Präposition mit einem Vokal beginnt: auf → worauf, darauf.', explanation: 'Bei mit heißt es dagegen womit, damit.' },
+        { question: 'Wovor kann da(r)- außerdem stehen?', answer: 'Vor dass-Sätzen, Infinitiv mit zu und indirekten Fragesätzen.', explanation: 'Alles hängt davon ab, ob man den Sport mag.' },
+        { question: 'Wie lautet die Sachform zu „für"?', answer: 'wofür und dafür — kein r nötig, weil f kein Vokal ist.', explanation: 'Wofür hast du dich entschieden? — Dafür.' },
         { question: 'Wofür steht „darauf“?', answer: 'auf die Sache / auf das', explanation: 'Es zeigt zurück auf eine Sache mit der Präposition „auf“.' },
         { question: 'Was ist die erste Frage bei diesen Formen?', answer: 'Geht es um eine Sache oder um eine Person?', explanation: 'Sache → da/wo-Form. Person → Präposition + Pronomen.' },
         { question: 'Wann kommt ein -r- dazu?', answer: 'Wenn die Präposition mit einem Vokal beginnt.', explanation: 'darauf, daran, darüber — aber damit, davon.' },
@@ -1390,6 +1411,12 @@ export const b1GrammarPart2: GrammarTopic[] = [
         { question: 'Wie sagst du „Ich warte auf es“ richtig?', answer: 'Ich warte darauf.', explanation: 'Für Sachen nimmt man die da-Form.' }
       ],
       fillInTheBlank: [
+        { sentence: 'Ja, ___ kann ich mich noch gut erinnern.', answer: 'daran', explanation: 'sich erinnern an → daran, wenn es um eine Sache geht.' },
+        { sentence: '___ freust du dich am meisten?', answer: 'Worauf', explanation: 'sich freuen auf, Sache → worauf.' },
+        { sentence: 'Über den Erfolg? Ja, ___ freue ich mich sehr.', answer: 'darüber', explanation: 'sich freuen über → darüber.' },
+        { sentence: '___ hast du mit deinem Chef gesprochen?', answer: 'Worüber', explanation: 'sprechen über, Sache → worüber.' },
+        { sentence: 'Das verstehe ich, dass du ___ ihn denkst.', answer: 'an', explanation: 'Bei Personen bleibt die Präposition normal: an ihn.' },
+        { sentence: 'Ich muss alle Teilnehmenden ___ hinweisen.', answer: 'darauf', explanation: 'hinweisen auf → darauf, vor einem Nebensatz oder als Rückverweis.' },
         { sentence: 'Ich warte ___. (auf den Bescheid)', answer: 'darauf', explanation: 'warten auf → darauf.' },
         { sentence: 'Ich bin ___ zufrieden. (mit der Lösung)', answer: 'damit', explanation: 'mit + Sache → damit, ohne -r-.' },
         { sentence: 'Denk bitte ___. (an den Termin)', answer: 'daran', explanation: 'an + Sache → daran.' },
@@ -1406,6 +1433,12 @@ export const b1GrammarPart2: GrammarTopic[] = [
         { sentence: 'Ich interessiere mich sehr ___. (für den Kurs)', answer: 'dafür', explanation: 'für + Sache → dafür.' }
       ],
       multipleChoice: [
+        { question: '„___ denkst du da oben?" — Es geht um eine Sache.', options: ['Woran', 'An wen', 'Wovon'], correctIndex: 0, explanation: 'Für Sachen nimmt man wo(r)- + Präposition: woran.' },
+        { question: '„___ denkst du da oben?" — Es geht um Personen.', options: ['An wen', 'Woran', 'Wem'], correctIndex: 0, explanation: 'Für Personen nimmt man Präposition + Fragewort: an wen.' },
+        { question: 'Warum heißt es „worauf" und nicht „woauf"?', options: ['Weil die Präposition mit einem Vokal beginnt, wird ein r eingefügt.', 'Weil „auf" immer ein r bekommt.', 'Das ist nur gesprochene Sprache.'], correctIndex: 0, explanation: 'Nach wo … und da … kommt ein r, wenn die Präposition mit einem Vokal anfängt: auf → worauf, darauf.' },
+        { question: '„Ich denke an meinen Trainer." — Wie ersetzt man das?', options: ['Ich denke an ihn.', 'Ich denke daran.', 'Ich denke darauf.'], correctIndex: 0, explanation: 'Der Trainer ist eine Person, also Präposition + Pronomen: an ihn.' },
+        { question: '„Alles hängt ___ ab, ob man diesen Sport mag."', options: ['davon', 'von dem', 'wovon'], correctIndex: 0, explanation: 'da(r)- steht auch vor einem Nebensatz: Alles hängt davon ab, ob …' },
+        { question: '„Beim Sport geht es nicht nur ___, dass man gewinnt."', options: ['darum', 'um das', 'worum'], correctIndex: 0, explanation: 'Vor einem dass-Satz steht das Präpositionaladverb: darum, dass …' },
         { question: 'Welche Frage fragt nach einer Sache?', options: ['Auf wen wartest du?', 'Worauf wartest du?', 'Auf ihn wartest du?'], correctIndex: 1, explanation: '„worauf“ fragt nach einer Sache.' },
         { question: 'Welche Frage fragt nach einer Person?', options: ['Worauf wartest du?', 'Auf wen wartest du?', 'Wofür wartest du?'], correctIndex: 1, explanation: 'Bei Personen: Präposition + wen/wem.' },
         { question: 'Welche Form ist richtig? (auf + Sache)', options: ['daauf', 'darauf', 'da auf'], correctIndex: 1, explanation: 'Vor einem Vokal kommt ein -r-.' },
@@ -1434,6 +1467,7 @@ export const b1GrammarPart2: GrammarTopic[] = [
           ], correctIndex: 1, explanation: 'warten auf → darauf, sich ärgern über → darüber.' }
       ],
       sentenceBuild: [
+        { prompt: 'Bilden Sie die Frage nach einer Sache.', correctAnswer: 'Worauf freust du dich am meisten', explanation: 'wo + r + Präposition am Satzanfang, dann Verb an zweiter Stelle.' },
         { prompt: 'Sag: Du bist mit der Lösung zufrieden. (mit einer da-Form)', correctAnswer: 'Ich bin damit zufrieden.', explanation: 'zufrieden mit → damit zufrieden.' },
         { prompt: 'Sag mit einer da-Form: Du wartest auf den Bescheid.', correctAnswer: 'Ich warte darauf.', explanation: 'warten auf → darauf.' },
         { prompt: 'Sag mit einer da-Form: Du freust dich über die Antwort.', correctAnswer: 'Ich freue mich darüber.', explanation: 'über + Sache → darüber.' },
@@ -1939,6 +1973,10 @@ export const b1GrammarPart2: GrammarTopic[] = [
     },
     practice: {
       quickChecks: [
+        { question: 'Wie antwortet man auf „Wofür hast du dich entschieden?"', answer: 'Mit derselben Präposition: Für den Zumba-Kurs.', explanation: 'Die Präposition aus der Frage kommt in der Antwort wieder.' },
+        { question: 'Welchen Kasus verlangt „sich erinnern an"?', answer: 'Den Akkusativ: an das Spiel.', explanation: 'Nicht den Dativ, auch wenn „an" oft Dativ ist.' },
+        { question: 'Wo steht das Reflexivpronomen im Hauptsatz?', answer: 'Gleich nach dem konjugierten Verb.', explanation: 'Sie bemüht sich um mehr Ausdauer.' },
+        { question: 'Nenne drei reflexive Verben mit Akkusativ-Präposition.', answer: 'sich freuen auf, sich kümmern um, sich entscheiden für.', explanation: 'Alle drei sind sehr häufig.' },
         { question: 'Ergänze: Ich interessiere ___ für den Kurs.', answer: 'mich', explanation: '„sich interessieren“ ist reflexiv.' },
         { question: 'Aus welchen drei Teilen bestehen diese Verben?', answer: 'Verb + Reflexivpronomen + Präposition.', explanation: 'Fehlt einer, ist der Satz falsch.' },
         { question: 'Wie lauten die Reflexivpronomen?', answer: 'mich, dich, sich, uns, euch, sich', explanation: 'Bei diesen Verben stehen sie im Akkusativ.' },
@@ -1953,6 +1991,12 @@ export const b1GrammarPart2: GrammarTopic[] = [
         { question: 'Welche Reihenfolge gilt immer?', answer: 'Erst das Reflexivpronomen, dann die Präposition.', explanation: 'Ich freue mich auf …' }
       ],
       fillInTheBlank: [
+        { sentence: 'Wir freuen uns schon ___ das nächste Turnier.', answer: 'auf', explanation: 'sich freuen auf + Akkusativ für die Zukunft.' },
+        { sentence: 'Ich habe mich ___ den Pilates-Kurs angemeldet.', answer: 'für', explanation: 'sich anmelden für + Akkusativ.' },
+        { sentence: 'Die Schülerinnen beschäftigen sich intensiv ___ den Regeln.', answer: 'mit', explanation: 'sich beschäftigen mit + Dativ.' },
+        { sentence: 'Sie setzt sich sehr ___ den Verein ein.', answer: 'für', explanation: 'sich einsetzen für + Akkusativ.' },
+        { sentence: 'Kannst du dich ___ die Unterstützung deiner Trainerin verlassen?', answer: 'auf', explanation: 'sich verlassen auf + Akkusativ.' },
+        { sentence: 'Schön, dass Sie sich dafür ___ haben.', answer: 'entschlossen', explanation: 'sich entschließen zu — Partizip II: entschlossen.' },
         { sentence: 'Wir kümmern uns ___ die Rechnung.', answer: 'um', explanation: 'Der feste Ausdruck ist „sich kümmern um“.' },
         { sentence: 'Ich freue ___ auf das Vorstellungsgespräch. (Reflexivpronomen)', answer: 'mich', explanation: 'Bei „ich“ heißt es „mich“.' },
         { sentence: 'Sie interessiert ___ für eine Ausbildung. (Reflexivpronomen)', answer: 'sich', explanation: 'Bei „sie“ heißt es „sich“.' },
@@ -1969,6 +2013,12 @@ export const b1GrammarPart2: GrammarTopic[] = [
         { sentence: 'Treffen wir ___ morgen mit den Kollegen? (Reflexivpronomen)', answer: 'uns', explanation: 'sich treffen mit + Dativ.' }
       ],
       multipleChoice: [
+        { question: '„Wofür hast du dich entschieden?" — Welche Antwort passt?', options: ['Für den Zumba-Kurs.', 'Zum Zumba-Kurs.', 'Auf den Zumba-Kurs.'], correctIndex: 0, explanation: 'sich entscheiden für + Akkusativ — die Antwort wiederholt die Präposition.' },
+        { question: '„Manche Menschen ___ sich über laute Musik."', options: ['ärgern', 'freuen', 'kümmern'], correctIndex: 0, explanation: 'sich ärgern über + Akkusativ passt zur negativen Bedeutung.' },
+        { question: '„Auf dem Sportplatz ___ wir uns auf wichtige Spiele vor."', options: ['bereiten', 'freuen', 'verlassen'], correctIndex: 0, explanation: 'sich vorbereiten auf + Akkusativ, trennbar: bereiten … vor.' },
+        { question: 'Welches reflexive Verb hat die richtige Präposition?', options: ['Ich kann mich noch gut an das Spiel erinnern.', 'Ich kann mich noch gut auf das Spiel erinnern.', 'Ich kann mich noch gut über das Spiel erinnern.'], correctIndex: 0, explanation: 'sich erinnern an + Akkusativ.' },
+        { question: '„Sie bemüht sich ___ mehr Ausdauer."', options: ['um', 'für', 'nach'], correctIndex: 0, explanation: 'sich bemühen um + Akkusativ.' },
+        { question: 'Wo steht das Reflexivpronomen im Hauptsatz?', options: ['Direkt nach dem konjugierten Verb.', 'Ganz am Satzende.', 'Immer vor dem Subjekt.'], correctIndex: 0, explanation: 'Sie bemüht sich um … — das Pronomen folgt dem Verb.' },
         { question: 'Welcher Satz spricht über den Urlaub in der Zukunft?', options: ['Ich freue mich über den Urlaub.', 'Ich freue mich auf den Urlaub.', 'Ich freue mir auf den Urlaub.'], correctIndex: 1, explanation: 'Für die Zukunft: sich freuen auf.' },
         { question: 'Welches Reflexivpronomen ist richtig?', options: ['Ich freue mir auf den Urlaub.', 'Ich freue mich auf den Urlaub.', 'Ich freue sich auf den Urlaub.'], correctIndex: 1, explanation: 'Bei diesen Verben steht der Akkusativ: mich.' },
         { question: 'Welcher Satz ist richtig?', options: ['Ich interessiere für Politik.', 'Ich interessiere mich für Politik.', 'Ich interessiere mir für Politik.'], correctIndex: 1, explanation: 'Das Reflexivpronomen darf nicht fehlen.' },
@@ -1993,6 +2043,7 @@ export const b1GrammarPart2: GrammarTopic[] = [
           ], correctIndex: 1, explanation: '„mich“ steht vorn, der Infinitiv am Ende.' }
       ],
       sentenceBuild: [
+        { prompt: 'Bilden Sie den Satz mit einem reflexiven Verb.', correctAnswer: 'Ich kann mich noch gut an das Spiel erinnern', explanation: 'Subjekt, Modalverb, Reflexivpronomen, dann an + Akkusativ.' },
         { prompt: 'Sag: Der Kunde findet den Service schlecht. (mit „sich beschweren über“)', correctAnswer: 'Der Kunde beschwert sich über den Service.', explanation: 'sich beschweren über + Akkusativ.' },
         { prompt: 'Sag: Du freust dich auf das Vorstellungsgespräch.', correctAnswer: 'Ich freue mich auf das Vorstellungsgespräch.', explanation: 'Das Gespräch kommt noch → „auf“.' },
         { prompt: 'Sag: Du freust dich über die schnelle Antwort.', correctAnswer: 'Ich freue mich über die schnelle Antwort.', explanation: 'Die Antwort ist schon da → „über“.' },
@@ -2721,6 +2772,10 @@ export const b1GrammarPart2: GrammarTopic[] = [
     },
     practice: {
       quickChecks: [
+        { question: 'Wie machst du den Subjekt-Test bei Finalsätzen?', answer: 'Frag: Wer macht Handlung 1? Wer macht Handlung 2? Gleich → um … zu, verschieden → damit.', explanation: 'Das ist die einzige Regel, die du wirklich brauchst.' },
+        { question: 'Welche zwei Modalverben stehen nie in Finalsätzen?', answer: 'wollen und sollen.', explanation: 'Die Absicht steckt schon in „damit" bzw. „um … zu".' },
+        { question: 'Wie macht man aus „um einzukaufen" ein Nomen?', answer: 'Zum Einkaufen — zum + großgeschriebener Infinitiv.', explanation: 'Zum Einkaufen geht er gern in den Supermarkt.' },
+        { question: 'Mit welchem Fragewort fragt man nach dem Ziel?', answer: 'Wozu? — Wozu lernst du Deutsch?', explanation: 'Nicht „warum", das fragt nach dem Grund.' },
         { question: 'Welche Struktur funktioniert bei verschiedenen Subjekten?', answer: 'damit', explanation: 'Der damit-Satz hat ein eigenes Subjekt.' },
         { question: 'Wie machst du den Subjekt-Test?', answer: 'Frag: Wer macht Handlung 1? Wer macht Handlung 2?', explanation: 'Gleich → um … zu. Verschieden → damit.' },
         { question: 'Sind bei gleichem Subjekt beide Formen richtig?', answer: 'Ja, aber „um … zu“ klingt besser.', explanation: 'Es ist kürzer.' },
@@ -2735,6 +2790,12 @@ export const b1GrammarPart2: GrammarTopic[] = [
         { question: 'Wo steht das Verb im damit-Satz?', answer: 'Ganz am Ende.', explanation: '„damit“ leitet einen Nebensatz ein.' }
       ],
       fillInTheBlank: [
+        { sentence: 'Ich esse viel Obst, ___ gesund zu bleiben.', answer: 'um', explanation: 'Gleiches Subjekt: um … zu.' },
+        { sentence: 'Viele Kantinen bieten Salate an, ___ die Angestellten sich gesund ernähren können.', answer: 'damit', explanation: 'Kantinen bieten an, Angestellte ernähren sich — verschieden.' },
+        { sentence: 'Trinken Sie viel Wasser, ___ Ihr Stoffwechsel in Schwung bleibt.', answer: 'damit', explanation: 'Sie trinken, der Stoffwechsel bleibt — verschiedene Subjekte.' },
+        { sentence: 'Sina nimmt sich Essen ins Büro mit, ___ nicht so viel Geld auszugeben.', answer: 'um', explanation: 'Gleiches Subjekt: um … zu.' },
+        { sentence: 'Er hat eingekauft, ___ er heute Abend kochen kann.', answer: 'damit', explanation: 'Auch bei gleichem Subjekt ist „damit" möglich — hier steht es mit dem Modalverb „kann".' },
+        { sentence: '___ Abnehmen solltest du lieber Sport machen.', answer: 'Zum', explanation: 'zum + Infinitiv als Nomen: Zum Abnehmen …' },
         { sentence: 'Ich erkläre es, ___ du es verstehst.', answer: 'damit', explanation: 'Zwei Subjekte: ich und du.' },
         { sentence: 'Ich lerne Deutsch, ___ eine bessere Arbeit zu finden. (gleiches Subjekt)', answer: 'um', explanation: 'Gleiches Subjekt → um … zu.' },
         { sentence: 'Ich spreche langsam, ___ alle mich verstehen. (zwei Subjekte)', answer: 'damit', explanation: 'ich und alle sind verschieden.' },
@@ -2751,6 +2812,12 @@ export const b1GrammarPart2: GrammarTopic[] = [
         { sentence: 'Er lernt jeden Tag, um die Prüfung zu ___. (bestehen)', answer: 'bestehen', explanation: 'Der Infinitiv steht ganz am Ende.' }
       ],
       multipleChoice: [
+        { question: '„Er fotografiert sein Essen, ___ seine Freunde es sehen."', options: ['damit', 'um … zu', 'weil'], correctIndex: 0, explanation: 'Zwei verschiedene Subjekte — er fotografiert, die Freunde sehen. Dann geht nur „damit".' },
+        { question: '„Ich gehe auf den Markt, ___ Obst und Gemüse zu kaufen."', options: ['um', 'damit', 'dass'], correctIndex: 0, explanation: 'Gleiches Subjekt, also die kürzere Form: um … zu.' },
+        { question: 'Welcher Finalsatz ist richtig?', options: ['Sie kocht vor, um im Büro nicht zu hungern.', 'Sie kocht vor, um sie im Büro nicht hungert.', 'Sie kocht vor, damit zu hungern.'], correctIndex: 0, explanation: 'Der um-Satz hat kein eigenes Subjekt und braucht „zu" vor dem Infinitiv.' },
+        { question: 'Was ist an „Ich treibe Sport, um ich fit bleiben will" falsch?', options: ['„wollen" darf in Finalsätzen nicht stehen.', '„Sport treiben" passt nicht.', 'Man braucht „damit" statt „um".'], correctIndex: 0, explanation: 'Die Modalverben wollen und sollen stehen nie in Sätzen mit damit oder um … zu — die Absicht steckt schon in der Konjunktion.' },
+        { question: '„Die Uni bietet Sportkurse an, ___ die Studierenden fit bleiben."', options: ['damit', 'um', 'weil'], correctIndex: 0, explanation: 'Die Uni bietet an, die Studierenden bleiben fit — verschiedene Subjekte.' },
+        { question: 'Wie fragt man nach einem Finalsatz?', options: ['Wozu?', 'Warum?', 'Woher?'], correctIndex: 0, explanation: '„Wozu?" fragt nach dem Ziel. „Warum?" fragt nach dem Grund.' },
         { question: 'Wähle den Zielsatz mit gleichem Subjekt.', options: ['um Arbeit zu finden', 'damit Arbeit findet', 'um ich Arbeit finde'], correctIndex: 0, explanation: '„um … zu“ funktioniert bei gleichem Subjekt.' },
         { question: 'Welcher Satz ist bei zwei Subjekten richtig?', options: [
             'Ich spreche langsam, um alle mich verstehen.',
@@ -2795,6 +2862,7 @@ export const b1GrammarPart2: GrammarTopic[] = [
         { question: 'Braucht man vor dem Zielsatz ein Komma?', options: ['ja, immer', 'nein', 'nur bei „damit“'], correctIndex: 0, explanation: 'Bei beiden Formen steht ein Komma.' }
       ],
       sentenceBuild: [
+        { prompt: 'Bilden Sie den Finalsatz.', correctAnswer: 'Ich gehe auf den Markt um Obst zu kaufen', explanation: 'Hauptsatz, dann um, dann das Objekt, dann zu + Infinitiv.' },
         { prompt: 'Sag: Du gehst früher los. Dein Ziel: den Zug nicht verpassen.', correctAnswer: 'Ich gehe früher los, um den Zug nicht zu verpassen.', explanation: 'Negatives Ziel: um … nicht zu.' },
         { prompt: 'Sag: Du lernst Deutsch. Dein Ziel: eine bessere Arbeit finden.', correctAnswer: 'Ich lerne Deutsch, um eine bessere Arbeit zu finden.', explanation: 'Gleiches Subjekt → um … zu.' },
         { prompt: 'Sag: Du sprichst langsam. Ziel: Alle verstehen dich.', correctAnswer: 'Ich spreche langsam, damit alle mich verstehen.', explanation: 'Verschiedene Subjekte → damit.' },

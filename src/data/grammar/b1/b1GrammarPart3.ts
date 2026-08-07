@@ -1438,6 +1438,10 @@ export const b1GrammarPart3: GrammarTopic[] = [
     },
     practice: {
       quickChecks: [
+        { question: 'Welche Präposition steht nach „allergisch"?', answer: 'gegen + Akkusativ: allergisch gegen Nüsse.', explanation: 'Nicht „auf", auch wenn Englisch das nahelegt.' },
+        { question: 'Welchen Kasus verlangt „zufrieden mit"?', answer: 'Den Dativ: zufrieden mit dem Ergebnis.', explanation: 'mit ist immer Dativ.' },
+        { question: 'Wie sagt man „proud of" auf Deutsch?', answer: 'stolz auf + Akkusativ.', explanation: 'Ich bin stolz auf meine Mannschaft.' },
+        { question: 'Warum muss man Adjektiv und Präposition zusammen lernen?', answer: 'Weil sie nicht der englischen Logik folgen.', explanation: 'gut für, aber zufrieden mit, aber allergisch gegen.' },
         { question: 'Welche Präposition: zufrieden ___ dem Service?', answer: 'mit', explanation: 'zufrieden mit + Dativ.' },
         { question: 'Welche Präposition gehört zu „stolz“?', answer: 'auf', explanation: 'stolz auf + Akkusativ.' },
         { question: 'Welche Präposition gehört zu „interessiert“?', answer: 'an', explanation: 'interessiert an + Dativ.' },
@@ -1452,6 +1456,12 @@ export const b1GrammarPart3: GrammarTopic[] = [
         { question: 'Wo steht das Adjektiv meistens?', answer: 'Am Satzende.', explanation: 'Ich bin mit dem Service zufrieden.' }
       ],
       fillInTheBlank: [
+        { sentence: 'Sie ist sehr interessiert ___ gesunder Ernährung.', answer: 'an', explanation: 'interessiert an + Dativ.' },
+        { sentence: 'Das Mittel ist gut verträglich und frei ___ Nebenwirkungen.', answer: 'von', explanation: 'frei von + Dativ.' },
+        { sentence: 'Ich bin stolz ___ meine Mannschaft.', answer: 'auf', explanation: 'stolz auf + Akkusativ.' },
+        { sentence: 'Bewegung ist wichtig ___ das Herz-Kreislauf-System.', answer: 'für', explanation: 'wichtig für + Akkusativ.' },
+        { sentence: 'Er ist begeistert ___ dem neuen Sportprogramm.', answer: 'von', explanation: 'begeistert von + Dativ.' },
+        { sentence: 'Sie ist zufrieden ___ ihrer Leistung.', answer: 'mit', explanation: 'zufrieden mit + Dativ.' },
         { sentence: 'Ich bin interessiert ___ der Wohnung.', answer: 'an', explanation: 'interessiert an + Dativ.' },
         { sentence: 'Ich bin stolz ___ meine Fortschritte.', answer: 'auf', explanation: 'stolz auf + Akkusativ.' },
         { sentence: 'Wir sind ___ dem Service zufrieden.', answer: 'mit', explanation: 'zufrieden mit + Dativ.' },
@@ -1468,6 +1478,12 @@ export const b1GrammarPart3: GrammarTopic[] = [
         { sentence: 'Sie ist seit zehn Jahren ___ ihm verheiratet.', answer: 'mit', explanation: 'verheiratet mit + Dativ.' }
       ],
       multipleChoice: [
+        { question: '„Ich bin allergisch ___ Nüsse."', options: ['gegen', 'auf', 'für'], correctIndex: 0, explanation: 'allergisch gegen + Akkusativ.' },
+        { question: '„Sport ist gut ___ die Gesundheit."', options: ['für', 'zu', 'an'], correctIndex: 0, explanation: 'gut für + Akkusativ.' },
+        { question: '„Millionen Menschen sind dauerhaft dem Lärm ___."', options: ['ausgesetzt', 'ausgesetzt für', 'ausgesetzt gegen'], correctIndex: 0, explanation: 'ausgesetzt sein + Dativ, ohne weitere Präposition.' },
+        { question: '„Sie ist stolz ___ ihre Medaille."', options: ['auf', 'über', 'für'], correctIndex: 0, explanation: 'stolz auf + Akkusativ.' },
+        { question: '„Zu viel Alkohol ist schädlich ___ die Leber."', options: ['für', 'zu', 'an'], correctIndex: 0, explanation: 'schädlich für + Akkusativ.' },
+        { question: '„Er ist zufrieden ___ dem Ergebnis."', options: ['mit', 'über', 'an'], correctIndex: 0, explanation: 'zufrieden mit + Dativ.' },
         { question: 'Welcher Ausdruck mit „stolz“ ist richtig?', options: ['stolz mit meine Arbeit', 'stolz auf meine Arbeit', 'stolz an meiner Arbeit'], correctIndex: 1, explanation: 'stolz auf + Akkusativ.' },
         { question: 'Welcher Ausdruck mit „interessiert“ ist richtig?', options: ['interessiert für die Stelle', 'interessiert an der Stelle', 'interessiert auf die Stelle'], correctIndex: 1, explanation: 'interessiert an + Dativ.' },
         { question: 'Welcher Ausdruck mit „zufrieden“ ist richtig?', options: ['zufrieden über den Service', 'zufrieden mit dem Service', 'zufrieden für den Service'], correctIndex: 1, explanation: 'zufrieden mit + Dativ.' },
@@ -1488,6 +1504,7 @@ export const b1GrammarPart3: GrammarTopic[] = [
         { question: 'Welcher Ausdruck mit „begeistert“ ist richtig?', options: ['begeistert für die Idee', 'begeistert von der Idee', 'begeistert an der Idee'], correctIndex: 1, explanation: 'begeistert von + Dativ.' }
       ],
       sentenceBuild: [
+        { prompt: 'Bilden Sie den Satz mit einem Adjektiv und seiner Präposition.', correctAnswer: 'Regelmäßige Bewegung ist gut für die Gesundheit', explanation: 'Subjekt, Verb, Adjektiv, dann für + Akkusativ.' },
         { prompt: 'Sag: Das Ergebnis ist gut für dich. (mit „zufrieden mit“)', correctAnswer: 'Ich bin mit dem Ergebnis zufrieden.', explanation: 'zufrieden mit + Dativ.' },
         { prompt: 'Sag: Du freust dich über deine Fortschritte. (mit „stolz auf“)', correctAnswer: 'Ich bin stolz auf meine Fortschritte.', explanation: 'stolz auf + Akkusativ.' },
         { prompt: 'Sag: Die Stelle findest du interessant. (mit „interessiert an“)', correctAnswer: 'Ich bin an der Stelle interessiert.', explanation: 'interessiert an + Dativ.' },

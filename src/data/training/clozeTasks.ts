@@ -439,6 +439,72 @@ Eure Hofgemeinschaft`,
         explanation: '„während des Aufräumens" — beides passiert gleichzeitig. „innerhalb" wäre eine Frist, „außerhalb" schlösse die Zeit gerade aus.' },
     ],
   },
+
+  // ── B1 · Gesundheit & Sport ────────────────────────────────────────────────
+  //
+  // Probes the health chapter's two grammar focuses in one text: final clauses
+  // (damit / um … zu) and verbs with prepositions, plus the da(r)- forms that
+  // learners reliably confuse with the personal ones.
+  {
+    id: 'cloze-b1-03',
+    skill: 'sprachbausteine',
+    level: 'B1',
+    title: 'Ein Lauftreff für Anfängerinnen',
+    instruction: 'Lesen Sie den Text und wählen Sie für jede Lücke das passende Wort.',
+    minutes: 12,
+    focus: 'Finalsätze und Verben mit Präpositionen: Wozu tut man etwas — und welche Präposition verlangt das Verb?',
+    text: `Seit dem Frühjahr gibt es bei uns einen Lauftreff. Wir haben ihn gegründet,
+{{1}} auch Anfängerinnen einen leichten Einstieg finden. Wer nie gelaufen ist, traut
+sich allein oft nicht los.
+
+Wir treffen uns zweimal pro Woche. Am Anfang geht es gar nicht {{2}}, schnell zu
+sein. Die ersten Wochen laufen wir langsam, {{3}} die Kondition langsam
+aufzubauen. Wichtig ist, dass man sich realistische Ziele steckt und nicht {{4}}
+viel auf einmal will.
+
+An unserem Training nehmen inzwischen zwanzig Frauen {{5}}. Jede kann sich
+{{6}} jede verlassen — wer hinten läuft, wird nie allein gelassen. Unsere
+Trainerin achtet außerdem sehr {{7}} die richtige Technik, damit niemand sich
+verletzt.
+
+Viele fragen mich, {{8}} man denn beim Laufen denkt. Ehrlich gesagt: an nichts
+Besonderes. Genau {{9}} tut es so gut. Und wenn Sie sich Sorgen {{10}} Ihre
+Gesundheit machen, sprechen Sie vorher kurz mit Ihrer Ärztin.
+
+Kommen Sie einfach vorbei — Sie müssen sich nicht anmelden.`,
+    gaps: [
+      { number: 1, options: ['damit', 'um', 'weil'], correctIndex: 0,
+        tests: 'Finalsatz bei verschiedenen Subjekten', topicId: 'b1-damit-vs-umzu-advanced',
+        explanation: 'Wir haben gegründet, die Anfängerinnen finden — zwei verschiedene Subjekte. Dann geht nur „damit".' },
+      { number: 2, options: ['darum', 'darauf', 'davon'], correctIndex: 0,
+        tests: 'Präpositionaladverb vor einem Nebensatz', topicId: 'b1-da-wo-compounds',
+        explanation: 'Die Wendung heißt „es geht um" — vor dem Infinitivsatz wird daraus „darum": Es geht nicht darum, schnell zu sein.' },
+      { number: 3, options: ['um', 'damit', 'zum'], correctIndex: 0,
+        tests: 'Finalsatz bei gleichem Subjekt', topicId: 'b1-damit-vs-umzu-advanced',
+        explanation: 'Wir laufen und wir bauen auf — gleiches Subjekt, also die kürzere Form „um … zu".' },
+      { number: 4, options: ['zu', 'so', 'sehr'], correctIndex: 0,
+        tests: 'Gradpartikel „zu" vor einer Menge', topicId: 'b1-nicht-position-advanced',
+        explanation: '„zu viel" heißt: mehr als gut ist. „so viel" wäre eine neutrale Menge.' },
+      { number: 5, options: ['teil', 'an', 'mit'], correctIndex: 0,
+        tests: 'Trennbares Verb: teilnehmen an', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'Das „an" steht schon vorne („An unserem Training"), also fehlt hinten das Präfix: nehmen … teil.' },
+      { number: 6, options: ['auf', 'an', 'für'], correctIndex: 0,
+        tests: 'sich verlassen auf (+ Akkusativ)', topicId: 'b1-reflexive-verbs-with-prepositions',
+        explanation: 'sich verlassen auf + Akkusativ. Das Verb bestimmt die Präposition, nicht die Bedeutung.' },
+      { number: 7, options: ['auf', 'an', 'über'], correctIndex: 0,
+        tests: 'achten auf (+ Akkusativ)', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'achten auf + Akkusativ: Sie achtet auf die richtige Technik.' },
+      { number: 8, options: ['woran', 'an was', 'an wen'], correctIndex: 0,
+        tests: 'Fragewort wo(r)- bei Sachen', topicId: 'b1-da-wo-compounds',
+        explanation: 'Es geht um eine Sache, also wo(r)- + Präposition: woran. „an wen" wäre eine Person.' },
+      { number: 9, options: ['darum', 'deshalb', 'dazu'], correctIndex: 0,
+        tests: 'Rückverweis mit da(r)-', topicId: 'b1-da-wo-compounds',
+        explanation: '„Genau darum tut es so gut" verweist auf das eben Gesagte zurück — mit derselben Präposition wie „es geht um".' },
+      { number: 10, options: ['um', 'über', 'für'], correctIndex: 0,
+        tests: 'sich Sorgen machen um (+ Akkusativ)', topicId: 'b1-verbs-with-prepositions-depth',
+        explanation: 'Die feste Wendung ist „sich Sorgen machen um" + Akkusativ.' },
+    ],
+  },
 ];
 
 export const CLOZE_BY_LEVEL = CLOZE_TASKS.reduce<Record<string, ClozeTask[]>>((acc, task) => {

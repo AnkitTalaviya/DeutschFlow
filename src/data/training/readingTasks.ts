@@ -968,6 +968,91 @@ Der Ratgeber „Weniger tut gut" nimmt sich auf knapp 120 Seiten vor, was die me
       },
     ],
   },
+
+  // ── B1 · Gesundheit ────────────────────────────────────────────────────────
+  //
+  // The health chapter's own move: a short popular-science text whose claims are
+  // all hedged. The questions turn on those hedges — "wirkt wie", "es scheint
+  // so", "kann" — because reading health writing badly means reading a maybe as
+  // a promise.
+  {
+    id: 'lesen-b1-03',
+    skill: 'lesen',
+    level: 'B1',
+    title: 'Wandern — unterschätzt?',
+    instruction: 'Lesen Sie den Text und lösen Sie die Aufgaben 1–5.',
+    minutes: 12,
+    focus: 'Populärwissenschaftliche Texte genau lesen: Was ist belegt, was ist nur eine Vermutung, und was steht gar nicht da?',
+    text: `Wandern gilt vielen als Sport für Ältere, über den man höchstens milde lächelt. Wer es einmal ernsthaft versucht hat, sieht das anders — und die Forschung inzwischen auch.
+
+Eine breit angelegte Untersuchung hat nachgewiesen, dass eine dreistündige Wanderung ähnlich wirkt wie ein Ausdauertraining. Sie stärkt das Herz-Kreislauf-System, und anders als beim Laufen werden Knochen und Gelenke dabei kaum belastet. Registriert wurde außerdem, dass die Stimmung der Untersuchten nach der Wanderung deutlich besser war als vorher.
+
+Woran das genau liegt, ist offen. Es scheint so, als würde das Gehirn beim Wandern auf Entspannungsmodus schalten; eine große Rolle spielt dabei wohl auch die Landschaft. Sicher ist dagegen, dass die Bewegung die Durchblutung des Gehirns anregt.
+
+Die gute Nachricht für alle ohne Berge in der Nähe: Man muss gar nicht wandern. Schon eine halbe Stunde zügiges Gehen pro Tag fördert die Gesundheit spürbar. Entscheidend ist weniger, wo man geht, als dass man überhaupt regelmäßig losgeht.`,
+    questions: [
+      {
+        number: 1,
+        question: 'Was hat die Untersuchung nachgewiesen?',
+        options: [
+          'dass Wandern besser wirkt als Ausdauertraining',
+          'dass Wandern ähnlich wirkt wie Ausdauertraining',
+          'dass Wandern nur für Ältere geeignet ist',
+        ],
+        correctIndex: 1,
+        explanation: '„ähnlich wie" heißt vergleichbar, nicht besser. Der Text steigert an keiner Stelle.',
+        evidence: 'dass eine dreistündige Wanderung ähnlich wirkt wie ein Ausdauertraining',
+      },
+      {
+        number: 2,
+        question: 'Welchen Vorteil hat Wandern gegenüber dem Laufen?',
+        options: [
+          'Es geht schneller.',
+          'Knochen und Gelenke werden weniger belastet.',
+          'Man braucht keine Ausrüstung.',
+        ],
+        correctIndex: 1,
+        explanation: 'Der Vergleich mit dem Laufen kommt genau einmal vor, und zwar an dieser Stelle.',
+        evidence: 'anders als beim Laufen werden Knochen und Gelenke dabei kaum belastet',
+      },
+      {
+        number: 3,
+        question: 'Was sagt der Text über die Ursache der besseren Stimmung?',
+        options: [
+          'Sie ist wissenschaftlich geklärt.',
+          'Sie ist noch nicht geklärt.',
+          'Sie liegt allein an der Landschaft.',
+        ],
+        correctIndex: 1,
+        explanation: '„Woran das genau liegt, ist offen" und „Es scheint so, als würde …" sind beides Hedges. Die Landschaft spielt „wohl auch" eine Rolle — also vermutlich, und nicht allein.',
+        evidence: 'Woran das genau liegt, ist offen',
+      },
+      {
+        number: 4,
+        question: 'Welche Aussage im Text ist NICHT als Vermutung formuliert?',
+        options: [
+          'dass das Gehirn auf Entspannungsmodus schaltet',
+          'dass die Landschaft eine große Rolle spielt',
+          'dass die Bewegung die Durchblutung des Gehirns anregt',
+        ],
+        correctIndex: 2,
+        explanation: 'Die ersten beiden stehen mit „es scheint so" und „wohl". Nur die Durchblutung wird mit „Sicher ist dagegen" eingeleitet.',
+        evidence: 'Sicher ist dagegen, dass die Bewegung die Durchblutung des Gehirns anregt',
+      },
+      {
+        number: 5,
+        question: 'Was empfiehlt der Text Menschen ohne Berge in der Nähe?',
+        options: [
+          'täglich eine halbe Stunde zügig zu gehen',
+          'stattdessen Ausdauertraining im Studio',
+          'am Wochenende längere Strecken zu fahren',
+        ],
+        correctIndex: 0,
+        explanation: 'Der letzte Absatz nennt genau diese Alternative — und begründet sie damit, dass die Regelmäßigkeit wichtiger ist als der Ort.',
+        evidence: 'Schon eine halbe Stunde zügiges Gehen pro Tag fördert die Gesundheit spürbar',
+      },
+    ],
+  },
 ];
 
 export const READING_BY_LEVEL = READING_TASKS.reduce<Record<string, ReadingTask[]>>((acc, task) => {

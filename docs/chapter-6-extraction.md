@@ -19,8 +19,8 @@ Same method as [chapter-5-extraction.md](chapter-5-extraction.md).
 |---|---|---|
 | 1 | Read the source, audit against the existing deck, write this doc | ✅ done |
 | 2 | Flashcards — new blocks appended to `chapter_6_health.json` | ✅ done — **160 → 354** (+194), 13 blocks |
-| 3 | Übungen — Finalsätze + Verben mit Präpositionen | ⬜ todo |
-| 4 | Zertifikatstraining — cloze + reading + production | ⬜ todo |
+| 3 | Übungen — Finalsätze + Verben mit Präpositionen | ✅ done — 85 items into 5 B1 topics |
+| 4 | Zertifikatstraining — cloze + reading + production | ✅ done — 3 tasks, tests 195 → 201 |
 
 ---
 

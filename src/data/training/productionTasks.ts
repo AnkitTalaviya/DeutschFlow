@@ -455,6 +455,51 @@ export const PRODUCTION_TASKS: ProductionTask[] = [
     ],
     focus: 'Sachlich bleiben ist hier keine Höflichkeitsfrage, sondern Taktik: eine Mail mit Bestellnummer, Datum und einer klaren Forderung wird bearbeitet, eine wütende wird weitergereicht.',
   },
+
+  // ── B1 · Sprechen ──────────────────────────────────────────────────────────
+  //
+  // A counter conversation, not a monologue. The content points are therefore
+  // the moves you have to make in order, and the checklist is about whether you
+  // actually got the information you came for — which is the real pass/fail of
+  // a pharmacy visit.
+  {
+    id: 'sprechen-b1-02',
+    skill: 'sprechen',
+    level: 'B1',
+    title: 'In der Apotheke',
+    instruction: 'Spielen Sie das Gespräch. Sprechen Sie etwa zwei Minuten, beide Rollen.',
+    minutes: 12,
+    prompt: 'Sie haben seit zwei Tagen starke Rückenschmerzen und gehen in die Apotheke. Sie kennen den Namen eines Medikaments aus Ihrem Heimatland, aber es ist hier verschreibungspflichtig.',
+    mustCover: [
+      'Sagen, was Sie brauchen und was Ihnen fehlt',
+      'Auf die Auskunft reagieren, dass das Mittel verschreibungspflichtig ist',
+      'Nach einer rezeptfreien Alternative fragen',
+      'Nach der Einnahme fragen: wie oft, wie viel, wann',
+      'Nach dem Preis fragen und sich verabschieden',
+    ],
+    usefulPhrases: [
+      'Guten Tag, ich brauche etwas gegen Rückenschmerzen.',
+      'Haben Sie … -Tabletten?',
+      'Ach so, die sind hier verschreibungspflichtig?',
+      'Gibt es denn etwas Rezeptfreies?',
+      'Wie nimmt man das ein?',
+      'Wie oft am Tag darf ich die nehmen?',
+      'Vor oder nach dem Essen?',
+      'Gibt es Nebenwirkungen?',
+      'Was kostet das?',
+      'Vielen Dank. Auf Wiedersehen!',
+      '— und was Sie hören werden: „Da müssen Sie zuerst zum Arzt gehen." · „Die sind pflanzlich und haben keine Nebenwirkungen." · „Dreimal täglich vor dem Essen." · „Wenn die Beschwerden nicht besser werden, sollten Sie einen Arzt aufsuchen." · „Gute Besserung!"',
+    ],
+    checklist: [
+      'Habe ich mein Problem in einem Satz gesagt, ohne lange Vorgeschichte?',
+      'Habe ich reagiert, statt nur zu nicken, als das Mittel abgelehnt wurde?',
+      'Weiß ich am Ende, wie oft und wann ich das Medikament nehme?',
+      'Habe ich nach Nebenwirkungen gefragt?',
+      'Habe ich die Sie-Form durchgehalten?',
+      'Konnte ich die Antwort der Apothekerin verstehen — oder habe ich nachgefragt?',
+    ],
+    focus: 'Der schwierige Teil ist nicht das Fragen, sondern das Verstehen der Antwort. Wer „dreimal täglich vor dem Essen" nicht sofort erfasst, geht mit einem Medikament nach Hause, das er falsch nimmt — deshalb steht Nachfragen ausdrücklich auf der Checkliste.',
+  },
 ];
 
 export const PRODUCTION_BY_LEVEL = PRODUCTION_TASKS.reduce<Record<string, ProductionTask[]>>((acc, task) => {
