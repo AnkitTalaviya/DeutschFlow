@@ -3796,11 +3796,4693 @@
         "redemittel",
         "apotheke"
       ]
+    },
+    {
+      "id": "ch6-161",
+      "german": "das Herz",
+      "english": "the heart",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HERTS",
+      "examples": [
+        {
+          "german": "Beim Sport schlägt das Herz schneller.",
+          "english": "The heart beats faster during exercise."
+        }
+      ],
+      "gender": "das",
+      "plural": "Herzen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-162",
+      "german": "der Hals",
+      "english": "the neck, the throat",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HALS",
+      "examples": [
+        {
+          "german": "Mein Hals tut seit gestern weh.",
+          "english": "My throat has hurt since yesterday."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hälse",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-163",
+      "german": "der Zahn",
+      "english": "the tooth",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "TSAHN",
+      "examples": [
+        {
+          "german": "Der Zahnarzt musste den Zahn ziehen.",
+          "english": "The dentist had to pull the tooth."
+        }
+      ],
+      "gender": "der",
+      "plural": "Zähne",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-164",
+      "german": "die Brust",
+      "english": "the chest",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BROOST",
+      "examples": [
+        {
+          "german": "Ich habe ein Ziehen in der Brust.",
+          "english": "I have a pulling feeling in my chest."
+        }
+      ],
+      "gender": "die",
+      "plural": "Brüste",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-165",
+      "german": "das Knie",
+      "english": "the knee",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KNEE",
+      "examples": [
+        {
+          "german": "Beim Laufen schmerzt mein linkes Knie.",
+          "english": "My left knee hurts when running."
+        }
+      ],
+      "gender": "das",
+      "plural": "Knie",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-166",
+      "german": "das Ohr",
+      "english": "the ear",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "OHR",
+      "examples": [
+        {
+          "german": "Seit der Erkältung ist mein Ohr zu.",
+          "english": "My ear has been blocked since the cold."
+        }
+      ],
+      "gender": "das",
+      "plural": "Ohren",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-167",
+      "german": "die Lunge",
+      "english": "the lung",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LOONG-e",
+      "examples": [
+        {
+          "german": "Rauchen schadet vor allem der Lunge.",
+          "english": "Smoking harms the lungs above all."
+        }
+      ],
+      "gender": "die",
+      "plural": "Lungen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-168",
+      "german": "der Magen",
+      "english": "the stomach",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "MAH-gen",
+      "examples": [
+        {
+          "german": "Mein Magen verträgt kein scharfes Essen.",
+          "english": "My stomach cannot take spicy food."
+        }
+      ],
+      "gender": "der",
+      "plural": "Mägen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-169",
+      "german": "die Schulter",
+      "english": "the shoulder",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHOOL-ter",
+      "examples": [
+        {
+          "german": "Nach dem Training tut die Schulter weh.",
+          "english": "My shoulder hurts after training."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schultern",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-170",
+      "german": "der Ellbogen",
+      "english": "the elbow",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "EL-boh-gen",
+      "examples": [
+        {
+          "german": "Ich bin auf den Ellbogen gefallen.",
+          "english": "I fell on my elbow."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ellbogen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-171",
+      "german": "der Fuß",
+      "english": "the foot",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOOS",
+      "examples": [
+        {
+          "german": "Der Fuß ist geschwollen.",
+          "english": "The foot is swollen."
+        }
+      ],
+      "gender": "der",
+      "plural": "Füße",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-172",
+      "german": "der Finger",
+      "english": "the finger",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "FING-er",
+      "examples": [
+        {
+          "german": "Ich habe mir den Finger geschnitten.",
+          "english": "I cut my finger."
+        }
+      ],
+      "gender": "der",
+      "plural": "Finger",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-173",
+      "german": "die Nase",
+      "english": "the nose",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "NAH-ze",
+      "examples": [
+        {
+          "german": "Meine Nase läuft den ganzen Tag.",
+          "english": "My nose runs all day."
+        }
+      ],
+      "gender": "die",
+      "plural": "Nasen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-174",
+      "german": "der Mund",
+      "english": "the mouth",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "phonetics": "MOONT",
+      "examples": [
+        {
+          "german": "Bitte öffnen Sie den Mund.",
+          "english": "Please open your mouth."
+        }
+      ],
+      "gender": "der",
+      "plural": "Münder",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-175",
+      "german": "die Haut",
+      "english": "the skin",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HAUT",
+      "examples": [
+        {
+          "german": "Auf der Haut ist ein roter Ausschlag.",
+          "english": "There is a red rash on the skin."
+        }
+      ],
+      "gender": "die",
+      "plural": "Häute",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-176",
+      "german": "das Gehirn",
+      "english": "the brain",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-HEERN",
+      "examples": [
+        {
+          "german": "Beim Wandern wird das Gehirn besser durchblutet.",
+          "english": "Blood flow to the brain improves when hiking."
+        }
+      ],
+      "gender": "das",
+      "plural": "Gehirne",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-177",
+      "german": "der Muskel",
+      "english": "the muscle",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MOOS-kel",
+      "examples": [
+        {
+          "german": "Beim Sport werden Muskeln aufgebaut.",
+          "english": "Exercise builds muscle."
+        }
+      ],
+      "gender": "der",
+      "plural": "Muskeln",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-178",
+      "german": "das Blut",
+      "english": "the blood",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BLOOT",
+      "examples": [
+        {
+          "german": "Beim Arzt wurde mir Blut abgenommen.",
+          "english": "They took blood at the doctor’s."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-179",
+      "german": "die Ader",
+      "english": "the vein",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AH-der",
+      "examples": [
+        {
+          "german": "Der Blutdruck ist der Druck in den Adern.",
+          "english": "Blood pressure is the pressure in the veins."
+        }
+      ],
+      "gender": "die",
+      "plural": "Adern",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-180",
+      "german": "die Zunge",
+      "english": "the tongue",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOONG-e",
+      "examples": [
+        {
+          "german": "Zeigen Sie mir bitte die Zunge.",
+          "english": "Please show me your tongue."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zungen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-181",
+      "german": "der Oberkörper",
+      "english": "the upper body",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OH-ber-ker-per",
+      "examples": [
+        {
+          "german": "Machen Sie bitte den Oberkörper frei.",
+          "english": "Please undress from the waist up."
+        }
+      ],
+      "gender": "der",
+      "plural": "Oberkörper",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-182",
+      "german": "die Leber",
+      "english": "the liver",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-ber",
+      "examples": [
+        {
+          "german": "Zu viel Alkohol schadet der Leber.",
+          "english": "Too much alcohol harms the liver."
+        }
+      ],
+      "gender": "die",
+      "plural": "Lebern",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-183",
+      "german": "die Niere",
+      "english": "the kidney",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "NEE-re",
+      "examples": [
+        {
+          "german": "Trinken Sie viel — das hilft den Nieren.",
+          "english": "Drink plenty — it helps the kidneys."
+        }
+      ],
+      "gender": "die",
+      "plural": "Nieren",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-184",
+      "german": "das Handgelenk",
+      "english": "the wrist",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "HANT-ge-lenk",
+      "examples": [
+        {
+          "german": "Ich habe mir das Handgelenk verstaucht.",
+          "english": "I sprained my wrist."
+        }
+      ],
+      "gender": "das",
+      "plural": "Handgelenke",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "koerper",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-185",
+      "german": "Mir ist schwindlig.",
+      "english": "I feel dizzy.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHVIN-dlikh",
+      "examples": [
+        {
+          "german": "Wenn ich aufstehe, ist mir schwindlig.",
+          "english": "When I stand up I feel dizzy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beschwerden",
+        "patient",
+        "dative",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch6-186",
+      "german": "die Übelkeit",
+      "english": "the nausea",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "UE-bel-kait",
+      "examples": [
+        {
+          "german": "Ich brauche ein Mittel gegen Übelkeit.",
+          "english": "I need something for nausea."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beschwerden",
+        "patient",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-187",
+      "german": "Kreislaufprobleme haben",
+      "english": "to have circulation problems",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "KRAIS-lauf-pro-blay-me",
+      "examples": [
+        {
+          "german": "Bei der Hitze habe ich oft Kreislaufprobleme.",
+          "english": "In the heat I often have circulation problems."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beschwerden",
+        "patient",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch6-188",
+      "german": "der Ausschlag",
+      "english": "the rash",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AUS-shlahk",
+      "examples": [
+        {
+          "german": "Ich habe einen komischen Ausschlag am Arm.",
+          "english": "I have a strange rash on my arm."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ausschläge",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beschwerden",
+        "patient",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-189",
+      "german": "heiser",
+      "english": "hoarse",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "HAI-zer",
+      "examples": [
+        {
+          "german": "Ich bin seit dem Konzert völlig heiser.",
+          "english": "I have been completely hoarse since the concert."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beschwerden",
+        "patient",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-190",
+      "german": "das Halsweh",
+      "english": "the sore throat",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "HALS-vay",
+      "examples": [
+        {
+          "german": "Gegen Halsweh hilft warmer Tee.",
+          "english": "Warm tea helps a sore throat."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beschwerden",
+        "patient",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-191",
+      "german": "die Rückenschmerzen",
+      "english": "back pain",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "RUE-ken-shmer-tsen",
+      "examples": [
+        {
+          "german": "Ich brauche etwas gegen Rückenschmerzen.",
+          "english": "I need something for back pain."
+        }
+      ],
+      "gender": "die",
+      "plural": "Rückenschmerzen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beschwerden",
+        "patient",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "ch6-192",
+      "german": "die Gliederschmerzen",
+      "english": "aching limbs",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "GLEE-der-shmer-tsen",
+      "examples": [
+        {
+          "german": "Bei einer Grippe hat man Gliederschmerzen.",
+          "english": "With flu you get aching limbs."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gliederschmerzen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beschwerden",
+        "patient",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "ch6-193",
+      "german": "jucken",
+      "english": "to itch",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "YOO-ken",
+      "examples": [
+        {
+          "german": "Die Stelle juckt schon seit Tagen.",
+          "english": "The spot has been itching for days."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beschwerden",
+        "patient",
+        "verb"
+      ],
+      "forms": {
+        "present": "juckt",
+        "preterite": "juckte",
+        "perfect": "hat gejuckt"
+      }
+    },
+    {
+      "id": "ch6-194",
+      "german": "erkältet sein",
+      "english": "to have a cold",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "er-KEL-tet",
+      "examples": [
+        {
+          "german": "Ich bin seit dem Wochenende erkältet.",
+          "english": "I have had a cold since the weekend."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beschwerden",
+        "patient",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch6-195",
+      "german": "der Schnupfen",
+      "english": "the runny nose",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHNOO-pfen",
+      "examples": [
+        {
+          "german": "Zum Husten kommt jetzt auch noch Schnupfen.",
+          "english": "On top of the cough I now have a runny nose too."
+        }
+      ],
+      "gender": "der",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beschwerden",
+        "patient",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-196",
+      "german": "sich den Magen verderben",
+      "english": "to upset your stomach",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-DER-ben",
+      "examples": [
+        {
+          "german": "Ich habe mir gestern den Magen verdorben.",
+          "english": "I upset my stomach yesterday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beschwerden",
+        "patient",
+        "idiom",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch6-197",
+      "german": "sich unwohl fühlen",
+      "english": "to feel unwell",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "OON-vohl",
+      "examples": [
+        {
+          "german": "Seit zwei Tagen fühle ich mich unwohl.",
+          "english": "I have been feeling unwell for two days."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beschwerden",
+        "patient",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch6-198",
+      "german": "die Bauchschmerzen",
+      "english": "stomach ache",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "BAUKH-shmer-tsen",
+      "examples": [
+        {
+          "german": "Ich habe manchmal Bauchschmerzen.",
+          "english": "I sometimes have stomach ache."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bauchschmerzen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beschwerden",
+        "patient",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "ch6-199",
+      "german": "Machen Sie den Oberkörper frei.",
+      "english": "Please undress to the waist.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "frai",
+      "examples": [
+        {
+          "german": "Machen Sie bitte den Oberkörper frei.",
+          "english": "Please undress to the waist."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beim-arzt",
+        "arzt",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch6-200",
+      "german": "Wo tut es Ihnen weh?",
+      "english": "Where does it hurt?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "vay",
+      "examples": [
+        {
+          "german": "Und wo tut es Ihnen noch weh?",
+          "english": "And where else does it hurt?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beim-arzt",
+        "arzt",
+        "dative",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch6-201",
+      "german": "Haben Sie auch Fieber?",
+      "english": "Do you have a fever too?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FEE-ber",
+      "examples": [
+        {
+          "german": "Haben Sie auch Fieber gemessen?",
+          "english": "Have you taken your temperature too?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beim-arzt",
+        "arzt",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch6-202",
+      "german": "krankschreiben",
+      "english": "to sign off sick",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "KRANK-shrai-ben",
+      "examples": [
+        {
+          "german": "Ich schreibe Sie diese Woche krank.",
+          "english": "I am signing you off sick this week."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beim-arzt",
+        "arzt",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "schreibt krank",
+        "preterite": "schrieb krank",
+        "perfect": "hat krankgeschrieben"
+      }
+    },
+    {
+      "id": "ch6-203",
+      "german": "ein Rezept ausstellen",
+      "english": "to write a prescription",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUS-shte-len",
+      "examples": [
+        {
+          "german": "Der Arzt muss Ihnen ein Rezept ausstellen.",
+          "english": "The doctor has to write you a prescription."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beim-arzt",
+        "arzt",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "ch6-204",
+      "german": "eine Untersuchung durchführen",
+      "english": "to carry out an examination",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "DOORKH-fue-ren",
+      "examples": [
+        {
+          "german": "Wir führen zuerst eine Untersuchung durch.",
+          "english": "We will carry out an examination first."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beim-arzt",
+        "arzt",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "ch6-205",
+      "german": "den Blutdruck messen",
+      "english": "to measure blood pressure",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ME-sen",
+      "examples": [
+        {
+          "german": "Ich messe jetzt Ihren Blutdruck.",
+          "english": "I will measure your blood pressure now."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beim-arzt",
+        "arzt",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "ch6-206",
+      "german": "eine Spritze geben",
+      "english": "to give an injection",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHPRIT-se",
+      "examples": [
+        {
+          "german": "Die Ärztin gibt mir eine Spritze.",
+          "english": "The doctor is giving me an injection."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beim-arzt",
+        "arzt",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "ch6-207",
+      "german": "einen Verband anlegen",
+      "english": "to put on a bandage",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-BANT",
+      "examples": [
+        {
+          "german": "Die Schwester legt einen Verband an.",
+          "english": "The nurse is putting on a bandage."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beim-arzt",
+        "arzt",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "ch6-208",
+      "german": "einen Zahn ziehen",
+      "english": "to pull a tooth",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSEE-en",
+      "examples": [
+        {
+          "german": "Der Zahn musste leider gezogen werden.",
+          "english": "The tooth unfortunately had to be pulled."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beim-arzt",
+        "arzt",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "ch6-209",
+      "german": "Ich brauche ein Rezept.",
+      "english": "I need a prescription.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "re-TSEPT",
+      "examples": [
+        {
+          "german": "Ich brauche bitte ein Rezept.",
+          "english": "I need a prescription, please."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beim-arzt",
+        "patient",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch6-210",
+      "german": "Ich kann nachts nicht schlafen.",
+      "english": "I can't sleep at night.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "NAKHTS",
+      "examples": [
+        {
+          "german": "Seit einer Woche kann ich nachts nicht schlafen.",
+          "english": "I have not been able to sleep at night for a week."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beim-arzt",
+        "patient",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch6-211",
+      "german": "ein Medikament einnehmen",
+      "english": "to take a medicine",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AIN-nay-men",
+      "examples": [
+        {
+          "german": "Nehmen Sie das Medikament vor dem Essen ein.",
+          "english": "Take the medicine before meals."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beim-arzt",
+        "patient",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "ch6-212",
+      "german": "an einer Allergie leiden",
+      "english": "to suffer from an allergy",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "LAI-den",
+      "examples": [
+        {
+          "german": "Ich leide an einer Allergie gegen Nüsse.",
+          "english": "I suffer from a nut allergy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "beim-arzt",
+        "patient",
+        "verb",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch6-213",
+      "german": "etwas gegen … brauchen",
+      "english": "to need something for …",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "GAY-gen",
+      "examples": [
+        {
+          "german": "Ich brauche etwas gegen Rückenschmerzen.",
+          "english": "I need something for back pain."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "apotheke",
+        "kunde",
+        "redemittel",
+        "accusative"
+      ]
+    },
+    {
+      "id": "ch6-214",
+      "german": "das Mittel",
+      "english": "the remedy",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "MI-tel",
+      "examples": [
+        {
+          "german": "Ich brauche ein Mittel gegen Übelkeit.",
+          "english": "I need a remedy for nausea."
+        }
+      ],
+      "gender": "das",
+      "plural": "Mittel",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "apotheke",
+        "kunde",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-215",
+      "german": "Wie nimmt man das ein?",
+      "english": "How do you take it?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AIN-nay-men",
+      "examples": [
+        {
+          "german": "Wie nimmt man die Tropfen ein?",
+          "english": "How do you take the drops?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "apotheke",
+        "kunde",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch6-216",
+      "german": "Was kostet das?",
+      "english": "How much is it?",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "KOS-tet",
+      "examples": [
+        {
+          "german": "Was kosten die Tropfen denn?",
+          "english": "How much are the drops?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "apotheke",
+        "kunde",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch6-217",
+      "german": "verschreibungspflichtig",
+      "english": "prescription-only",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-SHRAI-boongs-pflikh-tikh",
+      "examples": [
+        {
+          "german": "Diese Tabletten sind verschreibungspflichtig.",
+          "english": "These tablets are prescription-only."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "apotheke",
+        "apotheker",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-218",
+      "german": "rezeptfrei",
+      "english": "available without prescription",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "re-TSEPT-frai",
+      "examples": [
+        {
+          "german": "Das Mittel ist rezeptfrei.",
+          "english": "The remedy is available without prescription."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "apotheke",
+        "apotheker",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-219",
+      "german": "die Tropfen",
+      "english": "the drops",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TRO-pfen",
+      "examples": [
+        {
+          "german": "Nehmen Sie dreimal täglich 20 Tropfen.",
+          "english": "Take 20 drops three times a day."
+        }
+      ],
+      "gender": "die",
+      "plural": "Tropfen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "apotheke",
+        "apotheker",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "ch6-220",
+      "german": "pflanzlich",
+      "english": "herbal, plant-based",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "PFLANTS-likh",
+      "examples": [
+        {
+          "german": "Die Tropfen sind pflanzlich und gut verträglich.",
+          "english": "The drops are herbal and well tolerated."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "apotheke",
+        "apotheker",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-221",
+      "german": "die Schmerztablette",
+      "english": "the painkiller",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHMERTS-ta-ble-te",
+      "examples": [
+        {
+          "german": "Ich kann Ihnen normale Schmerztabletten geben.",
+          "english": "I can give you ordinary painkillers."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schmerztabletten",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "apotheke",
+        "apotheker",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-222",
+      "german": "dreimal täglich",
+      "english": "three times a day",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "TAYK-likh",
+      "examples": [
+        {
+          "german": "Nehmen Sie die Tabletten dreimal täglich.",
+          "english": "Take the tablets three times a day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "apotheke",
+        "apotheker",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch6-223",
+      "german": "vor dem Essen",
+      "english": "before meals",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "for daym E-sen",
+      "examples": [
+        {
+          "german": "Am besten vor dem Essen einnehmen.",
+          "english": "Best taken before meals."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "apotheke",
+        "apotheker",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch6-224",
+      "german": "einen Arzt aufsuchen",
+      "english": "to consult a doctor",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUF-zoo-khen",
+      "examples": [
+        {
+          "german": "Wenn es nicht besser wird, sollten Sie einen Arzt aufsuchen.",
+          "english": "If it does not improve you should consult a doctor."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "apotheke",
+        "apotheker",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "ch6-225",
+      "german": "die Besserung",
+      "english": "the improvement",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "BE-se-roong",
+      "examples": [
+        {
+          "german": "Wenn keine Besserung eintritt, kommen Sie wieder.",
+          "english": "If there is no improvement, come back."
+        }
+      ],
+      "gender": "die",
+      "plural": "Besserungen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "apotheke",
+        "apotheker",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-226",
+      "german": "Brauchen Sie sonst noch etwas?",
+      "english": "Anything else?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "zonst nokh",
+      "examples": [
+        {
+          "german": "Das macht 8 Euro 50. Brauchen Sie sonst noch etwas?",
+          "english": "That is 8.50. Anything else?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "apotheke",
+        "apotheker",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch6-227",
+      "german": "maximal",
+      "english": "at most",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "ma-xi-MAHL",
+      "examples": [
+        {
+          "german": "Nehmen Sie die Tabletten maximal dreimal täglich.",
+          "english": "Take the tablets at most three times a day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "apotheke",
+        "apotheker",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch6-228",
+      "german": "die Nahrung",
+      "english": "the food, nourishment",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAH-roong",
+      "examples": [
+        {
+          "german": "Der Körper braucht abwechslungsreiche Nahrung.",
+          "english": "The body needs varied nourishment."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "ernaehrung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-229",
+      "german": "die Nahrungsaufnahme",
+      "english": "food intake",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "NAH-roongs-auf-nah-me",
+      "examples": [
+        {
+          "german": "Die Nahrungsaufnahme soll bei ihm möglichst schnell gehen.",
+          "english": "He wants his food intake to be as quick as possible."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "ernaehrung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-230",
+      "german": "deftig",
+      "english": "hearty, substantial",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "DEF-tikh",
+      "examples": [
+        {
+          "german": "Am liebsten isst er deftige Gerichte.",
+          "english": "He likes hearty dishes best."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "ernaehrung",
+        "beide",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-231",
+      "german": "leichte Kost",
+      "english": "light food",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "LAIKH-te KOST",
+      "examples": [
+        {
+          "german": "Nach der Grippe ist leichte Kost besser.",
+          "english": "After flu, light food is better."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "ernaehrung",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch6-232",
+      "german": "das Fertiggericht",
+      "english": "the ready meal",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FER-tikh-ge-rikht",
+      "examples": [
+        {
+          "german": "Ich greife oft zu Fertiggerichten.",
+          "english": "I often reach for ready meals."
+        }
+      ],
+      "gender": "das",
+      "plural": "Fertiggerichte",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "ernaehrung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-233",
+      "german": "die Rohkost",
+      "english": "raw food",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ROH-kost",
+      "examples": [
+        {
+          "german": "Paleo, Superfood oder nur Rohkost — sie macht alles mit.",
+          "english": "Paleo, superfood or raw food only — she tries everything."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "ernaehrung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-234",
+      "german": "der Ernährungstrend",
+      "english": "the diet trend",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "er-NAY-roongs-trent",
+      "examples": [
+        {
+          "german": "Sie informiert sich über neue Ernährungstrends.",
+          "english": "She keeps up with new diet trends."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ernährungstrends",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "ernaehrung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-235",
+      "german": "die Ernährungsweise",
+      "english": "the way of eating",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "er-NAY-roongs-vai-ze",
+      "examples": [
+        {
+          "german": "Viele wechseln ihre Ernährungsweise recht häufig.",
+          "english": "Many change their way of eating quite often."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ernährungsweisen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "ernaehrung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-236",
+      "german": "die Zutat",
+      "english": "the ingredient",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-taht",
+      "examples": [
+        {
+          "german": "Er will alle Zutaten einer Mahlzeit genau wissen.",
+          "english": "He wants to know every ingredient in a meal."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zutaten",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "ernaehrung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-237",
+      "german": "aufwändig",
+      "english": "elaborate, time-consuming",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AUF-ven-dikh",
+      "examples": [
+        {
+          "german": "Abends ist er zu müde, um aufwändig zu kochen.",
+          "english": "In the evening he is too tired to cook elaborately."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "ernaehrung",
+        "beide",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-238",
+      "german": "der Snack",
+      "english": "the snack",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SNEK",
+      "examples": [
+        {
+          "german": "Bereiten Sie zu Hause einen gesunden Snack fürs Büro vor.",
+          "english": "Prepare a healthy snack at home for the office."
+        }
+      ],
+      "gender": "der",
+      "plural": "Snacks",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "ernaehrung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-239",
+      "german": "am Herd stehen",
+      "english": "to be at the stove",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "HAYRT",
+      "examples": [
+        {
+          "german": "Wenn die Töpfe auf dem Herd stehen, ist sie glücklich.",
+          "english": "When the pots are on the stove she is happy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "ernaehrung",
+        "beide",
+        "idiom"
+      ]
+    },
+    {
+      "id": "ch6-240",
+      "german": "sich gesund ernähren",
+      "english": "to eat healthily",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "er-NAY-ren",
+      "examples": [
+        {
+          "german": "In der Mittagspause kann man sich auch gesund ernähren.",
+          "english": "You can eat healthily in your lunch break too."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "ernaehrung",
+        "beide",
+        "verb",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch6-241",
+      "german": "um … zu + Infinitiv",
+      "english": "in order to …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "oom … tsoo",
+      "examples": [
+        {
+          "german": "Ich gehe auf den Markt, um Obst zu kaufen.",
+          "english": "I go to the market in order to buy fruit."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "finalsaetze",
+        "beide",
+        "grammatik",
+        "finalsatz"
+      ]
+    },
+    {
+      "id": "ch6-242",
+      "german": "damit",
+      "english": "so that",
+      "level": "B1",
+      "partOfSpeech": "conjunction",
+      "phonetics": "da-MIT",
+      "examples": [
+        {
+          "german": "Er fotografiert sein Essen, damit seine Freunde es sehen.",
+          "english": "He photographs his food so that his friends see it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "finalsaetze",
+        "beide",
+        "grammatik",
+        "finalsatz"
+      ]
+    },
+    {
+      "id": "ch6-243",
+      "german": "Wozu …?",
+      "english": "What for …?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vo-TSOO",
+      "examples": [
+        {
+          "german": "Wozu lernst du Deutsch? — Um hier zu arbeiten.",
+          "english": "What are you learning German for? — In order to work here."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "finalsaetze",
+        "beide",
+        "grammatik",
+        "finalsatz"
+      ]
+    },
+    {
+      "id": "ch6-244",
+      "german": "zum Abnehmen",
+      "english": "for losing weight",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AP-nay-men",
+      "examples": [
+        {
+          "german": "Zum Abnehmen solltest du lieber Sport machen.",
+          "english": "For losing weight you should do sport instead."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "finalsaetze",
+        "beide",
+        "grammatik",
+        "nominalisiert"
+      ]
+    },
+    {
+      "id": "ch6-245",
+      "german": "zum Einkaufen",
+      "english": "for shopping",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AIN-kau-fen",
+      "examples": [
+        {
+          "german": "Zum Einkaufen geht er gern in den Supermarkt.",
+          "english": "For shopping he likes going to the supermarket."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "finalsaetze",
+        "beide",
+        "grammatik",
+        "nominalisiert"
+      ]
+    },
+    {
+      "id": "ch6-246",
+      "german": "um fit zu bleiben",
+      "english": "to stay fit",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fit tsoo BLAI-ben",
+      "examples": [
+        {
+          "german": "Was machst du, um fit zu bleiben?",
+          "english": "What do you do to stay fit?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "finalsaetze",
+        "beide",
+        "finalsatz"
+      ]
+    },
+    {
+      "id": "ch6-247",
+      "german": "um mich zu entspannen",
+      "english": "to relax",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ent-SHPA-nen",
+      "examples": [
+        {
+          "german": "Abends gehe ich spazieren, um mich zu entspannen.",
+          "english": "In the evening I go for a walk to relax."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "finalsaetze",
+        "beide",
+        "finalsatz",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch6-248",
+      "german": "um keine Erkältung zu bekommen",
+      "english": "to avoid catching a cold",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "er-KEL-toong",
+      "examples": [
+        {
+          "german": "Zieh dich warm an, um keine Erkältung zu bekommen.",
+          "english": "Dress warmly to avoid catching a cold."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "finalsaetze",
+        "beide",
+        "finalsatz"
+      ]
+    },
+    {
+      "id": "ch6-249",
+      "german": "damit … kann",
+      "english": "so that … can",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "da-MIT",
+      "examples": [
+        {
+          "german": "Er hat eingekauft, damit er heute Abend kochen kann.",
+          "english": "He has done the shopping so that he can cook tonight."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "finalsaetze",
+        "beide",
+        "finalsatz"
+      ]
+    },
+    {
+      "id": "ch6-250",
+      "german": "teilnehmen an (+ Dat.)",
+      "english": "to take part in",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "TAIL-nay-men",
+      "examples": [
+        {
+          "german": "Siebzehn Frauen nehmen regelmäßig am Training teil.",
+          "english": "Seventeen women take part in training regularly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "separable",
+        "dative"
+      ],
+      "forms": {
+        "present": "nimmt teil",
+        "preterite": "nahm teil",
+        "perfect": "hat teilgenommen"
+      }
+    },
+    {
+      "id": "ch6-251",
+      "german": "sich bedanken bei … für",
+      "english": "to thank somebody for",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-DAN-ken",
+      "examples": [
+        {
+          "german": "Die Siegerin bedankt sich bei ihrem Trainer für die Unterstützung.",
+          "english": "The winner thanks her coach for the support."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "reflexive",
+        "dativ-akkusativ"
+      ]
+    },
+    {
+      "id": "ch6-252",
+      "german": "sich entscheiden für (+ Akk.)",
+      "english": "to decide on",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ent-SHAI-den",
+      "examples": [
+        {
+          "german": "Wofür hast du dich entschieden? — Für den Zumba-Kurs.",
+          "english": "What did you decide on? — The Zumba course."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "reflexive",
+        "accusative"
+      ],
+      "forms": {
+        "present": "entscheidet sich",
+        "preterite": "entschied sich",
+        "perfect": "hat sich entschieden"
+      }
+    },
+    {
+      "id": "ch6-253",
+      "german": "sich ärgern über (+ Akk.)",
+      "english": "to be annoyed about",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "ER-gern",
+      "examples": [
+        {
+          "german": "Manche Menschen ärgern sich über laute Musik.",
+          "english": "Some people are annoyed by loud music."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "reflexive",
+        "accusative"
+      ],
+      "forms": {
+        "present": "ärgert sich",
+        "preterite": "ärgerte sich",
+        "perfect": "hat sich geärgert"
+      }
+    },
+    {
+      "id": "ch6-254",
+      "german": "sich bemühen um (+ Akk.)",
+      "english": "to strive for",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-MUE-en",
+      "examples": [
+        {
+          "german": "Sie bemüht sich um mehr Ausdauer.",
+          "english": "She is working towards more stamina."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "reflexive",
+        "accusative"
+      ],
+      "forms": {
+        "present": "bemüht sich",
+        "preterite": "bemühte sich",
+        "perfect": "hat sich bemüht"
+      }
+    },
+    {
+      "id": "ch6-255",
+      "german": "sich freuen auf (+ Akk.)",
+      "english": "to look forward to",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FROY-en",
+      "examples": [
+        {
+          "german": "Wir können uns schon auf sechs Pokale freuen.",
+          "english": "We can already look forward to six trophies."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "reflexive",
+        "accusative"
+      ]
+    },
+    {
+      "id": "ch6-256",
+      "german": "sich kümmern um (+ Akk.)",
+      "english": "to take care of",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "KUEM-mern",
+      "examples": [
+        {
+          "german": "Kannst du dich bitte um die Ausrüstung kümmern?",
+          "english": "Can you take care of the equipment?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "reflexive",
+        "accusative"
+      ],
+      "forms": {
+        "present": "kümmert sich",
+        "preterite": "kümmerte sich",
+        "perfect": "hat sich gekümmert"
+      }
+    },
+    {
+      "id": "ch6-257",
+      "german": "sich vorbereiten auf (+ Akk.)",
+      "english": "to prepare for",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "FOR-be-rai-ten",
+      "examples": [
+        {
+          "german": "Auf dem Sportplatz bereiten wir uns auf wichtige Spiele vor.",
+          "english": "On the pitch we prepare for important matches."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "separable",
+        "reflexive",
+        "accusative"
+      ]
+    },
+    {
+      "id": "ch6-258",
+      "german": "achten auf (+ Akk.)",
+      "english": "to pay attention to",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AKH-ten",
+      "examples": [
+        {
+          "german": "Sie achtet auf eine gesunde Ernährung.",
+          "english": "She pays attention to a healthy diet."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "accusative"
+      ],
+      "forms": {
+        "present": "achtet",
+        "preterite": "achtete",
+        "perfect": "hat geachtet"
+      }
+    },
+    {
+      "id": "ch6-259",
+      "german": "denken an (+ Akk.)",
+      "english": "to think of",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "DENG-ken",
+      "examples": [
+        {
+          "german": "Woran denkst du? — An meine Sicherheit.",
+          "english": "What are you thinking of? — My safety."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "accusative"
+      ],
+      "forms": {
+        "present": "denkt",
+        "preterite": "dachte",
+        "perfect": "hat gedacht"
+      }
+    },
+    {
+      "id": "ch6-260",
+      "german": "sich erinnern an (+ Akk.)",
+      "english": "to remember",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "er-IN-nern",
+      "examples": [
+        {
+          "german": "Kannst du dich noch an das letzte Spiel erinnern?",
+          "english": "Do you still remember the last match?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "reflexive",
+        "accusative"
+      ]
+    },
+    {
+      "id": "ch6-261",
+      "german": "sich verlassen auf (+ Akk.)",
+      "english": "to rely on",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-LA-sen",
+      "examples": [
+        {
+          "german": "Jede kann sich auf jede verlassen.",
+          "english": "Everyone can rely on everyone else."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "reflexive",
+        "accusative"
+      ]
+    },
+    {
+      "id": "ch6-262",
+      "german": "sich engagieren für (+ Akk.)",
+      "english": "to be committed to",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "ang-ga-SHEE-ren",
+      "examples": [
+        {
+          "german": "Unsere Trainerin engagiert sich sehr für Frauenfußball.",
+          "english": "Our coach is very committed to women’s football."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "reflexive",
+        "accusative"
+      ]
+    },
+    {
+      "id": "ch6-263",
+      "german": "sich einsetzen für (+ Akk.)",
+      "english": "to campaign for",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-zet-sen",
+      "examples": [
+        {
+          "german": "Sie setzt sich für den Verein ein.",
+          "english": "She campaigns for the club."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "separable",
+        "reflexive",
+        "accusative"
+      ]
+    },
+    {
+      "id": "ch6-264",
+      "german": "verfügen über (+ Akk.)",
+      "english": "to have at one’s disposal",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-FUE-gen",
+      "examples": [
+        {
+          "german": "Die Mannschaft verfügt über viele Sponsoren.",
+          "english": "The team has many sponsors."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "accusative"
+      ],
+      "forms": {
+        "present": "verfügt",
+        "preterite": "verfügte",
+        "perfect": "hat verfügt"
+      }
+    },
+    {
+      "id": "ch6-265",
+      "german": "investieren in (+ Akk.)",
+      "english": "to invest in",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "in-ves-TEE-ren",
+      "examples": [
+        {
+          "german": "Das Geld investieren wir in unsere Ausrüstung.",
+          "english": "We invest the money in our equipment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "accusative"
+      ],
+      "forms": {
+        "present": "investiert",
+        "preterite": "investierte",
+        "perfect": "hat investiert"
+      }
+    },
+    {
+      "id": "ch6-266",
+      "german": "rechnen mit (+ Dat.)",
+      "english": "to reckon with",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "REKH-nen",
+      "examples": [
+        {
+          "german": "Kann die Mannschaft mit einem Sieg rechnen?",
+          "english": "Can the team reckon with a win?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "dative"
+      ],
+      "forms": {
+        "present": "rechnet",
+        "preterite": "rechnete",
+        "perfect": "hat gerechnet"
+      }
+    },
+    {
+      "id": "ch6-267",
+      "german": "fragen nach (+ Dat.)",
+      "english": "to ask about",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "FRAH-gen",
+      "examples": [
+        {
+          "german": "Er fragt nach der Trainerin.",
+          "english": "He is asking about the coach."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch6-268",
+      "german": "warnen vor (+ Dat.)",
+      "english": "to warn about",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "VAR-nen",
+      "examples": [
+        {
+          "german": "Der Arzt warnt vor zu viel Belastung.",
+          "english": "The doctor warns about too much strain."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "dative"
+      ],
+      "forms": {
+        "present": "warnt",
+        "preterite": "warnte",
+        "perfect": "hat gewarnt"
+      }
+    },
+    {
+      "id": "ch6-269",
+      "german": "unterscheiden zwischen (+ Dat.)",
+      "english": "to distinguish between",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "oon-ter-SHAI-den",
+      "examples": [
+        {
+          "german": "Man muss zwischen Lärm und Geräusch unterscheiden.",
+          "english": "One has to distinguish between noise and sound."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch6-270",
+      "german": "berichten von (+ Dat.)",
+      "english": "to report on",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-RIKH-ten",
+      "examples": [
+        {
+          "german": "Die Sendung berichtet von besonderen Leistungen.",
+          "english": "The programme reports on remarkable achievements."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "dative"
+      ],
+      "forms": {
+        "present": "berichtet",
+        "preterite": "berichtete",
+        "perfect": "hat berichtet"
+      }
+    },
+    {
+      "id": "ch6-271",
+      "german": "anfangen mit (+ Dat.)",
+      "english": "to start with",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-fang-en",
+      "examples": [
+        {
+          "german": "Sie hat mit 70 mit dem Wettkampfschwimmen angefangen.",
+          "english": "She started competitive swimming at 70."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "separable",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch6-272",
+      "german": "sich beschäftigen mit (+ Dat.)",
+      "english": "to occupy oneself with",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-SHEF-ti-gen",
+      "examples": [
+        {
+          "german": "Die Schülerinnen beschäftigen sich intensiv mit den Regeln.",
+          "english": "The pupils engage intensively with the rules."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "reflexive",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch6-273",
+      "german": "hinweisen auf (+ Akk.)",
+      "english": "to point out",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "HIN-vai-zen",
+      "examples": [
+        {
+          "german": "Ich muss alle Teilnehmenden darauf hinweisen.",
+          "english": "I have to point that out to all participants."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "separable",
+        "accusative"
+      ]
+    },
+    {
+      "id": "ch6-274",
+      "german": "sich anmelden für (+ Akk.)",
+      "english": "to sign up for",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-mel-den",
+      "examples": [
+        {
+          "german": "Wo kann ich mich für den Kurs anmelden?",
+          "english": "Where can I sign up for the course?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "separable",
+        "reflexive",
+        "accusative"
+      ]
+    },
+    {
+      "id": "ch6-275",
+      "german": "sprechen mit … über",
+      "english": "to speak to somebody about",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHPRE-khen",
+      "examples": [
+        {
+          "german": "Der Sportreporter spricht mit der Teilnehmerin über ihre Vorbereitung.",
+          "english": "The reporter speaks to the participant about her preparation."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "verben-praeposition",
+        "beide",
+        "verb",
+        "dativ-akkusativ"
+      ]
+    },
+    {
+      "id": "ch6-276",
+      "german": "woran?",
+      "english": "of what?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vo-RAN",
+      "examples": [
+        {
+          "german": "Woran denkst du? — An meine Sicherheit.",
+          "english": "What are you thinking of? — My safety."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "da-wo",
+        "beide",
+        "grammatik",
+        "praepositionaladverb"
+      ]
+    },
+    {
+      "id": "ch6-277",
+      "german": "worauf?",
+      "english": "for what? on what?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vo-RAUF",
+      "examples": [
+        {
+          "german": "Worauf freust du dich am meisten?",
+          "english": "What are you looking forward to most?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "da-wo",
+        "beide",
+        "grammatik",
+        "praepositionaladverb"
+      ]
+    },
+    {
+      "id": "ch6-278",
+      "german": "worüber?",
+      "english": "about what?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vo-RUE-ber",
+      "examples": [
+        {
+          "german": "Worüber habt ihr gesprochen?",
+          "english": "What did you talk about?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "da-wo",
+        "beide",
+        "grammatik",
+        "praepositionaladverb"
+      ]
+    },
+    {
+      "id": "ch6-279",
+      "german": "wofür?",
+      "english": "what for?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vo-FUER",
+      "examples": [
+        {
+          "german": "Wofür hast du dich entschieden?",
+          "english": "What did you decide on?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "da-wo",
+        "beide",
+        "grammatik",
+        "praepositionaladverb"
+      ]
+    },
+    {
+      "id": "ch6-280",
+      "german": "womit?",
+      "english": "with what?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "vo-MIT",
+      "examples": [
+        {
+          "german": "Womit fängst du beim Training an?",
+          "english": "What do you start training with?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "da-wo",
+        "beide",
+        "grammatik",
+        "praepositionaladverb"
+      ]
+    },
+    {
+      "id": "ch6-281",
+      "german": "daran",
+      "english": "of it, on it",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "da-RAN",
+      "examples": [
+        {
+          "german": "Ja, daran kann ich mich noch gut erinnern.",
+          "english": "Yes, I remember it well."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "da-wo",
+        "beide",
+        "grammatik",
+        "praepositionaladverb"
+      ]
+    },
+    {
+      "id": "ch6-282",
+      "german": "darauf",
+      "english": "on it, for it",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "da-RAUF",
+      "examples": [
+        {
+          "german": "Darauf freue ich mich schon lange.",
+          "english": "I have been looking forward to it for a long time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "da-wo",
+        "beide",
+        "grammatik",
+        "praepositionaladverb"
+      ]
+    },
+    {
+      "id": "ch6-283",
+      "german": "darüber",
+      "english": "about it",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "da-RUE-ber",
+      "examples": [
+        {
+          "german": "Über den Erfolg? Ja, darüber freue ich mich sehr.",
+          "english": "About the success? Yes, I am very pleased about it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "da-wo",
+        "beide",
+        "grammatik",
+        "praepositionaladverb"
+      ]
+    },
+    {
+      "id": "ch6-284",
+      "german": "dafür",
+      "english": "for it",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "da-FUER",
+      "examples": [
+        {
+          "german": "Ich habe mich dafür entschieden.",
+          "english": "I decided on it."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "da-wo",
+        "beide",
+        "grammatik",
+        "praepositionaladverb"
+      ]
+    },
+    {
+      "id": "ch6-285",
+      "german": "darum",
+      "english": "about it",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "da-ROOM",
+      "examples": [
+        {
+          "german": "Beim Sport geht es nicht nur darum, dass man gewinnt.",
+          "english": "In sport it is not only about winning."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "da-wo",
+        "beide",
+        "grammatik",
+        "praepositionaladverb"
+      ]
+    },
+    {
+      "id": "ch6-286",
+      "german": "davon",
+      "english": "on it, of it",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "da-FON",
+      "examples": [
+        {
+          "german": "Alles hängt davon ab, ob man diesen Sport mag.",
+          "english": "It all depends on whether you like this sport."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "da-wo",
+        "beide",
+        "grammatik",
+        "praepositionaladverb"
+      ]
+    },
+    {
+      "id": "ch6-287",
+      "german": "an wen?",
+      "english": "of whom?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "an VAYN",
+      "examples": [
+        {
+          "german": "An wen denkst du da oben? — An meine Familie.",
+          "english": "Who are you thinking of up there? — My family."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "da-wo",
+        "beide",
+        "grammatik",
+        "personen"
+      ]
+    },
+    {
+      "id": "ch6-288",
+      "german": "an ihn / an sie",
+      "english": "of him / of her",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "an EEN",
+      "examples": [
+        {
+          "german": "Das verstehe ich, dass du an ihn denkst.",
+          "english": "I understand that you think of him."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "da-wo",
+        "beide",
+        "grammatik",
+        "personen"
+      ]
+    },
+    {
+      "id": "ch6-289",
+      "german": "der Kampfsport",
+      "english": "the martial art",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KAMPF-shport",
+      "examples": [
+        {
+          "german": "Karate zählt zu den bekanntesten Kampfsportarten.",
+          "english": "Karate is one of the best-known martial arts."
+        }
+      ],
+      "gender": "der",
+      "plural": "Kampfsportarten",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-290",
+      "german": "der Gürtel",
+      "english": "the belt",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "GUER-tel",
+      "examples": [
+        {
+          "german": "Die Farbe des Gürtels steht für die erreichte Stufe.",
+          "english": "The colour of the belt stands for the level reached."
+        }
+      ],
+      "gender": "der",
+      "plural": "Gürtel",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-291",
+      "german": "der Schiedsrichter",
+      "english": "the referee",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHEETS-rikh-ter",
+      "examples": [
+        {
+          "german": "Die Schiedsrichter achten auf die Einhaltung der Regeln.",
+          "english": "The referees make sure the rules are observed."
+        }
+      ],
+      "gender": "der",
+      "plural": "Schiedsrichter",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-292",
+      "german": "die Fairness",
+      "english": "fairness",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FAYR-nes",
+      "examples": [
+        {
+          "german": "Im Kampf erwartet man Fairness.",
+          "english": "Fairness is expected in a fight."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-293",
+      "german": "die Stufe",
+      "english": "the level, the grade",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTOO-fe",
+      "examples": [
+        {
+          "german": "Der Gürtel zeigt, welche Stufe man erreicht hat.",
+          "english": "The belt shows which level you have reached."
+        }
+      ],
+      "gender": "die",
+      "plural": "Stufen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-294",
+      "german": "der Rollstuhl",
+      "english": "the wheelchair",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ROL-shtool",
+      "examples": [
+        {
+          "german": "Seit dem Unfall sitzt er im Rollstuhl.",
+          "english": "Since the accident he has used a wheelchair."
+        }
+      ],
+      "gender": "der",
+      "plural": "Rollstühle",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-295",
+      "german": "Höhenmeter überwinden",
+      "english": "to climb metres of altitude",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "HER-en-may-ter",
+      "examples": [
+        {
+          "german": "Er musste 12.000 Höhenmeter überwinden.",
+          "english": "He had to climb 12,000 metres of altitude."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "ch6-296",
+      "german": "die Strecke",
+      "english": "the distance, the route",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTRE-ke",
+      "examples": [
+        {
+          "german": "Eine Strecke von 480 Kilometern liegt vor ihm.",
+          "english": "A route of 480 kilometres lies ahead of him."
+        }
+      ],
+      "gender": "die",
+      "plural": "Strecken",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-297",
+      "german": "zurücklegen",
+      "english": "to cover (a distance)",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "tsoo-RUEK-lay-gen",
+      "examples": [
+        {
+          "german": "Er hat die Strecke in zehn Tagen zurückgelegt.",
+          "english": "He covered the distance in ten days."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "legt zurück",
+        "preterite": "legte zurück",
+        "perfect": "hat zurückgelegt"
+      }
+    },
+    {
+      "id": "ch6-298",
+      "german": "vollbringen",
+      "english": "to accomplish",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "fol-BRING-en",
+      "examples": [
+        {
+          "german": "Er hat eine großartige sportliche Leistung vollbracht.",
+          "english": "He accomplished a magnificent sporting feat."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "vollbringt",
+        "preterite": "vollbrachte",
+        "perfect": "hat vollbracht"
+      }
+    },
+    {
+      "id": "ch6-299",
+      "german": "der Pokal",
+      "english": "the trophy",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "po-KAHL",
+      "examples": [
+        {
+          "german": "Über 60 Medaillen und Pokale stehen im Regal.",
+          "english": "Over 60 medals and trophies are on the shelf."
+        }
+      ],
+      "gender": "der",
+      "plural": "Pokale",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-300",
+      "german": "die Urkunde",
+      "english": "the certificate",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "OOR-koon-de",
+      "examples": [
+        {
+          "german": "Neben den Pokalen hängen viele Urkunden.",
+          "english": "Many certificates hang beside the trophies."
+        }
+      ],
+      "gender": "die",
+      "plural": "Urkunden",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-301",
+      "german": "die Medaille",
+      "english": "the medal",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "me-DA-lye",
+      "examples": [
+        {
+          "german": "Sie hat bei dem Turnier eine Medaille gewonnen.",
+          "english": "She won a medal at the tournament."
+        }
+      ],
+      "gender": "die",
+      "plural": "Medaillen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-302",
+      "german": "der Verein",
+      "english": "the club",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-AIN",
+      "examples": [
+        {
+          "german": "In unserem Verein trainieren 17 Frauen.",
+          "english": "Seventeen women train at our club."
+        }
+      ],
+      "gender": "der",
+      "plural": "Vereine",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-303",
+      "german": "die Kondition",
+      "english": "the fitness, the stamina",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-di-TSYOHN",
+      "examples": [
+        {
+          "german": "Die ersten Wochen baut man die Kondition auf.",
+          "english": "In the first weeks you build up stamina."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-304",
+      "german": "der Sponsor",
+      "english": "the sponsor",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHPON-zor",
+      "examples": [
+        {
+          "german": "Die Mannschaft verfügt über viele Sponsoren.",
+          "english": "The team has many sponsors."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sponsoren",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-305",
+      "german": "das Etappenziel",
+      "english": "the stage destination",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "e-TA-pen-tseel",
+      "examples": [
+        {
+          "german": "Das Begleitfahrzeug brachte die Ausrüstung zu den Etappenzielen.",
+          "english": "The support vehicle brought the equipment to the stage destinations."
+        }
+      ],
+      "gender": "das",
+      "plural": "Etappenziele",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-306",
+      "german": "das Begleitfahrzeug",
+      "english": "the support vehicle",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-GLAIT-fahr-tsoyk",
+      "examples": [
+        {
+          "german": "Ein Begleitfahrzeug fuhr die ganze Strecke mit.",
+          "english": "A support vehicle drove the whole route alongside."
+        }
+      ],
+      "gender": "das",
+      "plural": "Begleitfahrzeuge",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-307",
+      "german": "sich ein Ziel stecken",
+      "english": "to set yourself a goal",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSEEL SHTE-ken",
+      "examples": [
+        {
+          "german": "Am Anfang sollte man sich realistische Ziele stecken.",
+          "english": "At the start you should set yourself realistic goals."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "idiom",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "ch6-308",
+      "german": "die Laufschuhe zulegen",
+      "english": "to get running shoes",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSOO-lay-gen",
+      "examples": [
+        {
+          "german": "Man sollte sich ein gutes Paar Laufschuhe zulegen.",
+          "english": "You should get yourself a good pair of running shoes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sport",
+        "beide",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "ch6-309",
+      "german": "Das Thema meiner Präsentation ist …",
+      "english": "The topic of my presentation is …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "TAY-ma",
+      "examples": [
+        {
+          "german": "Das Thema meiner Präsentation ist gesunder Schlaf.",
+          "english": "The topic of my presentation is healthy sleep."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "praesentation",
+        "beide",
+        "redemittel",
+        "einleitung"
+      ]
+    },
+    {
+      "id": "ch6-310",
+      "german": "Zuerst möchte ich über … sprechen.",
+      "english": "First I would like to talk about …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoo-AYRST",
+      "examples": [
+        {
+          "german": "Zuerst möchte ich über die Ursachen sprechen.",
+          "english": "First I would like to talk about the causes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "praesentation",
+        "beide",
+        "redemittel",
+        "einleitung"
+      ]
+    },
+    {
+      "id": "ch6-311",
+      "german": "Ich komme jetzt zum ersten Punkt.",
+      "english": "I now come to the first point.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "POONKT",
+      "examples": [
+        {
+          "german": "Ich komme jetzt zum nächsten Punkt.",
+          "english": "I now come to the next point."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "praesentation",
+        "beide",
+        "redemittel",
+        "hauptteil"
+      ]
+    },
+    {
+      "id": "ch6-312",
+      "german": "Dabei ist auch wichtig, dass …",
+      "english": "It is also important that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "da-BAI",
+      "examples": [
+        {
+          "german": "Dabei ist auch wichtig, dass man genug trinkt.",
+          "english": "It is also important that you drink enough."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "praesentation",
+        "beide",
+        "redemittel",
+        "hauptteil"
+      ]
+    },
+    {
+      "id": "ch6-313",
+      "german": "Ich möchte dazu ein Beispiel nennen.",
+      "english": "Let me give an example.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "BAI-shpeel",
+      "examples": [
+        {
+          "german": "Ich möchte dazu ein Beispiel nennen: …",
+          "english": "Let me give an example of that: …"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "praesentation",
+        "beide",
+        "redemittel",
+        "hauptteil"
+      ]
+    },
+    {
+      "id": "ch6-314",
+      "german": "Ich bin der Meinung, dass …",
+      "english": "I am of the opinion that …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "MAI-noong",
+      "examples": [
+        {
+          "german": "Ich bin der Meinung, dass Bewegung wichtiger ist als Diät.",
+          "english": "I think exercise matters more than dieting."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "praesentation",
+        "beide",
+        "redemittel",
+        "meinung"
+      ]
+    },
+    {
+      "id": "ch6-315",
+      "german": "Abschließend möchte ich sagen, dass …",
+      "english": "In closing I would like to say that …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AP-shlee-sent",
+      "examples": [
+        {
+          "german": "Abschließend möchte ich noch sagen, dass jeder anfangen kann.",
+          "english": "In closing I would like to say that anyone can start."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "praesentation",
+        "beide",
+        "redemittel",
+        "schluss"
+      ]
+    },
+    {
+      "id": "ch6-316",
+      "german": "Vielen Dank für Ihre Aufmerksamkeit.",
+      "english": "Thank you for your attention.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUF-merk-zahm-kait",
+      "examples": [
+        {
+          "german": "Vielen Dank für Ihre Aufmerksamkeit. Gibt es Fragen?",
+          "english": "Thank you for your attention. Any questions?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "praesentation",
+        "beide",
+        "redemittel",
+        "schluss"
+      ]
+    },
+    {
+      "id": "ch6-317",
+      "german": "Gibt es Fragen?",
+      "english": "Any questions?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "FRAH-gen",
+      "examples": [
+        {
+          "german": "Gibt es Fragen zu meinem Vortrag?",
+          "english": "Any questions about my talk?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "praesentation",
+        "beide",
+        "redemittel",
+        "schluss"
+      ]
+    },
+    {
+      "id": "ch6-318",
+      "german": "der Blickkontakt",
+      "english": "eye contact",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "BLIK-kon-takt",
+      "examples": [
+        {
+          "german": "Suchen Sie den Blickkontakt zum Publikum.",
+          "english": "Seek eye contact with the audience."
+        }
+      ],
+      "gender": "der",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "praesentation",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-319",
+      "german": "die Körpersprache",
+      "english": "body language",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "KER-per-shprah-khe",
+      "examples": [
+        {
+          "german": "Achten Sie auch auf Ihre Körpersprache.",
+          "english": "Pay attention to your body language too."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "praesentation",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-320",
+      "german": "Mimik und Gestik",
+      "english": "facial expression and gesture",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "MEE-mik",
+      "examples": [
+        {
+          "german": "Setzen Sie Mimik und Gestik bewusst ein.",
+          "english": "Use facial expression and gesture deliberately."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "praesentation",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch6-321",
+      "german": "tief durchatmen",
+      "english": "to take a deep breath",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "DOORKH-aht-men",
+      "examples": [
+        {
+          "german": "Atmen Sie vor der Präsentation einige Male tief durch.",
+          "english": "Take a few deep breaths before the presentation."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "praesentation",
+        "beide",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "ch6-322",
+      "german": "das Publikum",
+      "english": "the audience",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "POO-bli-koom",
+      "examples": [
+        {
+          "german": "Sprechen Sie das Publikum direkt an.",
+          "english": "Address the audience directly."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "praesentation",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-323",
+      "german": "die Suchmaschine",
+      "english": "the search engine",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZOOKH-ma-shee-ne",
+      "examples": [
+        {
+          "german": "Die Symptome sind schnell in die Suchmaschine getippt.",
+          "english": "The symptoms are quickly typed into the search engine."
+        }
+      ],
+      "gender": "die",
+      "plural": "Suchmaschinen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "gesundheitstexte",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-324",
+      "german": "die Recherche",
+      "english": "the research",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-SHER-she",
+      "examples": [
+        {
+          "german": "Die Recherche im Internet hat durchaus Vorteile.",
+          "english": "Researching online does have advantages."
+        }
+      ],
+      "gender": "die",
+      "plural": "Recherchen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "gesundheitstexte",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-325",
+      "german": "fälschlicherweise",
+      "english": "mistakenly",
+      "level": "C1",
+      "partOfSpeech": "adverb",
+      "phonetics": "FELSH-likh-er-vai-ze",
+      "examples": [
+        {
+          "german": "Leichte Symptome werden fälschlicherweise einer schweren Krankheit zugeordnet.",
+          "english": "Mild symptoms are mistakenly attributed to a serious illness."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "gesundheitstexte",
+        "beide",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch6-326",
+      "german": "zuordnen",
+      "english": "to assign, to attribute",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "TSOO-ord-nen",
+      "examples": [
+        {
+          "german": "Man kann die Symptome nicht immer richtig zuordnen.",
+          "english": "You cannot always attribute the symptoms correctly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "gesundheitstexte",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "ordnet zu",
+        "preterite": "ordnete zu",
+        "perfect": "hat zugeordnet"
+      }
+    },
+    {
+      "id": "ch6-327",
+      "german": "vertrauenswürdig",
+      "english": "trustworthy",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-TRAU-ens-vuer-dikh",
+      "examples": [
+        {
+          "german": "Für Laien ist schwer zu erkennen, welche Seiten vertrauenswürdig sind.",
+          "english": "For lay people it is hard to tell which sites are trustworthy."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "gesundheitstexte",
+        "beide",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-328",
+      "german": "seriös",
+      "english": "reputable",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "ze-ri-ERS",
+      "examples": [
+        {
+          "german": "Suchen Sie Webseiten mit seriösen Informationen.",
+          "english": "Look for websites with reputable information."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "gesundheitstexte",
+        "beide",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-329",
+      "german": "die Wirkung",
+      "english": "the effect",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VEER-koong",
+      "examples": [
+        {
+          "german": "Wandern hat eine positive Wirkung auf das Wohlbefinden.",
+          "english": "Hiking has a positive effect on wellbeing."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wirkungen",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "gesundheitstexte",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-330",
+      "german": "nachweisen",
+      "english": "to prove, to demonstrate",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "NAHKH-vai-zen",
+      "examples": [
+        {
+          "german": "Forscher haben das in einer Studie nachgewiesen.",
+          "english": "Researchers demonstrated this in a study."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "gesundheitstexte",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "weist nach",
+        "preterite": "wies nach",
+        "perfect": "hat nachgewiesen"
+      }
+    },
+    {
+      "id": "ch6-331",
+      "german": "die Durchblutung",
+      "english": "the blood circulation",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "DOORKH-bloo-toong",
+      "examples": [
+        {
+          "german": "Durch die Bewegung wird die Durchblutung angeregt.",
+          "english": "Movement stimulates blood circulation."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "gesundheitstexte",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-332",
+      "german": "anregen",
+      "english": "to stimulate",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-ray-gen",
+      "examples": [
+        {
+          "german": "Sport regt den Stoffwechsel an.",
+          "english": "Exercise stimulates the metabolism."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "gesundheitstexte",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "regt an",
+        "preterite": "regte an",
+        "perfect": "hat angeregt"
+      }
+    },
+    {
+      "id": "ch6-333",
+      "german": "zügiges Gehen",
+      "english": "brisk walking",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSUE-gi-ges",
+      "examples": [
+        {
+          "german": "Schon eine halbe Stunde zügiges Gehen pro Tag hilft.",
+          "english": "Even half an hour of brisk walking a day helps."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "gesundheitstexte",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch6-334",
+      "german": "der Lärm",
+      "english": "the noise",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LERM",
+      "examples": [
+        {
+          "german": "Klar ist, dass Lärm krank macht.",
+          "english": "It is clear that noise makes you ill."
+        }
+      ],
+      "gender": "der",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "gesundheitstexte",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-335",
+      "german": "empfinden",
+      "english": "to perceive, to feel",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "emp-FIN-den",
+      "examples": [
+        {
+          "german": "Ein rauschender Bach wird als angenehm empfunden.",
+          "english": "A babbling brook is perceived as pleasant."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "gesundheitstexte",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "empfindet",
+        "preterite": "empfand",
+        "perfect": "hat empfunden"
+      }
+    },
+    {
+      "id": "ch6-336",
+      "german": "ausgesetzt sein (+ Dat.)",
+      "english": "to be exposed to",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUS-ge-zetst",
+      "examples": [
+        {
+          "german": "Millionen Menschen sind dauerhaft dem Verkehrslärm ausgesetzt.",
+          "english": "Millions are permanently exposed to traffic noise."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "gesundheitstexte",
+        "beide",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch6-337",
+      "german": "ausschütten",
+      "english": "to release (hormones)",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "AUS-shue-ten",
+      "examples": [
+        {
+          "german": "Bei Lärm werden Stresshormone ausgeschüttet.",
+          "english": "Noise causes stress hormones to be released."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "gesundheitstexte",
+        "beide",
+        "verb",
+        "separable",
+        "passiv"
+      ],
+      "forms": {
+        "present": "schüttet aus",
+        "preterite": "schüttete aus",
+        "perfect": "hat ausgeschüttet"
+      }
+    },
+    {
+      "id": "ch6-338",
+      "german": "der Herzinfarkt",
+      "english": "the heart attack",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "HERTS-in-farkt",
+      "examples": [
+        {
+          "german": "Langfristig können hoher Blutdruck und Herzinfarkt die Folge sein.",
+          "english": "In the long run high blood pressure and heart attack can result."
+        }
+      ],
+      "gender": "der",
+      "plural": "Herzinfarkte",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "gesundheitstexte",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-339",
+      "german": "Tomaten auf den Augen haben",
+      "english": "to be blind to the obvious",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "to-MAH-ten",
+      "examples": [
+        {
+          "german": "Ich habe echt Tomaten auf den Augen — ich habe sie nicht gesehen.",
+          "english": "I am really blind — I did not see her."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "redewendungen",
+        "beide",
+        "idiom",
+        "koerper"
+      ]
+    },
+    {
+      "id": "ch6-340",
+      "german": "keinen Finger krumm machen",
+      "english": "not to lift a finger",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "kroom",
+      "examples": [
+        {
+          "german": "Am Wochenende mache ich bestimmt keinen Finger krumm.",
+          "english": "At the weekend I certainly will not lift a finger."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "redewendungen",
+        "beide",
+        "idiom",
+        "koerper"
+      ]
+    },
+    {
+      "id": "ch6-341",
+      "german": "mit einem blauen Auge davonkommen",
+      "english": "to get off lightly",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "BLAU-en AU-ge",
+      "examples": [
+        {
+          "german": "Wir hatten einen Unfall, sind aber mit einem blauen Auge davongekommen.",
+          "english": "We had an accident but got off lightly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "redewendungen",
+        "beide",
+        "idiom",
+        "koerper"
+      ]
+    },
+    {
+      "id": "ch6-342",
+      "german": "Das Herz rutscht in die Hose.",
+      "english": "Your heart sinks.",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ROOTSHT",
+      "examples": [
+        {
+          "german": "Zuerst ist mir fast das Herz in die Hose gerutscht.",
+          "english": "At first my heart nearly sank."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "redewendungen",
+        "beide",
+        "idiom",
+        "koerper"
+      ]
+    },
+    {
+      "id": "ch6-343",
+      "german": "ein langes Gesicht machen",
+      "english": "to pull a long face",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-ZIKHT",
+      "examples": [
+        {
+          "german": "Du machst so ein langes Gesicht — was hat der Arzt gesagt?",
+          "english": "You are pulling such a long face — what did the doctor say?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "redewendungen",
+        "beide",
+        "idiom",
+        "koerper"
+      ]
+    },
+    {
+      "id": "ch6-344",
+      "german": "sich an die eigene Nase fassen",
+      "english": "to look at yourself first",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "NAH-ze FA-sen",
+      "examples": [
+        {
+          "german": "Fass dich mal an die eigene Nase — du hast auch einen Burger gegessen.",
+          "english": "Take a look at yourself — you had a burger too."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "redewendungen",
+        "beide",
+        "idiom",
+        "koerper"
+      ]
+    },
+    {
+      "id": "ch6-345",
+      "german": "Muskeln aufbauen",
+      "english": "to build muscle",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUF-bau-en",
+      "examples": [
+        {
+          "german": "Wenn Sie sich bewegen, werden Muskeln aufgebaut.",
+          "english": "When you move, muscle is built."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sportwirkung",
+        "beide",
+        "verb",
+        "separable",
+        "passiv"
+      ]
+    },
+    {
+      "id": "ch6-346",
+      "german": "Sauerstoff aufnehmen",
+      "english": "to take in oxygen",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ZAU-er-shtof",
+      "examples": [
+        {
+          "german": "Der Körper kann beim Sport zehnmal mehr Sauerstoff aufnehmen.",
+          "english": "The body can take in ten times more oxygen during exercise."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sportwirkung",
+        "beide",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "ch6-347",
+      "german": "die Glückshormone",
+      "english": "the happiness hormones",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "GLUEKS-hor-moh-ne",
+      "examples": [
+        {
+          "german": "Beim Sport werden Glückshormone gebildet.",
+          "english": "Exercise produces happiness hormones."
+        }
+      ],
+      "gender": "die",
+      "plural": "Glückshormone",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sportwirkung",
+        "beide",
+        "noun",
+        "plural-only",
+        "passiv"
+      ]
+    },
+    {
+      "id": "ch6-348",
+      "german": "munter",
+      "english": "lively, bright",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "MOON-ter",
+      "examples": [
+        {
+          "german": "Das macht munter und bringt gute Laune.",
+          "english": "That makes you lively and puts you in a good mood."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sportwirkung",
+        "beide",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch6-349",
+      "german": "die Konzentrationsfähigkeit",
+      "english": "the ability to concentrate",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "kon-tsen-tra-TSYOHNS-fay-ikh-kait",
+      "examples": [
+        {
+          "german": "Sport verbessert die Konzentrationsfähigkeit.",
+          "english": "Exercise improves the ability to concentrate."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sportwirkung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-350",
+      "german": "den Blutdruck senken",
+      "english": "to lower blood pressure",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ZENG-ken",
+      "examples": [
+        {
+          "german": "Das Hormon senkt den Blutdruck.",
+          "english": "The hormone lowers blood pressure."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sportwirkung",
+        "beide",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "ch6-351",
+      "german": "Stress abbauen",
+      "english": "to reduce stress",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AP-bau-en",
+      "examples": [
+        {
+          "german": "Beim Sport werden Hormone wie Adrenalin schneller abgebaut.",
+          "english": "Exercise breaks down hormones like adrenaline faster."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sportwirkung",
+        "beide",
+        "verb",
+        "separable",
+        "passiv"
+      ]
+    },
+    {
+      "id": "ch6-352",
+      "german": "das Adrenalin",
+      "english": "adrenaline",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "a-dre-na-LEEN",
+      "examples": [
+        {
+          "german": "Adrenalin wird beim Sport schneller abgebaut.",
+          "english": "Adrenaline is broken down faster during exercise."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sportwirkung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch6-353",
+      "german": "gute Laune",
+      "english": "a good mood",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "LAU-ne",
+      "examples": [
+        {
+          "german": "Bewegung bringt einfach gute Laune.",
+          "english": "Exercise simply puts you in a good mood."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sportwirkung",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch6-354",
+      "german": "mehr Bewegung brauchen",
+      "english": "to need more exercise",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-VAY-goong",
+      "examples": [
+        {
+          "german": "Ich sitze viel am Schreibtisch und brauche mehr Bewegung.",
+          "english": "I sit at a desk a lot and need more exercise."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-6",
+        "sportwirkung",
+        "beide",
+        "redemittel"
+      ]
     }
   ],
   "usageNotes": [
     "Full CEFR range: filter by level (A1–C2) or pick “Any level” to study the whole chapter.",
-    "Pairs with the Chapter 6 grammar quiz (final clauses damit/um…zu + verbs with prepositions).",
-    "Verb cards show Präsens/Präteritum/Perfekt on the front."
+    "Pairs with the Chapter 6 grammar quiz (final clauses damit / um … zu + verbs with prepositions).",
+    "Verb cards show Präsens/Präteritum/Perfekt on the front.",
+    "Consultation blocks are tagged by who speaks: arzt, patient, apotheker, kunde, beide. Learn the professional’s half too — „Machen Sie bitte den Oberkörper frei\" is not something you will say, but you need to understand it instantly.",
+    "Verbs with prepositions carry the case on the front — teilnehmen an (+ Dat.), sich entscheiden für (+ Akk.). Learn verb, preposition and case as one unit; separately they are almost useless.",
+    "The da-wo block is the pair system: wo(r)- and da(r)- stand in for things, but for people German uses preposition + question word or pronoun — an wen, an ihn. Mixing them up is the single most common B1 error here.",
+    "The Redewendungen block is six body idioms. They are opaque: „Tomaten auf den Augen haben\" has nothing to do with tomatoes."
   ]
 }
