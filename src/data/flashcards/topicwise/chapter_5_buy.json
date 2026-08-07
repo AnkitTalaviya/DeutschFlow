@@ -6843,6 +6843,3645 @@
         "preterite": "einigte sich",
         "perfect": "hat sich geeinigt"
       }
+    },
+    {
+      "id": "ch5-289",
+      "german": "das Kaufhaus",
+      "english": "the department store",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KAUF-haus",
+      "examples": [
+        {
+          "german": "Im Kaufhaus gibt es alles unter einem Dach.",
+          "english": "A department store has everything under one roof."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kaufhäuser",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufhaus",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-290",
+      "german": "das Erdgeschoss",
+      "english": "the ground floor",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AYRT-ge-shos",
+      "examples": [
+        {
+          "german": "Die Parfümerie ist im Erdgeschoss.",
+          "english": "The perfume section is on the ground floor."
+        }
+      ],
+      "gender": "das",
+      "plural": "Erdgeschosse",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufhaus",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-291",
+      "german": "die Etage",
+      "english": "the floor, the storey",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "e-TAH-she",
+      "examples": [
+        {
+          "german": "Technik finden Sie in der zweiten Etage.",
+          "english": "You will find electronics on the second floor."
+        }
+      ],
+      "gender": "die",
+      "plural": "Etagen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufhaus",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-292",
+      "german": "das Schaufenster",
+      "english": "the shop window",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHAU-fens-ter",
+      "examples": [
+        {
+          "german": "Im Schaufenster steht das Kleid noch.",
+          "english": "The dress is still in the shop window."
+        }
+      ],
+      "gender": "das",
+      "plural": "Schaufenster",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufhaus",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-293",
+      "german": "der Prospekt",
+      "english": "the leaflet, the brochure",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "pro-SPEKT",
+      "examples": [
+        {
+          "german": "Im Prospekt stehen die Angebote der Woche.",
+          "english": "The week’s offers are in the leaflet."
+        }
+      ],
+      "gender": "der",
+      "plural": "Prospekte",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufhaus",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-294",
+      "german": "die Sonderaktion",
+      "english": "the special promotion",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZON-der-ak-tsyohn",
+      "examples": [
+        {
+          "german": "Zur Sonderaktion gibt es 20 Prozent auf alles.",
+          "english": "For the special promotion there is 20 per cent off everything."
+        }
+      ],
+      "gender": "die",
+      "plural": "Sonderaktionen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufhaus",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-295",
+      "german": "der Sonderpreis",
+      "english": "the special price",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZON-der-prais",
+      "examples": [
+        {
+          "german": "Nur heute zum Sonderpreis von 9,99.",
+          "english": "Today only at the special price of 9.99."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sonderpreise",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufhaus",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-296",
+      "german": "gratis",
+      "english": "free of charge",
+      "level": "A2",
+      "partOfSpeech": "adjective",
+      "phonetics": "GRAH-tis",
+      "examples": [
+        {
+          "german": "Die dritte Tafel bekommst du gratis dazu.",
+          "english": "You get the third bar free."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufhaus",
+        "beide",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-297",
+      "german": "die Tafel Schokolade",
+      "english": "the bar of chocolate",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "TAH-fel",
+      "examples": [
+        {
+          "german": "Wenn du zwei Tafeln kaufst, ist die dritte gratis.",
+          "english": "If you buy two bars, the third is free."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufhaus",
+        "beide",
+        "mengen"
+      ]
+    },
+    {
+      "id": "ch5-298",
+      "german": "ein Paar Schuhe",
+      "english": "a pair of shoes",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ain PAHR SHOO-e",
+      "examples": [
+        {
+          "german": "Ich brauche ein Paar Schuhe für den Winter.",
+          "english": "I need a pair of shoes for the winter."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufhaus",
+        "beide",
+        "mengen"
+      ]
+    },
+    {
+      "id": "ch5-299",
+      "german": "shoppen",
+      "english": "to shop (for fun)",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "SHO-pen",
+      "examples": [
+        {
+          "german": "Am Samstag waren wir den ganzen Tag shoppen.",
+          "english": "On Saturday we were shopping all day."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufhaus",
+        "beide",
+        "verb",
+        "umgangssprache"
+      ],
+      "forms": {
+        "present": "shoppt",
+        "preterite": "shoppte",
+        "perfect": "hat geshoppt"
+      }
+    },
+    {
+      "id": "ch5-300",
+      "german": "die Shoppingtour",
+      "english": "the shopping trip",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "SHO-ping-toor",
+      "examples": [
+        {
+          "german": "Nach der Shoppingtour war mein Konto leer.",
+          "english": "After the shopping trip my account was empty."
+        }
+      ],
+      "gender": "die",
+      "plural": "Shoppingtouren",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufhaus",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-301",
+      "german": "Ich bin dran.",
+      "english": "It's my turn.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ikh bin DRAN",
+      "examples": [
+        {
+          "german": "Entschuldigung, ich bin dran.",
+          "english": "Excuse me, it is my turn."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufhaus",
+        "beide",
+        "redemittel",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "ch5-302",
+      "german": "abheben",
+      "english": "to withdraw (money)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-hay-ben",
+      "examples": [
+        {
+          "german": "Ich muss noch Geld abheben.",
+          "english": "I still need to withdraw some money."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "geld",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "hebt ab",
+        "preterite": "hob ab",
+        "perfect": "hat abgehoben"
+      }
+    },
+    {
+      "id": "ch5-303",
+      "german": "einzahlen",
+      "english": "to pay in",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-tsah-len",
+      "examples": [
+        {
+          "german": "Das Bargeld zahle ich morgen ein.",
+          "english": "I will pay the cash in tomorrow."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "geld",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "zahlt ein",
+        "preterite": "zahlte ein",
+        "perfect": "hat eingezahlt"
+      }
+    },
+    {
+      "id": "ch5-304",
+      "german": "das Konto",
+      "english": "the bank account",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "KON-to",
+      "examples": [
+        {
+          "german": "Am Monatsende ist mein Konto leer.",
+          "english": "At the end of the month my account is empty."
+        }
+      ],
+      "gender": "das",
+      "plural": "Konten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "geld",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-305",
+      "german": "der Lohn",
+      "english": "the wage",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "LOHN",
+      "examples": [
+        {
+          "german": "Der Lohn kommt immer am Ersten.",
+          "english": "The wage always comes on the first."
+        }
+      ],
+      "gender": "der",
+      "plural": "Löhne",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "geld",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-306",
+      "german": "knapp bei Kasse sein",
+      "english": "to be short of money",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "knap bai KA-se",
+      "examples": [
+        {
+          "german": "Diesen Monat bin ich etwas knapp bei Kasse.",
+          "english": "This month I am a bit short of money."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "geld",
+        "beide",
+        "idiom"
+      ]
+    },
+    {
+      "id": "ch5-307",
+      "german": "pleite sein",
+      "english": "to be broke",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "PLAI-te",
+      "examples": [
+        {
+          "german": "Am Monatsende bin ich immer pleite.",
+          "english": "At the end of the month I am always broke."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "geld",
+        "beide",
+        "idiom",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "ch5-308",
+      "german": "mit Geld umgehen können",
+      "english": "to be good with money",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "OOM-gay-en",
+      "examples": [
+        {
+          "german": "Ich kann einfach nicht gut mit Geld umgehen.",
+          "english": "I am simply not good with money."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "geld",
+        "beide",
+        "idiom",
+        "separable"
+      ]
+    },
+    {
+      "id": "ch5-309",
+      "german": "Hast du Bargeld dabei?",
+      "english": "Do you have cash on you?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "da-BAI",
+      "examples": [
+        {
+          "german": "Ich habe nur zwanzig Euro dabei — hast du noch Bargeld?",
+          "english": "I only have twenty euros on me — do you have any cash?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "geld",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-310",
+      "german": "Geld ausgeben für",
+      "english": "to spend money on",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUS-gay-ben fuer",
+      "examples": [
+        {
+          "german": "Ich gebe zu viel Geld für Kleidung aus.",
+          "english": "I spend too much money on clothes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "geld",
+        "beide",
+        "separable",
+        "akkusativ"
+      ]
+    },
+    {
+      "id": "ch5-311",
+      "german": "für den restlichen Monat",
+      "english": "for the rest of the month",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "REST-likh-en",
+      "examples": [
+        {
+          "german": "Für den restlichen Monat habe ich noch 200 Euro.",
+          "english": "For the rest of the month I have 200 euros left."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "geld",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-312",
+      "german": "die Schachtel",
+      "english": "the box",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHAKH-tel",
+      "examples": [
+        {
+          "german": "Eine Schachtel Pralinen wäre ein schönes Geschenk.",
+          "english": "A box of chocolates would be a nice present."
+        }
+      ],
+      "gender": "die",
+      "plural": "Schachteln",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "ware",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-313",
+      "german": "die Packung",
+      "english": "the packet",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "PA-koong",
+      "examples": [
+        {
+          "german": "Eine Packung Reis reicht für vier Personen.",
+          "english": "A packet of rice is enough for four people."
+        }
+      ],
+      "gender": "die",
+      "plural": "Packungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "ware",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-314",
+      "german": "der Sack",
+      "english": "the sack",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ZAK",
+      "examples": [
+        {
+          "german": "Kartoffeln kaufe ich im Sack, das ist günstiger.",
+          "english": "I buy potatoes by the sack, it is cheaper."
+        }
+      ],
+      "gender": "der",
+      "plural": "Säcke",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "ware",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-315",
+      "german": "verpacken",
+      "english": "to wrap, to package",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-PA-ken",
+      "examples": [
+        {
+          "german": "Können Sie es mir bitte als Geschenk verpacken?",
+          "english": "Could you wrap it as a gift for me, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "ware",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "verpackt",
+        "preterite": "verpackte",
+        "perfect": "hat verpackt"
+      }
+    },
+    {
+      "id": "ch5-316",
+      "german": "als Geschenk verpacken",
+      "english": "to gift-wrap",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-SHENK",
+      "examples": [
+        {
+          "german": "Bitte als Geschenk verpacken — es ist für meine Mutter.",
+          "english": "Gift-wrapped, please — it is for my mother."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "ware",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-317",
+      "german": "produzieren",
+      "english": "to produce",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "pro-doo-TSEE-ren",
+      "examples": [
+        {
+          "german": "Es werden zu viele Kleidungsstücke produziert.",
+          "english": "Too many items of clothing are produced."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "ware",
+        "beide",
+        "verb",
+        "passiv"
+      ],
+      "forms": {
+        "present": "produziert",
+        "preterite": "produzierte",
+        "perfect": "hat produziert"
+      }
+    },
+    {
+      "id": "ch5-318",
+      "german": "liefern",
+      "english": "to deliver",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "LEE-fern",
+      "examples": [
+        {
+          "german": "Die Möbel werden nächste Woche geliefert.",
+          "english": "The furniture will be delivered next week."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "ware",
+        "beide",
+        "verb",
+        "passiv"
+      ],
+      "forms": {
+        "present": "liefert",
+        "preterite": "lieferte",
+        "perfect": "hat geliefert"
+      }
+    },
+    {
+      "id": "ch5-319",
+      "german": "lagern",
+      "english": "to store",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "LAH-gern",
+      "examples": [
+        {
+          "german": "Die Ware wird im Keller gelagert.",
+          "english": "The goods are stored in the cellar."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "ware",
+        "beide",
+        "verb",
+        "passiv"
+      ],
+      "forms": {
+        "present": "lagert",
+        "preterite": "lagerte",
+        "perfect": "hat gelagert"
+      }
+    },
+    {
+      "id": "ch5-320",
+      "german": "das Kleidungsstück",
+      "english": "the item of clothing",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "KLAI-doongs-shtuek",
+      "examples": [
+        {
+          "german": "Ein paar gute Kleidungsstücke reichen völlig.",
+          "english": "A few good items of clothing are quite enough."
+        }
+      ],
+      "gender": "das",
+      "plural": "Kleidungsstücke",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "ware",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-321",
+      "german": "anschaffen",
+      "english": "to buy, to acquire",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-sha-fen",
+      "examples": [
+        {
+          "german": "Wollen wir uns ein neues Sofa anschaffen?",
+          "english": "Shall we get ourselves a new sofa?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufgespraech",
+        "kunde",
+        "verb",
+        "separable",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "schafft an",
+        "preterite": "schaffte an",
+        "perfect": "hat angeschafft"
+      }
+    },
+    {
+      "id": "ch5-322",
+      "german": "Geht das?",
+      "english": "Is that possible?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "gayt DAS",
+      "examples": [
+        {
+          "german": "Ich möchte die Uhr umtauschen. Geht das?",
+          "english": "I would like to exchange the watch. Is that possible?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufgespraech",
+        "kunde",
+        "redemittel",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "ch5-323",
+      "german": "Im Prinzip ja, aber …",
+      "english": "In principle yes, but …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "im prin-TSEEP",
+      "examples": [
+        {
+          "german": "Im Prinzip ja, aber dafür brauche ich die Quittung.",
+          "english": "In principle yes, but I need the receipt for that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufgespraech",
+        "kunde",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-324",
+      "german": "Wo kauft man günstig …?",
+      "english": "Where can you buy … cheaply?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "GUENS-tikh",
+      "examples": [
+        {
+          "german": "Weißt du, wo man günstig Schuhe kaufen kann?",
+          "english": "Do you know where you can buy shoes cheaply?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufgespraech",
+        "kunde",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-325",
+      "german": "Hauptsache, …",
+      "english": "The main thing is …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "HAUPT-za-khe",
+      "examples": [
+        {
+          "german": "Mir ist egal, woher sie kommen. Hauptsache, es schmeckt.",
+          "english": "I do not mind where they come from. The main thing is that it tastes good."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufgespraech",
+        "kunde",
+        "idiom"
+      ]
+    },
+    {
+      "id": "ch5-326",
+      "german": "Mir ist egal, …",
+      "english": "I don't mind …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "meer ist ay-GAHL",
+      "examples": [
+        {
+          "german": "Mir ist egal, welche Farbe es hat.",
+          "english": "I do not mind what colour it is."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufgespraech",
+        "kunde",
+        "dative",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-327",
+      "german": "aus der Region",
+      "english": "from the region, local",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "re-gee-OHN",
+      "examples": [
+        {
+          "german": "Ich kaufe nur Lebensmittel aus der Region.",
+          "english": "I only buy food from the region."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufgespraech",
+        "kunde",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-328",
+      "german": "steigen",
+      "english": "to rise",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHTAI-gen",
+      "examples": [
+        {
+          "german": "Der Preis für Benzin ist schon wieder gestiegen.",
+          "english": "The price of petrol has risen again."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufgespraech",
+        "kunde",
+        "verb"
+      ],
+      "forms": {
+        "present": "steigt",
+        "preterite": "stieg",
+        "perfect": "ist gestiegen"
+      }
+    },
+    {
+      "id": "ch5-329",
+      "german": "Das kann ich sehr empfehlen.",
+      "english": "I can highly recommend that.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "emp-FAY-len",
+      "examples": [
+        {
+          "german": "Den Rucksack kann ich Ihnen sehr empfehlen.",
+          "english": "I can highly recommend the rucksack to you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufgespraech",
+        "verkaeufer",
+        "redemittel",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch5-330",
+      "german": "Das liegt voll im Trend.",
+      "english": "That's right on trend.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "im TRENT",
+      "examples": [
+        {
+          "german": "Die Farbe liegt dieses Jahr voll im Trend.",
+          "english": "The colour is right on trend this year."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufgespraech",
+        "verkaeufer",
+        "idiom"
+      ]
+    },
+    {
+      "id": "ch5-331",
+      "german": "Da haben wir viel reduziert.",
+      "english": "We've reduced a lot there.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "re-doo-TSEERT",
+      "examples": [
+        {
+          "german": "In dem neuen Laden haben sie viele Paare reduziert.",
+          "english": "In the new shop they have reduced a lot of pairs."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufgespraech",
+        "verkaeufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-332",
+      "german": "Hauptsache, es passt.",
+      "english": "The main thing is that it fits.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "PAST",
+      "examples": [
+        {
+          "german": "Die Marke ist egal — Hauptsache, es passt.",
+          "english": "The brand does not matter — the main thing is that it fits."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "kaufgespraech",
+        "verkaeufer",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-333",
+      "german": "Kosten reduzieren",
+      "english": "to cut costs",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "re-doo-TSEE-ren",
+      "examples": [
+        {
+          "german": "Mit diesen Tipps kannst du deine Kosten reduzieren.",
+          "english": "With these tips you can cut your costs."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "sparen",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-334",
+      "german": "auf Angebote achten",
+      "english": "to look out for offers",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AKH-ten auf",
+      "examples": [
+        {
+          "german": "Vergleiche Preise und achte auf Sonderangebote.",
+          "english": "Compare prices and look out for special offers."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "sparen",
+        "beide",
+        "verb",
+        "akkusativ"
+      ]
+    },
+    {
+      "id": "ch5-335",
+      "german": "der Einkaufszettel",
+      "english": "the shopping list",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "phonetics": "AIN-kaufs-tse-tel",
+      "examples": [
+        {
+          "german": "Kauf nur das, was auf dem Zettel steht.",
+          "english": "Only buy what is on the list."
+        }
+      ],
+      "gender": "der",
+      "plural": "Einkaufszettel",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "sparen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-336",
+      "german": "selbst kochen",
+      "english": "to cook yourself",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "zelpst KO-khen",
+      "examples": [
+        {
+          "german": "Koch dein Essen selbst, das ist am günstigsten.",
+          "english": "Cook your food yourself, that is cheapest."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "sparen",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-337",
+      "german": "gut kombinieren",
+      "english": "to mix and match well",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "kom-bi-NEE-ren",
+      "examples": [
+        {
+          "german": "Kauf Kleidung, die du gut kombinieren kannst.",
+          "english": "Buy clothes you can mix and match well."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "sparen",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-338",
+      "german": "Retro ist in.",
+      "english": "Retro is in.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "RE-tro ist IN",
+      "examples": [
+        {
+          "german": "Retro ist in — kauf ruhig gebrauchte Sachen.",
+          "english": "Retro is in — go ahead and buy second-hand things."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "sparen",
+        "beide",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "ch5-339",
+      "german": "sich etwas ausleihen",
+      "english": "to borrow something",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AUS-lai-en",
+      "examples": [
+        {
+          "german": "Leih dir aus, was du nicht oft brauchst.",
+          "english": "Borrow what you do not need often."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "sparen",
+        "beide",
+        "verb",
+        "separable",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "leiht aus",
+        "preterite": "lieh aus",
+        "perfect": "hat ausgeliehen"
+      }
+    },
+    {
+      "id": "ch5-340",
+      "german": "Damit sparst du Geld.",
+      "english": "That saves you money.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "da-MIT SHPAHRST",
+      "examples": [
+        {
+          "german": "Kauf gebraucht — damit sparst du eine Menge Geld.",
+          "english": "Buy second-hand — that saves you a lot of money."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "sparen",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-341",
+      "german": "entsperren",
+      "english": "to unlock",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "ent-SHPE-ren",
+      "examples": [
+        {
+          "german": "Das Rad wird mit der App entsperrt.",
+          "english": "The bike is unlocked with the app."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "sharing",
+        "beide",
+        "verb",
+        "passiv"
+      ],
+      "forms": {
+        "present": "entsperrt",
+        "preterite": "entsperrte",
+        "perfect": "hat entsperrt"
+      }
+    },
+    {
+      "id": "ch5-342",
+      "german": "abstellen",
+      "english": "to park, to put down",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-shte-len",
+      "examples": [
+        {
+          "german": "Dürfen hier eigentlich Autos abgestellt werden?",
+          "english": "Are cars actually allowed to be parked here?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "sharing",
+        "beide",
+        "verb",
+        "separable",
+        "passiv"
+      ],
+      "forms": {
+        "present": "stellt ab",
+        "preterite": "stellte ab",
+        "perfect": "hat abgestellt"
+      }
+    },
+    {
+      "id": "ch5-343",
+      "german": "abmelden",
+      "english": "to log off, to check out",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-mel-den",
+      "examples": [
+        {
+          "german": "Vergiss nicht, das Rad wieder abzumelden.",
+          "english": "Do not forget to check the bike back in."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "sharing",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "meldet ab",
+        "preterite": "meldete ab",
+        "perfect": "hat abgemeldet"
+      }
+    },
+    {
+      "id": "ch5-344",
+      "german": "herunterladen",
+      "english": "to download",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "he-ROON-ter-lah-den",
+      "examples": [
+        {
+          "german": "Laden Sie einfach unsere App herunter.",
+          "english": "Simply download our app."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "sharing",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "lädt herunter",
+        "preterite": "lud herunter",
+        "perfect": "hat heruntergeladen"
+      }
+    },
+    {
+      "id": "ch5-345",
+      "german": "der Sharing-Anbieter",
+      "english": "the sharing provider",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHAY-ring-an-bee-ter",
+      "examples": [
+        {
+          "german": "Über die App erreicht man 150 Sharing-Anbieter.",
+          "english": "The app reaches 150 sharing providers."
+        }
+      ],
+      "gender": "der",
+      "plural": "Sharing-Anbieter",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "sharing",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-346",
+      "german": "das Verkehrsmittel",
+      "english": "the means of transport",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-KAYRS-mi-tel",
+      "examples": [
+        {
+          "german": "Das Ziel ist, Verkehrsmittel zu teilen.",
+          "english": "The aim is to share means of transport."
+        }
+      ],
+      "gender": "das",
+      "plural": "Verkehrsmittel",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "sharing",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-347",
+      "german": "vereinfachen",
+      "english": "to simplify",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-AIN-fa-khen",
+      "examples": [
+        {
+          "german": "Die App soll die Nutzung vereinfachen.",
+          "english": "The app is meant to simplify usage."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "sharing",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "vereinfacht",
+        "preterite": "vereinfachte",
+        "perfect": "hat vereinfacht"
+      }
+    },
+    {
+      "id": "ch5-348",
+      "german": "ersparen",
+      "english": "to spare (somebody something)",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "er-SHPAH-ren",
+      "examples": [
+        {
+          "german": "Das erspart Ihnen das Herunterladen unzähliger Apps.",
+          "english": "That spares you downloading countless apps."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "sharing",
+        "beide",
+        "verb",
+        "dative"
+      ],
+      "forms": {
+        "present": "erspart",
+        "preterite": "ersparte",
+        "perfect": "hat erspart"
+      }
+    },
+    {
+      "id": "ch5-349",
+      "german": "unzählig",
+      "english": "countless",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "oon-TSAY-likh",
+      "examples": [
+        {
+          "german": "Man braucht nicht unzählige Apps auf dem Handy.",
+          "english": "You do not need countless apps on your phone."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "sharing",
+        "beide",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-350",
+      "german": "der Nachbarschaftsverein",
+      "english": "the neighbourhood association",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAHKH-bar-shafts-fer-ain",
+      "examples": [
+        {
+          "german": "Ein Nachbarschaftsverein wurde letztes Jahr gegründet.",
+          "english": "A neighbourhood association was founded last year."
+        }
+      ],
+      "gender": "der",
+      "plural": "Nachbarschaftsvereine",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "nachbarschaft",
+        "beide",
+        "noun",
+        "passiv"
+      ]
+    },
+    {
+      "id": "ch5-351",
+      "german": "der Hofflohmarkt",
+      "english": "the courtyard flea market",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "HOHF-floh-markt",
+      "examples": [
+        {
+          "german": "Im Mai wird wieder ein Hofflohmarkt organisiert.",
+          "english": "In May a courtyard flea market will be organised again."
+        }
+      ],
+      "gender": "der",
+      "plural": "Hofflohmärkte",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "nachbarschaft",
+        "beide",
+        "noun",
+        "passiv"
+      ]
+    },
+    {
+      "id": "ch5-352",
+      "german": "das Lastenfahrrad",
+      "english": "the cargo bike",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "LAS-ten-fahr-raht",
+      "examples": [
+        {
+          "german": "Das Lastenfahrrad wird von allen Familien genutzt.",
+          "english": "The cargo bike is used by all the families."
+        }
+      ],
+      "gender": "das",
+      "plural": "Lastenfahrräder",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "nachbarschaft",
+        "beide",
+        "noun",
+        "passiv"
+      ]
+    },
+    {
+      "id": "ch5-353",
+      "german": "einrichten",
+      "english": "to set up",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AIN-rikh-ten",
+      "examples": [
+        {
+          "german": "Im Hof wurde ein Waschplatz eingerichtet.",
+          "english": "A washing area was set up in the courtyard."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "nachbarschaft",
+        "beide",
+        "verb",
+        "separable",
+        "passiv"
+      ],
+      "forms": {
+        "present": "richtet ein",
+        "preterite": "richtete ein",
+        "perfect": "hat eingerichtet"
+      }
+    },
+    {
+      "id": "ch5-354",
+      "german": "gründen",
+      "english": "to found",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "GRUEN-den",
+      "examples": [
+        {
+          "german": "Das Netzwerk wurde 2015 gegründet.",
+          "english": "The network was founded in 2015."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "nachbarschaft",
+        "beide",
+        "verb",
+        "passiv"
+      ],
+      "forms": {
+        "present": "gründet",
+        "preterite": "gründete",
+        "perfect": "hat gegründet"
+      }
+    },
+    {
+      "id": "ch5-355",
+      "german": "gießen",
+      "english": "to water (plants)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "GEE-sen",
+      "examples": [
+        {
+          "german": "Meine Blumen werden während meiner Abwesenheit gegossen.",
+          "english": "My flowers are watered during my absence."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "nachbarschaft",
+        "beide",
+        "verb",
+        "passiv"
+      ],
+      "forms": {
+        "present": "gießt",
+        "preterite": "goss",
+        "perfect": "hat gegossen"
+      }
+    },
+    {
+      "id": "ch5-356",
+      "german": "die Abwesenheit",
+      "english": "the absence",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AP-vay-zen-hait",
+      "examples": [
+        {
+          "german": "Während meiner Abwesenheit kümmern sich die Nachbarn darum.",
+          "english": "During my absence the neighbours take care of it."
+        }
+      ],
+      "gender": "die",
+      "plural": "Abwesenheiten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "nachbarschaft",
+        "beide",
+        "noun",
+        "genitive"
+      ]
+    },
+    {
+      "id": "ch5-357",
+      "german": "der Umsonstschrank",
+      "english": "the give-away cupboard",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "oom-ZONST-shrank",
+      "examples": [
+        {
+          "german": "In den Umsonstschrank können Dinge abgegeben werden.",
+          "english": "Things can be left in the give-away cupboard."
+        }
+      ],
+      "gender": "der",
+      "plural": "Umsonstschränke",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "nachbarschaft",
+        "beide",
+        "noun",
+        "passiv"
+      ]
+    },
+    {
+      "id": "ch5-358",
+      "german": "umsonst",
+      "english": "for free; in vain",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "oom-ZONST",
+      "examples": [
+        {
+          "german": "Man kann dort umsonst übernachten.",
+          "english": "You can stay there for free."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "nachbarschaft",
+        "beide",
+        "adverb"
+      ]
+    },
+    {
+      "id": "ch5-359",
+      "german": "ablegen",
+      "english": "to leave, to put down",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-lay-gen",
+      "examples": [
+        {
+          "german": "Dort können Gegenstände abgelegt werden.",
+          "english": "Objects can be left there."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "nachbarschaft",
+        "beide",
+        "verb",
+        "separable",
+        "passiv"
+      ],
+      "forms": {
+        "present": "legt ab",
+        "preterite": "legte ab",
+        "perfect": "hat abgelegt"
+      }
+    },
+    {
+      "id": "ch5-360",
+      "german": "besorgen",
+      "english": "to get, to see to",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-ZOR-gen",
+      "examples": [
+        {
+          "german": "Die Einkäufe für Frau Yilmaz sind schon besorgt worden.",
+          "english": "The shopping for Ms Yilmaz has already been seen to."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "nachbarschaft",
+        "beide",
+        "verb",
+        "passiv"
+      ],
+      "forms": {
+        "present": "besorgt",
+        "preterite": "besorgte",
+        "perfect": "hat besorgt"
+      }
+    },
+    {
+      "id": "ch5-361",
+      "german": "wegwerfen",
+      "english": "to throw away",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "VEK-ver-fen",
+      "examples": [
+        {
+          "german": "Im Supermarkt werden viele Lebensmittel weggeworfen.",
+          "english": "A lot of food is thrown away at the supermarket."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "nachbarschaft",
+        "beide",
+        "verb",
+        "separable",
+        "passiv"
+      ],
+      "forms": {
+        "present": "wirft weg",
+        "preterite": "warf weg",
+        "perfect": "hat weggeworfen"
+      }
+    },
+    {
+      "id": "ch5-362",
+      "german": "verschenken",
+      "english": "to give away",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-SHENG-ken",
+      "examples": [
+        {
+          "german": "Könnten diese Lebensmittel nicht verschenkt werden?",
+          "english": "Could this food not be given away?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "nachbarschaft",
+        "beide",
+        "verb",
+        "passiv"
+      ],
+      "forms": {
+        "present": "verschenkt",
+        "preterite": "verschenkte",
+        "perfect": "hat verschenkt"
+      }
+    },
+    {
+      "id": "ch5-363",
+      "german": "das Elektrogerät",
+      "english": "the electrical appliance",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "e-LEK-tro-ge-rayt",
+      "examples": [
+        {
+          "german": "Kaputte Elektrogeräte müssen nicht sofort weggeworfen werden.",
+          "english": "Broken appliances do not have to be thrown away at once."
+        }
+      ],
+      "gender": "das",
+      "plural": "Elektrogeräte",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "nachbarschaft",
+        "beide",
+        "noun",
+        "passiv"
+      ]
+    },
+    {
+      "id": "ch5-364",
+      "german": "der Bewohner",
+      "english": "the resident",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-VOH-ner",
+      "examples": [
+        {
+          "german": "Der Garten darf von allen Bewohnern genutzt werden.",
+          "english": "The garden may be used by all the residents."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bewohner",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "nachbarschaft",
+        "beide",
+        "noun",
+        "passiv"
+      ]
+    },
+    {
+      "id": "ch5-365",
+      "german": "aussortieren",
+      "english": "to sort out, to weed out",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AUS-zor-tee-ren",
+      "examples": [
+        {
+          "german": "Ich sortiere regelmäßig Kleidung aus.",
+          "english": "I regularly sort out clothes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "aussortieren",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "sortiert aus",
+        "preterite": "sortierte aus",
+        "perfect": "hat aussortiert"
+      }
+    },
+    {
+      "id": "ch5-366",
+      "german": "entrümpeln",
+      "english": "to declutter",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "ent-RUEM-peln",
+      "examples": [
+        {
+          "german": "Am Wochenende entrümpeln wir den Keller.",
+          "english": "At the weekend we are decluttering the cellar."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "aussortieren",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "entrümpelt",
+        "preterite": "entrümpelte",
+        "perfect": "hat entrümpelt"
+      }
+    },
+    {
+      "id": "ch5-367",
+      "german": "wegschmeißen",
+      "english": "to chuck out",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "VEK-shmai-sen",
+      "examples": [
+        {
+          "german": "Kaputtes Zeug schmeiße ich sofort weg.",
+          "english": "I chuck broken stuff out straight away."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "aussortieren",
+        "beide",
+        "verb",
+        "separable",
+        "umgangssprache"
+      ],
+      "forms": {
+        "present": "schmeißt weg",
+        "preterite": "schmiss weg",
+        "perfect": "hat weggeschmissen"
+      }
+    },
+    {
+      "id": "ch5-368",
+      "german": "Platz schaffen",
+      "english": "to make space",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "plats SHA-fen",
+      "examples": [
+        {
+          "german": "So kann man in kurzer Zeit viel Platz schaffen.",
+          "english": "That way you can make a lot of space quickly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "aussortieren",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-369",
+      "german": "das Überflüssige",
+      "english": "what is superfluous",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ue-ber-FLUE-si-ge",
+      "examples": [
+        {
+          "german": "Trenn dich einfach von allem Überflüssigen.",
+          "english": "Just part with everything superfluous."
+        }
+      ],
+      "gender": "das",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "aussortieren",
+        "beide",
+        "noun",
+        "adjektiv-nominalisiert"
+      ]
+    },
+    {
+      "id": "ch5-370",
+      "german": "die Gewohnheit",
+      "english": "the habit",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-VOHN-hait",
+      "examples": [
+        {
+          "german": "Am schwersten entrümpelt man die eigenen Gewohnheiten.",
+          "english": "Habits are the hardest thing to declutter."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gewohnheiten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "aussortieren",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-371",
+      "german": "der Ratgeber",
+      "english": "the guidebook, the adviser",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "RAHT-gay-ber",
+      "examples": [
+        {
+          "german": "Der Ratgeber verspricht ein einfacheres Leben.",
+          "english": "The guidebook promises a simpler life."
+        }
+      ],
+      "gender": "der",
+      "plural": "Ratgeber",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "aussortieren",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-372",
+      "german": "die Aufräumaktion",
+      "english": "the big tidy-up",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AUF-roym-ak-tsyohn",
+      "examples": [
+        {
+          "german": "Nach der Aufräumaktion war die Wohnung fast leer.",
+          "english": "After the big tidy-up the flat was almost empty."
+        }
+      ],
+      "gender": "die",
+      "plural": "Aufräumaktionen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "aussortieren",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-373",
+      "german": "Schluss damit!",
+      "english": "Enough of that!",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHLOOS da-mit",
+      "examples": [
+        {
+          "german": "Zu viel ist zu viel — Schluss damit!",
+          "english": "Too much is too much — enough of that!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "aussortieren",
+        "beide",
+        "idiom",
+        "umgangssprache"
+      ]
+    },
+    {
+      "id": "ch5-374",
+      "german": "Das Maß ist voll!",
+      "english": "That's the last straw!",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "das MAHS ist FOL",
+      "examples": [
+        {
+          "german": "Jetzt reicht es wirklich, das Maß ist voll!",
+          "english": "That is really enough now, that is the last straw!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "aussortieren",
+        "beide",
+        "idiom"
+      ]
+    },
+    {
+      "id": "ch5-375",
+      "german": "das Repair-Café",
+      "english": "the repair café",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "re-PAYR-ka-fay",
+      "examples": [
+        {
+          "german": "Im Repair-Café werden defekte Geräte wieder zum Laufen gebracht.",
+          "english": "At the repair café broken devices are got working again."
+        }
+      ],
+      "gender": "das",
+      "plural": "Repair-Cafés",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "trends",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-376",
+      "german": "ehrenamtlich",
+      "english": "voluntary, unpaid",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "AY-ren-amt-likh",
+      "examples": [
+        {
+          "german": "Die Treffen werden ehrenamtlich organisiert.",
+          "english": "The meetings are organised on a voluntary basis."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "trends",
+        "beide",
+        "adjective",
+        "passiv"
+      ]
+    },
+    {
+      "id": "ch5-377",
+      "german": "versiert",
+      "english": "skilled, proficient",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "fer-ZEERT",
+      "examples": [
+        {
+          "german": "Handwerklich versierte Nachbarn helfen beim Reparieren.",
+          "english": "Neighbours skilled with their hands help with repairs."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "trends",
+        "beide",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-378",
+      "german": "die Lebensmittelverschwendung",
+      "english": "food waste",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "LAY-bens-mi-tel-fer-shven-doong",
+      "examples": [
+        {
+          "german": "Die App tut etwas gegen Lebensmittelverschwendung.",
+          "english": "The app does something about food waste."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "trends",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-379",
+      "german": "übrig bleiben",
+      "english": "to be left over",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "UE-brikh BLAI-ben",
+      "examples": [
+        {
+          "german": "Man bestellt Lebensmittel, die abends übrig bleiben.",
+          "english": "You order food that is left over in the evening."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "trends",
+        "beide",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "ch5-380",
+      "german": "zum halben Preis",
+      "english": "at half price",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "HAL-ben prais",
+      "examples": [
+        {
+          "german": "Das gibt es oft zum halben Preis.",
+          "english": "That is often available at half price."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "trends",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-381",
+      "german": "der Anteil",
+      "english": "the proportion, the share",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-tail",
+      "examples": [
+        {
+          "german": "Der Anteil der jungen Befragten ist am höchsten.",
+          "english": "The proportion of young respondents is the highest."
+        }
+      ],
+      "gender": "der",
+      "plural": "Anteile",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "trends",
+        "beide",
+        "noun",
+        "grafik"
+      ]
+    },
+    {
+      "id": "ch5-382",
+      "german": "der Singlehaushalt",
+      "english": "the single-person household",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SING-gel-haus-halt",
+      "examples": [
+        {
+          "german": "Singlehaushalte besitzen seltener ein eigenes Auto.",
+          "english": "Single-person households less often own a car."
+        }
+      ],
+      "gender": "der",
+      "plural": "Singlehaushalte",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "trends",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-383",
+      "german": "das Nettoeinkommen",
+      "english": "the net income",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "NE-to-ain-ko-men",
+      "examples": [
+        {
+          "german": "Haushalte mit niedrigem Nettoeinkommen teilen häufiger.",
+          "english": "Households with a low net income share more often."
+        }
+      ],
+      "gender": "das",
+      "plural": "Nettoeinkommen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "trends",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-384",
+      "german": "die Volkshochschule",
+      "english": "the adult education centre",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FOLKS-hohkh-shoo-le",
+      "examples": [
+        {
+          "german": "An der Volkshochschule sind die Kurse schnell belegt.",
+          "english": "At the adult education centre the courses fill up fast."
+        }
+      ],
+      "gender": "die",
+      "plural": "Volkshochschulen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "trends",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-385",
+      "german": "belegt",
+      "english": "booked up, full",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "be-LAYKT",
+      "examples": [
+        {
+          "german": "Der Kochkurs war im letzten Semester komplett belegt.",
+          "english": "The cookery course was completely full last term."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "trends",
+        "beide",
+        "adjective"
+      ]
+    },
+    {
+      "id": "ch5-386",
+      "german": "stricken",
+      "english": "to knit",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "SHTRI-ken",
+      "examples": [
+        {
+          "german": "Stricken und Nähen sind wieder in Mode.",
+          "english": "Knitting and sewing are back in fashion."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "trends",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "strickt",
+        "preterite": "strickte",
+        "perfect": "hat gestrickt"
+      }
+    },
+    {
+      "id": "ch5-387",
+      "german": "nähen",
+      "english": "to sew",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "NAY-en",
+      "examples": [
+        {
+          "german": "Sie näht ihre Kleidung zum Teil selbst.",
+          "english": "She sews some of her clothes herself."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "trends",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "näht",
+        "preterite": "nähte",
+        "perfect": "hat genäht"
+      }
+    },
+    {
+      "id": "ch5-388",
+      "german": "selbst herstellen",
+      "english": "to make yourself",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "HAYR-shte-len",
+      "examples": [
+        {
+          "german": "Warum kaufen, wenn man es selbst herstellen kann?",
+          "english": "Why buy when you can make it yourself?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "trends",
+        "beide",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "ch5-389",
+      "german": "vorhersehen",
+      "english": "to foresee",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "for-HAYR-zay-en",
+      "examples": [
+        {
+          "german": "Niemand kann alle Entwicklungen vorhersehen.",
+          "english": "Nobody can foresee every development."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zukunft",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "sieht vorher",
+        "preterite": "sah vorher",
+        "perfect": "hat vorhergesehen"
+      }
+    },
+    {
+      "id": "ch5-390",
+      "german": "annehmen",
+      "english": "to take up, to accept",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-nay-men",
+      "examples": [
+        {
+          "german": "Das Projekt wird in der Nachbarschaft gut angenommen.",
+          "english": "The project is being taken up well in the neighbourhood."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zukunft",
+        "beide",
+        "verb",
+        "separable",
+        "passiv"
+      ],
+      "forms": {
+        "present": "nimmt an",
+        "preterite": "nahm an",
+        "perfect": "hat angenommen"
+      }
+    },
+    {
+      "id": "ch5-391",
+      "german": "verzichten auf",
+      "english": "to do without",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-TSIKH-ten auf",
+      "examples": [
+        {
+          "german": "Immer mehr Menschen verzichten auf ein eigenes Auto.",
+          "english": "More and more people do without a car of their own."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zukunft",
+        "beide",
+        "verb",
+        "akkusativ"
+      ],
+      "forms": {
+        "present": "verzichtet",
+        "preterite": "verzichtete",
+        "perfect": "hat verzichtet"
+      }
+    },
+    {
+      "id": "ch5-392",
+      "german": "das Merkmal",
+      "english": "the feature, the characteristic",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MERK-mahl",
+      "examples": [
+        {
+          "german": "Der Fingerabdruck ist ein individuelles Merkmal.",
+          "english": "A fingerprint is an individual characteristic."
+        }
+      ],
+      "gender": "das",
+      "plural": "Merkmale",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zukunft",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-393",
+      "german": "die Befragten",
+      "english": "the respondents",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-FRAHK-ten",
+      "examples": [
+        {
+          "german": "Ein Fünftel der Befragten erwartet das.",
+          "english": "A fifth of respondents expect that."
+        }
+      ],
+      "gender": "die",
+      "plural": "Befragten",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zukunft",
+        "beide",
+        "noun",
+        "plural-only",
+        "grafik"
+      ]
+    },
+    {
+      "id": "ch5-394",
+      "german": "die Vermutung",
+      "english": "the assumption",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "fer-MOO-toong",
+      "examples": [
+        {
+          "german": "In der Grafik werden die Vermutungen der Befragten dargestellt.",
+          "english": "The graph shows the respondents’ assumptions."
+        }
+      ],
+      "gender": "die",
+      "plural": "Vermutungen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zukunft",
+        "beide",
+        "noun",
+        "grafik"
+      ]
+    },
+    {
+      "id": "ch5-395",
+      "german": "davon ausgehen, dass",
+      "english": "to assume that",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "da-FON AUS-gay-en",
+      "examples": [
+        {
+          "german": "Die meisten gehen davon aus, dass sich das ändert.",
+          "english": "Most assume that this will change."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zukunft",
+        "beide",
+        "verb",
+        "separable",
+        "nebensatz"
+      ]
+    },
+    {
+      "id": "ch5-396",
+      "german": "darstellen",
+      "english": "to show, to represent",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "DAHR-shte-len",
+      "examples": [
+        {
+          "german": "In der Grafik wird die Häufigkeit der Nutzung dargestellt.",
+          "english": "The graph shows the frequency of use."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zukunft",
+        "beide",
+        "verb",
+        "separable",
+        "passiv",
+        "grafik"
+      ],
+      "forms": {
+        "present": "stellt dar",
+        "preterite": "stellte dar",
+        "perfect": "hat dargestellt"
+      }
+    },
+    {
+      "id": "ch5-397",
+      "german": "Auffallend hoch ist …",
+      "english": "Strikingly high is …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUF-fa-lent",
+      "examples": [
+        {
+          "german": "Auffallend hoch ist der Anteil der jungen Befragten.",
+          "english": "Strikingly high is the proportion of young respondents."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zukunft",
+        "beide",
+        "grafik",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-398",
+      "german": "Zusammenfassend kann man sagen …",
+      "english": "In summary one can say …",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "tsoo-ZA-men-fa-sent",
+      "examples": [
+        {
+          "german": "Zusammenfassend kann man sagen, dass der Trend anhält.",
+          "english": "In summary one can say that the trend is continuing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zukunft",
+        "beide",
+        "grafik",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-399",
+      "german": "das Statussymbol",
+      "english": "the status symbol",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "SHTAH-toos-zuem-bohl",
+      "examples": [
+        {
+          "german": "Das eigene Auto ist kaum noch ein Statussymbol.",
+          "english": "A car of one’s own is hardly a status symbol any more."
+        }
+      ],
+      "gender": "das",
+      "plural": "Statussymbole",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zukunft",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-400",
+      "german": "der Wiederverkaufswert",
+      "english": "the resale value",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "VEE-der-fer-kaufs-vayrt",
+      "examples": [
+        {
+          "german": "Der Wiederverkaufswert spielt beim Kauf eine Rolle.",
+          "english": "Resale value plays a part when buying."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wiederverkaufswerte",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zukunft",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-401",
+      "german": "sicherstellen",
+      "english": "to ensure",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "ZI-kher-shte-len",
+      "examples": [
+        {
+          "german": "Damit wird sichergestellt, dass alle Zugang haben.",
+          "english": "That ensures everyone has access."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zukunft",
+        "beide",
+        "verb",
+        "separable",
+        "passiv"
+      ],
+      "forms": {
+        "present": "stellt sicher",
+        "preterite": "stellte sicher",
+        "perfect": "hat sichergestellt"
+      }
+    },
+    {
+      "id": "ch5-402",
+      "german": "die Bestellnummer",
+      "english": "the order number",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-SHTEL-noo-mer",
+      "examples": [
+        {
+          "german": "Bitte nennen Sie immer die Bestellnummer.",
+          "english": "Please always quote the order number."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bestellnummern",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "reklamationsschreiben",
+        "kunde",
+        "noun",
+        "brief"
+      ]
+    },
+    {
+      "id": "ch5-403",
+      "german": "die Rechnungsnummer",
+      "english": "the invoice number",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "REKH-noongs-noo-mer",
+      "examples": [
+        {
+          "german": "Die Rechnungsnummer steht oben rechts.",
+          "english": "The invoice number is at the top right."
+        }
+      ],
+      "gender": "die",
+      "plural": "Rechnungsnummern",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "reklamationsschreiben",
+        "kunde",
+        "noun",
+        "brief"
+      ]
+    },
+    {
+      "id": "ch5-404",
+      "german": "die Betreffzeile",
+      "english": "the subject line",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-TREF-tsai-le",
+      "examples": [
+        {
+          "german": "In die Betreffzeile gehört, worum es geht.",
+          "english": "The subject line should say what it is about."
+        }
+      ],
+      "gender": "die",
+      "plural": "Betreffzeilen",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "reklamationsschreiben",
+        "kunde",
+        "noun",
+        "brief"
+      ]
+    },
+    {
+      "id": "ch5-405",
+      "german": "feststellen",
+      "english": "to find, to note",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "FEST-shte-len",
+      "examples": [
+        {
+          "german": "Leider musste ich feststellen, dass das Gerät nicht funktioniert.",
+          "english": "Unfortunately I had to note that the device does not work."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "reklamationsschreiben",
+        "kunde",
+        "verb",
+        "separable",
+        "brief"
+      ],
+      "forms": {
+        "present": "stellt fest",
+        "preterite": "stellte fest",
+        "perfect": "hat festgestellt"
+      }
+    },
+    {
+      "id": "ch5-406",
+      "german": "Das Gerät funktioniert nicht.",
+      "english": "The device doesn't work.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-RAYT",
+      "examples": [
+        {
+          "german": "Das Gerät funktioniert leider überhaupt nicht.",
+          "english": "Unfortunately the device does not work at all."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "reklamationsschreiben",
+        "kunde",
+        "brief",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "ch5-407",
+      "german": "Ich bitte um Rückerstattung.",
+      "english": "I request a refund.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "RUEK-er-shta-toong",
+      "examples": [
+        {
+          "german": "Ich bitte um Rückerstattung des Betrags oder um Umtausch der Ware.",
+          "english": "I request a refund of the amount or an exchange of the goods."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "reklamationsschreiben",
+        "kunde",
+        "brief",
+        "formell"
+      ]
+    },
+    {
+      "id": "ch5-408",
+      "german": "in Höhe von",
+      "english": "in the amount of",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "in HER-e fon",
+      "examples": [
+        {
+          "german": "Ich bitte um Rückerstattung in Höhe von 29,99 Euro.",
+          "english": "I request a refund in the amount of 29.99 euros."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "reklamationsschreiben",
+        "kunde",
+        "brief",
+        "formell"
+      ]
+    },
+    {
+      "id": "ch5-409",
+      "german": "sachlich bleiben",
+      "english": "to stay factual",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ZAKH-likh",
+      "examples": [
+        {
+          "german": "Bleiben Sie im Beschwerdebrief sachlich.",
+          "english": "Stay factual in a letter of complaint."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "reklamationsschreiben",
+        "kunde",
+        "brief",
+        "strategie"
+      ]
+    },
+    {
+      "id": "ch5-410",
+      "german": "übertreiben",
+      "english": "to exaggerate",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "ue-ber-TRAI-ben",
+      "examples": [
+        {
+          "german": "Übertreiben Sie nicht — das schadet nur.",
+          "english": "Do not exaggerate — it only does harm."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "reklamationsschreiben",
+        "kunde",
+        "verb",
+        "brief"
+      ],
+      "forms": {
+        "present": "übertreibt",
+        "preterite": "übertrieb",
+        "perfect": "hat übertrieben"
+      }
+    },
+    {
+      "id": "ch5-411",
+      "german": "umgehend",
+      "english": "immediately, without delay",
+      "level": "C1",
+      "partOfSpeech": "adverb",
+      "phonetics": "OOM-gay-ent",
+      "examples": [
+        {
+          "german": "Ich bitte Sie, das umgehend zu prüfen.",
+          "english": "I ask you to check that without delay."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "reklamationsschreiben",
+        "kunde",
+        "adverb",
+        "formell"
+      ]
+    },
+    {
+      "id": "ch5-412",
+      "german": "der Reißverschluss",
+      "english": "the zip",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "RAIS-fer-shloos",
+      "examples": [
+        {
+          "german": "Leider ist der Reißverschluss der Jacke kaputt.",
+          "english": "Unfortunately the zip on the jacket is broken."
+        }
+      ],
+      "gender": "der",
+      "plural": "Reißverschlüsse",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "reklamationsschreiben",
+        "kunde",
+        "noun"
+      ]
+    },
+    {
+      "id": "ch5-413",
+      "german": "anschließen",
+      "english": "to connect, to plug in",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-shlee-sen",
+      "examples": [
+        {
+          "german": "Die Maschine wurde von einem Handwerker angeschlossen.",
+          "english": "The machine was connected by a tradesman."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "reklamationsschreiben",
+        "kunde",
+        "verb",
+        "separable",
+        "passiv"
+      ],
+      "forms": {
+        "present": "schließt an",
+        "preterite": "schloss an",
+        "perfect": "hat angeschlossen"
+      }
+    },
+    {
+      "id": "ch5-414",
+      "german": "bis nächsten Mittwoch",
+      "english": "by next Wednesday",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "bis NAYKS-ten",
+      "examples": [
+        {
+          "german": "Bis nächsten Mittwoch muss alles fertig sein.",
+          "english": "Everything has to be finished by next Wednesday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zeitangaben",
+        "beide",
+        "zeitangabe",
+        "accusative"
+      ]
+    },
+    {
+      "id": "ch5-415",
+      "german": "für eine Woche",
+      "english": "for a week",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "fuer AI-ne VO-khe",
+      "examples": [
+        {
+          "german": "Ich leihe mir das Werkzeug für eine Woche.",
+          "english": "I am borrowing the tool for a week."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zeitangaben",
+        "beide",
+        "zeitangabe",
+        "accusative"
+      ]
+    },
+    {
+      "id": "ch5-416",
+      "german": "gegen Mittag",
+      "english": "around midday",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "GAY-gen MI-tahk",
+      "examples": [
+        {
+          "german": "Gegen Mittag wird die Lieferung kommen.",
+          "english": "The delivery will come around midday."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zeitangaben",
+        "beide",
+        "zeitangabe",
+        "accusative"
+      ]
+    },
+    {
+      "id": "ch5-417",
+      "german": "über eine Woche",
+      "english": "for over a week",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "UE-ber",
+      "examples": [
+        {
+          "german": "Ich lebe schon über zwei Jahre in dieser Wohnung.",
+          "english": "I have been living in this flat for over two years."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zeitangaben",
+        "beide",
+        "zeitangabe",
+        "accusative"
+      ]
+    },
+    {
+      "id": "ch5-418",
+      "german": "um Ostern herum",
+      "english": "around Easter",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "oom OHS-tern he-ROOM",
+      "examples": [
+        {
+          "german": "Um Ostern herum habe ich immer frei.",
+          "english": "Around Easter I always have time off."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zeitangaben",
+        "beide",
+        "zeitangabe",
+        "accusative"
+      ]
+    },
+    {
+      "id": "ch5-419",
+      "german": "ab diesem Moment",
+      "english": "from this moment on",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ap DEE-zem",
+      "examples": [
+        {
+          "german": "Ab diesem Moment kaufe ich nichts Neues mehr.",
+          "english": "From this moment on I am not buying anything new."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zeitangaben",
+        "beide",
+        "zeitangabe",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch5-420",
+      "german": "beim Einkaufen",
+      "english": "while shopping",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "baim AIN-kau-fen",
+      "examples": [
+        {
+          "german": "Beim Einkaufen achte ich auf die Herkunft.",
+          "english": "While shopping I pay attention to where things come from."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zeitangaben",
+        "beide",
+        "zeitangabe",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch5-421",
+      "german": "in den ersten Wochen",
+      "english": "in the first few weeks",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "in dayn ER-sten",
+      "examples": [
+        {
+          "german": "In den ersten Wochen war die Wohnung noch leer.",
+          "english": "In the first few weeks the flat was still empty."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zeitangaben",
+        "beide",
+        "zeitangabe",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch5-422",
+      "german": "nach den ersten Wochen",
+      "english": "after the first few weeks",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "nahkh dayn",
+      "examples": [
+        {
+          "german": "Nach den ersten Wochen hat sich das gelegt.",
+          "english": "After the first few weeks that settled down."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zeitangaben",
+        "beide",
+        "zeitangabe",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch5-423",
+      "german": "seit der Aktion",
+      "english": "since the campaign",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "zait dayr ak-TSYOHN",
+      "examples": [
+        {
+          "german": "Seit der Aktion habe ich viel mehr Platz.",
+          "english": "Since the campaign I have had much more space."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zeitangaben",
+        "beide",
+        "zeitangabe",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch5-424",
+      "german": "von Anfang an",
+      "english": "from the very start",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fon AN-fang an",
+      "examples": [
+        {
+          "german": "Von Anfang an wollte ich weniger besitzen.",
+          "english": "From the very start I wanted to own less."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zeitangaben",
+        "beide",
+        "zeitangabe",
+        "dative",
+        "idiom"
+      ]
+    },
+    {
+      "id": "ch5-425",
+      "german": "vor drei Jahren",
+      "english": "three years ago",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "for drai YAH-ren",
+      "examples": [
+        {
+          "german": "Vor drei Jahren habe ich mein Auto verkauft.",
+          "english": "Three years ago I sold my car."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zeitangaben",
+        "beide",
+        "zeitangabe",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch5-426",
+      "german": "zwischen 12 und 13 Uhr",
+      "english": "between 12 and 1",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSVI-shen",
+      "examples": [
+        {
+          "german": "Zwischen 12 und 13 Uhr ist der Laden geschlossen.",
+          "english": "Between 12 and 1 the shop is closed."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zeitangaben",
+        "beide",
+        "zeitangabe",
+        "dative"
+      ]
+    },
+    {
+      "id": "ch5-427",
+      "german": "innerhalb einer Woche",
+      "english": "within a week",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "IN-er-halp",
+      "examples": [
+        {
+          "german": "Innerhalb einer Woche können Sie die Ware zurückgeben.",
+          "english": "You can return the goods within a week."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zeitangaben",
+        "beide",
+        "zeitangabe",
+        "genitive"
+      ]
+    },
+    {
+      "id": "ch5-428",
+      "german": "außerhalb der Arbeitszeit",
+      "english": "outside working hours",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AU-ser-halp",
+      "examples": [
+        {
+          "german": "Außerhalb der Arbeitszeit bin ich schwer erreichbar.",
+          "english": "Outside working hours I am hard to reach."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zeitangaben",
+        "beide",
+        "zeitangabe",
+        "genitive"
+      ]
+    },
+    {
+      "id": "ch5-429",
+      "german": "während meines Urlaubs",
+      "english": "during my holiday",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "VAY-rent",
+      "examples": [
+        {
+          "german": "Während meines Urlaubs habe ich die Wohnung renoviert.",
+          "english": "During my holiday I renovated the flat."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "zeitangaben",
+        "beide",
+        "zeitangabe",
+        "genitive"
+      ]
+    },
+    {
+      "id": "ch5-430",
+      "german": "Da kann ich leider nicht.",
+      "english": "I'm afraid I can't then.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "da kan ikh LAI-der nikht",
+      "examples": [
+        {
+          "german": "Am 15. April? Da kann ich leider nicht.",
+          "english": "On 15 April? I am afraid I cannot then."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "termin",
+        "beide",
+        "redemittel",
+        "termin"
+      ]
+    },
+    {
+      "id": "ch5-431",
+      "german": "Da habe ich schon einen Termin.",
+      "english": "I already have an appointment then.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ter-MEEN",
+      "examples": [
+        {
+          "german": "Am Dienstag habe ich schon einen Termin.",
+          "english": "On Tuesday I already have an appointment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "termin",
+        "beide",
+        "redemittel",
+        "termin"
+      ]
+    },
+    {
+      "id": "ch5-432",
+      "german": "Ja, das geht bei mir.",
+      "english": "Yes, that works for me.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "das GAYT bai meer",
+      "examples": [
+        {
+          "german": "Freitag? Ja, das geht bei mir.",
+          "english": "Friday? Yes, that works for me."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "termin",
+        "beide",
+        "redemittel",
+        "termin"
+      ]
+    },
+    {
+      "id": "ch5-433",
+      "german": "Super, das passt.",
+      "english": "Great, that suits.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ZOO-per das PAST",
+      "examples": [
+        {
+          "german": "Um zehn? Super, das passt.",
+          "english": "At ten? Great, that suits."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "termin",
+        "beide",
+        "redemittel",
+        "termin"
+      ]
+    },
+    {
+      "id": "ch5-434",
+      "german": "Wollen wir uns … treffen?",
+      "english": "Shall we meet …?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "TRE-fen",
+      "examples": [
+        {
+          "german": "Wollen wir uns am 15. April treffen?",
+          "english": "Shall we meet on 15 April?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "chapter",
+        "chapter-5",
+        "termin",
+        "beide",
+        "redemittel",
+        "termin"
+      ]
     }
   ],
   "usageNotes": [
@@ -6851,6 +10490,8 @@
     "Verb cards show Präsens/Präteritum/Perfekt on the front.",
     "The shop-floor blocks are tagged by who speaks: kunde (you), verkaeufer (the assistant), beide. Learn the verkaeufer cards too — „Haben Sie es passend?\" and „Möchten Sie den Bon?\" come at you fast at a German till.",
     "Warenkorb appears twice on purpose. In the Online block it is the cart on a website (A2); at C2 it is the statistical basket of goods used to measure inflation. Same word, two different worlds.",
-    "Blocks: Im Laden, Hilfe, Anprobieren, An der Kasse, Bezahlen, Angebote, Online, Retoure, Gebraucht — plus the original vocabulary and Reklamation phrases, which are untouched."
+    "Cards tagged `passiv` are the chapter’s grammar focus in the wild: „Der Hofflohmarkt wird organisiert\", „Die Blumen werden gegossen\". Read the example aloud and you have practised the form.",
+    "The Zeitangaben block is the second grammar focus, sorted by the case each preposition takes — Akkusativ (bis, für, gegen, über, um … herum), Dativ (ab, beim, in, nach, seit, von … an, vor, zwischen), Genitiv (innerhalb, außerhalb, während).",
+    "Blocks: Im Laden, Hilfe, Anprobieren, An der Kasse, Bezahlen, Angebote, Online, Retoure, Gebraucht, Kaufhaus, Geld, Ware, Kaufgespräch, Sparen, Sharing, Nachbarschaft, Aussortieren, Trends, Zukunft, Reklamationsschreiben, Zeitangaben, Termin."
   ]
 }

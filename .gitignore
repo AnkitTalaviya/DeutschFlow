@@ -68,5 +68,8 @@ content/db/*.db
 content/db/*.db-wal
 content/db/*.db-shm
 
-# Source vocabulary PDFs (kept local, not committed)
-src/data/flashcards/*.pdf
+# Source vocabulary PDFs (kept local, not committed).
+# The recursive pattern matters: the old `src/data/flashcards/*.pdf` matched the
+# top level only, so PDFs dropped into a subfolder were staged by `git add -A`.
+src/data/flashcards/**/*.pdf
+*.pdf
