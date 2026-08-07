@@ -21,7 +21,7 @@ the bottom.
 | # | Deck | Cards | State |
 |---|---|---|---|
 | 1 | **Am Telefon** — the whole call, both sides, + spelling alphabet | **101** | ✅ done |
-| 2 | **Beim Amt** — Termin, Anmeldung, Antrag, Bescheid, Widerspruch | ~150 | ⬜ todo |
+| 2 | **Beim Amt** — Termin, Anmeldung, Antrag, Bescheid, Widerspruch | **96** | ✅ done |
 | 3 | **Bank & Versicherung** — Konto, Lastschrift, kündigen, gesetzlich vs. privat | ~120 | ⬜ todo |
 | 4 | **Zahlen laut sagen** — decimal comma, reversed tens, halb drei | ~70 | ⬜ todo |
 | 5 | *and more* — candidates below | — | ⬜ todo |

@@ -233,6 +233,13 @@ export const TOPICWISE_MANIFEST: TopicwiseDeckEntry[] = [
     load: () => import('./topic_am_telefon.json'),
   },
   {
+    file: "topic_beim_amt.json",
+    theme: "Beim Amt — German Bureaucracy",
+    levels: ["A1","A2","B1","B2","C1"],
+    count: 96,
+    load: () => import('./topic_beim_amt.json'),
+  },
+  {
     file: "topic_environment_society.json",
     theme: "Environment, Culture & Social Issues",
     levels: ["A2","B1"],

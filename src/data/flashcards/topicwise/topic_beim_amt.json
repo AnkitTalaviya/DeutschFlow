@@ -1,0 +1,2343 @@
+{
+  "topicId": "beim-amt",
+  "topicTitle": "Beim Amt — German Bureaucracy",
+  "theme": "Beim Amt — German Bureaucracy",
+  "level": "B2",
+  "category": "topics",
+  "icon": "🏛️",
+  "description": "The procedure, not just the nouns. Getting a Termin when there are none, registering your address and the landlord’s confirmation you cannot register without, filling forms in Blockschrift, which documents must be originals and which may be submitted later, applications and how long they take, fees, deadlines, and what to do when the Bescheid says no. Includes a block for decoding Amtsdeutsch itself — „ist vorzulegen\", „gegebenenfalls\", „unverzüglich\" — and one for the sentences the clerk will say to you. A1–C1.",
+  "usageNotes": [
+    "Twelve blocks: Termin, Anmeldung, Formular, Unterlagen, Antrag, Gebühren, Fristen, Bescheid, Amtsdeutsch, Sachbearbeiter, Ausländerbehörde, Nachhaken.",
+    "The Amtsdeutsch block is the one that pays for itself. Official German avoids naming a person: „Der Nachweis ist vorzulegen\" means „you have to bring the proof\". Learn to flip those back into ordinary sentences and a Bescheid becomes readable instead of intimidating.",
+    "Every Bescheid ends with a Rechtsbehelfsbelehrung — the paragraph telling you how long you have to object, usually one month. It is the most important paragraph in the letter and the one people skip.",
+    "„Da bin ich nicht zuständig\" is not rudeness. Zuständigkeit is how the whole system is organised, and the useful reply is the question in the Nachhaken block: „An wen kann ich mich wenden?\"",
+    "Registration has a hard deadline — usually two weeks after moving — and cannot be done without the Wohnungsgeberbestätigung from your landlord. Those two facts cause more trouble than any vocabulary gap.",
+    "Role tags: buerger, sachbearbeiter, beide. Learn the clerk’s half: at a counter you get one pass at understanding, with a queue behind you.",
+    "Keep „Ich spreche noch nicht so gut Deutsch\" ready. Said at the start it usually slows the whole conversation down, which is exactly what you want."
+  ],
+  "flashcards": [
+    {
+      "id": "amt-001",
+      "german": "einen Termin buchen",
+      "english": "to book an appointment",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ter-MEEN BOO-khen",
+      "examples": [
+        {
+          "german": "Termine müssen online gebucht werden.",
+          "english": "Appointments have to be booked online."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "termin",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "amt-002",
+      "german": "die Terminvergabe",
+      "english": "appointment allocation",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "ter-MEEN-fer-gah-be",
+      "examples": [
+        {
+          "german": "Die Terminvergabe läuft ausschließlich über das Portal.",
+          "english": "Appointments are allocated exclusively via the portal."
+        }
+      ],
+      "gender": "die",
+      "plural": "—",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "termin",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-003",
+      "german": "Es sind keine Termine frei.",
+      "english": "There are no appointments available.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "KAI-ne ter-MEE-ne",
+      "examples": [
+        {
+          "german": "Im Moment sind leider keine Termine frei.",
+          "english": "Unfortunately there are no appointments available at the moment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "termin",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "amt-004",
+      "german": "ohne Termin",
+      "english": "without an appointment",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "OH-ne ter-MEEN",
+      "examples": [
+        {
+          "german": "Ohne Termin werden Sie nicht bedient.",
+          "english": "You will not be served without an appointment."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "termin",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "amt-005",
+      "german": "die Wartenummer",
+      "english": "the queue number",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VAR-te-noo-mer",
+      "examples": [
+        {
+          "german": "Ziehen Sie bitte eine Wartenummer.",
+          "english": "Please take a queue number."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wartenummern",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "termin",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "amt-006",
+      "german": "Ihre Nummer wird aufgerufen.",
+      "english": "Your number will be called.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AUF-ge-roo-fen",
+      "examples": [
+        {
+          "german": "Nehmen Sie Platz, Ihre Nummer wird aufgerufen.",
+          "english": "Take a seat, your number will be called."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "termin",
+        "beide",
+        "passiv"
+      ]
+    },
+    {
+      "id": "amt-007",
+      "german": "der Wartebereich",
+      "english": "the waiting area",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "VAR-te-be-raikh",
+      "examples": [
+        {
+          "german": "Der Wartebereich ist im ersten Stock.",
+          "english": "The waiting area is on the first floor."
+        }
+      ],
+      "gender": "der",
+      "plural": "Wartebereiche",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "termin",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "amt-008",
+      "german": "kurzfristig",
+      "english": "at short notice",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "KOORTS-fris-tikh",
+      "examples": [
+        {
+          "german": "Kurzfristig werden manchmal Termine frei.",
+          "english": "Appointments sometimes become free at short notice."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "termin",
+        "beide",
+        "adjective"
+      ]
+    },
+    {
+      "id": "amt-009",
+      "german": "sich anmelden",
+      "english": "to register (your address)",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-mel-den",
+      "examples": [
+        {
+          "german": "Sie müssen sich innerhalb von zwei Wochen anmelden.",
+          "english": "You have to register within two weeks."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "anmeldung",
+        "beide",
+        "verb",
+        "separable",
+        "reflexive"
+      ],
+      "forms": {
+        "present": "meldet sich an",
+        "preterite": "meldete sich an",
+        "perfect": "hat sich angemeldet"
+      }
+    },
+    {
+      "id": "amt-010",
+      "german": "sich ummelden",
+      "english": "to re-register after moving",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "OOM-mel-den",
+      "examples": [
+        {
+          "german": "Nach dem Umzug muss man sich ummelden.",
+          "english": "After moving you have to re-register."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "anmeldung",
+        "beide",
+        "verb",
+        "separable",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "amt-011",
+      "german": "sich abmelden",
+      "english": "to deregister",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-mel-den",
+      "examples": [
+        {
+          "german": "Wer ins Ausland zieht, muss sich abmelden.",
+          "english": "Anyone moving abroad has to deregister."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "anmeldung",
+        "beide",
+        "verb",
+        "separable",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "amt-012",
+      "german": "die Meldebescheinigung",
+      "english": "the registration certificate",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "MEL-de-be-shai-ni-goong",
+      "examples": [
+        {
+          "german": "Für die Bank brauche ich eine Meldebescheinigung.",
+          "english": "I need a registration certificate for the bank."
+        }
+      ],
+      "gender": "die",
+      "plural": "Meldebescheinigungen",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "anmeldung",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "amt-013",
+      "german": "die Wohnungsgeberbestätigung",
+      "english": "the landlord’s confirmation",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "VOH-noongs-gay-ber-be-shtay-ti-goong",
+      "examples": [
+        {
+          "german": "Ohne Wohnungsgeberbestätigung geht die Anmeldung nicht.",
+          "english": "Registration is impossible without the landlord’s confirmation."
+        }
+      ],
+      "gender": "die",
+      "plural": "Wohnungsgeberbestätigungen",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "anmeldung",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-014",
+      "german": "innerhalb von zwei Wochen",
+      "english": "within two weeks",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "IN-er-halp",
+      "examples": [
+        {
+          "german": "Die Anmeldung muss innerhalb von zwei Wochen erfolgen.",
+          "english": "Registration must take place within two weeks."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "anmeldung",
+        "beide",
+        "frist"
+      ]
+    },
+    {
+      "id": "amt-015",
+      "german": "der Hauptwohnsitz",
+      "english": "the main residence",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "HAUPT-vohn-zits",
+      "examples": [
+        {
+          "german": "Ist das Ihr Hauptwohnsitz oder ein Zweitwohnsitz?",
+          "english": "Is that your main residence or a second residence?"
+        }
+      ],
+      "gender": "der",
+      "plural": "Hauptwohnsitze",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "anmeldung",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-016",
+      "german": "das Formular ausfüllen",
+      "english": "to fill in the form",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "for-moo-LAHR AUS-fue-len",
+      "examples": [
+        {
+          "german": "Füllen Sie bitte das Formular vollständig aus.",
+          "english": "Please fill in the form completely."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "formular",
+        "beide",
+        "verb",
+        "separable"
+      ]
+    },
+    {
+      "id": "amt-017",
+      "german": "ankreuzen",
+      "english": "to tick, to check a box",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-kroy-tsen",
+      "examples": [
+        {
+          "german": "Zutreffendes bitte ankreuzen.",
+          "english": "Please tick as applicable."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "formular",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "kreuzt an",
+        "preterite": "kreuzte an",
+        "perfect": "hat angekreuzt"
+      }
+    },
+    {
+      "id": "amt-018",
+      "german": "Zutreffendes bitte ankreuzen",
+      "english": "tick as applicable",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSOO-tre-fen-des",
+      "examples": [
+        {
+          "german": "Zutreffendes bitte ankreuzen — Sie kreuzen an, was auf Sie zutrifft.",
+          "english": "Tick as applicable — you tick what applies to you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "formular",
+        "beide",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-019",
+      "german": "das Pflichtfeld",
+      "english": "the mandatory field",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "PFLIKHT-felt",
+      "examples": [
+        {
+          "german": "Pflichtfelder sind mit einem Sternchen markiert.",
+          "english": "Mandatory fields are marked with an asterisk."
+        }
+      ],
+      "gender": "das",
+      "plural": "Pflichtfelder",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "formular",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "amt-020",
+      "german": "in Blockschrift",
+      "english": "in block capitals",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "BLOK-shrift",
+      "examples": [
+        {
+          "german": "Bitte in Blockschrift ausfüllen.",
+          "english": "Please complete in block capitals."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "formular",
+        "beide",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-021",
+      "german": "leserlich",
+      "english": "legible",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "LAY-zer-likh",
+      "examples": [
+        {
+          "german": "Schreiben Sie bitte leserlich.",
+          "english": "Please write legibly."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "formular",
+        "beide",
+        "adjective"
+      ]
+    },
+    {
+      "id": "amt-022",
+      "german": "unterschreiben",
+      "english": "to sign",
+      "level": "A2",
+      "partOfSpeech": "verb",
+      "phonetics": "oon-ter-SHRAI-ben",
+      "examples": [
+        {
+          "german": "Unterschreiben Sie bitte unten rechts.",
+          "english": "Please sign at the bottom right."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "formular",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "unterschreibt",
+        "preterite": "unterschrieb",
+        "perfect": "hat unterschrieben"
+      }
+    },
+    {
+      "id": "amt-023",
+      "german": "die Rückseite",
+      "english": "the reverse side",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "RUEK-zai-te",
+      "examples": [
+        {
+          "german": "Bitte auch die Rückseite ausfüllen.",
+          "english": "Please complete the reverse side too."
+        }
+      ],
+      "gender": "die",
+      "plural": "Rückseiten",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "formular",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "amt-024",
+      "german": "das Merkblatt",
+      "english": "the information sheet",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "MERK-blat",
+      "examples": [
+        {
+          "german": "Lesen Sie bitte vorher das Merkblatt.",
+          "english": "Please read the information sheet first."
+        }
+      ],
+      "gender": "das",
+      "plural": "Merkblätter",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "formular",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-025",
+      "german": "die Unterlagen",
+      "english": "the documents",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "OON-ter-lah-gen",
+      "examples": [
+        {
+          "german": "Bringen Sie bitte alle Unterlagen mit.",
+          "english": "Please bring all the documents with you."
+        }
+      ],
+      "gender": "die",
+      "plural": "Unterlagen",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "unterlagen",
+        "beide",
+        "noun",
+        "plural-only"
+      ]
+    },
+    {
+      "id": "amt-026",
+      "german": "der Personalausweis",
+      "english": "the identity card",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "per-zo-NAHL-aus-vais",
+      "examples": [
+        {
+          "german": "Bitte legen Sie Ihren Personalausweis vor.",
+          "english": "Please present your identity card."
+        }
+      ],
+      "gender": "der",
+      "plural": "Personalausweise",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "unterlagen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "amt-027",
+      "german": "vorlegen",
+      "english": "to present, to produce",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "FOR-lay-gen",
+      "examples": [
+        {
+          "german": "Der Nachweis ist im Original vorzulegen.",
+          "english": "The proof is to be presented in the original."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "unterlagen",
+        "beide",
+        "verb",
+        "separable",
+        "amtsdeutsch"
+      ],
+      "forms": {
+        "present": "legt vor",
+        "preterite": "legte vor",
+        "perfect": "hat vorgelegt"
+      }
+    },
+    {
+      "id": "amt-028",
+      "german": "der Nachweis",
+      "english": "the proof",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "NAHKH-vais",
+      "examples": [
+        {
+          "german": "Als Nachweis reicht der Arbeitsvertrag.",
+          "english": "The employment contract suffices as proof."
+        }
+      ],
+      "gender": "der",
+      "plural": "Nachweise",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "unterlagen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "amt-029",
+      "german": "die beglaubigte Kopie",
+      "english": "the certified copy",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-GLAU-bikh-te ko-PEE",
+      "examples": [
+        {
+          "german": "Wir benötigen eine beglaubigte Kopie der Urkunde.",
+          "english": "We require a certified copy of the certificate."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "unterlagen",
+        "beide",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-030",
+      "german": "das Original",
+      "english": "the original",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "o-ri-gi-NAHL",
+      "examples": [
+        {
+          "german": "Bringen Sie das Original und eine Kopie mit.",
+          "english": "Bring the original and a copy."
+        }
+      ],
+      "gender": "das",
+      "plural": "Originale",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "unterlagen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "amt-031",
+      "german": "die Geburtsurkunde",
+      "english": "the birth certificate",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-BOORTS-oor-koon-de",
+      "examples": [
+        {
+          "german": "Die Geburtsurkunde muss übersetzt sein.",
+          "english": "The birth certificate has to be translated."
+        }
+      ],
+      "gender": "die",
+      "plural": "Geburtsurkunden",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "unterlagen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "amt-032",
+      "german": "die Vollmacht",
+      "english": "the power of attorney",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "FOL-makht",
+      "examples": [
+        {
+          "german": "Mit einer Vollmacht kann jemand anderes das erledigen.",
+          "english": "With a power of attorney someone else can deal with it."
+        }
+      ],
+      "gender": "die",
+      "plural": "Vollmachten",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "unterlagen",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-033",
+      "german": "vollständig",
+      "english": "complete",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "phonetics": "FOL-shten-dikh",
+      "examples": [
+        {
+          "german": "Sind Ihre Unterlagen vollständig?",
+          "english": "Are your documents complete?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "unterlagen",
+        "beide",
+        "adjective"
+      ]
+    },
+    {
+      "id": "amt-034",
+      "german": "nachreichen",
+      "english": "to submit later",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "NAHKH-rai-khen",
+      "examples": [
+        {
+          "german": "Den fehlenden Nachweis können Sie nachreichen.",
+          "english": "You can submit the missing proof later."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "unterlagen",
+        "beide",
+        "verb",
+        "separable",
+        "amtsdeutsch"
+      ],
+      "forms": {
+        "present": "reicht nach",
+        "preterite": "reichte nach",
+        "perfect": "hat nachgereicht"
+      }
+    },
+    {
+      "id": "amt-035",
+      "german": "einen Antrag stellen",
+      "english": "to submit an application",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "AN-trahk SHTE-len",
+      "examples": [
+        {
+          "german": "Ich möchte einen Antrag auf Kindergeld stellen.",
+          "english": "I would like to apply for child benefit."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "antrag",
+        "beide",
+        "kollokation",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-036",
+      "german": "der Antrag auf (+ Akk.)",
+      "english": "the application for",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-trahk auf",
+      "examples": [
+        {
+          "german": "Der Antrag auf Verlängerung liegt vor.",
+          "english": "The application for an extension has been received."
+        }
+      ],
+      "gender": "der",
+      "plural": "Anträge",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "antrag",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "amt-037",
+      "german": "die Bearbeitung",
+      "english": "the processing",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-AR-bai-toong",
+      "examples": [
+        {
+          "german": "Die Bearbeitung dauert etwa sechs Wochen.",
+          "english": "Processing takes about six weeks."
+        }
+      ],
+      "gender": "die",
+      "plural": "Bearbeitungen",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "antrag",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "amt-038",
+      "german": "die Bearbeitungszeit",
+      "english": "the processing time",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "be-AR-bai-toongs-tsait",
+      "examples": [
+        {
+          "german": "Mit welcher Bearbeitungszeit muss ich rechnen?",
+          "english": "What processing time should I expect?"
+        }
+      ],
+      "gender": "die",
+      "plural": "Bearbeitungszeiten",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "antrag",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-039",
+      "german": "bewilligen",
+      "english": "to approve, to grant",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "be-VI-li-gen",
+      "examples": [
+        {
+          "german": "Der Antrag wurde bewilligt.",
+          "english": "The application was approved."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "antrag",
+        "beide",
+        "verb",
+        "passiv",
+        "amtsdeutsch"
+      ],
+      "forms": {
+        "present": "bewilligt",
+        "preterite": "bewilligte",
+        "perfect": "hat bewilligt"
+      }
+    },
+    {
+      "id": "amt-040",
+      "german": "ablehnen",
+      "english": "to reject",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-lay-nen",
+      "examples": [
+        {
+          "german": "Der Antrag wurde leider abgelehnt.",
+          "english": "Unfortunately the application was rejected."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "antrag",
+        "beide",
+        "verb",
+        "separable",
+        "passiv"
+      ],
+      "forms": {
+        "present": "lehnt ab",
+        "preterite": "lehnte ab",
+        "perfect": "hat abgelehnt"
+      }
+    },
+    {
+      "id": "amt-041",
+      "german": "der Antragsteller",
+      "english": "the applicant",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AN-trahk-shte-ler",
+      "examples": [
+        {
+          "german": "Der Antragsteller wird schriftlich benachrichtigt.",
+          "english": "The applicant will be notified in writing."
+        }
+      ],
+      "gender": "der",
+      "plural": "Antragsteller",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "antrag",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-042",
+      "german": "zurückziehen",
+      "english": "to withdraw (an application)",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "tsoo-RUEK-tsee-en",
+      "examples": [
+        {
+          "german": "Sie können den Antrag jederzeit zurückziehen.",
+          "english": "You can withdraw the application at any time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "antrag",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "zieht zurück",
+        "preterite": "zog zurück",
+        "perfect": "hat zurückgezogen"
+      }
+    },
+    {
+      "id": "amt-043",
+      "german": "die Gebühr",
+      "english": "the fee",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "phonetics": "ge-BUER",
+      "examples": [
+        {
+          "german": "Für die Bescheinigung fällt eine Gebühr an.",
+          "english": "A fee is charged for the certificate."
+        }
+      ],
+      "gender": "die",
+      "plural": "Gebühren",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "gebuehren",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "amt-044",
+      "german": "gebührenpflichtig",
+      "english": "subject to a fee",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "ge-BUE-ren-pflikh-tikh",
+      "examples": [
+        {
+          "german": "Die Beglaubigung ist gebührenpflichtig.",
+          "english": "Certification is subject to a fee."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "gebuehren",
+        "beide",
+        "adjective",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-045",
+      "german": "Was kostet das?",
+      "english": "What does that cost?",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "phonetics": "KOS-tet",
+      "examples": [
+        {
+          "german": "Was kostet die Bescheinigung?",
+          "english": "What does the certificate cost?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "gebuehren",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "amt-046",
+      "german": "Kann ich mit Karte zahlen?",
+      "english": "Can I pay by card?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "mit KAR-te",
+      "examples": [
+        {
+          "german": "Kann ich hier mit Karte zahlen, oder nur bar?",
+          "english": "Can I pay by card here, or only cash?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "gebuehren",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "amt-047",
+      "german": "Nur Bargeld, bitte.",
+      "english": "Cash only, please.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "BAHR-gelt",
+      "examples": [
+        {
+          "german": "Bei uns leider nur Bargeld.",
+          "english": "With us it is cash only, I am afraid."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "gebuehren",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "amt-048",
+      "german": "anfallen",
+      "english": "to be incurred, to arise",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "AN-fa-len",
+      "examples": [
+        {
+          "german": "Weitere Kosten fallen nicht an.",
+          "english": "No further costs are incurred."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "gebuehren",
+        "beide",
+        "verb",
+        "separable",
+        "amtsdeutsch"
+      ],
+      "forms": {
+        "present": "fällt an",
+        "preterite": "fiel an",
+        "perfect": "ist angefallen"
+      }
+    },
+    {
+      "id": "amt-049",
+      "german": "die Frist",
+      "english": "the deadline",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "FRIST",
+      "examples": [
+        {
+          "german": "Die Frist endet am 30. April.",
+          "english": "The deadline ends on 30 April."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fristen",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "fristen",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "amt-050",
+      "german": "fristgerecht",
+      "english": "on time, within the deadline",
+      "level": "C1",
+      "partOfSpeech": "adjective",
+      "phonetics": "FRIST-ge-rekht",
+      "examples": [
+        {
+          "german": "Der Antrag ist fristgerecht eingegangen.",
+          "english": "The application was received within the deadline."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "fristen",
+        "beide",
+        "adjective",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-051",
+      "german": "die Frist einhalten",
+      "english": "to meet the deadline",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AIN-hal-ten",
+      "examples": [
+        {
+          "german": "Bitte halten Sie die Frist unbedingt ein.",
+          "english": "Please be sure to meet the deadline."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "fristen",
+        "beide",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "amt-052",
+      "german": "die Frist versäumen",
+      "english": "to miss the deadline",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-ZOY-men",
+      "examples": [
+        {
+          "german": "Wer die Frist versäumt, muss neu beantragen.",
+          "english": "Anyone who misses the deadline has to apply again."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "fristen",
+        "beide",
+        "kollokation"
+      ]
+    },
+    {
+      "id": "amt-053",
+      "german": "unverzüglich",
+      "english": "without delay",
+      "level": "C1",
+      "partOfSpeech": "adverb",
+      "phonetics": "OON-fer-tsuek-likh",
+      "examples": [
+        {
+          "german": "Änderungen sind unverzüglich mitzuteilen.",
+          "english": "Changes are to be reported without delay."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "fristen",
+        "beide",
+        "adverb",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-054",
+      "german": "spätestens",
+      "english": "at the latest",
+      "level": "B1",
+      "partOfSpeech": "adverb",
+      "phonetics": "SHPAY-tes-tens",
+      "examples": [
+        {
+          "german": "Spätestens zwei Wochen nach dem Umzug.",
+          "english": "Two weeks after moving at the latest."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "fristen",
+        "beide",
+        "adverb"
+      ]
+    },
+    {
+      "id": "amt-055",
+      "german": "binnen (+ Gen.)",
+      "english": "within",
+      "level": "C1",
+      "partOfSpeech": "preposition",
+      "phonetics": "BI-nen",
+      "examples": [
+        {
+          "german": "Binnen eines Monats kann Widerspruch eingelegt werden.",
+          "english": "An appeal may be lodged within one month."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "fristen",
+        "beide",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-056",
+      "german": "der Bescheid",
+      "english": "the official decision",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-SHAIT",
+      "examples": [
+        {
+          "german": "Sie erhalten den Bescheid per Post.",
+          "english": "You will receive the decision by post."
+        }
+      ],
+      "gender": "der",
+      "plural": "Bescheide",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "bescheid",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-057",
+      "german": "schriftlich",
+      "english": "in writing",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "phonetics": "SHRIFT-likh",
+      "examples": [
+        {
+          "german": "Die Entscheidung ergeht schriftlich.",
+          "english": "The decision is issued in writing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "bescheid",
+        "beide",
+        "adjective",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-058",
+      "german": "der Widerspruch",
+      "english": "the formal objection",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "VEE-der-shprookh",
+      "examples": [
+        {
+          "german": "Gegen den Bescheid kann Widerspruch eingelegt werden.",
+          "english": "An objection may be lodged against the decision."
+        }
+      ],
+      "gender": "der",
+      "plural": "Widersprüche",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "bescheid",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-059",
+      "german": "Widerspruch einlegen",
+      "english": "to lodge an objection",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "AIN-lay-gen",
+      "examples": [
+        {
+          "german": "Ich möchte gegen den Bescheid Widerspruch einlegen.",
+          "english": "I would like to lodge an objection against the decision."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "bescheid",
+        "beide",
+        "kollokation",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-060",
+      "german": "die Rechtsbehelfsbelehrung",
+      "english": "the notice of appeal rights",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "REKHTS-be-helfs-be-lay-roong",
+      "examples": [
+        {
+          "german": "Die Rechtsbehelfsbelehrung steht am Ende des Bescheids.",
+          "english": "The notice of appeal rights is at the end of the decision."
+        }
+      ],
+      "gender": "die",
+      "plural": "Rechtsbehelfsbelehrungen",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "bescheid",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-061",
+      "german": "begründen",
+      "english": "to give reasons for",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "be-GRUEN-den",
+      "examples": [
+        {
+          "german": "Der Widerspruch ist schriftlich zu begründen.",
+          "english": "The objection must be substantiated in writing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "bescheid",
+        "beide",
+        "verb",
+        "amtsdeutsch"
+      ],
+      "forms": {
+        "present": "begründet",
+        "preterite": "begründete",
+        "perfect": "hat begründet"
+      }
+    },
+    {
+      "id": "amt-062",
+      "german": "die Begründung",
+      "english": "the justification, the reasoning",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "be-GRUEN-doong",
+      "examples": [
+        {
+          "german": "In der Begründung steht, warum abgelehnt wurde.",
+          "english": "The reasoning explains why it was rejected."
+        }
+      ],
+      "gender": "die",
+      "plural": "Begründungen",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "bescheid",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "amt-063",
+      "german": "ist vorzulegen",
+      "english": "must be presented",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ist FOR-tsoo-lay-gen",
+      "examples": [
+        {
+          "german": "Der Nachweis ist vorzulegen. = Sie müssen den Nachweis vorlegen.",
+          "english": "The proof must be presented. = You have to present the proof."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "amtsdeutsch",
+        "beide",
+        "amtsdeutsch",
+        "passiv"
+      ]
+    },
+    {
+      "id": "amt-064",
+      "german": "ist mitzuteilen",
+      "english": "must be reported",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "MIT-tsoo-tai-len",
+      "examples": [
+        {
+          "german": "Änderungen sind mitzuteilen. = Sie müssen Änderungen melden.",
+          "english": "Changes must be reported. = You have to report changes."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "amtsdeutsch",
+        "beide",
+        "amtsdeutsch",
+        "passiv"
+      ]
+    },
+    {
+      "id": "amt-065",
+      "german": "gegebenenfalls (ggf.)",
+      "english": "if applicable",
+      "level": "C1",
+      "partOfSpeech": "adverb",
+      "phonetics": "ge-GAY-be-nen-fals",
+      "examples": [
+        {
+          "german": "Ggf. sind weitere Nachweise beizufügen.",
+          "english": "Further proof is to be enclosed if applicable."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "amtsdeutsch",
+        "beide",
+        "amtsdeutsch",
+        "abkuerzung"
+      ]
+    },
+    {
+      "id": "amt-066",
+      "german": "sofern",
+      "english": "provided that",
+      "level": "C1",
+      "partOfSpeech": "conjunction",
+      "phonetics": "zo-FERN",
+      "examples": [
+        {
+          "german": "Sofern die Frist eingehalten wird, ist der Antrag gültig.",
+          "english": "Provided the deadline is met, the application is valid."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "amtsdeutsch",
+        "beide",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-067",
+      "german": "beizufügen",
+      "english": "to be enclosed",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "BAI-tsoo-fue-gen",
+      "examples": [
+        {
+          "german": "Dem Antrag ist eine Kopie beizufügen.",
+          "english": "A copy is to be enclosed with the application."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "amtsdeutsch",
+        "beide",
+        "amtsdeutsch",
+        "passiv"
+      ]
+    },
+    {
+      "id": "amt-068",
+      "german": "Sie werden gebeten, …",
+      "english": "You are requested to …",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "ge-BAY-ten",
+      "examples": [
+        {
+          "german": "Sie werden gebeten, sich zu melden.",
+          "english": "You are requested to get in touch."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "amtsdeutsch",
+        "beide",
+        "amtsdeutsch",
+        "passiv"
+      ]
+    },
+    {
+      "id": "amt-069",
+      "german": "erfolgen",
+      "english": "to take place, to be done",
+      "level": "C1",
+      "partOfSpeech": "verb",
+      "phonetics": "er-FOL-gen",
+      "examples": [
+        {
+          "german": "Die Auszahlung erfolgt im Folgemonat. = Wir zahlen im nächsten Monat.",
+          "english": "Payment is made the following month."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "amtsdeutsch",
+        "beide",
+        "amtsdeutsch"
+      ],
+      "forms": {
+        "present": "erfolgt",
+        "preterite": "erfolgte",
+        "perfect": "ist erfolgt"
+      }
+    },
+    {
+      "id": "amt-070",
+      "german": "im Falle (+ Gen.)",
+      "english": "in the event of",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "phonetics": "im FA-le",
+      "examples": [
+        {
+          "german": "Im Falle einer Ablehnung erhalten Sie einen Bescheid.",
+          "english": "In the event of a rejection you will receive a decision."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "amtsdeutsch",
+        "beide",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-071",
+      "german": "zuständig sein für",
+      "english": "to be responsible for",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSOO-shten-dikh",
+      "examples": [
+        {
+          "german": "Dafür bin ich leider nicht zuständig.",
+          "english": "I am afraid I am not responsible for that."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "amtsdeutsch",
+        "beide",
+        "amtsdeutsch",
+        "accusative"
+      ]
+    },
+    {
+      "id": "amt-072",
+      "german": "die Zuständigkeit",
+      "english": "the jurisdiction, responsibility",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "TSOO-shten-dikh-kait",
+      "examples": [
+        {
+          "german": "Das fällt nicht in unsere Zuständigkeit.",
+          "english": "That does not fall within our jurisdiction."
+        }
+      ],
+      "gender": "die",
+      "plural": "Zuständigkeiten",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "amtsdeutsch",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-073",
+      "german": "Nehmen Sie bitte Platz.",
+      "english": "Please take a seat.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "NAY-men zee PLATS",
+      "examples": [
+        {
+          "german": "Nehmen Sie bitte Platz, ich rufe Sie auf.",
+          "english": "Please take a seat, I will call you."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "sachbearbeiter",
+        "sachbearbeiter",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "amt-074",
+      "german": "Da bin ich nicht zuständig.",
+      "english": "That's not my department.",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "nikht TSOO-shten-dikh",
+      "examples": [
+        {
+          "german": "Da bin ich leider nicht zuständig — Zimmer 204.",
+          "english": "That is not my department, I am afraid — room 204."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "sachbearbeiter",
+        "sachbearbeiter",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "amt-075",
+      "german": "Da müssen Sie ins Zimmer …",
+      "english": "You need to go to room …",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "TSI-mer",
+      "examples": [
+        {
+          "german": "Da müssen Sie ins Zimmer 112, zweiter Stock.",
+          "english": "You need room 112, second floor."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "sachbearbeiter",
+        "sachbearbeiter",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "amt-076",
+      "german": "Haben Sie einen Termin?",
+      "english": "Do you have an appointment?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "ter-MEEN",
+      "examples": [
+        {
+          "german": "Guten Tag, haben Sie einen Termin?",
+          "english": "Hello, do you have an appointment?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "sachbearbeiter",
+        "sachbearbeiter",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "amt-077",
+      "german": "Da fehlt noch etwas.",
+      "english": "Something's still missing.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "FAYLT nokh",
+      "examples": [
+        {
+          "german": "Da fehlt noch die Wohnungsgeberbestätigung.",
+          "english": "The landlord’s confirmation is still missing."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "sachbearbeiter",
+        "sachbearbeiter",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "amt-078",
+      "german": "Das dauert etwa … Wochen.",
+      "english": "That takes about … weeks.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "DAU-ert",
+      "examples": [
+        {
+          "german": "Das dauert etwa sechs Wochen.",
+          "english": "That takes about six weeks."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "sachbearbeiter",
+        "sachbearbeiter",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "amt-079",
+      "german": "Sie bekommen Post von uns.",
+      "english": "You'll get a letter from us.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "POST",
+      "examples": [
+        {
+          "german": "Sie bekommen Post von uns, sobald es entschieden ist.",
+          "english": "You will get a letter from us once it is decided."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "sachbearbeiter",
+        "sachbearbeiter",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "amt-080",
+      "german": "Der Nächste bitte!",
+      "english": "Next, please!",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "dayr NAYKS-te",
+      "examples": [
+        {
+          "german": "Der Nächste bitte — Nummer 47!",
+          "english": "Next please — number 47!"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "sachbearbeiter",
+        "sachbearbeiter",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "amt-081",
+      "german": "die Ausländerbehörde",
+      "english": "the immigration office",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "phonetics": "AUS-len-der-be-her-de",
+      "examples": [
+        {
+          "german": "Der Termin bei der Ausländerbehörde ist im März.",
+          "english": "The appointment at the immigration office is in March."
+        }
+      ],
+      "gender": "die",
+      "plural": "Ausländerbehörden",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "auslaenderbehoerde",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "amt-082",
+      "german": "der Aufenthaltstitel",
+      "english": "the residence permit",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AUF-ent-halts-tee-tel",
+      "examples": [
+        {
+          "german": "Mein Aufenthaltstitel läuft im Juni ab.",
+          "english": "My residence permit expires in June."
+        }
+      ],
+      "gender": "der",
+      "plural": "Aufenthaltstitel",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "auslaenderbehoerde",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-083",
+      "german": "die Aufenthaltserlaubnis",
+      "english": "the residence permit",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "AUF-ent-halts-er-laup-nis",
+      "examples": [
+        {
+          "german": "Ich beantrage die Verlängerung meiner Aufenthaltserlaubnis.",
+          "english": "I am applying to extend my residence permit."
+        }
+      ],
+      "gender": "die",
+      "plural": "Aufenthaltserlaubnisse",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "auslaenderbehoerde",
+        "beide",
+        "noun"
+      ]
+    },
+    {
+      "id": "amt-084",
+      "german": "verlängern",
+      "english": "to extend",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "fer-LENG-ern",
+      "examples": [
+        {
+          "german": "Den Titel muss man rechtzeitig verlängern lassen.",
+          "english": "The permit has to be extended in good time."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "auslaenderbehoerde",
+        "beide",
+        "verb"
+      ],
+      "forms": {
+        "present": "verlängert",
+        "preterite": "verlängerte",
+        "perfect": "hat verlängert"
+      }
+    },
+    {
+      "id": "amt-085",
+      "german": "ablaufen",
+      "english": "to expire",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "phonetics": "AP-lau-fen",
+      "examples": [
+        {
+          "german": "Wann läuft Ihr Aufenthaltstitel ab?",
+          "english": "When does your residence permit expire?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "auslaenderbehoerde",
+        "beide",
+        "verb",
+        "separable"
+      ],
+      "forms": {
+        "present": "läuft ab",
+        "preterite": "lief ab",
+        "perfect": "ist abgelaufen"
+      }
+    },
+    {
+      "id": "amt-086",
+      "german": "die Fiktionsbescheinigung",
+      "english": "the interim residence certificate",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "fik-TSYOHNS-be-shai-ni-goong",
+      "examples": [
+        {
+          "german": "Bis zur Entscheidung bekommen Sie eine Fiktionsbescheinigung.",
+          "english": "Until the decision you will get an interim certificate."
+        }
+      ],
+      "gender": "die",
+      "plural": "Fiktionsbescheinigungen",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "auslaenderbehoerde",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-087",
+      "german": "das biometrische Foto",
+      "english": "the biometric photo",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "bi-o-MAY-tri-she",
+      "examples": [
+        {
+          "german": "Bringen Sie ein aktuelles biometrisches Foto mit.",
+          "english": "Bring a current biometric photo."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "auslaenderbehoerde",
+        "beide",
+        "redemittel"
+      ]
+    },
+    {
+      "id": "amt-088",
+      "german": "die Niederlassungserlaubnis",
+      "english": "the settlement permit",
+      "level": "C1",
+      "partOfSpeech": "noun",
+      "phonetics": "NEE-der-la-soongs-er-laup-nis",
+      "examples": [
+        {
+          "german": "Nach fünf Jahren kann man die Niederlassungserlaubnis beantragen.",
+          "english": "After five years you can apply for a settlement permit."
+        }
+      ],
+      "gender": "die",
+      "plural": "Niederlassungserlaubnisse",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "auslaenderbehoerde",
+        "beide",
+        "noun",
+        "amtsdeutsch"
+      ]
+    },
+    {
+      "id": "amt-089",
+      "german": "Könnten Sie mir bitte helfen?",
+      "english": "Could you help me, please?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "HEL-fen",
+      "examples": [
+        {
+          "german": "Entschuldigung, könnten Sie mir bitte kurz helfen?",
+          "english": "Excuse me, could you help me briefly?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "nachhaken",
+        "buerger",
+        "hoeflich",
+        "dative"
+      ]
+    },
+    {
+      "id": "amt-090",
+      "german": "Das verstehe ich nicht ganz.",
+      "english": "I don't quite understand.",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "fer-SHTAY-e",
+      "examples": [
+        {
+          "german": "Entschuldigung, das verstehe ich nicht ganz.",
+          "english": "Sorry, I do not quite understand."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "nachhaken",
+        "buerger",
+        "hoeflich"
+      ]
+    },
+    {
+      "id": "amt-091",
+      "german": "Was bedeutet das genau?",
+      "english": "What exactly does that mean?",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "phonetics": "be-DOY-tet",
+      "examples": [
+        {
+          "german": "Was bedeutet „Fiktionsbescheinigung\" genau?",
+          "english": "What exactly does \"Fiktionsbescheinigung\" mean?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "nachhaken",
+        "buerger",
+        "hoeflich"
+      ]
+    },
+    {
+      "id": "amt-092",
+      "german": "An wen kann ich mich wenden?",
+      "english": "Who should I turn to?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "VEN-den",
+      "examples": [
+        {
+          "german": "An wen kann ich mich dann wenden?",
+          "english": "Who should I turn to then?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "nachhaken",
+        "buerger",
+        "hoeflich",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "amt-093",
+      "german": "Können Sie mir das schriftlich geben?",
+      "english": "Could you give me that in writing?",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "phonetics": "SHRIFT-likh",
+      "examples": [
+        {
+          "german": "Können Sie mir das bitte schriftlich geben?",
+          "english": "Could you give me that in writing, please?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "nachhaken",
+        "buerger",
+        "hoeflich"
+      ]
+    },
+    {
+      "id": "amt-094",
+      "german": "Was brauche ich noch?",
+      "english": "What else do I need?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "BRAU-khe",
+      "examples": [
+        {
+          "german": "Was brauche ich außerdem noch?",
+          "english": "What else do I need?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "nachhaken",
+        "buerger",
+        "hoeflich"
+      ]
+    },
+    {
+      "id": "amt-095",
+      "german": "Wie lange dauert das?",
+      "english": "How long does it take?",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "DAU-ert",
+      "examples": [
+        {
+          "german": "Wie lange dauert die Bearbeitung ungefähr?",
+          "english": "Roughly how long does processing take?"
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "nachhaken",
+        "buerger",
+        "hoeflich"
+      ]
+    },
+    {
+      "id": "amt-096",
+      "german": "Ich spreche noch nicht so gut Deutsch.",
+      "english": "My German isn't very good yet.",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "phonetics": "DOYTSH",
+      "examples": [
+        {
+          "german": "Entschuldigung, ich spreche noch nicht so gut Deutsch.",
+          "english": "Sorry, my German is not very good yet."
+        }
+      ],
+      "gender": "",
+      "plural": "",
+      "tags": [
+        "topic",
+        "beim-amt",
+        "nachhaken",
+        "buerger",
+        "hoeflich"
+      ]
+    }
+  ]
+}
