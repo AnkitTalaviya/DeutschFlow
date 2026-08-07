@@ -22,6 +22,24 @@ def releaseKeyAlias = signingValue('keyAlias', 'ANDROID_KEY_ALIAS')
 def releaseKeyPassword = signingValue('keyPassword', 'ANDROID_KEY_PASSWORD')
 def hasReleaseSigning = releaseStoreFilePath && releaseStorePassword && releaseKeyAlias && releaseKeyPassword
 
+// Google Play rejects any upload whose versionCode is not strictly greater than
+// the last one accepted for this applicationId, so it MUST be raised for every
+// store release. It had sat at 1 since the project began, which would have
+// bounced the first upload.
+//
+// APKs are built locally (no CI job produces one), so there is no build number
+// to derive from. Both values keep a committed default and can be overridden
+// per build without editing this file:
+//
+//   ./gradlew assembleRelease -PversionCode=7 -PversionName=1.4
+//   ANDROID_VERSION_CODE=7 ANDROID_VERSION_NAME=1.4 ./gradlew assembleRelease
+def releaseVersionCode = (project.findProperty('versionCode')
+        ?: System.getenv('ANDROID_VERSION_CODE')
+        ?: '2').toString().toInteger()
+def releaseVersionName = (project.findProperty('versionName')
+        ?: System.getenv('ANDROID_VERSION_NAME')
+        ?: '1.1').toString()
+
 android {
     namespace = "com.deutschflow.ai"
     compileSdk = rootProject.ext.compileSdkVersion
@@ -29,8 +47,8 @@ android {
         applicationId "com.sprako.ai"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 1
-        versionName "1.0"
+        versionCode releaseVersionCode
+        versionName releaseVersionName
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.

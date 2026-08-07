@@ -580,6 +580,48 @@ export function Dashboard({ setView }: { setView: (view: AppView) => void }) {
         </div>
       </motion.button>
 
+      {/* ── Zertifikatstraining ──────────────────────────────────────────
+          Deliberately quieter than the Games banner above: outlined rather than
+          filled, so the two do not compete for the same attention. It is here
+          at all because the feature was otherwise reachable only by scrolling
+          inside Lernen, which is a lot of exam practice to hide behind a tab. */}
+      <motion.button
+        initial={{ opacity: 0, y: 6 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.19 }}
+        onClick={() => setView('training')}
+        style={{
+          width: '100%',
+          display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 14,
+          background: colors.surface.s1,
+          borderRadius: radius.sheet, padding: '16px 20px',
+          border: `1px solid ${colors.semantic.ai}44`,
+          cursor: 'pointer', textAlign: 'left',
+        }}
+      >
+        <div style={{ ...row, gap: 14 }}>
+          <div style={{
+            width: 48, height: 48, borderRadius: radius.lg, flexShrink: 0,
+            background: `${colors.semantic.ai}1A`, color: colors.semantic.ai,
+            display: 'flex', alignItems: 'center', justifyContent: 'center',
+          }}>
+            <GraduationCap size={22} />
+          </div>
+          <div>
+            <p style={{ fontFamily: fonts.body, fontSize: 10, fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase', color: colors.semantic.ai, marginBottom: 2 }}>
+              {t('training.dashboardEyebrow')}
+            </p>
+            <p style={{ fontFamily: fonts.body, fontSize: 15, fontWeight: 700, color: colors.text.primary }}>
+              Zertifikatstraining
+            </p>
+            <p style={{ fontFamily: fonts.body, fontSize: 12, color: colors.text.tertiary, marginTop: 2 }}>
+              {t('training.dashboardDesc')}
+            </p>
+          </div>
+        </div>
+        <ArrowRight size={18} style={{ color: colors.text.tertiary, flexShrink: 0 }} />
+      </motion.button>
+
       {/* ── Weekly Activity ──────────────────────────────────────────── */}
       <motion.div
         initial={{ opacity: 0, y: 6 }}
